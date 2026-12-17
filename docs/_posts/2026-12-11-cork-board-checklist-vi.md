@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi dán ghi chú hay lịch lên tường, số lần chúng lọt vào tầm mắt sẽ tăng lên. Với bảng nút bần, cảm giác sử dụng thay đổi tùy theo trọng lượng đồ cần ghim và loại đinh ghim có phù hợp không. Về cách chọn đinh ghim, bạn tham khảo bài đinh ghim trước khi mua; về mẹo dùng giấy ghi chú dán, bài giấy ghi chú dán trước khi mua.
 

@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 Khi xem lại môi trường mạng ở nhà hay nơi làm việc, bạn có thể cân nhắc dùng mesh Wi-Fi. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và thiết bị kết nối. Về cách kết nối thiết bị ngoại vi, có thể tham khảo bài kiểm tra trước khi mua switch mạng; về phương tiện liên lạc khi ra ngoài, bài [Kiểm tra trước khi dùng router Wi-Fi di động](/sns-affiliate-loop/vi/2026/12/11/mobile-wifi-router-checklist/).

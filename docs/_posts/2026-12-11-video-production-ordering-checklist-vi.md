@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi dùng video để giới thiệu hay giải thích công việc, bạn có thể nhờ bên ngoài sản xuất. Trước khi đặt, điều quan trọng là quyết định mục đích, tư liệu cần thiết, thời lượng và thời hạn. Về cách tiến hành chung khi thuê ngoài, hãy tham khảo bài quy trình xác nhận khi thuê ngoài công việc; về lập kế hoạch phát thông tin, bài cách tiến hành tiếp thị nội dung.
 

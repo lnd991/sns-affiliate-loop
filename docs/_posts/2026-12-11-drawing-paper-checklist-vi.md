@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Với giấy vẽ, độ dày cần thiết thay đổi tùy nội dung vẽ và chất liệu vẽ sử dụng, nên quyết định trước sẽ vẽ gì sẽ dễ chọn hơn. Độ dày giấy cũng ảnh hưởng đến việc tô nhiều lớp hay dùng tẩy, nên thử vẽ trước rồi quyết định lượng cần thiết sẽ yên tâm hơn. Về độ trong và cách can hình, tham khảo bài kiểm tra trước khi dùng giấy can; về phân màu và đánh dấu, tham khảo bài kiểm tra trước khi dùng bút dạ quang.
 

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi phết lên chữ viết nhầm để xóa, bút xóa nước phù hợp cả với phạm vi hẹp. Nếu quyết định trước cách phết và cách làm khô, khi viết lại đè lên sẽ khó bị nhòe hơn. Về cách sửa bằng băng dính, bạn tham khảo bài [băng xóa trước khi mua](/sns-affiliate-loop/vi/2026/12/11/correction-tape-checklist/); về dụng cụ viết, bài bút bi trước khi mua.
 

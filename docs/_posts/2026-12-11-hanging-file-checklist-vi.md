@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Bìa hồ sơ treo là loại lưu trữ chia giấy tờ bằng tab rồi treo trong ngăn kéo. Trước khi mua, việc kiểm tra tab gắn ở đâu và thanh treo có hợp với ngăn kéo hiện có không giúp bạn khỏi phải thay sau. Cách dựng giấy tờ đứng có thể tham khảo bài kiểm tra trước khi dùng hộp hồ sơ, cách chia bên trong ngăn kéo có thể tham khảo bài kiểm tra trước khi dùng khay chia ngăn kéo.
 

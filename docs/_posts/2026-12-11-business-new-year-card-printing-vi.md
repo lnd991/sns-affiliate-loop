@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Thiệp chúc Tết cho công việc thường được chuẩn bị dồn vào mùa cuối năm bận rộn. Khi đặt in bên ngoài, sai sót dữ liệu hay bỏ sót thời hạn giao sẽ ảnh hưởng trực tiếp đến ấn tượng của người nhận. Ở đây, tôi xin sắp xếp quy trình xác nhận địa chỉ người nhận, nội dung thiệp, số lượng và thời hạn giao trước khi đặt ngoài.
 

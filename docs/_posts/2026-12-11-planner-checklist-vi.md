@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi quản lý lịch hẹn, bạn có thể cân nhắc dùng sổ kế hoạch. Trước khi chọn, điều quan trọng là xác định lịch hẹn cần ghi và kích thước. Cách xác nhận ngày tháng có thể tham khảo bài kiểm tra trước khi mua lịch để bàn, cách kiểm tra giấy để ghi trong bài kiểm tra trước khi mua sổ tay.
 

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi gửi gộp nhiều thư mời cùng lúc, có thể thuê ngoài công việc gửi. Trước khi đặt hàng, điều quan trọng là quyết định trước loại ấn phẩm gửi, cách xử lý dữ liệu người nhận và thời điểm gửi. Về thông báo qua email, hãy tham khảo bài kiểm tra trước khi dùng dịch vụ gửi email; về lưu kho và gửi hàng hóa, tham khảo bài kiểm tra trước khi dùng kho logistics.
 

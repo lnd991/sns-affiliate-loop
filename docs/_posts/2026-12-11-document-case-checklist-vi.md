@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cần cất giữ tài liệu gọn gàng, có thể cân nhắc dùng hộp đựng tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi và kích thước tài liệu cần chứa. Về cất giữ tài liệu dựng đứng, tham khảo bài kiểm tra trước khi dùng giá đỡ hồ sơ; về xử lý tài liệu không cần thiết, tham khảo bài kiểm tra trước khi dùng máy hủy tài liệu.
 

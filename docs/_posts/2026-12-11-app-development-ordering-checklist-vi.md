@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Như một phương tiện giới thiệu cho công việc phụ hay hoạt động kinh doanh, có trường hợp đặt làm ứng dụng ở bên ngoài. Trước khi đặt làm, điều quan trọng là sắp xếp tính năng cần thiết, môi trường sử dụng và phạm vi bảo trì. Về cách tiến hành nói chung khi thuê ngoài, có thể tham khảo bài về quy trình xác nhận khi thuê ngoài công việc; về hợp đồng máy chủ, bài về quy trình xác nhận trước khi ký hợp đồng máy chủ cho thuê của trang web công việc phụ.
 

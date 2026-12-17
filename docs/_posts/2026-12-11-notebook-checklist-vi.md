@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi ghi ra giấy để sắp xếp, bạn có thể cân nhắc dùng sổ tay. Trước khi chọn, điều quan trọng là kiểm tra phạm vi nội dung sẽ ghi và kích thước. Bạn có thể tham khảo thêm bài bảng ghi chú điện tử trước khi mua cho cách ghi bằng thiết bị điện tử, và bài bìa còng trước khi mua cho cách đóng tài liệu.
 

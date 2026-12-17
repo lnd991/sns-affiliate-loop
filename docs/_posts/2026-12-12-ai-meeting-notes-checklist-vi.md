@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi đưa bản ghi âm hoặc bản chuyển văn bản cuộc họp cho AI, bạn có thể có bản nháp biên bản trong thời gian ngắn. Mặt khác, nếu ghi âm mà không có sự đồng ý, hoặc chia sẻ nguyên lỗi của bản chuyển văn bản, thì về sau sẽ mất công sửa chữa hoặc gây rò rỉ thông tin. Hãy xác định AI chỉ là bên soạn nháp, còn con người kiểm tra 6 điểm sau.
 

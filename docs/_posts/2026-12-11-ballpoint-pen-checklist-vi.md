@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi viết vào sổ tay hay giấy tờ, có thể cân nhắc mua bút bi. Trước khi chọn, điều quan trọng là xác nhận phạm vi nội dung cần viết và nơi đặt bút. Về chuẩn bị nơi viết, có thể tham khảo bài kiểm tra trước khi mua sổ tay; về cất giữ dụng cụ viết, bài kiểm tra trước khi mua hộp bút.
 

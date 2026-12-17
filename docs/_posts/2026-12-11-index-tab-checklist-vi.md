@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Khi muốn đánh dấu mép tài liệu hay vở ghi để rút ngắn thời gian tìm, tab đánh dấu là một ứng viên. Trước khi mua, nếu viết ra những trang hay tài liệu nào cần đặt nhãn và vị trí dán tab, bạn sẽ dễ chọn hơn. Kiểm tra trước khi gom tài liệu có ở bài kiểm tra trước khi dùng bìa hồ sơ trong suốt, việc sắp xếp tài liệu đã kẹp có ở bài kiểm tra trước khi dùng bìa kẹp tài liệu. Để giảm công tháo ra sau khi dán, hãy thử vẽ trước vị trí ra giấy để xác nhận.

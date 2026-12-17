@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Túi hồ sơ nhiều ngăn là dụng cụ giúp lấy ngay ra tờ tài liệu cần thiết bằng cách cho mỗi ngăn một tờ. Trước khi mua, nếu xác nhận số ngăn có đủ so với số tài liệu muốn phân loại không và tài liệu được lấy ra theo hướng nào thì sẽ không băn khoăn khi bắt đầu dùng. Cách đóng tài liệu lại với nhau có thể tham khảo bài kiểm tra trước khi mua sổ trong suốt, cách chia từng tờ mang theo trong bài kiểm tra trước khi mua túi trong.
 

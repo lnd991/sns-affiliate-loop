@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi kết nối thiết bị bằng dây, độ dài của cáp LAN và đường đi dây ảnh hưởng đến mức độ tiện dụng. Trước khi chọn, điều quan trọng là kiểm tra khoảng cách giữa thiết bị cần kết nối và vị trí đặt. Về việc kiểm tra quanh đường mạng, hãy xem bài về chọn đường truyền và Wi-Fi khi làm việc tại nhà; về các loại cáp khác, hãy xem thêm bài kiểm tra trước khi mua cáp USB-C.
 

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi chuẩn bị khai thuế, nếu chỉ thu thập giấy tờ mỗi khi nghĩ ra thì dễ sót và trùng lặp. Trước hết hãy thu thập đủ giấy tờ của một năm, đối chiếu với ghi chép thu nhập và chi phí, rồi quyết định nơi lưu giữ gọn gàng sẽ dễ tiến hành hơn. Về sắp xếp biên lai, bạn có thể tham khảo bài kiểm tra trước khi mua bìa hồ sơ biên lai; về xử lý hóa đơn, bài về hóa đơn và chế độ invoice.
 
@@ -34,6 +39,8 @@ Trước khi nộp, hãy đối chiếu lại một lần nữa giấy tờ đã
 - Trước khi chuẩn bị, viết ra phạm vi giấy tờ cần thu thập, ghi chép thu nhập và chi phí, cách lưu giữ, kiểm tra trước khi nộp và điều kiện giá
 - Giấy tờ đã thu thập phải được đối chiếu hằng tháng với số liệu sổ tiết kiệm và sổ kế toán
 - Trước khi nộp, kiểm tra ô trống và số giấy tờ đính kèm, bản sao lưu giữ cùng thứ tự
+
+Xem thêm: Kiểm tra xem có cần khai thuế khi làm thêm hay không — tra cứu từ thu nhập và phân loại; Kiểm tra thủ tục chuyển sang bảo hiểm y tế quốc dân — nơi khai báo và chuẩn bị giấy tờ; Kiểm kê công việc cuối năm và chuẩn bị cho năm sau — xem lại giấy tờ, hợp đồng và ghi chép; Kiểm tra chuẩn bị trước khi tư vấn tại văn phòng lương hưu — tìm hiểu trước quầy tiếp nhận và đồ cần mang
 
 ## Tài liệu tham khảo
 

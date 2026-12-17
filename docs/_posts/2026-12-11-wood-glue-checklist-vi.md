@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-383.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi nối các tấm gỗ hay thanh gỗ vuông, nếu quyết định trước sẽ dán cái gì và phết keo ở đâu, như thế nào thì công việc sẽ ổn định hơn. Về kiểm tra phạm vi phết keo và cách giữ, hãy tham khảo bài «Kiểm tra trước khi dùng keo dán dạng thanh»; về cách tạm cố định vị trí dán, hãy xem bài «Kiểm tra trước khi dùng băng dính hai mặt». Vì keo dán gỗ thay đổi kết quả tùy quy trình từ lúc phết đến lúc cố định, hãy xem cả thời gian để khô và cách chăm sóc dụng cụ.

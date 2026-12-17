@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Với đèn bàn, phạm vi chiếu sáng tay làm việc và tài liệu quyết định vị trí đặt và cách chọn. Trước hết hãy xác định trên mặt bàn phạm vi muốn chiếu sáng và xem có đủ khoảng trống để đặt thân đèn không. Cũng là đèn cho bàn làm việc, nhưng quanh màn hình là bài kiểm tra trước khi mua thanh đèn màn hình, còn đọc sách tại chỗ là bài kiểm tra trước khi mua đèn đọc sách, với mục đích khác nhau.

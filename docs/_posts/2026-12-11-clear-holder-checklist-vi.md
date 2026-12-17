@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Khi muốn mang theo nguyên tài liệu được phát, có bìa kẹp trong suốt sẽ giúp giấy tờ khó bị xáo trộn hơn. Vì gom nhiều tờ lại, độ dày và có khóa hay không ảnh hưởng đến mức tiện dụng. Cách chia từng tờ có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng bìa hồ sơ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/), cách mang giấy tờ gọn nhẹ ở bài Kiểm tra trước khi dùng cặp đựng hồ sơ.

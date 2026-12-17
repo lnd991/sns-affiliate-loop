@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Báo giá là loại giấy tờ truyền đạt trên một tờ: chi tiết và số tiền theo từng hạng mục, người nhận, và thời hạn hiệu lực. Nếu quyết định trước các mục cần ghi, bạn sẽ giảm được việc sót chi tiết hay quên ghi thời hạn. Với thời hạn hiệu lực, hãy quyết định ghi theo số ngày tính từ ngày phát hành hay ghi chính ngày hết hạn. Về cách thể hiện số tiền, bạn có thể tham khảo bài về hóa đơn và chế độ invoice; về sắp xếp giấy tờ nhận được, tham khảo bài kiểm tra trước khi mua tệp đựng biên lai.
 

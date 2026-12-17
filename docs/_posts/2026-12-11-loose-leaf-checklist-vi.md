@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Dùng vở theo kiểu thay trang giúp việc đổi thứ tự và viết lại dễ hơn. Với giấy rời, cảm giác lật trang thay đổi tùy khoảng cách lỗ có khớp với bộ đóng không. Về cách chọn toàn bộ quyển vở, hãy xem bài kiểm tra trước khi mua vở; về bút để ghi, hãy xem thêm bài kiểm tra trước khi mua bút bi.
 

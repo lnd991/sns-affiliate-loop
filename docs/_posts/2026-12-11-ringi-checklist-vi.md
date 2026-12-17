@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/ringi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Để thúc đẩy công việc trong công ty, có những trường hợp phải truyền đạt nội dung cho người ra quyết định và xin phê duyệt. Với tờ trình phê duyệt, việc mất nhiều thời gian xác nhận hay không phụ thuộc vào việc nội dung có được viết theo thứ tự dễ để người phê duyệt đưa ra quyết định không. Về hình thức báo cáo, có thể tham khảo bài kiểm tra trước khi làm báo cáo; về hình thức đề xuất, bài kiểm tra trước khi làm đề xuất.

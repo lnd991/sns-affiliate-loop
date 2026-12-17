@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-335.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi lật tài liệu dày, nếu biết chương nào nằm ở đâu sẽ rút ngắn thời gian tìm kiếm. Với tab dán mép, độ dễ lật thay đổi tùy theo thứ tự dán và độ cao có đều nhau không. Về cách phân chia giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua tab phân cách; về cách đóng giấy tờ, bài kiểm tra trước khi mua bìa còng.
 

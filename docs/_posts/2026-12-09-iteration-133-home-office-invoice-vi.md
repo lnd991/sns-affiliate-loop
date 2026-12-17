@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi làm việc tại nhà trong công việc tại nhà hoặc công việc phụ, chế độ hóa đơn và cách xử lý chi phí rất quan trọng. Bài viết nêu ra các điểm cần xác nhận về thuế.
 

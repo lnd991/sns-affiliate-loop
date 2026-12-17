@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/seal-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-299.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Khi cất giữ con dấu, bạn có thể cân nhắc dùng hộp đựng con dấu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi con dấu cần cất và nơi đặt. Cách gom tài liệu có thể xem bài kiểm tra trước khi dùng dập ghim; cách kẹp tài liệu có thể tham khảo bài kiểm tra trước khi dùng bìa kẹp tài liệu.

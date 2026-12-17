@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Với keo lỏng, nếu quyết định trước phạm vi và lượng phết bằng cọ, bạn có thể giảm tình trạng lem ra ngoài và khô không đều. Hãy kiểm tra chất liệu và kích thước vật cần dán, rồi phết từng chút một, không mở rộng mặt phết quá mức. Khi dùng hộp có cọ kèm theo, hãy đọc thêm bài kiểm tra trước khi mua keo thỏi; với trường hợp nối các tấm gỗ, hãy đọc thêm bài kiểm tra trước khi mua keo dán gỗ để dễ thấy khác biệt cách phết.
 

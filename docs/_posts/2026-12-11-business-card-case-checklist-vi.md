@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Trước khi chọn hộp đựng danh thiếp, điều quan trọng là xác nhận trước danh thiếp sẽ đựng và nơi bảo quản. Về việc đặt in danh thiếp, có thể tham khảo [quy trình đặt in danh thiếp cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-card-ordering-checklist/), về bảo quản hồ sơ có thể xem bài kiểm tra trước khi mua hộp đựng tài liệu.
 

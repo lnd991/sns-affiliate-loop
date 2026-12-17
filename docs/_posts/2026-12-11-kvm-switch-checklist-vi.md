@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Khi cân nhắc dùng KVM switch, điều quan trọng là xác nhận thiết bị kết nối và cách chuyển đổi trước khi chọn. Cách nối thiết bị ngoại vi có ở bài kiểm tra trước khi dùng hub USB-C, cách nối với màn hình có ở bài kiểm tra trước khi dùng cáp HDMI.

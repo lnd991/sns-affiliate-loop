@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
+affiliate_advertiser: "Audible"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Sách nói là cách nghe nội dung sách trong lúc di chuyển hay giữa các công việc. Để không dừng lại ở việc chỉ nghe, nếu quyết định trước thời gian nghe và cách ghi chú thì sẽ dễ vận dụng nội dung vào công việc hơn. Về thói quen đọc sách giấy hay sách điện tử, có thể tham khảo bài về cách học liên tục với sách điện tử; về kế hoạch học tập, [bài về kế hoạch học tập khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/).
 

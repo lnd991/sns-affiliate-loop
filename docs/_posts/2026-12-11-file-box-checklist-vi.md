@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn dựng đứng giấy tờ và cất bên cạnh bàn, bạn có thể cân nhắc mua hộp đựng tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ sẽ dựng và độ sâu của hộp. Về cách phân loại giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua túi trong suốt; về cách dựng đứng để đọc giấy tờ, tham khảo [bài kiểm tra trước khi mua giá đỡ tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 

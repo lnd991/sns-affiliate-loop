@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi thanh toán các khoản đã ứng trước, việc căn cứ cho số tiền có đầy đủ hay không sẽ ảnh hưởng đến số lần bị trả hồ sơ về. Với bảng thanh toán chi phí, nếu quyết định trước cách dán biên lai và cách kiểm tra tổng cộng, bạn sẽ dễ viết hơn. Về bảo quản biên lai, tham khảo bài kiểm tra trước khi mua tệp đựng biên lai; về ghi chép chuyến công tác, tham khảo bài kiểm tra trước khi mua mẫu báo cáo công tác.
 

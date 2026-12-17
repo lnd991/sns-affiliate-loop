@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Dưới bàn là nơi dễ chồng chéo giữa mặt ghế, chuyển động đầu gối và việc đóng mở ngăn kéo. Nếu đo trước xem phía trong chân bàn còn trống bao nhiêu và khi kéo ngăn ra thì nhô về phía trước bao nhiêu, bạn sẽ không phải phân vân chỗ đặt. Về sắp xếp bên trong ngăn kéo, hãy tham khảo bài kiểm tra trước khi mua khay sắp xếp ngăn kéo; về cách gom dây, bài kiểm tra trước khi mua khay đi dây.
 

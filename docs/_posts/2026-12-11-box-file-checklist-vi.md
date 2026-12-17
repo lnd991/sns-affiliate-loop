@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi gom hồ sơ vào hộp và cất lên kệ, bạn sẽ tốn ít chỗ hơn so với đặt ngang. Với hộp đựng hồ sơ, độ dễ dùng thay đổi tùy theo kích thước khi lắp ráp có khớp nơi đặt hay không. Cách cất dựng đứng có thể tham khảo bài kiểm tra trước khi mua hộp đựng tài liệu, cách kẹp hồ sơ có thể xem [bài kiểm tra trước khi mua bìa kẹp tài liệu](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
 

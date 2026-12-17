@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi thuê nhân viên, khối lượng công việc tính lương có thể tăng lên. Nếu nhờ bên ngoài thực hiện, điều quan trọng là xác nhận trước phạm vi công việc và cách chia sẻ thông tin. Bạn cũng có thể tham khảo bài về quy trình nộp giấy đăng ký mở hộ kinh doanh để chuẩn bị khai trương, và bài về hạch toán chi phí và thủ tục xuất hóa đơn của người làm nghề tự do để sắp xếp các khoản chi phí.
 

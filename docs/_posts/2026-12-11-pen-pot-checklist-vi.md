@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Nếu muốn dựng dụng cụ viết đứng trên bàn để dùng, cốc đựng bút là một lựa chọn. Trước khi mua, hãy xác nhận phạm vi dụng cụ viết sẽ đựng và vị trí đặt. Cùng là cất dụng cụ viết, nhưng nếu muốn mang theo cả bộ thì xem [kiểm tra trước khi mua hộp bút](/sns-affiliate-loop/vi/2026/12/11/pen-case-checklist/), còn nếu chỉ dựng nông thì xem [kiểm tra trước khi mua ống đựng bút](/sns-affiliate-loop/vi/2026/12/11/pen-holder-checklist/) — mục đích sử dụng khác nhau.
 

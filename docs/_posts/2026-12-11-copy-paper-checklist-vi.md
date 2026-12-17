@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Giấy dùng để in hay ghi chép sẽ dễ chọn hơn khi đã xác định mục đích. Với giấy in, việc độ dày giấy có phù hợp với tình huống sử dụng hay không sẽ ảnh hưởng đến mức dễ bị in xuyên hay kẹt giấy. Về kiểm tra thiết bị in, bạn tham khảo bài máy in trước khi mua; về cách chọn giấy để viết, bài sổ tay trước khi mua.
 

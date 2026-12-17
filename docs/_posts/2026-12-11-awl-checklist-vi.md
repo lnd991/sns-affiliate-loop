@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn đục lỗ nhỏ trên giấy hay tạo nếp gấp, có thể dùng dùi nhọn. Tùy vào độ cân bằng giữa độ mảnh của đầu nhọn và cách cầm, mức độ dễ đưa trúng vị trí mong muốn sẽ khác nhau. Về dụng cụ đục lỗ, có thể tham khảo bài kiểm tra trước khi mua bấm lỗ; về dụng cụ cắt, bài kiểm tra trước khi mua dao rọc giấy.
 

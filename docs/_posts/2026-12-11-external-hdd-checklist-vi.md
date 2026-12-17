@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi lưu dữ liệu như ảnh hay tài liệu, bạn có thể cân nhắc mua ổ HDD gắn ngoài. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi dữ liệu cần lưu và cách kết nối. Về so sánh ổ lưu trữ gắn ngoài, bạn có thể tham khảo [bài kiểm tra trước khi mua SSD gắn ngoài](/sns-affiliate-loop/vi/2026/12/11/external-ssd-checklist/); về xử lý dữ liệu trong máy tính, tham khảo bài về sao lưu PC khi làm việc tại nhà.
 

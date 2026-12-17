@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi làm việc tại nhà, sự cố đường truyền đồng nghĩa với việc công việc bị dừng. Vì họp video và chia sẻ tệp là hoạt động chính, tiêu chí lựa chọn là "không bị ngắt" và "có thể tự kiểm tra cài đặt" hơn là tốc độ tối đa. Ở đây, chúng tôi tổng hợp cách chọn đường truyền và quy trình phân loại khi có sự cố.
 

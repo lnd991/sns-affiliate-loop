@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi dùng đèn thanh gắn trên màn hình, điều quan trọng là kiểm tra vị trí lắp đặt và cách điều chỉnh độ sáng. Trước khi lắp, hãy kiểm tra khả năng kết hợp với màn hình và cách lấy nguồn điện. Về bố trí toàn bộ hệ thống chiếu sáng, có thể tham khảo bài về chiếu sáng khi làm việc tại nhà; về môi trường dưới chân, bài kiểm tra trước khi mua ghế đỡ chân.

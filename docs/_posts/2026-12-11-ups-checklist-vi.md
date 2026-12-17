@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn thiết bị không bị dừng ngay cả khi mất điện, bạn có thể cân nhắc dùng UPS. Trước khi chọn, điều quan trọng là xác nhận thiết bị sẽ kết nối và nơi đặt. Về kiểm tra chung quanh nguồn điện, hãy tham khảo bài nguồn điện và ổ cắm khi làm việc tại nhà; về cách đặt nguồn khác, bài kiểm tra trước khi mua nguồn điện di động.
 

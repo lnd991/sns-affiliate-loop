@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Bút vẽ kỹ thuật là dụng cụ để kẻ từng nét, nên hãy viết ra trước những độ dày cần từ nét mảnh đến nét đậm. Vì nhiều loại có thể nạp mực để dùng lâu dài, nếu xác nhận loại mực và quy trình nạp trước thì sẽ không bối rối khi nét bị nhạt giữa chừng. Nền tảng để kẻ nét thẳng là thước kẻ trong bài về kiến thức cơ bản của vẽ kỹ thuật, còn khi kẻ đường song song, đọc thêm bài về thước tam giác sẽ giúp dễ chọn độ dày hơn.
 

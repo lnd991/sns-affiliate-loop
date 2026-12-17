@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn dựng tài liệu lên để trình bày, có giá vẽ sẽ không phải cầm bằng tay. Kích thước vật cần đặt có khớp với diện tích nơi lắp đặt hay không là điểm quyết định khi chọn. Về cách dựng lên để đọc, tham khảo bài kiểm tra trước khi dùng giá đỡ sách; về cách trưng bày, tham khảo bài kiểm tra trước khi dùng giá để thẻ tên.
 

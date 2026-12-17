@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Thước vẽ hình mẫu là dụng cụ luồn dụng cụ viết qua các lỗ tròn, tam giác, vuông rồi tô viền theo mép. Nếu viết ra trước các hình muốn vẽ và thử trên giấy xem thân bút có lọt qua lỗ không, lỗ có quá lớn khiến nét bị rung không thì sẽ dễ chọn hơn. Về dụng cụ đo đường thẳng và góc, hãy tham khảo bài kiểm tra trước khi dùng thước tam giác và bài kiểm tra trước khi dùng thước đo góc.
 

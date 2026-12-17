@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Với giấy kẻ ô vuông, khoảng cách ô lưới chính là chuẩn kích thước cho hình vẽ và bảng biểu, nên việc quyết định trước sẽ viết gì với độ chính xác bao nhiêu giúp giảm công viết lại sau. Trước hết hãy đo khoảng cách ô, kiểm tra bằng bản nháp xem nội dung có vừa một ô không và dùng bao nhiêu ô, rồi mới chọn. Cách phân biệt các loại giấy ô vuông có thể tham khảo bài kiểm tra trước khi dùng sổ tay, cách đọc kích thước có thể tham khảo bài kiểm tra trước khi dùng thước.
 

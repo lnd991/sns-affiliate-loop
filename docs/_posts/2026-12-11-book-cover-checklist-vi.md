@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn bảo vệ bìa của những cuốn sách mang theo bên mình, có bìa bọc sách sẽ giúp sách khó bị hư hơn. Kích thước sách cần bọc có khớp với kích thước bìa hay không sẽ thay đổi mức độ dễ gắn. Cách dựng sách để đọc có thể tham khảo [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/), cách đánh dấu chỗ đang đọc có thể xem bài kiểm tra trước khi mua thẻ đánh dấu trang.
 

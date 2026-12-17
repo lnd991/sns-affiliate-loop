@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 NAS tại nhà được cân nhắc như nơi lưu dữ liệu sao lưu trên cùng một mạng. Nếu quyết định trước phạm vi dữ liệu cần lưu và phân vai với nơi lưu khác, bạn sẽ dễ đảm bảo phương tiện khôi phục hơn. Kiến thức cơ bản về sao lưu có ở bài sao lưu và khôi phục PC khi làm việc tại nhà, việc lưu trữ phía đám mây có ở bài chia sẻ tệp khi làm việc tại nhà.

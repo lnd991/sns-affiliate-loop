@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Để học kỹ năng mới trong khi tiếp tục làm việc tại nhà hay công việc phụ, cần cả việc đảm bảo thời gian lẫn cách duy trì. Nhiều người đặt mục tiêu học tập nhưng kế hoạch lại sụp đổ vì bận rộn. Ở đây, chúng tôi tổng hợp cách lập kế hoạch học tập bền bỉ không gò bó và cách ghi chép để xem lại.
 

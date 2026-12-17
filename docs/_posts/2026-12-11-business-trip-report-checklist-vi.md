@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Sau khi đi công tác về, hãy xếp bảng hành trình cạnh các chi phí trong tay để có thể giải thích nơi đã đến, ngày tháng và số tiền đã dùng. Báo cáo sẽ dễ kiểm tra hơn cho người đọc nếu hồ sơ di chuyển và hồ sơ chi tiêu có thể theo cùng một thứ tự. Việc tổng hợp chi phí đi lại có thể tham khảo bài kiểm tra trước khi mua mẫu bảng thanh toán chi phí, việc sắp xếp hóa đơn có thể xem bài kiểm tra trước khi mua bìa đựng hóa đơn.
 

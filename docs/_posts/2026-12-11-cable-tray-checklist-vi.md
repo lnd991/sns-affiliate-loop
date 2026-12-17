@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nếu muốn gom cáp dưới bàn, quyết định trước gắn khay ở đâu và bằng cách nào sẽ giúp việc chọn dễ hơn. Hãy kiểm tra cách cố định vào mặt dưới mặt bàn cùng độ dày và số sợi cáp luồn qua, rồi so sánh kích thước. Cách cất giữ quanh bàn có thể tham khảo thêm ở bài Kiểm tra trước khi dùng hộp đựng cáp, cách bó cáp ở bài [Kiểm tra trước khi dùng dây rút cáp](/sns-affiliate-loop/vi/2026/12/11/cable-tie-checklist/).

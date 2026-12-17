@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-414.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Thư cảm ơn là văn bản để nhớ cụ thể mình đã được giúp gì và truyền đạt lòng biết ơn về sự việc đó không chậm trễ. Trước khi bắt đầu viết, nếu liệt kê sự việc cần cảm ơn, cách ghi người nhận và thời điểm gửi thì nội dung thư và việc chuẩn bị gửi sẽ khớp nhau. Về cách dựng lời chào hỏi, bạn có thể tham khảo bài kiểm tra trước khi viết thư chào hỏi; về giấy tờ gửi kèm, bài kiểm tra trước khi viết thư gửi kèm.
 

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Trước khi mua giao diện âm thanh (audio interface), hãy viết ra trước những gì sẽ kết nối. Với giả định mic và nhạc cụ nối vào cổng đầu vào, loa và tai nghe nối vào cổng đầu ra, việc xác nhận trước số lượng và hình dạng cổng có đủ hay không sẽ giúp dễ chọn hơn. Về kiến thức cơ bản của đầu vào, có thể tham khảo bài kiểm tra trước khi mua mic cho máy tính; về kiểm tra tai nghe, bài kiểm tra trước khi mua tai nghe.
 

@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Sau khi cuộc họp kết thúc, việc ghi lại bằng lời những gì đã quyết định sẽ giúp dễ xác nhận về sau. Giá trị của biên bản họp phụ thuộc vào việc người đọc có đọc ra được các quyết định và việc cần làm tiếp theo hay không. Về chuẩn bị họp, có thể tham khảo bài kiểm tra trước khi mua sổ tay; về sắp xếp ghi chép, bài kiểm tra trước khi mua tab đánh dấu.

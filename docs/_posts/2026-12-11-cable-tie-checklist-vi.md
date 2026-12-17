@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/cable-tie-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi bó cáp sau bàn làm việc, bạn có thể cân nhắc dùng dây rút cáp. Trước khi chọn, điều quan trọng là kiểm tra phạm vi cáp cần bó và cách chọn chiều dài. Cách cố định cáp có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng giá đỡ cáp](/sns-affiliate-loop/vi/2026/12/11/cable-holder-checklist/), cách cất giữ cáp ở bài Kiểm tra trước khi dùng hộp đựng cáp.

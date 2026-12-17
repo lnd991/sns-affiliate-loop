@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi nhập số nhiều, bạn có thể cân nhắc dùng bàn phím số. Trước khi chọn, điều quan trọng là kiểm tra bố trí phím và cách kết nối. Bạn có thể tham khảo thêm bài máy tính bỏ túi trước khi mua cho việc kiểm tra số tiền, và bài chuột và bàn phím khi làm việc tại nhà cho cách chọn thiết bị nhập liệu.
 

@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Bản lý lịch công tác là giấy tờ để truyền đạt những công việc đã làm. Việc người đọc có hiểu được hay không phụ thuộc vào thời gian và thành tích đã được sắp xếp rõ chưa. Về giấy tờ ghi thông tin cơ bản, hãy tham khảo bài «Kiểm tra trước khi dùng sơ yếu lý lịch»; về bảo quản giấy tờ nộp, hãy xem bài «Kiểm tra trước khi dùng hộp tài liệu».

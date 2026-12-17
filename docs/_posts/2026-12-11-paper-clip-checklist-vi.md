@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi gom các xấp tài liệu mỏng, bạn có thể cân nhắc dùng kẹp giấy. Trước khi chọn, điều quan trọng là kiểm tra loại hình dạng và số tờ tài liệu sẽ kẹp. Bạn có thể tham khảo thêm bài kẹp bướm trước khi mua cho loại kẹp cỡ lớn, và bài hộp đựng kẹp trước khi mua cho việc cất kẹp.
 

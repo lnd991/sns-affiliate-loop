@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Trong kinh doanh bán hàng hóa, việc lưu kho và gửi hàng tại nhà đôi khi trở thành gánh nặng. Khi cân nhắc dùng kho logistics, điều quan trọng là kiểm tra hàng hóa lưu kho, luồng nhập xuất kho và điều kiện hợp đồng. Về việc mở cửa hàng, hãy xem bài về các bước kiểm tra khi mở cửa hàng online; về việc chuẩn bị địa chỉ, hãy xem thêm bài kiểm tra trước khi dùng văn phòng ảo.
 

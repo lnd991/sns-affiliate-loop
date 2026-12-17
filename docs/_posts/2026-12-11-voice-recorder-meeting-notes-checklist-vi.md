@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Khi ghi lại nội dung cuộc họp trực tuyến, nếu bạn quyết định trước cách ghi chú và cách xử lý bản ghi thì sau này sẽ dễ xem lại nội dung hơn. Về quy trình kiểm tra âm thanh, hãy tham khảo thêm bài «Kiểm tra âm thanh cuộc họp trực tuyến».

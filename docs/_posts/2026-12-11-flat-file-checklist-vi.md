@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Nếu muốn bảo quản giấy tờ thành chồng dày, xem trước bộ kẹp và độ cứng của bìa tệp phẳng sẽ giúp bạn dễ chọn hơn. Bộ kẹp phẳng có dạng kẹp khi giấy tờ đã xếp chồng, nên hãy quyết định độ dày và phạm vi giấy tờ cần kẹp rồi tìm loại phù hợp. Các nội dung kiểm tra liên quan được tổng hợp trong bài kiểm tra trước khi mua bìa còng và bài kiểm tra trước khi mua sổ túi trong suốt.
 

@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Khi sạc nhiều thiết bị cùng lúc, bạn có thể cân nhắc dùng trạm sạc. Trước khi chọn, điều quan trọng là kiểm tra thiết bị cần sạc và vị trí đặt. Sạc bằng dây có thể tham khảo ở bài Kiểm tra trước khi dùng củ sạc USB-C, sạc không dây ở bài Kiểm tra trước khi dùng sạc không dây.

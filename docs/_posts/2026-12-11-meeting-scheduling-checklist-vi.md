@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Trong công việc tại nhà, việc điều chỉnh lịch họp với khách hàng hay người liên quan có thể mất thời gian. Nếu quyết định trước cách đưa ra ngày giờ dự kiến và quy trình xác nhận, bạn có thể giảm số lần trao đổi. Về cách sắp xếp một ngày làm việc, có thể tham khảo bài về quản lý thời gian khi làm việc tại nhà; về ghi chép xử lý khách hàng, bài về xử lý khách hàng khi làm việc tại nhà.

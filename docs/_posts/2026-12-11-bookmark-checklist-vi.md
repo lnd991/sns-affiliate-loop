@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn biết mình đang đọc đến đâu trong sách, bạn có thể cân nhắc dùng thẻ đánh dấu trang. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi sách sẽ kẹp và nơi đặt. Việc chuẩn bị chỗ để viết có thể tham khảo bài kiểm tra trước khi mua sổ tay, cách dựng sách để đọc có thể xem [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/).
 

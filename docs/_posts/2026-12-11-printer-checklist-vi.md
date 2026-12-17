@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-273.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Khi in tài liệu, có lúc bạn sẽ cân nhắc dùng máy in. Trước khi chọn, điều quan trọng là xác nhận vị trí đặt và cách kết nối. Việc chuẩn bị vị trí đặt có thể tham khảo ở bài [Kiểm tra trước khi dùng giá đỡ máy in](/sns-affiliate-loop/vi/2026/12/11/printer-stand-checklist/), công việc quanh giấy ở bài Kiểm tra trước khi dùng máy ép màng.

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Trong công việc phụ tại nhà, trang web trở thành điểm phát thông tin. Ở đây, chúng tôi tổng hợp quy trình từ việc quyết định mục đích và đối tượng, suy nghĩ bố cục, đến xem lại sau khi công bố.
 

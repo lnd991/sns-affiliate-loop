@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi nghe âm thanh từ máy tính qua loa, bạn có thể cân nhắc trang bị loa cho máy tính. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Quy trình kiểm tra âm thanh có thể tham khảo bài về kiểm tra âm thanh cho họp trực tuyến, cách dùng tai nghe có micro trong bài về chọn tai nghe cho làm việc tại nhà.
 

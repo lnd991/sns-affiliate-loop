@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-322.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 Khi nội dung viết lên bảng trắng tăng lên, bạn có thể cân nhắc mua bút lông. Trước khi chọn, điều quan trọng là kiểm tra bạn sẽ viết gì và xóa thế nào. Về chuẩn bị mặt bảng, hãy tham khảo bài «Kiểm tra trước khi dùng bảng trắng để bàn»; về xử lý nét viết không xóa được, hãy xem bài «Kiểm tra trước khi dùng bút lông dầu».

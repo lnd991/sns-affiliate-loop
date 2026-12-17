@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi vẽ hình, việc kẻ được đường vuông góc hay đường song song thẳng hay không phụ thuộc vào cách áp dụng cụ. Với ê-ke tam giác, độ dễ dùng thay đổi tùy theo có đọc được vạch chia không và khi ghép hai chiếc thì góc có khớp không. Về dụng cụ đo thẳng, hãy tham khảo bài kiểm tra trước khi mua thước kẻ; về dụng cụ đo góc, bài kiểm tra trước khi mua thước đo góc.
 

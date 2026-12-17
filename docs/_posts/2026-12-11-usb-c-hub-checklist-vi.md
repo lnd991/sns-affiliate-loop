@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi laptop có ít cổng, bạn có thể cân nhắc dùng hub USB-C để tăng nơi kết nối. Trước khi mua, điều quan trọng là xác nhận thiết bị kết nối, cổng cần thiết và cách lấy nguồn điện. Về xem lại cách đặt, hãy tham khảo bài kiểm tra trước khi mua giá đỡ laptop; về kiểm tra toàn bộ thiết bị ngoại vi, bài thiết bị ngoại vi khi làm việc tại nhà.
 

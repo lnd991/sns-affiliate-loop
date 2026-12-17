@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi muốn chỉnh trang mặt bàn làm việc, bạn có thể cân nhắc mua thảm lót bàn. Trước khi đặt, điều quan trọng là kiểm tra diện tích bàn, kích thước và độ dày của thảm. Về sắp xếp quanh bàn làm việc, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về xem lại cách đặt, hãy xem thêm bài trước khi mua giá đỡ laptop.

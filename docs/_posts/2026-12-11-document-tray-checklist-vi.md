@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Vì khay đựng tài liệu cho phép tách tài liệu theo từng tầng, nếu viết ra trước loại và lượng tài liệu cần đặt thì sẽ dễ quyết định số tầng. Hãy quyết định mỗi tầng đặt gì, rồi đối chiếu độ sâu và có chống trượt hay không để chọn. Về các lựa chọn nơi cất giữ, tham khảo bài kiểm tra trước khi dùng hộp lưu trữ ngăn kéo; nếu đặt trên bàn làm việc, tham khảo thêm bài kiểm tra trước khi dùng khay để bàn.
 

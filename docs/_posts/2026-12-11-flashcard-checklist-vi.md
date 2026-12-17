@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Chia nội dung muốn nhớ ra những tấm thẻ nhỏ sẽ giúp bạn dễ mang theo và xem lại. Với thẻ từ vựng, mức độ dễ dùng thay đổi tùy việc lượng ghi trên mỗi thẻ và cách đóng gáy đã được quyết định chưa. Về cách tổng hợp vào sổ, bạn có thể tham khảo bài kiểm tra trước khi mua sổ ghi chép; về cách đánh dấu để xem lại, tham khảo bài kiểm tra trước khi mua bút dạ quang.
 

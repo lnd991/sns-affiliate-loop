@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 Khi viết trong lúc mở vở, có mặt cứng bên dưới sẽ dễ truyền lực bút hơn. Cảm giác viết của tấm lót thay đổi tùy kích thước giấy viết và độ cứng có hợp không. Về cách chọn giấy, hãy tham khảo bài «Kiểm tra trước khi dùng vở»; về dụng cụ viết, hãy xem bài «Kiểm tra trước khi dùng bút bi».

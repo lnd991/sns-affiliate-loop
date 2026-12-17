@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/sales-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Cách đọc báo cáo doanh thu thay đổi tùy vào việc cộng những số nào và chia sẻ cho ai theo cách nào. Nếu thống nhất trước phạm vi đối tượng và cách chia kỳ trước khi tổng hợp, số liệu sẽ khó bị lệch về sau. Số liệu theo tuần có thể xem bài kiểm tra trước khi làm báo cáo tuần; cách truyền đạt nội dung đã tổng hợp có thể tham khảo bài kiểm tra trước khi làm báo cáo.

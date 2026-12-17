@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi chỉ muốn chiếu sáng sách hay khu vực tay đang làm việc, đèn kẹp có thể dùng mà không chiếm chỗ đặt. Nếu kiểm tra trước xem độ dày của chỗ kẹp và phạm vi chiếu sáng có phù hợp không, bạn sẽ thấy dễ dùng hơn. Bạn cũng có thể tham khảo bài đèn bàn trước khi mua cho phần chiếu sáng toàn bộ mặt bàn, và bài thanh đèn màn hình trước khi mua cho phần chiếu sáng quanh màn hình.
 

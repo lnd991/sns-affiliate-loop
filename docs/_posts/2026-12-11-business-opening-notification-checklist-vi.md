@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi bắt đầu làm việc với tư cách hộ kinh doanh cá thể, cần chuẩn bị các thủ tục thông báo kèm theo việc khai trương. Nếu xác nhận trước các mục cần ghi, nơi nộp và cách bảo quản bản sao lưu trước khi nộp, thủ tục sẽ dễ tiến hành hơn. Cách bắt đầu làm thêm tại nhà có thể tham khảo bài Bắt đầu làm thêm tại nhà, cách sắp xếp phần hóa đơn có thể xem bài Hạch toán chi phí và thủ tục hóa đơn của freelancer.
 
