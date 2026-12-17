@@ -109,6 +109,14 @@
 | 78b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分28秒・7シーン） | salt=0。サムネ: L2 `thumbs\job-timing-short.png`。QR: `qr\job-timing.png` |
 | 79 | 世帯所得の平均と中央値 `2026-12-17-household-income-survey-2026.md` | market | 制作済み・未公開（11シーン・2分30秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分38秒・BGM mellow） | ナレーター: `edge-keita`（salt=5）。BGM: ロング `bgm-pop1`／ショート `bgm-mellow`。データ: 平均575.2万円+7.3%／中央値451万円・平均以下61.5%／40-49歳814.6万円がピーク。サムネはL1写真パネル型。公開待ち（2026-12-17） |
 | 79b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分38秒・7シーン） | salt=1。サムネ: L1 `thumbs\household-income-short.png`。QR: `qr\household-income.png`。バッチ5で累計18記事ペア完成、残り動画未作成4本（賃金物価／家計消費／通信利用／開業廃業） |
+| 80 | 賃金と物価 `2026-12-16-wage-price-environment-investment-timing.md` | market | 制作済み・未公開（11シーン・2分08秒・1920×1080） | 制作済み・未公開（縦型1080×1920・1分13秒・6シーン） | ナレーター: `edge-keita-brisk`（salt=0）。BGM: ロング `bgm-bright`／ショート `bgm-pop2`。データ: 現金給与+4.4%／CPI+2.3%／実質+2.0%／賞与44.9万円+5.3%／労働時間-1.4%。サムネはL2大数字型。公開待ち（2026-12-17） |
+| 80b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分13秒・6シーン） | salt=0。サムネ: L2 `thumbs\wage-price-short.png`。QR: `qr\wage-price.png` |
+| 81 | 家計の消費支出 `2026-12-16-household-budget-environment-investment.md` | market | 制作済み・未公開（9シーン・2分14秒・1920×1080） | 制作済み・未公開（縦型1080×1920・1分31秒・BGM calm） | ナレーター: `edge-nanami`（salt=1）。BGM: ロング `bgm-sunny`／ショート `bgm-calm`。データ: 消費支出-10.0%（単月）／実収入+0.9%／非消費支出+2.0%。サムネはL4写真＋大数字型。公開待ち（2026-12-17） |
+| 81b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分31秒・6シーン） | salt=2。サムネ: L4 `thumbs\budget-short.png`。QR: `qr\household-budget.png` |
+| 82 | 通信利用の土台 `2026-12-16-internet-usage-telework-foundation.md` | market | 制作済み・未公開（10シーン・2分17秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分33秒・BGM mellow） | ナレーター: `edge-nanami`（salt=0）。BGM: ロング `bgm-pop1`／ショート `bgm-mellow`。データ: 世帯90.8%／個人85.7%／企業100%／利用場所 外出先52.5%対職場45.5%。サムネはL3スプリット型。公開待ち（2026-12-17） |
+| 82b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分33秒・7シーン） | salt=2。サムネ: L3 `thumbs\internet-foundation-short.png`。QR: `qr\internet-foundation.png` |
+| 83 | 開業と廃業 `2026-12-17-startup-closure-rate-data.md` | market | 制作済み・未公開（11シーン・2分22秒・1920×1080） | 制作済み・未公開（縦型1080×1920・1分28秒・BGM sunny） | ナレーター: `edge-keita`（salt=3）。BGM: ロング `bgm-playful`／ショート `bgm-sunny`。データ: 開業率3.8%／廃業率3.7%／倒産10,300件／休廃業7,949件。サムネはL1写真パネル型。**バッチ6で市場記事20本すべての動画化が完了**（ロング20本＋ショート24本、計44本・すべて未公開） |
+| 83b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分28秒・7シーン） | salt=2。サムネ: L1 `thumbs\startup-closure-short.png`。QR: `qr\startup-closure.png`。市場カテゴリの動画未作成は0本 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
