@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz uporządkować podłogę pod przesuwanym krzesłem, warto rozważyć matę pod krzesło. Przed wyborem ważne jest sprawdzenie rozmiaru i materiału podłogi. Ustawienie nóg opisuje artykuł o podnóżku, a wybór krzesła artykuł o krzesłach do pracy zdalnej.
 
@@ -28,6 +33,8 @@ Przed zakupem sprawdź następujące elementy.
 ## Po zakupie
 
 Po zakupie przesuń krzesło i sprawdź, czy mata nie przesuwa się poza obszar. Jeśli się przesuwa, popraw ustawienie. Jeśli trudno ją czyścić, zmień sposób ułożenia.
+
+Jako powiązany artykuł można też sprawdzić: System faktur przy pracy dodatkowej i wydatki — kwestie podatkowe do sprawdzenia.
 
 ## Podsumowanie
 

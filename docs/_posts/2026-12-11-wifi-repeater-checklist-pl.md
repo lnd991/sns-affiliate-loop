@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz poprawić zasięg sieci bezprzewodowej w domu lub w pracy, warto rozważyć wzmacniacz Wi-Fi. Przed wyborem trzeba sprawdzić miejsce jego ustawienia i urządzenia, które będą się z nim łączyć. Pomocne będą też artykuły o sprawdzaniu przed wdrożeniem sieci mesh Wi-Fi i przenośnego routera Wi-Fi.
 

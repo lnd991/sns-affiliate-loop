@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy prowadzisz stronę internetową w ramach działalności dodatkowej lub jednoosobowej, pozyskanie domeny trzeba ustalić na wczesnym etapie. Sama rejestracja jest prosta, ale błędy w zakresie publicznego udostępniania danych rejestrującego lub w zarządzaniu terminami odnowienia powodują później kłopoty z procedurami. Poniżej porządkuję procedury, które warto sprawdzić przy rejestracji i w późniejszym zarządzaniu.
 

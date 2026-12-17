@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy używasz smartfona lub tabletu poza domem, warto rozważyć zakup powerbanku. Przed wyborem warto sprawdzić, jak czytać pojemność, jakie złącza służą do ładowania i jak łatwo urządzenie przenosić. Sprawdzanie środowiska połączeń opisuje artykuł o hubie USB-C przed zakupem, a ustawienie artykuł o stojaku na smartfona przed zakupem.
 

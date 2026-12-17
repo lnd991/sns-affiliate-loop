@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli często ostrzysz ołówki, sprawdzenie przed wyborem, jakie ołówki będziesz ostrzyć i gdzie ustawisz ostrzałkę, ułatwi pracę. O obchodzeniu się z grafitem i drewnem ołówka przeczytasz w [artykule o ołówkach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pencil-checklist/), a o narzędziach do wycierania pomyłek w artykule o gumkach do ścierania przed zakupem. Warto też zwrócić uwagę, czy miejsce nie sprzyja rozsypywaniu wiórków.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz zrobić w papierze mały otwór lub zagiąć kartkę, przyda się szydło. Łatwość trafienia w zamierzone miejsce zależy od tego, czy cienka końcówka i sposób trzymania są dobrze zrównoważone. Narzędzia do robienia otworów opisuje artykuł o dziurkaczu przed zakupem, a narzędzia do cięcia artykuł o nożu segmentowym przed zakupem.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 E-booki są wygodne do nauki w przerwach w pracy zdalnej. Jeśli jednak kończy się na czytaniu, wiedza słabo się utrwala, a czas mija bez efektu. Poniżej porządkuję sposób korzystania, dzięki któremu nauka zostaje w pracy: od wyboru książki po prowadzenie notatek.
 

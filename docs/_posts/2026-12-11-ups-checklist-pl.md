@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli chcesz, aby urządzenia nie wyłączały się podczas przerwy w zasilaniu, możesz rozważyć zasilacz UPS. Przed wyborem warto sprawdzić podłączane urządzenia i miejsce ustawienia. Ogólne kwestie zasilania omawia też artykuł o zasilaniu i gniazdkach w pracy zdalnej, a ustawienie innego źródła zasilania artykuł o przenośnym zasilaniu.
 

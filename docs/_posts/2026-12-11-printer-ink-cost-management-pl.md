@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W pracy zdalnej dość często drukuje się materiały, a tusz jest materiałem eksploatacyjnym — gdy go zabraknie, praca się zatrzymuje. Poniżej opisujemy, jak oszacować liczbę wydruków, co sprawdzić przy wyborze tuszu i jak zobaczyć koszty.
 

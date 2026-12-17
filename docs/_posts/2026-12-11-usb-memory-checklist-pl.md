@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/usb-memory-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli używasz pamięci USB do przekazywania lub przechowywania danych, warto sprawdzić rodzaj złącza i zakres danych, które będą na niej zapisywane. Sprawdzanie miejsca docelowego zapisu omawia też artykuł o zewnętrznym dysku SSD, a procedurę tworzenia kopii zapasowych artykuł o kopiach zapasowych i odtwarzaniu komputera.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz poprawić łączność w domu lub biurze, warto rozważyć Mesh Wi-Fi. Przed wyborem warto sprawdzić miejsce ustawienia i podłączane urządzenia. Sposób łączenia urządzeń peryferyjnych opisuje artykuł o przełączniku sieciowym przed zakupem, a sposoby łączności poza domem [artykuł o mobilnym routerze Wi-Fi przed zakupem](/sns-affiliate-loop/pl/2026/12/11/mobile-wifi-router-checklist/).
 

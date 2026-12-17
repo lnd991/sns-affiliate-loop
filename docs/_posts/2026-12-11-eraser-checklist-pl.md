@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do poprawiania liter i linii warto rozważyć gumkę. Przed wyborem sprawdź zakres poprawek i miejsce trzymania. Powiązane wskazówki zawierają też artykuły o zeszycie przed zakupem i o zakreślaczu przed zakupem.
 

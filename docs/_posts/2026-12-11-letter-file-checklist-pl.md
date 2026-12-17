@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Teczka kopertowa na dokumenty ma twardą okładkę i gruby grzbiet, więc łatwiej ją wybrać, gdy najpierw ustalisz, jakie dokumenty włożysz, a potem dopasujesz liczbę przegród i twardość okładki. Gdy z góry zdecydujesz, jak drobno dzielić dokumenty i czy zmieszczą się w grzbiecie, zmniejszysz liczbę późniejszych poprawek. Podobne zastosowania zebraliśmy w artykułach Pudełko na dokumenty przed zakupem i Teczka na dokumenty przed zakupem.
 

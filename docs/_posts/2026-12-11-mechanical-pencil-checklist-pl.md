@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy piszesz drobne znaki lub rysujesz, warto rozważyć zakup automatycznego ołówka. Przed wyborem warto sprawdzić grubość obsługiwanego wkładu i ilość wysuwaną jednym kliknięciem. Zwykły ołówek opisuje artykuł o ołówku przed zakupem, a przygotowanie miejsca do pisania [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 

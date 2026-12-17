@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do sprawdzania połączeń kabli LAN warto rozważyć tester LAN. Przed wyborem sprawdź zakres sprawdzanych kabli i sposób podłączenia. Przygotowanie kabli opisuje artykuł o [kablu LAN przed zakupem](/sns-affiliate-loop/pl/2026/12/11/lan-cable-checklist/), a porządki wokół podłączeń artykuł o przełączniku sieciowym przed zakupem.
 

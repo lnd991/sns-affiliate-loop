@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do wysyłania i odbierania dokumentów faksem w pracy zdalnej można użyć faksu internetowego. Jeśli przed rozpoczęciem sprawdzisz, jak uzyskać numer i jak obchodzić się z odebranymi danymi, korzystanie będzie stabilniejsze. Przy zarządzaniu dokumentami, np. fakturami, przyda się też artykuł o fakturowaniu i płatnościach w pracy dodatkowej.
 

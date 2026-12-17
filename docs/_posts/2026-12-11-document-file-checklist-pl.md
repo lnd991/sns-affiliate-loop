@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/document-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy zbierzesz dokumenty w jednym segregatorze i ustawisz je na półce, łatwiej je znaleźć, kiedy są potrzebne. W segregatorze łatwość codziennego wyjmowania i wkładania zależy od dopasowania rodzaju mechanizmu i sposobu wyjmowania dokumentów. Gdy ustalisz ilość wkładanych dokumentów, najpierw sprawdź procedurę otwierania i zamykania mechanizmu oraz kierunek wyjmowania i wkładania dokumentów. Powiązane punkty kontrolne zestawiają też teczka płaska przed zakupem i teczka na dokumenty przed zakupem.
 

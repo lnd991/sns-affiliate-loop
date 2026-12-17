@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz coś zmierzyć, warto rozważyć linijkę. Przed wyborem warto ustalić, co będziesz mierzyć i gdzie linijka będzie leżała. Zobacz też artykuły o gilotynie do papieru i o notatniku.
 

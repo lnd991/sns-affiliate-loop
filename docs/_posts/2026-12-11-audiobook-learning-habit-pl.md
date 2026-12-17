@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
+affiliate_advertiser: "Audible"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Audiobooki to sposób na słuchanie treści książek w czasie podróży lub w przerwach między zadaniami. Aby nie kończyć na samym słuchaniu, ustal z góry czas słuchania i sposób notowania, a łatwiej wykorzystasz treści w pracy. Nawyki czytania papierowych i elektronicznych książek opisuje artykuł o kontynuowaniu nauki z ebookami, a plan nauki artykuł o [planie nauki przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/).
 

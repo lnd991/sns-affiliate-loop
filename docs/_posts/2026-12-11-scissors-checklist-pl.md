@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz ciąć papier lub taśmę, warto rozważyć nożyczki. Przed wyborem warto ustalić, co dokładnie będziesz ciąć i gdzie nożyczki będą leżeć. O cięciu większych ilości przeczytasz w artykule o gilotynie do papieru, a o cięciu taśmy w artykule o dozowniku do taśmy.
 

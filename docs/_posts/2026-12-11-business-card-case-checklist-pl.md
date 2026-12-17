@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przed wyborem etui na wizytówki warto sprawdzić wkładane wizytówki i miejsce przechowywania. Zamawianie wizytówek opisano w artykule [Zamawianie wizytówek do pracy](/sns-affiliate-loop/pl/2026/12/11/business-card-ordering-checklist/), a przechowywanie dokumentów w artykule „Etui na dokumenty przed zakupem”.
 

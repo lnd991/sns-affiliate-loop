@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy przy pracy zdalnej skupiasz się na zadaniach, odbieranie telefonów służbowych może zejść na dalszy plan. Przy przekierowaniu połączeń warto wcześniej ustalić cel, godziny i sposób zapisywania wiadomości, aby nie przegapić kontaktu. Przy obsłudze klientów zob. artykuł o kontaktach z klientem przy pracy zdalnej, a przy ustalaniu terminów artykuł o organizacji spotkań.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy zamawiasz materiały drukowane, takie jak ulotki, możesz skorzystać z druku online. Przed złożeniem zamówienia warto ustalić przygotowanie danych do druku i sposób potwierdzenia efektu końcowego. Druk kart noworocznych opisuje artykuł o procedurze sprawdzania druku kart noworocznych do celów służbowych, a zamawianie wizytówek artykuł o procedurze zamawiania wizytówek służbowych.
 

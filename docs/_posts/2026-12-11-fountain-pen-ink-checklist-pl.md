@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy wyborze atramentu do pióra wiecznego warto najpierw sprawdzić zakres użycia atramentu i to, jak uzupełniać go z butelki. Ustal też, jak myć stalówkę i jak przechowywać atrament. O wymianie wkładów przeczytasz w artykule o wkładach do długopisu przed zakupem, a o uzupełnianiu atramentu w artykule o tuszu do pieczątki przed zakupem.
 

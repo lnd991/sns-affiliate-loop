@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz postawić materiały, żeby je pokazać, sztaluga pozwala nie trzymać ich w ręku. Kluczowym kryterium wyboru jest dopasowanie rozmiaru rzeczy, którą stawiasz, do przestrzeni w miejscu ustawienia. Sposób czytania przy pionowym ustawieniu opisuje artykuł o podstawce do książek przed zakupem, a udoskonalanie prezentacji artykuł o stojaku na wizytówki przed zakupem.
 

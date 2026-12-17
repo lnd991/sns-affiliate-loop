@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz wyznaczyć granice pracy i przerw, postawienie jednego narzędzia do odmierzania czasu ułatwia przełączanie. W timerze kuchennym, jeśli najpierw sprawdzisz długość mierzonego czasu i głośność dźwięku, możesz go używać w różnych miejscach. Narzędzia do stałego sprawdzania czasu opisuje artykuł o zegarze biurkowym przed zakupem, a planowanie granic artykuł o zarządzaniu czasem w pracy zdalnej.
 

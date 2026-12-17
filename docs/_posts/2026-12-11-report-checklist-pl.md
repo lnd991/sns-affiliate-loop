@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy przekazujemy krótkie podsumowanie wyników, czytelnik nie zgubi się, jeśli struktura raportu jest ustalona. Łatwiej się pisze, gdy najpierw zdecydujemy, czy wniosek umieścić na początku, czy podstawy na końcu. O zapisie z przebiegu spotkania przeczytasz w artykule o protokole, a o formie propozycji w artykule o ofercie.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Aby uczyć się nowych umiejętności, kontynuując pracę zdalną lub działalność poboczną, potrzebne jest zarówno zapewnienie czasu, jak i sposób na wytrwanie. Wielu ludzi ustala cele nauki, ale plan rozsypuje się pod natłokiem obowiązków. Tutaj porządkujemy sposób tworzenia planu nauki, który da się utrzymać bez przeciążenia, oraz metodę zapisywania i przeglądu.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy kable rozrzucają się na biurku, czasem rozważa się zakup uchwytu na kable. Przed wyborem warto sprawdzić zakres mocowanych kabli i miejsce mocowania. Rozmieszczenie sprzętu do ładowania opisuje artykuł o [stacji ładowania przed zakupem](/sns-affiliate-loop/pl/2026/12/11/charging-station-checklist/), a wybór kabli artykuł o kablu USB-C przed zakupem.
 

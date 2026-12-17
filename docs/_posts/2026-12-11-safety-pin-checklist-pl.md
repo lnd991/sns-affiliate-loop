@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do spinania dokumentów lub drobiazgów bywa potrzebna agrafka. Przed wyborem warto sprawdzić zakres mocowanych przedmiotów i miejsce przechowywania. Przy podobnych zakupach zob. też artykuł o pinezkach, a przy innych sposobach mocowania artykuł o taśmie maskującej.
 

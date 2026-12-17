@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/mouse-bungee-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-356.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy kabel myszy zaczepia o blat, przy każdym ruchu czuć opór. Bungee do myszy to przyrząd, który unosi kabel w klipsie i mocuje go blisko myszy, dzięki czemu kabel podąża za ruchem myszy. Jeśli przed zakupem zmierzysz grubość mocowanego kabla i miejsce ustawienia bungee, łatwiej wybrać. Sposób wiązania kabli opisuje artykuł o opaskach kablowych przed zakupem, a powierzchnię ruchu myszy [artykuł o podkładce pod mysz przed zakupem](/sns-affiliate-loop/pl/2026/12/11/mouse-pad-checklist/).
 

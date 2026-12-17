@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli tę samą pracę powtarzasz wielokrotnie, instrukcja postępowania pomaga uzyskać ten sam wynik nawet po zmianie osoby odpowiedzialnej. Zanim zaczniesz pisać, ustal, od jakiej czynności do jakiej obejmuje jeden dokument i gdzie wstawić momenty kontroli — zmniejszy to późniejsze poprawki. O porządkowaniu codziennych zapisów przeczytasz w artykule Raport dzienny przed przygotowaniem, a o układaniu kolejności przekazu w artykule Raport przed przygotowaniem.
 

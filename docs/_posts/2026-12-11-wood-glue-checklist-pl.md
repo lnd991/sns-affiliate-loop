@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-383.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy łączeniu drewnianych desek lub listew warto najpierw ustalić, co będzie klejone i gdzie oraz jak nałożyć klej – wtedy praca przebiega sprawniej. O sprawdzaniu miejsca nakładania i docisku przeczytasz w artykule o sprawdzaniu przed wdrożeniem klejów w sztyfcie, a o wstępnym mocowaniu łączonych elementów – w artykule o sprawdzaniu przed wdrożeniem taśmy dwustronnej. Ponieważ efekt zależy od tego, co dzieje się między nałożeniem kleju a unieruchomieniem elementów, uwzględnij także czas schnięcia i pielęgnację narzędzi.
 

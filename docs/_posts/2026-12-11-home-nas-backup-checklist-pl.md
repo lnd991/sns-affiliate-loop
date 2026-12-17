@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Domowy NAS rozważa się jako miejsce przechowywania danych kopii zapasowej w obrębie tej samej sieci. Jeśli przed zakupem ustalisz zakres danych do zapisania i podział ról między różnymi miejscami przechowywania, łatwiej będzie zapewnić sobie środki odzyskiwania danych. Podstawy tworzenia kopii zapasowych opisuje artykuł o kopii zapasowej i odzyskiwaniu danych na komputerze w pracy zdalnej, a zapis po stronie chmury artykuł o udostępnianiu plików w pracy zdalnej.
 

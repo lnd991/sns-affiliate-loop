@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy rozważasz zakup projektora, przed wyborem warto sprawdzić miejsce ustawienia i sposób podłączenia. Przy przygotowaniu ekranu zob. też [monitor przenośny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/portable-monitor-checklist/), a przy podłączaniu artykuł o kablu HDMI przed zakupem.
 

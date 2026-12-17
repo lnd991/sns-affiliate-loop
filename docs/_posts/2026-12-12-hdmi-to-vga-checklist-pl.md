@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/hdmi-to-vga-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-804.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz wyprowadzić obraz z laptopa lub komputera stacjonarnego mającego tylko HDMI na starszy monitor lub projektor z samym wejściem VGA, użyj adaptera HDMI→VGA. HDMI przesyła obraz i dźwięk cyfrowo, a VGA – tylko obraz, analogowo, dlatego potrzebny jest adapter z układem konwersji, a nie zwykły kabel zmieniający kształt złącza. Różnice względem produktów w drugą stronę opisano w artykule o sprawdzaniu przed wdrożeniem adaptera VGA→HDMI, a rozpoznawanie złączy monitora – w artykule o wyborze złączy monitora przed wdrożeniem. O kablu po stronie HDMI przeczytasz w artykule o wyborze kabla HDMI przed wdrożeniem.
 

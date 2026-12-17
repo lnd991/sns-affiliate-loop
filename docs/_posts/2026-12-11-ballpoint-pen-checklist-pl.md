@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy piszesz w notatniku lub na dokumentach, warto rozważyć zakup długopisu. Przed wyborem warto sprawdzić zakres zapisywanych treści i miejsce, w którym długopis będzie trzymany. Przygotowanie miejsca do pisania opisuje artykuł o notatniku przed zakupem, a przechowywanie przyborów piśmiennych artykuł o piórniku przed zakupem.
 

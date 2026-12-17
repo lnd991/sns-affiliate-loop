@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W kątomierzu środek przykłada się do wierzchołka mierzonego kąta, a sposób odczytu zależy od tego, na którym ramieniu kąta leży skala 0 stopni. Najpierw ustal zakres mierzonych kątów i zapisz na rysunku, czy wystarczy półkole, czy potrzebne jest pełne koło oraz której skali używasz — wewnętrznej czy zewnętrznej. Przy narzędziach do rysowania prostych zob. artykuł o linijce przed zakupem, a przy papierze do szkiców artykuł o papierze milimetrowym przed zakupem.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Pióro kreślarskie to przyrząd do rozróżniania grubości jednej linii, dlatego najpierw wypisz, jakie grubości od cienkich do grubych są potrzebne. Wiele z nich uzupełnia się tuszem i używa długo, więc gdy sprawdzisz rodzaj i procedurę uzupełniania, nie będziesz panikować, jeśli linia w trakcie się prześwituje. Podstawy rysowania linii prostych opisuje artykuł „Podstawy rysunku technicznego to linijka”, a przy rysowaniu linii równoległych warto przeczytać też artykuł „Linie równoległe to trójkąt kreślarski”, co ułatwia wybór grubości.
 

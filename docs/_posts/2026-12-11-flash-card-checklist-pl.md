@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli rozważasz karty do zapamiętywania do nauki, przed wyborem sprawdź zakres materiału i sposób przechowywania. Dopasuj też rozmiar i sposób przenoszenia do zakresu materiału. Sposób sprawdzania informacji opisują również artykuły o słowniku elektronicznym przed zakupem i o białej tablicy biurkowej przed zakupem.
 

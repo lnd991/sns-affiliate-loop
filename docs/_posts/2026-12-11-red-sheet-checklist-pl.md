@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-370.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W materiałach do nauki zdarza się zapisywać słówka do zapamiętania czerwonymi literami i zasłaniać je czerwoną folią. Przed zakupem łatwiej wybrać, jeśli sprawdzimy, jaki zakres chcemy zasłaniać i czy rozmiar folii pasuje do materiałów pod ręką. O sposobach zasłaniania tekstu przeczytasz w artykule o fiszkach, a o zaznaczaniu kolorem w artykule o zakreślaczu.
 

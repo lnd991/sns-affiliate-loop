@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W firmie sprzedającej towary przechowywanie i wysyłka z domu bywają uciążliwe. Rozważając wynajem magazynu logistycznego, warto wcześniej sprawdzić przechowywane towary, przepływ przyjęć i wydań oraz warunki umowy. Przy otwieraniu sklepu przydadzą się też artykuły o procedurze sprawdzania przy zakładaniu sklepu internetowego oraz o biurze wirtualnym przed wynajmem.
 

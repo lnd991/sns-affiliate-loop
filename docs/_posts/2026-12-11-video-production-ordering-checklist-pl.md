@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy używasz wideo do prezentacji lub wyjaśniania działalności, produkcję możesz zlecić na zewnątrz. Przed zleceniem warto ustalić cel, potrzebne materiały, długość i termin. Ogólne zasady zlecania omawia też artykuł o sprawdzaniu przy zlecaniu pracy, a planowanie komunikacji artykuł o prowadzeniu marketingu treści.
 

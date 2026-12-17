@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy ustalasz, ile minut ma trwać blok skupienia, długość przesypywania piasku w klepsydrze pomaga odmierzać czas: pozostały czas widzisz nie w liczbach, lecz po ubywaniu piasku. Klepsydra nie potrzebuje baterii ani dźwięku, a po odwróceniu powtarza ten sam odcinek czasu, więc wystarczy położyć ją na biurku, by dawała sygnał do przerwy. O porządkowaniu środowiska pracy przeczytasz w artykule o cyfrowym detoksie w pracy zdalnej, a o planowaniu dnia w artykule o zarządzaniu czasem w pracy zdalnej.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Na stronach internetowych pracy dodatkowej i stronach z ofertą usług formularz kontaktowy bywa głównym kanałem kontaktu. Przed umieszczeniem formularza warto ustalić, jakie pola zbierasz, jak obchodzisz się z danymi osobowymi i jak odpowiadasz po wysłaniu. Przy otwieraniu strony przyda się też artykuł o tym, co sprawdzić przed uruchomieniem strony w pracy dodatkowej, a przy dokumentowaniu obsługi klientów artykuł o obsłudze klientów w pracy zdalnej.
 

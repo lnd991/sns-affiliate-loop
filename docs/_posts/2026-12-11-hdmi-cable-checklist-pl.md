@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy łączysz urządzenie z monitorem, na wygodę korzystania wpływa rodzaj złączy i długość kabla HDMI. Przed wyborem dobrze jest sprawdzić odległość między urządzeniem a miejscem ustawienia. Inne kable opisuje kabel USB-C przed zakupem, a konfigurację połączeń hub USB-C przed zakupem.
 

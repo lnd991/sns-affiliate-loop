@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-323.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli tekst napisany na tablicy po wytarciu pozostaje blady, trudniej czyta się kolejne zapiski. Wygoda użytkowania gąbki zależy od tego, czy materiał powierzchni ścierającej i kształt uchwytu są dopasowane. O przygotowaniu tablicy przeczytasz w artykule o sprawdzaniu przed wdrożeniem tablicy białej biurkowej, a o narzędziach do pisania – w artykule [Marker do tablicy białej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/whiteboard-marker-checklist/).
 

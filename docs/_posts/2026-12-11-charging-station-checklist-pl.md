@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz ładować kilka urządzeń razem, czasem rozważa się zakup stacji ładowania. Przed wyborem warto sprawdzić ładowane urządzenia i miejsce ustawienia. Ładowanie kablem opisuje artykuł o ładowarce USB-C przed zakupem, a ładowanie bezprzewodowe artykuł o ładowarce indukcyjnej przed zakupem.
 

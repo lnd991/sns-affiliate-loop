@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy szukasz słów do nauki lub pracy, czasem rozważa się zakup słownika elektronicznego. Przed wyborem warto sprawdzić zakres wyszukiwanych słów i miejsce ustawienia. Sposób prowadzenia nauki opisuje artykuł o nawykach uczenia się przy pracy zdalnej i dodatkowej działalności, a przygotowanie środowiska pracy artykuł o podstawce do książek przed zakupem.
 

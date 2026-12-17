@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Zdarzają się sytuacje, w których trzeba ręcznie narysować krzywą, której nie da się narysować prosto, jak na mapie czy wykresie. W przypadku krzywika, gdy ustalisz położenie przykładania i dopiero potem poprowadzisz linię, miejsce łączenia staje się gładkie. O narzędziu do rysowania prostych linii przeczytasz w artykule o linijce przed zakupem, a o narzędziu do sprawdzania kątów w artykule o ekierce przed zakupem.
 

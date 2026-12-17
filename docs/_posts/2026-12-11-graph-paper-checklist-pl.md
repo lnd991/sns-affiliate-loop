@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W papierze milimetrowym rozstaw kratek jest podstawą wymiarów rysunków i tabel, więc jeśli najpierw zdecydujesz, co i z jaką dokładnością będziesz zapisywać, unikniesz późniejszego poprawiania. Najpierw zmierz rozstaw kratek i sprawdź w projekcie, czy to, co piszesz, mieści się w jednej kratce i ile kratek zajmie, a potem wybieraj. O zastosowaniach kratki poczytasz też w notesie przed zakupem, a o odczytywaniu wymiarów w linijce przed zakupem.
 

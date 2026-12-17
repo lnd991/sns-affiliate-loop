@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz zwiększyć liczbę urządzeń wyświetlających obraz na ekranie, warto rozważyć zakup rozdzielacza HDMI. Przed wyborem dobrze jest najpierw sprawdzić podłączane urządzenia i liczbę wyjść. Przygotowanie kabli opisuje [kabel HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/), a przełączanie urządzeń artykuł o przełączniku KVM przed zakupem.
 

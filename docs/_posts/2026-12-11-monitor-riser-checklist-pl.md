@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz dostosować wysokość, na której stoi monitor, warto rozważyć zakup podstawki pod monitor. Przed wyborem warto sprawdzić wysokość i miejsce ustawienia. Układ wokół ekranu opisuje artykuł o ramieniu monitora i ergonomii biurka przy pracy zdalnej, a ustawienie laptopa artykuł o podstawce pod laptopa przed zakupem.
 

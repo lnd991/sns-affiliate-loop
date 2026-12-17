@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz trzymać przybory do pisania razem, warto rozważyć piórnik. Przed wyborem ważne jest sprawdzenie, jakie przybory w nim zmieścisz i gdzie go odłożysz. O przechowywaniu w pionie przeczytasz w artykule o stojakach na długopisy przed zakupem, a o miejscu na drobiazgi w artykule o tacach na biurko przed zakupem.
 

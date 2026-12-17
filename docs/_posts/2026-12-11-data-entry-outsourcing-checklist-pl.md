@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy rośnie liczba dokumentów do wprowadzenia, warto rozważyć zlecenie pracy na zewnątrz. Przed złożeniem zamówienia trzeba ustalić zakres zlecanych prac, format danych i sposób kontroli. Ogólne zasady zlecania prac na zewnątrz opisuje artykuł o procedurze sprawdzania przy zlecaniu pracy na zewnątrz, a o porządkowaniu danych przeczytasz w artykule o zarządzaniu danymi przy pracy zdalnej.
 

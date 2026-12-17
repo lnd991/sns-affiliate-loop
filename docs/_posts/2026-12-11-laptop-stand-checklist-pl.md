@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/laptop-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy używasz laptopa przy biurku, ustawienie zmienia położenie ekranu. Przed zakupem podstawki warto sprawdzić rodzaj ustawienia, wysokość i zapewnienie odprowadzania ciepła. Przy rozstawianiu oświetlenia przyda się artykuł o oświetleniu w pracy zdalnej, a przy kompleksowym urządzaniu miejsca pracy artykuł o kompleksowym projektowaniu środowiska pracy zdalnej.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy porządkujesz książki na regale lub biurku, warto rozważyć podpórki do książek. Przed wyborem ważne jest sprawdzenie rozmiaru książek i miejsca ustawienia. Zobacz też artykuły [Stojak na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/) i „Stojak na dokumenty przed zakupem”.
 

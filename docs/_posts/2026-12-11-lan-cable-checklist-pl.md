@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy łączeniu urządzeń kablem długość kabla LAN i trasa przewodów wpływają na wygodę. Przed wyborem sprawdź odległość między urządzeniami a miejscem ich ustawienia. Kwestie łącza opisuje artykuł o wyborze łącza i Wi-Fi w pracy zdalnej, a inne kable artykuł o kablu USB-C przed zakupem.
 

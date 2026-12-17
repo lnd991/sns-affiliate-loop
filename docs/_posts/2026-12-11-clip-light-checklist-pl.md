@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz oświetlić tylko książkę lub miejsce, na którym pracują ręce, lampka na klips nie zajmuje miejsca. Łatwiej się jej używa, gdy najpierw sprawdzisz, czy grubość miejsca mocowania i zasięg światła są dopasowane. Oświetlenie całego biurka opisuje artykuł o lampce biurkowej przed zakupem, a oświetlenie wokół ekranu artykuł o pasku świetlnym do monitora przed zakupem.
 

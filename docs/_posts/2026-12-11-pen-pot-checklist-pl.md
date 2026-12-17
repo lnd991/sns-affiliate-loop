@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli na biurku trzymasz przybory do pisania pionowo, kubek na przybory jest jednym z kandydatów. Przed zakupem sprawdź, jakie przybory w nim zmieścisz i gdzie go postawisz. Nawet przy tych samych przyborach zastosowanie bywa inne: [piórnik](/sns-affiliate-loop/pl/2026/12/11/pen-case-checklist/) sprawdza się przy przenoszeniu całego zestawu, a stojak na długopisy przy płytkim ustawianiu.
 

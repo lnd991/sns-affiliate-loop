@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli po zakończeniu rozmowy zakrywasz kamerę, warto rozważyć osłonkę na kamerę internetową. Przed wyborem ważne jest sprawdzenie montażu i sposobu otwierania. O sprawdzaniu kamery przeczytasz w artykule o kamerze internetowej w pracy zdalnej, a o obchodzeniu się z informacjami w artykule o bezpieczeństwie informacji w pracy zdalnej.
 

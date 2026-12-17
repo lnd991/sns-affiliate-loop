@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy wysyłamy informację o spotkaniu lub procedurze, od czytelności terminu i adresu odpowiedzi zależy, jak odbiorca zareaguje. W piśmie informacyjnym łatwiej uniknąć przeoczeń, gdy ustali się kolejność treści. O podziękowaniach przeczytasz w artykule o liście z podziękowaniem, a o wysyłce w artykule o piśmie przewodnim.
 

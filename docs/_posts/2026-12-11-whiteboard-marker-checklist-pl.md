@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-322.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy na tablicy białej przybywa zapisków, warto rozważyć zakup markerów. Przed wyborem trzeba ustalić, co będzie się pisać i jak będzie się to ścierać. O przygotowaniu tablicy przeczytasz w artykule o sprawdzaniu przed wdrożeniem tablicy białej biurkowej, a o radzeniu sobie z zapisami, których nie da się zetrzeć – w artykule o sprawdzaniu przed wdrożeniem markera olejowego.
 

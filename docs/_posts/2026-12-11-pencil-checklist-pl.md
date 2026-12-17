@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do szkiców i notatek warto rozważyć zakup ołówków. Przed wyborem ważne jest sprawdzenie, co i ile będziesz pisać oraz gdzie będziesz je trzymać. Przygotowanie miejsca do pisania opisuje artykuł o zeszytach przed zakupem, a narzędzia do zaznaczania artykuł o zakreślaczach przed zakupem.
 
