@@ -32,7 +32,7 @@ If you hand meeting audio and materials to AI minutes as is, the key points blur
 
 ## Decide "what to keep" first
 
-Before handing anything to AI, decide the meeting's purpose and what you want to keep, in one line. Whether it is decisions, To-dos, the flow of discussion or the verbatim remarks changes the data you need. If there is an agenda, you can use its headings as the units for splitting. Telling participants in advance "this meeting will be recorded by AI" also cuts down on later checking. Which meetings suit it and which do not is covered in Using AI minutes for the right meetings.
+Before handing anything to AI, decide the meeting's purpose and what you want to keep, in one line. Whether it is decisions, To-dos, the flow of discussion or the verbatim remarks changes the data you need. If there is an agenda, you can use its headings as the units for splitting. Telling participants in advance "this meeting will be recorded by AI" also cuts down on later checking. Which meetings suit it and which do not is covered in [Using AI minutes for the right meetings](/sns-affiliate-loop/en/2026/12/15/ai-minutes-when-to-use/).
 
 ## Gather audio and transcript
 

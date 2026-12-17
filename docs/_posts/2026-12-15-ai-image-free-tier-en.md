@@ -53,11 +53,11 @@ In Google's Gemini, the free plan also includes image generation and editing. Us
 - Save images you like right away and do not regenerate the same thing
 - For small fixes, describe the change rather than starting over
 
-Since usage is counted differently by service, this does not guarantee savings. Still, cutting wasted generation helps on any service. The idea of sending light work to another service is also covered in Understanding AI chat free tiers.
+Since usage is counted differently by service, this does not guarantee savings. Still, cutting wasted generation helps on any service. The idea of sending light work to another service is also covered in [Understanding AI chat free tiers](/sns-affiliate-loop/en/2026/12/15/ai-chat-free-tier/).
 
 ## Check how output is handled as part of the free tier
 
-Even for images made for free, conditions for publishing and commercial use need a separate check. Gemini's image generation page explains that generated images carry an invisible watermark called SynthID. It is a mechanism that shows an image is AI-generated, so do not try to remove it; keep it as is. For whether commercial use is allowed and credit requirements, check each service's terms, as in the commercial-use check for AI images. How to choose among image types is gathered in Using AI image generation for the right jobs.
+Even for images made for free, conditions for publishing and commercial use need a separate check. Gemini's image generation page explains that generated images carry an invisible watermark called SynthID. It is a mechanism that shows an image is AI-generated, so do not try to remove it; keep it as is. For whether commercial use is allowed and credit requirements, check each service's terms, as in the commercial-use check for AI images. How to choose among image types is gathered in [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/).
 
 ## Deciding whether to switch to a paid plan
 

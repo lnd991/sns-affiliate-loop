@@ -52,11 +52,11 @@ If you do only the same practice, it gets hard to feel progress. Combine the fou
 
 ## Keep "what you can now do" with a one-line record
 
-At the end of each session, write one line: the date, what you did, and one thing you can now do. Small changes are enough, like "I could catch a sentence I couldn't hear last week." A record lets you look back at what actually accumulated when you feel you aren't improving. How to keep records is summarized in the notes on recording study time. Using a resource that lists what you can do, like the Eiken Can-do list, for a check of where you are every few months, is also an option.
+At the end of each session, write one line: the date, what you did, and one thing you can now do. Small changes are enough, like "I could catch a sentence I couldn't hear last week." A record lets you look back at what actually accumulated when you feel you aren't improving. How to keep records is summarized in [the notes on recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/). Using a resource that lists what you can do, like the Eiken Can-do list, for a check of where you are every few months, is also an option.
 
 ## When you fall off, don't go back to zero
 
-In busy periods or on sick days, study inevitably drops. Restarting from the first chapter then makes it easy to give up again. Go back to just before where you stopped, and decide that the first day back is only five minutes. If you miss a day, do half the next day, and never miss two in a row. How to sort the reasons you stopped and the steps to restart are covered in detail in restarting English study after a setback.
+In busy periods or on sick days, study inevitably drops. Restarting from the first chapter then makes it easy to give up again. Go back to just before where you stopped, and decide that the first day back is only five minutes. If you miss a day, do half the next day, and never miss two in a row. How to sort the reasons you stopped and the steps to restart are covered in detail in [restarting English study after a setback](/sns-affiliate-loop/en/2026/12/15/english-restart/).
 
 ## Summary
 

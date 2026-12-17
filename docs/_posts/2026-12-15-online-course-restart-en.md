@@ -73,7 +73,7 @@ For courses with public support, completion can be a condition for benefits. Wit
 
 On the first day back, decide "only 10 minutes" and open the course. Watching one section, rereading last time's notes, or solving one exercise is enough. Even if you feel you could keep going, stopping makes it less daunting to open it the next day.
 
-At the end of every session, leave one line for where to start next. If you record the course name, the range you watched, the time, the next start point, and the term you stumbled on, you can resume next time without hesitation. How to put notes together is covered in the article on making study notes.
+At the end of every session, leave one line for where to start next. If you record the course name, the range you watched, the time, the next start point, and the term you stumbled on, you can resume next time without hesitation. How to put notes together is covered in [the article on making study notes](/sns-affiliate-loop/en/2026/12/15/learn-study-note-method/).
 
 ## Summary
 

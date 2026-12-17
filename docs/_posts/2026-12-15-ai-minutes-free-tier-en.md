@@ -55,11 +55,11 @@ Google Meet's help says meeting recording is limited to eligible Google Workspac
 
 - Try it first on a short internal meeting, and check the per-session length and accuracy
 - Note the remaining monthly minutes, and process long meetings in first and second halves
-- Summarize only the meetings that need it, and send light work to tools with larger free tiers (Understanding AI chat free tiers)
+- Summarize only the meetings that need it, and send light work to tools with larger free tiers ([Understanding AI chat free tiers](/sns-affiliate-loop/en/2026/12/15/ai-chat-free-tier/))
 - On services where file import is counted, don't upload the same audio twice
-- Before keeping a transcript, decide on participant consent and retention period (Organizing data for AI meeting minutes)
+- Before keeping a transcript, decide on participant consent and retention period ([Organizing data for AI meeting minutes](/sns-affiliate-loop/en/2026/12/15/ai-minutes-data-prep/))
 
-Which meetings to give to AI also helps save minutes. Taking quick consultations or highly confidential meetings as handwritten notes frees the free tier for long meetings. The criteria for choosing are gathered in Using AI minutes for the right meetings.
+Which meetings to give to AI also helps save minutes. Taking quick consultations or highly confidential meetings as handwritten notes frees the free tier for long meetings. The criteria for choosing are gathered in [Using AI minutes for the right meetings](/sns-affiliate-loop/en/2026/12/15/ai-minutes-when-to-use/).
 
 ## What to check before upgrading to a paid plan
 

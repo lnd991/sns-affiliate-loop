@@ -32,7 +32,7 @@ When AI translation comes out unnatural, the cause is often not the translated s
 
 ## Decide the purpose and reader first
 
-Write "why am I translating this" in one sentence. If you are just reading a document, the gist is enough, but a customer email or a public notice needs the accuracy to be usable as is. Internal and customer-facing texts need different amounts of added explanation. Deciding style, how dates and currencies are written, and which product names to translate (or not) at this stage reduces later revisions. How to choose tools by use is covered in Using AI translation for the right jobs.
+Write "why am I translating this" in one sentence. If you are just reading a document, the gist is enough, but a customer email or a public notice needs the accuracy to be usable as is. Internal and customer-facing texts need different amounts of added explanation. Deciding style, how dates and currencies are written, and which product names to translate (or not) at this stage reduces later revisions. How to choose tools by use is covered in [Using AI translation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-translation-when-to-use/).
 
 ## Remove from the source what does not need translating
 
@@ -71,7 +71,7 @@ The Personal Information Protection Commission has issued advisories on using ge
 - Build a glossary and style rules first, and protect insertion markers with temporary tokens
 - Check personal information before sending, and compare the translation with the original afterward
 
-For general data preparation before giving text to AI, see Organizing data for AI chat, and for checking the translation, see the procedure for reviewing AI translations.
+For general data preparation before giving text to AI, see Organizing data for AI chat, and for checking the translation, see [the procedure for reviewing AI translations](/sns-affiliate-loop/en/2026/12/15/ai-translation-review-check/).
 
 ## References
 

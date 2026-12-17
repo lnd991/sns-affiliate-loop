@@ -34,13 +34,13 @@ AI minutes take a meeting's audio or transcript as input and produce key points 
 
 The input to AI minutes is exactly what was said in the meeting. Before recording or transcribing, tell participants that you will "record" and "summarize with AI," and decide what to keep. In Microsoft's Teams documentation, admins can require participants' explicit consent to recording and transcription. Recordings are saved to the host's OneDrive (private meetings) or SharePoint (channel meetings). Invited participants can view them, and guests or external participants only when explicitly shared. Who the host is and whether outsiders are present changes where things are stored and who can see them.
 
-Keep the option of not recording, too. Meetings whose record itself you want to avoid, such as HR evaluations or medical consultations, may not suit AI minutes. Which meetings fit is covered in Using AI minutes for the right meetings.
+Keep the option of not recording, too. Meetings whose record itself you want to avoid, such as HR evaluations or medical consultations, may not suit AI minutes. Which meetings fit is covered in [Using AI minutes for the right meetings](/sns-affiliate-loop/en/2026/12/15/ai-minutes-when-to-use/).
 
 ## Narrow down the information you hand over
 
 Transcripts mix in names, contact details, health, evaluations, transaction terms and more. In the Personal Information Protection Commission's guidelines (General Rules), voice recordings from which a specific person can be identified, such as by name, are also given as examples of personal information. Obtaining special-care personal information in principle requires the person's consent. Mask or delete information not needed for the summary before handing it over: customer names, diagnoses, evaluations, employee numbers, passwords, account numbers.
 
-If you hand data to an external AI service, check whether it is used for training and the retention period. OpenAI's business-facing explanation says customer data is by default not used to train models. On some plans such as Enterprise, the retention period is selectable. Conditions differ between consumer and business, free and paid, though, so they are not the same for every service. The Personal Information Protection Commission has also issued advisories on using generative AI services. For organizing data, Organizing data for AI meeting minutes is also useful.
+If you hand data to an external AI service, check whether it is used for training and the retention period. OpenAI's business-facing explanation says customer data is by default not used to train models. On some plans such as Enterprise, the retention period is selectable. Conditions differ between consumer and business, free and paid, though, so they are not the same for every service. The Personal Information Protection Commission has also issued advisories on using generative AI services. For organizing data, [Organizing data for AI meeting minutes](/sns-affiliate-loop/en/2026/12/15/ai-minutes-data-prep/) is also useful.
 
 ## Check the service's settings
 

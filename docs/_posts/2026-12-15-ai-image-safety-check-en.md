@@ -39,7 +39,7 @@ AI image generation is convenient, but there is something to check at every stag
 
 ## Before input: check where assets come from and their rights
 
-Reference images, face photos, customer documents and photos with logos are sent to an external service the moment you input them. First confirm whether you made the asset, whether the person consented, and whether it is okay to send business data outside. Treat face photos, photos of children, and images showing employee IDs with extra care. OpenAI's usage policy also prohibits uses that violate others' privacy or use likenesses without consent. Organizing before you hand things over is covered in Organizing data before AI image generation.
+Reference images, face photos, customer documents and photos with logos are sent to an external service the moment you input them. First confirm whether you made the asset, whether the person consented, and whether it is okay to send business data outside. Treat face photos, photos of children, and images showing employee IDs with extra care. OpenAI's usage policy also prohibits uses that violate others' privacy or use likenesses without consent. Organizing before you hand things over is covered in [Organizing data before AI image generation](/sns-affiliate-loop/en/2026/12/15/ai-image-data-prep/).
 
 ## Decide instructions starting from "what may be made"
 
@@ -51,7 +51,7 @@ The safety filter may stop generation. Rather than rephrasing to look for a loop
 
 ## Output: check both facts and appearance
 
-A generated image may look clean while fingers or text are broken, counts do not add up, or it resembles a real logo or person. If you use it in a document or article, check the people, background, text and numbers one by one. Also review the depiction of people: are roles, ages, genders or nationalities skewed toward particular stereotypes? It may not suit diagrams where text must be read exactly, or where the position of elements carries meaning. For deciding where to use it, Using AI image generation for the right jobs is a useful reference.
+A generated image may look clean while fingers or text are broken, counts do not add up, or it resembles a real logo or person. If you use it in a document or article, check the people, background, text and numbers one by one. Also review the depiction of people: are roles, ages, genders or nationalities skewed toward particular stereotypes? It may not suit diagrams where text must be read exactly, or where the position of elements carries meaning. For deciding where to use it, [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/) is a useful reference.
 
 ## Keep provenance and records, and review before publishing
 
