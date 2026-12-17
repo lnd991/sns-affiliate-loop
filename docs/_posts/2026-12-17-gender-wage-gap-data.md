@@ -8,7 +8,7 @@ date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2137.svg
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークや副業で収入を積み上げるとき、自分の賃金水準を市場と比べる基準の一つが「性別賃金」のデータです。ここでは、厚生労働省「令和7年賃金構造基本統計調査」（2025年賃金）をもとに、男女の賃金差を読み解きます。
@@ -58,9 +58,9 @@ affiliate_advertiser: "【楽ピク】"
 
 賃金の年齢別カーブは [年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、実質賃金の判断は [賃金と物価のデータ](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+## 参考資料
 
-## 参考リンク
+この記事にはアフィリエイト広告を含みます。
 
 - 厚生労働省「令和7年賃金構造基本統計調査 結果の概要」: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html)（確認日: 2026-12-17）
 - 厚生労働省「賃金構造基本統計調査」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/9-23-2.html)（確認日: 2026-12-17）
