@@ -1,13 +1,14 @@
 ---
 layout: post
 title: "椅墊選購前確認 — 尺寸與地板材質的檢查"
-description: "選購椅墊前，整理尺寸、地板材質、椅子移動、擺放位置與價格條件的確認步驟。"
+description: "選購椅墊前，整理尺寸、地板材質、椅子移動、擺放位置與價格條件の確認步驟。"
 category: desk
 translation_key: chair-mat-checklist
 lang: zh-TW
 permalink: /zh-tw/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+sponsor_unit: fhv
 ---
 
 隨著椅子移動而想整理地面時，可能會考慮使用椅墊。選擇前，重要的是先確認尺寸與地板材質。腳的擺放方式可參考腳踏墊的選購前確認，椅子的選擇可參考在家工作的椅子。
