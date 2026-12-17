@@ -46,6 +46,8 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [自宅サーバーでJellyfinを始める前に確認すること](/sns-affiliate-loop/2026/12/16/jellyfin-home-server-checklist/)
 
+[日程調整・予約アプリの選び方](/sns-affiliate-loop/2026/12/17/calendar-booking-app-checklist/) を使うと、打ち合わせ調整の往復も減らせます。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料

@@ -44,6 +44,8 @@ Freedom については誤解のないよう明記します。**Freedom はす�
 
 あわせて読みたい: [会議メモ・文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)
 
+時間の使い方まで確認したいときは [タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) が参考になります。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料

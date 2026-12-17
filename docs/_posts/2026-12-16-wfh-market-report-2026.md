@@ -83,6 +83,11 @@ affiliate_advertiser: "Amazon"
 - [有給休暇取得率66.9%のデータ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) — 就労条件総合調査
 - [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) — 消費者物価指数
 - [介護と仕事の両立を示すデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/) — 国民生活基礎調査（介護）
+- [完全失業率の10年をデータで読む](/sns-affiliate-loop/2026/12/17/unemployment-long-term-data/) ? 雇用環境の基礎
+- [年間休日112.4日のデータ](/sns-affiliate-loop/2026/12/17/annual-holidays-data/) ? 働く人の休日
+- [男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/17/gender-wage-gap-data/) ? 性別賃金の推移
+- [高齢者世帯は総世帯の31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) ? 親世代の家計
+- [自覚症状のある人255.7人のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/) ? 健康とこころの状態
 
 この記事にはアフィリエイト広告を含みます。
 
