@@ -160,6 +160,11 @@
       text: '이 페이지는 브라우저 언어 설정에 따라 {language}로도 볼 수 있습니다.',
       switchLabel: '언어 전환',
       dismissLabel: '닫기'
+    },
+    pl: {
+      text: 'Ta strona jest dostępna również w języku {language} zgodnie z ustawieniami przeglądarki.',
+      switchLabel: 'Zmień język',
+      dismissLabel: 'Zamknij'
     }
   };
 

@@ -128,3 +128,10 @@
   published: true
   rollout_priority: 16
   reading_chars_per_minute: 800
+- code: pl
+  label: Polski
+  og_locale: pl_PL
+  dir: ltr
+  published: true
+  rollout_priority: 17
+  reading_chars_per_minute: 1000

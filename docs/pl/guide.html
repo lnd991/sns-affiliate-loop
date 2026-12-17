@@ -1,0 +1,72 @@
+---
+layout: null
+title: Przewodnik po organizacji domowego biura
+lang: pl
+permalink: /pl/guide.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Przewodnik po organizacji domowego biura | {{ site.title }}</title>
+  <meta name="description" content="Polskie przewodniki po organizacji domowego biura, pogrupowane tematycznie.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Przewodnik po organizacji domowego biura | {{ site.title }}">
+  <meta property="og:description" content="Polskie przewodniki po organizacji domowego biura, pogrupowane tematycznie.">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/pl/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/pl/search.html' | relative_url }}">Szukaj artykułów</a><a href="{{ '/pl/privacy.html' | relative_url }}">Polityka prywatności</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  {% assign pl_posts = site.posts | where: "lang", "pl" %}
+  <main id="main">
+    <div class="hero">
+      <h1>Przewodnik po organizacji domowego biura</h1>
+      <p>Polskie artykuły pogrupowane tematycznie. Kolejne tłumaczenia będą pojawiać się tutaj wraz z publikacją.</p>
+    </div>
+
+    {% for category in site.data.ui.pl.categories %}
+      {% assign cat_posts = pl_posts | where: "category", category.key %}
+      {% if cat_posts.size > 0 %}
+    <h2>{{ category.label }}</h2>
+    <ul>
+      {% for post in cat_posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %} — {{ post.description }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+      {% endif %}
+    {% endfor %}
+
+    <p class="back"><a href="{{ '/pl/' | relative_url }}">← Wróć do listy artykułów</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu stopki">
+        <a href="{{ '/pl/' | relative_url }}">Artykuły</a>
+        <a href="{{ '/pl/guide.html' | relative_url }}">Przewodnik</a>
+        <a href="{{ '/pl/search.html' | relative_url }}">Szukaj artykułów</a>
+        <a href="{{ '/pl/about.html' | relative_url }}">O serwisie</a>
+        <a href="{{ '/pl/privacy.html' | relative_url }}">Polityka prywatności</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
