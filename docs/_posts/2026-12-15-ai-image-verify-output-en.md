@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-image-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52177.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 An image made with AI may look tidy at a glance yet have broken text or the wrong number of fingers or objects. If you use it in a document or blog, you need to judge it not by "does it look nice" but by "does it correctly show what I want to convey." Here is a top-to-bottom procedure for checking an image made in remote work or a side job before publishing or delivering it. This article contains affiliate advertising (product links).

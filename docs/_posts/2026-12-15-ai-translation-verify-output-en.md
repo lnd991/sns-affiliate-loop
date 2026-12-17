@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-translation-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
 An AI translation may look natural yet invert the meaning or drop a number. Conversely, slightly informal wording is fine if the reader understands it and can act correctly. So instead of asking "does it look good?", decide pass criteria for each use first, classify and count errors, and shape the process so every round can be compared the same way. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53010.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%85%85%E9%9B%BB%E5%99%A8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When charging takes longer than before, the combination of cable and charger, the power source you connect to, and the phone's temperature may be involved. Before buying a new charger, change the combination you already have and compare. This article contains affiliate advertising (product links).

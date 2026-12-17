@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56001.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Replace a power bank based on the unit's condition and changes in charging, not on how many years you have used it. METI notes that a battery damaged by strong impact or high heat can overheat or catch fire, and urges you to turn off the power and stop charging immediately if you feel unusual heat while charging or using it. Here we check in order, starting with the signs that mean replace it now. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52019.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the sun sets in the evening, a room that was fine at midday suddenly feels dark. When adjusting lighting, it's easier to start with the light at hand and work outward than to brighten the whole room at once. This article contains affiliate advertising (product links).

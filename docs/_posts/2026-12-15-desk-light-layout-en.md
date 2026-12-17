@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-light-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52045.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 People tend to choose a desk light by where it fits. But even the same light changes how easy it is to work depending on whether it reflects on the screen, casts a shadow on your hands, or shines into your eyes at its height. Here we organize the steps for reviewing placement in the order: screen reflections, shadows on your hands, height and angle, and the difference from room lighting. This article contains affiliate advertising (product links).

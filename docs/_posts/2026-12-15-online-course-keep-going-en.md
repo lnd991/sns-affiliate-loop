@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52106.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
 With an online course, it's easy to sign up with momentum but then stop opening it while squeezing it in between work and chores. The trick to keeping going isn't adding willpower; it's making each session small, progressing in fixed slots, and using records to recover from slips. Here we organize how to structure it so you keep going. This article contains affiliate advertising (product links).

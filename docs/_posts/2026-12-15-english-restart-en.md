@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/english-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52123.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E5%B8%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
 English study stopping doesn't necessarily mean weak willpower. The reasons differ from person to person: a goal that was too big, material that didn't fit, no block of time. When you restart, the shortcut is not to begin from scratch but to sort the reasons you stopped and rebuild a size that fits your current life. This article contains affiliate advertising (product links).

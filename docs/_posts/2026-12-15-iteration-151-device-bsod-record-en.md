@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
 A blue screen is the "bug check (stop code error)" screen that Windows shows when it decides it cannot continue running safely and stops processing. Most of the time a restart returns you to normal use, but if the same stop code repeats, a record helps narrow down the cause. Here we cover the information worth keeping right after the screen appears, where it is stored, and how to use it. This article contains affiliate advertising (product links).

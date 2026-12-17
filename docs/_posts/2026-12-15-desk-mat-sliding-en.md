@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-mat-sliding/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54015.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The cause of a sliding desk mat is often not the mat alone but a combination of the desk surface, the state of the underside, and how things move on top of it. Before adding anti-slip, find where it slips. Check in order: the top, the underside, what you put on it, and the size. This article contains affiliate advertising (product links).

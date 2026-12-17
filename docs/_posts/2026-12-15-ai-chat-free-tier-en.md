@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-chat-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52191.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 "Free to use" for an AI chat does not mean every feature is unlimited. Basic chat is widely available, but image generation, voice, file attachments and research features may come with usage caps. Here we organize, based on what can be confirmed on the official pages of the three major services, how to read a free tier and what to do when you hit a limit. This article contains affiliate advertising (product links).

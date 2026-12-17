@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52165.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+AAX2NM+4EKW+HXKQP"
+affiliate_advertiser: "EasyFactor"
 ---
 
 After sending a quote, you may notice a multiplication error in quantities, a misaligned consumption tax row, or a wrong addressee. If you quietly redo it under the same number, it won't match the version the other side holds, and "how much did we agree on" becomes a problem later. Here is the order of corrections from the moment you notice. This article contains affiliate advertising (product links).

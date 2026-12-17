@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52133.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
 Reviewing English study isn't about filling a notebook neatly. It's about recording what you did, telling apart why you couldn't do something, and deciding one thing to try in the next week. Here is a review routine you can keep up in a short time, in the order of record, sort, next move, and monthly check of where you are. This article contains affiliate advertising (product links).

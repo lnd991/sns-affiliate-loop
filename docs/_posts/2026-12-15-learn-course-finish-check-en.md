@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54036.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
 An online course is not finished just because you pressed play. Knowing three things up front — the total number of units and the time needed, the completion requirements, and the deadline — keeps you from getting lost along the way. Check the big picture before starting, record as you go, and confirm the completion requirements at the end. This article contains affiliate advertising (product links).
