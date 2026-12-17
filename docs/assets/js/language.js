@@ -165,6 +165,11 @@
       text: 'Ta strona jest dostępna również w języku {language} zgodnie z ustawieniami przeglądarki.',
       switchLabel: 'Zmień język',
       dismissLabel: 'Zamknij'
+    },
+    th: {
+      text: 'หน้านี้มีให้บริการในภาษา {language} ตามการตั้งค่าภาษาของเบราว์เซอร์ของคุณ',
+      switchLabel: 'เปลี่ยนภาษา',
+      dismissLabel: 'ปิด'
     }
   };
 

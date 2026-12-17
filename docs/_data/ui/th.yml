@@ -1,0 +1,42 @@
+skip_to_content: ข้ามไปยังเนื้อหา
+nav_articles: บทความ
+nav_search: ค้นหาบทความ
+nav_guide: คู่มือ
+nav_about: เกี่ยวกับ
+nav_privacy: นโยบายความเป็นส่วนตัว
+article_label: บทความ
+summary_label: สรุปประเด็นสำคัญ
+toc_label: สารบัญ
+toc_aria: สารบัญ
+reading_suffix: นาทีในการอ่าน
+references_anchor: แหล่งอ้างอิง
+disclosure: บทความนี้มีลิงก์พันธมิตร (ลิงก์สินค้า)
+ad_label: โฆษณา
+ad_details: ดูรายละเอียด
+share_label: แชร์บทความนี้
+copy_link: คัดลอกลิงก์
+copied: คัดลอกแล้ว
+print: พิมพ์
+prev_article: บทความก่อนหน้า
+next_article: บทความถัดไป
+related_title: บทความที่เกี่ยวข้อง
+back_to_list: กลับไปยังรายการบทความ
+footer_menu_aria: เมนูท้ายเว็บไซต์
+back_to_top_aria: กลับขึ้นด้านบน
+language_suggestion: คุณกำลังดูหน้านี้ในภาษาไทย
+language_switch_label: เปลี่ยนภาษา
+categories:
+  - key: desk
+    label: โต๊ะทำงานและสรีรศาสตร์
+  - key: device
+    label: คอมพิวเตอร์และอุปกรณ์
+  - key: network
+    label: อินเทอร์เน็ตและเครือข่าย
+  - key: learn
+    label: การเรียนรู้
+  - key: business
+    label: พื้นฐานธุรกิจ
+  - key: ai
+    label: เครื่องมือ AI
+  - key: market
+    label: ตลาดและข้อมูล
