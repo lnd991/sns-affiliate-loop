@@ -97,6 +97,12 @@
 | 72b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分24秒・7シーン） | salt=1。サムネ: L4 `thumbs\household-assets-short.png`。QR: `qr\financial-assets.png` |
 | 73 | 新卒3年以内離職 `2026-12-17-new-graduate-turnover-data.md` | market | 制作済み・未公開（11シーン・3分07秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・2分03秒・BGM bright） | ナレーター: `edge-nanami-calm`（salt=0）。BGM: ロング `bgm-pop1`／ショート `bgm-bright`。データ: 大卒31.2%▲2.6pt／高卒36.9%／規模差58.2%対24.2%。サムネはL2大数字型。公開待ち（2026-12-17） |
 | 73b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・2分03秒・7シーン） | salt=4。サムネ: L2 `thumbs\grad-turnover-short.png`。QR: `qr\grad-turnover.png`。生成スクリプトはジェネレータ（`gen_builders3.py` 相当）で一括生成→ITEMS修正（fix_short_items.py）。バッチ3で累計12記事ペア完成、残り動画未作成10本 |
+| 74 | 非正規雇用の需要 `2026-12-16-nonregular-employment-wfh-data.md` | market | 制作済み・未公開（12シーン・2分56秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分48秒） | ナレーター: `edge-nanami`（salt=2）。BGM: ロング `bgm-pop2`／ショート `bgm-playful`。データ: 非正規+26万人／理由首位「都合のよい時間」女554万人／両立231万人／LU4 5.8%。サムネはL3スプリット型。公開待ち（2026-12-17） |
+| 74b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分48秒・7シーン） | salt=1。サムネ: L3 `thumbs\nonregular-employment-short.png`。QR: `qr\nonregular-employment.png` |
+| 75 | 平均給与487万円 `2026-12-17-average-salary-data-minkan-survey.md` | market | 制作済み・未公開（12シーン・2分36秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分35秒・BGM bright） | ナレーター: `edge-keita-brisk`（salt=3）。BGM: ロング `bgm-sunny`／ショート `bgm-bright`。データ: 平均給与487万円+1.9%／正社員539万対以外210万／規模差約150万円。サムネはL2大数字型。公開待ち（2026-12-17） |
+| 75b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分35秒・7シーン） | salt=2。サムネ: L2 `thumbs\average-salary-short.png`。QR: `qr\average-salary.png` |
+| 76 | 介護と仕事 `2026-12-17-nursing-care-work-balance-data.md` | market | 制作済み・未公開（12シーン・3分08秒・1920×1080・bar_chart使用・BGM calm） | 制作済み・未公開（縦型1080×1920・1分54秒） | ナレーター: `edge-nanami-calm`（salt=0）。BGM: ロング `bgm-calm`／ショート `bgm-sunny`。データ: 介護者の66.9%が女性／配偶者22.5%・子18.2%／原因は認知症23.6%・骨折転倒14.8%。サムネはL1写真パネル型。**教訓**: R: の空きが約450MBまで減りレンダリング途中で書込失敗→未コピーMP4を削除済み。以後はレンダリング直後にC:へコピーする運用に変更（本バッチで3本再レンダリング）。公開待ち（2026-12-17） |
+| 76b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分54秒・7シーン） | salt=0。サムネ: L1 `thumbs\nursing-care-short.png`。QR: `qr\nursing-care.png`。バッチ4で累計15記事ペア完成、残り動画未作成7本 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
