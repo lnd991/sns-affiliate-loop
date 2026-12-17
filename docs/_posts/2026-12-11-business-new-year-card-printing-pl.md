@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Karty noworoczne do pracy przygotowuje się na koniec roku, w zabieganym okresie. Przy zlecaniu druku na zewnątrz błędy w danych lub przeoczenie terminu realizacji od razu wpływają na wrażenie u odbiorców. Poniżej porządkujemy kolejność sprawdzania adresatów, treści, nakładu i terminu realizacji przed zleceniem.
 

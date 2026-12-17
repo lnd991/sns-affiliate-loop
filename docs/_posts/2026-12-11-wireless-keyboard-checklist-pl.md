@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli nie chcesz prowadzić kabli od klawiatury, warto rozważyć klawiaturę bezprzewodową. Przed wyborem ważne jest sprawdzenie sposobu podłączenia i miejsca ustawienia. O dostosowaniu ustawienia przeczytasz w artykule o szufladzie na klawiaturę przed zakupem, a o ochronie klawiatury w artykule o osłonie na klawiaturę przed zakupem.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz sprawdzić wygląd przed rozmową, możesz rozważyć lusterko na biurko. Przed wyborem warto sprawdzić miejsce ustawienia i rozmiar. O tym, co wokół kamery, przeczytasz w artykule „Kamera internetowa w pracy zdalnej”, a o rozmieszczeniu rzeczy na biurku w artykule „Organizacja biurka w pracy zdalnej”.
 

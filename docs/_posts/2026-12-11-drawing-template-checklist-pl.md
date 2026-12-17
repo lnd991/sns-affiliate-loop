@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Szablon do rysowania to przyrząd, przez którego otwory w kształcie kół, trójkątów, kwadratów i innych figur przeprowadza się przybór do pisania i obrysowuje kontur wzdłuż krawędzi. Łatwiej wybrać, gdy najpierw wypiszesz figury, które chcesz narysować, i sprawdzisz na papierze, czy trzpień używanego pióra przechodzi przez otwór i czy otwór nie jest zbyt duży, przez co linia się chwieje. Przyrządy do pomiaru linii prostych i kątów opisują też artykuły o trójkącie kreślarskim przed zakupem i kątomierzu przed zakupem.
 

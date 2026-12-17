@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz chronić okładkę noszonej książki, okładka sprawia, że trudniej ją uszkodzić. Łatwość zakładania zależy od zgodności rozmiaru książki z wymiarami okładki. Czytanie z książką na stojaku opisano w artykule [Stojak na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/), a zaznaczanie miejsca czytania w artykule „Zakładki do zaznaczania stron przed zakupem”.
 

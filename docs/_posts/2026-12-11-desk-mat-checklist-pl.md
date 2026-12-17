@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz uporządkować powierzchnię roboczą biurka, możesz rozważyć matę na biurko. Przed położeniem warto sprawdzić powierzchnię biurka, rozmiar i grubość maty. O porządkach wokół biurka przeczytasz w artykule [Nawilżacz biurkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a o zmianie ustawienia w artykule „Podstawka pod laptopa przed zakupem”.
 

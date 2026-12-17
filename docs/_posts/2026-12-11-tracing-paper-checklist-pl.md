@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W przypadku kalki technicznej potrzebny rozmiar zależy od zastosowania, czyli od tego, jaki rysunek lub tekst kopiujesz. Jeśli przed rozpoczęciem pracy zmierzysz zakres kopiowania i rozmiar arkusza, unikniesz braku materiału w trakcie i wychodzenia poza arkusz. Przy szacowaniu ilości kopii przyda się artykuł o zeszycie przed zakupem, a przy narzędziach do rysowania linii artykuł o linijce przed zakupem.
 

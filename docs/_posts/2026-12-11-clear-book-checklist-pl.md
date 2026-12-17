@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Książka z koszulkami na dokumenty pozwala przechowywać dokumenty podzielone w jednym zeszycie z wieloma kieszeniami, więc sprawdza się, gdy masz dużo dokumentów do noszenia. Jeśli przed zakupem sprawdzisz, czy zakres wkładanych dokumentów odpowiada liczbie kieszeni, unikniesz późniejszego przekładania. Rozdzielanie dokumentów pojedynczo opisuje artykuł o [koszulce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/), a przechowywanie dokumentów w pionie artykuł o pudełku na dokumenty przed zakupem.
 

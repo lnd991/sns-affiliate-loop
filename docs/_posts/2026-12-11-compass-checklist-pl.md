@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy rysowaniu okręgów warto rozważyć zakup cyrkla. Przed wyborem trzeba sprawdzić, jak duże okręgi chcesz rysować i gdzie będziesz go używać. W powiązanych sprawdzeniach pomocne będą też artykuły o linijce przed zakupem i o ołówku automatycznym przed zakupem.
 

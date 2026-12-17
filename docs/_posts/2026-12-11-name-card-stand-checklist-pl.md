@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Stojak na plakietkę imienną działa na zasadzie wsuwania i podpierania plakietki, więc łatwiej wybrać, gdy najpierw zmierzysz grubość i rozmiar wkładanej plakietki. Sprawdzasz, czy szczelina ma zapas szerokości i czy kąt pozwala czytać z miejsca siedzenia, porównując to z instrukcją. Sprawdzenie części do przechowywania wizytówek opisuje artykuł o wizytowniku przed zakupem, a podstawki na karty artykuł o stojaku na karty przed zakupem.
 

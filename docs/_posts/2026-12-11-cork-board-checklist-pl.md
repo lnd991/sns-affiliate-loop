@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy notatki i terminarz wiszą na ścianie, częściej rzucają się w oczy. W przypadku tablicy korkowej wygoda użycia zależy od tego, czy waga przypinanych rzeczy i rodzaj pinezek są dopasowane. O wyborze pinezek przeczytasz w artykule o pinezkach przed zakupem, a o sposobach używania karteczek w artykule o karteczkach samoprzylepnych przed zakupem.
 

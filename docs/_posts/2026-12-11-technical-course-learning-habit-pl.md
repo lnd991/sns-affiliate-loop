@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy uczysz się na kursie technicznym lub korespondencyjnym między obowiązkami w pracy zdalnej, wcześniejsze sprawdzenie okresu nauki i sposobu pracy z materiałami ułatwia dotarcie do końca. Poniżej porządkujemy elementy do sprawdzenia przed rozpoczęciem kursu oraz sposób notowania, który pomaga go kontynuować. Planowanie czasu nauki omawia też artykuł o planie nauki w pracy zdalnej.
 

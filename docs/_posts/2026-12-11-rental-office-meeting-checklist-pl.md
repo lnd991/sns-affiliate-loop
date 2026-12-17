@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do spotkań z klientami lub pracy wymagającej skupienia można czasem skorzystać z biura na wynajem albo wynajmowanej sali konferencyjnej. Przed złożeniem rezerwacji warto sprawdzić cel i warunki korzystania, ponieważ pozwala to uniknąć problemów w dniu użycia. Jak postępować w obsłudze klienta, opisuje artykuł o obsłudze klientów w pracy zdalnej, a porządkowanie dokumentacji artykuł o księgowaniu kosztów i wystawianiu faktur przez freelancera.
 

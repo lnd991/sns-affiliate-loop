@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy podsumowujesz naukę rysunkami, wygodny jest zeszyt, w którym bez pilnowania kolejności zapisujesz wszystko w jednym miejscu. W szkicowniku o komforcie rysowania decyduje dopasowanie materiałów do grubości papieru, więc ustal je wcześniej. O podkładce pod kartkę przeczytasz w artykule o podkładce do pisania, a o przytrzymywaniu luźnych kartek w artykule o klipsownicy.
 

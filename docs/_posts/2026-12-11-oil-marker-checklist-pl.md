@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do oznaczania dokumentów i narzędzi warto rozważyć marker olejowy. Przed wyborem ważne jest sprawdzenie, co będziesz oznaczać i gdzie go trzymać. Warto też zajrzeć do artykułów o zakreślaczach przed zakupem i długopisach przed zakupem.
 

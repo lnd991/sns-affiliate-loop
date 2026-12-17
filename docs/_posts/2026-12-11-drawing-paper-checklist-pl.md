@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W papierze rysunkowym potrzebna grubość zmienia się w zależności od tego, co rysujesz, i od używanych materiałów plastycznych, dlatego łatwiej wybrać, gdy najpierw zdecydujesz, co będziesz rysować. Grubość papieru wpływa też na wielokrotne nakładanie warstw i użycie gumki, więc warto najpierw zrobić próbę, a potem ustalić potrzebną ilość. Prześwitywanie i przenoszenie opisuje artykuł o kalce technicznej przed zakupem, a rozróżnianie kolorów i oznaczanie artykuł o zakreślaczach przed zakupem.
 

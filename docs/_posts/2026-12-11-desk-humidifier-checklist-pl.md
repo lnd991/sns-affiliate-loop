@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Wokół biurka do pracy zdalnej bywa rozważany zakup nawilżacza biurkowego. Przed ustawieniem warto sprawdzić miejsce, sposób napełniania wodą i częstotliwość pielęgnacji. O rozmieszczeniu oświetlenia przeczytasz w artykule „Oświetlenie w pracy zdalnej”, a o urządzaniu całego środowiska pracy w artykule „Kompleksowe projektowanie środowiska pracy zdalnej”.
 

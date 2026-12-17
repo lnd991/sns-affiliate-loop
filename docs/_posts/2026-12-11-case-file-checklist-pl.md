@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy nosisz dokumenty, czasem chcesz wybrać coś, co da się zamknąć, aby zawartość się nie rozsypała. W teczce na dokumenty z zatrzaskiem o wygodzie użytkowania decyduje to, czy rodzaj zapięcia i obecność przegród są dopasowane. Porządkowanie cienkich dokumentów opisuje artykuł o [koszulce na dokumenty z zatrzaskiem przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-holder-checklist/), a przechowywanie większej ich liczby artykuł o pudle na dokumenty przed zakupem.
 

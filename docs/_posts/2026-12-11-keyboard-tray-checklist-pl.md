@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Na umieszczenie klawiatury pod blatem biurka warto rozważyć półkę na klawiaturę. Przed wyborem sprawdź miejsce montażu i wysokość. Wybór urządzeń wejściowych opisuje artykuł o myszce i klawiaturze w pracy zdalnej, a organizację biurka lista kontrolna do urządzania środowiska pracy zdalnej.
 

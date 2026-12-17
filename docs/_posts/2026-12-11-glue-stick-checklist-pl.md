@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy sklejasz papier, warto rozważyć zakup kleju w sztyfcie. Przed wyborem dobrze jest sprawdzić zakres klejonych materiałów i miejsce przechowywania. Klejenie i zaznaczanie opisuje taśma maskująca przed zakupem, a przyklejanie notatek karteczki samoprzylepne przed zakupem.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy z góry zważysz dokumenty lub paczkę, unikniesz doklejania kolejnych znaczków i dopłacania za przesyłkę. W wygodzie wagi wiele zależy od tego, czy jej zakres i jednostka pasują do tego, co ważysz, dlatego przed zakupem wypisz, co będziesz ważyć. O pakowaniu dokumentów przeczytasz w artykule o kopertach, a o wysyłaniu rzeczy kruchych w artykule o kopertach bąbelkowych.
 

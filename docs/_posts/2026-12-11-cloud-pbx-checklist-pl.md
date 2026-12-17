@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 PBX w chmurze bywa używany jako rozwiązanie pozwalające korzystać z firmowych numerów telefonu niezależnie od miejsca. Przed wdrożeniem trzeba sprawdzić używane numery, zakres numerów wewnętrznych i przebieg połączeń przychodzących i wychodzących. O odbieraniu telefonów przeczytasz w artykule o procedurze korzystania z przekierowania połączeń, a o zapisywaniu obsługi klientów w artykule o obsłudze klientów w pracy zdalnej.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W przypadku kleju w płynie, gdy najpierw ustalisz powierzchnię i ilość nakładania pędzelkiem, zmniejszysz ryzyko wyciekania i nierównego schnięcia. Sprawdź materiał i rozmiar klejonych rzeczy, a klej nakładaj stopniowo, nie rozciągając powierzchni zbyt szeroko. Gdy używasz pojemnika z pędzelkiem, przeczytaj też artykuł Klej w sztyfcie przed zakupem, a przy łączeniu drewnianych desek artykuł Klej do drewna przed zakupem — łatwiej wtedy dostrzec różnice w sposobie nakładania.
 

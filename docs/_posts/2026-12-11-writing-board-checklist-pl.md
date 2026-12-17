@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy piszesz przy otwartym notesie, twarda powierzchnia pod papierem lepiej przenosi nacisk pióra. Komfort pisania zależy od tego, czy podkładka pasuje rozmiarem i twardością do papieru. Przy wyborze papieru pomoże artykuł o sprawdzaniu przed wdrożeniem notesu, a przy wyborze narzędzia do pisania – artykuł o sprawdzaniu przed wdrożeniem długopisu.
 

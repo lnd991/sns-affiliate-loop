@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz podłączyć komputer stacjonarny lub starszy laptop bezprzewodowo, adapter Wi-Fi pozwala to zrobić bez dodatkowych kabli. To, czy adapter będzie działać, zależy od zgodności obsługiwanych standardów i miejsca podłączenia z urządzeniem. O ustawieniach po stronie routera przeczytasz w artykule o sprawdzaniu przed wdrożeniem przenośnego routera Wi-Fi, a o porządkowaniu okablowania – w artykule o sprawdzaniu przed wdrożeniem kabla LAN.
 

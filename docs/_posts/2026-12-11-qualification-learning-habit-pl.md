@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz zdobyć certyfikat, najpierw warto zdecydować, do jakiego egzaminu się uczysz i jak rozłożyć czas nauki. Przed zapisaniem się sprawdzamy materiał, warunki cenowe i procedurę rezygnacji. Jeśli chodzi o kursy techniczne, zob. artykuł o nauce na kursach technicznych w domu; przy układaniu planu nauki pomocny będzie artykuł o planie nauki przy pracy zdalnej.
 

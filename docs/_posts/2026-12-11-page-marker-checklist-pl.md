@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Zakładka do stron to cienkie narzędzie, które wsuwa się w wybraną stronę książki lub dokumentu, aby ją oznaczyć. Jeśli przed pierwszym użyciem ustalisz, na których stronach będziesz je wsuwać i jak je przechowasz, gdy nie używasz, mniej się pogubisz. Podobne narzędzia do oznaczania papieru opisują artykuły o zakładkach do książek przed zakupem i karteczkach samoprzylepnych przed zakupem.
 

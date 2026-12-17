@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/laminator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do zabezpieczania dokumentów folią warto rozważyć laminator. Przed wyborem sprawdź zakres dokumentów do laminowania i miejsce ustawienia. Przechowywanie dokumentów opisuje artykuł o teczce na dokumenty przed zakupem, a przygotowanie wizytówek służbowych artykuł o zamawianiu wizytówek służbowych.
 

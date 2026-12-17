@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy natrafisz na nieznany znak kanji lub słowo o niejasnym znaczeniu, słownik języka japońskiego pozwala szukać, wodząc palcem po stronach. Jeśli najpierw wypiszesz szukane słowa i zdecydujesz, czy szukać według porządku sylabicznego, czy według klucza znaku kanji, przy wyborze nie będziesz się wahać. Jeśli chcesz zastąpić podobne zastosowanie pod ręką, zobacz artykuł o słowniku elektronicznym przed zakupem, a jeśli chcesz dodać wskazówki ułatwiające znajdowanie słów, [artykuł o indeksach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/).
 

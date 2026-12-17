@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy usuwaniu błędnie zapisanych znaków zaletą taśmy korekcyjnej jest to, że poprawka nie wymaga czekania na wyschnięcie. To, czy szerokość taśmy pasuje do poprawianego fragmentu, wpływa na to, jak łatwo uniknąć wyjścia poza linię. O poprawianiu tuszem przeczytasz w artykule [Korektor w płynie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/correction-fluid-checklist/), a o narzędziu do pisania w artykule o długopisie przed zakupem.
 

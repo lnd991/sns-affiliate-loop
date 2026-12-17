@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy rozdzielisz materiał do zapamiętania na małe kartki, łatwiej je nosić i przeglądać. W fiszkach wygoda zależy od tego, czy ustalono, ile zapisywać na jednej kartce i jak je spinać. Sposób porządkowania w zeszycie opisuje artykuł o zeszycie przed zakupem, a oznaczanie i powtarzanie materiału artykuł o zakreślaczu przed zakupem.
 

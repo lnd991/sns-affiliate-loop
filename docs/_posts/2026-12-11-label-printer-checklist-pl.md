@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do tworzenia etykiet i porządkowania warto rozważyć drukarkę etykiet. Przed wyborem sprawdź zadrukowywane materiały i rodzaje taśmy. Porządki wokół biurka opisuje artykuł o porządkowaniu biurka w pracy zdalnej, a porządkowanie papierów artykuł o niszczarce przed zakupem.
 

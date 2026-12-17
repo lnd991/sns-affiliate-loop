@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz nosić karty razem, jednym z rozwiązań jest połączenie ich na kółku. Przed zakupem sprawdź, czy rozmiar otworów w kartach pasuje do średnicy kółka. Do przechowywania spinaczy i drobiazgów służy [pudełko na spinacze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clip-case-checklist/), a do spinania pliku papierów klips podwójny przed zakupem — to inne sposoby łączenia.
 

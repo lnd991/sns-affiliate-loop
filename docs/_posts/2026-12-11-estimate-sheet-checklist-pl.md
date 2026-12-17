@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Wycena to dokument, który na jednej stronie przekazuje rozbicie pozycji i kwot, adresata oraz termin ważności. Gdy najpierw ustalisz, co wpisać, zmniejszysz ryzyko braków w rozbiciu i zapomnienia o terminie. Ustal, czy termin ważności podajesz jako liczbę dni od daty wystawienia, czy jako konkretną datę. Sposób przedstawiania kwot opisuje artykuł o fakturach i systemie invoice, a porządkowanie otrzymanych dokumentów artykuł o segregatorze na paragony przed zakupem.
 

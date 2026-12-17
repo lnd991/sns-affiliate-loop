@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz słuchać dźwięku z komputera przez głośniki, warto rozważyć ich zakup. Przed wyborem sprawdź podłączenie i miejsce ustawienia. Przy sprawdzaniu dźwięku zob. artykuł o kontroli dźwięku w spotkaniach online, a przy zestawach słuchawkowych artykuł o wyborze słuchawek z mikrofonem do pracy zdalnej.
 

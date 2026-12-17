@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Bywa, że dokumenty do przechowywania chcemy trzymać razem bez otwierania i zamykania. W teczce wiązanej łatwość nieuszkodzenia dokumentów zależy od tego, czy obchodzenie się ze sznurkiem i kierunek wkładania pasują. O formacie z zapięciem przeczytasz w artykule o teczce na dokumenty, a o dzieleniu dokumentów na mniejsze części w artykule o indeksach.
 

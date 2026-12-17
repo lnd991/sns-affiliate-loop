@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Jeśli chcesz przechowywać dokumenty jako gruby plik, łatwiej wybrać, gdy najpierw sprawdzisz mechanizm wiązania i sztywność okładki. Płaski mechanizm wiązania polega na wciśnięciu dokumentów ułożonych w stos, więc najpierw ustal grubość i zakres dokumentów, a potem szukaj pasującego produktu. Powiązane wskazówki zebrano także w artykułach o segregatorze przed zakupem i o koszulce z okładką przed zakupem.
 

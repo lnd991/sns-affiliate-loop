@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W przypadku rozszywacza potrzebny kształt końcówki i sposób trzymania zależą od grubości i liczby zszywek, więc łatwiej wybrać, gdy najpierw wypiszesz zszywki, które chcesz usunąć. Policz zszywki pozostałe w dokumentach, zobacz, czy są głęboko wbite i czy są wygięte, a potem sprawdź, czy uchwyt mieści się wygodnie w dłoni. Co robić z zszywkami po usunięciu opisuje artykuł o zszywaczu przed zakupem, a sposoby ponownego zszycia artykuł o segregatorze przed zakupem.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W przypadku papieru używanego do drukowania i notatek łatwiej wybrać, gdy wiadomo, do czego będzie służyć. W przypadku papieru do kopiowania to, czy grubość pasuje do zastosowania, wpływa na prześwitywanie i ryzyko zatorów. O sprawdzaniu urządzenia drukującego przeczytasz w artykule o drukarce przed zakupem, a o wyborze papieru do pisania w artykule o notesie przed zakupem.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy zakrywaniu błędnie zapisanych znaków korektor w płynie nadaje się także do wąskich fragmentów. Ustalenie z góry sposobu nakładania i suszenia zmniejsza ryzyko rozmazania przy ponownym pisaniu. O poprawianiu taśmą przeczytasz w artykule [Taśma korekcyjna przed zakupem](/sns-affiliate-loop/pl/2026/12/11/correction-tape-checklist/), a o narzędziu do pisania w artykule o długopisie przed zakupem.
 

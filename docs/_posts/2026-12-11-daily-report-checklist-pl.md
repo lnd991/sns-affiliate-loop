@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Krótki zapis na koniec dnia ułatwia ustalenie planu na następny poranek. Raport dzienny łatwiej utrzymać, gdy z góry ustalisz, o jakiej porze co zapisujesz i co przenosisz na kolejny dzień. Metodę podsumowywania w skali tygodnia opisuje artykuł o raporcie tygodniowym przed wdrożeniem, a zapis spotkań artykuł o protokołach z zebrań przed wdrożeniem.
 

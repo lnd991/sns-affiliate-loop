@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ring-notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-332.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz pisać na płasko otwartych stronach, wygodny będzie zeszyt na kółkach. Komfort pisania zależy od tego, czy położenie kółek i rozmiar papieru pasują. Jak wybrać zeszyt, opisuje artykuł o zeszycie przed zakupem, a wymienne strony artykuł o luźnych kartkach przed zakupem.
 

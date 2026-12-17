@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy kontynuujesz naukę angielskiego online w przerwach od pracy zdalnej, ustalenie godzin zajęć i kolejności przygotowań pomaga uczyć się bez zaburzania rytmu pracy. Poniżej uporządkowano elementy do sprawdzenia przed zajęciami, w ich trakcie i po nich. Sposób układania czasu nauki opisuje artykuł o planie nauki przy pracy zdalnej, a nawyki czytania i robienia notatek artykuł o kontynuowaniu nauki z e-bookami.
 

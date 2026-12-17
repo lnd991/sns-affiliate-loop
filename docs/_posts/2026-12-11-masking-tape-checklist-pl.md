@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz tymczasowo przymocować notatki lub dokumenty, warto rozważyć taśmę maskującą. Przed wyborem warto sprawdzić miejsce przyklejania i rozmiar. Powiązane sprawdzenia opisują też artykuł o karteczkach samoprzylepnych przed zakupem i [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 

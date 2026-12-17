@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Kredki ołówkowe przydają się, gdy chcesz rozdzielić zapiski w notesie lub pokolorować rysunki: kolory pozwalają rozróżnić znaczenia, więc później łatwiej wrócić do treści. Zbyt duży zestaw kolorów utrudnia wybór, dlatego najpierw ustal, których kolorów używasz, a dopiero potem je skompletuj. O narzędziach do temperowania przeczytasz w artykule o temperówce, a o poprawianiu zapisów w artykule o gumce.
 

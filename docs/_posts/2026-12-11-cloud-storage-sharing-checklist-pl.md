@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy udostępnianiu plików w pracy zdalnej wcześniejsze sprawdzenie zakresu udostępniania i uprawnień w dysku w chmurze pozwala uniknąć niepotrzebnego udostępniania i przypadkowego ujawnienia. Poniżej porządkujemy elementy do sprawdzenia przed rozpoczęciem korzystania oraz procedurę kontroli w trakcie użytkowania.
 
@@ -29,7 +34,7 @@ O kopiach zapasowych na urządzeniu przeczytasz w artykule o kopiach zapasowych 
 
 ## Kontrola w trakcie użytkowania
 
-Po rozpoczęciu użytkowania przy zmianie osób obdarowanych dostępem lub zmiany odpowiedzialnej osoby przejrzyj ustawienia udostępniania. Informacje takie jak dane kontaktowe czy nazwiska zawarte w plikach mogą stanowić dane osobowe, dlatego zwracaj uwagę na zakres udostępniania i miejsce przechowywania. W kwestii rozumienia danych osobowych pomocne będą też materiały Japońskiej Komisji Ochrony Informacji Osobowej.
+Po rozpoczęciu użytkowania przy zmianie osób obdarowanych dostępem lub zmianie odpowiedzialnej osoby przejrzyj ustawienia udostępniania. Informacje takie jak dane kontaktowe czy nazwiska zawarte w plikach mogą stanowić dane osobowe, dlatego zwracaj uwagę na zakres udostępniania i miejsce przechowywania. W kwestii rozumienia danych osobowych pomocne będą też materiały Japońskiej Komisji Ochrony Informacji Osobowej.
 
 ## Podsumowanie
 

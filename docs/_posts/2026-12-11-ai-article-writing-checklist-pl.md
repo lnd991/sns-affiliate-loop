@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Nawet gdy szkic powstaje w narzędziu AI do pisania artykułów, przed publikacją potrzebna jest weryfikacja wykonana przez człowieka. W szczególności przy liczbach i nazwach własnych trzeba potwierdzić podstawę, a sformułowania o cenach i warunkach przejrzeć pod kątem zgodności z rzeczywistą treścią. Planowanie treści opisuje artykuł o prowadzeniu marketingu treści, a sprawdzanie artykułów z reklamami artykuł o [oznaczeniach, treści i potwierdzeniu współpracy przed dodaniem reklamy afiliacyjnej do artykułu](/sns-affiliate-loop/pl/2026/12/10/iteration-142-affiliate-advertising-checklist/).
 

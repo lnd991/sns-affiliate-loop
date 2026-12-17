@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy piszesz dalej i tusz staje się blady, możesz wymienić sam wkład, nie zmieniając korpusu. To, czy wkład będzie dobrze pasować, zależy od zgodności modelu korpusu i długości wkładu. Wybór długopisu opisuje [długopis przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ballpoint-pen-checklist/), a uzupełnianie tuszu artykuł o tuszu do pióra wiecznego przed zakupem.
 

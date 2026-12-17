@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W przypadku lampki na biurko miejsce ustawienia i wybór modelu zależą od tego, jak szeroko ma oświetlać obszar pracy i materiały. Najpierw sprawdź na biurku, co chcesz oświetlić, i upewnij się, że w miejscu ustawienia lampki jest dość wolnego miejsca. Oświetlenie biurka ma różne zastosowania: wokół ekranu sprawdź „Listwę świetlną na monitor przed zakupem”, a do czytania przy ręku „Lampkę do książek przed zakupem”.
 

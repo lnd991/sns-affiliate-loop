@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Tłumaczenie AI pozwala w krótkim czasie przygotować wersję roboczą dokumentu czy e-maila, ale zostawia braki w znaczeniu, niespójną terminologię i nienaturalne sformułowania. W dokumentach wysyłanych do partnerów i publikowanych tekstach ustalenie kolejności kontroli przed użyciem ogranicza przeoczenia. Przy wyborze narzędzia przyda się artykuł o wyborze narzędzia AI do pisania, a przy informacjach poufnych lista kontrolna bezpiecznego korzystania z czatu AI.
 

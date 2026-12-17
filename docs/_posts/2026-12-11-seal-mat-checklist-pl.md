@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/seal-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-364.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy pieczętowaniu dokumentów na twardym biurku odcisk łatwo się rozmywa. W podkładce do pieczętowania wygoda zależy od tego, czy rozmiar dokumentów i grubość podkładki pasują. O sposobie odbijania pieczątek przeczytasz w artykule o [poduszce do pieczątek](/sns-affiliate-loop/pl/2026/12/11/stamp-pad-checklist/), a o przechowywaniu pieczątek w artykule o [etui na pieczątki](/sns-affiliate-loop/pl/2026/12/11/seal-case-checklist/).
 

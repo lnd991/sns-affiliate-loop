@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Aplikacje do angielskiego służą do krótkich ćwiczeń mówienia w przerwach w pracy. Aby kontynuować, warto ustalić porę ćwiczeń i sposób powtórek. Nauka w formie lekcji opisana jest w artykule o tym, jak kontynuować konwersacje online po angielsku, a nauka słuchania w artykule o uczeniu się z audiobooków.
 

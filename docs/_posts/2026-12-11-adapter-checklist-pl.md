@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy podłączasz komputer lub urządzenia peryferyjne, warto rozważyć zakup przejściówki. Przed wyborem warto sprawdzić rodzaje gniazd i zgodność urządzeń. Sprawdzanie połączeń opisuje artykuł o hubie USB-C przed zakupem, a połączenia obrazu artykuł o kablu HDMI przed zakupem.
 

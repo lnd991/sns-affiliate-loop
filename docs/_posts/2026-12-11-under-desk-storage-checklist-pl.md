@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Pod biurkiem łatwo nachodzą na siebie ruch siedziska krzesła i kolan oraz otwieranie szuflad. Przed ustawieniem przechowywania warto zmierzyć, ile jest miejsca między nogami biurka i jak daleko szuflada wysuwa się do przodu – wtedy łatwiej wybrać miejsce. O porządkowaniu w szufladach przeczytasz w artykule o organizatorze szuflad, a o układaniu kabli w artykule o korytku na kable.
 

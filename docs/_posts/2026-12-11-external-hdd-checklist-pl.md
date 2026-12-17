@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Do zapisywania zdjęć, dokumentów i innych danych warto rozważyć zewnętrzny HDD. Przed wyborem sprawdź zakres danych i sposób podłączenia. Porównanie zewnętrznych nośników opisuje [artykuł o zewnętrznym SSD przed zakupem](/sns-affiliate-loop/pl/2026/12/11/external-ssd-checklist/), a obróbkę danych w komputerze artykuł o kopii zapasowej PC przy pracy zdalnej.
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-425.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W domu, w którym są dzieci lub zwierzęta, chce się zasłonić nieużywane gniazda. Przy osłonce na gniazdka łatwiej wybrać, gdy najpierw sprawdzi się, czy kształt zakrywanych gniazd i łatwość otwierania pasują. O porządkowaniu zasilania przeczytasz w artykule o listwie zasilającej przed zakupem, a o porządkowaniu okablowania w artykule o osłonie na kable przed zakupem.
 

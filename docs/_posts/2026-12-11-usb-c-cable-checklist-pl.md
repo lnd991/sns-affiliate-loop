@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy podłączaniu urządzeń i ładowaniu na wygodę wpływa długość kabla USB-C i orientacja złączy. Przed wyborem warto sprawdzić odległość między urządzeniem a miejscem ustawienia. Środowisko połączeń omawia też [artykuł o hubie USB-C](/sns-affiliate-loop/pl/2026/12/11/usb-c-hub-checklist/), a ładowarki [artykuł o ładowarce USB-C](/sns-affiliate-loop/pl/2026/12/11/usb-charger-checklist/).
 

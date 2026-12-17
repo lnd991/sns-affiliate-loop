@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/stamp-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy pieczętowaniu dokumentów warto rozważyć zakup poduszki do pieczątek. Przed wyborem ważne jest sprawdzenie zakresu używanych pieczątek i miejsca ustawienia. Przy powiązanych zakupach zob. też artykuł o zszywaczu, a przy łączeniu dokumentów artykuł o segregatorze.
 

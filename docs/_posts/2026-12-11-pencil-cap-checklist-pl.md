@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy wkładasz zaostrzony ołówek do piórnika, grafit może się złamać lub zabrudzić. To, jak mocno trzyma się nasadka, zależy od dopasowania do grubości ołówka. Jak wybrać ołówek, opisuje [artykuł o ołówkach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pencil-checklist/), a o narzędziu do ostrzenia [artykuł o ostrzałce do ołówków przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pencil-sharpener-checklist/).
 

@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy chcesz uporządkować kable pod biurkiem, łatwiej wybrać korytko, gdy najpierw ustalisz, gdzie i jak je zamocować. Sprawdź sposób mocowania do spodu blatu oraz grubość i liczbę prowadzonych kabli, a potem porównaj rozmiary. Przechowywanie wokół biurka opisuje artykuł o organizerze na kable przed zakupem, a wiązanie kabli artykuł o [opaskach na kable przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cable-tie-checklist/).
 

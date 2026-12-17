@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Reklama afiliacyjna wymaga zadbania o to, by czytelnik mógł wybierać samodzielnie i rozsądnie. W artykule rozdzielamy: informację, że artykuł zawiera reklamę, zakres potwierdzonych faktów, podstawę rekomendacji i niepotwierdzone warunki. Nie rekomendujemy tu konkretnych produktów ani usług, a porządkujemy kolejność sprawdzeń przed publikacją. Jeśli w samym tym artykule pojawia się reklama, oddziel tę reklamę od ocen zawartych w artykule.
 

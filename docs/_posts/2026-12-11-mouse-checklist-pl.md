@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-392.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W myszy używanej codziennie zmęczenie zależy od dopasowania do rozmiaru dłoni. Przy wyborze warto sprawdzić także głośność kliknięcia i sposób podłączenia, aby łatwiej wyobrazić sobie komfort po zakupie. Ogólne podejście do urządzeń wejściowych opisuje artykuł o myszy i klawiaturze do pracy zdalnej, a sposoby poprawy śliskości [artykuł o podkładce pod mysz przed zakupem](/sns-affiliate-loop/pl/2026/12/11/mouse-pad-checklist/).
 

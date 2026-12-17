@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Przy pracy zdalnej awaria łącza oznacza wprost zatrzymanie pracy. Skoro liczą się wideokonferencje i udostępnianie plików, przy wyborze ważniejsze od maksymalnej prędkości są „brak przerw” i „możliwość samodzielnego sprawdzenia ustawień”. Tutaj porządkujemy wybór łącza i sposób diagnozowania objawów.
 

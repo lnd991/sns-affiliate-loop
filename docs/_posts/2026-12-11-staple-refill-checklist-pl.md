@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 W przypadku zszywek, jeśli oznaczenie rozmiaru i długość nóżek nie pasują do zszywacza, mogą nie wejść prawidłowo. Przed uzupełnieniem sprawdź rozmiar na pustym pudełku lub oznaczeniu zszywacza i zdecyduj, gdzie przechowasz zapas, żeby następnym razem się nie zastanawiać. Sprawdzenie samego zszywacza opisuje artykuł o zszywaczu przed zakupem, a usuwanie zszywek [artykuł o rozszywaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/staple-remover-checklist/).
 

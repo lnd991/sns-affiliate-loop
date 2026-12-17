@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Kurz zebrany w szczelinach klawiatury lub otworach wentylacyjnych bywa trudny do usunięcia samym przetarciem. Jeśli przy sprężonym powietrzu najpierw ustalisz, gdzie dmuchać i w którą stronę skierować dyszę, kurz będzie mniej rozpraszał się wokół. Obsługę klawiatury opisuje artykuł o osłonie na klawiaturę przed zakupem, a sprzątanie wokół biurka artykuł o środku do czyszczenia monitora przed zakupem.
 

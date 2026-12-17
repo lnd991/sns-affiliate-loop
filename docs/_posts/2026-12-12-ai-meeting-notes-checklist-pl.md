@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Gdy przekażesz AI nagranie lub transkrypcję spotkania, szkic notatki powstanie w krótkim czasie. Z drugiej strony nagrywanie bez zgody lub udostępnienie błędów transkrypcji bez korekty oznacza później dodatkową pracę przy poprawkach i ryzyko wycieku informacji. Przyjmij, że AI tworzy tylko szkic, a człowiek sprawdza sześć poniższych punktów.
 

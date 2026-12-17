@@ -8,7 +8,12 @@ lang: pl
 permalink: /pl/2026/12/11/pipe-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+
 
 Segregator rurowy zbiera dokumenty po włożeniu ich i zamknięciu mechanizmu, więc łatwiej go wybrać, gdy najpierw sprawdzisz wygodę otwierania i zamykania oraz miejsce przechowywania. Przed zakupem warto zobaczyć, czy mechanizm domyka się do końca bez zacięć i czy dziurki w dokumentach trafiają w położenie metalowych elementów. Podobne wskazówki zebraliśmy w artykułach Segregator pierścieniowy przed zakupem i Teczka płaska przed zakupem.
 
