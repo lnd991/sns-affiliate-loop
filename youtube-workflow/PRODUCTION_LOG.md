@@ -85,6 +85,12 @@
 | 66b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・2分05秒・7シーン） | salt=2。サムネ: `thumbs\age-wage-curve-short.png`。QR: `qr\age-wage.png` |
 | 67 | 労働移動（入職・離職） `2026-12-17-job-entry-exit-rate-data.md` | market | 制作済み・未公開（13シーン・2分38秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分33秒） | 担当キャラ: rabbit/owl/human ほか。BGM: ロング `bgm-playful`／ショート `bgm-sunny`。ナレーター: `edge-keita-brisk`（salt=2）。データ: 入職率14.7%／離職率13.7%／超過+1.0pt／転職賃金増加40.8%対減少31.0%。公開待ち（2026-12-17） |
 | 67b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分33秒・7シーン） | salt=3。サムネ: `thumbs\job-entry-exit-rate-short.png`。QR: `qr\job-mobility.png`。6本のMP4・サムネ・メタデータ・export束は blog-videos へ保存済み。環境メモ: piperのpyopenjtalkがWindowsでビルド不可のため、日本語ナレーションはedge-tts運用に切替（rosterのedge音声を使用） |
+| 68 | 育児休業・管理職 `2026-12-17-childcare-leave-ratio-data.md` | market | 制作済み・未公開（12シーン・2分28秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分20秒・statファースト構成） | ナレーター: `edge-keita-brisk`（salt=0）。BGM: ロング `bgm-playful`／ショート `bgm-pop2`。データ: 男性育休50.9%（初の5割超）／女性88.3%／管理職課長13.2%。ショートはタイトルカードなしの数字フック開始。サムネはL2大数字レイアウト（新ジェネレータ `make_market_thumbs_varied.py`）。公開待ち（2026-12-17） |
+| 68b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分20秒・6シーン） | salt=3。サムネ: L2大数字型 `thumbs\childcare-leave-short.png`。QR: `qr\childcare-leave.png` |
+| 69 | 確定申告・e-Tax `2026-12-17-etax-home-filing-data.md` | market | 制作済み・未公開（14シーン・3分47秒・1920×1080・BGM news手動上書き） | 制作済み・未公開（縦型1080×1920・1分58秒・BGM bright手動上書き） | ナレーター: `edge-nanami`（salt=0）。データ: e-Tax 77.1%／自宅申告40.3%／スマホ665万人／令和8年分から閉庁日対応終了。サムネはL4写真＋大数字レイアウト。公開待ち（2026-12-17） |
+| 69b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分58秒・7シーン） | salt=3。サムネ: L4 `thumbs\etax-filing-short.png`。QR: `qr\etax-filing.png` |
+| 70 | 有給休暇 `2026-12-17-paid-leave-usage-data.md` | market | 制作済み・未公開（11シーン・2分59秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分49秒・BGM calm手動上書き） | ナレーター: `edge-nanami-calm`（salt=5）。BGM: ロング `bgm-playful`／ショート `bgm-calm`（休暇テーマに合わせ低め）。データ: 取得率66.9%（過去最高）／12.1日・付与18.1日／年間休日112.4日。サムネはL3スプリットレイアウト。公開待ち（2026-12-17） |
+| 70b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分49秒・7シーン） | salt=1。サムネ: L3 `thumbs\paid-leave-short.png`。QR: `qr\paid-leave.png`。**サムネ差別化方針（2026-12-17ユーザー指示）**: 4レイアウト（L1写真パネル／L2大数字／L3スプリット／L4写真＋大数字）を動画ごとにローテーションし、グリッドが単調にならないようにする。アクセントはmarketローズ系で統一 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
