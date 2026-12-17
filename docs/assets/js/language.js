@@ -183,6 +183,11 @@
       text: 'Trang này cũng có sẵn bằng {language} theo cài đặt ngôn ngữ của trình duyệt.',
       switchLabel: 'Đổi ngôn ngữ',
       dismissLabel: 'Đóng'
+    },
+    'zh-TW': {
+      text: '本頁面也可依瀏覽器語言設定以{language}顯示。',
+      switchLabel: '切換語言',
+      dismissLabel: '關閉'
     }
   };
 

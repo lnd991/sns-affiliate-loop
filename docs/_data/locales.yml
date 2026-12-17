@@ -149,3 +149,25 @@
   published: true
   rollout_priority: 19
   reading_chars_per_minute: 1000
+- code: zh-TW
+  label: 繁體中文
+  og_locale: zh_TW
+  hreflang: zh-Hant
+  dir: ltr
+  published: true
+  rollout_priority: 20
+  reading_chars_per_minute: 500
+- code: fa
+  label: فارسی
+  og_locale: fa_IR
+  dir: rtl
+  published: true
+  rollout_priority: 21
+  reading_chars_per_minute: 500
+- code: sw
+  label: Kiswahili
+  og_locale: sw_KE
+  dir: ltr
+  published: true
+  rollout_priority: 22
+  reading_chars_per_minute: 800
