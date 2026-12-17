@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 เมื่อต้องการรวมเครื่องเขียนไว้ด้วยกัน อาจพิจารณาซื้อกล่องดินสอ ก่อนเลือก ควรตรวจสอบประเภทเครื่องเขียนที่จะใส่และตำแหน่งวางไว้ก่อน วิธีเก็บแบบตั้งขึ้นดูได้จาก[การตรวจสอบก่อนซื้อที่ใส่ปากกา](/sns-affiliate-loop/th/2026/12/11/pen-holder-checklist/) และที่วางของชิ้นเล็กดูได้จากบทความการตรวจสอบก่อนซื้อถาดสำหรับโต๊ะทำงาน

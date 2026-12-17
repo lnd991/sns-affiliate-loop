@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
+affiliate_advertiser: "Audible"
 ---
 
 หนังสือเสียงเป็นวิธีฟังเนื้อหาหนังสือระหว่างเดินทางหรือทำงานอื่นไปด้วย หากไม่ให้จบเพียงแค่การฟัง การกำหนดเวลาและวิธีจดบันทึกไว้ล่วงหน้าจะช่วยให้นำเนื้อหาไปใช้กับงานได้ง่ายขึ้น นิสัยการอ่านหนังสือกระดาษหรืออีบุ๊ก ดูบทความวิธีเรียนด้วยหนังสืออิเล็กทรอนิกส์อย่างต่อเนื่อง และแผนการเรียนรู้ ดู[แผนการเรียนรู้สำหรับงานที่บ้าน](/sns-affiliate-loop/th/2026/12/09/iteration-140-home-office-learning-plan/)ประกอบด้วย

@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 เมื่อต้องการจัดพื้นให้เรียบร้อยตามการเลื่อนของเก้าอี้ อาจพิจารณาใช้แผ่นรองเก้าอี้ ก่อนเลือก ควรตรวจสอบขนาดและวัสดุพื้นให้ดี การวางเท้าอธิบายในบทความเกี่ยวกับที่วางเท้า และการเลือกเก้าอี้ในบทความเกี่ยวกับเก้าอี้สำหรับทำงานที่บ้าน

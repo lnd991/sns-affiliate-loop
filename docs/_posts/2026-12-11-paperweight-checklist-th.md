@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 เมื่อต้องทับเอกสารไม่ให้เลื่อน อาจพิจารณาใช้ที่ทับกระดาษ ก่อนเลือก สิ่งสำคัญคือตรวจสอบขอบเขตเอกสารที่จะทับและที่วาง วิธีเข้าเล่มเอกสารดูได้จากบทความการตรวจสอบก่อนใช้แฟ้มเข้าเล่ม วิธีจัดเอกสารดูได้จาก[ตรวจสอบก่อนใช้เครื่องตัดกระดาษ](/sns-affiliate-loop/th/2026/12/11/paper-cutter-checklist/)

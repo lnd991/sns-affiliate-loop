@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 เมื่อใช้แท็บเล็ตสำหรับวาดภาพหรือป้อนตัวอักษร ควรตรวจสอบอุปกรณ์ที่รองรับและวิธีเชื่อมต่อไว้ก่อนเป็นสำคัญ ก่อนเลือกให้เหมาะกับอุปกรณ์ที่ใช้ โปรดตรวจดูการตรวจสอบก่อนใช้แท็บเล็ตและการตรวจสอบก่อนใช้ปากกาเขียนหน้าจอด้วย

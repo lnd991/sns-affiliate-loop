@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 เมื่อทบทวนขอบเขตการสื่อสารไร้สายที่บ้านหรือที่ทำงาน อาจพิจารณาใช้ตัวขยายสัญญาณ Wi-Fi ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบที่ตั้งและอุปกรณ์ที่จะเชื่อมต่อ ควบคู่กับดูเพิ่มเติมที่บทความการตรวจสอบก่อนซื้อ Wi-Fi แบบเมช และการตรวจสอบก่อนซื้อเราเตอร์ Wi-Fi พกพา

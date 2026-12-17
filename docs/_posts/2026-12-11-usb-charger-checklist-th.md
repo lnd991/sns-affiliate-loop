@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 เมื่อชาร์จสมาร์ทโฟนหรือแท็บเล็ต อาจพิจารณานำที่ชาร์จ USB-C มาใช้ สิ่งสำคัญคือตรวจสอบอุปกรณ์ที่จะชาร์จ สายเคเบิลที่จำเป็น และตำแหน่งปลั๊กไฟก่อนเลือก การชาร์จเมื่อออกนอกบ้านดูได้จากบทความการตรวจสอบก่อนใช้แบตเตอรี่สำรองเคลื่อนที่ การตรวจสอบสภาพการเชื่อมต่อดูได้จาก[บทความการตรวจสอบก่อนใช้ฮับ USB-C](/sns-affiliate-loop/th/2026/12/11/usb-c-hub-checklist/)

@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 เมื่อพิจารณาซื้อ KVM สวิตช์ ก่อนเลือก สิ่งสำคัญคือตรวจอุปกรณ์ที่จะเชื่อมต่อและวิธีสลับให้ดี วิธีต่ออุปกรณ์ต่อพ่วงดูได้ในบทความการตรวจสอบ USB-C ฮับก่อนซื้อ และวิธีต่อจอภาพดูได้ในบทความการตรวจสอบสาย HDMI ก่อนซื้อ

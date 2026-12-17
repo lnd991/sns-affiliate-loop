@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องเก็บข้อมูลเช่นภาพถ่ายหรือเอกสาร อาจพิจารณาซื้อ HDD ภายนอก ก่อนเลือก ควรยืนยันขอบเขตข้อมูลที่จะเก็บและวิธีเชื่อมต่อให้ดี การเปรียบเทียบอุปกรณ์จัดเก็บข้อมูลภายนอก อ่านเพิ่มเติมได้ใน [การตรวจสอบก่อนซื้อ SSD ภายนอก](/sns-affiliate-loop/th/2026/12/11/external-ssd-checklist/) และการจัดการข้อมูลในคอมพิวเตอร์ในหัวข้อ "การสำรองข้อมูล PC สำหรับการทำงานที่บ้าน"

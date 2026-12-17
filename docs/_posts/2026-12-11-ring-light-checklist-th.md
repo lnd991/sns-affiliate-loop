@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 เมื่อเตรียมถ่ายภาพหรือไลฟ์สด อาจพิจารณานำไฟวงแหวนมาใช้ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบที่วางและวิธีปรับความสว่างไว้ก่อน การเตรียมกล้องดูได้ที่เว็บแคมสำหรับงานที่บ้าน และวิธีติดตั้งดูได้ที่การตรวจสอบก่อนซื้อขาตั้งกล้องโทรศัพท์

@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 ภาพที่สร้างด้วย AI นั้นสร้างใหม่ได้ แต่เมื่อเผยแพร่แล้วจะยังคงอยู่ในผลการค้นหา โซเชียลมีเดีย และงานที่ส่งมอบ การแยกการตรวจสอบก่อนสร้างออกจากการตรวจสอบก่อนเผยแพร่จะทำให้อธิบายที่มาและขอบเขตการใช้งานได้ง่ายขึ้น

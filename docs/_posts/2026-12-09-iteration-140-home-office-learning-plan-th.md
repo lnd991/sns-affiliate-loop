@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 การจะเรียนรู้ทักษะใหม่ไปพร้อมกับงานที่บ้านหรืองานเสริม ต้องมีทั้งการจัดสรรเวลาและวิธีทำอย่างต่อเนื่อง หลายคนตั้งเป้าหมายได้ แต่แผนพังเพราะความยุ่งเหยิง ที่นี่จะสรุปวิธีวางแผนการเรียนรู้ที่ทำได้อย่างไม่ฝืน พร้อมวิธีบันทึกและทบทวน

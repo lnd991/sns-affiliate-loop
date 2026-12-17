@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/usb-memory-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 เมื่อใช้ USB แฟลชไดรฟ์ในการส่งหรือเก็บข้อมูล สิ่งสำคัญคือตรวจสอบชนิดของขั้วต่อที่จะเชื่อมต่อและขอบเขตของข้อมูลที่จะเก็บ การตรวจสอบที่เก็บข้อมูลดูได้จากบทความการตรวจสอบก่อนใช้ SSD ภายนอก ขั้นตอนการสำรองข้อมูลดูได้จากบทความการสำรองและกู้คืนข้อมูลพีซี

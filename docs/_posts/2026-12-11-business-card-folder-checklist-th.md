@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 นามบัตรที่ได้รับจากคู่ค้าควรจัดเก็บให้ค้นหาได้ในภายหลัง เมื่อเลือกแฟ้มนามบัตร นอกจากดูว่าขนาดใส่นามบัตรได้และจำนวนช่องเพียงพอหรือไม่ การกำหนดลำดับการเพิ่มก็ช่วยให้ไม่สับสน วิธีหยิบนามบัตรออกทันทีดูได้จาก[การตรวจสอบก่อนซื้อกล่องนามบัตร](/sns-affiliate-loop/th/2026/12/11/business-card-case-checklist/) และวิธีเก็บรวมกับเอกสารดูได้จากบทความการตรวจสอบก่อนซื้อแฟ้มใส

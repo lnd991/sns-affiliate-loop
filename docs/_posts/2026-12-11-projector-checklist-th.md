@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อพิจารณาซื้อโปรเจกเตอร์ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบตำแหน่งวางและวิธีเชื่อมต่อไว้ก่อน การเตรียมอุปกรณ์เกี่ยวกับหน้าจอภาพดูได้จากการตรวจสอบก่อนซื้อจอภาพพกพา ส่วนการเตรียมเรื่องการเชื่อมต่อดูได้จากการตรวจสอบก่อนซื้อสาย HDMI

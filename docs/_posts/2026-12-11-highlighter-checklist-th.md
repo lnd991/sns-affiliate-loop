@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 เมื่อต้องขีดเน้นในเอกสารหรือสมุดโน้ต อาจพิจารณาซื้อปากกาเน้นข้อความ ก่อนเลือก สิ่งสำคัญคือตรวจขอบเขตที่จะขีดเน้นและที่วางให้ดี การตรวจสอบที่เกี่ยวข้องดูได้ในบทความการตรวจสอบสมุดโน้ตก่อนซื้อและการตรวจสอบกระดาษโน้ตก่อนซื้อ

@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 เมื่อต้องห่อของขวัญหรือเอกสาร กระดาษคราฟต์ช่วยให้ห่อได้ง่าย หากกำหนดก่อนว่าขนาดสิ่งที่จะห่อเข้ากับความหนากระดาษหรือไม่ จะย่นน้อยลง ซองสำหรับห่อดูได้ในบทความการตรวจสอบซองก่อนซื้อ และการเก็บหลังห่อดูได้ในบทความการตรวจสอบกล่องแฟ้มก่อนซื้อ

@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 ในงานเสริมที่ทำจากที่บ้าน เว็บไซต์กลายเป็นฐานการเผยแพร่ข้อมูล ที่นี่จะสรุปขั้นตอนตั้งแต่กำหนดวัตถุประสงค์และกลุ่มเป้าหมาย คิดโครงสร้าง ไปจนถึงการทบทวนหลังเผยแพร่
