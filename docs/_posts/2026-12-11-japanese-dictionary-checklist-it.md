@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si incontra un kanji che non si sa leggere o una parola dal significato incerto, un dizionario monolingue giapponese permette di cercare seguendo le pagine con un dito. Se si annotano in anticipo le parole da cercare e si decide se consultare in ordine gojūon o per radicale del kanji, non si esita al momento della scelta. Se si vuole coprire un uso simile sul posto, consulta i [controlli prima di acquistare un dizionario elettronico](/sns-affiliate-loop/it/2026/12/11/electronic-dictionary-checklist/); se si vogliono aggiungere indizi per trovare le parole, consulta anche [Controlli prima di acquistare le linguette indice  Everificare ambito e posizione di applicazione](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/). 
 

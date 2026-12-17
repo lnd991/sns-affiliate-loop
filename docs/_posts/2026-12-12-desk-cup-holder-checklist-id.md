@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-cup-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-821.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat ingin sering menyeruput minuman selama bekerja dari rumah, meletakkan mug langsung di meja membuatnya dekat dengan dokumen dan keyboard, sehingga kerusakan saat tersenggol jadi lebih besar. Pemegang cangkir meja adalah barang kecil untuk mengangkat mug sedikit dari meja dan menahannya, tetapi memang banyak juga kegagalan seperti cangkir tidak masuk, goyah, atau tidak bisa dipasang. Sebelum menata sekitar meja, rapikan barang dan tempat dengan Pemeriksaan sebelum memasang penata meja; jika lebih banyak minuman hangat, Pemeriksaan sebelum memasang penghangat mug; dan untuk melindungi meja, [Pemeriksaan sebelum memasang alas meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga bisa dijadikan referensi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin sering menyeruput minuman selama bekerja dari rumah, meletakkan mug langsung di meja membuatnya dekat dengan dokumen dan keyboard, sehingga kerusakan saat tersenggol jadi lebih besar. Pemegang cangkir meja adalah barang kecil untuk mengangkat mug sedikit dari meja dan menahannya, tetapi memang banyak juga kegagalan seperti cangkir tidak masuk, goyah, atau tidak bisa dipasang. Sebelum menata sekitar meja, rapikan barang dan tempat dengan Pemeriksaan sebelum memasang penata meja; jika lebih banyak minuman hangat, Pemeriksaan sebelum memasang penghangat mug; dan untuk melindungi meja, [Pemeriksaan sebelum memasang alas meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, keluarkan mug yang biasa dipakai ke meja, dan ukur diameter luar, diameter bawah, dan tingginya. Halaman produk pemegang sering mencantumkan rentang diameter yang didukung, jadi cocokkan dengan nilai hasil ukur.
 

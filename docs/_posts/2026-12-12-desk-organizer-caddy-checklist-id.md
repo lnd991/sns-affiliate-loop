@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-organizer-caddy-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1042.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Ketika alat tulis, kabel, sticky note, kalkulator, dan sebagainya berserakan di atas meja, waktu untuk mencari dan tenaga untuk merapikan bertambah. Caddy organizer adalah tempat penyimpanan berupa kotak berpegangan atau bersekat untuk mengumpulkan barang kecil, yang bisa dibawa sesuai kebutuhan. Namun, jika ukuran atau pembagian ruangnya tidak cocok, hasilnya cenderung "tidak muat", "terlalu berat untuk dibawa", atau "sulit cari tempat". Sebelum membeli, tuliskan barang yang akan disimpan dan tempat penempatannya agar mengurangi kesalahan setelah barang tiba.
 

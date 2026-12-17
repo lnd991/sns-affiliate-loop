@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist alla fine di un rapporto con un cliente da libero professionista 窶・dalla consegna finale alla restituzione degli accessi"
 description: "Riassumiamo i passi per verificare in ordine, prima che il rapporto finisca, la consegna finale, gli importi non fatturati, lo scambio dei file, la restituzione degli accessi, il messaggio di ringraziamento e la conservazione delle copie."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-client-offboarding-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-891.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La fine di un rapporto non coincide con l'invio del lavoro. Sistemare in una volta il prodotto finale, il saldo della fatturazione, gli account presi in prestito e la comunicazione successiva riduce il lavoro di ricerca che si farebbe dopo. Procedi confrontandoti con la [checklist prima del contratto da libero professionista](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/) per le condizioni al momento della stipula, con la checklist prima dell'emissione della fattura per le voci prima di fatturare e con la [nota di riunione con il cliente](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/) per il registro degli scambi.
 

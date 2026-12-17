@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di scegliere un cavo HDMI"
 description: "Prima di acquistare un cavo HDMI, riassumiamo i passi per confrontare sei punti con le specifiche dei dispositivi: standard e larghezza di banda, risoluzione e frequenza di aggiornamento, lunghezza, forma del connettore, durabilité e prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/hdmi-cable-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-712.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FHDMI%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I cavi HDMI che collegano monitor e TV, anche se simili all'aspetto, supportano intervalli video diversi. I problemi tipici 窶・lo schermo non si accende dopo aver cambiato con un cavo economico, oppure non si riesce a scegliere la frequenza di aggiornamento impostata 窶・nascono dalle specifiche del cavo, non dal connettore. Per prima cosa verifica i connettori dei dispositivi da collegare con la verifica preliminare su come scegliere i connettori del monitor, e per la scelta complessiva del monitor consulta la [verifica preliminare su come scegliere un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/). Se emetti il video da USB-C, leggi anche la [verifica preliminare sull'hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/): chiarisce se serve una conversione.
 

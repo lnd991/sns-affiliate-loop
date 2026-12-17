@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un cavo per tastiera"
 description: "Prima di sostituire il cavo della tastiera, questa guida riassume come verificare forma del terminale, porta di collegamento sul lato PC, supporto di alimentazione e comunicazione, lunghezza, passaggio dei cavi e misure contro gli strattoni."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-500.svg
 lang: it
 permalink: /it/2026/12/12/keyboard-cable-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Quando la tastiera non funziona bene o vuoi riordinare i cavi, puéｲ capitare di chiedersi se sostituire solo il cavo. Anche se la norma ha lo stesso nome, il cavo puéｲ avere terminali di forma diversa o essere adatto a usi diversi: verificare presa e utilizzo prima dell'acquisto riduce il rischio di riceverlo e non poterlo usare. Per i dispositivi periferici consulta anche i [controlli prima dell'acquisto di un cavo USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-cable-checklist/), per l'organizzazione dei cavi i [controlli prima dell'acquisto di un reggicavi](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/) e per il posto della tastiera i [controlli prima dell'acquisto di un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/).
 
 ## Punti da verificare prima dell'acquisto

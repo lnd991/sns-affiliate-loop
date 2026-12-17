@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/document-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B002DC6T8K/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 把文件汇总成一册排在书架上，需要时更容易找到。文档文件册会因装订件的种类和文件的取出方式是否合适，而改变日常进出的便利性。确定要放入的文件量之后，请先确认开合装订件的步骤和插取文件的方向。相关的确认也整理在扁平文件册的购买前确认和[文件盒的购买前确认](/sns-affiliate-loop/2026/12/11/case-file-checklist/)中。本文章包含联盟广告（产品链接）。

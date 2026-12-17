@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-light-bar-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Sistemando una barra luminosa sotto il rialzo del monitor si illumina il piano di lavoro e si usa più spazio sulla scrivania. ÁEperò anche un punto in cui capitano facilmente errori: altezza insufficiente sotto il rialzo, luce che entra negli occhi o sullo schermo, calore del monitor che ristagna. Prima dell'acquisto, misuriamo con il metro la barra luminosa, il monitor e la scrivania che già abbiamo e confrontiamoli con le indicazioni del prodotto. Per la scelta del rialzo in sé si veda la lista di controllo prima di introdurre un rialzo per monitor, per l'illuminazione attorno allo schermo i controlli prima di installare una barra luminosa per monitor, per il criterio dell'altezza a cui alzare lo schermo i controlli prima di introdurre un supporto per monitor, e per l'illuminazione da fissare sotto gli scaffali i controlli prima di introdurre una luce sotto-scaffale. 
 

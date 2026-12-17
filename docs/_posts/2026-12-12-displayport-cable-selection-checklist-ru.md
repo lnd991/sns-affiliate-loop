@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Проверка перед покупкой кабеля DisplayPort"
 description: "Порядок проверки перед покупкой кабеля DisplayPort: стандарт и пропускная способность, разрешение и частота обновления, длина, форма разъёмов, отличие от HDMI и цена."
@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/displayport-cable-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-716.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FDisplayPort%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 При подключении внешнего монитора DisplayPort встречается и на стороне ПК, и на стороне монитора. Форма разъёма бывает одинаковой, а содержимое разным: со старым стандартом не всегда удастся выбрать желаемое разрешение и частоту обновления. О разъёмах см. статью «Проверка перед покупкой разъёмов для подключения монитора», о самих мониторах — «Проверка перед покупкой внешнего монитора», об HDMI — [Проверка перед покупкой HDMI-кабеля](/sns-affiliate-loop/ru/2026/12/11/hdmi-cable-checklist/).
 

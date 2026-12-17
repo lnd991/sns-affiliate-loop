@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-658.svg
 lang: id
 permalink: /id/2026/12/12/estimate-tax-display-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Tampilan pajak pada penawaran harga bukan sekadar menambahkan satu baris nominal. Nominal yang dibaca pihak lain berubah tergantung apakah keputusan diambil dengan melihat nominal sebelum pajak atau total termasuk pajak, bagaimana pecahannya ditangani, dan apakah pemotongan pajak dikurangkan. Jika ditentukan lebih dulu, pertanyaan "yang mana nominalnya" setelah pengiriman bisa berkurang. Untuk dasar butir yang ditulis, lihat Pemeriksaan sebelum membuat penawaran harga; untuk memilih templat, Daftar periksa sebelum memakai templat penawaran harga untuk pekerja lepas; dan untuk hubungan diskon dan pajak, Daftar periksa sebelum mencantumkan diskon atau penyesuaian di faktur juga bisa dijadikan rujukan.
 
 Tampilan pajak juga berubah tergantung apakah nominal pajak dikeluarkan per item atau sekali untuk total. Mulailah dari satu penawaran harga: buat agar terlihat jelas dari nama butir saja, angka mana yang sebelum pajak dan mana yang termasuk pajak.

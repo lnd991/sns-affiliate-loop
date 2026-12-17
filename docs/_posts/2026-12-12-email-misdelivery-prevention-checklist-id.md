@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/email-misdelivery-prevention-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-453.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Salah kirim berbeda dari kecelakaan menerima tautan berbahaya: ini kecelakaan di mana orang yang mengirim dengan niat benar salah dalam menentukan penerima atau isi. Berhenti sekali sebelum mengirim, lalu setelah mengirim periksa catatan dan kemungkinan pembatalan.
 

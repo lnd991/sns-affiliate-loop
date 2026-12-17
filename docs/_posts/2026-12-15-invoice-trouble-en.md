@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/invoice-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Invoice problems do not always have a single cause. Depending on the symptom — "the invoice never arrived", "it is past the due date and still unpaid", "they say the amount does not match" — the place to check and the order of contact change. Before rushing to rebuild the invoice or sending reminder after reminder, separate the symptoms and record the facts. This English edition does not carry the Japanese edition's affiliate link.
+Invoice problems do not always have a single cause. Depending on the symptom — "the invoice never arrived", "it is past the due date and still unpaid", "they say the amount does not match" — the place to check and the order of contact change. Before rushing to rebuild the invoice or sending reminder after reminder, separate the symptoms and record the facts. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For invoice problems, respond in the order: sort the symptom, check the records, contact the other party, seek advice or take legal steps">

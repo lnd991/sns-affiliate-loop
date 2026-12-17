@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-drawer-mat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-777.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Meletakkan matras di dasar laci mengurangi kekhawatiran tentang barang yang bergeser, dasar yang tergores, atau suara, dan membuat tampilannya lebih rapi saat dibuka. Namun, jika ukurannya tidak pas, ujungnya bisa terangkat, atau ketebalannya membuat laci sulit ditutup, sehingga butir yang perlu diukur sebelum membeli ternyata cukup banyak. Untuk pembagi barang kecil, lihat [Pemeriksaan sebelum memasang nampan pembagi laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-divider-checklist/); untuk merapikan di atas meja, Pemeriksaan sebelum memasang nampan penata meja; untuk penyimpanan rak, [Pemeriksaan sebelum memasang rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) juga bisa dijadikan referensi.
 
-Pertama, keluarkan semua benda dari laci, dan ukur ukuran dalam dalam 3 arah: lebar, kedalaman, dan tinggi. Tinggi diperlukan untuk memastikan apakah laci tetap tertutup saat ketebalan matras ditambah tinggi benda di atasnya. Ukur di beberapa titik di belakang, depan, dan ujung kiri-kanan, lalu catat nilai terkecil agar tidak gagal meskipun bagian dalam laci menyempit. Perhatikan juga apakah ada perbedaan ketinggian, kepala sekrup, atau rel yang menonjol di dasar. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pertama, keluarkan semua benda dari laci, dan ukur ukuran dalam dalam 3 arah: lebar, kedalaman, dan tinggi. Tinggi diperlukan untuk memastikan apakah laci tetap tertutup saat ketebalan matras ditambah tinggi benda di atasnya. Ukur di beberapa titik di belakang, depan, dan ujung kiri-kanan, lalu catat nilai terkecil agar tidak gagal meskipun bagian dalam laci menyempit. Perhatikan juga apakah ada perbedaan ketinggian, kepala sekrup, atau rel yang menonjol di dasar. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

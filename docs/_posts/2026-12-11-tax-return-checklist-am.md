@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-የገቢ ታክስ ማሳወቂያ ዝግጅት ሰነዶችን በማሰብ ጊዜ ብቻ መሰብሰብ ከተፈለገ፣ የመዝናናትና የመደጋገም ችግር ይቀራል። በመጀመሪያ የአንድ ዓመት ሰነዶችን ሙሉ በሙሉ ሰብስበው፣ ከገቢና ወጪ መዝገብ ጋር ካመሳከሩ በኋላ፣ የሚያከማቹበትን ቦታ ቢወስኑ ለመቀጠል ቀላል ይሆናል። ደረሰኞችን ስለማደራጀት [የደረሰኝ ፋይል ከመጠቀም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/receipt-file-checklist/)፣ ደረሰኞችን ስለማስተዳደር [የደረሰኝና የቫት ሥርዓት](/sns-affiliate-loop/am/2026/12/09/iteration-071-invoice-practice/) ጽሑፍንም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+የገቢ ታክስ ማሳወቂያ ዝግጅት ሰነዶችን በማሰብ ጊዜ ብቻ መሰብሰብ ከተፈለገ፣ የመዝናናትና የመደጋገም ችግር ይቀራል። በመጀመሪያ የአንድ ዓመት ሰነዶችን ሙሉ በሙሉ ሰብስበው፣ ከገቢና ወጪ መዝገብ ጋር ካመሳከሩ በኋላ፣ የሚያከማቹበትን ቦታ ቢወስኑ ለመቀጠል ቀላል ይሆናል። ደረሰኞችን ስለማደራጀት [የደረሰኝ ፋይል ከመጠቀም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/receipt-file-checklist/)፣ ደረሰኞችን ስለማስተዳደር [የደረሰኝና የቫት ሥርዓት](/sns-affiliate-loop/am/2026/12/09/iteration-071-invoice-practice/) ጽሑፍንም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## በዝግጅት ጊዜ የሚረጋገጡ ነገሮች
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ebook-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52235.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-Ebooks are convenient because you can highlight and take notes as you read. But those records pile up inside the store or app, and unlike a paper book they don't stay on your shelf. So that you never wonder "where did that note go?" when you change devices or delete a book, here is how to organize things around three moments: reading, finishing, and looking back. This English edition does not carry the Japanese edition's affiliate link.
+Ebooks are convenient because you can highlight and take notes as you read. But those records pile up inside the store or app, and unlike a paper book they don't stay on your shelf. So that you never wonder "where did that note go?" when you change devices or delete a book, here is how to organize things around three moments: reading, finishing, and looking back. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ebook records are kept in order: mark, check sync, export, copy down">

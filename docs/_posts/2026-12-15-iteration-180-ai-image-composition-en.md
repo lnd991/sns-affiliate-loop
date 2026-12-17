@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51036.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-When AI image generation gives you "the subject is not where I expected" or "it gets lost in the background", the cause is not necessarily the model's limits. What official documentation consistently recommends is to write the composition not as mood words but as concrete information: subject, placement, ratio, viewpoint. For people who use images at work or in documents, here is the order in which to specify them. This English edition does not carry the Japanese edition's affiliate link.
+When AI image generation gives you "the subject is not where I expected" or "it gets lost in the background", the cause is not necessarily the model's limits. What official documentation consistently recommends is to write the composition not as mood words but as concrete information: subject, placement, ratio, viewpoint. For people who use images at work or in documents, here is the order in which to specify them. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For specifying composition, proceed in order: use and ratio, subject and placement, viewpoint and light, then fixing">

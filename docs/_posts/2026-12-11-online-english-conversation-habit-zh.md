@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在远程办公的间隙持续在线英语会话时，事先决定上课的时间段和准备步骤，就更容易在不打乱工作节奏的情况下坚持学习。这里整理上课前、上课中和上课后要确认的项目。关于学习时间的安排，请参考远程办公的学习计划；关于阅读和记笔记的习惯，请参考持续用电子书坚持学习的诀窍。本文章包含联盟广告（产品链接）。

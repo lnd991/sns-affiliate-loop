@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Daftar periksa pensiun tambahan (iuran tambahan) untuk freelancer"
 description: "Daftar ini merangkum sistem penambahan iuran tambahan sebesar 400 yen per bulan pada pensiun nasional untuk menambah pensiun dasar hari tua di masa depan, mencakup siapa yang berhak, kondisi bila tidak dapat membayar, prosedur, cara berhenti, dan jumlah pensiun tambahan yang bisa diterima."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-883.svg
 lang: id
 permalink: /id/2026/12/12/home-office-fixed-sum-pension-addon-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Freelancer dan pelaku usaha perorangan, sebagai peserta kategori pertama pensiun nasional, membayar iuran tetap. Dengan menambah iuran tambahan, pensiun dasar hari tua di masa depan dapat diperbesar. Namun, selama menerima pembebasan iuran, Anda tidak dapat membayarnya, dan perlu memperhatikan hubungannya dengan iDeCo serta sistem lain. Periksa berurutan.
 
 ## 1. Memahami mekanisme sistem

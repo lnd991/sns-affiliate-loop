@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyatukan dan merapikan dokumen, Anda mungkin mempertimbangkan untuk memakai klip penjepit ganda. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dijepit dan tempat penempatannya. Untuk penyimpanan klip, lihat juga pemeriksaan sebelum membeli kotak klip; untuk cara menyatukan dokumen, lihat juga pemeriksaan sebelum membeli stapler. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyatukan dan merapikan dokumen, Anda mungkin mempertimbangkan untuk memakai klip penjepit ganda. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dijepit dan tempat penempatannya. Untuk penyimpanan klip, lihat juga pemeriksaan sebelum membeli kotak klip; untuk cara menyatukan dokumen, lihat juga pemeriksaan sebelum membeli stapler. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

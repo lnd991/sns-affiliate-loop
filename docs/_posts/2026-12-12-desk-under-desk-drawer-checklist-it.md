@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un cassetto sotto la scrivania"
 description: "Prima di installare un cassetto sotto la scrivania, questa guida riassume come verificare metodo di montaggio, portata, dimensioni, scorrevolezza del cassetto, impatto sul piano e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-950.svg
 lang: it
 permalink: /it/2026/12/12/desk-under-desk-drawer-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Il cassetto sotto la scrivania éｨ un modo per riporre penne, quaderni e piccoli dispositivi sotto il piano, mantenendo ampia la superficie di lavoro. Se ci si accorge solo dopo il montaggio che ﾂｫil cassetto tocca il pianoﾂｻ o che ﾂｫil peso fa flettere il pianoﾂｻ, diventa necessario cambiare posizione o riparare i fori. Prima di installarlo, annota il punto di montaggio e gli oggetti che vuoi riporre. Per il montaggio sotto la scrivania in generale consulta anche i controlli prima di introdurre un supporto sotto scrivania, per lo spazio sul piano i controlli prima di introdurre un [vassoio organizzatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/), e per la scelta delle mensole i controlli prima di introdurre una [mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/).
 
 ## Voci da verificare prima dell'introduzione

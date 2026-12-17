@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-bookend-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-772.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Penopang buku yang menahan agar buku tidak roboh akan membuat meja lebih sulit berantakan jika dipilih yang sesuai jumlah buku dan kedalaman rak. Mengukur dulu ketebalan total buku yang ingin ditegakkan serta lebar dan tinggi tempat penyimpanan sebelum membeli dapat mengurangi kegagalan seperti tidak muat setelah tiba. Untuk merapikan rak meja, lihat [Pemeriksaan sebelum memakai rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); untuk cara menegakkan buku yang sedang dibaca, Pemeriksaan sebelum memakai penopang buku; dan untuk menyimpan alat tulis, Pemeriksaan sebelum memakai organizer meja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Penopang buku yang menahan agar buku tidak roboh akan membuat meja lebih sulit berantakan jika dipilih yang sesuai jumlah buku dan kedalaman rak. Mengukur dulu ketebalan total buku yang ingin ditegakkan serta lebar dan tinggi tempat penyimpanan sebelum membeli dapat mengurangi kegagalan seperti tidak muat setelah tiba. Untuk merapikan rak meja, lihat [Pemeriksaan sebelum memakai rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); untuk cara menegakkan buku yang sedang dibaca, Pemeriksaan sebelum memakai penopang buku; dan untuk menyimpan alat tulis, Pemeriksaan sebelum memakai organizer meja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan dokumen dalam posisi berdiri di samping meja, Anda mungkin mempertimbangkan membeli kotak berkas. Sebelum memilih, penting untuk memastikan cakupan dokumen yang ditegakkan dan kedalaman kotaknya. Untuk cara memisahkan dokumen, lihat juga panduan [map plastik bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/); untuk cara membaca dokumen dalam posisi berdiri, lihat panduan [penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyimpan dokumen dalam posisi berdiri di samping meja, Anda mungkin mempertimbangkan membeli kotak berkas. Sebelum memilih, penting untuk memastikan cakupan dokumen yang ditegakkan dan kedalaman kotaknya. Untuk cara memisahkan dokumen, lihat juga panduan [map plastik bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/); untuk cara membaca dokumen dalam posisi berdiri, lihat panduan [penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

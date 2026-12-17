@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 出差回来后，把行程表和手头的经费并排放好，使自己去过的地方、日期、花费的金额都处于可以说明的状态。报告书中，如果移动的记录和支出的记录能按同样的顺序追踪，阅读的人就更容易确认。旅费的汇总可参考经费报销单的导入前确认，收据的整理可参考收据文件的导入前确认。本文章包含联盟广告（产品链接）。

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si espongono schede in verticale, può capitare di valutare l'acquisto di un supporto per schede. Prima di scegliere è importante controllare l'ambito delle schede da esporre e la posizione. Per controlli simili consulta anche [i controlli prima dell'acquisto di un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/) e [i controlli prima dell'acquisto di un supporto per documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/). 
 

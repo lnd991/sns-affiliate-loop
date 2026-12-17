@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/keyboard-tray-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52214.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-If you put the keyboard directly on the desktop, you may feel discomfort such as raised shoulders, bent-back wrists or a mouse that is too far away. A keyboard tray is one adjustment for these, but installing one does not solve everything; if the height or width does not fit, a different strain appears. Here, based on OSHA's (the US Occupational Safety and Health Administration) computer workstation material, we lay out the order for checking height, angle, width, interference and foot space. This English edition does not carry the Japanese edition's affiliate link.
+If you put the keyboard directly on the desktop, you may feel discomfort such as raised shoulders, bent-back wrists or a mouse that is too far away. A keyboard tray is one adjustment for these, but installing one does not solve everything; if the height or width does not fit, a different strain appears. Here, based on OSHA's (the US Occupational Safety and Health Administration) computer workstation material, we lay out the order for checking height, angle, width, interference and foot space. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a keyboard tray, check in order: height, angle, width, foot space">

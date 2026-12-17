@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在登录时增加另一种确认方法的情况下，可能会考虑引入安全密钥。在选择之前，请确认支持的服务和连接方法。关于设备保护，请参考[笔记本电脑锁导入前确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/)；关于画面确认，也请参考[网络摄像头盖导入前确认](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)。本文章包含联盟广告（产品链接）。

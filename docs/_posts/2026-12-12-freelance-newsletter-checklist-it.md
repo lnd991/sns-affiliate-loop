@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di introdurre una newsletter da libero professionista"
 description: "Prima di iniziare una newsletter verifichiamo sei punti: scopo, lettori, frequenza di invio, come raccogliere i temi, scelta del servizio di invio e costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-newsletter-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-887.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La newsletter éｨ un mezzo per avere contatti periodici con potenziali clienti e clienti esistenti. Una volta iniziato l'invio éｨ difficile smettere, e si prendono in custodia anche gli indirizzi di chi si éｨ iscritto; per questo prima di iniziare decidiamo ﾂｫper quale scopo, a chi e con quale frequenza inviareﾂｻ. Per le basi del testo vedi i [controlli prima di introdurre modelli di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), per capire i lettori i [controlli prima di introdurre un questionario ai clienti da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-client-questionnaire-checklist/), e per l'ingresso delle pubblicazioni anche i controlli prima di preparare il portfolio.
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/seal-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-299.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si custodiscono dei sigilli, può capitare di valutare l'acquisto di un porta-sigilli. Prima di scegliere è importante verificare l'ambito dei sigilli da custodire e il luogo in cui riporli. Per come raccogliere i documenti consulta anche i controlli prima di acquistare una spillatrice, e per come rilegarli i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

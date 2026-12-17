@@ -176,13 +176,11 @@
       <img class="hero-img" src="{{ page.image | relative_url }}?v=20261211" alt="" width="720" height="405" fetchpriority="high">
       {% endif %}
 
-      {% comment %}An explicit affiliate_link is shown in every language. The Japanese-only sponsor fallback and the AdMax unit below stay Japan-only (A8/Amazon.co.jp).{% endcomment %}
+      {% comment %}Ads are shown in every language (policy change 2026-12-17): an explicit affiliate_link, otherwise the category sponsor fallback, plus the AdMax unit below.{% endcomment %}
       {% assign has_ad = false %}
       {% if page.affiliate_link %}{% assign has_ad = true %}{% endif %}
-      {% if page_lang == "ja" %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
         {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
-      {% endif %}
       {% endif %}
       {% if has_ad %}
       <p class="disclosure">{{ ui.disclosure }}</p>
@@ -222,7 +220,7 @@
         <p class="cta-strip-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}{{ ui.ad_label | default: '広告' }}{% endif %} <span class="cta-pr">(PR)</span></p>
         <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-top" class="cta-strip-link">{% if page_lang == "ja" %}{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}の詳細を確認する{% else %}紹介先を確認する{% endif %}{% else %}{{ ui.ad_details | default: "Learn more" }}{% if page.affiliate_advertiser %} · {{ page.affiliate_advertiser }}{% endif %}{% endif %} <span aria-hidden="true">→</span></a>
       </aside>
-        {% elsif page_lang == "ja" %}
+        {% else %}
         {% case page.category %}
           {% when "desk" %}{% assign strip_name = 'オフィスコム' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH' %}{% assign strip_ad = 'sponsor-top-fhv' %}
           {% when "device" %}{% assign strip_name = 'PC WRAP' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH' %}{% assign strip_ad = 'sponsor-top-dx' %}
@@ -232,9 +230,9 @@
           {% else %}{% assign strip_name = '' %}{% assign strip_href = '' %}{% assign strip_ad = '' %}
         {% endcase %}
         {% if strip_name != '' %}
-      <aside class="cta-strip" aria-label="広告">
+      <aside class="cta-strip" aria-label="{{ ui.ad_label | default: '広告' }}">
         <p class="cta-strip-kicker">{{ strip_name }} <span class="cta-pr">(PR)</span></p>
-        <a href="{{ strip_href }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ strip_ad }}" class="cta-strip-link">{{ strip_name }}の詳細を確認する <span aria-hidden="true">→</span></a>
+        <a href="{{ strip_href }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ strip_ad }}" class="cta-strip-link">{% if page_lang == "ja" %}{{ strip_name }}の詳細を確認する{% else %}{{ ui.ad_details | default: "Learn more" }} · {{ strip_name }}{% endif %} <span aria-hidden="true">→</span></a>
       </aside>
         {% endif %}
         {% endif %}
@@ -253,11 +251,11 @@
         </a>
       </div>
       {% endunless %}
-      {% elsif page_lang == "ja" %}
+      {% else %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
       {% unless page.url contains 'affiliate-advertising-checklist' %}
-      <aside class="inline-sponsor article-sponsor" aria-label="広告">
-        <span class="sponsor-kicker">広告</span>
+      <aside class="inline-sponsor article-sponsor" aria-label="{{ ui.ad_label | default: '広告' }}">
+        <span class="sponsor-kicker">{{ ui.ad_label | default: '広告' }}</span>
         {% case page.category %}
           {% when "device" %}{% include sponsor-unit.html variant="dx" %}
           {% when "network" %}{% include sponsor-unit.html variant="flets728" %}
@@ -272,11 +270,11 @@
 
       {{ refs_html }}
 
-      {% comment %}表示広告は忍者AdMax手動ユニット（728x90）。Google AdSenseのサイト承認待ちの間は代替としてこちらを利用する（2026-12-13決定）。承認完了時はこのブロックを adsense-unit.html に戻す（AdSense設定は _config.yml に温存）。日本語版の広告対象記事のみ。{% endcomment %}
-      {% if page_lang == "ja" and has_ad %}
+      {% comment %}表示広告は忍者AdMax手動ユニット（728x90）。Google AdSenseのサイト承認待ちの間は代替としてこちらを利用する（2026-12-13決定）。承認完了時はこのブロックを adsense-unit.html に戻す（AdSense設定は _config.yml に温存）。全言語の広告対象記事に表示する（2026-12-17変更）。{% endcomment %}
+      {% if has_ad %}
       {% unless page.url contains 'affiliate-advertising-checklist' %}
-      <aside class="admax-unit" aria-label="広告">
-        <span class="sponsor-kicker">広告</span>
+      <aside class="admax-unit" aria-label="{{ ui.ad_label | default: '広告' }}">
+        <span class="sponsor-kicker">{{ ui.ad_label | default: '広告' }}</span>
         <!-- admax -->
         <script src="https://adm.shinobi.jp/s/4c8575e68cb61bc5e0690bd379bbc4dc"></script>
         <!-- admax -->

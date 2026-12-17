@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-diagram-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-674.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat saluran internet, router, dan repeater bertambah untuk bekerja dari rumah, Anda tidak lagi ingat «perangkat mana terhubung ke apa dan bagaimana». Jika membuat satu diagram, pemisahan masalah saat komunikasi lambat atau saat mengganti perangkat menjadi lebih cepat. Sebelum mulai membuat, baca Pemeriksaan pengaturan keamanan jaringan rumah, Daftar periksa sebelum mengganti router, dan Pemeriksaan sebelum menambah repeater Wi-Fi untuk menyelaraskan sudut pandang perangkat dan pengaturan, sehingga informasi yang dicatat dalam diagram tidak berubah-ubah.
 

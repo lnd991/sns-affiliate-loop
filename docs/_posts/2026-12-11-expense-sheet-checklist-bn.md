@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 নিজের পকেট থেকে খরচ করে পরে নিষ্পত্তি নেওয়ার সময় টাকার ভিত্তি কতটা গুছিয়ে রাখা আছে তার উপর কতবার ফরম ফিরে আসবে তা নির্ভর করে। খরচ নিষ্পত্তির ফরমে রসিদ লাগানোর নিয়ম ও মোটের যাচাই আগে ঠিক করে নিলে লেখা সহজ হয়। রসিদ রাখার জন্য রসিদ ফাইলের ব্যবহার আগে যাচাই, আর ভ্রমণের রেকর্ডের জন্য ভ্রমণ প্রতিবেদন তৈরির আগে যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

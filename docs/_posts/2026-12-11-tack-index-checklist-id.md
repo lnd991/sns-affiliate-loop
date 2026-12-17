@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-335.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membuka-buka berkas yang tebal, mengetahui di mana setiap bab berada akan mempersingkat waktu pencarian. Pada indeks tempel, kemudahan membuka bergantung pada apakah urutan pemasangan dan tingginya sudah seragam. Untuk cara memisahkan dokumen, lihat [pemeriksaan sebelum memakai indeks](/sns-affiliate-loop/id/2026/12/11/index-tab-checklist/); untuk cara menjilid, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuka-buka berkas yang tebal, mengetahui di mana setiap bab berada akan mempersingkat waktu pencarian. Pada indeks tempel, kemudahan membuka bergantung pada apakah urutan pemasangan dan tingginya sudah seragam. Untuk cara memisahkan dokumen, lihat [pemeriksaan sebelum memakai indeks](/sns-affiliate-loop/id/2026/12/11/index-tab-checklist/); untuk cara menjilid, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

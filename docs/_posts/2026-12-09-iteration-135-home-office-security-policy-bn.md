@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজ করলে ডিভাইস, ডেটা ও অ্যাকাউন্টের ব্যবস্থাপনা নিজে সামলাতে হয় এমন পরিস্থিতি বাড়ে। এখানে তথ্যের সুরক্ষা, অ্যাক্সেস ব্যবস্থাপনা ও ইনসিডেন্ট মোকাবিলার ক্রম অনুসারে আগে থেকেই ঠিক করে রাখা দরকার এমন নিয়মগুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

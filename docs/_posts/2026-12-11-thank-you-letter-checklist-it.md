@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-414.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La lettera di ringraziamento è un documento scritto per ricordare concretamente che cosa ci è stato fatto e per esprimere senza ritardo la gratitudine per quell'evento. Prima di iniziare a scrivere, se si annotano l'evento da ringraziare, il modo di scrivere il destinatario e il momento di invio, il testo e la preparazione della spedizione si coordinano meglio. Per comporre il testo di saluto consulta anche i [controlli prima di introdurre una lettera di saluto](/sns-affiliate-loop/it/2026/12/11/greeting-letter-checklist/), e per la gestione dei documenti da allegare i [controlli prima di introdurre una lettera di accompagnamento](/sns-affiliate-loop/it/2026/12/11/cover-letter-checklist/). 
 

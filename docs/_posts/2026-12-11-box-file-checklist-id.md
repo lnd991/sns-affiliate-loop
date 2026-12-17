@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Menyatukan dokumen dalam kotak lalu menyimpannya di rak lebih hemat tempat daripada menumpuknya mendatar. Untuk kotak berkas, kemudahan pemakaian bergantung pada apakah ukuran saat dirakit cocok dengan tempat penyimpanannya. Untuk cara menyimpan dengan posisi tegak, lihat juga pemeriksaan sebelum membeli file box; untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menyatukan dokumen dalam kotak lalu menyimpannya di rak lebih hemat tempat daripada menumpuknya mendatar. Untuk kotak berkas, kemudahan pemakaian bergantung pada apakah ukuran saat dirakit cocok dengan tempat penyimpanannya. Untuk cara menyimpan dengan posisi tegak, lihat juga pemeriksaan sebelum membeli file box; untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

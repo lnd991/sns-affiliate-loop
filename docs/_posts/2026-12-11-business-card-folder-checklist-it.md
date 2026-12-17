@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I biglietti da visita ricevuti dai partner commerciali conviene organizzarli per poterli ritrovare in seguito. Quando scegli un raccoglitore per biglietti da visita, oltre a verificare che i biglietti ci stiano e che le tasche siano sufficienti, decidere in anticipo l'ordine di inserimento aiuta a non perdersi. Per estrarre subito un biglietto consulta anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/). 
 

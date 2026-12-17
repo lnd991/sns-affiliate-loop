@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di scrivere un sollecito di pagamento da libero professionista"
 description: "Prima di inviare un sollecito di pagamento verifichiamo sei punti: quando inviarlo, l'oggetto, come indicare importo e scadenza, la cortesia, l'intervallo tra i solleciti e la registrazione. Riassumiamo la procedura per comporre un testo che comunichi i fatti con precisione, senza lasciarsi guidare dalle emozioni."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-invoice-reminder-template-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-981.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si invia un sollecito a chi éｨ in ritardo con il pagamento, iniziare subito con parole aggressive puéｲ rendere piéｹ difficile il dialogo successivo. Teniamo prima a portata di mano la copia della fattura e il contenuto del contratto, chiariamo i fatti da comunicare e solo dopo prepariamo il testo. Per come procedere con i solleciti, vedi anche i controlli prima di introdurre i solleciti di pagamento, la verifica degli interessi di mora in caso di ritardo, e per il modello di email i [controlli prima di introdurre modelli di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/).
 

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: "bookrun"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজ করার সময় গ্রাহক ও সংশ্লিষ্টদের সঙ্গে সভার সময়সূচি সমন্বয়ে সময় লেগে যেতে পারে। সম্ভাব্য তারিখ-সময় তোলার উপায় ও যাচাইয়ের ধাপ আগেই ঠিক করে রাখলে যোগাযোগের সংখ্যা কমানো যায়। দিনের কাজ সাজানোর জন্য বাড়ি থেকে কাজের সময় ব্যবস্থাপনা, আর গ্রাহক-সংশ্লিষ্ট কাজের নথির জন্য বাড়ি থেকে কাজের ক্লায়েন্ট যোগাযোগও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-lamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1268.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika ada ruang di bawah penopang monitor, lampu meja bisa ditempatkan di depan keyboard dan permukaan meja lebih luas dipakai. Namun, jika memilih hanya karena tampak «bisa masuk», akan muncul masalah seperti kepala lampu terbentur, kabel tidak bisa keluar, atau panas terperangkap. Untuk memilih penopang monitor itu sendiri, lihat [Pemeriksaan sebelum memasang penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk memeriksa lampu itu sendiri, lihat [Pemeriksaan sebelum memasang lengan lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-arm-checklist/) dan Pemeriksaan sebelum memasang lampu bawah meja. Edisi ini tidak menyertakan tautan afiliasi yang ada pada edisi Jepang.
+Jika ada ruang di bawah penopang monitor, lampu meja bisa ditempatkan di depan keyboard dan permukaan meja lebih luas dipakai. Namun, jika memilih hanya karena tampak «bisa masuk», akan muncul masalah seperti kepala lampu terbentur, kabel tidak bisa keluar, atau panas terperangkap. Untuk memilih penopang monitor itu sendiri, lihat [Pemeriksaan sebelum memasang penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk memeriksa lampu itu sendiri, lihat [Pemeriksaan sebelum memasang lengan lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-arm-checklist/) dan Pemeriksaan sebelum memasang lampu bawah meja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum pemasangan
 

@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-921.svg
 lang: id
 permalink: /id/2026/12/12/freelance-lead-generation-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Mengumpulkan calon pelanggan yang dimulai dengan menambah frekuensi publikasi tidak akan bertahan lama. Tentukan lebih dahulu "di mana menyampaikan, dari mana konsultasi datang, dan bagaimana menyimpan balasan", maka saat pertanyaan masuk Anda bisa menanganinya tanpa panik. Untuk merapikan pintu masuk publikasi, lihat pemeriksaan sebelum memperkenalkan portofolio; untuk menentukan lebih dahulu apa yang ditawarkan, lihat pemeriksaan menu layanan; dan untuk menjaga titik sentuh berkala, lihat pemeriksaan sebelum memperkenalkan newsletter.
 
 Tempat menyampaikan bukan berarti mendaftar semua yang terlintas, tetapi menyempitkan ke satu atau dua tempat yang bisa Anda lanjutkan dengan wajar. Tentukan pintu masuk konsultasi pada salah satu dari email, formulir pertanyaan, atau pesan SNS, dan pasang panduan "hubungi di sini" di tempat lain. Jika teks balasan dan tempat pencatatan disiapkan sebelum pertanyaan pertama datang, hal yang terlewat akan berkurang.

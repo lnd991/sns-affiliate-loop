@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52121.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-With online courses, watching between work and chores, it's easy to stop opening them within a few weeks. Rather than forcing yourself to start over from the beginning, the shortcut is to check where you stopped and cut the course back down to a size you can restart. Here is a step-by-step way to get going again after losing momentum. This English edition does not carry the Japanese edition's affiliate link.
+With online courses, watching between work and chores, it's easy to stop opening them within a few weeks. Rather than forcing yourself to start over from the beginning, the shortcut is to check where you stopped and cut the course back down to a size you can restart. Here is a step-by-step way to get going again after losing momentum. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Restarting goes in order: record where you stopped, shrink the scope, set a fixed slot, restart for 10 minutes, and write one line">

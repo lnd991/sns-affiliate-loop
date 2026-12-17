@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%8B%E6%95%B7%E3%81%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando scrivi con il quaderno aperto, avere una superficie rigida sotto rende più facile trasmettere la pressione della penna. Per un sottomano rigido, la comodità di scrittura cambia a seconda che dimensione della carta e durezza siano adatte. Per scegliere la carta consulta anche i [controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti di scrittura i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 

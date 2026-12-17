@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55008.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-Every time you open a drawer and dig for something, you want to label it. But if you stick labels on while the contents are still a mess, vague words like "small items" and "misc" multiply and you end up just as lost. The right order matters: empty and sort first, decide the wording, then label. This English edition does not carry the Japanese edition's affiliate link.
+Every time you open a drawer and dig for something, you want to label it. But if you stick labels on while the contents are still a mess, vague words like "small items" and "misc" multiply and you end up just as lost. The right order matters: empty and sort first, decide the wording, then label. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Labeling is checked in the order of emptying and sorting, deciding the wording, the placement, and how to arrange the contents">

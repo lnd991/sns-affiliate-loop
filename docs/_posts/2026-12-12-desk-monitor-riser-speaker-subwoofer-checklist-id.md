@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-speaker-subwoofer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1284.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%96%E3%82%A6%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ruang di bawah penyangga monitor sering dianggap sebagai tempat menyimpan keyboard atau dokumen, tetapi jika subwoofer dapat ditampung di sana, area kaki menjadi lebih rapi dan kabel speaker lebih mudah ditata. Namun subwoofer memiliki berat dan getaran bass yang besar, dan bagian bawah penyangga juga merupakan tempat yang sulit membuang panas, sehingga penyangga yang dirancang hanya untuk monitor mudah mengalami goyangan dan panas yang terperangkap. Dasar penyangga untuk mengangkat layar ada di pemeriksaan sebelum memasang penyangga monitor, cara memilih speaker ada di pemeriksaan sebelum memilih speaker desktop, dan jika speaker diletakkan di atas penyangga, lihat pemeriksaan sebelum memasang speaker di penyangga monitor.
 
-Sebelum membeli, ukur dimensi luar dan berat subwoofer, lalu cocokkan dengan ukuran dalam dan kapasitas beban pada tabel spesifikasi penyangga. Dengan memeriksa enam item berikut secara berurutan, Anda dapat mengurangi penataan ulang setelah barang tiba serta goyangan dan panas yang terperangkap. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Sebelum membeli, ukur dimensi luar dan berat subwoofer, lalu cocokkan dengan ukuran dalam dan kapasitas beban pada tabel spesifikasi penyangga. Dengan memeriksa enam item berikut secara berurutan, Anda dapat mengurangi penataan ulang setelah barang tiba serta goyangan dan panas yang terperangkap. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 

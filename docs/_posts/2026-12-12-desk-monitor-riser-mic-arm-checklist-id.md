@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-mic-arm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1377.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Memasang lengan mikrofon pada riser monitor memungkinkan Anda mendekatkan mikrofon ke mulut tanpa merusak pelat meja. Namun, lengan adalah «batang tuas» yang ujungnya menampung mikrofon, sehingga gaya yang bekerja pada klem dan pelat atas berbeda dari sekadar meletakkan barang di atas riser. Untuk riser, lihat panduan sebelum membeli stand monitor; untuk lengan, pemeriksaan sebelum membeli cara memilih lengan mikrofon; dan untuk tipe alas, panduan sebelum membeli stand mikrofon. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Memasang lengan mikrofon pada riser monitor memungkinkan Anda mendekatkan mikrofon ke mulut tanpa merusak pelat meja. Namun, lengan adalah «batang tuas» yang ujungnya menampung mikrofon, sehingga gaya yang bekerja pada klem dan pelat atas berbeda dari sekadar meletakkan barang di atas riser. Untuk riser, lihat panduan sebelum membeli stand monitor; untuk lengan, pemeriksaan sebelum membeli cara memilih lengan mikrofon; dan untuk tipe alas, panduan sebelum membeli stand mikrofon. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Sebelum membeli, catat spesifikasi riser dan lengan serta hasil pengukuran mikrofon, lalu cocokkan enam item berikut.
 

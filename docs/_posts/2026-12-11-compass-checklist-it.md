@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si tracciano cerchi, si può considerare l'acquisto di un compasso. Prima di scegliere, è importante verificare la dimensione dei cerchi che si vogliono tracciare e dove lo si userà. Per verifiche correlate, consulta anche [Controlli prima di acquistare un portamina (matita meccanica)  Espessore della mina e fuoriuscita](/sns-affiliate-loop/it/2026/12/11/mechanical-pencil-checklist/). 
 

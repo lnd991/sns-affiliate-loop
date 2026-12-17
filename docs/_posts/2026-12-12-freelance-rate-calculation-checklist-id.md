@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-832.svg
 lang: id
 permalink: /id/2026/12/12/freelance-rate-calculation-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Tarif ditentukan dari angka Anda sendiri lebih dulu, sebelum melihat harga pasar. Tanpa jam kerja, biaya dan pajak, hari kerja, serta dana cadangan yang jelas, Anda tidak bisa menilai tinggi atau rendahnya nominal yang diajukan. Untuk kenaikan harga, lihat Pemeriksaan sebelum menaikkan harga; untuk penawaran, lihat Pemeriksaan sebelum menggunakan templat surat penawaran; untuk pajak, lihat juga Pemeriksaan sebelum menyiapkan pelaporan pajak tahunan.
 
 Ukur jam kerja secara nyata, bukan perkiraan, termasuk balasan email, revisi, menunggu konfirmasi, dan persiapan, lalu catat per proyek.

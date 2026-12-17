@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-microphone-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50152-desk-monitor-riser-microphone-stand-checklist.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Bagian bawah riser monitor adalah celah untuk menyimpan keyboard dan barang kecil. Jika stand mikrofon ditempatkan di sini, mikrofon bisa didekatkan ke mulut tanpa menggunakan permukaan meja. Namun, tinggi di bawah riser terbatas, lengan stand mudah membentur pelat atas atau kaki setiap kali digerakkan, dan saat merekam mikrofon menangkap getaran yang merambat ke riser. Dasar riser untuk mengangkat layar ada di panduan sebelum membeli stand monitor, cara memilih stand itu sendiri ada di panduan sebelum membeli stand mikrofon, dan untuk pengabelan di bawahnya lihat juga panduan sebelum membeli baki kabel untuk monitor. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Bagian bawah riser monitor adalah celah untuk menyimpan keyboard dan barang kecil. Jika stand mikrofon ditempatkan di sini, mikrofon bisa didekatkan ke mulut tanpa menggunakan permukaan meja. Namun, tinggi di bawah riser terbatas, lengan stand mudah membentur pelat atas atau kaki setiap kali digerakkan, dan saat merekam mikrofon menangkap getaran yang merambat ke riser. Dasar riser untuk mengangkat layar ada di panduan sebelum membeli stand monitor, cara memilih stand itu sendiri ada di panduan sebelum membeli stand mikrofon, dan untuk pengabelan di bawahnya lihat juga panduan sebelum membeli baki kabel untuk monitor. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Sebelum membeli, catat hasil pengukuran monitor, mikrofon, dan stand yang ingin dipakai, lalu cocokkan dengan spesifikasi riser. Memeriksa enam item berikut satu per satu akan mengurangi kesalahpahaman seperti barang tidak bisa ditempatkan setelah tiba.
 

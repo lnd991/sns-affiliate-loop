@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/earphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-420.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H5HWVP58/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mendengarkan suara untuk rapat online atau menonton video, kenyamanan penggunaan dalam waktu lama berubah tergantung apakah earphone cocok dengan telinga. Dengan memastikan terlebih dahulu kemudahan pemakaian dan bentuk konektornya, pemilihan akan lebih mudah. Untuk jenis yang dipasang di kepala, lihat juga [pemeriksaan sebelum memakai headphone](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/); untuk cara mengeluarkan suara dari meja, lihat juga [pemeriksaan sebelum memakai speaker PC](/sns-affiliate-loop/id/2026/12/11/pc-speaker-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mendengarkan suara untuk rapat online atau menonton video, kenyamanan penggunaan dalam waktu lama berubah tergantung apakah earphone cocok dengan telinga. Dengan memastikan terlebih dahulu kemudahan pemakaian dan bentuk konektornya, pemilihan akan lebih mudah. Untuk jenis yang dipasang di kepala, lihat juga [pemeriksaan sebelum memakai headphone](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/); untuk cara mengeluarkan suara dari meja, lihat juga [pemeriksaan sebelum memakai speaker PC](/sns-affiliate-loop/id/2026/12/11/pc-speaker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 প্রোট্র্যাক্টরে মাপতে চাওয়া কোণের শীর্ষবিন্দুর সঙ্গে কেন্দ্র মিলিয়ে রাখতে হয়, আর 0 ডিগ্রির দাগ কোন বাহুর সঙ্গে মিলছে তার ওপর পড়ার পদ্ধতি নির্ভর করে। প্রথমে মাপার কোণের পরিসর ঠিক করুন; অর্ধবৃত্ত নাকি সম্পূর্ণ বৃত্ত, ভেতরের না বাইরের স্কেল ব্যবহার করবেন — তা ছবিতে লিখে রাখলে দ্বিধা হবে না। সরলরেখা আঁকার সরঞ্জামের জন্য [রুলার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/ruler-checklist/), আর নকশা আঁকার কাগজের জন্য [গ্রাফ পেপার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/graph-paper-checklist/) দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

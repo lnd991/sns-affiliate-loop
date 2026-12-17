@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-pension-exemption-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-856.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I liberi professionisti hanno entrate che variano facilmente di mese in mese e potrebbero avere periodi in cui e� difficile pagare i contributi della pensione nazionale. L'Agenzia giapponese delle pensioni ha un sistema di esenzione e uno di dilazione per chi ha difficolte� economiche di pagamento. Tuttavia esenzione e dilazione si riflettono diversamente sull'importo futuro della pensione. Verifica prima la differenza tra i sistemi.
 

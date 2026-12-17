@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 হোম ওয়ার্কে ব্যবহৃত পিসির ডেটা সুরক্ষিত রাখতে ব্যাকআপ ও সিস্টেম পুনরুদ্ধারের ধাপগুলো গুছিয়ে দেওয়া হয়েছে। Windows 11-এ প্রাথমিক সেটিংসেই ব্যবহারযোগ্য ব্যাকআপ সুবিধা রয়েছে। এখানে মাইক্রোসফটের নির্দেশিকার ভিত্তিতে আগেই ব্যাকআপ সেটিংস করা এবং সিস্টেমে সমস্যা হলে পুনরুদ্ধারের ধাপগুলো গুছিয়ে দেওয়া হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

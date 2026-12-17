@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kuitansi yang dibiarkan begitu saja bisa membuat Anda lupa kuitansi itu untuk periode apa. Jika Anda menentukan kuitansi mana yang disimpan dan bagaimana memisahkannya sebelum merangkumnya dalam map, akan lebih mudah mencarinya nanti. Untuk penanganan faktur, lihat [Faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk memilih kotak file, lihat [Periksa sebelum memakai kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Kuitansi yang dibiarkan begitu saja bisa membuat Anda lupa kuitansi itu untuk periode apa. Jika Anda menentukan kuitansi mana yang disimpan dan bagaimana memisahkannya sebelum merangkumnya dalam map, akan lebih mudah mencarinya nanti. Untuk penanganan faktur, lihat [Faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk memilih kotak file, lihat [Periksa sebelum memakai kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memakai
 

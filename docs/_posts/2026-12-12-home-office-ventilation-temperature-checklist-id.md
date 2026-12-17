@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-ventilation-temperature-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-469.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat bekerja dari rumah, Anda mengelola sendiri udara dan suhu ruangan. Pedoman telework dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang menyediakan daftar periksa untuk pekerja guna memeriksa lingkungan kerja saat bekerja di rumah dan sebagainya. Pertama, tinjau kembali lingkungan saat ini mengikuti daftar periksa. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, Anda mengelola sendiri udara dan suhu ruangan. Pedoman telework dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang menyediakan daftar periksa untuk pekerja guna memeriksa lingkungan kerja saat bekerja di rumah dan sebagainya. Pertama, tinjau kembali lingkungan saat ini mengikuti daftar periksa. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Gunakan daftar periksa lingkungan kerja
 

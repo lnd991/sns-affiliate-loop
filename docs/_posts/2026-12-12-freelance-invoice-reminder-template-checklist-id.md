@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-981.svg
 lang: id
 permalink: /id/2026/12/12/freelance-invoice-reminder-template-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Saat mengirim pengingat kepada pihak yang terlambat membayar, memulai dengan kata-kata yang keras bisa mempersulit komunikasi setelahnya. Letakkan dahulu salinan faktur dan isi kontrak di tangan, susun fakta yang perlu disampaikan, lalu buat draft pesannya. Untuk cara menagih, lihat juga pemeriksaan sebelum memperkenalkan penagihan pembayaran; untuk penanganan saat pembayaran terlambat, lihat pemeriksaan denda keterlambatan; dan untuk format email, lihat pemeriksaan sebelum memperkenalkan template email bisnis.
 
 Pengingat lebih menekankan ketepatan informasi daripada kerasnya penagihan. Apakah lawan bicara hanya lupa karena sibuk, atau proses pembayarannya berhenti, akan mengubah isi balasan. Jika sebelum mengirim Anda bisa menyatakan dalam satu kalimat "apa yang ingin disampaikan dan apa yang ingin dilakukan", pesan pun bisa lebih ringkas.

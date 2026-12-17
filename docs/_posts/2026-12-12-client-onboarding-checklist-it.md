@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/client-onboarding-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-475.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il primo scambio con un nuovo cliente è un momento importante per ridurre le divergenze successive. Non si tratta solo di scambiarsi i biglietti da visita: chiarire fin dall'inizio chi decide cosa e a chi inviare le fatture riduce le verifiche da rifare quando il lavoro è avviato. Per la conservazione dei contratti vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/) e per la preparazione delle fatture [le verifiche pratiche sulla fatturazione](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/).
 

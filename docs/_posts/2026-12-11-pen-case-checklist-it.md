@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono tenere insieme gli strumenti di scrittura, può essere utile valutare l'acquisto di un astuccio per penne. Prima di sceglierlo è importante verificare l'ambito degli strumenti da inserire e il luogo in cui riporlo. Per riporli in verticale consulta anche [Controlli prima di acquistare un braccio per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/). 
 

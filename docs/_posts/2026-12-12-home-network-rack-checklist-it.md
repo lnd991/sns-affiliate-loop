@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica prima di introdurre un rack per la rete di casa"
 description: "Prima di riporre i dispositivi di rete di casa in un rack, riassumiamo la procedura per verificare 6 punti: dispositivi da ospitare, dissipazione del calore, alimentazione, gestione dei cavi, dimensioni e costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-rack-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-713.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, quando aumentano router, hub e NAS, i dispositivi si spargono sul pavimento o sugli scaffali e i cavi si aggrovigliano facilmente. Se prima di riunirli in un rack non si decidono i dispositivi da ospitare e la loro collocazione, si rischia di avere profondité insufficiente, calore che si accumula o prese elettriche in numero insufficiente. Per prima cosa elenca le connessioni con [Verifica prima di creare lo schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/) e controlla i piani di espansione con la checklist preliminare alla sostituzione del router e la guida alla scelta dello switch di rete (hub): coséｬ saré piéｹ facile stimare dimensioni e alimentazione.
 

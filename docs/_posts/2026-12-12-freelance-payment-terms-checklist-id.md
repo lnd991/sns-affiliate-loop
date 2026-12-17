@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-payment-terms-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-738.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Jika hasil pekerjaan dan pembayaran berjalan tanpa keterkaitan, pembayaran bisa terlambat atau jumlahnya berselisih. Periksa pada tiga momen: saat kontrak, saat penyerahan, dan saat pembayaran.
 

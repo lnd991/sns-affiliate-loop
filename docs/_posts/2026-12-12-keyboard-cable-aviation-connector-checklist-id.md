@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/keyboard-cable-aviation-connector-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1040.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%93%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika ingin membuat kabel keyboard bisa dilepas-pasang, ada cara menyisipkan konektor bulat di tengahnya. Karena bentuknya berasal dari konektor pesawat, disebut konektor aviasi, tetapi meski tampilannya sama, jumlah pin, susunannya, dan arah ulirnya bisa berbeda. Pertama, periksa port keyboard Anda saat ini dan jalur kabelnya; untuk dasar-dasarnya lihat [Pemeriksaan sebelum memakai kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-checklist/), untuk merapikan tampilan lihat [Pemeriksaan sebelum memakai kabel gulung](/sns-affiliate-loop/id/2026/12/12/keyboard-coiled-cable-checklist/), dan untuk bentuk terminal itu sendiri lihat juga [Cara memilih bentuk konektor kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-connector-checklist/) agar urutan pemeriksaannya jelas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika ingin membuat kabel keyboard bisa dilepas-pasang, ada cara menyisipkan konektor bulat di tengahnya. Karena bentuknya berasal dari konektor pesawat, disebut konektor aviasi, tetapi meski tampilannya sama, jumlah pin, susunannya, dan arah ulirnya bisa berbeda. Pertama, periksa port keyboard Anda saat ini dan jalur kabelnya; untuk dasar-dasarnya lihat [Pemeriksaan sebelum memakai kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-checklist/), untuk merapikan tampilan lihat [Pemeriksaan sebelum memakai kabel gulung](/sns-affiliate-loop/id/2026/12/12/keyboard-coiled-cable-checklist/), dan untuk bentuk terminal itu sendiri lihat juga [Cara memilih bentuk konektor kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-connector-checklist/) agar urutan pemeriksaannya jelas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Konektor sering dipakai sebagai pasangan sisi jantan dan betina; mana yang dipasang di sisi kabel dan mana di sisi keyboard akan mengubah cara pemasangannya. Sebelum membeli, tuliskan diameter kabel yang dipakai, jumlah inti kawat, dan jenis terminal di sisi keyboard.
 

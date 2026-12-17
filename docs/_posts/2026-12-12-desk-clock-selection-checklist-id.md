@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-clock-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-645.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BD%25AE%25E3%2581%258D%25E6%2599%2582%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat bekerja dari rumah, hanya menatap layar PC membuat Anda sulit menyadari berlalunya waktu. Untuk mengetahui jeda pekerjaan atau waktu istirahat, tidak sedikit orang meletakkan jam di atas meja. Namun karena benda ini setiap hari masuk ke pandangan, ukuran atau tempat yang tidak cocok bisa mengganggu konsentrasi. Untuk memilih lampu meja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk menyimpan barang kecil, Pemeriksaan sebelum memasang nampan penata meja; untuk dasar-dasar jam meja, [Pemeriksaan sebelum memasang jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/) merangkum pemikiran tentang tempat meletakkan dan tampilan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, hanya menatap layar PC membuat Anda sulit menyadari berlalunya waktu. Untuk mengetahui jeda pekerjaan atau waktu istirahat, tidak sedikit orang meletakkan jam di atas meja. Namun karena benda ini setiap hari masuk ke pandangan, ukuran atau tempat yang tidak cocok bisa mengganggu konsentrasi. Untuk memilih lampu meja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk menyimpan barang kecil, Pemeriksaan sebelum memasang nampan penata meja; untuk dasar-dasar jam meja, [Pemeriksaan sebelum memasang jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/) merangkum pemikiran tentang tempat meletakkan dan tampilan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

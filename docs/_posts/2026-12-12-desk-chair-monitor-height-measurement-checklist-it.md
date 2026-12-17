@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-chair-monitor-height-measurement-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-727.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Anche se ti allinei al «il tavolo è alto circa 70 cm», se cambiano la tua seduta, le scarpe o il cuscino della sedia, la posizione dei gomiti non torna. Misurando in un ordine preciso scopri cosa puoi correggere senza cambiare scrivania. 
 

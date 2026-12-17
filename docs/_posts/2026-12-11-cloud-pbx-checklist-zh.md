@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 云PBX作为不受场所限制使用业务电话号码的机制而被使用。引入之前，确认使用的号码、分机范围和收发电话的流程很重要。电话接听方式可参考转接电话的使用步骤，客户应对记录可参考居家办公的客户应对。本文章包含联盟广告（产品链接）。

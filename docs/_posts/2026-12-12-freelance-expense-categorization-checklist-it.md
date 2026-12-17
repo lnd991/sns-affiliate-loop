@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di classificare le spese per conto dei liberi professionisti"
 description: "Prima di suddividere le spese per conto contabile, riassumiamo come scegliere il conto, le spese di difficile classificazione, la distinzione dall'uso privato, il collegamento con le ricevute, le impostazioni del software di contabilité e quando consultare un commercialista."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-expense-categorization-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-846.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si inizia a sistemare le spese in preparazione della dichiarazione dei redditi, capita spesso di bloccarsi su quale conto assegnare allo stesso acquisto. La classificazione per conto non si decide una volta per tutte: éｨ importante annotare la ragione della scelta, per poter ripetere la stessa decisione anche l'anno successivo. Per come conservare le ricevute consulta anche [Verifiche prima di introdurre un kit di gestione dei cavi](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). Il metodo per stimare le imposte da ricavi e spese éｨ trattato nell'articolo sulla simulazione fiscale per liberi professionisti.
 

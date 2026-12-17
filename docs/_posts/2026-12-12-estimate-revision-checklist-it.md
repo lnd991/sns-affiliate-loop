@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di rivedere e reinviare un preventivo"
 description: "Riassumiamo i controlli da fare prima di rivedere e reinviare un preventivo: motivo della revisione, gestione delle versioni, come mostrare le modifiche, testo del reinvio, scadenze e costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/estimate-revision-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-614.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un preventivo non finisce con il primo invio: con l'aggiunta di attivité o il cambio di materiali, importo e termini possono cambiare. In quel caso, inviare solo il nuovo importo obbliga l'interlocutore a confrontare da solo ﾂｫcosa e perché éｨ cambiatoﾂｻ. Per gli elementi di base prima di una revisione, [Controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la scelta del formato, Controlli prima di introdurre un modello di preventivo; per gli aspetti contrattuali, consulta anche [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/).
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memotong kertas atau selotip, Anda mungkin mempertimbangkan membeli gunting. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan dipotong dan tempat penyimpanannya. Untuk cara memotong banyak sekaligus, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/); untuk cara memotong selotip, lihat juga pemeriksaan sebelum membeli pemotong selotip. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memotong kertas atau selotip, Anda mungkin mempertimbangkan membeli gunting. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan dipotong dan tempat penyimpanannya. Untuk cara memotong banyak sekaligus, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/); untuk cara memotong selotip, lihat juga pemeriksaan sebelum membeli pemotong selotip. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

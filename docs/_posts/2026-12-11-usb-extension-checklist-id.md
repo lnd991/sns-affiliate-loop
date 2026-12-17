@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/usb-extension-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-397.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%BB%B6%E9%95%B7%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika bodi PC berada di belakang meja, Anda harus menjangkau setiap kali mencolokkan perangkat USB. Pada kabel perpanjangan USB, kemudahan penggunaan berubah tergantung apakah bentuk terminal dan panjangnya sesuai. Untuk memilih perangkat yang dicolokkan, lihat juga [cara memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/); untuk tempat penyimpanan data, lihat juga [pemeriksaan sebelum memakai USB flash drive](/sns-affiliate-loop/id/2026/12/11/usb-memory-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika bodi PC berada di belakang meja, Anda harus menjangkau setiap kali mencolokkan perangkat USB. Pada kabel perpanjangan USB, kemudahan penggunaan berubah tergantung apakah bentuk terminal dan panjangnya sesuai. Untuk memilih perangkat yang dicolokkan, lihat juga [cara memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/); untuk tempat penyimpanan data, lihat juga [pemeriksaan sebelum memakai USB flash drive](/sns-affiliate-loop/id/2026/12/11/usb-memory-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

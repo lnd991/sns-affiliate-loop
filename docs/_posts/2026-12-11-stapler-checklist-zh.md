@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 汇总装订文件时，有时会考虑引入订书机。选择之前，先确认要装订的文件范围和放置位置很重要。装订文件的方法可参考[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)，整理文件的方法可参考[裁纸机的导入前确认](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)。本文章包含联盟广告（产品链接）。

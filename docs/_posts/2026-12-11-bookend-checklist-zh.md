@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在书架或办公桌上重新整理图书摆放时，可以考虑引入书挡。在选择之前，确认所放图书的尺寸和摆放位置很重要。也请参考书立的引入前确认和文件架的引入前确认。本文章包含联盟广告（产品链接）。

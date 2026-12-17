@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-በወረቀት ላይ ጽፎ ለማደራጀት ሲፈልጉ የማስታወሻ ደብተር መግጠምን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚጻፈውን ይዘት ክልልና መጠን ማረጋገጥ ወሳኝ ነው። በኤሌክትሮኒክ መሣሪያ የመጻፍ ዘዴን [የኤሌክትሮኒክ ማስታወሻ ፓድ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/electronic-memo-pad-checklist/)፣ ሰነዶችን የማሰሪያ ዘዴን ደግሞ [የባይንደር ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/binder-checklist/) ያጣቅሱ። ይህ እትም የጃፓን እትም ያለውን የአፊሊየት አገናኝ አያካትትም።
+በወረቀት ላይ ጽፎ ለማደራጀት ሲፈልጉ የማስታወሻ ደብተር መግጠምን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚጻፈውን ይዘት ክልልና መጠን ማረጋገጥ ወሳኝ ነው። በኤሌክትሮኒክ መሣሪያ የመጻፍ ዘዴን [የኤሌክትሮኒክ ማስታወሻ ፓድ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/electronic-memo-pad-checklist/)፣ ሰነዶችን የማሰሪያ ዘዴን ደግሞ [የባይንደር ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/binder-checklist/) ያጣቅሱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግጠም በፊት የሚረጋገጡ ነገሮች
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima dell'emissione della fattura per i liberi professionisti"
 description: "Procedura per verificare in ordine destinatario, numero di registrazione, voci e importi, scadenza, modalité di invio e conservazione della copia prima di inviare una fattura."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/invoice-issuance-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-588.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B0%2581%25E7%25AD%2592%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La fattura non éｨ un documento che comunica solo un importo: éｨ un documento che in un'unica pagina indica a chi, per cosa e entro quando si deve pagare. Se si prende l'abitudine di ricontrollare le stesse voci a ogni emissione, errori nel destinatario o scostamenti di importo si scoprono prima dell'invio. Per i controlli in fase di preventivo si veda il [controllo prima dell'adozione del preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), per la scelta del modello il [controllo prima di introdurre un modello di preventivo per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/), per la gestione dei numeri dopo l'emissione il [controllo prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/).
 

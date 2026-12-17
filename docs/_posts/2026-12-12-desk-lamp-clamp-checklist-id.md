@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-lamp-clamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Lampu meja tipe klem, berbeda dengan tipe dudukan, tidak memakan area di atas meja tetapi dipasang dengan menjepit tepi permukaan meja. Karena itu, pemeriksaan sebelum membeli sebaiknya dimulai dari «apakah dapat dipasang di meja saya» daripada «apakah cahayanya terang», agar kecil kemungkinan gagal. Untuk cara memilih lampu meja secara keseluruhan, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk penggantian bohlam, lihat [Memilih bohlam lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-bulb-checklist/); dan untuk cahaya di sekitar layar, lihat juga Pemeriksaan sebelum memasang bilah lampu monitor. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Lampu meja tipe klem, berbeda dengan tipe dudukan, tidak memakan area di atas meja tetapi dipasang dengan menjepit tepi permukaan meja. Karena itu, pemeriksaan sebelum membeli sebaiknya dimulai dari «apakah dapat dipasang di meja saya» daripada «apakah cahayanya terang», agar kecil kemungkinan gagal. Untuk cara memilih lampu meja secara keseluruhan, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk penggantian bohlam, lihat [Memilih bohlam lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-bulb-checklist/); dan untuk cahaya di sekitar layar, lihat juga Pemeriksaan sebelum memasang bilah lampu monitor. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum pembelian
 

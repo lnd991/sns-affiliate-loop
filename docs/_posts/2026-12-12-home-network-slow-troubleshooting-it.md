@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Procedura di isolamento quando la linea éｨ lenta nel lavoro da casa"
 description: "Quando senti che la linea éｨ lenta durante il lavoro da casa, riassumiamo la procedura per restringere le cause probabili verificando nell'ordine come misurare, il confronto tra cavo e wireless, il riavvio del router, il numero di dispositivi connessi e la posizione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-slow-troubleshooting/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-463.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY"
+affiliate_advertiser: "SoftBank Air"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa capita spesso di non capire se la causa di un ﾂｫlentoﾂｻ che interrompe le riunioni web o che non termina un caricamento di file sia la linea, il Wi-Fi o il PC. Per prima cosa si cambia una condizione alla volta per capire dove cala la velocité.
 

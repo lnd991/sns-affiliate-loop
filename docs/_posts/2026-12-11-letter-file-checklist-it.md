@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La cartella raccoglitore tiene i documenti tra copertine rigide e acquista spessore sul dorso: per questo è più facile sceglierla se si decide prima cosa inserire e poi si abbinano numero di divisori e rigidità della copertina. Stabilire fino a che punto suddividere i documenti e controllare che lo spessore stia nella larghezza del dorso riduce il lavoro di sostituzione successivo. Per soluzioni di conservazione simili, consulta anche i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/) e i [controlli prima di acquistare una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). 
 

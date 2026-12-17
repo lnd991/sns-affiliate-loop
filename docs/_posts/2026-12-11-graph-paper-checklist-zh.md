@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 方格纸的刻度间距本身就是图形和表格尺寸的基准，因此先决定要写什么、以多高的精度书写，可以减少之后重写的麻烦。先测量格线间距，用草稿确认书写内容能否容纳在一格内、要使用多少格，然后再选择会更放心。关于方格的不同用法，也可参考笔记本的购买前确认；关于尺寸的读取，也可参考直尺的购买前确认。本文章包含联盟广告（产品链接）。

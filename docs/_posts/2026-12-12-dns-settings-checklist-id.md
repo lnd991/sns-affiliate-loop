@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/dns-settings-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-926.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat situs web tidak terbuka atau lambat, langsung mengubah DNS bukan langkah yang bijak. DNS adalah mekanisme yang mengubah nama domain menjadi alamat IP. Tentukan dulu apakah penyebabnya DNS, jalur internet, atau situsnya.
 

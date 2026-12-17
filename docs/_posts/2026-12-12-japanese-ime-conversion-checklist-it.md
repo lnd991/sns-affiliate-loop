@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per migliorare l'efficienza della conversione nell'input giapponese"
 description: "Cosa verificare in IME: impostazioni, registrazione nel dizionario, segmentazione delle frasi, correzione degli errori di conversione, inserimento dei simboli e uso dell'input vocale. Procedura per rendere un po' piéｹ leggera la digitazione quotidiana di email e chat."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/japanese-ime-conversion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La velocité dell'input giapponese non dipende solo dalla digitazione, ma da quante volte si ﾂｫconverte, corregge e confermaﾂｻ. Riducendo gli errori di conversione e registrando le parole usate spesso, anche per lo stesso testo cambiano il numero di battute e lo stress.
 

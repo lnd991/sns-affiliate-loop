@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-917.svg
 lang: id
 permalink: /id/2026/12/12/freelance-subcontracting-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Subkontrak memungkinkan Anda mempercayakan pekerjaan yang tidak sanggup Anda tangani sendiri, tetapi bila instruksinya kabur, bisa terjadi kesalahpahaman soal standar hasil kerja atau syarat pembayaran. Titik awalnya adalah menuliskan apa, kepada siapa, berapa harganya, dan kapan batas waktunya sebelum memesan, lalu menyusunnya dalam bentuk yang bisa dilihat sama isinya oleh kedua pihak. Untuk pemeriksaan kontrak secara keseluruhan, lihat daftar periksa sebelum freelancer menandatangani kontrak; untuk [pemeriksaan sebelum memperkenalkan perjanjian kerahasiaan (NDA) bagi freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-nda-checklist/) saat menyerahkan informasi rahasia; dan untuk imbalan serta pembayaran masuk, lihat juga [daftar periksa syarat pembayaran dan konfirmasi pembayaran masuk freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-payment-terms-checklist/).
 
 ## Item pemeriksaan sebelum pemesanan

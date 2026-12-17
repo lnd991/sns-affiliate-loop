@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat merapikan kabel di sekitar meja, Anda mungkin mempertimbangkan kotak kabel. Sebelum memilih, penting memeriksa cakupan kabel yang akan dimasukkan dan tempat penempatannya. Untuk cara menahan kabel, lihat juga [pemeriksaan sebelum membeli penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); untuk cara menyuplai daya, lihat juga [pemeriksaan sebelum membeli soket listrik](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat merapikan kabel di sekitar meja, Anda mungkin mempertimbangkan kotak kabel. Sebelum memilih, penting memeriksa cakupan kabel yang akan dimasukkan dan tempat penempatannya. Untuk cara menahan kabel, lihat juga [pemeriksaan sebelum membeli penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); untuk cara menyuplai daya, lihat juga [pemeriksaan sebelum membeli soket listrik](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

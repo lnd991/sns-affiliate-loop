@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-label-maker-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-719.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si attaccano etichette a cassetti della scrivania, raccoglitori di documenti, contenitori di cavi e piccoli oggetti, si riduce il tempo per cercare e diventa meno facile sbagliare dove rimettere le cose ordinate. L'etichettatrice è uno strumento che stampa caratteri su nastro e li applica, ma dopo l'acquisto capita spesso di trovarsi in situazioni come «manca il nastro della larghezza che volevo usare», «non si collega allo smartphone o al PC», «le batterie si scaricano subito». Prima dell'acquisto, annotare a cosa si vuole attaccare l'etichetta aiuta a ridurre gli errori di scelta.
 

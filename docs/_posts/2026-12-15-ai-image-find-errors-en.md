@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-image-find-errors/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52197.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-AI images can look clean at first glance but still hide errors when you look closely: too many fingers, text that is wrong, shadows pointing the wrong way. Official documentation also says that rendering text, consistency and composition control are not yet perfect. Here we organize the order and checklist for finding errors before using an image in remote work or a document. This English edition does not carry the Japanese edition's affiliate link.
+AI images can look clean at first glance but still hide errors when you look closely: too many fingers, text that is wrong, shadows pointing the wrong way. Official documentation also says that rendering text, consistency and composition control are not yet perfect. Here we organize the order and checklist for finding errors before using an image in remote work or a document. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Checking AI image errors goes in the order of count and shape, text and numbers, light and perspective, meaning and structure, similarity and provenance">

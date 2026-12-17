@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengukur benda, Anda mungkin mempertimbangkan membeli penggaris. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan diukur dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/) dan [pemeriksaan sebelum membeli buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengukur benda, Anda mungkin mempertimbangkan membeli penggaris. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan diukur dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/) dan [pemeriksaan sebelum membeli buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

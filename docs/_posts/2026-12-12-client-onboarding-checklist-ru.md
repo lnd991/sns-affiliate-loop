@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/client-onboarding-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-475.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Первое общение с новым заказчиком — важный момент, который помогает избежать недоразумений в дальнейшем. Это не заканчивается обменом визитками: если сразу договориться, кто что решает и куда выставлять счёт, то позже не придётся столько раз всё перепроверять. О хранении договора см. [Перед хранением договора](/sns-affiliate-loop/ru/2026/12/11/contract-checklist/), о подготовке счёта — [Проверка практики выставления счетов](/sns-affiliate-loop/ru/2026/12/09/iteration-071-invoice-practice/).
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menyimpan banyak buku di satu tempat, Anda mungkin mempertimbangkan membeli rak buku. Sebelum memilih, penting untuk memeriksa cakupan buku yang akan diletakkan dan tempat penempatannya. Untuk alat menegakkan buku, lihat juga [pemeriksaan sebelum membeli penahan buku](/sns-affiliate-loop/id/2026/12/11/bookend-checklist/); untuk penyimpanan yang menegakkan dokumen, lihat juga [pemeriksaan sebelum membeli penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin menyimpan banyak buku di satu tempat, Anda mungkin mempertimbangkan membeli rak buku. Sebelum memilih, penting untuk memeriksa cakupan buku yang akan diletakkan dan tempat penempatannya. Untuk alat menegakkan buku, lihat juga [pemeriksaan sebelum membeli penahan buku](/sns-affiliate-loop/id/2026/12/11/bookend-checklist/); untuk penyimpanan yang menegakkan dokumen, lihat juga [pemeriksaan sebelum membeli penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

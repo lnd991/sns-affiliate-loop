@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un rialzo per monitor a forma di U"
 description: "Prima di comprare un rialzo per monitor a forma di U, questa guida riassume come verificare, in base alle misure reali di piano e monitor, larghezza d'installazione, portata, flessione, appoggio delle due estremité, antiscivolo e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1134.svg
 lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-u-shape-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 I rialzi monitor a forma di U hanno uno spazio libero tra i due piedi laterali, quindi éｨ facile sistemarci sotto tastiera e quaderno. D'altra parte il peso tende a concentrarsi al centro del piano e i piedi laterali si trovano vicino ai bordi: acquistare senza misurare puéｲ quindi causare sporgenze o flessioni. Per prima cosa annota su un foglio la larghezza e la profondité del piano, le dimensioni dei piedi o della base del monitor e il peso degli oggetti da appoggiare. Le basi per il supporto su cui appoggiare lo schermo sono nella verifica prima di introdurre un supporto monitor, come misurare un supporto da mettere negli angoli éｨ nella verifica prima di introdurre un rialzo monitor per angoli, e anche il modo di ragionare sul peso nella [verifica della portata del piano della scrivania](/sns-affiliate-loop/it/2026/12/12/desk-load-capacity-checklist/) puéｲ essere d'aiuto.
 
 ## Voci da verificare prima dell'acquisto

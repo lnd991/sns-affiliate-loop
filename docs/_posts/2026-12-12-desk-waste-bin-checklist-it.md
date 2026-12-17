@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un cestino per scrivania: capacité, coperchio, raccolta differenziata, sacchetti, prezzo"
 description: "Prima di comprare un cestino per scrivania, questa guida riassume come verificare sei punti: capacité, tipo di coperchio, raccolta differenziata, collocazione, dimensione dei sacchetti e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-691.svg
 lang: it
 permalink: /it/2026/12/12/desk-waste-bin-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%259F%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Con un cestino accanto alla scrivania puoi buttare subito carte e involucri, e la superficie resta piéｹ ordinata. Tuttavia, se capacité o tipo di coperchio non sono adatti, si riempie presto o diventa scomodo aprirlo e chiuderlo. Per il piano consulta anche i controlli prima di introdurre un [vassoio organizzatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/), per lo spazio i controlli prima di introdurre una [mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/), e per la superficie di lavoro i controlli prima di introdurre un tappetino da scrivania.
 
 Se annoti cosa e quanto butti prima di scegliere, sbagli meno.

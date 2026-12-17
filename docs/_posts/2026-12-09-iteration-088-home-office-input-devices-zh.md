@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 远程办公中长时间使用鼠标和键盘时，手腕弯曲和肩部耸起会造成负担。不仅要调整工具的形状，还要将桌子的高度和摆放方式一并考虑并进行调整，这一点很重要。这里整理选择时的确认要点。本文章包含联盟广告（产品链接）。

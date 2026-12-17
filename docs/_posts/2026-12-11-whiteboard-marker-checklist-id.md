@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-322.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika isi yang ditulis di papan tulis bertambah, Anda mungkin mempertimbangkan memakai spidol. Sebelum memilih, penting untuk memastikan apa yang akan ditulis dan bagaimana cara menghapusnya. Untuk persiapan permukaan papan, lihat juga [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/), dan untuk tulisan yang tidak mudah terhapus, [pemeriksaan sebelum memakai spidol minyak](/sns-affiliate-loop/id/2026/12/11/oil-marker-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika isi yang ditulis di papan tulis bertambah, Anda mungkin mempertimbangkan memakai spidol. Sebelum memilih, penting untuk memastikan apa yang akan ditulis dan bagaimana cara menghapusnya. Untuk persiapan permukaan papan, lihat juga [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/), dan untuk tulisan yang tidak mudah terhapus, [pemeriksaan sebelum memakai spidol minyak](/sns-affiliate-loop/id/2026/12/11/oil-marker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

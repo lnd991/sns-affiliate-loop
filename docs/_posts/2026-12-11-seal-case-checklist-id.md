@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/seal-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-299.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan cap, Anda mungkin mempertimbangkan membeli kotak cap. Sebelum memilih, penting untuk memeriksa cakupan cap yang akan disimpan dan tempat penyimpanannya. Untuk cara merapikan dokumen, lihat juga pemeriksaan sebelum membeli stapler; untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyimpan cap, Anda mungkin mempertimbangkan membeli kotak cap. Sebelum memilih, penting untuk memeriksa cakupan cap yang akan disimpan dan tempat penyimpanannya. Untuk cara merapikan dokumen, lihat juga pemeriksaan sebelum membeli stapler; untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

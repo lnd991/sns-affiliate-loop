@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ভাঙার মতো বা মোটা জিনিস পাঠানোর সময় ভেতরের জিনিস পেঁচিয়ে রক্ষা করতে পারে এমন খাম কিনা আগে যাচাই করে নিলে নিশ্চিন্ত থাকা যায়। কুশন খামে ভেতরে রাখার জিনিসের আকার ও বাফারের পুরুত্ব, সিল করার পদ্ধতি মিলে আছে কিনা তার ওপর ব্যবহারের সুবিধা নির্ভর করে। খাম সম্পর্কে সাধারণ ধারণার জন্য এনভেলপ চালু করার আগে যাচাই, আর কাগজপত্র সংরক্ষণের জন্য [ডকুমেন্ট কেস চালু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/document-case-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

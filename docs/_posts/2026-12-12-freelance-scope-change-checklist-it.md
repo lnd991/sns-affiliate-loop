@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Modifiche alle specifiche e richieste aggiuntive: la verifica del contratto per i freelance"
 description: "Verifichiamo le richieste aggiuntive, le modifiche alle specifiche e i cambi di consegna dopo l'avvio: contenuto della modifica, esclusioni, costi aggiuntivi, numero di revisioni, approvazione, scadenze e criteri di accettazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-scope-change-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-454.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Dopo l'inizio del lavoro, un ﾂｫgié che ci seiﾂｻ, un ﾂｫsolo un piccolo ritoccoﾂｻ o un ﾂｫin realtéﾂｻ possono cambiare i confini del contratto. Per evitare che le intenzioni del committente e il carico del fornitore divergano, si concordano le modifiche per iscritto o con una traccia verificabile.
 

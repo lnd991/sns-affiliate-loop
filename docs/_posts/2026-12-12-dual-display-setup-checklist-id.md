@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/dual-display-setup-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-843.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%20%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Menjajarkan dua monitor di meja kerja rumah memperluas area kerja, tetapi saat itulah pengaturan sering jadi kendala. Masalah seperti layar tidak menyala padahal kabel sudah dipasang, mouse berhenti di antara layar, atau teks buram di salah satu layar lebih mudah dipisahkan jika diperiksa berurutan: "kabel → pengenalan → penempatan → pengaturan tampilan → penataan meja". Hal yang perlu diperiksa untuk monitor pertama saya rangkum di [hal yang perlu diperiksa saat membeli monitor](/sns-affiliate-loop/id/2026/12/11/monitor-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menjajarkan dua monitor di meja kerja rumah memperluas area kerja, tetapi saat itulah pengaturan sering jadi kendala. Masalah seperti layar tidak menyala padahal kabel sudah dipasang, mouse berhenti di antara layar, atau teks buram di salah satu layar lebih mudah dipisahkan jika diperiksa berurutan: "kabel → pengenalan → penempatan → pengaturan tampilan → penataan meja". Hal yang perlu diperiksa untuk monitor pertama saya rangkum di [hal yang perlu diperiksa saat membeli monitor](/sns-affiliate-loop/id/2026/12/11/monitor-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ### 1. Periksa port dan kabel
 

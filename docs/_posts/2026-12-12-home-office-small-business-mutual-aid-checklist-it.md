@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist del fondo di mutuo soccorso per piccole imprese per liberi professionisti e ditte individuali"
 description: "Prima di aderire al fondo di mutuo soccorso per piccole imprese verifichiamo in ordine: scopo del sistema, requisiti di adesione, come decidere i contributi, differenza tra deduzione dal reddito e spesa, modalité di ricezione dell'indennité e sistema di prestiti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-small-business-mutual-aid-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-859.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E5%85%B1%E6%B8%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il fondo di mutuo soccorso per piccole imprese éｨ un regime di liquidazione a contribuzione destinato a imprenditori e amministratori di piccole imprese e a ditte individuali, gestito da SME Support Japan (Agenzia indipendente per il rafforzamento della base delle piccole e medie imprese) ([SME Support Japan ﾂｫPanoramica del sistemaﾂｻ](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)). I liberi professionisti non hanno una liquidazione aziendale, quindi questo puéｲ essere uno strumento per mettere da parte autonomamente risorse per la vecchiaia o per quando chiudono l'attivité. Prima di decidere l'adesione, verifica nel seguente ordine.
 

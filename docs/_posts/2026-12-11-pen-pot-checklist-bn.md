@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0BZTXF2FH/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডেস্কের উপর লেখনসামগ্রী খাড়া করে ব্যবহার করলে পেন পট ব্যবহারের কথা ভাবা যায়। কেনার আগে রাখার লেখনসামগ্রীর পরিধি ও রাখার জায়গা যাচাই করে নিন। একই লেখনসামগ্রী সংরক্ষণ হলেও একসঙ্গে বহন করার জন্য [পেন কেস ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pen-case-checklist/), আর শুধু অগভীরভাবে খাড়া রাখার জন্য [পেন হোল্ডার ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pen-holder-checklist/) — উদ্দেশ্য আলাদা। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

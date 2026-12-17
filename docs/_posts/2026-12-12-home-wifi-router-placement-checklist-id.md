@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-563.svg
 lang: id
 permalink: /id/2026/12/12/home-wifi-router-placement-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
-Jika bekerja dari rumah, tempat meletakkan router Wi-Fi langsung berpengaruh pada kenyamanan kerja. Menentukannya dengan berpangkal dari meja yang benar-benar digunakan, bukan dari tempat yang ingin dipakai, akan menghindarkan Anda dari mengulang pemasangan kabel nanti. Jika ingin mencakup beberapa ruangan, lihat juga [pemeriksaan sebelum memasang mesh Wi-Fi](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/); untuk bagian kabel, [pemeriksaan kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); dan jika ragu antara ini dengan komunikasi saat di luar, pemeriksaan router Wi-Fi mobile. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika bekerja dari rumah, tempat meletakkan router Wi-Fi langsung berpengaruh pada kenyamanan kerja. Menentukannya dengan berpangkal dari meja yang benar-benar digunakan, bukan dari tempat yang ingin dipakai, akan menghindarkan Anda dari mengulang pemasangan kabel nanti. Jika ingin mencakup beberapa ruangan, lihat juga [pemeriksaan sebelum memasang mesh Wi-Fi](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/); untuk bagian kabel, [pemeriksaan kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); dan jika ragu antara ini dengan komunikasi saat di luar, pemeriksaan router Wi-Fi mobile. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 

@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-national-health-insurance/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-459.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat berhenti dari perusahaan dan menjadi pekerja lepas, asuransi kesehatan beralih dari asuransi kesehatan tempat kerja ke Asuransi Kesehatan Nasional. Asuransi Kesehatan Nasional adalah sistem untuk penduduk yang tidak ikut asuransi medis lain, dan pendaftaran, keluar, serta iurannya ditangani loket kota/kabupaten tempat tinggal (termasuk distrik khusus), kecuali Asosiasi Asuransi Kesehatan Nasional. Karena prosedurnya punya tenggat, sebaiknya periksa panduan kantor pemerintah lebih dahulu begitu tanggal resign ditentukan.
 

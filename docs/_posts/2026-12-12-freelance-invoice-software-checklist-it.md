@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di introdurre un software di fatturazione per liberi professionisti"
 description: "Prima di sottoscrivere un software di fatturazione, verifichiamo sei aspetti applicandoli al proprio lavoro: funzioni di emissione, modelli, calcolo automatico, archivio e ricerca, integrazioni e costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-invoice-software-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-664.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il software di fatturazione éｨ uno strumento che riduce il lavoro di creare le fatture una per una e riunisce in un unico posto numerazione, incassi e archivio. Anche con un foglio di calcolo si possono creare fatture, ma con l'aumentare dei documenti cresce il tempo speso a cercare ﾂｫdove ho salvato quella fatturaﾂｻ o ﾂｫse éｨ gié stata pagataﾂｻ. Prima di decidere l'introduzione, scrivere la forma delle proprie fatture e il flusso del lavoro mensile permette di restringere le funzioni necessarie. Per i controlli prima di inviare una fattura, vedi la checklist prima dell'emissione della fattura da libero professionista, per come decidere la numerazione la [checklist prima di introdurre la gestione dei numeri di fattura da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-invoice-numbering-checklist/), e per i documenti di spesa i controlli prima di introdurre la gestione delle ricevute da libero professionista.
 

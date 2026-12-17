@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-pencil-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1441.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il rialzo per monitor è uno strumento che alza lo schermo e crea sotto di sé uno spazio per tastiera e piccoli oggetti. Se ci si sistema sotto un portamatite, la scrivania si usa meglio, ma se l'altezza non basta la punta della matita urta il lato inferiore del piano, e se lo si mette in fondo bisogna allungare la mano ogni volta che si prende qualcosa. Prima di comprare, misurare matite e portamatite che si hanno e le misure interne del rialzo permette di evitare spiacevoli sorprese alla consegna. Per le basi del rialzo stesso vedere la guida di verifica del supporto per monitor, per i contenitori degli strumenti di scrittura quella del bicchiere portapenne, e per scegliere il solo portamatite quella del portapenne da scrivania. 
 

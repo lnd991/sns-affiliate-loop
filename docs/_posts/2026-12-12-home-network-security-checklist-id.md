@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-security-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-600.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat bekerja dari rumah, jaringan rumah menjadi jalur komunikasi untuk pekerjaan. Jika Anda memutuskan lebih dahulu bagaimana pengaturan keamanan sebelum mengganti router atau memperbarui perangkat dari penyedia, pekerjaan setelah pemasangan berkurang. Pada tahap memilih perangkat, silakan lihat Daftar periksa sebelum mengganti router; untuk tempat penempatan, Pemeriksaan tempat penempatan router Wi-Fi; dan untuk pengelolaan kata sandi, Pemeriksaan sebelum menggunakan aplikasi pengelola kata sandi.
 

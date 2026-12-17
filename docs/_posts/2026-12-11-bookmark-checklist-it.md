@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se vuoi tenere traccia di dove sei arrivato nella lettura, può essere utile valutare l'acquisto di un segnalibro. Prima della scelta è importante controllare a quali libri lo applicherai e dove lo terrai. Per preparare il luogo in cui scrivi consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
 

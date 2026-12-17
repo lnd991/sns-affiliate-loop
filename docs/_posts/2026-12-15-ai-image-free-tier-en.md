@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-image-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52192.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-"Free to use" for AI image generation does not mean you can make as many images as you like. Even on a free plan you can generate and edit images, but the models available and the number of uses are capped, and the conditions vary by account and region. Here, based on what can be confirmed on official pages, we organize what to check when reading a free tier, and what you can do before hitting a limit. This English edition does not carry the Japanese edition's affiliate link.
+"Free to use" for AI image generation does not mean you can make as many images as you like. Even on a free plan you can generate and edit images, but the models available and the number of uses are capped, and the conditions vary by account and region. Here, based on what can be confirmed on official pages, we organize what to check when reading a free tier, and what you can do before hitting a limit. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check a free tier in the order of features, usage, conditions, and whether to go paid">

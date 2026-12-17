@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/ringi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per portare avanti qualcosa all'interno dell'azienda, capita di dover spiegare il contenuto a chi decide e ottenere l'approvazione. In una richiesta di approvazione interna, il tempo necessario per la verifica cambia a seconda che sia scritta nell'ordine in cui l'approvatore possa giudicare facilmente. Per la forma della relazione, consulta [Controlli prima di preparare una relazione](/sns-affiliate-loop/it/2026/12/11/report-checklist/); per la forma della proposta, [Controlli prima di introdurre una proposta](/sns-affiliate-loop/it/2026/12/11/proposal-checklist/). 
 

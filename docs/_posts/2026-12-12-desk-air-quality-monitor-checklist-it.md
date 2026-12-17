@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-air-quality-monitor-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Restando a lungo nella stessa stanza lavorando da casa, è difficile accorgersi da soli dei cambiamenti dell'aria. Un monitor della qualità dell'aria rende visibili come numeri anidride carbonica, polvere (PM2.5 ecc.), composti organici volatili, temperatura e umidità, e diventa un indizio per decidere quando arieggiare o umidificare. Però le voci misurabili e la precisione variano molto tra i modelli, e «mostrare un numero» è diverso da «misurare con precisione». Prima di introdurlo, decidiamo cosa vogliamo misurare e come usare display e notifiche. Per i metodi generali per migliorare l'aria vedi le verifiche prima di introdurre la qualità dell'aria nel lavoro da casa, per le contromisure alla polvere [le verifiche prima di introdurre un purificatore d'aria da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-air-purifier-checklist/), e per il riscaldamento invernale le verifiche prima di introdurre un riscaldatore da scrivania. 
 

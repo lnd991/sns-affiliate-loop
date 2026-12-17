@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono marcare i bordi di documenti o quaderni per ridurre il tempo di ricerca, l'uso di linguette indice diventa una possibilità. Prima di acquistarle, annotare a quali pagine o documenti assegnare i titoli e dove applicare le linguette rende più facile la scelta. Per i controlli prima di raccogliere i documenti consulta i [controlli prima di acquistare una cartelletta trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per l'organizzazione dei documenti rilegati i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). Per ridurre la fatica di staccare e riattaccare le linguette, conviene provare prima la posizione su un foglio di carta. 
 

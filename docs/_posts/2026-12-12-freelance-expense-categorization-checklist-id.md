@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-expense-categorization-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-846.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat mulai merapikan biaya untuk persiapan pelaporan pajak penghasilan, Anda sering berhenti karena bingung ke akun mana sebuah pembelian dimasukkan. Pengelompokan akun bukan sesuatu yang diputuskan sekali lalu selesai; agar keputusan yang sama bisa diulang tahun depan, penting untuk menyimpan alasan keputusannya. Untuk cara menyimpan kuitansi, lihat Pemeriksaan sebelum menerapkan pengelolaan kuitansi untuk pekerja lepas, dan untuk keseluruhan persiapan pelaporan lihat Pemeriksaan sebelum mempersiapkan pelaporan pajak penghasilan untuk pekerja lepas. Cara memperkirakan pajak dari penjualan dan biaya dibahas di artikel simulasi pajak untuk pekerja lepas.
 

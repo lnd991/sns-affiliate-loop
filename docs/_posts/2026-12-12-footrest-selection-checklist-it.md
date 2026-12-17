@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un poggiapiedi: come sceglierlo"
 description: "Prima di scegliere un poggiapiedi, questa guida riassume come verificare sei punti: altezza, angolazione, dimensioni, antiscivolo, materiale e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-579.svg
 lang: it
 permalink: /it/2026/12/12/footrest-selection-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Quando alla scrivania i piedi non arrivano a terra e penzolano, o al contrario le ginocchia sono compresse, puéｲ venire in mente un poggiapiedi. Tuttavia, se altezza e angolo non sono adatti, si caricano invece schiena e gambe. Prima di tutto sistema l'altezza della sedia e la postura, e se serve rivedi anche [La sedia per il lavoro da casa: misure di sicurezza per l'ambiente della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/). Per scegliere la sedia vedi [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per l'ambiente della scrivania i controlli prima di introdurre un tappetino per scrivania, per l'altezza delle mani i controlli prima di introdurre un poggiapolsi per tastiera.
 
 ## Punti da verificare prima dell'uso

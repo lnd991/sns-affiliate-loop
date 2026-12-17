@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Ripercorrendo il lavoro di una settimana emerge chiaramente a cosa dare priorità la settimana successiva. Per un rapporto settimanale, la durata della scrittura dipende dal fatto che il modo di raccogliere i numeri sia già deciso. Per la registrazione quotidiana consultate anche [i controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per la condivisione dei dati raccolti [quelli prima di introdurre un rapporto scritto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
 

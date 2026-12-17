@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-629.svg
 lang: id
 permalink: /id/2026/12/12/invoice-discount-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
-Saat memasukkan diskon atau penyesuaian ke faktur, menambahkan satu baris jumlah saja tidak cukup. Pastikan penerima dapat menelusuri dalam satu lembar mengapa harganya diturunkan, apakah dikurangkan dari nilai sebelum atau sesudah pajak, dan jumlah mana di penawaran yang bersangkutan. Untuk dasar faktur, lihat juga daftar periksa sebelum menerbitkan faktur; selisih dengan penawaran lihat daftar periksa sebelum revisi penawaran; dan untuk kolom diskon lihat pemeriksaan sebelum memperkenalkan templat penawaran. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memasukkan diskon atau penyesuaian ke faktur, menambahkan satu baris jumlah saja tidak cukup. Pastikan penerima dapat menelusuri dalam satu lembar mengapa harganya diturunkan, apakah dikurangkan dari nilai sebelum atau sesudah pajak, dan jumlah mana di penawaran yang bersangkutan. Untuk dasar faktur, lihat juga daftar periksa sebelum menerbitkan faktur; selisih dengan penawaran lihat daftar periksa sebelum revisi penawaran; dan untuk kolom diskon lihat pemeriksaan sebelum memperkenalkan templat penawaran. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pemicu diskon beragam, misalnya penyusutan lingkup pekerjaan, pemesanan ulang, atau penyesuaian pembulatan. Pertama, buat keadaan di mana Anda dapat menjelaskan "apa yang diturunkan dan berapa", jangan kirim diskon yang tidak dapat dijelaskan, dan kembali ke penawaran atau email kesepakatan untuk memastikan dasarnya. Diskon yang ambigu menjadi penyebab kesalahpahaman pada penagihan atau pencocokan pembayaran bulan berikutnya.
 

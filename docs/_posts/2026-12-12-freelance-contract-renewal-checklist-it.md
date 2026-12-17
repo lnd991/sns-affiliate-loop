@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima del rinnovo di un contratto di affidamento per liberi professionisti"
 description: "Prima di rinnovare un contratto di affidamento, riassumiamo la procedura per verificare sei voci: durata e condizioni di rinnovo, tariffa, cambiamenti nell'ambito di lavoro, messa per iscritto delle modifiche, conservazione delle copie, a chi rivolgersi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-contract-renewal-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-650.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il rinnovo del contratto non éｨ una semplice proroga del contratto precedente. Il contenuto del lavoro spesso éｨ cresciuto o cambiato rispetto all'inizio, e se si entra nel periodo successivo con tariffa e ambito non allineati alla realté, in seguito diventa difficile adeguarli. Prima del rinnovo, metti a confronto il vecchio contratto, il lavoro attuale e le ultime fatture, e ritagliati il tempo per individuare le differenze. Per la verifica complessiva del contratto consulta anche [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per la gestione delle copie [la verifica prima di conservare un contratto: campo firma e metodo di conservazione](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), e per i ritardi di pagamento ﾂｫVerifiche prima del sollecito di pagamentoﾂｻ.
 

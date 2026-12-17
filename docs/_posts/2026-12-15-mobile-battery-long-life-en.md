@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52013.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A power bank is a consumable that uses the same lithium-ion battery as a smartphone. Its lifespan depends not only on time but on heat, charging, impact and how you store it. Drawing on Apple's battery guidance and the safety cautions from METI and NITE (National Institute of Technology and Evaluation), here is how to reconsider your habits so it lasts longer. This English edition does not carry the Japanese edition's affiliate link.
+A power bank is a consumable that uses the same lithium-ion battery as a smartphone. Its lifespan depends not only on time but on heat, charging, impact and how you store it. Drawing on Apple's battery guidance and the safety cautions from METI and NITE (National Institute of Technology and Evaluation), here is how to reconsider your habits so it lasts longer. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To make a power bank last, check in the order of heat, charging, storage and warning signs">

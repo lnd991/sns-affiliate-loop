@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si inviano documenti, una lettera di accompagnamento permette di capire a colpo d'occhio cosa si sta spedendo. Verificare in anticipo che destinatario e allegati coincidano riduce gli errori dopo l'invio. Per come avvolgere i documenti, consulta anche le verifiche prima dell'acquisto sulle buste; per organizzare i documenti prima dell'invio, le verifiche prima dell'acquisto sulle [cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
 

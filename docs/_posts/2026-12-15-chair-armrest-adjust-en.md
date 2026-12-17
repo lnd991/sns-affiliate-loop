@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/chair-armrest-adjust/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53014.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-An armrest is where your arms rest, but too high and your shoulders shrug, too low and it does nothing. Adjust it in relation to the seat height and desk height, and judge by whether your arms can relax when you actually sit and rest them. Checking by feel while seated is more practical than matching numbers. This English edition does not carry the Japanese edition's affiliate link.
+An armrest is where your arms rest, but too high and your shoulders shrug, too low and it does nothing. Adjust it in relation to the seat height and desk height, and judge by whether your arms can relax when you actually sit and rest them. Checking by feel while seated is more practical than matching numbers. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Adjust the armrest in order: height, width, front-back, seat and desk coordination">

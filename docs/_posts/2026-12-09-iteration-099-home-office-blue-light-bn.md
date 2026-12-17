@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজ করার সময় স্ক্রিন দেখার সময় দীর্ঘ হয়, ফলে চোখের ক্লান্তি বা শুষ্কতা সহজে অনুভূত হয়। ব্লু-লাইট কাট চশমা একটি বিকল্প, তবে স্ক্রিন থেকে দূরত্ব ও বিশ্রাম নেওয়ার পদ্ধতির প্রভাব অনেক সময় আরও বেশি হয়। এখানে অতিরিক্ত চাপ না নিয়ে চালিয়ে যাওয়া যায় এমন পদ্ধতিগুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

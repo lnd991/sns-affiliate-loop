@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/document-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002DC6T8K/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Menyatukan dokumen dalam satu berkas lalu menatanya di rak akan memudahkan pencarian saat diperlukan. Untuk file dokumen, kemudahan memasukkan dan mengeluarkan dokumen setiap hari bergantung pada apakah jenis penjepit dan cara mengeluarkan dokumennya sudah cocok. Setelah jumlah dokumen yang akan dimasukkan ditentukan, pastikan terlebih dahulu langkah membuka dan menutup penjepit serta arah menyelipkan dan mencabut dokumen. Pemeriksaan terkait juga dirangkum dalam pemeriksaan sebelum menggunakan map datar dan [pemeriksaan sebelum menggunakan map berkas](/sns-affiliate-loop/id/2026/12/11/case-file-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menyatukan dokumen dalam satu berkas lalu menatanya di rak akan memudahkan pencarian saat diperlukan. Untuk file dokumen, kemudahan memasukkan dan mengeluarkan dokumen setiap hari bergantung pada apakah jenis penjepit dan cara mengeluarkan dokumennya sudah cocok. Setelah jumlah dokumen yang akan dimasukkan ditentukan, pastikan terlebih dahulu langkah membuka dan menutup penjepit serta arah menyelipkan dan mencabut dokumen. Pemeriksaan terkait juga dirangkum dalam pemeriksaan sebelum menggunakan map datar dan [pemeriksaan sebelum menggunakan map berkas](/sns-affiliate-loop/id/2026/12/11/case-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menggunakan
 

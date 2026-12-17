@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Setelah pulang perjalanan dinas, susun itinerari dan biaya yang ada di tangan, lalu siapkan keadaan di mana Anda dapat menjelaskan tempat yang dikunjungi, tanggal, dan jumlah uang yang dipakai. Jika laporan dapat ditelusuri dengan urutan yang sama antara catatan perjalanan dan catatan pengeluaran, pembaca akan lebih mudah memeriksanya. Untuk rekap biaya perjalanan, lihat juga pemeriksaan sebelum membuat lembar klaim biaya; untuk merapikan kuitansi, lihat juga pemeriksaan sebelum membeli file kuitansi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Setelah pulang perjalanan dinas, susun itinerari dan biaya yang ada di tangan, lalu siapkan keadaan di mana Anda dapat menjelaskan tempat yang dikunjungi, tanggal, dan jumlah uang yang dipakai. Jika laporan dapat ditelusuri dengan urutan yang sama antara catatan perjalanan dan catatan pengeluaran, pembaca akan lebih mudah memeriksanya. Untuk rekap biaya perjalanan, lihat juga pemeriksaan sebelum membuat lembar klaim biaya; untuk merapikan kuitansi, lihat juga pemeriksaan sebelum membeli file kuitansi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menulis
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-392.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mouse yang dipakai setiap hari berbeda tingkat kelelahannya tergantung apakah ukurannya cocok dengan tangan. Saat memilih, memeriksa suara klik dan cara koneksi juga akan memudahkan membayangkan kenyamanan setelah membeli. Untuk pemikiran menyeluruh tentang perangkat masukan, lihat [Mouse dan keyboard untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/); untuk cara mengatur kestabilan, lihat pemeriksaan sebelum memakai mouse pad. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Mouse yang dipakai setiap hari berbeda tingkat kelelahannya tergantung apakah ukurannya cocok dengan tangan. Saat memilih, memeriksa suara klik dan cara koneksi juga akan memudahkan membayangkan kenyamanan setelah membeli. Untuk pemikiran menyeluruh tentang perangkat masukan, lihat [Mouse dan keyboard untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/); untuk cara mengatur kestabilan, lihat pemeriksaan sebelum memakai mouse pad. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

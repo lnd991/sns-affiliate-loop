@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/bluetooth-receiver-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-902.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Bluetooth-ресивер используют, когда хотят подключить по Bluetooth проводные колонки, усилитель или наушники. Несоответствия, которые обнаруживаются после доставки, вроде «звук есть, а микрофон не работает» или «видео и звук расходятся», обычно вызваны недостаточной проверкой перед покупкой. О добавлении, если на ПК нет Bluetooth, см. [проверку перед выбором адаптера Bluetooth](/sns-affiliate-loop/ru/2026/12/12/bluetooth-adapter-selection-checklist/), о выборе воспроизводящего устройства — [проверку перед выбором колонки Bluetooth](/sns-affiliate-loop/ru/2026/12/12/bluetooth-speaker-selection-checklist/), о проводных аудиоразъёмах — проверку перед внедрением аудиоадаптера USB-C.
 

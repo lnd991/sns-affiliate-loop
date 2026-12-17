@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ছবি তোলা বা সম্প্রচারের প্রস্তুতিতে রিং লাইট কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জায়গা ও উজ্জ্বলতা সমন্বয়ের পদ্ধতি যাচাই করে নেওয়া জরুরি। ক্যামেরার প্রস্তুতির জন্য বাড়ি থেকে কাজের ওয়েবক্যামার, আটকানোর পদ্ধতির জন্য স্মার্টফোনের ট্রাইপড কেনার আগে যাচাই দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

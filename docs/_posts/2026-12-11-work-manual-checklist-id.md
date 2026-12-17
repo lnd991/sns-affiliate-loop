@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A5%AD%E5%8B%99%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Manual kerja bukan selesai setelah dibuat; ia baru berguna ketika diperbarui di tangan orang yang memakainya. Jika sebelum mulai menulis Anda menetapkan sampai langkah mana yang dimuat dan siapa yang memperbarui perubahan serta bagaimana, perbaikan di kemudian hari berkurang. Untuk cara mengidentifikasi langkah, lihat juga [pemeriksaan sebelum menyiapkan prosedur](/sns-affiliate-loop/id/2026/12/11/procedure-checklist/), dan untuk cara berbagi dengan pihak terkait, [pemeriksaan sebelum menyiapkan notulen](/sns-affiliate-loop/id/2026/12/11/minutes-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Manual kerja bukan selesai setelah dibuat; ia baru berguna ketika diperbarui di tangan orang yang memakainya. Jika sebelum mulai menulis Anda menetapkan sampai langkah mana yang dimuat dan siapa yang memperbarui perubahan serta bagaimana, perbaikan di kemudian hari berkurang. Untuk cara mengidentifikasi langkah, lihat juga [pemeriksaan sebelum menyiapkan prosedur](/sns-affiliate-loop/id/2026/12/11/procedure-checklist/), dan untuk cara berbagi dengan pihak terkait, [pemeriksaan sebelum menyiapkan notulen](/sns-affiliate-loop/id/2026/12/11/minutes-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dibuat
 

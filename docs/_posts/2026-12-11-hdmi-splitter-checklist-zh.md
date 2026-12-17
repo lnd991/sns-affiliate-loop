@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 需要增加在画面上输出的设备时，可以考虑引入HDMI分配器。在选择之前，先确认要连接的设备和输出目标的数量很重要。线缆的准备可参考HDMI线缆引入前确认，设备切换方法可参考KVM切换器引入前确认。本文章包含联盟广告（产品链接）。

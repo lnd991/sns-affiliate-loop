@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se capita spesso di consultare documenti aperti, il formato rilegato con anelli è adatto. In un raccoglitore ad anelli, la facilità di sfogliare dipende dal fatto che il diametro degli anelli e la posizione della foratura siano adatti ai documenti. Per conservare i documenti prima della foratura, consulta [Controlli prima di introdurre una cartella per documenti](/sns-affiliate-loop/it/2026/12/11/document-file-checklist/); per il metodo di rilegatura, [Controlli prima di introdurre un classificatore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

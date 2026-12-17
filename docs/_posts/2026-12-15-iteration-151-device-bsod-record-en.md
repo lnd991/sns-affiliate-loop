@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-A blue screen is the "bug check (stop code error)" screen that Windows shows when it decides it cannot continue running safely and stops processing. Most of the time a restart returns you to normal use, but if the same stop code repeats, a record helps narrow down the cause. Here we cover the information worth keeping right after the screen appears, where it is stored, and how to use it. This English edition does not carry the Japanese edition's affiliate link.
+A blue screen is the "bug check (stop code error)" screen that Windows shows when it decides it cannot continue running safely and stops processing. Most of the time a restart returns you to normal use, but if the same stop code repeats, a record helps narrow down the cause. Here we cover the information worth keeping right after the screen appears, where it is stored, and how to use it. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When a blue screen appears, photograph the screen, note the stop code, save the dump and logs, then move on to searching or asking for help">

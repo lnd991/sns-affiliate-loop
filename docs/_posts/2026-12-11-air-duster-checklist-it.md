@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La polvere accumulata nelle fessure della tastiera o nelle prese d'aria può essere difficile da togliere solo strofinando. Con una bomboletta di aria compressa, se si decide prima dove soffiare e in quale direzione orientare l'ugello, la polvere tende a disperdersi meno intorno. Per la gestione della tastiera consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

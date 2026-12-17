@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55001.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When the screen suddenly looks small or the text looks rough, it is natural to worry the monitor has failed. In reality, the cause is often that the resolution setting changed, only the scale changed, or the connection or input switched. Check in the order that is easiest to fix. This English edition does not carry the Japanese edition's affiliate link.
+When the screen suddenly looks small or the text looks rough, it is natural to worry the monitor has failed. In reality, the cause is often that the resolution setting changed, only the scale changed, or the connection or input switched. Check in the order that is easiest to fix. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the screen resolution changes, check resolution setting, scale, connection and input, and driver in that order">

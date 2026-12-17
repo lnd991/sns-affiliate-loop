@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Appendere promemoria e agende al muro aumenta le volte in cui li si ha sotto gli occhi. Con una bacheca in sughero la comodità d'uso cambia a seconda che il peso degli oggetti da fissare e il tipo di puntine siano adeguati. Per scegliere le puntine, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 

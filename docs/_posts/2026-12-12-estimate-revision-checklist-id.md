@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-614.svg
 lang: id
 permalink: /id/2026/12/12/estimate-revision-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Penawaran harga tidak selesai sekali kirim; nominal dan tenggat bisa berubah karena penambahan lingkup pekerjaan atau perubahan bahan. Jika saat itu hanya nominal baru yang dikirim, pihak lain harus membandingkan sendiri "apa yang berubah dan mengapa". Untuk butir dasar sebelum revisi, lihat [Pemeriksaan sebelum membuat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk memilih format, Daftar periksa sebelum memakai templat penawaran harga; dan untuk pemeriksaan syarat, Daftar periksa sebelum kontrak juga bisa dijadikan rujukan.
 
 Revisi bukan pekerjaan menimpa penawaran asli, melainkan "pekerjaan menjelaskan perbedaannya dengan versi sebelumnya". Jika sebelum bekerja pemicu revisi, butir yang berubah, dan batas waktu balasan yang diharapkan dirangkum dalam satu catatan, teksnya akan lebih mudah disusun.

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan membeli drive DVD eksternal, penting untuk memastikan lebih dulu jenis disk yang akan dibaca dan cara koneksinya. Untuk persiapan seputar koneksi, lihat juga panduan [USB flash drive](/sns-affiliate-loop/id/2026/12/11/usb-memory-checklist/); untuk penataan seputar pembacaan, lihat panduan [pembaca kartu SD](/sns-affiliate-loop/id/2026/12/11/sd-card-reader-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempertimbangkan membeli drive DVD eksternal, penting untuk memastikan lebih dulu jenis disk yang akan dibaca dan cara koneksinya. Untuk persiapan seputar koneksi, lihat juga panduan [USB flash drive](/sns-affiliate-loop/id/2026/12/11/usb-memory-checklist/); untuk penataan seputar pembacaan, lihat panduan [pembaca kartu SD](/sns-affiliate-loop/id/2026/12/11/sd-card-reader-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

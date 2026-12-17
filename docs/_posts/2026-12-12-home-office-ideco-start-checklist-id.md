@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-852.svg
 lang: id
 permalink: /id/2026/12/12/home-office-ideco-start-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 iDeCo (dana pensiun iuran pasti perorangan) adalah sistem menabung sendiri dana pensiun masa depan dan mengelolanya sendiri. Bagi freelancer dan pelaku usaha perorangan, pensiun nasional saja cenderung tipis untuk persiapan hari tua, sehingga iDeCo menjadi salah satu pilihan. Namun, uang yang disetor pada dasarnya tidak dapat ditarik hingga usia 60. Sebelum memulai, periksa item berikut.
 
 ## 1. Periksa dasar sistem

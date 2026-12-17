@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-drawer-divider-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-514.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E4%25BB%2595%25E5%2588%2587%25E3%2582%258A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Jika pena, klip, kabel, dan sticky note tercampur di dalam laci, tangan berhenti setiap kali mencari barang yang dituju. Nampan pembagi adalah alat untuk membagi barang kecil ke dalam sekat dan membuat posisi tetap, tetapi jika ukurannya tidak cocok, nampan bisa mengambang di dalam laci atau menabrak tepi dan badan laci sehingga tidak bisa ditutup. Mengukur ukuran dalam laci dan barang yang ingin dimasukkan sebelum membeli akan mengurangi kegagalan semacam ini.
 
-Jika meninjau penyimpanan seluruh laci, [Pemeriksaan sebelum memasang penata laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); jika merapikan barang kecil di meja juga, Pemeriksaan sebelum memasang nampan penata meja; jika mempertimbangkan nampan yang diletakkan di permukaan meja, [Pemeriksaan sebelum memasang nampan meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/) juga bisa dijadikan referensi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika meninjau penyimpanan seluruh laci, [Pemeriksaan sebelum memasang penata laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); jika merapikan barang kecil di meja juga, Pemeriksaan sebelum memasang nampan penata meja; jika mempertimbangkan nampan yang diletakkan di permukaan meja, [Pemeriksaan sebelum memasang nampan meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

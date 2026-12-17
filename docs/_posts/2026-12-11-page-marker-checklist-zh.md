@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 页面标记是夹在书籍或资料的目标页面中、作为记号的一种薄片工具。开始使用之前，先确定要夹在哪些页面，以及不用时如何保管，就不容易犹豫。同样用于纸质记号的工具，也可以在书签的导入前确认和便签的导入前确认中了解。本文章包含联盟广告（产品链接）。

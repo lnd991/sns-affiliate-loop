@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%BF%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Ci sono situazioni in cui si vogliono raccogliere documenti da conservare senza aprirli e chiuderli ogni volta. Con un raccoglitore a cordoncino, la facilità con cui i documenti si rovinano cambia a seconda di come si gestisce il cordoncino e del verso di inserimento. Per i modelli con fermaglio consulta anche i [controlli prima di introdurre un portadocumenti](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/), e per dividere i documenti in modo più dettagliato i [controlli prima di introdurre un indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/). 
 

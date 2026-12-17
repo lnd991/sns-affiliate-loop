@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 导入屏幕保护膜时，在选择前先确认适配设备和粘贴方法很重要。同时确认大小、取下方法和保管场所，也更容易掌握导入后的步骤。与外围设备的摆放关系请参考平板电脑保护套导入前确认和网络摄像头盖导入前确认。本文章包含联盟广告（产品链接）。

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/cable-label-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-522.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Dietro la scrivania i cavi si aggrovigliano e ogni volta che ne sostituisci uno non capisci più quale sia quale, rischiando di staccare quello sbagliato. Con un'etichetta puoi distinguere a colpo d'occhio se è un caricabatterie o un cavo del monitor. Però se la attacchi senza pensare a posizione e materiale, si stacca subito o il testo è troppo piccolo per essere letto. Prima di riordinare i fili consulta le verifiche prima di introdurre un portacavi; se vuoi nascondere i fili sulla scrivania vedi le verifiche prima di introdurre una scatola per cavi da scrivania; per la parte elettrica può esserti utile anche la verifica prima di introdurre una ciabatta multipla. 
 

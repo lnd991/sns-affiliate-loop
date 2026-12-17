@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-drawer-organizer-box-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-991.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E6%2595%25B4%25E7%2590%2586%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Di dalam laci, pena, klip, sticky note, kabel, gunting, dan lain-lain mudah tercampur, sehingga tangan berhenti setiap kali mencari barang yang dituju. Kotak penata adalah alat untuk membagi laci menjadi beberapa bagian dan membuat posisi tetap untuk barang. Namun, jika ukuran luarnya tidak cocok, kotak bisa tersangkut di depan, atau tertutup oleh tutup dan pembatas sehingga laci tidak bisa ditutup. Mengukur ukuran dalam laci dan barang yang ingin dimasukkan sebelum membeli akan mengurangi kesalahpahaman "tidak muat" setelah tiba.
 
-Jika ingin meninjau penyimpanan seluruh laci terlebih dahulu, lihat [Pemeriksaan sebelum memasang penata laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); jika terganggu oleh dasar yang bergeser atau tergores, lihat [Pemeriksaan sebelum memasang matras laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-mat-checklist/); jika ingin merapikan barang kecil di atas meja sekaligus, Pemeriksaan sebelum memasang nampan penata meja juga bisa dijadikan referensi. Di sini, dengan asumsi menggunakan beberapa kotak secara kombinasi, kami menyusun urutan pemeriksaannya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika ingin meninjau penyimpanan seluruh laci terlebih dahulu, lihat [Pemeriksaan sebelum memasang penata laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); jika terganggu oleh dasar yang bergeser atau tergores, lihat [Pemeriksaan sebelum memasang matras laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-mat-checklist/); jika ingin merapikan barang kecil di atas meja sekaligus, Pemeriksaan sebelum memasang nampan penata meja juga bisa dijadikan referensi. Di sini, dengan asumsi menggunakan beberapa kotak secara kombinasi, kami menyusun urutan pemeriksaannya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan stand memo, sebelum memilih, periksa rentang memo yang dapat ditegakkan dan tempat meletakkannya. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum memakai sticky note dan [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempertimbangkan stand memo, sebelum memilih, periksa rentang memo yang dapat ditegakkan dan tempat meletakkannya. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum memakai sticky note dan [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

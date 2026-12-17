@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 考虑引入KVM切换器时，在选择之前确认要连接的设备和切换方法很重要。周边设备的连接方法可参考USB-C集线器引入前确认，显示器的连接方法可参考HDMI线缆引入前确认。本文章包含联盟广告（产品链接）。

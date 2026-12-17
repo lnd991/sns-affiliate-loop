@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di esternalizzare un lavoro da freelance"
 description: "Prima di affidare un lavoro a un fornitore esterno, abbiamo riassunto i passi per organizzare sei voci: contenuto dell'ordine, scelta del partner, contratto e condizioni di pagamento, verifica dei deliverable, ambito di responsabilité e documentazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-subcontracting-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-917.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'esternalizzazione permette di affidare lavori che non riesci a gestire da solo, ma se si procede con istruzioni vaghe nascono divergenze sui criteri dei deliverable e sulle condizioni di pagamento. Il punto di partenza éｨ scrivere prima dell'ordine cosa, a chi, a che prezzo e entro quando, in una forma che entrambe le parti possano vedere con lo stesso contenuto. Per la verifica del contratto complessivo consulta anche la [checklist pre-contratto per freelance](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per le informazioni riservate la [verifica preliminare sull'accordo di riservatezza (NDA) per freelance](/sns-affiliate-loop/it/2026/12/12/freelance-nda-checklist/) e per compensi e incassi la [checklist su condizioni di pagamento e verifica degli incassi per freelance](/sns-affiliate-loop/it/2026/12/12/freelance-payment-terms-checklist/).
 

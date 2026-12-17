@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menangani dokumen dengan dijepit, Anda mungkin mempertimbangkan papan klip. Sebelum memilih, penting untuk memastikan cakupan dan ukuran dokumen yang akan dijepit. Untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk cara menjilid dokumen, [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/) juga bisa dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menangani dokumen dengan dijepit, Anda mungkin mempertimbangkan papan klip. Sebelum memilih, penting untuk memastikan cakupan dan ukuran dokumen yang akan dijepit. Untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk cara menjilid dokumen, [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

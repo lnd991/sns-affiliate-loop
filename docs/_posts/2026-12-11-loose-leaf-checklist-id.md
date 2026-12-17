@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda memakai buku catatan sambil mengganti-ganti isinya, menukar urutan dan menulis ulang menjadi lebih mudah. Pada lembar lepas, kenyamanan saat membalik halaman bergantung pada apakah jarak lubang cocok dengan penjilidnya. Untuk memilih buku catatan secara keseluruhan, lihat panduan sebelum memakai buku catatan; untuk pena untuk menulis, [Sebelum memakai pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/) juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda memakai buku catatan sambil mengganti-ganti isinya, menukar urutan dan menulis ulang menjadi lebih mudah. Pada lembar lepas, kenyamanan saat membalik halaman bergantung pada apakah jarak lubang cocok dengan penjilidnya. Untuk memilih buku catatan secara keseluruhan, lihat panduan sebelum memakai buku catatan; untuk pena untuk menulis, [Sebelum memakai pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-እቅዶችን ሲያስተዳድሩ የመርሃ ግብር ደብተር ማስተዋወቅን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚጻፉትን እቅዶችና መጠኑን ማረጋገጥ አስፈላጊ ነው። ቀናትን የማረጋገጫ ዘዴ በ[የጠረጴዛ ካሌንዳር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/desk-calendar-checklist/)፣ የሚጻፍበትን ወረቀት ማረጋገጫ ደግሞ [የደብተር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/notebook-checklist/) ላይ ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+እቅዶችን ሲያስተዳድሩ የመርሃ ግብር ደብተር ማስተዋወቅን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚጻፉትን እቅዶችና መጠኑን ማረጋገጥ አስፈላጊ ነው። ቀናትን የማረጋገጫ ዘዴ በ[የጠረጴዛ ካሌንዳር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/desk-calendar-checklist/)፣ የሚጻፍበትን ወረቀት ማረጋገጫ ደግሞ [የደብተር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/notebook-checklist/) ላይ ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

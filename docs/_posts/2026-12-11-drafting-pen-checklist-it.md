@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le penne da disegno tecnico sono strumenti che tracciano una linea alla volta, perciò conviene annotare in anticipo quali spessori servono, dalla linea sottile a quella spessa. Molti modelli si ricaricano di inchiostro e si usano a lungo: verificare in anticipo il tipo e la procedura di ricarica evita di farsi prendere dal panico se la linea si sbiadisce a metà lavoro. La base per tracciare linee dritte è il righello, che è il fondamento del disegno tecnico; quando tracci linee parallele, se consulti anche la squadra per linee parallele, è più facile decidere lo spessore. 
 

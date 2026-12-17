@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-562.svg
 lang: id
 permalink: /id/2026/12/12/freelance-quote-template-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Templat surat penawaran bukan sekadar memilih contoh lalu selesai; Anda perlu memastikan lebih dulu apakah item dan penulisannya cocok untuk pekerjaan Anda. Khususnya tampilan pajak konsumsi dan cara menulis potongan berkaitan langsung dengan pembacaan total, jadi cocokkan perhitungannya sekali sebelum mulai digunakan. Dasar item yang ditulis ada di [Pemeriksaan sebelum surat penawaran](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/), perlakuan pajak di Faktur dan sistem invoice, dan peninjauan syarat di Pemeriksaan sebelum menyimpan kontrak.
 
 Saat memilih templat, tentukan "apa yang ingin disampaikan dengan satu halaman ini" sebelum memikirkan tampilan. Rincian per item, rincian pajak, posisi potongan, masa berlaku, serta penerima dan cara pengiriman. Jika isi yang ditentukan dicatat, Anda lebih mudah kembali ke bentuk semula ketika nanti menambah atau menghapus item.

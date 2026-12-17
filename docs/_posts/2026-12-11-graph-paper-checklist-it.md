@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nella carta millimetrata la spaziatura della griglia diventa il riferimento per le dimensioni di figure e tabelle: se decidi prima cosa scrivere e con quale precisione, riduci il lavoro di riscrittura successivo. ÁErassicurante misurare prima la spaziatura, verificare con una bozza se il contenuto entra in una casella e quante caselle usare, e poi scegliere. Per i diversi usi della griglia consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

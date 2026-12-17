@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-907.svg
 lang: id
 permalink: /id/2026/12/12/freelance-capacity-planning-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Rencana kapasitas kerja dimulai dari perkiraan waktu yang tersedia, bukan dari "semangat". Jika Anda sudah menghitung waktu yang bisa ditagih dalam pemeriksaan sebelum menghitung tarif sebelum menentukan tarif, hasilnya tidak akan bertentangan dengan batas atas yang ditetapkan di sini. Untuk komunikasi setelah mengirim penawaran, lihat [daftar periksa sebelum menindaklanjuti penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-followup-checklist/); untuk konfirmasi syarat dengan mitra baru, lihat pemeriksaan sebelum menangani klien baru.
 
 Pertama, tuliskan waktu yang benar-benar bisa dipakai untuk bekerja dalam satu minggu. Dari waktu setelah dikurangi tidur, makan, pekerjaan rumah, berobat, perpindahan, dan komunikasi administratif, kurangi waktu menunggu konfirmasi dan revisi yang dibutuhkan per proyek. Jika ini dibagi rata-rata waktu yang dibutuhkan proyek, Anda mendapat perkiraan jumlah proyek yang bisa dipegang bersamaan.

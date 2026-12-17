@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Modello di preventivo da freelance: verifiche prima di usarlo"
 description: "Prima di iniziare a usare un modello di preventivo: le voci da inserire, l'indicazione delle imposte, la validité, come scrivere gli sconti, il metodo di invio e le condizioni di costo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-quote-template-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-562.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un modello di preventivo non si esaurisce nella scelta della bozza: occorre prima verificare che voci e diciture si adattino al proprio lavoro. In particolare, l'indicazione dell'imposta sui consumi e la scrittura degli sconti incidono direttamente sulla lettura del totale, quindi conviene confrontare una volta i calcoli prima di iniziare a usarlo. Per le voci di base, vedi [Verifiche prima di usare un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per il trattamento delle imposte, [Fatture e sistema Invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/); per rileggere le condizioni, [Verifiche prima di archiviare il contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/).
 

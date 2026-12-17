@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan membeli kartu hafalan untuk belajar, penting untuk memastikan cakupan yang dihafal dan cara penyimpanannya sebelum memilih. Sesuaikan ukuran dan cara membawanya dengan cakupan yang dihafal. Sebagai cara menelusuri, lihat juga panduan [kamus elektronik](/sns-affiliate-loop/id/2026/12/11/electronic-dictionary-checklist/) dan panduan [papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempertimbangkan membeli kartu hafalan untuk belajar, penting untuk memastikan cakupan yang dihafal dan cara penyimpanannya sebelum memilih. Sesuaikan ukuran dan cara membawanya dengan cakupan yang dihafal. Sebagai cara menelusuri, lihat juga panduan [kamus elektronik](/sns-affiliate-loop/id/2026/12/11/electronic-dictionary-checklist/) dan panduan [papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/cable-weight-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-534.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika kabel tergelincir di belakang monitor atau di tepi meja, atau kabel bergerak setiap kali kursi ditarik, Anda dapat menaruh pemberat kabel untuk menahan gerakannya. Karena bentuknya kecil, tampaknya praktis, tetapi jika tidak cocok dengan ketebalan atau jumlah kabel, efeknya lemah, dan jika terlalu berat dapat meninggalkan bekas di meja. Untuk cara merapikan kabel, lihat juga [pemeriksaan sebelum memakai pengikat kabel](/sns-affiliate-loop/id/2026/12/12/cable-ties-checklist/); untuk penyimpanan di sekitar meja, lihat juga pemeriksaan sebelum memakai kotak kabel meja; untuk cara memasang, lihat juga [pemeriksaan sebelum memakai penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika kabel tergelincir di belakang monitor atau di tepi meja, atau kabel bergerak setiap kali kursi ditarik, Anda dapat menaruh pemberat kabel untuk menahan gerakannya. Karena bentuknya kecil, tampaknya praktis, tetapi jika tidak cocok dengan ketebalan atau jumlah kabel, efeknya lemah, dan jika terlalu berat dapat meninggalkan bekas di meja. Untuk cara merapikan kabel, lihat juga [pemeriksaan sebelum memakai pengikat kabel](/sns-affiliate-loop/id/2026/12/12/cable-ties-checklist/); untuk penyimpanan di sekitar meja, lihat juga pemeriksaan sebelum memakai kotak kabel meja; untuk cara memasang, lihat juga [pemeriksaan sebelum memakai penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

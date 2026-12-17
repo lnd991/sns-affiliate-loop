@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-phone-stand-magnetic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1022.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=MagSafe%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika Anda memakai ponsel di atas meja untuk menampilkan notifikasi atau kalender, dudukan magnetik yang cukup diletakkan untuk menempel praktis. Namun, mekanisme menempel dengan magnet cocok atau tidaknya berbeda-beda tergantung berat perangkat dan bahan casing. Jika memilih hanya karena "sudah menempel", bisa terjadi ponsel melorot saat dimiringkan atau port pengisian tersumbat.
 
-Meninjau cara meletakkan yang biasa sebelum membeli akan membuat penilaian tidak goyah. Untuk tata letak meja, cara berpikir sudut dan stabilitas yang dirapikan dalam [pemeriksaan sebelum membeli dudukan ponsel untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-phone-stand-checklist/) dapat langsung dipakai. Jika ingin sekaligus mengisi daya, baca juga [pemeriksaan sebelum membeli dudukan pengisi daya ponsel](/sns-affiliate-loop/id/2026/12/12/desk-phone-charger-stand-checklist/), dan jika ragu antara cukup diletakkan atau mengisi daya nirkabel, baca juga pemeriksaan sebelum membeli pengisi daya nirkabel untuk meja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Meninjau cara meletakkan yang biasa sebelum membeli akan membuat penilaian tidak goyah. Untuk tata letak meja, cara berpikir sudut dan stabilitas yang dirapikan dalam [pemeriksaan sebelum membeli dudukan ponsel untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-phone-stand-checklist/) dapat langsung dipakai. Jika ingin sekaligus mengisi daya, baca juga [pemeriksaan sebelum membeli dudukan pengisi daya ponsel](/sns-affiliate-loop/id/2026/12/12/desk-phone-charger-stand-checklist/), dan jika ragu antara cukup diletakkan atau mengisi daya nirkabel, baca juga pemeriksaan sebelum membeli pengisi daya nirkabel untuk meja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con la colla liquida, se si decidono in anticipo l'area e la quantità da stendere con il pennello, si riducono fuoriuscite e asciugature irregolari. Si verificano materiale e dimensioni dell'oggetto da incollare e si applica poco alla volta senza allargare troppo la superficie. Se si usa un contenitore con pennello, è utile leggere anche i [controlli prima di acquistare una colla stick](/sns-affiliate-loop/it/2026/12/11/glue-stick-checklist/); quando si uniscono tavole di legno, vale la pena leggere anche i controlli prima di acquistare una colla per legno, così si capiscono le differenze nel modo di stendere. 
 

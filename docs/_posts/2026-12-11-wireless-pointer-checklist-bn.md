@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কাজের সময় পয়েন্টারের সংযোগ বিচ্ছিন্ন হয়ে গেলে বা চার্জ পর্যাপ্ত না থাকলে কাজ থেমে যাওয়ার সম্ভাবনা বেশি। বেছে নেওয়ার আগে সংযোগ পদ্ধতি ও চার্জ করার উপায় যাচাই করে নেওয়া গুরুত্বপূর্ণ। ওয়েব মিটিং সংক্রান্ত যাচাইয়ের জন্য ওয়েব মিটিংয়ের অডিও যাচাই, এবং ক্যামেরার সেটিংয়ের জন্য হোম অফিসের ওয়েবক্যাম নিবন্ধও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

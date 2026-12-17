@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 整理较薄的文件束时，可能会考虑购买回形针。选择之前，确认形状的种类和夹入文件的张数很重要。较大的夹子可参考[购买长尾夹前确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)，夹子的收纳可参考[购买夹子盒前确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)。本文章包含联盟广告（产品链接）。

@@ -8,13 +8,16 @@ lang: id
 permalink: /id/2026/12/12/home-network-cable-labeling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-892.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A9%E3%83%99%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat router, switch, NAS, dan perangkat di sekitar meja bertambah, kabel LAN yang tampak mirip akan terikat bersama dan Anda tidak lagi tahu mana yang terhubung ke mana. Label bukan sekadar ditempel lalu selesai; yang penting adalah meninggalkannya dalam bentuk yang dapat dibaca lagi nanti. Sebelum bekerja, membaca Pemeriksaan sebelum menyusun diagram jaringan rumah, Daftar periksa sebelum inventarisasi perangkat jaringan rumah, dan [Pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/) akan membantu menyelaraskan nama perangkat dan gambaran keseluruhan kabel dengan istilah yang sama.
 
 Jika mulai berpikir sambil menempel label, cara penamaan bisa berubah di tengah jalan, atau hanya satu ujung yang ditempel dan ujung lain terlupa. Tulis dulu isi berikut di kertas atau spreadsheet, lalu sentuh kabel setelah memutuskan.
 
-Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum pemasangan
 

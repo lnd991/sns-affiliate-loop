@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica prima dell'acquisto di una scheda di acquisizione HDMI"
 description: "Prima di comprare una scheda di acquisizione HDMI, riassumiamo la procedura per confrontare i 6 punti chiave (risoluzione e frame rate supportati, uscita passthrough, latenza, sistemi operativi compatibili, tipo di connessione, prezzo) con le specifiche del video da registrare e del PC o della fotocamera."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/hdmi-capture-card-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-837.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La scheda di acquisizione HDMI, usata per registrare lo schermo di un gioco, acquisire il video di una fotocamera o preparare i materiali per una diretta, cambia molto, anche tra prodotti con lo stesso ﾂｫingresso HDMIﾂｻ, per l'intervallo di video acquisibile e per l'entité della latenza. Se si sceglie guardando solo la risoluzione, si verificano incongruenze come non riuscire a usare l'alto frame rate desiderato, oppure avere l'immagine ma non l'audio. Per il lato cavo, vedere [Verifica prima dell'acquisto di un cavo HDMI](/sns-affiliate-loop/it/2026/12/12/hdmi-cable-selection-checklist/); per la gestione delle porte USB, vedere Verifica prima dell'acquisto di un hub USB; se si usa il video acquisito durante una riunione, vedere anche Verifica prima dell'acquisto di una webcam.
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/trackpad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-355.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si preferisce operare muovendo le dita invece che con un mouse, il trackpad è un candidato. La stanchezza cambia a seconda dell'area su cui far scorrere le dita e se l'altezza a cui è appoggiato si adatta alla mano. Per scegliere il mouse consulta anche l'articolo su [mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/), e per la disposizione della scrivania i [controlli prima di introdurre un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/). 
 

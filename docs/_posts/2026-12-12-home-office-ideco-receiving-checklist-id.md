@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-922.svg
 lang: id
 permalink: /id/2026/12/12/home-office-ideco-receiving-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 iDeCo adalah sistem menabung iuran dan menerimanya di hari tua. Sebelum mulai menerima, periksa sejak kapan dan dengan cara apa akan menerima. Namun, pada prinsipnya tidak dapat dibatalkan di tengah jalan. Putuskan dengan memikirkan perkiraan biaya hidup dan perlakuan pajak pada waktu penerimaan.
 
 ## 1. Periksa usia mulai menerima

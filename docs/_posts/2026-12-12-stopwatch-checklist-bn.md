@@ -9,8 +9,8 @@ permalink: /bn/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 একটি কাজ বা শেখার পর্বে কত সময় লেগেছে তা শেষ হওয়ার আগে বোঝা কঠিন। স্টপওয়াচ থাকলে শুরুর মুহূর্ত থেকে থামানো পর্যন্ত সরাসরি মাপা যায়, আবার প্রতিটি অংশের ল্যাপও রাখা যায়, ফলে পরে আনুমানিক ও প্রকৃত সময়ের পার্থক্য পুনরালোচনা করা যায়। মাপা সময়কে অভ্যাস গড়ায় কাজে লাগাতে চাইলে [বাড়ি থেকে কাজ ও সাইডজবের শেখার অভ্যাস](/sns-affiliate-loop/bn/2026/12/09/iteration-114-home-office-learning/) ও [বাড়ি থেকে কাজের সময় ব্যবস্থাপনা](/sns-affiliate-loop/bn/2026/12/09/iteration-108-home-office-scheduling/)র সঙ্গে পড়লে লিপিবদ্ধ ফল কোথায় কাজে লাগাবেন তা ঠিক করা সহজ হয়। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

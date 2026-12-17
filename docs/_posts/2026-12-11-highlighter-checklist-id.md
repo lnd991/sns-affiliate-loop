@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memberi tanda pada dokumen atau catatan, Anda mungkin mempertimbangkan pena sorot. Sebelum memilih, penting untuk memastikan rentang penandaan dan tempat menyimpannya. Untuk pemeriksaan terkait, lihat juga panduan buku catatan dan panduan catatan tempel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memberi tanda pada dokumen atau catatan, Anda mungkin mempertimbangkan pena sorot. Sebelum memilih, penting untuk memastikan rentang penandaan dan tempat menyimpannya. Untuk pemeriksaan terkait, lihat juga panduan buku catatan dan panduan catatan tempel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica prima di progettare gli indirizzi IP della rete di casa"
 description: "Prima di impostare indirizzi IP fissi nella rete di casa, riassumiamo la procedura per verificare i dispositivi da fissare, l'intervallo DHCP, come evitare i duplicati, come conservare la documentazione, l'impatto delle modifiche e come tornare indietro."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-ip-planning-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-793.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, quando aumentano PC, NAS, stampanti ed elettrodomestici smart, l'indirizzo IP cambia a ogni riavvio e capita che le cartelle condivise o la stampante non siano piéｹ visibili. Fissare gli indirizzi rende la situazione piéｹ stabile, ma se si inizia senza aver deciso gli intervalli e la documentazione, in seguito si creano duplicati e cause di ﾂｫnon si connetteﾂｻ. Prima di procedere, individua i dispositivi con [Verifica prima di creare lo schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/), leggi anche la checklist per verificare la configurazione iniziale nella pagina di amministrazione del router e, se devi fissare il NAS, la verifica preliminare alla scelta del NAS: coséｬ avrai le idee piéｹ chiare su cosa decidere.
 

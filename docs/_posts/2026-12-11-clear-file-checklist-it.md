@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si portano con sé documenti separati, può capitare di valutare l'acquisto di una cartella trasparente. Prima di scegliere è importante controllare le dimensioni dei documenti da inserire e il numero di tasche. Per rilegare i documenti consulta anche [i controlli prima dell'acquisto di un raccoglitore ad anelli](/sns-affiliate-loop/it/2026/12/11/binder-checklist/), e per riporre i documenti in verticale [i controlli prima dell'acquisto di un supporto per documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/). 
 

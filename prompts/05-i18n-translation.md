@@ -11,10 +11,8 @@
    - front matter: `layout: post`、タイトルと説明文を自然な英語に翻訳、
      `category` は原文のまま、`translation_key: <スラッグ>`（日付プレフィックスなし）、
      `lang: en`、`permalink: /en/2026/12/11/<スラッグ>/`、日付と画像は原文のまま。
-   - `affiliate` / `affiliate_link` / `affiliate_advertiser` は付けない。
-   - 原文に `affiliate_link` がある場合、導入文の末尾に
-     "This English edition does not carry the Japanese edition's affiliate link." を付け、
-     原文のアフィリエイト開示文は省く。ない場合は付けない。
+   - 原文に `affiliate_link` / `affiliate_advertiser` がある場合、同じ値を英語版の front matter に引き継ぐ（`affiliate: true` も付ける）。
+     導入文の末尾に英語の開示文 `This article contains affiliate advertising (product links).` を入れ、原文の日本語開示文は訳さない。ない場合は付けない。
 3. 本文は見出し・表・リスト・まとめまで完全に翻訳する。原文にない主張・価格・仕様を加えない。
 4. 内部リンク: 日本語URLへはリンクしない。英語版が存在する（または今回のバッチで作成される）
    スラッグへのリンクは `/en/2026/12/11/<スラッグ>/` に英語アンカーでリンクする。
@@ -105,6 +103,6 @@
 ## 完了前チェック
 
 - front matter一式があり `lang: en` と正しい permalink になっている
-- `affiliate_link` がない、`TODO` / プレースホルダーがない
+- `affiliate_link` は原文と一致（原文になければ付けない）、`TODO` / プレースホルダーがない
 - `## References` があり、全出典行にMarkdownリンクURLと checked 日付がある
 - 日本語URLへのリンクが残っていない（`](/2026/` がない）

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per il lavoro da casa: prevenire rigidité di collo e spalle"
 description: "Una checklist focalizzata su collo e spalle per verificare altezza e distanza dello schermo, posizione di sedia e gomiti, tastiera e mouse, pause, uso di caldo e freddo e quando consultare un medico."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-854.svg
 lang: it
 permalink: /it/2026/12/12/home-office-neck-shoulder-care-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A6%2596%2520%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Nel lavoro da casa nessuno ispeziona il tuo ambiente di lavoro. La rigidité di collo e spalle deriva dal sovrapporsi di piéｹ cause: schermo, postura, dispositivi di input e pause. Verifica in ordine dall'alto.
 
 ## 1. Altezza e distanza dello schermo

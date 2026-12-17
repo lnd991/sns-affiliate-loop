@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se lasci le ricevute così come le ricevi, non riesci più a capire a quale periodo appartengano. Prima di raccoglierle in un raccoglitore, decidere quali ricevute conservare e come suddividerle rende più facile ritrovarle in seguito. Per la gestione delle fatture, consulta anche [Fatture e sistema degli invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/); per la scelta della scatola per documenti, [Controlli prima di introdurre una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). 
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-paper-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9021.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Meletakkan baki dokumen di bawah dudukan monitor memungkinkan Anda menaikkan layar sekaligus mengumpulkan tagihan atau surat yang menunggu diproses di dekat tangan. Namun, baki dokumen memiliki tinggi per tingkat, dan beratnya bertambah saat diisi dokumen, sehingga meskipun muat di celah, Anda bisa jadi harus mengangkat dudukan setiap kali mengambil atau menyisipkan, atau baki miring dan dokumen berantakan. Sebelum membeli, ukur baki yang dipakai, dokumen yang ingin disimpan, monitor, dan meja, lalu cocokkan dengan keterangan di halaman produk. Untuk dasar dudukan, lihat pemeriksaan sebelum memakai stand monitor; untuk menata dokumen, lihat pemeriksaan sebelum memakai baki penata dokumen meja; untuk menyimpan berdiri, lihat [pemeriksaan sebelum memakai penyimpan berkas](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan untuk memilih baki itu sendiri, lihat [pemeriksaan sebelum memakai baki dokumen](/sns-affiliate-loop/id/2026/12/11/document-tray-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Meletakkan baki dokumen di bawah dudukan monitor memungkinkan Anda menaikkan layar sekaligus mengumpulkan tagihan atau surat yang menunggu diproses di dekat tangan. Namun, baki dokumen memiliki tinggi per tingkat, dan beratnya bertambah saat diisi dokumen, sehingga meskipun muat di celah, Anda bisa jadi harus mengangkat dudukan setiap kali mengambil atau menyisipkan, atau baki miring dan dokumen berantakan. Sebelum membeli, ukur baki yang dipakai, dokumen yang ingin disimpan, monitor, dan meja, lalu cocokkan dengan keterangan di halaman produk. Untuk dasar dudukan, lihat pemeriksaan sebelum memakai stand monitor; untuk menata dokumen, lihat pemeriksaan sebelum memakai baki penata dokumen meja; untuk menyimpan berdiri, lihat [pemeriksaan sebelum memakai penyimpan berkas](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan untuk memilih baki itu sendiri, lihat [pemeriksaan sebelum memakai baki dokumen](/sns-affiliate-loop/id/2026/12/11/document-tray-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Yang diukur lebih dulu
 

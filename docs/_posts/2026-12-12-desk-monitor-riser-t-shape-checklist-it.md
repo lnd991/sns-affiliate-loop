@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima dell'acquisto di un supporto per monitor a forma di T"
 description: "Riassumiamo i passi per verificare, con le misure reali del piano e del monitor, prima di comprare un supporto per monitor a forma di T: ingombro d'installazione, portata, flessione, sistemazione centrale, antiscivolo e prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-t-shape-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1138.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FT%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il supporto per monitor a forma di T ha una colonna o un piede al centro, da cui il piano si estende a destra e a sinistra. Poiché i lati non hanno appoggio, se si avvicinano monitor o oggetti ai bordi il piano tende a inflettersi, e la colonna centrale puéｲ ridurre lo spazio per la tastiera. Comprare senza misurare porta a problemi come sporgenze, flessione o oggetti che non ci stanno. Per prima cosa annota su carta larghezza e profondité del piano, dimensioni dei piedini o della base del monitor e peso di ciéｲ che vuoi appoggiare. Per le basi di un supporto su cui appoggiare lo schermo vedi [Controlli prima dell'acquisto di un supporto per monitor che ospita il subwoofer sotto il ripiano](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-speaker-subwoofer-checklist/); per misurare un supporto largo vedi [Controlli prima dell'acquisto di un supporto per monitor che ospita il subwoofer sotto il ripiano](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-speaker-subwoofer-checklist/) largo; per una visione d'insieme su come scegliere il supporto vedi anche i controlli prima dell'acquisto di un supporto per monitor.
 

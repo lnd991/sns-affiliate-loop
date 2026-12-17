@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Gestione dei numeri delle fatture per liberi professionisti: checklist prima dell'introduzione"
 description: "Prima di iniziare ad assegnare numeri alle fatture, riassumiamo le voci da verificare per decidere sei punti: come assegnare i numeri, la registrazione della numerazione progressiva, la gestione delle riemissioni, la corrispondenza con i nomi dei file, il luogo di conservazione e i costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-invoice-numbering-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-619.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Una fattura, una volta emessa, éｨ un documento a cui éｨ difficile riassegnare il numero in seguito. Se ci si accorge dopo l'emissione che ﾂｫil numero era duplicatoﾂｻ o che ﾂｫnon si era deciso come trattare le riemissioniﾂｻ, si perde tempo in piéｹ nella riconciliazione dei pagamenti e nella preparazione della dichiarazione. Per le verifiche prima dell'emissione consulta anche [Controlli prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/).
 

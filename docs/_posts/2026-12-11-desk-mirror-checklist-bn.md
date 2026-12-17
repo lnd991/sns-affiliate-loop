@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

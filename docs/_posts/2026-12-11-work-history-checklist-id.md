@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dokumen riwayat pekerjaan adalah dokumen untuk menyampaikan pekerjaan yang telah dilakukan sampai sekarang. Apakah pembaca dapat memahaminya bergantung pada apakah periode dan pencapaian tersusun rapi. Untuk dokumen yang menuliskan informasi dasar, lihat juga [pemeriksaan sebelum menyiapkan CV](/sns-affiliate-loop/id/2026/12/11/resume-checklist/), dan untuk penyimpanan dokumen yang diserahkan, [pemeriksaan sebelum memakai kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dokumen riwayat pekerjaan adalah dokumen untuk menyampaikan pekerjaan yang telah dilakukan sampai sekarang. Apakah pembaca dapat memahaminya bergantung pada apakah periode dan pencapaian tersusun rapi. Untuk dokumen yang menuliskan informasi dasar, lihat juga [pemeriksaan sebelum menyiapkan CV](/sns-affiliate-loop/id/2026/12/11/resume-checklist/), dan untuk penyimpanan dokumen yang diserahkan, [pemeriksaan sebelum memakai kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

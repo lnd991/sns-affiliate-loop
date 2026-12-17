@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-maintenance-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-897.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Selama bekerja dari rumah, saluran yang tidak stabil langsung menghentikan rapat atau pekerjaan. Untuk jaringan rumah, memeriksanya secara berkala biasanya lebih sedikit merepotkan daripada memperbaikinya setelah gangguan terjadi. Namun, jika membuka layar pengaturan dengan niat sekadar memeriksa lalu menyentuh sesuatu tanpa mencatat nilai aslinya, Anda bisa kesulitan mengembalikannya. Sebelum mulai, [Daftar periksa sebelum mendata perangkat jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-device-inventory-checklist/) membantu mendata perangkat, sedangkan Daftar periksa sebelum memperbarui firmware router dan Daftar periksa sebelum mencadangkan pengaturan router membantu Anda memutuskan apa yang harus dicatat sebelum menyentuh sesuatu.
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Poiché il supporto per cartellini si usa inserendo il cartellino in verticale, misurare in anticipo spessore e dimensioni del cartellino da inserire rende più facile la scelta. Verifica confrontando con le istruzioni se la larghezza della fessura ha margine e se l'angolazione permette di leggere dalla posizione seduta. Per il lato in cui riporre i biglietti da visita consulta i [controlli prima dell'acquisto di una cartelletta per biglietti da visita](/sns-affiliate-loop/it/2026/12/11/business-card-folder-checklist/), mentre per un supporto su cui appoggiare le schede trovi tutto nei [controlli prima dell'acquisto di un supporto per schede](/sns-affiliate-loop/it/2026/12/11/card-stand-checklist/). 
 

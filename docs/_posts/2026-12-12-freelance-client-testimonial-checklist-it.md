@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di pubblicare le testimonianze dei clienti"
 description: "Prima di pubblicare le testimonianze dei clienti sul sito o nei materiali, riassumiamo come ottenere l'autorizzazione, come oscurare i dati personali, come scrivere senza esagerare, la coerenza con i risultati effettivi, i luoghi di pubblicazione e la procedura di aggiornamento e ritiro."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-client-testimonial-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-882.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le testimonianze dei clienti sono materiale che trasmette l'atmosfera del lavoro; d'altra parte, se si pubblicano lasciando vaghi l'ambito dell'autorizzazione e il trattamento dei dati personali, in seguito saranno necessari interventi di correzione o ritiro. Nella fase di scelta dei casi da pubblicare, come per le verifiche prima di pubblicare un portfolio, si ragiona separando ﾂｫquali informazioni si possono pubblicareﾂｻ e ﾂｫquali numeri si possono indicareﾂｻ. Poiché il trattamento dell'obbligo di riservatezza e del diritto d'autore si basa su quanto deciso nella verifica prima del contratto, prima di pubblicare le testimonianze rileggi il contratto e gli scambi. Anche il punto se la descrizione dei servizi offerti e il contenuto delle testimonianze non siano in contraddizione merita uno sguardo.
 

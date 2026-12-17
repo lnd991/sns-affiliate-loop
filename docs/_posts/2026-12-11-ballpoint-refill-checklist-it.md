@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando, continuando a scrivere, l'inchiostro diventa più chiaro, c'è il modo di sostituire solo la ricarica senza cambiare il corpo della penna. Per le ricariche, la corrispondenza tra il modello del corpo e la lunghezza della ricarica determina se si inserisce correttamente. Per la scelta del corpo consulta anche [Controlli prima di acquistare inchiostro per penna stilografica  Emetodo di rabbocco e conservazione](/sns-affiliate-loop/it/2026/12/11/fountain-pen-ink-checklist/). 
 

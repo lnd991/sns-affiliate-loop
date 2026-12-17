@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/iteration-175-business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51031.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-When you get a message like "I lost last month's invoice, could you reissue it?", rebuilding it with the same content and sending it as-is can lead to double counting in payment reconciliation or consumption tax processing. Reissuing is the work of matching the request against the original invoice and recording it so the same charge is not processed twice. Here is the order from receiving the request to sending it. This English edition does not carry the Japanese edition's affiliate link.
+When you get a message like "I lost last month's invoice, could you reissue it?", rebuilding it with the same content and sending it as-is can lead to double counting in payment reconciliation or consumption tax processing. Reissuing is the work of matching the request against the original invoice and recording it so the same charge is not processed twice. Here is the order from receiving the request to sending it. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For reissuing an invoice, proceed in order: check the request, match it to the copy, decide the number, label and record, send and keep">

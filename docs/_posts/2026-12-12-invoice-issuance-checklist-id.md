@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-588.svg
 lang: id
 permalink: /id/2026/12/12/invoice-issuance-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B0%2581%25E7%25AD%2592%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
-Faktur bukan sekadar dokumen yang menyampaikan jumlah, melainkan dokumen yang menunjukkan dalam satu lembar kepada siapa, apa, dan sampai kapan pembayaran diminta. Jika Anda membiasakan meninjau item yang sama setiap kali menerbitkan, kesalahan nama penerima atau selisih jumlah dapat ditemukan sebelum dikirim. Untuk pemeriksaan pada tahap penawaran, lihat pemeriksaan sebelum memperkenalkan penawaran; untuk cara memilih templat, lihat pemeriksaan sebelum memperkenalkan templat penawaran freelancer; dan untuk pengelolaan nomor setelah penerbitan, lihat juga pengelolaan nomor faktur. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Faktur bukan sekadar dokumen yang menyampaikan jumlah, melainkan dokumen yang menunjukkan dalam satu lembar kepada siapa, apa, dan sampai kapan pembayaran diminta. Jika Anda membiasakan meninjau item yang sama setiap kali menerbitkan, kesalahan nama penerima atau selisih jumlah dapat ditemukan sebelum dikirim. Untuk pemeriksaan pada tahap penawaran, lihat pemeriksaan sebelum memperkenalkan penawaran; untuk cara memilih templat, lihat pemeriksaan sebelum memperkenalkan templat penawaran freelancer; dan untuk pengelolaan nomor setelah penerbitan, lihat juga pengelolaan nomor faktur. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, sebagai prasyarat menerbitkan faktur, pastikan nama usaha, alamat, kontak, dan rekening tujuan Anda sudah paling baru. Saat pindah rumah atau mengganti nama usaha, informasi lama sering kali tetap terkirim.
 

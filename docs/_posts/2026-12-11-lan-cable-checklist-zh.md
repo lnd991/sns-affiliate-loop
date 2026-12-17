@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 以有线方式连接设备时，LAN线缆的长度和布线通道会影响使用便利性。在选择之前，请确认连接设备与存放位置之间的距离。关于线路周边的确认，请参考居家办公的线路选定与Wi-Fi；其他线缆方面，请参考[USB-C线缆导入前确认](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)。本文章包含联盟广告（产品链接）。

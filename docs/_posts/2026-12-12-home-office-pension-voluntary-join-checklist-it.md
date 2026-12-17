@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-pension-voluntary-join-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-898.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Liberi professionisti e titolari di attivite� individuali, come assicurati di categoria 1 della pensione nazionale, versano i contributi fino a 60 anni. Tuttavia, se ci sono periodi non versati o di esenzione, potrebbero non raggiungere i 40 anni (480 mesi) di periodi versati e la pensione di vecchiaia di base potrebbe non essere piena. In questo caso puoi aderire volontariamente anche dopo i 60 anni per aumentare l'importo della pensione.
 

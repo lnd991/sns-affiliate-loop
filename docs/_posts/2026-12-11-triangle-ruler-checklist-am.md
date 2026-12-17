@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-ስዕል ሲሳሉ፣ ቀኝ ማዕዘን ወይም ትይዩ መስመሮችን በትክክል መሳል መቻል የመሣሪያው አቀማመጥ ላይ የተመሠረተ ነው። የሶስት ማዕዘን መለኪያ መለኪያው ሊነበብ ይችል እንደሆነና ሁለቱ ሲጣመሩ ማዕዘኑ እንደሚስማማ ለመጠቀም ቀላልነቱ ይቀያየራል። ቀጥ ብሎ ለመለካት መሣሪያ ስለ [መለኪያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/ruler-checklist/)፣ ማዕዘን ለመለካት ደግሞ [ፕሮትራክተር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/protractor-checklist/) ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ስዕል ሲሳሉ፣ ቀኝ ማዕዘን ወይም ትይዩ መስመሮችን በትክክል መሳል መቻል የመሣሪያው አቀማመጥ ላይ የተመሠረተ ነው። የሶስት ማዕዘን መለኪያ መለኪያው ሊነበብ ይችል እንደሆነና ሁለቱ ሲጣመሩ ማዕዘኑ እንደሚስማማ ለመጠቀም ቀላልነቱ ይቀያየራል። ቀጥ ብሎ ለመለካት መሣሪያ ስለ [መለኪያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/ruler-checklist/)፣ ማዕዘን ለመለካት ደግሞ [ፕሮትራክተር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/protractor-checklist/) ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

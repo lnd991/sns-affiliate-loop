@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 绘制图形时，能否笔直地画出直角或平行线，取决于工具的摆放方式。三角尺是否易用，会因刻度是否易读、两把组合时角度是否吻合而不同。直线测量工具可参考[直尺购买前确认](/sns-affiliate-loop/2026/12/11/ruler-checklist/)，角度测量工具可参考量角器购买前确认。本文章包含联盟广告（产品链接）。

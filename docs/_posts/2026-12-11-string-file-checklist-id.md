@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%BF%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ada situasi ketika dokumen untuk disimpan ingin dikumpulkan tanpa dibuka dan ditutup. Pada file jilid tali, seberapa besar dokumen bisa dilindungi dari kerusakan bergantung pada apakah cara memperlakukan tali dan arah memasukkan dokumen sudah sesuai. Untuk format dengan kancing pengunci, lihat [pemeriksaan sebelum memakai file kotak](/sns-affiliate-loop/id/2026/12/11/case-file-checklist/); untuk cara memisahkan dokumen secara rinci, lihat juga [pemeriksaan sebelum memakai indeks](/sns-affiliate-loop/id/2026/12/11/index-tab-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ada situasi ketika dokumen untuk disimpan ingin dikumpulkan tanpa dibuka dan ditutup. Pada file jilid tali, seberapa besar dokumen bisa dilindungi dari kerusakan bergantung pada apakah cara memperlakukan tali dan arah memasukkan dokumen sudah sesuai. Untuk format dengan kancing pengunci, lihat [pemeriksaan sebelum memakai file kotak](/sns-affiliate-loop/id/2026/12/11/case-file-checklist/); untuk cara memisahkan dokumen secara rinci, lihat juga [pemeriksaan sebelum memakai indeks](/sns-affiliate-loop/id/2026/12/11/index-tab-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

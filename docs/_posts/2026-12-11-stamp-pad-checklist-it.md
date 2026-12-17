@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/stamp-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si appone un sigillo, può capitare di valutare l'acquisto di un cuscinetto da timbro. Prima di sceglierlo è importante verificare l'ambito dei sigilli da usare e il luogo di appoggio. Per i controlli correlati consulta anche i [controlli prima di acquistare una cucitrice](/sns-affiliate-loop/it/2026/12/11/stapler-checklist/) e i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

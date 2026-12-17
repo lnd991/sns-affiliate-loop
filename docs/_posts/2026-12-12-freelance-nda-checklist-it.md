@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di introdurre un accordo di riservatezza (NDA) da libero professionista"
 description: "Prima di firmare un accordo di riservatezza, si riassume la procedura per verificare sei punti: scopo e oggetto della condivisione delle informazioni, durata, eccezioni, restituzione e distruzione, a chi chiedere consiglio."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-nda-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-627.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'NDA (accordo di riservatezza) éｨ un'intesa che stabilisce fino a che punto, fino a quando e in quali casi si possono usare le informazioni ricevute durante riunioni e prototipi. I liberi professionisti spesso leggono il testo completo solo quando il committente dice ﾂｫfirmi prima l'NDAﾂｻ e tendono a essere messi sotto pressione a decidere sul momento. Per la verifica dell'intero contratto vedi la [checklist prima del contratto da libero professionista](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), e per il trattamento delle copie dopo la firma anche i [controlli prima di conservare il contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/). Qui riassumiamo in ordine cosa leggere e cosa chiedere prima di firmare.
 

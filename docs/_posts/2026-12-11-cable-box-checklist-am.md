@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-በዴስኩ ዙሪያ ያሉትን ኬብሎች ለማሰባሰብ ሲፈልጉ የኬብል ሳጥን መግዛትን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚያስገቡትን ኬብል ክልልና ማስቀመጫ ቦታ ማረጋገጥ አስፈላጊ ነው። ኬብልን ለማስተላለፍ [የኬብል ይዞታ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/cable-holder-checklist/)፣ የኃይል አቀራረብ [የኃይል ተሰኪ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/power-tap-checklist/) ላይም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+በዴስኩ ዙሪያ ያሉትን ኬብሎች ለማሰባሰብ ሲፈልጉ የኬብል ሳጥን መግዛትን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚያስገቡትን ኬብል ክልልና ማስቀመጫ ቦታ ማረጋገጥ አስፈላጊ ነው። ኬብልን ለማስተላለፍ [የኬብል ይዞታ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/cable-holder-checklist/)፣ የኃይል አቀራረብ [የኃይል ተሰኪ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/power-tap-checklist/) ላይም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

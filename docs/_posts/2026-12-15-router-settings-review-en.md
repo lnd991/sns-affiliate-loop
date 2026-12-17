@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/router-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52081.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A router is sometimes used for years with the settings it had when it was installed. After moves, provider switches, device replacements, adding guest Wi-Fi and the like pile up, the admin screen mixes "settings still needed" with "leftovers from the past". Reviewing is not about changing every setting; it is about recording the current state and checking high-priority items one at a time. For the basics of the admin screen, see the checklist for checking initial settings in the router admin screen; for saving before changes, the pre-backup checklist for router settings; and for points to inspect, the checklist to review before starting a home Wi-Fi security audit. This English edition does not carry the Japanese edition's affiliate link.
+A router is sometimes used for years with the settings it had when it was installed. After moves, provider switches, device replacements, adding guest Wi-Fi and the like pile up, the admin screen mixes "settings still needed" with "leftovers from the past". Reviewing is not about changing every setting; it is about recording the current state and checking high-priority items one at a time. For the basics of the admin screen, see the checklist for checking initial settings in the router admin screen; for saving before changes, the pre-backup checklist for router settings; and for points to inspect, the checklist to review before starting a home Wi-Fi security audit. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When reviewing router settings, proceed in the order of record, priority items, Wi-Fi, overall settings, updating the record">

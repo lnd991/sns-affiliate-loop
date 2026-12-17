@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
-affiliate_advertiser: "秒速FAX Plus"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 使用传真发送和接收文件时，在居家办公中可以使用互联网FAX。在开始使用之前，确认获取号码的方法和接收数据的处理方式，有助于稳定运行。发票等文件的管理还可参考副业的发票与付款管理。本文章包含联盟广告（产品链接）。

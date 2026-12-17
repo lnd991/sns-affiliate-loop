@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/english-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52123.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-English study stopping doesn't necessarily mean weak willpower. The reasons differ from person to person: a goal that was too big, material that didn't fit, no block of time. When you restart, the shortcut is not to begin from scratch but to sort the reasons you stopped and rebuild a size that fits your current life. This English edition does not carry the Japanese edition's affiliate link.
+English study stopping doesn't necessarily mean weak willpower. The reasons differ from person to person: a goal that was too big, material that didn't fit, no block of time. When you restart, the shortcut is not to begin from scratch but to sort the reasons you stopped and rebuild a size that fits your current life. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Restarting English study proceeds in order: why you stopped, where you are, one goal, fixed slot, record and adjust">

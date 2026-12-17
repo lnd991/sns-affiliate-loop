@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 导入便签时，选择之前先确认粘贴位置和大小很重要。根据粘贴位置和大小，一并考虑需要的张数和保管方式，导入后会更方便使用。也可参考[桌面白板引入前确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)和笔记本的导入前确认。本文章包含联盟广告（产品链接）。

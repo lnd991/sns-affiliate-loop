@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica preliminare alla manutenzione periodica della rete di casa"
 description: "Prima di iniziare la manutenzione periodica del Wi-Fi di casa, riassumiamo in ordine come aggiornare il firmware, eseguire il backup delle impostazioni, registrare la velocité, controllare i dispositivi connessi, ispezionare i cavi e decidere la frequenza degli interventi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-maintenance-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-897.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se durante il lavoro da casa la connessione diventa instabile, riunioni e attivité si bloccano sul momento. Controllare regolarmente la rete di casa richiede alla fine meno fatica che ripararla dopo un guasto. Tuttavia, se si apre la pagina di amministrazione con l'intenzione di controllare e si tocca qualcosa senza annotare i valori originali, ci si puéｲ trovare nell'impossibilité di tornare indietro. Prima di iniziare, individua i dispositivi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e decidi cosa annotare prima di intervenire con la checklist preliminare all'aggiornamento del firmware del router e la checklist preliminare al backup delle impostazioni del router.
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si fissano provvisoriamente appunti o documenti, può capitare di valutare l'acquisto di un nastro adesivo di carta. Prima di sceglierlo, è importante verificare su quale superficie attaccarlo e quali dimensioni servono. Per i controlli correlati puoi consultare anche i controlli prima di acquistare post-it e i controlli prima di acquistare un quaderno. 
 

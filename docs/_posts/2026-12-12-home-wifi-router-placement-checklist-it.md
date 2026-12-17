@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist da verificare prima di decidere dove collocare il router Wi-Fi di casa"
 description: "Prima di collocare il router Wi-Fi, riassumiamo la procedura per verificare copertura del segnale, ostacoli, altezza, calore, cavi e alimentazione, costi, e come rivedere la scelta dopo l'acquisto."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-wifi-router-placement-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-563.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se lavori da casa, la posizione del router Wi-Fi ha un impatto diretto sul comfort del lavoro. Se la decidi a ritroso dalla scrivania che usi davvero, invece che dal luogo che preferisci, eviti di rifare il cablaggio dopo. Se vuoi coprire piéｹ stanze, vedi [Controlli prima di introdurre il mesh Wi-Fi](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/); per la parte cablata [Verifica del cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/); se sei indeciso tra connessione in mobilité e questa, vedi anche [Verifica del router Wi-Fi mobile](/sns-affiliate-loop/it/2026/12/11/mobile-wifi-router-checklist/).
 

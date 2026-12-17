@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Ci sono casi in cui si disegna a mano una curva che non si può tracciare con una linea retta, come per mappe o grafici. Con un righello curvo, decidendo la posizione di appoggio prima di tirare la linea, i raccordi risultano più morbidi. Per gli strumenti per tracciare linee rette, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 

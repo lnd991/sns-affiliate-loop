@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-276.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono raccogliere insieme posta e buste, si può considerare l'acquisto di un porta corrispondenza. Prima di scegliere è importante verificare l'ambito della posta da riporre e il luogo di collocazione. Per il contenitore che tiene i documenti in verticale consulta i [controlli prima di acquistare un supporto per documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/), e per il posto degli oggetti piccoli anche i [controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
 

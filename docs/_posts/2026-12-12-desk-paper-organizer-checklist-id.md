@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-paper-organizer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-796.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Jika faktur, kuitansi, kontrak, dan dokumen yang sedang dikerjakan menumpuk di meja, waktu untuk mencari serta tenaga untuk merapikan ikut bertambah. Baki penata dokumen adalah alat untuk menyimpan dokumen dengan membaginya menurut tingkat atau sekat, bukan menumpuknya datar. Namun, jika jumlah tingkat atau ukurannya tidak cocok dengan jumlah dokumen, bisa terjadi hal seperti tidak muat, sulit mengambil, atau tidak ada tempat untuk meletakkannya. Sebelum membeli, keluarkan semua dokumen yang akan disimpan ke atas meja dan tuliskan jumlah per jenis serta ukuran kertasnya; ini memudahkan penilaian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika faktur, kuitansi, kontrak, dan dokumen yang sedang dikerjakan menumpuk di meja, waktu untuk mencari serta tenaga untuk merapikan ikut bertambah. Baki penata dokumen adalah alat untuk menyimpan dokumen dengan membaginya menurut tingkat atau sekat, bukan menumpuknya datar. Namun, jika jumlah tingkat atau ukurannya tidak cocok dengan jumlah dokumen, bisa terjadi hal seperti tidak muat, sulit mengambil, atau tidak ada tempat untuk meletakkannya. Sebelum membeli, keluarkan semua dokumen yang akan disimpan ke atas meja dan tuliskan jumlah per jenis serta ukuran kertasnya; ini memudahkan penilaian. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, pisahkan dan hitung dokumen dengan ukuran berbeda seperti faktur A4, panduan B5, kartu pos, dan kuitansi. Dalam penyimpanan di atas meja pun, jika ingin menyatukan benda kecil lihat [Pemeriksaan sebelum memakai baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/), jika dokumen disimpan berdiri lihat [Pemeriksaan sebelum memakai holder dokumen](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/), dan jika ditegakkan untuk dibaca lihat [Pemeriksaan sebelum memakai standar dokumen](/sns-affiliate-loop/id/2026/12/12/desk-document-stand-checklist/). Baki penata dokumen digunakan untuk memisahkan dokumen datar per tingkat, jadi pertimbangkan berdasarkan jumlah lembar dan seberapa sering diambil.
 

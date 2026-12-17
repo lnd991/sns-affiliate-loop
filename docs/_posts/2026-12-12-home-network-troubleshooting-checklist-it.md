@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Lista di controllo prima di isolare un problema della rete domestica"
 description: "Quando la linea o il Wi-Fi di casa non funzionano, prima di riavviare o cambiare impostazioni: riassumiamo la procedura per definire il sintomo, confrontare cavo e wireless, verificare gli apparecchi, decidere l'ordine di riavvio, registrare i risultati e scegliere a chi rivolgersi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-troubleshooting-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-908.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Durante il lavoro da casa capitano problemi come le videoconferenze che si interrompono, i trasferimenti di file lenti o il Wi-Fi debole solo in una stanza: la soluzione cambia a seconda che la causa sia la linea, il router o il dispositivo. Riavviare piéｹ volte in anticipo puéｲ cancellare gli indizi sul sintomo. Prima di isolare il problema, annotare ciéｲ che sta accadendo rende molto piéｹ semplice decidere in seguito. Quando arriva il momento di misurare la velocité, consulta anche la [lista di controllo prima di introdurre un test di velocité della rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/); se stai valutando di riavviare il router, la lista di controllo sulla decisione e la procedura di riavvio del router; se non si connette solo la banda 6 GHz, la lista di controllo per verificare quando il Wi-Fi 6 GHz non si connette.
 

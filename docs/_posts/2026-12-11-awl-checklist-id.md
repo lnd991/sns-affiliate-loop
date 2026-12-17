@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membuat lubang kecil di kertas atau menandai garis lipatan, penusuk kertas bisa digunakan. Keseimbangan antara ketipisan ujung dan cara memegangnya memengaruhi kemudahan mengarahkannya ke posisi yang dituju. Untuk alat pembuat lubang, lihat juga pemeriksaan sebelum membeli pelubang kertas; untuk alat pemotong, lihat juga pemeriksaan sebelum membeli pisau cutter. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuat lubang kecil di kertas atau menandai garis lipatan, penusuk kertas bisa digunakan. Keseimbangan antara ketipisan ujung dan cara memegangnya memengaruhi kemudahan mengarahkannya ke posisi yang dituju. Untuk alat pembuat lubang, lihat juga pemeriksaan sebelum membeli pelubang kertas; untuk alat pemotong, lihat juga pemeriksaan sebelum membeli pisau cutter. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

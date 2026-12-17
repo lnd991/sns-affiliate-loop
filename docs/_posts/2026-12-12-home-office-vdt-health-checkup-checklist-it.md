@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per il lavoro da casa: visita medica per i lavori con apparecchiature informatiche"
 description: "Per chi usa a lungo PC o tablet lavorando da casa, questa guida riassume le condizioni per cui serve la visita medica per i lavori con apparecchiature informatiche, gli esami previsti, i tempi, come procedere se libero professionista e la prevenzione quotidiana."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-876.svg
 lang: it
 permalink: /it/2026/12/12/home-office-vdt-health-checkup-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Anche nel lavoro da casa, per chi usa PC o tablet a lungo in attivité che comportano l'uso di apparecchiature informatiche valgono regole di tutela della salute. Le ﾂｫLinee guida per la gestione della salute nei lavori con apparecchiature informaticheﾂｻ del Ministero giapponese della salute, del lavoro e del welfare prevedono che il datore di lavoro sottoponga i lavoratori interessati a visita medica e gestisca orari di lavoro, postura e illuminazione. Qui verifichiamo nel seguente ordine se rientri tra i destinatari e quali visite fare.
 
 ## 1. Verifica le attivité soggette

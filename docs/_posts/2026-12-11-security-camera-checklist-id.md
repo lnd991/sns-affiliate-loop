@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/security-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-277.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan pemasangan kamera pengawas, penting untuk memeriksa tempat pemasangan dan cara koneksi sebelum memilih. Untuk webcam di dalam ruangan, lihat juga [pemeriksaan sebelum membeli penutup webcam](/sns-affiliate-loop/id/2026/12/11/webcam-cover-checklist/); untuk kamera yang dipakai bekerja, lihat juga [webcam untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempertimbangkan pemasangan kamera pengawas, penting untuk memeriksa tempat pemasangan dan cara koneksi sebelum memilih. Untuk webcam di dalam ruangan, lihat juga [pemeriksaan sebelum membeli penutup webcam](/sns-affiliate-loop/id/2026/12/11/webcam-cover-checklist/); untuk kamera yang dipakai bekerja, lihat juga [webcam untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

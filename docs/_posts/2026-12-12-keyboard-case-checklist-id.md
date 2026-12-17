@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-688.svg
 lang: id
 permalink: /id/2026/12/12/keyboard-case-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
-Saat membawa keyboard, memasukkannya ke tas tanpa pelindung bisa membuat benda menabrak tombol dan sudutnya tergores. Casing dipilih untuk melindungi, tetapi jika ukurannya tidak cocok bisa tidak muat, atau bergerak di dalam dan justru menambah beban. Untuk memilih unitnya sendiri, lihat Pemeriksaan sebelum memakai keyboard; untuk perbedaan tiap tata letak, lihat Pemeriksaan sebelum memilih tata letak keyboard. Pemikiran saat mengumpulkan perkakas lain seperti penyangga laptop dirangkum di Pemeriksaan sebelum memakai tas penyimpanan penyangga laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membawa keyboard, memasukkannya ke tas tanpa pelindung bisa membuat benda menabrak tombol dan sudutnya tergores. Casing dipilih untuk melindungi, tetapi jika ukurannya tidak cocok bisa tidak muat, atau bergerak di dalam dan justru menambah beban. Untuk memilih unitnya sendiri, lihat Pemeriksaan sebelum memakai keyboard; untuk perbedaan tiap tata letak, lihat Pemeriksaan sebelum memilih tata letak keyboard. Pemikiran saat mengumpulkan perkakas lain seperti penyangga laptop dirangkum di Pemeriksaan sebelum memakai tas penyimpanan penyangga laptop. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

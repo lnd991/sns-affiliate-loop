@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 临时固定便条或文件时，可能会考虑购买美纹纸胶带。选择之前，确认粘贴位置和尺寸很重要。相关确认可参考[购买便利贴前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)和[购买笔记本前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。

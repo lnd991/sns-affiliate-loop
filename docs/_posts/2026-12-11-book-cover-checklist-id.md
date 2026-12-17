@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin melindungi sampul buku yang dibawa bepergian, sampul buku membantu mengurangi kerusakan. Kecocokan ukuran buku yang akan disampul dengan dimensi sampul menentukan kemudahan pemasangannya. Untuk cara membaca dengan buku ditegakkan, lihat juga [pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk menandai tempat membaca, lihat juga pemeriksaan sebelum membeli penanda halaman. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin melindungi sampul buku yang dibawa bepergian, sampul buku membantu mengurangi kerusakan. Kecocokan ukuran buku yang akan disampul dengan dimensi sampul menentukan kemudahan pemasangannya. Untuk cara membaca dengan buku ditegakkan, lihat juga [pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk menandai tempat membaca, lihat juga pemeriksaan sebelum membeli penanda halaman. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

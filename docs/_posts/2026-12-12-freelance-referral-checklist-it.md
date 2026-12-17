@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Incarichi segnalati da freelance: checklist prima di accettare"
 description: "Prima di accettare un lavoro arrivato tramite una segnalazione: come gestire il ringraziamento, la richiesta, il preventivo, il contratto, la condivisione delle informazioni con chi ha segnalato e le registrazioni, in 6 punti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-referral-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-927.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Gli incarichi arrivati tramite segnalazione tendono a proseguire con condizioni poco chiare. Metti subito per iscritto la richiesta e confrontala con le voci di [Checklist prima del contratto: ambito, compenso e diritti d'autore](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/). Prima di parlare di importi, fissa la scadenza di risposta con [Verifiche prima del follow-up del preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/) e prepara il preventivo con [Modello di preventivo da freelance: verifiche prima di usarlo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/). Anche il ringraziamento va deciso in anticipo.
 

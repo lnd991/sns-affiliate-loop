@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica prima di etichettare i cavi di rete di casa"
 description: "Prima di etichettare i cavi di rete di casa, riassumiamo le informazioni da registrare, come applicare l'etichetta su entrambe le estremité, la resistenza del materiale, la corrispondenza con i dispositivi, l'aggiornamento in caso di modifiche e la conservazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-cable-labeling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-892.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A9%E3%83%99%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando aumentano router, switch, NAS e dispositivi intorno alla scrivania, i cavi LAN, simili tra loro, finiscono in fasci uguali e non si capisce piéｹ quale sia collegato a cosa. L'etichetta non éｨ la fine del lavoro: éｨ importante lasciare una traccia leggibile in seguito. Prima di iniziare, leggere Verifica prima di creare lo schema della rete di casa, la Checklist prima dell'inventario dei dispositivi di rete di casa e [Verifica prima dell'acquisto di un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/) aiuta ad allineare con le stesse parole i nomi dei dispositivi e il quadro generale del cablaggio.
 

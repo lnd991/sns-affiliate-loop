@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/wifi-slow-at-night/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54021.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wi-Fi can feel heavy at night even when it is fine during the day. Possible reasons: a time when the family's use overlaps, the device having moved to a distant room, or background sync and updates running. Rather than guessing in order of what comes to mind, check by comparing under the same conditions. This English edition does not carry the Japanese edition's affiliate link.
+Wi-Fi can feel heavy at night even when it is fine during the day. Possible reasons: a time when the family's use overlaps, the device having moved to a distant room, or background sync and updates running. Rather than guessing in order of what comes to mind, check by comparing under the same conditions. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When it is slow only at night, check in the order of the time and place, the device's connection target, overlapping heavy use, then comparing with a wired connection">

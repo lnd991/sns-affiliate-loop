@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 合同书是为了日后确认所缔结内容的文件，所以在收起之前，先确认“签署了什么”和“如何保留”。重新检查签名栏和日期，确认除交给对方的那份之外，自己手头是否有副本。在决定保管的箱子或场所之前，可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)与[引入文件收纳盒前确认事项](/sns-affiliate-loop/2026/12/11/document-case-checklist/)，了解文件的竖放和收纳方法。本文章包含联盟广告（产品链接）。

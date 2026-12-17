@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto la scrivania è un punto in cui il movimento della seduta e delle ginocchia si sovrappone facilmente all'apertura e chiusura dei cassetti. Se prima di collocare un contenitore misurate quanto spazio c'è all'interno delle gambe e quanto il cassetto fuoriesce verso di voi quando lo aprite, non avrete dubbi su dove metterlo. Per organizzare l'interno dei cassetti consultate anche [i controlli prima di acquistare un organizzatore per cassetti](/sns-affiliate-loop/it/2026/12/11/drawer-organizer-checklist/), e per raccogliere i cavi [quelli prima di acquistare un passacavi a canalina](/sns-affiliate-loop/it/2026/12/11/cable-tray-checklist/). 
 

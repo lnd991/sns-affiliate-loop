@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 报价单是用一张纸传达每个品目的明细与金额、收件方以及有效期的文书。事先决定要写的项目，就能减少明细遗漏和忘记写期限的情况。有效期要事先决定好，是从开具日起按天数写，还是直接写截止日期。关于金额的表示方法，也可参考“发票与发票制度”；关于收到的文书整理，也可参考“收据文件的前期确认”。本文章包含联盟广告（产品链接）。

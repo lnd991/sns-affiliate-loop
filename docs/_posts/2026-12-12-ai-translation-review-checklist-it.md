@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La traduzione con l'IA può produrre in poco tempo bozze di documenti ed e-mail, ma lascia omissioni di significato, terminologia incoerente ed espressioni innaturali. Per documenti da inviare ai partner commerciali o testi da pubblicare, decidere in anticipo l'ordine dei controlli prima dell'uso riduce le sviste. Per la scelta dello strumento è utile anche la checklist per scegliere uno strumento di scrittura con l'IA, e per la gestione delle informazioni riservate la checklist per usare in sicurezza la chat con l'IA.
 

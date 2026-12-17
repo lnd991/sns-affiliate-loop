@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/smartwatch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-421.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNN8LBQJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dengan bisa melihat waktu dan notifikasi di pergelangan tangan, jumlah kali Anda berpindah layar saat bekerja berkurang. Pada smartwatch, apakah ukuran layar dan cara mengisi dayanya sesuai dengan kehidupan sehari-hari memengaruhi kemudahan pemakaian jangka panjang. Untuk jam di meja, lihat juga [pemeriksaan sebelum membeli jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/); untuk meninjau lingkungan kerja, lihat juga [postur kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dengan bisa melihat waktu dan notifikasi di pergelangan tangan, jumlah kali Anda berpindah layar saat bekerja berkurang. Pada smartwatch, apakah ukuran layar dan cara mengisi dayanya sesuai dengan kehidupan sehari-hari memengaruhi kemudahan pemakaian jangka panjang. Untuk jam di meja, lihat juga [pemeriksaan sebelum membeli jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/); untuk meninjau lingkungan kerja, lihat juga [postur kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

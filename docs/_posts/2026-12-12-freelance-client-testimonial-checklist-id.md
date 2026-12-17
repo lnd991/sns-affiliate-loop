@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-client-testimonial-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-882.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Testimoni klien bisa menjadi bahan yang menyampaikan suasana kerja, tetapi jika ditayangkan dengan cakupan izin dan penanganan data pribadi yang masih kabur, nantinya akan perlu koreksi atau penarikan. Pada tahap memilih kasus yang akan ditayangkan, sama seperti Pemeriksaan sebelum mempublikasikan portofolio, pisahkan pertimbangan "apakah informasi ini boleh dipublikasikan" dan "apakah angka boleh ditampilkan". Penanganan kewajiban kerahasiaan dan hak cipta berpedoman pada isi yang diputuskan saat Pemeriksaan sebelum kontrak, jadi sebelum menayangkan testimoni, baca ulang kontrak dan korespondensinya. Apakah penjelasan menu layanan bertentangan dengan isi testimoni juga perlu diperiksa.
 

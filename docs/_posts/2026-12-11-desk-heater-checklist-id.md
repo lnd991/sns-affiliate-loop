@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-heater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Untuk pemanas meja, jika lokasi penempatan dan cara menyambungkan sumber daya sudah ditentukan sebelum membeli, Anda tidak akan bingung saat memasangnya setelah tiba. Ukur ruang di sekitar kaki dan posisi stopkontak, lalu periksa juga cara mengatur suhu dan penggunaan timer melalui panduan. Jika ingin menata posisi kaki, lihat juga [pemeriksaan sebelum memasang penyangga kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/), dan jika ingin membandingkan cara menghangatkan kaki, [pemeriksaan sebelum memasang penghangat kaki](/sns-affiliate-loop/id/2026/12/11/foot-warmer-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk pemanas meja, jika lokasi penempatan dan cara menyambungkan sumber daya sudah ditentukan sebelum membeli, Anda tidak akan bingung saat memasangnya setelah tiba. Ukur ruang di sekitar kaki dan posisi stopkontak, lalu periksa juga cara mengatur suhu dan penggunaan timer melalui panduan. Jika ingin menata posisi kaki, lihat juga [pemeriksaan sebelum memasang penyangga kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/), dan jika ingin membandingkan cara menghangatkan kaki, [pemeriksaan sebelum memasang penghangat kaki](/sns-affiliate-loop/id/2026/12/11/foot-warmer-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika sering mengetik dalam waktu lama, tingkat kelelahan tergantung pada apakah susunan tombol cocok dengan jari Anda. Pada keyboard, akan lebih mudah memilih jika Anda menentukan dulu susunan dan jarak antartombol. Untuk memilih model nirkabel, lihat juga [pemeriksaan sebelum membeli keyboard nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-keyboard-checklist/), dan untuk penopang pergelangan tangan, lihat juga [mat meja dan sandaran pergelangan tangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika sering mengetik dalam waktu lama, tingkat kelelahan tergantung pada apakah susunan tombol cocok dengan jari Anda. Pada keyboard, akan lebih mudah memilih jika Anda menentukan dulu susunan dan jarak antartombol. Untuk memilih model nirkabel, lihat juga [pemeriksaan sebelum membeli keyboard nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-keyboard-checklist/), dan untuk penopang pergelangan tangan, lihat juga [mat meja dan sandaran pergelangan tangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

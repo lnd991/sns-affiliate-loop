@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di iniziare lo shadowing in inglese"
 description: "Prima di iniziare lo shadowing in inglese, riassumiamo i sei controlli su obiettivo, materiali, tempo di pratica, registrazione, gestione delle parti incomprensibili e continuité."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/english-shadowing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-578.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo shadowing éｨ l'esercizio di sovrapporre la propria voce all'audio inglese che scorre, con un leggero ritardo. Se si inizia senza decidere scopo e metodo, ci si limita a inseguire i suoni e diventa difficile capire se si éｨ migliorati. Se lo combini con le lezioni di conversazione, [Idee per continuare le conversazioni in inglese online](/sns-affiliate-loop/it/2026/12/11/online-english-conversation-habit/); per il piano complessivo di studio, [Come procedere nello studio per le certificazioni](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/); per come tenere il registro della pratica, Come prendere appunti nello studio online.
 

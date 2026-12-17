@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si disegnano figure geometriche, la capacità di tracciare angoli retti e rette parallele dipende da come si appoggia lo strumento. La praticità di una squadra triangolare dipende dalla leggibilità delle graduazioni e dalla corrispondenza degli angoli quando si combinano le due squadre. Per gli strumenti per misurare in linea retta consultate anche [i controlli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/), e per gli strumenti per misurare gli angoli [quelli prima di acquistare un goniometro](/sns-affiliate-loop/it/2026/12/11/protractor-checklist/). 
 

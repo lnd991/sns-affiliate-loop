@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজে ব্যবহৃত পিসি, মনিটর, প্রিন্টার ইত্যাদি পেরিফেরালের বিদ্যুৎ ও সকেট বাছাই এবং নিরাপদ তারকরণের বিষয়গুলো সাজানো হলো। গৃহস্থালি সকেটের ধারণক্ষমতা ছাড়িয়ে যন্ত্র সংযুক্ত করলে অতিরিক্ত গরম ও অগ্নিঝুঁকি থাকে। এখানে বিদ্যুৎ নিরাপত্তার মৌলিক জ্ঞান ও বাড়ির অফিসের জন্য উপযুক্ত তারকরণ যন্ত্র বাছাইয়ের পদ্ধতি উপস্থাপন করা হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

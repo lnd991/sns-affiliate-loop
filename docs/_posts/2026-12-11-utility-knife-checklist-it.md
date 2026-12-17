@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-368.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%95&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando volete tagliare la carta in linea retta, la praticità di un taglierino dipende da come si estrae la lama. Se decidete in anticipo se il materiale da tagliare corrisponde alla lunghezza della lama, è più difficile che dobbiate applicare una forza eccessiva. Per il piano su cui tagliare in linea retta consultate anche [i controlli prima di acquistare un tappetino da taglio](/sns-affiliate-loop/it/2026/12/11/cutting-mat-checklist/), e per lo strumento con cui tracciare le linee [quelli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 

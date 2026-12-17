@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica prima di introdurre una docking station: porte del notebook e dispositivi da collegare"
 description: "Prima di aggiungere una docking station a un notebook, organizziamo la procedura per verificare la forma delle porte, la possibilité di ricarica, i dispositivi da collegare, l'uscita video, lo spazio, i sistemi operativi supportati e il prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/docking-station-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-491.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%89%E3%83%83%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Aggiungere una docking station a un notebook permette di collegare insieme schermo, tastiera, mouse, rete e altro, riducendo il fastidio di staccare e riattaccare i cavi ogni volta. Tuttavia non tutte le combinazioni di notebook e docking station funzionano allo stesso modo. Anzitutto éｨ importante elencare le porte del notebook e i dispositivi che si vogliono collegare. Per le basi sulle porte, vedi la [verifica preliminare dell'hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/), per il collegamento dello schermo la [verifica preliminare del cavo DisplayPort](/sns-affiliate-loop/it/2026/12/11/displayport-cable-checklist/) e per l'alimentazione la [verifica preliminare della ciabatta elettrica](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/).
 

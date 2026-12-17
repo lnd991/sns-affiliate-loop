@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GBTT3CVM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono tenere insieme le molle, si può considerare l'acquisto di un portamolle. Prima di scegliere, è importante verificare la gamma di molle da inserire e il luogo di collocazione. Per verifiche correlate, consulta anche Verifica prima di acquistare un astuccio per penne e [Verifica prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
 

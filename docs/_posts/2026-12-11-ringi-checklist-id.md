@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ringi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Untuk memajukan suatu hal di dalam perusahaan, ada situasi ketika isi suatu rencana harus disampaikan kepada pengambil keputusan dan disetujui. Pada dokumen ringi (ringisho), apakah ditulis dengan urutan yang mudah dinilai oleh pemegang keputusan memengaruhi lama waktu pemeriksaan. Untuk bentuk laporan, lihat [Periksa sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/); untuk bentuk usulan, lihat [Periksa sebelum membuat proposal](/sns-affiliate-loop/id/2026/12/11/proposal-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk memajukan suatu hal di dalam perusahaan, ada situasi ketika isi suatu rencana harus disampaikan kepada pengambil keputusan dan disetujui. Pada dokumen ringi (ringisho), apakah ditulis dengan urutan yang mudah dinilai oleh pemegang keputusan memengaruhi lama waktu pemeriksaan. Untuk bentuk laporan, lihat [Periksa sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/); untuk bentuk usulan, lihat [Periksa sebelum membuat proposal](/sns-affiliate-loop/id/2026/12/11/proposal-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum menulis
 

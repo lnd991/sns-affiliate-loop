@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-Around a work-from-home desk, the PC, monitor, charger, and more tend to gather on a single power strip. It's a component that carries current and heats up every day, so how you use it can speed up its wear. Here are the things to check, in the order of how dangerous they are. This English edition does not carry the Japanese edition's affiliate link.
+Around a work-from-home desk, the PC, monitor, charger, and more tend to gather on a single power strip. It's a component that carries current and heats up every day, so how you use it can speed up its wear. Here are the things to check, in the order of how dangerous they are. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a power strip, review in order: check the rating, deal with dust, protect the cord, and replace it if something is wrong">

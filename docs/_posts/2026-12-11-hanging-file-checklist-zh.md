@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 悬挂文件夹是用标签分隔文件并悬挂在抽屉里的收纳用品。购买之前，先确认标签装在哪个位置，以及现有的抽屉是否与导轨匹配，之后就不必再更换。关于竖放文件的方法，请参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)；关于分隔抽屉内部的方法，也请参考[抽屉收纳的导入前确认](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)。本文章包含联盟广告（产品链接）。

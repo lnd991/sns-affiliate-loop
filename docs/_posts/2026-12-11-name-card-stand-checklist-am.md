@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-የስም ካርድ ማቆሚያ ስም ካርድ አስገብቶ የሚቆም ቅርጽ ስለሆነ፣ በመጀመሪያ የሚገባውን ስም ካርድ ውፍረትና መጠን ቢለኩ መምረጥ ይቀላል። የመግቢያው ስፋት በቂ ክፍተት አለው እንደሆነ፣ ከተቀመጡበት ቦታ ማንበብ የሚቻል ማዕዘን ነው እንደሆነ ከመመሪያው ጋር አመሳስለው ያረጋግጡ። ስም ካርድ ማስቀመጫን በሚመለከት [የቢዝነስ ካርድ ፎልደር ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/business-card-folder-checklist/)፣ ካርድ ማቆሚያን ደግሞ [የካርድ ስታንድ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/card-stand-checklist/) ላይ ጠቅለዋል። ይህ እትም የጃፓን እትም ያለውን የአፊሊየት አገናኝ አያካትትም።
+የስም ካርድ ማቆሚያ ስም ካርድ አስገብቶ የሚቆም ቅርጽ ስለሆነ፣ በመጀመሪያ የሚገባውን ስም ካርድ ውፍረትና መጠን ቢለኩ መምረጥ ይቀላል። የመግቢያው ስፋት በቂ ክፍተት አለው እንደሆነ፣ ከተቀመጡበት ቦታ ማንበብ የሚቻል ማዕዘን ነው እንደሆነ ከመመሪያው ጋር አመሳስለው ያረጋግጡ። ስም ካርድ ማስቀመጫን በሚመለከት [የቢዝነስ ካርድ ፎልደር ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/business-card-folder-checklist/)፣ ካርድ ማቆሚያን ደግሞ [የካርድ ስታንድ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/card-stand-checklist/) ላይ ጠቅለዋል። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግጠም በፊት የሚረጋገጡ ነገሮች
 

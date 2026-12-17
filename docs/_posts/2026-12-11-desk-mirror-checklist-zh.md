@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 通话前确认仪容时，可能会考虑导入桌面镜子。在选择之前，确认放置位置和尺寸很重要。摄像头周围的确认可参考居家办公的网络摄像头，桌面上的布局可参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。

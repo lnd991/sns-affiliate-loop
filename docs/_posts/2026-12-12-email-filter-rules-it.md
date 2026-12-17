@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Configurare lo smistamento delle email di lavoro 窶・dalla progettazione delle cartelle all'ordine delle regole"
 description: "Quando si organizzano le email di lavoro in cartelle ed etichette, riassumiamo i passi: decidere prima la struttura di classificazione, creare regole basate sul dominio del mittente e sull'oggetto, testare ordine e ambito di applicazione. Chiariamo anche la linea tra le email da automatizzare e quelle che una persona deve leggere."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/email-filter-rules/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-844.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando richieste di informazioni, fatture, consegne e notifiche si accumulano nella stessa casella di posta, le email che vale la pena leggere finiscono per essere sepolte. Riassumiamo l'ordine: decidere prima la classificazione, creare regole mirate e poi testarle.
 

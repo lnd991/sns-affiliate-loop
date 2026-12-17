@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজের ফাঁকে শেখার জন্য ই-বুক সুবিধাজনক। তবে শুধু পড়ে শেষ করলে মনে থাকে না, সময় কেটে যায় অথচ কিছু জমে না। এখানে বই বাছাই থেকে নোট রাখা পর্যন্ত, শেখা যাতে কাজে থেকে যায় সে ব্যবহারের ধরন সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

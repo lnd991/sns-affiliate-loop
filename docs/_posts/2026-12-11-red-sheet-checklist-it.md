@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-370.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nei materiali di studio si scrivono in rosso le parole da memorizzare e le si coprono sovrapponendo un foglio rosso. Prima di introdurlo, verificare quale ambito si vuole coprire e se le dimensioni del foglio sono adatte al materiale che si ha a disposizione rende più facile scegliere. Per il meccanismo che nasconde le parole, consulta anche [Controlli prima di introdurre delle schede per vocaboli](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/); per come usare i colori come segno, [Controlli prima di introdurre un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/). 
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menggambar lingkaran, Anda mungkin mempertimbangkan jangka. Sebelum memilih, penting untuk memastikan ukuran lingkaran yang ingin digambar dan di mana akan dipakai. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum membeli penggaris dan pemeriksaan sebelum membeli pensil mekanik. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggambar lingkaran, Anda mungkin mempertimbangkan jangka. Sebelum memilih, penting untuk memastikan ukuran lingkaran yang ingin digambar dan di mana akan dipakai. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum membeli penggaris dan pemeriksaan sebelum membeli pensil mekanik. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

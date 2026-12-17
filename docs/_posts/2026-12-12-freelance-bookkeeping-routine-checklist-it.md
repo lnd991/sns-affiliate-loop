@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Lista di controlli prima di trasformare la contabilité da libero professionista in un'abitudine"
 description: "Per continuare la contabilité ogni mese, riassumiamo i punti da decidere prima di iniziare: frequenza delle registrazioni, come raccogliere i giustificativi, cosa fare quando si éｨ indecisi sulla voce, impostazioni del software di contabilité, operazioni di chiusura e modalité di conservazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-bookkeeping-routine-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-937.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Spesso il motivo per cui la contabilité non dura a lungo non éｨ la motivazione, ma ﾂｫle cose non deciseﾂｻ. Dove mettere le ricevute, quando fare cosa, cosa guardare quando si éｨ indecisi sulla voce. Decidere prima queste cose riduce il tempo passato a fermarsi ogni volta. Per il trattamento dei giustificativi vedi i controlli prima di gestire le ricevute da libero professionista, per la scelta delle voci i controlli prima di suddividere le spese da libero professionista, per la conservazione dei dati la [checklist per la conservazione elettronica secondo la legge sulla conservazione elettronica dei libri contabili](/sns-affiliate-loop/it/2026/12/12/electronic-bookkeeping-storage-checklist/).
 

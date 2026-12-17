@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cable-tie-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07RNJJMST/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengikat kabel di belakang meja, Anda mungkin mempertimbangkan penggunaan pengikat kabel (cable tie). Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan cara memilih panjangnya. Untuk cara memasang kabel, lihat juga [pemeriksaan sebelum memakai penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); untuk menyimpan kabel, [pemeriksaan sebelum memakai kotak kabel](/sns-affiliate-loop/id/2026/12/11/cable-box-checklist/) juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengikat kabel di belakang meja, Anda mungkin mempertimbangkan penggunaan pengikat kabel (cable tie). Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan cara memilih panjangnya. Untuk cara memasang kabel, lihat juga [pemeriksaan sebelum memakai penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); untuk menyimpan kabel, [pemeriksaan sebelum memakai kotak kabel](/sns-affiliate-loop/id/2026/12/11/cable-box-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

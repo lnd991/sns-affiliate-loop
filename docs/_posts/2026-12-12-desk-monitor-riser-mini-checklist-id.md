@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-mini-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1106.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Riser monitor mini adalah riser berukuran kecil yang dipakai saat ingin mengangkat monitor sedikit atau meletakkan keyboard dan barang kecil di bawah layar. Jika kedalaman meja terbatas, bagian bawah riser bisa menonjol atau kaki monitor tidak muat seluruhnya. Sebelum membeli, mengukur dimensi monitor dan meja serta berat barang yang akan diletakkan akan mengurangi kegagalan seperti tidak bisa ditempatkan setelah tiba. Dasar pertimbangan mengangkat layar ada di panduan sebelum membeli stand monitor, sedangkan perbedaan antar bahan bisa dilihat di panduan sebelum membeli riser monitor kayu dan panduan sebelum membeli riser monitor tipe susun. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Riser monitor mini adalah riser berukuran kecil yang dipakai saat ingin mengangkat monitor sedikit atau meletakkan keyboard dan barang kecil di bawah layar. Jika kedalaman meja terbatas, bagian bawah riser bisa menonjol atau kaki monitor tidak muat seluruhnya. Sebelum membeli, mengukur dimensi monitor dan meja serta berat barang yang akan diletakkan akan mengurangi kegagalan seperti tidak bisa ditempatkan setelah tiba. Dasar pertimbangan mengangkat layar ada di panduan sebelum membeli stand monitor, sedangkan perbedaan antar bahan bisa dilihat di panduan sebelum membeli riser monitor kayu dan panduan sebelum membeli riser monitor tipe susun. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 

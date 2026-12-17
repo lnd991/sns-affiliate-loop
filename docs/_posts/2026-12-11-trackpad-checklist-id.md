@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/trackpad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-355.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin mengoperasikan dengan gerakan jari alih-alih mouse, trackpad menjadi salah satu pilihan. Seberapa lelah yang dirasakan berbeda-beda tergantung apakah luas area untuk menggeser jari dan ketinggian tempat meletakkannya cocok dengan tangan Anda. Untuk cara memilih mouse, lihat [Mouse dan keyboard untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/); untuk penataan meja, lihat juga [pemeriksaan sebelum memakai baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin mengoperasikan dengan gerakan jari alih-alih mouse, trackpad menjadi salah satu pilihan. Seberapa lelah yang dirasakan berbeda-beda tergantung apakah luas area untuk menggeser jari dan ketinggian tempat meletakkannya cocok dengan tangan Anda. Untuk cara memilih mouse, lihat [Mouse dan keyboard untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/); untuk penataan meja, lihat juga [pemeriksaan sebelum memakai baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

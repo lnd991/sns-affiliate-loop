@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/business-phone-number/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1002.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Nomor untuk pekerjaan dipilih setelah menentukan keperluannya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Nomor untuk pekerjaan dipilih setelah menentukan keperluannya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## 1. Tuliskan dulu keperluannya
 

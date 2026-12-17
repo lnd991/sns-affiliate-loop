@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/document-wallet-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-492.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat membawa dokumen ke rapat, menumpuk beberapa amplop atau map plastik membuat pencarian kertas yang dibutuhkan memakan waktu. Kelebihan dompet dokumen adalah tipisnya sambil tetap bisa memisahkan dokumen saat dibawa. Jika Anda menentukan lebih dulu dokumen yang dimasukkan dan cara mengambilnya, Anda tidak bingung soal ukuran. Untuk penyimpanan dokumen, lihat [pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk pemilahan, lihat [pemeriksaan sebelum memakai clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membawa dokumen ke rapat, menumpuk beberapa amplop atau map plastik membuat pencarian kertas yang dibutuhkan memakan waktu. Kelebihan dompet dokumen adalah tipisnya sambil tetap bisa memisahkan dokumen saat dibawa. Jika Anda menentukan lebih dulu dokumen yang dimasukkan dan cara mengambilnya, Anda tidak bingung soal ukuran. Untuk penyimpanan dokumen, lihat [pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk pemilahan, lihat [pemeriksaan sebelum memakai clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipasang
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-mug-warmer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-675.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada musim dingin atau saat bekerja lama di rumah, minuman hangat menjadi pemicu istirahat yang teratur. Penghangat mug untuk meja memang peralatan listrik kecil, tetapi jika bahan cangkir atau bentuk dasarnya tidak cocok, minuman tidak menjadi hangat, atau jika minuman tumpah bisa masuk ke perangkat, sehingga pemeriksaan sebelum membeli penting. Untuk lingkungan di sekitar meja, lihat juga [Pemeriksaan sebelum membeli pemanas untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-heater-selection-checklist/) dan [Pemeriksaan sebelum membeli desk mat](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/), serta untuk merapikan barang kecil, [Pemeriksaan sebelum membeli organizer meja]. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada musim dingin atau saat bekerja lama di rumah, minuman hangat menjadi pemicu istirahat yang teratur. Penghangat mug untuk meja memang peralatan listrik kecil, tetapi jika bahan cangkir atau bentuk dasarnya tidak cocok, minuman tidak menjadi hangat, atau jika minuman tumpah bisa masuk ke perangkat, sehingga pemeriksaan sebelum membeli penting. Untuk lingkungan di sekitar meja, lihat juga [Pemeriksaan sebelum membeli pemanas untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-heater-selection-checklist/) dan [Pemeriksaan sebelum membeli desk mat](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/), serta untuk merapikan barang kecil, [Pemeriksaan sebelum membeli organizer meja]. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, letakkan mug atau cangkir yang biasa Anda pakai di atas meja, lalu ukur diameter dan bahan dasarnya. Halaman produk sering mencantumkan rentang bahan dan ukuran cangkir yang didukung, jadi cocokkan apakah cangkir Anda termasuk.
 

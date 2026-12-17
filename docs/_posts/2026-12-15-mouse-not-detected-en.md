@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56021.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
-When the mouse doesn't respond, the cause is not necessarily the mouse itself. Often something is stuck somewhere in power, the USB port, a hub, the battery, pairing or the driver. Here, based on Microsoft's support information, we organize the checks in the order of least effort. This English edition does not carry the Japanese edition's affiliate link.
+When the mouse doesn't respond, the cause is not necessarily the mouse itself. Often something is stuck somewhere in power, the USB port, a hub, the battery, pairing or the driver. Here, based on Microsoft's support information, we organize the checks in the order of least effort. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the mouse is not recognized, check in the order of connection and power, pairing, driver, and another PC">

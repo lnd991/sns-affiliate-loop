@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=VGA%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando collegate un vecchio monitor o un proiettore, può servire un connettore VGA. Il fatto che il connettore si possa fissare con le viti aiuta a evitare che il cavo si stacchi o che l'immagine sparisca. Per i cavi con altri connettori consultate anche [i controlli prima di acquistare un cavo DisplayPort](/sns-affiliate-loop/it/2026/12/11/displayport-cable-checklist/), e per l'HDMI [quelli prima di acquistare un cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/). 
 

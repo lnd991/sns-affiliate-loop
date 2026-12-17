@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima della simulazione del carico fiscale da freelance"
 description: "Prima di calcolare le imposte, riassumiamo i passi per verificare le previsioni di ricavi e spese, le deduzioni, l'imposta locale, i fondi di riserva e la preparazione dei registri."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-tax-simulation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-836.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La simulazione del carico fiscale dé una stima approssimativa inserendo pochi numeri: éｨ comoda, ma se si procede con cifre dalla base vaga il risultato puéｲ discostarsi molto dall'importo effettivamente dovuto. Se prima della stima riassumi le previsioni di ricavi e spese per un anno e individui le deduzioni utilizzabili, cambia il modo di leggere il risultato. Per l'intero svolgimento della dichiarazione puoi anche consultare la verifica preliminare sulla preparazione della dichiarazione dei redditi da freelance, per i documenti che giustificano le spese la verifica preliminare sulla gestione delle ricevute da freelance, e per le fatture che sono alla base dei ricavi la checklist prima dell'emissione della fattura da freelance: coséｬ éｨ chiaro da dove vengono i numeri della stima.
 

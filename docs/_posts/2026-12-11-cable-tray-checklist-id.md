@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika ingin merapikan kabel di bawah meja, menentukan lebih dulu di mana dan bagaimana memasang baki akan memudahkan pemilihan. Setelah memeriksa cara memasang di balik papan meja serta ketebalan dan jumlah kabel yang dilewatkan, bandingkan ukurannya. Untuk penyimpanan di sekitar meja, lihat [pemeriksaan sebelum memakai kotak kabel](/sns-affiliate-loop/id/2026/12/11/cable-box-checklist/); untuk cara mengikat kabel, [pemeriksaan sebelum memakai pengikat kabel](/sns-affiliate-loop/id/2026/12/11/cable-tie-checklist/) juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika ingin merapikan kabel di bawah meja, menentukan lebih dulu di mana dan bagaimana memasang baki akan memudahkan pemilihan. Setelah memeriksa cara memasang di balik papan meja serta ketebalan dan jumlah kabel yang dilewatkan, bandingkan ukurannya. Untuk penyimpanan di sekitar meja, lihat [pemeriksaan sebelum memakai kotak kabel](/sns-affiliate-loop/id/2026/12/11/cable-box-checklist/); untuk cara mengikat kabel, [pemeriksaan sebelum memakai pengikat kabel](/sns-affiliate-loop/id/2026/12/11/cable-tie-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

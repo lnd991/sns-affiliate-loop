@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/freelance-payment-terms-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-738.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Если результат работы и оплата идут врозь, возникают задержки платежей и расхождения в суммах. Проверяйте в трёх моментах: при заключении договора, при сдаче и при поступлении оплаты.
 

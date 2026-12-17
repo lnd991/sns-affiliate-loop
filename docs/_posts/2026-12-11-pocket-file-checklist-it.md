@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La cartella a tasche è uno strumento che, inserendo un documento per tasca, permette di estrarre subito il foglio necessario. Prima dell'acquisto, verificare se il numero di tasche è sufficiente rispetto ai documenti che si vogliono dividere e in che verso escono i documenti evita di trovarsi in difficoltà una volta iniziato a usarla. Per il modo di rilegare insieme i documenti consulta anche i [controlli prima di introdurre un raccoglitore trasparente](/sns-affiliate-loop/it/2026/12/11/clear-book-checklist/), e per il modo di portare con sé un foglio alla volta i [controlli prima di introdurre una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
 

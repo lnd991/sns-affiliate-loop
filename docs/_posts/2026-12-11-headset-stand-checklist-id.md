@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/headset-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-354.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika headset dibiarkan di meja, kabelnya cenderung kusut. Dengan dudukan, headset bisa tetap tergantung dan tempatnya pun jelas. Untuk memilih headset, lihat [panduan memilih headset untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/); untuk merapikan kabel, panduan kotak kabel juga bisa dijadikan acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika headset dibiarkan di meja, kabelnya cenderung kusut. Dengan dudukan, headset bisa tetap tergantung dan tempatnya pun jelas. Untuk memilih headset, lihat [panduan memilih headset untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/); untuk merapikan kabel, panduan kotak kabel juga bisa dijadikan acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

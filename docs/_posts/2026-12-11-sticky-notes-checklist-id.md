@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat akan memakai catatan tempel, penting untuk memastikan tempat menempel dan ukurannya sebelum memilih. Jika jumlah lembar yang dibutuhkan dan cara menyimpan juga dipertimbangkan sesuai tempat menempel dan ukurannya, catatan tempel akan lebih mudah dipakai setelah dibeli. Lihat juga [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat akan memakai catatan tempel, penting untuk memastikan tempat menempel dan ukurannya sebelum memilih. Jika jumlah lembar yang dibutuhkan dan cara menyimpan juga dipertimbangkan sesuai tempat menempel dan ukurannya, catatan tempel akan lebih mudah dipakai setelah dibeli. Lihat juga [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

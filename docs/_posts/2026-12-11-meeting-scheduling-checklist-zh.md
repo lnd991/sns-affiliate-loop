@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: "bookrun"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在居家办公时，与客户或相关方协调会议日程可能需要花费时间。提前决定候选日期时间的提出方式和确认步骤，可以减少来回沟通的次数。关于一天的安排，可参考居家办公的时间管理，关于客户应对的记录，可参考居家办公的客户应对。本文章包含联盟广告（产品链接）。

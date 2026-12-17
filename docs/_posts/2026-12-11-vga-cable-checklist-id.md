@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=VGA%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan monitor atau proyektor lama, terminal VGA terkadang diperlukan. Apakah terminal dapat dikunci dengan sekrup membantu mencegah kabel lepas atau gambar hilang. Untuk kabel dengan terminal lain, lihat juga [pemeriksaan sebelum memakai kabel DisplayPort](/sns-affiliate-loop/id/2026/12/11/displayport-cable-checklist/); untuk HDMI, lihat juga [pemeriksaan sebelum memakai kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan monitor atau proyektor lama, terminal VGA terkadang diperlukan. Apakah terminal dapat dikunci dengan sekrup membantu mencegah kabel lepas atau gambar hilang. Untuk kabel dengan terminal lain, lihat juga [pemeriksaan sebelum memakai kabel DisplayPort](/sns-affiliate-loop/id/2026/12/11/displayport-cable-checklist/); untuk HDMI, lihat juga [pemeriksaan sebelum memakai kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

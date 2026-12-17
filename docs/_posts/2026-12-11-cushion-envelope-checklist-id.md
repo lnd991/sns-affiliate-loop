@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengirim benda mudah pecah atau benda yang tebal, lebih tenang jika memastikan lebih dulu apakah amplopnya dapat membungkus dan melindungi isinya. Kegunaan amplop berlapis empuk bergantung pada apakah ukuran benda yang dimasukkan, ketebalan bahan pelindung, dan cara menutupnya cocok. Untuk amplop secara umum, lihat juga pemeriksaan sebelum membeli amplop; untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengirim benda mudah pecah atau benda yang tebal, lebih tenang jika memastikan lebih dulu apakah amplopnya dapat membungkus dan melindungi isinya. Kegunaan amplop berlapis empuk bergantung pada apakah ukuran benda yang dimasukkan, ketebalan bahan pelindung, dan cara menutupnya cocok. Untuk amplop secara umum, lihat juga pemeriksaan sebelum membeli amplop; untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

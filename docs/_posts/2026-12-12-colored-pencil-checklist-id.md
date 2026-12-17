@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika pensil warna dipakai untuk membedakan isi catatan atau mewarnai gambar, makna dapat dipisahkan berdasarkan warna, sehingga isinya lebih mudah diikuti saat dilihat kembali nanti. Terlalu banyak warna juga membuat bingung saat memilih, jadi tentukan dulu warna yang akan dipakai sebelum melengkapinya. Untuk alat merapikan inti, lihat [Pemeriksaan sebelum memakai rautan pensil](/sns-affiliate-loop/id/2026/12/11/pencil-sharpener-checklist/); untuk alat menulis ulang, [Pemeriksaan sebelum memakai penghapus](/sns-affiliate-loop/id/2026/12/11/eraser-checklist/) juga bisa dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika pensil warna dipakai untuk membedakan isi catatan atau mewarnai gambar, makna dapat dipisahkan berdasarkan warna, sehingga isinya lebih mudah diikuti saat dilihat kembali nanti. Terlalu banyak warna juga membuat bingung saat memilih, jadi tentukan dulu warna yang akan dipakai sebelum melengkapinya. Untuk alat merapikan inti, lihat [Pemeriksaan sebelum memakai rautan pensil](/sns-affiliate-loop/id/2026/12/11/pencil-sharpener-checklist/); untuk alat menulis ulang, [Pemeriksaan sebelum memakai penghapus](/sns-affiliate-loop/id/2026/12/11/eraser-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

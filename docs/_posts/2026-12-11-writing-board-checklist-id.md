@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%8B%E6%95%B7%E3%81%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menulis dengan buku catatan terbuka, adanya permukaan keras di bawahnya memudahkan tekanan pena tersalurkan. Kenyamanan menulis dengan alas tulis bergantung pada apakah ukuran kertas dan kekerasannya cocok. Untuk cara memilih kertas, lihat juga [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/), dan untuk alat tulisnya, [pemeriksaan sebelum memakai pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menulis dengan buku catatan terbuka, adanya permukaan keras di bawahnya memudahkan tekanan pena tersalurkan. Kenyamanan menulis dengan alas tulis bergantung pada apakah ukuran kertas dan kekerasannya cocok. Untuk cara memilih kertas, lihat juga [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/), dan untuk alat tulisnya, [pemeriksaan sebelum memakai pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

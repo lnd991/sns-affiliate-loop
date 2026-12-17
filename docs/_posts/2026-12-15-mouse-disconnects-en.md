@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56026.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
-When the mouse suddenly stops or the cursor jumps far, the first thing to suspect is the connection. Dead batteries, distance to the receiver and Bluetooth dropouts are common causes, and a fault in the mouse itself is considered last. Check in the order of least effort. This English edition does not carry the Japanese edition's affiliate link.
+When the mouse suddenly stops or the cursor jumps far, the first thing to suspect is the connection. Dead batteries, distance to the receiver and Bluetooth dropouts are common causes, and a fault in the mouse itself is considered last. Check in the order of least effort. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the mouse cuts out, check in the order of connection and battery, mouse settings, interference and distance, and another PC">

@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/email-misdelivery-prevention-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-453.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Ошибочная отправка, в отличие от получения опасной ссылки, — это авария, когда человек отправил письмо с правильным намерением, но ошибся в адресате или содержании. Остановитесь один раз перед отправкой и проверьте возможность отмены и запись после неё.
 

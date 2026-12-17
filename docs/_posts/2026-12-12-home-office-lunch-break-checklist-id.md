@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-466.svg
 lang: id
 permalink: /id/2026/12/12/home-office-lunch-break-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2581%25E5%25BD%2593%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
-Saat bekerja dari rumah, istirahat makan siang menjadi kabur, dan kita cenderung melihat layar sambil makan atau melakukan pekerjaan rumah dengan niat beristirahat, sehingga kelelahan berlanjut ke sore. Kami merangkumnya dalam prosedur singkat. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, istirahat makan siang menjadi kabur, dan kita cenderung melihat layar sambil makan atau melakukan pekerjaan rumah dengan niat beristirahat, sehingga kelelahan berlanjut ke sore. Kami merangkumnya dalam prosedur singkat. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## 1. Menentukan awal dan akhir istirahat makan siang
 

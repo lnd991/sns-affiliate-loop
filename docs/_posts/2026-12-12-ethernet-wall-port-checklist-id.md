@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ethernet-wall-port-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-696.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada rumah sewa atau rumah bekas, meskipun ada soket LAN (soket informasi) di dinding, belum tentu bisa langsung dipakai begitu dicolok. Sebab, meskipun bentuk soketnya cocok, kabel di baliknya mungkin tidak tersambung atau digunakan sebagai saluran telepon. Pertama, baca pemeriksaan sebelum membuat diagram jaringan rumah dan daftar periksa sebelum mengganti router, lalu tuliskan di kertas gambaran keseluruhan perangkat dan jalur yang dipakai agar pemisahan masalah nanti lebih mudah. Untuk cara memilih kabel itu sendiri, lihat juga [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada rumah sewa atau rumah bekas, meskipun ada soket LAN (soket informasi) di dinding, belum tentu bisa langsung dipakai begitu dicolok. Sebab, meskipun bentuk soketnya cocok, kabel di baliknya mungkin tidak tersambung atau digunakan sebagai saluran telepon. Pertama, baca pemeriksaan sebelum membuat diagram jaringan rumah dan daftar periksa sebelum mengganti router, lalu tuliskan di kertas gambaran keseluruhan perangkat dan jalur yang dipakai agar pemisahan masalah nanti lebih mudah. Untuk cara memilih kabel itu sendiri, lihat juga [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemakaian
 

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডেস্কে দীর্ঘ সময় কাজ করলে পা রাখার জায়গা ঠিক করতে ফুটরেস্ট ব্যবহারের কথা ভাবা যায়। বসানোর আগে চেয়ারের উচ্চতা ও পা রাখার উপায়, কোণ সমন্বয়ের পদ্ধতি যাচাই করে নেওয়া জরুরি। চেয়ার বাছাইয়ের জন্য বাড়ি থেকে কাজের চেয়ার, ভঙ্গি পুনর্বিবেচনার জন্য বাড়ি থেকে কাজের ভঙ্গি দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

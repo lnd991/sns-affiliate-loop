@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menampilkan materi dalam posisi berdiri, keberadaan easel membuat Anda tidak perlu memegangnya dengan tangan. Apakah ukuran benda yang diletakkan cocok dengan luas tempat pemasangan menjadi titik penentu pemilihan. Untuk cara membaca dalam posisi berdiri, lihat juga [pemeriksaan sebelum memakai penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk ide tampilan, lihat juga pemeriksaan sebelum memakai penyangga kartu nama. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin menampilkan materi dalam posisi berdiri, keberadaan easel membuat Anda tidak perlu memegangnya dengan tangan. Apakah ukuran benda yang diletakkan cocok dengan luas tempat pemasangan menjadi titik penentu pemilihan. Untuk cara membaca dalam posisi berdiri, lihat juga [pemeriksaan sebelum memakai penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk ide tampilan, lihat juga pemeriksaan sebelum memakai penyangga kartu nama. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

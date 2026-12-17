@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/tablet-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 放置平板进行工作或观看时，可能会考虑导入平板支架。在选择之前，确认平板的大小和放置位置很重要。小型设备的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)，资料的放置方式可参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。

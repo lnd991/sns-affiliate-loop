@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-lamp-bulb-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-606.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LED%E9%9B%BB%E7%90%83&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si sostituisce la lampadina di una lampada da scrivania, la prima cosa da verificare è la forma dell'attacco e se la lampada in uso supporta la regolazione della luminosità. Anche se la forma è compatibile, inserire una lampadina non regolabile in una lampada dimmerabile può causare sfarfallio o un'illuminazione troppo debole. Per la scelta del corpo lampada si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per la luce sotto il monitor Controlli prima di introdurre una luce da sotto il monitor, per ciò che appare nelle riunioni online si consulti anche Controlli prima di sistemare l'illuminazione per le videoconferenze. 
 

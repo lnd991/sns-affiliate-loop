@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-370.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada materi belajar, kata atau frasa yang ingin dihafal kadang ditulis dengan huruf merah lalu ditutup dengan lembar merah. Sebelum memakainya, akan lebih mudah memilih jika Anda memastikan cakupan mana yang ingin disembunyikan dan apakah ukuran lembar cocok dengan materi belajar Anda. Untuk cara menyembunyikan huruf, lihat [Periksa sebelum memakai kartu kata](/sns-affiliate-loop/id/2026/12/11/flashcard-checklist/); untuk cara memberi tanda dengan warna, lihat [Periksa sebelum memakai stabilo](/sns-affiliate-loop/id/2026/12/11/highlighter-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada materi belajar, kata atau frasa yang ingin dihafal kadang ditulis dengan huruf merah lalu ditutup dengan lembar merah. Sebelum memakainya, akan lebih mudah memilih jika Anda memastikan cakupan mana yang ingin disembunyikan dan apakah ukuran lembar cocok dengan materi belajar Anda. Untuk cara menyembunyikan huruf, lihat [Periksa sebelum memakai kartu kata](/sns-affiliate-loop/id/2026/12/11/flashcard-checklist/); untuk cara memberi tanda dengan warna, lihat [Periksa sebelum memakai stabilo](/sns-affiliate-loop/id/2026/12/11/highlighter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memakai
 

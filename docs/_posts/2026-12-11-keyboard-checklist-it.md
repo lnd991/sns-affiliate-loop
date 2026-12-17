@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si digita a lungo, il grado di stanchezza cambia a seconda che la disposizione dei tasti si adatti alle dita. Per una tastiera conviene decidere prima layout e spaziatura dei tasti: rende più facile la scelta. Per la scelta di una tastiera senza fili consulta i [controlli prima di acquistare una tastiera wireless](/sns-affiliate-loop/it/2026/12/11/wireless-keyboard-checklist/), e per il supporto dei polsi anche il [tappetino da scrivania e il poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/). 
 

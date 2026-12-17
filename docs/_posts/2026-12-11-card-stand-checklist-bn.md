@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কার্ড খাড়া করে দেখানোর সময় কার্ড স্ট্যান্ড চালু করার কথা ভাবা হতে পারে। বাছাই করার আগে খাড়া রাখার কার্ডের পরিসর ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। সম্পর্কিত যাচাইয়ের জন্য [বুক স্ট্যান্ড চালু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/) বা [ফাইল স্ট্যান্ড চালু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-stand-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

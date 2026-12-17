@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-wallet-key-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-986.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Dompet, kunci, kartu nama, earphone, flash drive USB. Barang kecil yang diletakkan di meja selama bekerja ternyata lebih banyak dari yang dibayangkan. Baki kecil adalah alat untuk memberi barang-barang itu tempat tetap, tetapi jika kedalaman atau sekatnya tidak cocok, barang bisa tercampur atau jatuh dari tepi dan justru menjadi penyebab kekacauan. Jika sebelum membeli Anda memutuskan apa yang akan diletakkan dan di mana, Anda mengurangi ketidaksesuaian setelah baki tiba. Untuk merapikan di atas meja, lihat [Pemeriksaan sebelum menggunakan baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); untuk menyimpan sticky note, lihat [Pemeriksaan sebelum menggunakan tempat sticky note](/sns-affiliate-loop/id/2026/12/12/desk-sticky-note-holder-checklist/); untuk membuang kertas bekas, lihat juga [Pemeriksaan sebelum menggunakan tempat sampah meja](/sns-affiliate-loop/id/2026/12/12/desk-waste-bin-checklist/).
 
-Pertama, kumpulkan semua barang kecil di atas meja dan bagi menjadi tiga kelompok: barang yang dipakai setiap hari, barang yang dipakai sesekali, dan barang yang diletakkan sementara. Jika baki hanya digunakan untuk barang harian dan barang sementara, luas meja lebih mudah dijaga. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pertama, kumpulkan semua barang kecil di atas meja dan bagi menjadi tiga kelompok: barang yang dipakai setiap hari, barang yang dipakai sesekali, dan barang yang diletakkan sementara. Jika baki hanya digunakan untuk barang harian dan barang sementara, luas meja lebih mudah dijaga. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum penggunaan
 

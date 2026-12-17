@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Jika Anda sering meraut pensil, memeriksa pensil yang akan diraut dan tempat penempatannya sebelum memilih akan memudahkan pekerjaan. Untuk penanganan ujung isi dan batang pensil, lihat juga [pemeriksaan sebelum membeli pensil](/sns-affiliate-loop/id/2026/12/11/pencil-checklist/); untuk alat menghapus kesalahan tulisan, lihat juga [pemeriksaan sebelum membeli penghapus](/sns-affiliate-loop/id/2026/12/11/eraser-checklist/). Perhatikan juga apakah tempatnya mudah dipenuhi serutan.
 

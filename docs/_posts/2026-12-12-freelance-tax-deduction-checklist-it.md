@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di riordinare le deduzioni dal reddito da freelance"
 description: "Prima della dichiarazione dei redditi, riassumiamo i passi per individuare le deduzioni utilizzabili e verificare in ordine quelle che ti riguardano, i documenti necessari, la compilazione del modello e i punti facilmente trascurati."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-tax-deduction-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1008.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Chi lavora come freelance non ha la liquidazione annuale delle imposte da parte del datore di lavoro, quindi deve raccogliere da sé le deduzioni dal reddito e rifletterle nella dichiarazione. Le tipologie sono molte e, se te ne ricordi solo in seguito, puéｲ succedere di non trovare piéｹ le certificazioni: prepara un elenco prima di iniziare a compilare il modello. Per l'intero svolgimento della dichiarazione consulta anche la verifica preliminare sulla preparazione della dichiarazione dei redditi da freelance, per la stima delle imposte la [checklist prima della simulazione fiscale da freelance](/sns-affiliate-loop/it/2026/12/12/freelance-tax-simulation-checklist/) e per le ricevute che giustificano le spese la verifica preliminare sulla gestione delle ricevute da freelance.
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在居家工作或副业的内容传播中，有时会通过电子邮件向读者或顾客发送通知。在使用邮件发送服务之前，确认收件人名单的获取渠道与同意获得方式、退订手续非常重要。内容传播的企划请参考内容营销的推进方式，顾客应对的记录请参考居家工作的客户应对。本文章包含联盟广告（产品链接）。

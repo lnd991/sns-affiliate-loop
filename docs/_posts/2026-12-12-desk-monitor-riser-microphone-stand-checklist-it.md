@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-microphone-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50152-desk-monitor-riser-microphone-stand-checklist.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il rialzo del monitor è un vano in cui riporre tastiera e oggetti. Mettendoci un supporto per microfono si avvicina il microfono alla bocca senza occupare il piano. Però lo spazio sotto il rialzo è limitato in altezza, il braccio del supporto tocca facilmente piano e gambe a ogni movimento, e durante la registrazione il microfono capta le vibrazioni trasmesse al rialzo. Per le basi del rialzo che alza lo schermo si vedano i controlli prima di introdurre un supporto per monitor, per la scelta del supporto in sé i controlli prima di introdurre un supporto per microfono, e per il cablaggio sottostante i controlli prima di introdurre una canaletta per i cavi del monitor. 
 

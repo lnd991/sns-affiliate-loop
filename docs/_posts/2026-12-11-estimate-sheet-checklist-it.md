@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il preventivo è un documento che comunica in un solo foglio la ripartizione e gli importi per voce, il destinatario e la validità. Se si decidono prima le voci da scrivere, si riducono le dimenticanze nella ripartizione e il rischio di non indicare la scadenza. Per la validità, si stabilisce in anticipo se indicarla in giorni contati dalla data di emissione oppure con la data di scadenza stessa. Per come esprimere gli importi consulta anche [la fatturazione e il sistema delle fatture qualificate](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/), e per organizzare i documenti ricevuti i controlli prima dell'acquisto di un raccoglitore per ricevute. 
 

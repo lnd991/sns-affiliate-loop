@@ -1,42 +1,113 @@
 ---
-layout: post
-title: "이메일 발송 도입 전 확인 — 수신자 목록과 발송 일정 확인"
-description: "이메일 발송을 도입하기 전에, 보낼 범위와 배치 장소, 전송 방법, 가격 조건을 확인하는 절차를 정리합니다."
-category: business
-translation_key: mail-delivery-checklist
-lang: ko
-permalink: /ko/2026-12-11/mail-delivery-checklist/
-date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-168.svg
+
+
+layout: "post"
+title: "          "
+description: "   ,    ,  ,     ."
+category: "business"
+translation_key: "mail-delivery-checklist"
+lang: "ko"
+permalink: "/ko/2026-12-11/mail-delivery-checklist/"
+date: "2026-12-11 00:00:00 +0900"
+image: "/assets/img/post-168.svg"
+
+
 ---
+
+
+
+
+
+
+
 
 이메일 발송을 도입할 때, 발송할 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 이메일 발송 콘텐츠 기획은 [콘텐츠 마케팅의 진행 방법]과, 고객 응대 기록은 [재택 근무의 클라이언트 응대]도 참고하세요.
 
+
+
+
+
 ## 도입 전 확인 항목
+
+
+
+
 
 도입하기 전에, 다음 항목을 확인합니다.
 
+
+
+
+
 | 확인 항목 | 확인할 내용 |
+
+
 | --- | --- |
+
+
 | 보낼 내용의 범위 | 보낼 내용의 종류 |
+
+
 | 배치 장소 | 두는 장소 |
+
+
 | 사용 방법 | 사용 방법 |
+
+
 | 크기 | 크기 |
+
+
 | 보관 방법 | 보관 방법 |
+
+
 | 가격 조건 | 가격의 표시 방식과 실제 결제 총액 |
+
+
+
+
 
 ## 도입 후 확인
 
+
+
+
+
 도입したら, 실제로 이메일 발송을 사용하여, 잘 보내는지와 배치 장소에 드는지 확인합니다. 관련하는 기사로서, [콘텐츠 마케팅의 진행 방법]과 [재택 근무의 클라이언트 응대]도 함께 확인할 수 있습니다.
+
+
+
+
 
 ## 정리
 
+
+
+
+
 - 도입 전에 보낼 내용의 범위와 배치 장소, 사용 방법, 크기, 보관 방법, 가격 조건을 확인한다
+
+
 - 도입 후는 실제로 이메일 발송을 사용하여, 외우기 쉽고 배치 장소에 드는지 확인한다
+
+
+
+
 
 이 한국어판에는 일본어판의 제휴 링크가 포함되어 있지 않습니다.
 
+
+
+
+
 ## 출처
 
+
+
+
+
 - 소비자청「景品表示法等」: [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
+
+
 - 고용노동부「재택 근무의 적절한 도입 및 실시 추진을 위한 가이드라인」: [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)
+
+

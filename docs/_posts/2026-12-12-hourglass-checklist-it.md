@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di introdurre una clessidra 窶・come leggere il tempo misurabile e la quantité di sabbia"
 description: "Riassumiamo la procedura per verificare, prima di introdurre una clessidra, tempo misurabile, modo di leggere la quantité di sabbia, collocazione, uso, come usarla per le pause e condizioni di prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando decidi in quanti minuti suddividere la concentrazione, usare come riferimento la durata finché la sabbia della clessidra non éｨ scesa tutta ti permette di vedere il tempo rimanente non con i numeri ma con il calare della sabbia. La clessidra non usa batterie né suoni e, capovolgendola, ripete la stessa durata: basta averne una sulla scrivania come segnale della pausa. Per l'organizzazione dell'ambiente di lavoro vedi anche [Disintossicazione digitale nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-137-home-office-digital-detox/); per costruire la giornata [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/).
 

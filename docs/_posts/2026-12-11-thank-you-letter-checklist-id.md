@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-414.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Surat ucapan terima kasih adalah dokumen tertulis untuk mengingat secara konkret apa yang telah dilakukan orang lain dan menyampaikan rasa syukur atas peristiwa itu tanpa terlambat. Sebelum mulai menulis, jika Anda menuliskan peristiwa yang disyukuri, cara menulis nama penerima, dan waktu pengirimannya, isi surat dan persiapan pengiriman akan sejalan. Untuk menyusun kalimat salam, lihat [pemeriksaan sebelum memakai surat salam](/sns-affiliate-loop/id/2026/12/11/greeting-letter-checklist/); untuk penanganan dokumen yang disertakan, lihat juga [pemeriksaan sebelum memakai surat pengantar](/sns-affiliate-loop/id/2026/12/11/cover-letter-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Surat ucapan terima kasih adalah dokumen tertulis untuk mengingat secara konkret apa yang telah dilakukan orang lain dan menyampaikan rasa syukur atas peristiwa itu tanpa terlambat. Sebelum mulai menulis, jika Anda menuliskan peristiwa yang disyukuri, cara menulis nama penerima, dan waktu pengirimannya, isi surat dan persiapan pengiriman akan sejalan. Untuk menyusun kalimat salam, lihat [pemeriksaan sebelum memakai surat salam](/sns-affiliate-loop/id/2026/12/11/greeting-letter-checklist/); untuk penanganan dokumen yang disertakan, lihat juga [pemeriksaan sebelum memakai surat pengantar](/sns-affiliate-loop/id/2026/12/11/cover-letter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menulis
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 居家工作时，由自己承担终端、数据和账号管理的场面会增加。这里按信息保护、访问管理和事件应对的顺序，整理想要确定的规则。本文章包含联盟广告（产品链接）。

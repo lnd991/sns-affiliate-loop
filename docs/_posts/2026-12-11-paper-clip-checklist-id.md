@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyatukan tumpukan dokumen yang tipis, Anda mungkin mempertimbangkan untuk memakai klip kertas. Sebelum memilih, penting untuk memeriksa jenis bentuk dan jumlah dokumen yang akan dijepit. Untuk klip berukuran lebih besar, lihat juga [pemeriksaan sebelum membeli klip penjepit ganda](/sns-affiliate-loop/id/2026/12/11/binder-clip-checklist/); untuk penyimpanan klip, lihat juga [pemeriksaan sebelum membeli kotak klip](/sns-affiliate-loop/id/2026/12/11/clip-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyatukan tumpukan dokumen yang tipis, Anda mungkin mempertimbangkan untuk memakai klip kertas. Sebelum memilih, penting untuk memeriksa jenis bentuk dan jumlah dokumen yang akan dijepit. Untuk klip berukuran lebih besar, lihat juga [pemeriksaan sebelum membeli klip penjepit ganda](/sns-affiliate-loop/id/2026/12/11/binder-clip-checklist/); untuk penyimpanan klip, lihat juga [pemeriksaan sebelum membeli kotak klip](/sns-affiliate-loop/id/2026/12/11/clip-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

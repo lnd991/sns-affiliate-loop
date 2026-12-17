@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-848.svg
 lang: id
 permalink: /id/2026/12/12/home-office-disaster-blackout-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
-Saat pemadaman listrik atau bencana, yang penting bagi pekerja rumahan bukanlah tidak menghentikan pekerjaan, tetapi mengutamakan keselamatan dan komunikasi. Kami merangkum hanya tindakan saat kejadian. Untuk urusan sumber daya, lihat juga [Sumber daya dan stopkontak saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/) dan [Pemeriksaan sebelum memperkenalkan UPS](/sns-affiliate-loop/id/2026/12/11/ups-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat pemadaman listrik atau bencana, yang penting bagi pekerja rumahan bukanlah tidak menghentikan pekerjaan, tetapi mengutamakan keselamatan dan komunikasi. Kami merangkum hanya tindakan saat kejadian. Untuk urusan sumber daya, lihat juga [Sumber daya dan stopkontak saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/) dan [Pemeriksaan sebelum memperkenalkan UPS](/sns-affiliate-loop/id/2026/12/11/ups-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## 1. Melanjutkan atau menghentikan pekerjaan
 

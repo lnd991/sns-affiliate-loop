@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 远程工作和副业中处理的信息与知识，随着时间积累会成为重要的资产。通过系统化的信息管理和知识管理，可以构建提高学习、业务和创造力的环境。本文章包含联盟广告（产品链接）。

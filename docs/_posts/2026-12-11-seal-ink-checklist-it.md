@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si appone spesso un sigillo, il tampone tende a diventare scarso. Con un cuscinetto da timbro, la facilità di ricarica e la tenuta del coperchio determinano quanto a lungo lo si può usare. Per il supporto su cui apporre il sigillo consulta anche i [controlli prima di acquistare un tappetino per sigilli](/sns-affiliate-loop/it/2026/12/11/seal-mat-checklist/), e per la conservazione dei sigilli i [controlli prima di acquistare un porta-sigilli](/sns-affiliate-loop/it/2026/12/11/seal-case-checklist/). 
 

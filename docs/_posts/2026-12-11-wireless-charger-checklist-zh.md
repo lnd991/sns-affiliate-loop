@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 准备只需将智能手机放在上面即可充电的环境时，确认支持的设备和摆放位置很重要。导入前，请确认要充电的设备和电源的取法。关于线缆充电，也请参考USB-C充电器的导入前确认；关于外出时的充电，也请参考移动电源的导入前确认。本文章包含联盟广告（产品链接）。

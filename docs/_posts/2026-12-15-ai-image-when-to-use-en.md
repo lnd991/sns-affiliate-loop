@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-image-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52182.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-AI image generation is a handy tool for quickly producing blog eyecatches or illustrations for documents. But not every image should be left to AI. A diagram explaining steps, the exterior of a device, or a walkthrough of a screen will confuse readers with even a small error. Here we organize, for preparing images in remote work or a side job, how to choose among AI image generation, diagrams, photos and screenshots, based on the kind of information the image must convey. This English edition does not carry the Japanese edition's affiliate link.
+AI image generation is a handy tool for quickly producing blog eyecatches or illustrations for documents. But not every image should be left to AI. A diagram explaining steps, the exterior of a device, or a walkthrough of a screen will confuse readers with even a small error. Here we organize, for preparing images in remote work or a side job, how to choose among AI image generation, diagrams, photos and screenshots, based on the kind of information the image must convey. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Making an image proceeds by writing out the purpose, splitting by accuracy, choosing the means, and checking before publishing">

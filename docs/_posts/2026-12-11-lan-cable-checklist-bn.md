@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডিভাইস তারের মাধ্যমে সংযুক্ত করার সময়ে LAN কেবলের দৈর্ঘ্য ও তারের পথ ব্যবহারের সুবিধাকে প্রভাবিত করে। বেছে নেওয়ার আগে সংযুক্ত করার ডিভাইস ও রাখার জায়গার দূরত্ব যাচাই করে নেওয়া গুরুত্বপূর্ণ। লাইন সংক্রান্ত যাচাইয়ের জন্য বাড়ি থেকে কাজের লাইন নির্বাচন ও Wi-Fi, এবং অন্য কেবলের জন্য [USB-C কেবল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-c-cable-checklist/) দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

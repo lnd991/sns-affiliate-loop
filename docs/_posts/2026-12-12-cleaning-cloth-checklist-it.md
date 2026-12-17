@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/cleaning-cloth-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si puliscono le impronte e la polvere dello schermo, non va bene qualsiasi panno a portata di mano. Strofinando con un panno che trattiene sporco duro si graffia lo schermo, e un detergente inadatto può scolorire il rivestimento della superficie. Per prima cosa controlliamo sia il manuale dell'oggetto da pulire sia quello del panno. Per la rimozione della polvere vedi [le verifiche prima di introdurre una bomboletta d'aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/), per la cura attorno alla tastiera [le verifiche prima di introdurre una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/), e per la resa dello schermo le verifiche prima di introdurre la calibrazione del colore del monitor. 
 

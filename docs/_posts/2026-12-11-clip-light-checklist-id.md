@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat hanya ingin menyinari buku atau tangan, lampu klip dapat dipakai tanpa memakan tempat. Akan lebih nyaman jika terlebih dahulu memastikan ketebalan bagian yang dijepit dan area yang disinari sudah cocok. Untuk penerangan seluruh meja, lihat juga pemeriksaan sebelum membeli lampu meja; untuk penerangan di sekitar layar, [pemeriksaan sebelum membeli light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/) juga bisa dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat hanya ingin menyinari buku atau tangan, lampu klip dapat dipakai tanpa memakan tempat. Akan lebih nyaman jika terlebih dahulu memastikan ketebalan bagian yang dijepit dan area yang disinari sudah cocok. Untuk penerangan seluruh meja, lihat juga pemeriksaan sebelum membeli lampu meja; untuk penerangan di sekitar layar, [pemeriksaan sebelum membeli light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

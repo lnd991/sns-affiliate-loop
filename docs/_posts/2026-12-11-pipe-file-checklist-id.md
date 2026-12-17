@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pipe-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-File pipa bekerja dengan memasukkan dokumen lalu menutup pipa untuk menyatukannya, sehingga akan lebih mudah memilih jika Anda lebih dahulu memastikan kemudahan buka-tutup dan tempat penyimpanannya. Apakah pipa menutup sampai ujung tanpa macet di tengah, dan apakah lubang dokumen sejajar dengan posisi logam, adalah hal yang perlu dilihat sebelum membeli. Pemeriksaan terkait juga dirangkum dalam [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/) dan [pemeriksaan sebelum membeli file datar](/sns-affiliate-loop/id/2026/12/11/flat-file-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+File pipa bekerja dengan memasukkan dokumen lalu menutup pipa untuk menyatukannya, sehingga akan lebih mudah memilih jika Anda lebih dahulu memastikan kemudahan buka-tutup dan tempat penyimpanannya. Apakah pipa menutup sampai ujung tanpa macet di tengah, dan apakah lubang dokumen sejajar dengan posisi logam, adalah hal yang perlu dilihat sebelum membeli. Pemeriksaan terkait juga dirangkum dalam [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/) dan [pemeriksaan sebelum membeli file datar](/sns-affiliate-loop/id/2026/12/11/flat-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

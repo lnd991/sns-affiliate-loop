@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/browser-profile-separation/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-841.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Если использовать один браузер для работы из дома и личных дел, случаются путаница при входе и смешение расширений и синхронизации. Разделив профили, можно хранить закладки, историю и пароли отдельно по назначению.
 

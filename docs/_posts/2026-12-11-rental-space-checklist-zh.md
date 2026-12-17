@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 作为小型聚会或会议场所，有时可以使用租赁空间。在预订之前确认人数、使用时间和设备，会让当天的准备更顺利。会议室的使用请参考“租赁办公室与会议室使用前确认”，地址方面的准备请参考“虚拟办公室使用前确认”。本文章包含联盟广告（产品链接）。

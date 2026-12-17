@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 打开书籍或资料进行作业时，可能会考虑导入书立。在选择之前，确认要放置的资料的大小和桌面上的放置位置很重要。屏幕周围的摆放方式还可参考智能手机支架导入前确认，学习的推进方式还可参考居家办公与副业的学习习惯。本文章包含联盟广告（产品链接）。

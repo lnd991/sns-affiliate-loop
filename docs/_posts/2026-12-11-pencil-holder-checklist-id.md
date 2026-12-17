@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Gagang pensil adalah alat yang digunakan dengan memasukkan pensil yang sudah pendek untuk menambah panjangnya. Jika sebelum dipakai Anda memastikan apakah ketebalan dan panjang pensil yang dimasukkan cocok serta apakah nyaman digenggam, Anda bisa mengurangi goyangan saat sedang dipakai. Untuk memilih pensilnya sendiri, lihat juga [pemeriksaan sebelum membeli pensil](/sns-affiliate-loop/id/2026/12/11/pencil-checklist/); untuk alat melindungi ujung isi, lihat juga [pemeriksaan sebelum membeli pelindung ujung pensil](/sns-affiliate-loop/id/2026/12/11/pencil-cap-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Gagang pensil adalah alat yang digunakan dengan memasukkan pensil yang sudah pendek untuk menambah panjangnya. Jika sebelum dipakai Anda memastikan apakah ketebalan dan panjang pensil yang dimasukkan cocok serta apakah nyaman digenggam, Anda bisa mengurangi goyangan saat sedang dipakai. Untuk memilih pensilnya sendiri, lihat juga [pemeriksaan sebelum membeli pensil](/sns-affiliate-loop/id/2026/12/11/pencil-checklist/); untuk alat melindungi ujung isi, lihat juga [pemeriksaan sebelum membeli pelindung ujung pensil](/sns-affiliate-loop/id/2026/12/11/pencil-cap-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

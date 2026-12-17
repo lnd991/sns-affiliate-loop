@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 文件托盘可以按层分开放置文件，因此先把要放置的文件种类和数量列出来，会更容易确定层数。先决定每层放什么，再对照深度和有无防滑来挑选。收纳位置的候选可参考抽屉收纳的购入前确认，放在桌面上时，也请一并确认桌面托盘的购入前确认。本文章包含联盟广告（产品链接）。

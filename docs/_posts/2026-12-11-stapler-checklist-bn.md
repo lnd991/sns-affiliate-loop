@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কাগজপত্র একসঙ্গে আটকানোর সময় স্ট্যাপলার ব্যবহারের কথা ভাবা হতে পারে। বাছাই করার আগে আটকানোর কাগজপত্রের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। কাগজপত্র বাঁধাইয়ের পদ্ধতির জন্য [বাইন্ডার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/), কাগজপত্র গোছানোর পদ্ধতির জন্য [পেপার কাটার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/paper-cutter-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

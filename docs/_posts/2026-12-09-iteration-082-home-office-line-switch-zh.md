@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 为了维持和提高居家办公的通信质量，这里整理光纤线路更换时的事务手续与应确认的要点。从当前提供商更换到新的提供商时，如果手续办理错误，线路会暂时无法使用，因此事前准备很重要。本文章包含联盟广告（产品链接）。

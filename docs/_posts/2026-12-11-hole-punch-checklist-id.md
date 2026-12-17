@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Untuk menyimpan dokumen di map, kadang kita perlu melubangi kertas. Pada pembolong kertas, hasilnya bisa rapi atau tidak tergantung pada apakah posisi lubang dan jumlah lembar yang dilubangi cocok dengan dokumen. Untuk alat penjilid, lihat juga pemeriksaan sebelum membeli map cincin, dan untuk cara merangkum dokumen yang sudah dilubangi, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk menyimpan dokumen di map, kadang kita perlu melubangi kertas. Pada pembolong kertas, hasilnya bisa rapi atau tidak tergantung pada apakah posisi lubang dan jumlah lembar yang dilubangi cocok dengan dokumen. Untuk alat penjilid, lihat juga pemeriksaan sebelum membeli map cincin, dan untuk cara merangkum dokumen yang sudah dilubangi, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

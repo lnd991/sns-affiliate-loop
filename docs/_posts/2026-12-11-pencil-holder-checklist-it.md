@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il portamatita è uno strumento in cui si inserisce una matita diventata corta, per usarla recuperando lunghezza. Prima dell'uso, verificare se lo spessore e la lunghezza delle matite da inserire sono adatti e se si adatta alla mano quando lo si impugna aiuta a ridurre il gioco durante l'uso. Per la scelta della matita stessa consulta anche [Controlli prima di acquistare un cappuccio per matita  Edimensioni e tenuta](/sns-affiliate-loop/it/2026/12/11/pencil-cap-checklist/). 
 

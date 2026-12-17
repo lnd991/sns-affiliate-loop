@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-803.svg
 lang: id
 permalink: /id/2026/12/12/freelance-client-questionnaire-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Wawancara awal adalah momen untuk menangkap gambaran keseluruhan proyek dalam sekali pertemuan. Namun, jika lembar pertanyaan hanya disusun sesuai urutan pertanyaan yang muncul di kepala, klien akan kesulitan menjawab, dan kita pun akan menanyakan hal yang sama lagi di kemudian hari. Sebelum membuat lembar, putuskan apa yang ingin ditanyakan, dalam urutan apa, dan bagaimana jawaban disimpan, sehingga jumlah korespondensi bisa berkurang. Untuk penyesuaian syarat, lihat Daftar periksa sebelum kontrak untuk pekerja lepas, untuk cara mencatat rapat lihat [Pemeriksaan sebelum menerapkan catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/), dan untuk cara menindaklanjuti setelah mengirim estimasi lihat [Daftar periksa sebelum menerapkan tindak lanjut penawaran harga](/sns-affiliate-loop/id/2026/12/12/estimate-followup-checklist/).
 
 Pertama, tuliskan tujuan mengirim lembar dalam satu baris. Jika tujuannya jelas, seperti "mengumpulkan informasi yang diperlukan untuk estimasi" atau "menentukan cakupan pekerjaan", butir pertanyaan bisa dipersempit. Klien sering menjawab di sela pekerjaan, jadi daripada menambah jumlah pertanyaan, menyusunnya dalam urutan yang mudah dijawab agar jawaban cepat terkumpul justru lebih mengurangi kelalaian pemeriksaan.

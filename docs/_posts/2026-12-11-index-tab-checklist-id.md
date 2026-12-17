@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin memberi penanda di tepi dokumen atau buku catatan agar waktu mencari lebih singkat, tab indeks bisa menjadi pilihan. Sebelum membeli, akan lebih mudah memilih jika Anda menuliskan halaman atau dokumen mana yang akan diberi penanda dan di posisi mana tab akan ditempel. Untuk pemeriksaan sebelum merangkum dokumen, lihat juga [pemeriksaan sebelum membeli map plastik bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/), dan untuk penataan dokumen yang sudah dijilid, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Agar tidak repot mengelupasnya nanti, sebaiknya Anda menggambar posisinya di kertas terlebih dahulu. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin memberi penanda di tepi dokumen atau buku catatan agar waktu mencari lebih singkat, tab indeks bisa menjadi pilihan. Sebelum membeli, akan lebih mudah memilih jika Anda menuliskan halaman atau dokumen mana yang akan diberi penanda dan di posisi mana tab akan ditempel. Untuk pemeriksaan sebelum merangkum dokumen, lihat juga [pemeriksaan sebelum membeli map plastik bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/), dan untuk penataan dokumen yang sudah dijilid, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Agar tidak repot mengelupasnya nanti, sebaiknya Anda menggambar posisinya di kertas terlebih dahulu. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

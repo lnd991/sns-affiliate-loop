@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在笔记本或文件上书写时，有时会考虑导入圆珠笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考笔记本的导入前确认，笔记用具的收纳可参考笔袋的导入前确认。本文章包含联盟广告（产品链接）。

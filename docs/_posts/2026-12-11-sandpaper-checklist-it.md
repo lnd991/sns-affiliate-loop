@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/sandpaper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-382.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si rifiniscono gli angoli di carta o di legno, non si resta indecisi se prima si decidono l'ambito degli oggetti da levigare e la grana da cui partire. La grana si sceglie nell'ordine che va da quella grossa a quella fine, e se si toglie la polvere mentre si leviga il lavoro si porta avanti più facilmente. Per ciò che si mette sotto consulta anche i [controlli prima di acquistare un tappetino da taglio](/sns-affiliate-loop/it/2026/12/11/cutting-mat-checklist/), e per tracciare le linee e delimitare l'ambito i [controlli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 

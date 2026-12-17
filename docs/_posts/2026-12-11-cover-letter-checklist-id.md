@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengirim dokumen, surat pengantar membuat jelas sekilas apa yang dikirim. Memastikan lebih dulu bahwa alamat tujuan dan lampiran cocok dapat mengurangi kesalahpahaman setelah pengiriman. Untuk cara membungkus dokumen, lihat juga pemeriksaan sebelum membeli amplop; untuk merapikan dokumen sebelum dikirim, lihat juga [pemeriksaan sebelum membeli map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengirim dokumen, surat pengantar membuat jelas sekilas apa yang dikirim. Memastikan lebih dulu bahwa alamat tujuan dan lampiran cocok dapat mengurangi kesalahpahaman setelah pengiriman. Untuk cara membungkus dokumen, lihat juga pemeriksaan sebelum membeli amplop; untuk merapikan dokumen sebelum dikirim, lihat juga [pemeriksaan sebelum membeli map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum menulis
 

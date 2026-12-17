@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan komputer atau perangkat periferal, Anda mungkin mempertimbangkan untuk memakai adaptor konversi. Sebelum memilih, penting untuk memeriksa jenis terminal yang akan disambungkan dan perangkat yang didukung. Untuk pemeriksaan seputar sambungan, lihat juga [pemeriksaan sebelum membeli hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk sambungan gambar, lihat juga [pemeriksaan sebelum membeli kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan komputer atau perangkat periferal, Anda mungkin mempertimbangkan untuk memakai adaptor konversi. Sebelum memilih, penting untuk memeriksa jenis terminal yang akan disambungkan dan perangkat yang didukung. Untuk pemeriksaan seputar sambungan, lihat juga [pemeriksaan sebelum membeli hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk sambungan gambar, lihat juga [pemeriksaan sebelum membeli kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

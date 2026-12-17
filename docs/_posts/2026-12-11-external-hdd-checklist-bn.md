@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ছবি বা নথি ইত্যাদি ডেটা সংরক্ষণ করার ক্ষেত্রে এক্সটার্নাল HDD বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে সংরক্ষণ করার ডেটার পরিসর ও সংযোগ পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। এক্সটার্নাল স্টোরেজের তুলনার জন্য এক্সটার্নাল SSD বসানোর আগে যাচাই, আর কম্পিউটারের ভেতরের ডেটা কীভাবে দেখবেন তা নিয়ে বাড়ি থেকে কাজের PC ব্যাকআপও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

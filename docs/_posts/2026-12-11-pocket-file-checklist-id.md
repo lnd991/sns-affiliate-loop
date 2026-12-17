@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-File saku adalah alat untuk memasukkan dokumen satu per satu ke dalam saku sehingga dokumen yang diperlukan dapat segera diambil. Sebelum membeli, jika Anda memastikan apakah jumlah saku cukup untuk jumlah dokumen yang ingin dipisahkan dan dari arah mana dokumen keluar, Anda tidak akan bingung setelah mulai menggunakannya. Untuk cara menyatukan dokumen, lihat juga [pemeriksaan sebelum membeli clear book](/sns-affiliate-loop/id/2026/12/11/clear-book-checklist/); untuk cara membawa dokumen terpisah satu per satu, lihat juga [pemeriksaan sebelum membeli clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+File saku adalah alat untuk memasukkan dokumen satu per satu ke dalam saku sehingga dokumen yang diperlukan dapat segera diambil. Sebelum membeli, jika Anda memastikan apakah jumlah saku cukup untuk jumlah dokumen yang ingin dipisahkan dan dari arah mana dokumen keluar, Anda tidak akan bingung setelah mulai menggunakannya. Untuk cara menyatukan dokumen, lihat juga [pemeriksaan sebelum membeli clear book](/sns-affiliate-loop/id/2026/12/11/clear-book-checklist/); untuk cara membawa dokumen terpisah satu per satu, lihat juga [pemeriksaan sebelum membeli clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

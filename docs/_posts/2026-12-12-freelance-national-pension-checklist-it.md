@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Guida alla pensione nazionale per liberi professionisti e chi ha un secondo lavoro: categoria 1, esenzione, pagamento anticipato e verifica su Nenkin Net"
 description: "Si riassumono le procedure di iscrizione alla pensione nazionale di categoria 1 per chi lascia l'azienda e diventa libero professionista o lavora soprattutto con un secondo lavoro, le differenze con la categoria 3 (a carico), il pagamento anticipato, esenzione e differimento, la pensione integrativa e le voci da verificare su Nenkin Net."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-national-pension-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-460.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lascia l'azienda e si diventa liberi professionisti o si lavora soprattutto con un secondo lavoro, oltre all'assicurazione sanitaria éｨ necessario cambiare anche la pensione nazionale. Sistema e sportello sono diversi, quindi non fermiamoci a meté. L'assicurazione sanitaria éｨ riassunta ne [L'assicurazione sanitaria nazionale per i liberi professionisti](/sns-affiliate-loop/it/2026/12/12/freelance-national-health-insurance/); qui vediamo le procedure di categoria 1 della pensione e come verificare i contributi.
 

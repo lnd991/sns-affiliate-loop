@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-528.svg
 lang: id
 permalink: /id/2026/12/12/keyboard-dust-cover-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
-Keyboard mengumpulkan debu bahkan saat tidak dipakai. Pelindung debu adalah alat untuk menutupi tombol, tetapi jika bentuknya tidak cocok, tepinya terangkat atau tombol sulit ditekan. Sebelum memasangnya, tuliskan nama model dan tata letak keyboard Anda. Untuk jenis kain yang dipasang saat tidak dipakai, lihat Pemeriksaan sebelum memakai pelindung keyboard; untuk jenis silikon yang menempel pada tombol, lihat Pemeriksaan sebelum memakai pelindung silikon keyboard; dan untuk cara meniup debu di sela-sela, lihat juga [Pemeriksaan sebelum memakai peniup debu](/sns-affiliate-loop/id/2026/12/11/air-duster-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Keyboard mengumpulkan debu bahkan saat tidak dipakai. Pelindung debu adalah alat untuk menutupi tombol, tetapi jika bentuknya tidak cocok, tepinya terangkat atau tombol sulit ditekan. Sebelum memasangnya, tuliskan nama model dan tata letak keyboard Anda. Untuk jenis kain yang dipasang saat tidak dipakai, lihat Pemeriksaan sebelum memakai pelindung keyboard; untuk jenis silikon yang menempel pada tombol, lihat Pemeriksaan sebelum memakai pelindung silikon keyboard; dan untuk cara meniup debu di sela-sela, lihat juga [Pemeriksaan sebelum memakai peniup debu](/sns-affiliate-loop/id/2026/12/11/air-duster-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

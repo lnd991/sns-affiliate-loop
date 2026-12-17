@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con una lampada da scrivania, l'area illuminata sulle mani e sui documenti cambia il luogo di installazione e il modo di sceglierla. Innanzitutto verifica sulla scrivania l'area che vuoi illuminare e controlla se c'è spazio sufficiente nel punto in cui appoggiare la lampada. Anche nell'illuminazione da scrivania, intorno allo schermo si usano i [controlli prima di acquistare una barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/), per la lettura a portata di mano si usano i [controlli prima di acquistare una lampada da libro](/sns-affiliate-loop/it/2026/12/11/book-light-checklist/): le destinazioni d'uso sono diverse. 
 

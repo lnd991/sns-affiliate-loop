@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/scanner-wont-scan/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56033.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When the scanner does not start reading, the cause is not necessarily the scanner itself. Often it is one of these: it is not powered on, it has not been added to the PC as a device, or the scanning app is not selected. Check them in order of least effort. This English edition does not carry the Japanese edition's affiliate link.
+When the scanner does not start reading, the cause is not necessarily the scanner itself. Often it is one of these: it is not powered on, it has not been added to the PC as a device, or the scanning app is not selected. Check them in order of least effort. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the scanner does not read, check in the order of power and connection, adding the scanner, choosing the app, then the document and lid">

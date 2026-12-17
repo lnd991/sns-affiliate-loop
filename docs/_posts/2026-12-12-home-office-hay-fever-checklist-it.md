@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Lista di controllo per rendere confortevole il lavoro da casa nella stagione delle allergie ai pollini"
 description: "Per trascorrere il lavoro da casa nella stagione delle allergie ai pollini, riassumiamo in forma di lista di controllo la gestione delle finestre, la cura al rientro a casa, la cura di naso e occhi e l'ambiente della scrivania."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-hay-fever-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-851.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%258A%25B1%25E7%25B2%2589%25E7%2597%2587%2520%25E5%25AF%25BE%25E7%25AD%2596%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa si puéｲ sistemare da soli l'ambiente di lavoro, ma nella stagione dei pollini ﾂｫaprire la finestra per arieggiareﾂｻ non éｨ sempre una buona idea. Dando priorité al non far entrare i pollini in casa, ingegniamoci su ricambio d'aria e umidificazione. Controllare in anticipo la situazione di diffusione sul sito di informazione sui pollini del Ministero dell'ambiente rende piéｹ facile decidere. Poiché naso chiuso e starnuti portano anche a una riduzione della concentrazione, éｨ consigliabile inserire la cura tra un'attivité e l'altra. Per le basi dell'arieggiamento consulta anche [Come regolare ventilazione e temperatura ambiente nel lavoro da casa 窶・procedura per verificare l'ambiente di lavoro con i numeri](/sns-affiliate-loop/it/2026/12/12/home-office-ventilation-temperature-checklist/).
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Valore nominale e riscaldamento di una ciabatta: lista di controllo"
 description: "Per le ciabatte attorno alla scrivania verifichiamo come leggere la potenza nominale, il calcolo dei watt totali, le catene di ciabatte, le prolunghe, il riscaldamento, la polvere e l'installazione sotto i mobili."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-power-strip-capacity-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-737.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FOA%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La ciabatta éｨ comoda, ma se il totale degli apparecchi collegati supera il valore nominale puéｲ causare riscaldamento o incendio. Non si ragiona sul consumo di ciascun apparecchio, ma sul totale dell'intera ciabatta.
 

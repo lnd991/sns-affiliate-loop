@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-projector-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettere un proiettore nello spazio sotto il rialzo del monitor permette di usare più spazio sulla scrivania, ma sono frequenti problemi come il corpo che non entra, il calore che si accumula o l'immagine che trema per le vibrazioni della ventola. Confrontando prima dell'acquisto le dimensioni interne del rialzo con le misure reali del proiettore e con il percorso dell'aria nel posto in cui va messo, si riducono i rifacimenti dopo l'installazione. Per regolare l'altezza dello schermo si veda Cosa verificare prima di introdurre un supporto per monitor, per il criterio di smaltimento del calore Cosa verificare prima di introdurre un rialzo per monitor con fori di ventilazione e, per come misurare la larghezza, Cosa verificare prima di introdurre un rialzo per monitor widescreen. 
 

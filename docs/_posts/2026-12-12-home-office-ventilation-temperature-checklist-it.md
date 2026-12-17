@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Come regolare ventilazione e temperatura ambiente nel lavoro da casa 窶・procedura per verificare l'ambiente di lavoro con i numeri"
 description: "Per regolare ventilazione e temperatura quando si lavora da casa, organizziamo come procedura: come aprire le finestre, come leggere un termoigrometro, le attenzioni d'estate e d'inverno e i momenti di controllo durante il lavoro."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-ventilation-temperature-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-469.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa gestisci da solo aria e temperatura della stanza. Le linee guida sul telelavoro del Ministero giapponese della salute, del lavoro e del welfare prevedono una checklist per i lavoratori per verificare l'ambiente di lavoro quando si opera da casa. Prima rivedi una volta l'ambiente attuale seguendo la checklist.
 

@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-ስጦታዎችን ወይም ሰነዶችን ሲጠቀልሉ የክራፍት ወረቀት ካለዎት በቀላሉ መጠቅለል ይችላሉ። የሚጠቀለለው ነገር መጠንና የወረቀቱ ውፍረት አስቀድመው ካዛመዱ ስብራት ይቀንሳል። ለመጠቅለል የሚያገለግሉ ፖስታዎችን በተመለከተ [የፖስታ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/envelope-checklist/)፣ ከመጠቅለል በኋላ ስለማከማቸት [የፋይል ሳጥን ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/file-box-checklist/) ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ስጦታዎችን ወይም ሰነዶችን ሲጠቀልሉ የክራፍት ወረቀት ካለዎት በቀላሉ መጠቅለል ይችላሉ። የሚጠቀለለው ነገር መጠንና የወረቀቱ ውፍረት አስቀድመው ካዛመዱ ስብራት ይቀንሳል። ለመጠቅለል የሚያገለግሉ ፖስታዎችን በተመለከተ [የፖስታ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/envelope-checklist/)፣ ከመጠቅለል በኋላ ስለማከማቸት [የፋይል ሳጥን ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/file-box-checklist/) ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/keyboard-coiled-cable-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-934.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%82%A4%E3%83%AB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kabel yang digulung menjadi kandidat saat ingin merapikan kabel di sekitar keyboard. Anda mungkin ingin memilih berdasarkan tampilannya, tetapi jika kekakuan atau panjang gulungan tidak cocok, keyboard bisa mudah bergerak atau terminal menerima gaya. Pertama periksa terminal dan panjang kabel yang sekarang dipakai; untuk merapikan kabel, lihat [Pemeriksaan sebelum memakai kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/); untuk fiksasi kabel, [Pemeriksaan sebelum memakai klip untuk kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-clip-checklist/); dan untuk dasar-dasar kabelnya, lihat juga [Pemeriksaan sebelum memakai kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Kabel yang digulung menjadi kandidat saat ingin merapikan kabel di sekitar keyboard. Anda mungkin ingin memilih berdasarkan tampilannya, tetapi jika kekakuan atau panjang gulungan tidak cocok, keyboard bisa mudah bergerak atau terminal menerima gaya. Pertama periksa terminal dan panjang kabel yang sekarang dipakai; untuk merapikan kabel, lihat [Pemeriksaan sebelum memakai kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/); untuk fiksasi kabel, [Pemeriksaan sebelum memakai klip untuk kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-clip-checklist/); dan untuk dasar-dasar kabelnya, lihat juga [Pemeriksaan sebelum memakai kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

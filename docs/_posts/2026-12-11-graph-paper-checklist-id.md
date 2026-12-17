@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada kertas berpetak, jarak garis kotak langsung menjadi acuan dimensi gambar dan tabel, jadi menentukan lebih dulu apa yang ditulis dan seberapa presisi tulisannya akan mengurangi pekerjaan menulis ulang nanti. Sebaiknya ukur dulu jarak kotaknya, lalu buktikan lewat draf apakah isi tulisan muat dalam satu kotak dan berapa kotak yang dipakai sebelum memilih. Untuk membedakan penggunaan kertas berpetak, lihat panduan buku catatan; untuk membaca dimensi, lihat panduan penggaris. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada kertas berpetak, jarak garis kotak langsung menjadi acuan dimensi gambar dan tabel, jadi menentukan lebih dulu apa yang ditulis dan seberapa presisi tulisannya akan mengurangi pekerjaan menulis ulang nanti. Sebaiknya ukur dulu jarak kotaknya, lalu buktikan lewat draf apakah isi tulisan muat dalam satu kotak dan berapa kotak yang dipakai sebelum memilih. Untuk membedakan penggunaan kertas berpetak, lihat panduan buku catatan; untuk membaca dimensi, lihat panduan penggaris. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

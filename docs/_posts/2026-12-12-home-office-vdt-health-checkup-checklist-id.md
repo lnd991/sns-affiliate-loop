@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-vdt-health-checkup-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-876.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Meskipun bekerja dari rumah, pekerjaan yang lama menggunakan komputer atau tablet memiliki aturan pengelolaan kesehatan. Dalam "Pedoman pengelolaan higiene kerja untuk pekerjaan dengan peralatan informasi" dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, dijelaskan bahwa pengusaha melakukan pemeriksaan kesehatan bagi pekerja sasaran, serta pengelolaan waktu kerja, postur, pencahayaan, dan sebagainya. Di sini kami memeriksa berurutan apakah Anda menjadi sasaran dan pemeriksaan apa yang perlu dijalani. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Meskipun bekerja dari rumah, pekerjaan yang lama menggunakan komputer atau tablet memiliki aturan pengelolaan kesehatan. Dalam "Pedoman pengelolaan higiene kerja untuk pekerjaan dengan peralatan informasi" dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, dijelaskan bahwa pengusaha melakukan pemeriksaan kesehatan bagi pekerja sasaran, serta pengelolaan waktu kerja, postur, pencahayaan, dan sebagainya. Di sini kami memeriksa berurutan apakah Anda menjadi sasaran dan pemeriksaan apa yang perlu dijalani. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## 1. Periksa pekerjaan yang menjadi sasaran
 

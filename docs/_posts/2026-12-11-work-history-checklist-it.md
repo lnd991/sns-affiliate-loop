@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il curriculum delle esperienze lavorative è un documento per raccontare il lavoro svolto finora. Che periodi e risultati siano ben organizzati fa la differenza su quanto il lettore riesce a capire. Per il documento con le informazioni di base consulta anche i [controlli prima di preparare un curriculum](/sns-affiliate-loop/it/2026/12/11/resume-checklist/), e per conservare i documenti da consegnare i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). 
 

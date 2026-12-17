@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat sering membubuhkan cap, tinta menjadi tipis. Pada tinta cap, apakah bisa dipakai lama bergantung pada kemudahan isi ulang dan kerapatan tutupnya. Untuk alas saat membubuhkan cap, lihat juga [pemeriksaan sebelum membeli alas cap](/sns-affiliate-loop/id/2026/12/11/seal-mat-checklist/); untuk penyimpanan cap, lihat juga [pemeriksaan sebelum membeli kotak cap](/sns-affiliate-loop/id/2026/12/11/seal-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat sering membubuhkan cap, tinta menjadi tipis. Pada tinta cap, apakah bisa dipakai lama bergantung pada kemudahan isi ulang dan kerapatan tutupnya. Untuk alas saat membubuhkan cap, lihat juga [pemeriksaan sebelum membeli alas cap](/sns-affiliate-loop/id/2026/12/11/seal-mat-checklist/); untuk penyimpanan cap, lihat juga [pemeriksaan sebelum membeli kotak cap](/sns-affiliate-loop/id/2026/12/11/seal-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

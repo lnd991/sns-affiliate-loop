@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menentukan berapa menit satu sesi fokus, Anda dapat menggunakan lamanya pasir pada jam pasir sampai habis sebagai patokan, sehingga sisa waktu terlihat dari berkurangnya pasir, bukan dari angka. Jam pasir tidak memakai baterai maupun suara, dan jika dibalik dapat mengulang durasi yang sama, jadi cukup satu di meja menjadi tanda jeda. Untuk hal menata lingkungan kerja, lihat juga [detoks digital saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-137-home-office-digital-detox/); untuk menyusun waktu sehari, [manajemen waktu saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menentukan berapa menit satu sesi fokus, Anda dapat menggunakan lamanya pasir pada jam pasir sampai habis sebagai patokan, sehingga sisa waktu terlihat dari berkurangnya pasir, bukan dari angka. Jam pasir tidak memakai baterai maupun suara, dan jika dibalik dapat mengulang durasi yang sama, jadi cukup satu di meja menjadi tanda jeda. Untuk hal menata lingkungan kerja, lihat juga [detoks digital saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-137-home-office-digital-detox/); untuk menyusun waktu sehari, [manajemen waktu saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 

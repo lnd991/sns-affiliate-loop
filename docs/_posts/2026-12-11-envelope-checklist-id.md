@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memilih amplop, dengan memastikan terlebih dahulu apakah dokumen yang akan dikirim dapat masuk dengan baik, Anda tidak perlu memasukkannya ulang setelah menyegel. Tuliskan jenis dan jumlah dokumen yang ingin dimasukkan, tentukan apakah dimasukkan tanpa dilipat atau dilipat, lalu cocokkan dengan dimensi amplop. Untuk cara merangkum dokumen, lihat juga [pemeriksaan sebelum memakai clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/); untuk cara menyimpan dokumen berdiri, lihat juga [pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memilih amplop, dengan memastikan terlebih dahulu apakah dokumen yang akan dikirim dapat masuk dengan baik, Anda tidak perlu memasukkannya ulang setelah menyegel. Tuliskan jenis dan jumlah dokumen yang ingin dimasukkan, tentukan apakah dimasukkan tanpa dilipat atau dilipat, lalu cocokkan dengan dimensi amplop. Untuk cara merangkum dokumen, lihat juga [pemeriksaan sebelum memakai clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/); untuk cara menyimpan dokumen berdiri, lihat juga [pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Procedura per verificare le impostazioni DNS quando un sito non si apre o éｨ lento"
 description: "Un solo sito non si apre, dopo aver cambiato Wi-Fi non ci si connette, solo la prima visualizzazione éｨ lenta. In questi casi si sospetta il DNS e si verificano la registrazione dei valori attuali, il confronto con nslookup, la cancellazione della cache e il cambio temporaneo del DNS con ripristino."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/dns-settings-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-926.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando un sito web non si apre o éｨ lento, non éｨ saggio cambiare subito il DNS. Il DNS éｨ il meccanismo che converte i nomi di dominio in indirizzi IP. Prima si stabilisce se la causa éｨ il DNS, la connessione o il sito.
 

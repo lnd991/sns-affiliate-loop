@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di inviare il questionario per il primo colloquio con il cliente"
 description: "Prima di inviare il questionario del primo colloquio, riassumiamo la procedura per verificare sei voci: le domande da porre, l'ordine delle domande, gli accorgimenti per ridurre il carico dell'interlocutore, come conservare le risposte, come collegarle al preventivo e l'ambito di condivisione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-client-questionnaire-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-803.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il primo colloquio éｨ il momento in cui cogliere in una sola volta il quadro complessivo del progetto. Tuttavia, con un modulo in cui le domande sono disposte solo nell'ordine in cui vengono in mente, l'interlocutore si blocca nelle risposte e noi finiamo per richiedere le stesse informazioni in un secondo momento. Se prima di preparare il modulo decidiamo cosa chiedere, in quale ordine chiederlo e come conservare le risposte, possiamo ridurre il numero di scambi. Per allineare le condizioni consulta anche [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per come annotare i colloqui [le verifiche prima di introdurre appunti delle riunioni con i clienti](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/), e per il seguito dopo l'invio del preventivo [la checklist prima di iniziare il follow-up dei preventivi](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/).
 

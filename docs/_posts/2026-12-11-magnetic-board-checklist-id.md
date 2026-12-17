@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/magnetic-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-340.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada papan magnet, jika Anda menentukan dulu benda yang ingin dijepit, Anda lebih mudah mempersempit luas permukaan yang dibutuhkan dan cara memasangnya. Sebelum memutuskan apakah akan menempelkannya di dinding atau menegakkannya di samping meja, pastikan apakah tempatnya dapat menopang papan dan apakah cara pakainya sesuai dengan berat benda yang dijepit. Penataan untuk kegunaan serupa saya rangkum di [Sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan [Sebelum memakai magnet](/sns-affiliate-loop/id/2026/12/11/magnet-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada papan magnet, jika Anda menentukan dulu benda yang ingin dijepit, Anda lebih mudah mempersempit luas permukaan yang dibutuhkan dan cara memasangnya. Sebelum memutuskan apakah akan menempelkannya di dinding atau menegakkannya di samping meja, pastikan apakah tempatnya dapat menopang papan dan apakah cara pakainya sesuai dengan berat benda yang dijepit. Penataan untuk kegunaan serupa saya rangkum di [Sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan [Sebelum memakai magnet](/sns-affiliate-loop/id/2026/12/11/magnet-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

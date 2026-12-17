@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di inserire sconti o rettifiche in una fattura"
 description: "Procedura per verificare motivo, importo, imposte, corrispondenza con il preventivo, come conservare l'accordo e i costi prima di inserire sconti o rettifiche in una fattura."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/invoice-discount-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-629.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si inserisce uno sconto o una rettifica in una fattura, non basta aggiungere una riga con l'importo. Perché éｨ stato applicato, se éｨ stato sottratto dall'imponibile o dal totale con imposta, a quale importo del preventivo corrisponde: chi riceve la fattura deve poterlo ricostruire in un solo documento. Per le basi della fattura si consulti la [checklist prima dell'emissione della fattura](/sns-affiliate-loop/it/2026/12/12/invoice-issuance-checklist/); per le differenze rispetto al preventivo, la [checklist prima della revisione del preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/); per la voce sconto, il [controllo prima di introdurre un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/).
 

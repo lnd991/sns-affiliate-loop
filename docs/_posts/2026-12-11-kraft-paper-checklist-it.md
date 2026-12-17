@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si avvolgono regali o documenti, la carta kraft è comoda. Se si decide prima se la dimensione dell'oggetto da avvolgere e lo spessore della carta sono adatti, è più difficile che si formino pieghe. Per le buste da usare per avvolgere consulta i [controlli prima di acquistare buste](/sns-affiliate-loop/it/2026/12/11/envelope-checklist/), e per la conservazione dopo l'avvolgimento anche i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). 
 

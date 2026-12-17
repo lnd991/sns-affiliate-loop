@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika meninjau pekerjaan selama seminggu, Anda dapat melihat apa yang harus diprioritaskan minggu depan. Pada laporan mingguan, lama waktu menulis berubah tergantung apakah cara mengumpulkan angkanya sudah ditentukan. Untuk catatan harian, lihat juga [pemeriksaan sebelum membuat laporan harian](/sns-affiliate-loop/id/2026/12/11/daily-report-checklist/); untuk berbagi catatan yang telah dirangkum, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika meninjau pekerjaan selama seminggu, Anda dapat melihat apa yang harus diprioritaskan minggu depan. Pada laporan mingguan, lama waktu menulis berubah tergantung apakah cara mengumpulkan angkanya sudah ditentukan. Untuk catatan harian, lihat juga [pemeriksaan sebelum membuat laporan harian](/sns-affiliate-loop/id/2026/12/11/daily-report-checklist/); untuk berbagi catatan yang telah dirangkum, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menulis
 

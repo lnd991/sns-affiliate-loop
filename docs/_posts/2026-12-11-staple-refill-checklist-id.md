@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Isi stapler bisa tidak masuk dengan baik jika kode ukuran yang cocok dengan badan stapler dan panjang kaki staples tidak sesuai. Sebelum mengganti, pastikan ukuran pada kotak staples yang kosong atau label badan stapler, dan tentukan sampai di mana staples sisa akan disimpan, maka Anda tidak akan bingung saat mengganti berikutnya. Untuk pemeriksaan pada badan stapler, lihat juga [pemeriksaan sebelum membeli stapler](/sns-affiliate-loop/id/2026/12/11/stapler-checklist/); untuk menangani staples yang dilepas, lihat juga [pemeriksaan sebelum membeli pencabut staples](/sns-affiliate-loop/id/2026/12/11/staple-remover-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Isi stapler bisa tidak masuk dengan baik jika kode ukuran yang cocok dengan badan stapler dan panjang kaki staples tidak sesuai. Sebelum mengganti, pastikan ukuran pada kotak staples yang kosong atau label badan stapler, dan tentukan sampai di mana staples sisa akan disimpan, maka Anda tidak akan bingung saat mengganti berikutnya. Untuk pemeriksaan pada badan stapler, lihat juga [pemeriksaan sebelum membeli stapler](/sns-affiliate-loop/id/2026/12/11/stapler-checklist/); untuk menangani staples yang dilepas, lihat juga [pemeriksaan sebelum membeli pencabut staples](/sns-affiliate-loop/id/2026/12/11/staple-remover-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

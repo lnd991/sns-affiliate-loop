@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/business-email-template-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-570.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Template bukan sekadar contoh praktis yang tinggal diisi lalu dikirim. Dengan menentukan lebih dulu bagian mana yang diganti setiap kali dan bagian mana yang dibiarkan tetap, Anda bisa mengurangi salah alamat, lupa menulis subjek, dan lupa melampirkan berkas. Isi email juga menjadi catatan komunikasi dengan lawan bicara, jadi penting menyiapkannya agar bisa dibaca ulang sekali sebelum dikirim. Untuk pemeriksaan sebelum mengirim dokumen, lihat [pemeriksaan sebelum menyimpan kontrak](/sns-affiliate-loop/id/2026/12/11/contract-checklist/); untuk cara membuat template penawaran harga, lihat pemeriksaan sebelum memakai template penawaran harga.
 

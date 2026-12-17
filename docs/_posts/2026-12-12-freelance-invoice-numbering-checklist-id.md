@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-invoice-numbering-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-619.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
-Faktur adalah dokumen yang sulit diberi nomor ulang setelah diterbitkan. Jika setelah terbit Anda baru menyadari "nomornya tumpang tindih" atau "penanganan penerbitan ulang belum ditentukan", akan ada pekerjaan tambahan saat mencocokkan penerimaan pembayaran atau menyiapkan pelaporan pajak penghasilan. Untuk pemeriksaan sebelum menerbitkan, lihat Daftar periksa sebelum menerbitkan faktur untuk pekerja lepas, untuk merapikan dokumen yang diterima lihat Pemeriksaan sebelum menerapkan pengelolaan kuitansi untuk pekerja lepas, dan untuk dasar pengelolaan nomor lihat Pemeriksaan sebelum menerapkan pengelolaan nomor faktur. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Faktur adalah dokumen yang sulit diberi nomor ulang setelah diterbitkan. Jika setelah terbit Anda baru menyadari "nomornya tumpang tindih" atau "penanganan penerbitan ulang belum ditentukan", akan ada pekerjaan tambahan saat mencocokkan penerimaan pembayaran atau menyiapkan pelaporan pajak penghasilan. Untuk pemeriksaan sebelum menerbitkan, lihat Daftar periksa sebelum menerbitkan faktur untuk pekerja lepas, untuk merapikan dokumen yang diterima lihat Pemeriksaan sebelum menerapkan pengelolaan kuitansi untuk pekerja lepas, dan untuk dasar pengelolaan nomor lihat Pemeriksaan sebelum menerapkan pengelolaan nomor faktur. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Yang diputuskan lebih dahulu bukan nomornya sendiri, melainkan "apakah nanti bisa dilacak dengan nomor yang sama". Jika PDF faktur, baris buku besar, dan catatan pengiriman ke klien terhubung dengan nomor yang sama, baik saat pembayaran terlambat maupun saat perlu koreksi, tempat mencarinya cukup satu.
 

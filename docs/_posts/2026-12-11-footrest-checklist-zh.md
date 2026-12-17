@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在桌前长时间工作时，为了整理双脚的放置位置，可能会考虑使用脚踏板。放置之前，请先确认椅子的高度、放脚方式和角度的调整方法。关于椅子的选择、姿势的重新审视，也请一并参考。本文章包含联盟广告（产品链接）。

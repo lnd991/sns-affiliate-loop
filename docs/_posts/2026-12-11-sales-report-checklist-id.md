@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/sales-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cara membaca laporan penjualan berbeda-beda tergantung angka mana yang dijumlahkan dan kepada siapa serta bagaimana laporan dibagikan. Sebelum menjumlahkan, menyamakan cakupan sasaran dan pembagian periode membuat angka lebih sulit berbeda di kemudian hari. Untuk angka mingguan, lihat juga pemeriksaan sebelum membuat laporan mingguan; untuk cara menyampaikan isi yang telah dirangkum, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Cara membaca laporan penjualan berbeda-beda tergantung angka mana yang dijumlahkan dan kepada siapa serta bagaimana laporan dibagikan. Sebelum menjumlahkan, menyamakan cakupan sasaran dan pembagian periode membuat angka lebih sulit berbeda di kemudian hari. Untuk angka mingguan, lihat juga pemeriksaan sebelum membuat laporan mingguan; untuk cara menyampaikan isi yang telah dirangkum, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menjumlahkan
 

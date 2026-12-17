@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-phone-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-663.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, tidak jarang ponsel dipakai sebagai layar sekunder untuk menampilkan notifikasi atau kalender, atau diletakkan di atas meja saat menunggu rapat video. Jika dibiarkan telentang, Anda akan menunduk melihat layar dan kabel pengisian mudah kusut di atas meja. Dudukan adalah alat untuk merapikan cara meletakkan itu, tetapi jika sudut atau ukurannya tidak cocok, ponsel sulit dioperasikan saat terpasang atau kabel tertekuk dan lepas.
 
-Hal yang perlu diperiksa sebelum membeli, sambil membayangkan kebiasaan penggunaan Anda, sama dengan cara berpikir "apa diletakkan di mana" yang dirapikan dalam [pemeriksaan sebelum membeli baki penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/). Jika Anda meninjau tata letak meja, lihat juga [pemeriksaan sebelum memilih jam meja](/sns-affiliate-loop/id/2026/12/12/desk-clock-selection-checklist/), dan untuk sudut laptop, [pemeriksaan sebelum membeli dudukan laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Hal yang perlu diperiksa sebelum membeli, sambil membayangkan kebiasaan penggunaan Anda, sama dengan cara berpikir "apa diletakkan di mana" yang dirapikan dalam [pemeriksaan sebelum membeli baki penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/). Jika Anda meninjau tata letak meja, lihat juga [pemeriksaan sebelum memilih jam meja](/sns-affiliate-loop/id/2026/12/12/desk-clock-selection-checklist/), dan untuk sudut laptop, [pemeriksaan sebelum membeli dudukan laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

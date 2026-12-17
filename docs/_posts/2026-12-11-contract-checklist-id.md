@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kontrak adalah dokumen untuk memastikan isi yang disepakati di kemudian hari, jadi sebelum menyimpannya, pastikan «apa yang ditandatangani» dan «bagaimana menyimpannya». Tinjau kembali kolom tanda tangan dan tanggal, lalu pastikan Anda memiliki salinan sendiri yang terpisah dari bagian yang diserahkan kepada pihak lain. Sebelum menentukan kotak atau tempat penyimpanan, lihat pemeriksaan sebelum membeli kotak berkas dan [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/) untuk cara menegakkan dan menyimpan dokumen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Kontrak adalah dokumen untuk memastikan isi yang disepakati di kemudian hari, jadi sebelum menyimpannya, pastikan «apa yang ditandatangani» dan «bagaimana menyimpannya». Tinjau kembali kolom tanda tangan dan tanggal, lalu pastikan Anda memiliki salinan sendiri yang terpisah dari bagian yang diserahkan kepada pihak lain. Sebelum menentukan kotak atau tempat penyimpanan, lihat pemeriksaan sebelum membeli kotak berkas dan [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/) untuk cara menegakkan dan menyimpan dokumen. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menyimpan
 

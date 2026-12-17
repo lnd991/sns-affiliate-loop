@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 粘合纸张时，有时会考虑购买固体胶。在选择之前，先确认粘贴对象和放置位置很重要。关于用粘贴做标记的方法，也可参考美纹纸胶带的购买前确认；关于粘贴便签的方法，也可参考[便利贴的购买前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。

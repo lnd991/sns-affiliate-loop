@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyatukan dokumen, Anda mungkin mempertimbangkan membeli stapler. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang dijilid dan tempat meletakkannya. Untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/); untuk cara merapikan dokumen, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyatukan dokumen, Anda mungkin mempertimbangkan membeli stapler. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang dijilid dan tempat meletakkannya. Untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/); untuk cara merapikan dokumen, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

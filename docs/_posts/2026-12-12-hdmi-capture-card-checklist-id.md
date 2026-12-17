@@ -8,10 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-837.svg
 lang: id
 permalink: /id/2026/12/12/hdmi-capture-card-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 Kartu capture HDMI yang dipakai untuk merekam layar game, mengambil gambar kamera, atau membuat materi siaran memiliki cakupan video yang dapat ditangkap dan besaran latensi yang berbeda, meskipun sama-sama produk «input HDMI». Jika memilih hanya dengan melihat resolusi, akan muncul ketidakcocokan seperti frame rate tinggi yang sebenarnya tidak dapat dipakai, atau gambar keluar tetapi suara tidak. Untuk cara berpikir di sisi kabel, lihat Pemeriksaan sebelum memilih kabel HDMI; untuk penataan port USB, lihat Pemeriksaan sebelum memilih hub USB; dan jika video hasil capture dipakai dalam rapat, lihat juga Pemeriksaan sebelum memilih webcam.
 
-Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membeli
 

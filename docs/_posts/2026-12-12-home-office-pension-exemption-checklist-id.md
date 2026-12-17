@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Daftar periksa saat freelancer menggunakan pembebasan atau penangguhan iuran pensiun nasional"
 description: "Mengenai sistem pembebasan dan penangguhan pembayaran iuran pensiun nasional saat pendapatan menurun, kami merangkum sasaran, patokan penghasilan, periode yang dapat diajukan, bagaimana pensiun masa depan berubah antara pembebasan dan penangguhan, pengecualian khusus karena kehilangan pekerjaan, dokumen yang diperlukan, hingga pembayaran susulan."
@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-pension-exemption-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-856.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pendapatan freelancer mudah berubah setiap bulan, sehingga mungkin ada masa ketika membayar iuran pensiun nasional terasa sulit. Lembaga Pensiun Jepang memiliki sistem pembebasan dan sistem penangguhan pembayaran bagi orang yang secara ekonomi sulit membayar. Namun, pembebasan dan penangguhan berbeda dalam hal bagaimana hal itu tercermin pada jumlah pensiun di masa depan. Periksa dulu perbedaan sistemnya.
 

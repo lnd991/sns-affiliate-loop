@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-905.svg
 lang: id
 permalink: /id/2026/12/12/home-office-desk-earthquake-safety-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E9%259C%2587%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
-Saat bekerja dari rumah, waktu berada di sekitar meja menjadi lebih lama. Ketika gempa, ada bahaya tubuh terluka oleh furnitur yang roboh atau benda yang jatuh. Badan Pemadam Kebakaran dan Penanggulangan Bencana Jepang menyebutkan bahwa lemari dapat roboh bahkan pada intensitas seismik 5 kuat, dan memberi contoh sekitar 60% ruangan tempat furnitur roboh atau berserakan. Mulailah dengan menganggap «furnitur pasti akan roboh», lalu periksa sekitar meja Anda. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, waktu berada di sekitar meja menjadi lebih lama. Ketika gempa, ada bahaya tubuh terluka oleh furnitur yang roboh atau benda yang jatuh. Badan Pemadam Kebakaran dan Penanggulangan Bencana Jepang menyebutkan bahwa lemari dapat roboh bahkan pada intensitas seismik 5 kuat, dan memberi contoh sekitar 60% ruangan tempat furnitur roboh atau berserakan. Mulailah dengan menganggap «furnitur pasti akan roboh», lalu periksa sekitar meja Anda. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## 1. Memasang furnitur yang tinggi
 

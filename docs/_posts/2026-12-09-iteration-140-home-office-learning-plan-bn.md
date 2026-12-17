@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজ বা ফ্রিল্যান্স কাজ চালিয়ে যেতে যেতে নতুন দক্ষতা শিখতে হলে সময় বের করা এবং ধারাবাহিক থাকা—দুটোই দরকার। শেখার লক্ষ্য ঠিক করলেও ব্যস্ততার কারণে পরিকল্পনা ভেঙে পড়ে এমন মানুষ কম নয়। এখানে সহজে টিকে থাকার মতো শেখার পরিকল্পনা সাজানোর এবং লিখে রেখে পর্যালোচনা করার পদ্ধতি গুছিয়ে দেওয়া হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

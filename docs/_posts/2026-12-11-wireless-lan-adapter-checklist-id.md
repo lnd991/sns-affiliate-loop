@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menyambungkan PC desktop atau laptop lama ke jaringan nirkabel, adaptor LAN nirkabel memungkinkan koneksi tanpa menambah kabel. Apakah adaptor dapat dipakai bergantung pada apakah standar yang didukung dan tempat memasangnya cocok dengan perangkat. Untuk pengaturan di sisi router, lihat juga [pemeriksaan sebelum memakai router Wi-Fi mobile](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/), dan untuk penataan kabel, [pemeriksaan sebelum memakai kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin menyambungkan PC desktop atau laptop lama ke jaringan nirkabel, adaptor LAN nirkabel memungkinkan koneksi tanpa menambah kabel. Apakah adaptor dapat dipakai bergantung pada apakah standar yang didukung dan tempat memasangnya cocok dengan perangkat. Untuk pengaturan di sisi router, lihat juga [pemeriksaan sebelum memakai router Wi-Fi mobile](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/), dan untuk penataan kabel, [pemeriksaan sebelum memakai kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

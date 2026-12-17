@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per la ripartizione delle spese domestiche e aziendali dei liberi professionisti"
 description: "Sulla ripartizione tra uso aziendale e uso privato di affitto, elettricité, telecomunicazioni e altre spese di casa, riassumiamo le spese oggetto, le basi della ripartizione, esempi di calcolo, come conservare le registrazioni e i punti di attenzione nella dichiarazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-expense-allocation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-730.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lavorando da casa, una parte dell'affitto e della bolletta elettrica serve anche al lavoro. La ripartizione delle spese domestiche éｨ il criterio con cui si divide quella quota su basi ragionevoli, considerando come spesa solo la parte aziendale.
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 由于转向居家办公，不再有办公室那样的物理环境带来的对专注力的抑制。但是，也正因如此，自己控制专注力变得更加重要。这里提出提高专注力、防止多任务的环境营造与习惯建议。本文章包含联盟广告（产品链接）。
