@@ -1,0 +1,42 @@
+skip_to_content: 跳至正文內容
+nav_articles: 文章列表
+nav_search: 搜尋文章
+nav_guide: 指南
+nav_about: 關於我們
+nav_privacy: 隱私權政策
+article_label: 文章
+summary_label: 重點整理
+toc_label: 目錄
+toc_aria: 目錄
+reading_suffix: 分鐘閱讀
+references_anchor: 參考資料
+disclosure: 本文包含聯盟廣告（產品連結）。
+ad_label: 廣告
+ad_details: 了解更多
+share_label: 分享本文
+copy_link: 複製連結
+copied: 已複製
+print: 列印
+prev_article: 上一篇文章
+next_article: 下一篇文章
+related_title: 相關文章
+back_to_list: 返回文章列表
+footer_menu_aria: 頁尾選單
+back_to_top_aria: 返回頂部
+language_suggestion: 本頁面以繁體中文顯示。
+language_switch_label: 切換語言
+categories:
+  - key: desk
+    label: 桌面環境
+  - key: device
+    label: PC 與裝置
+  - key: network
+    label: 網路連線
+  - key: learn
+    label: 學習與技能
+  - key: business
+    label: 業務實務
+  - key: ai
+    label: AI 應用
+  - key: market
+    label: 市場與資料
