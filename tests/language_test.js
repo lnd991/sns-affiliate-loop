@@ -64,4 +64,11 @@ check('chooseTarget returns empty when already on the preferred language', () =>
   );
 });
 
+check('formatLanguageCount shows the published-language count in fixed English', () => {
+  assert.strictEqual(lang.formatLanguageCount(20), '20 languages');
+  assert.strictEqual(lang.formatLanguageCount(21), '21 languages');
+  assert.strictEqual(lang.formatLanguageCount(1), '1 language');
+  assert.strictEqual(lang.formatLanguageCount(0), '0 languages');
+});
+
 console.log(`language_test: ${passed} checks passed.`);

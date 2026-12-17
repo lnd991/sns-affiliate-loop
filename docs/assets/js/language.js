@@ -75,6 +75,14 @@
     return target;
   }
 
+  /* Fixed-English count label shown beside the language dropdown,
+   * e.g. "20 languages". The number is the count of published
+   * languages and grows automatically as locales are published. */
+  function formatLanguageCount(count) {
+    var n = parseInt(count, 10) || 0;
+    return n === 1 ? '1 language' : n + ' languages';
+  }
+
   var MESSAGES = {
     ja: {
       text: 'ブラウザの言語設定「{language}」に合わせて表示を切り替えられます。',
@@ -256,6 +264,15 @@
       wrapper.appendChild(menu);
       nav.insertBefore(wrapper, links[0]);
 
+      /* Count label immediately after (right of) the dropdown. */
+      var available = config.availableCodes || [];
+      if (available.length) {
+        var countLabel = document.createElement('span');
+        countLabel.className = 'lang-count';
+        countLabel.textContent = formatLanguageCount(available.length);
+        nav.insertBefore(countLabel, links[0]);
+      }
+
       links.forEach(function (link) {
         var item = document.createElement('li');
         item.appendChild(link);
@@ -360,7 +377,8 @@
   var api = {
     normalizeCode: normalizeCode,
     detectPreferred: detectPreferred,
-    chooseTarget: chooseTarget
+    chooseTarget: chooseTarget,
+    formatLanguageCount: formatLanguageCount
   };
 
   if (typeof module !== 'undefined' && module.exports) {
