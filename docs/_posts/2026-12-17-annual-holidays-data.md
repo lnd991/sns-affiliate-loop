@@ -8,7 +8,7 @@ date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2136.svg
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_advertiser: "楽天市場"
 ---
 
 副業や在宅ワークを始めるとき、本業の「休日がどれだけあるか」は続けられるかの分かれ目になります。ここでは、厚生労働省「令和7年就労条件総合調査」（2025年12月9日公表）をもとに、年間休日総数のデータを読み解きます。
@@ -46,9 +46,9 @@ affiliate_advertiser: "【楽ピク】"
 
 休日の質に関わる健康データは [自覚症状とこころの状態のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/)、働き方の実態は [年間有給休暇の取得率データ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告を含みます。
 
-## 参考リンク
+## 参考資料
 
 - 厚生労働省「令和7年就労条件総合調査の結果」（報道発表）: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/houdou.pdf)（確認日: 2026-12-17）
 - 厚生労働省「令和7年就労条件総合調査の概況」: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf)（確認日: 2026-12-17）

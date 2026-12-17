@@ -8,7 +8,7 @@ date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2138.svg
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークの長期設計を考えるとき、親世代の家計構造は自分自身の将来の姿です。ここでは、厚生労働省「2025年国民生活基礎調査」（2025年6月3日現在）をもとに、高齢者世帯の数と構造を読み解きます。
@@ -55,8 +55,8 @@ affiliate_advertiser: "【楽ピク】"
 
 高齢期の就業側のデータは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/)、世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告を含みます。
 
-## 参考リンク
+## 参考資料
 
 - 厚生労働省「2025年（令和7年）国民生活基礎調査の概況」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/20-21kekka.html)（確認日: 2026-12-17）

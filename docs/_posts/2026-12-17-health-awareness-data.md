@@ -8,7 +8,7 @@ date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2139.svg
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークは座り時間が長くなり、体の不調は自分の管理に委ねられます。ここでは、厚生労働省「2025年国民生活基礎調査」（健康票）をもとに、自覚症状とこころの状態のデータを読み解きます。
@@ -61,8 +61,8 @@ affiliate_advertiser: "【楽ピク】"
 
 腰痛・姿勢まわりの環境は [デスクの高さと座り方の安全化](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/) も参考にしてください。働き方と休日のデータは [年間休日112.4日のデータ](/sns-affiliate-loop/2026/12/17/annual-holidays-data/) にまとめています。
 
-この記事にはアフィリエイトが含まれています。
+## 参考資料
 
-## 参考リンク
+この記事にはアフィリエイト広告を含みます。
 
 - 厚生労働省「2025年（令和7年）国民生活基礎調査の概況」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/20-21kekka.html)（確認日: 2026-12-17）

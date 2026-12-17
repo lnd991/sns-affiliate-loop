@@ -738,6 +738,8 @@
   - https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B8&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%AE%A1%E7%90%86&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3%20%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=%E4%BC%9D%E7%A5%A8&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=%E4%BD%93%E6%B8%A9%E8%A8%88&tag=loopbg-22

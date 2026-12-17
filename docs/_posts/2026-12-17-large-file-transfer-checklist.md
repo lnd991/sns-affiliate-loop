@@ -46,4 +46,9 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [画面録画ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/)
 
-この記事にはアフィリエイトが含まれています。
+## 参考資料
+
+この記事にはアフィリエイト広告を含みます。
+
+- 総務省「情報通信白書 2025年版」: [総務省](https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/2025/index.html)（確認日: 2026-12-17）
+- 独立行政法人情報処理推進機構「ファイル共有の安全な方法」: [IPA](https://www.ipa.go.jp/security/awareness/vendor/guide.html)（確認日: 2026-12-17）
