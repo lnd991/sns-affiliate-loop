@@ -103,6 +103,12 @@
 | 75b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分35秒・7シーン） | salt=2。サムネ: L2 `thumbs\average-salary-short.png`。QR: `qr\average-salary.png` |
 | 76 | 介護と仕事 `2026-12-17-nursing-care-work-balance-data.md` | market | 制作済み・未公開（12シーン・3分08秒・1920×1080・bar_chart使用・BGM calm） | 制作済み・未公開（縦型1080×1920・1分54秒） | ナレーター: `edge-nanami-calm`（salt=0）。BGM: ロング `bgm-calm`／ショート `bgm-sunny`。データ: 介護者の66.9%が女性／配偶者22.5%・子18.2%／原因は認知症23.6%・骨折転倒14.8%。サムネはL1写真パネル型。**教訓**: R: の空きが約450MBまで減りレンダリング途中で書込失敗→未コピーMP4を削除済み。以後はレンダリング直後にC:へコピーする運用に変更（本バッチで3本再レンダリング）。公開待ち（2026-12-17） |
 | 76b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分54秒・7シーン） | salt=0。サムネ: L1 `thumbs\nursing-care-short.png`。QR: `qr\nursing-care.png`。バッチ4で累計15記事ペア完成、残り動画未作成7本 |
+| 77 | 食料の物価 `2026-12-17-food-price-cpi-breakdown.md` | market | 制作済み・未公開（11シーン・2分53秒・1920×1080） | 制作済み・未公開（縦型1080×1920・1分53秒・BGM pop2） | ナレーター: `edge-nanami-calm`（salt=1）。BGM: ロング `bgm-bright`／ショート `bgm-pop2`。データ: 総合+2.3%／生鮮・エネ除く+2.2%／調理食品+4.2%・外食+2.4%。サムネはL4写真＋大数字型。公開待ち（2026-12-17） |
+| 77b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分53秒・7シーン） | salt=1。サムネ: L4 `thumbs\food-price-short.png`。QR: `qr\food-price.png` |
+| 78 | 転職・副業タイミング `2026-12-16-job-market-timing-side-business.md` | market | 制作済み・未公開（11シーン・2分19秒・1920×1080） | 制作済み・未公開（縦型1080×1920・1分28秒） | ナレーター: `edge-keita-brisk`（salt=0）。BGM: ロング `bgm-playful`／ショート `bgm-sunny`。データ: 有効求人倍率1.19倍／実質GDP -0.0%・名目+0.4%／雇用者報酬+1.1%／CI 119.5。サムネはL2大数字型。公開待ち（2026-12-17） |
+| 78b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分28秒・7シーン） | salt=0。サムネ: L2 `thumbs\job-timing-short.png`。QR: `qr\job-timing.png` |
+| 79 | 世帯所得の平均と中央値 `2026-12-17-household-income-survey-2026.md` | market | 制作済み・未公開（11シーン・2分30秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分38秒・BGM mellow） | ナレーター: `edge-keita`（salt=5）。BGM: ロング `bgm-pop1`／ショート `bgm-mellow`。データ: 平均575.2万円+7.3%／中央値451万円・平均以下61.5%／40-49歳814.6万円がピーク。サムネはL1写真パネル型。公開待ち（2026-12-17） |
+| 79b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分38秒・7シーン） | salt=1。サムネ: L1 `thumbs\household-income-short.png`。QR: `qr\household-income.png`。バッチ5で累計18記事ペア完成、残り動画未作成4本（賃金物価／家計消費／通信利用／開業廃業） |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
