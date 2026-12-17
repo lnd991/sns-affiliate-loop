@@ -62,6 +62,8 @@ affiliate_advertiser: "Amazon"
 
 自営業主と雇用者の人口構造のデータは [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) に、申告期の実務データは [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) に、若手の定着データは [新卒3年以内離職率のデータで読むキャリア設計](/sns-affiliate-loop/2026/12/17/new-graduate-turnover-data/) にまとめています。
 
+[スマホで始められる副業の種類と選び方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/) に、入口として始めやすい種類を整理しています。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
