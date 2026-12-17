@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/wifi-5ghz-invisible/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54022.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 You may see the 2.4 GHz SSID but the 5 GHz SSID does not appear in the list. Possible reasons: the device does not support 5 GHz, the 5 GHz SSID is disabled on the router, or the naming makes them hard to tell apart. Check from both the device and the router, in order. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52124.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 Qualification exam study tends to stop when work, health, and scores that don't rise as hoped pile up. If you think "I'll start over from the beginning" after stopping, you often get stuck again on the same range. This article lays out the steps for restarting after a setback in order: sort the reasons, check official information, and return from a short first step. This article contains affiliate advertising (product links).

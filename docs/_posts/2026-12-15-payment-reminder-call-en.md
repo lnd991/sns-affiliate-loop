@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+AAX2NM+4EKW+HXKQP"
+affiliate_advertiser: "EasyFactor"
 ---
 
 When a payment is past due and you can't confirm it, you want to call right away, but without preparation the conversation often proceeds on a mismatch like "it should already be paid." Checking in order before you call — the invoice, the payment status, the contact, and the points to convey — lets you make a short call based on facts. This article contains affiliate advertising (product links).

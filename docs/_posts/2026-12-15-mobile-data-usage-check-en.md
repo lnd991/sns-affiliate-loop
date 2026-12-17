@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55011.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 Whether your data usage has gone up is something you can confirm from the device display, not a feeling. But because the device and the carrier measure it differently, you need to compare both. Check in the order of the total, the period, the per-app breakdown, and the carrier display. This article contains affiliate advertising (product links).

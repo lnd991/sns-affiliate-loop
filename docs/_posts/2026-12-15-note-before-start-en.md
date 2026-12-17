@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52118.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 You try to take notes and your hand stops within the first few minutes. You hesitate over what to write, agonize over choosing tools, and never read what you wrote again. These stumbling blocks can be prevented not after you start writing but by settling fewer decisions beforehand. Here we organize the items to check before starting notes for learning. This article contains affiliate advertising (product links).

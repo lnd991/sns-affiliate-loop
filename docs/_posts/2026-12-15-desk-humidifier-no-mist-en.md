@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54012.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

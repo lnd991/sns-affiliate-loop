@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52183.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
+affiliate_advertiser: "Plaud"
 ---
 
 This article contains affiliate advertising (product links).

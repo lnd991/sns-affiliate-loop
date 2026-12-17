@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/bluetooth-audio-delay/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54009.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 When a Bluetooth earphone's sound drifts from the speaker's lips on video, or the other person feels slow to respond in a web meeting, it's inconvenient. Some delay comes from sending sound wirelessly at all; some can improve with connection or settings. First compare situations to isolate it, then check output device, pairing, and settings in order. This article contains affiliate advertising (product links).

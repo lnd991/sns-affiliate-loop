@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52017.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Your headset won't connect, sound comes out of one side only, the mic isn't recognized in a meeting. The first thing you want to try then is a reset. But a reset erases pairing records and settings tuned to your sound, costing you time to redo them. If the cause is a dead battery or a PC setting, a reset won't change the symptom. Here is the order to check before resetting, based on official information. This article contains affiliate advertising (product links).

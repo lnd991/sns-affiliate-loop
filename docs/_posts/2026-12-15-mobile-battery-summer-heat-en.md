@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56009.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Out and about in summer or near a window, a power bank tends to get hot. Trapped heat raises the risk of degradation and accidents, so check in the order of placement, charging, use, and warning signs. How to choose a product is covered in [Pre-purchase check for a power bank](/sns-affiliate-loop/en/2026/12/11/mobile-battery-checklist/). This article contains affiliate advertising (product links).

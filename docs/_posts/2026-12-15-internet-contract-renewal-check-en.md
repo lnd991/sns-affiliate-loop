@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55012.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
+affiliate_advertiser: "フレッツ光"
 ---
 
 When your internet contract renews, and by when you must contact the provider if you don't want to renew, can't be judged reliably from memory. The conditions differ by provider, so rather than setting expectations on price or period from other people's information, check your own contract documents and account page. Proceed in the order of documents, account page, deadline notes, and records. This article contains affiliate advertising (product links).

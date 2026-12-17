@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52051.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%A2%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

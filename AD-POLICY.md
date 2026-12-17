@@ -39,5 +39,5 @@
 - front matter: `affiliate: true` / `affiliate_link` / `affiliate_advertiser`
 - 本文に「この記事にはアフィリエイト広告を含みます。」（PR表記）
 - `ADS.md` にリンクURLを記録（`check-posts` が照合）
-- 翻訳記事には日本語広告を入れない
+- 翻訳記事にも広告を入れる（2026-12-17変更）。記事テーマに合う既存プログラムを選び、その言語の開示文を本文に入れる。
 - 生成されたHTMLソースは編集しない

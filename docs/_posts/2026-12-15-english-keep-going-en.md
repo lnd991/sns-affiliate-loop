@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52108.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
 When English study doesn't stick, it isn't necessarily because you lack willpower. Often the cause is on the system side: a session that is too big, deciding what to do every time, or never recording what you accomplished. Here are tips for turning short sessions into a habit and keeping it going while adjusting with records. This article contains affiliate advertising (product links).

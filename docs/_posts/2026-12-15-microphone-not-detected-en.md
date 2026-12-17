@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52005.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 "Microphone not recognized" can mean several things: it does not even appear in the list, it appears but the meter does not move, or only one app cannot use it. Each case points to a different place to look. Before buying a replacement, isolate the cause in the order of connection, Windows permissions, app, and driver, and you will find the part you can fix. This is organized along official Microsoft and Google support. This article contains affiliate advertising (product links).

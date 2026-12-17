@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-chat-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52181.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI chat is useful for everything from drafting text to brainstorming, but it is not a tool you should ask anything of. The right helper changes with the task: the latest facts, exact calculations, and handling of personal information all call for something else. Here we organize the criteria for deciding, before you hand off work in remote work or a side job, whether it goes to AI chat, search, a spreadsheet, or a person (yourself). This article contains affiliate advertising (product links).

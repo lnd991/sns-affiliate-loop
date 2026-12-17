@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52011.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Around a work-from-home desk, the PC, monitor, charger, and more tend to gather on a single power strip. It's a component that carries current and heats up every day, so how you use it can speed up its wear. Here are the things to check, in the order of how dangerous they are. This article contains affiliate advertising (product links).

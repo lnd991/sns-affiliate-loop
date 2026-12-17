@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52210.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A4%96%E4%BB%98%E3%81%91HDD%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An external HDD is a device you use for a long time as a backup or video storage. Even when you just want to remove surface dust, wiping it while powered on or rubbing hard with alcohol can actually shorten its life. Here is the order for safely caring for the outside only, following the manufacturer's manual. This article contains affiliate advertising (product links).
