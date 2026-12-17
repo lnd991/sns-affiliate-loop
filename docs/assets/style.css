@@ -310,6 +310,16 @@ header.site nav a { color: var(--muted); font-size: 0.9rem; text-decoration: non
 .lang-switch-menu a:focus-visible {
   background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
+/* "XX languages" label immediately after the language dropdown */
+.lang-count {
+  color: var(--muted);
+  font-size: 0.82rem;
+  white-space: nowrap;
+  margin-inline-start: -8px;
+}
+@media (max-width: 560px) {
+  .lang-count { display: none; }
+}
 
 main { padding-top: 56px; padding-bottom: 80px; }
 
