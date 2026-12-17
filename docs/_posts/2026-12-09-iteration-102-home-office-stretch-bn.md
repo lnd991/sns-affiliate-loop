@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বাড়ি থেকে কাজে একই ভঙ্গি চলতে থাকলে কাঁধ, ঘাড় ও কোমরে টান জমে যেতে পারে। স্ট্রেচিং বিশেষ সরঞ্জাম ছাড়াই শুরু করা যায়, তবে ব্যথা থাকলে বা দীর্ঘমেয়াদি রোগ থাকলে জোর করা যাবে না—এটাই শর্ত। এখানে কাজের ফাঁকে করার মতো নড়াচড়গুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

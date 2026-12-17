@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52187.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-AI image generation is not just about handing over a prompt. More and more, you feed in assets you already have: editing an existing photo, or combining reference images of a person or product. When asset names and formats are inconsistent, you lose track of which image plays which role, and redos multiply. Here is a procedure for organizing data into four parts before you pass it in: "purpose and output, asset roles, format and size, rights and records." This English edition does not carry the Japanese edition's affiliate link.
+AI image generation is not just about handing over a prompt. More and more, you feed in assets you already have: editing an existing photo, or combining reference images of a person or product. When asset names and formats are inconsistent, you lose track of which image plays which role, and redos multiply. Here is a procedure for organizing data into four parts before you pass it in: "purpose and output, asset roles, format and size, rights and records." This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Organizing data for image generation proceeds in the order of purpose and output, asset roles, format and size, rights and records">

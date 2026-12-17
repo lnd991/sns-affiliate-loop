@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menampilkan dokumen atau benda di layar, kamera dokumen sering dipertimbangkan untuk dipasang. Sebelum memilih, penting untuk memeriksa lokasi penempatan dan cara koneksinya. Untuk cara memilih perangkat yang akan dihubungkan, lihat [kamera web untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/), dan untuk persiapan memindai dokumen, [pemeriksaan sebelum memasang pemindai](/sns-affiliate-loop/id/2026/12/11/scanner-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin menampilkan dokumen atau benda di layar, kamera dokumen sering dipertimbangkan untuk dipasang. Sebelum memilih, penting untuk memeriksa lokasi penempatan dan cara koneksinya. Untuk cara memilih perangkat yang akan dihubungkan, lihat [kamera web untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/), dan untuk persiapan memindai dokumen, [pemeriksaan sebelum memasang pemindai](/sns-affiliate-loop/id/2026/12/11/scanner-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

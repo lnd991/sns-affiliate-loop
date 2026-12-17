@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si introducono le note adesive, prima di sceglierle è importante verificare dove attaccarle e le dimensioni. Se si considerano in anticipo anche il numero di fogli necessari e il modo di conservarle in base al luogo e alle dimensioni, sarà più facile usarle dopo l'introduzione. Consulta anche i [controlli prima di introdurre una lavagna bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/) e i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 

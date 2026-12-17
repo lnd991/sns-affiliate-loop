@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengoreksi tulisan atau garis, Anda mungkin mempertimbangkan membeli penghapus. Sebelum memilih, penting untuk memastikan cakupan bagian yang dikoreksi dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga panduan buku catatan dan panduan penanda stabilo. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengoreksi tulisan atau garis, Anda mungkin mempertimbangkan membeli penghapus. Sebelum memilih, penting untuk memastikan cakupan bagian yang dikoreksi dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga panduan buku catatan dan panduan penanda stabilo. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

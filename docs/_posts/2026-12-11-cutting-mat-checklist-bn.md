@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কাগজ কাটার সময় টেবিলে দাগ না পড়ার জন্য নিচে পাতা থাকলে নিশ্চিন্ত। কাটিং ম্যাটে স্কেলের অবস্থান আপনার কাজের আকারের সঙ্গে মানানসই কিনা তার ওপর ব্যবহারের সুবিধা নির্ভর করে। কাটার সরঞ্জামের জন্য কাটার ছুরি ব্যবহারের আগে যাচাই, আর দাগ টানার সরঞ্জামের জন্য স্কেল ব্যবহারের আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

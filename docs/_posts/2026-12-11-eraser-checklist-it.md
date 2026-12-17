@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si correggono scritte o tratti, può capitare di valutare l'acquisto di una gomma da cancellare. Prima di sceglierla è importante verificare l'ambito di ciò che si corregge e il posto in cui tenerla. Per i controlli correlati consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 

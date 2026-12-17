@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menulis draf atau catatan, Anda mungkin mempertimbangkan untuk memakai pensil. Sebelum memilih, penting untuk memeriksa cakupan isi tulisan dan tempat penempatannya. Untuk persiapan tempat menulis, lihat juga [pemeriksaan sebelum membeli buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk alat memberi tanda, lihat juga [pemeriksaan sebelum membeli stabilo](/sns-affiliate-loop/id/2026/12/11/highlighter-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menulis draf atau catatan, Anda mungkin mempertimbangkan untuk memakai pensil. Sebelum memilih, penting untuk memeriksa cakupan isi tulisan dan tempat penempatannya. Untuk persiapan tempat menulis, lihat juga [pemeriksaan sebelum membeli buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk alat memberi tanda, lihat juga [pemeriksaan sebelum membeli stabilo](/sns-affiliate-loop/id/2026/12/11/highlighter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

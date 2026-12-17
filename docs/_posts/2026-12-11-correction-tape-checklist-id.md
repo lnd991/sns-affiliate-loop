@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghapus tulisan yang salah, ciri selotip koreksi adalah bisa memperbaiki tanpa mengeringkan. Kemudahan agar tidak meluber bergantung pada apakah lebar selotip cocok dengan area yang diperbaiki. Untuk cara memperbaiki dengan tinta, lihat juga [pemeriksaan sebelum membeli cairan koreksi](/sns-affiliate-loop/id/2026/12/11/correction-fluid-checklist/); untuk alat tulis, lihat juga [pemeriksaan sebelum membeli pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghapus tulisan yang salah, ciri selotip koreksi adalah bisa memperbaiki tanpa mengeringkan. Kemudahan agar tidak meluber bergantung pada apakah lebar selotip cocok dengan area yang diperbaiki. Untuk cara memperbaiki dengan tinta, lihat juga [pemeriksaan sebelum membeli cairan koreksi](/sns-affiliate-loop/id/2026/12/11/correction-fluid-checklist/); untuk alat tulis, lihat juga [pemeriksaan sebelum membeli pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

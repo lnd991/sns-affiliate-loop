@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在副业主页或工作介绍页面中，咨询表单被用作联系方式。在设置表单之前，决定收集的项目、个人信息的处理方式以及提交后的回复应对非常重要。主页开设前的确认请参考副业开设主页前需确认的事项，顾客应对的记录请参考居家工作的客户应对。本文章包含联盟广告（产品链接）。

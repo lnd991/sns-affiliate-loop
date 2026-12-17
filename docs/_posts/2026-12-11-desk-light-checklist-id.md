@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Untuk lampu meja, seberapa jauh area tangan yang sedang bekerja dan dokumen perlu diterangi akan menentukan lokasi penempatan dan cara memilihnya. Pertama-tama periksa di atas meja area yang ingin diterangi, lalu lihat apakah ada cukup ruang kosong untuk meletakkan badan lampu. Meskipun sama-sama lampu meja, area sekitar layar menggunakan [pemeriksaan sebelum memasang lampu bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/), sedangkan membaca di tangan menggunakan [pemeriksaan sebelum memasang lampu baca](/sns-affiliate-loop/id/2026/12/11/book-light-checklist/), sehingga kegunaannya berbeda. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk lampu meja, seberapa jauh area tangan yang sedang bekerja dan dokumen perlu diterangi akan menentukan lokasi penempatan dan cara memilihnya. Pertama-tama periksa di atas meja area yang ingin diterangi, lalu lihat apakah ada cukup ruang kosong untuk meletakkan badan lampu. Meskipun sama-sama lampu meja, area sekitar layar menggunakan [pemeriksaan sebelum memasang lampu bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/), sedangkan membaca di tangan menggunakan [pemeriksaan sebelum memasang lampu baca](/sns-affiliate-loop/id/2026/12/11/book-light-checklist/), sehingga kegunaannya berbeda. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

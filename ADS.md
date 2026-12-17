@@ -710,6 +710,7 @@
 - 多言語広告展開（2026-12-12）: 表示広告を日本語版以外にも展開した。`docs/_config.yml` の `adsense.non_ja: true` で記事下ユニットを全言語の記事に表示し、広告ラベルは `docs/_data/ui/<lang>.yml` の `ad_label` で各言語化した（日本語アフィリエイトの開示文は非日本語版に出さない）。EEA・英国・スイス向けのGoogle認定CMPメッセージ「European regulations consent (Loop Blog)」を作成・公開した（既定言語en、追加9言語: de/it/es/fr/pt-PT/ru/tr/ja/zh-CN、サイト lnd991.github.io、同意・同意しない・オプション管理を表示）。Amazon OneLinkは提携タグと非日本語版のAmazonリンクが未整備のため未導入。
 - 非日本語記事へのアフィリエイト展開（2026-12-15、英語）: 日本にいる外国人向けに、英語記事（`lang: en`）306本へ日本語版と同じ広告主のアフィリエイトリンクを1記事1枠で追加した。対象は日本語版の対応記事（`translation_key` が同じ）に `affiliate_link` がある英語記事で、広告主は Amazon 196、PC WRAP 24、BSP Design 24、CJ School 6、とくとくBB光 mini 5、弥生シリーズ 4、楽天市場 3、その他各1〜2。302本は本文の「This English edition does not carry the Japanese edition's affiliate link.」を英語の開示文「This article contains affiliate advertising (product links).」に置換し、残り4本は導入文の後に開示文を挿入した。`docs/_layouts/post.html` は明示的な `affiliate_link` がある記事なら言語を問わずCTAと開示を描画するよう変更（日本語版のカテゴリ別スポンサー枠と忍者AdMaxは日本語のみのまま）。CTAラベルは `docs/_data/ui/<lang>.yml` の `ad_details`（15言語に追加）。掲載URLは2026-12-15にA8へCSV一括提出し、「広告掲載URLの提出が完了しました」を確認した（101件、46プログラム。例: PC WRAP 26→50件、GMOとくとくBB 7→12件）。CJ Schoolの6件は、現在の提携中プログラム一覧に該当プログラムが見つからないため未提出（旧リンクの可能性があり、プログラムID確認後に提出する）。Amazon・楽天・Yahoo!ショッピングはA8提出の対象外。
 - 非日本語記事へのアフィリエイト展開 第2弾（2026-12-15、残り13言語）: 英語以外の全言語（am/ar/bn/de/es/fr/hi/id/it/pt-BR/ru/ur/zh-CN）の追跡済み記事3,374本へ、日本語版と同じ広告主のリンクを1記事1枠で追加した（言語別: am 198、de/id/it/ru 各198、ar/bn/es/fr/hi/pt-BR/ur/zh-CN 各298）。3,313本は本文末尾の「日本語版のリンクは含まない」旨の一文（言語ごとに定型）をその言語の開示文（`docs/_data/ui/<lang>.yml` の `disclosure`）に置換し、61本は同文がなかったため導入部に開示文を挿入した。対象は git 追跡済みの記事のみ（並行セッションの未追跡ドラフトと、新言語追加中の ko/tr は対象外）。CJ Schoolリンク（`a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH`）は、A8の広告掲載URL管理でプログラムID s00000021455001（クリエイターズジャパン、ハズム株式会社）に日本語版6件が提出済みであることを確認したため、同プログラムとして扱う。掲載URLは非日本語全言語分1,498件（47プログラム、各言語107件）をCSVでA8へ提出し、「広告掲載URLの提出が完了しました」を確認した（英語分の再提出と英語CJ School分6件を含む）。非日本語版の内訳はA8 107件／言語、Amazon 88〜196件／言語、楽天市場（hb.afl）3件／言語。Yahoo!ショッピング（3件）・もしも経由（1件）の日本語記事には翻訳記事がまだないため、非日本語版のYahoo!・もしも分は0件（翻訳が作成された後に同じ規則で追加する）。
+- 英語の新規120本への広告追加（2026-12-17）: 今回追加した英語版120本（en 380→500）へ、日本語版の対応記事と同じ広告主のリンクを1記事1枠で追加した（Amazon 40、楽天市場 39、オフィスコム 11、いつでも書店 8、弥生シリーズ 8、Value AI Writer 7、Yahoo!ショッピング 4、GMOとくとくBB 3）。導入文末の「This English edition does not carry the Japanese edition's affiliate link.」を英語の開示文「This article contains affiliate advertising (product links).」に置換（1本は導入部に挿入）。`docs/_layouts/post.html` を変更し、カテゴリ別スポンサー枠と忍者AdMaxユニットも言語を問わず描画するようにした（2026-12-17、ユーザー決定）。新規URLはなし（すべて日本語版からのコピー）。
 
 - 日本語記事への広告一斉展開（2026-12-17、1,013本）: 広告のない日本語記事1,013本（learn 228 / network 223 / ai 206 / business 145 / device 110 / desk 74 / market 20 / apps 7。作業中の並行セッション記事と未追跡ドラフトは除外）に、1記事1枠でアフィリエイトリンクを追加した。内訳: Amazon 385、楽天市場（もしも経由の検索リンク）369、A8 230（弥生89、クリエイターズジャパン39、Value AI Writer 33、オフィスコム25、いつでも書店17、GMOとくとくBB 14、BSP Design 4、PC WRAP 3、EMEAO! 3、インク革命 3）、Yahoo!ショッピング 29。検索リンクはテーマ別キーワードで統一（使用URLは計186種、新規分140件を下に記録）。開示文「この記事にはアフィリエイト広告を含みます。」を ## 参考資料 の直前に挿入した。A8掲載URLは230件・10プログラムをCSVで提出する。
 - 英語記事への展開 追加（2026-12-17、74本）: 英語記事のうち広告がなかった74本（追跡済み2本＋並行セッションの未追跡翻訳ドラフト72本）へ、日本語版と同じ広告主のリンクを1記事1枠で追加した（Amazon 70、楽天市場 2、Value AI Writer 2。リンクはすべて日本語版からのコピーで新規URLなし）。開示文 "This article contains affiliate advertising (product links)." を本文の1行目に挿入（既存の開示文がある場合は省略）。追跡済み2本はコミット・push済み。未追跡72本は作業ツリーに反映済みで、各並行セッションがコミットする際に公開される。
@@ -2288,3 +2289,21 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
 - 掲載記事: `2026-12-13-ai-home-office-keyboard-mouse-checklist`（AIで在宅ワーク用のキーボードとマウスを選ぶチェックリスト）。記事CTAとして1枠、本文の広告開示あり。
 - 追加リンク（2026-12-15）: プリンターの検索結果 `https://yahoo.jp/PXTYqV` → `2026-12-13-ai-home-office-printer-selection-checklist`、デスク収納の検索結果 `https://yahoo.jp/RWtvHG` → `2026-12-13-ai-home-office-desk-storage-checklist`。いずれも記事CTA1枠＋本文の広告開示。
 - **DMMアフィリエイトも申請中**（利用者報告、2026-12-15）。提携完了を確認してから追加を検討する（未承認のまま掲載しない）。
+
+---
+
+## 2026-12-17 zh/bn アフィリエイトリンクのローカライズ（暫定）
+
+中国語版（zh）およびベンガル語版（bn）のアフィリエイトリンクを日本向け（Amazon.co.jp / Rakuten / A8.net）から各言語圏の主要ECモールへ暫定置換。
+
+| 言語 | 置換前 | 置換後 | 対象本数 |
+|------|--------|--------|----------|
+| zh (中国語) | www.amazon.co.jp / px.a8.net / hb.afl.rakuten.co.jp | https://www.jd.com/ | 298 |
+| bn (ベンガル語) | 同上 | https://www.daraz.com.bd/ | 298 |
+
+- `affiliate_advertiser`: zh → `京东 (JD.com)` / bn → `Daraz Bangladesh`
+- `affiliate: true` は維持
+- 暫定リンク：JD.com連盟 / Daraz公式アフィリエイト正式取得後に本リンクへ差し替え予定
+- `scripts/check-posts.js` の URL 検証用にドメイン追加: `www.jd.com`, `www.daraz.com.bd`
+- 実施日: 2026-12-17
+- 実施コミット: `zh/bn affiliate_link locale replace (596 files)`

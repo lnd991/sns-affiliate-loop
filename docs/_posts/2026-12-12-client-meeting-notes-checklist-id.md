@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/client-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Catatan rapat bukan sekadar menulis ulang apa yang dibicarakan, melainkan catatan yang memungkinkan kita memastikan di kemudian hari «apa yang diputuskan dan siapa mengerjakan apa sampai kapan». Jika dimulai tanpa format yang tetap, keputusan dan tugas bawaan akan tercampur di kolom yang sama, dan pada tindak lanjut berikutnya hal yang sama harus dipastikan ulang. Untuk susunan kalimat saat mengirim catatan, lihat [Daftar periksa sebelum memakai templat surel bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/); untuk merapikan syarat-syarat, [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/); dan untuk cara merangkum saat penawaran direvisi, Daftar periksa sebelum merevisi dan mengirim ulang lembar penawaran. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Catatan rapat bukan sekadar menulis ulang apa yang dibicarakan, melainkan catatan yang memungkinkan kita memastikan di kemudian hari «apa yang diputuskan dan siapa mengerjakan apa sampai kapan». Jika dimulai tanpa format yang tetap, keputusan dan tugas bawaan akan tercampur di kolom yang sama, dan pada tindak lanjut berikutnya hal yang sama harus dipastikan ulang. Untuk susunan kalimat saat mengirim catatan, lihat [Daftar periksa sebelum memakai templat surel bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/); untuk merapikan syarat-syarat, [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/); dan untuk cara merangkum saat penawaran direvisi, Daftar periksa sebelum merevisi dan mengirim ulang lembar penawaran. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, sebelum mencatat, tulis tujuan rapat dalam satu baris. Jika tujuannya jelas seperti «menentukan spesifikasi fitur baru» atau «memastikan lingkup penawaran», hal yang perlu dicatat dapat dipersempit. Karena berusaha menyimpan semua ucapan akan menenggelamkan keputusan, memberi tanda «keputusan», «tugas», atau «ditunda» di samping sambil mendengarkan pun sudah memudahkan pemisahan.
 

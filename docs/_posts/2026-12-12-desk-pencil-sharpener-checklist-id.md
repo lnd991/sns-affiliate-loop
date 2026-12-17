@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-pencil-sharpener-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-946.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8B%95%E9%89%9B%E7%AD%86%E5%89%8A%E3%82%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika sering meraut pensil atau pensil warna, rautan listrik lebih mudah daripada yang diputar tangan, tetapi jika diameter inti atau tingkat serutan tidak cocok, inti bisa patah atau serbuk cepat menyumbat. Sebelum membeli, keluarkan pensil yang biasa dipakai ke atas meja dan tuliskan ketebalan inti serta frekuensi meraut; ini mempersempit fitur yang diperlukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang. Cara merapikan meja lihat [Pemeriksaan sebelum memakai baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/), tempat membuang sisa kertas lihat Pemeriksaan sebelum memakai tempat sampah meja, dan untuk memotong kertas lihat [Pemeriksaan sebelum memakai mesin penghancur kertas untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-paper-shredder-checklist/).
+Jika sering meraut pensil atau pensil warna, rautan listrik lebih mudah daripada yang diputar tangan, tetapi jika diameter inti atau tingkat serutan tidak cocok, inti bisa patah atau serbuk cepat menyumbat. Sebelum membeli, keluarkan pensil yang biasa dipakai ke atas meja dan tuliskan ketebalan inti serta frekuensi meraut; ini mempersempit fitur yang diperlukan. Artikel ini berisi iklan afiliasi (tautan produk). Cara merapikan meja lihat [Pemeriksaan sebelum memakai baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/), tempat membuang sisa kertas lihat Pemeriksaan sebelum memakai tempat sampah meja, dan untuk memotong kertas lihat [Pemeriksaan sebelum memakai mesin penghancur kertas untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-paper-shredder-checklist/).
 
 Pertama, pisahkan benda yang ingin diraut menurut jenis. Pensil mekanis berinti halus, pensil biasa, dan pensil warna berinti tebal memerlukan ukuran lubang yang berbeda.
 

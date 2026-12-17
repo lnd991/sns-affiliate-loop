@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Come misurare e leggere la latenza (valore ping) della rete di casa: verifica preliminare"
 description: "Prima di misurare la latenza della connessione di casa, riassumiamo la procedura per verificare 6 punti: destinazione del ping, confronto tra cavo e wireless, fascia oraria, jitter, isolamento delle cause e documentazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-latency-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-978.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I problemi come la voce che si interrompe durante una riunione web o le operazioni che rispondono con un ritardo non si spiegano solo con la velocité in download e upload. Qui entrano in gioco la latenza (valore ping) e la sua variabilité (jitter). Il valore ping esprime in millisecondi (ms) il tempo di andata e ritorno di un piccolo pacchetto di dati: piéｹ éｨ basso, piéｹ rapida éｨ la risposta. La procedura per misurare la velocité éｨ nella [Checklist preliminare per la misurazione della velocité della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/); per isolare i problemi leggi la checklist preliminare alla diagnosi dei guasti della rete di casa e, se sospetti il Wi-Fi, anche la verifica delle interferenze Wi-Fi.
 

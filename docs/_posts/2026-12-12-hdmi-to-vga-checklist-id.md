@@ -8,10 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-804.svg
 lang: id
 permalink: /id/2026/12/12/hdmi-to-vga-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=HDMI-VGA%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Saat ingin mengeluarkan gambar dari laptop atau desktop yang hanya memiliki port HDMI ke monitor atau proyektor lama yang hanya memiliki port VGA, adaptor konversi HDMI ke VGA digunakan. Karena HDMI mengirim gambar dan suara secara digital sedangkan VGA mengirim hanya gambar secara analog, diperlukan adaptor berisi chip konversi, bukan sekadar kabel pengubah bentuk. Perbedaan dengan produk arah sebaliknya dirangkum pada Pemeriksaan sebelum memasang adaptor konversi VGA ke HDMI, dan cara mengenali port di sisi monitor pada Pemeriksaan sebelum memilih port koneksi monitor. Untuk kabel di sisi HDMI, lihat juga Pemeriksaan sebelum memilih kabel HDMI.
 
-Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membeli
 

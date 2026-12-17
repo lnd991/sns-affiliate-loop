@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-309.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menancapkan kertas atau kartu, Anda mungkin mempertimbangkan untuk memakai paku payung. Sebelum memilih, penting untuk memeriksa benda yang akan ditancapkan dan tempat menancapkannya. Sebagai rujukan terkait, Anda juga dapat melihat [Periksa sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan periksa sebelum memakai catatan tempel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menancapkan kertas atau kartu, Anda mungkin mempertimbangkan untuk memakai paku payung. Sebelum memilih, penting untuk memeriksa benda yang akan ditancapkan dan tempat menancapkannya. Sebagai rujukan terkait, Anda juga dapat melihat [Periksa sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan periksa sebelum memakai catatan tempel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memakai
 

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/iteration-144-web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ওয়েব মিটিংয়ে «শোনা কঠিন» মনে হলে সমস্যার কারণ নিজের অডিও পরিবেশে থাকতে পারে, আবার অপর পক্ষ বা লাইনে থাকতেও পারে। অযথা যন্ত্রপাতি বদলানোর আগে কারণকে ৪ ভাগে ভাগ করে ক্রমে যাচাই করলে কোন অংশটি ঠিক করতে হবে তা স্পষ্ট হয়। এখানে মিটিংয়ের আগে ও চলাকালে করা যায় এমন আলাদা করার ধাপগুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

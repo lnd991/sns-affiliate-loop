@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Karena pena gambar teknik adalah alat untuk menarik satu jenis garis, tuliskan terlebih dahulu ketebalan apa saja yang diperlukan, dari garis tipis hingga garis tebal. Banyak pena yang dapat diisi ulang tinta untuk dipakai lama, jadi dengan memastikan jenis dan langkah pengisiannya, Anda tidak perlu panik meskipun garis sempat pudar di tengah jalan. Untuk dasar menarik garis lurus, bacalah dasar menggambar teknik adalah penggaris; saat menarik garis sejajar, bacalah juga garis sejajar adalah segitiga penggaris agar lebih mudah memilih ketebalan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Karena pena gambar teknik adalah alat untuk menarik satu jenis garis, tuliskan terlebih dahulu ketebalan apa saja yang diperlukan, dari garis tipis hingga garis tebal. Banyak pena yang dapat diisi ulang tinta untuk dipakai lama, jadi dengan memastikan jenis dan langkah pengisiannya, Anda tidak perlu panik meskipun garis sempat pudar di tengah jalan. Untuk dasar menarik garis lurus, bacalah dasar menggambar teknik adalah penggaris; saat menarik garis sejajar, bacalah juga garis sejajar adalah segitiga penggaris agar lebih mudah memilih ketebalan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

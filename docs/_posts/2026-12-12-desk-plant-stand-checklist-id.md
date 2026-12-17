@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-plant-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-679.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%258D%25E6%259C%25A8%25E9%2589%25A2%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Meletakkan tanaman hias di atas meja memberi tempat untuk mengistirahatkan mata di sela pekerjaan dan mengubah kesan ruangan. Dudukan tanaman adalah alat untuk meninggikan pot, tetapi jika mempertimbangkan berat pot dan air siraman, memilih hanya dari penampilan sering membuatnya tidak stabil di atas meja. Sebelum membeli, periksa kombinasi pot dan dudukan yang ingin dipakai dengan angka.
 
-Sambil merapikan permukaan meja, [pemeriksaan sebelum membeli baki penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/) dan [pemeriksaan sebelum membeli matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga menjadi acuan saat mempertimbangkan tempat meletakkan. Untuk penyimpanan yang meninggikan, pertimbangkan bersama [pemeriksaan sebelum membeli rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) agar tata letak di atas meja lebih mudah ditentukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Sambil merapikan permukaan meja, [pemeriksaan sebelum membeli baki penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/) dan [pemeriksaan sebelum membeli matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga menjadi acuan saat mempertimbangkan tempat meletakkan. Untuk penyimpanan yang meninggikan, pertimbangkan bersama [pemeriksaan sebelum membeli rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) agar tata letak di atas meja lebih mudah ditentukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika pekerjaan yang sama diulang berkali-kali, mencatatnya dalam dokumen prosedur akan memudahkan hasil yang sama direproduksi meskipun penanggung jawabnya berganti. Sebelum mulai menulis, jika Anda memutuskan sampai pekerjaan mana yang ditulis sebagai satu prosedur dan di mana waktu pemeriksaan disisipkan, usaha memperbaikinya nanti akan berkurang. Untuk cara merapikan catatan sehari-hari, lihat juga [pemeriksaan sebelum membeli laporan harian](/sns-affiliate-loop/id/2026/12/11/daily-report-checklist/); untuk menyusun urutan penyampaian, lihat juga pemeriksaan sebelum membeli laporan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika pekerjaan yang sama diulang berkali-kali, mencatatnya dalam dokumen prosedur akan memudahkan hasil yang sama direproduksi meskipun penanggung jawabnya berganti. Sebelum mulai menulis, jika Anda memutuskan sampai pekerjaan mana yang ditulis sebagai satu prosedur dan di mana waktu pemeriksaan disisipkan, usaha memperbaikinya nanti akan berkurang. Untuk cara merapikan catatan sehari-hari, lihat juga [pemeriksaan sebelum membeli laporan harian](/sns-affiliate-loop/id/2026/12/11/daily-report-checklist/); untuk menyusun urutan penyampaian, lihat juga pemeriksaan sebelum membeli laporan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 

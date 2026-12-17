@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 অক্ষর বা দাগ মোছার সময় ইরেজার কেনার কথা ভাবা যায়। বাছাইয়ের আগে মোছার বিষয়বস্তুর পরিধি ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। সম্পর্কিত যাচাইয়ের জন্য নোটবুক কেনার আগে যাচাই ও হাইলাইটার কেনার আগে যাচাই দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

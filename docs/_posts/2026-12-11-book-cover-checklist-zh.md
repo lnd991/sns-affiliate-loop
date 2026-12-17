@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 想要保护随身携带的书本封面时，有书皮就不容易受损。要包裹的书本尺寸与书皮的尺寸是否合适，会影响装上的难易程度。把书立起来阅读的方法可参考[读书架的导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)，标记阅读位置的方法可参考[页标的导入前确认](/sns-affiliate-loop/2026/12/11/page-marker-checklist/)。本文章包含联盟广告（产品链接）。

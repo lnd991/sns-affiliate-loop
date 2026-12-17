@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52012.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-You may see "server not found" while Wi-Fi itself is connected. What to suspect then is DNS, which handles name resolution. If you check whether connecting by IP address works, you can see where the problem is. This English edition does not carry the Japanese edition's affiliate link.
+You may see "server not found" while Wi-Fi itself is connected. What to suspect then is DNS, which handles name resolution. If you check whether connecting by IP address works, you can see where the problem is. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When names won't resolve, check IP connection, cache, DNS settings, and router in that order">

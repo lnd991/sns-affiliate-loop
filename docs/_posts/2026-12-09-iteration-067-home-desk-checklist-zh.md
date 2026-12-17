@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 与公司办公室不同，居家办公的桌面环境由自己决定。另一方面，也没有人会替您检查。日本厚生劳动省的《信息设备作业中的劳动卫生管理指南》指出了整理电脑作业环境和作业方法的思路。在更换椅子或桌子之前，请先用6个项目确认现有环境。本文章包含联盟广告（产品链接）。

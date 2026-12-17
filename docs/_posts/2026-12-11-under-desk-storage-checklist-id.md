@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Area bawah meja adalah tempat yang mudah bersinggungan antara permukaan dudukan kursi dan gerakan lutut dengan buka-tutup laci. Sebelum meletakkan penyimpanan, jika Anda mengukur berapa banyak ruang kosong di sisi dalam kaki dan berapa jauh laci menonjol ke depan saat ditarik, Anda tidak akan ragu menentukan tempatnya. Untuk merapikan isi laci, lihat juga [pemeriksaan sebelum memakai penyimpanan laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); untuk cara merapikan kabel, lihat juga [pemeriksaan sebelum memakai baki kabel](/sns-affiliate-loop/id/2026/12/11/cable-tray-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Area bawah meja adalah tempat yang mudah bersinggungan antara permukaan dudukan kursi dan gerakan lutut dengan buka-tutup laci. Sebelum meletakkan penyimpanan, jika Anda mengukur berapa banyak ruang kosong di sisi dalam kaki dan berapa jauh laci menonjol ke depan saat ditarik, Anda tidak akan ragu menentukan tempatnya. Untuk merapikan isi laci, lihat juga [pemeriksaan sebelum memakai penyimpanan laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); untuk cara merapikan kabel, lihat juga [pemeriksaan sebelum memakai baki kabel](/sns-affiliate-loop/id/2026/12/11/cable-tray-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

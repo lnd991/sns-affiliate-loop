@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডেস্ক লাইট কাজের হাতের নিচের অংশ ও কাগজপত্র কতদূর পর্যন্ত আলোকিত করবে, তার ওপরই রাখার জায়গা ও বাছাইয়ের ধরন নির্ভর করে। প্রথমে ডেস্কের ওপর কোন অংশটুকু আলোকিত করতে চান তা যাচাই করুন, আর লাইটের মূল অংশ রাখার জায়গায় যথেষ্ট ফাঁকা আছে কিনা দেখে নিন। একই ডেস্ক আলোকসজ্জার মধ্যেও পর্দার আশপাশের জন্য [মনিটর লাইট বার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/monitor-light-bar-checklist/), আর হাতের কাছে পড়ার জন্য [বুক লাইট বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-light-checklist/) ভিন্ন ব্যবহারে ভাগ হয়ে যায়। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

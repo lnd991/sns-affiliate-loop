@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-cable-label-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9052.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Bagian bawah dudukan monitor adalah tempat yang praktis untuk menyatukan terminal listrik, adaptor AC, dan sisa kabel. Jika Anda menempelkan label di sini, Anda tidak perlu menelusuri kabel setiap kali menukarnya. Namun, bagian bawah dudukan gelap, kabel bergerak, dan adaptor menghasilkan panas. Sebelum membeli label, ukur kabel yang akan ditempeli dan dimensi dudukan, lalu cocokkan dengan keterangan produk agar tidak perlu menempel ulang setelah barang tiba. Cara memilih dudukan dijelaskan di [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/), cara memilih label saja di [Pemeriksaan sebelum memasang label kabel](/sns-affiliate-loop/id/2026/12/12/cable-label-checklist/), dan untuk merapikan kabel lihat juga [Pemeriksaan sebelum memasang kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Bagian bawah dudukan monitor adalah tempat yang praktis untuk menyatukan terminal listrik, adaptor AC, dan sisa kabel. Jika Anda menempelkan label di sini, Anda tidak perlu menelusuri kabel setiap kali menukarnya. Namun, bagian bawah dudukan gelap, kabel bergerak, dan adaptor menghasilkan panas. Sebelum membeli label, ukur kabel yang akan ditempeli dan dimensi dudukan, lalu cocokkan dengan keterangan produk agar tidak perlu menempel ulang setelah barang tiba. Cara memilih dudukan dijelaskan di [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/), cara memilih label saja di [Pemeriksaan sebelum memasang label kabel](/sns-affiliate-loop/id/2026/12/12/cable-label-checklist/), dan untuk merapikan kabel lihat juga [Pemeriksaan sebelum memasang kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum pemasangan
 

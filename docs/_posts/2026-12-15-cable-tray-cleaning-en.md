@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52048.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
-The cable tray under your desk hides wiring and keeps the floor area tidy. But dust collects on the lid and in the grooves, and if power strips or plugs sit inside, dust plus moisture can lead to unexpected accidents. NITE (National Institute of Technology and Evaluation) shows the tracking phenomenon in a reenactment video: cotton dust and moisture around a plug let current flow between the blades, repeating spark discharge until it carbonizes and becomes conductive, and ignites. Cleaning is not just tidying the look; it is a chance to confirm electrical safety. This English edition does not carry the Japanese edition's affiliate link.
+The cable tray under your desk hides wiring and keeps the floor area tidy. But dust collects on the lid and in the grooves, and if power strips or plugs sit inside, dust plus moisture can lead to unexpected accidents. NITE (National Institute of Technology and Evaluation) shows the tracking phenomenon in a reenactment video: cotton dust and moisture around a plug let current flow between the blades, repeating spark discharge until it carbonizes and becomes conductive, and ignites. Cleaning is not just tidying the look; it is a chance to confirm electrical safety. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Cleaning a cable tray is done in order: turn off power, remove cables, remove dust, wipe and dry, inspect">

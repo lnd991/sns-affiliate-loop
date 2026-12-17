@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-መጽሐፍትን በአንድ ቦታ ማከማቸት ሲፈልጉ የመጽሐፍ መደርደሪያ መግዛትን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚያስቀምጡትን መጽሐፍ ክልልና ማስቀመጫ ቦታ ማረጋገጥ አስፈላጊ ነው። መጽሐፍን በአቀባዊ ለማቆሚያ መሣሪያ [የመጽሐፍ መደገፊያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/bookend-checklist/)፣ ሰነዶችን በአቀባዊ ለማከማቸት [የፋይል መደርደሪያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/file-stand-checklist/) ላይም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+መጽሐፍትን በአንድ ቦታ ማከማቸት ሲፈልጉ የመጽሐፍ መደርደሪያ መግዛትን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚያስቀምጡትን መጽሐፍ ክልልና ማስቀመጫ ቦታ ማረጋገጥ አስፈላጊ ነው። መጽሐፍን በአቀባዊ ለማቆሚያ መሣሪያ [የመጽሐፍ መደገፊያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/bookend-checklist/)፣ ሰነዶችን በአቀባዊ ለማከማቸት [የፋይል መደርደሪያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/file-stand-checklist/) ላይም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

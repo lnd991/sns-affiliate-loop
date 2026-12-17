@@ -8,13 +8,16 @@ lang: id
 permalink: /id/2026/12/12/home-network-device-inventory-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-847.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika saluran internet menjadi tidak stabil saat bekerja dari rumah, Anda perlu memisahkan perangkat mana penyebabnya; tetapi jika tidak mengetahui apa yang terhubung di rumah, pekerjaan akan terhenti setiap kali memeriksa. Sebelum menyentuh pengaturan, menuliskan perangkat terlebih dahulu akan mempercepat keputusan saat meninjau nanti. Untuk hubungan antarperangkat, lihat Pemeriksaan diagram jaringan rumah; untuk operasi dasar layar administrasi, lihat Daftar periksa pengaturan awal layar administrasi router; dan untuk pengaturan keamanan, lihat juga Pemeriksaan pengaturan keamanan jaringan rumah.
 
 Inventarisasi berguna bukan hanya saat mengganti perangkat, tetapi juga saat pindah rumah, meninjau ulang saluran internet, atau ketika perangkat anggota keluarga bertambah. Kumpulkan keenam item berikut di satu tempat, boleh di kertas atau spreadsheet.
 
-Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum inventarisasi
 

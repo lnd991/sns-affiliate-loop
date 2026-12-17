@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-lamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1268.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se c'è spazio sotto il rialzo per monitor, puoi sistemare una lampada da tavolo davanti alla tastiera e usare più liberamente il piano. Tuttavia, se scegli solo in base all'impressione che «ci stia», possono nascere problemi: la testa della lampada urta, il cavo non esce, il calore si accumula. Per scegliere il rialzo in sé leggi le verifiche prima di acquistare un rialzo per monitor; per la lampada da sola, le verifiche prima di acquistare una lampada da scrivania con braccio e le verifiche prima di acquistare una luce da sottoscrivania. 
 

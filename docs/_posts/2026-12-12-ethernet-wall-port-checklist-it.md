@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di usare la presa LAN a muro"
 description: "Prima di usare la presa LAN a muro, riassumiamo la procedura per verificare in ordine lo standard della presa, dove arriva il cablaggio, la velocité effettiva, i controlli con amministratore e proprietario, la fattibilité di un ampliamento e i costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/ethernet-wall-port-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-696.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Negli immobili in affitto o nelle case usate, anche se c'éｨ una presa LAN a muro (presa informatica), non éｨ detto che si possa usare semplicemente inserendo il cavo. Anche se la forma della presa corrisponde, puéｲ capitare che il cablaggio sul retro non sia collegato o che sia stato usato come linea telefonica. Per prima cosa leggiamo le verifiche prima di creare lo schema della rete domestica e la checklist prima di sostituire il router, e scriviamo su carta il quadro d'insieme dei dispositivi e della linea che intendiamo usare: la successiva individuazione delle cause saré piéｹ semplice. Per la scelta del cavo in sé consulta anche [le verifiche prima di introdurre un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/).
 

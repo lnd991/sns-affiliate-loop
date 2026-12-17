@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada lem cair, jika Anda menentukan dulu area dan jumlah olesan kuas, Anda dapat mengurangi olesan yang meleber dan pengeringan yang tidak rata. Pastikan bahan dan ukuran benda yang ditempel, lalu oleskan sedikit demi sedikit tanpa memperlebar permukaan olesan. Saat memakai wadah berkuas, [Sebelum memakai lem batang](/sns-affiliate-loop/id/2026/12/11/glue-stick-checklist/) dan untuk menyambung papan kayu, panduan sebelum memakai lem kayu juga akan membantu Anda memahami perbedaan cara mengolesnya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada lem cair, jika Anda menentukan dulu area dan jumlah olesan kuas, Anda dapat mengurangi olesan yang meleber dan pengeringan yang tidak rata. Pastikan bahan dan ukuran benda yang ditempel, lalu oleskan sedikit demi sedikit tanpa memperlebar permukaan olesan. Saat memakai wadah berkuas, [Sebelum memakai lem batang](/sns-affiliate-loop/id/2026/12/11/glue-stick-checklist/) dan untuk menyambung papan kayu, panduan sebelum memakai lem kayu juga akan membantu Anda memahami perbedaan cara mengolesnya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

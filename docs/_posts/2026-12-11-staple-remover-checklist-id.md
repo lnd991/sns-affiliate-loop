@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%97%E3%83%AB%E3%83%AA%E3%83%A0%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada pencabut staples, bentuk ujung dan cara memegang yang diperlukan berbeda tergantung ketebalan dan jumlah staples yang dilepas, sehingga menuliskan dulu staples yang ingin dilepas akan memudahkan pemilihan. Hitung staples yang tersisa di dokumen, lihat apakah staples tertancap dalam atau bengkok, lalu pastikan gagangnya bisa digenggam dengan nyaman. Untuk menangani staples setelah dilepas, lihat juga [pemeriksaan sebelum membeli stapler](/sns-affiliate-loop/id/2026/12/11/stapler-checklist/); untuk cara menjilid ulang, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada pencabut staples, bentuk ujung dan cara memegang yang diperlukan berbeda tergantung ketebalan dan jumlah staples yang dilepas, sehingga menuliskan dulu staples yang ingin dilepas akan memudahkan pemilihan. Hitung staples yang tersisa di dokumen, lihat apakah staples tertancap dalam atau bengkok, lalu pastikan gagangnya bisa digenggam dengan nyaman. Untuk menangani staples setelah dilepas, lihat juga [pemeriksaan sebelum membeli stapler](/sns-affiliate-loop/id/2026/12/11/stapler-checklist/); untuk cara menjilid ulang, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

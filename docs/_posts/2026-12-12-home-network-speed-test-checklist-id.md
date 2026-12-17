@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-speed-test-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat rapat web terputus atau pengiriman file terasa lama selama bekerja dari rumah, Anda ingin segera mengukur kecepatan. Namun jika mengukur tanpa tujuan, hanya angka yang keluar dan Anda tidak tahu apa yang harus diperbaiki. Gunakan pengukuran sebagai bahan untuk memisahkan apakah masalahnya pada seluruh saluran, pada Wi-Fi, atau pada rentang waktu tertentu. Untuk cara berpikir pemisahannya, lihat [Langkah memisahkan masalah saat saluran lambat](/sns-affiliate-loop/id/2026/12/12/home-network-slow-troubleshooting/); jika sisi Wi-Fi dicurigai, lihat Pemeriksaan interferensi gelombang Wi-Fi; dan ketika sampai pada tahap mempertimbangkan penggantian perangkat, lihat juga Daftar periksa sebelum mengganti router.
 

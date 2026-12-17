@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/browser-profile-separation/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-841.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Menggunakan browser yang sama untuk pekerjaan dari rumah dan keperluan pribadi menyebabkan akun tertukar serta ekstensi dan sinkronisasi bercampur. Dengan memisahkan profil, Anda bisa menyimpan bookmark, riwayat, dan kata sandi sesuai keperluannya.
 

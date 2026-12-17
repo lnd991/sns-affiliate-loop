@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-276.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat akan menyimpan surat atau amplop sekaligus, Anda mungkin mempertimbangkan kotak surat (letter case). Sebelum memilih, penting untuk memastikan cakupan surat yang akan dimasukkan dan tempat penempatannya. Untuk penyimpanan dokumen berdiri, lihat juga [pemeriksaan sebelum membeli file stand](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/), dan untuk tempat benda kecil, lihat juga [pemeriksaan sebelum membeli baki meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat akan menyimpan surat atau amplop sekaligus, Anda mungkin mempertimbangkan kotak surat (letter case). Sebelum memilih, penting untuk memastikan cakupan surat yang akan dimasukkan dan tempat penempatannya. Untuk penyimpanan dokumen berdiri, lihat juga [pemeriksaan sebelum membeli file stand](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/), dan untuk tempat benda kecil, lihat juga [pemeriksaan sebelum membeli baki meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist di verifica prima di iniziare il monitoraggio della rete di casa"
 description: "Prima di iniziare il monitoraggio, riassumiamo la procedura per decidere cosa osservare, come documentare lo stato normale, l'ambito delle notifiche, come leggere i log, i segnali di connessioni sospette e come trattare la privacy."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-security-monitoring-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-904.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel monitoraggio della rete di casa éｨ piéｹ importante decidere prima ﾂｫcosa considerare normaleﾂｻ che procurarsi dispositivi costosi. Senza un criterio, a ogni notifica il giudizio oscilla e alla fine si smette di guardarle. Per prima cosa elenca i dispositivi attualmente connessi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e registra lo stato attuale delle impostazioni con la checklist di verifica prima di iniziare il controllo di sicurezza del Wi-Fi di casa: avrai una base su cui confrontare. Per come conservare i log consulta anche [Verifica preliminare del portadocumenti](/sns-affiliate-loop/it/2026/12/12/document-wallet-checklist/).
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-362.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Sebelum memilih lampu webcam, jika Anda menuliskan seberapa jauh area yang ingin diterangi dan bagaimana memasangnya ke kamera atau monitor, pemeriksaan akan lebih lancar. Posisi wajah berubah tergantung cara duduk, jadi jangan mematoknya; periksa apakah Anda dapat mencobanya dalam keadaan benar-benar duduk. Untuk pemeriksaan sekitar pemasangan, lihat juga [pemeriksaan sebelum memakai penutup webcam](/sns-affiliate-loop/id/2026/12/11/webcam-cover-checklist/); untuk pencahayaan sekitar layar, lihat juga [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Sebelum memilih lampu webcam, jika Anda menuliskan seberapa jauh area yang ingin diterangi dan bagaimana memasangnya ke kamera atau monitor, pemeriksaan akan lebih lancar. Posisi wajah berubah tergantung cara duduk, jadi jangan mematoknya; periksa apakah Anda dapat mencobanya dalam keadaan benar-benar duduk. Untuk pemeriksaan sekitar pemasangan, lihat juga [pemeriksaan sebelum memakai penutup webcam](/sns-affiliate-loop/id/2026/12/11/webcam-cover-checklist/); untuk pencahayaan sekitar layar, lihat juga [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

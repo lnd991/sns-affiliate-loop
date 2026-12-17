@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-chair-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-977.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se resti seduto a lungo sulla sedia, la seduta può essere dura e farti male ai glutei oppure, al contrario, affondare troppo e farti perdere la postura. In questi casi si valuta un cuscino per sedia, ma se durezza e spessore non sono adatti alla tua seduta finisci per stare peggio. Prima dell'acquisto, misura lo stato attuale della seduta e l'altezza che assumi quando sei seduto. Per il carico sulla zona lombare consulta [le verifiche prima di introdurre un supporto lombare per sedia](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), per il carico sui gomiti [le verifiche prima di introdurre un cuscinetto per braccioli](/sns-affiliate-loop/it/2026/12/12/chair-armrest-pad-checklist/), e per l'altezza dei piedi anche le verifiche prima di scegliere un poggiapiedi. 
 

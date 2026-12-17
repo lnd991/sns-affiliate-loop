@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Raccogliere i documenti in una scatola e sistemarli sullo scaffale occupa meno spazio rispetto a tenerli piatti. Con una scatola portadocumenti la facilità d'uso cambia a seconda che le dimensioni da montata si adattino alla posizione. Per riporli in verticale consulta anche [Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

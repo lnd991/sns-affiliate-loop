@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-small-business-mutual-aid-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-859.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E5%85%B1%E6%B8%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Asuransi Bersama Usaha Kecil adalah sistem pesangon berbasis tabungan untuk pemilik dan pengurus usaha kecil serta pengusaha perorangan, yang dikelola oleh Badan Pendukung Usaha Kecil dan Menengah Jepang (SMRJ) ([SMRJ "Gambaran program"](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)). Karena freelancer tidak memiliki pesangon dari perusahaan, program ini menjadi salah satu cara menyiapkan dana hari tua atau dana saat menutup usaha sendiri. Sebelum memutuskan bergabung, periksa dengan urutan berikut.
 

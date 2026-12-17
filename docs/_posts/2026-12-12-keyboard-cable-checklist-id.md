@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/keyboard-cable-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-500.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika keyboard bermasalah atau ingin merapikan kabel, Anda mungkin ragu apakah cukup mengganti kabelnya. Meski nama standarnya sama, bentuk terminal dan kegunaan yang didukung bisa berbeda, jadi memeriksa port dan cara pemakaian sebelum membeli akan mengurangi risiko barang tidak bisa dipakai saat tiba. Untuk periferal, lihat [Pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/); untuk merapikan kabel, [Pemeriksaan sebelum memakai pemegang kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); dan untuk tempat meletakkan keyboard, lihat juga [Pemeriksaan sebelum memakai baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika keyboard bermasalah atau ingin merapikan kabel, Anda mungkin ragu apakah cukup mengganti kabelnya. Meski nama standarnya sama, bentuk terminal dan kegunaan yang didukung bisa berbeda, jadi memeriksa port dan cara pemakaian sebelum membeli akan mengurangi risiko barang tidak bisa dipakai saat tiba. Untuk periferal, lihat [Pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/); untuk merapikan kabel, [Pemeriksaan sebelum memakai pemegang kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); dan untuk tempat meletakkan keyboard, lihat juga [Pemeriksaan sebelum memakai baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

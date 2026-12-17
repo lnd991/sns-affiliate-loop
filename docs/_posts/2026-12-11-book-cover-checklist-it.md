@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vuole proteggere la copertina dei libri che si portano con sé, una copertina per libri aiuta a ridurre i danni. La corrispondenza tra le dimensioni del libro da coprire e quelle della copertina influisce sulla facilità di applicazione. Per leggere con il libro in verticale consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

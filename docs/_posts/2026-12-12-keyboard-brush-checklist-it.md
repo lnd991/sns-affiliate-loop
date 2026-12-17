@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di acquistare un pennello per tastiera"
 description: "Procedura per verificare, prima di scegliere un pennello per tastiera, durezza delle setole, compatibilité con gli spazi tra i tasti, elettricité statica, lavabilité, conservazione e condizioni di prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/keyboard-brush-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-547.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per spolverare la polvere che si accumula negli spazi tra i tasti si puéｲ valutare l'acquisto di un pennello. Poiché la comodité dipende dal fatto che le setole arrivino tra i tasti, prima di comprare si confrontano la forma della tastiera che si possiede e l'uso previsto del pennello. Si legge il manuale e, per i dubbi, si consultano le indicazioni del produttore. Per la pulizia in generale si veda anche il controllo prima di acquistare un kit di pulizia per tastiera, per la polvere negli spazi il [controllo prima di acquistare uno spray ad aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/).
 

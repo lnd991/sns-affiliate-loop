@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-891.svg
 lang: id
 permalink: /id/2026/12/12/freelance-client-offboarding-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Akhir kerja sama bukan sekadar mengirim hasil kerja. Jika hasil akhir, sisa tagihan, akun yang dipinjam, dan komunikasi berikutnya dibereskan sekaligus, usaha mencari lagi nanti akan berkurang. Lakukan sambil mencocokkan syarat saat kontrak dengan daftar periksa sebelum kontrak wiraswasta, butir sebelum menagih dengan daftar periksa sebelum menerbitkan faktur, dan catatan interaksi dengan [catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/).
 
 ## Hal yang perlu diperiksa sebelum mengakhiri kerja sama

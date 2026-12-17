@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 চুক্তিপত্র হলো পরে সমঝে নেওয়া বিষয় যাচাই করার দলিল, তাই রেখে দেওয়ার আগে «কী স্বাক্ষর করেছেন» আর «কীভাবে সংরক্ষণ করবেন» যাচাই করে নিন। স্বাক্ষরের ঘর ও তারিখ আবার দেখুন, আর প্রতিপক্ষকে দেওয়া অংশের থেকে আলাদা নিজের কপি হাতে আছে কিনা যাচাই করুন। সংরক্ষণের বাক্স বা স্থান ঠিক করার আগে [ফাইল বক্স তৈরির আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-box-checklist/) ও [ডকুমেন্ট কেস তৈরির আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/document-case-checklist/)-এ কাগজ সাজানো ও রাখার ধরন দেখে নিন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-business-safety-mutual-aid-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-875.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B5%8C%E5%96%B6%E3%82%BB%E3%83%BC%E3%83%95%E3%83%86%E3%82%A3%E5%85%B1%E6%B8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Jika mitra usaha tiba-tiba bangkrut dan piutang tidak dapat ditagih, arus kas freelancer dan pelaku usaha perorangan pun ikut terhimpit. Asuransi Keamanan Usaha (sistem asuransi pencegahan kebangkrutan usaha kecil dan menengah) adalah sistem untuk menghadapi keadaan seperti itu. Sistem ini menabung iuran, dan pada saat dibutuhkan Anda dapat meminjam; iuran tersebut juga dapat dimasukkan ke biaya usaha.
 

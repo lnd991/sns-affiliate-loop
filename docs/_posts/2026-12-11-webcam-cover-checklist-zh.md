@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 通话结束后，可以考虑用网络摄像头保护盖盖住摄像头。在选择之前，确认安装方法和开合方法很重要。摄像头周围的确认可参考在宅办公的网络摄像头，信息的处理可参考在宅办公的信息安全对策。本文章包含联盟广告（产品链接）。

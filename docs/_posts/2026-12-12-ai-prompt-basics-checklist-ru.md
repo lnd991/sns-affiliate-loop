@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Когда инструкция для ИИ не срабатывает, причина часто не в возможностях ИИ, а в нехватке переданной информации. Перед нажатием кнопки отправки проверьте следующие 6 пунктов сверху вниз, и переделок станет меньше.
 

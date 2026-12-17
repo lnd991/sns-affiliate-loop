@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Al ritorno da una trasferta, metti a confronto il programma del viaggio con le spese che hai in mano e preparati a spiegare i luoghi visitati, le date e gli importi spesi. Se nel rapporto gli spostamenti e le spese si seguono nello stesso ordine, chi lo legge lo verifica più facilmente. Per il riepilogo delle spese di viaggio consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

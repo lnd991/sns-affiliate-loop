@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-ያወጡትን ወጪ ሲከፍሉ የገንዘቡ ማረጋገጫ መሟላቱ የመመለሻ ብዛትን ይለውጣል። የወጪ ክፍያ ሰነድ የደረሰኝ መለጠፊያና የጠቅላላ ድምር ማረጋገጫን አስቀድሞ መወሰን መፃፍን ያቀላል። የደረሰኝ ማከማቻን የደረሰኝ ፋይል ከመግዛት በፊት ማረጋገጫ፣ የጉዞ መዝገብን [የጉዞ ሪፖርት ከማቅረብ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/business-trip-report-checklist/) ላይም ያጣሩ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ያወጡትን ወጪ ሲከፍሉ የገንዘቡ ማረጋገጫ መሟላቱ የመመለሻ ብዛትን ይለውጣል። የወጪ ክፍያ ሰነድ የደረሰኝ መለጠፊያና የጠቅላላ ድምር ማረጋገጫን አስቀድሞ መወሰን መፃፍን ያቀላል። የደረሰኝ ማከማቻን የደረሰኝ ፋይል ከመግዛት በፊት ማረጋገጫ፣ የጉዞ መዝገብን [የጉዞ ሪፖርት ከማቅረብ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/business-trip-report-checklist/) ላይም ያጣሩ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

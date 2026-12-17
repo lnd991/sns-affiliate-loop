@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-drawer-lock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-771.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora da casa capita di allontanarsi dal posto lasciando documenti, piccoli oggetti o supporti esterni chiusi nel cassetto. Una serratura per cassetti è uno strumento per proteggere in modo semplice questo contenuto. Tuttavia, se ci si accorge solo dopo l'acquisto che «il pannello è troppo sottile per fissarla», che «la chiave non gira» o che «il cassetto non si chiude», sistemare il foro già fatto diventa difficile. Prima si sceglie il cassetto su cui installarla e si misurano dimensioni e struttura, poi si compra. 
 

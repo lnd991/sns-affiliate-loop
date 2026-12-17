@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-File surat menjepit dokumen dengan sampul keras sehingga punggungnya menjadi tebal. Karena itu, akan lebih mudah memilih jika Anda menentukan dulu dokumen yang akan dimasukkan, lalu menyesuaikan jumlah pembatas dan kekerasan sampul. Dengan memeriksa sejauh mana dokumen akan dipisahkan dan apakah ketebalannya muat di lebar punggung, Anda mengurangi pekerjaan mengganti isinya nanti. Penyimpanan untuk kegunaan serupa saya rangkum di [Sebelum memakai kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/) dan [Sebelum memakai tas dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+File surat menjepit dokumen dengan sampul keras sehingga punggungnya menjadi tebal. Karena itu, akan lebih mudah memilih jika Anda menentukan dulu dokumen yang akan dimasukkan, lalu menyesuaikan jumlah pembatas dan kekerasan sampul. Dengan memeriksa sejauh mana dokumen akan dipisahkan dan apakah ketebalannya muat di lebar punggung, Anda mengurangi pekerjaan mengganti isinya nanti. Penyimpanan untuk kegunaan serupa saya rangkum di [Sebelum memakai kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/) dan [Sebelum memakai tas dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

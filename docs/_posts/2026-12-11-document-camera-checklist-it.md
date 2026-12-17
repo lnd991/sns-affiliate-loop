@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono riprendere documenti o oggetti sullo schermo, può capitare di valutare l'acquisto di una document camera. Prima di scegliere è importante verificare il luogo di installazione e il metodo di collegamento. Per scegliere i dispositivi da collegare consulta anche [La webcam per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/), e per prepararsi a leggere i documenti anche i [controlli prima di acquistare uno scanner](/sns-affiliate-loop/it/2026/12/11/scanner-checklist/). 
 

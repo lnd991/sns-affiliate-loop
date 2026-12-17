@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52115.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-The more you try to write long impressions, the less your reading records last. If you can't recall "what was written" after finishing and open the same book from the start again, what you need isn't a detailed summary but a short clue for your future self. Here is how to keep one sheet of notes per book without strain, in a form you can use later. This English edition does not carry the Japanese edition's affiliate link.
+The more you try to write long impressions, the less your reading records last. If you can't recall "what was written" after finishing and open the same book from the start again, what you need isn't a detailed summary but a short clue for your future self. Here is how to keep one sheet of notes per book without strain, in a form you can use later. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Keeping a reading record goes in order: decide the purpose, mark while reading, write three lines at the end, review once a week">

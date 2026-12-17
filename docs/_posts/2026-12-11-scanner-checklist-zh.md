@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 如果您将文件作为电子数据处理，可能会考虑导入扫描仪。在选择之前，请确认连接方法和放置位置。关于所处理数据的保存，请参考PC备份与恢复，关于连接周边的设备，请参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。

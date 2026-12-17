@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-shelf-bracket-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-558.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat menambah rak di atas meja, stabilitas setelah pemasangan bergantung pada cara memilih braket (perangkat logam) yang menopang papan rak. Braket tersedia dalam bentuk yang menjepit tepi permukaan meja, bentuk yang menopang dari bawah permukaan meja, serta bentuk yang dipasang pada dinding atau tiang untuk menerima papan rak; semuanya berpangkal pada pertanyaan yang sama, yaitu "bagaimana memasangnya ke permukaan meja". Untuk cara memilih rak itu sendiri, lihat [Pemeriksaan sebelum menggunakan rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); jika ingin mengubah ketinggian rak, lihat [Pemeriksaan sebelum menggunakan penambah rak meja](/sns-affiliate-loop/id/2026/12/12/desk-shelf-riser-checklist/); dan jika memasangnya di bawah permukaan meja, lihat juga Pemeriksaan sebelum memasang dudukan di bawah meja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menambah rak di atas meja, stabilitas setelah pemasangan bergantung pada cara memilih braket (perangkat logam) yang menopang papan rak. Braket tersedia dalam bentuk yang menjepit tepi permukaan meja, bentuk yang menopang dari bawah permukaan meja, serta bentuk yang dipasang pada dinding atau tiang untuk menerima papan rak; semuanya berpangkal pada pertanyaan yang sama, yaitu "bagaimana memasangnya ke permukaan meja". Untuk cara memilih rak itu sendiri, lihat [Pemeriksaan sebelum menggunakan rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); jika ingin mengubah ketinggian rak, lihat [Pemeriksaan sebelum menggunakan penambah rak meja](/sns-affiliate-loop/id/2026/12/12/desk-shelf-riser-checklist/); dan jika memasangnya di bawah permukaan meja, lihat juga Pemeriksaan sebelum memasang dudukan di bawah meja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Braket adalah komponen yang mudah disadari setelah membeli: "sekrup menembus permukaan meja" atau "permukaan meja terlalu tipis sehingga tidak bisa dipasang". Sebelum memasang, ukur dimensinya dan cocokkan dengan rentang yang didukung pada halaman produk atau petunjuk penggunaan.
 

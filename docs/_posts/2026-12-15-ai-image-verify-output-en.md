@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-image-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52177.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-An image made with AI may look tidy at a glance yet have broken text or the wrong number of fingers or objects. If you use it in a document or blog, you need to judge it not by "does it look nice" but by "does it correctly show what I want to convey." Here is a top-to-bottom procedure for checking an image made in remote work or a side job before publishing or delivering it. This English edition does not carry the Japanese edition's affiliate link.
+An image made with AI may look tidy at a glance yet have broken text or the wrong number of fingers or objects. If you use it in a document or blog, you need to judge it not by "does it look nice" but by "does it correctly show what I want to convey." Here is a top-to-bottom procedure for checking an image made in remote work or a side job before publishing or delivering it. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Verifying an AI image goes in the order of purpose and criteria, text and numbers, shape and physics, matching against instructions, provenance and records">

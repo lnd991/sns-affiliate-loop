@@ -8,9 +8,12 @@ lang: ru
 permalink: /ru/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Если вы рассматриваете покупку внешнего DVD-привода, важно заранее проверить типы читаемых дисков и способ подключения. О подготовке к подключению см. [Перед покупкой USB-накопителя](/sns-affiliate-loop/ru/2026/12/11/usb-memory-checklist/), а об упорядочивании чтения — [Перед покупкой кардридера для SD-карт](/sns-affiliate-loop/ru/2026/12/11/sd-card-reader-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
+Если вы рассматриваете покупку внешнего DVD-привода, важно заранее проверить типы читаемых дисков и способ подключения. О подготовке к подключению см. [Перед покупкой USB-накопителя](/sns-affiliate-loop/ru/2026/12/11/usb-memory-checklist/), а об упорядочивании чтения — [Перед покупкой кардридера для SD-карт](/sns-affiliate-loop/ru/2026/12/11/sd-card-reader-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).
 
 ## Что проверить перед покупкой
 

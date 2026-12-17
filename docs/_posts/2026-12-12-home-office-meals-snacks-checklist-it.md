@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Gestione di pasti e spuntini nel lavoro da casa 窶・punti di controllo per pranzo, spuntini, idratazione e alimenti alla scrivania"
 description: "Organizziamo con appunti e checklist la regolazione della quantité del pranzo e della sonnolenza, il luogo degli spuntini, i riferimenti per l'idratazione, l'igiene di cibo e bevande alla scrivania, le scorte e la riduzione del tempo di preparazione durante il lavoro da casa."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-meals-snacks-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-467.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%25AD%2598%25E5%25AE%25B9%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa puoi decidere sia quanto sia quando mangiare. Qui ci concentriamo su quantité, spuntini, idratazione, igiene della scrivania e tempo di preparazione.
 

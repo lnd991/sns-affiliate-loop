@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডেস্কে কাগজপত্র খাড়া করে গুছিয়ে রাখার সময় ফাইল স্ট্যান্ড ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার কাগজপত্রের আকার ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কের চারপাশ গোছানোর জন্য হোম অফিসের ডেস্ক গোছানো, এবং খাড়া করে রেখে পড়ার যন্ত্রের জন্য [বুক স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/)ও দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

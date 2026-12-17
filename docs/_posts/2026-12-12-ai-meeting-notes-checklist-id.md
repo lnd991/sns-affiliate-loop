@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat rekaman atau transkripsi rapat diberikan kepada AI, draf catatan bisa dibuat dalam waktu singkat. Namun, merekam tanpa persetujuan atau membagikan kesalahan transkripsi apa adanya bisa menimbulkan pekerjaan koreksi di kemudian hari atau penyebab kebocoran informasi. Tetapkan bahwa AI bertugas membuat draf, dan manusia yang memeriksa enam hal berikut. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat rekaman atau transkripsi rapat diberikan kepada AI, draf catatan bisa dibuat dalam waktu singkat. Namun, merekam tanpa persetujuan atau membagikan kesalahan transkripsi apa adanya bisa menimbulkan pekerjaan koreksi di kemudian hari atau penyebab kebocoran informasi. Tetapkan bahwa AI bertugas membuat draf, dan manusia yang memeriksa enam hal berikut. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## 1. Dapatkan persetujuan perekaman dan transkripsi
 

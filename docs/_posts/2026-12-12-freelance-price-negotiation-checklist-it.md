@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Negoziazione del prezzo da freelance: le verifiche prima di iniziare"
 description: "Prima di avviare una negoziazione sul prezzo: chiarire il proprio minimo, come presentare le motivazioni, condizioni cedibili e irrinunciabili, alternative, come formalizzare l'accordo e cosa fare in caso di rifiuto."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-price-negotiation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-896.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La negoziazione sul prezzo sembra iniziare quando si parla della cifra, ma in realté la preparazione avviene prima. Se accetti uno sconto senza avere chiaro il tuo minimo, in seguito soffrirai per il volume di lavoro; se non prepari motivazioni, basta un ﾂｫpuéｲ fare un po' meno?ﾂｻ per farti cedere. Per come fissare la tariffa, vedi [Verifiche prima del calcolo della tariffa](/sns-affiliate-loop/it/2026/12/12/freelance-rate-calculation-checklist/); per come scrivere l'offerta, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per rileggere le condizioni, [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/).
 

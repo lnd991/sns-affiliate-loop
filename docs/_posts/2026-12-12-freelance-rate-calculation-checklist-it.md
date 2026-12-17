@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Calcolare la tariffa da freelance: verifiche prima di iniziare"
 description: "Prima di fissare una tariffa: misurare le ore reali, calcolare costi e imposte, i giorni lavorabili e la riserva, ricavarne il minimo e decidere quando rivederla."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-rate-calculation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-832.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La tariffa si ricava prima dai propri numeri e solo dopo dal prezzo di mercato. Senza aver chiaro ore di lavoro, spese, imposte, giorni effettivamente lavorabili e riserva, non si puéｲ giudicare se un'offerta sia alta o bassa. Per gli aumenti, vedi [Aumentare le tariffe: verifiche prima di iniziare](/sns-affiliate-loop/it/2026/12/12/freelance-price-increase-checklist/); per i preventivi, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per le imposte, anche ﾂｫVerifiche prima di preparare la dichiarazione dei redditiﾂｻ.
 

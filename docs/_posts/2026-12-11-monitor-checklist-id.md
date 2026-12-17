@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/monitor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-394.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memilih monitor, jangan memutuskan hanya dari ukuran tampilannya; pastikan lebih dulu apakah cocok dengan tempat meletakkannya dan perangkat yang akan dihubungkan. Ukuran layar dan jenis port sangat memengaruhi kenyamanan kerja dan kerapian kabel. Jika ingin menaikkan posisinya, lihat [pemeriksaan sebelum memakai dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); jika ingin menggesernya, lihat juga [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memilih monitor, jangan memutuskan hanya dari ukuran tampilannya; pastikan lebih dulu apakah cocok dengan tempat meletakkannya dan perangkat yang akan dihubungkan. Ukuran layar dan jenis port sangat memengaruhi kenyamanan kerja dan kerapian kabel. Jika ingin menaikkan posisinya, lihat [pemeriksaan sebelum memakai dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); jika ingin menggesernya, lihat juga [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

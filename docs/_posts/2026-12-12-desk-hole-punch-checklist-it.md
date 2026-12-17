@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-hole-punch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-723.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si chiudono fatture e contratti in un raccoglitore, la perforatrice a 2 fori serve a praticare i fori sul bordo della carta. Si trova sia in cartoleria sia online, ma è uno strumento che facilita equivoci come «la distanza dei fori non corrisponde al raccoglitore che ho», «il fascio spesso non entra», «manca la guida e ogni volta il foro è spostato». Prima dell'acquisto, mettere sulla scrivania il raccoglitore da usare e la carta da perforare aiuta a ridurre gli errori di scelta.
 

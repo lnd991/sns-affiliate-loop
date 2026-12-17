@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-notebook-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1046.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat menulis di buku catatan sambil bekerja di meja, jika dibiarkan datar pandangan Anda turun dan Anda juga perlu tangan untuk menahan halaman. Penyangga buku catatan adalah alat untuk mengurangi beban itu, tetapi jika ukuran atau sudutnya tidak cocok, buku catatan bisa menonjol keluar atau sulit dibalik. Sebelum membeli, tuliskan ukuran dan ketebalan buku catatan yang sering dipakai serta tempat yang ingin Anda letakkan. Untuk dasar-dasar alat penegak buku, lihat [Pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/12/desk-bookstand-checklist/); untuk keperluan membaca materi cetak, lihat [Pemeriksaan sebelum membeli penyangga dokumen](/sns-affiliate-loop/id/2026/12/12/desk-document-stand-checklist/); dan untuk cara berpikir menegakkan layar, lihat juga Pemeriksaan sebelum membeli pemegang tablet. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menulis di buku catatan sambil bekerja di meja, jika dibiarkan datar pandangan Anda turun dan Anda juga perlu tangan untuk menahan halaman. Penyangga buku catatan adalah alat untuk mengurangi beban itu, tetapi jika ukuran atau sudutnya tidak cocok, buku catatan bisa menonjol keluar atau sulit dibalik. Sebelum membeli, tuliskan ukuran dan ketebalan buku catatan yang sering dipakai serta tempat yang ingin Anda letakkan. Untuk dasar-dasar alat penegak buku, lihat [Pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/12/desk-bookstand-checklist/); untuk keperluan membaca materi cetak, lihat [Pemeriksaan sebelum membeli penyangga dokumen](/sns-affiliate-loop/id/2026/12/12/desk-document-stand-checklist/); dan untuk cara berpikir menegakkan layar, lihat juga Pemeriksaan sebelum membeli pemegang tablet. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membeli
 

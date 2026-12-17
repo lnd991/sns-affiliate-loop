@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima dell'acquisto di un supporto per monitor che ospita il subwoofer sotto il ripiano"
 description: "Riassumiamo i passi per verificare, con le misure reali della scrivania e delle apparecchiature, ingombro, portata e dimensioni interne del supporto, antivibrazione, dissipazione del calore e alimentazione, ingombro d'installazione e prezzo prima di collocare un subwoofer sotto un supporto per monitor."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-speaker-subwoofer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1284.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%96%E3%82%A6%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto un supporto per monitor viene spesso pensato come posto per la tastiera o per i documenti, ma se ci si puéｲ collocare un subwoofer si libera lo spazio in basso e si ordinano piéｹ facilmente i cavi delle casse. Il subwoofer peréｲ pesa molto e produce vibrazioni sui bassi, e lo spazio sotto il supporto éｨ anche un punto in cui il calore si accumula facilmente: con un supporto pensato solo per il monitor possono quindi comparire oscillazioni e surriscaldamento. Per le basi di un supporto che alza lo schermo vedi i controlli prima dell'acquisto di un supporto per monitor, per la scelta delle casse vedi i controlli prima dell'acquisto per scegliere casse da scrivania, e per i controlli da fare quando si appoggiano le casse sopra il supporto vedi i controlli prima dell'acquisto di un supporto per monitor su cui appoggiare le casse.
 

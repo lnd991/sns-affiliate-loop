@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/desk-shelf-riser-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-519.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Если поставить полку на стол вторым ярусом, под монитором или принтером появляется дополнительное место для хранения, и площадь столешницы используется эффективнее. Но при несовпадении высоты или нагрузки вещи могут наклониться, а полка прогнуться. Райзер выбирают так: сначала решают, что на нём будет стоять, затем измеряют размеры и вес. О выборе самой полки см. [Проверка перед покупкой настольной полки](/sns-affiliate-loop/ru/2026/12/11/desk-shelf-checklist/), о высоте монитора — [Проверка перед покупкой подставки для монитора](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), о хранении мелочей — [Проверка перед покупкой лотка для хранения на столе](/sns-affiliate-loop/ru/2026/12/12/desk-organizer-checklist/).
 

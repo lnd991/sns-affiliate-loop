@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-874.svg
 lang: id
 permalink: /id/2026/12/12/freelance-service-menu-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Menu layanan bukan sekadar daftar hal yang bisa dikerjakan, melainkan bahan bagi calon pemesan untuk menilai "apa yang diterima, berapa harganya, dan kapan selesainya". Sebelum mulai membuatnya, tentukan batas bawah Anda melalui [pemeriksaan sebelum memperkenalkan perhitungan tarif satuan](/sns-affiliate-loop/id/2026/12/12/freelance-rate-calculation-checklist/), samakan cara menampilkan harga melalui [pemeriksaan sebelum memperkenalkan templat penawaran harga](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/), dan cocokkan sisi ketentuan dengan pemeriksaan kontrak agar tidak mudah berselisih nanti soal "apakah ini sudah termasuk".
 
 Bila menu ditambah sesuai urutan ide, item yang mirip akan bertambah dan dasar harganya menjadi kabur. Tulis dulu "untuk siapa, apa, dalam satuan apa, berapa harganya" satu baris demi satu baris di kertas atau lembar kerja, sejajarkan pekerjaan yang termasuk dan tidak termasuk pada baris yang sama, lalu rapikan menjadi teks untuk publikasi.

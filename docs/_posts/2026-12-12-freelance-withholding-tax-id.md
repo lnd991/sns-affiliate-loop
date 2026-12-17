@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-withholding-tax/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-462.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
-Imbalan freelancer atau pekerjaan sampingan kadang dipotong sebagian pajak penghasilan sebelum dibayarkan. Inilah pemotongan pajak. Karena bagian yang dipotong diselesaikan dalam SPT tahunan, jumlah tagihan dan jumlah yang masuk tidak selalu sama, dan itu belum tentu tidak wajar. Namun bila cara mencatatnya salah, Anda akan tersandung saat memahami penjualan atau memeriksa pengembalian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Imbalan freelancer atau pekerjaan sampingan kadang dipotong sebagian pajak penghasilan sebelum dibayarkan. Inilah pemotongan pajak. Karena bagian yang dipotong diselesaikan dalam SPT tahunan, jumlah tagihan dan jumlah yang masuk tidak selalu sama, dan itu belum tentu tidak wajar. Namun bila cara mencatatnya salah, Anda akan tersandung saat memahami penjualan atau memeriksa pengembalian. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Situasi ketika pajak dipotong
 

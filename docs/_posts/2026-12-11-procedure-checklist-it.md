@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si ripete più volte la stessa operazione, lasciandola in un manuale di procedura è più facile riprodurre lo stesso risultato anche quando cambia la persona responsabile. Prima di iniziare a scrivere, decidere fino a quale operazione considerare un unico procedimento e dove inserire i momenti di controllo riduce il lavoro di correzione successiva. Per come organizzare le registrazioni quotidiane consulta anche i [controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per come costruire l'ordine con cui comunicare i controlli prima di introdurre un rapporto. 
 

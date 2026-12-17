@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/bluetooth-page-turner-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-990.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membaca e-book di tablet, bila Anda bisa membalik halaman dengan tombol di tangan tanpa mengetuk layar setiap kali, Anda dapat terus membaca tanpa mengubah posisi. Namun, pembalik halaman tidak selalu berfungsi di aplikasi yang ingin Anda pakai hanya karena perangkat itu bisa terhubung lewat Bluetooth. Untuk cara koneksi, lihat juga [pemeriksaan sebelum memilih adaptor Bluetooth](/sns-affiliate-loop/id/2026/12/12/bluetooth-adapter-selection-checklist/); untuk kebiasaan membaca, lihat memilih aplikasi kartu kilat; dan untuk cara membaca teks panjang, lihat hal yang perlu diperiksa sebelum mulai belajar pemahaman bacaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membaca e-book di tablet, bila Anda bisa membalik halaman dengan tombol di tangan tanpa mengetuk layar setiap kali, Anda dapat terus membaca tanpa mengubah posisi. Namun, pembalik halaman tidak selalu berfungsi di aplikasi yang ingin Anda pakai hanya karena perangkat itu bisa terhubung lewat Bluetooth. Untuk cara koneksi, lihat juga [pemeriksaan sebelum memilih adaptor Bluetooth](/sns-affiliate-loop/id/2026/12/12/bluetooth-adapter-selection-checklist/); untuk kebiasaan membaca, lihat memilih aplikasi kartu kilat; dan untuk cara membaca teks panjang, lihat hal yang perlu diperiksa sebelum mulai belajar pemahaman bacaan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang perlu diperiksa sebelum dipakai
 

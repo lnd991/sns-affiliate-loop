@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/client-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Gli appunti di una riunione non sono la trascrizione fedele di quanto detto, ma una registrazione che permette in seguito di verificare «cosa è stato deciso e chi deve fare cosa entro quando». Se si inizia senza un formato definito, decisioni e compiti da riportare finiscono nella stessa colonna e al contatto successivo si rifà la stessa verifica. Per il testo con cui inviare gli appunti vedi [le verifiche prima di introdurre modelli di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), per l'organizzazione delle condizioni la [checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), e per come riassumere le riunioni in cui cambia il preventivo la checklist prima di rivedere e reinviare un preventivo. 
 

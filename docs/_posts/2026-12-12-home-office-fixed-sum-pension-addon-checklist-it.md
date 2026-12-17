@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-fixed-sum-pension-addon-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-883.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I liberi professionisti e gli imprenditori individuali versano un contributo fisso come assicurati di prima categoria della pensione nazionale. Aggiungendo il contributo aggiuntivo e possibile aumentare in futuro la pensione base di vecchiaia. Tuttavia non si pue versare durante i periodi in cui si beneficia di un'esenzione, e occorre prestare attenzione anche al rapporto con altri sistemi come l'iDeCo. Verifichiamo passo per passo.
 

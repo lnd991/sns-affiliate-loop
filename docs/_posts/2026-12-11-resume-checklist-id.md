@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/resume-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-400.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan dokumen lamaran, butir daftar riwayat hidup yang terlewat baru disadari setelah diserahkan. Jika Anda menentukan lebih dulu butir yang ditulis dan penanganan foto, jumlah penulisan ulang dapat berkurang. Untuk dokumen yang menuliskan riwayat pekerjaan secara rinci, lihat periksa sebelum membuat riwayat pekerjaan; untuk menyimpan dokumen lamaran, lihat [Periksa sebelum memakai map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyiapkan dokumen lamaran, butir daftar riwayat hidup yang terlewat baru disadari setelah diserahkan. Jika Anda menentukan lebih dulu butir yang ditulis dan penanganan foto, jumlah penulisan ulang dapat berkurang. Untuk dokumen yang menuliskan riwayat pekerjaan secara rinci, lihat periksa sebelum membuat riwayat pekerjaan; untuk menyimpan dokumen lamaran, lihat [Periksa sebelum memakai map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum menulis
 

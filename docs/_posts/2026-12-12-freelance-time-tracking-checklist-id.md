@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-912.svg
 lang: id
 permalink: /id/2026/12/12/freelance-time-tracking-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Mencatat jam kerja tidak bertahan hanya dengan menekan tombol timer. Dengan menentukan lebih dulu apa yang dihitung sebagai satu entri, pekerjaan mana yang diberi label, dan untuk apa angka yang terkumpul digunakan, Anda menghindari keadaan "totalnya sudah keluar tetapi tidak ada gunanya" di akhir bulan. Untuk gagasan menurunkan tarif satuan dari waktu, lihat [pemeriksaan sebelum memperkenalkan perhitungan tarif satuan freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-rate-calculation-checklist/); untuk alur mencerminkan jam kerja ke tagihan, lihat daftar periksa sebelum menerbitkan faktur freelancer; dan untuk cara membuat penawaran, lihat juga daftar periksa sebelum memperkenalkan templat penawaran harga freelancer.
 
 Pertama, tentukan satu tujuan pencatatan. Apakah sebagai dasar tarif satuan, untuk meningkatkan ketepatan penawaran, untuk menyimpan dasar tagihan, atau untuk memahami jam kerja; tingkat kerincian yang diperlukan berbeda-beda. Bila tujuannya lebih dari satu, fokuskan pada satu tujuan untuk bulan pertama, lalu tambah item kemudian agar lebih mudah bertahan.

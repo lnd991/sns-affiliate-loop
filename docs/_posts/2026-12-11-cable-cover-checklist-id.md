@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cable-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-424.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Menjalankan kabel di sepanjang dinding membuat area sekitar kaki lebih rapi dan mudah dibersihkan. Untuk pelindung kabel, seberapa mudah terkelupas bergantung pada kesesuaian jumlah kabel yang dilewatkan dan bahan permukaan tempel. Untuk cara menyatukan kabel, lihat juga pemeriksaan sebelum membeli pengikat kabel; untuk merapikan di bawah meja, lihat juga pemeriksaan sebelum membeli baki kabel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menjalankan kabel di sepanjang dinding membuat area sekitar kaki lebih rapi dan mudah dibersihkan. Untuk pelindung kabel, seberapa mudah terkelupas bergantung pada kesesuaian jumlah kabel yang dilewatkan dan bahan permukaan tempel. Untuk cara menyatukan kabel, lihat juga pemeriksaan sebelum membeli pengikat kabel; untuk merapikan di bawah meja, lihat juga pemeriksaan sebelum membeli baki kabel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

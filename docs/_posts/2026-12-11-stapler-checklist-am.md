@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-ሰነዶችን በአንድ ላይ ለማጣበቅ ስቴፕለር ለመግዛት ማሰብ ይችላሉ። ከመምረጥዎ በፊት የሚያጣብቁትን ሰነድ ስፋትና መቀመጫ ማረጋገጥ ያስፈልጋል። ሰነዶችን የማጣበቅ ዘዴ [የባይንደር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/binder-checklist/), ሰነዶችን የማስተካከል ዘዴ ደግሞ [የወረቀት መቁረጫ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/paper-cutter-checklist/) ላይ ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ሰነዶችን በአንድ ላይ ለማጣበቅ ስቴፕለር ለመግዛት ማሰብ ይችላሉ። ከመምረጥዎ በፊት የሚያጣብቁትን ሰነድ ስፋትና መቀመጫ ማረጋገጥ ያስፈልጋል። ሰነዶችን የማጣበቅ ዘዴ [የባይንደር ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/binder-checklist/), ሰነዶችን የማስተካከል ዘዴ ደግሞ [የወረቀት መቁረጫ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/paper-cutter-checklist/) ላይ ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚያረጋግጧቸው ነጥቦች
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 裁切纸张时，如果有垫子，就不必担心弄伤桌面，会更安心。切割垫的刻度位置与自己的作业尺寸是否匹配，会改变使用的便利性。关于切割工具，也可参考美工刀的购买前确认；关于划线工具，也可参考直尺的购买前确认。本文章包含联盟广告（产品链接）。

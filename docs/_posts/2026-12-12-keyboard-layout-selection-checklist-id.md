@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-590.svg
 lang: id
 permalink: /id/2026/12/12/keyboard-layout-selection-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
-Jika Anda mengetik panjang setiap hari, memilih susunan keyboard berdasarkan isi ketikan dan lingkungan kerja akan mengurangi penyesalan. Item pemeriksaan dasar dirangkum di Pemeriksaan sebelum membeli keyboard. Di sini kita melihat poin keputusan secara berurutan: susunan Jepang dan Inggris, keypad angka, ukuran, kebiasaan, penggantian, dan harga. Untuk latihan mengetik, lihat Pemeriksaan sebelum latihan mengetik; untuk penopang pergelangan tangan, lihat Pemeriksaan sebelum membeli penyangga pergelangan tangan keyboard. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda mengetik panjang setiap hari, memilih susunan keyboard berdasarkan isi ketikan dan lingkungan kerja akan mengurangi penyesalan. Item pemeriksaan dasar dirangkum di Pemeriksaan sebelum membeli keyboard. Di sini kita melihat poin keputusan secara berurutan: susunan Jepang dan Inggris, keypad angka, ukuran, kebiasaan, penggantian, dan harga. Untuk latihan mengetik, lihat Pemeriksaan sebelum latihan mengetik; untuk penopang pergelangan tangan, lihat Pemeriksaan sebelum membeli penyangga pergelangan tangan keyboard. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

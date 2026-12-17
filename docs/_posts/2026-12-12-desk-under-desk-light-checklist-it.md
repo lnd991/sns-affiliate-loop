@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di introdurre una luce sotto la scrivania"
 description: "Riassumiamo i passi per verificare metodo di montaggio, luminosité, temperatura di colore, cablaggio, ombre e prezzo in base alla propria scrivania e al proprio lavoro prima di installare una luce sotto la scrivania."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-under-desk-light-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-973.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLED%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La luce sotto la scrivania éｨ una piccola illuminazione da montare sotto il piano o sotto una mensola, per illuminare le mani, i piedi e la zona della tastiera. A differenza dei modelli da appoggiare sul piano, il punto di installazione dipende dalla struttura della scrivania: prima dell'acquisto conviene quindi partire da ﾂｫdove e come si fissaﾂｻ piéｹ che da ﾂｫquanto éｨ luminosaﾂｻ, e si sbaglia meno. Per il montaggio sotto la scrivania consulta anche [Controlli prima di acquistare una lampada da scrivania a morsetto](/sns-affiliate-loop/it/2026/12/12/desk-lamp-clamp-checklist/).
 

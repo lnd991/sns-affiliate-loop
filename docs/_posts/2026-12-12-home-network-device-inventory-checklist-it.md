@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima dell'inventario dei dispositivi di rete di casa"
 description: "Prima di fare l'inventario di router, ripetitori e periferiche di casa, riassumiamo l'elenco dei dispositivi, la registrazione di modello e firmware, l'elenco dei dispositivi collegati, la valutazione di quelli inutilizzati, la conservazione e la revisione degli aggiornamenti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-device-inventory-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-847.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando la connessione diventa instabile durante il lavoro da casa, bisogna isolare quale dispositivo sia la causa, ma se non si sa cosa éｨ collegato in casa ci si blocca ogni volta. Prima di toccare le impostazioni, elencare i dispositivi rende piéｹ rapide le decisioni quando si rivede tutto in seguito. Per i collegamenti tra dispositivi vedere Verifica dello schema della rete di casa, per le operazioni di base della pagina di amministrazione la Checklist di configurazione iniziale della pagina di amministrazione del router, per le impostazioni di sicurezza Verifica delle impostazioni di sicurezza della rete di casa.
 

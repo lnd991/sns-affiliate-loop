@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menempel sementara catatan atau dokumen, Anda mungkin mempertimbangkan selotip masking. Sebelum memilih, penting untuk memeriksa permukaan tempel dan ukurannya. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum memakai sticky note dan pemeriksaan sebelum memakai buku catatan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menempel sementara catatan atau dokumen, Anda mungkin mempertimbangkan selotip masking. Sebelum memilih, penting untuk memeriksa permukaan tempel dan ukurannya. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum memakai sticky note dan pemeriksaan sebelum memakai buku catatan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

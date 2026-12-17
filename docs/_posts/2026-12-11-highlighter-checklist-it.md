@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si contrassegnano documenti o taccuini, può capitare di considerare l'acquisto di un evidenziatore. Prima di sceglierlo, è importante verificare l'ambito delle marcature e il luogo di appoggio. Per controlli correlati consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

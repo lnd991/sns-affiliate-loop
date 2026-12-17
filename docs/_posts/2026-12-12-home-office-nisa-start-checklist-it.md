@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-nisa-start-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-855.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNISA%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il NISA e� un sistema che rende esenti da imposte i guadagni degli investimenti. Di norma plusvalenze e dividendi di azioni e fondi comuni sono soggetti a un'imposta di circa il 20%, ma i profitti dei prodotti investiti nel conto NISA sono esenti ([Agenzia dei servizi finanziari «Conoscere il NISA»](https://www.fsa.go.jp/policy/nisa2/know/)). Poiche i liberi professionisti hanno entrate molto variabili, e� importante iniziare dopo aver compreso i limiti del sistema e la facilite� di prelievo, distinguendo tra riserva per le spese di vita e fondi per la pensione.
 

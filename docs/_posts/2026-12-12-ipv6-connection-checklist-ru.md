@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/ipv6-connection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-743.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Услышав «поддерживает IPv6», не стоит думать, что связь действительно идёт по IPv6. Проверяйте отдельно показания роутера и результаты измерений.
 

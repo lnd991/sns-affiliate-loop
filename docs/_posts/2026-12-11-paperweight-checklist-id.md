@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menahan dokumen agar tidak bergeser, Anda mungkin mempertimbangkan untuk memakai pemberat kertas. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan ditahan dan tempat penempatannya. Untuk cara menyatukan dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/); untuk cara merapikan dokumen, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menahan dokumen agar tidak bergeser, Anda mungkin mempertimbangkan untuk memakai pemberat kertas. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan ditahan dan tempat penempatannya. Untuk cara menyatukan dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/); untuk cara merapikan dokumen, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

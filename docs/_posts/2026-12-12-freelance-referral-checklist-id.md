@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-927.svg
 lang: id
 permalink: /id/2026/12/12/freelance-referral-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Proyek yang datang lewat rujukan cenderung berjalan dengan syarat yang masih kabur. Pertama, tuliskan isi pesanan dalam dokumen, lalu cocokkan dengan item Daftar periksa sebelum kontrak yang memeriksa cakupan pekerjaan, imbalan, dan hak cipta. Sebelum membahas nominal, tentukan tenggat jawaban dalam [Pemeriksaan sebelum menindaklanjuti surat penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-followup-checklist/), dan rapikan surat penawaran dengan [Pemeriksaan sebelum menggunakan templat surat penawaran untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/). Perlakuan imbalan terima kasih pun sebaiknya ditetapkan lebih dulu.
 
 ## Item pemeriksaan sebelum penerapan

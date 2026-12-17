@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-lamp-bulb-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-606.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LED%E9%9B%BB%E7%90%83&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengganti bohlam lampu meja, hal pertama yang perlu dipastikan adalah bentuk soket dan apakah lampu yang digunakan sekarang mendukung peredupan. Meskipun bentuknya cocok, memasang bohlam yang tidak mendukung pada lampu dengan fitur peredupan dapat menyebabkan kelipan atau nyala yang terlalu redup. Untuk cara memilih unit lampunya, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk cahaya di bawah monitor, lihat Pemeriksaan sebelum memasang lampu bawah monitor; dan untuk tampilan dalam rapat web, lihat juga Cara menata pencahayaan rapat web. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengganti bohlam lampu meja, hal pertama yang perlu dipastikan adalah bentuk soket dan apakah lampu yang digunakan sekarang mendukung peredupan. Meskipun bentuknya cocok, memasang bohlam yang tidak mendukung pada lampu dengan fitur peredupan dapat menyebabkan kelipan atau nyala yang terlalu redup. Untuk cara memilih unit lampunya, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk cahaya di bawah monitor, lihat Pemeriksaan sebelum memasang lampu bawah monitor; dan untuk tampilan dalam rapat web, lihat juga Cara menata pencahayaan rapat web. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum pembelian
 

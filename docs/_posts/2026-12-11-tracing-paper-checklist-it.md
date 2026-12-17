@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con la carta da lucido, le dimensioni necessarie cambiano in base all'uso, cioè al disegno o al testo che si vuole ricalcare dal foglio sottostante. Misurare l'area da ricalcare e le dimensioni del foglio prima di iniziare riduce gli errori come restare senza carta a metà o uscire dal bordo. Per stimare la quantità da ricalcare consulta anche i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti con cui tracciare le linee i [controlli prima di introdurre un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 

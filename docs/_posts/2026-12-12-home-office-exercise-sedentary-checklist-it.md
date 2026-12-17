@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Lista di controllo per compensare la mancanza di movimento nel lavoro da casa"
 description: "Per chi nel lavoro da casa sta seduto a lungo: riassumiamo il numero di passi giornaliero di riferimento, l'esercizio settimanale, l'allenamento muscolare, come spezzare il tempo seduti e i consigli per continuare senza sforzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-exercise-sedentary-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-850.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A8%25E3%2582%25AC%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il lavoro da casa riduce spostamenti e trasferimenti, quindi éｨ un modo di lavorare in cui i passi giornalieri tendono a calare. Nelle ﾂｫLinee guida giapponesi 2023 per l'attivité fisica e l'esercizio per la saluteﾂｻ del Ministero giapponese della salute, del lavoro e del welfare si raccomanda agli adulti almeno 23 MET-ora a settimana di attivité fisica di 3 MET o piéｹ (equivalenti a 60 minuti o piéｹ al giorno, circa 8.000 passi o piéｹ) e allenamento muscolare 2-3 giorni a settimana. Qui le riassumiamo in ordine di facilité di esecuzione durante il lavoro alla scrivania.
 

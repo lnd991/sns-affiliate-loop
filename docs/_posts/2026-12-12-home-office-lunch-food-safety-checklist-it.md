@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per prevenire le intossicazioni alimentari nel pranzo del lavoro da casa"
 description: "Partendo da cibi preparati in anticipo, scorte, consegne a domicilio e pasti alla scrivania, che tendono ad aumentare durante il lavoro da casa, verifichiamo in ordine i 3 principi della prevenzione delle intossicazioni alimentari, il lavaggio delle mani, la separazione degli utensili, il riscaldamento e la conservazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-lunch-food-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-853.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%2586%25B7%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa ci sono giorni in cui ci si prepara il pranzo da soli e giorni in cui ci si affida alle scorte o alle consegne a domicilio. Il Ministero della salute, del lavoro e del welfare avverte che le intossicazioni alimentari si verificano non solo nei ristoranti ma anche nelle cucine domestiche, e che i sintomi lievi vengono facilmente scambiati per un raffreddore o per il freddo preso dormendo. Qui riassumiamo i punti da controllare in ordine di facilité di esecuzione nel pranzo quotidiano.
 

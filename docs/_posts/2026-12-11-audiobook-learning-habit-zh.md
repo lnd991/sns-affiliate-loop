@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 有声书是利用移动时间或工作间隙收听书籍内容的一种方法。为了不只是听完就结束，事先决定收听时间和笔记记录方法，就更容易将内容运用到工作中。关于纸质书和电子书的阅读习惯，请参考持续用电子书坚持学习的诀窍；关于学习计划，请参考居家办公的学习计划。本文章包含联盟广告（产品链接）。

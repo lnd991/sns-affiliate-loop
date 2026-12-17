@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-896.svg
 lang: id
 permalink: /id/2026/12/12/freelance-price-negotiation-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Negosiasi harga tampak dimulai saat menyebutkan nominal, padahal persiapan sebenarnya sudah ditentukan sebelumnya. Jika Anda mengabulkan potongan sementara batas bawah Anda masih kabur, Anda akan kesulitan karena volume kerja di kemudian hari; jika Anda tidak menyiapkan alasan, Anda mudah dipatahkan hanya dengan satu kalimat "tolong lebih murah sedikit". Untuk cara menentukan tarif, lihat [Pemeriksaan sebelum menghitung tarif](/sns-affiliate-loop/id/2026/12/12/freelance-rate-calculation-checklist/); untuk cara menulis nominal yang diajukan, lihat [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/); untuk meninjau syarat, lihat juga Daftar periksa sebelum kontrak.
 
 Pertama, tentukan batas bawah untuk menerima proyek ini. Akumulasikan jam kerja, biaya, pajak, dan perkiraan revisi, lalu tuliskan satu nominal yang ke bawahnya Anda akan menolak. Batas bawah tidak perlu ditunjukkan kepada pihak lain, tetapi kalau tidak dijadikan angka, Anda mudah melewatinya tanpa sadar karena arus pembicaraan.

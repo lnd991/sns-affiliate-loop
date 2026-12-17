@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-326.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Klip magnet dipakai untuk menjepit dokumen atau benda kecil dan menempelkannya di permukaan logam. Sebelum memilih, akan lebih mudah jika Anda memastikan ketebalan benda yang dijepit dan apakah permukaan tempat menempelnya logam. Untuk cara menjepit hanya dengan magnet, lihat [Sebelum memakai magnet](/sns-affiliate-loop/id/2026/12/11/magnet-checklist/); untuk cara yang hanya menjepit, [Sebelum memakai klip penjepit kertas](/sns-affiliate-loop/id/2026/12/11/binder-clip-checklist/) juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Klip magnet dipakai untuk menjepit dokumen atau benda kecil dan menempelkannya di permukaan logam. Sebelum memilih, akan lebih mudah jika Anda memastikan ketebalan benda yang dijepit dan apakah permukaan tempat menempelnya logam. Untuk cara menjepit hanya dengan magnet, lihat [Sebelum memakai magnet](/sns-affiliate-loop/id/2026/12/11/magnet-checklist/); untuk cara yang hanya menjepit, [Sebelum memakai klip penjepit kertas](/sns-affiliate-loop/id/2026/12/11/binder-clip-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

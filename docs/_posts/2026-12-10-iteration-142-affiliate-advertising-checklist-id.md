@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Untuk iklan afiliasi, penting menjaga agar pembaca dapat memilih secara mandiri dan wajar. Dalam artikel, pisahkan bahwa artikel memuat iklan, sejauh mana fakta dapat diverifikasi, dasar rekomendasi, dan syarat yang belum terkonfirmasi. Di sini kami tidak merekomendasikan produk atau layanan tertentu, melainkan merangkum urutan pemeriksaan sebelum publikasi. Jika iklan juga ditampilkan di artikel ini sendiri, bacalah iklan tersebut secara terpisah dari penilaian artikel.
 

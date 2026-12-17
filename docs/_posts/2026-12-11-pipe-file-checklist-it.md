@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/pipe-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il classificatore a tubi è un sistema che, dopo aver inserito i documenti, chiude i tubi per tenerli insieme: verificare in anticipo la facilità di apertura e chiusura e il luogo di collocazione rende più semplice la scelta. Se i tubi si chiudono fino in fondo senza bloccarsi a metà e se i fori dei documenti coincidono con la posizione delle clip sono punti da controllare prima dell'acquisto. I controlli correlati sono riassunti anche nei [controlli prima di introdurre un raccoglitore ad anelli](/sns-affiliate-loop/it/2026/12/11/binder-checklist/) e nei [controlli prima di introdurre un classificatore a cartella](/sns-affiliate-loop/it/2026/12/11/flat-file-checklist/). 
 

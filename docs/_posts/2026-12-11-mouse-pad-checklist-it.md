@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/mouse-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-351.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se il movimento del mouse non è stabile, nelle operazioni più fini la mira si sposta. Per un tappetino per mouse il comfort cambia a seconda che il materiale della superficie e l'antiscivolo sul retro siano adatti alla scrivania. Per la disposizione sulla scrivania consulta anche i [controlli prima dell'acquisto di un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e per la scelta dei dispositivi di input anche i [controlli su mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/). 
 

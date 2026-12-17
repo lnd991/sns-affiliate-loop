@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di introdurre un supporto per quaderno"
 description: "Riassumiamo i passi per verificare sei punti prima di acquistare un supporto per quaderno 窶・dimensioni compatibili, angolazione, stabilité, antiscivolo, fermo pagina e prezzo 窶・adattandoli al quaderno e al tavolo che usi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-notebook-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1046.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora scrivendo su un quaderno alla scrivania, se resta appoggiato in piano lo sguardo si abbassa e serve una mano per tenere le pagine. Un supporto per quaderno éｨ un accessorio che riduce questo sforzo, ma se dimensioni o angolazione non sono adatte il quaderno sporge o diventa difficile da sfogliare. Prima di acquistare, annota dimensioni e spessore del quaderno che usi di solito e dove vuoi metterlo. Per le basi dei supporti per libri consulta i controlli prima di introdurre un supporto per libri; per leggere documenti cartacei, i controlli prima di introdurre un supporto per documenti; per il principio di tenere verticale lo schermo, i controlli prima di introdurre un porta-tablet.
 

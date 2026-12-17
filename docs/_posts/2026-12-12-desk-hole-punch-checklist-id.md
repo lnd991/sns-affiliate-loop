@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-hole-punch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-723.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Saat menjilid tagihan atau kontrak ke dalam map, alat untuk melubangi tepi kertas adalah pelubang 2 lubang. Alat ini tersedia di toko alat tulis maupun toko online, tetapi juga termasuk alat yang mudah menimbulkan kesalahpahaman, seperti jarak lubang yang tidak cocok dengan map yang Anda miliki, tumpukan tebal yang tidak dapat dilubangi, atau posisi yang selalu bergeser karena tidak ada panduan. Sebelum membeli, keluarkan map yang ingin dijadikan acuan dan kertas yang ingin dilubangi di atas meja untuk diperiksa; ini akan mengurangi kesalahan memilih.
 
-Pertama, siapkan satu map yang akan digunakan, dan jadikan posisi serta ukuran lubang pada penjilidnya sebagai acuan. Lalu, pisahkan kertas yang ingin dilubangi menurut jenisnya, dan hitung jumlah lembar pada tumpukan paling tebal. Jika ingin menata tempat penyimpanan kertas terlebih dahulu, lihat [Pemeriksaan sebelum memakai tempat dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); untuk membuang kertas yang tidak terpakai, lihat Pemeriksaan sebelum memakai mesin penghancur kertas meja; dan untuk menata struk, lihat Pemeriksaan sebelum mengelola struk untuk pekerja lepas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pertama, siapkan satu map yang akan digunakan, dan jadikan posisi serta ukuran lubang pada penjilidnya sebagai acuan. Lalu, pisahkan kertas yang ingin dilubangi menurut jenisnya, dan hitung jumlah lembar pada tumpukan paling tebal. Jika ingin menata tempat penyimpanan kertas terlebih dahulu, lihat [Pemeriksaan sebelum memakai tempat dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); untuk membuang kertas yang tidak terpakai, lihat Pemeriksaan sebelum memakai mesin penghancur kertas meja; dan untuk menata struk, lihat Pemeriksaan sebelum mengelola struk untuk pekerja lepas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

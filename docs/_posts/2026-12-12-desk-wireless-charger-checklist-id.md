@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-wireless-charger-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-703.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25AC%25E3%2582%25B9%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Jika ponsel dapat diisi daya hanya dengan meletakkannya di atas meja, repot mencabut dan memasang kabel berkurang. Namun, apakah "meletakkan saja bisa mengisi daya" bergantung pada kesesuaian pengisi daya dengan perangkat dan lingkungan tempat meletakkannya. Jika ingin meninjau kebiasaan mengisi daya secara keseluruhan, lihat Pemeriksaan sebelum membiasakan pengisian daya ponsel; jika memilih pengisi daya berkabel, lihat [Pemeriksaan sebelum menggunakan pengisi daya USB-C](/sns-affiliate-loop/id/2026/12/11/usb-charger-checklist/); jika ingin menata letak di atas meja, lihat juga [Pemeriksaan sebelum menggunakan baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/).
 
-Yang perlu diputuskan sebelum membeli adalah perangkat mana yang akan diisi, di mana, dan seberapa sering. Apakah setiap hari di atas meja, atau untuk meletakkan sementara saat bekerja; kebutuhan output dan pertimbangan tempat meletakkan akan berbeda. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Yang perlu diputuskan sebelum membeli adalah perangkat mana yang akan diisi, di mana, dan seberapa sering. Apakah setiap hari di atas meja, atau untuk meletakkan sementara saat bekerja; kebutuhan output dan pertimbangan tempat meletakkan akan berbeda. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum penggunaan
 

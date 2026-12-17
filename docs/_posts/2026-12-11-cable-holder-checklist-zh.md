@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 如果电缆在桌面上散乱，可以考虑引入电缆固定架。在选择之前，确认要固定的电缆范围和位置很重要。充电周围的布局可参考[充电站导入前确认](/sns-affiliate-loop/2026/12/11/charging-station-checklist/)，电缆的选择方法可参考[USB-C电缆导入前确认](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)。本文章包含联盟广告（产品链接）。

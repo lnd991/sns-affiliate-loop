@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 পড়ার লাইট ব্যবহারের কথা ভাবলে, বেছে নেওয়ার আগে লাগানোর জায়গা ও উজ্জ্বলতার সমন্বয় যাচাই করে নেওয়া গুরুত্বপূর্ণ। বই রাখার জায়গার সঙ্গে মিলিয়ে [বুক স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/)ও দেখুন। ডেস্কের সামগ্রিক আলোর পরিকল্পনার জন্য বাড়ি থেকে কাজের ডেস্কের আলোও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

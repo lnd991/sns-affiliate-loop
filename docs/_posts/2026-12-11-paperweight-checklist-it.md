@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando è necessario fermare dei documenti perché non si spostino, può essere utile valutare l'acquisto di un fermacarte. Prima di sceglierlo è importante verificare l'ambito dei documenti da fermare e il luogo in cui collocarlo. Per rilegare i documenti consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

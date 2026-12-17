@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica dell'aria nell'ambiente di lavoro da casa prima dell'acquisto"
 description: "Riassumiamo la procedura per verificare sei punti prima di comprare strumenti per la qualité dell'aria: numero di ricambi d'aria, indicazione CO2, umidificazione e deumidificazione, fonti di polvere, scelta dello strumento di misura e costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-air-quality-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-543.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si passa molto tempo a casa, l'aria viziata, la secchezza e la polvere influiscono poco a poco sulla concentrazione. Prima di comprare strumenti per la qualité dell'aria, decidi se vuoi ﾂｫventilare, regolare l'umidité o ridurre la polvereﾂｻ: coséｬ eviti acquisti inutili. Se vuoi abbassare l'umidité consulta i [controlli prima di introdurre un deumidificatore](/sns-affiliate-loop/it/2026/12/11/dehumidifier-checklist/); se ti preoccupa la secchezza, i [controlli prima di introdurre un umidificatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-humidifier-checklist/); per la polvere, i [controlli prima di introdurre un piccolo purificatore d'aria](/sns-affiliate-loop/it/2026/12/11/air-purifier-checklist/).
 

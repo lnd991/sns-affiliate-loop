@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-writing-pad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9056.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Menggelar writing pad di bawah monitor riser memungkinkan Anda menulis catatan atau mengisi faktur di dekat tangan sambil tetap melihat layar. Namun, sekadar "muat di bawah riser" tidak cukup: setiap kali menulis, pad bisa bergeser, atau kaki riser tenggelam ke dalam pad sehingga layar bergetar. Sebelum membeli, pastikan tujuan pemakaian pad, permukaan meja, dan posisi kaki monitor riser, lalu ukur dimensi dan ketebalannya agar Anda tidak perlu sering menata ulang setelah dipasang. Untuk dasar-dasar riser, lihat [Pemeriksaan sebelum membeli monitor riser](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk tipe yang menopang layar, lihat Pemeriksaan sebelum membeli penyangga monitor; untuk pad yang digelar di seluruh meja, lihat Pemeriksaan sebelum membeli desk pad; dan jika hanya ingin menambah alas antislip, lihat juga [Pemeriksaan sebelum membeli alas antislip untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-anti-slip-pad-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menggelar writing pad di bawah monitor riser memungkinkan Anda menulis catatan atau mengisi faktur di dekat tangan sambil tetap melihat layar. Namun, sekadar "muat di bawah riser" tidak cukup: setiap kali menulis, pad bisa bergeser, atau kaki riser tenggelam ke dalam pad sehingga layar bergetar. Sebelum membeli, pastikan tujuan pemakaian pad, permukaan meja, dan posisi kaki monitor riser, lalu ukur dimensi dan ketebalannya agar Anda tidak perlu sering menata ulang setelah dipasang. Untuk dasar-dasar riser, lihat [Pemeriksaan sebelum membeli monitor riser](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk tipe yang menopang layar, lihat Pemeriksaan sebelum membeli penyangga monitor; untuk pad yang digelar di seluruh meja, lihat Pemeriksaan sebelum membeli desk pad; dan jika hanya ingin menambah alas antislip, lihat juga [Pemeriksaan sebelum membeli alas antislip untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-anti-slip-pad-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diputuskan lebih dulu
 

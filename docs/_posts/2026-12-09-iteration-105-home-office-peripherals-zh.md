@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 鼠标、键盘、外接驱动器、相机等外围设备增多后，线缆也会增多。使用 USB 集线器可以把连接集中起来，但选购不当会出现速度达不到、无法充电等不便。这里整理整理步骤和集线器的确认要点。本文章包含联盟广告（产品链接）。

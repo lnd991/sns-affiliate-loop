@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Sebelum membeli audio interface, tuliskan lebih dulu apa yang akan Anda sambungkan. Dengan asumsi mikrofon dan alat musik tersambung ke terminal input, sedangkan speaker dan headphone tersambung ke terminal output, Anda akan lebih mudah memilih jika memastikan jumlah dan bentuk terminalnya cukup. Untuk dasar-dasar input, lihat juga [pemeriksaan sebelum membeli mikrofon PC](/sns-affiliate-loop/id/2026/12/11/pc-microphone-checklist/); untuk pemeriksaan di telinga, lihat juga pemeriksaan sebelum membeli earphone. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Sebelum membeli audio interface, tuliskan lebih dulu apa yang akan Anda sambungkan. Dengan asumsi mikrofon dan alat musik tersambung ke terminal input, sedangkan speaker dan headphone tersambung ke terminal output, Anda akan lebih mudah memilih jika memastikan jumlah dan bentuk terminalnya cukup. Untuk dasar-dasar input, lihat juga [pemeriksaan sebelum membeli mikrofon PC](/sns-affiliate-loop/id/2026/12/11/pc-microphone-checklist/); untuk pemeriksaan di telinga, lihat juga pemeriksaan sebelum membeli earphone. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

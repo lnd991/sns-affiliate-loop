@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52044.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-You attached a monitor arm, but the screen is too high, too close, or the cable gets pulled when you move the arm. In that case, review the layout in order before buying a new arm. The reference is not the arm's range of motion but your seating position and how the screen looks. This English edition does not carry the Japanese edition's affiliate link.
+You attached a monitor arm, but the screen is too high, too close, or the cable gets pulled when you move the arm. In that case, review the layout in order before buying a new arm. The reference is not the arm's range of motion but your seating position and how the screen looks. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 160" width="100%" role="img" aria-label="For monitor arm layout, check in the order of seating position, screen height, distance, range of motion, and fixing">

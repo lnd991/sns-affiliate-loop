@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist preliminare alla misurazione della velocité della rete di casa"
 description: "Prima di misurare la velocité della connessione di casa, riassumiamo la procedura per verificare scopo della misurazione, confronto tra cavo e wireless, uniformité delle condizioni, confronto tra piéｹ servizi, lettura dei risultati e conservazione della documentazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-speed-test-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando nel lavoro da casa le riunioni web si interrompono o si ha l'impressione che invio e ricezione dei file richiedano troppo tempo, viene subito voglia di misurare la velocité. Tuttavia, se si misura senza uno scopo, escono solo numeri e non si capisce cosa correggere. La misurazione va usata come materiale per stabilire se il problema riguarda l'intera linea, il Wi-Fi o una particolare fascia oraria. Per il criterio di isolamento leggi la [Procedura di isolamento quando la linea éｨ lenta](/sns-affiliate-loop/it/2026/12/12/home-network-slow-troubleshooting/), se sospetti il lato Wi-Fi la verifica delle interferenze Wi-Fi, e quando valuti la sostituzione del dispositivo anche la checklist preliminare alla sostituzione del router.
 

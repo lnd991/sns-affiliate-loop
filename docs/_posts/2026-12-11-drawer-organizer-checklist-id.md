@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/drawer-organizer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memisahkan barang kecil di dalam laci, Anda mungkin mempertimbangkan penggunaan organizer laci. Sebelum memilih, penting untuk memastikan rentang barang kecil yang akan dimasukkan dan tempat penyimpanannya. Untuk cara menempatkan barang kecil, lihat juga pemeriksaan sebelum memakai baki meja; untuk penyimpanan alat tulis, lihat juga pemeriksaan sebelum memakai kotak pena. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memisahkan barang kecil di dalam laci, Anda mungkin mempertimbangkan penggunaan organizer laci. Sebelum memilih, penting untuk memastikan rentang barang kecil yang akan dimasukkan dan tempat penyimpanannya. Untuk cara menempatkan barang kecil, lihat juga pemeriksaan sebelum memakai baki meja; untuk penyimpanan alat tulis, lihat juga pemeriksaan sebelum memakai kotak pena. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

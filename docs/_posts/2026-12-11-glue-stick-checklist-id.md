@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat merekatkan kertas, Anda mungkin mempertimbangkan lem stik. Sebelum memilih, penting untuk memastikan rentang bahan yang direkatkan dan tempat menyimpannya. Untuk cara menempel sambil memberi tanda, panduan selotip masking juga bisa dijadikan acuan; untuk cara menempel catatan, panduan catatan tempel juga bisa dijadikan acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat merekatkan kertas, Anda mungkin mempertimbangkan lem stik. Sebelum memilih, penting untuk memastikan rentang bahan yang direkatkan dan tempat menyimpannya. Untuk cara menempel sambil memberi tanda, panduan selotip masking juga bisa dijadikan acuan; untuk cara menempel catatan, panduan catatan tempel juga bisa dijadikan acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

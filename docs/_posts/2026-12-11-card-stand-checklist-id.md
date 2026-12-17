@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menampilkan kartu secara tegak, Anda mungkin mempertimbangkan penggunaan penyangga kartu. Sebelum memilih, penting untuk memeriksa cakupan kartu yang akan ditegakkan dan tempat penempatannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum memakai penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/) dan [pemeriksaan sebelum memakai penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menampilkan kartu secara tegak, Anda mungkin mempertimbangkan penggunaan penyangga kartu. Sebelum memilih, penting untuk memeriksa cakupan kartu yang akan ditegakkan dan tempat penempatannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum memakai penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/) dan [pemeriksaan sebelum memakai penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

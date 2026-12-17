@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Ketika instruksi kepada AI tidak berjalan baik, penyebabnya sering kali bukan kemampuan AI, melainkan «kurangnya informasi yang diberikan». Dengan memeriksa enam hal berikut secara berurutan sebelum menekan tombol kirim, pekerjaan mengulang akan berkurang.
 

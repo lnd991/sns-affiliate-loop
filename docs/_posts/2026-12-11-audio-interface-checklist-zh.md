@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在购买音频接口之前，先列出要连接什么。可以设想麦克风和乐器接到输入端子，音箱和耳机接到输出端子，事先确认端子的数量和形状是否足够，会更容易选择。输入的基础可以参考[PC 麦克风的导入前确认](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)，耳边的确认可以参考耳机的导入前确认。本文章包含联盟广告（产品链接）。

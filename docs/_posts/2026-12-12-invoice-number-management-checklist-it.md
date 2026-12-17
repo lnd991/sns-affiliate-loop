@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di introdurre la gestione dei numeri di fattura"
 description: "Procedura per verificare, prima di iniziare a gestire i numeri di fattura, regole di numerazione, voci da registrare, conservazione delle fatture emesse, riemissione, stato dei pagamenti e condizioni di prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/invoice-number-management-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-483.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si emettono piéｹ fatture, i numeri si duplicano o mancano e la verifica dei pagamenti diventa laboriosa. Decidere subito la numerazione facilita la ricerca successiva di ﾂｫa quale fattura corrisponde questo pagamentoﾂｻ. Per come scrivere una fattura si veda anche la [verifica su fattura e sistema Invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/), per la conservazione il [controllo prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/).
 

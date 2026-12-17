@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/backup-restore-drill-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-452.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ada pengaturan cadangan dan bisa kembali ke data yang diperlukan adalah dua hal yang berbeda. Dalam latihan pemulihan, pulihkan ke tempat lain tanpa merusak data saat ini, buka filenya, lalu periksa isi dan izinnya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ada pengaturan cadangan dan bisa kembali ke data yang diperlukan adalah dua hal yang berbeda. Dalam latihan pemulihan, pulihkan ke tempat lain tanpa merusak data saat ini, buka filenya, lalu periksa isi dan izinnya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Sasaran dan target
 

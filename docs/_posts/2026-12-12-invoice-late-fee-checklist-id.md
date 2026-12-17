@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-638.svg
 lang: id
 permalink: /id/2026/12/12/invoice-late-fee-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Saat pembayaran belum masuk melewati tenggat, berapa denda keterlambatan yang ditagih, kapan pertama kali menghubungi, dan sampai mana catatan disimpan bisa goyah jika diputuskan saat itu juga. Sebelum menghubungi, aman untuk membuka kontrak dan faktur, lalu merapikan faktanya dalam satu catatan. Untuk cara membuat surat penagihan, lihat pemeriksaan sebelum penagihan pembayaran; untuk membaca ulang kontrak, lihat pemeriksaan sebelum menyimpan kontrak; dan untuk memastikan kesepakatan dengan mitra, lihat [pemeriksaan sebelum perjanjian kerahasiaan](/sns-affiliate-loop/id/2026/12/12/freelance-nda-checklist/).
 
 Penanganan keterlambatan dibagi menjadi tiga hal: "apakah akan menagih", "berapa yang ditagih", dan "di mana garis batasnya". Aturan yang berlaku juga berubah tergantung apakah pihak lain perorangan atau badan usaha, transaksinya sekali atau berkelanjutan, dan apakah Anda berada di posisi subkontraktor. Pertama, tuliskan posisi Anda dan atas dasar apa Anda dapat menagih.

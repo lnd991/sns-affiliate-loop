@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 连接显示器和电脑时，接口形状是否匹配决定了画面能否显示。对于 DisplayPort 线缆，先确认接口形状和线缆长度是否适合安装位置，会更安心。关于其他接口的线缆，请参考 [HDMI 线缆的购买前确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)；关于较旧的显示器，请参考 VGA 线缆的购买前确认。本文章包含联盟广告（产品链接）。

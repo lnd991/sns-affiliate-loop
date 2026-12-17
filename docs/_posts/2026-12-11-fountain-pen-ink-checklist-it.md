@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si sceglie l'inchiostro per una penna stilografica, è rassicurante verificare prima l'ambito dell'inchiostro da usare e come rabboccarlo dalla boccetta. Anche la procedura di lavaggio del pennino e il modo di conservarlo vanno decisi in anticipo. Per il concetto di ricarica consulta anche [i controlli prima di acquistare una ricarica per penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-refill-checklist/), e per il rabbocco dell'inchiostro i controlli prima di acquistare inchiostro per sigilli. 
 

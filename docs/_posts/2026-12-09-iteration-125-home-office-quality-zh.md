@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-125-home-office-quality/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 居家工作和副业中的居家作业，质量管理很重要。这里提出保障工作成果的质量管理方法。本文章包含联盟广告（产品链接）。

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si scelgono le buste, se verifichi in anticipo che i documenti da spedire entrino correttamente, eviti di doverli reinserire dopo aver chiuso la busta. Annota il tipo e il numero di documenti da inserire, decidi se inserirli senza piegarli o piegati, e confrontali con le dimensioni della busta. Per il metodo di raccogliere i documenti consulta anche [i controlli prima di acquistare cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/); per il metodo di conservare i documenti in verticale, anche [i controlli prima di acquistare un portadocumenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). 
 

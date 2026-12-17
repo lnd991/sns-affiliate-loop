@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Чек-лист перед выбором места для домашнего Wi-Fi роутера"
 description: "Перед тем как поставить Wi-Fi роутер, проверьте зону покрытия, препятствия, высоту, нагрев, кабели и питание, цену, а после покупки решите, как пересматривать установку."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-563.svg
 lang: ru
 permalink: /ru/2026/12/12/home-wifi-router-placement-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
+
 Если вы работаете из дома, место для Wi-Fi-роутера напрямую влияет на комфорт работы. Если решать не от желаемого места, а от стола, за которым реально работаете, не придётся потом переделывать провода. Если нужно покрыть несколько комнат, см. [«Что проверить перед внедрением Mesh Wi-Fi»](/sns-affiliate-loop/ru/2026/12/11/mesh-wifi-checklist/); по проводной части — [«Проверка LAN-кабеля»](/sns-affiliate-loop/ru/2026/12/11/lan-cable-checklist/); если сомневаетесь между домашним интернетом и мобильным — «Проверка мобильного Wi-Fi-роутера».
 
 ## Что проверить перед покупкой

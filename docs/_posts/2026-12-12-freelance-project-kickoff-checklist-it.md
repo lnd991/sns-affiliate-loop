@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima dell'inizio di un incarico da freelance"
 description: "Dopo l'ordine, prima di mettersi al lavoro: ricontrollare il contratto, i referenti, consegne e scadenze, la ricezione dei materiali, la condivisione del metodo e le registrazioni."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-project-kickoff-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-903.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Anche dopo aver firmato il contratto e ricevuto l'incarico, se si inizia senza rileggere le condizioni (ﾂｫverifiche preliminariﾂｻ), a ridosso della consegna emergono equivoci come ﾂｫquesto era incluso nel contratto?ﾂｻ o ﾂｫi materiali non sono ancora arrivatiﾂｻ. Le voci da controllare in fase contrattuale sono raccolte in [Checklist del contratto con il cliente](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), come conservare i verbali delle riunioni in [Verifiche prima delle note delle riunioni con il cliente](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/) e gli scambi dopo l'invio del preventivo in [Verifiche prima del follow-up del preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/). In questo articolo riassumo la procedura per verificare in 6 punti i presupposti dopo l'ordine, subito prima di iniziare l'incarico.
 

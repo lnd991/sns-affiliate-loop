@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di raccogliere potenziali clienti da libero professionista"
 description: "Prima di raccogliere potenziali clienti verifichiamo in ordine sei punti: dove pubblicare, il percorso che porta alle richieste, la prima risposta ai contatti, la registrazione delle risposte, una frequenza sostenibile e la revisione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-lead-generation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-921.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La raccolta di potenziali clienti non dura a lungo se si parte dall'aumentare il numero di pubblicazioni. Decidendo prima ﾂｫdove pubblicare, da dove arrivano le richieste e come conservare le risposteﾂｻ si puéｲ rispondere senza panico quando arriva un contatto. Se vuoi preparare l'ingresso delle pubblicazioni, vedi i controlli prima di preparare il portfolio; se vuoi decidere prima cosa offrire, la verifica del menu dei servizi; se vuoi creare contatti periodici, anche i [controlli prima di introdurre una newsletter](/sns-affiliate-loop/it/2026/12/12/freelance-newsletter-checklist/).
 

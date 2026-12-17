@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ipv6-connection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-743.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Mendengar "mendukung IPv6" tidak berarti komunikasi benar-benar berjalan lewat IPv6. Periksa tampilan router dan hasil pengukuran secara terpisah.
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di inviare un preventivo con l'indicazione delle imposte"
 description: "Prima di scrivere l'IVA su un preventivo, riassumiamo i controlli uno per uno: distinzione tra netto e lordo, arrotondamento dell'imposta, presenza della ritenuta, indicazioni ai fini della fattura elettronica, aliquote miste e ricalcolo del totale."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/estimate-tax-display-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-658.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'indicazione delle imposte su un preventivo non éｨ solo l'aggiunta di una riga di importo. L'importo che l'interlocutore legge cambia a seconda che si consideri il netto IVA o il totale IVA inclusa, di come si arrotondano le frazioni e se si applica la ritenuta. Decidendolo prima, si riducono le richieste di chiarimento dopo l'invio. Per le basi delle voci da scrivere, [Controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la scelta del modello, Controlli prima di introdurre un modello di preventivo per freelance; per il rapporto tra sconti e imposte, consulta anche [Checklist prima di inserire sconti o rettifiche in una fattura](/sns-affiliate-loop/it/2026/12/12/invoice-discount-checklist/).
 

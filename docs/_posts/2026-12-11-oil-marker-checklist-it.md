@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per marcare documenti e attrezzi può capitare di valutare l'acquisto di un pennarello indelebile. Prima di scegliere è importante controllare l'ambito degli oggetti da marcare e la collocazione. Per controlli correlati consulta anche quelli [prima dell'acquisto di un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/) e quelli [prima dell'acquisto di una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 

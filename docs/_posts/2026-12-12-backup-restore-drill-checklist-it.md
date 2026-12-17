@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/backup-restore-drill-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-452.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Avere configurato un backup e riuscire a tornare ai dati necessari sono due cose diverse. Nelle prove di ripristino si riportano i dati in un'altra posizione senza danneggiare quelli attuali, si aprono i file e si verificano contenuto e permessi. 
 

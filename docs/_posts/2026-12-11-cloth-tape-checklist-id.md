@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lakban yang dipakai saat menutup kardus atau menempel sementara kabel di lantai akan lebih jarang ditempel ulang jika jenis permukaannya dan apakah dipotong dengan tangan atau alat sudah diputuskan lebih dulu. Lakban berbahan dasar kain mudah disobek dengan tangan, tetapi ujung potongannya cenderung miring, jadi tentukan arah dan perkiraan panjang sebelum dipakai. Sebelum mengemas barang, lihat juga pemeriksaan sebelum membeli kertas kraft; untuk wadah saat mengirim, lihat juga pemeriksaan sebelum membeli amplop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Lakban yang dipakai saat menutup kardus atau menempel sementara kabel di lantai akan lebih jarang ditempel ulang jika jenis permukaannya dan apakah dipotong dengan tangan atau alat sudah diputuskan lebih dulu. Lakban berbahan dasar kain mudah disobek dengan tangan, tetapi ujung potongannya cenderung miring, jadi tentukan arah dan perkiraan panjang sebelum dipakai. Sebelum mengemas barang, lihat juga pemeriksaan sebelum membeli kertas kraft; untuk wadah saat mengirim, lihat juga pemeriksaan sebelum membeli amplop. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

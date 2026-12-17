@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat meninjau jangkauan komunikasi nirkabel di rumah atau kantor, Anda mungkin mempertimbangkan repeater Wi-Fi. Sebelum memilih, penting untuk memastikan tempat menaruhnya dan perangkat yang akan disambungkan. Lihat juga [pemeriksaan sebelum memakai mesh Wi-Fi](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/) dan [pemeriksaan sebelum memakai router Wi-Fi mobile](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat meninjau jangkauan komunikasi nirkabel di rumah atau kantor, Anda mungkin mempertimbangkan repeater Wi-Fi. Sebelum memilih, penting untuk memastikan tempat menaruhnya dan perangkat yang akan disambungkan. Lihat juga [pemeriksaan sebelum memakai mesh Wi-Fi](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/) dan [pemeriksaan sebelum memakai router Wi-Fi mobile](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

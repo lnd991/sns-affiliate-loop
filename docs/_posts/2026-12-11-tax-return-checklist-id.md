@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Persiapan pelaporan pajak tahunan mudah meninggalkan dokumen yang terlewat atau ganda jika Anda hanya mengumpulkannya kapan pun teringat. Akan lebih mudah jika Anda mengumpulkan dokumen selama satu tahun lebih dulu, mencocokkannya dengan catatan pendapatan dan biaya, lalu menentukan tempat menyimpannya secara bersama. Untuk merapikan kuitansi, lihat [pemeriksaan sebelum memakai file kuitansi](/sns-affiliate-loop/id/2026/12/11/receipt-file-checklist/); untuk penanganan faktur, lihat juga [Faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Persiapan pelaporan pajak tahunan mudah meninggalkan dokumen yang terlewat atau ganda jika Anda hanya mengumpulkannya kapan pun teringat. Akan lebih mudah jika Anda mengumpulkan dokumen selama satu tahun lebih dulu, mencocokkannya dengan catatan pendapatan dan biaya, lalu menentukan tempat menyimpannya secara bersama. Untuk merapikan kuitansi, lihat [pemeriksaan sebelum memakai file kuitansi](/sns-affiliate-loop/id/2026/12/11/receipt-file-checklist/); untuk penanganan faktur, lihat juga [Faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa saat persiapan
 

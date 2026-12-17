@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per fermare il bordo di un foglio o attaccare provvisoriamente qualcosa, può capitare di valutare l'acquisto di nastro adesivo trasparente. Prima di scegliere è importante controllare la larghezza del nastro e l'ambito della superficie su cui incollare. Per lo strumento con cui tagliare consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
 

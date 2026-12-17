@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-noise-level-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-542.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A8%92%E9%9F%B3%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja di rumah, suara yang mengganggu bisa berupa suara orang berbicara, lalu lintas di luar, kipas PC, kipas angin, dengung kulkas, dan sebagainya, dan penanganannya berbeda tergantung sumbernya. Sebelum membeli bahan penyerap suara atau penyumbat telinga, jika Anda memilah dari mana suara apa keluar, Anda bisa mengurangi pengeluaran yang tidak perlu. Untuk suara di dekat telinga, lihat Pemeriksaan sebelum membeli penyumbat telinga peredam suara; untuk cara mendengarkan panggilan dan musik, lihat [Pemeriksaan sebelum membeli headphone](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/); dan untuk suara angin, lihat juga [Pemeriksaan sebelum membeli kipas angin meja](/sns-affiliate-loop/id/2026/12/11/desk-fan-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja di rumah, suara yang mengganggu bisa berupa suara orang berbicara, lalu lintas di luar, kipas PC, kipas angin, dengung kulkas, dan sebagainya, dan penanganannya berbeda tergantung sumbernya. Sebelum membeli bahan penyerap suara atau penyumbat telinga, jika Anda memilah dari mana suara apa keluar, Anda bisa mengurangi pengeluaran yang tidak perlu. Untuk suara di dekat telinga, lihat Pemeriksaan sebelum membeli penyumbat telinga peredam suara; untuk cara mendengarkan panggilan dan musik, lihat [Pemeriksaan sebelum membeli headphone](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/); dan untuk suara angin, lihat juga [Pemeriksaan sebelum membeli kipas angin meja](/sns-affiliate-loop/id/2026/12/11/desk-fan-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membeli
 

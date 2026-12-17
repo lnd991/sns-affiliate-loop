@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si scrivono caratteri piccoli o si disegnano figure, può capitare di valutare l'acquisto di un portamina. Prima di sceglierlo, è importante verificare lo spessore delle mine compatibili e la quantità che esce a ogni pressione. Per la matita tradizionale puoi consultare anche i controlli prima di acquistare una matita, e per la preparazione del piano di scrittura i controlli prima di acquistare un quaderno. 
 

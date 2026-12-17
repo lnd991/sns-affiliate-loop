@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima e dopo l'invio per prevenire l'invio errato di email"
 description: "Nel lavoro da casa e nel lavoro secondario, riassumiamo i controlli su destinatari, Cc e Ccn, allegati, corpo del messaggio, link condivisi e momento dell'invio, oltre alle prime mosse in caso di invio errato."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/email-misdelivery-prevention-checklist/
 date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-453.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'invio errato éｨ un incidente diverso da quello di ricevere un link pericoloso: éｨ la persona che ha inviato con intenzione corretta a sbagliare destinatario o contenuto. Ci si ferma una volta prima dell'invio e, dopo, si verificano registrazioni e possibilité di annullamento.
 

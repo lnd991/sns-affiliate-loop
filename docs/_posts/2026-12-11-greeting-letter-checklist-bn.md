@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 শুভেচ্ছাপত্র হলো ঋতুর কথা ও প্রাপকের প্রতি সম্মান সংক্ষিপ্ত লেখায় সাজিয়ে পাঠানো এক ধরনের চিঠি। লেখা শুরু করার আগে কী লিখবেন আর কখন পাঠাবেন তা ঠিক করে নিলে লেখা ও সময় পরস্পরের সঙ্গে মিলে যায়। চিঠির বিন্যাসের জন্য ধন্যবাদপত্র পাঠানোর আগে যাচাই, আর নোটিশপত্রের উপাদানগুলোর জন্য নোটিশপত্র পাঠানোর আগে যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

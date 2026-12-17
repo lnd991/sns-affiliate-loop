@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan monitor dengan PC, apakah gambar muncul bergantung pada kecocokan bentuk konektornya. Untuk kabel DisplayPort, akan lebih tenang jika Anda memastikan terlebih dahulu bahwa bentuk konektor dan panjang kabel cocok dengan lokasi pemasangan. Untuk kabel dengan konektor lain, lihat juga [pemeriksaan sebelum memasang kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/), dan untuk monitor lama, pemeriksaan sebelum memasang kabel VGA. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan monitor dengan PC, apakah gambar muncul bergantung pada kecocokan bentuk konektornya. Untuk kabel DisplayPort, akan lebih tenang jika Anda memastikan terlebih dahulu bahwa bentuk konektor dan panjang kabel cocok dengan lokasi pemasangan. Untuk kabel dengan konektor lain, lihat juga [pemeriksaan sebelum memasang kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/), dan untuk monitor lama, pemeriksaan sebelum memasang kabel VGA. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

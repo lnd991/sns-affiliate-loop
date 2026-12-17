@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menutup tulisan yang salah dengan olesan, cairan koreksi cocok untuk area yang sempit. Menentukan cara mengoles dan mengeringkan lebih dulu membuat tulisan ulang di atasnya tidak mudah menyebar. Untuk cara memperbaiki dengan selotip, lihat juga [pemeriksaan sebelum membeli selotip koreksi](/sns-affiliate-loop/id/2026/12/11/correction-tape-checklist/); untuk alat tulis, lihat juga [pemeriksaan sebelum membeli pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menutup tulisan yang salah dengan olesan, cairan koreksi cocok untuk area yang sempit. Menentukan cara mengoles dan mengeringkan lebih dulu membuat tulisan ulang di atasnya tidak mudah menyebar. Untuk cara memperbaiki dengan selotip, lihat juga [pemeriksaan sebelum membeli selotip koreksi](/sns-affiliate-loop/id/2026/12/11/correction-tape-checklist/); untuk alat tulis, lihat juga [pemeriksaan sebelum membeli pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

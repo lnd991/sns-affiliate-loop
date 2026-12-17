@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per liberi professionisti: iscrizione speciale all'assicurazione contro gli infortuni sul lavoro"
 description: "Per i liberi professionisti che valutano l'iscrizione speciale all'assicurazione contro gli infortuni sul lavoro, questa guida riassume chi rientra e chi no, gli enti di iscrizione, la procedura, il salario base giornaliero, il premio assicurativo, la formazione e la gestione dei documenti dopo l'iscrizione."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-909.svg
 lang: it
 permalink: /it/2026/12/12/home-office-workers-comp-freelance-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%B4%E7%81%BD%E4%BF%9D%E9%99%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 I liberi professionisti non sono lavoratori subordinati e quindi non sono automaticamente iscritti all'assicurazione contro gli infortuni sul lavoro. Tuttavia, con il sistema dell'ﾂｫiscrizione specialeﾂｻ si possono ricevere indennizzi per infortuni, malattie e decessi durante il lavoro o il tragitto. Dal 1ﾂｺ novembre 2024 anche i liberi professionisti che ricevono incarichi da imprese sono diventati destinatari, indipendentemente da settore e mansione ([Ministero giapponese della salute, del lavoro e del welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)).
 
 ## 1. Verifica il funzionamento dell'iscrizione speciale

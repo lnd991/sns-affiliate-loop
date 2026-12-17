@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-362.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Prima di scegliere una luce per webcam, se annotate fino a dove volete illuminare e come intendete montarla sulla fotocamera o sul monitor, i controlli procedono più rapidamente. Poiché la posizione del viso cambia a seconda di come ci si siede, non datela per scontata: verificate se potete provarla stando effettivamente seduti. Per il montaggio consultate anche [i controlli prima di acquistare una copertura per webcam](/sns-affiliate-loop/it/2026/12/11/webcam-cover-checklist/), e per l'illuminazione attorno allo schermo [quelli prima di acquistare una barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/). 
 

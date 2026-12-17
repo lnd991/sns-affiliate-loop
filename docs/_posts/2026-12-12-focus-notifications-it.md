@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Organizzare le notifiche per difendere il tempo di concentrazione"
 description: "Riassumiamo la procedura per fare l'inventario delle notifiche per importanza, inserire prima nel calendario il tempo di concentrazione e consentire solo le persone con cui éｨ necessario comunicare. Con esempi di impostazione di Non disturbare su Windows e Modalité concentrazione su iPhone e Mac."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/focus-notifications/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-964.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, ogni volta che arriva una notifica l'attenzione si interrompe e ci vuole tempo per tornare al lavoro di prima. Invece di disattivare tutte le notifiche, éｨ realistico distinguerle in ﾂｫcose da vedere subitoﾂｻ, ﾂｫcose da vedere a un orario stabilitoﾂｻ e ﾂｫcose inutiliﾂｻ, e far passare solo le comunicazioni necessarie durante il tempo di concentrazione. In Windows la funzione si chiama ﾂｫNon disturbareﾂｻ, nei prodotti Apple ﾂｫModalité concentrazioneﾂｻ.
 

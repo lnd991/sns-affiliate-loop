@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-የተመራመሩትን ውጤት በአጭሩ አጠቃሎ ሲያስተላልፉ፣ የሪፖርቱ አወቃቀር ከተወሰነ አንባቢው አይወክርም። መደምደሚያውን መጀመሪያ ማስቀመጥ ወይም ማስረጃውን በኋላ ማስቀመጥ አስቀድመው ከወሰኑ መጻፍ ይቀላል። የስብሰባ ማስታወሻን [የስብሰባ ጥቅል ሰነድ ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/minutes-checklist/)፣ የምክር ቅርጽን [የምክር ሰነድ ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/proposal-checklist/)ም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+የተመራመሩትን ውጤት በአጭሩ አጠቃሎ ሲያስተላልፉ፣ የሪፖርቱ አወቃቀር ከተወሰነ አንባቢው አይወክርም። መደምደሚያውን መጀመሪያ ማስቀመጥ ወይም ማስረጃውን በኋላ ማስቀመጥ አስቀድመው ከወሰኑ መጻፍ ይቀላል። የስብሰባ ማስታወሻን [የስብሰባ ጥቅል ሰነድ ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/minutes-checklist/)፣ የምክር ቅርጽን [የምክር ሰነድ ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/proposal-checklist/)ም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመጻፍ በፊት የሚረጋገጡ ነገሮች
 

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ছোট জিনিস ডেস্কে একসঙ্গে গুছিয়ে রাখার সময় ডেস্ক ট্রে কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জিনিসের পরিসর ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কে বসানোর জন্য বাড়ি থেকে কাজের ডেস্ক গোছানো, লেখার উপকরণ রাখার জন্য [পেন হোল্ডার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pen-holder-checklist/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

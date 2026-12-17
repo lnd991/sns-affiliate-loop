@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per verificare se la connessione éｨ IPv6"
 description: "Cosa controllare quando si usa IPv6 (IPoE) su una linea in fibra: impostazioni del router, modalité del provider, misurazione della velocité, differenze rispetto a IPv4 e ordine delle verifiche."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/ipv6-connection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-743.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Sentire ﾂｫcompatibile IPv6ﾂｻ non significa che la comunicazione avvenga davvero in IPv6. Si controllano separatamente le indicazioni del router e i risultati delle misurazioni.
 

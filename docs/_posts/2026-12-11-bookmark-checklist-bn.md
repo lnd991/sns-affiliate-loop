@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 বইয়ের পড়ার জায়গা চেনা রাখার সময় বুকমার্ক ব্যবহারের কথা ভাবা হতে পারে। বাছাই করার আগে রাখার বইয়ের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। লেখার জায়গা প্রস্তুত করার জন্য নোটবুক ব্যবহার শুরু করার আগে যাচাই, আর বই খাড়া করে পড়ার পদ্ধতির জন্য [বুক স্ট্যান্ড ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/) দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

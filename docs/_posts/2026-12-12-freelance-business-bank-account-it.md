@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Conto bancario aziendale e nome commerciale all'avvio dell'attivité da libero professionista"
 description: "Cosa significa per un lavoratore autonomo avere un conto intestato al nome commerciale, il rapporto con la comunicazione di inizio attivité, i documenti richiesti per aprire il conto, le differenze tra banca online e sportello e come separare gestione aziendale e vita privata, sulla base delle informazioni ufficiali delle banche."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-business-bank-account/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si avvia l'attivité come libero professionista o lavoratore autonomo, ci si chiede ﾂｫserve un conto aziendale?ﾂｻ e ﾂｫsi puéｲ usare il nome commerciale come intestazione del conto?ﾂｻ. In sintesi, per un lavoratore autonomo non c'éｨ obbligo di aprire un conto aziendale. Tuttavia, se incassi e spese personali restano sullo stesso conto, diventa difficile tenere i libri contabili e capire la situazione di cassa. Anche Mitsubishi UFJ Bank, pur precisando che non esiste un obbligo di separazione, spiega che collegando il software di contabilité anche i movimenti privati entrano nei libri e richiedono registrazioni come ﾂｫprelievi del titolareﾂｻ e ﾂｫversamenti del titolareﾂｻ.
 

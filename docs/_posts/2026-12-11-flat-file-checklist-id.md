@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika menyimpan dokumen sebagai tumpukan yang tebal, memeriksa lebih dulu alat penjilid dan kekerasan sampul flat file akan memudahkan pemilihan. Alat penjilid datar menahan dokumen dalam keadaan bertumpuk, jadi tentukan dulu ketebalan dan cakupan dokumen yang akan dijilid, lalu cari yang cocok. Pemeriksaan terkait juga dirangkum dalam panduan [binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/) dan panduan [buku bening](/sns-affiliate-loop/id/2026/12/11/clear-book-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika menyimpan dokumen sebagai tumpukan yang tebal, memeriksa lebih dulu alat penjilid dan kekerasan sampul flat file akan memudahkan pemilihan. Alat penjilid datar menahan dokumen dalam keadaan bertumpuk, jadi tentukan dulu ketebalan dan cakupan dokumen yang akan dijilid, lalu cari yang cocok. Pemeriksaan terkait juga dirangkum dalam panduan [binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/) dan panduan [buku bening](/sns-affiliate-loop/id/2026/12/11/clear-book-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

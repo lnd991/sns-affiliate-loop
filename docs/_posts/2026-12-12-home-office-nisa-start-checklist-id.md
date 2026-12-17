@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-855.svg
 lang: id
 permalink: /id/2026/12/12/home-office-nisa-start-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNISA%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 NISA adalah sistem yang membebaskan keuntungan investasi dari pajak. Biasanya keuntungan penjualan saham atau reksa dana dan dividen dikenakan pajak sekitar 20%, tetapi keuntungan produk yang diinvestasikan di rekening NISA menjadi bebas pajak ([Badan Jasa Keuangan Jepang «Mengenal NISA»](https://www.fsa.go.jp/policy/nisa2/know/)). Karena pendapatan freelancer sangat berfluktuasi, penting untuk memisahkan cadangan biaya hidup dan dana pensiun, memahami batas sistem serta kemudahan penarikan, lalu memulainya.
 
 ## 1. Memeriksa dasar sistem

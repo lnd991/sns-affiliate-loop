@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Disposizione e collegamento del doppio monitor: verifica"
 description: "I passaggi da verificare in ordine quando si aggiunge un secondo monitor: cablaggio, commutazione degli ingressi, disposizione degli schermi, risoluzione e frequenza di aggiornamento, altezza della scrivania."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/dual-display-setup-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-843.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%20%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Disporre due monitor sulla scrivania di casa allarga l'area di lavoro, ma éｨ anche il momento in cui éｨ facile inciampare nella configurazione. Problemi come ﾂｫil cavo éｨ inserito ma non si accendeﾂｻ, ﾂｫil mouse si blocca tra gli schermiﾂｻ, ﾂｫsolo uno ha il testo sfocatoﾂｻ si isolano piéｹ facilmente verificando nell'ordine: collegamento 竊・riconoscimento 竊・disposizione 竊・impostazioni di visualizzazione 竊・disposizione sulla scrivania. Le voci da verificare per il primo monitor sono raccolte nella [verifica del monitor](/sns-affiliate-loop/it/2026/12/11/monitor-checklist/).
 

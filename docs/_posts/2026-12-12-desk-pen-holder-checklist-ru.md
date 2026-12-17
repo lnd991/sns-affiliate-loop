@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/desk-pen-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-527.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 Когда нужно, чтобы ручка на столе была под рукой, подставка для ручек становится хорошим вариантом. Если заранее выписать число и длину ручек, которые хотите поставить, и место установки, меньше будет разочарований вроде «не влезает» или «опрокидывается» после доставки. О глубоком вертикальном хранении письменных принадлежностей см. [Проверку перед покупкой стаканчика для ручек](/sns-affiliate-loop/ru/2026/12/11/pen-pot-checklist/), об организации мелочей на столе — [Проверку перед покупкой настольного лотка-органайзера](/sns-affiliate-loop/ru/2026/12/12/desk-organizer-checklist/), о том, чем отличается плоский лоток, — [Проверку перед покупкой настольного лотка](/sns-affiliate-loop/ru/2026/12/11/desk-tray-checklist/).
 

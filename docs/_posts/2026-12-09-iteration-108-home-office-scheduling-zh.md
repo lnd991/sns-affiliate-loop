@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 居家办公中，由于没有通勤和下班的分界，时间的使用完全取决于自己。把日程排得过满，或者什么都不决定，都无法保持专注。这里整理一天的安排方法，以及减少妨碍专注因素的方法。本文章包含联盟广告（产品链接）。

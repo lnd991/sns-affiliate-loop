@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ইলেকট্রনিক মেমো প্যাড কেনার কথা ভাবলে, বেছে নেওয়ার আগে লেখার জায়গা ও মোছার পদ্ধতি যাচাই করে নেওয়া জরুরি। ডেস্কে লেখার পদ্ধতির জন্য ডেস্কের জন্য হোয়াইটবোর্ড কেনার আগে যাচাই, বড় পর্দায় কাজের জন্য [ট্যাবলেট কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/tablet-checklist/) দেখুন। রাখার জায়গা ও আকারও 함께 যাচাই করলে বেছে নেওয়া সহজ হয়। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

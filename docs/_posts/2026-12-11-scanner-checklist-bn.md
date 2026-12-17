@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 নথিকে ইলেকট্রনিক ডেটা হিসেবে রাখতে চাইলে স্ক্যানার কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে সংযোগ পদ্ধতি ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। যে ডেটা নিয়ে কাজ করবেন তার সংরক্ষণের জন্য পিসি ব্যাকআপ ও পুনরুদ্ধার, আর সংযোগসংক্রান্ত যন্ত্রপাতির জন্য ইউএসবি-সি হাব কেনার আগে যাচাই দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

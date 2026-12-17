@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il raccoglitore trasparente tiene insieme più tasche in un unico volume, permettendo di separare i documenti, ed è utile quando se ne portano con sé molti. Se prima dell'acquisto verifichi che l'ambito dei documenti da inserire e il numero di tasche corrispondano, eviti di doverli cambiare in seguito. Per separare i documenti uno per uno consulta anche [i controlli prima dell'acquisto di una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per riporre i documenti in verticale i controlli prima dell'acquisto di una scatola per documenti. 
 

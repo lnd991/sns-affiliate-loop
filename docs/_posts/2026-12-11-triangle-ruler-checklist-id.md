@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika menggambar bangun geometri, apakah garis siku-siku atau garis sejajar dapat ditarik lurus ditentukan oleh cara menempelkan alat. Pada penggaris segitiga, kemudahan penggunaan berubah tergantung apakah skalanya dapat dibaca dan apakah sudutnya pas saat dua penggaris dikombinasikan. Untuk alat mengukur lurus, lihat juga [pemeriksaan sebelum memakai penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/); untuk alat mengukur sudut, lihat juga [pemeriksaan sebelum memakai busur derajat](/sns-affiliate-loop/id/2026/12/11/protractor-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika menggambar bangun geometri, apakah garis siku-siku atau garis sejajar dapat ditarik lurus ditentukan oleh cara menempelkan alat. Pada penggaris segitiga, kemudahan penggunaan berubah tergantung apakah skalanya dapat dibaca dan apakah sudutnya pas saat dua penggaris dikombinasikan. Untuk alat mengukur lurus, lihat juga [pemeriksaan sebelum memakai penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/); untuk alat mengukur sudut, lihat juga [pemeriksaan sebelum memakai busur derajat](/sns-affiliate-loop/id/2026/12/11/protractor-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

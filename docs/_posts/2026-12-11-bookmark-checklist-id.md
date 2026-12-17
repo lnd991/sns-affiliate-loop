@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menandai sampai di mana sebuah buku sudah dibaca, Anda mungkin mempertimbangkan membeli pembatas buku. Sebelum memilih, penting untuk memeriksa cakupan buku yang akan diselipkan dan tempat menyimpannya. Untuk menyiapkan tempat menulis, lihat juga pemeriksaan sebelum membeli buku catatan; untuk cara membaca dengan buku ditegakkan, lihat juga [pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin menandai sampai di mana sebuah buku sudah dibaca, Anda mungkin mempertimbangkan membeli pembatas buku. Sebelum memilih, penting untuk memeriksa cakupan buku yang akan diselipkan dan tempat menyimpannya. Untuk menyiapkan tempat menulis, lihat juga pemeriksaan sebelum membeli buku catatan; untuk cara membaca dengan buku ditegakkan, lihat juga [pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/rubber-band-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-310.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengikat dokumen atau benda kecil, Anda mungkin mempertimbangkan membeli karet gelang. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan diikat dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum membeli kotak klip](/sns-affiliate-loop/id/2026/12/11/clip-case-checklist/) dan [pemeriksaan sebelum membeli kotak pulpen](/sns-affiliate-loop/id/2026/12/11/pen-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengikat dokumen atau benda kecil, Anda mungkin mempertimbangkan membeli karet gelang. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan diikat dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum membeli kotak klip](/sns-affiliate-loop/id/2026/12/11/clip-case-checklist/) dan [pemeriksaan sebelum membeli kotak pulpen](/sns-affiliate-loop/id/2026/12/11/pen-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La carta da disegno cambia lo spessore necessario a seconda di ciò che si disegna e dei materiali usati, quindi decidere in anticipo che cosa disegnare rende più facile la scelta. Poiché lo spessore del foglio influisce anche sulle velature e sull'uso della gomma, è rassicurante fare una prova e poi decidere la quantità necessaria. Per la trasparenza del foglio e il modo di ricalcare consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-lamp-magnetic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-792.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lampu meja magnet digunakan dengan menempelkannya pada permukaan logam meja atau rak tanpa dudukan, sehingga jika bahan lokasi pemasangan tidak cocok, lampu bisa tidak dapat dipasang setelah dibeli. Pertama-tama, periksa dari «apakah menempel dengan magnet di meja saya» daripada «apakah cahayanya terang». Untuk cara memilih lampu meja secara keseluruhan, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk tipe penjepit, lihat [Pemeriksaan sebelum memasang lampu meja tipe klem](/sns-affiliate-loop/id/2026/12/12/desk-lamp-clamp-checklist/); dan untuk penggantian bohlam, lihat [Memilih bohlam lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-bulb-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Lampu meja magnet digunakan dengan menempelkannya pada permukaan logam meja atau rak tanpa dudukan, sehingga jika bahan lokasi pemasangan tidak cocok, lampu bisa tidak dapat dipasang setelah dibeli. Pertama-tama, periksa dari «apakah menempel dengan magnet di meja saya» daripada «apakah cahayanya terang». Untuk cara memilih lampu meja secara keseluruhan, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk tipe penjepit, lihat [Pemeriksaan sebelum memasang lampu meja tipe klem](/sns-affiliate-loop/id/2026/12/12/desk-lamp-clamp-checklist/); dan untuk penggantian bohlam, lihat [Memilih bohlam lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-bulb-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum pembelian
 

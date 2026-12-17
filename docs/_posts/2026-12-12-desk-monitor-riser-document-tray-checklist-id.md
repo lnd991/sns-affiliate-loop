@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-document-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Bagian bawah penyangga monitor adalah celah yang pas untuk menaruh baki dokumen. Dengan layar tetap terangkat, surat dan tagihan yang menunggu diproses bisa dikumpulkan di dekat tangan. Namun, jika tinggi baki ditambah ketebalan dokumen dan ruang untuk jari ternyata kurang, atau penyangga goyang karena berat dokumen, hasilnya tidak sesuai harapan. Sebelum membeli, ukur baki, dokumen, monitor, dan meja. Dasar penyangga ada di Pemeriksaan sebelum memakai stand monitor, cara memilih baki tersendiri ada di [Pemeriksaan sebelum memakai baki dokumen](/sns-affiliate-loop/id/2026/12/11/document-tray-checklist/), dan penataan kabel ada di Pemeriksaan sebelum memakai baki kabel monitor yang juga bisa dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Bagian bawah penyangga monitor adalah celah yang pas untuk menaruh baki dokumen. Dengan layar tetap terangkat, surat dan tagihan yang menunggu diproses bisa dikumpulkan di dekat tangan. Namun, jika tinggi baki ditambah ketebalan dokumen dan ruang untuk jari ternyata kurang, atau penyangga goyang karena berat dokumen, hasilnya tidak sesuai harapan. Sebelum membeli, ukur baki, dokumen, monitor, dan meja. Dasar penyangga ada di Pemeriksaan sebelum memakai stand monitor, cara memilih baki tersendiri ada di [Pemeriksaan sebelum memakai baki dokumen](/sns-affiliate-loop/id/2026/12/11/document-tray-checklist/), dan penataan kabel ada di Pemeriksaan sebelum memakai baki kabel monitor yang juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

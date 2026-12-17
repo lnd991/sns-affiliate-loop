@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কাজের পরিবেশ একবার সাজিয়ে দিলেই শেষ নয়। চেয়ারের বসার আরাম বদলে গেলে, মনিটর বাড়ালে বা ঋতু অনুযায়ী পোশাক বদলালে আগে যে সেটিংস ঠিক ছিল তা আর ঠিক থাকে না। এখানে নিয়মিত পরীক্ষা করার সময় যাচাইয়ের বিষয়গুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

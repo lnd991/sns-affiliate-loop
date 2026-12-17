@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ada situasi menggambar dengan tangan kurva yang tidak bisa dibuat dengan garis lurus, seperti peta atau grafik. Dengan penggaris lengkung, menentukan dulu posisi penempelan sebelum menarik garis membuat sambungannya lebih halus. Untuk alat menarik garis lurus, lihat juga pemeriksaan sebelum membeli penggaris; untuk alat memastikan sudut, lihat juga pemeriksaan sebelum membeli penggaris segitiga. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ada situasi menggambar dengan tangan kurva yang tidak bisa dibuat dengan garis lurus, seperti peta atau grafik. Dengan penggaris lengkung, menentukan dulu posisi penempelan sebelum menarik garis membuat sambungannya lebih halus. Untuk alat menarik garis lurus, lihat juga pemeriksaan sebelum membeli penggaris; untuk alat memastikan sudut, lihat juga pemeriksaan sebelum membeli penggaris segitiga. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

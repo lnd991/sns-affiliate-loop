@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在使用智能手机进行网络会议或拍摄的情况下，可能会考虑导入支架。在放置之前，请务必确认放置方式的种类和充电线缆的取放。摄像头的选择方法是“在家办公的网络摄像头”，音频的确认是“网络会议的音频检查”，也请参考这些内容。本文章包含联盟广告（产品链接）。

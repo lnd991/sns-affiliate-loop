@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un poggiapolsi in gel"
 description: "Prima di comprare un poggiapolsi in gel, questa guida riassume come verificare con la propria scrivania e le proprie mani sei punti: altezza, durezza, dimensioni, antiscivolo, manutenzione e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1012.svg
 lang: it
 permalink: /it/2026/12/12/desk-wrist-pad-gel-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Con l'uso prolungato di tastiera e mouse si tende a tenere i polsi sollevati dal piano. Il poggiapolsi in gel éｨ un piccolo cuscino che sostiene morbidosamente il polso, ma se altezza e durezza non sono adatte il polso si inarca o, al contrario, il braccio si solleva. Prima dell'acquisto, per il supporto lato tastiera leggi anche i controlli prima di introdurre un poggiapolsi per tastiera, per il lato mouse i controlli prima di introdurre un poggiapolsi per mouse, e per la base intorno alla scrivania i controlli prima di introdurre un tappetino da scrivania: ti saré piéｹ facile capire cosa serve al tuo ambiente di lavoro.
 
 ## Voci da verificare prima dell'introduzione

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per la conservazione elettronica secondo la legge giapponese sulla conservazione elettronica dei libri contabili"
 description: "Le differenze tra conservazione dei libri contabili elettronici, conservazione delle scansioni e conservazione dei dati delle transazioni elettroniche, l'obbligo di conservazione dei dati delle transazioni elettroniche da gennaio 2024, i requisiti di autenticité e visibilité, come creare le cartelle di conservazione, backup e revisione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/electronic-bookkeeping-storage-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-728.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Conservare fatture e ricevute su carta o come dati incide direttamente sul carico di lavoro contabile e sulla possibilité di ricerca. La legge giapponese sulla conservazione elettronica dei libri contabili prevede requisiti diversi a seconda dell'oggetto e del metodo di conservazione.
 

@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/email-filter-rules/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-844.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Ketika pertanyaan pelanggan, tagihan, pengiriman, dan notifikasi berkumpul di kotak masuk yang sama, email yang harus dibaca akan tenggelam. Mari kita susun urutannya: tentukan klasifikasi lebih dulu, buat aturan yang sempit, lalu uji.
 

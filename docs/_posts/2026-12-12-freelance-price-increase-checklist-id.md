@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-646.svg
 lang: id
 permalink: /id/2026/12/12/freelance-price-increase-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Kenaikan harga cenderung hanya dilihat pada saat menyampaikan nominalnya, padahal yang sebenarnya mudah memicu perselisihan adalah persiapannya. Jika tarif yang Anda pegang masih berbeda-beda per proyek, atau alasannya hanya "perasaan", pihak lain tidak memiliki bahan untuk menilai, sehingga kenaikan harga itu sendiri mudah menjadi objek negosiasi. Untuk cara menulis penawaran, lihat [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/); untuk meninjau ulang syarat kontrak, lihat Daftar periksa sebelum kontrak; untuk cara menyampaikannya saat revisi, lihat juga [Daftar periksa sebelum revisi surat penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-revision-checklist/).
 
 Pertama, buat daftar tarif untuk setiap proyek saat ini. Jika satuannya bercampur seperti tarif per jam, bulanan, per proyek, atau per karakter, Anda tidak bisa membandingkannya, jadi ubah semuanya ke ukuran yang sama (misalnya per jam, atau tarif efektif per jam yang dihitung dari jam kerja per proyek) lalu tuliskan. Di sini untuk pertama kalinya akan terlihat proyek yang ternyata lebih murah dari perkiraan atau proyek yang tidak sepadan karena menyita banyak waktu kerja.

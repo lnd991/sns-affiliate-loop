@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-tax-simulation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-836.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Simulasi pajak hanya perlu memasukkan beberapa angka untuk memperoleh perkiraan, sehingga praktis; namun bila diteruskan dengan angka yang dasarnya kabur, hasilnya bisa sangat berbeda dari jumlah yang benar-benar dibayar. Dengan merangkum perkiraan penjualan dan biaya selama satu tahun serta mendata deduksi yang mungkin dipakai sebelum menghitung, cara membaca hasilnya akan berbeda. Untuk tahapan keseluruhan pelaporan, lihat pemeriksaan awal persiapan SPT tahunan freelancer; untuk dokumen dasar biaya, lihat pemeriksaan awal pengelolaan kuitansi freelancer; dan untuk faktur yang menjadi dasar penjualan, lihat daftar periksa sebelum menerbitkan faktur freelancer, agar sumber angka yang masuk ke perhitungan menjadi jelas.
 

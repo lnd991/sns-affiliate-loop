@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per verificare la configurazione di sicurezza della rete di casa prima dell'introduzione"
 description: "Prima di introdurre un nuovo router, riassumiamo la procedura per verificare 6 punti: pagina di amministrazione della configurazione iniziale, aggiornamento del firmware, password Wi-Fi, funzioni non necessarie, rete per gli ospiti e costi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-security-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-600.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa la rete domestica diventa il canale di comunicazione per il lavoro. Se prima di sostituire il router o di ricevere un nuovo dispositivo dal provider si decide come gestire la configurazione di sicurezza, si riducono le operazioni successive all'installazione. Nella fase di scelta del dispositivo consulta la checklist preliminare alla sostituzione del router, per la collocazione la verifica del luogo di installazione del router Wi-Fi e per la gestione delle password la verifica preliminare all'introduzione di un'app per la gestione delle password.
 

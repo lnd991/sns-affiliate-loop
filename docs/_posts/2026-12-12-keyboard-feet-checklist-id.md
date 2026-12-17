@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/keyboard-feet-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-536.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E8%B6%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mengubah sudut keyboard kadang mengubah kenyamanan mengetik. Namun menaikkan sudut tidak selalu membuat tangan lebih rileks, karena bisa memicu pergelangan tangan menekuk ke atas atau bahu terangkat. Sebelum membeli tambahan, mengukur tinggi keyboard saat ini dan kondisi meja akan memudahkan Anda menilai. Untuk posisi keyboard, lihat juga [Pemeriksaan sebelum membeli baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/); untuk penopang pergelangan tangan, lihat Pemeriksaan sebelum membeli penyangga pergelangan tangan keyboard; untuk dudukan pengubah sudut, lihat Pemeriksaan sebelum membeli dudukan laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Mengubah sudut keyboard kadang mengubah kenyamanan mengetik. Namun menaikkan sudut tidak selalu membuat tangan lebih rileks, karena bisa memicu pergelangan tangan menekuk ke atas atau bahu terangkat. Sebelum membeli tambahan, mengukur tinggi keyboard saat ini dan kondisi meja akan memudahkan Anda menilai. Untuk posisi keyboard, lihat juga [Pemeriksaan sebelum membeli baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/); untuk penopang pergelangan tangan, lihat Pemeriksaan sebelum membeli penyangga pergelangan tangan keyboard; untuk dudukan pengubah sudut, lihat Pemeriksaan sebelum membeli dudukan laptop. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Duduklah di meja dan pastikan posisi pergelangan tangan saat siku ditekuk sekitar 90 derajat. Jika pergelangan menekuk ke atas atau bahu terangkat, pertimbangkan menurunkan tinggi keseluruhan keyboard sebelum menaikkan sudut. Kaki hanyalah komponen untuk menyetel sudut secara halus, bukan solusi mendasar untuk masalah tinggi.
 

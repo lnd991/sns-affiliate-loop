@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/gadget-pouch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-399.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B087RLFP3C/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memilih pouch gadget, sebelum melihat tampilannya, pastikan barang kecil yang akan dimasukkan dan sekatnya cocok. Jika jumlah dan bentuk barang yang dibawa seperti earphone, kabel pengisi daya, dan adaptor konverter sudah jelas, Anda lebih mudah mempersempit jumlah sekat dan tata letak kantongnya. Untuk menggulung kabel, lihat [panduan pengikat kabel](/sns-affiliate-loop/id/2026/12/11/cable-tie-checklist/); untuk membawa cadangan pengisian daya, lihat juga [panduan power bank](/sns-affiliate-loop/id/2026/12/11/mobile-battery-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memilih pouch gadget, sebelum melihat tampilannya, pastikan barang kecil yang akan dimasukkan dan sekatnya cocok. Jika jumlah dan bentuk barang yang dibawa seperti earphone, kabel pengisi daya, dan adaptor konverter sudah jelas, Anda lebih mudah mempersempit jumlah sekat dan tata letak kantongnya. Untuk menggulung kabel, lihat [panduan pengikat kabel](/sns-affiliate-loop/id/2026/12/11/cable-tie-checklist/); untuk membawa cadangan pengisian daya, lihat juga [panduan power bank](/sns-affiliate-loop/id/2026/12/11/mobile-battery-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membeli
 

@@ -8,10 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-773.svg
 lang: id
 permalink: /id/2026/12/12/hdmi-switch-selection-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Saat mengumpulkan PC kantor, PC pribadi, konsol game, dan lain-lain ke satu monitor untuk bekerja dari rumah, kerepotan mencabut dan memasang kabel menjadi hilang. Switch HDMI adalah perangkat yang menggabungkan gambar dari beberapa perangkat ke satu layar; tetapi jika memilih hanya berdasarkan jumlah port, akan muncul ketidakcocokan seperti layar 4K tidak muncul, HDR tidak aktif, daya tidak cukup, atau peralihan otomatis bekerja tanpa dikehendaki. Pertama, pastikan port di sisi monitor pada Pemeriksaan sebelum memilih port koneksi monitor, kabelnya sendiri pada Pemeriksaan sebelum memilih kabel HDMI, dan jika keyboard serta mouse juga dibagi, baca juga Pemeriksaan sebelum memilih switch USB.
 
-Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membeli
 

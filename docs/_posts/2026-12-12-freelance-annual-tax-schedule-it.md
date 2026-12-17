@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Calendario fiscale annuale per liberi professionisti e lavoro extra"
 description: "Dichiarazione dei redditi, acconti d'imposta, imposta locale, IVA e invoice, ritenute: tutto organizzato mese per mese in un anno. Riassumiamo in una checklist cosa preparare in ogni periodo e come conservare i documenti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-annual-tax-schedule/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-457.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le incombenze fiscali di liberi professionisti e di chi ha un lavoro extra, se ci si concentra solo sul periodo della dichiarazione, finiscono facilmente per lasciare indietro notifiche e pagamenti. Se si vede l'anno come una ripetizione di ﾂｫregistrare 竊・controllare le notifiche 竊・dichiarare e pagareﾂｻ e la si mette in agenda mese per mese, éｨ piéｹ semplice muoversi. Per l'applicazione delle norme e la valutazione degli importi, rivolgiti all'ufficio delle imposte o a un professionista come un consulente fiscale.
 

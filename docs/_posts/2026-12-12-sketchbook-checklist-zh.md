@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 用图示整理学到的内容时，如果有一本能不按顺序随手记录的笔记本，整理起来会更轻松。速写本的书写手感会因所用画材与纸张厚度是否匹配而不同，所以要先确定下来。垫在纸下的工具可以参考垫板的购买前确认，固定写了一半纸张的工具可以参考夹板的购买前确认。本文章包含联盟广告（产品链接）。

@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-tax-deduction-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1008.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Freelancer tidak memiliki penyesuaian akhir tahun dari pemberi kerja, sehingga deduksi penghasilan pun harus dikumpulkan sendiri dan dimasukkan ke SPT tahunan. Jenis deduksi banyak, dan bila baru diingat belakangan, bukti dokumennya bisa sulit ditemukan, jadi buatlah daftar sebelum mulai menulis SPT. Untuk tahapan keseluruhan SPT tahunan, lihat pemeriksaan awal persiapan SPT tahunan freelancer; untuk perkiraan jumlah pajak, lihat daftar periksa sebelum simulasi pajak freelancer; dan untuk kuitansi sebagai dasar biaya, lihat juga pemeriksaan awal pengelolaan kuitansi freelancer.
 

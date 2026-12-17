@@ -8,7 +8,12 @@ lang: ru
 permalink: /ru/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+В этой статье есть партнёрская реклама (ссылки на товары).
 
 ИИ-изображение можно перегенерировать, но после публикации оно остаётся в результатах поиска, соцсетях и сданных материалах. Если разделить проверку перед созданием и перед публикацией, становится проще объяснить происхождение и границы использования.
 

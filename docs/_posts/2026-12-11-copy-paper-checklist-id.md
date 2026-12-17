@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kertas yang dipakai untuk mencetak atau mencatat lebih mudah dipilih jika penggunaannya sudah jelas. Pada kertas HVS, kecocokan antara pemakaian dan ketebalan kertas memengaruhi mudahnya tembus bayang (tinta menembus) dan macet saat mencetak. Untuk pemeriksaan perangkat cetak, lihat juga pemeriksaan sebelum membeli printer; untuk cara memilih kertas tulis, lihat juga pemeriksaan sebelum membeli buku catatan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Kertas yang dipakai untuk mencetak atau mencatat lebih mudah dipilih jika penggunaannya sudah jelas. Pada kertas HVS, kecocokan antara pemakaian dan ketebalan kertas memengaruhi mudahnya tembus bayang (tinta menembus) dan macet saat mencetak. Untuk pemeriksaan perangkat cetak, lihat juga pemeriksaan sebelum membeli printer; untuk cara memilih kertas tulis, lihat juga pemeriksaan sebelum membeli buku catatan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

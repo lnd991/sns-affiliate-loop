@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-laminator-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-715.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Membungkus dokumen atau kartu dengan film membuatnya lebih mudah terlindungi dari air dan kotoran, dan berguna juga saat prosedur atau panduan internal dipakai berulang kali. Namun, jika ukuran yang didukung atau ketebalan film laminator tidak cocok, kertas dapat macet atau hasil akhirnya bergelombang dan melengkung. Sebelum membeli, tuliskan ukuran dan jumlah benda yang ingin dilaminasi; ini akan mengurangi kesalahan memilih.
 
-Pertama, kumpulkan semua dokumen yang ingin dilaminasi di atas meja, pisahkan menurut ukuran seperti A4, B5, kartu pos, kartu nama, dan foto paspor, lalu hitung ketebalan dan jumlah masing-masing. Untuk menata dokumen di atas meja, lihat Pemeriksaan sebelum memakai baki penata meja; untuk tempat menyimpan dokumen yang sudah selesai, lihat [Pemeriksaan sebelum memakai tempat dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan untuk lokasi laminator serta pemeriksaan dasarnya, lihat [Pemeriksaan sebelum memakai laminator](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pertama, kumpulkan semua dokumen yang ingin dilaminasi di atas meja, pisahkan menurut ukuran seperti A4, B5, kartu pos, kartu nama, dan foto paspor, lalu hitung ketebalan dan jumlah masing-masing. Untuk menata dokumen di atas meja, lihat Pemeriksaan sebelum memakai baki penata meja; untuk tempat menyimpan dokumen yang sudah selesai, lihat [Pemeriksaan sebelum memakai tempat dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan untuk lokasi laminator serta pemeriksaan dasarnya, lihat [Pemeriksaan sebelum memakai laminator](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima del piano di carico di lavoro da libero professionista"
 description: "Riassumiamo i punti da verificare per stimare quanto lavoro si puéｲ accettare e decidere in anticipo sovrapposizione delle commesse, margine sulle scadenze, garanzia delle pause, registrazione e revisione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-capacity-planning-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-907.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il piano di carico di lavoro non parte dalla ﾂｫvogliaﾂｻ, ma dalla stima del tempo disponibile. Se prima di fissare la tariffa calcoli le ore fatturabili nei controlli prima del calcolo della tariffa da libero professionista, non si crea un disallineamento con il tetto che decidi qui. Per le comunicazioni dopo aver inviato un preventivo vedi la [checklist prima del seguito di un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/), per le condizioni con nuovi clienti i [controlli prima della prima gestione di un cliente](/sns-affiliate-loop/it/2026/12/12/client-onboarding-checklist/).
 

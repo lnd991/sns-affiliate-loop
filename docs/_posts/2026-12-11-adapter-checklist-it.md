@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si collegano un computer o delle periferiche, può capitare di valutare l'acquisto di un adattatore di conversione. Prima di scegliere è importante verificare il tipo di terminale da collegare e i dispositivi compatibili. Per i controlli sui collegamenti consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

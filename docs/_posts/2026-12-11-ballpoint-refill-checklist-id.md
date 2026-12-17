@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat tinta menjadi tipis karena terus dipakai, ada cara mengganti hanya isinya tanpa mengganti badan pena. Pada isi ulang, kecocokan tipe badan pena dengan panjang isi menentukan apakah isi dapat terpasang dengan baik. Untuk memilih badan pena, lihat juga [pemeriksaan sebelum membeli bolpoin](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/); untuk pengisian tinta, lihat juga pemeriksaan sebelum membeli tinta pena fountain. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat tinta menjadi tipis karena terus dipakai, ada cara mengganti hanya isinya tanpa mengganti badan pena. Pada isi ulang, kecocokan tipe badan pena dengan panjang isi menentukan apakah isi dapat terpasang dengan baik. Untuk memilih badan pena, lihat juga [pemeriksaan sebelum membeli bolpoin](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/); untuk pengisian tinta, lihat juga pemeriksaan sebelum membeli tinta pena fountain. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

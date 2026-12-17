@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/docking-station-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-491.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%89%E3%83%83%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Menambahkan docking station ke laptop memungkinkan Anda menyambungkan layar, keyboard, mouse, jaringan, dan lainnya sekaligus, sehingga mengurangi keharusan mencabut dan memasang kabel setiap kali bekerja. Namun, tidak semua kombinasi laptop dan docking station bisa dipakai dengan cara yang sama. Pertama-tama, penting untuk menuliskan port laptop dan perangkat yang ingin disambungkan. Untuk dasar soal port, lihat [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk sambungan layar, [pemeriksaan sebelum memakai kabel DisplayPort](/sns-affiliate-loop/id/2026/12/11/displayport-cable-checklist/); dan untuk catu daya, [pemeriksaan sebelum memakai strip daya](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menambahkan docking station ke laptop memungkinkan Anda menyambungkan layar, keyboard, mouse, jaringan, dan lainnya sekaligus, sehingga mengurangi keharusan mencabut dan memasang kabel setiap kali bekerja. Namun, tidak semua kombinasi laptop dan docking station bisa dipakai dengan cara yang sama. Pertama-tama, penting untuk menuliskan port laptop dan perangkat yang ingin disambungkan. Untuk dasar soal port, lihat [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk sambungan layar, [pemeriksaan sebelum memakai kabel DisplayPort](/sns-affiliate-loop/id/2026/12/11/displayport-cable-checklist/); dan untuk catu daya, [pemeriksaan sebelum memakai strip daya](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipasang
 

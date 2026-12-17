@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di introdurre misure contro il rumore intorno alla scrivania"
 description: "Riassumiamo i passi per verificare, prima di iniziare misure contro il rumore intorno alla scrivania, l'individuazione delle sorgenti sonore, come leggere i valori del fonometro, la differenza tra materiali fonoassorbenti e isolamento acustico, l'uso differenziato dei tappi per le orecchie, l'impatto sulla ventilazione e le condizioni di prezzo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-noise-level-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-542.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A8%92%E9%9F%B3%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I rumori che danno fastidio durante il lavoro da casa cambiano a seconda della sorgente: voci, traffico esterno, ventole del PC, ventilatore, ronzio del frigorifero. Prima di acquistare materiali fonoassorbenti o tappi per le orecchie, distinguere da dove viene quale suono aiuta a ridurre spese inutili. Per i suoni vicino alle orecchie consulta anche [Controlli prima di introdurre un mouse bungee](/sns-affiliate-loop/it/2026/12/12/desk-mouse-bungee-checklist/).
 

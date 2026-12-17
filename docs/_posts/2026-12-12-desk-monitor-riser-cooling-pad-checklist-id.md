@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-cooling-pad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1325.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%AF%E3%83%BC%E3%83%A9%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dengan meletakkan pendingin laptop di bawah dudukan monitor, Anda bisa menjaga layar tetap tinggi sekaligus menyediakan tempat untuk mengarahkan angin ke bagian bawah laptop. Namun, sekadar "muat di bawah dudukan" tidak cukup. Pendingin ternyata punya ketebalan dan kedalaman, kipasnya membutuhkan jalur masuk dan keluar udara, dan berat monitor ditanggung oleh permukaan atas. Sebelum membeli, ukur dimensi pendingin, laptop, monitor, dan meja yang Anda miliki, lalu cocokkan dengan keterangan produk agar tidak perlu menata ulang setelah barang tiba. Dasar-dasar dudukan ada di Pemeriksaan sebelum memasang dudukan monitor; untuk tipe yang menyangga layar, lihat Pemeriksaan sebelum memasang stand monitor; untuk pendinginan sisi laptop, lihat juga Pemeriksaan efisiensi pendinginan stand laptop dan Pemeriksaan sebelum memasang stand berventilasi untuk laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dengan meletakkan pendingin laptop di bawah dudukan monitor, Anda bisa menjaga layar tetap tinggi sekaligus menyediakan tempat untuk mengarahkan angin ke bagian bawah laptop. Namun, sekadar "muat di bawah dudukan" tidak cukup. Pendingin ternyata punya ketebalan dan kedalaman, kipasnya membutuhkan jalur masuk dan keluar udara, dan berat monitor ditanggung oleh permukaan atas. Sebelum membeli, ukur dimensi pendingin, laptop, monitor, dan meja yang Anda miliki, lalu cocokkan dengan keterangan produk agar tidak perlu menata ulang setelah barang tiba. Dasar-dasar dudukan ada di Pemeriksaan sebelum memasang dudukan monitor; untuk tipe yang menyangga layar, lihat Pemeriksaan sebelum memasang stand monitor; untuk pendinginan sisi laptop, lihat juga Pemeriksaan efisiensi pendinginan stand laptop dan Pemeriksaan sebelum memasang stand berventilasi untuk laptop. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang ditentukan lebih dulu
 

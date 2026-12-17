@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/cable-box-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52217.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
-A cable box tidies up the look of your wiring, but it is also a place where dust collects easily. Around power strips and plugs in particular, dust plus moisture can cause ignition. Here is the procedure for safely taking the contents out, cleaning, inspecting, and putting them back. This English edition does not carry the Japanese edition's affiliate link.
+A cable box tidies up the look of your wiring, but it is also a place where dust collects easily. Around power strips and plugs in particular, dust plus moisture can cause ignition. Here is the procedure for safely taking the contents out, cleaning, inspecting, and putting them back. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Cleaning a cable box is done in order: turn off power, take out contents, dry wipe, inspect and put back">

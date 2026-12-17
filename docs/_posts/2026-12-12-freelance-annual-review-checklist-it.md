@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima del bilancio annuale da libero professionista"
 description: "Prima di ripercorrere l'anno, riassumiamo i passi per verificare in ordine: conteggio di incassi e spese, andamento delle commesse, tariffa e carico di lavoro, cosa continuare e cosa smettere, piano per l'anno successivo e conservazione dei documenti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-annual-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-942.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il bilancio annuale, piéｹ che scrivere riflessioni a memoria, conviene iniziarlo dopo aver messo in ordine i numeri: coséｬ porta a decisioni migliori per l'anno successivo. Nella fase di riepilogo di incassi e spese sono utili la checklist prima della simulazione delle imposte da libero professionista e, per sistemare i documenti della dichiarazione, i controlli prima di preparare la dichiarazione dei redditi da libero professionista. Se vuoi decidere gié come accettare il lavoro l'anno prossimo, leggi anche i [controlli prima del piano di carico di lavoro da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-capacity-planning-checklist/).
 

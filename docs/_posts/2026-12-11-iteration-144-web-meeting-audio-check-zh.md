@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 网络会议中感觉“听不清”时，原因可能出在自己的音频环境，也可能出在对方一侧或线路上。在盲目更换设备之前，先把原因分为4类，按顺序确认，就能看出应该修复的地方。这里整理会议前和会议中可以进行的排查步骤。本文章包含联盟广告（产品链接）。

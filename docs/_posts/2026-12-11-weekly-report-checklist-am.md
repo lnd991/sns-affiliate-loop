@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-የአንድ ሳምንት ሥራን ሲመለከቱ፣ በሚቀጥለው ሳምንት ምንን ቅድሚያ መስጠት እንዳለብዎ ይታያል። የሳምንት ሪፖርት ቁጥሮችን የመሰብሰብ ዘዴው ተወስኖ ስለሆነ ለመጻፍ የሚፈጀው ጊዜ ይቀያየራል። ስለ ዕለታዊ መዝገብ [የዕለት ሪፖርት ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/daily-report-checklist/)፣ ስለ የተጠቃለለ መዝገብ ማጋራት [የሪፖርት ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/report-checklist/) ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+የአንድ ሳምንት ሥራን ሲመለከቱ፣ በሚቀጥለው ሳምንት ምንን ቅድሚያ መስጠት እንዳለብዎ ይታያል። የሳምንት ሪፖርት ቁጥሮችን የመሰብሰብ ዘዴው ተወስኖ ስለሆነ ለመጻፍ የሚፈጀው ጊዜ ይቀያየራል። ስለ ዕለታዊ መዝገብ [የዕለት ሪፖርት ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/daily-report-checklist/)፣ ስለ የተጠቃለለ መዝገብ ማጋራት [የሪፖርት ከመጻፍ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/report-checklist/) ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመጻፍ በፊት የሚረጋገጡ ነገሮች
 

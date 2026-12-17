@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 天气变冷时在桌前工作，可能会考虑选用足温器。在选择之前，确认摆放位置和供电方式很重要。脚的摆放方式可参考搁脚凳的选用前确认，桌边设备可参考桌面加湿器的选用前确认。本文章包含联盟广告（产品链接）。

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando un'istruzione all'IA non funziona, spesso la causa non è la capacità dell'IA ma «l'insufficienza delle informazioni fornite». Prima di premere il pulsante di invio, controllare in ordine questi sei punti riduce le ripetizioni.
 

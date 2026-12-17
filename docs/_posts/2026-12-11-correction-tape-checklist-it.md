@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vuole cancellare un errore, il nastro correttore ha il pregio di permettere la correzione senza asciugatura. La facilità con cui il nastro resta dentro i bordi dipende dalla corrispondenza tra larghezza del nastro e area da correggere. Per il metodo di correzione a inchiostro, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-chair-monitor-height-measurement-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-727.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Meski mendengar bahwa tinggi meja sekitar 70 cm lalu menyesuaikannya, bila dudukan, sepatu, atau bantalan kursi Anda berubah, posisi siku tidak akan cocok. Dengan menentukan urutan pengukuran, Anda bisa menemukan bagian yang dapat diperbaiki tanpa mengganti meja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Meski mendengar bahwa tinggi meja sekitar 70 cm lalu menyesuaikannya, bila dudukan, sepatu, atau bantalan kursi Anda berubah, posisi siku tidak akan cocok. Dengan menentukan urutan pengukuran, Anda bisa menemukan bagian yang dapat diperbaiki tanpa mengganti meja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Yang disiapkan sebelum mengukur
 - Meteran (atau penggaris panjang), kertas catatan untuk diletakkan di lantai, kursi yang biasa dipakai

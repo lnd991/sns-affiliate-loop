@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si devono raccogliere e ordinare dei documenti, può capitare di valutare l'acquisto di clip a molla. Prima di scegliere è importante verificare l'ambito dei documenti da raccogliere e il luogo in cui riporle. Per conservare le clip consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

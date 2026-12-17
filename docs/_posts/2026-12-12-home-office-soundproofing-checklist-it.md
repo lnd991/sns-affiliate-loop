@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist per insonorizzazione e assorbimento acustico nel lavoro da casa 窶・chiudere prima le fessure da cui esce il suono"
 description: "Quando le chiamate o i rumori del lavoro da casa escono all'esterno, chiariamo la differenza tra isolamento, assorbimento e antivibrazione, come trovare le fessure di porte e finestre, l'ordine dei tentativi a basso costo, come misurare con lo smartphone e a cosa fare attenzione negli affitti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-soundproofing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-860.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E9%259F%25B3%25E6%259D%2590%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando lavorando da casa ti chiedi ﾂｫla mia voce esce fuori?ﾂｻ oppure ﾂｫil rumore del vicino dé fastidioﾂｻ, prima di comprare accessori per l'insonorizzazione conviene distinguere i punti da cui entra ed esce il suono e i tipi di rumore. Anche nel documento ﾂｫRumore della vita quotidianaﾂｻ dell'Ufficio ambiente del governo metropolitano di Tokyo viene spiegato che il suono si riflette, viene assorbito e trasmesso dalle pareti, e che esiste la ﾂｫpropagazione per vie lateraliﾂｻ che passa attraverso fessure e soffitte. La base delle contromisure éｨ la sorgente, la distanza e la schermatura. L'ordine delle misure, comprese chiamate e registrazioni, éｨ riassunto nella [Guida alle contromisure contro il rumore nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-noise-control/).
 

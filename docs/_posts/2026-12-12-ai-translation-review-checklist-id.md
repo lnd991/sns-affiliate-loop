@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Terjemahan AI bisa membuat draf materi atau email dalam waktu singkat, tetapi di sisi lain masih meninggalkan makna yang hilang, istilah yang tidak konsisten, dan ungkapan yang tidak wajar. Untuk dokumen yang dikirim ke mitra usaha atau tulisan yang dipublikasikan, menetapkan urutan pemeriksaan sebelum pemakaian akan mengurangi kelalaian. Untuk pemilihan alat, cara memilih alat penulisan artikel AI juga bisa menjadi rujukan; untuk penanganan informasi rahasia, daftar periksa penggunaan AI chat secara aman juga bisa menjadi rujukan.
 

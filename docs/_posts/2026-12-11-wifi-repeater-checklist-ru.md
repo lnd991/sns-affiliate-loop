@@ -8,9 +8,12 @@ lang: ru
 permalink: /ru/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Когда вы пересматриваете зону беспроводной связи дома или на работе, может возникнуть мысль о Wi-Fi репитере. Перед выбором важно проверить место установки и подключаемые устройства. Заодно см. также [Перед покупкой Mesh Wi-Fi](/sns-affiliate-loop/ru/2026/12/11/mesh-wifi-checklist/) и [Перед покупкой мобильного Wi-Fi роутера](/sns-affiliate-loop/ru/2026/12/11/mobile-wifi-router-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
+Когда вы пересматриваете зону беспроводной связи дома или на работе, может возникнуть мысль о Wi-Fi репитере. Перед выбором важно проверить место установки и подключаемые устройства. Заодно см. также [Перед покупкой Mesh Wi-Fi](/sns-affiliate-loop/ru/2026/12/11/mesh-wifi-checklist/) и [Перед покупкой мобильного Wi-Fi роутера](/sns-affiliate-loop/ru/2026/12/11/mobile-wifi-router-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).
 
 ## Что проверить перед покупкой
 

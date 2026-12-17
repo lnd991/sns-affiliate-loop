@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda sering merujuk dokumen dalam keadaan terbuka, format jilid ring cocok digunakan. Pada map ring, kemudahan membalik halaman ditentukan oleh apakah diameter ring dan posisi pelubangan cocok dengan dokumen. Untuk cara menyimpan dokumen sebelum dilubangi, lihat [Periksa sebelum memakai map dokumen](/sns-affiliate-loop/id/2026/12/11/document-file-checklist/); untuk cara menjilid, lihat [Periksa sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda sering merujuk dokumen dalam keadaan terbuka, format jilid ring cocok digunakan. Pada map ring, kemudahan membalik halaman ditentukan oleh apakah diameter ring dan posisi pelubangan cocok dengan dokumen. Untuk cara menyimpan dokumen sebelum dilubangi, lihat [Periksa sebelum memakai map dokumen](/sns-affiliate-loop/id/2026/12/11/document-file-checklist/); untuk cara menjilid, lihat [Periksa sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memakai
 

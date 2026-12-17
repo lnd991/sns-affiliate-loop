@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 长时间使用笔记本电脑时，可能会考虑引入冷却台。在选择之前，请确认笔记本电脑排气口的位置和摆放位置。高度和摆放方式可参考笔记本电脑支架引入前确认，摆放位置的垫面可参考[办公桌垫引入前确认](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)。本文章包含联盟广告（产品链接）。

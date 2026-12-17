@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-273.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si stampano documenti, può capitare di valutare l'introduzione di una stampante. Prima della scelta è importante verificare il luogo di collocazione e il metodo di connessione. Per preparare il luogo di collocazione consulta anche i [controlli prima di introdurre un supporto per stampante](/sns-affiliate-loop/it/2026/12/11/printer-stand-checklist/), e per le lavorazioni con la carta i [controlli prima di introdurre una plastificatrice](/sns-affiliate-loop/it/2026/12/11/laminator-checklist/). 
 

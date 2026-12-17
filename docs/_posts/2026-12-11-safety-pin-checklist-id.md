@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengancingkan dokumen atau benda kecil, Anda mungkin mempertimbangkan membeli peniti. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan dikancingkan dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum membeli paku payung](/sns-affiliate-loop/id/2026/12/11/push-pin-checklist/) dan [pemeriksaan sebelum membeli selotip kertas](/sns-affiliate-loop/id/2026/12/11/masking-tape-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengancingkan dokumen atau benda kecil, Anda mungkin mempertimbangkan membeli peniti. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan dikancingkan dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum membeli paku payung](/sns-affiliate-loop/id/2026/12/11/push-pin-checklist/) dan [pemeriksaan sebelum membeli selotip kertas](/sns-affiliate-loop/id/2026/12/11/masking-tape-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

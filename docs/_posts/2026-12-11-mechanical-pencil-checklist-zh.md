@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 书写细小的文字或图形时，有时会考虑导入自动铅笔。选择之前，确认对应笔芯的粗细和按动出芯量非常重要。普通铅笔可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，书写场所的准备可参考笔记本的导入前确认。本文章包含联盟广告（产品链接）。

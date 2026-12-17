@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在确认金额时，有时会使用计算器。在选择之前，确认按键布局和显示的可见性很重要。关于文件方面的确认，请参考账单与发票制度；关于桌面上的布局，请参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。

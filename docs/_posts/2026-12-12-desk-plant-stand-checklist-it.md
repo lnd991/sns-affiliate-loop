@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di un supporto per piante da scrivania"
 description: "Prima di mettere una pianta da interno sulla scrivania, questa guida riassume come verificare dimensioni del vaso, portata, sottovaso, stabilité, collocazione e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-679.svg
 lang: it
 permalink: /it/2026/12/12/desk-plant-stand-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%258D%25E6%259C%25A8%25E9%2589%25A2%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Mettere una pianta da interno sulla scrivania crea un punto su cui riposare lo sguardo tra un lavoro e l'altro e cambia anche l'impressione della stanza. Il supporto per piante éｨ lo strumento che solleva il vaso dandogli altezza, ma se pensi al peso del vaso e all'acqua delle annaffiature, scegliendo solo per l'aspetto rischia di diventare instabile sulla scrivania. Prima di introdurlo, verifichiamo con i numeri la combinazione tra vaso e supporto che vuoi mettere.
 
 Oltre a sistemare il piano della scrivania, anche i [controlli prima di introdurre un vassoio organizza-scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/) e i controlli prima di introdurre un tappetino da scrivania sono utili per pensare dove collocare le cose. Per i contenitori che guadagnano altezza, se li valuti insieme ai [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/) diventa piéｹ facile decidere la disposizione sul tavolo.

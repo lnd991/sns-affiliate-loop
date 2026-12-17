@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pada kertas jiplak, ukuran yang dibutuhkan berbeda-beda tergantung keperluan menjiplak gambar atau tulisan di bawahnya. Jika Anda mengukur cakupan yang dijiplak dan ukuran kertas sebelum mulai memakainya, Anda bisa mengurangi kesalahan seperti kertas kurang di tengah jalan atau tulisan keluar dari batas. Untuk memperkirakan jumlah yang dijiplak, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk alat menarik garis, lihat juga [pemeriksaan sebelum memakai penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pada kertas jiplak, ukuran yang dibutuhkan berbeda-beda tergantung keperluan menjiplak gambar atau tulisan di bawahnya. Jika Anda mengukur cakupan yang dijiplak dan ukuran kertas sebelum mulai memakainya, Anda bisa mengurangi kesalahan seperti kertas kurang di tengah jalan atau tulisan keluar dari batas. Untuk memperkirakan jumlah yang dijiplak, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk alat menarik garis, lihat juga [pemeriksaan sebelum memakai penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

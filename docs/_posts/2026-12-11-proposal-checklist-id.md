@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Proposal adalah dokumen untuk menyampaikan pemahaman atas masalah pihak lain dan solusi mana yang dipilih dalam ruang yang terbatas. Sebelum mulai menulis, jika Anda memutuskan apa yang akan dimasukkan dan dalam urutan apa disusun, klaim dan dasar akan saling sejalan. Untuk cara memastikan tidak ada butir yang terlewat, lihat juga [pemeriksaan sebelum membeli surat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk membaca ulang setelah menulis, lihat juga pemeriksaan sebelum membeli laporan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Proposal adalah dokumen untuk menyampaikan pemahaman atas masalah pihak lain dan solusi mana yang dipilih dalam ruang yang terbatas. Sebelum mulai menulis, jika Anda memutuskan apa yang akan dimasukkan dan dalam urutan apa disusun, klaim dan dasar akan saling sejalan. Untuk cara memastikan tidak ada butir yang terlewat, lihat juga [pemeriksaan sebelum membeli surat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk membaca ulang setelah menulis, lihat juga pemeriksaan sebelum membeli laporan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 

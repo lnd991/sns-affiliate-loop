@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La proposta è un documento che comunica, nello spazio limitato di carta, come si comprende il problema dell'altro e con quale soluzione lo si affronta. Prima di iniziare a scrivere, decidere cosa inserire e in quale ordine disporlo permette di far combaciare tesi e basi. Per come procedere a verificare le voci mancanti consulta anche i [controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per la rilettura dopo aver scritto i controlli prima di introdurre un rapporto. 
 

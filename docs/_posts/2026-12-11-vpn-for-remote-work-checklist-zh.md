@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-149.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AI29WY+3JTE+HV7V6"
-affiliate_advertiser: "MillenVPN"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在家工作、在家以外的场所工作时，或使用公共Wi-Fi时，确认通信路径很重要。VPN是在终端与连接目标之间建立加密通信路径的机制，事先定好使用时的确认步骤，到现场时就不会慌张。这里整理连接前确认的项目和故障时的排查方法。本文章包含联盟广告（产品链接）。

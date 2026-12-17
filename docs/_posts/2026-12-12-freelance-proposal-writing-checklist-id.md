@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-826.svg
 lang: id
 permalink: /id/2026/12/12/freelance-proposal-writing-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Proposal adalah dokumen satu halaman yang menyampaikan bagaimana Anda memahami masalah pihak lain dan apa saja yang bisa diubah sampai sejauh mana. Pembaca menilai tidak hanya isi proposal, tetapi juga membandingkannya dengan penawaran harga dan syarat kontrak Anda. Membaca [Pemeriksaan sebelum surat penawaran](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/) untuk dasar nominal, [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/) untuk merapikan format, dan Daftar periksa sebelum kontrak untuk syarat setelah memulai, akan mengurangi hal yang terlewat.
 
 Sebelum menulis, coba tuliskan dalam satu baris: calon klien, tujuan, pembaca, dan kesimpulan proposal. Selama satu baris ini belum mantap, menambah bab malah membuatnya makin sulit tersampaikan.

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si appone più volte lo stesso timbro su dei documenti, un timbro in gomma riduce la fatica. La facilità di timbratura cambia a seconda di come si impugna la base e di quanto è semplice rabboccare l'inchiostro. Per la base su cui timbrare consulta anche [Controlli prima di acquistare un cuscinetto da timbro (inchiostro)  Efacilità di ricarica e conservazione](/sns-affiliate-loop/it/2026/12/11/seal-ink-checklist/). 
 

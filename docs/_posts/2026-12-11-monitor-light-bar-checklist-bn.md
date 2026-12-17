@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 মনিটরের উপরে লাগানো লাইট বার ব্যবহার করতে চাইলে বসানোর জায়গা ও উজ্জ্বলতার সমন্বয় আগে যাচাই করে নেওয়া জরুরি। বসানোর আগে মনিটরের সঙ্গে সামঞ্জস্য ও বিদ্যুৎ সংযোগের উপায় জেনে নিন। পুরো আলোর বিন্যাসের জন্য বাড়ি থেকে কাজের আলো, আর পায়ের পরিবেশের জন্য ফুটরেস্ট বসানোর আগে যাচাই দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

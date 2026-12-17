@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-air-quality-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-543.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat menghabiskan waktu lama di rumah, udara yang pengap, kekeringan, dan debu sedikit demi sedikit memengaruhi konsentrasi kerja. Sebelum membeli peralatan kualitas udara, putuskan dahulu «apakah ingin ventilasi, ingin mengatur kelembapan, atau ingin mengurangi debu»; ini akan mengurangi pembelian yang sia-sia. Saat ingin menurunkan kelembapan, lihat [Pemeriksaan sebelum memperkenalkan dehumidifier](/sns-affiliate-loop/id/2026/12/11/dehumidifier-checklist/); saat khawatir udara kering, [Pemeriksaan sebelum memperkenalkan pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/); dan untuk penanganan debu, [Pemeriksaan sebelum memperkenalkan pembersih udara kecil](/sns-affiliate-loop/id/2026/12/11/air-purifier-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghabiskan waktu lama di rumah, udara yang pengap, kekeringan, dan debu sedikit demi sedikit memengaruhi konsentrasi kerja. Sebelum membeli peralatan kualitas udara, putuskan dahulu «apakah ingin ventilasi, ingin mengatur kelembapan, atau ingin mengurangi debu»; ini akan mengurangi pembelian yang sia-sia. Saat ingin menurunkan kelembapan, lihat [Pemeriksaan sebelum memperkenalkan dehumidifier](/sns-affiliate-loop/id/2026/12/11/dehumidifier-checklist/); saat khawatir udara kering, [Pemeriksaan sebelum memperkenalkan pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/); dan untuk penanganan debu, [Pemeriksaan sebelum memperkenalkan pembersih udara kecil](/sns-affiliate-loop/id/2026/12/11/air-purifier-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum membeli
 

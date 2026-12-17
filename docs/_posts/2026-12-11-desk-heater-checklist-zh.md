@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-heater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 对于桌面取暖器，如果在选择之前先确定放置位置和电源的取用方式，到货后安装时就不会犹豫。请测量脚下空间和插座的位置，并从说明中确认温度切换和定时器的使用方法。如果想调整脚的放置方式，请参考[脚踏板的购买前确认](/sns-affiliate-loop/2026/12/11/footrest-checklist/)；如果想比较给脚部取暖的方法，请参考[暖脚器的购买前确认](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)。本文章包含联盟广告（产品链接）。

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-lamp-magnetic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-792.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La lampada da scrivania magnetica si usa attaccandola alle superfici metalliche della scrivania o di uno scaffale senza base: se il materiale del punto di installazione non è adatto, può capitare che non si riesca a montarla dopo l'acquisto. Prima di tutto si parte da «si attacca con il magnete alla mia scrivania?» più che da «la luce è forte?». Per la scelta generale della lampada da scrivania si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per i modelli a morsetto [Controlli prima di acquistare una lampada da scrivania a morsetto](/sns-affiliate-loop/it/2026/12/12/desk-lamp-clamp-checklist/), per la sostituzione della lampadina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/). 
 

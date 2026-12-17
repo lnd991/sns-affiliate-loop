@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si incollano due oggetti, può capitare di valutare l'acquisto di nastro biadesivo. Prima di scegliere è importante verificare l'ampiezza degli oggetti da incollare e il luogo di utilizzo. Per il metodo di applicare e segnare consulta anche [Controlli prima di acquistare la colla per legno  Ecome stendere e come asciugare](/sns-affiliate-loop/it/2026/12/11/wood-glue-checklist/). 
 

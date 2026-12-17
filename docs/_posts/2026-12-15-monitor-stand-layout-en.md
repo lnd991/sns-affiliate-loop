@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E5%8F%B0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A monitor stand looks like a tool for raising the screen one level, but a few centimeters of difference changes your neck angle and the distance to your eyes. Before replacing it, check the layout in the order of "sit, place, height, distance and stability." This English edition does not carry the Japanese edition's affiliate link.
+A monitor stand looks like a tool for raising the screen one level, but a few centimeters of difference changes your neck angle and the distance to your eyes. Before replacing it, check the layout in the order of "sit, place, height, distance and stability." This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For monitor stand layout, check in the order of seating position, where to put the stand, screen height, distance, and stability">

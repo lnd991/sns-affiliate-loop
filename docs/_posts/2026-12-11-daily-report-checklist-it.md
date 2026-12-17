@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lasciare una breve registrazione alla fine della giornata aiuta a definire più facilmente la scaletta del mattino successivo. Il rapporto giornaliero dura nel tempo se si decide in anticipo in che momento scrivere cosa e cosa rimandare. Per il metodo di riepilogo settimanale, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 

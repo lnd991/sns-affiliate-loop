@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/earbuds-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-895.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda ingin satu earphone untuk rapat web dan fokus saat bekerja, masalah seperti "suara mikrofon terlalu kecil" atau "baterai habis di tengah rapat" sering muncul setelah barang tiba. Jika Anda menuliskan lebih dulu berapa jam pemakaian sehari, perangkat yang disambungkan, dan suara di sekitar, Anda punya dasar untuk membandingkan keterangan produk. Kuasai dulu gambaran menyeluruh perangkat lewat pemeriksaan sebelum memilih headset; lalu periksa kombinasi seputar rapat dengan pemeriksaan sebelum memakai webcam dan speakerphone agar lebih mudah memilih. Untuk periferal lain seperti mouse, lihat juga cara memilih mouse nirkabel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda ingin satu earphone untuk rapat web dan fokus saat bekerja, masalah seperti "suara mikrofon terlalu kecil" atau "baterai habis di tengah rapat" sering muncul setelah barang tiba. Jika Anda menuliskan lebih dulu berapa jam pemakaian sehari, perangkat yang disambungkan, dan suara di sekitar, Anda punya dasar untuk membandingkan keterangan produk. Kuasai dulu gambaran menyeluruh perangkat lewat pemeriksaan sebelum memilih headset; lalu periksa kombinasi seputar rapat dengan pemeriksaan sebelum memakai webcam dan speakerphone agar lebih mudah memilih. Untuk periferal lain seperti mouse, lihat juga cara memilih mouse nirkabel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipasang
 

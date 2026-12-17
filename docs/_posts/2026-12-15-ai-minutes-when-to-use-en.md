@@ -8,7 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52183.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+This article contains affiliate advertising (product links).
 
 Using AI for meeting records lets you draft transcription, summaries and To-dos in a short time. But not every meeting should be handed to AI. Depending on consent for remarks, the sensitivity of the information and the accuracy the record needs, some meetings fit and some do not. Here we organize the axes for deciding, and how to split what you delegate.
 

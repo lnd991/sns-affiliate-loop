@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memasukkan pensil yang sudah diraut ke kotak pensil, ujung isinya bisa patah atau kotor. Pada pelindung ujung pensil, kekuatan cengkeramannya berubah tergantung apakah ukurannya cocok dengan ketebalan pensil. Untuk memilih pensilnya sendiri, lihat juga [pemeriksaan sebelum membeli pensil](/sns-affiliate-loop/id/2026/12/11/pencil-checklist/); untuk alat merautnya, lihat juga [pemeriksaan sebelum membeli rautan pensil](/sns-affiliate-loop/id/2026/12/11/pencil-sharpener-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memasukkan pensil yang sudah diraut ke kotak pensil, ujung isinya bisa patah atau kotor. Pada pelindung ujung pensil, kekuatan cengkeramannya berubah tergantung apakah ukurannya cocok dengan ketebalan pensil. Untuk memilih pensilnya sendiri, lihat juga [pemeriksaan sebelum membeli pensil](/sns-affiliate-loop/id/2026/12/11/pencil-checklist/); untuk alat merautnya, lihat juga [pemeriksaan sebelum membeli rautan pensil](/sns-affiliate-loop/id/2026/12/11/pencil-sharpener-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

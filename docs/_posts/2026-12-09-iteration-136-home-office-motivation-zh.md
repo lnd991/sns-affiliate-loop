@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在居家办公、副业中的居家作业中，动力的维持与持续决定了成果。与办公室不同，自我管理全部由自己负责，因此整备动力维持的机制至关重要。本文章包含联盟广告（产品链接）。

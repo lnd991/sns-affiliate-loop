@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-ደረሰኞችን እንደተቀበሉ እንዳሉ ቢተዉ፣ የትኛው የትኛውን ጊዜ እንደሆነ መለየት ያቁዳል። ፋይል ከመደርደርዎ በፊት የትኞቹን ደረሰኞች እንደሚያስቀምጡና እንዴት እንደሚከፋፍሉ ካስቀደሙ፣ በኋላ ማግኘት ይቀላልላቸዋል። የሉህ አያያዝን [የሉህና የኢንቮይስ ስርዓት](/sns-affiliate-loop/am/2026/12/09/iteration-071-invoice-practice/)፣ የፋይል ሳጥን ምርጫን [የፋይል ሳጥን ከማስተዋወቅ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/file-box-checklist/)ም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ደረሰኞችን እንደተቀበሉ እንዳሉ ቢተዉ፣ የትኛው የትኛውን ጊዜ እንደሆነ መለየት ያቁዳል። ፋይል ከመደርደርዎ በፊት የትኞቹን ደረሰኞች እንደሚያስቀምጡና እንዴት እንደሚከፋፍሉ ካስቀደሙ፣ በኋላ ማግኘት ይቀላልላቸዋል። የሉህ አያያዝን [የሉህና የኢንቮይስ ስርዓት](/sns-affiliate-loop/am/2026/12/09/iteration-071-invoice-practice/)፣ የፋይል ሳጥን ምርጫን [የፋይል ሳጥን ከማስተዋወቅ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/file-box-checklist/)ም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከማስተዋወቅ በፊት የሚረጋገጡ ነገሮች
 

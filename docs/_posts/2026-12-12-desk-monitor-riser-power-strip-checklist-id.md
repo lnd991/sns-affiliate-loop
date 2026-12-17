@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-power-strip-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=OA%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika colokan listrik dapat diletakkan di bawah dudukan monitor, stopkontak dan kabel yang berserakan di atas meja dapat dikumpulkan di satu tempat. Namun, bagian dalam dudukan lebih sempit dari yang dibayangkan, dan tergantung ketebalan colokan serta arah lubangnya, colokan bisa tidak muat atau kabel terjepit. Karena perangkat yang menghasilkan panas akan dimasukkan ke ruang yang hampir tertutup, sebaiknya tidak memilih tempat penyimpanan hanya berdasarkan tampilan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika colokan listrik dapat diletakkan di bawah dudukan monitor, stopkontak dan kabel yang berserakan di atas meja dapat dikumpulkan di satu tempat. Namun, bagian dalam dudukan lebih sempit dari yang dibayangkan, dan tergantung ketebalan colokan serta arah lubangnya, colokan bisa tidak muat atau kabel terjepit. Karena perangkat yang menghasilkan panas akan dimasukkan ke ruang yang hampir tertutup, sebaiknya tidak memilih tempat penyimpanan hanya berdasarkan tampilan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Dasar dudukan yang menopang layar ada di Pemeriksaan sebelum memasang dudukan monitor; untuk keamanan colokan itu sendiri, lihat Pemeriksaan sebelum memasang penutup colokan listrik; untuk merapikan kabel, [Pemeriksaan sebelum memasang kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/) juga dapat menjadi acuan.
 

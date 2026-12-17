@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
-affiliate_advertiser: "お名前.com"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 সাইড বিজনেস বা একক ব্যবসায় হোমপেজ রাখার সময় ডোমেইন নেওয়ার বিষয়টি আগেই ঠিক করে নেওয়া প্রয়োজন। নেওয়া নিজে সহজ হলেও, নিবন্ধনকারীর তথ্যের প্রকাশের পরিধি বা নবায়নের মেয়াদের ব্যবস্থাপনা ভুল হলে পরে কার্যক্রমে ঝামেলা হয়। এখানে নিবন্ধনের সময় এবং তারপরের ব্যবস্থাপনায় যাচাই করার ধাপগুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

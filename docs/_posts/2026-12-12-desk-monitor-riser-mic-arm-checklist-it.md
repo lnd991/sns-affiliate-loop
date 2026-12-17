@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-mic-arm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1377.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Fissando un braccio per microfono al rialzo del monitor si avvicina il microfono alla bocca senza graffiare il piano. Tuttavia il braccio è una «leva» che porta il microfono all'estremità, e sul morsetto e sul piano agisce una forza diversa da quella di un oggetto appoggiato sopra. Per il rialzo si vedano i controlli prima di introdurre un supporto per monitor, per il braccio i controlli prima di introdurre un braccio per microfono dal punto di vista della scelta, e per i modelli da appoggio i controlli prima di introdurre un supporto per microfono. 
 

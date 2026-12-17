@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Proposta da freelance: lista di controllo prima dell'invio"
 description: "Prima di scrivere una proposta: il problema del destinatario, il percorso di soluzione, le motivazioni, la corrispondenza con il preventivo, la leggibilité e i controlli prima dell'invio."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-proposal-writing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-826.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La proposta éｨ un documento che comunica in una pagina come hai compreso il problema del cliente e cosa puoi cambiare, e fino a che punto. Chi la legge la valuta non solo per il contenuto, ma anche confrontandola con il tuo preventivo e le condizioni contrattuali. Per le basi dell'importo, vedi [Verifiche prima di usare un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la forma, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per le condizioni dopo l'avvio, leggi insieme [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/): ridurrai le dimenticanze.
 

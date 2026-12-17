@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima dell'acquisto di un rialzo per monitor sotto cui riporre il piedistallo"
 description: "Prima di comprare un rialzo sotto cui riporre il piedistallo del monitor, questa guida riassume come verificare con misure reali le dimensioni del piedistallo, lo spazio interno sotto il piano, la portata, la filettatura VESA, la regolazione in altezza, le dimensioni e il prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1360.svg
 lang: it
 permalink: /it/2026/12/12/desk-monitor-riser-stand-mount-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Se sotto il supporto per monitor ci sta il piedistallo del monitor stesso, puoi alzare lo schermo nascondendo la base. La base del piedistallo peréｲ éｨ piéｹ larga e profonda di quanto sembri e puéｲ interferire con i piedini del supporto o far flettere il piano. Se prima di comprare confronti le misure reali di piedistallo e scrivania con le dimensioni interne del supporto, ridurrai le correzioni dopo l'installazione. Per scegliere un supporto su cui appoggiare lo schermo vedi i controlli prima dell'acquisto di un supporto per monitor; per fissarlo con un braccio vedi i controlli prima dell'acquisto di un braccio per monitor; se i fori VESA non corrispondono, per l'adattatore vedi i controlli prima dell'acquisto di un adattatore VESA per braccio da monitor.
 
 ## Punti da verificare prima dell'acquisto

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/mouse-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-351.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika gerakan mouse tidak stabil, sasaran akan meleset saat melakukan operasi halus. Kenyamanan mouse pad bergantung pada apakah bahan permukaannya dan anti-selip di sisi belakangnya cocok dengan meja. Untuk penataan di atas meja, lihat juga [pemeriksaan sebelum memakai alas meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); untuk cara memilih perangkat input, lihat juga [mouse dan keyboard untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika gerakan mouse tidak stabil, sasaran akan meleset saat melakukan operasi halus. Kenyamanan mouse pad bergantung pada apakah bahan permukaannya dan anti-selip di sisi belakangnya cocok dengan meja. Untuk penataan di atas meja, lihat juga [pemeriksaan sebelum memakai alas meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); untuk cara memilih perangkat input, lihat juga [mouse dan keyboard untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-323.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%82%A4%E3%83%AC%E3%82%A4%E3%82%B5%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika tulisan di papan tulis dihapus tetapi masih tersisa samar, tulisan berikutnya menjadi sulit dibaca. Kemudahan pemakaian penghapus bergantung pada apakah bahan permukaan penghapus cocok dengan papan dan apakah bentuk pegangannya pas. Untuk persiapan papan, lihat juga [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/), dan untuk alat tulisnya, [pemeriksaan sebelum memakai spidol papan tulis](/sns-affiliate-loop/id/2026/12/11/whiteboard-marker-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika tulisan di papan tulis dihapus tetapi masih tersisa samar, tulisan berikutnya menjadi sulit dibaca. Kemudahan pemakaian penghapus bergantung pada apakah bahan permukaan penghapus cocok dengan papan dan apakah bentuk pegangannya pas. Untuk persiapan papan, lihat juga [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/), dan untuk alat tulisnya, [pemeriksaan sebelum memakai spidol papan tulis](/sns-affiliate-loop/id/2026/12/11/whiteboard-marker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

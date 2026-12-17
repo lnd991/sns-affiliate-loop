@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di iniziare il follow-up dei preventivi"
 description: "Riassumiamo gli elementi da controllare per decidere quando contattare dopo aver inviato un preventivo, cosa scrivere, come registrare le risposte, come gestire scadenze e revisioni e dove conservare le copie."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/estimate-followup-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-680.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un preventivo non finisce nel momento in cui lo invii: il modo in cui ti tieni in contatto mentre l'interlocutore valuta e come registri le risposte cambia la decisione su un prossimo ordine o una revisione. Prima di pensare al testo del follow-up (il contatto dopo l'invio), se sistemi le basi di oggetto e destinatario con [Controlli prima di introdurre un modello di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), riduci la fatica di riscrivere ogni volta. Se le condizioni stanno per cambiare, [Checklist prima di rivedere e reinviare un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/); per gli elementi da inserire nel preventivo originale, consulta anche Controlli prima di introdurre un modello di preventivo.
 

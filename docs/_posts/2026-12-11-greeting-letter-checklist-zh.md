@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 问候信是把季节性的用语和对对方的敬意浓缩成简短文字寄出的文书。在动笔之前，先决定要写什么、何时寄出，文字内容与时机就能相互契合。关于文面的组织，也可参考“感谢信的前期确认”；关于通知的要素，也可参考“通知信的前期确认”。本文章包含联盟广告（产品链接）。

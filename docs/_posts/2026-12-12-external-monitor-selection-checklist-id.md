@@ -8,8 +8,11 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-611.svg
 lang: id
 permalink: /id/2026/12/12/external-monitor-selection-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
-Menambahkan monitor eksternal ke laptop memungkinkan Anda menata dokumen dan layar kerja berdampingan, sehingga frekuensi berpindah jendela berkurang. Namun, jika ukuran atau port tidak cocok, setelah membeli Anda harus menambah adaptor konversi atau menata ulang tempat penempatan. Untuk pemeriksaan dasar, lihat pemeriksaan sebelum memasang monitor; untuk cara memilih tinggi dan dudukan, lihat juga pemeriksaan sebelum memakai dudukan monitor dan pemeriksaan sebelum menyesuaikan tinggi monitor. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menambahkan monitor eksternal ke laptop memungkinkan Anda menata dokumen dan layar kerja berdampingan, sehingga frekuensi berpindah jendela berkurang. Namun, jika ukuran atau port tidak cocok, setelah membeli Anda harus menambah adaptor konversi atau menata ulang tempat penempatan. Untuk pemeriksaan dasar, lihat pemeriksaan sebelum memasang monitor; untuk cara memilih tinggi dan dudukan, lihat juga pemeriksaan sebelum memakai dudukan monitor dan pemeriksaan sebelum menyesuaikan tinggi monitor. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemakaian
 

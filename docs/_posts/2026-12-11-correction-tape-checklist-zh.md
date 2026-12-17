@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 擦除写错的字时，修改带的特点是无需等待干燥即可修正。胶带宽度与修改范围是否匹配，会影响是否容易超出范围。关于用墨水修正的方法，也可参考修正液的购买前确认；关于书写工具，也可参考[圆珠笔的购买前确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)。本文章包含联盟广告（产品链接）。

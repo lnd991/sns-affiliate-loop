@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si passano all'IA la registrazione o la trascrizione di una riunione, si può ottenere in poco tempo una bozza delle note. D'altra parte, registrare senza consenso o condividere così come sono gli errori della trascrizione crea poi lavoro di correzione o rischi di fuga di informazioni. Decidiamo che l'IA prepara solo la bozza e che i sei punti seguenti vengono verificati da una persona. 
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Usare un quaderno sostituendo i fogli mobili rende più semplice riordinare le pagine o riscrivere. Nei fogli mobili il comfort di sfogliazione cambia a seconda che la spaziatura dei fori corrisponda all'anello. Per scegliere un quaderno nel suo insieme, consulta anche i controlli prima di acquistare un quaderno; per la penna con cui scrivere, consulta anche i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 

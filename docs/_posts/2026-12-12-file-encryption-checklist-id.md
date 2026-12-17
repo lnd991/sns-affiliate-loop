@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/file-encryption-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-845.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E5%8F%B7%E5%8C%96%20USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah atau menjalani pekerjaan sampingan, materi pelanggan, faktur, dan berkas proyek yang sedang dikerjakan cenderung menumpuk di satu laptop atau USB flash drive. Enkripsi melindungi isinya ketika perangkat hilang atau dicuri, tetapi bukan pengganti pencadangan atau pemeriksaan sebelum berbagi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah atau menjalani pekerjaan sampingan, materi pelanggan, faktur, dan berkas proyek yang sedang dikerjakan cenderung menumpuk di satu laptop atau USB flash drive. Enkripsi melindungi isinya ketika perangkat hilang atau dicuri, tetapi bukan pengganti pencadangan atau pemeriksaan sebelum berbagi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ### 1. Memeriksa enkripsi seluruh perangkat
 

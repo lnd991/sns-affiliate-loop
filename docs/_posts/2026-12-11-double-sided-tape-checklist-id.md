@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menempelkan benda, Anda mungkin mempertimbangkan penggunaan selotip dua sisi. Sebelum memilih, penting untuk memastikan luas benda yang ditempel dan tempat penyimpanannya. Untuk cara menempel dengan penanda, lihat juga pemeriksaan sebelum memakai masking tape; untuk cara mengelem lalu menempel, lihat juga pemeriksaan sebelum memakai lem stik. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menempelkan benda, Anda mungkin mempertimbangkan penggunaan selotip dua sisi. Sebelum memilih, penting untuk memastikan luas benda yang ditempel dan tempat penyimpanannya. Untuk cara menempel dengan penanda, lihat juga pemeriksaan sebelum memakai masking tape; untuk cara mengelem lalu menempel, lihat juga pemeriksaan sebelum memakai lem stik. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

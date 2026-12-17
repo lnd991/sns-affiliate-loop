@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si riassume brevemente un risultato di ricerca per comunicarlo, una struttura chiara della relazione evita che il lettore si perda. Decidere in anticipo se mettere prima le conclusioni o dopo le basi rende la stesura più facile. Per il verbale delle riunioni, consulta [Controlli prima di introdurre un verbale](/sns-affiliate-loop/it/2026/12/11/minutes-checklist/); per la forma della proposta, [Controlli prima di introdurre una proposta](/sns-affiliate-loop/it/2026/12/11/proposal-checklist/). 
 

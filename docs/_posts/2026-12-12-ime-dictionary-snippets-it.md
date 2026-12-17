@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Registrare frasi pronte nel dizionario IME per inserirle subito 窶・lettura, organizzazione e backup"
 description: "Come registrare nel dizionario utente dell'IME indirizzi email, firme, testi delle fatture e risposte di ringraziamento, scegliendo letture che evitino conversioni errate; con esempi da Microsoft IME e Google Japanese Input si riassumono dizionario personale e condiviso, modifica, backup, trasferimento tra dispositivi e verifica dopo la registrazione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/ime-dictionary-snippets/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-951.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Riscrivere ogni volta lo stesso testo costa tempo e anche attenzione. Se si registrano frasi pronte nel dizionario utente dell'IME, basta una lettura breve per far comparire i candidati e inserire tutto in una volta. Per iniziare, conviene registrare solo ciéｲ che si usa davvero di frequente.
 

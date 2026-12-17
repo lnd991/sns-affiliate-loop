@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifica prima di creare lo schema della rete di casa"
 description: "Prima di creare lo schema della rete di casa, riassumiamo la procedura per verificare 6 punti: elenco dei dispositivi, relazioni di collegamento, registrazione degli indirizzi IP, metodo di aggiornamento, conservazione e attenzione alla condivisione."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-network-diagram-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-674.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con il lavoro da casa aumentano linea, router e ripetitori, e non si ricorda piéｹ ﾂｫquale dispositivo éｨ collegato a cosa e comeﾂｻ. Preparare un solo schema rende piéｹ rapido isolare i problemi quando la connessione éｨ lenta o quando si sostituisce un dispositivo. Prima di iniziare, leggere Verifica delle impostazioni di sicurezza della rete di casa, la Checklist prima di sostituire il router e la Verifica prima di aggiungere un ripetitore Wi-Fi aiuta ad allineare i punti di vista su dispositivi e impostazioni, coséｬ le informazioni da riportare nello schema non cambiano.
 

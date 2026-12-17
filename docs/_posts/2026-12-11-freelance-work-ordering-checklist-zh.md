@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
-affiliate_advertiser: "ココナラ"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 外包网站制作、设计、文案写作、视频制作等工作时，事前整理要求和条件，可以防止认识偏差。这里整理下单时需要确认的项目，以及委托文应写明的内容。本文章包含联盟广告（产品链接）。

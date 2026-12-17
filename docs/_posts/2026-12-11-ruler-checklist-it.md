@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si misurano oggetti, può capitare di valutare l'acquisto di un righello. Prima di scegliere è importante verificare l'ambito degli oggetti da misurare e il luogo in cui riporlo. Per i controlli correlati consulta anche i [controlli prima di acquistare una taglierina](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/) e i [controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 

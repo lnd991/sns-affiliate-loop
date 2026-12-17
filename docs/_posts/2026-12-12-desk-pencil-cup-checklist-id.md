@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-pencil-cup-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-759.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Gelas pena menyatukan alat tulis seperti pena, pensil, penggaris, dan gunting di satu tempat. Jika berserakan di atas meja, Anda perlu waktu untuk mencarinya saat ingin memakainya, dan ujungnya bisa saling bertabrakan hingga rusak. Namun, jika kedalaman atau diameternya tidak cocok, pena pendek bisa terkubur di dasar atau penggaris panjang bisa miring dan jatuh. Dengan menentukan panjang dan jumlah alat tulis yang ingin dimasukkan serta tempat penempatan sebelum membeli, Anda dapat mengurangi kesalahpahaman setelah tiba. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Gelas pena menyatukan alat tulis seperti pena, pensil, penggaris, dan gunting di satu tempat. Jika berserakan di atas meja, Anda perlu waktu untuk mencarinya saat ingin memakainya, dan ujungnya bisa saling bertabrakan hingga rusak. Namun, jika kedalaman atau diameternya tidak cocok, pena pendek bisa terkubur di dasar atau penggaris panjang bisa miring dan jatuh. Dengan menentukan panjang dan jumlah alat tulis yang ingin dimasukkan serta tempat penempatan sebelum membeli, Anda dapat mengurangi kesalahpahaman setelah tiba. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, keluarkan semua alat tulis di atas meja dan di laci, lalu susun menurut panjang dan hitung jumlahnya.
 

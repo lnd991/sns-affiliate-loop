@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/focus-notifications/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-964.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah, setiap kali notifikasi datang fokus terputus, dan butuh waktu untuk kembali ke pekerjaan semula. Daripada mematikan semua notifikasi, lebih realistis membaginya menjadi «yang dilihat sekarang», «yang dilihat pada jam tertentu», dan «yang tidak perlu», lalu hanya meloloskan komunikasi yang perlu selama waktu fokus. Di Windows berbahasa Jepang disebut «Jangan Ganggu», dan di produk Apple disebut «mode Fokus». Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, setiap kali notifikasi datang fokus terputus, dan butuh waktu untuk kembali ke pekerjaan semula. Daripada mematikan semua notifikasi, lebih realistis membaginya menjadi «yang dilihat sekarang», «yang dilihat pada jam tertentu», dan «yang tidak perlu», lalu hanya meloloskan komunikasi yang perlu selama waktu fokus. Di Windows berbahasa Jepang disebut «Jangan Ganggu», dan di produk Apple disebut «mode Fokus». Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Meninjau notifikasi berdasarkan kepentingan
 

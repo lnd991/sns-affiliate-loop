@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Penanda halaman adalah alat untuk menyisipkan tanda tipis pada halaman yang dituju di buku atau bahan bacaan. Sebelum mulai memakainya, menentukan pada halaman mana akan menyisipkan dan bagaimana menyimpannya saat tidak dipakai akan membuat Anda tidak bingung. Alat penanda kertas serupa juga bisa diperiksa di [pemeriksaan sebelum memakai pembatas buku](/sns-affiliate-loop/id/2026/12/11/bookmark-checklist/) dan pemeriksaan sebelum memakai sticky note. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Penanda halaman adalah alat untuk menyisipkan tanda tipis pada halaman yang dituju di buku atau bahan bacaan. Sebelum mulai memakainya, menentukan pada halaman mana akan menyisipkan dan bagaimana menyimpannya saat tidak dipakai akan membuat Anda tidak bingung. Alat penanda kertas serupa juga bisa diperiksa di [pemeriksaan sebelum memakai pembatas buku](/sns-affiliate-loop/id/2026/12/11/bookmark-checklist/) dan pemeriksaan sebelum memakai sticky note. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

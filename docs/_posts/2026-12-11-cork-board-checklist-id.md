@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Menempelkan catatan atau jadwal di dinding membuatnya lebih sering terlihat. Kegunaan papan gabus bergantung pada apakah berat benda yang ditempel cocok dengan jenis paku payungnya. Untuk cara memilih paku payung, lihat juga pemeriksaan sebelum membeli paku payung; untuk ide menempel catatan, lihat juga pemeriksaan sebelum membeli kertas tempel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Menempelkan catatan atau jadwal di dinding membuatnya lebih sering terlihat. Kegunaan papan gabus bergantung pada apakah berat benda yang ditempel cocok dengan jenis paku payungnya. Untuk cara memilih paku payung, lihat juga pemeriksaan sebelum membeli paku payung; untuk ide menempel catatan, lihat juga pemeriksaan sebelum membeli kertas tempel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Checklist prima di un contratto di consulenza continuativa"
 description: "Prima di stipulare un contratto mensile di consulenza o un contratto continuativo, riassumiamo la procedura per verificare per iscritto sei voci: ambito offerto, limite delle ore, compenso e condizioni di pagamento, tempi di risposta, durata e rinnovo, registrazioni."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-client-retainer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-933.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I contratti di consulenza o i contratti mensili continuativi, a differenza degli incarichi singoli, durano mesi. Se all'inizio non si definiscono ambito e limiti, le richieste aumentano poco a poco, il carico cresce e il compenso diventa inadeguato. Le condizioni di un incarico singolo sono riassunte in [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), la verifica dei pagamenti in ﾂｫCondizioni di pagamento e verifica dell'accreditoﾂｻ e la stima dei tempi in [i controlli prima del piano di carico di lavoro da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-capacity-planning-checklist/).
 

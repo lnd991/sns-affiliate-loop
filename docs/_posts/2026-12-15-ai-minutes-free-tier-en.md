@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-minutes-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-"Free to use" for an AI minutes tool does not mean you can transcribe meetings for any number of hours. Free tiers often set "how many minutes a month," "how many minutes per session" and "how many AI summaries" separately, and some features are paid-plan only. Here, based on what can be confirmed on each service's official pages, we organize the order to read a free tier and what you can do before hitting a limit. This English edition does not carry the Japanese edition's affiliate link.
+"Free to use" for an AI minutes tool does not mean you can transcribe meetings for any number of hours. Free tiers often set "how many minutes a month," "how many minutes per session" and "how many AI summaries" separately, and some features are paid-plan only. Here, based on what can be confirmed on each service's official pages, we organize the order to read a free tier and what you can do before hitting a limit. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check a free tier in the order of monthly minutes, per-session limit, usage and features, and conditions and auto-renewal">

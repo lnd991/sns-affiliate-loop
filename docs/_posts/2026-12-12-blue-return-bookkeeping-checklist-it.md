@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/blue-return-bookkeeping-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-741.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il «blue return» è un regime che, tenendo correttamente i libri contabili, consente trattamenti come detrazioni e riporto delle perdite. Decidere in anticipo scadenze e ordine delle registrazioni evita di farsi prendere dal panico al momento della dichiarazione. 
 

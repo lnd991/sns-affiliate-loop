@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52174.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
-AI translation can translate quickly just by pasting the source, but using it without checking "what you put in", "what came out", and "what you keep it as evidence for" can lead to information leaks or accidents from mistranslation. Here we organize the safety checks in order: before pasting, after translating, and before sharing. This English edition does not carry the Japanese edition's affiliate link.
+AI translation can translate quickly just by pasting the source, but using it without checking "what you put in", "what came out", and "what you keep it as evidence for" can lead to information leaks or accidents from mistranslation. Here we organize the safety checks in order: before pasting, after translating, and before sharing. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI translation safety checks proceed in order: sort the input, check the destination, compare the output, keep the evidence">

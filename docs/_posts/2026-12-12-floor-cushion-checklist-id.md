@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dalam pekerjaan duduk yang lama, perbedaan sedikit saja pada ketinggian permukaan duduk mengubah rasa di pinggang dan lutut. Menambahkan satu bantalan duduk menaikkan permukaan duduk, jadi sebaiknya periksa dulu kombinasi ketinggiannya dengan meja. Untuk menata bagian kaki, lihat [pemeriksaan sebelum memakai penopang kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/); untuk penopang tangan, lihat juga [alas meja dan penopang pergelangan tangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam pekerjaan duduk yang lama, perbedaan sedikit saja pada ketinggian permukaan duduk mengubah rasa di pinggang dan lutut. Menambahkan satu bantalan duduk menaikkan permukaan duduk, jadi sebaiknya periksa dulu kombinasi ketinggiannya dengan meja. Untuk menata bagian kaki, lihat [pemeriksaan sebelum memakai penopang kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/); untuk penopang tangan, lihat juga [alas meja dan penopang pergelangan tangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemakaian
 

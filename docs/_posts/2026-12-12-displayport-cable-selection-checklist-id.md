@@ -8,6 +8,9 @@ lang: id
 permalink: /id/2026/12/12/displayport-cable-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-716.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FDisplayPort%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Saat menghubungkan monitor eksternal, DisplayPort adalah terminal yang sering terlihat baik di sisi PC maupun monitor. Meskipun bentuknya sama, isinya belum tentu sama; standar lama terkadang tidak dapat memilih resolusi atau refresh rate yang diinginkan. Untuk terminal, lihat Pemeriksaan sebelum memilih terminal koneksi monitor; untuk monitor itu sendiri, lihat Pemeriksaan sebelum memilih monitor eksternal; untuk HDMI, lihat juga [Pemeriksaan sebelum menggunakan kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/).
@@ -16,7 +19,7 @@ Standar dan bandwidth tidak ditentukan hanya oleh angka generasi. Ada generasi s
 
 Untuk panjang, ukur tata letak dan tambahkan sedikit kelonggaran pada jarak yang diperlukan. Semakin panjang, sinyal semakin mudah melemah; pada resolusi tinggi, yang lebih pendek cenderung lebih stabil. Konektor tersedia ukuran penuh, Mini DisplayPort, dan melalui USB-C (DisplayPort Alternate Mode), ada juga yang memiliki kait pengunci. Adaptor konversi terkadang hanya mendukung satu arah, jadi periksa sumber dan tujuan konversi.
 
-HDMI umum pada peralatan elektronik rumah tangga, sedangkan DisplayPort sering terlihat pada PC dan monitor. Saat mengonversi ke HDMI, apakah adaptor pasif dapat digunakan bergantung pada dukungan sisi DisplayPort terhadap mode ganda (DP++). Untuk biaya, bandingkan total termasuk ongkos kirim, garansi, dan syarat pengembalian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+HDMI umum pada peralatan elektronik rumah tangga, sedangkan DisplayPort sering terlihat pada PC dan monitor. Saat mengonversi ke HDMI, apakah adaptor pasif dapat digunakan bergantung pada dukungan sisi DisplayPort terhadap mode ganda (DP++). Untuk biaya, bandingkan total termasuk ongkos kirim, garansi, dan syarat pengembalian. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum penggunaan
 

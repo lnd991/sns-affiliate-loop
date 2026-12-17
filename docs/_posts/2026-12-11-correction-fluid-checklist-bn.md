@@ -9,8 +9,8 @@ lang: bn
 permalink: /bn/2026/12/11/correction-fluid-checklist/
 image: /assets/img/post-385.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ভুল করে লেখা অক্ষর ঢেকে মুছতে চাইলে কোরেকশন ফ্লুইড সরু পরিসরের জন্যও উপযুক্ত। লাগানোর ও শুকানোর ধরন আগে ঠিক করে নিলে উপরে আবার লেখার সময় মাখা লেগে যাওয়ার ঝুঁকি কমে। টেপ দিয়ে সংশোধনের উপায়ের জন্য [কোরেকশন টেপ ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/correction-tape-checklist/), আর লেখার সরঞ্জামের জন্য [বলপয়েন্ট কলম ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/ballpoint-pen-checklist/) দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

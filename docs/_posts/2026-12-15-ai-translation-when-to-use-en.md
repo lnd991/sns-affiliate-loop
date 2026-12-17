@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52184.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
-AI translation is handy as a "just translate it" tool, but the accuracy required differs greatly by use. If you are only reading an overseas article, some awkwardness does not matter. For an email to a customer, a contract, or a public notice, however, one misreading becomes an incident. Here we split the purpose of translation into three (read, communicate, keep) and organize what to leave to AI and what a person should check. This English edition does not carry the Japanese edition's affiliate link.
+AI translation is handy as a "just translate it" tool, but the accuracy required differs greatly by use. If you are only reading an overseas article, some awkwardness does not matter. For an email to a customer, a contract, or a public notice, however, one misreading becomes an incident. Here we split the purpose of translation into three (read, communicate, keep) and organize what to leave to AI and what a person should check. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Translation decisions proceed in order: look at the purpose, separate confidential parts, check the translation, hand to a person before publishing">

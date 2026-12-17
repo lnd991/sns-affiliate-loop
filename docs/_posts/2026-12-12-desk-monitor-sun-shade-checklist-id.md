@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-sun-shade-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-959.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Tudung pelindung cahaya monitor adalah alat yang mengelilingi bagian atas dan samping layar untuk menghalangi cahaya dari luar. Ketika cahaya jendela atau lampu langit-langit terpantul di layar, tulisan menjadi sulit dibaca, sehingga tudung ini menjadi pilihan ketika Anda ingin mengurangi pantulan. Namun, karena dipasang mengikuti bentuk luar layar, membelinya tanpa memastikan nomor model dan ukuran sebenarnya bisa membuatnya menonjol atau menutupi kamera. Jika Anda ingin menyesuaikan ketinggian layar, lihat Pemeriksaan sebelum membeli penyangga monitor; untuk pencahayaan di sekitar layar, lihat Pemeriksaan sebelum memasang light bar monitor; dan untuk tampilan saat rapat, lihat juga Cara menata pencahayaan rapat web. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Tudung pelindung cahaya monitor adalah alat yang mengelilingi bagian atas dan samping layar untuk menghalangi cahaya dari luar. Ketika cahaya jendela atau lampu langit-langit terpantul di layar, tulisan menjadi sulit dibaca, sehingga tudung ini menjadi pilihan ketika Anda ingin mengurangi pantulan. Namun, karena dipasang mengikuti bentuk luar layar, membelinya tanpa memastikan nomor model dan ukuran sebenarnya bisa membuatnya menonjol atau menutupi kamera. Jika Anda ingin menyesuaikan ketinggian layar, lihat Pemeriksaan sebelum membeli penyangga monitor; untuk pencahayaan di sekitar layar, lihat Pemeriksaan sebelum memasang light bar monitor; dan untuk tampilan saat rapat, lihat juga Cara menata pencahayaan rapat web. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memasang
 

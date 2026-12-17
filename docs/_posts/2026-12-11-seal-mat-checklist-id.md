@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/seal-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-364.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membubuhkan cap pada dokumen, meja yang keras membuat hasil cap mudah pudar. Pada alas cap, kemudahan membubuhkan bergantung pada apakah ukuran dokumen yang dibubuhi sesuai dengan ketebalan alas. Untuk cara membubuhkan cap, lihat juga [pemeriksaan sebelum membeli bak tinta cap](/sns-affiliate-loop/id/2026/12/11/stamp-pad-checklist/); untuk penyimpanan cap, lihat juga [pemeriksaan sebelum membeli kotak cap](/sns-affiliate-loop/id/2026/12/11/seal-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membubuhkan cap pada dokumen, meja yang keras membuat hasil cap mudah pudar. Pada alas cap, kemudahan membubuhkan bergantung pada apakah ukuran dokumen yang dibubuhi sesuai dengan ketebalan alas. Untuk cara membubuhkan cap, lihat juga [pemeriksaan sebelum membeli bak tinta cap](/sns-affiliate-loop/id/2026/12/11/stamp-pad-checklist/); untuk penyimpanan cap, lihat juga [pemeriksaan sebelum membeli kotak cap](/sns-affiliate-loop/id/2026/12/11/seal-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

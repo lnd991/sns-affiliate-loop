@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A repeater is a device that resends the signal from your main router. Placed in the wrong spot, it has little effect. Based on the manufacturers' guidance, here is the order to decide where to put it. This English edition does not carry the Japanese edition's affiliate link.
+A repeater is a device that resends the signal from your main router. Placed in the wrong spot, it has little effect. Based on the manufacturers' guidance, here is the order to decide where to put it. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 190" width="100%" role="img" aria-label="Place the repeater between the main router and the room you use, within range of the main router's signal">

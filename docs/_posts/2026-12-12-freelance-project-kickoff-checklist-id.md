@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-903.svg
 lang: id
 permalink: /id/2026/12/12/freelance-project-kickoff-checklist/
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Bahkan setelah kontrak ditandatangani dan pekerjaan diterima, jika Anda mulai bekerja tanpa "pemeriksaan awal" yang membaca ulang syarat tepat sebelum memulai, akan muncul kesalahpahaman menjelang penyerahan seperti "apakah ini termasuk dalam kontrak" atau "materinya belum datang". Item yang diperiksa pada tahap kontrak dirangkum dalam Daftar periksa kontrak klien, cara menyimpan catatan rapat dalam [Pemeriksaan sebelum mencatat hasil rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/), dan komunikasi setelah mengirim penawaran dalam [Pemeriksaan sebelum menindaklanjuti surat penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-followup-checklist/). Artikel ini merangkum langkah untuk memeriksa asumsi setelah menerima pesanan, dalam enam item, tepat sebelum proyek dimulai.
 
 ## Item pemeriksaan sebelum penerapan

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在需要分辨书本阅读位置时，有时会考虑引入书签。选择之前，先确认要夹入的书本范围和放置位置很重要。书写位置的准备可参考笔记本的导入前确认，把书立起来阅读的方法也可参考[读书架的导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。

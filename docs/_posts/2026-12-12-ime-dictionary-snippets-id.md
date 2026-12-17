@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ime-dictionary-snippets/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-951.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mengetik ulang kalimat yang sama setiap kali bukan hanya menghabiskan waktu, tetapi juga perhatian. Jika kalimat siap pakai didaftarkan di kamus pengguna IME, Anda bisa memunculkan kandidat dari bacaan singkat lalu mengetiknya sekaligus. Mulailah dengan mendaftarkan hanya yang benar-benar sering dipakai berulang. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Mengetik ulang kalimat yang sama setiap kali bukan hanya menghabiskan waktu, tetapi juga perhatian. Jika kalimat siap pakai didaftarkan di kamus pengguna IME, Anda bisa memunculkan kandidat dari bacaan singkat lalu mengetiknya sekaligus. Mulailah dengan mendaftarkan hanya yang benar-benar sering dipakai berulang. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Kalimat siap pakai yang berguna untuk didaftarkan
 

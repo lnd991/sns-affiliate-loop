@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
-affiliate_advertiser: "名刺通販ドットコム"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কাজের বিজনেস কার্ডে লেখা তথ্যে ভুল বা জমার ডেটায় ত্রুটি থাকলে আবার নতুন করে বানাতে হয়। অর্ডারের আগে কী কী যাচাই করবেন তা ঠিক করে রাখলে প্রুফ ও ডেলিভারির সময় সামলানো সহজ হয়। ছাপার কাজের অর্ডারের ধাপ [কাজের নববর্ষ কার্ড ছাপার যাচাইয়ের ধাপ](/sns-affiliate-loop/bn/2026/12/11/business-new-year-card-printing/)এও আলোচনা করা হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

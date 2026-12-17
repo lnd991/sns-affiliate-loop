@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/pen-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডেস্কে লেখার সরঞ্জাম গুছিয়ে রাখতে চাইলে পেন হোল্ডার বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জিনিসের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কে সাজানোর জন্য বাড়ি থেকে কাজের ডেস্ক গোছানো, নথি সংরক্ষণের জন্য ফাইল স্ট্যান্ডের ব্যবহারের আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

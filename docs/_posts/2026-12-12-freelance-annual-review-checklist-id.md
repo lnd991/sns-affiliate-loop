@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-942.svg
 lang: id
 permalink: /id/2026/12/12/freelance-annual-review-checklist/
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
+
 Tinjauan tahunan akan lebih berguna untuk keputusan tahun berikutnya jika dimulai setelah angka-angkanya disiapkan, bukan sekadar menulis refleksi sesuai ingatan. Pada tahap merekap penjualan dan biaya, daftar periksa sebelum simulasi pajak wiraswasta membantu; untuk merapikan dokumen pelaporan, persiapan sebelum menyiapkan SPT wiraswasta. Jika ingin menentukan cara menerima pekerjaan tahun depan, baca juga persiapan sebelum menyusun rencana kapasitas kerja wiraswasta.
 
 Pertama, kumpulkan faktur, mutasi penerimaan, dan kuitansi setahun ke dalam satu tabel. Susun penjualan berdasarkan tanggal penerimaan, bukan jumlah yang ditagih, dan jika ada yang belum dibayar atau pengembalian dana, catat di baris terpisah. Untuk biaya, cocokkan mutasi rekening dengan kuitansi, dan pisahkan pada tahap ini yang tercampur antara keperluan usaha dan pribadi.

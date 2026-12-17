@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-slow-troubleshooting/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-463.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY"
+affiliate_advertiser: "SoftBank Air"
 ---
 
-Saat bekerja dari rumah, penyebab «lambat» seperti rapat web yang terputus atau unggahan file yang tidak selesai sering tidak diketahui apakah dari saluran, Wi-Fi, atau komputer. Pertama, ubah kondisi satu per satu untuk memisahkan di mana kecepatan turun. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, penyebab «lambat» seperti rapat web yang terputus atau unggahan file yang tidak selesai sering tidak diketahui apakah dari saluran, Wi-Fi, atau komputer. Pertama, ubah kondisi satu per satu untuk memisahkan di mana kecepatan turun. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ### 1. Perjelas arti «lambat»
 

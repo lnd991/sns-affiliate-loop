@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 报销垫付费用时，金额依据是否齐全会影响被退回的次数。经费报销单如果事先决定好收据的粘贴方式和合计的确认方法，就会更容易填写。关于收据的保管，也可参考“收据文件的前期确认”；关于出差的记录，也可参考[出差报告书的前期确认](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/)。本文章包含联盟广告（产品链接）。

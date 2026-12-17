@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ফাউন্টেন পেনের কালি বাছাই করার সময় প্রথমে ব্যবহারের কালির পরিধি এবং বোতল থেকে কীভাবে রিফিল করবেন তা যাচাই করে নিলে নিশ্চিন্ত থাকা যায়। পেনের নিব ধোয়ার পদ্ধতি ও সংরক্ষণের উপায়ও একসঙ্গে ঠিক করে নিন। রিফিলের বিষয়টি বলপয়েন্ট পেনের রিফিল ব্যবহারের আগে যাচাই দেখে নিতে পারেন, আর কালি রিফিলের পদ্ধতির জন্য সিলের কালি ব্যবহারের আগে যাচাই দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

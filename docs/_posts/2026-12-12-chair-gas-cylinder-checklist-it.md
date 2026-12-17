@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/chair-gas-cylinder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-736.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%2585%25E5%25AD%2590%2520%25E3%2582%25AC%25E3%2582%25B9%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il cilindro a gas è il componente che sostiene l'altezza della sedia. Se si abbassa ogni volta che ti siedi, se si abbassa anche dopo aver rilasciato la leva o se emette rumori anomali, non continuare a usarla: distingui le cause e controllale una per una. 
 

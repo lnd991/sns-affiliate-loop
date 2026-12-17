@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-309.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si fissano fogli o cartoncini, può capitare di valutare l'introduzione di una puntina da disegno. Prima di sceglierla, è importante verificare gli oggetti da fissare e il punto in cui farlo. Per i controlli correlati, consulta anche i [controlli prima di introdurre una lavagna bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/) e i controlli prima di introdurre i foglietti adesivi. 
 

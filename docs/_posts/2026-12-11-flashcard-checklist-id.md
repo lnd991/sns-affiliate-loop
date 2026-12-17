@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika isi yang ingin dihafal dibagi ke kartu-kartu kecil, akan lebih mudah dibawa dan ditinjau ulang. Untuk kartu kosakata, kemudahan pakai bergantung pada apakah jumlah yang ditulis per lembar dan cara menjilidnya sudah ditentukan. Untuk cara merangkum di buku catatan, lihat juga panduan buku catatan; untuk cara menandai dan meninjau ulang, lihat panduan penanda stabilo. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika isi yang ingin dihafal dibagi ke kartu-kartu kecil, akan lebih mudah dibawa dan ditinjau ulang. Untuk kartu kosakata, kemudahan pakai bergantung pada apakah jumlah yang ditulis per lembar dan cara menjilidnya sudah ditentukan. Untuk cara merangkum di buku catatan, lihat juga panduan buku catatan; untuk cara menandai dan meninjau ulang, lihat panduan penanda stabilo. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

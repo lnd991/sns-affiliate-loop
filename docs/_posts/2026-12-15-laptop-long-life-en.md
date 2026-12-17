@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-A laptop's lifespan depends on the accumulation of where you place it, how you charge it, the settings and the care. Starting from releasing heat and then reviewing charging, settings and care in that order makes it easier to see where the strain is. This English edition does not carry the Japanese edition's affiliate link.
+A laptop's lifespan depends on the accumulation of where you place it, how you charge it, the settings and the care. Starting from releasing heat and then reviewing charging, settings and care in that order makes it easier to see where the strain is. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To make a laptop last longer, review in order: heat, charging, settings, care">

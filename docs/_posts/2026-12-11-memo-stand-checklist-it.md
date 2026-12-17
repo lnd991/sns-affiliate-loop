@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si valuta l'acquisto di un porta-memo, prima di sceglierlo è bene verificare il formato dei fogli da esporre e lo spazio in cui metterlo. Per i controlli correlati puoi consultare anche i controlli prima di acquistare post-it e i controlli prima di acquistare una lavagna bianca da scrivania. 
 

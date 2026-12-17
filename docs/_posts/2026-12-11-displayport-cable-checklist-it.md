@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si collega un monitor a un PC, la compatibilità della forma dei terminali determina se l'immagine appare o no. Con un cavo DisplayPort è più tranquillo verificare in anticipo se la forma dei terminali e la lunghezza del cavo sono adatte al luogo di installazione. Per i cavi con altri terminali consulta anche i [controlli prima di acquistare un cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/), e per i monitor più vecchi anche i controlli prima di acquistare un cavo VGA. 
 

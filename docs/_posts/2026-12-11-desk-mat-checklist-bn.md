@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ডেস্কের কাজের পৃষ্ঠ ঠিক করার সময় ডেস্ক ম্যাট বসানোর কথা ভাবা যায়। বসানোর আগে ডেস্কের জায়গা ও ম্যাটের আকার, পুরুত্ব যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কের চারপাশ গোছানোর জন্য ডেস্ক হিউমিডিফায়ার বসানোর আগে যাচাই, আর বসানোর ধরন আবার দেখে নিতে নোটবুক পিসি স্ট্যান্ড বসানোর আগে যাচাইও দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

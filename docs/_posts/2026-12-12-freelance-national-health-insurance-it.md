@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "L'assicurazione sanitaria nazionale per i liberi professionisti: iscrizione dopo le dimissioni e verifica dei contributi"
 description: "Quando si lascia l'azienda per diventare liberi professionisti, si riassumono la denuncia di iscrizione all'assicurazione sanitaria nazionale necessaria, come si determinano i contributi, i tempi delle comunicazioni, la tessera e le informazioni sulla qualifica, e il rapporto con la dichiarazione dei redditi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-national-health-insurance/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-459.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lascia l'azienda e si diventa liberi professionisti, l'assicurazione sanitaria passa da quella del datore di lavoro all'assicurazione sanitaria nazionale. L'assicurazione sanitaria nazionale éｨ un sistema destinato ai residenti che non sono iscritti ad altre assicurazioni sanitarie; iscrizione, cessazione e contributi sono gestiti allo sportello del comune di residenza (compresi i quartieri speciali) (esclusi i gruppi assicurativi dell'assicurazione sanitaria nazionale). Poiché le procedure hanno scadenze, una volta decisa la data di dimissioni éｨ rassicurante verificare prima le indicazioni dell'ufficio comunale.
 

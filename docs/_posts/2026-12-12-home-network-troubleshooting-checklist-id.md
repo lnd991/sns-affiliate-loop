@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-troubleshooting-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-908.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Masalah seperti rapat daring yang terputus saat bekerja dari rumah, transfer file yang lambat, atau Wi-Fi yang lemah hanya di ruangan tertentu, penanganannya berbeda tergantung apakah penyebabnya jalur internet, router, atau perangkat. Jika Anda berulang kali me-restart terlebih dahulu, petunjuk gejala bisa hilang. Sebelum memisahkan masalah, tuliskan apa yang sedang terjadi; keputusan berikutnya akan jauh lebih mudah. Setelah sampai ke tahap mengukur kecepatan, lihat juga [Daftar periksa sebelum memperkenalkan pengukuran kecepatan jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-speed-test-checklist/); saat mempertimbangkan untuk me-restart router, Daftar periksa keputusan dan prosedur me-restart router; dan ketika hanya pita 6GHz yang tidak tersambung, Daftar periksa saat pita Wi-Fi 6GHz tidak tersambung.
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 从客户那里收到的名片，都希望整理好以便日后查找。选择名片册时，除了能装下名片尺寸、层数是否足够之外，事先决定好添加顺序也会更不容易犹豫。快速取出名片的方法可参考[名片夹的导入前确认](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/)，连同文件一起保管的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。

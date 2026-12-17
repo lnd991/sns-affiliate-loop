@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vuole cancellare un errore coprendolo, il correttore liquido è adatto anche alle zone strette. Decidere in anticipo come applicarlo e quanto lasciarlo asciugare riduce il rischio di sbavature quando si riscrive sopra. Per il metodo di correzione con nastro, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 

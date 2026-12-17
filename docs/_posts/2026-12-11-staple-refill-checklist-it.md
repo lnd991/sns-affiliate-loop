@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con le graffette per cucitrice, se il codice della misura adatto al corpo e la lunghezza delle gambe non coincidono, può capitare che non entrino bene. Prima del rabbocco, controlla la misura sulla scatola vuota o sull'indicazione del corpo e decidi anche dove conservare le graffette avanzate: così la prossima volta non avrai dubbi. Per i controlli sul corpo consulta anche i [controlli prima di acquistare una cucitrice](/sns-affiliate-loop/it/2026/12/11/stapler-checklist/), e per gestire le graffette rimosse i [controlli prima di acquistare un levapunti](/sns-affiliate-loop/it/2026/12/11/staple-remover-checklist/). 
 

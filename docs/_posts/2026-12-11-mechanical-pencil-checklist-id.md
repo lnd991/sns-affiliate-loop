@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menulis huruf atau gambar yang kecil, Anda mungkin mempertimbangkan pensil mekanik. Sebelum memilih, penting untuk memeriksa ketebalan isi yang cocok dan jumlah isi yang keluar saat ditekan. Untuk pensil biasa, lihat pemeriksaan sebelum memakai pensil; untuk persiapan tempat menulis, lihat juga pemeriksaan sebelum memakai buku catatan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menulis huruf atau gambar yang kecil, Anda mungkin mempertimbangkan pensil mekanik. Sebelum memilih, penting untuk memeriksa ketebalan isi yang cocok dan jumlah isi yang keluar saat ditekan. Untuk pensil biasa, lihat pemeriksaan sebelum memakai pensil; untuk persiapan tempat menulis, lihat juga pemeriksaan sebelum memakai buku catatan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

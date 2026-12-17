@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52096.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
-When you move, deciding what to do with your line and router in advance makes the day itself easier. The line falls into one of three choices: transfer, new contract, or cancellation, and router preparation depends on whether it is rented or your own. Here is the order from checking to reconnecting. This English edition does not carry the Japanese edition's affiliate link.
+When you move, deciding what to do with your line and router in advance makes the day itself easier. The line falls into one of three choices: transfer, new contract, or cancellation, and router preparation depends on whether it is rented or your own. Here is the order from checking to reconnecting. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a move, proceed in the order of checking the service area, choosing the procedure, arranging the installation date, saving the settings, and reconnecting after activation">

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-368.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%95&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ketika ingin memotong kertas lurus, kemudahan penggunaan pisau cutter berubah tergantung cara mengeluarkan mata pisau. Jika Anda menentukan lebih dahulu apakah benda yang dipotong dan panjang mata pisau sudah sesuai, tenaga yang berlebihan lebih sulit terjadi. Untuk alas memotong lurus, lihat juga [pemeriksaan sebelum memakai alas potong](/sns-affiliate-loop/id/2026/12/11/cutting-mat-checklist/); untuk alat menarik garis, lihat juga [pemeriksaan sebelum memakai penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika ingin memotong kertas lurus, kemudahan penggunaan pisau cutter berubah tergantung cara mengeluarkan mata pisau. Jika Anda menentukan lebih dahulu apakah benda yang dipotong dan panjang mata pisau sudah sesuai, tenaga yang berlebihan lebih sulit terjadi. Untuk alas memotong lurus, lihat juga [pemeriksaan sebelum memakai alas potong](/sns-affiliate-loop/id/2026/12/11/cutting-mat-checklist/); untuk alat menarik garis, lihat juga [pemeriksaan sebelum memakai penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

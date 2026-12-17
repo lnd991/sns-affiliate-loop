@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando i documenti aumentano per ogni pratica, capita di non sapere più cosa si trova dove. In una cartella per progetto, la facilità di organizzare dipende dal fatto che il numero di divisori e il modo di trasporto siano adatti. Per il modo di trasportare insieme i documenti consulta anche i [controlli prima di introdurre una cartella portadocumenti](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/), e per il modo di conservarli separati i [controlli prima di introdurre un raccoglitore trasparente](/sns-affiliate-loop/it/2026/12/11/clear-book-checklist/). 
 

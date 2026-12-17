@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando vuoi mostrare documenti in verticale, un cavalletto da esposizione ti evita di doverli tenere in mano. Se le dimensioni degli oggetti da appoggiare corrispondono all'ampiezza del luogo di installazione, è il punto decisivo per la scelta. Per il metodo di leggere in verticale consulta anche [i controlli prima di acquistare un leggìo per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/); per le idee di esposizione, anche i controlli prima di acquistare un portatarghetta. 
 

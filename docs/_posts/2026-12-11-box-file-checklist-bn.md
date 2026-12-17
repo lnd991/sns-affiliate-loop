@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 কাগজপত্র বাক্সে একসঙ্গে রেখে তাকে সাজালে সমতলে রাখার চেয়ে কম জায়গা লাগে। বক্স ফাইল জোড়া লাগানো অবস্থায় এর মাপ রাখার জায়গার সঙ্গে মিললে ব্যবহারের সুবিধা বদলে যায়। খাড়া করে রাখার পদ্ধতির জন্য ফাইল বক্স ব্যবহার শুরু করার আগে যাচাই, আর কাগজপত্র বাঁধাই করার পদ্ধতির জন্য [বাইন্ডার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/) দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

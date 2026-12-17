@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 远程办公中如果长时间保持同一姿势，肩部、颈部和腰部容易积聚紧张感。伸展运动即使没有特殊道具也可以开始，但前提是，出现疼痛或患有既往疾病时不要勉强自己。这里整理了工作间隙可以做的动作。本文章包含联盟广告（产品链接）。

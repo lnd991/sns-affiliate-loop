@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando invii un avviso per un incontro o una pratica, la chiarezza di data, orario e destinatario delle risposte cambia il modo in cui chi lo riceve si comporta. Per un avviso, stabilire in anticipo l'ordine dei contenuti riduce le dimenticanze. Per il testo di ringraziamento consulta anche i controlli prima di scrivere una lettera di ringraziamento, e per il testo di accompagnamento i [controlli prima di scrivere una lettera di accompagnamento](/sns-affiliate-loop/it/2026/12/11/cover-letter-checklist/). 
 

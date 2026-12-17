@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si devono tenere insieme dei documenti, può capitare di valutare l'acquisto di una cucitrice. Prima di sceglierla è importante verificare l'ambito dei documenti da spillare e il luogo di appoggio. Per come rilegare i documenti consulta anche i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/), e per come preparare i documenti i [controlli prima di acquistare una taglierina per carta](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/). 
 

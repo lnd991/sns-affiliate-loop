@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/sales-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un rapporto sulle vendite si legge in modo diverso a seconda di quali numeri si sommano e di come e a chi si condivide. Prima di aggregare, se si allineano l'ambito di riferimento e la suddivisione del periodo, è meno probabile che in seguito i numeri non coincidano. Per i numeri settimanali consulta anche i controlli prima di preparare un rapporto settimanale, e per come comunicare i contenuti aggregati i [controlli prima di preparare un rapporto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
 

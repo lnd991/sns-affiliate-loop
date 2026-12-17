@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mencetak stempel yang sama berulang kali pada dokumen, stempel karet mengurangi kerumitan. Kemudahan mencetak bergantung pada cara memegang gagang dan mudahnya pengisian tinta. Untuk alas saat mencetak, lihat juga pemeriksaan sebelum membeli matras cap; untuk penanganan tinta, lihat juga pemeriksaan sebelum membeli tinta cap. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mencetak stempel yang sama berulang kali pada dokumen, stempel karet mengurangi kerumitan. Kemudahan mencetak bergantung pada cara memegang gagang dan mudahnya pengisian tinta. Untuk alas saat mencetak, lihat juga pemeriksaan sebelum membeli matras cap; untuk penanganan tinta, lihat juga pemeriksaan sebelum membeli tinta cap. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

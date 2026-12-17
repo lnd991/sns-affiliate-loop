@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Lista di controllo per l'evacuazione in caso di forti piogge e tifoni nel lavoro da casa"
 description: "In caso di forti piogge o tifoni, riassumiamo il significato dei 5 livelli di allerta, le azioni per ogni livello, il controllo delle mappe di rischio, la differenza tra luogo di evacuazione e rifugio, la decisione tra evacuazione e messa in sicurezza in casa, e la preparazione di dati e contatti per il lavoro da casa."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-heavy-rain-evacuation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-928.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2583%25A9%25E3%2582%25B8%25E3%2582%25AA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, quando si avvicinano forti piogge o un tifone, bisogna decidere anche l'evacuazione mentre si continua il lavoro. L'evacuazione va completata entro il ﾂｫlivello di allerta 4ﾂｻ. Se si aspetta il livello 5, il disastro éｨ gié in corso o imminente. Verifichiamo prima il significato delle informazioni.
 

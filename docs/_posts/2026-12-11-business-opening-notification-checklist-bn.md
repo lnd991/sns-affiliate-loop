@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 একক মালিকানার ব্যবসা হিসেবে কাজ শুরু করলে ব্যবসা শুরুর ঘোষণাপত্রের প্রস্তুতি দরকার হয়। জমা দেওয়ার আগে লেখার বিষয়গুলো, জমা দেওয়ার জায়গা ও কপি সংরক্ষণের পদ্ধতি যাচাই করে নিলে প্রক্রিয়াটি সহজে এগোয়। বাড়ি থেকে পার্শ্ব-ব্যবসা শুরু করার উপায়, আর চালান-সম্পর্কিত হিসাব গুছানোর প্রস্তুতিও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

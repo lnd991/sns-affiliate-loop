@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/japanese-ime-conversion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kecepatan input bahasa Jepang tidak hanya ditentukan oleh kemampuan mengetik, tetapi oleh berapa kali Anda "mengonversi, memperbaiki, lalu mengonfirmasi". Dengan mengurangi salah konversi dan mendaftarkan kata yang sering dipakai, jumlah ketukan dan stres pada teks yang sama pun berubah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Kecepatan input bahasa Jepang tidak hanya ditentukan oleh kemampuan mengetik, tetapi oleh berapa kali Anda "mengonversi, memperbaiki, lalu mengonfirmasi". Dengan mengurangi salah konversi dan mendaftarkan kata yang sering dipakai, jumlah ketukan dan stres pada teks yang sama pun berubah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Periksa setelan terlebih dahulu
 - Periksa IME yang dipakai (bawaan OS, Google Japanese Input, dan sebagainya) beserta versinya.

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 把便条或日程表贴在墙上展示，能增加看到的次数。软木板会因所固定物品的重量与图钉种类是否匹配，而影响使用感受。图钉的选择，可参考图钉的导入前确认；便条的巧用，可参考[便利贴的导入前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。

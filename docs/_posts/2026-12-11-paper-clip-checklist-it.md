@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si devono tenere insieme fascicoli sottili di documenti, può essere utile valutare l'acquisto di graffette (paper clip). Prima di sceglierle è importante verificare il tipo di forma e il numero di fogli da fermare. Per le clip più grandi consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 

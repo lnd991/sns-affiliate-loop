@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-label-maker-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-719.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Menempelkan label pada laci meja, map dokumen, penyimpanan kabel, dan barang kecil mengurangi waktu mencari, dan membuat tempat mengembalikan barang yang sudah dirapikan tidak membingungkan. Pembuat label adalah alat untuk mencetak huruf pada pita lalu menempelkannya, tetapi setelah dibeli sering muncul masalah seperti "tidak ada pita dengan lebar yang ingin dipakai", "tidak bisa terhubung ke ponsel atau PC", atau "baterainya cepat habis". Sebelum membeli, tuliskan untuk apa label akan dipakai; ini akan mengurangi kesalahan memilih.
 
-Pertama, keluarkan benda yang ingin diberi label di atas meja, lalu hitung lokasi penempelan dan panjang teks. Jika ingin merapikan barang kecil di meja, lihat Pemeriksaan sebelum memakai baki penata meja; jika ingin memisahkan dokumen, lihat [Pemeriksaan sebelum memakai tempat dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan jika ingin menempel pada struk atau dokumen biaya, lihat Pemeriksaan sebelum mengelola struk untuk pekerja lepas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Pertama, keluarkan benda yang ingin diberi label di atas meja, lalu hitung lokasi penempelan dan panjang teks. Jika ingin merapikan barang kecil di meja, lihat Pemeriksaan sebelum memakai baki penata meja; jika ingin memisahkan dokumen, lihat [Pemeriksaan sebelum memakai tempat dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan jika ingin menempel pada struk atau dokumen biaya, lihat Pemeriksaan sebelum mengelola struk untuk pekerja lepas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

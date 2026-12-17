@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Come fare la pausa pranzo nel lavoro da casa | Pranzo, sonnolenza, stacco dalla famiglia e ripresa del pomeriggio"
 description: "Abbiamo diviso la pausa pranzo nel lavoro da casa in cinque punti: ﾂｫstabilire l'orarioﾂｻ, ﾂｫstaccare il lavoroﾂｻ, ﾂｫgestire la sonnolenza dopo il pastoﾂｻ, ﾂｫdelimitare i confini con la famigliaﾂｻ e ﾂｫripartire il pomeriggioﾂｻ, riassumendo la procedura concreta per allontanarsi dalla scrivania e una lista di controllo."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-lunch-break-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-466.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2581%25E5%25BD%2593%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa la pausa pranzo diventa vaga, e si tende a guardare lo schermo mentre si mangia o a fare le faccende pensando che sia riposo, trascinando la stanchezza nel pomeriggio. Organizziamo con una procedura breve.
 

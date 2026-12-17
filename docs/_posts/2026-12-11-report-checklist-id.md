@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyampaikan hasil penelitian secara singkat, pembaca tidak akan bingung jika struktur laporan sudah ditentukan. Akan lebih mudah menulis jika Anda menentukan lebih dulu apakah kesimpulan diletakkan di awal atau dasar diletakkan di akhir. Untuk catatan rapat, lihat [Periksa sebelum membuat notulen rapat](/sns-affiliate-loop/id/2026/12/11/minutes-checklist/); untuk bentuk usulan, lihat [Periksa sebelum membuat proposal](/sns-affiliate-loop/id/2026/12/11/proposal-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyampaikan hasil penelitian secara singkat, pembaca tidak akan bingung jika struktur laporan sudah ditentukan. Akan lebih mudah menulis jika Anda menentukan lebih dulu apakah kesimpulan diletakkan di awal atau dasar diletakkan di akhir. Untuk catatan rapat, lihat [Periksa sebelum membuat notulen rapat](/sns-affiliate-loop/id/2026/12/11/minutes-checklist/); untuk bentuk usulan, lihat [Periksa sebelum membuat proposal](/sns-affiliate-loop/id/2026/12/11/proposal-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum menulis
 

@@ -8,11 +8,14 @@ lang: id
 permalink: /id/2026/12/12/desk-drawer-liner-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1018.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Liner yang diletakkan di dasar laci adalah perlengkapan penyimpanan praktis yang mengurangi geseran barang kecil, goresan pada dasar, dan suara saat menutup. Namun, jika ketebalan atau bahannya tidak cocok, laci menjadi sulit ditutup atau bau saat dibuka berpindah ke isinya. Untuk memasang pembatas, lihat [Pemeriksaan sebelum memasang nampan pembagi laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-divider-checklist/); untuk merapikan seluruh laci, lihat [Pemeriksaan sebelum memasang kotak penata laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-organizer-box-checklist/); untuk merapikan di atas meja, Pemeriksaan sebelum memasang nampan penata meja juga bisa dijadikan referensi.
 
-Saat mengukur, keluarkan semua benda dari laci, ukur lebar, kedalaman, dan tinggi di beberapa titik di bagian belakang dan depan serta ujung kiri dan kanan, lalu catat nilai terkecil. Tinggi diperlukan untuk melihat apakah laci tetap tertutup saat ketebalan liner ditambah tinggi benda yang diletakkan di atasnya. Periksa juga kepala sekrup, rel, dan perbedaan ketinggian di dasar, lalu pikirkan apakah Anda bisa meletakkannya dengan menghindari bagian tersebut. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengukur, keluarkan semua benda dari laci, ukur lebar, kedalaman, dan tinggi di beberapa titik di bagian belakang dan depan serta ujung kiri dan kanan, lalu catat nilai terkecil. Tinggi diperlukan untuk melihat apakah laci tetap tertutup saat ketebalan liner ditambah tinggi benda yang diletakkan di atasnya. Periksa juga kepala sekrup, rel, dan perbedaan ketinggian di dasar, lalu pikirkan apakah Anda bisa meletakkannya dengan menghindari bagian tersebut. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

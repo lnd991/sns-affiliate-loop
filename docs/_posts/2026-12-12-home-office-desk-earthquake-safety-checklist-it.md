@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Lista di controllo per la sicurezza antisismica intorno alla scrivania nel lavoro da casa"
 description: "Per prepararsi a un terremoto durante il lavoro da casa, riassumiamo la prevenzione del ribaltamento di librerie, scrivania e monitor, l'assicurazione delle vie di fuga, come proteggersi durante la scossa e cosa verificare quando finisce."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/home-office-desk-earthquake-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-905.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E9%259C%2587%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa si passa molto tempo intorno alla scrivania. Durante un terremoto c'éｨ il rischio di ferirsi a causa di mobili che si ribaltano o di oggetti che cadono. L'Agenzia giapponese per i vigili del fuoco e la gestione dei disastri (Fire and Disaster Management Agency) riferisce che con un'intensité sismica di 5 forte anche un armadio puéｲ ribaltarsi, e cita esempi in cui in circa il 60% delle stanze i mobili si sono ribaltati o dispersi. Considera che ﾂｫi mobili cadono sempreﾂｻ e controlla l'area intorno alla scrivania.
 

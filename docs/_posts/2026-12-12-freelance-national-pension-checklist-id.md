@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Panduan Pensiun Nasional untuk Pekerja Lepas dan Pekerjaan Sampingan: Prosedur Nomor 1, Pembebasan, Pembayaran di Muka, dan Pemeriksaan di Nenkin Net"
 description: "Kami merangkum prosedur pendaftaran peserta nomor 1 Pensiun Nasional bagi yang berhenti dari perusahaan dan menjadi pekerja lepas atau lebih banyak bekerja sampingan, perbedaannya dengan nomor 3 saat masuk tanggungan, pembayaran iuran di muka, pembebasan dan penundaan, pensiun tambahan, serta butir pemeriksaan di Nenkin Net."
@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-national-pension-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-460.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Ketika berhenti dari perusahaan dan menjadi pekerja lepas atau lebih banyak bekerja sampingan, selain asuransi kesehatan Anda juga perlu beralih Pensiun Nasional. Sistem dan loketnya berbeda, jadi jangan hanya menyelesaikan salah satunya. Asuransi kesehatan dirangkum di [Asuransi Kesehatan Nasional Jepang untuk Pekerja Lepas](/sns-affiliate-loop/id/2026/12/12/freelance-national-health-insurance/), dan di sini kita akan melihat prosedur nomor 1 pensiun serta cara memeriksa iuran.
 

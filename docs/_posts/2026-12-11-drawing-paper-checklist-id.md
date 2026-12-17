@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Karena ketebalan kertas gambar yang diperlukan berbeda-beda tergantung isi gambar dan alat gambar yang dipakai, menentukan terlebih dahulu apa yang akan digambar akan memudahkan pemilihan. Ketebalan kertas juga memengaruhi cara menumpuk warna dan penggunaan penghapus, jadi akan lebih tenang jika Anda mencoba menggambar terlebih dahulu sebelum menentukan jumlah yang diperlukan. Untuk cara kertas tembus pandang dan cara menjiplak, lihat juga pemeriksaan sebelum memakai kertas roti; untuk pembedaan warna dan pemberian tanda, lihat juga pemeriksaan sebelum memakai stabilo. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Karena ketebalan kertas gambar yang diperlukan berbeda-beda tergantung isi gambar dan alat gambar yang dipakai, menentukan terlebih dahulu apa yang akan digambar akan memudahkan pemilihan. Ketebalan kertas juga memengaruhi cara menumpuk warna dan penggunaan penghapus, jadi akan lebih tenang jika Anda mencoba menggambar terlebih dahulu sebelum menentukan jumlah yang diperlukan. Untuk cara kertas tembus pandang dan cara menjiplak, lihat juga pemeriksaan sebelum memakai kertas roti; untuk pembedaan warna dan pemberian tanda, lihat juga pemeriksaan sebelum memakai stabilo. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

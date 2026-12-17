@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-security-monitoring-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-904.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Untuk pemantauan jaringan rumah, lebih penting menentukan lebih dahulu «apa yang dianggap normal» daripada menyiapkan perangkat mahal. Tanpa patokan, penilaian goyah setiap kali notifikasi datang dan lama-lama cenderung diabaikan. Pertama, [Daftar periksa sebelum mendata perangkat jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-device-inventory-checklist/) membantu menuliskan perangkat yang terhubung sekarang; Daftar periksa sebelum memulai pemeriksaan keamanan Wi-Fi rumah membantu mencatat keadaan pengaturan saat ini, sehingga tersedia dasar untuk perbandingan. Untuk cara menyimpan log, silakan lihat juga Daftar periksa sebelum memeriksa log router. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk pemantauan jaringan rumah, lebih penting menentukan lebih dahulu «apa yang dianggap normal» daripada menyiapkan perangkat mahal. Tanpa patokan, penilaian goyah setiap kali notifikasi datang dan lama-lama cenderung diabaikan. Pertama, [Daftar periksa sebelum mendata perangkat jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-device-inventory-checklist/) membantu menuliskan perangkat yang terhubung sekarang; Daftar periksa sebelum memulai pemeriksaan keamanan Wi-Fi rumah membantu mencatat keadaan pengaturan saat ini, sehingga tersedia dasar untuk perbandingan. Untuk cara menyimpan log, silakan lihat juga Daftar periksa sebelum memeriksa log router. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memulai
 

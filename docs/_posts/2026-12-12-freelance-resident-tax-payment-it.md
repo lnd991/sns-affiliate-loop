@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Imposta locale dei residenti per chi ha una seconda attivité o éｨ freelance: riscossione ordinaria e speciale, e verifiche dopo l'arrivo degli avvisi"
 description: "Differenza tra riscossione ordinaria e speciale dell'imposta personale locale dei residenti, rapporto con la dichiarazione dei redditi, come arrivano gli avvisi, addebito diretto e verifica allo sportello, e controlli per non dimenticare i pagamenti."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-resident-tax-payment/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-461.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'imposta personale locale dei residenti éｨ un'imposta accertata e riscossa dal comune in cui si risiede al 1ﾂｰ gennaio, in base al reddito dell'anno precedente. Poiché va pagata separatamente dall'imposta sul reddito, per chi ha una seconda attivité o éｨ freelance capire ﾂｫquando, da dove, cosa arrivaﾂｻ aiuta a non dimenticare i pagamenti.
 

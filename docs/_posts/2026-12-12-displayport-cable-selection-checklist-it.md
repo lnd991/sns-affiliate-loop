@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di scegliere un cavo DisplayPort"
 description: "Riassumiamo i passi per verificare standard e larghezza di banda, risoluzione e frequenza di aggiornamento, lunghezza, forma dei connettori, uso rispetto a HDMI e prezzo prima di comprare un cavo DisplayPort."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/displayport-cable-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-716.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FDisplayPort%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si collega un monitor esterno, DisplayPort éｨ un connettore che si vede spesso sia sul PC sia sul monitor. Anche se la forma éｨ uguale, il contenuto non éｨ necessariamente lo stesso: con uno standard vecchio puéｲ capitare di non poter scegliere la risoluzione o la frequenza di aggiornamento desiderate. Per i connettori consulta anche i controlli prima di scegliere le porte di connessione del monitor, per il monitor in sé i controlli prima di scegliere un monitor esterno, e per HDMI i controlli prima di introdurre un [cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/).
 

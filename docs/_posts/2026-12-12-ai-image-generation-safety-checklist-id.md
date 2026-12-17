@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Gambar AI bisa dibuat ulang, tetapi setelah dipublikasikan akan tertinggal di hasil pencarian, media sosial, dan barang yang diserahkan. Dengan memisahkan pemeriksaan sebelum membuat dan sebelum memublikasikan, asal-usul dan cakupan penggunaan menjadi lebih mudah dijelaskan.
 

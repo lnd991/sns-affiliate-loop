@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/monitor-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-284.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membersihkan layar monitor, Anda mungkin mempertimbangkan pembersih monitor. Sebelum memilih, penting untuk memeriksa rentang layar yang dibersihkan dan tempat menyimpannya. Untuk membersihkan kotoran sehari-hari, lihat [pemeriksaan sebelum memakai pembersih genggam](/sns-affiliate-loop/id/2026/12/11/handheld-cleaner-checklist/); untuk cara melindungi layar, lihat juga [pemeriksaan sebelum memakai pelindung layar](/sns-affiliate-loop/id/2026/12/11/screen-film-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membersihkan layar monitor, Anda mungkin mempertimbangkan pembersih monitor. Sebelum memilih, penting untuk memeriksa rentang layar yang dibersihkan dan tempat menyimpannya. Untuk membersihkan kotoran sehari-hari, lihat [pemeriksaan sebelum memakai pembersih genggam](/sns-affiliate-loop/id/2026/12/11/handheld-cleaner-checklist/); untuk cara melindungi layar, lihat juga [pemeriksaan sebelum memakai pelindung layar](/sns-affiliate-loop/id/2026/12/11/screen-film-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

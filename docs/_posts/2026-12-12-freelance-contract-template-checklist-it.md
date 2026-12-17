@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima di usare un modello di contratto di affidamento"
 description: "Prima di usare un modello di contratto di affidamento, riassumiamo la procedura per verificare sei voci: provenienza del modello, adattamento alle proprie condizioni, voci obbligatorie, accordo con la controparte, registrazione delle revisioni, a chi rivolgersi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/freelance-contract-template-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-673.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il modello di contratto di affidamento éｨ un punto di partenza per sistemare l'ossatura del contratto. Tuttavia i moduli distribuiti sono redatti in termini generali, e usarli coséｬ come sono non garantisce che si adattino al proprio lavoro. Per i punti del contratto nel suo insieme consulta anche [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per il trattamento delle informazioni riservate ﾂｫVerifiche prima di introdurre un accordo di riservatezza (NDA) per liberi professionistiﾂｻ, e per la copia dopo la firma [la verifica prima di conservare un contratto: campo firma e metodo di conservazione](/sns-affiliate-loop/it/2026/12/11/contract-checklist/). Qui riassumiamo l'ordine delle verifiche dal momento in cui prendi in mano il modello fino alla firma.
 

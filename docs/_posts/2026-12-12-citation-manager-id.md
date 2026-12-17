@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/citation-manager/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-932.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Dalam laporan, jumlah sumber bertambah seiring jumlah klaim. Jika Anda mengumpulkan kembali daftar pustaka setelah selesai menulis, Anda akan kehilangan jejak klaim mana yang didasarkan pada sumber mana. Dasarnya adalah mencatat saat Anda membaca, sehingga Anda dapat kembali ke sumber asli ketika mengutip.
 

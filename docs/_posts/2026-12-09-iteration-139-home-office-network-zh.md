@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在居家办公中，线路故障会直接导致工作停滞。由于工作以视频会议和文件共享为中心，选择线路时的重点不在于最高速度，而在于“不会中断”和“能够自行确认设置”。本文整理了线路的选定方法，以及出现症状时的排查步骤。本文章包含联盟广告（产品链接）。

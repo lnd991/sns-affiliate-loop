@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-ip-planning-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-793.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat bekerja dari rumah dan jumlah PC, NAS, printer, serta peralatan rumah pintar bertambah, alamat IP dapat berubah setiap kali perangkat di-restart, sehingga folder berbagi atau printer tidak lagi terlihat. Menetapkan alamat memang membuatnya lebih stabil, tetapi jika rentang dan pencatatannya belum ditentukan sejak awal, hal itu justru menjadi penyebab duplikasi atau masalah «tidak bisa terhubung» di kemudian hari. Sebelum mulai, [Pemeriksaan sebelum menyusun diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/) membantu mendata perangkat, untuk pintu masuk layar pengaturan sebaiknya baca juga Daftar periksa memeriksa pengaturan awal di layar administrasi router, dan jika Anda akan menetapkan alamat NAS, baca juga Pemeriksaan sebelum memilih NAS, agar hal-hal yang perlu diputuskan menjadi lebih tertata.
 

@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si gestiscono gli impegni, può capitare di valutare l'introduzione di un'agenda. Prima della scelta è importante verificare gli impegni da annotare e il formato. Per il modo di controllare le date consulta anche i [controlli prima di introdurre un calendario da tavolo](/sns-affiliate-loop/it/2026/12/11/desk-calendar-checklist/), e per la carta su cui scrivere i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 

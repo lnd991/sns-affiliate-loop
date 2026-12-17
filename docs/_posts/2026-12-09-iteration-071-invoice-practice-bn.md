@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ফ্রিল্যান্সাররা চালান ইস্যু ও গ্রহণ করতে শুরু করলে ইনভয়েস ব্যবস্থার সঙ্গে সামঞ্জস্য যাচাই করার সময় আসে। 2023 সালের 1 অক্টোবর থেকে ভ্যাটের ইনভয়েস ব্যবস্থা চালু হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 ক্লিয়ার বুকে একাধিক পকেট এক মলাটের ভেতরে বাঁধা থাকে, তাই কাগজপত্র আলাদা করে রাখা যায়; অনেক কাগজপত্র হাতে বহন করতে হলে এটি সুবিধাজনক সরঞ্জাম। কেনার আগে রাখার কাগজপত্রের পরিধি আর পকেটের সংখ্যা মিলছে কিনা যাচাই করে নিলে পরে আর বদলাতে হবে না। একটি একটি করে কাগজ আলাদা করার পদ্ধতির জন্য [ক্লিয়ার ফাইলের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-file-checklist/), আর কাগজপত্র খাড়া করে রাখার পদ্ধতির জন্য [ফাইল বক্সের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-box-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

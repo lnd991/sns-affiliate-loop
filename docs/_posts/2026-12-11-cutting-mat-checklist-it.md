@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si taglia la carta, avere un substrato che protegga la scrivania dai graffi dà tranquillità. Con un tappetino da taglio la facilità d'uso cambia a seconda della corrispondenza tra posizione della scala graduata e dimensioni del proprio lavoro. Per gli strumenti da taglio, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.jd.com/"
+affiliate_advertiser: "京东 (JD.com)"
 ---
 
 在家办公时专注于工作，可能会推迟应答业务电话。使用电话转接时，如事先决定转接目的地、受理时间和留言记录方法，可以防止电话应对出现遗漏。关于客户应对的推进方式，可参考“居家办公的客户应对”，日程调整的推进方式可参考[日程调整的推进方法](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)。本文章包含联盟广告（产品链接）。

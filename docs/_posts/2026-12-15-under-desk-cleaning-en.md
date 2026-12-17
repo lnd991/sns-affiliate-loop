@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52051.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%A2%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Under the desk is where the PC's exhaust, floor dust, power strips and chair casters all come together. Because it is hard to see, you tend to notice the dust only after it has clumped. Beyond just vacuuming, deciding on an order for a place with electricity makes it safe to care for. This English edition does not carry the Japanese edition's affiliate link.
+Under the desk is where the PC's exhaust, floor dust, power strips and chair casters all come together. Because it is hard to see, you tend to notice the dust only after it has clumped. Beyond just vacuuming, deciding on an order for a place with electricity makes it safe to care for. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For cleaning under the desk, work in the order of turning off the power, moving things aside, removing dust from the top down, and caring for the floor and casters">

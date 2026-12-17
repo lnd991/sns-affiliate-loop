@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/12/desk-air-purifier-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-687.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A9%25BA%25E6%25B0%2597%25E6%25B8%2585%25E6%25B5%2584%25E6%25A9%259F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Saat debu atau bau mengganggu selama bekerja, pembersih udara untuk meja jadi terasa perlu. Namun pada produk berukuran kecil, tampilan luas jangkauan dan suara operasi sering sulit dipahami, dan jika dibeli tanpa menentukan tempat menaruhnya, permukaan meja cenderung menjadi sempit. Dengan memastikan lebih dulu luas ruangan, ukuran meja, dan posisi stopkontak, kesalahpahaman setelah barang datang dapat dikurangi. Untuk mengatasi angin di sekitar meja, lihat Pemeriksaan sebelum memakai kipas meja; untuk pemanas musim dingin, Pemeriksaan sebelum memakai pemanas meja; dan untuk merapikan meja, Pemeriksaan sebelum memakai baki organizer meja juga bisa dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat debu atau bau mengganggu selama bekerja, pembersih udara untuk meja jadi terasa perlu. Namun pada produk berukuran kecil, tampilan luas jangkauan dan suara operasi sering sulit dipahami, dan jika dibeli tanpa menentukan tempat menaruhnya, permukaan meja cenderung menjadi sempit. Dengan memastikan lebih dulu luas ruangan, ukuran meja, dan posisi stopkontak, kesalahpahaman setelah barang datang dapat dikurangi. Untuk mengatasi angin di sekitar meja, lihat Pemeriksaan sebelum memakai kipas meja; untuk pemanas musim dingin, Pemeriksaan sebelum memakai pemanas meja; dan untuk merapikan meja, Pemeriksaan sebelum memakai baki organizer meja juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

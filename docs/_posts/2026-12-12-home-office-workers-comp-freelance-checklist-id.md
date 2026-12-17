@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-office-workers-comp-freelance-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-909.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%B4%E7%81%BD%E4%BF%9D%E9%99%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Karena freelancer bukan pekerja, mereka tidak otomatis menjadi anggota asuransi kecelakaan kerja. Namun, dengan sistem penambahan khusus, mereka dapat memperoleh kompensasi atas cedera, penyakit, atau kematian selama bekerja dan dalam perjalanan kerja. Sejak 1 November 2024, freelancer yang menerima pekerjaan dari perusahaan dan sebagainya juga menjadi sasaran tanpa memandang industri atau jenis pekerjaan ([Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)).
 

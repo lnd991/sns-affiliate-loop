@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52232.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-Ebooks are easy to buy, but once you start reading, small stumbling blocks tend to stop you: "I lost my place", "the text is hard to read", "the position is different on another device". Even without a paper bookmark, tidying up the app's settings and records makes it easier to continue. Here we organize the order to review. This English edition does not carry the Japanese edition's affiliate link.
+Ebooks are easy to buy, but once you start reading, small stumbling blocks tend to stop you: "I lost my place", "the text is hard to read", "the position is different on another device". Even without a paper bookmark, tidying up the app's settings and records makes it easier to continue. Here we organize the order to review. This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To keep up with ebooks, review in the order: narrow the device, adjust display, check sync, leave one line">

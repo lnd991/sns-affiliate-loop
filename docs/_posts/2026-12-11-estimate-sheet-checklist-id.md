@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Surat penawaran harga adalah dokumen yang menyampaikan rincian per item beserta jumlahnya, tujuan, dan masa berlakunya dalam satu lembar. Jika item yang ditulis ditentukan lebih dulu, Anda dapat mengurangi rincian yang terlewat atau lupa menulis tenggat. Untuk masa berlaku, tentukan apakah ditulis dalam jumlah hari dihitung dari tanggal terbit atau dengan tanggal tenggatnya sendiri. Untuk cara menyajikan jumlah, lihat juga panduan [faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk menata dokumen yang diterima, lihat panduan berkas tanda terima. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Surat penawaran harga adalah dokumen yang menyampaikan rincian per item beserta jumlahnya, tujuan, dan masa berlakunya dalam satu lembar. Jika item yang ditulis ditentukan lebih dulu, Anda dapat mengurangi rincian yang terlewat atau lupa menulis tenggat. Untuk masa berlaku, tentukan apakah ditulis dalam jumlah hari dihitung dari tanggal terbit atau dengan tanggal tenggatnya sendiri. Untuk cara menyajikan jumlah, lihat juga panduan [faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk menata dokumen yang diterima, lihat panduan berkas tanda terima. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 

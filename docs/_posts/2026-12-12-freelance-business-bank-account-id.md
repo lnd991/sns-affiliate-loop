@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/freelance-business-bank-account/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat membuka usaha sebagai wiraswasta atau pengusaha perorangan, Anda mungkin bertanya-tanya: "Apakah perlu rekening usaha?" atau "Bisakah nama usaha dijadikan nama pemilik rekening?". Kesimpulannya, pengusaha perorangan tidak wajib membuka rekening usaha. Namun, jika hasil penjualan dan biaya hidup tercampur di satu rekening, pembukuan dan pemahaman arus kas menjadi sulit. Bank Mitsubishi UFJ pun menyatakan bahwa meskipun tidak ada kewajiban memisahkan, jika terhubung dengan perangkat lunak akuntansi, transaksi pribadi pun masuk ke pembukuan sehingga diperlukan jurnal "utang pemilik usaha" dan "piutang pemilik usaha".
 

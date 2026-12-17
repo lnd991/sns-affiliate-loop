@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Verifiche prima dell'acquisto di staffe per mensola da scrivania"
 description: "Prima di montare una mensola da scrivania con delle staffe, questa guida riassume come verificare spessore del piano, lunghezza delle viti, portata, posizione di montaggio, strumenti e prezzo."
@@ -8,7 +8,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-558.svg
 lang: it
 permalink: /it/2026/12/12/desk-shelf-bracket-checklist/
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+
 Quando si aggiunge una mensola sopra la scrivania, la scelta delle staffe (i supporti metallici) che reggono il ripiano influisce sulla stabilité dopo il montaggio. Esistono staffe che si agganciano al bordo del piano, staffe che sostengono dal lato inferiore e staffe che si fissano alla parete o a un montante per ricevere il ripiano; in ogni caso il primo bivio éｨ ﾂｫcome si fissa al pianoﾂｻ. Per scegliere la mensola stessa consulta i [controlli prima di acquistare una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/), per cambiare l'altezza della mensola i [controlli prima di introdurre un rialzo per mensola da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-shelf-riser-checklist/) e, se la monti sotto il piano, anche i controlli prima di introdurre un supporto da montare sotto la scrivania.
 
 Le staffe sono componenti in cui éｨ facile accorgersi solo dopo l'acquisto che ﾂｫle viti hanno attraversato il pianoﾂｻ o che ﾂｫil piano éｨ troppo sottile per il fissaggioﾂｻ. Prima di installarle, misura le dimensioni e confrontale con la compatibilité indicata nella pagina del prodotto o nelle istruzioni.

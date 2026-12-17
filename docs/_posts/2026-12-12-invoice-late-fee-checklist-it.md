@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Controlli prima di gestire un ritardo di pagamento da libero professionista"
 description: "Procedura per definire in anticipo sei punti quando un pagamento ritarda: clausole contrattuali, primo contatto, trattamento degli interessi di mora, testo, conservazione delle prove e a chi rivolgersi."
@@ -8,7 +8,12 @@ lang: it
 permalink: /it/2026/12/12/invoice-late-fee-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-638.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando il pagamento non arriva dopo la scadenza, decidere sul momento quanto chiedere a titolo di interessi di mora, quando contattare per la prima volta il cliente e fino a dove conservare le registrazioni porta a decisioni incoerenti. Prima di contattare, éｨ piéｹ sicuro aprire contratto e fattura e riordinare i fatti in una sola nota. Per come preparare il sollecito si veda anche la guida alla preparazione del sollecito di pagamento, per rileggere il contratto il [controllo prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per verificare gli accordi con il cliente il [controllo prima di adottare un accordo di riservatezza](/sns-affiliate-loop/it/2026/12/12/freelance-nda-checklist/).
 

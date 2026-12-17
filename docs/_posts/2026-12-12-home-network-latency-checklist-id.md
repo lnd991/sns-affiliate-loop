@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/12/home-network-latency-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-978.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Masalah seperti suara yang terputus dalam rapat web atau respons yang terasa terlambat satu ketukan tidak dapat dijelaskan hanya oleh kecepatan unduh dan unggah. Yang dilihat di sini adalah latensi (nilai ping) dan variasinya (jitter). Nilai ping adalah waktu perjalanan pulang-pergi data kecil yang dinyatakan dalam milidetik (ms); semakin kecil, semakin cepat responsnya. Untuk langkah mengukur kecepatan, lihat [Daftar periksa sebelum mengukur kecepatan jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-speed-test-checklist/); untuk memisahkan masalah, lihat Daftar periksa sebelum memisahkan masalah saat jaringan rumah bermasalah; dan jika Wi-Fi dicurigai, baca juga Pemeriksaan interferensi gelombang Wi-Fi.
 

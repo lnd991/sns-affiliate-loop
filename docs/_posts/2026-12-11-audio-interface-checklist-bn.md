@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 অডিও ইন্টারফেস কেনার আগে প্রথমে কী সংযোগ করবেন তা লিখে নিন। মাইক বা বাদ্যযন্ত্র ইনপুট টার্মিনালে, স্পিকার বা হেডফোন আউটপুট টার্মিনালে সংযোগ করার কথা ভেবে টার্মিনালের সংখ্যা ও আকৃতি যথেষ্ট কিনা যাচাই করে নিলে বাছাই সহজ হয়। ইনপুটের মূল বিষয়ের জন্য [পিসি মাইক্রোফোন কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pc-microphone-checklist/), কানের কাছে যাচাইয়ের জন্য ইয়ারফোন কেনার আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

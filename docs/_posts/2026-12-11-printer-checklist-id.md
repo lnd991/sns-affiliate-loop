@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-273.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dalam mencetak dokumen, Anda mungkin mempertimbangkan membeli printer. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menghubungkan. Untuk persiapan tempat meletakkan, lihat juga [pemeriksaan sebelum membeli stand printer](/sns-affiliate-loop/id/2026/12/11/printer-stand-checklist/); untuk pekerjaan seputar kertas, lihat juga [pemeriksaan sebelum membeli laminator](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam mencetak dokumen, Anda mungkin mempertimbangkan membeli printer. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menghubungkan. Untuk persiapan tempat meletakkan, lihat juga [pemeriksaan sebelum membeli stand printer](/sns-affiliate-loop/id/2026/12/11/printer-stand-checklist/); untuk pekerjaan seputar kertas, lihat juga [pemeriksaan sebelum membeli laminator](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.daraz.com.bd/"
+affiliate_advertiser: "Daraz Bangladesh"
 ---
 
 নথি মোটা বান্ডিল হিসেবে সংরক্ষণ করতে চাইলে ফ্ল্যাট ফাইলের বাঁধাই যন্ত্র ও মোড়কের দৃঢ়তা আগে দেখে নিলে বেছে নেওয়া সহজ হয়। সমতল বাঁধাই যন্ত্র নথি স্তূপ করে ধরে রাখার গঠন, তাই আটকানোর নথির পুরুত্ব ও পরিসর ঠিক করে তারপর মানানসই কিছু খুঁজুন। সম্পর্কিত যাচাই [বাইন্ডার ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/) ও [ক্লিয়ার বুক ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-book-checklist/)-এও সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।
