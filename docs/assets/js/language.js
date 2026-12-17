@@ -170,6 +170,11 @@
       text: 'หน้านี้มีให้บริการในภาษา {language} ตามการตั้งค่าภาษาของเบราว์เซอร์ของคุณ',
       switchLabel: 'เปลี่ยนภาษา',
       dismissLabel: 'ปิด'
+    },
+    vi: {
+      text: 'Trang này cũng có sẵn bằng {language} theo cài đặt ngôn ngữ của trình duyệt.',
+      switchLabel: 'Đổi ngôn ngữ',
+      dismissLabel: 'Đóng'
     }
   };
 

@@ -1,0 +1,72 @@
+---
+layout: null
+title: Giới thiệu và chính sách biên tập
+lang: vi
+permalink: /vi/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Giới thiệu và chính sách biên tập | {{ site.title }}</title>
+  <meta name="description" content="Giới thiệu về Loop Blog, chính sách biên tập và xác minh, cùng cách xử lý quảng cáo.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Giới thiệu và chính sách biên tập | {{ site.title }}">
+  <meta property="og:description" content="Giới thiệu về Loop Blog, chính sách biên tập và xác minh, cùng cách xử lý quảng cáo.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển đến nội dung</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/vi/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/vi/guide.html' | relative_url }}">Hướng dẫn</a><a href="{{ '/vi/search.html' | relative_url }}">Tìm kiếm bài viết</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Giới thiệu và chính sách biên tập</h1>
+    </div>
+
+    <h2>Về trang web này</h2>
+    <p>Loop Blog là trang web đăng tải các hướng dẫn thực tế dựa trên nghiên cứu dành cho những người làm việc tại nhà hoặc kinh doanh phụ, và cho những người mới bắt đầu: bố trí bàn làm việc, máy tính và kết nối mạng, học tập, và những vấn đề thực tế của công việc tự do. Tên và địa chỉ của nhà điều hành không được công bố. Nếu có thắc mắc, vui lòng dùng mục Issues của kho lưu trữ GitHub như mô tả trong Chính sách quyền riêng tư (Issues là công khai, vui lòng không đăng thông tin cá nhân ở đó).</p>
+
+    <h2>Chính sách biên tập và xác minh</h2>
+    <ul>
+      <li>Thông tin được kiểm chứng với các nguồn gốc như cơ quan công lập, và mỗi bài viết liệt kê liên kết nguồn cùng ngày kiểm chứng</li>
+      <li>Thông số kỹ thuật, giá, tồn kho, xếp hạng và bảo hành chưa được xác minh, cùng những cảm nhận trải nghiệm chưa thực sự được kiểm thử, sẽ không được nêu như sự thật</li>
+      <li>Nội dung và quảng cáo được tách riêng, và quảng cáo được ghi rõ</li>
+      <li>Khi phát hiện lỗi, nội dung sẽ được sửa sau khi kiểm tra lại nguồn</li>
+    </ul>
+
+    <h2>Ngôn ngữ</h2>
+    <p>Tiếng Nhật là ngôn ngữ gốc của trang web này và vẫn nằm ở thư mục gốc. Các ấn bản tiếng Việt được đăng dần, và các ngôn ngữ khác sẽ tiếp theo theo thứ tự dân số sử dụng trong các nước G20 lớn. Xem sổ đăng ký ngôn ngữ trong kho lưu trữ này (<code>docs/_data/locales.yml</code>) để biết thứ tự dự kiến. Chỉ những ngôn ngữ đã có nội dung công bố mới xuất hiện trong nút chuyển ngôn ngữ.</p>
+
+    <h2>Quảng cáo</h2>
+    <p>Trang web này có thể chứa liên kết quảng cáo tiếp thị liên kết (như A8.net) và pixel đo lường quảng cáo. Các chương trình chỉ được liệt kê sau khi kiểm tra tình trạng liên kết, điều khoản và các tiết lộ bắt buộc, và URL đăng ký đã được gửi cho nhà quảng cáo. Đo lường nhấp chuột (GA4 <code>affiliate_click</code>) chỉ cho thấy hành động trên trang web; không có nghĩa là đã có giao dịch mua hoặc đăng ký. Kết quả được xác nhận riêng trong bảng điều khiển của từng mạng tiếp thị liên kết. Xem <a href="{{ '/vi/privacy.html' | relative_url }}">Chính sách quyền riêng tư</a> để biết chi tiết. Các đơn vị quảng cáo tiếp thị liên kết của Nhật Bản không được hiển thị trên các trang không phải tiếng Nhật.</p>
+
+    <p class="back"><a href="{{ '/vi/' | relative_url }}">← Quay lại danh sách bài viết</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu chân trang">
+        <a href="{{ '/vi/' | relative_url }}">Bài viết</a>
+        <a href="{{ '/vi/guide.html' | relative_url }}">Hướng dẫn</a>
+        <a href="{{ '/vi/search.html' | relative_url }}">Tìm kiếm bài viết</a>
+        <a href="{{ '/vi/about.html' | relative_url }}">Giới thiệu</a>
+        <a href="{{ '/vi/privacy.html' | relative_url }}">Chính sách quyền riêng tư</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
