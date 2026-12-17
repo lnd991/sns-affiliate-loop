@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi làm việc ngồi lâu, chỉ vài centimet khác biệt chiều cao mặt ngồi cũng làm cảm giác lưng và đầu gối khác đi. Thêm một đệm ngồi sẽ nâng mặt ngồi lên, nên cần xem trước sự kết hợp chiều cao với bàn. Nếu muốn chỉnh chân, tham khảo bài kiểm tra trước khi mua ghế đỡ chân; điểm tựa tay tham khảo thêm bài thảm lót bàn và đệm cổ tay.
 

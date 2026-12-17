@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi có trang web cho công việc làm thêm hay hộ kinh doanh cá nhân, việc mua tên miền cần được quyết định từ sớm. Việc mua tên miền thì đơn giản, nhưng nếu nhầm lẫn trong phạm vi công khai thông tin người đăng ký hay quản lý hạn gia hạn thì sau này sẽ mất công xử lý. Dưới đây là các bước cần xác nhận khi đăng ký và quản lý sau đó.
 

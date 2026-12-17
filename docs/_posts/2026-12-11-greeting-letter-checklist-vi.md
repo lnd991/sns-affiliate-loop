@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Thư chào hỏi là loại thư gói gọn lời chào theo mùa và sự kính trọng người nhận trong một văn bản ngắn. Trước khi bắt đầu viết, việc quyết định viết gì và gửi khi nào giúp nội dung ăn khớp với thời điểm. Cách dựng văn bản có thể tham khảo bài kiểm tra trước khi gửi thư cảm ơn, các yếu tố của thông báo có thể tham khảo bài kiểm tra trước khi gửi thư thông báo.
 

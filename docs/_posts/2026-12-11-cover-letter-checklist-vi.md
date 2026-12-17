@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi gửi giấy tờ, có thư gửi kèm sẽ giúp nhìn một lần là biết đã gửi những gì. Nếu kiểm tra trước xem người nhận và tài liệu đính kèm có khớp không, sẽ giảm nhầm lẫn sau khi gửi. Về cách bọc giấy tờ, bạn tham khảo bài phong bì trước khi mua; về sắp xếp giấy tờ trước khi gửi, bài bìa hồ sơ trong trước khi mua.
 

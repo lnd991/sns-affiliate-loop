@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Dùng bút chì màu để ghi chú phân loại hay tô màu hình vẽ giúp bạn phân biệt ý nghĩa bằng màu, khi xem lại sẽ dễ theo dõi nội dung. Nhiều màu quá cũng phân vân khi chọn, nên trước hết hãy quyết định màu sẽ dùng rồi mới sắm. Dụng cụ chuẩn ruột tham khảo bài kiểm tra trước khi mua gọt bút chì, dụng cụ viết lại tham khảo bài kiểm tra trước khi mua tẩy.
 

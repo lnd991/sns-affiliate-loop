@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi kết nối máy tính hay thiết bị ngoại vi, có thể cân nhắc mua bộ chuyển đổi. Trước khi chọn, điều quan trọng là xác nhận loại cổng kết nối và thiết bị tương thích. Về kiểm tra phần kết nối, có thể tham khảo thêm bài kiểm tra trước khi mua USB-C hub; về kết nối hình ảnh, bài kiểm tra trước khi mua cáp HDMI.
 

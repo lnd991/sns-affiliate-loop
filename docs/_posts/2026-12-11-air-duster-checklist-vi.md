@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Bụi tích tụ trong khe bàn phím hay lỗ thông gió có thể khó lau sạch chỉ bằng khăn. Với bình xịt bụi khí nén, nếu quyết định nơi thổi và hướng vòi trước khi dùng thì bụi khó bắn tung ra xung quanh hơn. Về cách xử lý bàn phím, có thể tham khảo bài kiểm tra trước khi mua tấm phủ bàn phím; về vệ sinh quanh bàn làm việc, bài kiểm tra trước khi mua dung dịch vệ sinh màn hình.
 

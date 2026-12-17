@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Khi muốn che camera sau khi kết thúc cuộc gọi, bạn có thể cân nhắc dùng nắp che webcam. Trước khi chọn, điều quan trọng là kiểm tra cách gắn và cách đóng mở. Về kiểm tra quanh camera, hãy tham khảo thêm bài «Webcam khi làm việc tại nhà»; về xử lý thông tin, hãy xem bài «Biện pháp bảo mật thông tin khi làm việc tại nhà».

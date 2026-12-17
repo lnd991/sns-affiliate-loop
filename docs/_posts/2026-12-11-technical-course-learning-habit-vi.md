@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi học khóa kỹ thuật hay khóa học trực tuyến trong lúc làm việc tại nhà, nếu xác nhận trước thời gian học và cách triển khai tài liệu thì sẽ khó bị dừng giữa chừng. Ở đây, tôi sắp xếp các mục cần kiểm tra trước khi đăng ký học và cách ghi chép khi tiếp tục. Về cách sắp xếp thời gian học, bạn có thể tham khảo bài về kế hoạch học khi làm việc tại nhà.
 

@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Khi đặt micro trên bàn, bạn có thể cân nhắc dùng tay đỡ micro. Trước khi chọn, điều quan trọng là kiểm tra vị trí lắp và micro tương thích. Về kiểm tra bản thân micro, có thể tham khảo bài kiểm tra trước khi mua micro cho PC; về kiểm tra toàn bộ âm thanh, bài kiểm tra âm thanh cho hội nghị trực tuyến.

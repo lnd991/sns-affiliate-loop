@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Kích thước cần thiết của giấy can thay đổi tùy theo mục đích can hình vẽ hay chữ bên dưới. Nếu đo trước phạm vi cần can và kích thước giấy trước khi bắt đầu dùng, bạn sẽ giảm được lỗi thiếu giấy giữa chừng hoặc bị tràn ra ngoài. Về cách ước lượng lượng cần can, hãy tham khảo bài kiểm tra trước khi mua sổ tay; về dụng cụ kẻ đường, bài kiểm tra trước khi mua thước kẻ.
 

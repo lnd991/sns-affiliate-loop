@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi cân nhắc dùng máy chiếu, điều quan trọng là xác nhận vị trí đặt và cách kết nối trước khi chọn. Việc chuẩn bị quanh màn hình có thể tham khảo ở bài Kiểm tra trước khi dùng màn hình di động, việc chuẩn bị quanh kết nối ở bài Kiểm tra trước khi dùng cáp HDMI.

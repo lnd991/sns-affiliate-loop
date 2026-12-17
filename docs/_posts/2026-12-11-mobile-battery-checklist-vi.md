@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi dùng smartphone hay máy tính bảng ở ngoài, bạn có thể cân nhắc dùng pin sạc dự phòng. Trước khi chọn, điều quan trọng là kiểm tra cách đọc dung lượng, cổng dùng để sạc và mức tiện mang theo. Về kiểm tra môi trường kết nối, có thể tham khảo bài kiểm tra trước khi mua hub USB-C; về xem lại cách đặt máy, bài kiểm tra trước khi mua giá đỡ điện thoại.

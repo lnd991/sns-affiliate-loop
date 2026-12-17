@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi tổng hợp điều học được bằng hình, có một cuốn sổ ghi thoải mái không cần theo thứ tự sẽ dễ sắp xếp hơn. Sổ phác thảo thay đổi cảm giác viết tùy họa cụ dùng và độ dày giấy có khớp không, nên quyết định trước. Dụng cụ lót dưới giấy tham khảo bài kiểm tra trước khi mua bảng viết, dụng cụ giữ giấy đang viết tham khảo bài kiểm tra trước khi mua kẹp bảng.
 

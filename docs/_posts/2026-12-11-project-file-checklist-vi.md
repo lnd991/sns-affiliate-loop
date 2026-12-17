@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Khi giấy tờ tăng theo từng dự án, bạn dễ không biết cái gì ở đâu. Với bìa hồ sơ dự án, mức dễ sắp xếp phụ thuộc vào số vách ngăn và cách mang đi có phù hợp không. Cách mang gọn giấy tờ có thể tham khảo ở bài Kiểm tra trước khi dùng bìa hồ sơ có nắp, cách lưu riêng ở bài Kiểm tra trước khi dùng bìa kẹp trong suốt nhiều túi.

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cần cắt giấy cho đều, bạn có thể cân nhắc dùng máy cắt giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi giấy sẽ cắt và nơi đặt. Bạn có thể tham khảo thêm bài máy hủy tài liệu trước khi mua cho việc xử lý tài liệu không cần, và bài hộp tài liệu trước khi mua cho việc cất tài liệu.
 

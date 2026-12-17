@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi nối thiết bị với màn hình, loại cổng và độ dài cáp HDMI ảnh hưởng đến sự tiện dụng. Trước khi chọn, điều quan trọng là kiểm tra thiết bị kết nối và khoảng cách đến vị trí đặt. Về các loại cáp khác, có thể tham khảo bài kiểm tra trước khi dùng cáp USB-C; về môi trường kết nối, có thể tham khảo bài kiểm tra trước khi dùng hub USB-C.
 

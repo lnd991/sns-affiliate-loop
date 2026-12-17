@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi gửi thông báo về buổi gặp hay thủ tục, người nhận sẽ hành động khác nhau tùy ngày giờ và nơi phản hồi có dễ hiểu không. Với thư thông báo, nếu quyết định trước thứ tự nội dung sẽ ít bỏ sót. Bạn có thể tham khảo thêm bài thư cảm ơn trước khi gửi cho thư cảm ơn, và bài thư gửi kèm trước khi gửi cho thư chuyển tiếp.
 

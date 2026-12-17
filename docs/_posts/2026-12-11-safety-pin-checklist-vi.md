@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Để ghim tài liệu hay đồ nhỏ, bạn có thể cân nhắc dùng kim băng. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần ghim và nơi đặt. Việc kiểm tra liên quan có thể tham khảo thêm bài kiểm tra trước khi dùng đinh ghim và bài kiểm tra trước khi dùng băng dính giấy.

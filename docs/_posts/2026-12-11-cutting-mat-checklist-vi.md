@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cắt giấy, sẽ yên tâm hơn nếu có lớp lót để bàn không bị xước. Với thảm cắt, mức dễ dùng thay đổi tùy theo vị trí vạch chia có phù hợp với quy mô công việc của bạn không. Về dụng cụ cắt, bạn tham khảo bài dao rọc giấy trước khi mua; về dụng cụ kẻ đường, bài thước kẻ trước khi mua.
 

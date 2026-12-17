@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
+affiliate_advertiser: "KANBEI SIGN"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Hợp đồng là giấy tờ để sau này xác nhận lại nội dung đã ký kết, nên trước khi cất đi, hãy kiểm tra "đã ký vào việc gì" và "giữ lại thế nào". Hãy xem lại ô chữ ký và ngày tháng, đồng thời kiểm tra xem bản lưu của mình có ở trong tay, tách khỏi bản đã đưa cho đối phương không. Trước khi quyết định hộp đựng hay nơi lưu trữ, bạn có thể tham khảo cách dựng và cất giấy tờ trong bài hộp đựng tài liệu trước khi mua và bài hộp đựng giấy tờ trước khi mua.
 

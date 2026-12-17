@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi chọn mực cho bút máy, trước hết nên kiểm tra loại mực sẽ dùng và cách bơm từ lọ để yên tâm hơn. Cách rửa ngòi bút và cách bảo quản cũng nên được quyết định cùng lúc. Cách chọn ruột thay thế có thể tham khảo bài kiểm tra trước khi dùng ruột bút bi, còn cách bơm mực có thể tham khảo bài kiểm tra trước khi dùng mực dấu.
 

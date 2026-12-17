@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi làm việc với khách hàng tại nhà, sẽ phát sinh công gửi và trao đổi hợp đồng. Kể cả khi dùng hợp đồng điện tử, điều quan trọng là xác nhận trước khi ký kết: nội dung đã thỏa thuận với bên kia, cách xác minh danh tính, cách lưu trữ sau khi ký. Về cách ứng xử với khách hàng, tham khảo bài về giao tiếp khách hàng khi làm việc tại nhà; về sắp xếp hóa đơn, tham khảo bài về hạch toán chi phí và thủ tục xuất hóa đơn cho người làm tự do.
 

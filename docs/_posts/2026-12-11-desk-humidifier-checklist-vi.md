@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quanh bàn làm việc khi làm việc tại nhà, bạn có thể cân nhắc mua máy tạo ẩm để bàn. Trước khi đặt, điều quan trọng là kiểm tra vị trí đặt, cách tiếp nước và tần suất bảo dưỡng. Về bố trí đèn, hãy xem bài chiếu sáng khi làm việc tại nhà; về tổ chức toàn bộ môi trường làm việc, hãy xem thêm bài thiết kế tổng thể môi trường làm việc tại nhà.

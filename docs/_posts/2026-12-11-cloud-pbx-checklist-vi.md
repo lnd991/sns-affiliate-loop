@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Tổng đài PBX đám mây được dùng như một cơ chế giúp dùng số điện thoại công việc ở bất kỳ đâu. Trước khi dùng, điều quan trọng là kiểm tra số điện thoại sử dụng, phạm vi máy lẻ và luồng gọi đến/gọi đi. Cách nhận điện thoại được đề cập trong bài quy trình dùng dịch vụ chuyển cuộc gọi, còn ghi chép hỗ trợ khách hàng trong bài ứng phó với khách hàng khi làm việc tại nhà.
 

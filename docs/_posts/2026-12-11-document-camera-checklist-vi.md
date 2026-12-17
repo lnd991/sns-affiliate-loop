@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn chiếu tài liệu hay đồ vật lên màn hình, có thể cân nhắc dùng camera tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước vị trí đặt và cách kết nối. Về cách chọn thiết bị kết nối, hãy tham khảo bài về webcam làm việc tại nhà; về chuẩn bị đọc tài liệu, tham khảo bài kiểm tra trước khi dùng máy scan.
 

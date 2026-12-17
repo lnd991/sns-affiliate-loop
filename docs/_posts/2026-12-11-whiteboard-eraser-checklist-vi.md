@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-323.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Nếu chữ viết trên bảng lau đi vẫn còn mờ thì lần viết sau sẽ khó nhìn. Với giẻ lau, cảm giác dùng thay đổi tùy chất liệu mặt lau và hình dạng tay cầm có hợp không. Về chuẩn bị bảng, hãy tham khảo bài «Kiểm tra trước khi dùng bảng trắng để bàn»; về dụng cụ viết, hãy xem bài [Kiểm tra trước khi dùng bút lông bảng trắng](/sns-affiliate-loop/vi/2026/12/11/whiteboard-marker-checklist/).

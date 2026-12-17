@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 File đựng tài liệu kẹp giấy tờ bằng bìa cứng và tạo độ dày ở gáy, nên nếu quyết định tài liệu cần cất trước rồi mới khớp số vách ngăn và độ cứng của bìa thì sẽ dễ chọn hơn. Nếu xem trước việc chia tài liệu đến mức nào và độ dày có vừa gáy không, bạn sẽ giảm được công thay lại về sau. Về các dạng lưu trữ có mục đích gần giống, hãy xem bài kiểm tra trước khi mua hộp đựng tài liệu và bài kiểm tra trước khi mua túi đựng tài liệu.
 

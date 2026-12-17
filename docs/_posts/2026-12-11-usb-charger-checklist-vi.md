@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi sạc smartphone hay máy tính bảng, bạn có thể cân nhắc dùng bộ sạc USB-C. Trước khi chọn, điều quan trọng là xác nhận thiết bị cần sạc, cáp cần thiết và vị trí ổ cắm. Về sạc khi ra ngoài, hãy tham khảo bài kiểm tra trước khi mua pin dự phòng; về kiểm tra môi trường kết nối, bài kiểm tra trước khi mua hub USB-C.
 

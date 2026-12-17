@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Nếu thường xuyên đóng dấu, mực sẽ mờ dần. Với mực dấu, việc dùng được lâu hay không phụ thuộc vào mức dễ bổ sung và độ kín của nắp. Nền để đóng dấu có thể tham khảo [bài kiểm tra trước khi dùng thảm đóng dấu](/sns-affiliate-loop/vi/2026/12/11/seal-mat-checklist/), việc bảo quản con dấu có thể xem [bài kiểm tra trước khi dùng hộp đựng con dấu](/sns-affiliate-loop/vi/2026/12/11/seal-case-checklist/).

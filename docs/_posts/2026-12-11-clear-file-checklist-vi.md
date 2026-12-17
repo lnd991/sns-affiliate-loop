@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Khi mang giấy tờ chia theo loại, bạn có thể cân nhắc dùng bìa hồ sơ trong suốt. Trước khi chọn, điều quan trọng là kiểm tra kích thước giấy tờ cần đựng và số túi. Cách đóng giấy tờ có thể tham khảo ở bài Kiểm tra trước khi dùng bìa kẹp hồ sơ, cách dựng đứng giấy tờ ở bài Kiểm tra trước khi dùng giá đỡ hồ sơ.

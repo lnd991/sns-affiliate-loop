@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi nối màn hình hay máy chiếu cũ, đôi khi cần cổng VGA. Việc đầu nối có cố định được bằng vít hay không giúp ngăn dây bị tuột hay mất hình. Về cáp đầu nối khác, hãy tham khảo bài kiểm tra trước khi mua cáp DisplayPort; với HDMI, bài kiểm tra trước khi mua cáp HDMI.
 

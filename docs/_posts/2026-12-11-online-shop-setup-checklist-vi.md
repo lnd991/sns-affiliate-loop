@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi bán hàng như nghề tay trái, mở cửa hàng online không chỉ cần đăng sản phẩm mà còn cần chuẩn bị thanh toán, vận chuyển và xử lý câu hỏi của khách. Nếu sắp xếp các mục kiểm tra trước khi mở, bạn có thể phòng tránh rắc rối sau khi bắt đầu bán. Bạn có thể tham khảo thêm bài quy trình đăng ký tên miền cho trang web nghề tay trái cho việc đăng ký tên miền, và bài kiểm tra trước khi ký hợp đồng máy chủ thuê cho trang web nghề tay trái cho việc ký hợp đồng máy chủ.
 

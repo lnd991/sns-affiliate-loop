@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Kim bấm có thể không vào khớp nếu ký hiệu kích thước và độ dài chân kim không khớp với thân máy. Trước khi thay, hãy xác nhận kích thước trên hộp kim đã hết hoặc trên thân máy, và quyết định nơi bảo quản kim còn dư để lần thay sau không phải băn khoăn. Về phía thân máy, bạn có thể tham khảo [bài kiểm tra trước khi mua máy bấm kim](/sns-affiliate-loop/vi/2026/12/11/stapler-checklist/); về cách xử lý kim đã tháo, [bài kiểm tra trước khi mua dụng cụ tháo kim bấm](/sns-affiliate-loop/vi/2026/12/11/staple-remover-checklist/) cũng hữu ích.
 

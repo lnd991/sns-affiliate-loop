@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Que đánh dấu trang là dụng cụ kẹp mỏng vào trang cần nhớ của sách hay tài liệu để đánh dấu. Trước khi dùng, nếu quyết định sẽ kẹp vào trang nào và cất ở đâu khi không dùng thì sẽ ít bối rối hơn. Các dụng cụ đánh dấu giấy tương tự có thể xem trong bài bookmark trước khi mua và bài giấy nhớ trước khi mua.
 

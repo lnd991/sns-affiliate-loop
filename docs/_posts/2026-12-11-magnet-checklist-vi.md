@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/magnet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-321.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi dùng nam châm để giữ giấy hay đồ nhỏ, nếu kiểm tra trước cả vật cần giữ lẫn bề mặt dán thì sẽ dễ chọn hơn. Điều quan trọng là xem vật cần giữ có phải chất liệu hút nam châm không và bề mặt dán có phải kim loại không. Về các kiểm tra liên quan, hãy xem thêm bài kiểm tra trước khi mua đinh ghim và bài kiểm tra trước khi mua bảng trắng để bàn.
 

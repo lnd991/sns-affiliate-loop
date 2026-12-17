@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi chia sẻ tệp trong lúc làm việc tại nhà, nếu kiểm tra trước phạm vi chia sẻ và thiết lập quyền của lưu trữ đám mây thì có thể tránh chia sẻ thừa hoặc công khai nhầm. Dưới đây là các mục cần kiểm tra trước khi dùng và quy trình kiểm tra trong quá trình sử dụng.
 

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/12/home-office-air-quality-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-543.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi ở nhà lâu, không khí ứ đọng, khô hanh, bụi bẩn ảnh hưởng dần đến sự tập trung làm việc. Trước khi mua dụng cụ chất lượng không khí, hãy quyết định trước "muốn thông gió, muốn chỉnh độ ẩm, hay muốn giảm bụi" để giảm mua sắm lãng phí. Khi muốn giảm độ ẩm, tham khảo bài kiểm tra trước khi mua máy hút ẩm; khi lo khô, bài kiểm tra trước khi mua máy tạo ẩm để bàn; chống bụi, bài kiểm tra trước khi mua máy lọc không khí cỡ nhỏ.
 

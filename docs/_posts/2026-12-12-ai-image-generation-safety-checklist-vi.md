@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Ảnh do AI tạo có thể làm lại, nhưng một khi đã công bố thì sẽ còn lại trong kết quả tìm kiếm, mạng xã hội và sản phẩm bàn giao. Nếu tách việc kiểm tra trước khi tạo và trước khi công bố, bạn sẽ dễ giải thích nguồn gốc và phạm vi sử dụng hơn.
 

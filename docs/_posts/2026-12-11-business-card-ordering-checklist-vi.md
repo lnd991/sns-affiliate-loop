@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Danh thiếp cho công việc có sai sót thông tin ghi hay dữ liệu gửi đi không đầy đủ sẽ phải làm lại. Nếu quyết định trước các mục cần kiểm tra trước khi đặt, việc quản lý hiệu đính và thời hạn giao sẽ dễ hơn. Quy trình đặt in ấn phẩm cũng được đề cập trong [quy trình xác nhận in thiệp chúc Tết cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-new-year-card-printing/).
 

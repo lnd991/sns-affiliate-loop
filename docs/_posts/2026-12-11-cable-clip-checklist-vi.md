@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/cable-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-357.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi cáp bị rơi ở mép bàn, cố định bằng kẹp giữ cáp sẽ giúp việc đi dây dễ hơn. Nếu xác nhận trước chất liệu mặt dán và độ dày của cáp luồn qua có khớp nhau không thì sẽ khó gặp thất bại hơn. Cách gom cáp có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng dây rút cáp](/sns-affiliate-loop/vi/2026/12/11/cable-tie-checklist/), còn đi dây dưới bàn ở bài [Kiểm tra trước khi dùng khay đi cáp](/sns-affiliate-loop/vi/2026/12/11/cable-tray-checklist/).

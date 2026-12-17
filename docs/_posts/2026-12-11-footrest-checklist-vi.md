@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi làm việc lâu tại bàn, bạn có thể cân nhắc dùng ghế đỡ chân để sắp xếp chỗ đặt chân. Trước khi đặt, điều quan trọng là kiểm tra độ cao ghế, cách đặt chân và cách điều chỉnh góc. Cách chọn ghế được trình bày trong bài ghế làm việc tại nhà, còn việc xem lại tư thế có thể tham khảo bài tư thế khi làm việc tại nhà.
 

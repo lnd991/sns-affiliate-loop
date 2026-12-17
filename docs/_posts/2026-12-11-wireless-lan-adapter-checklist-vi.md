@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 Khi muốn kết nối PC để bàn hay laptop cũ với mạng không dây, có card mạng không dây thì bạn có thể kết nối mà không cần thêm dây. Với card mạng, việc dùng được hay không phụ thuộc vào chuẩn tương thích và chỗ cắm có hợp với thiết bị không. Về cài đặt phía router, hãy tham khảo bài «Kiểm tra trước khi dùng router Wi-Fi di động»; về sắp xếp dây, hãy xem bài «Kiểm tra trước khi dùng cáp LAN».

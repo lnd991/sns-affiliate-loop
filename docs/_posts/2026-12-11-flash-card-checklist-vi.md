@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cân nhắc dùng thẻ ghi nhớ để học, trước khi chọn, điều quan trọng là xác nhận trước phạm vi cần nhớ và cách bảo quản. Hãy kiểm tra luôn kích thước và cách mang theo cho phù hợp với phạm vi cần nhớ. Về cách tra cứu, bạn có thể tham khảo [bài kiểm tra trước khi mua từ điển điện tử](/sns-affiliate-loop/vi/2026/12/11/electronic-dictionary-checklist/) hoặc bài kiểm tra trước khi mua bảng trắng để bàn.
 

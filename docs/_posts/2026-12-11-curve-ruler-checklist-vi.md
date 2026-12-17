@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Có những trường hợp phải vẽ tay đường cong không thể vẽ bằng đường thẳng, như bản đồ hay biểu đồ. Với thước cong, nếu xác định vị trí áp thước trước rồi mới kẻ đường, chỗ nối sẽ mượt hơn. Về dụng cụ kẻ đường thẳng, bạn tham khảo bài thước kẻ trước khi mua; về dụng cụ kiểm tra góc, bài thước ê-ke trước khi mua.
 

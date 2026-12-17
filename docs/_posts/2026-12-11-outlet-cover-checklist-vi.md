@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-425.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Trong môi trường có trẻ em hay vật nuôi, ta thường muốn bịt các ổ cắm không dùng. Với nắp che ổ cắm, nếu kiểm tra trước hình dạng ổ cần che và độ dễ đóng mở có hợp không thì sẽ dễ chọn hơn. Bạn có thể tham khảo thêm bài ổ chia điện trước khi mua cho việc sắp xếp quanh nguồn điện, và bài nắp che dây điện trước khi mua cho việc sắp xếp dây.
 

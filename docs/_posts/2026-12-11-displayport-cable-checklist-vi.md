@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi nối màn hình với PC, việc hình dạng cổng có khớp hay không quyết định hình ảnh có hiển thị được hay không. Với cáp DisplayPort, bạn sẽ yên tâm hơn nếu kiểm tra trước xem hình dạng cổng và độ dài cáp có phù hợp với nơi lắp đặt không. Với cáp dùng cổng khác, hãy tham khảo bài kiểm tra trước khi dùng cáp HDMI; với màn hình cũ, tham khảo bài kiểm tra trước khi dùng cáp VGA.
 

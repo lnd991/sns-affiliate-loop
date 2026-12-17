@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi chọn phong bì, nếu xác nhận trước xem giấy tờ định gửi có vào được hay không, bạn sẽ không phải cho vào lại sau khi đã dán kín. Hãy liệt kê loại và số tờ giấy tờ muốn đựng, quyết định xem đựng không gấp hay gấp lại, rồi đối chiếu với kích thước phong bì. Về cách sắp xếp giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua túi trong suốt; về cách dựng đứng để bảo quản giấy tờ, tham khảo bài kiểm tra trước khi mua hộp đựng tài liệu.
 

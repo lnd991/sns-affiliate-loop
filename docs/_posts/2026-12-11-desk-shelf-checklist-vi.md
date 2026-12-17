@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi đồ trên bàn tăng lên, bạn sẽ muốn thêm kệ để cất theo chiều dọc. Với kệ để bàn, trọng lượng đồ đặt lên có khớp với cách lắp đặt hay không sẽ thay đổi độ tiện dụng của bàn. Về cất giữ trên bàn, hãy xem bài trước khi mua ống đựng bút; về độ cao màn hình, hãy xem thêm bài trước khi mua giá nâng màn hình.

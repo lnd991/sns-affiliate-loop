@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/ring-notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-332.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 Khi muốn mở phẳng trang giấy để viết, sổ tay vòng sẽ tiện hơn. Cảm giác khi viết thay đổi tùy vào việc vị trí vòng và kích thước giấy có khớp không. Cách chọn sổ có thể xem bài kiểm tra trước khi dùng sổ tay; loại sổ có thể thay trang có thể tham khảo bài kiểm tra trước khi dùng giấy rời.

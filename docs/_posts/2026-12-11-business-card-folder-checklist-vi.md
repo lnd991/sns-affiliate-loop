@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Danh thiếp nhận từ đối tác nên được sắp xếp để sau này có thể tìm lại. Khi chọn bìa đựng danh thiếp, ngoài việc danh thiếp có vừa kích thước hay số ngăn có đủ không, việc quyết định trước thứ tự thêm vào sẽ giúp bạn ít bối rối hơn. Cách lấy danh thiếp ra ngay có thể tham khảo [bài kiểm tra trước khi mua hộp đựng danh thiếp](/sns-affiliate-loop/vi/2026/12/11/business-card-case-checklist/), cách bảo quản cùng hồ sơ có thể xem bài kiểm tra trước khi mua bìa clear file.
 

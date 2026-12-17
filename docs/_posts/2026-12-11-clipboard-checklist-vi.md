@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cần kẹp giấy tờ để xử lý, bạn có thể cân nhắc dùng bảng kẹp giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi và kích thước giấy tờ cần kẹp. Việc cất giữ giấy tờ được đề cập trong bài hộp đựng giấy tờ trước khi mua, cách đóng tập giấy tờ trong bài bìa kẹp tài liệu trước khi mua.
 

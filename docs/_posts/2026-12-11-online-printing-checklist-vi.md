@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi đặt in tờ rơi hay ấn phẩm, bạn có thể dùng dịch vụ in online. Trước khi đặt hàng, điều quan trọng là quyết định cách chuẩn bị dữ liệu bản thảo và cách kiểm tra thành phẩm. Bạn có thể tham khảo thêm bài quy trình kiểm tra in thiệp năm mới cho công việc cho việc in thiệp năm mới, và bài quy trình đặt in danh thiếp cho công việc cho việc đặt in danh thiếp.
 

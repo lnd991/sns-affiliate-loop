@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/security-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-277.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Khi cân nhắc dùng camera an ninh, điều quan trọng là xác nhận trước nơi đặt và cách kết nối trước khi chọn. Về webcam trong nhà, có thể xem bài kiểm tra trước khi dùng nắp che webcam; về camera dùng cho công việc, có thể tham khảo bài về webcam khi làm việc tại nhà.

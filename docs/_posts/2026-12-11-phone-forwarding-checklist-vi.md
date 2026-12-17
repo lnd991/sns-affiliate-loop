@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi tập trung làm việc tại nhà, việc trả lời điện thoại công việc có thể bị để sau. Nếu dùng dịch vụ chuyển tiếp cuộc gọi, việc quyết định trước nơi chuyển đến, giờ tiếp nhận và cách ghi lời nhắn sẽ giúp tránh bỏ sót việc ứng phó cuộc gọi. Cách tiến hành ứng phó khách hàng có thể tham khảo bài về ứng phó khách hàng khi làm việc tại nhà, cách điều chỉnh lịch trong bài về cách sắp xếp cuộc hẹn.
 

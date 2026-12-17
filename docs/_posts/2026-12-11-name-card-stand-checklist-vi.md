@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Giá đựng thẻ tên có dạng cắm thẻ vào để dựng lên, nên đo trước độ dày và kích thước của thẻ sẽ cắm sẽ dễ chọn hơn. Hãy đối chiếu với hướng dẫn để kiểm tra khe cắm có đủ rộng không và góc có đọc được từ vị trí ngồi không. Bạn có thể tham khảo thêm bài hộp đựng danh thiếp trước khi mua cho phía cất giữ danh thiếp, và bài giá đỡ thẻ trước khi mua cho giá dựng thẻ.
 

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi đặt làm website, thiết kế, viết bài, sản xuất video… cho bên ngoài, việc chuẩn bị yêu cầu và điều kiện trước khi đặt hàng giúp tránh sai lệch nhận thức. Dưới đây là các mục cần kiểm tra khi đặt hàng và những điều nên ghi trong văn bản yêu cầu.
 

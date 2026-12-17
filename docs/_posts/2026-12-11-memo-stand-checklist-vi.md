@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi cân nhắc dùng giá đựng giấy ghi chú, trước khi chọn hãy kiểm tra phạm vi giấy có thể dựng và vị trí đặt. Các mục kiểm tra liên quan có thể tham khảo thêm ở bài kiểm tra trước khi mua giấy ghi chú và bài kiểm tra trước khi mua bảng trắng để bàn.

@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi muốn tăng số thiết bị xuất ra màn hình, bạn có thể cân nhắc dùng bộ chia HDMI. Trước khi chọn, điều quan trọng là kiểm tra trước thiết bị kết nối và số đầu ra. Việc chuẩn bị cáp có thể tham khảo bài [kiểm tra trước khi dùng cáp HDMI](/sns-affiliate-loop/vi/2026/12/11/hdmi-cable-checklist/), cách chuyển đổi thiết bị có thể tham khảo bài kiểm tra trước khi dùng công tắc KVM.
 

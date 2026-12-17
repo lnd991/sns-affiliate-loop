@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Trên trang chủ của công việc phụ hay trang giới thiệu công việc, biểu mẫu liên hệ được dùng như phương tiện liên lạc. Trước khi đặt biểu mẫu, điều quan trọng là quyết định các mục cần thu thập, cách xử lý thông tin cá nhân và cách phản hồi sau khi gửi. Kiểm tra trước khi mở trang chủ có ở bài những điều cần kiểm tra trước khi mở trang chủ cho công việc phụ, ghi chép hỗ trợ khách hàng có ở bài xử lý khách hàng khi làm việc tại nhà.

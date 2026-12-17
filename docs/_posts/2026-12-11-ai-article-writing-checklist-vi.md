@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 Ngay cả khi tạo bản nháp bằng công cụ viết bài AI, con người vẫn cần thực hiện quy trình xác nhận trước khi công bố. Đặc biệt, với số liệu và danh từ riêng, hãy xác nhận căn cứ; với cách diễn đạt về hiển thị và điều kiện, hãy xem lại xem có khác với nội dung thực tế không. Về lập kế hoạch nội dung phát thông tin, có thể tham khảo bài về cách tiến hành tiếp thị nội dung; về xác nhận bài viết có quảng cáo, có thể tham khảo thêm [bài về xác nhận hiển thị, nội dung và hợp tác trước khi đưa quảng cáo tiếp thị liên kết vào bài viết](/sns-affiliate-loop/vi/2026/12/10/iteration-142-affiliate-advertising-checklist/).

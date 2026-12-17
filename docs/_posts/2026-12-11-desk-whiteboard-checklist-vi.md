@@ -8,6 +8,9 @@ lang: vi
 permalink: /vi/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 Khi muốn sắp xếp ghi chú và kế hoạch trên bàn, bạn có thể cân nhắc mua bảng trắng để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và dụng cụ viết. Về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà; về sắp xếp môi trường viết, hãy xem thêm bài trước khi mua giá đỡ sách.

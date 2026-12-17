@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cần đánh dấu lên tài liệu hay đồ dùng, bạn có thể cân nhắc dùng bút lông dầu. Trước khi chọn, điều quan trọng là kiểm tra phạm vi vật sẽ đánh dấu và nơi cất. Bạn có thể tham khảo thêm các bài kiểm tra liên quan như bút dạ quang trước khi mua và bút bi trước khi mua.
 

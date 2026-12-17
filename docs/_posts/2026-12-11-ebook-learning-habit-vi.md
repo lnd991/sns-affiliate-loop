@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Học trong lúc làm việc tại nhà thì sách điện tử rất tiện. Tuy nhiên, nếu chỉ đọc xong là hết thì khó nhớ, thời gian trôi qua mà thôi. Dưới đây là cách dùng để việc học đọng lại trong công việc, từ cách chọn sách đến cách ghi chú.
 

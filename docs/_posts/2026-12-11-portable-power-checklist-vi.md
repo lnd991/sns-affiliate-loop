@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi sạc thiết bị lúc mất điện hoặc khi ra ngoài, bạn có thể cân nhắc mua pin nguồn di động. Trước khi chọn, điều quan trọng là kiểm tra thiết bị cần sạc và vị trí đặt. Cách sắp xếp khu vực nguồn điện có thể tham khảo bài về nguồn điện và ổ cắm khi làm việc tại nhà, lựa chọn loại mang theo trong bài kiểm tra trước khi mua pin sạc dự phòng di động.
 

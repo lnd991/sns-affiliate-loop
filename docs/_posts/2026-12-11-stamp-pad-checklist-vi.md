@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/stamp-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi đóng dấu, có thể cân nhắc mua hộp mực dấu. Trước khi chọn, điều quan trọng là xác nhận phạm vi con dấu sử dụng và nơi đặt. Bạn có thể tham khảo thêm [bài kiểm tra trước khi mua máy bấm kim](/sns-affiliate-loop/vi/2026/12/11/stapler-checklist/) và bài kiểm tra trước khi mua bìa còng.
 

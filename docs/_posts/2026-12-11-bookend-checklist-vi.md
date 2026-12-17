@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi sắp xếp lại sách trên kệ hay trên bàn, bạn có thể cân nhắc dùng chặn sách. Trước khi chọn, điều quan trọng là xác nhận trước kích thước sách đặt và nơi đặt. Đồng thời, hãy tham khảo thêm [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/) và bài kiểm tra trước khi mua giá đỡ hồ sơ.
 

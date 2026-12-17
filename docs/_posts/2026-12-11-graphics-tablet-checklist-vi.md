@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi dùng máy tính bảng để vẽ hoặc nhập chữ, điều quan trọng là kiểm tra trước thiết bị tương thích và cách kết nối. Trước khi chọn theo thiết bị sử dụng, hãy tham khảo thêm bài kiểm tra trước khi dùng máy tính bảng và bài kiểm tra trước khi dùng bút cảm ứng.
 

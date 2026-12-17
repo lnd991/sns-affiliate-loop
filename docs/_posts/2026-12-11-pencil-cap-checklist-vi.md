@@ -8,7 +8,12 @@ lang: vi
 permalink: /vi/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
 
 Khi cho bút chì đã gọt vào hộp bút, ngòi có thể bị gãy hoặc bị bẩn. Nắp bút chì giữ được chắc hay không tùy thuộc vào việc kích thước có khớp với độ dày của bút chì không. Cách chọn bút chì có thể tham khảo [kiểm tra trước khi mua bút chì](/sns-affiliate-loop/vi/2026/12/11/pencil-checklist/), dụng cụ gọt trong [kiểm tra trước khi mua gọt bút chì](/sns-affiliate-loop/vi/2026/12/11/pencil-sharpener-checklist/).
 
