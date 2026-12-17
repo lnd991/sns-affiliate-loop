@@ -8,7 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-075-home-office-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+
+This article contains affiliate advertising (product links).
 
 When working from home, you process work information using a computer, smartphone, and home Wi-Fi. Unlike an office, you need to manage devices and protect communications yourself, so it is important to check information security measures.
 
