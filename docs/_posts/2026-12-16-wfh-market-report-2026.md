@@ -88,6 +88,12 @@ affiliate_advertiser: "Amazon"
 - [男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/17/gender-wage-gap-data/) ? 性別賃金の推移
 - [高齢者世帯は総世帯の31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) ? 親世代の家計
 - [自覚症状のある人255.7人のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/) ? 健康とこころの状態
+- [貯蓄あり82.1%・借入あり23.5%のデータ](/sns-affiliate-loop/2026/12/17/savings-debt-household-data/) ? 家計の持ち味
+- [有効求人倍率の地域差データ](/sns-affiliate-loop/2026/12/17/job-vacancy-region-data/) ? 山梨1.76倍・大阪0.96倍
+- [産業別の新規求人動向](/sns-affiliate-loop/2026/12/17/industry-vacancy-data/) ? 情報通信+5.5%
+- [通信+3.2%・携帯電話機+17.2%のデータ](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/) ? デジタルコスト
+- [企業規模別賃金のデータ](/sns-affiliate-loop/2026/12/17/firm-size-wage-data/) ? 大企業385.1千円・小企業305.6千円
+- [相対的貧困率15.0%のデータ](/sns-affiliate-loop/2026/12/17/poverty-rate-data/) ? 所得の下側の構造
 
 この記事にはアフィリエイト広告を含みます。
 
