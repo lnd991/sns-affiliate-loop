@@ -94,6 +94,8 @@ affiliate_advertiser: "Amazon"
 - [通信+3.2%・携帯電話機+17.2%のデータ](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/) ? デジタルコスト
 - [企業規模別賃金のデータ](/sns-affiliate-loop/2026/12/17/firm-size-wage-data/) ? 大企業385.1千円・小企業305.6千円
 - [相対的貧困率15.0%のデータ](/sns-affiliate-loop/2026/12/17/poverty-rate-data/) ? 所得の下側の構造
+- [スマホ中心のインターネット利用データ](/sns-affiliate-loop/2026/12/17/smartphone-internet-usage-data/) ? 通信は個人持ちに
+- [単独世帯は総世帯の35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/) ? 一人で働く世帯
 
 この記事にはアフィリエイト広告を含みます。
 

@@ -46,6 +46,8 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [自宅サーバーでJellyfinを始める前に確認すること](/sns-affiliate-loop/2026/12/16/jellyfin-home-server-checklist/)
 
+スマホだけで運用を組み立てたいときは、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+
 [日程調整・予約アプリの選び方](/sns-affiliate-loop/2026/12/17/calendar-booking-app-checklist/) を使うと、打ち合わせ調整の往復も減らせます。
 
 この記事にはアフィリエイト広告を含みます。
