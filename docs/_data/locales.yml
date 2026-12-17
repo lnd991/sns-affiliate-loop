@@ -171,3 +171,10 @@
   published: true
   rollout_priority: 22
   reading_chars_per_minute: 800
+- code: ha
+  label: Hausa
+  og_locale: ha_NG
+  dir: ltr
+  published: true
+  rollout_priority: 23
+  reading_chars_per_minute: 800

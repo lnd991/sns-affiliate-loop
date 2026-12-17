@@ -26,7 +26,8 @@
     tr: 'tr',
     pt: 'pt-BR',
     bn: 'bn',
-    am: 'am'
+    am: 'am',
+    ha: 'ha'
   };
 
   var EXACT_MAP = {
@@ -143,6 +144,11 @@
       text: 'በአሳሽዎ የቋንቋ ቅንብር መሠረት ይህ ገጽ በ{language}ም ይገኛል።',
       switchLabel: 'ቋንቋ ይቀይሩ',
       dismissLabel: 'ዝጋ'
+    },
+    ha: {
+      text: 'Wannan shafin yana samuwa a cikin {language} bisa ga saitunan yaren burauzarka.',
+      switchLabel: 'Canja yare',
+      dismissLabel: 'Rufe'
     },
     id: {
       text: 'Halaman ini tersedia dalam {language} sesuai pengaturan bahasa peramban Anda.',
