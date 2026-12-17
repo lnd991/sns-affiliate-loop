@@ -91,6 +91,12 @@
 | 69b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分58秒・7シーン） | salt=3。サムネ: L4 `thumbs\etax-filing-short.png`。QR: `qr\etax-filing.png` |
 | 70 | 有給休暇 `2026-12-17-paid-leave-usage-data.md` | market | 制作済み・未公開（11シーン・2分59秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分49秒・BGM calm手動上書き） | ナレーター: `edge-nanami-calm`（salt=5）。BGM: ロング `bgm-playful`／ショート `bgm-calm`（休暇テーマに合わせ低め）。データ: 取得率66.9%（過去最高）／12.1日・付与18.1日／年間休日112.4日。サムネはL3スプリットレイアウト。公開待ち（2026-12-17） |
 | 70b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分49秒・7シーン） | salt=1。サムネ: L3 `thumbs\paid-leave-short.png`。QR: `qr\paid-leave.png`。**サムネ差別化方針（2026-12-17ユーザー指示）**: 4レイアウト（L1写真パネル／L2大数字／L3スプリット／L4写真＋大数字）を動画ごとにローテーションし、グリッドが単調にならないようにする。アクセントはmarketローズ系で統一 |
+| 71 | 自営業主の構造 `2026-12-17-self-employment-structure-labor-data.md` | market | 制作済み・未公開（12シーン・2分46秒・1920×1080・BGM mellow手動上書き） | 制作済み・未公開（縦型1080×1920・1分37秒） | ナレーター: `edge-keita-brisk`（salt=0）。BGM: ロング `bgm-mellow`（未使用トラック投入）／ショート `bgm-pop1`。データ: 自営605万人▲19万人／雇用6,269万人+55万人／10年で雇用+600万・自営▲44万。サムネはL1写真パネル型。公開待ち（2026-12-17） |
+| 71b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分37秒・7シーン・comparisonフック開始） | salt=2。サムネ: L1 `thumbs\self-employment-short.png`。QR: `qr\self-employment.png` |
+| 72 | 家計の資産・負債 `2026-12-17-household-assets-income-survey.md` | market | 制作済み・未公開（13シーン・2分46秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・1分24秒） | ナレーター: `edge-keita`（salt=5）。BGM: ロング `bgm-sunny`／ショート `bgm-playful`。データ: 勤労世帯収入671.9万円／金融資産1,527.2万円+19.3%／純資産+27.8%／五分位差5.1倍。サムネはL4写真＋大数字型。公開待ち（2026-12-17） |
+| 72b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・1分24秒・7シーン） | salt=1。サムネ: L4 `thumbs\household-assets-short.png`。QR: `qr\financial-assets.png` |
+| 73 | 新卒3年以内離職 `2026-12-17-new-graduate-turnover-data.md` | market | 制作済み・未公開（11シーン・3分07秒・1920×1080・bar_chart使用） | 制作済み・未公開（縦型1080×1920・2分03秒・BGM bright） | ナレーター: `edge-nanami-calm`（salt=0）。BGM: ロング `bgm-pop1`／ショート `bgm-bright`。データ: 大卒31.2%▲2.6pt／高卒36.9%／規模差58.2%対24.2%。サムネはL2大数字型。公開待ち（2026-12-17） |
+| 73b | 同上（ショート・同一ロング音声の再利用） | market | — | 制作済み・未公開（縦型1080×1920・2分03秒・7シーン） | salt=4。サムネ: L2 `thumbs\grad-turnover-short.png`。QR: `qr\grad-turnover.png`。生成スクリプトはジェネレータ（`gen_builders3.py` 相当）で一括生成→ITEMS修正（fix_short_items.py）。バッチ3で累計12記事ペア完成、残り動画未作成10本 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
