@@ -46,6 +46,8 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [無料のタスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)
 
+サーバーやサービスのログイン情報は [無料パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) で整理できます。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料

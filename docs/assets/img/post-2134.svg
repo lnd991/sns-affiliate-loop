@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="記事のイメージ">
+  <defs>
+    <linearGradient id="bg2134" x1="0" y1="0" x2="1200" y2="675"><stop stop-color="#171006"/><stop offset="0.5" stop-color="#2b1a05"/><stop offset="1" stop-color="#120906"/></linearGradient>
+    <linearGradient id="ac2134" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d97706"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <radialGradient id="gl2134" cx="50%" cy="50%" r="50%"><stop stop-color="#d97706" stop-opacity="0.25"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg2134)"/>
+  <circle cx="820" cy="330" r="300" fill="url(#gl2134)"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f59e0b" font-size="16" letter-spacing="5" opacity=".9">USEFUL APPS</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac2134)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">日程調整アプリ</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">空き枠を共有する</text></g>
+  <g fill="none" stroke="url(#ac2134)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="750" y="230" width="180" height="200" rx="14"/><path d="M750 290 h180 M790 200 v50 M890 200 v50"/><path d="M795 350 l20 20 l35 -40 M870 350 l20 20 l35 -40" opacity=".85"/></g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">2134</text>
+</svg>

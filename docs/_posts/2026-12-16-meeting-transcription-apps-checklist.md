@@ -46,6 +46,8 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [デザイン・動画編集の無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)
 
+会議で出た紙の書類は [OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/) でデータ化できます。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料

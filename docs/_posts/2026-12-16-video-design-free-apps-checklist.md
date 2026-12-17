@@ -45,6 +45,8 @@ affiliate_advertiser: "クリエイターズジャパン"
 
 あわせて読みたい: [会議メモ・文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)
 
+完成データの納品は [大容量ファイルの送信・受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/) を参照してください。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料

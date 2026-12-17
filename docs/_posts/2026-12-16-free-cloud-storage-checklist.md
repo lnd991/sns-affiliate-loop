@@ -42,6 +42,8 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [画面録画・共有ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/)
 
+重いデータの一時的な受け渡しは [大容量ファイルの送信・受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/) にまとめています。
+
 この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
