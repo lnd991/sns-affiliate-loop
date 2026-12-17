@@ -20,7 +20,8 @@
    （例: Hukumar Kare Masu Amfani ta Japan、Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan）。
    数値・単位・日付は原文どおり西暦数字で保持する。
 4. 内部リンク: 日本語URLへはリンクしない。ハウサ語版が既に存在するスラッグへのリンクだけ
-   `/ha/<そのスラッグの原文日付YYYY/MM/DD>/<スラッグ>/` にハウサ語アンカーでリンクする。
+   `/sns-affiliate-loop/ha/<そのスラッグの原文日付YYYY/MM/DD>/<スラッグ>/` にハウサ語アンカーでリンクする
+   （baseurl接頭辞 `/sns-affiliate-loop` が必須。front matter の permalink には付けない）。
    存在しないスラッグへのリンクは外してプレーンテキストとして残す。
    「完了済みスラッグ」一覧はこのプロンプト末尾に統合側が追記する。
 5. 参考資料は見出しを `## Manazarta` とし、出典名をハウサ語化、URLは原文のまま、
@@ -351,3 +352,19 @@ iteration-078-home-office-pc-choice|2026/12/09
 ## 完了済みスラッグ
 
 chair-mat-checklist|2026/12/11
+eraser-checklist|2026/12/11
+memo-stand-checklist|2026/12/11
+desk-shelf-checklist|2026/12/11
+stamp-pad-checklist|2026/12/11
+ring-notebook-checklist|2026/12/11
+masking-tape-checklist|2026/12/11
+kraft-paper-checklist|2026/12/11
+daily-report-checklist|2026/12/11
+report-checklist|2026/12/11
+ringi-checklist|2026/12/11
+rubber-stamp-checklist|2026/12/11
+notice-letter-checklist|2026/12/11
+clip-light-checklist|2026/12/11
+safety-pin-checklist|2026/12/11
+online-printing-checklist|2026/12/11
+curve-ruler-checklist|2026/12/11
