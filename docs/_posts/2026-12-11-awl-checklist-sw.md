@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
 ---
 
-Awuli inaweza kutumika wakati unapofunga vivo vidogo kwenye karatasi au kufanya vivo vya kugawanya. Utulivu wa mwisho na mwelekeo wa mkono huamua urahisi wa kufanya kazi kwenye eneo lililolengwa. Vifaa vya kufunga, uthibitisho kabla ya kuingiza panchi, vifaa vya kukata, uthibitisho kabla ya kuingiza kisu cha umeme pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Awuli inaweza kutumika wakati unapofunga vivo vidogo kwenye karatasi au kufanya vivo vya kugawanya. Utulivu wa mwisho na mwelekeo wa mkono huamua urahisi wa kufanya kazi kwenye eneo lililolengwa. Vifaa vya kufunga, [uthibitisho kabla ya kuingiza panchi](/sns-affiliate-loop/sw/2026/12/11/hole-punch-checklist/), vifaa vya kukata, uthibitisho kabla ya kuingiza kisu cha umeme pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

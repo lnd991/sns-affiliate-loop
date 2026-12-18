@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Uthibitisho kabla ya kuingiza umeme ya mkononi — uthibitisho wa vifaa vinavyochajiwa na eneo la kusakina"
+description: "Kabla ya kuingiza umeme ya mkononi, vifaa vinavyochajiwa, eneo la kusakina, njia ya kuchaji, mipangilio ya mshipa, njia ya kuhifadhi, na masharti ya bei zimehubiriwa."
+category: device
+translation_key: portable-power-checklist
+lang: sw
+permalink: /sw/2026/12/11/portable-power-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-240.svg
+---
+
+Kutokapita umeme au nje ya nyumbani vifaa vinavyochajiwa, umeme ya mkononi inaweza kuingizwa. Kabla ya kuchagua, vifaa vinavyochajiwa na eneo la kusakina kuhubiriwe. Mpangilio wa umeme, [umeme na soketi za kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-083-home-office-power/), chaguo za mkononi, [uthibitisho kabla ya kuingiza betri ya mkononi](/sns-affiliate-loop/sw/2026/12/11/mobile-battery-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+
+## Vipengele vya uthibitisho kabla ya kuingiza
+
+Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
+
+| Kitu cha kuhubiri | Kile kinachohitajika kuhubiri |
+| --- | --- |
+| Vifaa vinavyochajiwa | Vifaa na idadi vinavyotakiwa kuchenjwa, kulingana na maelezo kuhubiriwe |
+| Eneo la kusakina | Eneo la kuweka mwili limehakikishwa |
+| Njia ya kuchaji | Njia ya kuchaji mwili, kulingana na maelezo kuhubiriwe |
+| Mipangilio ya mshipa | Mipangilio ya mshipa, kulingana na maelezo kuhubiriwe |
+| Njia ya kuhifadhi | Eneo na njia ya kuhifadhi, kulingana na maelezo kuhubiriwe |
+| Masharti ya bei | Njia ya kuonyesha bei na jumla ya malipo ya kweli inaeleweka |
+
+## Uthibitisho baada ya kuingiza
+
+Kuingizwa, vifaa vinavyochajiwa halisi vinaweza kuchajiwa kuhubiriwe. Eneo la kusakina na mipangilio ya mshipa kuhubiriwe, kichangamizi kinapokuwa kileazwe.
+
+## Muhtasari
+
+- Kabla ya kuingiza, vifaa vinavyochajiwa, eneo la kusakina, njia ya kuchaji, mipangilio ya mshipa, njia ya kuhifadhi, masharti ya bei kuhubiriwe
+- Baada ya kuingiza, vifaa vinavyochajiwa vinaweza kuchajiwa
+- Tatizo likipo, eneo la kusakina na mipangilio ya mshipa kileazwe
+
+## Vyanzo
+
+- Shirika la Uhifadhi wa Wateja la Japani "Sheria ya Maonyesho ya Bidhaa n.k.": [Ukurasa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (tarehe ya uangalizi: 2026-12-11)
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shiguto/guideline.html) (tarehe ya uangalizi: 2026-12-11)

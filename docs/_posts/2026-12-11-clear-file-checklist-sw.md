@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 ---
 
-Nyaraka zinapokuwa zinagawanywa kwa ajili ya kubebewa, faili wazi inaweza kuingizwa. Kabla ya kuchagua, ukubwa wa nyaraka na idadi ya bochi kuhubiriwe. Nyaraka zinazounganishwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/), nyaraka zilizoimara, uthibitisho kabla ya kuingiza kituo cha faili pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Nyaraka zinapokuwa zinagawanywa kwa ajili ya kubebewa, faili wazi inaweza kuingizwa. Kabla ya kuchagua, ukubwa wa nyaraka na idadi ya bochi kuhubiriwe. Nyaraka zinazounganishwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/), nyaraka zilizoimara, [uthibitisho kabla ya kuingiza kituo cha faili](/sns-affiliate-loop/sw/2026/12/11/file-stand-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 
@@ -29,7 +29,7 @@ Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
 
 Kuingizwa, nyaraka zimeingizwa, kuondoa na kuingiza kwa urahisi na alama kwa utafutaji kuhubiriwe. Haingiki, ukubwa wa nyaraka lilahubiriwe tena. Hazitafutiki, alama zilahubiriwe tena.
 
-Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza faili ya bochi, uthibitisho kabla ya kuingiza faili ya barua, uthibitisho kabla ya kuingiza faili ya kuungwa pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza faili ya bochi, uthibitisho kabla ya kuingiza faili ya barua, [uthibitisho kabla ya kuingiza faili ya kuungwa](/sns-affiliate-loop/sw/2026/12/11/hanging-file-checklist/) pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 
