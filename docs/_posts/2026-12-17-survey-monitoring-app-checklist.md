@@ -58,4 +58,9 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/)
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告を含みます。
+
+## 参考資料
+
+- 独立行政法人情報処理推進機構「セキュリティ」: [IPA](https://www.ipa.go.jp/security/)（確認日: 2026-12-17）
+- 総務省「通信利用動向調査」: [総務省](https://www.soumu.go.jp/johotsusintokei/statistics/statistics05.html)（確認日: 2026-12-17）
