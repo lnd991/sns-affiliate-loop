@@ -1,0 +1,72 @@
+---
+layout: null
+title: Tungkol dito at patakarang pang-editoryal
+lang: tl
+permalink: /tl/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="tl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Tungkol dito at patakarang pang-editoryal | {{ site.title }}</title>
+  <meta name="description" content="Tungkol sa Loop Blog, patakarang pang-editoryal at beripikasyon, at kung paano tinutugunan ang mga patalastas.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tl_PH">
+  <meta property="og:title" content="Tungkol dito at patakarang pang-editoryal | {{ site.title }}">
+  <meta property="og:description" content="Tungkol sa Loop Blog, patakarang pang-editoryal at beripikasyon, at kung paano tinutugunan ang mga patalastas.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Pumunta sa nilalaman</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/tl/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/tl/guide.html' | relative_url }}">Gabay</a><a href="{{ '/tl/search.html' | relative_url }}">Maghanap ng mga artikulo</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Tungkol dito at patakarang pang-editoryal</h1>
+    </div>
+
+    <h2>Tungkol sa site na ito</h2>
+    <p>Ang Loop Blog ay isang site na naglalathala ng mga praktikal na gabay na batay sa pananaliksik para sa mga nagtatrabaho sa bahay o may side business, at para sa mga baguhan: pag-set up ng mesa, computer at network, pag-aaral, at mga praktikal na aspeto ng freelancing. Hindi inilalathala ang pangalan at address ng operator. Kung may katanungan, mangyaring gamitin ang Issues section ng GitHub repository gaya ng nakasaad sa <a href="{{ '/tl/privacy.html' | relative_url }}">Patakaran sa privacy</a> (pampubliko ang Issues, kaya huwag mag-post ng personal na impormasyon doon).</p>
+
+    <h2>Patakarang pang-editoryal at beripikasyon</h2>
+    <ul>
+      <li>Bineberipika ang impormasyon laban sa mga orihinal na pinagkunan tulad ng mga pampublikong ahensya, at bawat artikulo ay naglalista ng mga source link kasama ang petsa ng beripikasyon</li>
+      <li>Ang mga detalye ng spec, presyo, stock, rating at warranty na hindi pa nabeberipika, pati ang mga karanasang hindi talagang nasubukan, ay hindi isinusulat na parang katotohanan</li>
+      <li>Hiwalay ang nilalaman at patalastas, at malinaw na minamarka ang mga patalastas</li>
+      <li>Kapag may natukoy na mali, aayusin ang nilalaman pagkatapos suriin muli ang mga pinagkunan</li>
+    </ul>
+
+    <h2>Wika</h2>
+    <p>Ang Hapones ang orihinal na wika ng site na ito at nananatili sa root directory. Inilalathala nang paunti-unti ang mga edisyong Filipino, at susunod ang iba pang mga wika ayon sa bilang ng mga gumagamit nito sa malalaking bansa ng G20. Tingnan ang language registry sa repository na ito (<code>docs/_data/locales.yml</code>) para sa inaasahang pagkakasunod-sunod. Lilitaw lamang sa language switcher ang mga wikang may nai-publish nang nilalaman.</p>
+
+    <h2>Mga patalastas</h2>
+    <p>Maaaring naglalaman ang site na ito ng mga affiliate ad link (tulad ng A8.net) at mga pixel para sa pagsukat ng patalastas. Ang mga programa ay nakalista lamang pagkatapos suriin ang status ng link, mga tuntunin at mga kinakailangang disclosure, at nang naibigay na ang registration URL sa advertiser. Ang pagsukat ng mga click (GA4 <code>affiliate_click</code>) ay nagpapakita lamang ng kilos sa site; hindi nito ibig sabihin ay may nabili o nag-sign up. Kumpirmahing hiwalay ang mga resulta sa dashboard ng bawat affiliate network. Tingnan ang <a href="{{ '/tl/privacy.html' | relative_url }}">Patakaran sa privacy</a> para sa mga detalye. Hindi ipinapakita ang mga Japanese affiliate ad unit sa mga pahinang hindi Hapones.</p>
+
+    <p class="back"><a href="{{ '/tl/' | relative_url }}">← Bumalik sa listahan ng mga artikulo</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu ng footer">
+        <a href="{{ '/tl/' | relative_url }}">Mga artikulo</a>
+        <a href="{{ '/tl/guide.html' | relative_url }}">Gabay</a>
+        <a href="{{ '/tl/search.html' | relative_url }}">Maghanap ng mga artikulo</a>
+        <a href="{{ '/tl/about.html' | relative_url }}">Tungkol dito</a>
+        <a href="{{ '/tl/privacy.html' | relative_url }}">Patakaran sa privacy</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
