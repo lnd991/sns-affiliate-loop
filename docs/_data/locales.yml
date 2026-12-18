@@ -178,3 +178,17 @@
   published: true
   rollout_priority: 23
   reading_chars_per_minute: 800
+- code: tl
+  label: Filipino
+  og_locale: tl_PH
+  dir: ltr
+  published: true
+  rollout_priority: 24
+  reading_chars_per_minute: 1000
+- code: ne
+  label: नेपाली
+  og_locale: ne_NP
+  dir: ltr
+  published: true
+  rollout_priority: 25
+  reading_chars_per_minute: 800

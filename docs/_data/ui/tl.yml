@@ -1,0 +1,42 @@
+skip_to_content: Pumunta sa nilalaman
+nav_articles: Mga artikulo
+nav_search: Maghanap ng mga artikulo
+nav_guide: Gabay
+nav_about: Tungkol dito
+nav_privacy: Patakaran sa privacy
+article_label: Artikulo
+summary_label: Mga pangunahing punto
+toc_label: Talaan ng nilalaman
+toc_aria: Talaan ng nilalaman
+reading_suffix: minuto ng pagbasa
+references_anchor: mga sanggunian
+disclosure: Ang artikulong ito ay naglalaman ng mga affiliate link (mga link ng produkto).
+ad_label: Patalastas
+ad_details: Tingnan ang detalye
+share_label: Ibahagi ang artikulong ito
+copy_link: Kopyahin ang link
+copied: Nakopya na
+print: I-print
+prev_article: Nakaraang artikulo
+next_article: Susunod na artikulo
+related_title: Mga kaugnay na artikulo
+back_to_list: Bumalik sa listahan ng mga artikulo
+footer_menu_aria: Menu ng footer
+back_to_top_aria: Bumalik sa itaas
+language_suggestion: Binabasa mo ang pahinang ito sa Filipino.
+language_switch_label: Palitan ang wika
+categories:
+  - key: desk
+    label: Lamesa sa trabaho at ergonomiya
+  - key: device
+    label: Mga computer at device
+  - key: network
+    label: Internet at network
+  - key: learn
+    label: Pag-aaral
+  - key: business
+    label: Mga pangunahing kaalaman sa negosyo
+  - key: ai
+    label: Mga AI tool
+  - key: market
+    label: Market at datos

@@ -1,0 +1,42 @@
+skip_to_content: सामग्रीमा जानुहोस्
+nav_articles: लेखहरू
+nav_search: लेख खोज्नुहोस्
+nav_guide: गाइड
+nav_about: यस साइटबारेमा
+nav_privacy: गोपनीयता नीति
+article_label: लेख
+summary_label: मुख्य बुँदाहरू
+toc_label: विषयसूची
+toc_aria: विषयसूची
+reading_suffix: मिनेट पढाइ
+references_anchor: सन्दर्भहरू
+disclosure: यो लेखमा सम्बद्ध लिंकहरू (उत्पादन लिंकहरू) समावेश छन्।
+ad_label: विज्ञापन
+ad_details: विवरण हेर्नुहोस्
+share_label: यो लेख सेयर गर्नुहोस्
+copy_link: लिंक प्रतिलिपि गर्नुहोस्
+copied: प्रतिलिपि गरियो
+print: प्रिन्ट गर्नुहोस्
+prev_article: अघिल्लो लेख
+next_article: अर्को लेख
+related_title: सम्बन्धित लेखहरू
+back_to_list: लेख सूचीमा फर्कनुहोस्
+footer_menu_aria: फुटर मेनु
+back_to_top_aria: माथि फर्कनुहोस्
+language_suggestion: तपाईं यो पृष्ठ नेपालीमा पढ्दै हुनुहुन्छ।
+language_switch_label: भाषा परिवर्तन गर्नुहोस्
+categories:
+  - key: desk
+    label: कामको टेबल र एर्गोनोमिक्स
+  - key: device
+    label: कम्प्युटर र उपकरण
+  - key: network
+    label: इन्टरनेट र नेटवर्क
+  - key: learn
+    label: अध्ययन
+  - key: business
+    label: व्यापारका आधारभूत ज्ञान
+  - key: ai
+    label: AI उपकरण
+  - key: market
+    label: बजार र तथ्याङ्क
