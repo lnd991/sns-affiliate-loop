@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
 ---
 
-Kompyuta au vifaa vya pamoja unapounganishwa, uchaguzi wa kibadilishi kinaweza kuzingatiwa. Kabla ya kuchagua, aina ya mstari na vifaa vinavyolingana uhubiriwe. Uthibitisho wa mwingiliano, uthibitisho kabla ya kuingiza USB-C hub, uunganisho wa picha, uthibitisho kabla ya kuingiza kablo HDMI pia vinaweza kusaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Kompyuta au vifaa vya pamoja unapounganishwa, uchaguzi wa kibadilishi kinaweza kuzingatiwa. Kabla ya kuchagua, aina ya mstari na vifaa vinavyolingana uhubiriwe. Uthibitisho wa mwingiliano, uthibitisho kabla ya kuingiza USB-C hub, uunganisho wa picha, [uthibitisho kabla ya kuingiza kablo HDMI](/sns-affiliate-loop/sw/2026/12/11/hdmi-cable-checklist/) pia vinaweza kusaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

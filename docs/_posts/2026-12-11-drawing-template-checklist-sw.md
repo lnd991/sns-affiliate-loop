@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
 ---
 
-Tenpuleti ni chombo cha mduara, pembetatu, mstatili n.k., vivo vya vivo kwenye nyundo, ufundo ukiendeshwa kwenye mabali, mwelekeo unaofuata mwelekeo. Mweupe wa kuchora uandikwe awali, upenyo wa kalamu kupitia vivo, vivo havikubwa sana ili mstari usivuti, karatasi juu huhubiriwa awali. Vifaa vya mstari na pembe, [uthibitisho kabla ya kuingiza mistari ya pembetatu](/sns-affiliate-loop/sw/2026/12/11/triangle-ruler-checklist/), [uthibitisho kabla ya kuingiza kipimo cha pembe](/sns-affiliate-loop/sw/2026/12/11/protractor-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Tenpuleti ni chombo cha mduara, pembetatu, mstatili n.k., vivo vya vivo kwenye nyundo, ufundo ukiendeshwa kwenye mabali, mwelekeo unaofuata mwelekeo. Mweupe wa kuchora uandikwe awali, upenyo wa kalamu kupitia vivo, vivo havikubwa sana ili mstari usivuti, karatasi juu huhubiriwa awali. Vifaa vya mstari na pembe, uthibitisho kabla ya kuingiza mistari ya pembetatu, uthibitisho kabla ya kuingiza kipimo cha pembe pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 
