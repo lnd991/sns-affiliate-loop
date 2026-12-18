@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="記事のイメージ">
+  <defs>
+    <linearGradient id="bg60040" x1="0" y1="0" x2="1200" y2="675"><stop stop-color="#1b0a14"/><stop offset="0.5" stop-color="#33101f"/><stop offset="1" stop-color="#14060c"/></linearGradient>
+    <linearGradient id="ac60040" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#db2777"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <radialGradient id="gl60040" cx="50%" cy="50%" r="50%"><stop stop-color="#db2777" stop-opacity="0.25"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg60040)"/>
+  <circle cx="820" cy="330" r="300" fill="url(#gl60040)"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f472b6" font-size="16" letter-spacing="5" opacity=".9">MARKET DATA</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60040)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">年齢別の変化</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">50代と40代が伸びる</text></g>
+  <g fill="none" stroke="url(#ac60040)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d='M790 340 h40 v-70 h40 v-60 h40 v-40 h40' opacity='.85'/><path d='M790 370 h250' opacity='.4'/><circle cx='930' cy='150' r='9'/></g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60040</text>
+</svg>
