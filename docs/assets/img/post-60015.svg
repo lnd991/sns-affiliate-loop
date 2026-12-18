@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="記事のイメージ">
+  <defs>
+    <linearGradient id="bg60015" x1="0" y1="0" x2="1200" y2="675"><stop stop-color="#171006"/><stop offset="0.5" stop-color="#2b1a05"/><stop offset="1" stop-color="#120906"/></linearGradient>
+    <linearGradient id="ac60015" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d97706"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <radialGradient id="gl60015" cx="50%" cy="50%" r="50%"><stop stop-color="#d97706" stop-opacity="0.25"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg60015)"/>
+  <circle cx="820" cy="330" r="300" fill="url(#gl60015)"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f59e0b" font-size="16" letter-spacing="5" opacity=".9">USEFUL APPS</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60015)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">RSSリーダー選び</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">読む量を守る</text></g>
+  <g fill="none" stroke="url(#ac60015)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d='M790 380 a150 150 0 0 1 150 -150' opacity='.9'/><path d='M790 330 a100 100 0 0 1 100 -100' opacity='.6'/><circle cx='810' cy='360' r='16'/><rect x='780' y='170' width='180' height='40' rx='10' opacity='.5'/></g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60015</text>
+</svg>
