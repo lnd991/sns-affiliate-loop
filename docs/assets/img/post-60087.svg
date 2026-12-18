@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="記事のイメージ">
+  <defs>
+    <linearGradient id="bg60087" x1="0" y1="0" x2="1200" y2="675"><stop stop-color="#06120d"/><stop offset="0.5" stop-color="#0d2419"/><stop offset="1" stop-color="#050f0b"/></linearGradient>
+    <linearGradient id="ac60087" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#059669"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <radialGradient id="gl60087" cx="50%" cy="50%" r="50%"><stop stop-color="#059669" stop-opacity="0.25"/><stop offset="1" stop-color="#059669" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg60087)"/>
+  <circle cx="820" cy="330" r="300" fill="url(#gl60087)"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#34d399" font-size="16" letter-spacing="5" opacity=".9">LEARNING</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60087)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">スキルの棚卸し</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">学ぶ方向を決める</text></g>
+  <g fill="none" stroke="url(#ac60087)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d='M790 220 h180 v130 h-180 z' opacity='.0'/><rect x='790' y='220' width='80' height='130' opacity='.7'/><rect x='880' y='260' width='90' height='90' opacity='.45'/><path d='M790 210 h180' opacity='.5'/></g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60087</text>
+</svg>
