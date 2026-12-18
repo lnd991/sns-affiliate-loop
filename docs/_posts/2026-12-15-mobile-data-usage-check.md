@@ -7,8 +7,8 @@ translation_key: mobile-data-usage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55011.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
 ---
 
 スマホで通信量が増えたかどうかは、感覚ではなく端末の表示で確かめられます。ただし端末の集計と通信事業者の集計は測り方が異なるため、両方を見比べる必要があります。合計、期間、アプリ別、事業者表示の順に確認します。
