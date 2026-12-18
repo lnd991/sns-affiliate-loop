@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 How a sales report is read changes with which numbers you add up and how you share them with whom. If you align the scope of what's included and the period boundaries before totaling, the numbers are less likely to disagree later. For weekly figures, see [Weekly report before you write: gathering the numbers and checking before sharing](/sns-affiliate-loop/en/2026/12/11/weekly-report-checklist/); for how to communicate the compiled content, see [Before you write a report: where the conclusion goes and how to write the evidence](/sns-affiliate-loop/en/2026/12/11/report-checklist/). This English edition does not carry the Japanese edition's affiliate link.

@@ -1,41 +1,46 @@
-﻿---
+---
 layout: post
-title: "Headset-Sté､nder vor der Anschaffung préｼfen 窶・aufzuhé､ngendes Headset und Kabel préｼfen"
-description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Headset-Sté､nders den Bereich des aufzuhé､ngenden Headsets, den Aufstellort, die Aufhé､ngposition, die Kabelverlegung, die Gréｶé歹 und die Preisbedingungen préｼfen."
+title: "Headset-Ständer vor der Anschaffung prüfen – aufzuhängendes Headset und Kabel prüfen"
+description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Headset-Ständers den Bereich des aufzuhängenden Headsets, den Aufstellort, die Aufhängposition, die Kabelverlegung, die Größe und die Preisbedingungen prüfen."
 category: desk
 translation_key: headset-stand-checklist
 lang: de
 permalink: /de/2026/12/11/headset-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-354.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie ein Headset liegen lassen, verheddern sich die Kabel leicht. Mit einem Sté､nder kéｶnnen Sie es aufgehé､ngt lassen, und der Aufstellort ist festgelegt. Zur Wahl des Headsets lesen Sie auch [die Checks vor der Anschaffung eines Headsets féｼr Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-098-home-office-headset/), und zur Verkabelung [die Checks vor der Anschaffung einer Kabelbox](/sns-affiliate-loop/de/2026/12/11/cable-box-checklist/).
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
-## Préｼfpunkte vor der Anschaffung
+Wenn Sie ein Headset liegen lassen, verheddern sich die Kabel leicht. Mit einem Ständer können Sie es aufgehängt lassen, und der Aufstellort ist festgelegt. Zur Wahl des Headsets lesen Sie auch [die Checks vor der Anschaffung eines Headsets für Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-098-home-office-headset/), und zur Verkabelung [die Checks vor der Anschaffung einer Kabelbox](/sns-affiliate-loop/de/2026/12/11/cable-box-checklist/).
 
-Bevor Sie anschaffen, préｼfen Sie die folgenden Punkte.
+## Prüfpunkte vor der Anschaffung
 
-| Préｼfpunkt | Was zu préｼfen ist |
+Bevor Sie anschaffen, prüfen Sie die folgenden Punkte.
+
+| Prüfpunkt | Was zu prüfen ist |
 | --- | --- |
-| Bereich des aufzuhé､ngenden Headsets | Sind das Gewicht und die Form des verwendeten Headsets festgelegt? |
-| Aufstellort | Ist ein Platz zum Aufstellen des Sté､nders vorhanden? |
-| Aufhé､ngposition | Ist die Héｶhe bekannt, an der das Kopfband ankommt? |
-| Kabelverlegung | Ist bekannt, durch welche Position das Kabel geféｼhrt wird? |
-| Gréｶé歹 | Passt die Gréｶé歹 an den Aufstellort? |
-| Preisbedingungen | Sind die Preisangabe und der tatsé､chlich zu zahlende Gesamtbetrag bekannt? |
+| Bereich des aufzuhängenden Headsets | Sind das Gewicht und die Form des verwendeten Headsets festgelegt? |
+| Aufstellort | Ist ein Platz zum Aufstellen des Ständers vorhanden? |
+| Aufhängposition | Ist die Höhe bekannt, an der das Kopfband ankommt? |
+| Kabelverlegung | Ist bekannt, durch welche Position das Kabel geführt wird? |
+| Größe | Passt die Größe an den Aufstellort? |
+| Preisbedingungen | Sind die Preisangabe und der tatsächlich zu zahlende Gesamtbetrag bekannt? |
 
-## Préｼfung nach der Anschaffung
+## Prüfung nach der Anschaffung
 
-Nachdem Sie es aufgehé､ngt haben, préｼfen Sie, ob die Ohrpolster nicht verformt sind und ob das Kabel nicht gezogen wird. Wenn es verformt, é､ndern Sie die Aufhé､ngposition. Wenn das Kabel gespannt ist, lockern Sie die Durchféｼhrungsposition.
+Nachdem Sie es aufgehängt haben, prüfen Sie, ob die Ohrpolster nicht verformt sind und ob das Kabel nicht gezogen wird. Wenn es verformt, ändern Sie die Aufhängposition. Wenn das Kabel gespannt ist, lockern Sie die Durchführungsposition.
 
 ## Zusammenfassung
 
-- Vor der Anschaffung Bereich des Headsets, Aufstellort, Aufhé､ngposition, Kabelverlegung, Gréｶé歹 und Preisbedingungen préｼfen
-- Nach der Anschaffung die Ohrpolsterverformung und die Kabelspannung préｼfen
-- Wenn es verformt, die Aufhé､ngposition é､ndern
+- Vor der Anschaffung Bereich des Headsets, Aufstellort, Aufhängposition, Kabelverlegung, Größe und Preisbedingungen prüfen
+- Nach der Anschaffung die Ohrpolsterverformung und die Kabelspannung prüfen
+- Wenn es verformt, die Aufhängposition ändern
 
 ## Quellen
 
-- Japanische Verbraucherbehéｶrde (Consumer Affairs Agency) 窶杙um Gesetz gegen unzumutbare Werbung usw.窶・ [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gepréｼft am: 2026-12-11)
-- Japanisches Ministerium féｼr Gesundheit, Arbeit und Soziales 窶朖eitlinie zur angemessenen Einféｼhrung und Umsetzung von Telearbeit窶・ [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gepréｼft am: 2026-12-11)
+- Japanische Verbraucherbehörde (Consumer Affairs Agency) „Zum Gesetz gegen unzumutbare Werbung usw.“ [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)
+- Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“ [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-11)

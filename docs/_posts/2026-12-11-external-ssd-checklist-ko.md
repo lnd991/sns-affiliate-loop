@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-197.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 작업 데이터의 저장소를 마련할 경우, 외장 SSD 도입을 검토할 수 있습니다. 선택하기 전에, 연결할 단자와 저장할 데이터의 범위를 확인해 두는 것이 중요합니다. 백업 절차는 [재택 근무용 PC 백업 및 복구]와, 네트워크 저장소는 [재택 NAS 도입 전 확인]도 참고하세요.
 

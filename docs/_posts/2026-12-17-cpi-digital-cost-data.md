@@ -46,8 +46,8 @@ affiliate_advertiser: "【楽ピク】"
 
 食料まわりの同じ月のデータは [食料の物価データ](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/)、家計の支出実態は [家計の消費支出データ](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告が含まれています。
 
-## 参考リンク
+## 参考資料
 
 - 総務省「消費者物価指数 全国（令和8年10月分）」: [統計局](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html)（確認日: 2026-12-17）

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un porta corrispondenza (letter case)  Everificare posta e luogo di collocazione"
+title: "Controlli prima di acquistare un porta corrispondenza (letter case) — verificare posta e luogo di collocazione"
 description: "Riassumiamo i passi per verificare, prima di acquistare un porta corrispondenza, l'ambito della posta da riporre, il luogo di collocazione, le dimensioni, il numero di divisori, come estrarre e le condizioni di prezzo."
 category: desk
 translation_key: letter-case-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono raccogliere insieme posta e buste, si può considerare l'acquisto di un porta corrispondenza. Prima di scegliere è importante verificare l'ambito della posta da riporre e il luogo di collocazione. Per il contenitore che tiene i documenti in verticale consulta i [controlli prima di acquistare un supporto per documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/), e per il posto degli oggetti piccoli anche i [controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
@@ -27,7 +26,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Luogo di collocazione | Hai lo spazio per appoggiare il porta corrispondenza? |
 | Dimensioni | Le dimensioni entrano nel luogo di collocazione, per quanto indicato nelle istruzioni? |
 | Numero di divisori | Il numero di divisori è indicato nelle istruzioni? |
-| Come estrarre | ÁEchiaro come estrarre la posta? |
+| Come estrarre | È chiaro come estrarre la posta? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare le linguette indice  Everificare ambito e posizione di applicazione"
+title: "Controlli prima di acquistare le linguette indice — verificare ambito e posizione di applicazione"
 description: "Riassumiamo i passi per verificare, prima di applicare le linguette indice, l'ambito dei titoli da assegnare, la posizione di applicazione, le dimensioni, come scrivere il testo, come controllare che non si stacchino e le condizioni di prezzo."
 category: business
 translation_key: index-tab-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono marcare i bordi di documenti o quaderni per ridurre il tempo di ricerca, l'uso di linguette indice diventa una possibilità. Prima di acquistarle, annotare a quali pagine o documenti assegnare i titoli e dove applicare le linguette rende più facile la scelta. Per i controlli prima di raccogliere i documenti consulta i [controlli prima di acquistare una cartelletta trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per l'organizzazione dei documenti rilegati i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). Per ridurre la fatica di staccare e riattaccare le linguette, conviene provare prima la posizione su un foglio di carta. 
@@ -40,7 +39,7 @@ Dopo averle applicate, sfoglia le pagine e verifica se il titolo cercato salta s
 - Dopo l'applicazione, sfogliare le pagine e controllare che i titoli si trovino facilmente e che le linguette non si sovrappongano
 - Se si sollevano o si sovrappongono, regolare posizione e lunghezza del testo
 
-Articoli simili: [Controlli prima di introdurre le linguette adesive  Eordine di applicazione e altezza](/sns-affiliate-loop/it/2026/12/11/tack-index-checklist/)
+Articoli simili: [Controlli prima di introdurre le linguette adesive — ordine di applicazione e altezza](/sns-affiliate-loop/it/2026/12/11/tack-index-checklist/)
 
 ## Fonti
 

@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1435.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 AI 에이전트는 조사하기, 초안 작성하기, 파일 조작하기 등 여러 절차를まとめて 수행할 수 있습니다. 편리한 반면, 잘못된 조작이나 정보 취급에 주의가 필요합니다. 위임하기 전에 범위와 권한을 결정하십시오.
 

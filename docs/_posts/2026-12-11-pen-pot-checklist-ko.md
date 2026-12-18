@@ -7,19 +7,17 @@ description: "  ,     , , ,     ."
 category: "desk"
 translation_key: "pen-pot-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/pen-pot-checklist/"
+permalink: "/ko/2026/12/11/pen-pot-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-325.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BZTXF2FH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 펜꽂이를 도입할 때, 넣을 필기구의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 펜케이스 도입 방법은 [펜케이스 도입 전 확인]과, 필기구 세트 선택 방법은 [문구 세트 도입 전 확인]도 참고하세요.
 

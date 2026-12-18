@@ -7,19 +7,17 @@ description: "   ,  ,    ,  ,   ,     ."
 category: "device"
 translation_key: "audio-interface-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/audio-interface-checklist/"
+permalink: "/ko/2026/12/11/audio-interface-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-430.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 오디오 인터페이스를 구매할 때, 먼저 무엇을 연결할지 적어둡니다. 마이크나 악기는 입력 단자에, 스피커나 헤드폰은 출력 단자에 연결할 예정으로, 단자의 개수와 형태가 충분한지 확인해 두면 선택하기 쉽습니다. 입력 관련 내용은 [PC 마이크 도입 전 확인]과, 귀 근처에서 듣는 내용은 [이어폰 도입 전 확인]도 참고하세요.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Una lampada da scrivania a morsetto, a differenza dei modelli con base, non occupa spazio sul piano ma si fissa stringendo il bordo. Per questo, iniziare i controlli prima dell'acquisto da «si monta sulla mia scrivania?» anziché da «la luce è forte?» riduce gli errori. Per la scelta generale della lampada da scrivania si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per la sostituzione della lampadina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/), per la luce attorno allo schermo si consulti anche Controlli prima di installare una barra luminosa per monitor. 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un foglio rosso  Eambito da coprire e dimensioni"
+title: "Controlli prima di introdurre un foglio rosso — ambito da coprire e dimensioni"
 description: "Riassumiamo i passi per verificare l'ambito da coprire, le dimensioni del foglio, la resa dei colori, il modo di sovrapporre, la conservazione e le condizioni di prezzo prima di introdurre un foglio rosso."
 category: learn
 translation_key: red-sheet-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nei materiali di studio si scrivono in rosso le parole da memorizzare e le si coprono sovrapponendo un foglio rosso. Prima di introdurlo, verificare quale ambito si vuole coprire e se le dimensioni del foglio sono adatte al materiale che si ha a disposizione rende più facile scegliere. Per il meccanismo che nasconde le parole, consulta anche [Controlli prima di introdurre delle schede per vocaboli](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/); per come usare i colori come segno, [Controlli prima di introdurre un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/). 
@@ -23,10 +22,10 @@ Immaginando il materiale e le occasioni d'uso, verifica in ordine i punti seguen
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito da coprire | ÁEdeciso fino a dove nel materiale coprire le righe o le parole da nascondere? |
+| Ambito da coprire | È deciso fino a dove nel materiale coprire le righe o le parole da nascondere? |
 | Dimensioni | Quando si appoggia il foglio, l'ambito da coprire rientra senza debordare? |
 | Resa dei colori | Sovrapponendo il foglio al colore del testo, si distinguono le parole nascoste da quelle che restano visibili? |
-| Modo di sovrapporre | ÁEdeciso se coprire con un solo foglio o piegarlo in due? |
+| Modo di sovrapporre | È deciso se coprire con un solo foglio o piegarlo in due? |
 | Conservazione | C'è un posto piano dove appoggiarlo o dove inserirlo quando non lo si usa? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
@@ -40,9 +39,9 @@ Appoggia il foglio al materiale che hai e controlla se le parole da nascondere d
 - Dopo l'introduzione appoggiarlo al materiale e vedere se le parole da nascondere diventano illeggibili
 - Se ne restano visibili, spostare la posizione o sovrapporre due volte per verificare
 
-Da leggere insieme: controlli quando si cercano materiali didattici gratuiti  Eche cosa comprende «gratuito» e condizioni d'uso
+Da leggere insieme: controlli quando si cercano materiali didattici gratuiti — che cosa comprende «gratuito» e condizioni d'uso
 
-Articoli simili: [Controlli prima di introdurre la carta da lucido  Earea da ricalcare e dimensioni del foglio](/sns-affiliate-loop/it/2026/12/11/tracing-paper-checklist/)
+Articoli simili: [Controlli prima di introdurre la carta da lucido — area da ricalcare e dimensioni del foglio](/sns-affiliate-loop/it/2026/12/11/tracing-paper-checklist/)
 
 ## Fonti
 

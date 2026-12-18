@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se fai passare i cavi sotto il rialzo per monitor, puoi nascondere dalla scrivania i cavi di alimentazione e video. Le fascette fermacavi sono economiche e tengono bene, ma una volta serrate non si allentano più se non tagliandole e, se stringi troppo, possono danneggiare i cavi. In uno spazio stretto come sotto il rialzo, verificare prima le dimensioni delle fascette, le aperture del rialzo e il numero di cavi da raggruppare ridurrà le correzioni dopo la consegna. Per la scelta del rialzo vedi [le verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per il tipo che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per le fascette singole vedi [le verifiche prima di introdurre fascette fermacavi](/sns-affiliate-loop/it/2026/12/12/cable-ties-checklist/); per organizzare i fili consulta anche [le verifiche prima di introdurre un kit per la gestione dei cavi](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). 
@@ -44,11 +43,11 @@ Raggruppa separatamente alimentazione e dati. I cavi di alimentazione possono sc
 
 ## Uso combinato con il velcro
 
-Il velcro (chiusura a strappo) è un fermo che si apre e chiude quante volte vuoi e regola facilmente lo spessore. ÁEadatto ai punti in cui aggiungi o togli fili, vicino agli alimentatori che scaldano e ai cavi che prevedi di rimuovere. Le fascette sono adatte ai punti in cui vuoi fissare in modo ordinato fili che non si muovono. Sotto il rialzo è facile combinarle: fissare un fascio con la fascetta e raccogliere con il velcro i cavi che se ne diramano.
+Il velcro (chiusura a strappo) è un fermo che si apre e chiude quante volte vuoi e regola facilmente lo spessore. È adatto ai punti in cui aggiungi o togli fili, vicino agli alimentatori che scaldano e ai cavi che prevedi di rimuovere. Le fascette sono adatte ai punti in cui vuoi fissare in modo ordinato fili che non si muovono. Sotto il rialzo è facile combinarle: fissare un fascio con la fascetta e raccogliere con il velcro i cavi che se ne diramano.
 
 ## Dimensioni: decidere con monitor e scrivania
 
-Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi e cita una distanza tra schermo e occhi di 20 E0 pollici (50 E00 cm). Se è troppo alto, il collo si solleva.
+Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi e cita una distanza tra schermo e occhi di 20–40 pollici (50–100 cm). Se è troppo alto, il collo si solleva.
 
 Misura anche se le misure esterne del rialzo entrano nella profondità della scrivania, se i cavi con la spina inserita passano nell'altezza dell'apertura inferiore e se la base sborda dal piano. Poiché la testa delle fascette è più spessa del previsto, verifica non solo il diametro del foro ma anche che, una volta passata, non interferisca con il rialzo.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
 affiliate_advertiser: "formrun"
 ---
-
 Sur un site Web d'activité secondaire ou une page de présentation professionnelle, un formulaire de contact est utilisé comme moyen de contact. Avant de mettre en place un formulaire, il est important de décider des champs à collecter, du traitement des informations personnelles et de la réponse après envoi. Pour la vérification avant l'ouverture d'un site Web, consultez « Ce qu'il faut vérifier avant d'ouvrir un site Web en activité secondaire », et pour le suivi des relations avec les clients, consultez « Relations avec les clients en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la mise en place

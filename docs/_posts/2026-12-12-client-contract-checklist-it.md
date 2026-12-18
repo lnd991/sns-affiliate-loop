@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il contratto è un accordo che rende verificabili in seguito l'ambito del lavoro e le condizioni economiche. Se si inizia solo con un preventivo, una richiesta verbale o uno scambio in chat, dopo la consegna possono nascere divergenze su «questo era incluso o no?». Per la firma del contratto e il controllo della copia vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per le richieste aggiuntive dopo l'avvio [le verifiche prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per il trattamento della ritenuta d'acconto sul compenso consulta anche la ritenuta d'acconto per liberi professionisti e lavori secondari. 

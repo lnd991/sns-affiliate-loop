@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Riunire sulla scrivania console, altoparlanti, caricabatterie e altri dispositivi rende i cavi meno aggrovigliati e la pulizia più facile. Tuttavia, se compri un supporto pensando «ci starà», può capitare che i dispositivi siano troppo pesanti o che la profondità non basti. Per regolare l'altezza intorno al monitor consulta «Verifiche prima di installare un supporto per monitor», per i supporti in legno «Verifiche prima di introdurre un rialzo per monitor in legno», e per l'ordine dei piccoli oggetti «Verifiche prima di introdurre un vassoio organizza scrivania».

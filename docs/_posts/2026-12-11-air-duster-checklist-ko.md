@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-359.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 키보드 틈새나 통풍구에 쌓인 먼지는 닦기만으로는 제거하기 어려운 경우가 있습니다. 에어 다스터는 분사할 곳과 노즐 방향을 미리 정해두면 주변에 먼지가 흩어지기 어렵습니다. 키보드 관리는 [키보드 커버 도입 전 확인]과, 데스크 주변 청소는 [모니터 클리너 도입 전 확인]을 참고하세요.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una bomboletta di aria compressa  Everificare le zone da soffiare e l'uso dell'ugello"
+title: "Controlli prima di acquistare una bomboletta di aria compressa — verificare le zone da soffiare e l'uso dell'ugello"
 description: "Riassumiamo i passi per verificare l'area da soffiare, l'uso dell'ugello, la direzione del getto, la conservazione, la dispersione della polvere e le condizioni di prezzo prima di acquistare una bomboletta di aria compressa."
 category: desk
 translation_key: air-duster-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La polvere accumulata nelle fessure della tastiera o nelle prese d'aria può essere difficile da togliere solo strofinando. Con una bomboletta di aria compressa, se si decide prima dove soffiare e in quale direzione orientare l'ugello, la polvere tende a disperdersi meno intorno. Per la gestione della tastiera consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
@@ -23,18 +22,18 @@ Prima dell'acquisto verifica le seguenti voci.
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Area da soffiare | ÁEdeciso il tipo di zona in cui soffiare? |
-| Uso dell'ugello | ÁEchiaro come montare l'ugello in dotazione? |
+| Area da soffiare | È deciso il tipo di zona in cui soffiare? |
+| Uso dell'ugello | È chiaro come montare l'ugello in dotazione? |
 | Direzione del getto | Nelle istruzioni è presente l'avvertenza di non usarla rivolta verso l'alto? |
 | Dispersione della polvere | Hai deciso come raccogliere la polvere che si disperde? |
-| Metodo di conservazione | ÁEchiaro come riporla dopo l'uso? |
+| Metodo di conservazione | È chiaro come riporla dopo l'uso? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
 
 Dopo l'uso, rimuovi con un panno la polvere che si è accumulata nelle vicinanze. Se la polvere tende a tornare, passa leggermente l'aspirapolvere prima di soffiare. Se l'ugello si stacca, inseriscilo di nuovo prima di usare la bomboletta.
 
-Come articolo correlato puoi consultare anche [i controlli prima di acquistare un punteruolo  Everificare le situazioni d'uso e la gestione della punta](/sns-affiliate-loop/it/2026/12/11/awl-checklist/).
+Come articolo correlato puoi consultare anche [i controlli prima di acquistare un punteruolo — verificare le situazioni d'uso e la gestione della punta](/sns-affiliate-loop/it/2026/12/11/awl-checklist/).
 
 ## Riepilogo
 

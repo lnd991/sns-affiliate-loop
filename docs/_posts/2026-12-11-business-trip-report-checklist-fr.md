@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Au retour d'un déplacement, on aligne le programme du voyage et les frais en main, de façon à pouvoir expliquer les lieux visités, les dates et les sommes dépensées. Un rapport où les déplacements et les dépenses se suivent dans le même ordre est plus facile à vérifier pour le lecteur. Pour le total des frais de voyage, voir aussi la vérification préalable de la note de frais ; pour le classement des justificatifs, voir la vérification préalable du classeur de reçus. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de rédiger

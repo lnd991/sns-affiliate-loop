@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/proposal-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 提案书是在有限的篇幅内传达如何理解对方的课题、用哪个方案来解决的文件。开始撰写之前，先决定要放什么内容、按什么顺序排列，主张和依据就能相互对应。检查项目是否遗漏的做法可以参考报价单的前期确认，写完之后的重读可以参考[报告书的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/report-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 撰写前的确认项目

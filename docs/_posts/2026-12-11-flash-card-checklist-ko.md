@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-274.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 학습에 암기 카드 도입을 검토할 경우, 선택하기 전에 외울 내용의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 외울 내용의 범위에 맞춰, 크기나 휴대 방법도 함께 결정해 둡니다. 조사 방법은 [전자 사전 도입 전 확인]과, 표시할 내용은 [데스크 화이트보드 도입 전 확인]도 참고하세요.
 

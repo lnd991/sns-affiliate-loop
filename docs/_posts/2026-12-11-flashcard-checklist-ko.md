@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-331.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 암기할 내용을 작은 카드에 나누어 적어 두면, 휴대하며 되새기기 쉽습니다. 단어 카드는, 한 장에 적을 양과 번지는 방법을 먼저 결정해 두면 사용하기 쉽습니다. 노트에 정리하는 방법은 [노트 도입 전 확인]과, 표시하는 방법은 [형광펜 도입 전 확인]도 참고하세요.
 

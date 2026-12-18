@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/minutes-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 会议结束后，把决定的事情用文字记录下来，之后查阅会更容易。会议纪要是否有用，取决于能否从中读出决定事项和接下来要做的事。会议准备可参考[笔记本的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)，已写记录的整理可参考[索引标签的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/index-tab-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 引入前的确认事项

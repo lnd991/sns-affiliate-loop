@@ -8,7 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
 
 联盟广告很重要的一点，是保持读者能够自主、合理选择的状态。把文章中存在广告、已确认事实的范围、推荐的依据、未确认的条件分别标明。这里不推荐特定的商品或服务，整理发布前的确认顺序。如果本文本身也显示广告，请把该广告与文章的判断分开阅读。
 

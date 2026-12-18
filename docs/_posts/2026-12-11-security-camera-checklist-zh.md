@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-277.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/security-camera-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 考虑引入监控摄像头时，在选购之前确认安装位置和连接方式很重要。室内的网络摄像头相关事项，请参考摄像头盖的引入前确认；工作用的摄像头，也请参考居家办公的网络摄像头。本中文版不包含日文版的联盟广告链接。
 
 ## 引入前的确认项目

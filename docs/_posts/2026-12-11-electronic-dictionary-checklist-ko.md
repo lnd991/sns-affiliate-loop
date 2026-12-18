@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-224.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 학습이나 업무에서 단어를 찾아볼 때, 전자 사전 도입을 검토할 수 있습니다. 선택하기 전에, 찾을 단어의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 학습의 진행 방법은 [재택 근무와 부업의 학습 습관]과, 올려서 읽는 방법은 [북 스탠드 도입 전 확인]을 참고하세요.
 

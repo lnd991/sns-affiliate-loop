@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-376.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 서류를 바인더에 정리할 때, 천공기 도입을 검토할 수 있습니다. 선택하기 전에, 천공할 서류의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 문서 바인더는 [바인더 도입 전 확인]과, 문서를 묶는 방법은 [철 서류 도입 전 확인]도 참고하세요.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Gestione di pasti e spuntini nel lavoro da casa 窶・punti di controllo per pranzo, spuntini, idratazione e alimenti alla scrivania"
-description: "Organizziamo con appunti e checklist la regolazione della quantité del pranzo e della sonnolenza, il luogo degli spuntini, i riferimenti per l'idratazione, l'igiene di cibo e bevande alla scrivania, le scorte e la riduzione del tempo di preparazione durante il lavoro da casa."
+title: "Gestione di pasti e spuntini nel lavoro da casa — punti di controllo per pranzo, spuntini, idratazione e alimenti alla scrivania"
+description: "Organizziamo con appunti e checklist la regolazione della quantità del pranzo e della sonnolenza, il luogo degli spuntini, i riferimenti per l'idratazione, l'igiene di cibo e bevande alla scrivania, le scorte e la riduzione del tempo di preparazione durante il lavoro da casa."
 category: desk
 translation_key: home-office-meals-snacks-checklist
 lang: it
@@ -12,21 +12,20 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%25AD%2598%25E5%25AE%25B9%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel lavoro da casa puoi decidere sia quanto sia quando mangiare. Qui ci concentriamo su quantité, spuntini, idratazione, igiene della scrivania e tempo di preparazione.
+Nel lavoro da casa puoi decidere sia quanto sia quando mangiare. Qui ci concentriamo su quantità, spuntini, idratazione, igiene della scrivania e tempo di preparazione.
 
-## Quantité del pranzo e sonnolenza
+## Quantità del pranzo e sonnolenza
 
 Non ridurre in modo estremo: regola con un appunto.
 
-1. Prima di mangiare, decidi numero di portate e quantité di primo, secondo e contorno.
+1. Prima di mangiare, decidi numero di portate e quantità di primo, secondo e contorno.
 2. Dopo il pasto, annota la sonnolenza in 3 livelli (assente, lieve, forte).
 3. Nei giorni di sonnolenza forte, scegli un solo elemento da cambiare il giorno dopo (ridurre il primo, aumentare le verdure, ecc.).
 4. Confronta 2-3 giorni e decidi.
 
-La ﾂｫDietary Balance Guideﾂｻ del Ministero dell'agricoltura, delle foreste e della pesca puéｲ essere utile come riferimento su cosa e quanto mangiare in un giorno. Chi ha indicazioni di un medico o di un dietista le prioritizza.
+La «Dietary Balance Guide» del Ministero dell'agricoltura, delle foreste e della pesca può essere utile come riferimento su cosa e quanto mangiare in un giorno. Chi ha indicazioni di un medico o di un dietista le prioritizza.
 
 ## Gli spuntini si decidono dal luogo in cui li tieni
 
@@ -37,7 +36,7 @@ La ﾂｫDietary Balance Guideﾂｻ del Ministero dell'agricoltura, delle fores
 
 ## Idratazione
 
-Il sito di prevenzione dei colpi di calore del Ministero dell'ambiente indica come riferimento: indice di calore (WBGT) inferiore a 21 ﾂｫidratarsi al momento opportunoﾂｻ, da 21 a meno di 25 ﾂｫidratarsi attivamenteﾂｻ, da 25 a meno di 28 ﾂｫriposare attivamenteﾂｻ. In caso di allerta si raccomandano pause frequenti e reintegrazione di liquidi e sali. Anche in inverno evita di lasciare il bicchiere vuoto.
+Il sito di prevenzione dei colpi di calore del Ministero dell'ambiente indica come riferimento: indice di calore (WBGT) inferiore a 21 «idratarsi al momento opportuno», da 21 a meno di 25 «idratarsi attivamente», da 25 a meno di 28 «riposare attivamente». In caso di allerta si raccomandano pause frequenti e reintegrazione di liquidi e sali. Anche in inverno evita di lasciare il bicchiere vuoto.
 
 ## Igiene quando mangi alla scrivania
 
@@ -51,9 +50,9 @@ Anche la checklist per i lavoratori delle linee guida sul telelavoro del Ministe
 ## Scorte e preparazione
 
 - Fai la spesa una volta a settimana. Controlla prima le scorte del frigorifero e le scadenze.
-- Compra di piéｹ di cibi a lunga conservazione come scatolette e alimenti secchi, e meno di cibi freschi.
+- Compra di più di cibi a lunga conservazione come scatolette e alimenti secchi, e meno di cibi freschi.
 - Scrivi la scadenza dopo l'apertura.
-- Punta a completare ﾂｫtaglia, scalda, impiattaﾂｻ entro 5 minuti e taglia le verdure il giorno prima.
+- Punta a completare «taglia, scalda, impiatta» entro 5 minuti e taglia le verdure il giorno prima.
 - Con un timer da cucina puoi delimitare il tempo di preparazione e del pasto, evitando di mangiare senza controllo.
 - Per l'aerazione fai riferimento a come regolare aerazione e temperatura ambiente.
 
@@ -67,6 +66,6 @@ Anche la checklist per i lavoratori delle linee guida sul telelavoro del Ministe
 
 ## Fonti
 
-- Ministero dell'agricoltura, delle foreste e della pesca ﾂｫDietary Balance Guideﾂｻ: [Pagina](https://www.maff.go.jp/j/balance_guide/) (verificato il: 2026-12-12)
-- Ministero della salute, del lavoro e del welfare ﾂｫLinee guida per l'introduzione e l'attuazione adeguate del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
-- Ministero dell'ambiente ﾂｫSito di prevenzione dei colpi di caloreﾂｻ: [Pagina](https://www.wbgt.env.go.jp/) (verificato il: 2026-12-12)
+- Ministero dell'agricoltura, delle foreste e della pesca «Dietary Balance Guide»: [Pagina](https://www.maff.go.jp/j/balance_guide/) (verificato il: 2026-12-12)
+- Ministero della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Ministero dell'ambiente «Sito di prevenzione dei colpi di calore»: [Pagina](https://www.wbgt.env.go.jp/) (verificato il: 2026-12-12)

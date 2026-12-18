@@ -1,0 +1,72 @@
+---
+layout: null
+title: Kuhusu na sera ya kihariri
+lang: sw
+permalink: /sw/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="sw" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Kuhusu na sera ya kihariri | {{ site.title }}</title>
+  <meta name="description" content="Kuhusu Loop Blog, sera yake ya kihariri na uthibitishaji, na jinsi matangazo yanavyowezeshwa.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sw_KE">
+  <meta property="og:title" content="Kuhusu na sera ya kihariri | {{ site.title }}">
+  <meta property="og:description" content="Kuhusu Loop Blog, sera yake ya kihariri na uthibitishaji, na jinsi matangazo yanavyowezeshwa.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ site.data.ui.sw.skip_to_content }}</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/sw/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/sw/guide.html' | relative_url }}">{{ site.data.ui.sw.nav_guide }}</a><a href="{{ '/sw/search.html' | relative_url }}">{{ site.data.ui.sw.nav_search }}</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Kuhusu na sera ya kihariri</h1>
+    </div>
+
+    <h2>Kuhusu tovuti hii</h2>
+    <p>Loop Blog ni tovuti inayochapisha mwongozo wa vitendo, uliyo salimiana na utafiti, kwa wale wanafanya kazi nyumbani au wana biashara ya pamoja, na wale wanaojaribu kuanzisha: miundo ya meza, kompyuta na mawasiliano, ujifunza, na upande wa vitendo wa kazi ya huru. Jina na anwani ya mtekelezaji hayajachapishwa. Kwa maombi, tafadhali tumia Issues ya repo ya GitHub kama ilivyoelezwa kwenye Sera ya Faragha (Issues ni za umma, hivyo tafadhali usiweke taarifa za kibinafsi hapo).</p>
+
+    <h2>Sera ya kihariri na uthibitishaji</h2>
+    <ul>
+      <li>Ukweli unathibitishwa kwenye vyanzo vya msingi kama vile taasisi za umma, na kila makala inazingatia viungo vya vyanzo na tarehe zao zilizothibitishwa</li>
+      <li>Vifaa, bei, ustawi, orodha na dhamana zisizothibitishwa, na maoni ya matumizi yasiyotestwa kwa kweli, hayatawajibika kama ukweli</li>
+      <li>Maudhui na matangazo yamekuwa yaliyogawanyika na matangazo yanayoelezewa kwa wazi</li>
+      <li>Wakati hitilafu inapatikana, inarekebishwa baada ya kuthibitisha vyanzo</li>
+    </ul>
+
+    <h2>Lugha</h2>
+    <p>Kijapani ni lugha ya asili ya tovuti hii na imebaki kwenye mzizi wa tovuti. Toza za Kiingereza zimechapishwa kwa mwendo, na lugha nyingine zifuatazo zitachapishwa kwa mpangilio wa idadi ya watazamaji kati ya nchi kuu za G20. Kwa mpangilio uliopangwa, angalia orodha ya lugha kwenye repo hii (<code>docs/_data/locales.yml</code>). Tu lugha zilizochapishwa zinaonekana kwenye kubadilisha lugha.</p>
+
+    <h2>Matangazo</h2>
+    <p>Tovuti hii inaweza kuwa na viungo vya matangazo ya uhusiano (kama A8.net) na pikseli za kipimo cha matangazo. Programu haziongezewi tu baada ya kuhakikisha hali yao ya uhusiano, masharti, na ufichuzi ulio lazima, na URL za orodha zinatumwa kwa mtangazaji. Kipimo cha kibonyezo (GA4 <code>affiliate_click</code>) kinaonyesha vitendo tu kwenye tovuti; hakikishi uuzaji au usajili umefanyika. Matokeo yathibitishwa kwa njia tofauti kwenye dashibodi ya kila mtandao wa uhusiano. Kwa maelezo zaidi <a href="{{ '/sw/privacy.html' | relative_url }}">Sera ya Faragha</a>. Vifaa vya uhusiano vya Kijapani havionekani kwenye ukurasa usio wa Kijapani.</p>
+
+    <p class="back"><a href="{{ '/sw/' | relative_url }}">← Kurudi kwenye orodha ya makala</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="{{ site.data.ui.sw.footer_menu_aria }}">
+        <a href="{{ '/sw/' | relative_url }}">{{ site.data.ui.sw.nav_articles }}</a>
+        <a href="{{ '/sw/guide.html' | relative_url }}">{{ site.data.ui.sw.nav_guide }}</a>
+        <a href="{{ '/sw/search.html' | relative_url }}">{{ site.data.ui.sw.nav_search }}</a>
+        <a href="{{ '/sw/about.html' | relative_url }}">{{ site.data.ui.sw.nav_about }}</a>
+        <a href="{{ '/sw/privacy.html' | relative_url }}">{{ site.data.ui.sw.nav_privacy }}</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

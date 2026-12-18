@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-278.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 PC나 주변 기기를 연결할 때, 변환 어댑터 도입을 검토할 수 있습니다. 선택하기 전에, 연결 단자의 종류와 대응하는 기기를 확인해 두는 것이 중요합니다. 연결 관련 확인은 [USB-C 허브 도입 전 확인]과, 영상 연결은 [HDMI 케이블 도입 전 확인]을 참고하세요.
 

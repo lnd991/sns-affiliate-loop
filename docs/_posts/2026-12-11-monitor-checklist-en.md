@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When choosing a monitor, don't decide on looks alone; first check whether it fits where you'll put it and the devices you'll connect. Screen size and port types directly affect how easy it is to work and how you route cables. If you want to raise the height, see the [monitor riser check before buying](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); if you want to move the position, the [monitor arm check before buying](/sns-affiliate-loop/en/2026/12/09/iteration-086-home-office-monitor-arm/) is also helpful. This edition does not include the affiliate link found in the Japanese edition.

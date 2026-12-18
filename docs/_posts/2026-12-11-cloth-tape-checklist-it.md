@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con il nastro telato, che si usa per chiudere scatole di cartone o per fissare provvisoriamente i cavi stesi sul pavimento, se si decide in anticipo il tipo di superficie da incollare e se tagliarlo a mano o con un attrezzo, si riduce il numero di riapplicazioni. Il nastro con base in tessuto si può strappare a mano, ma il bordo tagliato tende a venire obliquo; per questo si usa dopo aver deciso la direzione di taglio e la lunghezza approssimativa. Prima di raccogliere i pacchi, consulta anche [Verifica prima di acquistare carta per copie: uso e spessore della carta](/sns-affiliate-loop/it/2026/12/11/copy-paper-checklist/). 

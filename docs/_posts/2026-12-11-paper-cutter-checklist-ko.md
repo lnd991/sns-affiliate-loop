@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-253.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 페이퍼 커터를 도입할 때, 절단할 문서의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 서류 정리 방법은 [서류 정리 도입 전 확인]과, 문서 케이스 도입 방법은 [서류 케이스 도입 전 확인]도 참고하세요.
 

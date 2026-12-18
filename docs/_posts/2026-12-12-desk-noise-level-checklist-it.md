@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A8%92%E9%9F%B3%E8%A8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I rumori che danno fastidio durante il lavoro da casa cambiano a seconda della sorgente: voci, traffico esterno, ventole del PC, ventilatore, ronzio del frigorifero. Prima di acquistare materiali fonoassorbenti o tappi per le orecchie, distinguere da dove viene quale suono aiuta a ridurre spese inutili. Per i suoni vicino alle orecchie consulta anche [Controlli prima di introdurre un mouse bungee](/sns-affiliate-loop/it/2026/12/12/desk-mouse-bungee-checklist/).
@@ -24,17 +23,17 @@ Prima di acquistare le contromisure, verifica in ordine le seguenti voci.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Sorgente sonora | Hai individuato se il rumore fastidioso viene da PC, ventilatore, climatizzazione, traffico esterno o stanza accanto, spegnendo un apparecchio alla volta? |
-| Come leggere il fonometro | Hai stabilito unité e caratteristiche visualizzate, altezza e distanza di misura, condizione silenziosa (rumore di fondo) prima della misura, coséｬ da confrontare prima e dopo? |
-| Materiale fonoassorbente | Hai deciso se serve la ﾂｫfonoassorbenzaﾂｻ, che riduce la riverberazione interna, o l'ﾂｫisolamento acusticoﾂｻ, che rende difficile il passaggio del suono, e dove e su quale superficie applicarlo? |
+| Come leggere il fonometro | Hai stabilito unità e caratteristiche visualizzate, altezza e distanza di misura, condizione silenziosa (rumore di fondo) prima della misura, così da confrontare prima e dopo? |
+| Materiale fonoassorbente | Hai deciso se serve la «fonoassorbenza», che riduce la riverberazione interna, o l'«isolamento acustico», che rende difficile il passaggio del suono, e dove e su quale superficie applicarlo? |
 | Uso differenziato dei tappi | Hai distinto le situazioni: usarli durante chiamate o musica, oppure per ridurre i suoni intorno mentre ci si concentra o si dorme? |
 | Impatto sulla ventilazione | Se chiudi le fessure di finestre o porte, la ventilazione diminuisce: non aumentano anidride carbonica o condensa? |
-| Condizioni di prezzo | Hai verificato l'unité di prezzo (foglio, metro quadro, set), la spedizione, le condizioni di reso e la frequenza e il costo di sostituzione dei tappi? |
+| Condizioni di prezzo | Hai verificato l'unità di prezzo (foglio, metro quadro, set), la spedizione, le condizioni di reso e la frequenza e il costo di sostituzione dei tappi? |
 
 Per la sorgente sonora, annota il rumore fastidioso e prova, nell'ordine, ventilatore, climatizzazione, PC, frigorifero, traffico esterno e stanza accanto, spegnendo, avvicinandoti e allontanandoti uno alla volta. Le ventole del PC cambiano suono con il carico, quindi verifica nella stessa fascia oraria del lavoro.
 
-Il fonometro, che sia un'app dello smartphone o uno strumento dedicato, cambia lettura con altezza, distanza e rumore di fondo. Misura prima e dopo nello stesso punto e alla stessa altezza e guarda piéｹ alla differenza e alla tendenza che al valore assoluto. Per le voci brevi e variabili usa media o massimo; per i ronzi bassi avvicina l'orecchio a pareti e pavimento.
+Il fonometro, che sia un'app dello smartphone o uno strumento dedicato, cambia lettura con altezza, distanza e rumore di fondo. Misura prima e dopo nello stesso punto e alla stessa altezza e guarda più alla differenza e alla tendenza che al valore assoluto. Per le voci brevi e variabili usa media o massimo; per i ronzi bassi avvicina l'orecchio a pareti e pavimento.
 
-I materiali fonoassorbenti riducono la riverberazione interna, ma l'effetto contro il suono che entra dall'esterno éｨ limitato. Se prevalgono suoni esterni o della stanza accanto, dai priorité all'isolamento e alla chiusura delle fessure: chiudi gli spazi delle finestre, usa tende spesse.
+I materiali fonoassorbenti riducono la riverberazione interna, ma l'effetto contro il suono che entra dall'esterno è limitato. Se prevalgono suoni esterni o della stanza accanto, dai priorità all'isolamento e alla chiusura delle fessure: chiudi gli spazi delle finestre, usa tende spesse.
 
 I tappi per le orecchie non permettono di parlare e rendono meno udibili anche campanelli e altri suoni. Distingui per situazione: cuffie per riunioni e musica, tappi per concentrazione e prima di dormire; se compaiono dolore o prurito alle orecchie, riduci il tempo d'uso. Essendo consumabili, considera anche la frequenza di sostituzione.
 
@@ -48,11 +47,11 @@ Dopo l'installazione misura di nuovo nello stesso punto e alla stessa altezza e 
 
 - Prima delle misure individuare una per una le sorgenti sonore e misurare con il fonometro nello stesso punto e alla stessa altezza per confrontare
 - Usare i materiali fonoassorbenti per la riverberazione interna, l'isolamento per i suoni esterni e le fessure, i tappi nelle situazioni senza conversazione
-- Quando si chiudono le fessure stabilire i momenti di arieggiamento e verificare le spese fino a unité di prezzo, spedizione e costo di sostituzione
+- Quando si chiudono le fessure stabilire i momenti di arieggiamento e verificare le spese fino a unità di prezzo, spedizione e costo di sostituzione
 
-Da leggere anche: Misure contro muffa e condensa intorno alla scrivania 窶・ridurre le fonti di umidité e asciugare nell'ordine giusto
+Da leggere anche: Misure contro muffa e condensa intorno alla scrivania — ridurre le fonti di umidità e asciugare nell'ordine giusto
 
 ## Fonti
 
-- Agenzia giapponese per i consumatori (Consumer Affairs Agency) ﾂｫLegge contro le rappresentazioni ingannevoli ecc.ﾂｻ: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida per l'introduzione e l'attuazione adeguate del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-309.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 종이나 카드를 고정할 때 푸시핀 도입을 고려할 수 있습니다. 고르기 전에 고정할 물건과 놓을 장소를 확인하는 것이 중요합니다. 관련 확인은 데스크용 화이트보드 도입 전 확인이나 붙임표지 도입 전 확인을 참고하세요. 이 한국어판에는 일본어판의 제휴 링크가 포함되어 있지 않습니다.
 

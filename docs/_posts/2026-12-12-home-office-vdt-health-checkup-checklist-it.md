@@ -12,17 +12,16 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Anche nel lavoro da casa, per chi usa PC o tablet a lungo in attivité che comportano l'uso di apparecchiature informatiche valgono regole di tutela della salute. Le ﾂｫLinee guida per la gestione della salute nei lavori con apparecchiature informaticheﾂｻ del Ministero giapponese della salute, del lavoro e del welfare prevedono che il datore di lavoro sottoponga i lavoratori interessati a visita medica e gestisca orari di lavoro, postura e illuminazione. Qui verifichiamo nel seguente ordine se rientri tra i destinatari e quali visite fare.
+Anche nel lavoro da casa, per chi usa PC o tablet a lungo in attività che comportano l'uso di apparecchiature informatiche valgono regole di tutela della salute. Le «Linee guida per la gestione della salute nei lavori con apparecchiature informatiche» del Ministero giapponese della salute, del lavoro e del welfare prevedono che il datore di lavoro sottoponga i lavoratori interessati a visita medica e gestisca orari di lavoro, postura e illuminazione. Qui verifichiamo nel seguente ordine se rientri tra i destinatari e quali visite fare.
 
-## 1. Verifica le attivité soggette
+## 1. Verifica le attività soggette
 
 - Lavoro d'ufficio con apparecchiature informatiche (immissione, ricerca, riscontro, creazione di documenti e immagini, programmazione, monitoraggio ecc.)
-- Attivité difficili da interrompere a propria discrezione (monitoraggio di schermi, servizio di assistenza telefonica ecc.)
+- Attività difficili da interrompere a propria discrezione (monitoraggio di schermi, servizio di assistenza telefonica ecc.)
 - Lavori che usano sempre apparecchiature informatiche (correzione di bozze, redazione, design, programmazione ecc.)
-- Attivité che richiedono riflessione (stesura di documenti per pianificazione e proposte, contabilité, amministrazione ecc.)
+- Attività che richiedono riflessione (stesura di documenti per pianificazione e proposte, contabilità, amministrazione ecc.)
 
 Non solo il contenuto del lavoro: per determinare se sei destinatario contano le ore giornaliere e la presenza di sintomi.
 
@@ -30,10 +29,10 @@ Non solo il contenuto del lavoro: per determinare se sei destinatario contano le
 
 Nelle linee guida si prevede che il datore di lavoro effettui una visita medica per i lavoratori con apparecchiature informatiche che rientrano in uno dei seguenti casi ([Linee guida sulle apparecchiature informatiche](https://www.mhlw.go.jp/content/000679170.pdf)).
 
-- Lavoro con apparecchiature informatiche con uso continuo di display e tastiera per 4 ore o piéｹ al giorno
-- Lavoro con apparecchiature informatiche in cui éｨ difficile fare pause adeguate o cambiare postura quando si éｨ stanchi, per 4 ore o piéｹ al giorno
+- Lavoro con apparecchiature informatiche con uso continuo di display e tastiera per 4 ore o più al giorno
+- Lavoro con apparecchiature informatiche in cui è difficile fare pause adeguate o cambiare postura quando si è stanchi, per 4 ore o più al giorno
 - Anche con meno di 4 ore al giorno nei due casi precedenti, chi ha sintomi come dolore agli occhi o alle spalle
-- Chi svolge attivité come stesura di documenti, pianificazione, contabilité o amministrazione e ha sintomi come dolore agli occhi o alle spalle
+- Chi svolge attività come stesura di documenti, pianificazione, contabilità o amministrazione e ha sintomi come dolore agli occhi o alle spalle
 
 Anche nel lavoro da casa si valuta sul totale delle ore giornaliere. Prova una volta a registrare quante ore lavori facendo pause.
 
@@ -84,11 +83,11 @@ Se i sintomi persistono, riduci le ore di lavoro e consulta una struttura sanita
 - Registra per una settimana ore di lavoro, pause e sintomi
 - Conserva esiti e date delle visite
 - Se i sintomi persistono, rivedi prima orari e ambiente
-- Norme e contenuti delle visite vengono aggiornati: controlla le informazioni piéｹ recenti del Ministero giapponese della salute, del lavoro e del welfare
+- Norme e contenuti delle visite vengono aggiornati: controlla le informazioni più recenti del Ministero giapponese della salute, del lavoro e del welfare
 
 ## Riepilogo
 
-- Con 4 ore o piéｹ al giorno di lavoro con apparecchiature informatiche o con sintomi a occhi e spalle puoi rientrare tra i destinatari della visita
+- Con 4 ore o più al giorno di lavoro con apparecchiature informatiche o con sintomi a occhi e spalle puoi rientrare tra i destinatari della visita
 - La visita va fatta prima dell'assegnazione e poi entro 1 anno
 - Comprende esami di occhi, collo/spalle e dita/mano
 - I liberi professionisti verificano committente e struttura
@@ -96,4 +95,4 @@ Se i sintomi persistono, riduci le ore di lavoro e consulta una struttura sanita
 
 ## Fonti
 
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida per la gestione della salute nei lavori con apparecchiature informaticheﾂｻ: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la gestione della salute nei lavori con apparecchiature informatiche»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-12)

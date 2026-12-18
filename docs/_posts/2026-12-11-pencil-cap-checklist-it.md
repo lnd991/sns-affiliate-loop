@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un cappuccio per matita  Edimensioni e tenuta"
+title: "Controlli prima di acquistare un cappuccio per matita — dimensioni e tenuta"
 description: "Riassumiamo la procedura per verificare l'ambito delle matite da coprire, le dimensioni, la tenuta, l'uso dei colori, il metodo di conservazione e le condizioni di prezzo prima di introdurre i cappucci per matita."
 category: learn
 translation_key: pencil-cap-checklist
@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si mettono matite temperate nell'astuccio, la punta può rompersi o sporcarsi. La tenuta di un cappuccio per matita cambia a seconda che si adatti o meno allo spessore della matita. Per scegliere le matite consulta anche [Controlli prima di acquistare un temperamatite  Ematite da temperare e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/pencil-sharpener-checklist/). 
+Quando si mettono matite temperate nell'astuccio, la punta può rompersi o sporcarsi. La tenuta di un cappuccio per matita cambia a seconda che si adatti o meno allo spessore della matita. Per scegliere le matite consulta anche [Controlli prima di acquistare un temperamatite — matite da temperare e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/pencil-sharpener-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -23,11 +22,11 @@ Prima di introdurli, verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito delle matite da coprire | ÁEstabilito lo spessore delle matite a cui applicare il cappuccio? |
+| Ambito delle matite da coprire | È stabilito lo spessore delle matite a cui applicare il cappuccio? |
 | Dimensioni | Le indicazioni chiariscono il diametro adatto alla matita? |
 | Tenuta | Hai verificato che non si sfili facilmente? |
-| Uso dei colori | ÁEstabilito lo scopo di distinguere i colori? |
-| Metodo di conservazione | ÁEchiaro come riporli senza perderli? |
+| Uso dei colori | È stabilito lo scopo di distinguere i colori? |
+| Metodo di conservazione | È chiaro come riporli senza perderli? |
 | Condizioni di prezzo | Sono chiari il prezzo esposto e l'importo totale effettivo? |
 
 ## Verifica dopo l'acquisto

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una perforatrice  Everificare posizione dei fori e gestione degli scarti"
+title: "Controlli prima di acquistare una perforatrice — verificare posizione dei fori e gestione degli scarti"
 description: "Riassumiamo i passi per verificare, prima di acquistare una perforatrice, l'ambito dei documenti da forare, la posizione dei fori, il numero di fogli per volta, la gestione degli scarti, il luogo di collocazione e le condizioni di prezzo."
 category: business
 translation_key: hole-punch-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Ci sono occasioni in cui bisogna fare dei fori per rilegare i documenti in un raccoglitore. Con una perforatrice, la riuscita di fori puliti dipende dal fatto che la posizione dei fori e il numero di fogli da forare siano adatti ai documenti. Per gli strumenti di rilegatura consulta anche i controlli prima di acquistare un raccoglitore ad anelli, e per come raccogliere i documenti già forati i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
@@ -26,7 +25,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Ambito dei documenti da forare | Sono decisi il tipo e il numero di fogli da forare? |
 | Posizione dei fori | Si conoscono l'intervallo e la posizione dei fori? |
 | Numero di fogli per volta | Si conosce un riferimento al numero di fogli forabili in una volta? |
-| Gestione degli scarti | ÁEchiaro come smaltire i ritagli di carta? |
+| Gestione degli scarti | È chiaro come smaltire i ritagli di carta? |
 | Luogo di collocazione | C'è spazio sufficiente per muovere il braccio? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 

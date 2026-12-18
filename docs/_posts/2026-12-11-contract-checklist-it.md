@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il contratto è un documento che serve a controllare in seguito il contenuto concordato, quindi prima di riporlo verifichiamo «cosa abbiamo firmato» e «come lo conserviamo». Ricontrolla il campo firma e la data, e verifica di avere in mano una tua copia separata da quella consegnata alla controparte. Prima di decidere la scatola o il luogo in cui conservarlo, consulta [Verifica prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/) per come disporre e riporre i documenti. 

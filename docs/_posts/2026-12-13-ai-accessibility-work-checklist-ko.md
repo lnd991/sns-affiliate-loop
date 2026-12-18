@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1399.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 AI 툴은 읽어주기, 자막, 음성 입력 등에 따라 작업을 크게 돕습니다. 반면, 조작할 수 없는 화면이나 읽어주기 어려운 표시도 있습니다. 구매·계약 전에 실제 조작으로 확인하십시오. 확인 기준으로 W3C의 WCAG 2.2 기준(A·AA)을 참고하십시오.
 

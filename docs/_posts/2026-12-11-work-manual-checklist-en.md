@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A5%AD%E5%8B%99%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 A work manual is not finished once it is made; it becomes useful only when it is updated in the hands of the people who use it. Deciding before you start writing how far the procedures should go and who will reflect changes reduces later corrections. For how to list the procedures, see [Procedure document: what to check before you write](/sns-affiliate-loop/en/2026/12/11/procedure-checklist/); for how to share with the people involved, see [Meeting minutes: what to check before you use them](/sns-affiliate-loop/en/2026/12/11/minutes-checklist/) as well. This edition does not include the affiliate link found in the Japanese edition.

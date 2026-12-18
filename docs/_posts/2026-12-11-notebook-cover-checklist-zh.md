@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-419.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/notebook-cover-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 一次携带多本笔记本时，封皮和内页在包里很容易受损。笔记本封套是否好用，取决于收纳的册数和搭扣的种类是否合适，这决定了取放是否方便。笔记本本体的选择方法可参考笔记本的购买前确认，携带方面的巧思可参考笔记本电脑包的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 选购前的确认事项

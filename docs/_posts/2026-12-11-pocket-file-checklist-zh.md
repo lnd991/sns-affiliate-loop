@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pocket-file-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 口袋文件夹是一种把一个口袋放一张文件、以便随时取出所需一张的工具。购买前先确认口袋数对于要分类的文件数量是否足够、文件会以什么方向出来，开始使用后就不会迷惑。文件一起装订的方法可参考透明资料册的导入前确认，逐张分开携带的方法可参考透明文件夹的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 选购前的确认事项

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 To move things forward inside a company, there are times when you explain a matter to the person who decides and ask for approval. Whether a ringi approval document is written in an order that makes it easy for the approver to judge changes how long the review takes. For the report format, see [Before you write a report: where the conclusion goes and how to write the evidence](/sns-affiliate-loop/en/2026/12/11/report-checklist/); for the proposal format, see [Before you write a proposal: checking the sections and the structure](/sns-affiliate-loop/en/2026/12/11/proposal-checklist/). This English edition does not carry the Japanese edition's affiliate link.

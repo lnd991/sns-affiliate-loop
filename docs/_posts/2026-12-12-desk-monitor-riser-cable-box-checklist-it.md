@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il supporto monitor è adatto a raccogliere ciabatte, alimentatori AC e cavi in eccesso. Tuttavia non basta che «la scatola entri». Cose come il coperchio che non si apre, la spina che tocca il piano o il calore dell'alimentatore che si accumula si notano spesso solo all'arrivo. Prima dell'acquisto misurate scatola e contenuto, peso del monitor e dimensioni della scrivania e confrontateli con le indicazioni del prodotto. Per le basi del supporto consultate [Controlli prima di introdurre un supporto monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Controlli prima di introdurre un supporto monitor», per i cavi sottostanti «Controlli prima di introdurre una canalina per cavi da monitor», per la scatola da sola [Controlli prima di introdurre una scatola per cablaggio da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-box-checklist/). 
@@ -29,7 +28,7 @@ Decidete la scatola da mettere sotto e il suo contenuto, nonché il peso del mon
 | Dissipazione del calore | Ci sono fori o fessure di ventilazione? C'è spazio tra alimentatori e pareti? Non ostruisce il passaggio d'aria sotto il piano? |
 | Portata | Il valore indicato dal supporto si riferisce al piano, all'insieme o al ripiano? L'avete confrontato con il totale di monitor e contenuto della scatola? |
 | Dimensioni | La base entra nel piano, l'altezza dello schermo corrisponde al livello degli occhi e il davanti per la tastiera non diventa troppo stretto? |
-| Prezzo | ÁEchiaro l'importo totale con prezzo, spedizione, accessori, costo della scatola se acquistata a parte e condizioni di reso? |
+| Prezzo | È chiaro l'importo totale con prezzo, spedizione, accessori, costo della scatola se acquistata a parte e condizioni di reso? |
 
 ## Dimensioni esterne e interne si misurano «con il contenuto dentro»
 
@@ -53,7 +52,7 @@ Leggete se il valore della portata si riferisce al monitor sul piano, all'insiem
 
 ## Dimensioni
 
-Misurate se la base entra nel piano e se lo spazio sotto il piano non si riduce troppo per la presenza della scatola. Per l'altezza dello schermo, come indicato dall'OSHA, il bordo superiore dovrebbe stare sotto il livello degli occhi e il centro 15 E0 gradi sotto gli occhi. Alzando troppo, il collo si inclina all'indietro. Verificate anche la distanza tra davanti della tastiera e gambe.
+Misurate se la base entra nel piano e se lo spazio sotto il piano non si riduce troppo per la presenza della scatola. Per l'altezza dello schermo, come indicato dall'OSHA, il bordo superiore dovrebbe stare sotto il livello degli occhi e il centro 15–20 gradi sotto gli occhi. Alzando troppo, il collo si inclina all'indietro. Verificate anche la distanza tra davanti della tastiera e gambe.
 
 ## Prezzo
 

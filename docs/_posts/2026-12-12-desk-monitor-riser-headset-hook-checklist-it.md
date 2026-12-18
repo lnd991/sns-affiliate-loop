@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il rialzo per monitor è un posto naturale per appoggiare le cuffie con microfono. Tuttavia un semplice gancio non basta sempre: le cuffie con microfono hanno un braccio del microfono e padiglioni spessi e, se restano appese con il cavo di ricarica collegato, tendono a essere tirate ogni volta che le togli. Prima dell'acquisto misura le cuffie, il gancio, lo spazio sotto il rialzo, il monitor e la scrivania e confronta i valori con le indicazioni del prodotto. Per scegliere il rialzo leggi le verifiche prima di acquistare un rialzo per monitor, per il tipo che sostiene lo schermo le verifiche prima di installare un supporto per monitor, per i ganci sul piano le verifiche prima di acquistare un gancio portacuffie da scrivania e per scegliere le cuffie le verifiche prima di scegliere delle cuffie con microfono. 
@@ -32,7 +31,7 @@ Prima di acquistare, annota questi sei punti e verificali uno per uno.
 | Facilità di aggancio | Si possono togliere e rimettere con una mano da seduti, senza piegare il braccio del microfono né urtare il rialzo? |
 | Percorso dei cavi | I cavi di ricarica e audio passano nella scanalatura del gancio o nelle aperture del rialzo senza piegarsi alla base ogni volta che togli le cuffie? |
 | Dimensioni | Il gancio con le cuffie appese entra nell'altezza utile e nella distanza tra i piedini sotto il rialzo? |
-| Prezzo | ÁEchiaro il totale comprendente rialzo, gancio, viti, attrezzi e spedizione? |
+| Prezzo | È chiaro il totale comprendente rialzo, gancio, viti, attrezzi e spedizione? |
 
 ## Misurare il gancio con le cuffie già appese
 

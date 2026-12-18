@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il rialzo per monitor è un'intercapedine comoda per mettere un vassoio per documenti. Tenendo lo schermo sollevato, si possono raccogliere a portata di mano posta e fatture in attesa di essere gestite. Tuttavia, se all'altezza del vassoio si sommano lo spessore dei documenti e il margine per le dita, lo spazio può non bastare, e il peso delle carte può far oscillare il supporto. Prima di acquistare, si misurano vassoio, documenti, monitor e scrivania. Per le basi del supporto si veda Verifiche prima di introdurre un supporto per monitor; per la scelta del solo vassoio, [Verifiche prima di introdurre un vassoio per documenti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/); per l'ordine dei cavi, Verifiche prima di introdurre un vassoio portacavi per monitor. 
@@ -36,7 +35,7 @@ Più scomparti non significano necessariamente più ordine. Aumentando gli scomp
 
 ## Il formato dei documenti ospitabili si verifica con le misure interne
 
-Anche se le misure esterne entrano nell'apertura, se quelle interne sono minori del foglio i documenti sporgono. L'A4 misura 210ÁE97 mm, il B5 182ÁE57 mm e l'A5 148ÁE10 mm. Con una cartellina trasparente o una spillatura le dimensioni aumentano di qualche millimetro fino a circa 1 cm: si considera anche questo margine. Si verifica inoltre che il foglio più grande entri piatto sul fondo.
+Anche se le misure esterne entrano nell'apertura, se quelle interne sono minori del foglio i documenti sporgono. L'A4 misura 210×297 mm, il B5 182×257 mm e l'A5 148×210 mm. Con una cartellina trasparente o una spillatura le dimensioni aumentano di qualche millimetro fino a circa 1 cm: si considera anche questo margine. Si verifica inoltre che il foglio più grande entri piatto sul fondo.
 
 ## La facilità di estrazione dipende dal verso in cui si estrae
 

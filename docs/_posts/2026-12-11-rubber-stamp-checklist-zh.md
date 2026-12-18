@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/rubber-stamp-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 反复在文件上盖同一枚印章时，有橡皮章就能省去不少麻烦。握柄是否好握、是否容易补充印油，会影响盖章的顺手程度。盖章的底座可参考盖章垫的购买前确认，印油的处理可参考印泥的购买前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 购买前的确认项目

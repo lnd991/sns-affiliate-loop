@@ -90,4 +90,4 @@ Meski hanya tambahan beberapa puluh ribu yen, semakin lama Anda menerimanya, sem
 
 ## Referensi
 
-- Organisasi Pensiun Jepang ﾂｫPembayaran iuran tambahanﾂｻ: [Halaman](https://www.nenkin.go.jp/service/kokunen/hokenryo/fukanofu.html) (diperiksa: 2026-12-12)
+- Organisasi Pensiun Jepang «Pembayaran iuran tambahan»: [Halaman](https://www.nenkin.go.jp/service/kokunen/hokenryo/fukanofu.html) (diperiksa: 2026-12-12)

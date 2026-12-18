@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When you smooth the edges of paper or wood, deciding the scope of what you'll sand and which grit to start with beforehand keeps you from hesitating. Choose grits in the order you work from coarse to fine, and if you knock off dust as you go, it is easier to keep working. For the surface underneath, see [Cutting mat before you buy: checking the scale and size](/sns-affiliate-loop/en/2026/12/11/cutting-mat-checklist/); when you draw a line to set the range, see [Ruler before you buy: checking what you'll measure and where to keep it](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/). This English edition does not carry the Japanese edition's affiliate link.

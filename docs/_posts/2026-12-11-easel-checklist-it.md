@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un cavalletto da esposizione  Everificare ciò che si appoggia e il luogo di installazione"
+title: "Controlli prima di acquistare un cavalletto da esposizione — verificare ciò che si appoggia e il luogo di installazione"
 description: "Riassumiamo i passi per verificare l'ampiezza degli oggetti da appoggiare, il luogo di installazione, l'angolo, l'altezza, il peso sopportabile indicativo e le condizioni di prezzo prima di acquistare un cavalletto da esposizione."
 category: desk
 translation_key: easel-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando vuoi mostrare documenti in verticale, un cavalletto da esposizione ti evita di doverli tenere in mano. Se le dimensioni degli oggetti da appoggiare corrispondono all'ampiezza del luogo di installazione, è il punto decisivo per la scelta. Per il metodo di leggere in verticale consulta anche [i controlli prima di acquistare un leggìo per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/); per le idee di esposizione, anche i controlli prima di acquistare un portatarghetta. 
@@ -25,8 +24,8 @@ Prima dell'acquisto verifica le seguenti voci.
 | --- | --- |
 | Ampiezza degli oggetti da appoggiare | Sono decise le dimensioni dei documenti o delle lavagne da appoggiare? |
 | Luogo di installazione | C'è abbastanza spazio sul pavimento o sulla scrivania per allargare le gambe? |
-| Angolo | ÁEpossibile cambiare l'angolo di inclinazione, ed è chiaro dalle indicazioni? |
-| Altezza | ÁEpossibile regolarla a un'altezza che corrisponda alla linea dello sguardo? |
+| Angolo | È possibile cambiare l'angolo di inclinazione, ed è chiaro dalle indicazioni? |
+| Altezza | È possibile regolarla a un'altezza che corrisponda alla linea dello sguardo? |
 | Peso sopportabile indicativo | Il peso indicativo degli oggetti da appoggiare è chiaro dalle indicazioni? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 

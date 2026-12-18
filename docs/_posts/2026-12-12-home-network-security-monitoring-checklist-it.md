@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel monitoraggio della rete di casa éｨ piéｹ importante decidere prima ﾂｫcosa considerare normaleﾂｻ che procurarsi dispositivi costosi. Senza un criterio, a ogni notifica il giudizio oscilla e alla fine si smette di guardarle. Per prima cosa elenca i dispositivi attualmente connessi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e registra lo stato attuale delle impostazioni con la checklist di verifica prima di iniziare il controllo di sicurezza del Wi-Fi di casa: avrai una base su cui confrontare. Per come conservare i log consulta anche [Verifica preliminare del portadocumenti](/sns-affiliate-loop/it/2026/12/12/document-wallet-checklist/).
+Nel monitoraggio della rete di casa è più importante decidere prima «cosa considerare normale» che procurarsi dispositivi costosi. Senza un criterio, a ogni notifica il giudizio oscilla e alla fine si smette di guardarle. Per prima cosa elenca i dispositivi attualmente connessi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e registra lo stato attuale delle impostazioni con la checklist di verifica prima di iniziare il controllo di sicurezza del Wi-Fi di casa: avrai una base su cui confrontare. Per come conservare i log consulta anche [Verifica preliminare del portadocumenti](/sns-affiliate-loop/it/2026/12/12/document-wallet-checklist/).
 
 ## Elementi da verificare prima dell'introduzione
 
@@ -34,11 +33,11 @@ Prima di iniziare il monitoraggio, decidi i seguenti 6 elementi.
 
 ### Segnali di connessioni sospette
 
-Si usano come indizio le sovrapposizioni tra piéｹ registrazioni: nomi di dispositivi o MAC address sconosciuti che compaiono nell'elenco, accessi falliti alla pagina di amministrazione ripetuti in poco tempo, connessioni registrate su porte non aperte dal lato esterno, comunicazioni verso destinazioni sconosciute che continuano in orari di non utilizzo. Non giudicare da un singolo evento: sospetta anche terminali della famiglia, ospiti o sostituzione di elettrodomestici.
+Si usano come indizio le sovrapposizioni tra più registrazioni: nomi di dispositivi o MAC address sconosciuti che compaiono nell'elenco, accessi falliti alla pagina di amministrazione ripetuti in poco tempo, connessioni registrate su porte non aperte dal lato esterno, comunicazioni verso destinazioni sconosciute che continuano in orari di non utilizzo. Non giudicare da un singolo evento: sospetta anche terminali della famiglia, ospiti o sostituzione di elettrodomestici.
 
 ### Impostazioni delle notifiche
 
-Le notifiche non vanno tutte attivate: limitale a ciéｲ che porta a un'azione, come accessi falliti alla pagina di amministrazione, connessione di un nuovo terminale o fallimento dell'aggiornamento del firmware. Imposta come destinatario la casella o l'app che guardi di solito e decidi se attivarle di notte. Troppe notifiche nascondono quelle importanti: regola le condizioni dopo averle lasciate attive qualche giorno.
+Le notifiche non vanno tutte attivate: limitale a ciò che porta a un'azione, come accessi falliti alla pagina di amministrazione, connessione di un nuovo terminale o fallimento dell'aggiornamento del firmware. Imposta come destinatario la casella o l'app che guardi di solito e decidi se attivarle di notte. Troppe notifiche nascondono quelle importanti: regola le condizioni dopo averle lasciate attive qualche giorno.
 
 ### Come leggere i log
 
@@ -68,5 +67,5 @@ Tra gli articoli correlati puoi consultare anche la checklist di verifica prima 
 
 ## Fonti
 
-- Agenzia giapponese per i consumatori (Consumer Affairs Agency) ﾂｫLegge sui premi e sulla rappresentazioneﾂｻ: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
-- Ministero della salute, del lavoro e del welfare del Giappone (Ministry of Health, Labour and Welfare) ﾂｫLinee guida per la corretta introduzione e attuazione del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sui premi e sulla rappresentazione»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
+- Ministero della salute, del lavoro e del welfare del Giappone (Ministry of Health, Labour and Welfare) «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)

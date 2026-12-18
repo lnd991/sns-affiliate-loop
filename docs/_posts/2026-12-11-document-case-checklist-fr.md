@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Si vous souhaitez ranger vos documents ensemble, vous pouvez envisager une mallette pour documents. Avant de choisir, il est important de vérifier l'étendue des documents à ranger et la taille. Pour le rangement vertical des documents, reportez-vous également à Vérifications avant l'achat d'un présentoir à fichiers, et, pour le traitement des documents inutiles, à Vérifications avant l'achat d'un destructeur de documents. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation

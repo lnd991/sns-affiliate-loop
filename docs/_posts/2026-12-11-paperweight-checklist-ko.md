@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-304.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 문서를 고정할 때, 페이퍼 웨이트 도입을 검토할 수 있습니다. 선택하기 전에, 누를 문서의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 문서 정리는 [데스크 정리]와, 바인더 도입 방법은 [바인더 도입 전 확인]도 참고하세요.
 

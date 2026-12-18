@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-165.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 화상 회의를 도입할 때, 초대할 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 재택 근무의 일정 관리는 [재택 근무의 시간 관리]와, 고객 응대의 기록은 [재택 근무의 클라이언트 응대]도 참고하세요.
 

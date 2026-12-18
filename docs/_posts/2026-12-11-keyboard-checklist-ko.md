@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-393.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 오랫동안 문자 입력을 한다면, 키 배열이 손에 맞는지에 따라 피로도가 달라집니다. 키보드는, 배열과 키 사이의 간격을 먼저 결정하면 선택하기 쉬워집니다. 무선 방식의 선택 방법은 [무선 키보드 도입 전 확인]과, 손목 받침은 [데스크 매트와 리스트 레스트]도 참고하세요.
 

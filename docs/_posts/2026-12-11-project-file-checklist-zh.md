@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/project-file-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 按案件分类后文件一多，就容易不知道东西放在哪里。项目文件夹是否便于整理，取决于隔页数量和携带方式是否合适。集中搬运文件的方法可以参考文件盒的导入前确认，分类保管的方法可以参考透明资料册的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

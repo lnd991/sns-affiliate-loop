@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Si, pendant le travail, la connexion du pointeur se coupe ou sa batterie devient insuffisante, le travail risque de s'interrompre. Avant de choisir, il est important de vérifier la méthode de connexion et le mode de recharge. Pour les vérifications autour de la visioconférence, consultez la vérification audio en visioconférence, et pour les réglages de la caméra, consultez la webcam pour le télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier

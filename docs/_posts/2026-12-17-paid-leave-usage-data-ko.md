@@ -12,14 +12,12 @@ date: "2026-12-17 00:00:00 +0900"
 image: "/assets/img/post-2125.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 재택근무와 휴식 설계는 직결됩니다. “휴가를 낼 수 없어서 재택근무를 하고 싶은가” 아니면 “재택근무에서 시간을 스스로 관리하고 싶은가” 어느 과제이든, 전국 휴가 데이터가 기준이 됩니다. 여기서는 일본 후생노동성 「레이와 7년 근로조건종합조사」(2026년 12월 9일 공표)의 숫자를 사용해서 휴일과 유급 휴가의 현재를 확인합니다.
 

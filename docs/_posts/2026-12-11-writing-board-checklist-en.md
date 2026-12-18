@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%8B%E6%95%B7%E3%81%8D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When you write with a notebook open, a firm surface underneath makes pen pressure come through more easily. With a writing board, the writing feel changes depending on whether the paper size and firmness match. For choosing paper, see [Notebook: what to check before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); for writing tools, see [Ballpoint pen: what to check before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/) as well. This edition does not include the affiliate link found in the Japanese edition.

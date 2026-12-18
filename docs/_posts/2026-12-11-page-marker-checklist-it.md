@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un segnapagina è uno strumento sottile che si inserisce nella pagina desiderata di un libro o di un documento come riferimento. Prima di iniziare a usarlo, decidere in quali pagine inserirlo e come conservarlo quando non lo usi rende tutto più semplice. Altri strumenti che segnano la carta allo stesso modo si possono valutare nei [controlli prima dell'acquisto di un segnalibro](/sns-affiliate-loop/it/2026/12/11/bookmark-checklist/) e nei controlli prima dell'acquisto di foglietti adesivi. 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli per la preparazione della dichiarazione dei redditi  Edocumenti da raccogliere e conservazione"
+title: "Controlli per la preparazione della dichiarazione dei redditi — documenti da raccogliere e conservazione"
 description: "Come preparazione alla dichiarazione dei redditi, riassumiamo i passi per organizzare l'intervallo di documenti da raccogliere, i registri di entrate e spese, il metodo di conservazione, la verifica prima della presentazione e le condizioni di prezzo."
 category: business
 translation_key: tax-return-checklist
@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se si prepara la dichiarazione dei redditi raccogliendo i documenti man mano che ci si pensa, è facile che restino dimenticanze e duplicati. ÁEpiù semplice procedere raccogliendo prima tutti i documenti di un anno, confrontandoli con i registri di entrate e spese, e decidendo poi un unico luogo dove conservarli. Per l'organizzazione delle ricevute consulta anche i [controlli prima di introdurre un raccoglitore per ricevute](/sns-affiliate-loop/it/2026/12/11/receipt-file-checklist/), e per la gestione delle fatture l'articolo su [fatture e sistema invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/). 
+Se si prepara la dichiarazione dei redditi raccogliendo i documenti man mano che ci si pensa, è facile che restino dimenticanze e duplicati. È più semplice procedere raccogliendo prima tutti i documenti di un anno, confrontandoli con i registri di entrate e spese, e decidendo poi un unico luogo dove conservarli. Per l'organizzazione delle ricevute consulta anche i [controlli prima di introdurre un raccoglitore per ricevute](/sns-affiliate-loop/it/2026/12/11/receipt-file-checklist/), e per la gestione delle fatture l'articolo su [fatture e sistema invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/). 
 
 ## Punti da verificare nella preparazione
 

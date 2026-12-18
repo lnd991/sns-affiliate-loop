@@ -8,7 +8,12 @@ lang: de
 permalink: /de/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wenn Unterlagen gebündelt und zusammengefasst werden sollen, kann die Anschaffung von Doppelklammern in Betracht gezogen werden. Vor der Auswahl ist es wichtig, den Umfang der zu bündelnden Unterlagen und den Ablageort zu prüfen. Zur Aufbewahrung von Klammern lesen Sie auch den Artikel über Klammerdosen vor der Anschaffung, zum Zusammenheften von Unterlagen den Artikel über Heftgeräte vor der Anschaffung. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

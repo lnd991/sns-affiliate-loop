@@ -12,9 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
-
 Per la pubblicità di affiliazione è importante mantenere il lettore in condizione di scegliere in modo autonomo e razionale. Distinguiamo il fatto che l'articolo contenga pubblicità, l'ambito in cui i fatti sono stati verificati, il fondamento della raccomandazione e le condizioni non verificate. Qui non si raccomanda alcun prodotto o servizio specifico, ma si organizza l'ordine dei controlli prima della pubblicazione. Se su questo stesso articolo viene mostrata pubblicità, leggere quella pubblicità separatamente dal giudizio dell'articolo.
 
 ## 1. Indicare che si tratta di pubblicità, in una posizione comprensibile

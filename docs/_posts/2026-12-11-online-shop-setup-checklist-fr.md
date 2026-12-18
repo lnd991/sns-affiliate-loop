@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
 affiliate_advertiser: "おちゃのこネット"
 ---
-
 Si vous vendez des produits dans le cadre d'une activité secondaire, l'ouverture d'une boutique en ligne nécessite non seulement l'enregistrement des produits, mais aussi la préparation du paiement, de la livraison et du traitement des demandes des clients. Organiser les points à vérifier avant l'ouverture permet d'éviter les problèmes après le début des ventes. Pour l'obtention du domaine, reportez-vous également à Procédure d'obtention du domaine pour un site d'activité secondaire, et pour le contrat de serveur, à Procédure de vérification avant la location d'un serveur pour un site d'activité secondaire. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'ouverture : points à vérifier

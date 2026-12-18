@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-146.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 전자책은 재택 근무의 틈틈이에 학습하기 편리합니다. 하지만, 단순히 읽기만 하면 기억하기 어렵고, 시간만 흘러가 버립니다. 이 책에서는, 배운 내용을 업무에 적용할 수 있도록 읽는 방법과 메모하는 방법을 정리합니다.
 

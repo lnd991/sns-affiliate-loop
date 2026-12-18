@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-172.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
+affiliate_advertiser: "formrun"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 부업의 홈페이지나 업무 안내 페이지에서는, 연락 수단으로 문의 폼이 사용됩니다. 폼을 설치하기 전에, 수집할 항목과 개인 정보의 취급, 송신 후의 답변 대응을 결정해 두는 것이 중요합니다. 홈페이지 개설 전의 확인은 [부업으로 HP를 개설하기 전에 확인하는 것]과, 고객 대응의 기록은 [재택 근무의 클라이언트 응대]도 참고하세요.
 

@@ -7,19 +7,17 @@ description: "   ,     , , ,     ."
 category: "business"
 translation_key: "online-printing-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/online-printing-checklist/"
+permalink: "/ko/2026/12/11/online-printing-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-180.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
+affiliate_advertiser: "いろぷり"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 인쇄 주문서를 작성할 때, 출력할 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 연하장 인쇄 확인 순서는 [연하장 인쇄 확인 순서]와, 비즈니스 명함 주문 절차는 [비즈니스 명함 주문 절차]도 참고하세요.
 

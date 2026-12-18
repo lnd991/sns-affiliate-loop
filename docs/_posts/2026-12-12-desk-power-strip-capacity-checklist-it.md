@@ -12,26 +12,25 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FOA%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La ciabatta éｨ comoda, ma se il totale degli apparecchi collegati supera il valore nominale puéｲ causare riscaldamento o incendio. Non si ragiona sul consumo di ciascun apparecchio, ma sul totale dell'intera ciabatta.
+La ciabatta è comoda, ma se il totale degli apparecchi collegati supera il valore nominale può causare riscaldamento o incendio. Non si ragiona sul consumo di ciascun apparecchio, ma sul totale dell'intera ciabatta.
 
 ## Come leggere il valore nominale
 
 | Indicazione | Significato | Cosa controllare |
 | --- | --- | --- |
-| 15A 1500W | Riferimento massimo di una presa giapponese da 100V e 15A | Controllare l'indicazione sull'unité della ciabatta |
-| 12A, 10A ecc. | Alcuni prodotti hanno un valore nominale piéｹ basso | Dare priorité al valore indicato |
+| 15A 1500W | Riferimento massimo di una presa giapponese da 100V e 15A | Controllare l'indicazione sull'unità della ciabatta |
+| 12A, 10A ecc. | Alcuni prodotti hanno un valore nominale più basso | Dare priorità al valore indicato |
 | Totale | Somma del consumo degli apparecchi collegati | Calcolare insieme su un'unica ciabatta |
-| Prolunga | Anche il cavo ha un valore nominale | Adeguarsi al piéｹ basso tra ciabatta e cavo |
+| Prolunga | Anche il cavo ha un valore nominale | Adeguarsi al più basso tra ciabatta e cavo |
 
-Consumi indicativi (verificarli sull'etichetta degli apparecchi): notebook 45窶・00 W, PC desktop 300窶・00 W, monitor 20窶・0 W, stampante diverse centinaia di W durante la stampa, asciugacapelli 1000窶・200 W, forno a microonde 1000窶・400 W, stufa elettrica 400窶・200 W.
+Consumi indicativi (verificarli sull'etichetta degli apparecchi): notebook 45–200 W, PC desktop 300–700 W, monitor 20–60 W, stampante diverse centinaia di W durante la stampa, asciugacapelli 1000–1200 W, forno a microonde 1000–1400 W, stufa elettrica 400–1200 W.
 
 ## Disposizione e uso: lista di controllo
 - Annotare il valore nominale della ciabatta e il totale degli apparecchi collegati e confrontarli. Lasciare un margine.
-- Non creare ﾂｫcateneﾂｻ collegando una ciabatta a un'altra.
-- Non metterla sotto i mobili o sotto i tappeti. Il calore si accumula e qualcuno puéｲ calpestarla.
+- Non creare «catene» collegando una ciabatta a un'altra.
+- Non metterla sotto i mobili o sotto i tappeti. Il calore si accumula e qualcuno può calpestarla.
 - Non metterla negli angoli del pavimento dove si accumula la polvere e pulirla periodicamente.
 - Non tirare con forza il cavo, non fissarlo con chiodi, non schiacciarlo con le porte.
 - Inserire la spina fino in fondo. Smettere di usare una presa allentata.
@@ -42,13 +41,13 @@ Consumi indicativi (verificarli sull'etichetta degli apparecchi): notebook 45窶
 - Spina o ciabatta calde, deformate, con odore di bruciato.
 - Cavo con crepe, interruzioni o segni di piegatura.
 - Inserimento lento, spina che si sfila facilmente, scintille.
-- La presa stessa éｨ scolorita.
+- La presa stessa è scolorita.
 
 In questi casi interrompi l'uso, togli la corrente e sostituisci con una nuova. Per le anomalie lato presa non smontare da solo: rivolgiti a un elettricista.
 
 ## Preparazione a fulmini e blackout
-- Anche con una ciabatta con protezione da sovratensione, la sicurezza durante un fulmine non éｨ garantita.
-- Per PC e dischi esterni, valutare un UPS (gruppo di continuité) se necessario.
+- Anche con una ciabatta con protezione da sovratensione, la sicurezza durante un fulmine non è garantita.
+- Per PC e dischi esterni, valutare un UPS (gruppo di continuità) se necessario.
 - Gli apparecchi che non si usano a lungo vanno scollegati e custoditi.
 
 ## Riepilogo

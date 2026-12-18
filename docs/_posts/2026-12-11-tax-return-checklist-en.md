@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When preparing a tax return, simply gathering documents as you think of them tends to leave gaps and duplicates. It is easier if you first gather a full year's documents, match them against your records of income and expenses, and then decide where to keep everything together. For organizing receipts, see also [Receipt file before you buy](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/); for handling invoices, see [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/).

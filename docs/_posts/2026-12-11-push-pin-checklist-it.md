@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre una puntina da disegno  Eoggetti da fissare e posizione"
+title: "Controlli prima di introdurre una puntina da disegno — oggetti da fissare e posizione"
 description: "Riassumiamo i passi per verificare nelle istruzioni l'ambito degli oggetti da fissare, il punto in cui fissarli, il metodo d'uso, le dimensioni, la conservazione e le condizioni di prezzo prima di introdurre una puntina da disegno."
 category: desk
 translation_key: push-pin-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si fissano fogli o cartoncini, può capitare di valutare l'introduzione di una puntina da disegno. Prima di sceglierla, è importante verificare gli oggetti da fissare e il punto in cui farlo. Per i controlli correlati, consulta anche i [controlli prima di introdurre una lavagna bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/) e i controlli prima di introdurre i foglietti adesivi. 
@@ -23,8 +22,8 @@ Prima di introdurla, verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito degli oggetti da fissare | ÁEchiaro nelle istruzioni quali oggetti fissare? |
-| Punto in cui fissare | ÁEchiaro nelle istruzioni il punto in cui fissarli davvero? |
+| Ambito degli oggetti da fissare | È chiaro nelle istruzioni quali oggetti fissare? |
+| Punto in cui fissare | È chiaro nelle istruzioni il punto in cui fissarli davvero? |
 | Metodo d'uso | La procedura d'uso è verificabile nelle istruzioni? |
 | Dimensioni | Le dimensioni sono chiare nelle istruzioni? |
 | Conservazione | Il metodo di conservazione è verificabile nelle istruzioni? |

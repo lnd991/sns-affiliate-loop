@@ -27,3 +27,10 @@ Mẫu định dạng: `docs/_posts/2026-12-11-chair-mat-checklist-vi.md`.
 - có `## Tài liệu tham khảo` và mỗi dòng nguồn có liên kết Markdown cùng ngày kiểm tra
 - không còn liên kết hoặc văn bản liên kết tiếng Nhật
 - `node scripts/check-posts.js` không báo lỗi cho bài viết của bạn
+
+## エンコーディング必須ルール（文字化け防止）
+
+- 書き込みは **UTF-8（BOM なし）・LF 改行** で行う。読み書き時に `encoding='utf-8'` を明示し、OS 既定のコードページ（Windows の CP932 等）に依存しない。
+- 一度書いたテキストを別コードページで再デコードしない（二重デコード禁止）。
+- 出力ファイルに文字化けシグネチャ（`U+FFFD` / 私用領域 `U+E000–U+F8FF` / 半角カナ `U+FF61–U+FF9F` / `U+2001` / `U+2181` / `ÁE` / `ﾂｫﾂｻ`）が無いことを確認する。
+- 詳細: `I18N.md` の「文字化け（エンコーディング破損）の原因と防止策」を参照。

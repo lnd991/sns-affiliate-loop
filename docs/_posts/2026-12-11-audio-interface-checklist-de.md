@@ -8,7 +8,12 @@ lang: de
 permalink: /de/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Bevor Sie ein Audio-Interface kaufen, schreiben Sie zunächst auf, was Sie anschließen möchten. Mikrofone und Instrumente kommen an die Eingänge, Lautsprecher und Kopfhörer an die Ausgänge; wenn Sie vorab prüfen, ob Zahl und Form der Anschlüsse ausreichen, fällt die Auswahl leichter. Grundlagen zu Eingängen finden Sie im Artikel über [PC-Mikrofone vor der Anschaffung](/sns-affiliate-loop/de/2026/12/11/pc-microphone-checklist/), zur Kontrolle direkt am Ohr im Artikel über Ohrhörer vor der Anschaffung. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

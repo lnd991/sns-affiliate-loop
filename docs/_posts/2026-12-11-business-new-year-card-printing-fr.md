@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
 affiliate_advertiser: "Rakpo"
 ---
-
 Les cartes de Nouvel An professionnelles se préparent en une fois pendant la période chargée de fin d'année. Si vous sous-traitez l'impression, les erreurs dans les données ou les délais manqués influent directement sur l'impression laissée au destinataire. Voici la procédure pour vérifier l'adresse, le texte, le nombre d'exemplaires et les délais avant de sous-traiter. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Préparation de la liste d'adresses

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-373.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 도식지(방안지)는, 도식이나 선을 그을 때 유용합니다. 어떤 도식을 그릴지 먼저 적어 두고, 그에 맞는 크기를 선택하면 선택하기 쉬워집니다. 노트 활용 방법은 [노트 도입 전 확인]과, 직선이나 각도를 재는 도구는 [자 도입 전 확인]도 참고하세요.
 

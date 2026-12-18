@@ -7,19 +7,17 @@ description: "   ,    , , ,     ."
 category: "desk"
 translation_key: "footrest-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/footrest-checklist/"
+permalink: "/ko/2026/12/11/footrest-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-186.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 데스크에서 장기간 작업할 때, 풋 레스트 도입을 검토할 수 있습니다. 선택하기 전에, 의자 높이와 배치 장소를 확인해 두는 것이 중요합니다. 의자 선택 방법 및 재택 근무의 자세 관련 내용은 [재택 근무의 의자]와 [재택 근무의 자세]도 참고하세요.
 

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-348.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 서류 바인더를 도입할 때, 세울 서류의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 서류 정리 방법은 [데스크 정리]와, 파일에 바인더를 사용하는 방법도 참고하세요.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una colla stick  Emateriali da incollare e luogo di appoggio"
+title: "Controlli prima di acquistare una colla stick — materiali da incollare e luogo di appoggio"
 description: "Riassumiamo i passi per verificare l'ambito dei materiali da incollare, il luogo di appoggio, il modo d'uso, le dimensioni, la conservazione e le condizioni di prezzo prima di introdurre una colla stick."
 category: desk
 translation_key: glue-stick-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si incollano fogli di carta, può capitare di considerare l'acquisto di una colla stick. Prima di sceglierla, è importante verificare l'ambito dei materiali da incollare e il luogo di appoggio. Per il metodo di incollare e contrassegnare puoi consultare anche i controlli prima di acquistare nastro adesivo di carta, e per i foglietti da incollare i controlli prima di acquistare foglietti adesivi. 
@@ -25,9 +24,9 @@ Prima dell'acquisto verifica le seguenti voci.
 | --- | --- |
 | Ambito dei materiali | Sono chiari il tipo e le dimensioni dei materiali da incollare? |
 | Luogo di appoggio | Hai uno spazio dove appoggiare la colla stick? |
-| Modo d'uso | ÁEchiara la procedura di applicazione? |
+| Modo d'uso | È chiara la procedura di applicazione? |
 | Dimensioni | Le dimensioni che entrano nel luogo di appoggio sono chiare nelle indicazioni? |
-| Conservazione | ÁEchiaro come conservarla con il tappo chiuso? |
+| Conservazione | È chiaro come conservarla con il tappo chiuso? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

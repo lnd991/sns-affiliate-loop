@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le immagini generate con l'IA si possono rifare, ma una volta pubblicate restano nei risultati di ricerca, sui social e nei materiali consegnati. Separare i controlli da fare prima di crearle da quelli da fare prima di pubblicarle aiuta a spiegare la provenienza e l'ambito d'uso.

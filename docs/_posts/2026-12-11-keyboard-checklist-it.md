@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una tastiera  Everificare layout e spaziatura dei tasti"
+title: "Controlli prima di acquistare una tastiera — verificare layout e spaziatura dei tasti"
 description: "Riassumiamo i passi per verificare, prima di acquistare una tastiera, layout dei tasti, spaziatura, metodo di connessione, posizione dei polsi, luogo di collocazione e condizioni di prezzo."
 category: device
 translation_key: keyboard-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si digita a lungo, il grado di stanchezza cambia a seconda che la disposizione dei tasti si adatti alle dita. Per una tastiera conviene decidere prima layout e spaziatura dei tasti: rende più facile la scelta. Per la scelta di una tastiera senza fili consulta i [controlli prima di acquistare una tastiera wireless](/sns-affiliate-loop/it/2026/12/11/wireless-keyboard-checklist/), e per il supporto dei polsi anche il [tappetino da scrivania e il poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/). 
@@ -25,7 +24,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | --- | --- |
 | Layout dei tasti | Hai deciso se layout giapponese o inglese? |
 | Spaziatura dei tasti | La spaziatura è adatta alla larghezza delle dita, per quanto indicato nelle istruzioni? |
-| Metodo di connessione | ÁEchiaro se è con filo o senza fili e se c'è un ricevitore? |
+| Metodo di connessione | È chiaro se è con filo o senza fili e se c'è un ricevitore? |
 | Posizione dei polsi | L'altezza è tale che i polsi non restano sollevati durante la digitazione? |
 | Luogo di collocazione | Hai lo spazio in larghezza per appoggiare la tastiera? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
@@ -34,7 +33,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 Dopo aver digitato, controlla se le dita raggiungono i tasti desiderati e se i polsi restano sollevati. Se fai fatica a raggiungerli, verifica se la spaziatura è adatta. Se i polsi si sollevano, regola l'altezza di appoggio.
 
-Come articolo correlato puoi consultare anche i [controlli prima di acquistare un tastierino numerico  Everificare disposizione dei tasti e connessione](/sns-affiliate-loop/it/2026/12/11/numeric-keypad-checklist/).
+Come articolo correlato puoi consultare anche i [controlli prima di acquistare un tastierino numerico — verificare disposizione dei tasti e connessione](/sns-affiliate-loop/it/2026/12/11/numeric-keypad-checklist/).
 
 ## Riepilogo
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
 affiliate_advertiser: "KANBEI SIGN"
 ---
-
 Quando si lavora con i clienti da casa, nascono incombenze legate all'invio e allo scambio dei contratti. Anche quando si utilizzano contratti elettronici è importante verificare, prima della stipula, quanto concordato con la controparte, il metodo di verifica dell'identità e le modalità di conservazione successive. Per come gestire il rapporto con i clienti puoi consultare anche l'articolo sulla gestione dei clienti nel lavoro da casa, e per l'organizzazione di fatture e pagamenti l'articolo su registrazione delle spese e procedure di fatturazione per i liberi professionisti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso

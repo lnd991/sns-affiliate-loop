@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una document camera  Everificare il luogo di installazione e il metodo di collegamento"
+title: "Controlli prima di acquistare una document camera — verificare il luogo di installazione e il metodo di collegamento"
 description: "Riassumiamo i passi per verificare luogo di installazione, dispositivi da collegare, metodo di collegamento, uso, gestione del cavo e condizioni di prezzo prima di acquistare una document camera."
 category: device
 translation_key: document-camera-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono riprendere documenti o oggetti sullo schermo, può capitare di valutare l'acquisto di una document camera. Prima di scegliere è importante verificare il luogo di installazione e il metodo di collegamento. Per scegliere i dispositivi da collegare consulta anche [La webcam per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/), e per prepararsi a leggere i documenti anche i [controlli prima di acquistare uno scanner](/sns-affiliate-loop/it/2026/12/11/scanner-checklist/). 
@@ -27,7 +26,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | Dispositivi da collegare | Le istruzioni indicano il tipo di dispositivo da collegare? |
 | Metodo di collegamento | Le istruzioni spiegano come collegarla? |
 | Uso | Le istruzioni spiegano il procedimento d'uso? |
-| Gestione del cavo | ÁEchiara la lunghezza del cavo e la disposizione adatta al luogo di installazione? |
+| Gestione del cavo | È chiara la lunghezza del cavo e la disposizione adatta al luogo di installazione? |
 | Condizioni di prezzo | Le istruzioni indicano il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
@@ -40,7 +39,7 @@ Dopo averla acquistata, verifica l'installazione nel luogo previsto e il funzion
 - Dopo l'acquisto verificare l'installazione nel luogo previsto e il funzionamento con il dispositivo collegato
 - Se è d'intralcio, regolare il percorso del cavo
 
-Articoli simili: [Controlli prima di installare una telecamera di sicurezza  Eluogo di installazione e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/security-camera-checklist/)
+Articoli simili: [Controlli prima di installare una telecamera di sicurezza — luogo di installazione e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/security-camera-checklist/)
 
 ## Fonti
 

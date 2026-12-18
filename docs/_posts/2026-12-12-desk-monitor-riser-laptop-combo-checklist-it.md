@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Riponendo la tastiera sotto il rialzo per monitor e appoggiando sopra il monitor esterno, ottieni due schermi sulla scrivania. Spazio e cablaggio necessari cambiano a seconda che usi il notebook chiuso o aperto come schermo secondario: è importante decidere misure e sistemazione prima dell'acquisto. Per le basi dell'appoggio dello schermo sopra il rialzo leggi le verifiche prima di installare un supporto per monitor; per come sistemare il notebook, le verifiche prima di acquistare uno stand per notebook; per posizionare lo schermo, le verifiche prima di regolare l'altezza del monitor. 
@@ -28,7 +27,7 @@ Per prima cosa misura con il metro larghezza, profondità e altezza del piano de
 | Sistemazione del notebook | Va sotto il rialzo o di lato? Se usi lo schermo aperto, la tastiera è esterna? Le bocchette di scarico restano libere? |
 | Cablaggio | I cavi di monitor e notebook arrivano abbastanza lunghi sotto il rialzo? C'è un posto per l'alimentatore senza rischio di accumulo di calore? |
 | Altezza dello sguardo | Il centro o il bordo superiore dello schermo principale è vicino all'altezza degli occhi da seduti? Hai misurato la distanza dallo schermo? |
-| Prezzo | ÁEchiaro il totale di prezzo, spedizione, cavi e tastiera necessari e stand per notebook? |
+| Prezzo | È chiaro il totale di prezzo, spedizione, cavi e tastiera necessari e stand per notebook? |
 
 Per l'altezza è più sicuro verificare da seduti, dopo aver messo il rialzo. Appoggiando il monitor sopra il rialzo lo schermo può risultare troppo alto: non decidere solo in base all'altezza del rialzo, ma considera anche la corsa di regolazione dello stand. Per la portata decidi sul totale di peso del monitor più notebook e casse, senza avvicinarti al limite dichiarato.
 

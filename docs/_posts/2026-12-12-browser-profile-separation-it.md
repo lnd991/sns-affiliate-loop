@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se usi lo stesso browser per il lavoro da casa e per l'uso personale, capitano login sbagliati e interferenze tra estensioni e sincronizzazione. Separando i profili puoi mantenere segnalibri, cronologia e password distinti per uso.

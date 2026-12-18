@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pipe-file-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 管式文件夹是在放入文件后合上管夹进行归纳的结构，因此先确认开合是否方便以及摆放位置，就更容易挑选。管夹是否能顺畅合到底、文件的孔是否能对齐金属件的位置，都是购买前值得查看的点。相关的确认也整理在活页夹的导入前确认和扁平文件夹的导入前确认中。本中文版不包含日文版的联盟广告链接。
 
 ## 选购前的确认事项

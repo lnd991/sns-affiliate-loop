@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/planner-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 管理预定时，可能会考虑选购日程本。在挑选之前，先确认要书写的预定和尺寸很重要。日期确认的方法可参考桌面日历的导入前确认，书写用纸的确认可参考笔记本的购买前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 选购前的确认事项

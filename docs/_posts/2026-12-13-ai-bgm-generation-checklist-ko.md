@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-9090.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 BGM은 동영상의 인상을 크게 바꿉니다. AI로 만들 수 있지만, 상업적 이용 조건이나 기존 곡과 유사하지 않은지 확인해야 합니다. 공개 전에 이용 약관을 확인하십시오.
 

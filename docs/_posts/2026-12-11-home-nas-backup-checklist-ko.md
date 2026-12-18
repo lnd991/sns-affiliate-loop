@@ -7,19 +7,17 @@ description: " NAS  ,     ,  ,     ."
 category: "device"
 translation_key: "home-nas-backup-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/home-nas-backup-checklist/"
+permalink: "/ko/2026/12/11/home-nas-backup-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-158.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 집에서 네트워크 연결 저장소(NAS) 도입을 검토할 수 있습니다. 선택하기 전에, 저장할 데이터의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 데이터 백업은 [재택 근무용 PC 백업 및 복구]와, 네트워크 저장소는 [재택 근무의 데이터 관리]도 참고하세요.
 

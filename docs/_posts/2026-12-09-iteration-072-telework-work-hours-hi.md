@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
-
 इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।
 
 टेलीवर्क शुरू करने पर, कार्यालय और घर के बीच कार्य-समय का प्रबंधन कैसे किया जाए, यह एक समस्या बन जाती है। जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय टेलीवर्क को उचित रूप से शुरू करने और कार्यान्वयन को बढ़ावा देने के लिए दिशानिर्देश प्रकाशित करता है।

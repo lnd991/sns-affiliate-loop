@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si fa passare una guida cavi sotto il rialzo per monitor, i cavi di alimentazione, video e USB seguono un percorso definito e la scrivania resta più ordinata. Tuttavia, se si sceglie la guida solo in base al fatto che «ci entra», può succedere di non poter aggiungere altri cavi in seguito o che il cavo si blocchi alla base della spina. Prima dell'acquisto, misura i cavi che hai già, il monitor e la scrivania e confronta i dati con la scheda prodotto: ridurrai le correzioni necessarie dopo la consegna. Per la scelta del supporto che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per le differenze rispetto al tipo a vaschetta vedi le verifiche prima di introdurre una vaschetta portacavi per monitor; se preferisci raggruppare i cavi prima di farli passare consulta anche [le verifiche prima di introdurre una guaina portacavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
@@ -48,7 +47,7 @@ La portata del rialzo può riferirsi al monitor sul piano, al rialzo intero o al
 
 ## Le dimensioni: decidere con monitor e scrivania
 
-Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi. Se è troppo alto, il collo si solleva. Misura anche se la base entra nel piano, se la larghezza del rialzo sborda dalla scrivania e se lo spazio davanti alla tastiera si riduce per via della guida. Se la distanza tra le gambe è inferiore alla larghezza della guida, non ci sta.
+Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi. Se è troppo alto, il collo si solleva. Misura anche se la base entra nel piano, se la larghezza del rialzo sborda dalla scrivania e se lo spazio davanti alla tastiera si riduce per via della guida. Se la distanza tra le gambe è inferiore alla larghezza della guida, non ci sta.
 
 ## Prezzo
 

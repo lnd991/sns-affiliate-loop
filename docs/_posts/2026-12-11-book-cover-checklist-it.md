@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una copertina per libri  Everificare i libri da coprire e l'applicazione"
+title: "Controlli prima di acquistare una copertina per libri — verificare i libri da coprire e l'applicazione"
 description: "Riassumiamo i passi per verificare l'ambito dei libri da coprire, le dimensioni, l'applicazione e la rimozione, la qualità della carta, la conservazione e le condizioni di prezzo prima di acquistare una copertina per libri."
 category: learn
 translation_key: book-cover-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vuole proteggere la copertina dei libri che si portano con sé, una copertina per libri aiuta a ridurre i danni. La corrispondenza tra le dimensioni del libro da coprire e quelle della copertina influisce sulla facilità di applicazione. Per leggere con il libro in verticale consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
@@ -25,7 +24,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | --- | --- |
 | Ambito dei libri da coprire | Sono decise le dimensioni dei libri da coprire? |
 | Dimensioni | Si tratta di un formato tascabile o di un volume unico: le misure corrispondono? |
-| Applicazione e rimozione | ÁEchiaro come inserire i risvolti? |
+| Applicazione e rimozione | È chiaro come inserire i risvolti? |
 | Qualità della carta | Hai verificato che non si strappi facilmente? |
 | Metodo di conservazione | Puoi appoggiarla in piano quando non la usi? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |

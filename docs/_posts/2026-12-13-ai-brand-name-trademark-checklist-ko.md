@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1401.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%AD%E6%B3%95&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 AI는 상호나 상품명 후보를 많이 낼 수 있습니다. 하지만, 기존 상표나 상점명과 유사하면 나중에 변경해야 할 수 있습니다. 후보를 낸 후에는 반드시 검색과 확인을 하십시오.
 

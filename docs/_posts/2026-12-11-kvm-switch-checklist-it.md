@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Se stai valutando l'installazione di uno switch KVM, è importante verificare prima della scelta i dispositivi da collegare e il metodo di commutazione. Per il collegamento delle periferiche può essere utile anche la verifica prima di introdurre un hub USB-C, mentre per il collegamento allo schermo consulta la verifica prima di introdurre un cavo HDMI. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'installazione

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare matite  Ecosa scrivere e luogo di riposizione"
+title: "Controlli prima di acquistare matite — cosa scrivere e luogo di riposizione"
 description: "Riassumiamo la procedura per verificare l'ambito di ciò che si scrive, il luogo di riposizione, come temperarle, le dimensioni, il metodo di conservazione e le condizioni di prezzo prima di introdurre le matite."
 category: learn
 translation_key: pencil-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si scrivono bozze o appunti, può essere utile valutare l'acquisto di matite. Prima di sceglierle è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporle. Per preparare il posto dove scrivere consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
@@ -25,9 +24,9 @@ Prima di introdurle, verifica i seguenti punti.
 | --- | --- |
 | Ambito di ciò che si scrive | Sono stabiliti contenuto e quantità di ciò che si scrive? |
 | Luogo di riposizione | C'è uno spazio dove appoggiare le matite? |
-| Come temperarle | ÁEchiaro come temperare la punta? |
+| Come temperarle | È chiaro come temperare la punta? |
 | Dimensioni | Le indicazioni chiariscono le dimensioni che entrano nello spazio? |
-| Metodo di conservazione | ÁEchiaro un metodo di conservazione che non rovini la punta? |
+| Metodo di conservazione | È chiaro un metodo di conservazione che non rovini la punta? |
 | Condizioni di prezzo | Sono chiari il prezzo esposto e l'importo totale effettivo? |
 
 ## Verifica dopo l'acquisto

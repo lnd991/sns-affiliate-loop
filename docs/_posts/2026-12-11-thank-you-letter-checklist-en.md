@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 A thank-you letter is a written message that recalls specifically what someone did for you and conveys your gratitude for it without delay. Before you start writing, writing out the event you are thankful for, how to address the recipient, and when to send it helps your wording and your sending preparations line up. For structuring greetings, see also [Greeting letter before you write](/sns-affiliate-loop/en/2026/12/11/greeting-letter-checklist/); for documents you enclose, see [Cover letter before you write](/sns-affiliate-loop/en/2026/12/11/cover-letter-checklist/).

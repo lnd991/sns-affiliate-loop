@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ringi-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 在公司内部推进事务时，有些场合需要向决策者说明内容并获得批准。审批申请书能否按照审批人容易判断的顺序来撰写，会决定确认需要花费多少时间。报告形式可参考报告书的购买前确认，提案形式可参考提案书的购买前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 购买前的确认项目

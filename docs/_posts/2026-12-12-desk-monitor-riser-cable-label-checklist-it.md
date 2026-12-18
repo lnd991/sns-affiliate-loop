@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il rialzo per monitor è comodo per raccogliere ciabatta, alimentatore AC e cavi in eccesso. Applicando qui le etichette, non dovrai seguire i cavi ogni volta che ne sostituisci uno. Tuttavia sotto il rialzo c'è poca luce, i cavi si muovono e gli alimentatori scaldano. Prima di acquistare le etichette, misura i cavi da etichettare e le dimensioni del rialzo e confronta con la scheda prodotto: ridurrai le riapplicazioni dopo la consegna. Per la scelta del rialzo vedi [le verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per le etichette singole vedi [le verifiche prima di introdurre etichette cavi](/sns-affiliate-loop/it/2026/12/12/cable-label-checklist/); per organizzare i fili consulta anche [le verifiche prima di introdurre un kit per la gestione dei cavi](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). 
@@ -48,7 +47,7 @@ Sotto il rialzo arriva poca luce e da seduto a volte si vede solo la parte super
 
 ## Dimensioni: decidere con base, altezza e tastiera
 
-Misura se larghezza e profondità del rialzo sbordano dal piano della scrivania. Se la distanza tra le gambe è stretta, non ci entrano ciabatta e fascio di cavi etichettati. Per l'altezza scegli un valore in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi. Se è troppo alto il collo si solleva, se è troppo basso si guarda in basso. Il rialzo riduce lo spazio davanti alla tastiera: misura anche lo spazio per le mani.
+Misura se larghezza e profondità del rialzo sbordano dal piano della scrivania. Se la distanza tra le gambe è stretta, non ci entrano ciabatta e fascio di cavi etichettati. Per l'altezza scegli un valore in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi. Se è troppo alto il collo si solleva, se è troppo basso si guarda in basso. Il rialzo riduce lo spazio davanti alla tastiera: misura anche lo spazio per le mani.
 
 ## Prezzo
 

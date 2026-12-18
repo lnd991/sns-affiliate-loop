@@ -8,7 +8,12 @@ lang: de
 permalink: /de/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wenn die Tinte beim Weiterschreiben schwächer wird, lässt sich statt des ganzen Stifts auch nur die Mine wechseln. Ob die Ersatzmine sauber sitzt, hängt davon ab, ob Stifttyp und Minenlänge zueinander passen. Zur Auswahl des Stifts lesen Sie auch den Artikel über [Kugelschreiber vor der Anschaffung](/sns-affiliate-loop/de/2026/12/11/ballpoint-pen-checklist/), zum Nachfüllen von Tinte den Artikel über Füllhaltertinte vor der Anschaffung. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

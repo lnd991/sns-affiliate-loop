@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando lavori seduto sulla sedia può capitare che il bracciolo sia duro e ti faccia male al gomito, o che il braccio scivoli per il sudore. In questi casi si valuta un cuscinetto per braccioli (un'imbottitura per l'appoggio dei gomiti), ma se le misure e il metodo di fissaggio non sono adatti la posizione del gomito diventa anzi più instabile. Prima di comprare, misura e controlla i braccioli della tua sedia. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sulla zona lombare [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), e per il carico sui polsi le verifiche prima di acquistare un poggiapolsi per tastiera. 
@@ -40,7 +39,7 @@ L'interferenza con la regolazione in altezza è un punto che sfugge facilmente. 
 
 Per lo scivolamento, giudica in base a quanto si sposta quando appoggi il braccio e scarichi il peso. I tipi con antiscivolo, o con una struttura che permette di far passare la cinghia due volte, si spostano meno.
 
-Per il prezzo, confronta l'importo totale includendo non solo il prezzo del prodotto ma anche le spese di spedizione e gli accessori. ÁErassicurante anche leggere prima dell'acquisto se è possibile cambiare misura o effettuare un reso.
+Per il prezzo, confronta l'importo totale includendo non solo il prezzo del prodotto ma anche le spese di spedizione e gli accessori. È rassicurante anche leggere prima dell'acquisto se è possibile cambiare misura o effettuare un reso.
 
 ## Verifiche dopo l'acquisto
 

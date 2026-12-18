@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si divide ciò che si vuole imparare in piccole carte, diventa più facile portarle con sé e rileggerle. La comodità delle carte per vocaboli cambia a seconda che siano decisi la quantità da scrivere su ciascuna carta e il modo di rilegarle. Per come riassumere in un quaderno consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
@@ -24,9 +23,9 @@ Prima dell'acquisto verifica i seguenti punti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Ambito di ciò che si scrive | Sono decisi contenuto e quantità da scrivere su ogni carta? |
-| Numero di carte | ÁEdeciso quante carte preparare? |
-| Come rilegarle | ÁEchiaro l'ordine in cui inserire l'anello? |
-| Uso di fronte e retro | ÁEdeciso se scrivere la domanda sul davanti e la risposta sul retro? |
+| Numero di carte | È deciso quante carte preparare? |
+| Come rilegarle | È chiaro l'ordine in cui inserire l'anello? |
+| Uso di fronte e retro | È deciso se scrivere la domanda sul davanti e la risposta sul retro? |
 | Posto in cui tenerle | C'è un posto dove appoggiare le carte? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 

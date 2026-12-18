@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-293.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 봉투를 열 때, 편지 오프너 도입을 검토할 수 있습니다. 선택하기 전에, 여는 우편물의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 관련된 확인 사항은 [봉투 도입 전 확인]과 [문서 케이스 도입 전 확인]도 참고하세요.
 

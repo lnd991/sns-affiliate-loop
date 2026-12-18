@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%AF%E3%83%BC%E3%83%A9%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettere un raffreddatore per notebook sotto il supporto del monitor permette di tenere lo schermo più in alto e di lasciare spazio per far arrivare aria alla base del notebook. Ma «ci sta sotto» non basta. Il raffreddatore ha uno spessore e una profondità inattesi, le ventole hanno bisogno di un percorso per aspirare ed espellere aria, e il peso del monitor grava sul piano. Prima di comprare, misura il raffreddatore, il notebook, il monitor e la scrivania che hai già e confrontali con le indicazioni del prodotto: ridurrai le sistemazioni da rifare dopo la consegna. Per le basi del supporto consulta anche [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per il tipo che sostiene lo schermo, [Controlli prima dell'acquisto di un supporto per monitor che ospita il subwoofer sotto il ripiano](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-speaker-subwoofer-checklist/); per il raffreddamento del notebook, «Verifica dell'efficienza di raffreddamento di un supporto per notebook» e «Controlli prima dell'acquisto di un supporto ventilato per notebook». 

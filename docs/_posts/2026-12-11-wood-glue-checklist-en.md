@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%A8%E5%B7%A5%E7%94%A8%E3%83%9C%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When you join wooden boards or square timber, deciding in advance what you are gluing and where and how to apply the glue keeps the work steady. For checking the area to coat and how to hold the pieces, see [Glue stick: what to check before you buy](/sns-affiliate-loop/en/2026/12/11/glue-stick-checklist/); for how to temporarily fix the pieces in place, see [Double-sided tape: what to check before you buy](/sns-affiliate-loop/en/2026/12/11/double-sided-tape-checklist/) as well. Because the finish changes with the steps from applying the glue to fixing the pieces, also look at the drying time and tool care. This edition does not include the affiliate link found in the Japanese edition.

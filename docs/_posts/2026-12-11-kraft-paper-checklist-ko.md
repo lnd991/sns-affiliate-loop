@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-375.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 선물이나 서류를 싸는 경우, 크라프트지가 있으면 손쉽게 포장할 수 있습니다. 싸는 물건의 크기와 종이의 두께가 맞는지 먼저 확인해 두면, 주름이 생기지 않게 됩니다. 포장용 봉투는 [봉투 도입 전 확인]과, 포장 후의 보관은 [파일 박스 도입 전 확인]을 참고하세요.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si raccolgono schede da portare con sé, l'anello per schede è una soluzione possibile. Prima di acquistarlo, verifica che la dimensione dei fori delle schede da raccogliere corrisponda al diametro dell'anello. Per riporre clip e piccoli oggetti consulta anche i controlli prima dell'acquisto di una custodia per clip; per tenere insieme fogli, [i controlli prima dell'acquisto di mollette per fogli](/sns-affiliate-loop/it/2026/12/11/binder-clip-checklist/), perché il metodo di raccolta è diverso. 

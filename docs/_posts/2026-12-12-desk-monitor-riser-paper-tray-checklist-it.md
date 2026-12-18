@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettendo un vassoio portadocumenti sotto il rialzo del monitor si può alzare lo schermo e tenere a portata di mano fatture e posta da smaltire. Però il vassoio portadocumenti ha uno spessore per ogni ripiano e, con i documenti dentro, aumenta anche il peso: anche se entra nello spazio, si può finire per sollevare il rialzo ogni volta che si inserisce o si estrae qualcosa, o il vassoio può inclinarsi e far crollare le carte. Prima di comprare, misurare vassoio, documenti da riporre, monitor e scrivania, e confrontarli con quanto indicato nella pagina del prodotto. Per le basi del rialzo vedere la guida di verifica del supporto per monitor, per l'ordine dei documenti quella del vassoio organizza documenti da scrivania, per tenerli in verticale quella del [portadocumenti da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-file-holder-checklist/), e per scegliere il solo vassoio quella del [vassoio portadocumenti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/). 

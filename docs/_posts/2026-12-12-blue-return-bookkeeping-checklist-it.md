@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il «blue return» è un regime che, tenendo correttamente i libri contabili, consente trattamenti come detrazioni e riporto delle perdite. Decidere in anticipo scadenze e ordine delle registrazioni evita di farsi prendere dal panico al momento della dichiarazione. 
@@ -21,12 +20,12 @@ Il «blue return» è un regime che, tenendo correttamente i libri contabili, co
 
 | Voce | Cosa verificare |
 | --- | --- |
-| Comunicazione di apertura dell'attività | ÁEgià stata presentata? Si ha una copia? |
+| Comunicazione di apertura dell'attività | È già stata presentata? Si ha una copia? |
 | Domanda di approvazione al «blue return» | La scadenza (in linea di principio entro il 15 marzo dell'anno in cui si vuole ottenere l'approvazione) |
 | Tipo di dichiarazione | Si punta alla detrazione di 650.000, 550.000 o 100.000 yen? |
 | Metodo di tenuta dei libri | Partita doppia o registrazione semplificata? |
 | Software contabile | Integrazione con banca e carte, backup |
-| Conto per l'attività | ÁEseparato da quello per la vita privata? |
+| Conto per l'attività | È separato da quello per la vita privata? |
 
 ## Registrazioni quotidiane
 - Inserire nello stesso giorno data, importo, controparte, contenuto e conto della transazione.
@@ -58,9 +57,9 @@ Il «blue return» è un regime che, tenendo correttamente i libri contabili, co
 
 ## Sintesi
 
-Il «blue return» è un flusso: «domanda ↁEregistrazioni quotidiane ↁEriconciliazione mensile ↁEsistemazione di fine anno ↁEpresentazione». Scadenze e requisiti delle detrazioni cambiano di anno in anno, quindi si verificano ogni anno le indicazioni dell'Agenzia nazionale giapponese delle entrate e la documentazione del software contabile.
+Il «blue return» è un flusso: «domanda → registrazioni quotidiane → riconciliazione mensile → sistemazione di fine anno → presentazione». Scadenze e requisiti delle detrazioni cambiano di anno in anno, quindi si verificano ogni anno le indicazioni dell'Agenzia nazionale giapponese delle entrate e la documentazione del software contabile.
 
-Leggi anche: Procedure dopo la comunicazione di apertura dell'attività  Echecklist delle scadenze per «blue return», pensione e assicurazioni
+Leggi anche: Procedure dopo la comunicazione di apertura dell'attività — checklist delle scadenze per «blue return», pensione e assicurazioni
 
 ## Fonti
 

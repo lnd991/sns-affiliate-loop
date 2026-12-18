@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un timbro in gomma  Ecome impugnare la base e la manutenzione"
+title: "Controlli prima di acquistare un timbro in gomma — come impugnare la base e la manutenzione"
 description: "Riassumiamo i passi per verificare l'ambito dei documenti da timbrare, come impugnare la base, il rabbocco dell'inchiostro, la verifica dell'impronta, la manutenzione e le condizioni di prezzo prima di introdurre un timbro in gomma."
 category: business
 translation_key: rubber-stamp-checklist
@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si appone più volte lo stesso timbro su dei documenti, un timbro in gomma riduce la fatica. La facilità di timbratura cambia a seconda di come si impugna la base e di quanto è semplice rabboccare l'inchiostro. Per la base su cui timbrare consulta anche [Controlli prima di acquistare un cuscinetto da timbro (inchiostro)  Efacilità di ricarica e conservazione](/sns-affiliate-loop/it/2026/12/11/seal-ink-checklist/). 
+Quando si appone più volte lo stesso timbro su dei documenti, un timbro in gomma riduce la fatica. La facilità di timbratura cambia a seconda di come si impugna la base e di quanto è semplice rabboccare l'inchiostro. Per la base su cui timbrare consulta anche [Controlli prima di acquistare un cuscinetto da timbro (inchiostro) — facilità di ricarica e conservazione](/sns-affiliate-loop/it/2026/12/11/seal-ink-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

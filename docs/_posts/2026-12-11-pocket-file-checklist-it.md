@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre una cartella a tasche  Enumero di tasche e modo di estrarre i documenti"
+title: "Controlli prima di introdurre una cartella a tasche — numero di tasche e modo di estrarre i documenti"
 description: "Riassumiamo i passi per verificare, prima di introdurre una cartella a tasche, l'intervallo di documenti da inserire, il numero e l'orientamento delle tasche, il modo di estrarre un foglio alla volta, il luogo di collocazione e le condizioni di prezzo."
 category: business
 translation_key: pocket-file-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La cartella a tasche è uno strumento che, inserendo un documento per tasca, permette di estrarre subito il foglio necessario. Prima dell'acquisto, verificare se il numero di tasche è sufficiente rispetto ai documenti che si vogliono dividere e in che verso escono i documenti evita di trovarsi in difficoltà una volta iniziato a usarla. Per il modo di rilegare insieme i documenti consulta anche i [controlli prima di introdurre un raccoglitore trasparente](/sns-affiliate-loop/it/2026/12/11/clear-book-checklist/), e per il modo di portare con sé un foglio alla volta i [controlli prima di introdurre una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 

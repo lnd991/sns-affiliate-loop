@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un cavo DisplayPort  Everificare la forma dei terminali e la lunghezza"
+title: "Controlli prima di acquistare un cavo DisplayPort — verificare la forma dei terminali e la lunghezza"
 description: "Riassumiamo i passi per verificare dispositivi da collegare, forma dei terminali, lunghezza, presenza del blocco, gestione del cavo e condizioni di prezzo prima di acquistare un cavo DisplayPort."
 category: device
 translation_key: displayport-cable-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si collega un monitor a un PC, la compatibilità della forma dei terminali determina se l'immagine appare o no. Con un cavo DisplayPort è più tranquillo verificare in anticipo se la forma dei terminali e la lunghezza del cavo sono adatte al luogo di installazione. Per i cavi con altri terminali consulta anche i [controlli prima di acquistare un cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/), e per i monitor più vecchi anche i controlli prima di acquistare un cavo VGA. 
@@ -24,10 +23,10 @@ Prima dell'acquisto verifica le seguenti voci.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Dispositivi da collegare | Sono chiari i terminali del PC e del monitor? |
-| Forma dei terminali | ÁEdeciso se a grandezza naturale o mini? |
-| Lunghezza | ÁEsufficiente per la distanza tra i dispositivi? |
-| Presenza del blocco | ÁEchiaro se c'è un fermo per evitare che si stacchi? |
-| Gestione del cavo | ÁEdi uno spessore facile da piegare? |
+| Forma dei terminali | È deciso se a grandezza naturale o mini? |
+| Lunghezza | È sufficiente per la distanza tra i dispositivi? |
+| Presenza del blocco | È chiaro se c'è un fermo per evitare che si stacchi? |
+| Gestione del cavo | È di uno spessore facile da piegare? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

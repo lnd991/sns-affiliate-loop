@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un detergente per monitor  Esuperfici da pulire e spazio"
+title: "Controlli prima di acquistare un detergente per monitor — superfici da pulire e spazio"
 description: "Riassumiamo i passi per verificare l'area dello schermo da pulire, lo spazio, l'uso, le dimensioni, la conservazione e le condizioni di prezzo prima di acquistare un detergente per monitor."
 category: desk
 translation_key: monitor-cleaner-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si pulisce lo schermo del monitor, può capitare di valutare l'acquisto di un detergente apposito. Prima di sceglierlo, è importante verificare l'area dello schermo da pulire e dove tenerlo. Per la pulizia delle sporcizie vicine puoi consultare anche i controlli prima di acquistare un aspiratore portatile, e per proteggere lo schermo i controlli prima di acquistare una pellicola protettiva. 
@@ -23,8 +22,8 @@ Prima dell'acquisto verifica le seguenti voci.
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Area dello schermo da pulire | ÁEdeciso il tipo di schermo da pulire? |
-| Spazio | ÁEstato assicurato lo spazio dove tenere il detergente? |
+| Area dello schermo da pulire | È deciso il tipo di schermo da pulire? |
+| Spazio | È stato assicurato lo spazio dove tenere il detergente? |
 | Uso | La procedura d'uso è chiara? |
 | Dimensioni | Le istruzioni indicano se entra nello spazio? |
 | Conservazione | Il metodo di conservazione è chiaro? |

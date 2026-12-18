@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
 affiliate_advertiser: "イメージマート"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Immagini e testi si trovano facilmente nei risultati di ricerca o nelle pagine di distribuzione. Tuttavia «poter essere visto» e «poter essere scaricato» sono cose diverse da «poter essere usato nei propri materiali o sul proprio sito». Aprendo prima dell'uso i termini e la licenza di chi distribuisce e verificando le condizioni di uso, modifica e credito si riducono sostituzioni e scuse dopo la pubblicazione. Se usi i materiali in video o miniature vedi la checklist prima di creare una miniatura video, e se ricevi materiali dal cliente vedi anche la [checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/). 
@@ -21,11 +20,11 @@ Immagini e testi si trovano facilmente nei risultati di ricerca o nelle pagine d
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Distributore e autore | Chi pubblica il materiale? ÁEil sito ufficiale o una copia o un aggregatore? |
+| Distributore e autore | Chi pubblica il materiale? È il sito ufficiale o una copia o un aggregatore? |
 | Tipo di licenza | Sono termini propri o una licenza standard come CC? Quale versione? |
 | Uso commerciale | Si può usare per deliverable di lavoro, blog con pubblicità, vendita a pagamento? |
 | Modifica e rielaborazione | Sono consentiti ritaglio, cambio colore, aggiunta di testo, ricomposizione? |
-| Credito | ÁErichiesta l'attribuzione? Ci sono indicazioni su nome, link, testo? |
+| Credito | È richiesta l'attribuzione? Ci sono indicazioni su nome, link, testo? |
 | Distribuzione e incorporamento | Si ridistribuisce il materiale stesso o lo si incorpora nel deliverable? |
 
 ### Dove guardare termini e licenza

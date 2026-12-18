@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il mini rialzo per monitor è un rialzo di piccole dimensioni, usato quando si vuole alzare lo schermo solo un po' o mettere tastiera e oggetti sotto lo schermo. Con una scrivania di profondità ridotta, può capitare che la base del rialzo sporga o che i piedini del monitor non ci stiano del tutto. Misurando prima dell'acquisto le dimensioni di monitor e scrivania e il peso degli oggetti da appoggiare, si riducono gli errori del tipo «dopo la consegna non c'è posto». Il criterio di base per alzare lo schermo è nei controlli prima di introdurre un supporto per monitor, mentre per le differenze tra materiali si possono consultare anche i controlli prima di introdurre un rialzo in legno per monitor e i controlli prima di introdurre un rialzo per monitor impilabile. 

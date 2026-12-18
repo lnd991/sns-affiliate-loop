@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una lampada da scrivania  Everificare l'area illuminata e il luogo di installazione"
+title: "Controlli prima di acquistare una lampada da scrivania — verificare l'area illuminata e il luogo di installazione"
 description: "Riassumiamo i passi per verificare area illuminata, luogo di installazione, regolazione della luminosità, commutazione della temperatura di colore, alimentazione e condizioni di prezzo prima di acquistare una lampada da scrivania."
 category: desk
 translation_key: desk-light-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con una lampada da scrivania, l'area illuminata sulle mani e sui documenti cambia il luogo di installazione e il modo di sceglierla. Innanzitutto verifica sulla scrivania l'area che vuoi illuminare e controlla se c'è spazio sufficiente nel punto in cui appoggiare la lampada. Anche nell'illuminazione da scrivania, intorno allo schermo si usano i [controlli prima di acquistare una barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/), per la lettura a portata di mano si usano i [controlli prima di acquistare una lampada da libro](/sns-affiliate-loop/it/2026/12/11/book-light-checklist/): le destinazioni d'uso sono diverse. 
@@ -34,7 +33,7 @@ Dopo aver deciso la disposizione sulla scrivania, verifica in ordine le seguenti
 
 Dopo averla installata, verifica con il lavoro reale che la luce arrivi alle mani e ai documenti. Regola la luminosità e la temperatura di colore e rivedi se la lampada è in una posizione comoda per ciascuna operazione. Se il cavo di alimentazione si impiglia nel portapenne o nei documenti, sistema prima il percorso del cavo e poi usala.
 
-Come articolo correlato puoi consultare anche i [controlli prima di acquistare una lampada a clip  Everificare il punto di fissaggio e l'area illuminata](/sns-affiliate-loop/it/2026/12/11/clip-light-checklist/).
+Come articolo correlato puoi consultare anche i [controlli prima di acquistare una lampada a clip — verificare il punto di fissaggio e l'area illuminata](/sns-affiliate-loop/it/2026/12/11/clip-light-checklist/).
 
 ## Riepilogo
 

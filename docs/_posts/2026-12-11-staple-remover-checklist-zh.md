@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/staple-remover-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%97%E3%83%AB%E3%83%AA%E3%83%A0%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 起钉器所需的尖端形状和握持方式，会因要拆的订书钉粗细和数量而不同，所以事先列出想拆的订书钉会更容易挑选。数一数留在文件上的订书钉，观察它是扎得很深还是已经弯曲，然后再确认能否轻松握住手柄。拆下订书钉之后的处理，请参考订书机的引入前确认；重新装订的方法，也请参考活页夹的引入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 引入前的确认项目

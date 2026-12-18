@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-297.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 글자나 선을 지우는 경우, 지우개 도입을 검토할 수 있습니다. 선택하기 전에, 지울 내용의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [노트 도입 전 확인]과 [형광펜 도입 전 확인]도 참고하세요.
 

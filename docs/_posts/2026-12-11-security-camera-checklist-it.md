@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di installare una telecamera di sicurezza  Eluogo di installazione e metodo di connessione"
+title: "Controlli prima di installare una telecamera di sicurezza — luogo di installazione e metodo di connessione"
 description: "Prima di scegliere una telecamera di sicurezza, riassumiamo la procedura per verificare il luogo di installazione, i dispositivi da collegare, il metodo di connessione, l'alimentazione, la gestione dei cavi e le condizioni di prezzo."
 category: device
 translation_key: security-camera-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se stai valutando l'introduzione di una telecamera di sicurezza, prima di sceglierla è importante verificare il luogo di installazione e il metodo di connessione. Per le webcam da interno consulta anche i [controlli prima di installare una copertura per webcam](/sns-affiliate-loop/it/2026/12/11/webcam-cover-checklist/), e per la fotocamera usata nel lavoro la [webcam per il telelavoro](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/). 

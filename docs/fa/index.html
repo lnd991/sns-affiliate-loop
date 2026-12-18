@@ -1,0 +1,168 @@
+---
+layout: null
+lang: fa
+permalink: /fa/
+---
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>{{ site.title }} (فارسی)</title>
+  <meta name="description" content="راهنمای کاربردی فارسی برای تنظیم فضای کاری خانگی، تجهیزات میز، اتصال، یادگیری، و مبنای کارآزادی.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ site.title }} (فارسی)">
+  <meta property="og:description" content="راهنمای کاربردی فارسی برای تنظیم فضای کاری خانگی، تجهیزات میز، اتصال، یادگیری، و مبنای کارآزادی.">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.title }} (فارسی)">
+  <meta name="twitter:description" content="راهنمای کاربردی فارسی برای تنظیم فضای کاری خانگی، تجهیزات میز، اتصال، یادگیری، و مبنای کارآزادی.">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include hreflang-home.html %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": {{ page.url | absolute_url | append: '#website' | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "alternateName": "Loop Blog",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "inLanguage": "fa-IR",
+    "description": "راهنمای کاربردی فارسی برای تنظیم فضای کاری خانگی، تجهیزات میز، اتصال، یادگیری، و مبنای کارآزادی.",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://lnd991.github.io/sns-affiliate-loop/#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ site.data.ui.fa.skip_to_content }}</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/fa/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav>
+        <a href="{{ '/fa/search.html' | relative_url }}">{{ site.data.ui.fa.nav_search }}</a>
+        <a href="{{ '/fa/privacy.html' | relative_url }}">{{ site.data.ui.fa.nav_privacy }}</a>
+        {% include lang-switch.html %}
+      </nav>
+    </div>
+  </header>
+
+  {% assign fa_posts = site.posts | where: "lang", "fa" %}
+  <main id="main">
+    <div class="hero fade-in">
+      <div class="hero-deco" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <path d="M60 110a44 44 0 1 1 22 38" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+          <path d="M52 88v26h26" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>{{ site.title }} (فارسی)</h1>
+      <p>نسخه‌های فارسی راهنماهای برگزیده درباره تنظیم فضای کاری خانگی، تجهیزات میز، اتصال، یادگیری، و جنبه‌های کاربردی کارآزادی. ترجمه‌ها به تدریج منتشر می‌شوند، با شروع از فارسی.</p>
+      <div class="site-stats" aria-label="Site stats">
+        <div><strong>{{ fa_posts | size }}</strong><span>مقالات به فارسی</span></div>
+        <div><strong>{{ site.data.ui.fa.categories | size }}</strong><span>دسته‌ها</span></div>
+        <div><strong>{% if fa_posts.first %}{{ fa_posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>آخرین بروزرسانی</span></div>
+      </div>
+      <form class="site-search home-search" action="{{ '/fa/search.html' | relative_url }}" method="get" role="search">
+        <label for="site-search-input">{{ site.data.ui.fa.nav_search }}</label>
+        <input id="site-search-input" name="q" type="search" placeholder="جستجو با موضوع یا عنوان…" autocomplete="off">
+        <button type="submit">جستجو</button>
+      </form>
+    </div>
+
+    <section class="guide-nav fade-in" aria-label="Recommended guides">
+      {% for category in site.data.ui.fa.categories limit:3 %}
+      {% assign cat_count = fa_posts | where: "category", category.key | size %}
+      {% if cat_count > 0 %}
+      <a class="category-{{ category.key }}" href="{{ '/fa/search.html' | relative_url }}?category={{ category.key }}">
+        <span>{{ forloop.index | prepend: '0' }}</span>
+        <strong>{{ category.label }}</strong>
+        <small>{{ cat_count }} مقاله</small>
+      </a>
+      {% endif %}
+      {% endfor %}
+    </section>
+
+    <nav class="topic-filter fade-in" aria-label="Article categories">
+      <a class="active" href="{{ '/fa/search.html' | relative_url }}">همه <span>{{ fa_posts | size }}</span></a>
+      {% for category in site.data.ui.fa.categories %}
+      {% assign cat_count = fa_posts | where: "category", category.key | size %}
+      {% if cat_count > 0 %}
+      <a class="category-{{ category.key }}" href="{{ '/fa/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
+      {% endif %}
+      {% endfor %}
+    </nav>
+
+    <ul class="post-list fade-in" id="topic-posts">
+      {% for post in fa_posts %}
+            {% assign topic = post.category | default: site.data.editorial.default_category %}
+      {% assign post_minutes = post.content | strip_html | size | divided_by: 500 | plus: 1 %}
+      {% assign topic_label = topic %}
+      {% for category in site.data.ui.fa.categories %}
+        {% if category.key == topic %}{% assign topic_label = category.label %}{% break %}{% endif %}
+      {% endfor %}
+      <li class="post-card category-{{ topic }}">
+        <a href="{{ post.url | relative_url }}">
+          {% if post.image %}
+          <img class="thumb" src="{{ post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
+          {% endif %}
+          <div class="body">
+            <span class="card-cat">{{ topic_label }}</span>
+            <h2>{{ post.title }}</h2>
+            <div class="card-meta">
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+              <span aria-hidden="true">·</span>
+              <span>{{ post_minutes }} {{ site.data.ui.fa.reading_suffix }}</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+
+    <section class="guide-banner fade-in" aria-labelledby="guide-banner-title">
+      <h2 id="guide-banner-title">راهنمای تنظیم فضای کاری خانگی</h2>
+      <p>مقالات فارسی بر اساس موضوع دسته‌بندی شده‌اند تا بتوانید مقالات مرتبط با تنظیمات خود را پیدا کنید.</p>
+      <a class="button-link" href="{{ '/fa/guide.html' | relative_url }}">مشاهده راهنما</a>
+    </section>
+
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="{{ site.data.ui.fa.footer_menu_aria }}">
+        <a href="{{ '/fa/' | relative_url }}">{{ site.data.ui.fa.nav_articles }}</a>
+        <a href="{{ '/fa/guide.html' | relative_url }}">{{ site.data.ui.fa.nav_guide }}</a>
+        <a href="{{ '/fa/search.html' | relative_url }}">{{ site.data.ui.fa.nav_search }}</a>
+        <a href="{{ '/fa/about.html' | relative_url }}">{{ site.data.ui.fa.nav_about }}</a>
+        <a href="{{ '/fa/privacy.html' | relative_url }}">{{ site.data.ui.fa.nav_privacy }}</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 Le fait de rester assis longtemps en télétravail peut provoquer des douleurs lombaires, des raideurs dans les épaules et une mauvaise circulation sanguine. En choisissant une chaise de bureau adaptée et en adoptant une façon ergonomique de s'asseoir, vous pouvez alléger la charge pour le corps et améliorer votre efficacité au travail ; nous présentons ici les outils et les méthodes à cet effet. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Comment choisir une chaise de bureau

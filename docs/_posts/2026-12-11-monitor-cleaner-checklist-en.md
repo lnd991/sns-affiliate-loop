@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When wiping a monitor screen, you may consider getting a monitor cleaner. Before choosing one, it is important to check which screens you'll wipe and where you'll keep it. For cleaning everyday dirt, see the [handheld cleaner check before buying](/sns-affiliate-loop/en/2026/12/11/handheld-cleaner-checklist/); for protecting the screen, the [screen protector film check before buying](/sns-affiliate-loop/en/2026/12/11/screen-film-checklist/) is also helpful. This edition does not include the affiliate link found in the Japanese edition.

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-298.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 연필을 도입할 때, 쓸 연필의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 노트북 도입 방법은 [노트 도입 전 확인]과, 형광펜 도입 방법은 [형광펜 도입 전 확인]도 참고하세요.
 

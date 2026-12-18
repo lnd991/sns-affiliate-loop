@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E4%25BB%2595%25E5%2588%2587%25E3%2582%258A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se nel cassetto si mescolano penne, graffette, cavi e foglietti adesivi, ogni volta che cerchi qualcosa ti fermi. Il vassoio divisorio serve a separare gli oggetti in scomparti e a dare a ognuno una posizione fissa, ma se le dimensioni non sono adatte galleggia in fondo al cassetto oppure urta il bordo o il corpo del cassetto e non si chiude più. Prima dell'acquisto, misurare le misure interne del cassetto e gli oggetti che vuoi riporre riduce questi errori. 

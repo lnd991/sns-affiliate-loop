@@ -372,6 +372,92 @@ class BrowserPoster:
         except Exception as e:
             return PostResult("youtube", False, error=str(e))
 
+    # ===== note =====
+
+    def post_note(self, file_path: str, title: str = "", body: str = "",
+                  is_paid: bool = False) -> PostResult:
+        """
+        note へ記事を投稿。
+        ブラウザで note の記事作成ページを開き、タイトル・本文を入力して投稿。
+        """
+        try:
+            self.nav("https://note.com/")
+            self.sleep(3)
+
+            # 「記事を書く」または作成ボタンを探してクリック（UI変更に備えて部分一致）
+            r = self.find_and_click(["記事を書く", "新規作成", "投稿"], tag="div[role='button'], button, a")
+            self.sleep(3)
+
+            # タイトル入力
+            if title:
+                self.fill_contenteditable('input[aria-label*="タイトル"], input[name="title"], input[placeholder*="タイトル"]', title)
+                self.sleep(1)
+
+            # 本文入力（ファイルがあれば読み込み、なければ body 引数を使用）
+            if not body and Path(file_path).exists():
+                body = Path(file_path).read_text(encoding="utf-8")
+
+            if body:
+                self.fill_contenteditable('[data-testid="editor"], textarea[aria-label*="本本文"], div[contenteditable="true"]', body)
+                self.sleep(2)
+
+            # 有料設定（必要なら）
+            if is_paid:
+                self.find_and_click(["有料", "マガジン"], tag="div[role='button'], button")
+                self.sleep(1)
+
+            # 投稿ボタン
+            self.find_and_click(["投稿", "公開", "保存"], tag="button")
+            self.sleep(3)
+
+            posted = self.eval_js("return document.body.innerText.includes('投稿しました') || document.body.innerText.includes('公開しました');")
+            if posted is True:
+                return PostResult("note", True, url="https://note.com/")
+            return PostResult("note", False, error="post-not-confirmed")
+
+        except Exception as e:
+            return PostResult("note", False, error=str(e))
+
+    # ===== Substack =====
+
+    def post_substack(self, file_path: str, title: str = "", body: str = "") -> PostResult:
+        """
+        Substack へニュースレター記事を投稿。
+        ブラウザで Substack の投稿作成ページを開き、タイトル・本文を入力して投稿。
+        """
+        try:
+            self.nav("https://substack.com/")
+            self.sleep(3)
+
+            # 「New post」または作成ボタンをクリック
+            r = self.find_and_click(["New post", "新規投稿", "投稿を作成"], tag="div[role='button'], button, a")
+            self.sleep(3)
+
+            # タイトル入力
+            if title:
+                self.fill_contenteditable('input[aria-label*="title"], input[name="title"], input[placeholder*="title"]', title)
+                self.sleep(1)
+
+            # 本文入力
+            if not body and Path(file_path).exists():
+                body = Path(file_path).read_text(encoding="utf-8")
+
+            if body:
+                self.fill_contenteditable('[data-testid="editor"], textarea[aria-label*="body"], div[contenteditable="true"]', body)
+                self.sleep(2)
+
+            # 投稿ボタン
+            self.find_and_click(["Publish", "公開", "投稿"], tag="button")
+            self.sleep(3)
+
+            posted = self.eval_js("return document.body.innerText.includes('published') || document.body.innerText.includes('公開しました');")
+            if posted is True:
+                return PostResult("substack", True, url="https://substack.com/")
+            return PostResult("substack", False, error="post-not-confirmed")
+
+        except Exception as e:
+            return PostResult("substack", False, error=str(e))
+
     # ===== クリーンアップ =====
 
     def close_tab(self):
@@ -387,28 +473,41 @@ class BrowserPoster:
 
 def main():
     import argparse
-    parser = argparse.ArgumentParser(description="LoopSite SNS自動投稿")
-    parser.add_argument("platform", choices=["ig-feed", "ig-reels", "tiktok", "youtube"])
-    parser.add_argument("file", help="画像/動画ファイルパス")
+    parser = argparse.ArgumentParser(description="LoopSite SNS自動投稿（6プラットフォーム対応）")
+    parser.add_argument("platform", choices=[
+        "ig-feed", "ig-reels", "tiktok", "youtube",
+        "note", "substack"
+    ])
+    parser.add_argument("file", help="画像/動画/Markdownファイルパス")
     parser.add_argument("--caption", default="", help="キャプション/タイトル")
-    parser.add_argument("--description", default="", help="YouTube説明文")
+    parser.add_argument("--description", default="", help="YouTube説明文 / 記事本文")
+    parser.add_argument("--title", default="", help="YouTubeタイトル / 記事タイトル")
+    parser.add_argument("--date", default="", help="loopblog 用日付 (YYYY-MM-DD)")
+    parser.add_argument("--category", default="", help="loopblog 用カテゴリ")
+    parser.add_argument("--slug", default="", help="loopblog 用スラッグ")
     parser.add_argument("--privacy", default="公開", help="公開範囲")
     parser.add_argument("--browser", default="loopsite", help="ブラウザID")
     args = parser.parse_args()
 
     poster = BrowserPoster(browser_id=args.browser)
 
-    if args.platform == "ig-feed":
-        result = poster.post_instagram_feed(args.file, args.caption)
-    elif args.platform == "ig-reels":
-        result = poster.post_instagram_reels(args.file, args.caption)
-    elif args.platform == "tiktok":
-        result = poster.post_tiktok(args.file, args.caption)
-    elif args.platform == "youtube":
-        result = poster.post_youtube(args.file, args.caption, args.description, args.privacy)
+    try:
+        if args.platform == "ig-feed":
+            result = poster.post_instagram_feed(args.file, args.caption)
+        elif args.platform == "ig-reels":
+            result = poster.post_instagram_reels(args.file, args.caption)
+        elif args.platform == "tiktok":
+            result = poster.post_tiktok(args.file, args.caption)
+        elif args.platform == "youtube":
+            result = poster.post_youtube(args.file, args.title or args.caption, args.description, args.privacy)
+        elif args.platform == "note":
+            result = poster.post_note(args.file, title=args.title or args.caption, body=args.description)
+        elif args.platform == "substack":
+            result = poster.post_substack(args.file, title=args.title or args.caption, body=args.description)
+    finally:
+        poster.close_tab()
 
     print(result.to_json())
-    poster.close_tab()
 
 
 if __name__ == "__main__":

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando le ruote della sedia diventano dure da muovere o ogni spostamento lascia graffi sul pavimento, si valuta la sostituzione delle ruote. Però se lo spessore del perno o la profondità di inserimento non corrispondono, anche una volta arrivate non riuscirai a montarle. Per prima cosa togli una delle ruote attuali e misurala, annotando le condizioni. Se vuoi proteggere il pavimento sotto la sedia consulta [le verifiche prima di acquistare un tappetino per sedia](/sns-affiliate-loop/it/2026/12/11/chair-mat-checklist/), se ti preoccupano i graffi sul piano della scrivania [le verifiche prima di acquistare un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e se vuoi rivedere la comodità [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/). 
@@ -28,7 +27,7 @@ Prima di comprare, controlla in ordine i sei punti seguenti.
 | Diametro della ruota | Hai capito come cambia l'altezza della seduta con la dimensione, e quanto è più facile superare i dislivelli? |
 | Compatibilità con il pavimento | Su parquet, piastrelle e moquette non danno fastidio graffi e rumore? |
 | Presenza del freno | La sedia originale aveva il freno? Hai deciso quanti pezzi con freno servono? |
-| Condizioni di prezzo | ÁEun pezzo singolo o un set, e conosci l'importo totale incluse spedizione e condizioni di reso? |
+| Condizioni di prezzo | È un pezzo singolo o un set, e conosci l'importo totale incluse spedizione e condizioni di reso? |
 
 Per il diametro del perno, misura con un calibro o un righello il perno della ruota smontata. Poiché il diametro varia da prodotto a prodotto, anche per la stessa sedia è fondamentale misurare davvero. Se il perno non esce, misura il bordo del foro della gamba come riferimento e, se hai dubbi, controlla la tabella di compatibilità del venditore insieme al numero di modello della sedia.
 

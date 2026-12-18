@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Lorsqu'on utilise un ordinateur portable sur un bureau, la façon de le poser modifie la position de l'écran. Avant d'adopter un support, il est important de vérifier le type de pose, la hauteur et la dissipation thermique. Pour la disposition de l'éclairage, consultez l'éclairage pour le télétravail, et pour l'ensemble de l'environnement de travail, consultez la conception globale de l'environnement de travail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier

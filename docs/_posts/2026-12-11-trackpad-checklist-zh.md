@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-355.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/trackpad-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 想比鼠标更多用手指移动来操作时，触控板会成为候选。手指滑动的面积和放置的高度是否合手，会改变疲劳程度。鼠标的选择可以参考居家办公的鼠标与键盘，桌面布局可以参考键盘托盘的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

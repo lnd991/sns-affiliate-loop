@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 Looking back over a week's work reveals what to prioritize next week. For a weekly report, how long it takes to write depends on whether the way you gather numbers is decided in advance. For daily records, see [Daily report before you buy](/sns-affiliate-loop/en/2026/12/11/daily-report-checklist/); for sharing the records you have summarized, see [Report before you buy](/sns-affiliate-loop/en/2026/12/11/report-checklist/). This English edition does not carry the Japanese edition's affiliate link.

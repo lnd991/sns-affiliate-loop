@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si usa il Wi-Fi a casa per lavorare, si controllano la gestione dei dispositivi connessi e le impostazioni di crittografia. Poiché la LAN wireless sostituisce il cavo, esiste il rischio che il contenuto delle comunicazioni venga intercettato. A differenza di un ufficio aziendale, non c'è un responsabile della gestione delle apparecchiature che effettui i controlli, quindi è l'utente stesso a dover verificare le impostazioni.
