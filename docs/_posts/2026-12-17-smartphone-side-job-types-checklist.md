@@ -58,4 +58,9 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [在宅音声オペレーターの始め方](/sns-affiliate-loop/2026/12/17/voice-operator-work-checklist/)
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告を含みます。
+
+## 参考資料
+
+- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [厚生労働省](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)（確認日: 2026-12-17）
+- 総務省統計局「労働力調査（基本集計）2026年10月分」: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html)（確認日: 2026-12-17）

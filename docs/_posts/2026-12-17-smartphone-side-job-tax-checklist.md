@@ -58,4 +58,9 @@ e-Taxの申告データ（電子申告の割合や自宅申告の現状）は、
 
 あわせて読みたい: [アンケート・モニター系アプリの実態](/sns-affiliate-loop/2026/12/17/survey-monitoring-app-checklist/)
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告を含みます。
+
+## 参考資料
+
+- 国税庁「令和7年分の所得税等、消費税及び贈与税の確定申告状況等について」（報道発表資料）: [国税庁](https://www.nta.go.jp/information/release/pdf/0026005-037.pdf)（確認日: 2026-12-17）
+- 国税庁「e-Taxの利用状況等について」: [国税庁](https://www.e-tax.nta.go.jp/topics/e-tax_riyoujoukyou.htm)（確認日: 2026-12-17）
