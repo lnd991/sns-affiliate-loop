@@ -27,7 +27,10 @@
     pt: 'pt-BR',
     bn: 'bn',
     am: 'am',
-    ha: 'ha'
+    ha: 'ha',
+    tl: 'tl',
+    fil: 'tl',
+    ne: 'ne'
   };
 
   var EXACT_MAP = {
@@ -194,6 +197,16 @@
       text: '本頁面也可依瀏覽器語言設定以{language}顯示。',
       switchLabel: '切換語言',
       dismissLabel: '關閉'
+    },
+    tl: {
+      text: 'Available din ang pahinang ito sa {language} ayon sa setting ng wika ng iyong browser.',
+      switchLabel: 'Palitan ang wika',
+      dismissLabel: 'Isara'
+    },
+    ne: {
+      text: 'तपाईंको ब्राउजरको भाषा सेटिङ अनुसार यो पृष्ठ {language}मा पनि उपलब्ध छ।',
+      switchLabel: 'भाषा परिवर्तन गर्नुहोस्',
+      dismissLabel: 'बन्द गर्नुहोस्'
     }
   };
 
