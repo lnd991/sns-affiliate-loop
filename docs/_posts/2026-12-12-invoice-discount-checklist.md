@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-629.svg
 translation_key: invoice-discount-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書に値引きや調整を入れるときは、金額を一行足すだけでは足りません。なぜ下げたのか、税抜きと税込のどちらから引いたのか、見積書のどの金額に対応するのかを、受け取る側が一枚で追えるようにしておきます。請求書の基本は[請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、見積との差異は[見積書の改訂前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)、値引き欄は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
