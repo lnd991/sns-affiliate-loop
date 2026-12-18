@@ -105,6 +105,11 @@ layout: null
       </form>
     </div>
 
+    <aside class="note-band fade-in" aria-label="note連載の案内">
+      <p>AIと人間の境界を考える考察は、noteでも書いています。</p>
+      <a href="https://note.com/lndstickam/n/nf7bddae20ea1?utm_source=loopblog&utm_medium=referral&utm_campaign=note-boundary" target="_blank" rel="noopener noreferrer">境界を考える考察集<span aria-hidden="true"> →</span></a>
+    </aside>
+
     <section class="guide-nav fade-in" aria-label="おすすめガイド">
       {% for category in site.data.editorial.categories limit:3 %}
       <a class="category-{{ category.key }}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">

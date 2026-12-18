@@ -129,6 +129,10 @@
     <p>{{ cat_posts | size }} articles in {{ page.title }}, newest first ({{ display_limit }} per page). Use the pagination below to browse.</p>
     {% endif %}
 
+    {% if cat_key == "ai" and page_lang == "ja" %}
+    <p class="note-link">AIと人間の境界を考える考察は、<a href="https://note.com/lndstickam/n/nf7bddae20ea1?utm_source=loopblog&utm_medium=referral&utm_campaign=note-boundary" target="_blank" rel="noopener noreferrer">note</a>でも書いています。</p>
+    {% endif %}
+
     <ul class="post-list fade-in" id="category-posts" tabindex="-1">
       {% for post in cat_posts %}
       {% include post-card.html post=post %}
