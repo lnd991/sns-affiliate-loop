@@ -205,6 +205,79 @@ class ContentGenerator:
             hashtags=text["hashtags"]
         )
 
+    def generate_for_note(self, topic: str) -> GeneratedContent:
+        """note用：記事タイトル + 本文"""
+        prompt = f"""
+{topic}について、noteの記事を日本語で作成してください。
+【タイトル】
+- 30-60字、読みたくなるタイトル
+【本文】
+- 導入（読者の悩み・関心に寄り添う）
+- 本論（具体的な手順・ノウハウ・事例）
+- まとめ（今すぐできるアクション）
+- 文字数 1500-3000字
+- 見出しを適切に使う
+""".strip()
+        result = self._run("chat", prompt, "--provider", "groq", "--model", "openai/gpt-oss-20b")
+        if isinstance(result, dict) and "choices" in result:
+            text = result["choices"][0]["message"]["content"]
+        else:
+            text = str(result)
+        return self._parse_note_content(text)
+
+    def generate_for_substack(self, topic: str) -> GeneratedContent:
+        """Substack用：ニュースレタータイトル + 本文"""
+        prompt = f"""
+{topic}について、Substackのニュースレター記事を日本語で作成してください。
+【タイトル】
+- 30-60字、購読者が開きたくなるタイトル
+【本文】
+- 挨拶・導入（今回のテーマと価値）
+- 本論（深掘り解説・実践的な情報）
+- 次回予告 or CTA（購読促進・コメント促進）
+- 文字数 1000-2500字
+- ニュースレター向けの親しみやすい文体
+""".strip()
+        result = self._run("chat", prompt, "--provider", "groq", "--model", "openai/gpt-oss-20b")
+        if isinstance(result, dict) and "choices" in result:
+            text = result["choices"][0]["message"]["content"]
+        else:
+            text = str(result)
+        return self._parse_note_content(text)
+
+    def _parse_note_content(self, text: str) -> GeneratedContent:
+        """note/Substack用テキストからタイトルと本文を分離"""
+        lines = text.strip().split('\n')
+        title = ""
+        body_lines = []
+        in_title = False
+        in_body = False
+        for line in lines:
+            line = line.strip()
+            if not line:
+                continue
+            if "タイトル" in line and ("【" in line or "[" in line):
+                in_title = True
+                in_body = False
+                continue
+            if "本文" in line and ("【" in line or "[" in line):
+                in_title = False
+                in_body = True
+                continue
+            if in_title and not title:
+                title = line
+            elif in_body:
+                body_lines.append(line)
+            elif not in_title and not in_body and not title:
+                # タイトルセクション指定がない場合、最初の非空行をタイトル扱い
+                title = line
+        body = '\n'.join(body_lines) if body_lines else text
+        return GeneratedContent(
+            title=title,
+            description=body,  # note/Substackは description フィールドに本文を格納
+            caption=title,
+        )
+
 
 # ===== 簡易テスト =====
 
@@ -212,7 +285,7 @@ if __name__ == "__main__":
     import sys
     if len(sys.argv) < 3:
         print("Usage: py content_generator.py <platform> <topic>")
-        print("Platforms: ig-feed, ig-reels, tiktok, yt, yt-shorts")
+        print("Platforms: ig-feed, ig-reels, tiktok, yt, yt-shorts, note, substack")
         sys.exit(1)
 
     gen = ContentGenerator()
@@ -229,6 +302,10 @@ if __name__ == "__main__":
         c = gen.generate_for_youtube(topic, is_shorts=False)
     elif platform == "yt-shorts":
         c = gen.generate_for_youtube(topic, is_shorts=True)
+    elif platform == "note":
+        c = gen.generate_for_note(topic)
+    elif platform == "substack":
+        c = gen.generate_for_substack(topic)
     else:
         print(f"Unknown: {platform}")
         sys.exit(1)

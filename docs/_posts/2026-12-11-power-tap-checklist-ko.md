@@ -7,19 +7,17 @@ description: "   ,    , , ,     ."
 category: "desk"
 translation_key: "power-tap-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/power-tap-checklist/"
+permalink: "/ko/2026/12/11/power-tap-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-243.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 전원 타입을 도입할 때, 연결할 기기와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 전원 관리 방법은 [재택 근무의 전원과 콘센트]와, 케이블 정리 방법은 [재택 근무의 케이블 정리]도 참고하세요.
 

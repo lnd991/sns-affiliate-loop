@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
-
 Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Mit der Einführung von Telearbeit wird die Frage, wie die Arbeitszeit zwischen Büro und Zuhause verwaltet wird, zur Aufgabe. Das japanische Ministerium für Gesundheit, Arbeit und Soziales hat eine Leitlinie zur Förderung der angemessenen Einführung und Umsetzung von Telearbeit veröffentlicht.

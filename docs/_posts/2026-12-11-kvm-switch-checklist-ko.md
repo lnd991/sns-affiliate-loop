@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-248.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 KVM 스위치를 도입할 때, 연결할 기기와 연결 방법을 먼저 확인해 두는 것이 중요합니다. 주변 기기 연결 방법은 [USB-C 허브 도입 전 확인]과, 화면 연결은 [HDMI 케이블 도입 전 확인]도 참고하세요.
 

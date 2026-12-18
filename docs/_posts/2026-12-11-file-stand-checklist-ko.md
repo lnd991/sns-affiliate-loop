@@ -7,19 +7,17 @@ description: "   ,   ,  , , ,  ,     ."
 category: "desk"
 translation_key: "file-stand-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/file-stand-checklist/"
+permalink: "/ko/2026/12/11/file-stand-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-219.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 서류를 세워서 보관할 경우, 파일 스탠드 도입을 검토할 수 있습니다. 선택하기 전에, 세울 서류의 크기와 배치 장소를 확인해 두는 것이 중요합니다. 데스크 주변의 정리는 [재택 근무의 데스크 정리]와, 세워서 읽는 방법은 [북 스탠드 도입 전 확인]도 참고하세요.
 

@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1402.svg"
 
 
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%2590%258D%25E5%2588%25BA%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 명함은 거래처나 협력자와의 접점을 남기는 중요한 정보입니다. AI로 전자화하면 검색하기 쉬워지지만, 개인 정보를 다루게 됩니다. 목적과 보존 기간을 결정하십시오.
 

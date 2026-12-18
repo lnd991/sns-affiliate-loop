@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando lavori da casa e resti a lungo seduto sulla sedia, il collo e la nuca si stancano e può capitare di valutare l'aggiunta di un poggiatesta. Però il poggiatesta è un componente che si fissa allo schienale, quindi se forma e dimensioni non sono adatte non si riesce a montarlo, oppure ti spinge la testa in avanti quando sei seduto. Prima di comprare, misura lo schienale della tua sedia e controlla la posizione della testa nella postura da seduto. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il sostegno della zona lombare [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), e per l'altezza dei piedi le verifiche prima di scegliere un poggiapiedi. 

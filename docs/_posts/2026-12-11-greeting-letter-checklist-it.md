@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di inviare una lettera di saluto  Econtenuto e periodo di invio"
+title: "Controlli prima di inviare una lettera di saluto — contenuto e periodo di invio"
 description: "Prima di inviare una lettera di saluto, riassumiamo i passi per verificare l'ambito del contenuto, il destinatario, il periodo di invio, la stampa, il metodo di spedizione e le condizioni di prezzo, e per rileggere data e destinatario prima dell'invio."
 category: business
 translation_key: greeting-letter-checklist
@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La lettera di saluto è un documento che raccoglie in poche righe parole stagionali e rispetto verso il destinatario. Se decidi prima cosa scrivere e quando inviarla, testo e periodo si accordano. Per comporre il testo consulta anche [Controlli prima di scrivere una lettera di ringraziamento  Econtenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/). 
+La lettera di saluto è un documento che raccoglie in poche righe parole stagionali e rispetto verso il destinatario. Se decidi prima cosa scrivere e quando inviarla, testo e periodo si accordano. Per comporre il testo consulta anche [Controlli prima di scrivere una lettera di ringraziamento — contenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/). 
 
 ## Voci da verificare prima della stesura
 
@@ -40,7 +39,7 @@ Prima di imbucare, rileggi per verificare che la data e il saluto stagionale non
 - Prima di inviare, confrontare data e parole stagionali, destinatario nel testo e sulla busta, e allegati
 - Per non sbagliare il periodo stagionale, decidere il giorno di invio prima di rifinire il testo
 
-Articoli simili: [Controlli prima di scrivere una lettera di ringraziamento  Econtenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/)
+Articoli simili: [Controlli prima di scrivere una lettera di ringraziamento — contenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/)
 
 ## Fonti
 

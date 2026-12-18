@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-239.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 전자 메모 패드를 도입할 때, 쓰는 곳과 지우는 방법을 먼저 확인해 두는 것이 중요합니다. 데스크 위의 메모는 [데스크 화이트보드 도입 전 확인]과, 대형 화면 작업은 [태블릿 도입 전 확인]도 참고하세요. 배치 장소와 크기도 함께 확인하면 선택하기 쉬워집니다.
 

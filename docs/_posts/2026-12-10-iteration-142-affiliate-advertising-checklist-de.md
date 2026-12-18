@@ -12,9 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Bei Affiliate-Werbung ist es wichtig, dass Leserinnen und Leser frei und vernünftig wählen können. Halten Sie getrennt, dass ein Artikel Werbung enthält, welcher Umfang sachlich bestätigt werden konnte, worauf eine Empfehlung beruht und welche Bedingungen unbestätigt sind. Hier werden keine bestimmten Produkte oder Dienste empfohlen; wir ordnen vielmehr die Prüfreihenfolge vor der Veröffentlichung. Wenn auch in diesem Artikel selbst Werbung angezeigt wird, lesen Sie diese Werbung bitte getrennt von den Einschätzungen des Artikels.
 
 ## 1. Kennzeichnen Sie an gut sichtbarer Stelle, dass es sich um Werbung handelt

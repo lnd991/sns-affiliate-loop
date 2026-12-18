@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un porta-memo  Efogli da esporre e spazio"
+title: "Controlli prima di acquistare un porta-memo — fogli da esporre e spazio"
 description: "Riassumiamo i passi per verificare nelle istruzioni il formato dei fogli da esporre, lo spazio, l'angolo, le dimensioni, il fissaggio e le condizioni di prezzo prima di acquistare un porta-memo."
 category: desk
 translation_key: memo-stand-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si valuta l'acquisto di un porta-memo, prima di sceglierlo è bene verificare il formato dei fogli da esporre e lo spazio in cui metterlo. Per i controlli correlati puoi consultare anche i controlli prima di acquistare post-it e i controlli prima di acquistare una lavagna bianca da scrivania. 
@@ -24,7 +23,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Formato dei fogli da esporre | Il formato dei fogli supportato è chiaro nelle istruzioni? |
-| Spazio | ÁEchiaro dalle istruzioni dove si può effettivamente mettere? |
+| Spazio | È chiaro dalle istruzioni dove si può effettivamente mettere? |
 | Angolo | L'angolo per una buona leggibilità è chiaro nelle istruzioni? |
 | Dimensioni | Le dimensioni sono chiare nelle istruzioni? |
 | Fissaggio | Il metodo di fissaggio è stato verificato nelle istruzioni? |

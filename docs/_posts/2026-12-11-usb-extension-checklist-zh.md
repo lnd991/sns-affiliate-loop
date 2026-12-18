@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-397.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-extension-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%BB%B6%E9%95%B7%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 当电脑主机在桌子深处时，每次插入 USB 设备都要伸手。USB 延长线的易用性会因端子形状和长度是否匹配而不同。要插入的设备的选择可以参考USB 集线器的选择方法，数据的保存位置可以参考[USB 存储器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
 affiliate_advertiser: "弥生のかんたん開業届"
 ---
-
 Lorsque vous commencez à travailler en tant que travailleur indépendant, vous devrez préparer les démarches liées à l'ouverture. Avant le dépôt, vérifier les éléments à indiquer, le destinataire du dépôt et la méthode de conservation de la copie facilitera vos démarches. Pour commencer une activité secondaire à domicile, reportez-vous également à « Commencer une activité secondaire à domicile », et pour l'organisation de la facturation, à « Comptabilisation des frais et procédures de facturation pour les freelances ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant le dépôt

@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1403.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 사업 계획서는 보조금 신청, 대출, 창업 준비, 자기 정리 등에 사용합니다. AI는 구성의 누락을 지적하거나 문장을 다듬어 줄 수 있지만, 매출 전망이나 자금의 숫자는 자신이 근거를 확인해야 합니다.
 

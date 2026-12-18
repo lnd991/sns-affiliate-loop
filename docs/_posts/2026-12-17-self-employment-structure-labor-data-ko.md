@@ -12,14 +12,12 @@ date: "2026-12-17 00:00:00 +0900"
 image: "/assets/img/post-2115.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 부업이나 독립을 생각할 때, “마찬가지로 생각하는 사람이 늘어나고 있는지”라는 인구 구조의 숫자가 판단 자료가 됩니다. 여기서는 일본 총무성 통계국 「노동력조사(기본 집계)」(2026년 10월분, 2026년 11월 말 공표)를 바탕으로, 자영업주와 피용자의 증감을 읽어냅니다.
 

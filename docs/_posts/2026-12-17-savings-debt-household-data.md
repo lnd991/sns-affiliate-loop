@@ -51,8 +51,8 @@ affiliate_advertiser: "【楽ピク】"
 
 世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、資産全体の構造は [家計の資産と年収のデータ](/sns-affiliate-loop/2026/12/17/household-assets-income-survey/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告が含まれています。
 
-## 参考リンク
+## 参考資料
 
 - 厚生労働省「2025年（令和7年）国民生活基礎調査の概況」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/20-21kekka.html)（確認日: 2026-12-17）

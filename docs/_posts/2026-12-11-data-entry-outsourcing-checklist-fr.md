@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
 affiliate_advertiser: "EMEAO!"
 ---
-
 Quand le travail de saisie de documents augmente, vous pouvez envisager de le confier à un prestataire externe. Avant de commander, il est important de définir l'étendue des tâches concernées, le format de saisie et la méthode de vérification. Pour la procédure générale d'externalisation, reportez-vous également à la procédure de vérification lors de l'externalisation d'un travail, et pour l'organisation des données, à la gestion des données en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la commande

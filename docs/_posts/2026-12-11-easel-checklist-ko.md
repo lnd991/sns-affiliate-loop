@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-341.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 서류를 세워서 보여주고 싶을 때, 이젤을 도입하면 손으로 잡지 않아도 됩니다. 선택하기 전에, 두는 물의 크기와 배치할 장소가 맞는지 확인하는 것이 중요합니다. 서서 읽는 방법은 [북 스탠드 도입 전 확인]과, 표시의 요령은 [네임 스탠드 도입 전 확인]도 참고하세요.
 

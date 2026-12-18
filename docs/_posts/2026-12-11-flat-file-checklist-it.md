@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se vuoi conservare i documenti in fasci spessi, è più facile scegliere se guardi prima il meccanismo e la rigidità della copertina di un raccoglitore a molla piatto. Poiché il meccanismo piatto inserisce i documenti sovrapposti, si decidono prima spessore e ambito dei documenti da rilegare e poi si cerca quello adatto. I controlli correlati sono raccolti anche in [i controlli prima dell'acquisto di un raccoglitore ad anelli](/sns-affiliate-loop/it/2026/12/11/binder-checklist/) e [i controlli prima dell'acquisto di un raccoglitore trasparente](/sns-affiliate-loop/it/2026/12/11/clear-book-checklist/). 

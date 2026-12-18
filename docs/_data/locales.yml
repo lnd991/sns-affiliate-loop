@@ -192,3 +192,45 @@
   published: true
   rollout_priority: 25
   reading_chars_per_minute: 800
+- code: uk
+  label: Українська
+  og_locale: uk_UA
+  dir: ltr
+  published: true
+  rollout_priority: 26
+  reading_chars_per_minute: 800
+- code: ms
+  label: Bahasa Melayu
+  og_locale: ms_MY
+  dir: ltr
+  published: true
+  rollout_priority: 27
+  reading_chars_per_minute: 1000
+- code: nl
+  label: Nederlands
+  og_locale: nl_NL
+  dir: ltr
+  published: true
+  rollout_priority: 28
+  reading_chars_per_minute: 1000
+- code: sv
+  label: Svenska
+  og_locale: sv_SE
+  dir: ltr
+  published: true
+  rollout_priority: 29
+  reading_chars_per_minute: 1000
+- code: he
+  label: עברית
+  og_locale: he_IL
+  dir: rtl
+  published: true
+  rollout_priority: 30
+  reading_chars_per_minute: 800
+- code: cs
+  label: Čeština
+  og_locale: cs_CZ
+  dir: ltr
+  published: true
+  rollout_priority: 31
+  reading_chars_per_minute: 1000

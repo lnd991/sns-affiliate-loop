@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-370.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/red-sheet-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 在教材中，有时会用红色字体写下想记住的词句，再叠上红色遮片将其盖住。导入之前，先确认想遮盖的范围以及遮片大小是否适合手边的教材，会更容易选择。遮盖文字的机制可以参考购买单词卡前确认，用颜色做标记的方法可以参考荧光笔的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

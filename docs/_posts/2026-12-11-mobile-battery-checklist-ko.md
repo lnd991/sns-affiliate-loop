@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-191.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 외출지나 이동 중에 스마트폰이나 태블릿을 사용할 때, 모바일 배터리 도입을 검토할 수 있습니다. 선택하기 전에, 용량과 연결 단자를 확인해 두는 것이 중요합니다. 연결 환경 확인은 [USB-C 허브 도입 전 확인]과, 거치 방법은 [스마트폰 스탠드 도입 전 확인]도 참고하세요.
 

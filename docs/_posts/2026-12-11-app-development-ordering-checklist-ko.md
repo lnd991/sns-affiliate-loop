@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-176.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 부업이나 사업의 안내 수단으로 앱 개발을 외부에 의뢰할 수 있습니다. 주문하기 전에, 필요한 기능과 이용 환경, 유지보수 범위를 정리해 두는 것이 중요합니다. 외주 전체의 진행 방법은 [일을 외주할 때의 확인 절차]와, 서버 계약은 [부업용 HP 렌탈 서버 계약 전 확인 절차]도 참고하세요.
 

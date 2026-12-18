@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="記事のイメージ">
+  <defs>
+    <linearGradient id="bg60077" x1="0" y1="0" x2="1200" y2="675"><stop stop-color="#170d05"/><stop offset="0.5" stop-color="#2b1a08"/><stop offset="1" stop-color="#120a04"/></linearGradient>
+    <linearGradient id="ac60077" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ea580c"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+    <radialGradient id="gl60077" cx="50%" cy="50%" r="50%"><stop stop-color="#ea580c" stop-opacity="0.25"/><stop offset="1" stop-color="#ea580c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg60077)"/>
+  <circle cx="820" cy="330" r="300" fill="url(#gl60077)"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#fb923c" font-size="16" letter-spacing="5" opacity=".9">NETWORK</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60077)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">チャンネル対策</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">2.4GHzと5GHz</text></g>
+  <g fill="none" stroke="url(#ac60077)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d='M800 300 h150' opacity='.9'/><path d='M800 270 h110' opacity='.7'/><path d='M800 240 h70' opacity='.5'/><circle cx='960' cy='300' r='10'/></g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60077</text>
+</svg>

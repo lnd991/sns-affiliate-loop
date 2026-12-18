@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-255.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 그림을 그리거나 문자 입력을 할 때, 그래픽 태블릿 도입을 검토할 수 있습니다. 선택하기 전에, 연결할 기기와 연결 방법을 확인해 두는 것이 중요합니다. 태블릿 선택 방법은 [태블릿 도입 전 확인]과, 스타일러스 펜 선택 방법은 [스타일러스 펜 도입 전 확인]도 참고하세요.
 

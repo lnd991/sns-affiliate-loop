@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When you send a notice about a gathering or a procedure, how clearly the date, time, and reply contact are written changes how the recipient acts. With a notice letter, deciding the order of what you write reduces omissions. For thank-you notes, see Thank-you letter before you write; for cover letters, see [Cover letter before you send](/sns-affiliate-loop/en/2026/12/11/cover-letter-checklist/) as well.

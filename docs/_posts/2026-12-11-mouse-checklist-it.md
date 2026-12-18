@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un mouse  Edimensioni adatte alla mano e connessione"
+title: "Controlli prima di acquistare un mouse — dimensioni adatte alla mano e connessione"
 description: "Riassumiamo i passi per verificare dimensioni adatte alla mano, rumorosità dei clic, metodo di connessione, alimentazione a batteria o ricarica, spazio e condizioni di prezzo prima di acquistare un mouse."
 category: device
 translation_key: mouse-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per un mouse che si usa ogni giorno, il livello di stanchezza cambia a seconda di quanto si adatta alla dimensione della mano. Al momento della scelta, verificare anche il suono dei clic e il metodo di connessione aiuta a immaginare meglio la comodità d'uso dopo l'acquisto. Per un quadro generale dei dispositivi di input puoi consultare anche [mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/), e per regolare lo scorrimento i controlli prima di acquistare un tappetino per mouse. 
@@ -25,8 +24,8 @@ Prima dell'acquisto verifica le seguenti voci.
 | --- | --- |
 | Dimensioni adatte alla mano | Quando lo stringi, le dita arrivano ai pulsanti? |
 | Suono dei clic | La rumorosità è chiara nelle istruzioni? |
-| Metodo di connessione | ÁEchiaro se è con filo o senza filo e se serve un ricevitore? |
-| Batteria o ricarica | ÁEchiaro il tipo di alimentazione? |
+| Metodo di connessione | È chiaro se è con filo o senza filo e se serve un ricevitore? |
+| Batteria o ricarica | È chiaro il tipo di alimentazione? |
 | Spazio | C'è margine sufficiente per muoverlo? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivo da pagare? |
 

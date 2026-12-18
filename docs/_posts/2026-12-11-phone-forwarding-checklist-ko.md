@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-167.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
+affiliate_advertiser: "Toones"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 전화 전환을 도입할 때, 연결할 전화의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 전화 응대 방법은 [재택 근무의 클라이언트 응대]와, 일정 조정 방법은 [일정 조정 진행 방법]도 참고하세요.
 

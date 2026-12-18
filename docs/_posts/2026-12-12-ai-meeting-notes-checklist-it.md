@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si passano all'IA la registrazione o la trascrizione di una riunione, si può ottenere in poco tempo una bozza delle note. D'altra parte, registrare senza consenso o condividere così come sono gli errori della trascrizione crea poi lavoro di correzione o rischi di fuga di informazioni. Decidiamo che l'IA prepara solo la bozza e che i sei punti seguenti vengono verificati da una persona. 
@@ -88,11 +87,11 @@ Le parti corrette non vanno cancellate, ma aggiunte con data e versione. Condivi
 - Riscontrare nomi e numeri con l'originale ed eliminare dati personali e credenziali prima della condivisione
 - Elencare i controlli da fare prima della condivisione e conservare le correzioni con data e versione
 
-Leggi anche: Procedura di verifica delle traduzioni con l'IA  Ecorreggere termini, numeri e desinenze confrontando con l'originale, Verifica quando si creano testi alternativi per le immagini con l'IA
+Leggi anche: Procedura di verifica delle traduzioni con l'IA — correggere termini, numeri e desinenze confrontando con l'originale, Verifica quando si creano testi alternativi per le immagini con l'IA
 
 Articoli simili: [Checklist di verifica prima di usare la traduzione con l'IA](/sns-affiliate-loop/it/2026/12/12/ai-translation-review-checklist/)
 
 ## Fonti
 
-- Commissione giapponese per la protezione delle informazioni personali (Personal Information Protection Commission) «Legge sulla protezione delle informazioni personali  Eleggi e linee guida»: [Pagina](https://www.ppc.go.jp/personalinfo/legal/) (verificato il: 2026-12-13)
+- Commissione giapponese per la protezione delle informazioni personali (Personal Information Protection Commission) «Legge sulla protezione delle informazioni personali — leggi e linee guida»: [Pagina](https://www.ppc.go.jp/personalinfo/legal/) (verificato il: 2026-12-13)
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-13)

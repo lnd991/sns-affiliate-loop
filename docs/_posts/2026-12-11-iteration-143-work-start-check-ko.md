@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-143.svg"
 
 
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 재택 근무에서는, 일을 시작하기 전의 작은 고장 때문에午前중의 작업이 멈추는 경우가 있습니다. 전원 케이블의 접촉 불량, 회선의 불안정성, 열어야 할 자료를 찾지 못하는 것. 이런 것은 나중에まとめて調べると 시간이 걸리는ため, 시작 전에 수 분으로 순서대로 확인해 두면 구분이 쉬워집니다. 여기서는, 매일 5분으로 끝내는 시작 전 확인 구성 방법을 정리합니다.
 

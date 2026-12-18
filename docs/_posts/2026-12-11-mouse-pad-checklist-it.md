@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se il movimento del mouse non è stabile, nelle operazioni più fini la mira si sposta. Per un tappetino per mouse il comfort cambia a seconda che il materiale della superficie e l'antiscivolo sul retro siano adatti alla scrivania. Per la disposizione sulla scrivania consulta anche i [controlli prima dell'acquisto di un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e per la scelta dei dispositivi di input anche i [controlli su mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/). 
@@ -27,7 +26,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Dimensioni | C'è spazio sufficiente per muovere il mouse? |
 | Materiale della superficie | La scorrevolezza è di tuo gradimento e le istruzioni lo indicano? |
 | Antiscivolo | Hai verificato che il retro non rovini la scrivania? |
-| Manutenzione | ÁEchiaro come rimuovere lo sporco? |
+| Manutenzione | È chiaro come rimuovere lo sporco? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

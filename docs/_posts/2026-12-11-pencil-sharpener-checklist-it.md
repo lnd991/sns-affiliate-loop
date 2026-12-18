@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un temperamatite  Ematite da temperare e luogo di collocazione"
+title: "Controlli prima di acquistare un temperamatite — matite da temperare e luogo di collocazione"
 description: "Riassumiamo la procedura per verificare l'ambito delle matite da temperare, il luogo di collocazione, come temperare, la gestione dei trucioli, la conservazione della lama e le condizioni di prezzo prima di introdurre un temperamatite."
 category: learn
 translation_key: pencil-sharpener-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se temperi le matite spesso, verificare prima della scelta quali matite temperare e dove collocare lo strumento rende il lavoro più semplice. Per la gestione della punta e del fusto consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). Vale la pena controllare anche se è un luogo dove i trucioli cadono facilmente. 
@@ -24,9 +23,9 @@ Prima di introdurlo, verifica i seguenti punti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Ambito delle matite da temperare | Le indicazioni chiariscono tipo e numero di matite da temperare? |
-| Luogo di collocazione | ÁEun luogo dove raccogliere facilmente i trucioli, e le indicazioni chiariscono lo spazio necessario? |
-| Come temperare | ÁEchiaro fino a che punto temperare e come far uscire la punta? |
-| Gestione dei rifiuti | ÁEchiaro come smaltire i trucioli? |
+| Luogo di collocazione | È un luogo dove raccogliere facilmente i trucioli, e le indicazioni chiariscono lo spazio necessario? |
+| Come temperare | È chiaro fino a che punto temperare e come far uscire la punta? |
+| Gestione dei rifiuti | È chiaro come smaltire i trucioli? |
 | Metodo di conservazione | Sono chiari il verso della lama e un luogo di conservazione fuori dalla portata dei bambini? |
 | Condizioni di prezzo | Sono state verificate nelle indicazioni le condizioni di prezzo del corpo e delle lame sostitutive? |
 
@@ -40,7 +39,7 @@ Dopo averlo introdotto, prova a temperare davvero una matita corta e controlla f
 - Dopo l'acquisto temperare davvero e controllare fino a che punto si riesce e se i trucioli si spargono
 - Se la gestione della lama o lo smaltimento dei trucioli non sono adatti, regolare luogo di collocazione e modo di temperare
 
-Articoli simili: [Controlli prima di acquistare matite  Ecosa scrivere e luogo di riposizione](/sns-affiliate-loop/it/2026/12/11/pencil-checklist/), [Controlli prima di acquistare un portamatita  Ematite da inserire e presa](/sns-affiliate-loop/it/2026/12/11/pencil-holder-checklist/), [Controlli prima di acquistare un cappuccio per matita  Edimensioni e tenuta](/sns-affiliate-loop/it/2026/12/11/pencil-cap-checklist/)
+Articoli simili: [Controlli prima di acquistare matite — cosa scrivere e luogo di riposizione](/sns-affiliate-loop/it/2026/12/11/pencil-checklist/), [Controlli prima di acquistare un portamatita — matite da inserire e presa](/sns-affiliate-loop/it/2026/12/11/pencil-holder-checklist/), [Controlli prima di acquistare un cappuccio per matita — dimensioni e tenuta](/sns-affiliate-loop/it/2026/12/11/pencil-cap-checklist/)
 
 ## Fonti
 

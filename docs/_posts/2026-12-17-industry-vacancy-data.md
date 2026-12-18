@@ -52,8 +52,8 @@ affiliate_advertiser: "【楽ピク】"
 
 地域別の数字は [有効求人倍率の地域差データ](/sns-affiliate-loop/2026/12/17/job-vacancy-region-data/)、雇用の出入りは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告が含まれています。
 
-## 参考リンク
+## 参考資料
 
 - 厚生労働省「一般職業紹介状況（令和8年10月分）」: [厚生労働省](https://www.mhlw.go.jp/stf/newpage_77601.html)（確認日: 2026-12-17）

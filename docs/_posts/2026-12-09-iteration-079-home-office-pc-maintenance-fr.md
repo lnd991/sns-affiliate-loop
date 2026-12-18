@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 Lorsque vous utilisez un PC professionnel en télétravail, les mises à jour du système d'exploitation et des logiciels sont importantes pour la sécurité. Surtout après la fin du support de Windows 10, vous devrez migrer vers Windows 11 et vérifier les mises à jour. Cet article organise, à partir de l'état du support Microsoft et de la politique de mise à jour, la procédure de mise à jour du PC en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Mise à jour du système d'exploitation et fin du support

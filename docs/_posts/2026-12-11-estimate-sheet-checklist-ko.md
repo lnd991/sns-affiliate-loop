@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-403.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 견적서는 견적 항목별 금액과 합계액을 나타내는 문서입니다. 작성하기 전에, 쓸 항목의 범위와 가격 조건을 확인해 두는 것이 중요합니다. 관련하는 기사로서, [청구서와 인보이스 제도]와 [영수증 파일 도입 전 확인]도 함께 확인할 수 있습니다.
 

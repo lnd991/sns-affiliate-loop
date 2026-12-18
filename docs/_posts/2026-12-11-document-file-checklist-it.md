@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un raccoglitore per documenti  Everificare il fermo e il modo di estrarre i fogli"
+title: "Controlli prima di acquistare un raccoglitore per documenti — verificare il fermo e il modo di estrarre i fogli"
 description: "Riassumiamo i passi per verificare i documenti da inserire, il tipo di fermo, il materiale della copertina, il modo di estrarre i documenti, il luogo di conservazione e le condizioni di prezzo prima di acquistare un raccoglitore per documenti."
 category: business
 translation_key: document-file-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002DC6T8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Riunendo i documenti in un solo raccoglitore e allineandoli sullo scaffale, è più facile trovarli quando servono. Con un raccoglitore per documenti, la facilità di inserire ed estrarre i fogli ogni giorno cambia a seconda che il tipo di fermo e il modo di estrarre i documenti siano adeguati. Una volta decisa la quantità di documenti da inserire, verifica in anticipo il procedimento per aprire e chiudere il fermo e l'orientamento con cui inserire e togliere i fogli. Controlli correlati sono riassunti anche nei controlli prima di acquistare una cartella semplice (flat file) e nei [controlli prima di acquistare una cartella con custodia](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/). 

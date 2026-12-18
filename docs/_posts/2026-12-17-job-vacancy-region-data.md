@@ -50,8 +50,8 @@ affiliate_advertiser: "【楽ピク】"
 
 産業別の動きは [産業別の新規求人動向](/sns-affiliate-loop/2026/12/17/industry-vacancy-data/)、転職・副業のタイミング判断は [転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告が含まれています。
 
-## 参考リンク
+## 参考資料
 
 - 厚生労働省「一般職業紹介状況（令和8年10月分）」: [厚生労働省](https://www.mhlw.go.jp/stf/newpage_77601.html)（確認日: 2026-12-17）

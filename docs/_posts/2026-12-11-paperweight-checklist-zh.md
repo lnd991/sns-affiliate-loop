@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/paperweight-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 为了防止文件移动而压住时，可能会考虑选购镇纸。在挑选之前，先确认要压住的文件范围和摆放位置很重要。文件装订的方法可参考活页夹的导入前确认，整理文件的方法可参考[裁纸机的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 选购前的确认事项

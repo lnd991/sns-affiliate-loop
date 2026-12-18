@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Si vous souhaitez que vos appareils continuent de fonctionner en cas de coupure de courant, vous pouvez envisager l'installation d'un onduleur (UPS). Avant de choisir, il est important de vérifier les appareils à raccorder et l'emplacement. Pour les vérifications générales concernant l'alimentation électrique, reportez-vous également à Alimentation électrique et prises pour le télétravail, et, pour une autre façon de disposer une source d'alimentation, à Vérifications avant l'installation d'une alimentation portable. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation

@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/receipt-file-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 收据如果一直原样放着，就会分不清是哪个月的。在整理进文件夹之前，先决定要保留哪些收据、如何分类，日后就更容易查找。发票的处理可以参考发票与合格发票制度，文件盒的选择可以参考文件盒的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

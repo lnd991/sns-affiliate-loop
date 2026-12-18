@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Raggruppare due monitor su un unico supporto libera spazio sulla scrivania e rende più facile allineare l'altezza degli schermi. Tuttavia, se si sceglie con l'idea di un solo monitor, può succedere che il piano si fletta sotto il peso di due, che la larghezza non basti e gli schermi sporgano, o che la tastiera sotto sia scomoda da estrarre. Per le basi del supporto su cui appoggiare gli schermi si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per il criterio sull'altezza, Verifiche prima di introdurre un supporto per monitor; se si fissa con bracci, Verifiche prima di introdurre l'uso di due bracci per monitor. 
@@ -28,7 +27,7 @@ Prima dell'acquisto si confrontano i sei punti seguenti con le misure reali di s
 | Inflessione | Con lo spessore del piano e la posizione delle gambe, la struttura è tale da non abbassarsi facilmente al centro? |
 | Altezza | Con entrambi appoggiati, il centro degli schermi è vicino alla linea dello sguardo da seduti? |
 | Antiscivolo | Ci sono antiscivolo sul piano e sotto le gambe, così che il supporto non scivoli nel suo insieme? |
-| Prezzo | ÁEchiaro l'importo totale comprensivo di prodotto, spedizione, parti aggiuntive e strumenti? |
+| Prezzo | È chiaro l'importo totale comprensivo di prodotto, spedizione, parti aggiuntive e strumenti? |
 
 Per la portata si pesa il corpo dei monitor e si aggiungono il peso di diffusori, piccoli oggetti e cavi. Nelle istruzioni si verifica se il valore indicato è per un solo monitor o per l'intero supporto e a quale posizione e disposizione corrisponda. Per la larghezza si misurano non solo l'ingombro degli schermi, ma anche la larghezza di piedini e basi. Se, affiancati i due monitor, le estremità sporgono dal piano, il baricentro si sposta verso l'esterno e diventa causa di inflessione.
 

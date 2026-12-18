@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 Lorsque vous utilisez un PC chaque jour en télétravail, la poussière s'accumule, l'évacuation de l'air se dégrade et l'espace libre diminue. Plutôt que d'intervenir seulement lorsqu'un problème important survient, vérifier régulièrement l'état permet de réduire les interruptions de travail. Ici, nous organisons la maintenance réalisable au quotidien. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Nettoyage du matériel

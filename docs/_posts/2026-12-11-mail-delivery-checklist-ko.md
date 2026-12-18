@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-168.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
+affiliate_advertiser: "める配くん"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 이메일 발송을 도입할 때, 발송할 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 이메일 발송 콘텐츠 기획은 [콘텐츠 마케팅의 진행 방법]과, 고객 응대 기록은 [재택 근무의 클라이언트 응대]도 참고하세요.
 

@@ -12,14 +12,12 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-50171-ai-appliance-manual-warranty-checklist.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 취급 설명서와 보증서는 고장이나 이사, 폐기할 때 필요합니다. 종이와 PDF를 같은 규칙으로 정리하면 찾는 시간을 줄일 수 있습니다. 제품의 불량이나 사고 상담은 제조사나 국민 생활 센터 등 공식 창구를 이용하십시오.
 

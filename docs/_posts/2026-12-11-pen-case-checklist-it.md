@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un astuccio per penne  Estrumenti da inserire e luogo di riposizione"
+title: "Controlli prima di acquistare un astuccio per penne — strumenti da inserire e luogo di riposizione"
 description: "Riassumiamo la procedura per verificare l'ambito degli strumenti di scrittura da inserire, il luogo di riposizione, le dimensioni, come si apre e si chiude, il trasporto e le condizioni di prezzo prima di introdurre un astuccio per penne."
 category: desk
 translation_key: pen-case-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vogliono tenere insieme gli strumenti di scrittura, può essere utile valutare l'acquisto di un astuccio per penne. Prima di sceglierlo è importante verificare l'ambito degli strumenti da inserire e il luogo in cui riporlo. Per riporli in verticale consulta anche [Controlli prima di acquistare un braccio per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/). 
@@ -26,8 +25,8 @@ Prima di introdurlo, verifica i seguenti punti.
 | Ambito degli strumenti da inserire | Sono stabiliti il tipo e il numero di strumenti da inserire? |
 | Luogo di riposizione | C'è uno spazio dove appoggiare l'astuccio? |
 | Dimensioni | Le indicazioni chiariscono le dimensioni che entrano nello spazio? |
-| Come si apre e si chiude | ÁEchiaro come si apre e si chiude? |
-| Trasporto | ÁEchiaro come trasportarlo? |
+| Come si apre e si chiude | È chiaro come si apre e si chiude? |
+| Trasporto | È chiaro come trasportarlo? |
 | Condizioni di prezzo | Sono chiari il prezzo esposto e l'importo totale effettivo da pagare? |
 
 ## Verifica dopo l'acquisto

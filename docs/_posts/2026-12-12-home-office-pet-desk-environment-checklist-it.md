@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%2583%25E3%2583%2588%25E3%2583%2599%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se il tempo passato a lavorare da casa con gli animali domestici si allunga, oltre alle cose carine aumentano anche piccoli problemi: mordere i cavi, salire sulla tastiera, peli che entrano nei dispositivi. Qui riassumiamo l'ordine con cui controllare l'ambiente della scrivania per tutelare sia la sicurezza degli animali sia la concentrazione sul lavoro. Per la salute e l'educazione degli animali rivolgiti anche al veterinario di fiducia o agli sportelli del comune.
@@ -69,10 +68,10 @@ Se il tempo passato a lavorare da casa con gli animali domestici si allunga, olt
 
 - Raccogli cibo, acqua, farmaci e accessori per la lettiera insieme alle scorte per le persone
 - Abitua gli animali all'uso di trasportino o gabbia anche nella vita quotidiana
-- Verifica le informazioni del comune sulla possibilité di accogliere animali nei luoghi di evacuazione
-- Prepara impacchi freddi e coperte per il caldo e il freddo in caso di blackout ([preparativi per calamité e blackout](/sns-affiliate-loop/it/2026/12/12/home-office-disaster-blackout-checklist/))
+- Verifica le informazioni del comune sulla possibilità di accogliere animali nei luoghi di evacuazione
+- Prepara impacchi freddi e coperte per il caldo e il freddo in caso di blackout ([preparativi per calamità e blackout](/sns-affiliate-loop/it/2026/12/12/home-office-disaster-blackout-checklist/))
 
-Il Ministero dell'ambiente pubblica linee guida per le misure di protezione degli animali in caso di calamité e materiali divulgativi sulla prevenzione dei colpi di calore negli animali ([Ministero dell'ambiente ﾂｫTutela degli animali e gestione adeguataﾂｻ](https://www.env.go.jp/nature/dobutsu/aigo/)).
+Il Ministero dell'ambiente pubblica linee guida per le misure di protezione degli animali in caso di calamità e materiali divulgativi sulla prevenzione dei colpi di calore negli animali ([Ministero dell'ambiente «Tutela degli animali e gestione adeguata»](https://www.env.go.jp/nature/dobutsu/aigo/)).
 
 ## Riepilogo
 
@@ -83,4 +82,4 @@ Il Ministero dell'ambiente pubblica linee guida per le misure di protezione degl
 
 ## Fonti
 
-- Ministero dell'ambiente ﾂｫTutela degli animali e gestione adeguataﾂｻ: [Pagina](https://www.env.go.jp/nature/dobutsu/aigo/) (verificato il: 2026-12-12)
+- Ministero dell'ambiente «Tutela degli animali e gestione adeguata»: [Pagina](https://www.env.go.jp/nature/dobutsu/aigo/) (verificato il: 2026-12-12)

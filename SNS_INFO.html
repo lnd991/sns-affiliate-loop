@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SNS情報一元管理シート</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background: #fafafa;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #111827;
+      border-bottom: 3px solid #2563eb;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #1f2937;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #374151;
+      margin-top: 1.8rem;
+      margin-bottom: 0.6rem;
+    }
+    p { margin: 0.6rem 0; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+      background: #f3f4f6;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    pre {
+      background: #1e293b;
+      color: #e2e8f0;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      line-height: 1.6;
+    }
+    pre code { background: none; padding: 0; font-size: inherit; color: inherit; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+    th, td {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f9fafb;
+      font-weight: 600;
+      color: #374151;
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f9fafb; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .badge-done { background: #dcfce7; color: #166534; }
+    .badge-wip { background: #fef3c7; color: #92400e; }
+    .badge-todo { background: #fee2e2; color: #991b1b; }
+    .note-box {
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      padding: 1rem 1.2rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+    }
+    .note-box.warning { background: #fffbeb; border-color: #f59e0b; }
+    .note-box.error { background: #fef2f2; border-color: #ef4444; }
+    ul, ol { padding-left: 1.5rem; margin: 0.6rem 0; }
+    li { margin: 0.3rem 0; }
+    hr { border: none; border-top: 1px solid #e5e7eb; margin: 2rem 0; }
+    .section { margin-bottom: 2.5rem; }
+    .footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e5e7eb;
+      color: #6b7280;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>SNS情報一元管理シート</h1>
+
+  <p>6プラットフォーム（YouTube、Instagram、TikTok、loopblog、note、Substack）のアカウント・認証・投稿情報を一元化したものです。<br>
+  投稿自動化スクリプトは <code>browser_poster.py</code>（ブラウザ操作系）および <code>social_poster.py</code>（API系）に集約しています。</p>
+
+  <hr>
+
+  <section class="section">
+    <h2>1. プラットフォーム別 サマリ</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>プラットフォーム</th>
+          <th>アカウント/ハンドル</th>
+          <th>チャンネル/ページURL</th>
+          <th>認証方式</th>
+          <th>投稿形式</th>
+          <th>投稿処理</th>
+          <th>状態</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>YouTube</td>
+          <td>チャンネル名「Loop Blog 在宅ワーク」、ハンドル <code>@loopblog.telework</code></td>
+          <td><a href="https://www.youtube.com/@loopblog.telework" target="_blank">https://www.youtube.com/@loopblog.telework</a></td>
+          <td>OAuth2（<code>youtube_client_secret.json</code> + <code>youtube_token.pickle</code>）</td>
+          <td>動画 / Shorts（タイトル・説明文・サムネイル・公開範囲）</td>
+          <td><code>browser_poster.py</code> <code>post_youtube()</code> / <code>social_poster.py</code> <code>youtube_upload()</code></td>
+          <td><span class="badge badge-done">✅ 実装済み</span></td>
+        </tr>
+        <tr>
+          <td>Instagram</td>
+          <td>ユーザー名 <code>loopblog.telework</code>（旧 <code>ai.money.history</code>）、表示名「Loop Blog 在宅ワーク」</td>
+          <td><a href="https://www.instagram.com/loopblog.telework/" target="_blank">https://www.instagram.com/loopblog.telework/</a></td>
+          <td>ブラウザ既存ログイン（Braveセッション、LoopSite経由）</td>
+          <td>フィード（画像）/ Reels（動画）/ ストーリー、キャプション</td>
+          <td><code>browser_poster.py</code> <code>post_instagram_feed()</code> / <code>post_instagram_reels()</code> / <code>social_poster.py</code> <code>insta_post_*()</code></td>
+          <td><span class="badge badge-done">✅ 実装済み</span></td>
+        </tr>
+        <tr>
+          <td>TikTok</td>
+          <td><code>@loopblog.telework</code>（旧 <code>@ai.money.history</code>）、ニックネーム「AIマネー史」</td>
+          <td><a href="https://www.tiktok.com/@loopblog.telework" target="_blank">https://www.tiktok.com/@loopblog.telework</a></td>
+          <td>ブラウザ既存ログイン（LoopSite経由）または OAuthトークン（<code>~/.config/social-upload/tiktok_token.json</code>）</td>
+          <td>動画、キャプション・ハッシュタグ・プライバシー設定</td>
+          <td><code>browser_poster.py</code> <code>post_tiktok()</code> / <code>social_poster.py</code> <code>tiktok_post_video()</code></td>
+          <td><span class="badge badge-done">✅ 実装済み</span></td>
+        </tr>
+        <tr>
+          <td>Loop Blog</td>
+          <td>独自ブログ（Jekyll / GitHub Pages）</td>
+          <td><a href="https://lnd991.github.io/sns-affiliate-loop/" target="_blank">https://lnd991.github.io/sns-affiliate-loop/</a></td>
+          <td>GitHub Pages / Jekyll ビルド</td>
+          <td>記事公開（Markdown + front matter）、SNSシェア用URL</td>
+          <td>未実装（記事投稿フローは別途ドキュメントあり）</td>
+          <td><span class="badge badge-wip">⚠️ 手動/別フロー</span></td>
+        </tr>
+        <tr>
+          <td>note</td>
+          <td>Lnd（AI・宇宙・意識・価値観などの考察記事）</td>
+          <td><a href="https://note.com/lndstickam" target="_blank">https://note.com/lndstickam</a></td>
+          <td>ブラウザ既存ログイン（Braveセッション）。公式投稿APIは非公開のためブラウザ操作</td>
+          <td>記事投稿（テキスト・アイキャッチ・見出し整形・有料記事・有料境界設定）</td>
+          <td>ブラウザ操作で投稿・設定（2026-12-18に無料6本・有料10本（各100円）公開済み。1日の公開上限に当たることがあり、同日に上限到達、残り15本は下書き）</td>
+          <td><span class="badge badge-done">✅ 運用中</span></td>
+        </tr>
+        <tr>
+          <td>Substack</td>
+          <td>A Japanese Perspective（AI・意識・宇宙・境界についての英語の考察）</td>
+          <td><a href="https://japanesethings.substack.com/" target="_blank">https://japanesethings.substack.com/</a></td>
+          <td>ブラウザ既存ログイン（Braveセッション）。公式投稿APIなしのためブラウザ操作。Stripe接続済み</td>
+          <td>ニュースレター記事投稿（無料・有料購読）</td>
+          <td>ブラウザ操作で投稿・設定（2026-12-18に英語記事8本を無料公開し無料合計10本。説明文・About・Welcomeメール設定済み。有料購読ON：月額5.00 USD、年額30.00 USD、Founding 31.00 USD）</td>
+          <td><span class="badge badge-done">✅ 運用中</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr>
+
+  <section class="section">
+    <h2>2. 認証情報・ファイル場所（保存先）</h2>
+
+    <table>
+      <thead>
+        <tr><th>項目</th><th>ファイルパス</th><th>備考</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>YouTube OAuth クライアントシークレット</td><td><code>./youtube_client_secret.json</code></td><td>Google Cloud Consoleで作成</td></tr>
+        <tr><td>YouTube OAuth トークン</td><td><code>./youtube_token.pickle</code></td><td><code>social_poster.py</code> が自動保存</td></tr>
+        <tr><td>TikTok OAuth トークン</td><td><code>~/.config/social-upload/tiktok_token.json</code></td><td><code>tiktok-workflow/WORKFLOW.md</code> 参照</td></tr>
+        <tr><td>TikTok Cookie</td><td><code>./tiktok_cookies.json</code></td><td><code>social_config.json</code> の <code>tiktok.cookies_file</code></td></tr>
+        <tr><td>Instagram セッション</td><td><code>./insta_session.json</code></td><td><code>social_poster.py</code> が自動保存</td></tr>
+        <tr><td>Instagram 認証情報</td><td><code>social_config.json</code> → <code>instagram.*</code></td><td>ブラウザ既存ログインを優先（LoopSite）</td></tr>
+        <tr><td>統合設定ファイル</td><td><code>social_config.json</code></td><td>全プラットフォームの設定を一元管理</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note-box warning">
+      <strong>注意:</strong> 認証情報（パスワード・トークン・クッキー等）は <code>social_config.json</code> には実値を書き込まず、プレースホルダーのままにするか、環境変数/外部シークレット管理で注入してください。<br>
+      <code>AGENTS.md</code> によると、成果物・バックアップは <code>C:\</code> に保存し、<code>R:\</code>（キャッシュドライブ、シャットダウンで消滅）には置かないこと。
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="section">
+    <h2>3. 投稿ワークフロー（自動化済み）</h2>
+
+    <h3>YouTube（ブラウザ版：<code>browser_poster.py</code>）</h3>
+    <ol>
+      <li><code>https://studio.youtube.com/</code> へ移動</li>
+      <li>「動画をアップロード」→「ファイルを選択」→ 動画ファイルをJS DataTransferでセット</li>
+      <li>タイトル・説明文入力</li>
+      <li>「いいえ、子ども向けではありません」を選択</li>
+      <li>「公開設定」タブへ移動 → 公開範囲（公開/限定公開/非公開）を選択</li>
+      <li>「保存」または「公開」をクリック → 完了確認 → 動画URL取得</li>
+    </ol>
+
+    <h3>YouTube（API版：<code>social_poster.py</code>）</h3>
+    <ul>
+      <li><code>youtube_auth()</code> で OAuth2 認証</li>
+      <li><code>youtube_upload()</code> で動画アップロード（ resumable、進捗表示対応）</li>
+      <li>Shorts 判定：<code>#shorts</code> タグまたは縦長動画で自動的に <code>Shorts</code> タグ付与</li>
+      <li><code>youtube_upload_thumbnail()</code> でサムネイル設定</li>
+    </ul>
+
+    <h3>Instagram（ブラウザ版：<code>browser_poster.py</code>）</h3>
+    <ol>
+      <li><code>https://www.instagram.com/</code> へ移動 → 「投稿」ボタンクリックで作成ダイアログを開く</li>
+      <li>画像/動画ファイルを <code>input[type=file]</code> にセット</li>
+      <li>「次へ」×2（トリミング→編集）をクリック</li>
+      <li>キャプション入力 → 「シェア」→「完了」</li>
+      <li>「投稿をシェアしました」で完了確認</li>
+    </ol>
+
+    <h3>TikTok（ブラウザ版：<code>browser_poster.py</code>）</h3>
+    <ol>
+      <li><code>https://www.tiktok.com/tiktokstudio/upload</code> へ移動</li>
+      <li>チュートリアルポップアップがあれば閉じる</li>
+      <li>動画ファイルセット → アップロード完了待ち（「再試行」が出たら失敗）</li>
+      <li>キャプション入力 → 「投稿」クリック</li>
+      <li>「投稿が公開されました」または「動画を管理」で完了確認</li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section class="section">
+    <h2>4. ブログ・ニュースレター（Loop Blog / note / Substack）</h2>
+
+    <h3>Loop Blog（独自ブログ）</h3>
+    <ul>
+      <li>URL: <a href="https://lnd991.github.io/sns-affiliate-loop/" target="_blank">https://lnd991.github.io/sns-affiliate-loop/</a></li>
+      <li>構成: Jekyll / GitHub Pages、記事は <code>docs/_posts/</code> に Markdown + front matter で配置</li>
+      <li>公開フロー: 記事作成 → レビュー（<code>reviews/</code> ディレクトリ） → GitHub Pages へ push → ビルド成功で公開</li>
+      <li>SNS連携: 公開記事URLを YouTube 説明文 / Instagram キャプション / TikTok キャプション / note / Substack に掲載してクロスポスト</li>
+      <li>参考: <code>ADS.md</code>（広告リンク選定記録）、<code>STATE.md</code>（公開記事累計数）、<code>HANDOFF.md</code>（引き継ぎ）</li>
+      <li><strong>実装課題:</strong> ブラウザ操作による記事投稿 or GitHub API によるファイル作成・PR・マージを自動化するか検討</li>
+    </ul>
+
+    <h3>note</h3>
+    <ul>
+      <li>アカウント: Lnd（<a href="https://note.com/lndstickam" target="_blank">https://note.com/lndstickam</a>）。AI・宇宙・意識・価値観などの考察記事が中心で、Loop Blogとは別軸</li>
+      <li>投稿形式: 記事（テキスト・アイキャッチ・見出し整形・有料記事・有料境界設定）</li>
+      <li>認証方式: 公式投稿APIは非公開のため、Braveのブラウザ既存ログインによるブラウザ操作で投稿・設定する（決定済み）</li>
+      <li>2026-12-18実績: 無料6本・有料10本（各100円）を公開。アイキャッチ設定・見出し整形・有料境界設定もブラウザ操作で実施済み</li>
+      <li><strong>注意:</strong> 1日の公開上限に当たることがある。2026-12-18に上限へ到達し、残り15本は下書きのまま。公開は少しずつ行う</li>
+    </ul>
+
+    <h3>Substack</h3>
+    <ul>
+      <li>アカウント: A Japanese Perspective（<a href="https://japanesethings.substack.com/" target="_blank">https://japanesethings.substack.com/</a>）。AI・意識・宇宙・境界についての英語の考察</li>
+      <li>投稿形式: ニュースレター記事（メール配信付き、無料・有料購読）</li>
+      <li>認証方式: 公式投稿APIはないため、Braveのブラウザ既存ログインによるブラウザ操作で投稿・設定する（決定済み）</li>
+      <li>2026-12-18実績: 英語記事8本を無料公開し無料合計10本。説明文・About・Welcomeメール設定済み</li>
+      <li>有料購読: Stripe接続済み・有料購読ON（月額5.00 USD、年額30.00 USD、Founding 31.00 USD）。受け取りはStripe経由</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section class="section">
+    <h2>5. クロスポスト運用ルール（案）</h2>
+    <ol>
+      <li>1つのトピックでコンテンツを生成 → 各プラットフォームに最適化した形式で投稿</li>
+      <li>YouTube 動画 → Instagram Reels / TikTok に短縮版を流用</li>
+      <li>記事（Loop Blog / note / Substack） → YouTube 説明文・SNSキャプションにリンクを掲載</li>
+      <li>投稿結果は <code>post_results.json</code>（<code>sns_auto_poster.py</code> <code>save_results()</code>）に記録</li>
+      <li>失敗したプラットフォームはリトライまたは手動投稿に切り替え</li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section class="section">
+    <h2>6. 参考ファイル一覧</h2>
+    <table>
+      <thead><tr><th>ファイル</th><th>用途</th></tr></thead>
+      <tbody>
+        <tr><td><code>browser_poster.py</code></td><td>ブラウザ操作ベース SNS自動投稿（YouTube/Instagram/TikTok）</td></tr>
+        <tr><td><code>sns_auto_poster.py</code></td><td>全SNS統合自動投稿CLI（トピック→生成→投稿）</td></tr>
+        <tr><td><code>social_poster.py</code></td><td>APIベース SNS投稿（Instagram API / TikTok uploader / YouTube Data API）</td></tr>
+        <tr><td><code>social_config.json</code></td><td>各プラットフォームの認証・接続設定</td></tr>
+        <tr><td><code>content_generator.py</code></td><td>トピックからSNS用コンテンツ（キャプション等）をAI生成</td></tr>
+        <tr><td><code>free_ai.py</code></td><td>無料AIクライアント（コンテンツ生成用）</td></tr>
+        <tr><td><code>WORKFLOW.md</code> (youtube-workflow/)</td><td>YouTube ワークフロー詳細</td></tr>
+        <tr><td><code>WORKFLOW.md</code> (tiktok-workflow/)</td><td>TikTok ワークフロー詳細</td></tr>
+        <tr><td><code>ADS.md</code></td><td>アフィリエイト広告リンク選定記録（SNS掲載可否含む）</td></tr>
+        <tr><td><code>STATE.md</code></td><td>公開記事累計・運用状態</td></tr>
+        <tr><td><code>HANDOFF.md</code></td><td>次回作業引き継ぎ</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr>
+
+  <section class="section">
+    <h2>7. 次のアクション案</h2>
+    <ul>
+      <li><input type="checkbox" disabled checked> Loop Blog / note / Substack のアカウント・URLを確定し、本シートに反映（2026-12-18）</li>
+      <li><input type="checkbox" disabled checked> note / Substack の認証方式を決定（公式投稿APIがないためブラウザ操作）</li>
+      <li><input type="checkbox" disabled checked> note / Substack へブラウザ操作で投稿・設定を実施（2026-12-18）</li>
+      <li><input type="checkbox" disabled> <code>social_config.json</code> に Loop Blog / note / Substack の設定項目を追加</li>
+      <li><input type="checkbox" disabled> <code>browser_poster.py</code> に <code>post_note()</code>, <code>post_substack()</code> を実装</li>
+      <li><input type="checkbox" disabled> <code>sns_auto_poster.py</code> のプラットフォーム選択肢に note / Substack を追加</li>
+      <li><input type="checkbox" disabled> 投稿結果保存先・履歴管理の仕組みを整備</li>
+      <li><input type="checkbox" disabled> note残り下書き15本を、公開上限に注意して少しずつ公開</li>
+    </ul>
+  </section>
+
+  <div class="footer">
+    SNS情報一元管理シート — Generated from <code>SNS_INFO.md</code>（2026-12-18更新）
+  </div>
+</body>
+</html>

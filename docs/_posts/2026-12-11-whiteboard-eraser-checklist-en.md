@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%82%A4%E3%83%AC%E3%82%A4%E3%82%B5%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 If writing on the board stays faintly visible even after you erase it, the next writing becomes hard to read. An eraser's usability changes with whether the material of the erasing surface and the shape of the handle suit you. For preparing the board, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/); for the writing tool, see [Whiteboard marker before you buy](/sns-affiliate-loop/en/2026/12/11/whiteboard-marker-checklist/). This English edition does not carry the Japanese edition's affiliate link.

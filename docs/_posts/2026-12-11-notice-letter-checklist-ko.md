@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-415.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 공지문을 도입할 때, 쓸 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 감사 편지 도입 방법은 [감사 편지 도입 전 확인]과, 청구서 도입 방법은 [청구서 도입 전 확인]도 참고하세요.
 

@@ -12,14 +12,12 @@ date: "2026-12-17 00:00:00 +0900"
 image: "/assets/img/post-2114.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 재택근무를 포함한 텔레워크가 “확산된 일시적 현상”인지 “정착한 일하는 방식”인지는, 매년 같은 방법으로行われる 정부 조사 숫자로 확인할 수 있습니다. 여기서는 일본 국토교통성 「텔레워크 인구 실태 조사」(레이와 7년도, 2026년 3월 4일 공표)의 숫자를 사용해서 텔레워크 실시율의 현재를 읽어냅니다. 이 한국어판에는 일본어판의 제휴 링크가 포함되어 있지 않습니다.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Si vous envisagez d'installer un commutateur KVM, il est important de vérifier, avant de choisir, les appareils à connecter et la méthode de commutation. Pour la connexion des périphériques, reportez-vous également à « Vérifications avant l'achat d'un hub USB-C », et pour la connexion à l'écran, à « Vérifications avant l'achat d'un câble HDMI ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation

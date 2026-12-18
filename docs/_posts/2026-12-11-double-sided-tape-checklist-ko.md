@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-308.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 물을 붙여 고정하는 경우, 양면 테이프 도입을 검토할 수 있습니다. 선택하기 전에, 붙이는 물의 범위와 배치 장소를 확인하는 것이 중요합니다. 붙여 표식을 붙이는 방법은 [마스킹 테이프 도입 전 확인]과, 발라서 붙이는 방법은 [접착 스틱 도입 전 확인]을 참고하세요.
 

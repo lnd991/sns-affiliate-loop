@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Durante il lavoro da casa capitano problemi come le videoconferenze che si interrompono, i trasferimenti di file lenti o il Wi-Fi debole solo in una stanza: la soluzione cambia a seconda che la causa sia la linea, il router o il dispositivo. Riavviare piéｹ volte in anticipo puéｲ cancellare gli indizi sul sintomo. Prima di isolare il problema, annotare ciéｲ che sta accadendo rende molto piéｹ semplice decidere in seguito. Quando arriva il momento di misurare la velocité, consulta anche la [lista di controllo prima di introdurre un test di velocité della rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/); se stai valutando di riavviare il router, la lista di controllo sulla decisione e la procedura di riavvio del router; se non si connette solo la banda 6 GHz, la lista di controllo per verificare quando il Wi-Fi 6 GHz non si connette.
+Durante il lavoro da casa capitano problemi come le videoconferenze che si interrompono, i trasferimenti di file lenti o il Wi-Fi debole solo in una stanza: la soluzione cambia a seconda che la causa sia la linea, il router o il dispositivo. Riavviare più volte in anticipo può cancellare gli indizi sul sintomo. Prima di isolare il problema, annotare ciò che sta accadendo rende molto più semplice decidere in seguito. Quando arriva il momento di misurare la velocità, consulta anche la [lista di controllo prima di introdurre un test di velocità della rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/); se stai valutando di riavviare il router, la lista di controllo sulla decisione e la procedura di riavvio del router; se non si connette solo la banda 6 GHz, la lista di controllo per verificare quando il Wi-Fi 6 GHz non si connette.
 
 ## Punti da verificare prima di iniziare
 
@@ -27,16 +26,16 @@ Prima di cominciare a isolare il problema, scrivi su un foglio questi sei punti.
 | Confronto tra cavo e wireless | Migliora se collegato con cavo LAN? Se usi il Wi-Fi, stai usando 2,4 GHz, 5 GHz o 6 GHz? |
 | Ambito dei dispositivi coinvolti | Riguarda un solo dispositivo, tutti quelli della famiglia o solo una determinata app o un sito? |
 | Verifica per apparecchio | Fino a dove arriva la connessione: terminazione ottica (ONU), router, ripetitore o dispositivo? |
-| Ordine di riavvio | Sei pronto a procedere nell'ordine dispositivo, ripetitore, router, ONU? Non éｨ in corso un aggiornamento? |
+| Ordine di riavvio | Sei pronto a procedere nell'ordine dispositivo, ripetitore, router, ONU? Non è in corso un aggiornamento? |
 | Registro e interlocutore | Hai annotato data, ora, risultati e modifiche, e a chi rivolgerti tra fornitore e produttore? |
 
 ### Definire il sintomo
 
-Non limitarti a scrivere ﾂｫlentoﾂｻ: descrivi concretamente come si manifesta, ad esempio che non si connette, che si interrompe, che non si apre solo un certo sito o che éｨ lento solo al mattino. Se identifichi l'operazione e l'orario in cui il problema si riproduce, diventa piéｹ facile distinguere se si tratta di congestione o di un guasto dell'apparecchio.
+Non limitarti a scrivere «lento»: descrivi concretamente come si manifesta, ad esempio che non si connette, che si interrompe, che non si apre solo un certo sito o che è lento solo al mattino. Se identifichi l'operazione e l'orario in cui il problema si riproduce, diventa più facile distinguere se si tratta di congestione o di un guasto dell'apparecchio.
 
 ### Confronto tra cavo e wireless
 
-Collega lo stesso dispositivo al router con un cavo LAN e confronta nello stesso periodo di tempo. Se con il cavo non ci sono problemi ed éｨ lento solo il wireless, sospetta il lato Wi-Fi; se entrambi si comportano allo stesso modo, sospetta la linea o il router. Poiché il Wi-Fi cambia copertura a seconda della banda di frequenza, annota anche a quale banda sei connesso.
+Collega lo stesso dispositivo al router con un cavo LAN e confronta nello stesso periodo di tempo. Se con il cavo non ci sono problemi ed è lento solo il wireless, sospetta il lato Wi-Fi; se entrambi si comportano allo stesso modo, sospetta la linea o il router. Poiché il Wi-Fi cambia copertura a seconda della banda di frequenza, annota anche a quale banda sei connesso.
 
 ### Ambito dei dispositivi coinvolti
 
@@ -52,7 +51,7 @@ Se spegni l'alimentazione, fallo nell'ordine dispositivo, ripetitore, router, ON
 
 ### Registro e interlocutore
 
-Annota riga per riga data e ora, sintomo, se era collegato via cavo o wireless, risultati delle misurazioni e impostazioni modificate. Se il problema non migliora, distingui lo sportello in base a chi sospetti tra linea e router e contattalo allegando le note: la conversazione procederé piéｹ in fretta.
+Annota riga per riga data e ora, sintomo, se era collegato via cavo o wireless, risultati delle misurazioni e impostazioni modificate. Se il problema non migliora, distingui lo sportello in base a chi sospetti tra linea e router e contattalo allegando le note: la conversazione procederà più in fretta.
 
 ## Verifica dopo l'isolamento
 
@@ -66,5 +65,5 @@ Dopo un riavvio o una modifica delle impostazioni, verifica sempre di nuovo il s
 
 ## Fonti
 
-- Agenzia giapponese per i consumatori (Consumer Affairs Agency) ﾂｫLegge sulle rappresentazioni ingannevoli ecc.ﾂｻ: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida per l'introduzione e l'attuazione adeguate del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)

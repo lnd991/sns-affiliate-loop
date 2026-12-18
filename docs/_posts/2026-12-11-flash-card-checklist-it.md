@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se valuti l'acquisto di schede mnemoniche per lo studio, è importante verificare prima l'ambito da memorizzare e la conservazione. In base all'ambito da memorizzare, controlla anche dimensioni e trasporto. Per come cercare consulta anche [i controlli prima dell'acquisto di un dizionario elettronico](/sns-affiliate-loop/it/2026/12/11/electronic-dictionary-checklist/) e [i controlli prima dell'acquisto di una lavagna bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/). 
@@ -27,7 +26,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Dimensioni | Le dimensioni per usarle tenendole in mano sono chiare nella guida? |
 | Modo d'uso | La procedura per scrivere e rileggere è chiara nella guida? |
 | Conservazione | Sono chiari il posto e il modo di conservarle quando non si usano? |
-| Trasporto | ÁEchiaro quanto ingombro comportano quando le porti con te? |
+| Trasporto | È chiaro quanto ingombro comportano quando le porti con te? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

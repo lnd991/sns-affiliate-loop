@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 If you are rethinking how you open your mail, you may consider getting a letter opener. Before choosing one, it is important to check what mail you will open and where you will keep it. For related checks, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/) and [Shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This English edition does not carry the Japanese edition's affiliate link.

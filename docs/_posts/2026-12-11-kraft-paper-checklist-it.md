@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare carta kraft  Everificare cosa avvolgere e come tagliare"
+title: "Controlli prima di acquistare carta kraft — verificare cosa avvolgere e come tagliare"
 description: "Riassumiamo i passi per verificare, prima di acquistare carta kraft, l'ambito degli oggetti da avvolgere, lo spessore della carta, come tagliare, come piegare, come conservare e le condizioni di prezzo."
 category: desk
 translation_key: kraft-paper-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si avvolgono regali o documenti, la carta kraft è comoda. Se si decide prima se la dimensione dell'oggetto da avvolgere e lo spessore della carta sono adatti, è più difficile che si formino pieghe. Per le buste da usare per avvolgere consulta i [controlli prima di acquistare buste](/sns-affiliate-loop/it/2026/12/11/envelope-checklist/), e per la conservazione dopo l'avvolgimento anche i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). 
@@ -23,7 +22,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito degli oggetti da avvolgere | ÁEdecisa la dimensione degli oggetti da avvolgere? |
+| Ambito degli oggetti da avvolgere | È decisa la dimensione degli oggetti da avvolgere? |
 | Spessore della carta | Lo spessore resiste agli strappi, per quanto indicato nelle istruzioni? |
 | Come tagliare | Hai deciso lo strumento per tagliare dritto? |
 | Come piegare | Conosci l'ordine con cui piegare gli angoli? |

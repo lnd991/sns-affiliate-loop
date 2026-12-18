@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-400.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/resume-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 在准备应聘材料时，如果履历书漏了项目，往往会在提交之后才发现。先决定要写的项目和照片的处理方式，可以减少重写。详细书写职历的文件可以参考职务经历书的导入前确认，应聘材料的保管可以参考透明文件夹的导入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

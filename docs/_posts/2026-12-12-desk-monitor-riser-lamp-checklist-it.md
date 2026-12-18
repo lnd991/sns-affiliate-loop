@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se c'è spazio sotto il rialzo per monitor, puoi sistemare una lampada da tavolo davanti alla tastiera e usare più liberamente il piano. Tuttavia, se scegli solo in base all'impressione che «ci stia», possono nascere problemi: la testa della lampada urta, il cavo non esce, il calore si accumula. Per scegliere il rialzo in sé leggi le verifiche prima di acquistare un rialzo per monitor; per la lampada da sola, le verifiche prima di acquistare una lampada da scrivania con braccio e le verifiche prima di acquistare una luce da sottoscrivania. 
@@ -28,11 +27,11 @@ Dopo aver scelto provvisoriamente la lampada e il rialzo, verifica in ordine le 
 | Direzione della luce | Si riesce a orientarla per illuminare le mani senza riflessi sullo schermo? |
 | Dissipazione del calore | Lo spazio permette al calore della lampada di non accumularsi? Cavi e documenti sono lontani? |
 | Dimensioni | Larghezza e profondità del rialzo non interferiscono con tastiera, mouse e piedini del monitor? |
-| Prezzo | ÁEchiaro il totale di rialzo, lampada, alimentatore ed eventuale prolunga? |
+| Prezzo | È chiaro il totale di rialzo, lampada, alimentatore ed eventuale prolunga? |
 
 ## Dimensioni della lampada e altezza sotto il rialzo
 
-La prima cosa da misurare è l'«ingombro interno» sotto il rialzo. Misura con il metro l'altezza interna tra i piedini, non quella esterna. ÁEpiù sicuro sommare all'altezza della testa della lampada anche la corsa dovuta all'orientamento. Controlla nel disegno quotato del manuale anche le sporgenze di interruttori e manopole e la posizione della presa del cavo. Verifica inoltre che ci sia uno spazio per far uscire il cavo da dietro il rialzo: senza, l'installazione resta instabile con il cavo schiacciato.
+La prima cosa da misurare è l'«ingombro interno» sotto il rialzo. Misura con il metro l'altezza interna tra i piedini, non quella esterna. È più sicuro sommare all'altezza della testa della lampada anche la corsa dovuta all'orientamento. Controlla nel disegno quotato del manuale anche le sporgenze di interruttori e manopole e la posizione della presa del cavo. Verifica inoltre che ci sia uno spazio per far uscire il cavo da dietro il rialzo: senza, l'installazione resta instabile con il cavo schiacciato.
 
 ## Come leggere la portata
 

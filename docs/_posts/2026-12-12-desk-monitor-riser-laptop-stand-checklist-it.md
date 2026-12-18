@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si mette il monitor esterno su un rialzo e si sistemano il laptop e il suo supporto sotto di esso, si guadagna spazio sulla scrivania e si aggiunge uno schermo. Tuttavia non basta che «il supporto ci stia sotto». Il supporto ha un'inclinazione, il laptop produce calore e il peso del monitor grava sul piano del rialzo. Prima dell'acquisto, se si misurano le dimensioni e il peso del supporto, del laptop, del monitor e della scrivania che già si possiedono e le si confrontano con le indicazioni del prodotto, si riducono i riposizionamenti dopo la consegna. Per le basi sull'altezza dello schermo si consultino i controlli prima di introdurre un supporto per monitor, per la regolazione dell'altezza del supporto i controlli prima di introdurre i componenti di regolazione dell'altezza del supporto per laptop, e se lo scopo è il raffreddamento anche i controlli prima di introdurre un supporto ventilato per laptop. 

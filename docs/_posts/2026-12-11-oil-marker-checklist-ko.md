@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-314.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 유성 마커를 도입할 때, 쓸 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 형광펜 도입 방법은 [형광펜 도입 전 확인]과, 볼펜 도입 방법은 [볼펜 도입 전 확인]도 참고하세요.
 

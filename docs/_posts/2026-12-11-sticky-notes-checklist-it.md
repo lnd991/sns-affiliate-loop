@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre le note adesive  Edove attaccarle e dimensioni"
+title: "Controlli prima di introdurre le note adesive — dove attaccarle e dimensioni"
 description: "Prima di introdurre le note adesive, riassumiamo i passi per verificare dove attaccarle, le dimensioni, l'uso, il numero di fogli, il metodo di conservazione e le condizioni di prezzo."
 category: learn
 translation_key: sticky-notes-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si introducono le note adesive, prima di sceglierle è importante verificare dove attaccarle e le dimensioni. Se si considerano in anticipo anche il numero di fogli necessari e il modo di conservarle in base al luogo e alle dimensioni, sarà più facile usarle dopo l'introduzione. Consulta anche i [controlli prima di introdurre una lavagna bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/) e i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
@@ -23,11 +22,11 @@ Prima di introdurle verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Luogo in cui attaccarle | ÁEstato deciso dove attaccarle? |
+| Luogo in cui attaccarle | È stato deciso dove attaccarle? |
 | Dimensioni | Le dimensioni sono chiare dalle istruzioni? |
 | Uso | Le istruzioni indicano il tipo adatto all'uso? |
 | Numero di fogli | Le istruzioni indicano il numero di fogli necessario? |
-| Metodo di conservazione | ÁEstato assicurato un luogo dove conservarle? |
+| Metodo di conservazione | È stato assicurato un luogo dove conservarle? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-159.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
+affiliate_advertiser: "Audible"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 오디오북은 이동 중이나 작업 틈틈이 책 내용을 들을 수 있는 방법입니다. 단지 듣기만 하지 않고, 듣는 시간과 메모 방법을 정해 두면, 내용을 일에 활용하기 쉬워집니다. 전자책이나 종이책으로의 읽기 습관은 [전자책으로 학습을 계속하는 방법]과, 학습 계획은 [재택 근무의 학습 계획]도 참고하세요.
 

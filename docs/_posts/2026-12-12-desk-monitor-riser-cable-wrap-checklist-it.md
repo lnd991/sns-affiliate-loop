@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259D%25A2%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25B9%25E3%2583%258A%25E3%2583%25BC%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Far passare i cavi sotto il rialzo per monitor libera la scrivania. Il nastro a velcro (chiusura a strappo) si apre e si chiude quante volte vuoi ed è adatto ai punti in cui aggiungi o togli cablaggi. Tuttavia, se larghezza e lunghezza non sono adatte non tiene, e se stringi troppo puoi danneggiare i cavi. Misurando prima l'apertura sotto il supporto e lo spessore del fascio, ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta «Verifiche prima di installare un supporto per monitor», per le sole fascette [Verifiche prima di introdurre fascette per cavi](/sns-affiliate-loop/it/2026/12/12/cable-ties-checklist/), e per l'organizzazione dei cavi anche [Verifiche prima di introdurre un kit di gestione cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). 
@@ -26,7 +25,7 @@ Decidi i cavi da far passare sotto e il peso del monitor da appoggiare sul suppo
 | Larghezza del nastro | La larghezza basta rispetto allo spessore dei cavi riuniti? Passa nello spazio del supporto? |
 | Lunghezza | Dopo l'avvolgimento resta una lunghezza in cui le parti in velcro si sovrappongono? |
 | Come riunire i cavi | Hai separato alimentazione e dati, senza stringere troppo? |
-| Differenza rispetto alle fascette | ÁEun cablaggio che si apre e chiude o che non si muove? |
+| Differenza rispetto alle fascette | È un cablaggio che si apre e chiude o che non si muove? |
 | Dimensioni | Dimensioni esterne del supporto, altezza e profondità dell'apertura inferiore, peso di monitor e base |
 | Prezzo | Totale di supporto, nastro, spedizione e tasse, e condizioni di reso |
 
@@ -48,7 +47,7 @@ Le fascette, una volta strette, non si tolgono se non tagliandole, e se stringi 
 
 ## Le dimensioni dipendono da monitor e scrivania
 
-Scegli l'altezza del supporto in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi, e una distanza tra schermo e occhi di 20 E0 pollici (50 E00 cm). Misura anche se le dimensioni esterne del supporto stanno nella profondità della scrivania, se i cavi con le spine passano nell'altezza dell'apertura inferiore e se la base non sporge dal piano. Poiché il nastro può essere più spesso delle fascette, considera anche l'ingombro dopo il passaggio.
+Scegli l'altezza del supporto in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi, e una distanza tra schermo e occhi di 20–40 pollici (50–100 cm). Misura anche se le dimensioni esterne del supporto stanno nella profondità della scrivania, se i cavi con le spine passano nell'altezza dell'apertura inferiore e se la base non sporge dal piano. Poiché il nastro può essere più spesso delle fascette, considera anche l'ingombro dopo il passaggio.
 
 ## Prezzo
 

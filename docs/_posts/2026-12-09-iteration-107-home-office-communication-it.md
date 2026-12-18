@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 Nelle riunioni online espressioni e pause sono diverse da quelle in presenza, e nascono problemi come il suono poco chiaro o l'incertezza sul momento di intervenire. Oltre alle impostazioni di apparecchi e strumenti, servono accorgimenti su come condurre la riunione. Qui organizziamo dalla preparazione al follow-up. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Preparazione prima della riunione

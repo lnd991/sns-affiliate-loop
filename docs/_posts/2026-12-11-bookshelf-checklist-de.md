@@ -1,41 +1,46 @@
-﻿---
+---
 layout: post
-title: "Béｼcherregal vor der Anschaffung préｼfen 窶・unterzubringende Béｼcher und Aufstellort préｼfen"
-description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Béｼcherregals den Bereich der unterzubringenden Béｼcher, den Aufstellort, die Gréｶé歹, die Anzahl der Regalbéｶden, die Montage und die Preisbedingungen préｼfen."
+title: "Bücherregal vor der Anschaffung prüfen – unterzubringende Bücher und Aufstellort prüfen"
+description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Bücherregals den Bereich der unterzubringenden Bücher, den Aufstellort, die Größe, die Anzahl der Regalböden, die Montage und die Preisbedingungen prüfen."
 category: desk
 translation_key: bookshelf-checklist
 lang: de
 permalink: /de/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Béｼcher gesammelt aufbewahren méｶchten, kann die Anschaffung eines Béｼcherregals infrage kommen. Bevor Sie eines auswé､hlen, ist es wichtig, den Bereich der unterzubringenden Béｼcher und den Aufstellort zu préｼfen. Zum Aufstellen von Béｼchern lesen Sie auch [die Checks vor der Anschaffung eines Buchendes](/sns-affiliate-loop/de/2026/12/11/bookend-checklist/), und zur Aufbewahrung von Dokumenten [die Checks vor der Anschaffung eines Aktensté､nders](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/).
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
-## Préｼfpunkte vor der Anschaffung
+Wenn Sie Bücher gesammelt aufbewahren möchten, kann die Anschaffung eines Bücherregals infrage kommen. Bevor Sie eines auswählen, ist es wichtig, den Bereich der unterzubringenden Bücher und den Aufstellort zu prüfen. Zum Aufstellen von Büchern lesen Sie auch [die Checks vor der Anschaffung eines Buchendes](/sns-affiliate-loop/de/2026/12/11/bookend-checklist/), und zur Aufbewahrung von Dokumenten [die Checks vor der Anschaffung eines Aktenständers](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/).
 
-Bevor Sie anschaffen, préｼfen Sie die folgenden Punkte.
+## Prüfpunkte vor der Anschaffung
 
-| Préｼfpunkt | Was zu préｼfen ist |
+Bevor Sie anschaffen, prüfen Sie die folgenden Punkte.
+
+| Prüfpunkt | Was zu prüfen ist |
 | --- | --- |
-| Bereich der unterzubringenden Béｼcher | Sind Art und Menge der Béｼcher festgelegt? |
-| Aufstellort | Ist ein Platz féｼr das Béｼcherregal vorhanden? |
-| Gréｶé歹 | Passt das Regal an den Aufstellort, oder ist es der Anleitung zu entnehmen? |
-| Anzahl der Regalbéｶden | Ist die Anzahl der Regalbéｶder der Anleitung zu entnehmen? |
+| Bereich der unterzubringenden Bücher | Sind Art und Menge der Bücher festgelegt? |
+| Aufstellort | Ist ein Platz für das Bücherregal vorhanden? |
+| Größe | Passt das Regal an den Aufstellort, oder ist es der Anleitung zu entnehmen? |
+| Anzahl der Regalböden | Ist die Anzahl der Regalböder der Anleitung zu entnehmen? |
 | Montage | Ist die Montagemethode bekannt? |
-| Preisbedingungen | Sind die Preisangabe und der tatsé､chlich zu zahlende Gesamtbetrag bekannt? |
+| Preisbedingungen | Sind die Preisangabe und der tatsächlich zu zahlende Gesamtbetrag bekannt? |
 
-## Préｼfung nach der Anschaffung
+## Prüfung nach der Anschaffung
 
-Nach der Anschaffung stellen Sie Béｼcher hinein und préｼfen, ob sie an den Aufstellort passen und leicht zu entnehmen sind. Wenn sie nicht passen, éｼberdenken Sie den Bereich der Béｼcher. Wenn der Aufstellort nicht passt, passen Sie den Aufstellort an.
+Nach der Anschaffung stellen Sie Bücher hinein und prüfen, ob sie an den Aufstellort passen und leicht zu entnehmen sind. Wenn sie nicht passen, überdenken Sie den Bereich der Bücher. Wenn der Aufstellort nicht passt, passen Sie den Aufstellort an.
 
 ## Zusammenfassung
 
-- Vor der Anschaffung Bereich der Béｼcher, Aufstellort, Gréｶé歹, Anzahl der Regalbéｶden, Montage und Preisbedingungen préｼfen
-- Nach der Anschaffung Béｼcher hineinstellen und préｼfen, ob sie an den Aufstellort passen und leicht zu entnehmen sind
-- Wenn sie nicht passen, Bereich der Béｼcher éｼberdenken
+- Vor der Anschaffung Bereich der Bücher, Aufstellort, Größe, Anzahl der Regalböden, Montage und Preisbedingungen prüfen
+- Nach der Anschaffung Bücher hineinstellen und prüfen, ob sie an den Aufstellort passen und leicht zu entnehmen sind
+- Wenn sie nicht passen, Bereich der Bücher überdenken
 
 ## Quellen
 
-- Japanische Verbraucherbehéｶrde (Consumer Affairs Agency) 窶杙um Gesetz gegen unzumutbare Werbung usw.窶・ [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gepréｼft am: 2026-12-11)
-- Japanisches Ministerium féｼr Gesundheit, Arbeit und Soziales 窶朖eitlinie zur angemessenen Einféｼhrung und Umsetzung von Telearbeit窶・ [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gepréｼft am: 2026-12-11)
+- Japanische Verbraucherbehörde (Consumer Affairs Agency) „Zum Gesetz gegen unzumutbare Werbung usw.“: [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)
+- Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-11)

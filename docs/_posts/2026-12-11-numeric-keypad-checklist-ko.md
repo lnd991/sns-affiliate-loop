@@ -7,19 +7,17 @@ description: "  ,    , , ,     ."
 category: "device"
 translation_key: "numeric-keypad-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/numeric-keypad-checklist/"
+permalink: "/ko/2026/12/11/numeric-keypad-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-218.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 테넨트를 도입할 때, 연결할 기기와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 계산기 도입 방법은 [계산기 도입 전 확인]과, 데스크 주위 기기들은 [데스크 정리]도 참고하세요.
 

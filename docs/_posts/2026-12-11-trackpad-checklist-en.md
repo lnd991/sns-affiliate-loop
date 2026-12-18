@@ -12,9 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
-This article contains affiliate advertising (product links).
-
 If you want to operate by moving your fingers rather than a mouse, a trackpad is an option. How tired you get depends on the area your fingers slide over and whether the height fits your hand. For choosing a mouse, see also [Mouse and keyboard for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/); for desk layout, see [Keyboard tray before you buy](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/).
 
 ## Before you buy: what to check

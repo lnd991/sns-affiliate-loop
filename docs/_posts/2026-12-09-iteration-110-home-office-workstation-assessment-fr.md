@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 L'environnement de travail ne se limite pas à une seule installation. Lorsque l'assise de la chaise change, que vous ajoutez un moniteur ou que votre tenue change selon la saison, les réglages qui convenaient ne conviennent plus. Voici les points à vérifier lors d'un contrôle régulier. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Chaise et bureau

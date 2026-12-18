@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-356.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 케이블이 데스크 위에 늘어져 있으면, 마우스를 움직일 때 방해가 됩니다. 마우스 번지 도입을 검토할 수 있습니다. 선택하기 전에, 연결할 케이블과 배치 장소를 먼저 확인해 두는 것이 중요합니다. 케이블을 묶는 방법은 [케이블 타이 도입 전 확인]과, 마우스 패드 도입 방법은 [마우스 패드 도입 전 확인]도 참고하세요.
 

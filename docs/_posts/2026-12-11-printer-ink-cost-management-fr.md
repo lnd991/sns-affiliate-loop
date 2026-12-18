@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
 affiliate_advertiser: "インク革命.com"
 ---
-
 Les occasions d'imprimer des documents en télétravail ne sont pas rares, mais l'encre est un consommable : en oublier l'achat arrête le travail. Cet article organise le suivi du volume d'impression, les points à vérifier lors du choix de l'encre et la procédure pour visualiser les coûts. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Suivre le volume d'impression

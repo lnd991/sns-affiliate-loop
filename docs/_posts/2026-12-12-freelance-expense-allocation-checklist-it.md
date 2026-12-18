@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Checklist per la ripartizione delle spese domestiche e aziendali dei liberi professionisti"
-description: "Sulla ripartizione tra uso aziendale e uso privato di affitto, elettricité, telecomunicazioni e altre spese di casa, riassumiamo le spese oggetto, le basi della ripartizione, esempi di calcolo, come conservare le registrazioni e i punti di attenzione nella dichiarazione."
+description: "Sulla ripartizione tra uso aziendale e uso privato di affitto, elettricità, telecomunicazioni e altre spese di casa, riassumiamo le spese oggetto, le basi della ripartizione, esempi di calcolo, come conservare le registrazioni e i punti di attenzione nella dichiarazione."
 category: business
 translation_key: freelance-expense-allocation-checklist
 lang: it
@@ -12,21 +12,20 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Lavorando da casa, una parte dell'affitto e della bolletta elettrica serve anche al lavoro. La ripartizione delle spese domestiche éｨ il criterio con cui si divide quella quota su basi ragionevoli, considerando come spesa solo la parte aziendale.
+Lavorando da casa, una parte dell'affitto e della bolletta elettrica serve anche al lavoro. La ripartizione delle spese domestiche è il criterio con cui si divide quella quota su basi ragionevoli, considerando come spesa solo la parte aziendale.
 
 ## Voci ripartibili e voci da attenzionare
 
 | Spesa | Esempio di ripartizione | Punto di attenzione |
 | --- | --- | --- |
-| Affitto e spese di gestione | Quota della superficie ad uso aziendale | Non considerare come spesa la parte che éｨ base dell'abitare |
-| Elettricité e gas | Ore di lavoro, apparecchi, consumo elettrico misurato | Separare la quota usata dalla famiglia |
+| Affitto e spese di gestione | Quota della superficie ad uso aziendale | Non considerare come spesa la parte che è base dell'abitare |
+| Elettricità e gas | Ore di lavoro, apparecchi, consumo elettrico misurato | Separare la quota usata dalla famiglia |
 | Spese di telecomunicazione | Quota d'uso per linea e per dispositivo | Escludere video e giochi a uso privato |
-| Acqua | Ore di lavoro, uso | Entro un limite che si puéｲ spiegare |
+| Acqua | Ore di lavoro, uso | Entro un limite che si può spiegare |
 | Auto e spostamenti | Chilometri percorsi per lavoro | Spostamenti aziendali, non pendolarismo |
-| Materiale per ufficio | Quasi l'intero importo | Escludere ciéｲ che éｨ stato portato via per uso privato |
+| Materiale per ufficio | Quasi l'intero importo | Escludere ciò che è stato portato via per uso privato |
 
 ## Decidere le basi della ripartizione
 - **Superficie:** dalla planimetria ricava la superficie calpestabile della stanza di lavoro e della scrivania. Decidi in anticipo come trattare gli spazi comuni.
@@ -34,10 +33,10 @@ Lavorando da casa, una parte dell'affitto e della bolletta elettrica serve anche
 - **Frequenza d'uso e numero di apparecchi:** per linee, dispositivi, stampanti ecc. dividi in base al numero di apparecchi usati e all'uso.
 - **Consumo elettrico misurato:** se possibile, misura il consumo delle apparecchiature di lavoro o misura con un contatore separato.
 
-Piéｹ che la percentuale esatta, conta che un terzo possa capirla e che non varii molto di anno in anno. Evita percentuali di cui non sapresti spiegare le basi in caso di verifica fiscale.
+Più che la percentuale esatta, conta che un terzo possa capirla e che non varii molto di anno in anno. Evita percentuali di cui non sapresti spiegare le basi in caso di verifica fiscale.
 
 ## Esempio di calcolo
-Con un affitto di 100.000 yen e una superficie ad uso aziendale del 25%, la spesa éｨ di 25.000 yen. Se la bolletta elettrica di 8.000 yen éｨ stata fissata al 30% tra ore di lavoro e uso degli apparecchi, si considerano come spesa 2.400 yen. Gli importi sono esempi, e la percentuale effettiva si decide in base alla propria situazione d'uso.
+Con un affitto di 100.000 yen e una superficie ad uso aziendale del 25%, la spesa è di 25.000 yen. Se la bolletta elettrica di 8.000 yen è stata fissata al 30% tra ore di lavoro e uso degli apparecchi, si considerano come spesa 2.400 yen. Gli importi sono esempi, e la percentuale effettiva si decide in base alla propria situazione d'uso.
 
 ## Cosa conservare come registrazione
 1. La planimetria e la formula di calcolo della superficie aziendale.
@@ -47,10 +46,10 @@ Con un affitto di 100.000 yen e una superficie ad uso aziendale del 25%, la spes
 5. La data e il motivo di ogni modifica della percentuale.
 
 ## Controlli per la dichiarazione
-- Il metodo di tenuta dei libri contabili cambia secondo che si tratti di dichiarazione ﾂｫbluﾂｻ (blue return) o ﾂｫbiancaﾂｻ (white return).
+- Il metodo di tenuta dei libri contabili cambia secondo che si tratti di dichiarazione «blu» (blue return) o «bianca» (white return).
 - Le spese legate all'economia domestica diventano spese necessarie solo nella parte aziendale.
 - Se gestisci spese di vita e spese aziendali sullo stesso conto, conserva le registrazioni della ripartizione con particolare cura.
-- Verifica secondo necessité il trattamento dell'imposta sui consumi, compresa quella inclusa nell'affitto ad uso aziendale.
+- Verifica secondo necessità il trattamento dell'imposta sui consumi, compresa quella inclusa nell'affitto ad uso aziendale.
 - Per le voci su cui hai dubbi, rivolgiti all'ufficio delle entrate o a un commercialista.
 
 ## Errori frequenti
@@ -60,13 +59,13 @@ Con un affitto di 100.000 yen e una superficie ad uso aziendale del 25%, la spes
 - Mescolare spese ripartite e spese contabilizzate per intero.
 - Lasciare le ricevute intestate a uso privato.
 
-Come articoli correlati puoi consultare anche ﾂｫChecklist prima dell'avvio di un incarico per liberi professionistiﾂｻ, ﾂｫChecklist della pensione aggiuntiva (contributo assicurativo aggiuntivo) per liberi professionistiﾂｻ e ﾂｫChecklist per l'adesione speciale all'assicurazione contro gli infortuni sul lavoro per liberi professionistiﾂｻ.
+Come articoli correlati puoi consultare anche «Checklist prima dell'avvio di un incarico per liberi professionisti», «Checklist della pensione aggiuntiva (contributo assicurativo aggiuntivo) per liberi professionisti» e «Checklist per l'adesione speciale all'assicurazione contro gli infortuni sul lavoro per liberi professionisti».
 
 ## Riepilogo
 
-La ripartizione si decide su tre punti: ﾂｫspese oggetto, basi della percentuale, registrazioniﾂｻ. Conserva le registrazioni di superficie e tempo, rivedi periodicamente la percentuale e, in caso di dubbio, consulta un professionista.
+La ripartizione si decide su tre punti: «spese oggetto, basi della percentuale, registrazioni». Conserva le registrazioni di superficie e tempo, rivedi periodicamente la percentuale e, in caso di dubbio, consulta un professionista.
 
 ## Fonti
 
-- Agenzia nazionale delle entrate del Giappone (National Tax Agency) ﾂｫSpese necessarie (spese legate all'economia domestica ecc.)ﾂｻ: [Pagina](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (verificato il: 2026-12-12)
-- Agenzia nazionale delle entrate del Giappone (National Tax Agency) ﾂｫProcedura per la dichiarazione dei redditiﾂｻ: [Pagina](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (verificato il: 2026-12-12)
+- Agenzia nazionale delle entrate del Giappone (National Tax Agency) «Spese necessarie (spese legate all'economia domestica ecc.)»: [Pagina](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (verificato il: 2026-12-12)
+- Agenzia nazionale delle entrate del Giappone (National Tax Agency) «Procedura per la dichiarazione dei redditi»: [Pagina](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (verificato il: 2026-12-12)

@@ -7,19 +7,17 @@ description: "  ,    , , ,     ."
 category: "business"
 translation_key: "printer-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/printer-checklist/"
+permalink: "/ko/2026/12/11/printer-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-273.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 프린터를 도입할 때, 연결할 기기와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 모니터 스탠드 도입 방법은 [모니터 스탠드 도입 전 확인]과, 문서 정리 방법은 [데스크 정리]도 참고하세요.
 

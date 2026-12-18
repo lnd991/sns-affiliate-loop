@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare la colla per legno  Ecome stendere e come asciugare"
+title: "Controlli prima di acquistare la colla per legno — come stendere e come asciugare"
 description: "Riassumiamo i passi per verificare ambito dei pezzi da unire, modo di stendere, pressatura, asciugatura, conservazione e condizioni di prezzo prima di usare la colla per legno."
 category: desk
 translation_key: wood-glue-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%A8%E5%B7%A5%E7%94%A8%E3%83%9C%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando unisci assi o listelli di legno, se decidi prima cosa incollare e dove e come stendere la colla, il lavoro procede in modo più stabile. Per verificare l'ambito di applicazione e il modo di premere consulta anche i [controlli prima di acquistare una colla stick](/sns-affiliate-loop/it/2026/12/11/glue-stick-checklist/), e per fissare provvisoriamente la posizione da unire i [controlli prima di acquistare un nastro biadesivo](/sns-affiliate-loop/it/2026/12/11/double-sided-tape-checklist/). Poiché la finitura cambia a seconda dei passaggi tra stesura e fissaggio, considera anche il tempo di asciugatura e la cura degli strumenti. 

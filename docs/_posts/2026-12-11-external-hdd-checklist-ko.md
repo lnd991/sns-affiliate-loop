@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-244.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 사진이나 문서 등의 데이터를 저장할 경우, 외장 HDD 도입을 검토할 수 있습니다. 선택하기 전에, 저장할 데이터의 범위와 연결 방법을 확인해 두는 것이 중요합니다. 외장 SSD와 비교는 [외장 SSD 도입 전 확인]과, PC 내 데이터 관리는 [재택 근무용 PC 백업 및 복구]도 참고하세요.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Controlli prima del piano di carico di lavoro da libero professionista"
-description: "Riassumiamo i punti da verificare per stimare quanto lavoro si puéｲ accettare e decidere in anticipo sovrapposizione delle commesse, margine sulle scadenze, garanzia delle pause, registrazione e revisione."
+description: "Riassumiamo i punti da verificare per stimare quanto lavoro si può accettare e decidere in anticipo sovrapposizione delle commesse, margine sulle scadenze, garanzia delle pause, registrazione e revisione."
 category: business
 translation_key: freelance-capacity-planning-checklist
 lang: it
@@ -12,16 +12,15 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il piano di carico di lavoro non parte dalla ﾂｫvogliaﾂｻ, ma dalla stima del tempo disponibile. Se prima di fissare la tariffa calcoli le ore fatturabili nei controlli prima del calcolo della tariffa da libero professionista, non si crea un disallineamento con il tetto che decidi qui. Per le comunicazioni dopo aver inviato un preventivo vedi la [checklist prima del seguito di un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/), per le condizioni con nuovi clienti i [controlli prima della prima gestione di un cliente](/sns-affiliate-loop/it/2026/12/12/client-onboarding-checklist/).
+Il piano di carico di lavoro non parte dalla «voglia», ma dalla stima del tempo disponibile. Se prima di fissare la tariffa calcoli le ore fatturabili nei controlli prima del calcolo della tariffa da libero professionista, non si crea un disallineamento con il tetto che decidi qui. Per le comunicazioni dopo aver inviato un preventivo vedi la [checklist prima del seguito di un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/), per le condizioni con nuovi clienti i [controlli prima della prima gestione di un cliente](/sns-affiliate-loop/it/2026/12/12/client-onboarding-checklist/).
 
 Per prima cosa scrivi quante ore alla settimana riesci davvero a lavorare. Dal tempo che resta togliendo sonno, pasti, faccende, visite mediche, spostamenti e comunicazioni amministrative, sottrai i tempi di attesa delle conferme e le correzioni necessarie per commessa. Dividendo questo per la durata media di una commessa ottieni un'indicazione di quante riesci a gestirne contemporaneamente.
 
-Quando sovrapponi commesse, non guardare solo la scadenza ma anche se ﾂｫla settimana in cui sei piéｹ occupatoﾂｻ coincide. Se le scadenze cadono nella stessa settimana, decidi prima se anticipare una delle due o se rifiutare o posticipare.
+Quando sovrapponi commesse, non guardare solo la scadenza ma anche se «la settimana in cui sei più occupato» coincide. Se le scadenze cadono nella stessa settimana, decidi prima se anticipare una delle due o se rifiutare o posticipare.
 
-Nelle scadenze va previsto un margine non solo prima della data di consegna, ma anche per le conferme del cliente, le correzioni e il tempo fino all'incasso. Metti prima le pause in calendario come impegni e riempi i tempi liberi con le commesse: coséｬ riduci le sovrapposizioni forzate.
+Nelle scadenze va previsto un margine non solo prima della data di consegna, ma anche per le conferme del cliente, le correzioni e il tempo fino all'incasso. Metti prima le pause in calendario come impegni e riempi i tempi liberi con le commesse: così riduci le sovrapposizioni forzate.
 
 ## Punti da verificare prima dell'uso
 
@@ -32,9 +31,9 @@ Nelle scadenze va previsto un margine non solo prima della data di consegna, ma 
 | Margine sulle scadenze | Partendo dalla data di consegna, hai previsto un margine per conferme, correzioni e ritardi nell'incasso? |
 | Garanzia delle pause | Hai messo prima in calendario giorni liberi, visite mediche e impegni familiari e deciso su questa base quanto accettare? |
 | Registrazione | Hai annotato in un'unica tabella per commessa data di ordine, scadenza, ore effettive, tempi di attesa e contatti? |
-| Revisione | Hai fissato un giorno per confrontare previsto ed effettivo a fine mese o ogni trimestre e aggiornare i criteri di quantité e tariffa? |
+| Revisione | Hai fissato un giorno per confrontare previsto ed effettivo a fine mese o ogni trimestre e aggiornare i criteri di quantità e tariffa? |
 
-Nella registrazione annota non solo le ore di lavoro ma anche ﾂｫtempi di attesaﾂｻ e ﾂｫnumero di contattiﾂｻ. Le commesse che hanno richiesto piéｹ tempo del previsto diventano materiale per decidere quando arriveré una richiesta dello stesso tipo.
+Nella registrazione annota non solo le ore di lavoro ma anche «tempi di attesa» e «numero di contatti». Le commesse che hanno richiesto più tempo del previsto diventano materiale per decidere quando arriverà una richiesta dello stesso tipo.
 
 La revisione tende a slittare per la fretta. Se fissi un giorno, anche breve, a fine mese per controllare la differenza tra previsto ed effettivo, puoi correggere presto le sovrapposizioni eccessive.
 
@@ -52,5 +51,5 @@ Tra gli articoli correlati puoi consultare anche i controlli prima di negoziare 
 
 ## Fonti
 
-- Agenzia giapponese per i consumatori (Consumer Affairs Agency) ﾂｫLegge contro le rappresentazioni ingannevoli ecc.ﾂｻ: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida per l'introduzione e l'attuazione adeguate del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)

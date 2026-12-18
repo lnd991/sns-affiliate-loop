@@ -8,7 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
 
 如果要长时间输入文字，按键的排列是否贴合手指，会改变疲劳的程度。键盘只要先定下布局和键距，选择起来就会更轻松。无线键盘的选择方法可参考[无线键盘的导入前确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)，手腕的支撑可参考[桌垫与腕托](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)。本中文版不包含日文版的联盟广告链接。
 

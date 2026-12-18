@@ -8,7 +8,12 @@ lang: hi
 permalink: /hi/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल हैं।
 
 उपहार या दस्तावेज़ लपेटते समय क्राफ्ट पेपर हो तो आसानी से लपेटा जा सकता है। लपेटने वाली चीज़ का आकार और कागज़ की मोटाई मेल खाते हैं या नहीं, यह पहले तय कर लें तो सिलवटें कम बनेंगी। लपेटने के लिए लिफ़ाफ़े [लिफ़ाफ़ा लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/envelope-checklist/), और लपेटने के बाद रखरखाव [फ़ाइल बॉक्स लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/file-box-checklist/) में भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

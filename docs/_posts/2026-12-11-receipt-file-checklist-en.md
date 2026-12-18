@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 If you leave receipts as you get them, you lose track of which period they belong to. Before you gather them into a file, deciding which receipts to keep and how to separate them makes them easier to find later. For handling invoices, see [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/); for choosing a file box, the [file box check before buying](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) is also helpful. This English edition does not include the affiliate link from the Japanese edition.

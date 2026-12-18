@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-174.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 온라인 영어 회화를 도입할 때, 쓸 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. AI 학습 개념 설명은 [학습 개념 설명 도입 전 확인]과, 읽기 노트 조직은 [읽기 노트 조직 도입 전 확인]도 참고하세요.
 

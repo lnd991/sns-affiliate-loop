@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
 affiliate_advertiser: "Plaud"
 ---
-
 This article contains affiliate advertising (product links).
 
 Using AI for meeting records lets you draft transcription, summaries and To-dos in a short time. But not every meeting should be handed to AI. Depending on consent for remarks, the sensitivity of the information and the accuracy the record needs, some meetings fit and some do not. Here we organize the axes for deciding, and how to split what you delegate.

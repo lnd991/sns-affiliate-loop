@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-230.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 키보드를 사용하지 않을 때, 키보드 커버 도입을 검토할 수 있습니다. 선택하기 전에, 크기와 설치 방법을 확인해 두는 것이 중요합니다. 입력 기기 선택 방법은 [재택 근무의 마우스와 키보드]와, 데스크 위 배치는 [재택 근무의 데스크 정리]도 참고하세요.
 

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-351.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 마우스 패드를 도입할 때, 깔 수 있는 마우스의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 데스크 위의 배치는 [재택 근무의 데스크 정리]와, 입력 기기 선택 방법은 [재택 근무의 마우스와 키보드]도 참고하세요.
 

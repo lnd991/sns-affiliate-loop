@@ -1,0 +1,44 @@
+skip_to_content: پرش به محتوا
+nav_articles: فهرست مقالات
+nav_search: جستجو در مقالات
+nav_guide: راهنما
+nav_about: درباره سایت
+nav_privacy: سیاست حفظ حریم خصوصی
+article_label: مقاله
+summary_label: نکات کلیدی این مقاله
+toc_label: فهرست مطالب
+toc_aria: فهرست مطالب
+reading_suffix: دقیقه مطالعه
+references_anchor: منابع
+disclosure: این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.
+ad_label: تبلیغات
+ad_details: اطلاعات بیشتر
+share_label: اشتراک‌گذاری این مقاله
+copy_link: کپی لینک
+copied: کپی شد
+print: چاپ
+prev_article: مقاله قبلی
+next_article: مقاله بعدی
+related_title: مقالات مرتبط
+back_to_list: بازگشت به فهرست مقالات
+footer_menu_aria: منوی پاورقی
+back_to_top_aria: بازگشت به بالا
+language_suggestion: این صفحه به زبان فارسی نمایش داده شده است.
+language_switch_label: تغییر زبان
+categories:
+  - key: desk
+    label: محیط دسکتاپ
+  - key: device
+    label: کامپیوتر و دستگاه‌ها
+  - key: network
+    label: شبکه و اتصال
+  - key: learn
+    label: یادگیری و مهارت‌ها
+  - key: business
+    label: کار و процедورها
+  - key: ai
+    label: استفاده از هوش مصنوعی
+  - key: apps
+    label: برنامه‌های کاربردی
+  - key: market
+    label: بازار و داده‌ها

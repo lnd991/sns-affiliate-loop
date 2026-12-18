@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Fissando un braccio per microfono al rialzo del monitor si avvicina il microfono alla bocca senza graffiare il piano. Tuttavia il braccio è una «leva» che porta il microfono all'estremità, e sul morsetto e sul piano agisce una forza diversa da quella di un oggetto appoggiato sopra. Per il rialzo si vedano i controlli prima di introdurre un supporto per monitor, per il braccio i controlli prima di introdurre un braccio per microfono dal punto di vista della scelta, e per i modelli da appoggio i controlli prima di introdurre un supporto per microfono. 
@@ -32,7 +31,7 @@ Prima dell'acquisto si annotano le schede tecniche del rialzo e del braccio e le
 
 ## Misurare prima dimensioni e portata del braccio
 
-I valori dichiarati variano da prodotto a prodotto. A titolo di esempio, l'Elgato Wave Mic Arm MK.2 ha una portata di 200 E.200 g, un braccio orizzontale di 950 mm, uno verticale di 850 mm, un peso di 1,8 kg (senza rialzo) e un'apertura del morsetto fino a 60 mm. Il RØDE PSA1+ è compatibile con microfoni da 94 g a 1,2 kg e include gestione dei cavi e morsetto con imbottitura. I numeri vanno riletti nel manuale dei prodotti candidati.
+I valori dichiarati variano da prodotto a prodotto. A titolo di esempio, l'Elgato Wave Mic Arm MK.2 ha una portata di 200–1.200 g, un braccio orizzontale di 950 mm, uno verticale di 850 mm, un peso di 1,8 kg (senza rialzo) e un'apertura del morsetto fino a 60 mm. Il RØDE PSA1+ è compatibile con microfoni da 94 g a 1,2 kg e include gestione dei cavi e morsetto con imbottitura. I numeri vanno riletti nel manuale dei prodotti candidati.
 
 La portata va considerata sia per il braccio sia per il rialzo. Con il braccio da 1,8 kg e il microfono fino a 1,2 kg, sul morsetto grava un totale intorno ai 3 kg: un carico che sporge da un lato, diverso da 3 kg appoggiati con calma sul rialzo. Si verifica nel manuale se la portata dichiarata del rialzo tiene conto delle forze laterali o dei carichi decentrati e, in assenza di indicazioni, è più sicuro non scegliere presupponendo di montare un braccio pesante.
 

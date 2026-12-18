@@ -12,9 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
-Artikel ini berisi iklan afiliasi (tautan produk).
-
 Untuk iklan afiliasi, penting menjaga agar pembaca dapat memilih secara mandiri dan wajar. Dalam artikel, pisahkan bahwa artikel memuat iklan, sejauh mana fakta dapat diverifikasi, dasar rekomendasi, dan syarat yang belum terkonfirmasi. Di sini kami tidak merekomendasikan produk atau layanan tertentu, melainkan merangkum urutan pemeriksaan sebelum publikasi. Jika iklan juga ditampilkan di artikel ini sendiri, bacalah iklan tersebut secara terpisah dari penilaian artikel.
 
 ## 1. Tunjukkan bahwa itu iklan, di posisi yang mudah dipahami

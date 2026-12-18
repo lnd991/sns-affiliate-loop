@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Come regolare ventilazione e temperatura ambiente nel lavoro da casa 窶・procedura per verificare l'ambiente di lavoro con i numeri"
+title: "Come regolare ventilazione e temperatura ambiente nel lavoro da casa — procedura per verificare l'ambiente di lavoro con i numeri"
 description: "Per regolare ventilazione e temperatura quando si lavora da casa, organizziamo come procedura: come aprire le finestre, come leggere un termoigrometro, le attenzioni d'estate e d'inverno e i momenti di controllo durante il lavoro."
 category: desk
 translation_key: home-office-ventilation-temperature-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa gestisci da solo aria e temperatura della stanza. Le linee guida sul telelavoro del Ministero giapponese della salute, del lavoro e del welfare prevedono una checklist per i lavoratori per verificare l'ambiente di lavoro quando si opera da casa. Prima rivedi una volta l'ambiente attuale seguendo la checklist.
@@ -30,7 +29,7 @@ Nell'allegato delle linee guida ci sono checklist per il datore di lavoro e per 
 
 Come riferimento ai [Controlli prima di introdurre un termoigrometro](/sns-affiliate-loop/it/2026/12/11/thermo-hygrometer-checklist/), metti un termoigrometro vicino alla scrivania.
 
-## Verifica temperatura e umidité
+## Verifica temperatura e umidità
 
 1. Metti il termoigrometro vicino alla scrivania.
 2. Annota i valori al mattino, a mezzogiorno e alla sera.
@@ -40,7 +39,7 @@ D'estate il Ministero dell'ambiente raccomanda di usare adeguatamente il condizi
 
 ## Momenti di controllo durante la giornata
 
-- Prima di iniziare: apri la finestra e arieggia, controllando temperatura e umidité.
+- Prima di iniziare: apri la finestra e arieggia, controllando temperatura e umidità.
 - Durante: arieggia a ogni pausa e annota caldo, freddo e sonnolenza. Per come suddividere il lavoro vedi anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/).
 - Dopo: arieggia e, se hai usato l'umidificatore, butta l'acqua.
 
@@ -53,5 +52,5 @@ D'estate il Ministero dell'ambiente raccomanda di usare adeguatamente il condizi
 
 ## Fonti
 
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida per la promozione dell'adeguata introduzione e attuazione del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
-- Ministero dell'ambiente ﾂｫSito informativo sulla prevenzione dei colpi di caloreﾂｻ: [Pagina](https://www.wbgt.env.go.jp/) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la promozione dell'adeguata introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Ministero dell'ambiente «Sito informativo sulla prevenzione dei colpi di calore»: [Pagina](https://www.wbgt.env.go.jp/) (verificato il: 2026-12-12)

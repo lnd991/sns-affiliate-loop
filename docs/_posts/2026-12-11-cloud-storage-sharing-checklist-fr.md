@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
 affiliate_advertiser: "XServerドライブ"
 ---
-
 Lorsque vous partagez des fichiers en télétravail, vérifier les paramètres de portée de partage et d'autorisations du stockage en nuage permet d'éviter les partages inutiles et les publications par erreur. Ici, nous organisons les points à vérifier avant l'utilisation et la procédure de vérification pendant l'exploitation. Concernant la sauvegarde côté terminal, veuillez aussi consulter « Sauvegarde et restauration du PC en télétravail », et pour la gestion de l'ensemble des données, « Gestion des données en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'utilisation

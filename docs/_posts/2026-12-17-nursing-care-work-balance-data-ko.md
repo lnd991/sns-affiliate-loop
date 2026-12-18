@@ -12,14 +12,12 @@ date: "2026-12-17 00:00:00 +0900"
 image: "/assets/img/post-2127.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 육아와 함께 재택근무가 효력을 발휘하는 장면이 많은 것이 간병입니다. 여기서는 일본 후생노동성 「2025년 국민생활기초조사」(2026년 공표)의 간병 상황을 사용해서, “누가, 어디서, 간병하는가”의 구조를 확인합니다.
 

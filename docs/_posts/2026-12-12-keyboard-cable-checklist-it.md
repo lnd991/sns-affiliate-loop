@@ -12,37 +12,36 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando la tastiera non funziona bene o vuoi riordinare i cavi, puéｲ capitare di chiedersi se sostituire solo il cavo. Anche se la norma ha lo stesso nome, il cavo puéｲ avere terminali di forma diversa o essere adatto a usi diversi: verificare presa e utilizzo prima dell'acquisto riduce il rischio di riceverlo e non poterlo usare. Per i dispositivi periferici consulta anche i [controlli prima dell'acquisto di un cavo USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-cable-checklist/), per l'organizzazione dei cavi i [controlli prima dell'acquisto di un reggicavi](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/) e per il posto della tastiera i [controlli prima dell'acquisto di un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/).
+Quando la tastiera non funziona bene o vuoi riordinare i cavi, può capitare di chiedersi se sostituire solo il cavo. Anche se la norma ha lo stesso nome, il cavo può avere terminali di forma diversa o essere adatto a usi diversi: verificare presa e utilizzo prima dell'acquisto riduce il rischio di riceverlo e non poterlo usare. Per i dispositivi periferici consulta anche i [controlli prima dell'acquisto di un cavo USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-cable-checklist/), per l'organizzazione dei cavi i [controlli prima dell'acquisto di un reggicavi](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/) e per il posto della tastiera i [controlli prima dell'acquisto di un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
-Per prima cosa capovolgi la tastiera e controlla la presa, e dai un'occhiata anche alle porte libere sul PC. Se la tastiera éｨ ricaricabile cambia anche la necessité di un cavo per l'alimentazione.
+Per prima cosa capovolgi la tastiera e controlla la presa, e dai un'occhiata anche alle porte libere sul PC. Se la tastiera è ricaricabile cambia anche la necessità di un cavo per l'alimentazione.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Terminale lato tastiera | La forma della presa e la presenza di blocco o viti |
-| Porta lato PC | USB-A o USB-C, se ce n'éｨ una libera, se passa da un hub |
+| Porta lato PC | USB-A o USB-C, se ce n'è una libera, se passa da un hub |
 | Uso del cavo | Supporta sia l'alimentazione sia il trasferimento dati? |
 | Lunghezza necessaria | Che margine considerare rispetto alla distanza dal posto d'uso al PC |
-| Percorso del cavo | Puéｲ passare dal foro della scrivania o all'interno del braccio? Non si piega agli angoli? |
-| Prevenzione dei tiri | Le ruote della sedia o gli animali domestici non lo agganciano? Puéｲ essere fissato? |
+| Percorso del cavo | Può passare dal foro della scrivania o all'interno del braccio? Non si piega agli angoli? |
+| Prevenzione dei tiri | Le ruote della sedia o gli animali domestici non lo agganciano? Può essere fissato? |
 
-La forma del terminale: anche con lo stesso nome, come USB-C, la forma lato dispositivo o la profondité di inserimento possono differire. Verifica che entri senza sforzo e che non si stacchi facilmente. Alcuni cavi sono venduti solo per la ricarica e possono non supportare il trasferimento dati: controlla le indicazioni sulla confezione o nelle specifiche.
+La forma del terminale: anche con lo stesso nome, come USB-C, la forma lato dispositivo o la profondità di inserimento possono differire. Verifica che entri senza sforzo e che non si stacchi facilmente. Alcuni cavi sono venduti solo per la ricarica e possono non supportare il trasferimento dati: controlla le indicazioni sulla confezione o nelle specifiche.
 
-Per la lunghezza, un margine eccessivo fa aggrovigliare il cavo sulla scrivania. Considera l'area in cui muovi la tastiera e misura dal punto di fissaggio. Per il percorso, verifica in anticipo se puéｲ passare dal foro della scrivania o all'interno del braccio e se gli angoli di piega non sono troppo stretti. Nei punti in cui le ruote della sedia o gli animali potrebbero agganciarlo, usa fissaggi o cambia percorso.
+Per la lunghezza, un margine eccessivo fa aggrovigliare il cavo sulla scrivania. Considera l'area in cui muovi la tastiera e misura dal punto di fissaggio. Per il percorso, verifica in anticipo se può passare dal foro della scrivania o all'interno del braccio e se gli angoli di piega non sono troppo stretti. Nei punti in cui le ruote della sedia o gli animali potrebbero agganciarlo, usa fissaggi o cambia percorso.
 
 ## Verifica dopo il collegamento
 
 - La tastiera viene riconosciuta e non ci sono interruzioni nell'input?
-- Se éｨ ricaricabile, la ricarica parte?
+- Se è ricaricabile, la ricarica parte?
 - Il terminale non oscilla e il cavo non si surriscalda?
 - Anche muovendo la tastiera il cavo non si tende?
 - L'input funziona anche dopo il ritorno dallo stato di sospensione?
 
-Se le interruzioni o l'instabilité del riconoscimento continuano, prima di dare la colpa al cavo prova un'altra porta o un altro cavo per isolare il problema. Se il terminale si surriscalda o senti odore di bruciato, smetti di usarlo.
+Se le interruzioni o l'instabilità del riconoscimento continuano, prima di dare la colpa al cavo prova un'altra porta o un altro cavo per isolare il problema. Se il terminale si surriscalda o senti odore di bruciato, smetti di usarlo.
 
 ## Riepilogo
 
@@ -52,5 +51,5 @@ Se le interruzioni o l'instabilité del riconoscimento continuano, prima di d
 
 ## Fonti
 
-- Agenzia giapponese per i consumatori (Consumer Affairs Agency) ﾂｫLegge contro le rappresentazioni ingannevoli ecc.ﾂｻ: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida per l'introduzione e l'attuazione adeguate del telelavoroﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)

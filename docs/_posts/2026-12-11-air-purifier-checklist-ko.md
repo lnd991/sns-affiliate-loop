@@ -7,19 +7,17 @@ description: "   ,  ,  ,   ,  ,  ,     ."
 category: "desk"
 translation_key: "air-purifier-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/air-purifier-checklist/"
+permalink: "/ko/2026/12/11/air-purifier-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-231.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 데스크 주변에 소형 공기청정기 도입을 검토하는 경우, 선택하기 전에 배치 장소와 손질 방법을 확인해 두는 것이 중요합니다. 관련 확인은 [데스크 가습기 도입 전 확인]과 [재택 근무의 데스크 정리]도 참고하세요.
 

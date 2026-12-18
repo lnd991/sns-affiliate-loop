@@ -7,19 +7,17 @@ description: "   ,   , ,     ."
 category: "desk"
 translation_key: "keyboard-tray-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/keyboard-tray-checklist/"
+permalink: "/ko/2026/12/11/keyboard-tray-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-225.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 데스크 아래에 키보드를 두는 경우, 키보드 트레이 도입을 검토할 수 있습니다. 선택하기 전에, 설치 방법과 크기를 확인해 두는 것이 중요합니다. 입력 기기 선택 방법은 [재택 근무의 마우스와 키보드]와, 데스크 환경 정리는 [재택 근무의 데스크 정리]도 참고하세요.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il supporto monitor in bambù è adatto ad alzare un po' lo schermo e a creare sotto uno spazio per tastiera e oggetti. Il bambù ha venature dritte e molti prodotti sono realizzati sovrapponendo pannelli, ma spessore e lavorazione della superficie variano da prodotto a prodotto: scegliendo solo in base all'aspetto potrebbero emergere oscillazioni una volta appoggiato il monitor o difficoltà di manutenzione. Per la scelta del supporto che sostiene lo schermo consultate «Controlli prima di introdurre un supporto monitor», per le differenze con un supporto in legno «Controlli prima di introdurre un supporto monitor in legno», e per il criterio sull'altezza «Controlli prima di introdurre un supporto monitor». 

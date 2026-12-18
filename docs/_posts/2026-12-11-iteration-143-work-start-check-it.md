@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, piccoli malfunzionamenti prima di iniziare possono bloccare la mattinata. Un cavo di alimentazione con un contatto difettoso, una linea instabile, un documento che non si trova. Se li si indaga tutti insieme dopo il lavoro, si perde tempo; controllarli in pochi minuti prima dell'inizio, in un ordine fisso, rende più rapida l'identificazione della causa. Qui riassumiamo come organizzare un controllo pre-inizio da completare in 5 minuti ogni giorno.

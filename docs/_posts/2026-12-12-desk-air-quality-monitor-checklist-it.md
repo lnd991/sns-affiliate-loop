@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Restando a lungo nella stessa stanza lavorando da casa, è difficile accorgersi da soli dei cambiamenti dell'aria. Un monitor della qualità dell'aria rende visibili come numeri anidride carbonica, polvere (PM2.5 ecc.), composti organici volatili, temperatura e umidità, e diventa un indizio per decidere quando arieggiare o umidificare. Però le voci misurabili e la precisione variano molto tra i modelli, e «mostrare un numero» è diverso da «misurare con precisione». Prima di introdurlo, decidiamo cosa vogliamo misurare e come usare display e notifiche. Per i metodi generali per migliorare l'aria vedi le verifiche prima di introdurre la qualità dell'aria nel lavoro da casa, per le contromisure alla polvere [le verifiche prima di introdurre un purificatore d'aria da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-air-purifier-checklist/), e per il riscaldamento invernale le verifiche prima di introdurre un riscaldatore da scrivania. 
@@ -24,7 +23,7 @@ Prima di scegliere il monitor, elenca e confronta i sei punti seguenti.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Voci misurabili | Tra anidride carbonica, polvere (PM2.5, PM10), composti organici volatili, temperatura e umidità, le voci che vuoi misurare sono visualizzate? |
-| Come leggere la precisione | ÁEindicato il principio del sensore (ad esempio se la CO2 è misurata o stimata), se c'è calibrazione, l'errore di misura? |
+| Come leggere la precisione | È indicato il principio del sensore (ad esempio se la CO2 è misurata o stimata), se c'è calibrazione, l'errore di misura? |
 | Collocazione | Dove può essere messo, su scrivania o a terra, e dove è la presa. Non è esposto direttamente a finestre, porte o aria condizionata? |
 | Come leggere il display | Unità dei numeri e su quale base cambiano i riferimenti di colore o faccine? |
 | Notifiche | Ci sono notifiche dell'app o allarmi, e si possono impostare le soglie? |

@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A8%25E3%2582%25AC%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il lavoro da casa riduce spostamenti e trasferimenti, quindi éｨ un modo di lavorare in cui i passi giornalieri tendono a calare. Nelle ﾂｫLinee guida giapponesi 2023 per l'attivité fisica e l'esercizio per la saluteﾂｻ del Ministero giapponese della salute, del lavoro e del welfare si raccomanda agli adulti almeno 23 MET-ora a settimana di attivité fisica di 3 MET o piéｹ (equivalenti a 60 minuti o piéｹ al giorno, circa 8.000 passi o piéｹ) e allenamento muscolare 2-3 giorni a settimana. Qui le riassumiamo in ordine di facilité di esecuzione durante il lavoro alla scrivania.
+Il lavoro da casa riduce spostamenti e trasferimenti, quindi è un modo di lavorare in cui i passi giornalieri tendono a calare. Nelle «Linee guida giapponesi 2023 per l'attività fisica e l'esercizio per la salute» del Ministero giapponese della salute, del lavoro e del welfare si raccomanda agli adulti almeno 23 MET-ora a settimana di attività fisica di 3 MET o più (equivalenti a 60 minuti o più al giorno, circa 8.000 passi o più) e allenamento muscolare 2-3 giorni a settimana. Qui le riassumiamo in ordine di facilità di esecuzione durante il lavoro alla scrivania.
 
 ## 1. Registrare prima i passi di una settimana
 
@@ -24,29 +23,29 @@ Il lavoro da casa riduce spostamenti e trasferimenti, quindi éｨ un modo di la
 - Vedere la differenza tra giorni a casa e giorni fuori
 - Verificare se la media arriva a 8.000 passi
 
-## 2. Aumentare l'attivité fisica quotidiana
+## 2. Aumentare l'attività fisica quotidiana
 
-Il riferimento delle linee guida éｨ 60 minuti o piéｹ al giorno di attivité fisica di 3 MET o piéｹ (circa 8.000 passi o piéｹ) ([Linee guida 2023 per l'attivité fisica e l'esercizio](https://www.mhlw.go.jp/content/001195866.pdf)).
+Il riferimento delle linee guida è 60 minuti o più al giorno di attività fisica di 3 MET o più (circa 8.000 passi o più) ([Linee guida 2023 per l'attività fisica e l'esercizio](https://www.mhlw.go.jp/content/001195866.pdf)).
 
 - Camminare solo 10 minuti nella pausa pranzo
 - Quando si va a fare la spesa o si usa il trasporto pubblico, scendere una fermata prima
-- Contare come attivité fisica anche i lavori domestici (pulire, lavare, fare la spesa)
-- Si ritiene che anche solo 10 minuti in piéｹ possano ridurre il rischio di malattie legate allo stile di vita e di morte
+- Contare come attività fisica anche i lavori domestici (pulire, lavare, fare la spesa)
+- Si ritiene che anche solo 10 minuti in più possano ridurre il rischio di malattie legate allo stile di vita e di morte
 
 ## 3. Assicurare l'esercizio settimanale
 
-- Fare 60 minuti o piéｹ a settimana di esercizio che faccia ansimare e sudare (4 MET-ora o piéｹ a settimana)
+- Fare 60 minuti o più a settimana di esercizio che faccia ansimare e sudare (4 MET-ora o più a settimana)
 - Cominciare con 2 volte a settimana, 20-30 minuti di camminata veloce o corsa leggera
-- Non spingersi oltre il limite: usare come riferimento un'intensité che permetta di conversare
+- Non spingersi oltre il limite: usare come riferimento un'intensità che permetta di conversare
 - Si ritiene efficace anche l'accumulo di sessioni brevi: non insistere sulla durata di una singola sessione
 
 ## 4. Inserire l'allenamento muscolare
 
 - Farlo 2-3 giorni a settimana
 - Usare i grandi gruppi muscolari: squat, piegamenti, addominali, schiena
-- Piéｹ che il numero di ripetizioni, contano la postura corretta e il movimento lento
-- Interrompere se c'éｨ dolore e consultare un medico
-- Adattare l'esercizio alle proprie capacité, ad esempio usando una sedia
+- Più che il numero di ripetizioni, contano la postura corretta e il movimento lento
+- Interrompere se c'è dolore e consultare un medico
+- Adattare l'esercizio alle proprie capacità, ad esempio usando una sedia
 
 ## 5. Spezzare il tempo trascorso seduti
 
@@ -55,7 +54,7 @@ Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si co
 - Impostare un timer da 30 minuti e alzarsi una volta
 - Fare in piedi parte delle telefonate o delle riunioni online
 - Approfittare per aprire la finestra o bere acqua
-- Decidere un'attivité da fare in piedi
+- Decidere un'attività da fare in piedi
 - Quando la postura peggiora, rivedere altezza della sedia e posizione dello schermo ([controllo della postura](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/))
 
 ## 6. Combinare con lo stretching
@@ -63,7 +62,7 @@ Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si co
 - Sciogliere collo, spalle e schiena irrigiditi dalla stessa posizione a lungo ([stretching del lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/), cura di collo e spalle)
 - Fare 5 minuti di stretching leggero prima e dopo l'esercizio
 - Allungare lentamente senza slanci
-- Se c'éｨ intorpidimento o forte dolore, smettere e consultare
+- Se c'è intorpidimento o forte dolore, smettere e consultare
 
 ## 7. Continuare senza sforzo
 
@@ -73,17 +72,17 @@ Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si co
 - Se non ti senti bene riposa e regola la settimana dopo
 - Se dolore o mancanza d'aria proseguono, consultare un medico senza giudicare da soli
 
-Come articoli correlati puoi consultare anche ﾂｫLista di controllo per pisolini nel lavoro da casaﾂｻ, ﾂｫLista di controllo per prevenire il mal di schiena nel lavoro da casaﾂｻ e ﾂｫLista di controllo per le mani fredde nel lavoro da casaﾂｻ.
+Come articoli correlati puoi consultare anche «Lista di controllo per pisolini nel lavoro da casa», «Lista di controllo per prevenire il mal di schiena nel lavoro da casa» e «Lista di controllo per le mani fredde nel lavoro da casa».
 
 ## Riepilogo
 
 - Registrare i passi di una settimana e puntare a 8.000 passi al giorno
-- Fare 60 minuti o piéｹ di esercizio a settimana e allenamento muscolare 2-3 giorni
+- Fare 60 minuti o più di esercizio a settimana e allenamento muscolare 2-3 giorni
 - Alzarsi ogni 30 minuti e interrompere il tempo seduti
-- Combinare con lo stretching e adattare alle proprie capacité
+- Combinare con lo stretching e adattare alle proprie capacità
 - Interrompere e consultare se ci sono dolore, intorpidimento o mancanza d'aria
 
 ## Fonti
 
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫLinee guida 2023 per l'attivité fisica e l'esercizio per la salute (raccomandazioni per adulti)ﾂｻ: [PDF](https://www.mhlw.go.jp/content/001195866.pdf) (verificato il: 2026-12-12)
-- Ministero giapponese della salute, del lavoro e del welfare ﾂｫPromozione dell'attivité fisica e dell'esercizioﾂｻ: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida 2023 per l'attività fisica e l'esercizio per la salute (raccomandazioni per adulti)»: [PDF](https://www.mhlw.go.jp/content/001195866.pdf) (verificato il: 2026-12-12)
+- Ministero giapponese della salute, del lavoro e del welfare «Promozione dell'attività fisica e dell'esercizio»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html) (verificato il: 2026-12-12)

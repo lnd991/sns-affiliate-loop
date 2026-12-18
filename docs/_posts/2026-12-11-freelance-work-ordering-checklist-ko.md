@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-150.svg"
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
+affiliate_advertiser: "ココナラ"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 웹사이트 제작, 디자인, 라이팅, 동영상 제작 등을 외주할 때, 주문 전에 요구 사항 및 납기 조건을 정리해 두면 인식 차이를 줄일 수 있습니다. 여기서는 주문 시 확인할 사항과, 의뢰서에 적어둘 내용을 정리합니다.
 

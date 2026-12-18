@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-425.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 전원 콘센트를 덮을 때, 콘센트 커버 도입을 검토할 수 있습니다. 선택하기 전에, 덮을 콘센트의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 전원 탭 정리 방법은 [전원 타입 도입 전 확인]과, 케이블 정리 방법은 [케이블 정리 도입 전 확인]도 참고하세요.
 

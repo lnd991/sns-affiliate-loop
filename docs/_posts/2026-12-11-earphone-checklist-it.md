@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare auricolari  Everificare la facilità di indossarli e la conservazione"
+title: "Controlli prima di acquistare auricolari — verificare la facilità di indossarli e la conservazione"
 description: "Riassumiamo i passi per verificare la facilità di indossarli, se sono con cavo o senza fili, la dimensione dei gommini, la presenza del microfono, il metodo di conservazione e le condizioni di prezzo prima di acquistare auricolari."
 category: device
 translation_key: earphone-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H5HWVP58/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si ascolta l'audio in riunioni online o guardando video, la comodità degli auricolari per lunghi periodi cambia a seconda di quanto si adattano all'orecchio. Verificare in anticipo la facilità di indossarli e la forma del connettore rende più facile la scelta. Per il tipo che si indossa sulla testa consulta anche [i controlli prima di acquistare cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/); per il metodo di far uscire il suono dalla scrivania, anche [i controlli prima di acquistare casse per PC](/sns-affiliate-loop/it/2026/12/11/pc-speaker-checklist/). 
@@ -26,8 +25,8 @@ Prima dell'acquisto verifica le seguenti voci.
 | Facilità di indossarli | Non fanno male quando li infili nell'orecchio? |
 | Con cavo o senza fili | Sono chiari la forma del connettore e il metodo di connessione? |
 | Dimensione dei gommini | Sono inclusi gommini di ricambio in altre misure? |
-| Presenza del microfono | ÁEdeciso se li usi per le chiamate? |
-| Metodo di conservazione | ÁEchiaro il modo di riporli nella custodia? |
+| Presenza del microfono | È deciso se li usi per le chiamate? |
+| Metodo di conservazione | È chiaro il modo di riporli nella custodia? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si emettono piéｹ fatture, i numeri si duplicano o mancano e la verifica dei pagamenti diventa laboriosa. Decidere subito la numerazione facilita la ricerca successiva di ﾂｫa quale fattura corrisponde questo pagamentoﾂｻ. Per come scrivere una fattura si veda anche la [verifica su fattura e sistema Invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/), per la conservazione il [controllo prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/).
+Quando si emettono più fatture, i numeri si duplicano o mancano e la verifica dei pagamenti diventa laboriosa. Decidere subito la numerazione facilita la ricerca successiva di «a quale fattura corrisponde questo pagamento». Per come scrivere una fattura si veda anche la [verifica su fattura e sistema Invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/), per la conservazione il [controllo prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/).
 
 ## Voci da controllare prima dell'introduzione
 
@@ -23,12 +22,12 @@ Prima di iniziare a numerare, si decidono le voci seguenti e si annotano.
 
 | Voce da controllare | Cosa verificare |
 | --- | --- |
-| Regole di numerazione | La forma permette di leggere dal numero il periodo di emissione e l'ordine, ad esempio anno-mese piéｹ numero progressivo? |
+| Regole di numerazione | La forma permette di leggere dal numero il periodo di emissione e l'ordine, ad esempio anno-mese più numero progressivo? |
 | Voci da registrare | Si possono riportare nella stessa tabella numero, data di emissione, destinatario, importo, scadenza e data di pagamento? |
 | Conservazione delle fatture emesse | Si salva il PDF per ogni numero con un nome che permetta di ritrovarlo in seguito? |
-| Riemissione | In caso di correzione o riemissione, éｨ deciso come registrare il rapporto con il numero originale? |
+| Riemissione | In caso di correzione o riemissione, è deciso come registrare il rapporto con il numero originale? |
 | Stato dei pagamenti | Si possono elencare per numero le fatture non ancora pagate? |
-| Condizioni di prezzo | Se si usa un software di contabilité, si sono confrontati il costo e l'adeguatezza di una tabella gratuita? |
+| Condizioni di prezzo | Se si usa un software di contabilità, si sono confrontati il costo e l'adeguatezza di una tabella gratuita? |
 
 Un numero, una volta usato, non si riutilizza. In caso di correzione si decide in anticipo se assegnare un nuovo numero o aggiungere un suffisso a quello originale.
 
@@ -42,8 +41,8 @@ Una volta avviata la numerazione, a fine mese si apre l'elenco e si verificano n
 - I numeri non si riutilizzano e si decide in anticipo come trattare le correzioni
 - A fine mese si verificano numeri mancanti e duplicati, si registra la data di pagamento e si esegue il backup
 
-Letture consigliate: ﾂｫCome inviare una fattura e gestire la copia 窶・controlli prima dell'invio e procedura di conservazioneﾂｻ.
+Letture consigliate: «Come inviare una fattura e gestire la copia — controlli prima dell'invio e procedura di conservazione».
 
 ## Fonti
 
-- Ministero delle finanze giapponese (Ministry of Finance) ﾂｫIVA sui consumi, imposta sugli alcolici e simili (imposizione sui consumi)ﾂｻ: [pagina](https://www.mof.go.jp/tax_policy/summary/consumption/index.htm) (verificato il: 2026-12-12)
+- Ministero delle finanze giapponese (Ministry of Finance) «IVA sui consumi, imposta sugli alcolici e simili (imposizione sui consumi)»: [pagina](https://www.mof.go.jp/tax_policy/summary/consumption/index.htm) (verificato il: 2026-12-12)

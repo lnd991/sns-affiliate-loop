@@ -52,8 +52,8 @@ affiliate_advertiser: "【楽ピク】"
 
 性別の賃金差は [男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/17/gender-wage-gap-data/)、年齢別のカーブは [年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) も参考にしてください。
 
-この記事にはアフィリエイトが含まれています。
+この記事にはアフィリエイト広告が含まれています。
 
-## 参考リンク
+## 参考資料
 
 - 厚生労働省「令和7年賃金構造基本統計調査 結果の概要」: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html)（確認日: 2026-12-17）

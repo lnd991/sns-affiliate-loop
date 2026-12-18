@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 In una relazione le fonti aumentano con il numero delle affermazioni. Se raccogli la bibliografia dopo aver finito di scrivere, non riesci più a capire quale affermazione si basa su quale documento. La regola di base è registrare mentre leggi e prepararti uno stato in cui, quando citi, puoi tornare al documento originale.

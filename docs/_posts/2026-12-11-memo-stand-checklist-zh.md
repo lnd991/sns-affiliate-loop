@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/memo-stand-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 在考虑引入便签架时，选购之前应先确认可竖立的便签范围和摆放位置。相关确认还可参考[便签纸的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)和[桌面白板的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 引入前的确认事项

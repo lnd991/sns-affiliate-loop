@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-413.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 인사 카드는, 인사말과 업데이트를 한 장에 정리하는 문서입니다. 쓸 내용을 먼저 정하면, 파일 이름과 전송 날짜가 일치합니다. 감사 편지 작성은 [감사 편지 도입 전 확인]과, 안내 상태는 [공지 메일 도입 전 확인]도 참고하세요.
 

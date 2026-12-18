@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 Replacing pages as you go makes it easier to reorder and rewrite notes. With loose-leaf paper, how it feels to flip through depends on whether the hole spacing matches your binder. For choosing a whole notebook, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/), and for a pen to write with, [Ballpoint pen before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.

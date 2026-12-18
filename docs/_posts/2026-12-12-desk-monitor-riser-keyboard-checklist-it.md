@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un rialzo per monitor sotto cui riporre la tastiera alza lo schermo e libera spazio di lavoro, ma può anche riservare brutte sorprese: la tastiera non entra oppure il rialzo oscilla a ogni battuta. Prima dell'acquisto misura la tastiera che hai, il monitor e la scrivania e confronta i valori con le indicazioni del prodotto: così riduci le correzioni dopo la consegna. Per le basi della regolazione dell'altezza dello schermo leggi le verifiche prima di installare un supporto per monitor; se vuoi considerare anche porte e alimentazione, le verifiche prima di acquistare un rialzo per monitor con dock; se monti un monitor wide, le verifiche prima di acquistare un rialzo per monitor wide. 

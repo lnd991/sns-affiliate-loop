@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-381.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 종이에 작은 구멍을 내거나 선을 긋는 경우, 줄 기다리개가 사용됩니다. 선택하기 전에, 사용할 곳의 범위를 먼저 확인해 두는 것이 중요합니다. 구멍을 뚫는 도구는 [펀치 도입 전 확인]과, 자르는 도구는 [커터 칼 도입 전 확인]도 참고하세요.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le clip magnetiche trattengono documenti e piccoli oggetti e si applicano su superfici metalliche. Prima di sceglierle, è più facile decidere se si verificano lo spessore degli oggetti da fissare e se la superficie è metallica. Per fissare solo con una calamita consulta i [controlli prima di acquistare calamite](/sns-affiliate-loop/it/2026/12/11/magnet-checklist/); per il solo trattenere, consulta anche i [controlli prima di acquistare clip per ufficio](/sns-affiliate-loop/it/2026/12/11/binder-clip-checklist/). 

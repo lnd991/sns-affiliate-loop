@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-433.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 경비 정산서를 도입하기 전에, 쓸 항목의 범위와 가격 조건, 확인 방법을 확인하는 절차를 정리합니다. 관련하는 기사로서, [영수증 파일 도입 전 확인]과 [출장 보고서 도입 전 확인]도 함께 확인할 수 있습니다.
 

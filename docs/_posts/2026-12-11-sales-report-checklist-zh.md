@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/sales-report-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 销售报告会因合计哪些数字、以及向谁以何种方式共享而改变解读方式。统计之前先统一对象范围和期间划分，之后数字就不容易出现出入。每周的数字可参考周报的购买前确认，汇总内容的传达方式可参考报告书的购买前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 统计前的确认项目

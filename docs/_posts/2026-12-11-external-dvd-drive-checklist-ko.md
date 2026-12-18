@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-280.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 외장 DVD 드라이브 도입을 검토할 경우, 읽을 디스크의 종류와 연결 방법을 먼저 확인하는 것이 중요합니다. 연결 주변의 준비는 [USB 메모리 도입 전 확인]과, 읽기 관련 정리는 [SD 카드 리더 도입 전 확인]도 참고하세요.
 

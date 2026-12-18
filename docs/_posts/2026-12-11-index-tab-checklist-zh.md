@@ -8,7 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
 
 想在文件或笔记本的边缘加上标记、缩短查找时间时，引入索引标签是一个选项。购买之前，先把要在哪些页面或文件上加标题、标签贴在什么位置写下来，选择起来会更轻松。整理文件之前的确认可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)，装订好文件的整理可参考[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。为了减少贴好之后又撕下来的麻烦，位置最好先在纸上画一遍确认。本中文版不包含日文版的联盟广告链接。
 

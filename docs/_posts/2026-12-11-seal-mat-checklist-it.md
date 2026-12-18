@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un tappetino per sigilli  Edocumenti da timbrare e dimensioni del tappetino"
+title: "Controlli prima di acquistare un tappetino per sigilli — documenti da timbrare e dimensioni del tappetino"
 description: "Prima di introdurre un tappetino per sigilli, riassumiamo la procedura per verificare l'ambito dei documenti da timbrare, le dimensioni del tappetino, l'antiscivolo, lo spessore, il luogo di appoggio e le condizioni di prezzo."
 category: business
 translation_key: seal-mat-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si appone un sigillo su un documento, se la scrivania è dura l'impronta tende a sbavare. Con un tappetino per sigilli, la facilità di timbratura cambia a seconda che le dimensioni dei documenti da timbrare e lo spessore del tappetino siano adeguati. Per come apporre il sigillo consulta anche i [controlli prima di acquistare un cuscinetto da timbro](/sns-affiliate-loop/it/2026/12/11/stamp-pad-checklist/), e per la conservazione dei sigilli i [controlli prima di acquistare un porta-sigilli](/sns-affiliate-loop/it/2026/12/11/seal-case-checklist/). 
@@ -24,7 +23,7 @@ Prima di introdurlo, verifica i seguenti punti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Ambito dei documenti da timbrare | Sono decise le dimensioni dei documenti da timbrare? |
-| Dimensioni del tappetino | ÁEabbastanza grande da non far fuoriuscire i documenti? |
+| Dimensioni del tappetino | È abbastanza grande da non far fuoriuscire i documenti? |
 | Antiscivolo | Hai verificato che il lato inferiore non scivoli sulla scrivania? |
 | Spessore | Si capisce quanto si affonda al momento della timbratura? |
 | Luogo di appoggio | C'è uno spazio dove stenderlo quando lo usi? |

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 Quando la stessa postura continua durante il lavoro da casa, le tensioni tendono ad accumularsi su spalle, collo e schiena. Lo stretching si può iniziare anche senza attrezzatura speciale, ma se si ha dolore o una patologia di base il presupposto è non forzare. Qui organizziamo i movimenti che si possono fare durante le pause del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Stretching della parte superiore del corpo

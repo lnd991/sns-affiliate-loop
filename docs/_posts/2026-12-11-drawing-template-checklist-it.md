@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una dima per figure geometriche  Everificare le figure da usare e la dimensione dei fori"
+title: "Controlli prima di acquistare una dima per figure geometriche — verificare le figure da usare e la dimensione dei fori"
 description: "Riassumiamo i passi per verificare su un foglio reale l'ampiezza delle figure da disegnare, la dimensione dei fori, la presenza di scale graduate, la durezza del materiale, la combinazione con gli strumenti di scrittura e le condizioni di prezzo prima di acquistare una dima per figure geometriche."
 category: learn
 translation_key: drawing-template-checklist
@@ -12,10 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Le dime per figure geometriche sono strumenti in cui si infila la penna nei fori di cerchio, triangolo, quadrato ecc. e si traccia il contorno lungo il bordo. Se annoti in anticipo le figure che vuoi disegnare e provi su carta se l'asta della penna che usi passa nel foro e se il foro è troppo grande e la linea non trema, la scelta diventa più facile. Per gli strumenti che tracciano linee dritte e misurano angoli consulta anche [Controlli prima di acquistare una squadra triangolare  Ecome applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/). 
+Le dime per figure geometriche sono strumenti in cui si infila la penna nei fori di cerchio, triangolo, quadrato ecc. e si traccia il contorno lungo il bordo. Se annoti in anticipo le figure che vuoi disegnare e provi su carta se l'asta della penna che usi passa nel foro e se il foro è troppo grande e la linea non trema, la scelta diventa più facile. Per gli strumenti che tracciano linee dritte e misurano angoli consulta anche [Controlli prima di acquistare una squadra triangolare — come applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -40,7 +39,7 @@ Alla consegna, disegna la stessa figura una volta con la matita e una volta con 
 - Alla consegna disegnare la stessa figura con la matita e con la penna a tratto sottile, e osservare lo spessore della linea e gli impuntamenti negli angoli
 - Se le giunture non coincidono, cambiare il modo di premere e l'angolo, e pulire le bave dei fori
 
-Articoli simili: [Controlli prima di acquistare carta da disegno  Everificare ciò che si disegna e lo spessore del foglio](/sns-affiliate-loop/it/2026/12/11/drawing-paper-checklist/), [Controlli prima di acquistare una squadra triangolare  Ecome applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/), [La gestione della bibliografia nella stesura di una relazione: raccogliere le fonti, citarle e verificarle prima della consegna](/sns-affiliate-loop/it/2026/12/12/citation-manager/)
+Articoli simili: [Controlli prima di acquistare carta da disegno — verificare ciò che si disegna e lo spessore del foglio](/sns-affiliate-loop/it/2026/12/11/drawing-paper-checklist/), [Controlli prima di acquistare una squadra triangolare — come applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/), [La gestione della bibliografia nella stesura di una relazione: raccogliere le fonti, citarle e verificarle prima della consegna](/sns-affiliate-loop/it/2026/12/12/citation-manager/)
 
 ## Fonti
 

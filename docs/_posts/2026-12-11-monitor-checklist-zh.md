@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-394.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/monitor-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 选择显示器时，不要只看外观大小，应先确认它是否适合摆放位置和要连接的设备。屏幕尺寸和接口类型直接关系到工作是否顺手以及线缆的走线。想提高高度时可参考[显示器增高架的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-riser-checklist/)，想移动位置时可参考[显示器支架臂的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)。本中文版不包含日文版的联盟广告链接。
 
 ## 引入前的确认事项

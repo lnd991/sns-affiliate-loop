@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un segnalibro  Everificare i libri da segnare e dove tenerlo"
+title: "Controlli prima di acquistare un segnalibro — verificare i libri da segnare e dove tenerlo"
 description: "Riassumiamo i passi per verificare, prima di acquistare un segnalibro, l'ambito dei libri da segnare, le dimensioni, la posizione, la quantità, il metodo di conservazione e le condizioni di prezzo."
 category: learn
 translation_key: bookmark-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se vuoi tenere traccia di dove sei arrivato nella lettura, può essere utile valutare l'acquisto di un segnalibro. Prima della scelta è importante controllare a quali libri lo applicherai e dove lo terrai. Per preparare il luogo in cui scrivi consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
@@ -27,7 +26,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Dimensioni | Le istruzioni indicano una misura adatta al libro? |
 | Posizione | Hai uno spazio dove tenere il segnalibro? |
 | Quantità | Hai deciso quanti pezzi preparare? |
-| Conservazione | ÁEchiaro come conservarli? |
+| Conservazione | È chiaro come conservarli? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

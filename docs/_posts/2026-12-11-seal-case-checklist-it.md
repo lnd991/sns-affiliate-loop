@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un porta-sigilli  Ei sigilli da custodire e dove riporlo"
+title: "Controlli prima di acquistare un porta-sigilli — i sigilli da custodire e dove riporlo"
 description: "Riassumiamo i passi per verificare l'ambito dei sigilli da custodire, il luogo in cui riporli, il modo di aprirlo e chiuderlo, le dimensioni, come trasportarlo e le condizioni di prezzo prima di introdurre un porta-sigilli."
 category: business
 translation_key: seal-case-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si custodiscono dei sigilli, può capitare di valutare l'acquisto di un porta-sigilli. Prima di scegliere è importante verificare l'ambito dei sigilli da custodire e il luogo in cui riporli. Per come raccogliere i documenti consulta anche i controlli prima di acquistare una spillatrice, e per come rilegarli i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
@@ -24,7 +23,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Ambito dei sigilli da custodire | Sono decisi il tipo e il numero dei sigilli da custodire? |
-| Luogo in cui riporlo | ÁEgarantito lo spazio in cui mettere la custodia? |
+| Luogo in cui riporlo | È garantito lo spazio in cui mettere la custodia? |
 | Modo di aprirlo e chiuderlo | Si capisce la procedura per aprirlo e chiuderlo? |
 | Dimensioni | Le dimensioni che entrano nel luogo in cui riporlo sono chiare nella documentazione? |
 | Come trasportarlo | Si capisce come trasportarlo? |

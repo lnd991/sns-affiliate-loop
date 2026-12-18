@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-300.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 서랍 속에서 소품을 나누는 경우, 서랍 수납 도입을 검토할 수 있습니다. 선택하기 전에, 넣는 소품의 범위와 배치 장소를 확인하는 것이 중요합니다. 소품을 두는 방법은 [데스크 트레이 도입 전 확인]과, 필기구의 수납은 [펜 케이스 도입 전 확인]을 참고하세요.
 

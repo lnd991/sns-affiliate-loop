@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di preparare una relazione  Eposizione delle conclusioni e come indicare le basi"
+title: "Controlli prima di preparare una relazione — posizione delle conclusioni e come indicare le basi"
 description: "Riassumiamo i passi per verificare l'ambito dei punti da scrivere, la posizione delle conclusioni, come indicare le basi, la presenza di tabelle e grafici, il metodo di consegna e le condizioni di prezzo prima di scrivere una relazione."
 category: business
 translation_key: report-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si riassume brevemente un risultato di ricerca per comunicarlo, una struttura chiara della relazione evita che il lettore si perda. Decidere in anticipo se mettere prima le conclusioni o dopo le basi rende la stesura più facile. Per il verbale delle riunioni, consulta [Controlli prima di introdurre un verbale](/sns-affiliate-loop/it/2026/12/11/minutes-checklist/); per la forma della proposta, [Controlli prima di introdurre una proposta](/sns-affiliate-loop/it/2026/12/11/proposal-checklist/). 
@@ -24,9 +23,9 @@ Prima di scrivere, verifica i punti seguenti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Ambito dei punti da scrivere | Ci sono scopo, risultati e problemi da affrontare? |
-| Posizione delle conclusioni | ÁEdeciso se metterle all'inizio o alla fine? |
+| Posizione delle conclusioni | È deciso se metterle all'inizio o alla fine? |
 | Come indicare le basi | Si riesce a citare la fonte dei dati numerici? |
-| Presenza di tabelle e grafici | ÁEdeciso se inserire tabelle o grafici? |
+| Presenza di tabelle e grafici | È deciso se inserire tabelle o grafici? |
 | Metodo di consegna | C'è una specifica, ad esempio stampa o dati digitali? |
 | Condizioni di prezzo | Sono chiari i costi di stampa? |
 

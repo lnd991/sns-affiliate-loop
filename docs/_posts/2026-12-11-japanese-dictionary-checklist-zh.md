@@ -8,7 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
 
 遇到读不出的汉字或含义模糊的词语时，国语辞典可以一边用手指沿着纸面追索一边查找。先把想查的词写下来，确定是从五十音顺序还是从汉字的部首入手，选择时就不会犹豫。想用手边的设备承担类似用途，可参考[电子词典的导入前确认](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)；想为找词加上线索，可参考[索引标签的导入前确认](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)。本中文版不包含日文版的联盟广告链接。
 

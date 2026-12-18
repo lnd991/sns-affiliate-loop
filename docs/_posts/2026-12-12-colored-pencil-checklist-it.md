@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Usando le matite colorate per distinguere gli appunti o colorare i disegni, si possono separare i significati per colore e seguire più facilmente il contenuto quando lo si rilegge. Troppi colori però rendono difficile la scelta, quindi è meglio decidere prima quali usare e poi procurarsele. Per lo strumento che prepara la mina vedi [le verifiche prima di introdurre un temperino](/sns-affiliate-loop/it/2026/12/11/pencil-sharpener-checklist/) e per lo strumento per correggere [le verifiche prima di introdurre una gomma](/sns-affiliate-loop/it/2026/12/11/eraser-checklist/). 
@@ -23,7 +22,7 @@ Prima di introdurle, verifica le voci seguenti.
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Numero di colori usati | ÁEdeciso il numero di colori da distinguere? |
+| Numero di colori usati | È deciso il numero di colori da distinguere? |
 | Durezza della mina | Vuoi scrivere scuro o colorare leggero? |
 | Come temperare | Lo strumento di tempera è adatto allo spessore della mina? |
 | Sovrapposizione | Hai provato se sovrapponendo non diventa torbido? |

@@ -12,14 +12,12 @@ date: "2026-12-17 00:00:00 +0900"
 image: "/assets/img/post-2124.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 “신규 졸업자로 입사한 회사, 3년 동안 얼마나 많은 사람이 계속 다니고 있는가”는 경력 설계의 현실적 기준이 됩니다. 여기서는 일본 후생노동성 「신규 학력 졸업자의 이직 상황」(레이와 5년 3월 졸업자, 2026년 10월 23일 공표)의 숫자를 사용해서 정착의 구조를 확인합니다.
 

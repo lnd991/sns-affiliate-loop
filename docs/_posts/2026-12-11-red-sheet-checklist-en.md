@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 In study materials, you sometimes write the words you want to memorize in red and cover them with a red sheet. Before you bring one in, it is easier to choose if you confirm which range you want to hide and whether the sheet size fits the materials you have. For a mechanism that hides text, see the [flashcard check before buying](/sns-affiliate-loop/en/2026/12/11/flashcard-checklist/); for marking with color, the [highlighter check before buying](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/) is also helpful. This English edition does not include the affiliate link from the Japanese edition.

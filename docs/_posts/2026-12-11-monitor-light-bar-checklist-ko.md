@@ -7,19 +7,17 @@ description: "    ,    , , ,     ."
 category: "desk"
 translation_key: "monitor-light-bar-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/monitor-light-bar-checklist/"
+permalink: "/ko/2026/12/11/monitor-light-bar-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-187.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 모니터 라이트 바를 도입할 때, 설치할 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 데스크 조명 배치 방법은 [재택 근무의 데스크 조명]과, 발 주위 조명 환경은 [풋 레스트 도입 전 확인]도 참고하세요.
 

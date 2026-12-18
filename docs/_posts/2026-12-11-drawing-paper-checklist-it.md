@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare carta da disegno  Everificare ciò che si disegna e lo spessore del foglio"
+title: "Controlli prima di acquistare carta da disegno — verificare ciò che si disegna e lo spessore del foglio"
 description: "Riassumiamo i passi per verificare in ordine l'ampiezza di ciò che si disegna e lo spessore del foglio, le dimensioni del foglio, i materiali usati, il metodo di asciugatura e conservazione e le condizioni di prezzo prima di acquistare carta da disegno."
 category: learn
 translation_key: drawing-paper-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La carta da disegno cambia lo spessore necessario a seconda di ciò che si disegna e dei materiali usati, quindi decidere in anticipo che cosa disegnare rende più facile la scelta. Poiché lo spessore del foglio influisce anche sulle velature e sull'uso della gomma, è rassicurante fare una prova e poi decidere la quantità necessaria. Per la trasparenza del foglio e il modo di ricalcare consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
@@ -24,9 +23,9 @@ Prima di comprare, annota le seguenti voci dall'alto verso il basso e verificale
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Ampiezza di ciò che si disegna | Poiché l'ampiezza necessaria cambia a seconda che si tratti di una bozza o di un'opera finita, è possibile annotarla in anticipo e verificarla? |
-| Spessore del foglio | ÁEpossibile verificare su un angolo di prova se lo spessore è adatto ai materiali usati e al numero di velature? |
-| Dimensioni del foglio | ÁEpossibile misurare e verificare se l'area da disegnare ci sta e se le dimensioni entrano in una cornice o in una cartella? |
-| Materiali usati | ÁEpossibile provare se con i materiali usati (matita, matite colorate, acquerello ecc.) non si verificano sbavature o trasparenze sul retro? |
+| Spessore del foglio | È possibile verificare su un angolo di prova se lo spessore è adatto ai materiali usati e al numero di velature? |
+| Dimensioni del foglio | È possibile misurare e verificare se l'area da disegnare ci sta e se le dimensioni entrano in una cornice o in una cartella? |
+| Materiali usati | È possibile provare se con i materiali usati (matita, matite colorate, acquerello ecc.) non si verificano sbavature o trasparenze sul retro? |
 | Metodo di conservazione | Ci sono un luogo dove asciugare e uno spazio piano dove conservare senza piegare? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 

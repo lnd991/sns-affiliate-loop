@@ -97,4 +97,4 @@ Jika penghasilan Anda mendekati patokan, sebaiknya konfirmasikan di loket sebelu
 
 ## Referensi
 
-- Lembaga Pensiun Jepang, ﾂｫSistem pembebasan dan penangguhan pembayaran iuran pensiun nasionalﾂｻ: [Halaman](https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html) (diperiksa: 2026-12-12)
+- Lembaga Pensiun Jepang, «Sistem pembebasan dan penangguhan pembayaran iuran pensiun nasional»: [Halaman](https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html) (diperiksa: 2026-12-12)

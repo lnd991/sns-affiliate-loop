@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il numero per il lavoro si sceglie dopo aver deciso a cosa serve. 
@@ -39,7 +38,7 @@ Il 050 è un numero di telefonia IP che usa la linea Internet; NTT East avverte 
 | Seconda SIM o eSIM nello stesso smartphone | 070, 080, 090 | Ricevere chiamate e SMS su un solo apparecchio | Supporto dual SIM, tipo di standby simultaneo, possibilità di eSIM |
 | Dispositivo dedicato al lavoro + SIM | 070, 080, 090 | Separare completamente lavoro e personale | Costo del dispositivo, ricarica, più oggetti da portare. SIM lock e bande di frequenza |
 | Telefonia IP 050 | 050 | Chiamare e ricevere da PC o app | Possono esserci limiti a chiamate di emergenza e SMS |
-| Telefono fisso (Hikari Denwa ecc.) | 0AB-J (prefisso interurbano) | Creare un recapito per fatture e sito | ÁElegato all'indirizzo. Verifica lavori e canone |
+| Telefono fisso (Hikari Denwa ecc.) | 0AB-J (prefisso interurbano) | Creare un recapito per fatture e sito | È legato all'indirizzo. Verifica lavori e canone |
 
 Per le tariffe consulta le pagine ufficiali di ciascun operatore.
 
@@ -66,7 +65,7 @@ Nel FAQ della Commissione giapponese per la protezione delle informazioni person
 
 ## 7. Trasferire le chiamate
 
-Il servizio «Voice Warp» di NTT East trasferisce le chiamate in arrivo a un numero designato e permette di scegliere se il trasferimento è incondizionato o solo in caso di mancata risposta. ÁEpossibile attivarlo e disattivarlo dall'esterno e modificare il numero di destinazione. ÁEcomodo, ma ci sono errori possibili: costi di trasferimento che aumentano, loop di trasferimento, persone lasciate in attesa. La procedura è riassunta nella [guida all'uso del trasferimento di chiamata](/sns-affiliate-loop/it/2026/12/11/phone-forwarding-checklist/).
+Il servizio «Voice Warp» di NTT East trasferisce le chiamate in arrivo a un numero designato e permette di scegliere se il trasferimento è incondizionato o solo in caso di mancata risposta. È possibile attivarlo e disattivarlo dall'esterno e modificare il numero di destinazione. È comodo, ma ci sono errori possibili: costi di trasferimento che aumentano, loop di trasferimento, persone lasciate in attesa. La procedura è riassunta nella [guida all'uso del trasferimento di chiamata](/sns-affiliate-loop/it/2026/12/11/phone-forwarding-checklist/).
 
 ## 8. Costi e disdetta
 

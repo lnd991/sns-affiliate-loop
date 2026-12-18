@@ -12,14 +12,12 @@ date: "2026-12-17 00:00:00 +0900"
 image: "/assets/img/post-2121.svg"
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 독립이나 창업을 생각할 때, “매년 얼마나 많은 회사가 생겨나고, 얼마나 많은 회사가 그만두는지”는 시장의 회전 속도를 보여줍니다. 여기서는 일본 중소기업청 「2026年版 중소기업백서」(2025年度 동향)의 숫자를 사용해서 창업과 철수의 데이터를 읽어냅니다.
 

@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-257.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 LAN 케이블의 연결 상태를 확인하는 경우, LAN 테스터 도입을 검토할 수 있습니다. 선택하기 전에, 확인할 케이블의 범위와 연결 방법을 확인해 두는 것이 중요합니다. 케이블의 준비는 [LAN 케이블 도입 전 확인]과, 연결 주변의 정리는 [스위칭 허브 도입 전 확인]을 참고하세요.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 This article contains affiliate advertising (product links).
 
 When you stamp seals, you may consider getting a stamp pad. Before choosing, it is important to check the scope of seals you'll use and where you'll keep it. For related checks, see [Stapler before you buy](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/) and [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.

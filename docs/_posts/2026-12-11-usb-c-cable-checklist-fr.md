@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Pour connecter des appareils ou les charger, la longueur du câble USB-C et l'orientation du connecteur influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils que vous utilisez et la distance jusqu'à leur emplacement. Pour vérifier l'environnement de connexion, reportez-vous également aux points à vérifier avant l'achat d'un hub USB-C, et pour vérifier le chargeur, aux points à vérifier avant l'achat d'un chargeur USB-C. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier

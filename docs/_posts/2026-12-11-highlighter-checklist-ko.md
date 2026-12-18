@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-294.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 서류나 노트에 표시를 붙일 때, 형광펜 도입을 검토할 수 있습니다. 선택하기 전에, 칠할 내용의 범위와 배치 장소를 확인해 두는 것이 중요합니다. 노트 도입 방법은 [노트 도입 전 확인]과, 표식하는 방법은 [점착 메모 도입 전 확인]도 참고하세요.
 

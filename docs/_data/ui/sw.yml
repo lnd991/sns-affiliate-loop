@@ -1,0 +1,44 @@
+skip_to_content: Ruka hadi muhtasari
+nav_articles: Orodha ya Makala
+nav_search: Tafuta Makala
+nav_guide: Mwongozo
+nav_about: Kuhusu Tovuti
+nav_privacy: Sera ya Faragha
+article_label: Makala
+summary_label: Pointi kuu ya makala hii
+toc_label: Orodha ya Mada
+toc_aria: Orodha ya Mada
+reading_suffix: dakika za kusoma
+references_anchor: Vyanzo
+disclosure: Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+ad_label: Tangazo
+ad_details: Taarifa zaidi
+share_label: Shirikisha makala hii
+copy_link: Nukuli nusha
+copied: Imesafirishwa
+print: Chapisha
+prev_article: Makala ya awali
+next_article: Makala ifuatao
+related_title: Makala husika
+back_to_list: Kurudi kwenye orodha ya makala
+footer_menu_aria: Menyu ya mguu
+back_to_top_aria: Kurudi juu
+language_suggestion: Ukurasa huu unatolewa kwa Kiswahili.
+language_switch_label: Badilisha lugha
+categories:
+  - key: desk
+    label: Mazingira ya Meza
+  - key: device
+    label: Kompyuta na Vifaa
+  - key: network
+    label: Mtandao na Mawasiliano
+  - key: learn
+    label: Ujifunza na Ujuzi
+  - key: business
+    label: Biashara na Utendaji
+  - key: ai
+    label: Matumizi ya Akili ya Bandia
+  - key: apps
+    label: Programu
+  - key: market
+    label: Soko na Data

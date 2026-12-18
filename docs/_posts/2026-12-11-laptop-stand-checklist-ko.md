@@ -12,14 +12,12 @@ date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-183.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 노트북을 데스크에서 사용할 때, 배치 방식에 따라 화면 위치가 달라집니다. 스탠드를 도입하기 전에, 배치 방식의 종류와 높이, 방열 확보를 확인해 두는 것이 중요합니다. 조명 배치는 [재택 근무의 데스크 조명]과, 작업 환경 전체의 구성은 [재택 근무의 작업 환경의 종합 설계]를 참고하세요.
 

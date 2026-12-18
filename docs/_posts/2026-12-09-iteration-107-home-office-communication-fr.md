@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 Dans une réunion en ligne, les expressions du visage et les silences ne se gèrent pas comme en présentiel, et des problèmes surviennent : voix difficile à entendre, moment pour parler difficile à saisir. Outre le réglage du matériel et des outils, il faut aussi soigner la façon de mener la réunion. Voici comment l'organiser, de la préparation au suivi après la réunion. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Préparation avant la réunion

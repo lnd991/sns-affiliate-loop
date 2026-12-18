@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
-
 Même lorsque vous rédigez un brouillon avec un outil de rédaction d'articles par IA, la procédure de vérification avant publication doit être effectuée par une personne. En particulier, vérifiez le fondement des chiffres et des noms propres, et examinez si les présentations et les formulations conditionnelles correspondent au contenu réel. Pour la planification du contenu, reportez-vous aussi à « Comment procéder au marketing de contenu », et pour la vérification des articles contenant de la publicité, à « Vérification de l'affichage, du contenu et des partenariats avant d'inclure une publicité d'affiliation dans un article ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant publication

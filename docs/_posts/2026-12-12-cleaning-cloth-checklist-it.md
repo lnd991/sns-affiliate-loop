@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si puliscono le impronte e la polvere dello schermo, non va bene qualsiasi panno a portata di mano. Strofinando con un panno che trattiene sporco duro si graffia lo schermo, e un detergente inadatto può scolorire il rivestimento della superficie. Per prima cosa controlliamo sia il manuale dell'oggetto da pulire sia quello del panno. Per la rimozione della polvere vedi [le verifiche prima di introdurre una bomboletta d'aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/), per la cura attorno alla tastiera [le verifiche prima di introdurre una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/), e per la resa dello schermo le verifiche prima di introdurre la calibrazione del colore del monitor. 
@@ -23,10 +22,10 @@ Anche per un panno appena acquistato, se lavarlo una volta dipende dalle indicaz
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Materiale e tessitura | ÁEun panno morbido a trama fine, come la microfibra? La superficie non è ruvida? |
+| Materiale e tessitura | È un panno morbido a trama fine, come la microfibra? La superficie non è ruvida? |
 | Indicazioni di schermo e dispositivo | Il manuale indica se si può usare un panno e quali solventi non usare? |
 | Etichette e cuciture | Ci sono etichette rigide o cuciture in rilievo sul lato esterno che toccano lo schermo? |
-| Polvere e corpi estranei | Il panno non ha sabbia o sporco duro? ÁEstato controllato in un luogo luminoso prima dell'uso? |
+| Polvere e corpi estranei | Il panno non ha sabbia o sporco duro? È stato controllato in un luogo luminoso prima dell'uso? |
 | Come inumidirlo | Acqua o soluzione detergente non vanno spruzzate direttamente sullo schermo, ma applicate in piccola quantità sul panno? |
 | Lavaggio e conservazione | Sono state verificate le indicazioni di lavaggio, l'uso di ammorbidente, il metodo di asciugatura e il luogo di conservazione? |
 

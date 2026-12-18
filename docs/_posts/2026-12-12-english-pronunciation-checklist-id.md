@@ -31,11 +31,11 @@ Sebelum memulai latihan pelafalan, periksa hal-hal berikut secara berurutan.
 Bunyi yang sulit tidak ditentukan berdasarkan dugaan, tetapi dicari dari rekaman aktual. Mula-mula baca kalimat Inggris sekitar satu menit dengan biasa, lalu bandingkan dengan audio contoh. Selanjutnya beri tanda dari sudut pandang berikut.
 
 - Konsonan hilang atau berubah menjadi bunyi lain (th menjadi s atau z, r dan l tercampur, v menjadi b, dan sebagainya)
-- Vokal condong ke bunyi yang mirip (éｦ dan ﾊ・ i dan ﾉｪ, dan sebagainya)
+- Vokal condong ke bunyi yang mirip (æ dan ʌ, i dan ɪ, dan sebagainya)
 - Posisi tekanan kata bergeser
 - Ritme atau jeda seluruh kalimat berbeda dari contoh
 
-Dari yang telah diberi tanda, jadikan hanya 1窶・ hal sebagai sasaran latihan pertama. Jika mencoba memperbaiki semuanya sekaligus, akan sulit diketahui mana yang membaik.
+Dari yang telah diberi tanda, jadikan hanya 1–2 hal sebagai sasaran latihan pertama. Jika mencoba memperbaiki semuanya sekaligus, akan sulit diketahui mana yang membaik.
 
 ## Pemeriksaan setelah latihan dimulai
 
@@ -63,5 +63,5 @@ Sebagai artikel terkait, Pemeriksaan sebelum memulai belajar membaca nyaring jug
 
 ## Referensi
 
-- Badan Urusan Konsumen Jepang ﾂｫUndang-Undang tentang Hadiah dan Representasi serta ketentuan terkaitﾂｻ: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)
-- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang ﾂｫPedoman untuk promosi penerapan dan pelaksanaan kerja jarak jauh yang tepatﾂｻ: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-12)
+- Badan Urusan Konsumen Jepang «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang «Pedoman untuk promosi penerapan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-12)

@@ -7,19 +7,17 @@ description: "   ,    , , ,     ."
 category: "learn"
 translation_key: "page-marker-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/page-marker-checklist/"
+permalink: "/ko/2026/12/11/page-marker-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-417.svg"
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-
-
-
-
-
-
+이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
 
 페이지 마커를 도입할 때, 페이지의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 책갈피 도입 방법은 [책갈피 도입 전 확인]과, 점착 메모 도입 방법은 [부착 메모 도입 전 확인]도 참고하세요.
 

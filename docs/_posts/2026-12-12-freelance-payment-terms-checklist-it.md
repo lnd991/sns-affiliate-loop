@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si procede senza collegare il risultato del lavoro al pagamento, nascono ritardi negli incassi e differenze di importo. Verifichiamo in tre momenti: alla stipula del contratto, alla consegna e all'incasso.
@@ -25,11 +24,11 @@ Se si procede senza collegare il risultato del lavoro al pagamento, nascono rita
 | Data di pagamento | Chiusura a fine mese con pagamento a fine mese successivo e simili, data e giorno del bonifico |
 | Collaudo | Chi e in base a cosa considera il lavoro completato, e in quale periodo |
 | Fattura | Metodo di invio, destinatario, data di chiusura, indicazioni necessarie |
-| Ritardo | Modalité di contatto in caso di ritardo, presenza di interessi |
+| Ritardo | Modalità di contatto in caso di ritardo, presenza di interessi |
 | Spese | Trattamento di trasporto e materiali, rimborso delle anticipazioni |
 | Modifiche | Preventivo e approvazione per modifiche alle specifiche o richieste aggiuntive |
 
-Non decidiamo solo a voce: anche via email lasciamo traccia di ﾂｫimporto, consegna, data di pagamentoﾂｻ.
+Non decidiamo solo a voce: anche via email lasciamo traccia di «importo, consegna, data di pagamento».
 
 ## Alla consegna
 
@@ -44,9 +43,9 @@ Non decidiamo solo a voce: anche via email lasciamo traccia di ﾂｫimporto, co
 - Verificare sull'estratto del bonifico importo, data e nome dell'ordinante.
 - Se l'importo richiesto e quello incassato differiscono, distinguere ritenuta d'acconto, commissioni del bonifico ed eventuali compensazioni.
 - Riconciliare a quale fattura corrisponde l'incasso (abbinandole una per una).
-- Se l'incasso éｨ in ritardo, dal giorno lavorativo successivo alla data di pagamento verificare con cortesia solo i fatti.
+- Se l'incasso è in ritardo, dal giorno lavorativo successivo alla data di pagamento verificare con cortesia solo i fatti.
 - Registrare data e ora e interlocutore di telefonate ed email.
-- Per i mancati incassi prolungati chiedere a un esperto in merito a strumenti come la lettera con attestazione di contenuto o l'azione giudiziaria di modesta entité.
+- Per i mancati incassi prolungati chiedere a un esperto in merito a strumenti come la lettera con attestazione di contenuto o l'azione giudiziaria di modesta entità.
 
 ## Da conservare come documentazione
 
@@ -60,7 +59,7 @@ Non decidiamo solo a voce: anche via email lasciamo traccia di ﾂｫimporto, co
 - Iniziare il lavoro senza aver deciso la data di pagamento.
 - Criteri di collaudo vaghi, con correzioni che continuano senza limite.
 - Sbagliare destinatario, importo o data della fattura.
-- Verificare l'incasso solo dal saldo del conto e non capire piéｹ a quale fattura corrisponde.
+- Verificare l'incasso solo dal saldo del conto e non capire più a quale fattura corrisponde.
 - Comunicare il ritardo in modo emotivo e non lasciare registrazioni.
 
 ## Riepilogo
@@ -70,4 +69,4 @@ Al momento del contratto si decidono importo, data di pagamento e collaudo; alla
 ## Fonti
 
 - Commissione giapponese per il commercio equo e solidale (Japan Fair Trade Commission): [Pagina](https://www.jftc.go.jp/) (verificato il: 2026-12-12)
-- Agenzia nazionale delle entrate del Giappone (National Tax Agency) ﾂｫSul sistema delle fattureﾂｻ: [Pagina](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (verificato il: 2026-12-12)
+- Agenzia nazionale delle entrate del Giappone (National Tax Agency) «Sul sistema delle fatture»: [Pagina](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (verificato il: 2026-12-12)

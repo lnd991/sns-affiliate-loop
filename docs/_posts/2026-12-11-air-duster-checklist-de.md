@@ -8,7 +8,12 @@ lang: de
 permalink: /de/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Staub, der sich in Tastaturritzen und Lüftungsöffnungen angesammelt hat, lässt sich oft nicht allein durch Abwischen entfernen. Ein Druckluftspray verteilt den Schmutz weniger in der Umgebung, wenn Sie vor der Nutzung den Sprühbereich und die Richtung der Düse festlegen. Zum Umgang mit der Tastatur lesen Sie auch den Artikel über [Tastaturabdeckungen vor der Anschaffung](/sns-affiliate-loop/de/2026/12/11/keyboard-cover-checklist/), zur Reinigung rund um den Schreibtisch den Artikel über Monitorreiniger vor der Anschaffung. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

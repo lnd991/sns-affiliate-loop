@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/report-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 在简明扼要地传达调查结果时，如果报告书的结构已经确定，读者就不会迷路。先决定把结论放在前面还是把依据放在后面，会更容易下笔。会议记录可以参考会议纪要的引入前确认，提案的形式可以参考[提案书的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/proposal-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目

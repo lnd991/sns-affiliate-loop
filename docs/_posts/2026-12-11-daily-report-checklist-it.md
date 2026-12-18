@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Rapporto giornaliero: verifiche prima di introdurlo  Eregistrare a fine giornata e come scrivere le attività in sospeso"
+title: "Rapporto giornaliero: verifiche prima di introdurlo — registrare a fine giornata e come scrivere le attività in sospeso"
 description: "Prima di scrivere il rapporto giornaliero, riassumiamo i passi per verificare l'orario di registrazione, la separazione delle attività, come scrivere i numeri, come indicare le attività in sospeso, il destinatario e le condizioni di prezzo."
 category: business
 translation_key: daily-report-checklist
@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lasciare una breve registrazione alla fine della giornata aiuta a definire più facilmente la scaletta del mattino successivo. Il rapporto giornaliero dura nel tempo se si decide in anticipo in che momento scrivere cosa e cosa rimandare. Per il metodo di riepilogo settimanale, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
@@ -21,11 +20,11 @@ Lasciare una breve registrazione alla fine della giornata aiuta a definire più 
 
 | Voce da verificare | Cosa verificare |
 | --- | --- |
-| Orario di registrazione | ÁEstato deciso a che ora scrivere prima di fine giornata? |
+| Orario di registrazione | È stato deciso a che ora scrivere prima di fine giornata? |
 | Separazione delle attività | Sono state distinte le attività completate da quelle in corso? |
 | Come scrivere i numeri | I conteggi e i tempi sono scritti con la stessa unità? |
 | Come indicare le attività in sospeso | Sono state scritte le cose da fare il giorno dopo e il motivo? |
-| Destinatario | ÁEchiaro a chi e con quale metodo inviarlo? |
+| Destinatario | È chiaro a chi e con quale metodo inviarlo? |
 | Condizioni di prezzo | Sono chiari i costi della carta e della stampa? |
 
 ## Verifica del mattino successivo
@@ -38,7 +37,7 @@ La mattina dopo rileggi la registrazione inviata e controlla che le voci in sosp
 - Rileggere la mattina dopo e controllare che le attività in sospeso corrispondano al programma
 - Uniformare i numeri a un'unica unità
 
-Articoli simili: [Busta imbottita: verifiche prima dell'acquisto  Ecosa inserire e come sigillarla](/sns-affiliate-loop/it/2026/12/11/cushion-envelope-checklist/), [Checklist per la tenuta dei libri contabili nel regime «blue return»](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/)
+Articoli simili: [Busta imbottita: verifiche prima dell'acquisto — cosa inserire e come sigillarla](/sns-affiliate-loop/it/2026/12/11/cushion-envelope-checklist/), [Checklist per la tenuta dei libri contabili nel regime «blue return»](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/)
 
 ## Fonti
 

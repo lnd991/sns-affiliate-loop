@@ -8,7 +8,13 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/stamp-pad-checklist/
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文包含联盟广告（产品链接）。
+
 盖章时，有时会考虑引入印台。选购之前，确认要使用的印章范围和放置位置很重要。相关的确认事项，也请参考订书机的引入前确认和活页夹的引入前确认。本中文版不包含日文版的联盟广告链接。
 
 ## 引入前的确认项目
