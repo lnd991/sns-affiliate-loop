@@ -1,39 +1,42 @@
 ---
 layout: post
-title: "Dizüstü bilgisayar çantası seçmeden önce kontrol — sığabilen boyut ve taşınma şekli"
-description: "Dizüstü bilgisayar çantası seçmeden önce, sığan dizüstü bilgisayarın boyutunu, cep sayısını, omuzdan astırma şeklini, su geçirmezliği gösterisini, yerini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Dizüstü bilgisayar çantası almadan önce kontrol — sığan boyut ve taşıma şekli"
+description: "Dizüstü bilgisayar çantası almadan önce hangi bilgisayarların sığdığını, cep sayısını, omuzda taşıma şeklini, su itici etiketi, koyulacak yeri ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: device
 translation_key: laptop-bag-checklist
 lang: tr
-permalink: /tr/2026-12-11/laptop-bag-checklist/
+permalink: /tr/2026/12/11/laptop-bag-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-398.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Taşınan dizüstü bilgisayara uygun bir çanta seçerken, önce gövdesinin sığacağı boyutu ve omuzdan astırma veya el ile taşıma şeklini önceden belirlemek gerekir. Boyut kontrolü için dizüstü bilgisayar seçmeden önce kontrol, taşıma hedefindeki koyma şekli için dizüstü bilgisayar standı seçmeden önce kontrol sayfalarıyla birlikte okunması gereken koşulları daraltmaya yardımcı olur. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Taşıdığınız dizüstü bilgisayara uygun bir çanta seçerken önce makinenin sığacağı boyutu ve çantayı omuzda mı elde mi taşıyacağınızı belirleyin. Boyut kontrolü için [dizüstü bilgisayar seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-checklist/), varış noktasında bilgisayarı nasıl koyacağınız için [dizüstü bilgisayar standı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/) ile birlikte okumak gereken koşulları daraltmayı kolaylaştırır.
 
 ## Almadan önceki kontrol maddeleri
 
-Almadan önce, aşağıdaki maddeleri kontrol edin.
+Almadan önce ne taşıyacağınızı ve nasıl taşıyacağınızı yazın, ardından aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Sığan dizüstü bilgisayarın boyutu | Elinizdeki dizüstü bilgisayarın uzun, geniş ve kalınlığını ölçüp, çantanın iç boyutlarıyla karşılaştırarak sığıp sığmadığı |
-| Cep sayısı | Şarj cihazı, fare, belge gibi birlikte taşınacak eşyaları ayırabileceğiniz bir cepin olup olmadığı |
-| Omuzdan astırma şekli | Omuzdan astırma, el ile taşıma veya sırt çantası şeklinde hangisiyle taşınacağına karar verip omuz kaşırının uzunluğunu ayarlayabilir misiniz? |
-| Su geçirmezliği gösterisi | Su sızdırmaz veya su geçirmez gösterisi olup olmadığı ve o gösterinin hangi kapsamı ifade ettiği |
-| Yer | Ev veya iş yerinde çantanın koyulacağı genişlik ve içeriği çıkarmak için kullanılabilecek bir alan olup olmadığı |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Sığan dizüstü bilgisayar boyutu | Dizüstü bilgisayarınızın yüksekliğini, genişliğini ve kalınlığını ölçüp çantanın belirtilen iç ölçüleriyle karşılaştırdınız mı? |
+| Cep sayısı | Şarj cihazı, fare, belgeler ve birlikte taşıdığınız diğer eşyaları ayırmanıza olanak tanıyan cepler var mı? |
+| Taşıma şekli | Omuz, el veya sırt çantası biçimlerinden hangisiyle taşıyacağınıza karar verdiniz mi ve kayış uzunluğu ayarlanabiliyor mu? |
+| Su itici etiket | Su itici veya su geçirmez bir etiket var mı ve bu etiket hangi kapsamı ifade ediyor? |
+| Koyulacak yer | Evde veya işte çantayı koyacak yer ve eşyaları çıkarmak için alan var mı? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Teslim alındıktan sonraki kontrol
+## Aldıktan sonraki kontrol
 
-Teslim alındığında, önce dizüstü bilgisayarı gerçekten içeri koyup fermerin zorlanmadan kapanıp kapanmadığını teyit edersiniz. Sonra, şarj cihazı veya fareyi tahmin ettiğiniz cepte deneyip, omuza astıyken ağırlığın dengesiz dağıldığı bir yer bulmaya çalışırsınız. Yağmurlu bir günde taşınma planı varsa, su geçirmezlik gösterisinin ne kapsamı ifade ettiğini kullanım kılavuzunda kontrol edersiniz.
+Elinize ulaştığında önce dizüstü bilgisayarı içine koyup fermuarın zorlanmadan kapandığını kontrol edin. Ardından şarj cihazını ve fareyi kullanmayı planladığınız ceplere koyup çanta omzunuzdayken ağırlığın kaymadığı bir konum arayın. Yağmurlu günlerde dışarı çıkarmayı planlıyorsanız ürün açıklamasından su itici etiketin hangi alanı kapsadığını kontrol edin.
 
 ## Özet
 
-- Almadan önce, sığan dizüstü bilgisayarın boyutunu, cep sayısını, omuzdan astırma şeklini, su geçirmezliği gösterisini, yerini ve fiyat koşullarını kontrol edin
-- Teslim alından sonra, dizüstü bilgisayarı içeri koyup fermerin kapanıp kapanmadığını, cep kullanımını ve omuza astıyken ağırlık dengesizliğini görmek
-- Yağmurlu bir günde kullanma planı varsa, su geçirmezlik gösterisinin kapsamını kullanım kılavuzunda kontrol etmek
+- Almadan önce sığan dizüstü bilgisayar boyutunu, cep sayısını, taşıma şeklini, su itici etiketi, koyulacak yeri ve fiyat koşullarını kontrol edin
+- Aldıktan sonra dizüstü bilgisayarı içine koyup fermuarın kapandığını, ceplerin kullanım kolaylığını ve omuzdayken ağırlığın kayıp kaymadığını kontrol edin
+- Yağmurlu günlerde kullanmayı planlıyorsanız ürün açıklamasında su itici etiketin kapsamını kontrol edin
 
 ## Kaynaklar
 

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Klub kutu kullanım öncesi denetimi — konulacak klub ve yer kontrolü"
-description: "Klub kutu kullanmadan önce, konulacak klubün kapsamı, yerleştirme yeri, çıkarma yöntemi, büyüklük, açma-kapama yöntemi ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Klips kutusu almadan önce — saklanacak klipsler ve saklama yeri kontrolü"
+description: "Klips kutusu almadan önce saklanacak klipslerin kapsamını, saklama yerini, çıkarma yöntemini, boyutunu, açma-kapama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi açıklıyoruz."
 category: desk
 translation_key: clip-case-checklist
 lang: tr
-permalink: /tr/2026-12/11/clip-case-checklist/
+permalink: /tr/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GBTT3CVM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Klubları birleştirip koymak istediğinizde, klub kutusu kullanılabilir. Seçmeden önce, konulacak klubün kapsamı ve yerleştirme yeri kontrol etmek önemlidir. İlgili denetim olarak kalem kutusu kullanım öncesi denetimi ve masa tepsisi kullanım öncesi denetimi okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Klipsleri bir arada tutarken klips kutusu kullanmayı düşünebilirsiniz. Seçmeden önce saklayacağınız klipslerin kapsamını ve nereye koyacağınızı kontrol etmek önemlidir. İlgili kontroller için [kalem kutusu almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pen-case-checklist/) ve [masa tepsisi almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) yazılarına bakabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| Konulacak klubün kapsamı | Konulacak klub türü kılavuzda anlaşılıyor mu? |
-| Yerleştirme yeri | Gerçekte konulacak yer kılavuzda anlaşılıyor mu? |
-| Çıkarma yöntemi | Çıkarma senaryosu kılavuzda anlaşılıyor mu? |
-| Büyüklük | Büyüklük kılavuzda anlaşılıyor mu? |
-| Açma-kapama yöntemi | Açma-kapama şekli kılavuzda anlaşılıyor mu? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Saklanacak klipslerin kapsamı | Saklamak istediğiniz klips türleri ürün bilgilerinden net mi? |
+| Saklama yeri | Gerçekte koyacağınız yer ürün bilgilerinden net mi? |
+| Çıkarma yöntemi | Klipsleri çıkaracağınız durumlar ürün bilgilerinden net mi? |
+| Boyut | Boyutu ürün bilgilerinden net mi? |
+| Açma-kapama yöntemi | Nasıl açılıp kapanacağı ürün bilgilerinden net mi? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Aldıktan sonra
 
-Kullandıktan sonra, gerçekten bir klub çıkarıp koyulan yerde kullanılırken kolay olup olmadığını kontrol edin. Çıkarmakta zorluk yaşıyorsanız konulacak klubün kapsamını gözden geçirin. Koyulan yerde koymakta zorluk yaşıyorsanız yerleştirme yerine ayarlayın.
+Klips kutusunu aldıktan sonra gerçekten klips çıkarıp koyduğunuz yerde kullanmanın kolay olup olmadığını kontrol edin. Klips çıkarmak zorsa saklanacak klipslerin kapsamını gözden geçirin. İstediğiniz yere koymak zorsa saklama yerini ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce konulacak klubün kapsamı, yerleştirme yeri, çıkarma yöntemi, büyüklük, açma-kapama yöntemi ve ücret koşullarını kontrol edin
-- Kullandıktan sonra gerçekten bir klub çıkarıp koyulan yerde kullanılırken kolay olup olmadığını kontrol edin
-- Çıkarmakta zorluk yaşıyorsanız konulacak klubün kapsamını gözden geçirin
+- Almadan önce klipslerin kapsamını, saklama yerini, çıkarma yöntemini, boyutunu, açma-kapama yöntemini ve fiyat koşullarını kontrol edin
+- Aldıktan sonra gerçekten klips çıkarıp koyduğunuz yerde kullanmanın kolay olup olmadığını kontrol edin
+- Klips çıkarmak zorsa saklanacak klipslerin kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

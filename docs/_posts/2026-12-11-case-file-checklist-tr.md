@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Koruma dosyası kullanım öncesi denetimi — kapama aletinin ve içeriğin kayma kontrolü"
-description: "Koruma dosyası kullanmadan önce, kapama aletinin türü, bölümlendirmenin varlığı, kapağın saydamlığı, belgelerin korunması, yerleştirme yeri ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Dosya kılıfı satın almadan önce — kapama aletinin ve içeriğin kayıp kaymadığının kontrolü"
+description: "Dosya kılıfı kullanmaya başlamadan önce kapama aletinin türünü, bölümlendirici olup olmadığını, kapağın saydamlığını, belgelerin korunmasını, yerleştirme yerini ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: business
 translation_key: case-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri taşınacaksa, içeriğin dağılmasını önlemek için kapatılabilir bir şey seçmek istenebilir. Koruma dosyası, kapama aletinin türü ve bölümlendirmenin varlığı uyumlu olduğunda kullanım kolaylığı belirler. İnce belgeleri birleştirme yöntemi için kiraç dosyası kullanım öncesi denetimi ve çok sayıda saklama yöntemi için evrak kutusu kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Belgeleri taşırken, içerik dağılmasın diye kapanan bir şey isteyebileceğiniz zamanlar olur. Dosya kılıfında kullanım kolaylığı, kapama aletinin türünün ve bölümlendirici olup olmamasının ihtiyaçlarınıza uyup uymamasına bağlıdır. İnce belgeleri bir araya getirmek için Şeffaf Kılıf Kullanmadan Önce Kontrol de yardımcı olur; çok belge saklamak için [Belge Çantası Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazısına göz atmaya değer.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Neyin kontrol edileceği |
 | --- | --- |
-| Kapama aletinin türü | Çıta mı yoksa düğme mi, kapatma şekli anlaşılıyor mu? |
-| Bölümlendirmenin varlığı | Belgeleri ayırmak için bir bölücü var mı? |
-| Kapağın saydamlığı | İçeriğin görünür olup olmadığı kılavuzda anlaşılıyor mu? |
-| Belgelerin korunması | Köşelerin kirpilmemesiyle ilgili bir yapı onaylandı mı? |
-| Yerleştirme yeri | Dik durabilecek bir raf var mı? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Kapama aletinin türü | Çıtçıt mı düğme mi olduğu ve kapama yönteminin net olup olmadığı |
+| Bölümlendirici varlığı | Belgeleri ayırmak için bölümlendirici olup olmadığı |
+| Kapağın saydamlığı | İçeriğin görülüp görülemeyeceğinin kılavuzda net olup olmadığı |
+| Belgelerin korunması | Köşelerin bükülmeyecek şekilde yapıldığını kontrol edip etmediğiniz |
+| Yerleştirme yeri | Dik olarak saklanabileceği bir raf olup olmadığı |
+| Fiyat koşulları | Fiyat gösterim şeklinin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanım sonrası denetim
+## Satın aldıktan sonra
 
-Belgeleri içeri koyup kapama aletini kapattıktan sonra, dik konduğunda içeriğin aşağı doğru kayıp kaymadığını görün. Kayıyorsa, bölücü ile ayırın veya belgeleri parçalayın. Kapama aletinin sıkı olduğu durumu kapatma yerine değiştirerek deneyin.
+Belgeleri içine koyun ve kapama aletini kapatın, ardından dik tutulduğunda içeriğin aşağı kayıp kaymadığını gözlemleyin. Aşağı kayıyorsa bölümlendiriciyle ayırın veya belgeleri daha küçük demetlere bölün. Kapama aleti sertse kapama konumunu değiştirmeyi deneyin.
 
 ## Özet
 
-- Kullanmadan önce kapama aletinin türü, bölümlendirme, kapağın saydamlığı, köşe koruması, yerleştirme yeri ve ücret koşullarını kontrol edin
-- Kullandıktan sonra dik konduğunda içeriğin aşağı doğru kayıp kaymadığını görün
-- Kayıyorsa, bölücü ile ayırın
+- Kullanmaya başlamadan önce kapama aletinin türünü, bölümlendiricileri, kapağın saydamlığını, köşe korumasını, yerleştirme yerini ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra dik tutulduğunda içeriğin aşağı kayıp kaymadığını gözlemleyin
+- Aşağı kayıyorsa bölümlendiriciyle ayırın
+
+İlgili yazılar: Halka Dosya Satın Almadan Önce Kontrol, [Şeffaf Kılıf Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-holder-checklist/), [Yazıcı Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/printer-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Hediye ve Yanıltıcı Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

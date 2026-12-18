@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Hafıza Kartı Kullanmadan Önce Kontrol — Ezilecek Kapsamın ve Saklama Şeklinin Kontrolü"
-description: "Hafıza kartı kullanmadan önce, ezilecek içeriğin kapsamını, boyutunu, kullanım şekli, saklama yöntemi, taşıma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Bilgi Kartlarını Almadan Önce Kontrol — Ezberlenecek Kapsam ve Saklama Şekli"
+description: "Bilgi kartları kullanmaya başlamadan önce ezberlenecek kapsamı, boyutu, kullanım şeklini, saklamayı, taşınabilirliği ve fiyat koşullarını kontrol etmek için adımlar."
 category: learn
 translation_key: flash-card-checklist
 lang: tr
 permalink: /tr/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Öğrenme sırasında hafıza kartı kullanmayı düşünüyorsanız, seçmeden önce ezilecek içeriğin kapsamını ve saklama yöntemini kontrol etmek önemlidir. Ezilecek kapsamına göre boyut ve taşıma şekli de birlikte kontrol edilmelidir. Arama şekli için Elektronik Sözlük Kullanmadan Önce Kontrol ve masa beyaz tahtası için Masa Üstü Beyaz Tahta Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Aynı zamanda okunması önerilen: Sınav Günü Gereçleri ve Akışın Kontrolü — Sınav Bildirisinde Önceden Hazırlanması. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Ders çalışırken bilgi kartları kullanmayı düşünüyorsanız, seçmeden önce ezberleyeceğiniz kapsamı ve kartları nasıl saklayacağınızı kontrol etmek önemlidir. Boyutu ve nasıl taşıyacağınızı ezberlemek istediğiniz kapsama göre belirleyin. Bir şeylere nasıl bakacağınız için [elektronik sözlük satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) ve [masa üstü beyaz tahta satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) de bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Ezilecek içerik kapsamı | Ezilecek içeriğin kapsamı ve miktarı kılavuzda anlaşılıyor mu? |
-| Boyut | Elle tutulup kullanılan boyut kılavuzda anlaşılıyor mu? |
-| Kullanım şekli | Yazma ve okuma prosedürü kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanacak yer ve yöntem anlaşılıyor mu? |
-| Taşıma şekli | Taşınma sırası eş miktarı anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Ezberlenecek kapsam | Ezberlenecek içeriğin ve hacminin ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Boyut | Ürün bilgisinde belirtildiği üzere boyutun elde tutmaya uygun olup olmadığı |
+| Kullanım şekli | Yazma ve görüntüleme adımlarının ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Saklama | Kullanılmadığında nerede ve nasıl saklanacağının net olup olmadığı |
+| Taşınabilirlik | Taşırken yük miktarının net olup olmadığı |
+| Fiyat koşulları | Fiyat gösteriminin ve gerçek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurduktan sonra
 
-Kullanmaya başladığınızda, ezilecek kapsamına uygun şekilde kullanılabildiği ve saklama yerine sığabildiği kontrol edilir. Kullanımı zor görünürse, kullanım şekli ve saklama yöntemi gözden geçirilir.
+Aldıktan sonra, ezberlemek istediğiniz kapsama göre kullanabildiğinizi ve saklama yerine sığdığını kontrol edin. Kullanımı zorsa kullanım ve saklama şeklinizi gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce ezilecek içeriğin kapsamını, boyutunu, kullanım şekli, saklama yöntemi, taşıma şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra ezilecek kapsamına uygun şekilde kullanılabildiği ve saklama yerine sığabildiği kontrol edin
-- Kullanımı zor görünürse, kullanım şekli ve saklama yöntemi gözden geçirilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Almadan önce ezberlenecek kapsamı, boyutu, kullanım şeklini, saklamayı, taşınabilirliği ve fiyat koşullarını kontrol edin
+- Aldıktan sonra ezberlenecek kapsama göre kullanabildiğinizi ve saklama yerine sığdığını kontrol edin
+- Kullanımı zorsa kullanım ve saklama şeklinizi gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

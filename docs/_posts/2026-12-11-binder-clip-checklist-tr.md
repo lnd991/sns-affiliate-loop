@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Bulutlu kancı kullanım öncesi denetimi — toplanacak evraklar ve yerleştirme yeri kontrolü"
-description: "Bulutlu kancı kullanmadan önce toplanacak evrakların kapsamı, yerleştirme yeri, kullanım şekli, büyüklüğü, çıkarma yöntemi ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Bağlayıcı klipsler satın almadan önce — birleştirilecek belgelerin ve saklama yerinin kontrolü"
+description: "Bağlayıcı klipsler satın almadan önce birleştirilecek belgelerin kapsamı, saklama yeri, kullanım şekli, boyut, çıkarma yöntemi ve fiyat koşullarının nasıl kontrol edileceğini düzenliyoruz."
 category: desk
 translation_key: binder-clip-checklist
 lang: tr
 permalink: /tr/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Evrakları birleştirip toplamak istediğinizde bulutlu kancı kullanılabilir. Seçmeden önce toplanacak evrakların kapsamı ve konumu kontrol etmek önemlidir. Kancı saklaması için kancı kutusu kullanım öncesi denetimini, evrakları basmak için takma makinesi kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Belgeleri bir arada tutmak istediğinizde bağlayıcı klips kullanmayı düşünebilirsiniz. Seçmeden önce birleştirilecek belgelerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Klipsleri saklamak için klips kutusu satın almadan önce kontrol yazısına, belgeleri sabitlemek için zımba makinesi satın almadan önce kontrol yazısına bakabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Toplanacak evrak | Toplanacak evrak türü ve adedi belirlenmiş mi? |
-| Yerleştirme yeri | Bulutlu kancı için yer ayrılmış mı? |
-| Kullanım şekli | Basma şekli anlaşılıyor mu? |
-| Büyüklük | Yerleştirme yerine sığan büyüklük kılavuzda anlaşılıyor mu? |
-| Çıkarma yöntemi | Çıkarma şekli anlaşılıyor mu? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Birleştirilecek belgeler | Birleştirilecek belgelerin türü ve adedi belirlendi mi? |
+| Saklama yeri | Bağlayıcı klipsler için yer ayrıldı mı? |
+| Kullanım şekli | Klipsleme işlemi net mi? |
+| Boyut | Saklama yerine sığan boyut ürün bilgilerinden anlaşılıyor mu? |
+| Çıkarma yöntemi | Çıkarma işlemi net mi? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Kurulum sonrası
 
-Kullandıktan sonra evrakları basıp toplayabildiğinizi ve yerleştirme yerine sığıp sığmadığınızı kontrol edin. Toplamakta zorluk yaşıyorsanız toplanacak evrakların kapsamını gözden geçirin. Çıkarmakta zorluk yaşıyorsanız çıkarma şeklini tekrar gözden geçirin.
-
-İlgili yazı olarak zem klipsi kullanım öncesi denetimi — toplanacak evraklar ve yerleştirme yeri kontrolü ve dosya presi kullanım öncesi denetimi — bastırılacak evraklar ve yerleştirme yeri kontrolünü da inceleyebilirsiniz.
+Bağlayıcı klipsleri aldıktan sonra belgeleri klipsleyin ve kolayca birleştirilip birleştirilmediğini, saklama yerine sığıp sığmadığını kontrol edin. Birleştirmek zorsa birleştirilecek belgelerin kapsamını gözden geçirin. Çıkarmak zorsa çıkarma yöntemini yeniden kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce evrakların kapsamı, konumu, kullanım şekli, büyüklüğü, çıkarma yöntemi ve ücret koşullarını kontrol edin
-- Kullandıktan sonra evrakları basıp toplayabildiğinizi ve yerleştirme yerine sığıp sığmadığınızı kontrol edin
-- Toplamakta zorluk yaşıyorsanız toplanacak evrakların kapsamını gözden geçirin
+- Satın almadan önce belgelerin kapsamını, saklama yerini, kullanım şeklini, boyutu, çıkarma yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra belgeleri klipsleyip kolayca birleştirilip birleştirilmediğini ve saklama yerine sığıp sığmadığını kontrol edin
+- Birleştirmek zorsa birleştirilecek belgelerin kapsamını gözden geçirin
+
+İlgili yazılar: [Zımba makinesi satın almadan önce — sabitlenecek belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/), [Ataş satın almadan önce — birleştirilecek belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-clip-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

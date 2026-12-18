@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Yönlendirici telefon kullanım prosedürü — iş telefonu alma şekli ve kontrol maddeleri"
-description: "Yönlendirici telefon kullanılırken, yönlendirme hedefi, kabul saati, mesaj kaydı, kişisel verilerin işlenmesi ve fiyat koşulları gibi iş telefonu alma şekli kontrol prosedürünü düzenliyoruz."
+title: "Telefon yönlendirmeyi kullanmadan önce — iş aramalarını ele alma ve kontrol edilecekler"
+description: "İş aramaları için telefon yönlendirme kullanmadan önce yönlendirme hedefini, kabul saatlerini, mesaj kayıtlarını, kişisel bilgilerin işlenmesini ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: business
 translation_key: phone-forwarding-checklist
 lang: tr
 permalink: /tr/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
+affiliate_advertiser: "Toones"
 ---
 
-Evden çalışmada iş yoğunluğunda iş telefonu cevabı geride kalabilir. Yönlendirici telefon kullanılırken yönlendirme hedefi, kabul saati ve mesaj kaydı şekli önceden belirlenirse telefon cevaplama kaçırılması önlenebilir. Müşteri iletişimi şekli için evden çalışma müşteri iletişimi ve tarih düzenleme şekli için [toplantı tarihi ayarlama prosedürü](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/) sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Evden çalışırken işe odaklandığınızda iş aramalarına verilen yanıtlar gecikebilir. Telefon yönlendirme kullanırsanız yönlendirme hedefini, kabul saatlerini ve mesajların nasıl kaydedileceğini önceden belirlemek, gelen aramaların kaçırılmasını önlemeye yardımcı olabilir. Evden çalışırken müşterilere nasıl yaklaşılacağı için «Evden çalışırken müşteri iletişimi», randevu planlaması için [Toplantı nasıl planlanır](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/) sayfasına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım Öncesi Kontrol Maddeleri
+## Kullanmadan önce kontrol maddeleri
 
 Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Kullanım amacı | İş akışına uygun kullanım amacı |
-| Yönlendirme hedefi | İş sırasında alınabilen iletişime yönlendirildiği |
-| Kabul saati | Kabul edilecek zaman dilimi ve dışı zaman işleme |
-| Mesaj kaydı | Karşı taraf adı, konu ve geri dönüş iletişimi kaydı öğeleri |
-| Kişisel verilerin işlenmesi | Mesaj notu saklama yeri ve artık gerekli olmayan kayıt işleme |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar |
+| Kullanım amacı | İş sırasında aramaları yanıtlama gibi amacın işinize uygun olması |
+| Yönlendirme hedefi | Yönlendirmenin, çalışırken yanıtlayabileceğiniz bir iletişim noktasına gitmesi |
+| Kabul saatleri | Aramaların alınacağı saat diliminin ve dışındaki aramaların nasıl ele alınacağının belirlenmiş olması |
+| Mesaj kayıtları | Kaydedilecek öğelerin (arayanın adı, konu ve geri arama iletişimi) belirlenmiş olması |
+| Kişisel bilgilerin işlenmesi | Mesaj notlarının saklanacağı yerin ve artık gerekmeyen kayıtların nasıl işleneceğinin belirlenmiş olması |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın anlaşılır olması |
 
-## Kullanım Sonrası Kontrol
+## Kullanıma başladıktan sonra kontrol
 
-Kullanım başladığında mesaj kaydının karşı tarafın geri dönüş iletişimi için kullanılabildiğini kontrol edin. Yönlendirme hedefi iş akışını bozacak zaman dilimi varsa kabul saati gözden geçirilir. Mesaj notları iş gereği kapsamında saklanır ve artık gerekli olmayan kayıtlar dikkatle işlenir.
+Kullanım başladıktan sonra mesaj kayıtlarının arayana geri dönüş için kullanıldığını teyit edin. Yönlendirme hedefinin işinizi aksattığı zaman dilimleri varsa kabul saatlerini gözden geçirin. Mesaj notlarını yalnızca iş için gerekli kapsamda saklayın ve artık gerekmeyen kayıtları dikkatle işleyerek imha edin.
 
 ## Özet
 
-- Kullanmadan önce kullanım amacını, yönlendirme hedefini, kabul saati, mesaj kaydını, kişisel verilerin işlenmesini ve fiyat koşullarını kontrol edin
-- Mesajı karşı taraf adı, konu ve geri dönüş iletişimiyle kaydedip geri dönüş iletişimi için kullanın
-- Kabul saati ve mesaj notu iş akışına uygun olarak gözden geçirin
+- Kullanmadan önce kullanım amacını, yönlendirme hedefini, kabul saatlerini, mesaj kayıtlarını, kişisel bilgilerin işlenmesini ve fiyat koşullarını kontrol edin
+- Mesajlar için arayanın adını, konusunu ve geri arama iletişimini kaydedin ve geri dönüşlerde kullanın
+- Kabul saatlerini ve mesaj notlarının işlenmesini iş akışınıza göre gözden geçirin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Online mağaza kurma — satışa başlamadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/online-shop-setup-checklist/)
 
 ## Kaynaklar
 
-- Japonya Kişisel Verilerin Korunması Kurumu «個人情報保護法等»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Kişisel Bilgileri Koruma Komisyonu (Personal Information Protection Commission) «Kişisel Bilgilerin Korunması Hakkında Kanun ve ilgili kurallar»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

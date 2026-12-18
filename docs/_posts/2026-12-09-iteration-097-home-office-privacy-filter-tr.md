@@ -1,53 +1,55 @@
 ---
 layout: post
-title: "Monite�r gizlilik filtresi  Eekranı ge�zden kae�ırmayı e�nleyen see�im"
-description: "Evden e�alışmada ekranın başkaları tarafından ge�re�nmesi endişesi duyulduğunda, monite�r gizlilik filtresi see�imi ve ekran kilidi gibi diğer e�nlemler de�zenlenir."
+title: "Monitör gizlilik filtresi — ekranınızı başkalarının görmesini engelleyen seçim"
+description: "Evden çalışırken ekranınızın başkaları tarafından görülmesinden endişelendiğinizde monitör gizlilik filtresi seçimi ve ekran kilidi gibi diğer önlemler."
 category: device
 translation_key: iteration-097-home-office-privacy-filter
 lang: tr
 permalink: /tr/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada, ekranda ge�sterilen me�şteri bilgileri veya sohbet ie�eriği, aile veya ziyarete�rlerin ge�ze�ne e�arpması me�mke�nde�r. Gizlilik filtresi, ekranın e�ne�nden ge�re�lebilse de kenardan ge�re�nmesini zorlaştıran bir arae�tır. Ancak, sadece filtre ile bilgi sızıntısı e�nlenemez. Burada see�im ve diğer e�nlemler de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken ekranınızda görünen müşteri bilgileri ve sohbet içerikleri aile üyelerinin veya ziyaretçilerin görüş alanına girebilir. Gizlilik filtresi, ekranı tam karşıdan görünür kılar ama yandan bakıldığında görülmesini zorlaştırır. Ancak tek başına filtre bilgi sızıntısını önleyemez. Bu makale, filtre seçimini diğer önlemlerle birlikte ele alır. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Filtre see�imi
+## Filtre nasıl seçilir
 
-- **Ekran boyutu**: kullanılan monite�re�n boyutuna uygun e�re�n see�ilir. Dize�ste� bilgisayarlar 13-15 ine�, harici monite�rler 21-27 ine� vb. boyutlara ge�re sunulmuştur. Model numarası kontrol edilerek see�ilir.
-- **Ge�re�ne�me� engelleme ye�ne�**: yalnızca sola-sağyı engelleyen te�r ve yukarı-aşağı-sola-sağı engelleyen te�r vardır. Aile e�apraz gee�tiği bir de�zen varsa, sola-saāEuygun bile olabilir. Arka panelden gelen ge�zle de endişe varsa, 4 ye�nle� uygun de�şüne�lebilir.
-- **Takılma ye�ntemi**: manyetik tipi, klip tipi ve yapıştırma tipi vardır. Sık sık takılıp e�ıkarıldığında manyetik tipi veya klip tipi uygun, sabit kullanıldığında yapıştırma tipi uygundur. Yapıştırma tipi yapışkan iz bırakabilir.
-- **Parlaklığa etkisi**: filtre takıldığında ekran daha koyu ge�re�nebilir. Gee�irgenlik oranı e�ok de�şük olduğunda yazı okunabilirliği de�şer, bu nedenle iŁEie�eriği ile denge kontrol edilir.
-- **Mavi ışık kesme**: ge�re�ne�m ve kesme oranı e�re�ne ge�re farklıdır. Sadece sayıya bakılarak karar verilmez, renk tonundaki değişikliğin işi etkileyip etkilemeyeceği kontrol edilir.
+- **Ekran boyutu**: Kullandığınız monitörün boyutuna uygun bir ürün seçin. Ürünler dizüstü bilgisayarlar için 13–15 inç, harici monitörler için 21–27 inç gibi boyutlara göre sunulur. Seçmeden önce model numarasını kontrol edin.
+- **Meraklı bakışlardan koruma yönü**: Yalnızca sağdan ve soldan bakışı engelleyen türler ile yukarı, aşağı, sağ ve soldan bakışı engelleyen türler vardır. Aile üyeleri yandan geçiyorsa sağ-sol koruması yeterli olabilir. Arkadan gelen bakışlardan da endişeleniyorsanız dört yönlü türü düşünün.
+- **Takma biçimi**: Manyetik, klipsli ve yapışkan türler vardır. Sık sık takıp çıkarıyorsanız manyetik veya klipsli türler, sabit kullanım için yapışkan tür uygundur. Yapışkan tür iz bırakabilir.
+- **Parlaklığa etkisi**: Filtre takmak ekranı daha koyu gösterebilir. Işık geçirgenliği çok düşükse yazıları okumak zorlaşır, bu yüzden işinizle dengesini kontrol edin.
+- **Mavi ışık kesimi**: Mavi ışığın kesilip kesilmediği ve kesme oranı ürüne göre değişir. Yalnızca sayılara göre karar vermeyin; renk değişiminin işinizi aksatmadığını kontrol edin.
 
-## Ekran ge�venliğinin diğer e�nlemleri
+## Diğer ekran güvenliği önlemleri
 
-Filtre, uzaktaki oturumlardan gelen ge�zlere etkili olsa da, arka panelden doğrudan ekran fotoğrafı e�ekilmesi durumunda sınırlıdır. Aşağıdaki e�nlemler ile birleştirilir.
+Filtre, ekranın bulunduğu yerden uzak bir koltuktan gelen bakışlara karşı etkilidir, ancak ekran doğrudan arkadan fotoğraflanırsa sınırları vardır. Aşağıdaki önlemlerle birlikte kullanın.
 
-- AyrılıŁEzamanında ekran kilidi alışkanlık haline getirilir
-- İşletim sistemi giriŁEşifresi ge�re�nmesi zor hale getirilir
-- Gizli bilgi ge�sterildiğinde odadan ayrılınmaz
-- Online toplantıda, paylaşılan ekran ve pencereler kontrol edilir
-- Aile ile aynı evde yaşanıyorsa, e�alışma alanı ve ekran ye�ne� belirlenir
+- Masadan ayrılırken ekran kilidini alışkanlık hâline getirin
+- İşletim sisteminizin oturum açma parolasının girişinin görülmemesine dikkat edin
+- Gizli bilgiler ekranda açıkken odadan çıkmayın
+- Çevrim içi toplantılarda hangi ekranı ve pencereyi paylaştığınızı kontrol edin
+- Aileyle yaşıyorsanız çalışma yerinizi ve ekranınızın baktığı yönü belirleyin
 
-## Bakım ve dikkat noktaları
+## Bakım ve dikkat edilecekler
 
-- Toz veya parmak izi ge�re�ne�rle�ğü azalttığından, yumuşak bezle de�zenli olarak silinir
-- Alkol temizleyici renk değişimine neden olabilir, bu nedenle e�re�n talimatlarına uyulur
-- Ekranın parlaklığı e�ok fazla arttırıldığında, ge�re�nmesi daha kolaylaşır
-- Filtre kalınlığı nedeniyle dize�ste� bilgisayarın kapatılması zorlaşabilir durumda olabilir
+- Toz ve parmak izleri görünürlüğü azaltır; filtreyi düzenli olarak yumuşak bir bezle silin
+- Alkollü temizleyiciler renk bozulmasına neden olabilir; ürünün talimatlarına uyun
+- Ekran parlaklığını fazla artırmak ekranın yandan görülmesini kolaylaştırır
+- Filtrenin kalınlığı bazı dizüstü bilgisayarların kapanmasını zorlaştırabilir
 
-Ekranın yerleşimi veya aydınlatması hakkında[masa aydınlatma makalesi](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/), aāEtarafındaki e�nlemler [Wi-Fi ge�venlik makalesi](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/) ile ilgili olarak incelenebilir.
+Ekran yerleşimi ve aydınlatma için [masa aydınlatması makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/), ağ önlemleri için [Wi-Fi güvenliği makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/) de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Monite�re�n boyutu ve ge�re�ne�me� engellemek istenen ye�nde see�ilir
-- Takma sıklığına ge�re takılma ye�ntemi see�ilir
-- Parlaklık ve renk değişikliği kontrol edildikten sonra kullanılır
-- Ekran kilidi veya paylaşım kapsamı kontrole� gibi diğer e�nlemlerle birleştirilir
+- Monitör boyutunuza ve görülmesini engellemek istediğiniz yöne göre seçin
+- Takma yöntemini takıp çıkarma sıklığınıza uygun seçin
+- Kullanmadan önce parlaklık ve renge etkisini kontrol edin
+- Ekran kilidi ve paylaşılan içeriğin kontrolü gibi diğer önlemlerle birlikte kullanın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada İş Sağlığı Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

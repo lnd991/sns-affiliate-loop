@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Kartvizit klasörü kullanım öncesi denetimi — cep katmanı sayısı ve saklama yeri kontrolü"
-description: "Kartvizit klasörü kullanmadan önce kartvizit boyutu uyumu, cep katmanı sayısı, açıldığında yön, saklama yeri, kartvizit ekleme sırası ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Kartvizit klasörü satın almadan önce — cep katmanları ve saklama yeri kontrolü"
+description: "Kartvizit klasörü edinmeden önce kartvizit boyutu uyumu, cep katmanları, açıldığında yönü, saklama yeri, kartvizit ekleme sırası ve fiyat koşullarının kontrol edilmesi için adım adım kılavuz."
 category: business
 translation_key: business-card-folder-checklist
 lang: tr
 permalink: /tr/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Müşteriden alınan kartvizitler daha sonra bulunabilmesi için düzenlenmesi istenir. Kartvizit klasörü seçilirken kartvizit boyutunun uygun olup olmadığı, yeterli katman sayısı ile birlikte ekleme sırasının belirlenmesi kararsızlığı azaltır. Hemen çıkarmak için [kartvizit dosyası kullanım öncesi denetimi](/sns-affiliate-loop/tr/2026/12/11/business-card-case-checklist/) ve evrak bazında saklamak için kıraç dosyası kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Müşterilerden aldığınız kartvizitleri daha sonra bulabilmek için düzenlemeye değer. Kartvizit klasörü seçerken kartvizitlerin sığıp sığmadığına ve yeterli katman olup olmadığına ek olarak kartvizitleri ekleme sırasını belirlemek de karışıklığı azaltır. Kartviziti hızlıca çıkarmak için [kartvizitlik satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/business-card-case-checklist/) yazısına, belgelerin tamamını saklamak için [şeffaf dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısı da faydalıdır.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Edinmeden önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Kartvizit boyutu uyumu | Genel kartvizit ölçüsü sığabiliyor mu, kılavuzda anlaşılıyor mu? |
-| Cep katmanı sayısı | Saklanmak istenen adete uygun katman sayısı mı? |
-| Açıldığında yön | Açıldığında yön kullanıma uygun mu? |
-| Saklama yeri | Düz bir şekilde konulabilecek raf veya çekmece var mı? |
-| Kartvizit ekleme sırası | Yeni kartvizit önüne mi arka yana mı eklenecek belirlenmiş mi? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Kartvizit boyutu uyumu | Kılavuzda yaygın kartvizit ölçülerine sığdığı gösteriliyor mu? |
+| Cep katmanları | Katman sayısı saklamak istediğiniz kartvizit sayısına uygun mu? |
+| Açıldığında yönü | Açıldığındaki yön kullanımı kolay mı? |
+| Saklama yeri | Düz yatırabileceğiniz bir raf veya çekmece var mı? |
+| Kartvizit ekleme sırası | Yeni kartvizitleri öne mi yoksa arkaya mı koyacağınıza karar verdiniz mi? |
+| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Edindikten sonra
 
-Kullandıktan sonra kartvizitleri tek tek ekleyip katman başına görünür olup olmadığını ve kapatıldığında kaymıyor mu kontrol edin. Görünürlük zor olduğunda katman kullanım farkını değiştirin. Kaymışsa cep derinliğinin kartvizite uygun olup olmadığını gözden geçirin.
+Edindikten sonra kartvizitleri tek tek koyun ve her katmanın kolay okunup okunmadığını ve kapandığında kartvizitlerin kayıp kaymadığını kontrol edin. Okumak zorsa katmanları kullanma şeklinizi değiştirmeyi deneyin. Kartvizitler kayıyorsa cep derinliğinin kartvizitlere uyup uymadığını gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce kartvizit boyutu uyumu, cep katmanı sayısı, açıldığında yön, saklama yeri, kartvizit ekleme sırası ve ücret koşullarını kontrol edin
-- Kullandıktan sonra katman başına görünür olup olmadığını ve kapatıldığında kaymıyor mu kontrol edin
-- Görünürlük zor olduğunda katman kullanım farkını değiştirin
+- Edinmeden önce kartvizit boyutu uyumunu, katmanları, açıldığında yönünü, saklama yerini, kartvizit ekleme sırasını ve fiyat koşullarını kontrol edin
+- Edindikten sonra her katmanın kolay okunup okunmadığını ve kapandığında kartvizitlerin kayıp kaymadığını kontrol edin
+- Okumak zorsa katmanları kullanma şeklinizi değiştirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

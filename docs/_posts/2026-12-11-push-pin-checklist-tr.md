@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Sıkma Pimi Kullanmadan Önce Kontrol — Sabitlenecek Şeylerin ve Yerinin Kontrolü"
-description: "Sıkma pimi kullanmadan önce, sabitlenecek şeylerin kapsamını, yerini, kullanım şekli, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol etmek için kılavuzda prosedürü özetliyoruz."
+title: "Raptiye satın almadan önce — neyi sabitleyeceğiniz ve nereye koyacağınız"
+description: "Raptiye edinmeden önce ürün bilgilerinden sabitlenecek şeylerin kapsamını, sabitleme yerini, kullanım yöntemini, boyutu, saklama yöntemini ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: desk
 translation_key: push-pin-checklist
 lang: tr
 permalink: /tr/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-309.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kağıt veya kartı sabitlemek istediğinizde, sıkma pimi kullanmayı düşünebilirsiniz. Seçmeden önce, sabitlenecek şeyleri ve yerini kontrol etmek önemlidir. İlgili kontroller için Masa Üstü Beyaz Tahta Kullanmadan Önce Kontrol ve Yapışkan Not Defteri Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Kâğıt veya kart sabitlemek istediğinizde raptiye kullanmayı düşünebilirsiniz. Seçmeden önce neyi sabitleyeceğinizi ve nereye koyacağınızı kontrol etmek önemlidir. İlgili kontroller: [Masaüstü beyaz tahta satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) ve [Yapışkan not satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/).
 
-Kullanmadan önce aşağıdaki maddeleri kılavuzda kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Edinmeden önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Sabitlenecek şeyler kapsamı | Hangi nesnenin sabitleneceği kılavuzda anlaşılıyor mu? |
-| Yer | Gerçekten sabitlenecek yer kılavuzda anlaşılıyor mu? |
-| Kullanım şekli | Kullanım prosedürü kılavuzda anlaşılmışsa onaylandı mı? |
-| Boyut | Boyut kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Saklama şekli kılavuzda anlaşılmışsa onaylandı mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| Sabitlenecek şeylerin kapsamı | Ürün bilgilerinde hangi şeyleri sabitleyeceğinizin net olup olmadığı |
+| Sabitleme yeri | Ürün bilgilerinde gerçekten nereye sabitleyeceğinizin net olup olmadığı |
+| Kullanım yöntemi | Ürün bilgilerinde kullanım yordamını doğrulayıp doğrulamadığınız |
+| Boyut | Ürün bilgilerinde boyutun net olup olmadığı |
+| Saklama yöntemi | Ürün bilgilerinde nasıl saklayacağınızı doğrulayıp doğrulamadığınız |
+| Fiyat koşulları | Fiyat gösterim yönteminin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullanmaya başladığınızda, gerçekten nesneyi sabitleyin, sabitlediğiniz yerde kullanışlı olup olmadığını kontrol edin. Sabitlemek zor görünürse, sabitlenecek yerin veya kullanım şeklinin gözden geçirilmesi gerekebilir. Saklamakta zorluk çıkarsa, saklama yöntemini gözden geçirin.
+Elinize geçtikten sonra gerçekten bir şey sabitleyin ve sabitlediğiniz yerde kolay sabitleyip sabitleyemediğinizi kontrol edin. Sabitlemek zorsa sabitleme yerini ve kullanım yöntemini gözden geçirin. Saklamak sorun oluyorsa saklama yöntemini gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce sabitlenecek şeylerin kapsamını, yerini, kullanım şekli, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra gerçekten nesneyi sabitleyin, sabitlediğiniz yerde kullanışlı olup olmadığını kontrol edin
-- Sabitlemek zor görünürse, sabitlenecek yerin veya kullanım şeklinin gözden geçirilmesi gerekebilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce sabitlenecek şeylerin kapsamını, sabitleme yerini, kullanım yöntemini, boyutu, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra gerçekten bir şey sabitleyin ve o yerde kolay sabitleyip sabitleyemediğinizi kontrol edin
+- Sabitlemek zorsa sabitleme yerini ve kullanım yöntemini gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

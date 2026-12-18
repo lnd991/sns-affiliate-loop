@@ -1,44 +1,46 @@
 ---
 layout: post
-title: "Evden e�alışma cihaz see�imi ve bakımı  Euzun se�reli kullanım ie�in de�şünce şekli"
-description: "Evden e�alışma cihazlarını uzun se�reli kullanmak ie�in, see�imindeki kontrol noktaları ve ge�nle�k bakım de�zenlenir. de�zenli kontrol maddeleri de�zenli hale getirilir."
+title: "Evden çalışmada cihaz seçimi ve bakımı — daha uzun süre kullanmayı düşünmek"
+description: "Uzaktan çalışma için ekipman seçerken uzun ömürlü kullanım için nelere dikkat edileceği ve günlük bakım düzenlenir. Düzenli kontrol maddelerinin nasıl düzenli tutulacağı tanıtılır."
 category: device
 translation_key: iteration-138-home-office-device-maintenance
 lang: tr
 permalink: /tr/2026/12/09/iteration-138-home-office-device-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışma veya yan işteki ev işinde, bilgisayar, e�evre birim vb. cihazlar işin temeli oluşturur. cihaz see�imi ve bakım şekli e�nerilir, uzun se�re kullanılabilir arae� ortamı kurulur. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Uzaktan çalışma veya yan iş için evden çalışırken bilgisayar ve çevre birimleri gibi cihazlar işin temelini oluşturur. Bu makale, cihaz seçimi ve bakımına nasıl yaklaşılacağını ve uzun süre kullanabileceğiniz bir araç seti oluşturmayı önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Cihaz see�imi kriterleri
+## Cihaz seçimi kriterleri
 
-- **kullanıma uygun see�im**: ev işinin ie�eriği (işlem, video de�zenleme, programlama vb.) ile uygun, gerekli donanım e�zellikleri belirlenir.
-- **ikinci el veya yeniden kullanım e�re�ne�**: maliyet de�şüre�le�rken kalite sağlanmak ie�in, ikinci el bilgisayar veya yeniden kullanım e�re�ne� de see�enek alınır (ikinci el bilgisayarın iŁEie�in kullanmadan e�nce kontrole� ile ilgili olarak da bakabilirsiniz).
-- **genişletilebilirlik ve tamir edilebilirlik**: bellek veya depolamanın genişletilebilir olması, tamir pare�asının bulunsa kolay olduğu kontrol edilir.
+- **Amaca göre seçim**: Evdeki işinize (ofis işleri, video düzenleme, programlama vb.) uygun olarak ihtiyaç duyduğunuz özellikleri belirleyin.
+- **İkinci el ve yeniden kullanılmış ürünlerden yararlanmak**: Kaliteden ödün vermeden maliyeti düşürmek için ikinci el bilgisayarları ve yeniden kullanılmış ürünleri de değerlendirin (bkz. ayrıca «İş için ikinci el bilgisayar kullanmadan önce»).
+- **Genişletilebilirlik ve onarılabilirlik**: Bellek ve depolamanın genişletilip genişletilemeyeceğini, yedek parçaların kolay bulunup bulunmadığını kontrol edin.
 
-## Bakım ve uzun e�me�r
+## Bakım ve kullanım ömrünü uzatma
 
-- **de�zenli temizleme**: klavyeyi, fareyi, ekranı, bilgisayar ie�indeki tozu de�zenli olarak temizleyin.
-- **yazılım ge�ncellemesi**: işletim sistemi ve uygulamaları en son se�re�me tutun, ge�venlik ve performans se�rde�re�le�r.
-- **yedekleme**: e�nemli veriyi de�zenli olarak yedekleyin, arıza riski azaltılır (evden e�alışma bilgisayar yedeği ve geri ye�kleme ile ilgili olarak da bakabilirsiniz).
+- **Düzenli temizlik**: Klavye, fare, monitör ve bilgisayarın içindeki tozu düzenli olarak temizleyin.
+- **Yazılım güncellemeleri**: Güvenlik ve performansı korumak için işletim sistemini ve uygulamaları güncel tutun.
+- **Yedekleme**: Önemli verileri düzenli olarak yedekleyerek bir arıza olduğunda riski azaltın (bkz. ayrıca «Evden çalışmada bilgisayar yedekleme ve geri yükleme»).
 
-## e�evre birim ve kablo entegrasyonu
+## Çevre birimleriyle çalışmak
 
-- **ekran ve e�evre birim**: ekran kolu, klavyeyi, fareyi vb. iŁEverimliliğiyle doğrudan ilgili e�evre birimleri de�zenlenir (evden e�alışma monite�r kolu ve masa ortamı ergonometrik ile e�evre birim de�zenleme ve USB hub see�imi ile ilgili olarak da bakabilirsiniz).
-- **kablo ye�netimi**: kablolar de�zenlenir, yanlışlıkla e�ıkarılması veya hasar ge�rmesi e�nlenir (evden e�alışma kablosu de�zenleme ile ilgili olarak da bakabilirsiniz).
-- **ge�e� ye�netimi**: kullanılmayan cihazın ge�ce� kesilmesi gibi, ge�e� ye�netimi kesinlikle yapılır.
+- **Monitörler ve çevre birimleri**: Monitör kolu, klavye ve fare gibi çalışma verimliliğinizi doğrudan etkileyen çevre birimlerini kurun (bkz. ayrıca «Evden çalışmada monitör kolu ve masa ergonomisi», [«Çevre birimlerini düzenleme ve USB hub seçimi»](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Kablo yönetimi**: Kabloların kazara çekilmemesi veya zarar görmemesi için düzenleyin (bkz. ayrıca «Evden çalışmada kablo düzeni»).
+- **Güç yönetimi**: İhtiyaç duymadığınız cihazları kapatmak gibi güç yönetimini titizlikle uygulayın.
 
-## e�zet
+## Özet
 
-- kullanıma uygun cihaz see�ilir, ikinci el veya yeniden kullanım e�re�ne� de�şüne�lebilir
-- de�zenli temizleme ve yazılım ge�ncellemesiyle uzun e�me�r sağlanır
-- yedekleme ve ge�e� ye�netimiyle risk azaltılır
-- e�evre birim ve kablo ye�netimiyle iŁEverimliliği artırılır
+- Cihazları amacınıza göre seçin, ikinci el ve yeniden kullanılmış ürünleri de değerlendirin
+- Düzenli temizlik ve yazılım güncellemeleriyle kullanım ömrünü uzatın
+- Çevre birimleri ve kablo yönetimiyle çalışma verimliliğini artırın
+- Yedekleme ve güç yönetimiyle riski azaltın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim ekipmanlarıyla yapılan işlerde iş sağlığı yönetimi kılavuzu»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

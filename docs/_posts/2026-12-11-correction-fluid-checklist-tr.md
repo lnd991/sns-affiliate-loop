@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Düzeltme Sıvısı Kullanmadan Önce Kontrol — Sıvama Şekli ve Kurutma Şeklinin Kontrolü"
-description: "Düzeltme sıvısı kullanmadan önce, düzeltilecek alanın kapsamını, sıvama şekli, kurutma şekli, fırçanın bakımını, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Düzeltme sıvısı satın almadan önce kontrol — sürme ve kurutma yönteminin kontrolü"
+description: "Düzeltme sıvısı kullanmaya başlamadan önce düzeltilecek alanı, sürme yöntemini, kurutmayı, fırça bakımını, saklamayı ve fiyat koşullarını kontrol etme yöntemini özetliyoruz."
 category: learn
 translation_key: correction-fluid-checklist
 lang: tr
 permalink: /tr/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yazım hatalı harfleri kapatarak silmek istediğinizde, düzeltme sıvısı dar alanlar için uygundur. Sıvama şekli ve kurutma şekli önce belirlenirse, üzerine yeniden yazarken şişme riski azalır. Bantla düzeltme yöntemi için Düzeltme Bantı Kullanmadan Önce Kontrol ve yazı aracı için Kalem Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Yanlış yazılmış bir karakteri üzerine boyayarak silmek istediğinizde düzeltme sıvısı dar alanlarda da işe yarar. Nasıl sürüleceğine ve kurutulacağına önceden karar vermek, üzerine yazdığınızda dağılma olasılığını azaltır. Bantla düzeltme için [düzeltme bandı satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/correction-tape-checklist/); yazı araçları için [tükenmez kalem satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) yazılarına bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Düzeltilecek alan kapsamı | Sıvama alanı belirlenmiş mi? |
-| Sıvama şekli | Fırçanın yönü ve sıvama sayısı anlaşılıyor mu? |
-| Kurutma şekli | Kurmak için gereken süre kılavuzda anlaşılıyor mu? |
-| Fırça bakımı | Uçun nasıl silindiği anlaşılıyor mu? |
-| Saklama yöntemi | Katılaşmadan saklanabiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Düzeltilecek alan | Sürülecek alana karar verildi mi |
+| Sürme yöntemi | Fırça yönü ve kat sayısı net mi |
+| Kurutma | Kılavuz kuruma süresi için bir tahmin veriyor mu |
+| Fırça bakımı | Ucun silinme yöntemi net mi |
+| Saklama | Sertleşmeyecek şekilde saklanabiliyor mu |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Sıvadıktan sonra kurutun, harflerin görünüp görünmediğini ve üzerine yazarken şişme olup olmadığını görün. Görünüyorsa, ince olarak katlayarak sıvayın. Şişiyorsa, kurduktan sonra yazın.
+Sürüp kuruttuktan sonra karakterlerin alttan görünüp görünmediğine ve üzerine yazınca dağılıp dağılmadığına bakın. Görünüyorsa ince katlar halinde sürün. Dağılıyorsa yazmadan önce kurumasını bekleyin.
 
 ## Özet
 
-- Kullanmadan önce düzeltilecek alanın kapsamını, sıvama şekli, kurutma şekli, fırçanın bakımını, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Sıvadıktan sonra harflerin görünüp görünmediğini ve şişme olup olmadığını görün
-- Görünüyorsa, ince olarak katlayarak sıvayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce düzeltilecek alanı, sürme yöntemini, kurutmayı, fırça bakımını, saklamayı ve fiyat koşullarını kontrol edin
+- Sürüp kuruttuktan sonra karakterlerin görünüp görünmediğine ve dağılıp dağılmadığına bakın
+- Görünüyorsa ince katlar halinde sürün
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

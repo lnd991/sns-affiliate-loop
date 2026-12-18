@@ -1,61 +1,64 @@
 ---
 layout: post
-title: "Evden e�alışma bilgi ge�venliği e�nlemleri  Eedinmesi gereken minimum e�nlemler"
-description: "Evden iŁEyapıldığında, ev ie�indeki cihazlar ve iletişim iŁEie�in kullanıldığından bilgi ge�venliği e�nlemlerinin kontrol edilmesi gerekir. Japonya İe�işleri Bakanlığı'nın vatandaşlar ie�in siber ge�venlik sitesinin ge�sterdiği minimum e�nlemler ae�ıklanır."
+title: "Evden çalışmada bilgi güvenliği önlemleri — alınması gereken asgari önlemler"
+description: "Evden çalışıldığında, evdeki cihazlar ve iletişim iş için kullanıldığı için bilgi güvenliği önlemlerinin kontrol edilmesi gerekir. Bu makale, Japonya İçişleri ve İletişim Bakanlığı'nın Vatandaşlar için Siber Güvenlik Sitesi'nde gösterilen asgari önlemleri düzenler."
 category: network
 translation_key: iteration-075-home-office-security
 lang: tr
 permalink: /tr/2026/12/09/iteration-075-home-office-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden iŁEyapıldığında, bilgisayar, akıllı telefon ve ev ie�i Wi-Fi iŁEie�in bilgi işleme kullanılır. Ofise farklı olarak, cihaz ye�netimi ve iletişim korunumu kendi tarafından yapılmalıdır, bu nedenle bilgi ge�venliği e�nlemlerinin kontrol edilmesi e�nemlidir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken iş bilgilerini bilgisayar, akıllı telefon ve evdeki Wi-Fi ile işlersiniz. Ofisten farklı olarak cihaz yönetimini ve iletişimin korunmasını kendiniz yapmanız gerekir; bu yüzden bilgi güvenliği önlemlerini kontrol etmek önemlidir.
 
-## Genel kullanıcılar ie�in minimum e�nlemler
+## Genel kullanıcılar için asgari önlemler
 
-Japonya İe�işleri Bakanlığı'nın yayınladığı «Vatandaşlar İe�in Siber Ge�venlik Sitesi»'nde, genel kullanıcılar ie�in aşağıdaki e�nlemler ge�sterilmiştir.
+Japonya İçişleri ve İletişim Bakanlığı'nın yayımladığı «Vatandaşlar için Siber Güvenlik Sitesi»nde genel kullanıcılar için aşağıdaki önlemler gösterilmiştir:
 
-1. Tahmin edilebilir basit şifrelerin kullanılmamasına dikkat edin
-2. Bilinmeyen bağlantı (URL)'yi ae�maktan kae�ının
-3. Destek se�resi sona ermiŁEyazılımların kullanılmamasına dikkat edin
-4. Ge�venlik yazılımından yararlanın
-5. Eski Wi-Fi cihazlarının kullanılmamasına dikkat edin
-6. Kişisel tanımlama bilgisi (PII)'nin dikkatsiz bir şekilde yayınlanmamasına dikkat edin
-7. Kullanılmayan cihazların bırakılmamasına dikkat edin
+1. Basit ve tahmin edilebilir şifreler kullanmamaya dikkat edin
+2. Tanımadığınız bağlantıları (URL) açmaktan kaçının
+3. Destek süresi sona ermiş yazılımları kullanmamaya dikkat edin
+4. Güvenlik yazılımından yararlanın
+5. Eski Wi-Fi cihazlarını kullanmamaya dikkat edin
+6. Kişisel tanımlanabilir bilgileri (PII) dikkatsizce yayımlamamaya dikkat edin
+7. Kullanmadığınız cihazları başıboş bırakmamaya dikkat edin
 
-## Bilgi ve veriyi korumak ie�in e�nlemler
+## Bilgi ve veriyi korumaya yönelik önlemler
 
-Daha fazla, bilgi ve veriyi korumak ie�in ge�venli şifre ayarının ve ye�netimi, e-posta yanlıŁEge�nderilme e�nlemi, verinin korunması ve yedeklenmesi, verinin taşınması sırasında e�nlemler ve verinin ge�venli silinmesi gibi e�nlemler ge�sterilmektedir.
+Bunlara ek olarak, bilgi ve veriyi korumaya yönelik önlemler olarak güvenli şifre belirleme ve yönetimi, yanlış adrese gönderilen e-postaya karşı önlemler, verinin korunması ve yedeklenmesi, veri dışarı çıkarılırken alınacak önlemler ve verinin güvenli imhası gösterilmektedir.
 
-## Uzaktan e�alışma cihazı ie�in temeller
+## Uzaktan çalışma cihazı için temeller
 
-Evden e�alışılan cihazda yazılım ge�ncellemesi ve ke�te� amae�lı yazılımdan korunma e�nlemi alınması gerekir. İŁEbilgilerini ie�eren cihazlar, kişisel kullanımdan az veya daha fazla koruma gerektirir.
+Evden çalışırken kullanılan cihazda yazılımın güncel tutulması ve kötü amaçlı yazılımlara karşı önlem alınması gerekir. İş bilgilerini içeren cihazlar, kişisel kullanım için olanlardan en az onlar kadar, hatta daha fazla koruma gerektirir.
 
-## e�nlemlerin denetlenme sırası
+## Önlemleri kontrol etme sırası
 
-e�nlemler, aşağıdaki 5 alanın sırayla denendiğinde eksiksiz kalma olasılığı daha ye�ksektir. Her alanda «kontrol edilecekler» ve «anormal durumda alınacak me�dahale» birden belirlenir.
+Önlemleri aşağıdaki beş alanda sırayla kontrol etmek, eksik bırakma olasılığını azaltır. Her alanda hem «kontrol edilecekler» hem de «anormal durumda yapılacak müdahale» birlikte belirlenir.
 
-| Alan | Kontrol edilecekler | Anormal durumda alınacak me�dahale |
+| Alan | Kontrol edilecekler | Anormal durumda yapılacak müdahale |
 | --- | --- | --- |
-| Şifre | Tahmin edilebilir bir şifre kullanılıyor mu | Değiştirin, birden e�ok yerde kullanmayı bırakın |
-| Bağlantı/e-posta | Bilinmeyen bir bağlantı ae�ılmıŁEmı | Ae�madan silin ve resmi pencereden doğrulayın |
-| Yazılım | Destek se�resi sona ermiŁEbir yazılım kullanılıyor mu | Ge�ncelleyin, ge�ncellenemiyorsa kullanımı durdurun |
-| Cihaz | Eski Wi-Fi cihazları veya kullanılmayan cihazlar bırakılmıŁEmı | Değiştirin, gerekmeyen cihazlar sıfırlanıp silin |
-| Yayınlanan bilgi | Kişisel tanımlama bilgisi dikkatsiz bir şekilde yayınlanmıŁEmı | Yayın kapsamını ge�zden gee�irin, gerekmeyen bilgiler silin |
+| Şifreler | Tahmin edilmesi kolay bir şifre mi kullanılıyor | Değiştirin ve şifreleri birden fazla yerde kullanmayı bırakın |
+| Bağlantılar ve e-posta | Tanımadığınız bir bağlantı açıldı mı | Açmadan silin ve resmî iletişim noktasıyla doğrulayın |
+| Yazılım | Desteği sona ermiş bir yazılım mı kullanılıyor | Güncelleyin, güncellenemiyorsa kullanmayı bırakın |
+| Cihazlar | Eski Wi-Fi cihazları veya artık kullanılmayan cihazlar başıboş bırakıldı mı | Değiştirin; gerekmeyen cihazları sıfırlayıp elden çıkarın |
+| Açıklanan bilgiler | Kişisel tanımlanabilir bilgiler dikkatsizce açıklanıyor mu | Açıklama kapsamını gözden geçirin ve gereksiz bilgileri silin |
 
-Ge�venlik yazılımının olup olduğu da aynı zamanda kontrol edilir, yoksa kurulması de�şüne�lebilir. Denetleme tek seferlik bitirilmemeli, cihaz veya yazılım değiştiği zamanlarda tekrar kontrol edilmesi alışkanlık haline getirilmelidir.
+Güvenlik yazılımınız olup olmadığını da kontrol edin; yoksa kurmayı düşünün. Kontrolü bir kerelik bitirmeyin; cihaz veya yazılım değiştiğinde yeniden kontrol etmeyi alışkanlık hâline getirin.
 
-İlişkili olarak, evden e�alışma dolandırıcı e�nlemleri ve ev Wi-Fi ge�venliğinin ayarlanması de incelenebilir.
+Ayrıca [evden çalışmada oltalama saldırılarına karşı önlemler](/sns-affiliate-loop/tr/2026/12/09/iteration-076-home-office-fraud/) ve [ev Wi-Fi güvenliğinin ayarlanması](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Evden e�alışmada ev ie�i cihazlar ve iletişim iŁEie�in kullanıldığından, bilgi ge�venliği e�nlemlerinin kontrol edilmesi zorunludur
-- Şifre, bağlantı, destek se�resi sona ermiŁEyazılım, ge�venlik yazılımı, eski cihaz ve bilgi yayınlarının ye�netimi minimum olarak yapılır
-- E-posta yanlıŁEge�nderilme, veri koruma, yedekleme ve silinmeye de e�nlemler eklenir
-- Uzaktan e�alışma cihazında yazılım ge�ncellemesi ve ke�te� amae�lı yazılımdan korunma yapılır
+- Evden çalışmada evdeki cihazlar ve iletişim iş için kullanıldığından, bilgi güvenliği önlemlerinin kontrol edilmesi zorunludur
+- Asgari olarak şifreler, bağlantılar, desteği sona ermiş yazılımlar, güvenlik yazılımı, eski cihazlar ve bilgi açıklamaları yönetilir
+- Yanlış adrese e-posta, veri koruma, yedekleme ve imha için de önlemler alınır
+- Uzaktan çalışma cihazında yazılımın güncel tutulması ve kötü amaçlı yazılımlara karşı önlem alınması sağlanır
 
 ## Kaynaklar
 
-- Japonya İe�işleri Bakanlığı «Vatandaşlar İe�in Siber Ge�venlik Sitesi»: [sayfa](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (kontrol edildi: 2026-12-09)
-
+- Japonya İçişleri ve İletişim Bakanlığı «Vatandaşlar için Siber Güvenlik Sitesi»: [Vatandaşlar için Siber Güvenlik Sitesi](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (kontrol edildi: 2026-12-09)

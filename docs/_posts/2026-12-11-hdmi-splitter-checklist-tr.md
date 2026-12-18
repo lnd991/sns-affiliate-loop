@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "HDMI dağıtıcısı seçmeden önce kontrol — bağlanacak cihaz ve çıkış noktası"
-description: "HDMI dağıtıcısı kullanmadan önce, bağlanacak cihazı, çıkış noktası sayısını, bağlantı yöntemini, kablonun düzenini, yerini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "HDMI dağıtıcı kullanmaya başlamadan önce kontrol listesi: bağlanacak cihazlar ve çıkışlar"
+description: "HDMI dağıtıcı kullanmaya başlamadan önce bağlanacak cihazlar, çıkış sayısı, bağlantı yöntemi, kablo düzeni, yerleşim ve fiyat koşullarının nasıl kontrol edileceği."
 category: device
 translation_key: hdmi-splitter-checklist
 lang: tr
 permalink: /tr/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ekrana çıkış yapacak cihazı artırmak istediğinizde HDMI dağıtıcısı kullanmayı düşünebilirsiniz. Seçmeden önce, bağlanacak cihazı ve çıkış noktası sayısını önceden kontrol etmek önemlidir. Kablo hazırlığı için HDMI kablosu seçmeden önce kontrol, cihaz geçiş yöntemi için KVM anahtarı seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Ekrana çıkış yapan cihazları artırmak istiyorsanız HDMI dağıtıcı kullanmayı düşünebilirsiniz. Birini seçmeden önce bağlayacağınız cihazları ve çıkış sayısını önceden kontrol etmek önemlidir. Kablo hazırlığı için HDMI kablosu kullanmaya başlamadan önce kontrol listesine, cihaz geçiş yöntemi için KVM anahtarı satın almadan önce kontrol listesine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Bağlanacak cihaz | Bağlanacak cihazların listesi kılavuzda onaylandı mı? |
-| Çıkış noktası sayısı | Çıkış noktası sayısı kılavuzda anlaşılıyor mu? |
-| Bağlantı yöntemi | Bağlantı adımları kılavuzda anlaşılıyor mu? |
-| Kablonun düzeni | Kabloları zorlanmadan düzenleyebileceğiniz bir uzunluğu temin edebilir misiniz? |
-| Yer | Cihazın koyulacağı yer temin edilebiliyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| Bağlanacak cihazlar | Bağlanacak cihazların listesini ürün bilgilerinde kontrol ettiniz mi? |
+| Çıkış sayısı | Çıkış sayısı ürün bilgilerinden anlaşılıyor mu? |
+| Bağlantı yöntemi | Bağlantı adımları ürün bilgilerinden anlaşılıyor mu? |
+| Kablo düzeni | Kabloları zorlanmadan düzenleyebileceğiniz bir uzunluk hazırlayabiliyor musunuz? |
+| Yerleşim | Ana üniteyi koyacak yer sağlandı mı? |
+| Fiyat koşulları | Fiyat gösterim şekli ve gerçekte ödenecek toplam tutar ürün bilgilerinden net mi? |
 
 ## Kullanımdan sonraki kontrol
 
-Kullanmaya başladığınızda, bağlanacak cihazın bağlanıp bağlanmadığını ve çıkış noktasında ekranın görüntülenip görüntülenmediğini kontrol edin. Görüntülenemediği durumlarda, bağlantı yöntemi ve kablonun düzenini gözden geçirin.
+Kullanmaya başladıktan sonra bağladığınız cihazların bağlanıp bağlanmadığını ve çıkış noktasında ekranın görüntülenip görüntülenmediğini kontrol edin. Görüntülenmiyorsa bağlantı yöntemini ve kablo düzenini gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce, bağlanacak cihazı, çıkış noktası sayısını, bağlantı yöntemini, kablonun düzenini, yerini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, bağlantıyı ve ekranın görüntülenme şeklini kontrol edin
-- Görüntülenemediği durumlarda, bağlantı yöntemi ve kablonun düzenini gözden geçirin
+- Kullanmaya başlamadan önce bağlanacak cihazları, çıkış sayısını, bağlantı yöntemini, kablo düzenini, yerleşimi ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra bağlantıyı ve ekranın görüntülenme şeklini kontrol edin
+- Görüntülenmiyorsa bağlantı yöntemini ve kablo düzenini gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

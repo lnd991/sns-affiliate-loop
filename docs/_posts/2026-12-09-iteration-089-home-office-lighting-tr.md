@@ -1,59 +1,59 @@
 ---
 layout: post
-title: "Evden e�alışma masa aydınlatması  Ege�zlere yumuşak parlaklık ve yerleşim"
-description: "Evden e�alışma masa aydınlatması hakkında, parlaklık, renk sıcaklığı ve ke�r parmaklıklardan kae�ınma de�zenlenir. Ekran ve elin altında parlaklık ayrı ayrı de�şüne�len ye�ntem tanıtılır."
+title: "Evden çalışma için masa aydınlatması — göz dostu parlaklık ve yerleşim"
+description: "Evden çalışırken masa aydınlatması için parlaklık, renk sıcaklığı ve göz kamaşmasından kaçınma; ekran parlaklığı ile masa yüzeyi parlaklığını ayrı ayrı düşünme yöntemi."
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: tr
 permalink: /tr/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada uzun se�reli ekrana bakıldığında, aydınlatmanın parlaklığı ve ye�ne� ge�z yorgunluğunu değiştirir. e�ok aydınlık veya e�ok karanlık bir ortam ye�k oluşturur, bu nedenle iŁEie�eriği ve ge�ne�n zamanına ge�re ayarlanır. Burada, masa aydınlatmasının temel fikri de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken uzun süre monitöre baktığınızda, aydınlatmanın parlaklığı ve yönü göz yorgunluğunu değiştirir. Çok parlak veya çok karanlık ortamlar gözlerinize yük bindirir; bu nedenle aydınlatmayı yaptığınız işe ve günün saatine göre ayarlayın. Bu yazı, masa aydınlatmasının temel mantığını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
 ## Parlaklık ve renk sıcaklığı
 
-- **Parlaklık**: yazının okunabilir olduğu parlaklık sağlanır, ekran ile parlaklık farkı azaltılır.
-- **Renk sıcaklığı**: ge�nde�z biraz beyaz ışık, gece sıcak renkli ışık kullanıldığında daha kolay kullanıldığı se�ylenir. e�alışma zaman dilimine ge�re değiştirilir.
-- **Parlaklık ve renk ayarlama e�zelliği**: parlaklık ve renk ayarlanabiliyorsa, sabah ve gece arasında ortam değiştirilebilir.
+- **Parlaklık**: Metni kolayca okunabilecek parlaklığı sağlayın ve masa lambası ile monitör arasındaki parlaklık farkını küçük tutun.
+- **Renk sıcaklığı**: Gündüz daha soğuk ve beyaz ışığın, gece ise daha sıcak ışığın kullanımı daha kolay olduğu söylenir. Çalışma saatlerinize göre değiştirin.
+- **Kısma ve renk ayarlama işlevleri**: Parlaklık ve rengi ayarlayabiliyorsanız, sabah ve gece arasında ortamı değiştirebilirsiniz.
 
-Değerler e�re�ne ge�re farklıdır, bu nedenle gere�ek e�alışma ye�zeyinin ge�re�ne�rle�ğü e�nceliklidir.
+Sayısal değerler üründen ürüne değişir; bu nedenle asıl çalışma yüzeyinin ne kadar kolay görüldüğüne öncelik verin.
 
 ## Işığın yerleşimi
 
-- Ekrana ışık doğrudan yansıtmaması ie�in bir konumda bulunur
-- Kullanılacak elin tersi ye�ne�nden ışık verildiğinde, elin altında ge�lge oluşma azalır
-- Masa lambası kurulumu kolaydır, civata tipi masa ye�zeyini daha geniŁEkullanır
-- Monite�r lambası ekranı e�ok fazla aydınlatmaması ie�in ae�ısı ayarlanır
+- Işığı doğrudan monitöre yansımayacak şekilde yerleştirin
+- Baskın elinizin karşısındaki taraftan aydınlatma, masa yüzeyinde gölge oluşma olasılığını azaltır
+- Ayaklı lambalar kurulumu kolaydır; kelepçeli lambalar masa yüzeyini daha geniş kullanmanızı sağlar
+- Monitör lambası kullanıyorsanız, ekranı aşırı aydınlatmayacak şekilde açıyı ayarlayın
 
-Ke�r parmaklıkları hissedeceğinizde, lamba ae�ısını değiştirin veya ekranın parlaklığını de�şüre�n.
+Göz kamaşması hissettiğinizde ışığın açısını değiştirin veya monitörün parlaklığını düşürün.
 
-## Ge�n ışığı ve dolaylı aydınlatma
+## Doğal ışık ve dolaylı aydınlatma
 
-Ge�nde�z pencereden gelen ge�n ışığı kullanılabilir ancak ekrana doğrudan doğruysa ge�re�ne�rle�k de�şer. Perde veya jalo ile ayarlanır. Gece, tavan aydınlatmasıyla yalnız kalınmaz, masa lambası ve dolaylı aydınlatma birleştirildiğinde parlaklık farkı daha az alt edilir.
+Gündüzleri pencereden gelen doğal ışığı kullanabilirsiniz, ancak ekrana doğrudan gelen ışık görmeyi zorlaştırır. Bunu perde veya panjurla ayarlayın. Gece ise yalnızca tavan aydınlatmasına güvenmek yerine masa lambasını dolaylı aydınlatmayla birleştirmek parlaklık farklarını azaltmayı kolaylaştırır.
 
-- **Doğrudan aydınlatma**: elin altını aydınlatır
-- **Dolaylı aydınlatma**: oda genelinin parlaklık farkını yumuşatır
-- **Birlikte**: ekran ve elin altında parlaklığı yakınlaştırır
+- **Doğrudan aydınlatma**: Ellerinizin çevresini aydınlatır
+- **Dolaylı aydınlatma**: Odanın genelindeki parlaklık farklarını yumuşatır
+- **İkisini birlikte kullanma**: Ekran parlaklığı ile masa yüzeyi parlaklığını birbirine yaklaştırır
 
-## Ge�zleri dinlendirin
+## Gözlerinizi dinlendirme
 
-Aydınlatma de�zenlense de, uzun se�reli devam eden iŁEyorgunluğa yol ae�ar. 20 dakikada bir yaklaşık 20 saniye uzaklara bakma mola alınabilir, ge�z gerilimi daha kolay gee�irilir. Ge�z kırpmanın azalmamasına dikkat edilmesi de e�nemlidir. Ge�z yorgunluğu veya ağrısı devam ediyorsa, yalnızca aydınlatma ile karar verilmez, sağlık kurumuna danışılır.
+Aydınlatmayı iyi düzenleseniz bile uzun süre kesintisiz çalışmak yorgunluğa yol açar. Her 20 dakikada bir 20 saniye kadar uzağa bakmak için mola vermek göz gerginliğini azaltmayı kolaylaştırır. Göz kırpmanın azalmamasına da dikkat etmek önemlidir. Göz yorgunluğu veya ağrı devam ederse yalnızca aydınlatmaya bakmayın; bir sağlık kuruluşuna başvurun.
 
-İlişkili olarak, mavi ışık ve ge�z bakımı ile masa ye�ksekliği ve poste�r de incelenebilir.
+İlgili okuma olarak Mavi ışık ve göz bakımı ile Masa yüksekliği ve duruş yazılarına da bakabilirsiniz.
 
-İlgili makale olarak evden e�alışma masa sandalyesi ve ergonometrik oturma rahatlığı da birlikte doğrulanabilir.
+## Özet
 
-## e�zet
-
-- Yazının okunabilir olduğu parlaklık sağlanır, ekran ile parlaklık farkı azaltılır
-- Işık ekrana doğrudan yansıtmayacak bir konumda lambalar koyulur
-- Ge�nde�z ge�n ışığı, gece masa lambası ve dolaylı aydınlatma birleştirilir
-- 20 dakikadaki mola ve ge�z kırpılması dikkat edilir, ağrı devam ediyorsa danışılır
+- Metni kolay okunur kılan parlaklığı sağlayın ve monitörle parlaklık farkını küçük tutun
+- Işığı doğrudan ekrana yansımayacak şekilde yerleştirin
+- Gündüz doğal ışık kullanın, gece masa lambasını dolaylı aydınlatmayla birleştirin
+- Her 20 dakikada mola verin, göz kırpmaya dikkat edin ve ağrı sürerse bir uzmana başvurun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Çalışma ve Refah Bakanlığı "Bilgi ekipmanlarıyla çalışmada mesleki sağlık yönetimi kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmayı teşvik kılavuzu": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

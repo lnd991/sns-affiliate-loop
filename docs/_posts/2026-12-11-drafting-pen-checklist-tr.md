@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Teknik Kalem Kullanmadan Önce Kontrol — Çizgi Kalınlığı ve Mürekkepli Doldurmanın Kontrolü"
-description: "Teknik kalem kullanmadan önce, gerekli çizgi kalınlığı kapsamını, mürekkep türünü ve doldurma şeklini, ucun yönetimini, kurumayı ve fiyat koşullarını sırayla kontrol etmek için prosedürü özetliyoruz."
+title: "Teknik Kalem Satın Almadan Önce: Çizgi Kalınlıkları ve Mürekkep Doldurma"
+description: "Teknik kalem satın almadan önce ihtiyacınız olan çizgi kalınlığı kapsamını, mürekkep türünü ve doldurma şeklini, ucun yönetimini, kuruma kolaylığını ve fiyat koşullarını adım adım ele alıyoruz."
 category: learn
 translation_key: drafting-pen-checklist
 lang: tr
 permalink: /tr/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Teknik kalem tek bir çizgi çizen bir araç olduğu için, ince çizgiden kalın çizgiye hangi kalınlığın ihtiyaç olduğu önceden yazılmalıdır. Mürekkepli doldurma yapılıp uzun süre kullanılabildiğinden, türünü ve doldurma prosedürünü önceden doğrulayın, böylece ortada çizgi kısıldığında korkulmaz. Düz çizgi çizmek için Cetvel Kullanmadan Önce Kontrol ve paralel çizgi çizmek için Üçgen Cetvel Kullanmadan Önce Kontrol yazılarında da toplanmıştır, böylece kalınlık seçimi daha kolay yapılır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Teknik kalem, farklı kalınlıklarda çizgiler çizmeye yarayan bir araçtır; bu nedenle önce ince çizgiden kalın çizgiye hangi kalınlıklara ihtiyacınız olduğunu yazın. Uzun süre kullanım için mürekkeple doldurulan modeller çoktur; türü ve doldurma adımlarını önceden doğrulamak, çizgi ortada solarsa paniğe kapılmamanızı sağlar. Düz çizgi çizmek için temel olarak «Cetvel: teknik çizimin temelleri» yazısına bakabilirsiniz. Paralel çizgiler çizerken «Üçgen cetvel: paralel çizgiler» yazısını da okumak kalınlıklara karar vermeyi kolaylaştırır. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+## Kullanmadan önce kontrol edilecekler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Aynı teknik kalem bile uç kalınlığına ve mürekkebe göre farklı yazar; bu nedenle seçmeden önce aşağıdaki noktaları yazın.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek öğe | Neyi onaylayacaksınız |
 | --- | --- |
-| Çizgi kalınlığı kapsamı | Çizimde çekilecek ince çizgi, orta çizgi ve kalın çizgi yazılıp, gerekli kalınlık tamamlanmış mı? |
-| Mürekkep türü | Suya dayanıklı mı hızlı kuruyan mı, teknik kâğıda matlanmaktan kaçınan tür seçilebiliyor mu? |
-| Doldurma şekli | Katrüşlü mü yoksa emme sırasında mı, doldurma prosedürü ve kullanılabilecek mürekkep anlaşılıyor mu? |
-| Ucun yönetimi | Kalemin ucunun her kalınlığı için, kullanıldıktan sonra kapatma ve yıkama şekli anlaşılıyor mu? |
-| Kurumayı | Çizilen çizginin kuruması için hedef ve kurmadan önce konulan yer anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Çizgi kalınlığı kapsamı | Çizimde kullanacağınız ince, orta ve kalın çizgileri yazın ve ihtiyacınız olan kalınlıkların hepsi mevcut mu kontrol edin |
+| Mürekkep türü | Suya dayanıklı veya çabuk kuruyan ve teknik çizim kağıdında kolay dağılmayan bir tür seçebiliyor musunuz |
+| Doldurma şekli | Kartuşlu mu emmeli mi; doldurma adımlarını ve kullanabileceğiniz mürekkepleri bulabiliyor musunuz |
+| Ucun yönetimi | Her uç kalınlığı için kullanımdan sonra kapağı kapatma ve yıkama şeklini bulabiliyor musunuz |
+| Kuruma kolaylığı | Çizilen çizginin kuruması için bir kılavuz ve kurumadan önce dokunulmayacak bir yer var mı |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Teslim alındıktan sonra, aynı kalınlıktaki çizgiyi teknik kâğıdın kenarına sırayla çizip, çizgi kalınlığı ve yoğunluğunu karşılaştırın. Mürekkepli doldurmanın ardından, kuruma süresini görmek için birkaç dakika bekleyin, kurmadan önce cetveli tutup sürmemeye dikkat edin. Kaşınma veya matlanma çıkarsa, ucunu yıkayıp kurup, yeniden doldurup tekrar çizin.
+Ürün geldikten sonra aynı kalınlıktaki çizgileri teknik çizim kağıdının kenarı boyunca yan yana çizin ve kalınlıklarını ve koyuluklarını karşılaştırın. Mürekkep doldurduktan sonra bir süre bekleyip kurumasını kontrol edin ve kurumadan önce cetvelle sürtmekten kaçının. Çizgiler soluk veya dağınık çıkarsa ucu yıkayıp kurulayın, yeniden doldurun ve tekrar çizin.
 
 ## Özet
 
-- Kullanmadan önce çizgi kalınlığı kapsamını, mürekkep türünü, doldurma şekli, ucun yönetimini, kurumayı ve fiyat koşullarını kontrol edin
-- Teslim alındıktan sonra aynı kalınlıktaki çizgiyi sırayla çizip, kuruması ve yoğunluğunu karşılaştırın
-- Kaşınma veya matlanma çıkarsa, ucunu yıkayıp kurup, yeniden doldurup tekrar çizin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce çizgi kalınlığı kapsamını, mürekkep türünü, doldurma şeklini, ucun yönetimini, kuruma kolaylığını ve fiyat koşullarını kontrol edin
+- Ürün geldikten sonra aynı kalınlıktaki çizgileri yan yana çizin ve kurumalarını ve koyuluklarını karşılaştırın
+- Çizgiler soluk veya dağınık çıkarsa ucu yıkayıp kurulayın, yeniden doldurun ve tekrar çizin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Hediye ve Yanıltıcı Gösterimler Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

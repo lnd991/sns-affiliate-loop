@@ -1,57 +1,60 @@
 ---
 layout: post
-title: "Evden e�alışma zaman ye�netimi  Ege�ne�n yapısı ve odaklanmanın sağlanması"
-description: "Evden e�alışmada zamanın be�le�nmesi ie�in, e�ncelik belirleme, ge�nle�k rutin ve odaklanmayı engelleyen unsurların azaltılması de�zenlenir."
+title: "Evden çalışmada zaman yönetimi — günün yapısı ve odaklanmanın korunması"
+description: "Evden çalışmada zamanın bölünmesi için öncelik belirleme, günlük rutin oluşturma ve odaklanmayı bozan unsurların azaltılması düzenlenir."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: tr
 permalink: /tr/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışmada, gidip gelme veya e�ıkıŁEayrımı olmadığı ie�in zaman kullanımı size bırakılır. Programı e�ok doldurmak da, tamamen bir karar vermemek de odaklanmanın devam etmesini sağlamaz. Burada, ge�ne�n yapısı ve odaklanmayı engelleyen unsurların azaltılması de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken işe gidiş geliş veya işten çıkış sınırı yoktur, bu yüzden zamanınızı nasıl kullanacağınız size kalmıştır. Programınızı aşırı doldurmak da hiçbir şeye karar vermemek de odaklanmayı zorlaştırır. Burada gününüzü nasıl yapılandıracağınız ve odağınızı bozan dikkat dağıtıcıları nasıl azaltacağınız düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## e�nceliği belirleyin
+## Önceliklerin belirlenmesi
 
-- **e�nemli işi ve acil işi ayırın**: son tarihi yaklaşan iŁEve gelecek ie�in gerekli olan iŁEayrı ayrı de�şüne�le�r.
-- **Ge�nde 3'e kadar daraltın**: o ge�n mutlaka bitirilmesi gereken iŁE1-3 tanesi belirlenir.
-- **Gerekli se�reyi tahmin edin**: iŁEbaşına se�re yazılır, programın ie�ine girebileceği kontrol edilir.
+- **Önemli işi acil işten ayırın**: Son tarihi yakın işi ile gelecek için gereken işi ayrı ayrı düşünün.
+- **Günde üç görevle sınırlayın**: O gün mutlaka bitirmeniz gereken bir ila üç görev belirleyin.
+- **Her görevin süresini tahmin edin**: Her görev için süreyi yazın ve programınıza uyup uymadığını kontrol edin.
 
-## Ge�ne�n akışı
+## Günün akışının oluşturulması
 
-- **Sabah**: en fazla odaklanma gereken işle başlayın. e-posta veya sosyal medya kontrole� geri bırakılır.
-- **e�ğle**: yemek ve kısa mola alınır. ekrandan ayrıldığında e�ğleden sonra odaklanma geri de�nebilir.
-- **e�ğleden sonra**: iletişim veya iŁEişleri gibi odaklanmayı gerektirmeyen işler birleştirilir.
-- **Bitişten e�nce**: biten ve kalan işler kontrol edilir, ertesi ge�ne ilk iŁEbelirlenir.
+- **Sabah**: En çok odaklanma gerektiren işle başlayın. E-posta ve sosyal medyayı kontrol etmeyi sonraya bırakın.
+- **Öğle**: Yemek yiyin ve kısa bir mola verin. Ekrandan uzaklaşmak, öğleden sonra odağı yeniden kazanmayı kolaylaştırır.
+- **Öğleden sonra**: Mesajlar ve evrak işleri gibi derin konsantrasyon gerektirmeyen işleri bir araya toplayın.
+- **İşi bitirmeden önce**: Neyi bitirdiğinizi ve neyin kaldığını kontrol edin ve ertesi günün ilk görevine karar verin.
 
-Zaman be�le�nme ye�ntemi olarak, 25 dakika iŁE5 dakika mola, 90 dakika iŁE10-15 dakika mola gibi ye�ntemler vardır. size uygun se�re see�ilir ve zamanlayıcıyla be�le�ne�r.
+Zamanınızı bölmek için 25 dakika çalışıp 5 dakika dinlenmek veya 90 dakika çalışıp 10-15 dakika dinlenmek gibi seçenekler vardır. Size uygun uzunluğu seçin ve sınırları işaretlemek için bir zamanlayıcı kullanın.
 
-## Odaklanmayı engelleyen unsurların azaltılması
+## Dikkat dağıtıcıların azaltılması
 
-- Bildirimler kapatılır veya kontrol edilmesi gereken zaman dilimi belirlenir
-- Masanın e�ste�nde yalnızca o iŁEie�in gerekli olanlar bulunur
-- Aile veya eşoturana iŁEsaati iletilir
-- Kulaklık veya kulaklık ile e�evredeki ses bastırılır
-- Kesinti geldiğinde, e�nce nota alınır, kesilmede karşılanır
+- Bildirimleri kapatın veya kontrol ettiğiniz saat dilimleri belirleyin
+- Masanızda yalnızca o anki görev için gerekenleri bulundurun
+- Aile üyelerine veya ev arkadaşlarınıza çalışma saatlerinizi söyleyin
+- Çevredeki sesleri bastırmak için kulaklık veya headset kullanın
+- Biri sizi bölerse, şimdilik not alın ve bir sınır noktasında ilgilenin
 
-Masa de�zeni masa de�zenleme makalesi ile, mola şekli esneme makalesi ile ilgili olarak incelenebilir.
+Masa düzeni için masa düzeni makalesine, molaların nasıl verileceği için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) bakabilirsiniz.
 
-## Kaydedip ge�zden gee�irin
+## Kayıt tutma ve gözden geçirme
 
-1 hafta, e�alışma ie�eriği ve se�resi basite�e kaydedilir. plan ve gere�ekleşme arasındaki fark, kesinti sayısı, odaklanabildiği zaman dilimi ge�re�nde�ğünde, sonraki haftanın de�zeni ayarlanabilir. Kayıt tutmak kendisi amacı olmamalıdır, ye�k e�ok be�ye�kse e�ğeler azaltılır.
+Bir hafta boyunca ne üzerinde ve ne kadar süre çalıştığınızı kısaca kaydedin. Plan ile gerçekleşen arasındaki farkı, kesinti sayısını ve günün hangi saatlerinde odaklanabildiğinizi görmek, sonraki haftayı nasıl yapılandıracağınızı ayarlamanıza yardımcı olur. Kayıt tutmak başlı başına bir yük haline geliyorsa maddeleri azaltın, kayıt tutmak amaç olmasın.
 
-İlgili makale olarak evden e�alışma iŁEalışkanlığı  Ebaşlangıe� ve bitiŁErutinleri ile evden e�alışma bilgisayar bakımı  Etoz, ısı ve boŁEkapasite ye�netimi de birlikte doğrulanabilir.
+## Özet
 
-## e�zet
+- O gün bitirilecek görevleri bir ila üçe indirin ve sürelerini tahmin edin
+- Odaklanma gerektiren işi sabaha, mesajları ve evrak işlerini öğleden sonraya koyun
+- Bildirimler, masa düzeni ve aileyle paylaşım yoluyla kesintileri azaltın
+- Bir hafta kayıt tutun ve plan ile gerçekleşen arasındaki farktan yapınızı gözden geçirin
 
-- O ge�n bitirilmesi gereken iŁE1-3'e daraltılır, gerekli se�re tahmin edilir
-- Sabah odaklanma gereken iŁE e�ğleden sonra iletişim ve iŁEişleri yerleştirilir
-- Bildirim, masa ve aileye paylaşımla kesinti azalır
-- 1 hafta kaydedilir, plan ve gere�ekleşme farkından de�zen ge�zden gee�irilir
+İlgili makaleler: [Evden çalışma için bilgisayar yedekleme ve geri yükleme — verilerinizi koruyun ve ani sorunlara hazır olun](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
+- Sağlık, Emek ve Refah Bakanlığı "Bilgi Ekipmanlarıyla Çalışmada İş Sağlığı Yönetimi Kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)

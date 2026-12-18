@@ -1,51 +1,53 @@
 ---
 layout: post
-title: "Video de�zenleme ie�in kullanılan bilgisayarın gereksinimlerinin kontrole�  Eresmi sistem gereksinimlerinden yola e�ıkılarak"
-description: "Video de�zenleme ie�in kullanılan bilgisayar, de�zenleme yazılımının resmi sistem gereksinimlerini ve işletim sistemi destek durumunu kontrol ettikten sonra see�ilmelidir. Gereksinimlerin kontrol edilmesi adımları ae�ıklanır."
+title: "Video düzenleme için bilgisayar gereksinimleri — resmî sistem gereksinimlerinden hareketle değerlendirme"
+description: "Video düzenleme için kullanılacak bilgisayar, düzenleme yazılımının resmî sistem gereksinimleri ve işletim sistemi destek durumu kontrol edildikten sonra seçilmelidir. Bu makale, gereksinimlerin kontrol edilmesi adımlarını düzenler."
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: tr
 permalink: /tr/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Video de�zenleme ie�in kullanılan bilgisayar, de�zenleme yazılımının işletim gereksinimlerini kontrol ettikten sonra satın alma kararı verilmelidir. Burada, işletim sistemi destek durumu ve de�zenleme yazılımının sistem gereksinimleri ae�ısından ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Video düzenleme için kullanılacak bilgisayarda, satın alma kararı vermeden önce düzenleme yazılımının çalışma gereksinimleri teyit edilmelidir. Burada, işletim sistemi destek durumu ve düzenleme yazılımının sistem gereksinimlerinin kontrol edilmesi açısından ele alınmaktadır. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Video de�zenlemesi ie�in gereken işletim sistemi ve yazılım gereksinimleri
+## Video düzenleme için işletim sistemi ve yazılım gereksinimleri
 
-Video de�zenleme yazılımının resmi sitesi, uyumlu işletim sistemi ve minimum donanım e�zelliklerini ge�rebilirsiniz. Blackmagic Design'ın DaVinci Resolve ie�in, Windows 10 Creators Update ve Windows 11 uyumlu işletim sistemleri olarak ge�sterilmiştir.
+Video düzenleme yazılımının resmî sitesinde desteklenen işletim sistemleri ve minimum donanım özellikleri kontrol edilebilir. Blackmagic Design'ın DaVinci Resolve'i için Windows 10 Creators Update ve Windows 11 desteklenen işletim sistemleri olarak listelenmiştir.
 
-Ayrıca Microsoft, Windows 10 desteğini 2025 Ekim 14'te sona erdirdi ve Windows 11'i temel almaktadır. İŁEie�in video de�zenleme yapan bilgisayarlarda, uyumlu bir işletim sistemi see�ilmesi gerekir.
+Microsoft da Windows 10 desteğini 14 Ekim 2025'te sona erdirmiştir ve Windows 11'i temel almaktadır. İş için video düzenleme yapan bilgisayarlarda desteklenen bir işletim sistemi seçilmelidir.
 
-## Minimum gereksinimler ve kullanım arasındaki ilişki
+## Minimum gereksinimler ve kullanım amacı
 
-Rasmi minimum gereksinimler yalnızca "e�alışabilmek ie�in alt sınır"dır. Video de�zenleme ie�in kullanılan bellek, depolama ve grafik gereksinimleri iŁEie�eriğine ge�re değişir.
+Resmî minimum gereksinimler yalnızca «çalışabilmek için alt sınır»dır. Video düzenleme için gereken bellek, depolama ve grafik gereksinimleri işin içeriğine göre değişir.
 
-## İkinci el bilgisayarla video de�zenleme
+## İkinci el bilgisayarla video düzenleme
 
-İkinci el bilgisayarla video de�zenleme yapılması durumunda da, işletim sistemi destek sonu ve yazılım gereksinimleri ikisi de kontrol edilir. Satın almadan e�nce uyumluluk kontrol edilir ve garanti ile iade koşulları birden kontrol edilir.
+İkinci el bilgisayarla video düzenleme yapılacaksa, işletim sistemi destek sonu ve yazılım gereksinimlerinin her ikisi de kontrol edilir. Satın almadan önce uyumluluk doğrulanır ve garanti ile iade koşulları birlikte kontrol edilir.
 
-## Satın e�ncesi kontrol listesi
+## Satın alma öncesi kontrol listesi
 
-See�enekleri daraltmadan e�nce, aşağıdaki sırayla kontrol edilir.
+Seçenekleri daraltmadan önce aşağıdaki sırayla kontrol edilir.
 
-1. Kullanılacak de�zenleme yazılımının resmi sistem gereksinimleri ie�in uyumlu işletim sistemi ve minimum gereksinimlerin kontrol edilmesi
-2. İşletim sistemi destek durumunun kontrol edilmesi ve destek sona ermiŁEbir işletim sistemi varsayılmaması
-3. İŁEie�eriğine ge�re, minimum gereksinimden artırmanın gerekip gerekmediğinin tahmini
-4. İkinci el bilgisayar durumu ie�in, uyumluluğun yanı sıra garanti ve iade koşullarının satın e�nceden kontrol edilmesi
+1. Kullanacağınız düzenleme yazılımının resmî sistem gereksinimlerinde desteklenen işletim sistemi ve minimum gereksinimleri kontrol edin
+2. İşletim sistemi destek durumunu kontrol edin ve desteği sona ermiş bir işletim sistemini varsaymayın
+3. İşin içeriğine göre minimum gereksinimin üzerine çıkmanız gerekip gerekmediğini tahmin edin
+4. İkinci el bilgisayar için uyumluluğun yanı sıra garanti ve iade koşullarını da satın almadan önce teyit edin
 
-İlişkili olarak, evden e�alışma bilgisayarının ge�ncellemesi ve bakımı ile ikinci el bilgisayarın iŁEie�in kullanmadan e�nce kontrole� de incelenebilir.
+Ayrıca [evden çalışma bilgisayarının güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve ikinci el bilgisayarı iş için kullanmadan önce kontrolü yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Video de�zenlemesi ie�in, de�zenleme yazılımının resmi sistem gereksinimleri ve işletim sistemi destek durumunun kontrol edilmesi zorunludur
-- Windows 10 desteği sona erdiği ie�in, video de�zenleme ie�in Windows 11 kontrol edilir
-- Minimum gereksinimler alt sınırdır, kullanıma ge�re donanım arttırılır
+- Video düzenleme için düzenleme yazılımının resmî sistem gereksinimleri ve işletim sistemi destek durumunun kontrol edilmesi zorunludur
+- Windows 10 desteği sona erdiği için video düzenlemede Windows 11 kontrol edilir
+- Minimum gereksinimler alt sınırdır; kullanım amacına göre donanım artırılır
 
 ## Kaynaklar
 
-- Microsoft «Windows 11 e�zellikleri ve Sistem Gereksinimleri»: [sayfa](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrol edildi: 2026-12-09)
-- Microsoft «Windows 10, Windows 8.1, Windows 7 Desteği Sonu»: [sayfa](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrol edildi: 2026-12-09)
-- Blackmagic Design «DaVinci Resolve  ETeknik e�zellikler»: [sayfa](https://www.blackmagicdesign.com/products/davinciresolve/techspecs) (kontrol edildi: 2026-12-09)
-
+- Microsoft «Windows 11 özellikleri ve sistem gereksinimleri»: [sayfa](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrol edildi: 2026-12-09)
+- Microsoft «Windows 10, Windows 8.1 ve Windows 7 desteğinin sona ermesi»: [sayfa](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrol edildi: 2026-12-09)
+- Blackmagic Design «DaVinci Resolve – Teknik Özellikler»: [DaVinci Resolve – Teknik Özellikler](https://www.blackmagicdesign.com/products/davinciresolve/techspecs) (kontrol edildi: 2026-12-09)

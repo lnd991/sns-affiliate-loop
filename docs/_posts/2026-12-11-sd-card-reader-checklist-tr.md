@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "SD kart okuyucuyu kullanmadan önce denetim — okunacak kart ve bağlantı yönteminin kontrolü"
-description: "SD kart okuyucuyu kullanmadan önce, okunacak kartın türünü, bağlanacak cihazı, bağlantı yöntemini, yerini, kablonun düzenini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "SD kart okuyucu almadan önce kontrol — okunacak kart ve bağlantı yöntemi"
+description: "SD kart okuyucu edinmeden önce okunacak kartın türünü, bağlanacak cihazı, bağlantı yöntemini, yerleşimi, kablo düzenini ve fiyat koşullarını kontrol etme yöntemi."
 category: device
 translation_key: sd-card-reader-checklist
 lang: tr
 permalink: /tr/2026/12/11/sd-card-reader-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-SD kart içindeki fotoğrafları veya verileri cihaza aktarmak istediğinizde SD kart okuyucusu kullanımı düşünülebilir. Seçmeden önce, okunacak kartın türünü ve bağlantı yöntemini kontrol etmek önemlidir. Saklama alanı hazırlığı için dış SSD kullanımdan önce denetimi ve bağlanacak cihazın kontrolü için tablet kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+SD karttan fotoğraf veya veri bir cihaza aktarıyorsanız SD kart okuyucu edinmeyi düşünebilirsiniz. Seçmeden önce okunacak kartın türünü ve bağlantı yöntemini kontrol etmek önemlidir. Saklama hedefi hazırlamak için «Harici SSD almadan önce kontrol», bağlanacak cihazı kontrol etmek için Tablet almadan önce kontrol yazısına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Okunacak kartın türü | Okunacak kartın türü rehberde anlaşılıyor mu? |
-| Bağlanacak cihaz | Bağlanacak cihazın türü belirlendi mi? |
-| Bağlantı yöntemi | Bağlanma yöntemi rehberde anlaşılıyor mu? |
-| Yer | Masanın üstünde koyulacak yer temin edilmiş mi? |
-| Kablonun düzeni | Kablonun kullanılacağı durumda düzeni anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Okunacak kart türü | Okunacak kartın türünün verilen bilgilerden net olup olmadığı |
+| Bağlanacak cihaz | Bağlanacak cihazın türüne karar verip vermediğiniz |
+| Bağlantı yöntemi | Bağlantı yönteminin verilen bilgilerden net olup olmadığı |
+| Yerleşim | Masanızda bunun için bir yer sağlayıp sağlayamayacağınız |
+| Kablo düzeni | Kablo kullanacaksanız kablonun nasıl düzenleneceğini bilip bilmediğiniz |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra kartın okunup okunamayacağını ve bağlanıp bağlanamayacağını kontrol edin. Okunamıyorsa kartın türünü ve bağlantı yöntemini gözden geçirin. Yer uygun değilse koyulacak yeri ayarlayın.
+Edindikten sonra kartı okuyabildiğinizi ve cihaza bağlanabildiğinizi kontrol edin. Okuyamıyorsanız kart türünü ve bağlantı yöntemini yeniden değerlendirin. Yerleşim uygun değilse koyduğunuz yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce kartın türünü, bağlanacak cihazı, bağlantı yöntemini, yerini, kablonun düzenini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra kartın okunup okunamayacağını ve bağlanıp bağlanamayacağını kontrol edin
-- Okunamıyorsa kartın türünü ve bağlantı yöntemini gözden geçirin
+- Edinmeden önce kart türünü, bağlanacak cihazı, bağlantı yöntemini, yerleşimi, kablo düzenini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra kartı okuyabildiğinizi ve cihaza bağlanabildiğinizi kontrol edin
+- Okuyamıyorsanız kart türünü ve bağlantı yöntemini yeniden değerlendirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun telework'ün teşvik edilmesine ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

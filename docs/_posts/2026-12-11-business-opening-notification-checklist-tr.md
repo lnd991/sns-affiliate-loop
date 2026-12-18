@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Bireysel İşletme Sahibi Açılış Beyanı Gönderim Prosedürü — Bireysel İşletme Sahibi Açılış Hazırlığı"
-description: "Bireysel işletme sahibi açılış beyanını göndermeden önce, iş içeriği, açılış tarihi, vergi dairesi, gönderim yeri ve kopya saklama gibi bireysel işletme sahibi açılış hazırlığının kontrol adımlarını özetliyoruz."
+title: "Açılış bildirimi sunma prosedürü — bireysel işletme sahibi olarak başlangıç hazırlığı"
+description: "Açılış bildirimini sunmadan önce, işin içeriği, açılış tarihi, vergi ödeme yeri, sunulacak kurum ve bir kopyanın saklanması dahil olmak üzere bireysel işletme sahibinin başlangıç hazırlığındaki kontrolleri düzenliyoruz."
 category: business
 translation_key: business-opening-notification-checklist
 lang: tr
 permalink: /tr/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
+affiliate_advertiser: "弥生のかんたん開業届"
 ---
 
-Bireysel işletme sahibi olarak işe başladığınızda, açılıma bağlı olarak beyan hazırlığı gerekir. Gönderimden önce, doldurulacak bilgileri, gönderim yeri ve kopya saklama yöntemini kontrol etmek işlemleri kolaylaştırır. Evden yan işe başlama şekli için Evden Yan İşe Başlama ve freelance giderleri ile fatura işlemleri için Freelance Giderleri ve Fatura İşlemleri yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Gönderimden Önceki Kontrol Maddeleri
+Bireysel işletme sahibi olarak çalışmaya başlıyorsanız, işletme açılışına eşlik eden bildirimleri hazırlamanız gerekir. Sunmadan önce doldurulacak maddeleri, bunların nereye sunulacağını ve kopyanızı nasıl saklayacağınızı kontrol etmek prosedürü ilerletmeyi kolaylaştırır. Evde yan işe başlama yöntemi için Evde Yan İşe Başlama, faturalandırmayı düzenlemek için Serbest Çalışanların Gider Muhasebesi ve Fatura Prosedürleri yazılarına da bakabilirsiniz.
 
-Gönderimden önce aşağıdaki maddeleri kontrol edin.
+## Sunmadan önce kontrol edilecek maddeler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Sunmadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyin kontrol edileceği |
 | --- | --- |
-| İş içeriği | Yapılacak iş içeriği, işe uygun şekilde yazılabiliyor mu? |
-| Açılış tarihi | İş başlangıç tarihi belirlenmiş mi? |
-| Vergi dairesi | Vergi dairesi olarak yazılacak adres belirlenmiş mi? |
-| İş unvanı | İş unvanı kullanılacaksa yazımı belirlenmiş mi? |
-| Gönderim yeri | Gönderilecek dosya ve gönderim yöntemi biliniyor mu? |
-| Kopya saklama | Gönderim sonrası dönen kopya saklanacak yer belirlenmiş mi? |
+| İşin içeriği | Yürüteceğiniz işin içeriğini işinize uygun şekilde yazıp yazamayacağınız |
+| Açılış tarihi | İşe başlayacağınız tarihin belirlenip belirlenmediği |
+| Vergi ödeme yeri | Vergi ödeme yeri olarak yazılacak adresin belirlenip belirlenmediği |
+| Ticari unvan | Ticari unvan kullanacaksanız yazım şeklinin belirlenip belirlenmediği |
+| Sunulacak kurum | Sunulacak kurumun ve sunma yönteminin bilinip bilinmediği |
+| Kopyanın saklanması | Sunumdan sonra geri dönen kopyanın saklanacağı yerin belirlenip belirlenmediği |
 
-## Gönderimden Sonraki Kontrol
+## Sunumdan sonraki kontrol
 
-Gönderim bittikten sonra, kopya saklanır ve işle ilgili kayıtlarla birlikte düzenlenir. Adres veya iş unvanı gibi yazılan bilgilerde değişiklik olduğunda, gerekli işlem olup olmadığı kontrol edilir. Vergiye özel kararlar, işlem içeriğine göre değerlendirilerek ilerletilmelidir.
+Sunumu tamamladıktan sonra kopyanızı saklayın ve işletmenizle ilgili kayıtlarla birlikte düzenleyin. Adres veya ticari unvan gibi yazdığınız bilgilerde değişiklik olursa, gerekli bir prosedür olup olmadığını kontrol edin. Vergilendirmeyle ilgili bireysel değerlendirmeler için işlemlerinizin içeriğine göre kontrol ederek ilerleyin.
 
 ## Özet
 
-- Gönderimden önce iş içeriği, açılış tarihi, vergi dairesi, iş unvanı, gönderim yeri ve kopya saklamayı kontrol edin
-- Gönderim sonrası kopya saklayın ve iş kayıtlarıyla birlikte düzenleyin
-- Yazılan bilgilerde değişiklik olduğunda, gerekli işlem olup olmadığı kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Sunmadan önce işin içeriğini, açılış tarihini, vergi ödeme yerini, ticari unvanı, sunulacak kurumu ve kopyanın saklanmasını kontrol edin
+- Sunumdan sonra kopyanızı saklayın ve işletme kayıtlarınızla birlikte düzenleyin
+- Yazdığınız bilgilerde değişiklik olursa, gerekli bir prosedür olup olmadığını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan İş ve Ek İş»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (()=>{n++;return right;} 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (()=>{n++;return right;} 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve eş zamanlı işler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Hediye ve Yanıltıcı Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

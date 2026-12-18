@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Gönderim Mektubu Kullanmadan Önce Kontrol — Eklenenler ve Alıcının Kontrolü"
-description: "Gönderim mektubu yazmadan önce, yazılacak madde kapsamını, alıcının onayını, eklenenleri, tarihi yazım şeklini, gönderim yöntemini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Gönderim mektubunu göndermeden önce kontrol — ekler ve alıcının kontrolü"
+description: "Gönderim mektubu yazmadan önce yazılacakların kapsamını, alıcıyı, ekleri, tarihin yazımını, gönderme yöntemini ve maliyet koşullarını kontrol etmek için adımları özetliyoruz."
 category: business
 translation_key: cover-letter-checklist
 lang: tr
 permalink: /tr/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belge gönderilirken, gönderim mektubu ne gönderildiği bir bakışta anlaşılır. Alıcı ve eklenenlerin uygunluğu önce doğrulanırsa, gönderildikten sonraki yanlış anlamalar azalır. Belgeyi sarma yöntemi için Zarf Kullanmadan Önce Kontrol ve gönderim öncesi belge düzenleme için Şeffaf Dosya Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Belge gönderdiğinizde gönderim mektubu, ne gönderdiğinizi bir bakışta netleştirir. Önce alıcı ile eklerin uyuştuğunu onaylamak, gönderdikten sonra karışıklığı azaltır. Belgelerin nasıl sarılacağı için zarf satın almadan önceki kontrol; göndermeden önce belgeleri düzenlemek için [şeffaf dosya satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısına da bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Yazmadan önce kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Yazmadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Yazılacak madde kapsamı | Tarih, alıcı, gönderen ve eklenenler tamamlanmış mı? |
-| Alıcı onayı | Şirket adı ve yetkili isim doğru mu? |
-| Eklenen onayı | Belge sayısı ve isimleri listenin uyuşuyor mu? |
-| Tarih yazım şekli | Gönderim tarihi yazılacak mı, kararlaştırılmış mı? |
-| Gönderim yöntemi | Posta mı yoksa elden teslim mi, kararlaştırılmış mı? |
-| Fiyat koşulları | Kağıt ve posta maliyeti anlaşılıyor mu? |
+| Yazılacakların kapsamı | Tarih, alıcı, gönderen ve eklerin hepsi dahil mi |
+| Alıcı | Şirket adı ve iletişim kişisinin adı doğru mu |
+| Ekler | Belgelerin sayısı ve adları listeyle uyuşuyor mu |
+| Tarihin yazımı | Gönderim tarihini yazmaya karar verdiniz mi |
+| Gönderme yöntemi | Posta ile elden teslim arasında karar verdiniz mi |
+| Maliyet koşulları | Kâğıt ve posta maliyetini biliyor musunuz |
 
-## Gönderimden Önceki Kontrol
+## Göndermeden önceki kontrol
 
-Yazım bittikten sonra, eklenenleri sayarak listenin üzerinden geçirin. Alıcının adresini ve ismini zarf ile karşılaştırın. Acil durumda, kısa bir cümle ile konuyu ekleyip ardından gönderin.
+Yazdıktan sonra ekleri sayıp listeyle karşılaştırın. Alıcının adresini ve adını zarfla karşılaştırarak okuyun. Acilse göndermeden önce konuyla ilgili kısa bir cümle ekleyin.
 
 ## Özet
 
-- Yazmadan önce madde kapsamını, alıcıyı, eklenenleri, tarihi, gönderim yöntemini ve maliyeti kontrol edin
-- Gönderimden önce, eklenenlerin sayısını ve alıcıyı zarf ile karşılaştırın
-- Acil durumda, kısa bir cümle ile konuyu ekleyin
+- Yazmadan önce maddelerin kapsamını, alıcıyı, ekleri, tarihi, gönderme yöntemini ve maliyeti kontrol edin
+- Göndermeden önce eklerin sayısını ve alıcıyı zarfla karşılaştırın
+- Acilse konuyla ilgili kısa bir cümle ekleyin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Günlük rapor yazmadan önce — gün sonu notları ve devirlerin kaydı](/sns-affiliate-loop/tr/2026/12/11/daily-report-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

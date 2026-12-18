@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Saydam bant kullanım öncesi denetimi — genişlik ve yüzey kontrolü"
-description: "Saydam bant kullanmadan önce, bandın genişliği, yapıştırmaya açılan yüzeyin kapsamı, yapıştırmaya yüzeyinin kullanımı, kesme yöntemi, yerleştirme yeri ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Şeffaf bant almadan önce — yapıştırılacak şeyin ve yüzeyin kontrolü"
+description: "Şeffaf bant kullanmaya başlamadan önce bant genişliğini, yapıştırılacak yüzeyin kapsamını, yapışkan yüzün nasıl tutulacağını, kesme yöntemini, saklama yerini ve fiyat koşullarını adım adım kontrol etme rehberi."
 category: desk
 translation_key: cellophane-tape-checklist
 lang: tr
 permalink: /tr/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kağıt kenarlarını sabitlemek veya geçici olarak bir şeyi yapıştırmak istediğinizde saydam bant kullanılabilir. Seçmeden önce, bandın genişliği ve yapıştırmaya açılan yüzeyin kapsamı kontrol etmek önemlidir. Kesme aracı için bant kesme makinesi kullanım öncesi denetimi ve yapıştırma yöntemi için çift yüzlü bant kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Kağıdın kenarlarını sabitlerken veya bir şeyi geçici olarak yerine yapıştırırken şeffaf bant kullanmayı düşünebilirsiniz. Seçmeden önce bant genişliğini ve yapıştıracağınız yüzeyin kapsamını kontrol etmek önemlidir. Kesme aleti için bant kesici almadan önce kontrol yazısı da yardımcı olur; yapıştırma yöntemi için çift taraflı bant almadan önce kontrol yazısına da göz atabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| Bant genişliği | Genişlik türü kılavuzda anlaşılıyor mu? |
-| Yapıştırmaya açılan yüzeyin kapsamı | Yapıştırmaya açılan yüzeyin türü belirlenmiş mi? |
-| Yapıştırmaya yüzeyinin kullanımı | Yapıştırmaya yüzeyine nasıl temas edileceğine ilişkin dikkat noktası anlaşılıyor mu? |
-| Kesme yöntemi | Kesilecek uzunluğun kılavuzunda anlaşılıyor mu? |
-| Yerleştirme yeri | Bantın konulacağı yer ayrılmış mı? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Bant genişliği | Kılavuzda genişlik aralığı net mi? |
+| Yapıştırılacak yüzeyin kapsamı | Yapıştırılacak yüzeyin türü belirlendi mi? |
+| Yapışkan yüzün kullanımı | Yapışkan yüze dokunurken dikkat edilecek noktalar net mi? |
+| Kesme yöntemi | Kesilecek uzunluğa dair kılavuz net mi? |
+| Saklama yeri | Bandın konulacağı yer ayrıldı mı? |
+| Saklama yöntemi | Ucu kaybolmadan saklama yöntemi biliniyor mu? |
 
-## Kullanım sonrası denetim
+## Aldıktan sonra
 
-Kullandıktan sonra gerçekten yapıştırıp, ucun bulunabilir olup olmadığını ve yapıştırmaya yüzeyine uygun olup olmadığını kontrol edin. Ucun bulunması zor olduğunda kesme yönteminin kılavuzunu gözden geçirin. Yapıştırmaya yüzeyi uygun değilse yapıştırmaya açılan alanı gözden geçirin.
+Elinize aldıktan sonra gerçekten bir şey yapıştırıp ucun kolay bulunup bulunmadığını ve yüzeye uygun olup olmadığını kontrol edin. Ucu bulmak zorsa kesme yöntemi kılavuzunu gözden geçirin. Yüzeye uygun değilse yapıştırdığınız alanı gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce bandın genişliği, yapıştırmaya açılan yüzeyin kapsamı, yapıştırmaya yüzeyinin kullanımı, kesme yöntemi, yerleştirme yeri ve ücret koşullarını kontrol edin
-- Kullandıktan sonra gerçekten yapıştırıp, ucun bulunabilir olup olmadığını ve yapıştırmaya yüzeyine uygun olup olmadığını kontrol edin
-- Ucun bulunması zor olduğunda kesme yönteminin kılavuzunu gözden geçirin
+- Almadan önce bant genişliğini, yapıştırılacak yüzeyin kapsamını, yapışkan yüzün kullanımını, kesme yöntemini, saklama yerini ve saklama yöntemini kontrol edin
+- Aldıktan sonra gerçekten bir şey yapıştırıp ucun kolay bulunup bulunmadığını ve yüzeye uygun olup olmadığını kontrol edin
+- Ucu bulmak zorsa kesme yöntemi kılavuzunu gözden geçirin
+
+İlgili makaleler: [Fotokopi kağıdı almadan önce kontrol — kullanım amacı ve kağıt kalınlığı](/sns-affiliate-loop/tr/2026/12/11/copy-paper-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

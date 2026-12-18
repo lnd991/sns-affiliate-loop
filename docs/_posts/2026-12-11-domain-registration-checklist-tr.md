@@ -1,46 +1,48 @@
 ---
 layout: post
-title: "Yan İş Web Sitesi Alan Kaydı — Kayıt ve Yenileme Kontrol Prosedürü"
-description: "Yan iş veya bireysel işletme için web sitesi gerekli olduğunda, alan adının satın alma, kayıt bilgisi ve yenileme yönetimini kontrol etmek için prosedürü özetliyoruz."
+title: "Yan İş Web Sitesi İçin Alan Adı Kaydı – Kayıt ve Yenilemede Kontrol Edilecek Adımlar"
+description: "Yan iş veya bireysel işletme için web siteniz olduğunda alan adı edinme, kayıt bilgileri ve yenileme yönetimi için kontrol edilecek adımlar."
 category: business
 translation_key: domain-registration-checklist
 lang: tr
 permalink: /tr/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
+affiliate_advertiser: "お名前.com"
 ---
 
-Yan iş veya bireysel işletme için web sitesi sahip olduğunuzda, alan adı satın alma erken bir aşamada belirlenmesi gerekir. Satın alma işlemi basit olsa da, kayıt bilgilerinin yayın kapsamı veya yenileme süresi yönetimi yanlış yapıldığında, sonraki işlemlerde zorluk yaşanabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilmesi gereken prosedürü özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yan iş veya bireysel işletme için bir web siteniz olduğunda, alan adına erken bir aşamada karar vermeniz gerekir. Edinmek kendi başına basittir, ancak yayımlanan kayıt bilgilerinin kapsamını veya yenileme süresini yanlış yönetmek sonraki işlerde ek yüke neden olabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilecek adımları düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Alan Adı Seçimi
+## Alan adı seçimi
 
-Önce, iş unvanı veya hizmet ismine yakın dizgi adaylarını belirleyin. Sözlü olarak iletilmesi kolay olan yazılış, okunma hatalarının az olacağına öncelik verin. Mevcut ticari marka veya diğer işletmenin hizmet ismiyle karıştırılabilecek isimlerden kaçının, ticari marka doğrulaması gerektiğinde uzman veya resmi doğrulama yöntemlerinden yararlanın. Birden çok aday varsa, başvuru öncesinde alınabilecek ve alınamayacakları kontrol edin.
+Önce, ticaret unvanınıza veya hizmet adınıza yakın adayları listeleyin. Sözlü olarak aktarılması kolay ve yanlış okunma olasılığı düşük bir yazıma öncelik verin. Mevcut ticari markalarla veya diğer işletmelerin hizmet adlarıyla karıştırılabilecek adlardan kaçının; ticari marka kontrolü gerekiyorsa bir uzmana veya resmi kontrol yöntemine başvurun. Birden çok adayınız varsa, başvurmadan önce hangilerinin alınabileceğini ve alınamayacağını kontrol edin.
 
-## Kayıt Sırasında Kontrol Edilecek Maddeler
+## Kayıt sırasında kontrol edilecek maddeler
 
-Kayıt başvuru ekranında, aşağıdaki öğeleri kontrol edin.
+Kayıt başvuru ekranında aşağıdaki öğeleri kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir | Dikkat Edilecekler |
+| Kontrol edilecek öğe | Neyi onaylayacaksınız | Dikkat edilecekler |
 | --- | --- | --- |
-| Kayıt bilgileri | İsim, adres gibi yayınlanacak bilgi kapsamı | Yayın kapsamı kaydolan önce kontrol edilsin, sadece gerekli bilgiler kullanılsın |
-| İletişim e-postası | Güncelleme ve doğrulama e-postasının geleceği adres | Uzun süre kullanılabilecek bir adres kullanılsın |
-| Ödeme yöntemi | Kredi kartı ödemesi gibi kullanılabilir araç | Kullanılabilir ödeme yöntemi ve koşulları başvuru öncesinde kontrol edilsin |
-| Kayıt süresi | Kaç yıl kaydedileceği | Kısa süreli kaydedilsin, yenileme sistemi önceden kontrol edilsin |
+| Kayıt bilgileri | Ad, adres gibi yayımlanacak bilgilerin kapsamı | Yayımlama kapsamını kayıttan önce kontrol edin ve gerekli bilgilerle sınırlayın |
+| İletişim e-postası | Yenileme bildirimlerini ve doğrulama e-postalarını alacak adres | Uzun süre kullanabileceğiniz bir adres kullanın |
+| Ödeme yöntemi | Kredi kartı ödemesi gibi kullanılabilir yöntemler | Kullanılabilir ödeme yöntemlerini ve koşullarını başvurmadan önce onaylayın |
+| Kayıt süresi | Kaç yıl kaydedileceği | Kısa süreli kaydedin ve yenileme mekanizmasını önceden kontrol edin |
 
-## Güncelleme ve İptali Önlemek İçin Yönetim
+JP alan adları belirlenmiş kayıt kuruluşları aracılığıyla kaydedilir. Kayıt bilgilerinin yayımlanma kapsamı JPRS rehberliğinden kontrol edilebilir.
 
-Alan adı sadece alınmış olma ile bitmez. Yenileme süresini geçmek kullanılamaz hale getirebileceği için, süreyi önceden kontrol etmekle yönetilmelidir. Otomatik yenileme ayarlandığında da, ödeme aracının süresinin ve kayıt bilgisinin değişikliğinin düzenli olarak kontrol edilmesi gerekir. Taşıma (devir) düşünüldüğünde, mevcut kayıt bilgilerinin ve iletişim bilgilerinin güncel olduğunun ve kilitleme gibi prosedürlerin gerekliliğinin önceden doğrulanması gerekir. Web sitesinin kendisinin hazırlığı için Yan İş İçin Web Sitesi Açılmadan Önce Kontrol ve üretimin ilerlemesi için Yan İş Web Sitesi Üretimi ve Müşteri Getirme Sayfası yazılarından da yararlanılabilir.
+## Yenilemeyi yönetme ve süresinin geçmesini önleme
+
+Bir alan adı edinmekle bitmez. Yenileme süresi geçerse kullanılamaz hale gelebilir, bu nedenle süreyi takip edin. Otomatik yenileme ayarlasanız bile, ödeme yönteminizin süresinin dolmadığını ve kayıt bilgilerinizin değişmediğini düzenli olarak kontrol edin. Transfer düşünüyorsanız, mevcut kayıt bilgilerinizin ve iletişim bilgilerinizin güncel olduğunu ve kilitleme gibi prosedürlerin gerekip gerekmediğini önceden kontrol edin. Web sitesinin kendisini hazırlamak için [yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) yazısına, üretimin nasıl ilerleyeceği için de [yan iş web sitesi oluşturma ve ziyaretçi çekme sayfası](/sns-affiliate-loop/tr/2026/12/09/iteration-141-home-office-hp/) yazısına göz atabilirsiniz.
 
 ## Özet
 
-- Alan adı, iş unvanına yakın, iletilmesi kolay ve karıştırılmayan bir adaydan seçin
-- Kayıt sırasında kayıt bilgilerinin yayın kapsamı, iletişim e-postası, ödeme yöntemi ve kayıt süresini kontrol edin
-- Yenileme süresini önceden kontrol ederek yönetin, kayıt bilgileri değiştiğinde hızlı bir şekilde işlem yapın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Ticaret unvanınıza yakın, aktarılması kolay ve başkalarıyla karıştırılmayacak adaylar arasından bir alan adı seçin
+- Kayıt sırasında yayımlanan kayıt bilgilerinin kapsamını, iletişim e-postasını, ödeme yöntemini ve kayıt süresini kontrol edin
+- Yenileme süresini takip edin ve kayıt bilgileriniz değiştiğinde işlemleri hemen tamamlayın
 
 ## Kaynaklar
 
-- Japonya Kişisel Veri Koruma Kurumu «Kişisel Verilerin Korunması Kanunu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edild i: 2026-12-11)
-- JPRS «JP Alan Adı Hizmet Kılavuzu»: [sayfa](https://jprs.jp/) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Japan Registry Services (JPRS) «JP alan adı hizmetleri hakkında bilgi»: [sayfa](https://jprs.jp/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Hediye ve Yanıltıcı Gösterimler Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

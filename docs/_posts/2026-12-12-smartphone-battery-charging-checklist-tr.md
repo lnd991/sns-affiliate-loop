@@ -1,47 +1,52 @@
 ---
 layout: post
-title: "Akıllı telefonun şarj alışkanlığı kullanımdan önce denetimi"
-description: "Akıllı telefonun şarj alışkanlığı gözden geçirilmeden önce, şarj cihazı ve kablonun uyumu, yerin sıcaklığı, şarj zamanlaması, batarya bozulma işaretleri ve fiyat ayrıntılarının denetilmesi adımları düzenlenir."
+title: "Akıllı telefonun şarj alışkanlığını kullanmadan önce denetim"
+description: "Akıllı telefonun şarj alışkanlığını gözden geçirmeden önce şarj cihazı ve kablonun uyumunu, bulunduğu yerin sıcaklığını, şarj zamanlamasını, batarya bozulma belirtilerini ve fiyat ayrıntılarını kontrol etme adımlarını derledik."
 category: device
 translation_key: smartphone-battery-charging-checklist
 lang: tr
 permalink: /tr/2026/12/12/smartphone-battery-charging-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-569.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%20%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Akıllı telefon her gün şarj almak zorunda olduğundan, şarj cihazı, kabel, yer ve benzeri gerekçeyle karar verilme eğilimi vardır. Lityum iyon batarya ısı ve şarj miktarının aşırı yüksek veya düşük durumda kalmasıyla bozulur, bu yüzden alışkanlığı gözden geçirmeden önce mevcut cihaz ve şarj ortamı denetlenir. Dışarıdan şarj almak için taşınabilir batarya kullanımdan önce denetimi, kabel seçimi için USB-C kabeli kullanımdan önce denetimi ve şarj cihazı denetimi için USB-C şarj cihazı kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Şarj alışkanlığı değiştirilmeden önceki kontrol maddeleri
+Akıllı telefon her gün şarj edildiği için şarj cihazı, kablo ve konum çoğu zaman düşünmeden belirlenir. Lityum iyon bataryalar ısı ve şarj düzeyinin aşırı yüksek veya düşük kalmasıyla bozulur; bu yüzden alışkanlığı gözden geçirmeden önce elinizdeki cihazı ve şarj ortamını kontrol edin. Dışarıda şarj için [taşınabilir batarya kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/), kablo seçimi için USB-C kablo kullanımdan önce denetimi, şarj cihazı kontrolü için USB-C şarj cihazı kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
 
-Şarj alışkanlığı değiştirilmeden önce, aşağıdaki maddeleri el ile hareket ettirerek denetleyin.
+## Kullanmadan önceki kontrol maddeleri
+
+Şarj alışkanlığını değiştirmeden önce aşağıdaki maddeleri gerçekten deneyerek kontrol edin.
 
 | Kontrol maddesi | Kontrol edilecek şey |
 | --- | --- |
-| Şarj cihazı | Akıllı telefonun kılavuzuna uygun çıkışa sahip olması ve PSE işareti gibi güvenlik gösterimi bulunması |
-| Kabel | Uçların gevşemi, kaplama hasarı veya ısıyla renk değişimi olmaması |
-| Sıcaklık | Doğrudan güneş ışığı, yorgan ya da yastık üstü gibi ısı tutan bir yerde şarj edilmemesi |
-| Şarj zamanlaması | 0%'a kadar tüketilip, %100'te uzun süre bırakılma alışkanlığının sabitlenmemiş olması |
-| Batarya bozulma işaretleri | Tükenişin ani olarak hızlaması, şarj esnasında ısınması, şişme ani ani güç kesilmesi olmaması |
-| Fiyat | Şarj cihazı ve kabelin fiyatı, kargo ücreti, yalnızca kabelin değiştirilmesi durumunda toplam fiyat |
+| Şarj cihazı | Telefonun açıklamasına uygun çıkış gücünde mi, PSE işareti gibi güvenlik göstergesi var mı? |
+| Kablo | Konnektör gevşemiş mi, kılıfta hasar veya ısıdan renk değişimi var mı? |
+| Sıcaklık | Doğrudan güneş ışığında ya da yatak, yastık üzerinde ısının hapsolduğu yerde mi şarj ediliyor? |
+| Şarj zamanlaması | %0'a kadar tüketme ve %100'de uzun süre bırakma alışkanlığı yerleşmiş mi? |
+| Batarya bozulma belirtileri | Tüketim ani hızlandı mı, şarj sırasında ısınıyor mu, şişkinlik veya ani kapanma var mı? |
+| Fiyat | Şarj cihazı ve kablonun asıl fiyatı, kargo ücreti ve yalnızca kablo değiştirilirse toplam tutar |
 
-Şarj cihazı, akıllı telefonun kılavuzunda veya ayar ekranında yazılı koşullara uygun seçilir. Çıkış yüksek olması her zaman daha hızlı şarj anlamına gelmez ve cihazın alabileceği miktarı aşan şarj verilmez. Kabel, ucu takıldığında gevşememesi ve kökü kırılıp içteki kablonun görünmemesi denetlenir. Hasarlı bir kabel ısınma ve bağlantı hatasına neden olduğu için, bulunursa kullanılmayı bırakılır.
+Şarj cihazı, telefonun kullanım kılavuzunda veya ayarlar ekranında yazılan koşullara uyanı seçilir. Çıkış gücü yüksek olması her zaman hızlı şarj demek değildir; cihaz tarafı da alabileceğinden fazlasını almaz. Kabloda konnektör takıldığında sallanıyor mu, kök kısmı bükülüp içteki tel görünüyor mu kontrol edin. Hasarlı kablo ısınmaya veya bağlantı sorununa yol açabileceği için görüldüğünde kullanımı bırakın.
 
-Sıcaklık, şarj sırasında elle dokunularak anlaşılır. Sıcak hissedilirse, kılıf çıkarılarak, hava sırancesi iyi bir masanın üstüne koyulur ve şarj esnasında uzun süreli video izleme ya da oyun oynanmaması gibi ısıyı dağıtma çabası yapılır.
+Sıcaklık, şarj sırasında elle dokununca kolayca anlaşılır. Ilık geldiğinde kılıfı çıkarın, hava alan masaya koyun, şarj sırasında uzun süre video izlemek veya oyun oynamaktan kaçının gibi ısıyı atacak önlemler alın.
 
-Şarj zamanlamasında, her seferinde 0%'a kadar tüketilmesi gerekmez. Azaldığında kısa süreli şarj alınır, tam şarj halinde uzun süre bırakılmaz, düşük şarjla saklanmaz; bu iki noktaya dikkat etmek bile alışkanlığı değiştirir. Bozulma işaretleri, ayar ekranındaki batarya bilgisi, ciltle hissedilen ısı ve dış görünümdeki şişme bir arada denetlenir. Şişme varsa şarj ve kullanım durdurulur ve üretici penceresi veya satıcıdan danışılır.
+Şarj zamanlaması için her defasında %0'a kadar tüketmek gerekmez. Azaldıkça kısa sürelerle şarj etmek, tam dolu halde uzun süre bırakmamak, düşük düzeyde saklamamak; bu iki noktaya dikkat etmek bile alışkanlığı değiştirir. Bozulma belirtileri, ayarlar ekranındaki batarya bilgisi, elle hissedilen ısı ve dış görünümdeki şişkinliği birlikte kontrol ederek değerlendirilir. Şişkinlik varsa şarj etmeyi ve kullanmayı bırakın, üreticinin destek hattına veya satıcıya danışın.
 
-## Satın aldıktan sonraki denetim
+## Satın aldıktan sonraki kontrol
 
-Yeni şarj cihazı veya kabel tanıtıldığında, önce sorunsuz şarj alıp alınmadığı ve şarj sırasında aşırı ısınıp ısınmadığı denetlenir. Kabel değiştirilerek kullanılıyorsa, hangi kablonun hangi cihaza uyduğu not edilir ve bağlantı hatasıyla karıştırılmaması sağlanır. Şarj alacağı yer tek bir yere karar verilir ve ısı tutmayan masanın üstü gibi bir yere taşınması etkili bir yöntemdir. Birkaç hafta kullanıldıktan sonra, şarjın tükeniş şekli ve ısının çıkışı gözden geçirilir ve endişelendiren belirtiler devam ederse üreticiye danışılır.
+Yeni şarj cihazı veya kablo kullanmaya başlayınca önce sorunsuz şarj oluyor mu, şarj sırasında aşırı ısınmıyor mu kontrol edin. Kabloları değiştirerek kullanacaksanız hangi kablonun hangi cihaza uyduğunu not etmek, temas sorunuyla karıştırmayı zorlaştırır. Şarj yerini tek bir yerde belirleyip masa üstü gibi ısının hapsolmadığı bir yere taşımak da etkilidir. Birkaç hafta kullandıktan sonra şarjın tükenme hızı ve ısı durumunda değişiklik olup olmadığını gözden geçirin; endişe verici belirtiler sürerse üreticiye danışın. Şarj cihazı ve kabloyu yalnızca asıl fiyatla değil kargo dahil toplam tutarla karşılaştırın; yalnızca kablo alırken konnektör standardının cihaza uyduğunu da kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce, şarj cihazı, kabel, sıcaklık, şarj zamanlaması, bozulma işaretleri ve fiyatın 6 maddesi denetlenir
-- Şarj esnasında ısı dağıtılır, tam şarj veya şarj sıfır halinin uzun süre bırakılmasının önüne geçilir
-- Şişme veya aşırı ısınma olduğu durumda kullanıma son verilir ve üretici veya satıcıya danışılır
+- Kullanmadan önce şarj cihazı, kablo, sıcaklık, şarj zamanlaması, bozulma belirtileri ve fiyat olmak üzere 6 maddeyi kontrol edin
+- Şarj sırasında ısıyı atın; tam dolu veya sıfır düzeyde uzun süre bırakmaktan kaçının
+- Şişkinlik veya anormal ısınma varsa kullanmayı bırakın, üreticiye veya satıcıya danışın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Yanıltıcı Gösterim Yasası vb.»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)

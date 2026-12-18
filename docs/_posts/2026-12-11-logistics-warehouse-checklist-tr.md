@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Lojistik deposu kullanım öncesi kontrol — depolama ve gönderim işlemi"
-description: "Lojistik deposu kullanmadan önce, depolama yapılacak ürünün türünü, giriş çıkış akışını, en kısa sözleşme süresini, fiyat koşullarını ve kişisel verilerin işlenmesini nasıl kontrol edeceğinizi adım adım derledik."
+title: "Lojistik deposu kullanmadan önce — depolama ve gönderim düzeni kontrolü"
+description: "Lojistik deposu kullanmadan önce depolanacak ürünün türünü, giriş ve çıkış akışını, asgari sözleşme süresini, fiyat koşullarını ve kişisel bilgilerin işlenmesini nasıl kontrol edeceğinizi derledik."
 category: business
 translation_key: logistics-warehouse-checklist
 lang: tr
-permalink: /tr/2026-12-11/logistics-warehouse-checklist/
+permalink: /tr/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
+affiliate_advertiser: "一括.jp"
 ---
 
-Ürün satışı yapan işletmelerde evde depolama ve gönderim bir yük haline gelebilir. Lojistik deposu kullanmayı düşünüyorsanız, depolama yapılacak ürünü ve giriş çıkış akışını, sözleşme koşullarını kontrol etmek önemlidir. Mağaza açımı için ağ mağaza açma doğrulama adımları, adresle ilgili hazırlık için sanal ofis kullanım öncesi kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesindeki kontrol maddeleri
+Ürün satıyorsanız bunları evden depolamak ve göndermek bir yük haline gelebilir. Bir lojistik deposu kullanmayı düşünüyorsanız depolayacağınız ürünleri, giriş ve çıkış akışını ve sözleşme koşullarını önceden kontrol etmeniz önemlidir. Mağaza kurulumu için çevrimiçi mağaza kurulum prosedürlerine, adresle ilgili hazırlıklar için de sanal ofis kullanım öncesi kontrole göz atabilirsiniz.
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+## Kullanmadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Depolama yapılacak ürün | Depolama yapılacak ürünün türü ve miktar tahmini anlaşılıyor mu? |
-| Giriş çıkış akışı | Ürünün girişi ve çıkışı akışının işlemeye uygun olup olmadığı |
-| Gönderim yöntemi | Sipariş sonrası gönderim yöntemi ve gönderime kadar olan akış anlaşılıyor mu? |
-| Sözleşme süresi | En kısa sözleşme süresi ve iptal prosedürü anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
-| Kişisel verilerin işlenmesi | Teslimat adresi bilgisinin saklama yeri ve kullanım kapsamı anlaşılıyor mu? |
+| Depolanacak ürünler | Depolanacak ürünlerin türü ve beklenen miktarı net mi? |
+| Giriş ve çıkış akışı | Ürünleri teslim alma ve gönderme akışı operasyonlarınıza uygun mu? |
+| Gönderim yöntemi | Sipariş sonrası gönderim yöntemi ve sevkiyata kadar olan akış net mi? |
+| Sözleşme süresi | Asgari sözleşme süresi ve iptal prosedürü net mi? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar net mi? |
+| Kişisel bilgilerin işlenmesi | Teslimat bilgilerinin nerede saklandığı ve kullanım kapsamı net mi? |
 
-## Kullanım başladığındaki kontrol
+## Kullanmaya başladıktan sonra
 
-Kullanım başladığında, giriş çıkış akışının sipariş akışına uygun olup olmadığı kontrol edilir. Depolama yapılacak ürünün türü veya miktarı değiştiği durumlarda, kullanım öncesinde koşullar tekrar kontrol edilir. Teslimat adresi bilgisi iş için gerekli kapsamda işlenir, gerek kalmayan bilginin işlenmesi gözden geçirilir.
+Kullanım başladıktan sonra giriş ve çıkış akışının sipariş akışına uyduğunu kontrol edin. Depolanacak ürünlerin türü veya miktarı değişirse kullanımdan önce koşulları doğrulayın. Teslimat bilgilerini yalnızca iş operasyonları için gerekli olduğu ölçüde işleyin ve artık ihtiyaç duyulmayan bilgilerin nasıl işlendiğini gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce, depolama yapılacak ürünü, giriş çıkış akışını, gönderim yöntemini, sözleşme süresini, fiyat koşullarını ve kişisel verilerin işlenmesini kontrol edin
-- Depolama yapılacak ürünün türü veya miktarı değiştiği durumlarda, kullanım öncesinde koşulları tekrar kontrol edin
-- Teslimat adresi bilgisi iş için gerekli kapsamda işleyin ve gerek kalmayan bilginin işlenmesini gözden geçirin
+- Kullanmadan önce depolanacak ürünleri, giriş ve çıkış akışını, gönderim yöntemini, sözleşme süresini, fiyat koşullarını ve kişisel bilgilerin işlenmesini kontrol edin
+- Depolanacak ürünlerin türü veya miktarı değişirse kullanımdan önce koşulları doğrulayın
+- Teslimat bilgilerini yalnızca iş operasyonları için gerekli olduğu ölçüde işleyin ve artık ihtiyaç duyulmayan bilgilerin nasıl işlendiğini gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Kişisel Verileri Koruma Kurumu «Kişisel Verilerin Korunması Kanonu ve diğerleri»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Kişisel Bilgileri Koruma Komisyonu «Kişisel Bilgilerin Korunması Kanunu ve ilgili kurallar»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)

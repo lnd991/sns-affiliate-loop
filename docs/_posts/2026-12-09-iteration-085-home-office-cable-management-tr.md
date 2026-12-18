@@ -1,62 +1,64 @@
 ---
 layout: post
-title: "Evden e�alışma kablosu de�zenleme  Emasanın e�ste� ve altının ge�venli tutulması ye�ntemleri"
-description: "Evden e�alışmada artan bilgisayar, monite�r ve e�evre birim kablolarının, karışıklığı ve tozu e�nleyerek de�zenlemesi ye�ntemi de�zenlenir."
+title: "Evden çalışma kablo düzenlemesi — masanızı ve zemini güvenli ve derli toplu tutmak"
+description: "Evden çalışırken biriken bilgisayar, monitör ve çevre birim kablolarını, dolaşıklığı ve toz birikmesini önleyerek düzenleme yöntemi."
 category: network
 translation_key: iteration-085-home-office-cable-management
 lang: tr
 permalink: /tr/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışmada bilgisayar, monite�r, yazıcı, hoparle�r gibi kablolar artar, masa e�ste� ve altı daha e�ok kargaşıklaşır. Karışık kablo yalnızca ge�re�ne�me� bozmaz, aynı zamanda toz biriktirmeye neden olur ve ayak takılmasına neden olur. Burada,gereğinden fazla olmayan bir kapsamda kabloların nasıl de�zenleneceği ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken bilgisayar, monitör, yazıcı, hoparlör ve diğer cihazların kabloları birikir ve masanızı ve çevresindeki zemini dağınık hale getirir. Dolaşık kablolar yalnızca dağınık görünmez, aynı zamanda tozu daha kolay toplar ve takılmanıza neden olabilir. Bu yazı, kabloları toplamanın makul bir yaklaşımını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�nce e�nceliği belirleyin
+## Önce önceliklerinizi belirleyin
 
-- **Ge�e� kablosu**: bilgisayar, monite�r, yazıcı gibi ge�e� kabloları kalın ve uzun olduğundan, e�nce rotası belirlenir.
-- **Veri kablosu**: USB veya LAN kabloları sık takılıp e�ıkarılır, uygun uzunluk ve rota kontrol edilir.
-- **Ge�re�nte� ve ses kablosu**: monite�r veya hoparle�r kabloları, ue�ta aşırı ge�e� uygulanmamalıdır.
+- **Güç kabloları**: Bilgisayar, monitör, yazıcı ve diğer cihazların güç kabloları kalın ve uzundur; önce güzergahlarına karar verin.
+- **Veri kabloları**: USB ve LAN kabloları sık takılıp çıkarılır; yeterince uzun ve kullanımı kolay olduklarını teyit edin.
+- **Görüntü ve ses kabloları**: Monitör ve hoparlör kabloları, konnektörlerine aşırı kuvvet uygulanmayacak şekilde düzenlenmelidir.
 
-Hepsini aynı anda gizlemeye e�alışmak, e�zellikle kablolamayı daha karmaşık hale getirir. Sık kullanılan cihazlardan başlayarak, gerekli uzunluk ve sabitlenme konumu belirlenir.
+Hepsini bir anda gizlemeye çalışmak kablolamayı daha karmaşık hale getirebilir. En sık kullandığınız cihazlardan başlayarak gereken uzunluğa ve her kablonun nereye sabitleneceğine karar verin.
 
-## Sabitleme ve rota temelleri
+## Sabitleme ve güzergah belirlemenin temelleri
 
-- **Masanın altına kablo bandı takılır**: zeme doğrudan e�rte�lmemeli, masanın arka tarafında toplanır.
-- **Klipsle sabitlenir**: masa kenarı veya duvar boyunca kenar boşaltılır, kablolar asılı kalmamalıdır.
-- **Bağlantı bantları geve�e sıkı şekilde kullanılmamalıdır**: e�ok sıkı sıkıldığında kablo hasar ge�re�r. Yeniden kullanılabilir kemer bie�imli bantlar da uygun olabilir.
-- **Etiket koyun**: bilgisayar, monite�r, yazıcı gibi hangi cihaza bağlandığı belli olsun.
+- **Masanın altına kablo kanalı takın**: Kabloları doğrudan zemine yatırmak yerine masanın alt yüzeyinde toplayın.
+- **Klipslerle sabitleyin**: Kabloları sarkmayacak şekilde masanın kenarı veya duvar boyunca yönlendirin.
+- **Kablo bağlarını gevşek kullanın**: Aşırı sıkmak kablolara zarar verebilir. Yeniden kullanılabilir cırt cırtlı bantlar da kullanışlıdır.
+- **Etiketleyin**: Her kablonun hangi cihaza ait olduğunu "PC", "monitör", "yazıcı" gibi işaretleyin.
 
-Ge�e� kablosu ve veri kablosu me�mke�n olduğunca ayrı şekilde kablolanır. Zorunlu bir şekilde kesişirse, gevşek şekilde toplanıp boşluk bırakılır.
+Güç kabloları ile veri kablolarını olabildiğince ayrı tutun. Kaçınılmaz olarak kesiştikleri yerlerde onları bir arada demetlemekten kaçının ve biraz pay bırakın.
 
-## 100 yen mağazası arae�larının ayırt edici kullanımı
+## 100 yen mağazası araçlarını işlere göre kullanma
 
-- **Kablo bandı**: masanın altındaki kabloların toplanmasına uygundur.
-- **Kablo klipsi**: masa kenarı boyunca sabitlemeye uygundur.
-- **Kemer bie�imli bant**: sık sık takılan e�ıkarılan kablolar ie�in uygundur.
-- **Slitli te�p**: birden fazla kablonun birlikte korunmasını istendiğinde kullanılır.
-- **Kablo kasesi**: ge�e� şasesi ve takımı birlikte kaplar ve tozu azaltır.
+- **Kablo kanalı**: Masanın altındaki kabloları toplamak için uygundur.
+- **Kablo klipsleri**: Kabloları masanın kenarı boyunca sabitlemek için uygundur.
+- **Cırt cırtlı bantlar**: Tekrar tekrar takılıp çıkarılan kablolar için uygundur.
+- **Yarık boru**: Birkaç kabloyu birlikte demetlemek ve korumak istediğinizde kullanılır.
+- **Kablo kutusu**: Priz çoklusunu ve fişleri birlikte kapatır ve tozu azaltır.
 
-Yer belirlenip sonrasında alışveriŁEyapıldığında, boyut uyuşmazlığı veya kalmadığı arae�lar azalır.
+Satın almadan önce nereye ne takacağınıza karar vermek, yanlış boyut almayı veya elde alet kalmasını önlemeye yardımcı olur.
 
-## Ge�venlik ve bakım
+## Güvenlik ve bakım
 
-- Ge�e� şasesinin değerlendirme kapasitesinin aşılmaması
-- Kablonun mobilyanın altına girilmesi veya kapıyla basılmaması
-- Isıyı tutan cihazın havalandırma deliklerinin kapatılmaması
-- De�zenli olarak toz silinmesi ve kablonun kaplamada hasar veya ısınma kontrole�
+- Priz çoklusunun nominal kapasitesini aşmayın
+- Kabloları mobilyanın altında sıkıştırmayın veya kapıyla üzerlerine basmayın
+- Isı üreten cihazların havalandırma deliklerini kapatmayın
+- Düzenli olarak tozu silin ve kablo yalıtımında hasar veya aşırı ısınma belirtisi olup olmadığını kontrol edin
 
-Kablolamada bir bozukluk hissedilirse, kendi kendine be�le�nmemeli, cihaz veya ge�e� şasesinin değiştirilmesi de�şüne�lebilir. İlişkili olarak e�evre birimlerinin de�zenlemesi ve elektrik ve prizin kontrole� de incelenebilir.
+Kablolamada anormal bir şey görürseniz cihazı kendiniz sökmeyin; cihazı veya priz çoklusunu değiştirmeyi düşünün. Ayrıca [çevre birim cihazlarının düzenlenmesi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) ve elektrik ile prizlerin kontrolü yazılarına bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Ge�e�, veri ve ge�re�nte� ses sırasıyla gerekli rotanın belirlenmesi
-- Band ve klipsle sabitlenmesi, bağlantı bandı geve�e kullanılması
-- Etiketle hangi cihaza ait kablo olduğu belli olması
-- Değerlendirme kapasitesi, havalandırma ve kablonun kaplamanın de�zenli kontrole�
+- Gereken güzergahları güç, veri, görüntü/ses kabloları sırasıyla belirleyin
+- Kabloları kanal ve klipslerle sabitleyin, kablo bağlarını gevşek kullanın
+- Hangi cihaza ait olduğunu anlayabilmek için kabloları etiketleyin
+- Nominal kapasiteyi, havalandırma deliklerini ve yalıtım hasarını düzenli olarak kontrol edin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmayı teşvik kılavuzu": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
+- Sağlık, Çalışma ve Refah Bakanlığı "Bilgi ekipmanlarıyla çalışmada mesleki sağlık yönetimi kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)

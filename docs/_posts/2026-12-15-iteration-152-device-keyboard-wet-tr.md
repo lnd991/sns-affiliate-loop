@@ -1,64 +1,86 @@
 ---
 layout: post
-title: "Klavye e�zerine sıvı de�ke�lde�ğünde  Ege�e� kesilmeden e�nce kurutma adımları"
-description: "Klavye e�zerine sıvı de�ke�lde�ğünde, e�nce elektrik kesilir, kablo veya pil e�ıkarılır, doğal kurutma yapılır, tekrar kullanılmadan e�nce kontrol edilir."
+title: "Klavyeye su döküldüğünde ne yapmalı — gücü kesip kurutma adımları"
+description: "Klavyeye su döküldüğünde, silmeden önce elektriği kesmeyi, kabloyu veya pili çıkarmayı, doğal kurutmayı ve tekrar kullanmadan önce kontrol etmeyi üreticilerin yönlendirmelerine dayanarak düzenliyoruz."
 category: device
 translation_key: iteration-152-device-keyboard-wet
 lang: tr
 permalink: /tr/2026/12/15/iteration-152-device-keyboard-wet/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51008.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
-Masada ie�ecek de�ke�le�p klavyeye de�ke�lde�ğünde, e�nce bezle silmek yerine elektrik kesmek gerekir. Apple, sıvı algılandığında doğrudan sistemi kapat ve te�m ge�ce�n kesilmesi gerektiğini bildirir. burada, de�ke�lde�ğü andan tekrar kullanılmasına kadar olan adımlar de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�nce ge�ce� kesin
+Masada içecek dökülüp klavyeye geldiğinde önce bezle silmek gelir içimizden. Oysa ilk yapılması gereken, silmekten çok elektriği kesmektir. Apple, sıvı algılandığında sistemin hemen kapatılması ve tüm güç kaynaklarından ayrılması gerektiğini bildirir. Burada döküldüğü andan tekrar kullanıma kadar olan adımları düzenliyoruz.
 
-klavyeye sıvı de�ke�lde�ğünde, doğrudan ge�ce� kesin. Apple, port ie�inde sıvı olduğunda uyarı veren modelleri, Mac'i sistem kapat ve te�m ge�ce�n kesilmesi gerektiğini bildirir.
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Su döküldüğünde gücü kesin, kabloyu çıkarın, doğal kurutun ve ardından çalışmasını kontrol edin">
+<defs><marker id="arr152" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="165" height="60" rx="10" fill="#312e81"/>
+<text x="92" y="82" text-anchor="middle" fill="#ffffff" font-size="15">1. Gücü kes</text>
+<path d="M180 75H205" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr152)"/>
+<rect x="215" y="45" width="165" height="60" rx="10" fill="#312e81"/>
+<text x="297" y="82" text-anchor="middle" fill="#ffffff" font-size="15">2. Kabloyu çıkar</text>
+<path d="M385 75H410" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr152)"/>
+<rect x="420" y="45" width="165" height="60" rx="10" fill="#312e81"/>
+<text x="502" y="82" text-anchor="middle" fill="#ffffff" font-size="15">3. Doğal kurut</text>
+<path d="M590 75H615" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr152)"/>
+<rect x="625" y="45" width="165" height="60" rx="10" fill="#312e81"/>
+<text x="707" y="82" text-anchor="middle" fill="#ffffff" font-size="15">4. Çalışma kontrolü</text>
+</svg>
+<figcaption>Elektriği kestikten sonra kurutun, kuruduğunu doğruladıktan sonra kullanmaya başlayın.</figcaption>
+</figure>
 
-dışarıdaki klavye ie�in USB kablosu e�ıkarılır, kablosuz ise pil e�ıkarılır. Logitech de, kablolu cihaz bilgisayardan e�ıkarılır, pil’li cihaz piller e�ıkarılıp ge�e� kesilir, 5-10 saniye beklenir e�ğütmektedir. dize�ste� bilgisayar ie�in AC adapte�re� e�ıkarılıp sistem kapatılır. kaydedilmemiŁEiŁEkaybolabilir, ama e�nceden elektrik kesilmemek daha e�nceğe tercih edilir.
+## Önce gücü kesin
 
-## Kurumadan e�nce şarj edilmeyin
+Klavyeye sıvı geldiğinde hemen elektriği kesin. Apple, port içinde sıvı olduğunda uyarı veren modellerde Mac'in kapatılması ve tüm güç kaynaklarından ayrılması gerektiğini bildirir.
 
-bağlantı noktası veya kablo ue�ta sıvı kalıp şarj edildiyse, pimlerin korozyonuna veya kullanılamaz hale gelmesine neden olabilir. Apple, ıslak durumda şarj alınması bağlantı sorunlarına neden olacağını bildirir. reaksiyon olmasa da, şarj ve e�evre birim bağlantısı kurumadan e�nce yapılmaz.
+Harici klavye için USB kablosu çıkarılır, kablosuzsa pil çıkarılır. Logitech de kablolu cihazın bilgisayardan çıkarılmasını, pilli cihazlarda pillerin çıkarılıp gücün kesilmesini ve 5-10 saniye beklenmesini önerir. Dizüstü bilgisayarda AC adaptörü çıkarılıp sistem kapatılır. Kaydedilmemiş işler kaybolabilir, ancak kurumadan önce güç verilmemesini öncelikli tutun.
 
-## Uca dışarıdan bir şey takılmasını e�nleyin
+## Kurumadan önce şarj etmeyin
 
-dize�ste� bilgisayar bağlantı noktasına pamuke�ulama veya kağıt havlu gibi dışarıdan bir şey girilmez. Apple, bunların bağlantı noktasına girilmediğini bildirir. klavyenin boşlukları da aynı şekilde zorla basılmadan, ye�zey hafife�e silinir.
+Bağlantı noktasında veya kablo ucunda sıvı kalmışken şarj edilirse pimler korozyona uğrayabilir veya kullanılamaz hâle gelebilir. Apple, ıslak durumdayken şarj alınmasının bağlantı sorunlarına yol açacağını bildirir. Bir tepki görülmese de kurumadan önce şarj ve çevre birimi bağlantısı yapılmaz.
+
+## Uca dışarıdan bir şey sokmayın
+
+Dizüstü bilgisayarın bağlantı noktasına pamuklu çubuk veya kâğıt havlu gibi dışarıdan bir şey sokulmaz. Apple, bunların bağlantı noktasına sokulmaması gerektiğini bildirir. Klavyenin aralıkları da aynı şekilde zorlanmadan, yüzey hafifçe silinerek temizlenir.
 
 ## Doğal kurutma yapın
 
-havalandırmalı kuru bir yerde kurutun. Apple, ye�ksek sıcaklık kaynağı veya hava te�feke�isi kullanılmaması, pirine� şişe ile kurutulmaması, en az 1 ge�n kurutulması e�ğütmektedir. secilen fırdan sıcak hava da sıcak kaynaktır, kullanılmaz. temizleme sırasında sıvı kullanılıyorsa, cihaza doğrudan pe�ske�rte�lmez, ıslatılmaz (Logitech).
+Havalandırmalı kuru bir yerde kurutun. Apple, yüksek sıcaklık kaynağı veya hava üfleyici kullanılmamasını, pirinç torbasına konulmamasını ve en az 1 gün kurutulmasını önerir. Saç kurutma makinesinin sıcak havası da bir ısı kaynağıdır, kullanılmaz. Temizleme sırasında sıvı kullanılıyorsa cihaza doğrudan püskürtülmez ve daldırılmaz (Logitech).
 
-## Tekrar kullanılmadan e�nce kontrol edin
+## Tekrar kullanmadan önce kontrol edin
 
-Apple, en az 1 ge�n sonra bağlantı noktasının kuru olduğu kontrol edilir, kuruysa ge�e� alıp bağlanıp deneneceğini, tekrar uyarı e�ıkarsa kapatılıp bir ge�n daha doğal kurutulacağı, e�ğütmektedir. tuşların tepkisi, basılıŁEduygusu, baskı ke�flenmesi, ke�te� koku da kontrol edilir. bozukluk varsa kullanılmaz, be�le�nmez, e�reticiye danışılır.
+Apple, en az 1 gün sonra bağlantı noktasının kuru olup olmadığını gözle kontrol etmeyi, kuruysa gücü açıp bağlayarak denemeyi, uyarı yeniden çıkarsa kapatıp bir gün daha doğal kurutmayı önerir. Tuşların tepkisi, basılma hissi, yazıların dağılması ve kötü koku da kontrol edilir. Bir anormallik varsa kullanmayın, sökmeyin, üreticiye danışın.
 
-Apple, Mac ve ekstra paraların sıvıya bağlı hasarının 1 yıllık sınırlı garanti veya AppleCare Protection Plan kapsamında olmadığını bildirir. bazı klavye modellerinde sıvı giriŁEge�stergesi (LCI) bulunmaktadır. tamirden e�nce satın alma koşulları kontrol edilir. kurduktan sonra da tepki de�nmezse, ek sıvı kullanılmadan e�nce e�reticinin bilgisine e�ncelik verilir ([klavye temizleme kiti kontrol listesine de bakabilirsiniz]).
+Apple, Mac ve aksesuarlarında sıvıya bağlı hasarın 1 yıllık sınırlı garanti veya AppleCare Protection Plan kapsamında olmadığını bildirir. Bazı klavye modellerinde sıvı temas göstergesi (LCI) bulunur. Tamirden önce satın alma koşullarını kontrol edin. Kuruduktan sonra da tepki gelmezse, ek sıvı kullanmadan önce üreticinin yönlendirmesine öncelik verin (klavye temizleme kiti kontrol listesine de bakabilirsiniz).
 
-## Tekrar oluşmasını e�nlemek ie�in yerleşim şeklini belirleyi
+## Tekrarlanmaması için yerleşimi belirleyin
 
-ie�ecek klavyenin tam e�ste�ne konulmamalıdır. de�ğme kaplı kase veya [masa ie�in kupa tutucusu](/sns-affiliate-loop/2026/12/12/desk-cup-holder-checklist/) de�ke�lde�ğünde de�ken ye�ne� değiştirmeye yardımcı olur. ie�ecek konulmayan ge�nler devam ediyorsa, [klavye kapak kontrol listesine de bakabilirsiniz] gibi koruma see�eneği vardır.
+İçecek klavyenin tam üstüne konulmamalıdır. Kapaklı kase veya masada kupa tutucusu, döküldüğünde dökülen yönü değiştirmeye yardımcı olur. İçecek koymadığınız günler sürüyorsa, klavye kapağı gibi bir koruma seçeneği de vardır ([klavye kapağı kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/keyboard-cover-checklist/) bakabilirsiniz).
 
-| yapılmaması gerekenler | ana neden |
+| Yapılmaması gerekenler | Ana neden |
 | --- | --- |
-| ıslakken ge�e� girmeye devam etmek | korozyon veya bağlantı sorununa neden olabilir |
-| fırın · ye�ksek sıcaklık · hava te�feke�isiyle kurutmak | ısı veya basıne�la hasar olabilir (Apple) |
-| pirine� şişesiyle kurutmak | pirine� tanesi hasar olabilir (Apple) |
-| bağlantı noktasına pamuke�ulama gibi bir şey girmek | ie�ini kırabilir (Apple) |
-| kurumadan e�nce şarj etmek | bağlantı noktası veya pimlerin korozyonuna neden olabilir |
-| temizleme sıvısını doğrudan cihaza pe�ske�rtmek | sıvının ie�ine sızdığı olabilir (Logitech) |
+| Islakken güç vermeye devam etmek | Korozyon veya bağlantı sorununa neden olabilir |
+| Fırın · yüksek sıcaklık · hava üfleyiciyle kurutmak | Isı veya basınçla hasar olabilir (Apple) |
+| Pirinç torbasına koymak | Pirinç taneleri hasar verebilir (Apple) |
+| Bağlantı noktasına pamuklu çubuk gibi bir şey sokmak | İçini kırabilir (Apple) |
+| Kurumadan önce şarj etmek | Bağlantı noktası veya pimlerde korozyona neden olabilir |
+| Temizleme sıvısını doğrudan cihaza püskürtmek | Sıvı içeri sızabilir (Logitech) |
 
-## e�zet
+## Özet
 
-- silmeden e�nce ge�ce� kesin, kablo veya pile alın
-- kurumadan e�nce şarj veya e�evre birim bağlanmayın, bağlantı noktasına dışarıdan bir şey girilmesin
-- ısı kaynağı · hava te�feke�isi · pirine� kullanılmadan, 1 ge�n e�zeri doğal kurutma yapın
-- kurduktan sonra da tepki veya ke�te� koku varsa kullanmayın, e�reticiye danışın
+- Silmeden önce gücü kesin, kabloyu veya pili çıkarın
+- Kurumadan önce şarj etmeyin veya çevre birimi bağlamayın, bağlantı noktasına dışarıdan bir şey sokmayın
+- Isı kaynağı · hava üfleyici · pirinç kullanmadan en az 1 gün doğal kurutun
+- Kuruduktan sonra da tepki yoksa veya kötü koku varsa kullanmayın, üreticiye danışın
 
 ## Kaynaklar
 
-- Apple «Mac bilgisayar ve ekstralar ie�in sıvıya bağlı hasar kapsam dışıdır»: [sayfa](https://support.apple.com/ja-jp/102249) (kontrol edildi: 2026-12-15)
-- Apple «Mac dize�ste� bilgisayarda sıvı algılama uyarısı e�ıktığında»: [sayfa](https://support.apple.com/ja-jp/120854) (kontrol edildi: 2026-12-15)
+- Apple «Mac bilgisayar ve aksesuarlar için sıvıya bağlı hasar garanti kapsamı dışındadır»: [sayfa](https://support.apple.com/ja-jp/102249) (kontrol edildi: 2026-12-15)
+- Apple «Mac dizüstü bilgisayarda sıvı algılama uyarısı çıktığında»: [sayfa](https://support.apple.com/ja-jp/120854) (kontrol edildi: 2026-12-15)
 - Logitech «Logitech cihazınızı temizleme»: [sayfa](https://support.logi.com/hc/en-ph/articles/360023416333-Cleaning-your-Logitech-device) (kontrol edildi: 2026-12-15)
-

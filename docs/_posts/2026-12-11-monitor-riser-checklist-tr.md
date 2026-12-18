@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Monitör ayak satın almadan önce kontrol — yükseklik ve yer"
-description: "Monitör ayak satın almadan önce yükseklik, yer, monitör boyutu, istikrar, alt depolama ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Monitör yükseltici satın almadan önce kontrol – yükseklik ve yerleşim"
+description: "Monitör yükseltici satın almadan önce yüksekliği, yerleşimi, monitör boyutunu, sağlamlığı ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım açıklıyoruz."
 category: desk
 translation_key: monitor-riser-checklist
 lang: tr
 permalink: /tr/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Monitör yükseklik ayarlanması gerektiğinde monitör ayak düşünülebilir. Seçmeden önce yükseklik ve yeri kontrol etmek önemlidir. Ekran etrafındaki düzen için evden çalışma monitör kudu ve masa etrafı ergonomiği ve dizüstü bilgisayar yerleşimi için dizüstü bilgisayar ayak ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Monitörünüzü yerleştirdiğiniz yüksekliği ayarlamak isterseniz monitör yükseltici düşünebilirsiniz. Seçmeden önce yüksekliğini ve yerleşimini kontrol edin. Ekranın çevresindeki düzen için evden çalışma monitör kolları ve masa ergonomisi yazılarına, dizüstü bilgisayar yerleşimi için dizüstü bilgisayar yükselticisi satın almadan önce kontrol sayfasına da göz atabilirsiniz.
 
-## Satın Almadan Önce Kontrol Edilecekler
+## Satın almadan önce: nelere bakmalı
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| Yükseklik | Ekran yüksekliği ayarlama yönteminin bildiği |
-| Yer | Üstünde monitör ayak bulunacak yerin temin edildiği |
-| Monitör boyutu | Üzerine konulacak monitörün boyutunun ve ağırlığının bildiği |
-| İstikrar | Monitör konulduğunda titresimsiz bir yerleşimin yapıldığı |
-| Alt depolama | Monitör ayak altına nesne koyulup koyulmayacağı |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Yükseklik | Ekran yüksekliğini nasıl ayarlayacağınızı bilip bilmediğiniz |
+| Yerleşim | Masa üzerinde monitör yükseltici için yer ayırıp ayırmadığınız |
+| Monitör boyutu | Üzerine koyacağınız monitörün boyutunu ve ağırlığını bilip bilmediğiniz |
+| Sağlamlık | Monitör üzerindeyken yerleşimin sallanmadığı |
+| Alt depolama | Monitör yükselticinin altına eşya koymanız gerekip gerekmediği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra, monitörü koyup ekran yüksekliğini ve istikrarı kontrol edin. Titresiyorsa yeri ayarlayın. Yükseklik uygun değilse yerleşim şeklini gözden geçirin.
+Kurduktan sonra monitörü üzerine koyun ve ekran yüksekliğini ve sağlamlığı kontrol edin. Sallanıyorsa yerleşimini ayarlayın. Yükseklik size uygun değilse yerleştirme şeklini yeniden gözden geçirin.
 
 ## Özet
 
-- Satın almadan önce yüksekliği, yeri, monitör boyutunu, istikrarı, alt depolamayı ve fiyat koşullarını kontrol edin
-- Satın sonrasında monitörü koyup ekran yüksekliğini ve istikrarı kontrol edin
-- Titresiyorsa yeri ayarlayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yüksekliği, yerleşimi, monitör boyutunu, sağlamlığı, alt depolamayı ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra monitörü üzerine koyup ekran yüksekliğini ve sağlamlığı kontrol edin
+- Sallanıyorsa yerleşimini ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

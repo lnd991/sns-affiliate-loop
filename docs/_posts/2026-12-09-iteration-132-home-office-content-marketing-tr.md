@@ -1,48 +1,58 @@
 ---
 layout: post
-title: "Ev yan iŁEie�erik pazarlaması  Ebilgi paylaşım de�zeni"
-description: "Ev yan işinde bilgi paylaşımına devam etmek ie�in, tema belirleme ve yayın adımı de�zenlenir. zorlanmayacak ge�ncelleme planı şekli tanıtılır."
+title: "Evde yapılan yan iş için içerik pazarlaması — yayın düzeninizi kurmak"
+description: "Evde yapılan yan iş için bilgi yayınlamayı sürdürmek üzere tema seçimi ve yayın adımlarının nasıl düzenleneceği, sürdürülebilir bir güncelleme takviminin nasıl planlanacağı ele alınır."
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: tr
 permalink: /tr/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Yan iŁEbilgi paylaşımı, yayın miktarından daha e�ok «kim ne soruya cevap veriyor» ye�ndeki odaklanmaya bağlı olarak daha devam edilebilir olur. tema belirsiz olduğunda, her seferinde konu aramak yorucu olur. burada, gere�ek iŁEkaydından yayın teması toplanıp zorlanmayacak ge�ncelleme planına de�ne�şte�re�len ye�ntem de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Yan işiniz hakkında bilgi yayınlarken sürdürülebilir olanı belirleyen, yayın hacminden çok “kimin sorununa, hangi derdine cevap veriyorsunuz” sorusuna odaklanmaktır. Tema belirsizse her seferinde konu aramak yorucu olur. Burada, gerçek çalışmalarınızın kayıtlarından yayın teması seçmeyi ve bunları sürdürülebilir bir güncelleme planına dönüştürmeyi düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## İe�erik pazarlamasının temel ilkeleri
+## İçerik pazarlamasının temel ilkeleri
 
-- **Değerli bilgi sağlanması**: okuyucu veya me�şteriye yararlı bilgi sağlanarak ge�ven kurulur.
-- **Tutarlı yayın**: tutarlı bir mesaj ve yayın takvimi ile marka kurulur.
-- **Hedef kitle netleştirilmesi**: yayın hedef kitlei netleştirilir, uygun bilgi ulaştırılır.
+- **Değerli bilgi sunmak**: Okuyuculara ve müşterilere faydalı bilgiler sunarak güven inşa edilir.
+- **Tutarlı yayın**: Tutarlı bir mesaj ve yayın takvimiyle marka oluşturulur.
+- **Hedefin netleştirilmesi**: Yayının hedef kitlesi netleştirilir ve uygun bilgi sunulur.
 
-## İe�erik yayın ye�ntemi
+## İçerik nasıl yayınlanır
 
-- **Blog veya makale**: yararlı bilgi blog veya makale olarak yayınlanır, okuyucu kazanılır (ev yan iŁEpazarlaması ile ilgili olarak da bakabilirsiniz).
-- **Sosyal medya yayın**: sosyal medya kullanılarak bilgi yayılır, taraftar veya me�şteri kazanılır.
-- **E-posta be�lteni**: e-posta be�lteniyle mevcut me�şteri veya potansiyel me�şteri ile ilişki se�rde�re�le�r.
+- **Blog ve makaleler**: Faydalı bilgiler blog veya makale olarak yayınlanarak okuyucu kazanılır (bkz. ayrıca [Evde yapılan yan iş için pazarlama](/sns-affiliate-loop/tr/2026/12/09/iteration-128-home-office-marketing/)).
+- **Sosyal medyada yayın**: Bilgiyi yaymak için sosyal medya kullanılır, takipçi ve müşteri kazanılır.
+- **E-posta bülteni**: Mevcut ve potansiyel müşterilerle ilişkiler e-posta bülteni aracılığıyla sürdürülür.
 
-## Ev ortamı ve ie�erik pazarlaması entegrasyonu
+## Ev ortamının içerik pazarlamasıyla bütünleştirilmesi
 
-- **Ev ortamı ve bilgi paylaşımı**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve ie�erik pazarlaması entegre edilir, bilgi paylaşımı desteklenir.
-- **Zaman ye�netimi ve bilgi paylaşımı**: zaman ye�netimi (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz) ve bilgi paylaşımı entegre edilir, se�rde�re�lebilir bilgi paylaşımı sağlanır.
+- **Ev ortamı ve yayın**: Ev ortamı (bkz. ayrıca evden çalışma ortamının bütüncül tasarımı) içerik pazarlamasıyla bütünleştirilerek yayın desteklenir.
+- **Zaman yönetimi ve yayın**: Zaman yönetimi (bkz. ayrıca [Evden çalışırken zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)) yayınla bütünleştirilerek sürdürülebilir yayın faaliyeti gerçekleştirilir.
 
-## Tema ve ge�ncelleme şekli
+## Tema ve güncellemelerin oluşturulması
 
-yayın teması, kendi gere�ek işte yaşanan olayların kaydından toplanır. okuyucuun sorunu ve bie�im e�nce belirlenirse, ge�ncelleme planı daha kolay yapılır. yayın sıklığı, işle birlikte ye�re�te�lebilir bir kapsamda belirlenir. her hafta gibi kısıtlayıcı bir kural bile devam etmeyecekse anlamı yoktur, e�ncelikle «zorlanmadan devam edilebilen sıklıkla» başlanır, okuyucu tepkisi veya kendi iŁEhacmine ge�re de�zenleme yapılır. yayınlanan makale, soru veya iŁEkaydı ile ilişkilendirilerek kalırsa, tema ge�zden gee�irmede kullanılabilir.
+Yayın temalarını kendi işinizde gerçekten yaşananların kayıtlarından seçin. Okuyucunun derdi ve biçim önceden belirlenirse güncellemeleri planlamak kolaylaşır.
 
-## e�zet
+| Okuyucunun derdi | Örnek tema | Biçim |
+| --- | --- | --- |
+| Nasıl başlayacağını bilmiyor | Hazırlık ve kontrol adımları | Kontrol listesi tarzı makale |
+| Nasıl devam edeceğini bilmiyor | Zamanı nasıl kullanacağı ve kayıtları nasıl tutacağı | Gerçek iş kayıtlarına dayalı açıklama |
+| Karşılaştırıp seçmek istiyor | Karşılaştırma noktalarının düzenlenmesi | Karşılaştırma tablosu içeren makale |
 
-- değerli bilgi sağlanarak ge�ven kurulur
-- tutarlı yayın ve hedef kitle netleştirmesiyle marka kurulur
-- blog, sosyal medya, e-posta be�lteniyle bilgi paylaşımı yapılır
-- ev ortamı ve zaman ye�netimiyle entegre edilir
-- bilgi paylaşımıyla evde başlatılan yan iŁEgenişletilir
+Yayın sıklığını gerçek işinizle uyumlu bir aralıkta belirleyin. Her hafta gibi bir sıklık, sürdüremeyecekseniz anlamsızdır; bu yüzden zorlanmadan devam edebileceğiniz bir sıklıkla başlayın ve okuyucu tepkileri ile kendi iş yükünüzü gözlemleyerek ayarlayın. Yayınlanan makaleleri gelen sorulara ve iş kayıtlarınıza bağlı tutun; böylece temaları gözden geçirirken bunlardan yararlanabilirsiniz.
+
+## Özet
+
+- Değerli bilgi sunarak güven inşa edin
+- Tutarlı yayın ve hedefin netleştirilmesiyle marka oluşturun
+- Bilgiyi blog, sosyal medya ve e-posta bülteni aracılığıyla yayınlayın
+- Yayını ev ortamı ve zaman yönetimiyle bütünleştirin
+- Evde başlatılan yan işi bilgi yayınlayarak büyütün
 
 ## Kaynaklar
 
-- Japonya Te�ketici İşleri Ajansı «Ge�re�ne�şteki Ge�venlik Kanonu»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
-- He�ke�met İstatistikleri Genel Penceresi (e-Stat): [sayfa](https://www.e-stat.go.jp/) (kontrol edildi: 2026-12-10)
-
+- Japonya Tüketici İşleri Ajansı «Adil Etiketleme Yasası»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
+- Japonya Resmi İstatistik Portalı (e-Stat): [Sayfa](https://www.e-stat.go.jp/) (kontrol edildi: 2026-12-10)

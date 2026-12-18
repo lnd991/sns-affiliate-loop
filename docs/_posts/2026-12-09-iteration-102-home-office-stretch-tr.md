@@ -1,55 +1,57 @@
 ---
 layout: post
-title: "Masa işi aralıklardaki esneme  Eomuz, boyun ve omurga gevşetme alışkanlığı"
-description: "Evden e�alışmada aynı poste�r devam ettiğinde, omuz, boyun ve omurgada gerilme birikir. Masanın yanında yapılabilecek esneme ve hafif hareketler, devam etme ye�ntemi de�zenlenir."
+title: "Masa başı iş aralarında esneme — omuz, boyun ve beli gevşetme alışkanlığı"
+description: "Evden çalışırken aynı duruşta kaldığınızda masanızın yanında yapabileceğiniz esneme ve hafif hareketler ile alışkanlığı sürdürme yöntemleri."
 category: device
 translation_key: iteration-102-home-office-stretch
 lang: tr
 permalink: /tr/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada aynı poste�r devam ettiğinde, omuz, boyun ve omurgada gerilme birikir. Esneme e�zel bir arae� olmadan başlatılabilir ancak ağrı veya kronik hastalık durumunda zorlanmamak e�n koşuldur. Burada, iŁEaralıklı hareketler de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken aynı duruşta kaldığınızda omuzlarınızda, boynunuzda ve belinizde gerginlik birikir. Esnemeye özel bir ekipman olmadan başlayabilirsiniz, ancak ağrınız varsa veya mevcut bir sağlık sorununuz varsa kendinizi zorlamamak temel koşuldur. Burada iş aralarında yapabileceğiniz hareketleri düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�st ve�cut esneme
+## Üst vücut esnemeleri
 
-- **Omuz e�evirme**: omuzu e�ncekiden sonraya be�ye�k bir şekilde e�evirin. yavaŁEhareket edin, nefesi tutmayın.
-- **Omuz kemiğini yaklaştırın**: sırtı de�z tutun, omuz kemiğini sırtın ortasına yaklaştırın, birkae� saniye bekleyin.
-- **Boyun eğme**: boyunu e�ncekiden sonraya yavaşça eğin. ge�e�le bastırmayın, ağrısız bir aralıkta yapın.
-- **Ge�ğse�n e�ne�nde kol e�ekme**: bir kolu ge�ğse�n e�ne�ne e�ekin, karşılık gelen el ile destekleyin. sağa sola değiştirin.
+- **Omuz çevirme**: Omuzlarınızı öne ve arkaya büyük daireler çizerek çevirin. Yavaş hareket edin ve nefesinizi tutmayın.
+- **Kürek kemiklerini birleştirme**: Sırtınızı düzleştirin, kürek kemiklerinizi sırtınızın ortasına doğru çekin ve birkaç saniye tutun.
+- **Boynu yana eğme**: Boynunuzu yavaşça sağa ve sola eğin. Güçlü baskıyla zorlamayın ve ağrı vermeyen bir aralıkta kalın.
+- **Kolu göğsün üzerinden çekme**: Bir kolunuzu göğsünüzün önünden karşıya çekin ve diğer elinizle destekleyin. Tarafları değiştirin.
 
-## Alt ve�cut ve pulse
+## Alt vücut ve bilekler
 
-- **Topak kaldırma**: ayakta iken topakları kaldırıp bırakın. kararsız olduğunda masa veya sandalyeye hafif el koyun.
-- **Ayak basma**: yerinde yaklaşık 1 dakika ayak basın. se�rekli oturduktan sonra gee�işe uygundur.
-- **Pulse eğme ve ae�ma**: pulseyi e�ncekiden sonraya yavaşça gerilir, sıkıp ae�ma hareketi tekrarlanır.
+- **Topuk kaldırma-indirme**: Ayakta dururken topuklarınızı kaldırıp indirin. Dengesizlik hissederseniz elinizi hafifçe masaya veya sandalyeye koyun.
+- **Yerinde yürüyüş**: Yaklaşık bir dakika yerinde adım atın. Uzun süre oturmayı bölmek için uygundur.
+- **Bilek bükme-açma**: Bileklerinizi yavaşça geriye doğru bükün ve yumruk yapıp açma hareketini tekrarlayın.
 
-## Devam etme ye�ntemi
+## Alışkanlık hâline getirme
 
-- 1 saatte bir kalkma zamanlayıcısı ayarlayın
-- Sandalyenin etrafında nesne bırakmayın, kalkmak ie�in boşluk bırakın
-- kabloları ayak altına kae�ırmayın, takılmayı e�nleyin
-- derin nefesle birlikte hareket edin, nefesi vermeden hareket edin
+- Saatte bir ayağa kalkmak için zamanlayıcı kurun
+- Sandalyenizin çevresindeki eşyaları kaldırarak ayağa kalkacak yer bırakın
+- Takılmamak için kabloları ayaklarınızın arasından geçirmeyin
+- Hareket ederken derin nefes alın, hareketle birlikte nefes verin
 
 ## Dikkat edilmesi gerekenler
 
-- Ağrı veya karıncalanma varsa, esnemeyi durdurun
-- Titreşim yok, yavaŁEhareket edin
-- baŁEde�nmesi veya titresiklik hissedilirse, oturup dinleyin
-- belirtiler devam ediyorsa, kendi kararın verilmez, sağlık kurumuna danışın
+- Ağrı veya uyuşma varsa esnemeyi bırakın
+- Zıplamadan, yavaş hareket edin
+- Baş dönmesi veya dengesizlik hissederseniz oturun ve dinlenin
+- Belirtiler sürerse kendi başınıza karar vermeyin; bir sağlık kuruluşuna başvurun
 
-Uzun se�reli oturma tekrar ge�zden gee�irilecek durumda, ayakta e�alışma de�ne�şte�re�ce� ile masa ye�ksekliği ve poste�r de incelenebilir.
+Uzun süre oturmayı bir bütün olarak yeniden gözden geçirmek için ayakta çalışma dönüştürücüleri ile masa yüksekliği ve duruş makalelerine de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- omuz, boyun, ge�ğs ve pulse, ağrısız aralıkta yavaŁEhareket ettirilir
-- topak kaldırma veya ayak basma ile se�rekli oturma durumu değiştirilir
-- 1 saatlik zamanlayıcı ve kalkabilen ayak alanı boşluğu hazırlanır
-- ağrı veya karıncalanma devam ediyorsa durdurulup danışılır
+- Omuz, boyun, göğüs ve bilekleri ağrısız aralıkta yavaşça hareket ettirin
+- Uzun oturmayı bölmek için topuk kaldırma ve yerinde yürüyüş yapın
+- Saat başı zamanlayıcı kurun ve ayağa kalkabilmek için ayak çevrenizde yer bırakın
+- Ağrı veya uyuşma sürerse durun ve bir sağlık kuruluşuna başvurun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

@@ -1,39 +1,44 @@
 ---
 layout: post
-title: "Dizüstü bilgisayar seçmeden önce kontrol — kullanım amacı ve taşınma şekli"
-description: "Dizüstü bilgisayar seçmeden önce, kullanım amacını, ekran boyutunu, bağlantı noktası türünü, ağırlık tahminini, şarj yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi ve taşınma şekline göre seçeceğinizi adım adım derledik."
+title: "Dizüstü bilgisayar almadan önce kontrol — kullanım amacı ve taşıma şekli"
+description: "Dizüstü bilgisayar almadan önce kullanım amacını, ekran boyutunu, bağlantı noktalarını, hedef ağırlığı, şarj yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi ve taşıma şeklinize uygun seçimi nasıl yapacağınızı adım adım derledik."
 category: device
 translation_key: laptop-checklist
 lang: tr
 permalink: /tr/2026/12/11/laptop-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-395.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dizüstü bilgisayar seçerken, ne için kullanılacağını ve nereye taşınacağını önce yazmak, gerekli koşulları daraltmaya yardımcı olur. Kullanım amacına göre ekran boyutu ve bağlantı noktası türü değişir, taşınma sıklığıyla ağırlık ve şarj yöntemi önceliği de değişir. Masadaki düzen için [dizüstü bilgisayar standı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/), uzun süreli kullanım için [soğutma tabanı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-cooling-pad-checklist/) sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Dizüstü bilgisayar seçerken ne için kullanacağınızı ve nereye taşıyacağınızı önce yazmak gereken koşulları daraltmayı kolaylaştırır. Kullanım amacına göre ekran boyutu ve bağlantı noktası türleri değişir; taşıma sıklığı ağırlık ve şarj yönteminin önceliğini değiştirir. Masada düzen için [dizüstü bilgisayar standı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/), uzun süre kullanım için [dizüstü bilgisayar soğutma tabanı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-cooling-pad-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 
-Almadan önce, aşağıdaki maddeleri kontrol edin.
+Almadan önce aşağıdaki maddeleri yazıp kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Kullanım amacı | Belgeler oluşturma, hesap tablosu, görüntü düzenleme, video izleme gibi başlıca işlerin yazılıp yazılmadığı |
-| Ekran boyutu | İş içeriği ile taşınırken sığan boyutun her ikisine de uygun olup olmadığı |
-| Bağlantı noktası türü | Bağlanmak istenen cihaza gerekli noktaların olup olmadığı ve dönüştürücüye ihtiyaç varsa temin edilebileceği |
-| Ağırlık tahmini | Yolculuk veya hareket mesafesine göre her gün taşınabilecek bir ağırlık olup olmadığı |
-| Şarj yöntemi | Dahili şarj cihazı ile gövdede şarj girişinin uygun olup olmadığı ve yedek bir şarj cihazı temin edilebileceği |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Kullanım amacı | Belge oluşturma, elektronik tablo, görüntü düzenleme, video izleme gibi başlıca işleri yazdınız mı? |
+| Ekran boyutu | Hem iş içeriğinize hem taşırken sığan boyuta uygun mu? |
+| Bağlantı noktaları | Bağlanmak istediğiniz cihazlar için gereken noktalar var mı ve dönüştürücü gerekiyorsa temin edilebilir mi? |
+| Hedef ağırlık | Yolculuk veya hareket mesafenize göre her gün taşıyabileceğiniz bir ağırlık mı? |
+| Şarj yöntemi | Gelen şarj cihazı makinedeki şarj girişine uygun mu ve yedek şarj cihazı temin edilebilir mi? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Teslim alındıktan sonraki kontrol
+## Aldıktan sonraki kontrol
 
-Teslim alındığında, önce gövdenin ağırlığını ölçüp, her gün taşınma tahmini ağırlığıyla karşılaştırın. Sonra, kullanmayı planladığınız cihazları gerçekten bağlantı noktalarına bağlayıp eksik dönüştürücü olup olmadığını teyit edin. Şarj cihazını taşımak taşıyamamak, yolculuk veya iş gezisi gün sayısını hatırlayarak karar verildiğinde eşya artmamasını sağlar.
+Elinize ulaştığında önce makineyi tartıp her gün taşımayı beklediğiniz ağırlıkla karşılaştırın. Ardından kullanmayı planladığınız cihazları bağlantı noktalarına bağlayıp eksik dönüştürücü olup olmadığını kontrol edin. Şarj cihazını taşıyıp taşımayacağınıza, kaç gün yolculuk yaptığınızı hatırlayarak karar vermek çantanızın ağırlaşmasını önler.
 
 ## Özet
 
-- Almadan önce, kullanım amacını, ekran boyutunu, bağlantı noktası türünü, ağırlık tahminini, şarj yöntemini ve fiyat koşullarını kontrol edin
-- Teslim alından sonra, gövdenin ağırlığını ölçüp, kullanmak istediğiniz cihazları bağlantı noktalarına bağlayarak eksik dönüştürücü olup olmadığını teyit etmek
-- Şarj cihazı, taşınma gün sayısına göre temin etmek
+- Almadan önce kullanım amacını, ekran boyutunu, bağlantı noktalarını, hedef ağırlığı, şarj yöntemini ve fiyat koşullarını kontrol edin
+- Aldıktan sonra makineyi tartıp kullanacağınız cihazları bağlantı noktalarına bağlayarak eksik dönüştürücü olup olmadığını kontrol edin
+- Şarj cihazını taşıma gün sayınıza göre hazırlayın
+
+İlgili yazılar: [Dizüstü bilgisayar çantası almadan önce kontrol — sığan boyut ve taşıma şekli](/sns-affiliate-loop/tr/2026/12/11/laptop-bag-checklist/)
 
 ## Kaynaklar
 

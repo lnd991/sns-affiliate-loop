@@ -1,50 +1,52 @@
 ---
 layout: post
-title: "Evden e�alışma verimlilik ve kalite  Esonue� verecek işin tasarımı"
-description: "Evden e�alışmada sonue� e�retmek ie�in, işin tasarımı ve kalitenin nasıl birleştirileceği de�zenlenir."
+title: "Evden çalışmada verimlilik ve kalite — sonuç almak için işin tasarımı"
+description: "Evden çalışırken sonuç almak için iş tasarımı ile kalite kontrolünün nasıl birleştirileceği."
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: tr
 permalink: /tr/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işte, verimlilik ve kalitenin birlikte sağlanması ie�in işin kendi tasarımı e�nemlidir. evden e�alışma verimliliği ve kalitesini artırıcı ye�ntem e�nerilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek istiyorsanız işin kendisini tasarlamak önemlidir. Bu makale, evden çalışırken verimliliği ve kaliteyi artırmanın yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## İŁEtasarımının temelleri
+## İş tasarımının temelleri
 
-- **Net hedef belirlemesi**: her iŁEie�in hedef netleştirilir, sonue� tanımı netleştirilir. belirsiz hedef verimliliğin ve kalitenin de�şmesine neden olur.
-- **Gere�eke�i planlama**: zaman ve kaynaklar de�şüne�larak gere�eke�i bir plan oluşturulur. aşırı planlama kalite de�şüşüne veya te�kenmişliğe neden olur (evden e�alışma zaman ye�netimi ile evden e�alışma bilgi ye�netimi ve bilgi birikimi ile ilgili olarak da bakabilirsiniz).
-- **e�nceliklendirme**: e�nemli işler e�nceliklendirilir, acil değil e�nemli olmayan işler uygun şekilde ye�netilir.
+- **Net hedef belirleme**: Her iş için net bir hedef belirleyin ve sonucun ne olması gerektiğini açıkça tanımlayın. Belirsiz hedefler verimliliğin ve kalitenin düşmesine yol açar.
+- **Gerçekçi planlama**: Zamanı ve kaynakları dikkate alan gerçekçi bir plan yapın. Aşırı hırslı planlar kalitenin düşmesine ve tükenmişliğe yol açar ([evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) ve [evden çalışmada bilgi ve bilgi birikimi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/) yazılarına da bakabilirsiniz).
+- **Önceliklendirme**: Önemli işlere öncelik verin ve ne acil ne de önemli olan işleri uygun şekilde yönetin.
 
-## Verimlilik artırma
+## Verimliliği artırma
 
-- **Odaklanma ortamı**: odaklanma ortamı de�zenlenir, derin odaklanma sağlanır (evden e�alışma odaklanması ile evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz).
-- **Zaman ye�netimi**: Pomodoro tekniği veya zaman bloğu kullanılarak verimlilik artırılır (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz).
-- **Gereksiz işlerin kaldırılması**: gereksiz toplantı, kontrol, prosede�r kaldırılır, e�zelleşmiŁEişe zaman ayrılır.
+- **Konsantrasyon ortamı**: Konsantrasyon için bir ortam hazırlayın ve derin odaklanma elde edin (evden çalışmada konsantrasyon ve ev çalışma ortamının bütünsel tasarımına da bakabilirsiniz).
+- **Zaman yönetimi**: Verimliliği artırmak için Pomodoro tekniği ve zaman bloklama gibi teknikleri kullanın ([evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) yazısına da bakabilirsiniz).
+- **Gereksiz işleri ortadan kaldırma**: Gereksiz toplantıları, kontrolleri ve prosedürleri ortadan kaldırın ve zamanı esaslı işlere ayırın.
 
-## Kalite sağlama
+## Kaliteyi güvence altına alma
 
-- **Kalite kontrole�**: işin kalitesini doğrulamak ie�in kontrol listesi veya inceleme kurulur.
-- **Geri bildirim de�nge�se�**: sonue� doğrulanır, geri bildirim alınır ve iyileştirme yapılır. ke�e�e�k bir denemeyle başlanılır.
-- **Se�rekli iyileştirme**: PDCA de�nge�se� gibi ye�ntemle, iŁEse�reci se�rekli iyileştirilir.
+- **Kalite kontrolleri**: İşinizin kalitesini doğrulamak için kontrol listeleri ve incelemeler oluşturun.
+- **Geri bildirim döngüleri**: Sonuçları doğrulayın, geri bildirim alın ve iyileştirmeler yapın. Küçük denemelerle başlayın.
+- **Sürekli iyileştirme**: İş süreçlerinizi örneğin bir PDCA döngüsüyle sürekli iyileştirin.
 
-## Ev ortamıyla entegrasyon
+## Ev ortamınızla bütünleştirme
 
-- **Ortam ve iŁEtasarımı**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve iŁEtasarımı entegre edilir, verimlilik ve kalite birlikte sağlanır.
-- **Bilgi ve bilgi birikimi**: işte elde edilen bilgi, bilgi birikimi ile de�zenlenir (evden e�alışma bilgi ye�netimi ve bilgi birikimi ile ilgili olarak da bakabilirsiniz), yeniden kullanılabilir ve iyileştirme ie�in kullanılır.
+- **Ortam ve iş tasarımı**: Verimlilik ile kaliteyi dengelemek için ev ortamınızı (ev çalışma ortamının bütünsel tasarımına da bakabilirsiniz) iş tasarımınızla bütünleştirin.
+- **Bilgi ve bilgi birikimi**: İş yoluyla edinilen bilgi birikimini bilgi olarak yönetin ([evden çalışmada bilgi ve bilgi birikimi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/) yazısına da bakabilirsiniz) ve yeniden kullanım ile iyileştirme için değerlendirin.
 
-## e�zet
+## Özet
 
-- net hedef ve gere�eke�i planla iŁEtasarlanır
-- odaklanma ortamı ve zaman ye�netimiyle verimlilik artırılır
-- kalite kontrole� ve geri bildirimle kalite sağlanır
-- se�rekli iyileştirmeyle iŁEse�reci iyileştirilir
-- ev ortamıyla entegre edilerek verimlilik ve kalite birlikte sağlanır
+- İşinizi net hedefler ve gerçekçi bir planla tasarlayın
+- Konsantrasyon ortamı ve zaman yönetimiyle verimliliği artırın
+- Kalite kontrolleri ve geri bildirimle kaliteyi güvence altına alın
+- İş süreçlerinizi sürekli iyileştirmeyle geliştirin
+- Verimlilik ile kaliteyi dengelemek için ev ortamınızla bütünleştirin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Çalışma ve Refah Bakanlığı «Bilgi ekipmanlarıyla yapılan işlerde çalışma sağlığı yönetimi yönergeleri»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik yönergeleri»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

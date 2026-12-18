@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Yağlı Kalem Kullanmadan Önce Kontrol — İşaretlenecek Şeylerin ve Yerinin Kontrolü"
-description: "Yağlı kalem kullanmadan önce, işaretlenecek şeylerin kapsamını, yerini, kullanım şekli, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol etmek için kılavuzda prosedürü özetliyoruz."
+title: "Yağlı kalem satın almadan önce kontrol: neleri işaretleyeceğiniz ve nerede saklayacağınız"
+description: "Yağlı kalem satın almadan önce işaretleyeceğiniz şeylerin kapsamını, saklayacağınız yeri, kullanım şeklini, boyutunu, depolamayı ve fiyat koşullarını kontrol etmek için kılavuz."
 category: learn
 translation_key: oil-marker-checklist
 lang: tr
 permalink: /tr/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belge veya aletlere işaret eklemek istediğinizde, yağlı kalem kullanmayı düşünebilirsiniz. Seçmeden önce, işaretlenecek şeylerin kapsamını ve yerini kontrol etmek önemlidir. İlgili kontroller için Parlak Kalem Kullanmadan Önce Kontrol ve Kalem Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri veya aletleri işaretlemek için yağlı kalem almayı düşünebilirsiniz. Seçmeden önce işaretleyeceğiniz şeylerin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. İlgili kontroller için [fosforlu kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) ve [tükenmez kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) sayfalarına göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: nelere bakmalı
 
-Kullanmadan önce aşağıdaki maddeleri kılavuzda kontrol edin.
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| İşaretlenecek şeyler kapsamı | Hangi nesnelere işaret ekleneceği kılavuzda anlaşılıyor mu? |
-| Yer | Gerçekten konulacak yer kılavuzda anlaşılıyor mu? |
-| Kullanım şekli | Kullanım prosedürü kılavuzda anlaşılmışsa onaylandı mı? |
-| Boyut | Boyut kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Saklama şekli kılavuzda anlaşılmışsa onaylandı mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| İşaretleyeceğiniz şeylerin kapsamı | Hangi nesneleri işaretleyeceğinizin kılavuzda net olup olmadığı |
+| Saklayacağınız yer | Gerçekte nereye koyacağınızın kılavuzda net olup olmadığı |
+| Kullanım şekli | Kılavuzun kullanım adımlarını kontrol etmenize imkân verip vermediği |
+| Boyut | Boyutun kılavuzda net olup olmadığı |
+| Depolama | Kılavuzun nasıl saklanacağını kontrol etmenize imkân verip vermediği |
+| Fiyat koşulları | Fiyat gösteriminin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullanmaya başladığınızda, gerçekten işaret ekleyin, konulmuş yerde kullanışlı olup olmadığını kontrol edin. İşaret eklemek zor görünürse, işaretlenecek şeylerin kapsamını veya kullanım şeklini gözden geçirin.
+Aldıktan sonra gerçekten bir şey işaretleyin ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin. İşaretlemek zorsa işaretleyeceğiniz şeylerin kapsamını ve kullanım şeklinizi gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce işaretlenecek şeylerin kapsamını, yerini, kullanım şekli, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra gerçekten işaret ekleyin, konulmuş yerde kullanışlı olup olmadığını kontrol edin
-- İşaret eklemek zor görünürse, işaretlenecek şeylerin kapsamını veya kullanım şeklini gözden geçirin
+- Satın almadan önce işaretleyeceğiniz şeylerin kapsamını, saklayacağınız yeri, kullanım şeklinizi, boyutu, depolamayı ve fiyat koşullarını kontrol edin
+- Aldıktan sonra gerçekten bir şey işaretleyip koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin
+- İşaretlemek zorsa işaretleyeceğiniz şeylerin kapsamını ve kullanım şeklinizi gözden geçirin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili yazılar: [Kitap ayracı satın almadan önce kontrol – işaretleyeceğiniz kitaplar ve onları nerede saklayacağınız](/sns-affiliate-loop/tr/2026/12/11/bookmark-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

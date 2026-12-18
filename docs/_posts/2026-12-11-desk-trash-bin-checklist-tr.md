@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Masa Çöp Kutusu Kullanmadan Önce Kontrol — Boyut ve Yerinin Kontrolü"
-description: "Masa çöp kutusu kullanmadan önce, boyutunu, yerini, çöp torbasının yönetimini, kapağın varlığını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Masa Çöp Kutusu Kullanmadan Önce Kontrol – Boyut ve Yerinin Kontrolü"
+description: "Masa çöp kutusu kullanmadan önce boyutunu, yerini, çöp torbası kullanımını, kapağını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: tr
 permalink: /tr/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa çevresindeki çöpü toplamak istediğinizde, masa çöp kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, boyutunu ve yerini kontrol etmek önemlidir. Masa üstü düzeni için Evden Çalışma Masası Düzeni ve kağıt atık yönetimi için Makara Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masa çevrenizdeki çöpü toplamak isterseniz, masa çöp kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, boyutunu ve yerini kontrol etmek önemlidir. Masa düzeni için Evden Çalışma Masa Düzeni yazısına, kağıt yönetimi için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+## Kullanmadan önce kontrol edilecekler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Kullanmadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek öğe | Neyi onaylayacaksınız |
 | --- | --- |
-| Boyut | Yere sığacak boyut mu? |
-| Yer | Sandalyenin yanında veya masa altına konulacak yer temin edilmiş mi? |
-| Çöp torbası yönetimi | Çöp torbası kullanılıp kullanılmayacağına karar verilmiştir mi? |
-| Kapağın varlığı | Kapaklı olması daha iyi mi, kılavuzda onaylandı mı? |
-| Çıkarma sıklığı | Çıkarma sıklığına uygun boyut mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Boyut | Yerleştirme alanına sığan bir boyut mu |
+| Yer | Sandalyenin yanında veya masanın altında yerleştirecek yer var mı |
+| Çöp torbası | Çöp torbası kullanılıp kullanılmayacağına karar verildi mi |
+| Kapak | Kapaklı olması tercih ediliyor mu ve bu ürün bilgilerinde kontrol edildi mi |
+| Boşaltma sıklığı | Boyut, çöpü atma sıklığınıza uygun mu |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanmaya başladığınızda, yere sığabildiği ve çöp atma kolay olduğu kontrol edin. Engel oluyorsa, konumu düzenleyin. Hemen doluyorsa, boyutu gözden geçirin.
+Kurduktan sonra, yerleştirme alanına sığıp sığmadığını ve çöpü atmak için uygun bir konumda olup olmadığını kontrol edin. Engel oluyorsa yerini ayarlayın. Hızla doluyorsa boyutunu yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce boyutu, yerini, çöp torbası yönetimini, kapağın varlığını, çıkarma sıklığını ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra yere sığabildiği ve çöp atma kolay olduğu kontrol edin
-- Engel oluyorsa, konumu düzenleyin
+- Kullanmadan önce boyutu, yeri, çöp torbasını, kapağı, boşaltma sıklığını ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra yerleştirme alanına sığıp sığmadığını ve çöpü atmak için uygun bir konumda olup olmadığını kontrol edin
+- Engel oluyorsa yerini ayarlayın
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Masa bölücü kullanmadan önce kontrol – yerleşim ve boyut](/sns-affiliate-loop/tr/2026/12/11/desk-partition-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Hediye ve Yanıltıcı Gösterimler Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

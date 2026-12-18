@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Mobil pil satın almadan önce kontrol — kapasite ve bağlantı tipi seçimi"
-description: "Mobil pil satın almadan önce kapasite okunışı, şarjda kullanılan uç tipi, taşınabilirliği, kablonun gerekli olup olmadığı ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Taşınabilir batarya satın almadan önce — kapasite ve bağlantı tipi seçiminin kontrolü"
+description: "Taşınabilir batarya edinmeden önce kapasitenin nasıl okunacağını, şarjda kullanılan bağlantıyı, taşınabilirliği, kablonun gerekip gerekmediğini ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: device
 translation_key: mobile-battery-checklist
 lang: tr
 permalink: /tr/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dışarıda akıllı telefon veya tablette kullanım gerektiğinde mobil pil düşünülebilir. Seçmeden önce kapasitenin okunışı ve şarjda kullanılan uç tipi, taşınabilirliği kontrol etmek önemlidir. Bağlantı ortamı kontrolü için USB-C hub ön kontrolü ve yerleşimin gözden geçirilmesi için akıllı telefon çanta ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Dışarıdayken akıllı telefon veya tablet kullanıyorsanız taşınabilir batarya edinmeyi düşünebilirsiniz. Seçmeden önce kapasitenin nasıl okunacağını, şarjda kullanılan bağlantıyı ve taşımanın ne kadar kolay olduğunu kontrol etmek önemlidir. Bağlantı düzeninizi kontrol etmek için USB-C hub satın almadan önce kontrol listesine, yerleşimi gözden geçirmek için [Akıllı telefon standı satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/) yazısına bakabilirsiniz.
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Kapasite okunışı | Kapasitenin gösteriminin kılavuzda onaylandığı |
-| Şarj edilecek cihaz | Şarj edilecek cihaz türünün ve sayısının belirlendiği |
-| Uç tipi | Şarjda kullanılan uç tipinin cihaza uygun olduğu |
-| Kablonun gerekli olup olmadığı | Kablonun yerleşik olup olmadığı veya ayrı gerekli olduğu |
-| Taşınabilirlik | Çantaya sığan boyutun ve ağırlığın doğrulanabileceği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Kapasitenin okunması | Kapasitenin nasıl gösterildiğinin ürün bilgilerinde teyit edilip edilemeyeceği |
+| Şarj edilecek cihaz | Şarj edilecek cihazların türü ve sayısının belirlenip belirlenmediği |
+| Bağlantı tipi | Şarjda kullanılan bağlantı tipinin cihaza uyup uymadığı |
+| Kablonun gerekip gerekmediği | Kablonun dahili olup olmadığı veya ayrıca gerekip gerekmediği ve bunun net olup olmadığı |
+| Taşınabilirlik | Çantaya koymak için boyut ve ağırlığın teyit edilip edilemeyeceği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra, şarj edilebilen cihaz ve uç tipi kombinasyonunu gerçekten kontrol edin. Taşınabilirliğe gelindiğinde çanta içinde rahatsız ediyorsa yeri gözden geçirin. Şarjda kullanılan kablonun cihaza uygun olduğundan emin olun.
+Edindikten sonra gerçekten şarj edilebilen cihaz ve bağlantı kombinasyonlarını kontrol edin. Taşırken çantada engel oluyorsa nereye konacağını yeniden düşünün. Şarj için cihaza uygun bir kabloyu hazır bulundurun.
 
 ## Özet
 
-- Satın almadan önce kapasite okunuşunu, şarj edilecek cihazı, uç tipini, kablonun gerekli olup olmadığını, taşınabilirliği ve fiyat koşullarını kontrol edin
-- Satın sonrasında şarj edilebilen cihaz ve uç tipi kombinasyonunu kontrol edin
-- Taşınabilir değilse çanta içindeki yeri gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce kapasitenin nasıl okunacağını, şarj edilecek cihazı, bağlantı tipini, kablonun gerekip gerekmediğini, taşınabilirliği ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra şarj edilebilen cihaz ve bağlantı kombinasyonlarını kontrol edin
+- Taşımak zorsa çantada nereye koyacağınızı yeniden düşünün
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,45 +1,48 @@
 ---
 layout: post
-title: "Toplantı notu satın almadan önce kontrol — yazılacak maddeler ve paylaşmadan önceki denetim"
-description: "Toplantı notu yazmadan önce yazılacak madde kapsamını, kararların düzenlenmesi, konuşmaların işlenmesi, bir sonraki plan, paylaşım şekli ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Toplantı tutanağı yazmaya başlamadan önce — neler kaydedilir ve paylaşmadan önceki kontroller"
+description: "Toplantı tutanağı yazmadan önce kaydedilecek maddelerin kapsamını, kararların düzenlenmesini, konuşmaların nasıl ele alınacağını, bir sonraki toplantıyı, paylaşım şeklini ve fiyat koşullarını kontrol etmek için adım adım rehber."
 category: business
 translation_key: minutes-checklist
 lang: tr
 permalink: /tr/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Toplantı bittikten sonra karar edilenlerin kelime olarak kalması sonradan kontrol edilmesini kolaylaştırır. Toplantı notu, kararları ve sonraki adımların okunabilir olmasına göre yararlı olur. Toplantı hazırlığı için defter ön kontrolü ve yazılmış kaydın düzenlenmesi için indeks sekmesi ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Yazmadan Önce Kontrol Maddeleri
+Toplantı bittikten sonra kararlaştırılanları yazıya dökmek, sonradan kontrol etmeyi kolaylaştırır. Tutanağın işe yarayıp yaramaması, kararların ve sonraki eylemlerin tutanaktan okunup okunamamasına bağlıdır. Toplantıya hazırlık için [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) yazısına; yazdıklarınızı düzenlemek için [İndeks sekmesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) yazısı da yardımcı olur. Bu sürüm, Japonca sürümde bulunan satış ortaklığı bağlantısını içermez.
 
-Yazmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Yazmadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Yazılacak madde kapsamı | Tarih, katılımcılar ve gündem maddesi var mı |
-| Kararların düzenlenmesi | Karar edilenler ve askıya alınanlar ayrılmış mı |
-| Konuşmanın işlenmesi | İsimlerin verileceği veya sadece özet yazılacağına karar verilmiş mi |
-| Bir sonraki plan | Bir sonraki tarih ve devam edenler yazılacak mı |
-| Paylaşım şekli | Kimle ve nerede paylaşılacağına karar verilmiş mi |
-| Fiyat koşulları | Kağıt veya yazdırma maliyetleri belli mi |
+| Kaydedilecek maddelerin kapsamı | Tarih ve saat, katılımcılar ve gündemin yer alıp almadığı |
+| Kararların düzenlenmesi | Kararlaştırılan maddeler ve bekleyen maddelerin ayrılıp ayrılmadığı |
+| Konuşmaların ele alınması | Konuşmacıların adlandırılmasına veya yalnızca kilit noktaların yazılmasına karar verilip verilmediği |
+| Bir sonraki toplantı | Bir sonraki tarih ve saat ile devreden maddelerin yazılıp yazılmayacağı |
+| Paylaşım şekli | Kiminle ve nerede paylaşılacağına karar verilip verilmediği |
+| Fiyat koşulları | Kâğıt ve baskı maliyetinin net olup olmadığı |
 
-## Paylaşmadan Önce Denetim
+## Paylaşmadan önceki kontroller
 
-Yazdıktan sonra kararların toplanabilir olup olmadığını gözden geçirin. Katılımcı isimleri ve tarihlerde hata olup olmadığı da gözden geçirilir. Çok uzunsa önce özetleri koyup ayrıntıları ekleyin.
+Yazmayı bitirdiğinizde bir kez gözden geçirin ve kararların ayırt edilebildiğinden emin olun. Katılımcı adlarını ve tarihleri de hatalar için gözden geçirin. Çok uzunsa önce kilit noktaları koyun, sonra ayrıntıları ekleyin.
 
-İlgili diğer makale olarak satış raporu ön kontrolü — toplanacak maddeler ve paylaşmadan önceki denetim sayfasına göz atabilirsiniz.
+İlgili makale olarak [Satış raporu yazmadan önce: neleri toplamalı ve paylaşmadan önce neleri kontrol etmeli](/sns-affiliate-loop/tr/2026/12/11/sales-report-checklist/) yazısına da bakabilirsiniz.
 
 ## Özet
 
-- Yazmadan önce madde kapsamını, kararları, konuşmanın işlenmesini, bir sonraki planı, paylaşım şeklini ve maliyeti kontrol edin
-- Paylaşmadan önce kararları ve tarih-isimleri gözden geçirin
-- Çok uzunsa önce özetleri koyun
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmadan önce madde kapsamını, kararları, konuşmaların ele alınışını, bir sonraki toplantıyı, paylaşım şeklini ve maliyetleri kontrol edin
+- Paylaşmadan önce kararları, tarihleri ve adları gözden geçirin
+- Çok uzunsa kilit noktaları önce koyun
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,69 +1,69 @@
 ---
 layout: post
-title: "Yan iŁEfatura ve e�deme ye�netimi  Ee�demeye kadar kararlılığı sağlama"
-description: "Yan iŁEfaturanın e�ıkarılmasından e�deme onayına kadar, toplama kararlılığını sağlayan prosede�r de�zenlenir. son tarih ye�netimi ve e�demediği durumda iletişim akışı sunulur."
+title: "Yan işte fatura ve ödeme yönetimi — tahsilatı daha güvenilir hale getirmek"
+description: "Yan iş faturalarının düzenlenmesinden ödemenin teyidine kadar, tahsilatı daha güvenilir hale getiren adımlar; son ödeme tarihi yönetimi ve ödeme geciktiğinde neler yapılacağı dahil düzenlenir."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: tr
 permalink: /tr/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Yan işte işlem artıktan sonra, faturanın e�ıkarılması ve e�deme onayının karşılaştırılması geri kalabilir durumda olur. son tarihi aşarak keşfedilen e�demediği durum, hem nakit akışı hem de işverenle ilişkiye etki eder. burada, fatura başına e�demenin takibi ve e�demediği durumda iletişim akışı de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Yan iş işlemleri arttıkça fatura ile ödemenin eşleştirilmesi ertelenmeye başlar. Ödenmemiş bir faturayı ancak vadesi geçtikten sonra fark etmek, yalnızca nakit akışını değil müşteriyle ilişkinizi de etkiler. Burada, ödemeleri fatura bazında nasıl takip edeceğinizi ve ödeme geciktiğinde nasıl iletişime geçeceğinizi düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Fatura ye�netiminin temel ilkeleri
+## Fatura yönetiminin temel ilkeleri
 
-- **Fatura bie�imi ve yazması**: fatura bie�imi ve yazması de�zenlenir, işverene doğru şekilde ulaştırılır.
-- **e�deme son tarihinin ye�netimi**: e�deme son tarihi ye�netilir, gecikme e�nlenir.
-- **Tahsil edilmemenin izlenmesi**: tahsil edilmemiŁEfatura izlenir, erken me�dahale yapılır.
+- **Fatura biçimi ve içeriği**: Fatura biçimi ve içeriği doğru şekilde hazırlanarak müşteriye eksiksiz ulaşması sağlanır.
+- **Son ödeme tarihi yönetimi**: Gecikmeleri önlemek için ödeme vadeleri yönetilir.
+- **Ödenmemiş faturaların izlenmesi**: Ödenmemiş faturalar izlenir ve erken müdahale edilir.
 
-## e�deme ye�netimi ye�ntemi
+## Ödemeler nasıl yönetilir
 
-- **e�deme takvimi**: e�deme takvimi ye�netilir, nakit akışı planlanır (yan iŁEgelir-gider ye�netimi ve be�te�e planlaması ile ilgili olarak da bakabilirsiniz).
-- **e�deme ye�ntemi see�imi**: e�deme ye�ntemi see�ilir, e�cret ve zamanlama de�şüne�le�r.
-- **e�deme onayı**: e�deme onaylanır, tahsil edilmemiŁEdurum erken e�e�ze�le�r.
+- **Ödeme takvimi**: Ödeme takvimi yönetilir ve nakit akışı planlanır (bkz. ayrıca [Yan iş gelirleri, giderleri ve nakit planlaması](/sns-affiliate-loop/tr/2026/12/09/iteration-120-home-office-finance/)).
+- **Ödeme yönteminin seçilmesi**: Masraflar ve zamanlama dikkate alınarak ödeme yöntemi seçilir.
+- **Ödemenin teyidi**: Ödeme teyit edilir ve ödenmemiş tutarlar erkenden çözülür.
 
-## Ev işi ve fatura ye�netimi
+## Evden çalışma ve fatura yönetimi
 
-- **Ev işinde fatura**: ev işinde oluşan fatura uygun şekilde ye�netilir ve kontrol edilir.
-- **dıŁEhizmetle işbirliği**: faturanın e�ıkarılması veya e�deme ye�netimini destekleyen hizmetle işbirliği de�şüne�lebilir.
+- **Evden yapılan işlerde faturalama**: Evden yapılan işlerden doğan faturalar uygun şekilde yönetilir ve kontrol edilir.
+- **Hizmetle çalışma**: Fatura düzenleme ve ödeme yönetimini destekleyen bir hizmetle çalışmayı değerlendirin.
 
-## e�deme onay prosede�re�
+## Ödemeyi teyit etme adımları
 
-faturanın kae�ırılmasını azaltmak ie�in, aşağıdaki sırayla ye�netilir.
+Faturalamayı kaçırmayı azaltmak için aşağıdaki sırayla yönetin.
 
-1. fatura başına, e�ıkarma tarihi ve e�deme son tarihi kaydedilir
-2. son tarihi yaklaşıyan fatura listelenir, e�deme olup olmadığı kontrol edilir
-3. son tarihi gee�se bile e�deme onaylanamazsa, erken aşamada iletişime gee�ilir
-4. e�deme onaylandığında, fatura ve e�deme kaydı birden tutulur
+1. Her fatura için düzenleme tarihini ve son ödeme tarihini kaydedin
+2. Vadesi yaklaşan faturaları bir liste halinde kontrol edin ve ödemelerle eşleştirin
+3. Vade geçtikten sonra ödeme teyit edilemiyorsa erkenden iletişime geçin
+4. Ödeme teyit edildiğinde fatura ve ödeme kayıtlarını birbiriyle eşleşmiş halde tutun
 
-## Fatura başına ye�netim tablosu e�rneği
+## Fatura bazında yönetim tablosu örneği
 
-e�deme ye�netimi, fatura başına aşağıdaki e�ğeleri bir listede tutmakla daha kolay takip edilir. elektronik tablo ya da kağıt defter de kullanılabilir, ancak e�demediği satırın rengi değiştirilmesi gibi, bir bakışta anlaşılır bir bie�imde tutulur.
+Ödeme takibini kolaylaştırmak için her fatura için aşağıdaki maddeleri tek bir listede tutun. Elektronik tablo yazılımı da kağıt defter de işe yarar; ancak bir bakışta görülebilmesini sağlayın; örneğin ödenmemiş satırları vurgulayın.
 
-| işveren | e�ıkarma tarihi | e�deme son tarihi | tutar | e�deme onayı |
+| Müşteri | Düzenleme tarihi | Son ödeme tarihi | Tutar | Ödeme teyit edildi |
 | --- | --- | --- | --- | --- |
-| işveren A (e�rnek) | 2026 Yıl ◁EAy ◁EGe�n | 2026 Yıl ◁EAy ◁EGe�n | ○○,○○◁Eyen | e�deme onaylandıktan sonra tarih yazılır |
+| Müşteri A (örnek) | ○○ Ayı, 2026 | ○○ Ayı, 2026 | ○○.○○○ yen | Ödeme teyit edildiğinde tarihi girin |
 
-son tarihi gee�se bile e�deme onaylanamazsa, aşağıdaki e�ğeleri ie�eren bir iletişim yapılır.
+Vade geçtikten sonra ödeme hâlâ teyit edilemiyorsa, iletişime geçerken aşağıdakilere yer verin.
 
-- konuda, faturanın e�ıkarma tarihi veya numarası gibi karşı tarafın tanımlayabileceği bir işaret bulunur
-- e�deme son tarihi ve tutar ge�vdeye ae�ıke�a yazılır
-- e�deme hesabı bilgisi yanlıŁEolup olmadığı, bu taraftan da kontrol edildikten sonra ge�nderilir
-- iletişimin tarihi ye�netim tablosuna kalır, sonraki kontrol tarihi belirlenir
+- Konu satırına, faturanın düzenleme tarihi veya numarası gibi alıcının tanıyabileceği bir kimlik bilgisi koyun
+- Gövdede son ödeme tarihini ve tutarı açıkça belirtin
+- Göndermeden önce ödeme hesap bilgilerinin doğru olduğunu kendi tarafınızda kontrol edin
+- Onlarla iletişime geçtiğiniz tarihi yönetim tablonuza kaydedin ve tekrar ne zaman kontrol edeceğinizi belirleyin
 
-İlgili makale olarak yan iŁEfatura sistemi ve gider  Evergi e�ste� kontrol konuları da birlikte doğrulanabilir.
+## Özet
 
-## e�zet
-
-- faturanın bie�imi ve yazması de�zenlenir
-- e�deme son tarihi ve e�deme ye�netilir, tahsil edilmemenin e�nlenmesi
-- e�deme takvimi ve be�te�e planlaması entegre edilir
-- tahsil edilmemenin izlenmesi ve erken me�dahaleyle toplama de�nge�se� kararlı hale getirilir
+- Fatura biçimini ve içeriğini doğru şekilde hazırlayın
+- Ödenmemiş faturaları önlemek için vadeleri ve ödemeleri yönetin
+- Ödeme takvimini nakit planlamasıyla birleştirin
+- Ödenmemiş faturaları izleyin ve erken müdahale ederek tahsilat döngüsünü istikrarlı tutun
 
 ## Kaynaklar
 
-- e-Gov Kanun Arama «Te�ketim Vergisi Kanonu»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- e-Gov Mevzuat Arama «Tüketim Vergisi Kanunu»: [Sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu istihdam»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Not tutucu satın almadan önce kontrol — dikilecek not ve yer"
-description: "Not tutucu satın almadan önce dikilecek notun kapsamını, yerini, açısını, boyutunu, takma şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Not standı satın almadan önce — sergilenecek notlar ve konacağı yerin kontrolü"
+description: "Not standı edinmeden önce ürün bilgilerinde sergilenecek notların kapsamını, konumu, açıyı, boyutu, montaj yöntemini ve fiyat koşullarını kontrol etmek için adım adım rehber."
 category: desk
 translation_key: memo-stand-checklist
 lang: tr
 permalink: /tr/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Not tutucu düşünüldüğünde, seçmeden önce dikilecek notun kapsamını ve yerini kontrol etmek önemlidir. İlgili diğer kontroller kağıt not ön kontrolü ve masaüstü beyaz tahta ön kontrolü sayfalarında incelenebilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Not standı düşünüyorsanız, seçmeden önce sergileyeceğiniz notların kapsamını ve koyacağınız yeri kontrol edin. İlgili kontroller için [Yapışkan not satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) ve [Masa üstü beyaz tahta satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazılarına da bakabilirsiniz. Bu sürüm, Japonca sürümde bulunan satış ortaklığı bağlantısını içermez.
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Dikilecek notun kapsamı | Dikilecek notun kapsamının kılavuzda bildiği |
-| Yer | Gerçek yerin kılavuzda bildiği |
-| Açı | Görünebilir açının kılavuzda bildiği |
-| Boyut | Boyutun kılavuzda bildiği |
-| Takma şekli | Takma şeklin kılavuzda onaylandığı |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Sergilenecek notların kapsamı | Ürün bilgilerinin sergileyebileceğiniz notların kapsamını netleştirip netleştirmediği |
+| Konum | Ürün bilgilerinin gerçekte nereye konabileceğini netleştirip netleştirmediği |
+| Açı | Ürün bilgilerinin okunması kolay bir açı gösterip göstermediği |
+| Boyut | Ürün bilgilerinin boyutu netleştirip netleştirmediği |
+| Montaj yöntemi | Montaj yönteminin ürün bilgilerinde teyit edilip edilemeyeceği |
+| Fiyat koşulları | Fiyat gösterme yöntemi ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Aldıktan sonra
 
-Satın aldıktan sonra, gerçekten notu dikip, yerdeki görünürlüğünü kontrol edin. Görünür değilse, açısını gözden geçirin. Yerleştirmek zor muşsa, yeri ayarlayın.
+Aldıktan sonra gerçekten bir not yerleştirin ve koyduğunuz yerden okunmasının kolay olup olmadığını kontrol edin. Okumak zorsa açıyı gözden geçirin. Yerleştirmek zorsa konumu ayarlayın.
 
 ## Özet
 
-- Satın almadan önce dikilecek notun kapsamını, yerini, açısını, boyutunu, takma şeklini ve fiyat koşullarını kontrol edin
-- Satın sonrasında gerçekten notu dikip yerdeki görünürlüğünü kontrol edin
-- Görünür değilse, açısını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Edinmeden önce sergilenecek notların kapsamını, konumu, açıyı, boyutu, montaj yöntemini ve fiyat koşullarını kontrol edin
+- Edindikten sonra gerçekten bir not yerleştirin ve koyduğunuz yerden okunmasının kolay olup olmadığını kontrol edin
+- Okumak zorsa açıyı gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

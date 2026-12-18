@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Buruç kullanmadan önce kontrol — kullanım alanı ve ucun kontrolü"
-description: "Buruç kullanmadan önce, kullanım alanının kapsamını, tutuş şekli, ucun yönetimini, delinin yerini, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Bız satın almadan önce: ne zaman kullanacağınızı ve ucu nasıl tutacağınızı kontrol etme"
+description: "Bız satın almadan önce kontrol edilecekler: kullanılacak yer, tutuş, uç kullanımı, delik konumu, saklama ve fiyat."
 category: desk
 translation_key: awl-checklist
 lang: tr
 permalink: /tr/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kağıda küçük delik açmak veya katlama kıpı oluşturmak için buruç kullanılabilir. Uçun inceliği ve tutuş dengesi, hedeflediğiniz konuma doğru değinmeyi etkiler. Delik açan araç için Matraklı Delme Aracı Kullanmadan Önce Kontrol ve kesme aracı için Cutter Bıçağı Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Bız, kâğıtta küçük delikler açmak veya katlama çizgileri eklemek istediğinizde işe yarar. Ucun inceliği ile tutuşunuzun dengeli olması, hedeflediğiniz noktaya ne kadar kolay isabet edeceğinizi değiştirir. Delik açan aletler için matkaplı delme aracı satın almadan önceki kontrol; kesme aletleri için de maket bıçağı satın almadan önceki kontrol işinize yarar.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Bir tane satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kullanım alanı | Delik açılacak mı yoksa katlama kıpısı mı oluşturulacak belirlenmiş mi? |
-| Tutuş şekli | El aldığında kayıp kaymadığı kontrol edildi mi? |
-| Ucun yönetimi | Uçun dik olarak konulmadığı yöntem anlaşılıyor mu? |
-| Delinin yeri | Altına ne konulacağı belirlenmiş mi? |
-| Saklama yöntemi | Kapağı var mı ve saklanış yöntemi biliniyor mu? |
+| Kullanılacak yer | Delik açmak ile katlama çizgisi eklemek arasında karar verdiniz mi? |
+| Tutuş | Elinizde tuttuğunuzda kaymadığını kontrol ettiniz mi? |
+| Uç kullanımı | Ucu dik olarak dayamaktan nasıl kaçınacağınızı biliyor musunuz? |
+| Delik konumu | Altına ne koyacağınıza karar verdiniz mi? |
+| Saklama | Kapağı var mı ve nasıl kaldıracağınızı biliyor musunuz? |
 | Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
 ## Kullanımdan sonraki kontrol
 
-Kullandıktan sonra, ucunun masa tarafına dönüp dönmediğini kontrol edin. Delik açılmakta zorluk varsa, altına koyulan şeyi katı yüzeyle değiştirin. Kayarsa, elde parmak konumunu belirleyip ardından kullanın.
+Kullandıktan sonra ucunu masaya doğru bırakmadığınızı kontrol edin. Delik açmak zorsa altına koyduğunuz şeyi sert bir yüzeyle değiştirin. Kayıyorsa kullanmadan önce parmaklarınızın sap üzerinde nereye geleceğini belirleyin.
 
 ## Özet
 
-- Kullanmadan önce kullanım alanını, tutuş şekli, ucun yönetimini, delinin yerini, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra ucunun yönünü kontrol edin
-- Delik açılmakta zorluk varsa, altına koyulan şeyi katı yüzeyle değiştirin
+- Satın almadan önce kullanacağınız yeri, tutuşu, uç kullanımını, delik konumunu, saklamayı ve fiyat koşullarını kontrol edin
+- Kullandıktan sonra ucun yönünü kontrol edin
+- Delik açmak zorsa altına koyduğunuz şeyi sert bir yüzeyle değiştirin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Basınçlı hava spreyi satın almadan önce: nereye sıkacağınızı ve nozulu nasıl tutacağınızı kontrol etme](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

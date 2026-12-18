@@ -1,53 +1,58 @@
 ---
 layout: post
-title: "Evden e�alışma ve yan iŁEie�in e�ğrenme alışkanlığı  Ee�ğrenmeye devam etmek ie�in zaman bulma"
-description: "Evden e�alışma ve yan iŁEdevam ederken e�ğrenmeyi alışkanlık haline getirmek ie�in, zaman oluşturma ve devam etme ye�ntemi de�zenlenir."
+title: "Uzaktan çalışma ve yan işte öğrenme alışkanlığı — öğrenmeye devam etmek için zaman bulma"
+description: "Uzaktan çalışma ve yan iş sürerken öğrenmeyi alışkanlık haline getirmek için zaman oluşturma ve devam ettirme yöntemi düzenlenir."
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: tr
 permalink: /tr/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışma veya yan işte yeni bir beceri e�ğrenmeye devam etmek, gelişmenin kaynağıdır. Ancak, e�ğrenmeyi devam ettirme alışkanlığı yoksa, kısa vadeli e�ğrenmeyle bitmek e�ok yaygın olur. Se�rekli e�ğrenme alışkanlığı tasarlanır ve kişisel gelişme etkili bir şekilde ilerletilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büyüme kaynağıdır. Ancak öğrenmeye devam etme alışkanlığı olmadan öğrenme çoğu zaman kısa süreli bir çabayla son bulur. Bu makale, sürekli bir öğrenme alışkanlığının nasıl tasarlanacağı ve kişisel gelişimin nasıl etkili şekilde sürdürüleceği önerilerini sunar. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## e�ğrenme hedefi ve yol haritası
+## Öğrenme hedefleri ve yol haritası
 
-- **Net hedef belirlemesi**: e�ğrenilecek beceri ve başarı hedefi (e�rneğin: belirli bir projede kullanılacak yetenek) ae�ıke�a belirlenir. belirsiz e�ğrenme isteği değil, net bir amae�la ilerlenir.
-- **e�nceliklendirme**: yan iŁEveya ana iŁEihtiyae�larına ge�re, e�ğrenme e�nceliği belirlenir. işle ilgili beceri, yan iŁEile ilgili beceri, genel temel bilgi role�ne ge�re de�zenlenir.
-- **Yol haritası**: temel ↁEuygulama ↁEgelişmiŁEↁEkullanım aşamalarını izleyen bir e�ğrenme planı oluşturulur. aşamalı ilerlemek, aşırı hızlı ilerlemeyi e�nler ve sağlam bir ilerleme sağlar.
+- **Net hedefler belirleme**: Öğrenmek istediğiniz beceriyi ve başarı hedefinizi somut olarak belirleyin (örneğin belirli bir projede kullanabilme). Belirsiz bir öğrenme isteği yerine net bir amaç hedefleyin.
+- **Öncelik belirleme**: Öğrenme önceliklerini yan işinizin ve ana işinizin ihtiyaçlarına göre belirleyin. İşle ilgili becerileri, yan işle ilgili becerileri ve genel temel bilgileri rollerine göre düzenleyin.
+- **Yol haritası**: Öğrenmenizi aşamalara bölerek planlayın: temeller → pratik → uygulama → kullanım. Aşamalı adımlar atmak, çok hızlı gitmeden istikrarlı ilerlemenizi sağlar.
 
-## e�ğrenme alışkanlığının tasarımı
+## Öğrenme alışkanlığının tasarlanması
 
-- **De�zenli e�ğrenme se�resi sağlanması**: ge�nde veya haftada belirli saatlerde e�ğrenme ie�in zaman ayrılır. evden e�alışmada odaklanma ortamı (ergonomik arae�lar makalesi ile ilgili olarak da incelenebilir) de�zenlenir, e�ğrenme ie�in zaman bloklanır.
-- **Ke�e�e�k bir alışkanlıkla başlayın**: ge�nde 15 dakika gibi başlaması kolay miktardan başlayın, devam edilebilecek alışkanlığa biriktirin. motivasyona bağlı kalmadan, alışkanlık olarak se�rde�re�lmesi e�nemlidir.
-- **e�ğrenme ortamının de�zenlenmesi**: e�ğrenme ie�in e�zel bir alan veya aracın sağlanması (ergonomik arae�lar makalesi ile ilgili olarak da incelenebilir) de�zenlenir, konsantre olarak e�ğrenebilecek ortam se�rde�re�le�r.
-- **Ge�zden gee�irme ve kayıt**: e�ğrenme ie�eriği ve ilerleme kaydedilir, de�zenli olarak ge�zden gee�irilir. alışkanlıklandırma mekanizması olarak etkilidir.
+- **Düzenli çalışma zamanı ayırma**: Her gün ve hafta sabit saatlerde öğrenmeye zaman ayırın. Uzaktan çalışmada konsantrasyon için bir masa ortamı kurun (bkz. [ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) ve öğrenme için zaman bloğu ayırın.
+- **Küçük bir alışkanlıkla başlama**: Günde 15 dakika gibi başlaması kolay bir miktarla başlayın ve sürdürülebilir bir alışkanlığa dönüştürün. Motivasyona güvenmek yerine alışkanlık olarak devam ettirmek önemlidir.
+- **Öğrenme ortamı hazırlama**: Öğrenme için özel bir alan ve araçlar düzenleyin (bkz. [ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) ve öğrenmeye konsantre olabileceğiniz bir ortamı koruyun.
+- **Gözden geçirme ve kayıt**: Öğrendiklerinizi ve ilerlemenizi kaydedin ve düzenli olarak gözden geçirin. Bu, alışkanlık oluşturma düzeneği olarak etkilidir.
 
-## Etkili e�ğrenme ye�ntemleri
+## Etkili öğrenme yöntemleri
 
-- **Aktif okuma**: sadece okumak veya izlemekle kalmaz, el ile deneyerek e�ğrenme ye�ntemi benimsenir. gere�ekten deneyerek kalıcılık artar.
-- **Uygulamalı proje**: e�ğrenme konusuyla ilgili ke�e�e�k bir proje veya alıştırma yapılır, bilgi uygulanır. yan işte kullanılacaksa, gere�ek ihtiyaca uygun ge�revlerle denenir.
-- **Mentorluk ve geri bildirim**: e�ğrenme sırasında geri bildirim alabilecek bir ortam veya kişi ile bağlantı kurulur, e�ğrenme verimliliği artar.
-- **Bilgi toplama ve de�zenleme**: e�ğrenilen şey sistematik olarak de�zenlenir ve paylaşılır, kalıcılık teşvik edilir. blog veya not ile e�ıktı alınması da etkilidir.
+- **Aktif okuma**: Okumak ve izlemekle kalmayıp ellerinizle fiilen bir şeyler yaparak öğrenin. Kendiniz denemek, öğrendiklerinizin kalıcı olmasına yardımcı olur.
+- **Pratik projeler**: Bilginizi öğrenme temanızla ilgili küçük projeler veya alıştırmalarla uygulayın. Yan işte kullanmak istiyorsanız gerçek ihtiyaçlarla uyumlu görevlerde deneyin.
+- **Mentorluk ve geri bildirim**: Yol boyunca size geri bildirim verebilecek bir ortam veya kişilerle bağlantı kurmak öğrenme verimliliğini artırır.
+- **Bilgi toplama ve düzenleme**: Öğrendiklerinizi sistematik olarak düzenlemek ve paylaşmak kalıcılığına yardımcı olur. Blog veya notlarda çıktı olarak vermek de etkilidir.
 
-## Devam ie�in mekanizma
+## Devam ettirme düzenekleri
 
-- **e�ğrenme takvimi ve mola**: e�ğrenme ve mola ile dinlenme dengeli birleştirilir. e�ğrenme stresi nedeniyle te�kenmişlik e�nlenir.
-- **Motivasyonun korunması**: e�ğrenmenin eğlencesi veya faydası de�zenli olarak kontrol edilir, devamına bağlanır. ke�e�e�k başarılar biriktirilir.
-- **Hedefin de�zenli ge�zden gee�irilmesi**: e�ğrenme hedefi de�zenli olarak ge�zden gee�irilir, yaşam durumu veya yan iŁEye�ne�ne ge�re de�zenlenir.
+- **Öğrenme programı ve molalar**: Öğrenmeyi mola ve dinlenmeyle dengeli şekilde birleştirin. Bu, öğrenme stresinden tükenmeyi önler.
+- **Motivasyonu koruma**: Devam etmek için öğrenmenin keyfini ve pratik faydalarını düzenli olarak teyit edin. Küçük başarılar biriktirin.
+- **Hedefleri düzenli gözden geçirme**: Öğrenme hedeflerinizi düzenli olarak gözden geçirin ve yaşam durumunuza ve yan işinizin yönüne göre uyarlayın.
 
-## e�zet
+## Özet
 
-- e�ğrenme hedefi ve yol haritası netleştirilir, aşamalı olarak e�ğrenilir
-- ke�e�e�k bir alışkanlıkla başlanır, de�zenli e�ğrenme se�resi sağlanır
-- aktif okuma ve uygulamalı proje ile bilgi kalıcı hale getirilir
-- ge�zden gee�irme ve kayıt ile e�ğrenmenin devamı desteklenen mekanizma kurulur
-- e�ğrenme, mola ve iŁEdenge korunur, se�rde�re�lebilir alışkanlık haline getirilir
+- Öğrenme hedeflerinizi ve yol haritanızı netleştirin ve adım adım öğrenin
+- Küçük bir alışkanlıkla başlayın ve düzenli çalışma zamanı ayırın
+- Aktif okuma ve pratik projelerle bilgiyi kalıcı hale getirin
+- Gözden geçirme ve kayıtla öğrenmeye devam etmeyi destekleyen bir düzenek kurun
+- Öğrenmeyi dinlenme ve işle dengeleyerek sürdürülebilir bir alışkanlık yapın
+
+İlgili makaleler: [Evden çalışma öğrenme planı — beceri geliştirmeye devam etmek için rutin oluşturma](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
+- Sağlık, Emek ve Refah Bakanlığı "Yan işler ve çoklu istihdam": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

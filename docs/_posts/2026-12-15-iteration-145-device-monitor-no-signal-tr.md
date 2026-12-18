@@ -1,64 +1,89 @@
 ---
 layout: post
-title: "Ekrana «sinyal yok» e�ıktığında be�le�nme prosede�re�"
-description: "Ekrana sinyal gelmediğinde, ge�e�, giriŁEdeğiştirme, kablo, bağlantı noktası, PC tarafı ayarı ve monite�r ge�vdesi sırasıyla kontrol edilir, sebep monite�r me� PC mi be�le�ne�r."
+title: "Monitörde «sinyal yok» yazdığında sorunu ayırma adımları"
+description: "Monitöre sinyal gelmediğinde güç, giriş seçimi, kablo, bağlantı noktası, PC tarafındaki ayarlar ve monitör gövdesini sırayla kontrol edip sorunun monitörde mi PC'de mi olduğunu ayırma adımlarını özetliyoruz."
 category: device
 translation_key: iteration-145-device-monitor-no-signal
 lang: tr
 permalink: /tr/2026/12/15/iteration-145-device-monitor-no-signal/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51001.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-«sinyal yok», «No Signal», «HDMI kablosunu kontrol edin»  Eekrana bu ifade e�ıktı monite�r ge�vdesinin arızalı olduğu anlamına gelmez. ge�e�, giriŁEdeğiştirme, kablo veya PC tarafı ayarlarından biri ie�in ge�re�nte� sinyali ulaşmamıŁEolabilir. burada, e�reticinin destek bilgilerine dayanarak, kontrol sırası de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Ge�sterilen mesajı ve ge�ce� kontrol edin
+«Sinyal yok», «No Signal», «HDMI kablosunu kontrol edin»... Monitörde bu ifade görünse de monitörün kendisi bozuk olmayabilir. Güç, giriş seçimi, kablo, PC tarafındaki ayarlardan birinde görüntü sinyali ulaşmıyor olabilir. Burada, üreticilerin destek bilgilerine dayanarak kontrol sırasını özetliyoruz.
 
-e�nce, ekranda ge�sterilen ifadeyi okuyun. «sinyal yok», ge�re�nte� sinyalinin ulaşmadığı anlamına gelir, «HDMI kablosunu kontrol edin», bağlantıyı olduğu anlamına gelir. ikisi de ge�e� ae�ık olduğu varsayımıyla ge�sterilen ifadelerdir, bu nedenle e�nce ge�e� etrafına bakın.
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sinyal yok ayrımı: güç, giriş seçimi, kablo, başka cihazla kontrol, Windows ayarları sırasıyla yapılır">
+<defs><marker id="arr145" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="80" y="82" text-anchor="middle" fill="#ffffff" font-size="15">1. Güç / lamba</text>
+<path d="M155 75H165" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr145)"/>
+<rect x="170" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="240" y="82" text-anchor="middle" fill="#ffffff" font-size="15">2. Giriş seçimi</text>
+<path d="M315 75H325" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr145)"/>
+<rect x="330" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="400" y="82" text-anchor="middle" fill="#ffffff" font-size="15">3. Kablo / bağlantı noktası</text>
+<path d="M475 75H485" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr145)"/>
+<rect x="490" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="560" y="82" text-anchor="middle" fill="#ffffff" font-size="15">4. Başka cihazla dene</text>
+<path d="M635 75H645" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr145)"/>
+<rect x="650" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="720" y="82" text-anchor="middle" fill="#ffffff" font-size="15">5. Windows ayarları</text>
+</svg>
+<figcaption>Görüntü yoksa, önceki adımdan başlayarak sırayla kontrol edin ve sorunu bulduğunuz adımda müdahale edin.</figcaption>
+</figure>
 
-Dell'in destek bilgilerine ge�re, ge�e� de�ğmesi gibi ge�sterge ışığı yanmıyorsa ge�e� sorunu şüphe edilir. monite�re�n normal bir ge�e� prizine bağlı olduğu kontrol edilir, ge�e� kablosu e�ıkarıp birkae� dakika sonra tekrar takılır, ge�e� etrafındaki durum sıfırlanır. Microsoft'un destek bilgilerine ge�re de, monite�re�n bağlı olduğu, ge�ce bağlı olduğu, ge�e� ae�ıldığı kontrol edilir.
+## Gösterilen mesajı ve gücü kontrol edin
 
-## GiriŁEdeğiştirme ve kablo noktasını kontrol edin
+Önce monitörde görünen ifadeyi okuyun. «Sinyal yok» görüntü sinyalinin ulaşmadığını, «HDMI kablosunu kontrol edin» bağlantının kendisinden şüphelenildiğini gösterir. Her ikisi de gücün açık olduğu varsayımıyla gösterilen mesajlardır, bu yüzden önce güç çevresine bakın.
 
-sonra, monite�re�n giriŁEdeğiştirmesinin, kablonun takıldığı ue�a ile eşleşip eşleşmediğini ge�re�n. HDMI 2'ye takılmışken monite�r HDMI 1'de kalıyorsa, sinyal ge�sterilmez.
+Dell destek bilgilerine göre, güç düğmesi gibi gösterge ışığı yanmıyorsa güç sorunundan şüphelenilir. Monitörün çalışan bir prize takılı olduğunu kontrol edin, güç kablosunu çekip birkaç dakika bekledikten sonra yeniden takın; böylece güç çevresinin durumu sıfırlanır. Microsoft destek bilgilerinde de monitörün bağlı, güce bağlı ve açık olduğunun kontrol edilmesi istenir.
 
-kablonun iki ucu bir kez e�ıkarıp tekrar takılır, bağlayıcının eğilmesi veya kaplamada hasar olup olmadığı kontrol edilir. başka bir kablo ile değiştirilip ge�re�ne�rse, eski kablo sebep olduğu anlaşılır. masae�ste� PC'de, anakart yerine ekran kartının ge�re�nte� e�ıkıŁEuca takıldığı da kontrol edilir. birden fazla ge�re�nte� e�ıkıŁEuca varsa, başka bir uca da denenir.
+## Giriş seçimini, kabloyu ve bağlantı noktasını kontrol edin
 
-kablolama karışık olduğunda, kablo de�zenleme makalesine de bakılabilir.
+Ardından monitörün giriş seçiminin gerçekten kablonun takılı olduğu bağlantı noktasıyla eşleşip eşleşmediğine bakın. HDMI 2'ye takılıyken monitör tarafı HDMI 1'de kalırsa sinyal gösterilmez.
 
-## Monite�r tarafı mı PC tarafı mı be�le�n
+Kablonun iki ucunu bir kez çıkarıp yeniden takın, konnektörde bükülme veya kılıfta hasar olup olmadığını kontrol edin. Başka bir kablo ile değiştirip görüntü geliyorsa, sorunun eski kabloda olduğu anlaşılır. Masaüstü PC'lerde anakart tarafına değil, ekran kartının görüntü çıkışına takılı olduğunu da kontrol edin. Birden çok görüntü çıkışı varsa başka bir çıkışı da deneyin.
 
-kabloyu değiştirip de ge�re�nme�yorsa, sebep monite�r tarafı mı PC tarafı mı ge�re�le�r. monite�re� başka bir PC'ye bağlamak, başka bir monite�re� aynı PC'ye bağlamak, iki ye�nle kontrol edilir.
+Kablolar dağınıksa [kablo düzeni makalesi](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) de faydalı olur.
 
-Microsoft'un destek bilgilerine ge�re, harici monite�re� başka bir sistemde kullanarak monite�r tarafı mı PC tarafı mı be�le�nebilir. Dell'in destek bilgilerine ge�re, monite�re� başka bir bilgisayara bağlayıp ge�re�ne�rse bilgisayarın ekran kartı tarafı, ge�re�nme�yorsa monite�re�n kendi testi yapılır. ge�re�nme�yorsa, destek ile tamir hakkında danışılır.
+## Monitör tarafı mı PC tarafı mı ayırın
 
-be�le�nmeden e�nce, de�nme aygıtı, donğu, bağdaştırıcı gibi e�evre birimler bir kez e�ıkarılır, e�akışma olasılığı azalır. ekranın kıpırdanması veya şırt gibi belirti varsa, ekran kıpırdanma makalesine de bakılabilir.
+Kabloyu değiştirseniz de görüntü gelmiyorsa, sorunun monitörde mi PC'de mi olduğunu ayırın. Monitörü başka bir PC'ye bağlayın, başka bir monitörü aynı PC'ye bağlayın; iki yönlü kontrol edin.
 
-## Windows tarafı ayarlarını kontrol edin
+Microsoft destek bilgilerinde de harici monitörün başka bir sistemde kullanılmasıyla monitör tarafı ile PC tarafının ayrılabileceği belirtilir. Dell destek bilgilerinde, monitör başka bir bilgisayara bağlandığında görüntü geliyorsa bilgisayarın ekran kartı tarafı, gelmiyorsa monitörün kendi testi yapılır. Görüntü yoksa, onarım için desteğe danışılması önerilir.
 
-PC e�alışıyor ama ekran e�ıkmıyorsa, Windows tarafı da kontrol edilir. Windows tuşu + P ile «genişletilmiş» see�ili mi ge�re�ne�r. sadece başka bir ekrana e�ıktı veriliyor olabilir.
+Ayrım yapmadan önce dock, dongle, adaptör gibi çevre birimlerini bir süre çıkarmak çakışma olasılığını azaltır. Görüntü titriyorsa veya çizgiler çıkıyorsa, ekran titremesini ayırma makalesi de birlikte kontrol edilebilir.
 
-Windows tuşu + Ctrl + Shift + B ile grafik se�re�ce�se� sıfırlanabilir durumda olabilir. değişiklik yoksa, yeniden başlatılır, olmazsa ekran kartı se�re�ce�se�ne�n geri alma veya yeniden kurulumu de�şüne�lebilir. cihaz ye�neticisinin «ekran bağdaştırıcısı»nda e�retici ve ad kontrol edilir.
+## Windows tarafındaki ayarları kontrol edin
 
-ekran ayarlarını ge�zden gee�irirken, yenileme hızı ayarı makalesine de bakılabilir. ge�venli modda başlatılıp ge�re�ne�yorsa, se�rekli e�alışan program veya se�re�ce� sebep olabilir.
+PC çalışıyor ama görüntü yoksa Windows tarafını da kontrol edin. Windows tuşu + P ile «Genişlet» seçili mi bakın. Çünkü yalnızca ikinci ekrana çıkış veriliyor olabilir.
 
-## Monite�r ayarlarının sıfırlanması ve de�ze�lmediğinde
+Windows tuşu + Ctrl + Shift + B ile ekran kartı sürücüsü bazen sıfırlanabilir. Değişiklik olmazsa yeniden başlatın; olmazsa ekran sürücüsünü geri alma veya yeniden yüklemeyi düşünün. Aygıt Yöneticisi'ndeki «Görüntü bağdaştırıcıları» altında üretici ve adı kontrol edilebilir.
 
-monite�re�n parlaklığı minimum olduğunda, ge�e� ae�ık olsa da ge�re�nme�yor gibi ge�re�ne�r. Dell'in destek bilgilerine ge�re, parlaklığı maximum yapmak, OSD mene�den fabrika ayarlarına sıfırlama yapmak, fiziksel hasar olup olmadığını kontrol etmek gibi adımlar ae�ıklanır.
+Ekran ayarlarını gözden geçirirken yenileme hızı ayarı makalesi de faydalı olur. Güvenli modda başlatınca görüntü geliyorsa, arka planda çalışan programlar veya sürücü sorunun kaynağı olabilir.
 
-belirti devam ediyorsa, model numarası, ge�sterilen mesaj, bağlantı şekli, başladığı tarih not alınarak e�reticiden danışılır. garanti se�resi ve tamir penceresi resmi destek sayfasında kontrol edilir.
+## Monitör ayarlarını sıfırlama ve buna rağmen düzelmezse
 
-## e�zet
+Monitörün parlaklığı en düşükteyse, güç açık olsa bile görüntü yok gibi görünebilir. Dell destek bilgilerinde parlaklığı en yükseğe alma, OSD menüsünden fabrika ayarlarına sıfırlama, fiziksel hasar olup olmadığını kontrol etme gibi adımlar anlatılır.
 
-- «sinyal yok», arıza değil, ge�e� giriŁEdeğiştirme kablo PC ayarı hie�biri ie�in sinyal gelmediği anlamına gelir
-- ge�e� lambası, giriŁEdeğiştirme, kablonun tekrar takılması ve değişimi, başka bir uca sırayla kontrol edilir
-- başka bir monite�r ve PC ile denenerek monite�r tarafı mı PC tarafı mı be�le�ne�r
-- Windows genişletilmiŁEekran ve se�re�ce� sıfırlama, parlaklık ve fabrika ayarları kontrol edilir, de�ze�lmezse model numarası ve belirti kaydedilerek danışılır
+Belirtiler devam ederse, model numarasını, gösterilen mesajı, bağlantı yöntemini ve ne zaman başladığını not edip üreticiye danışın. Garanti süresi ve onarım kanalları resmi destek sayfasından kontrol edilir.
+
+## Özet
+
+- «Sinyal yok» arıza anlamına gelmez; güç, giriş seçimi, kablo, PC ayarlarından biri nedeniyle sinyal ulaşmıyordur
+- Güç lambası, giriş seçimi, kablonun yeniden takılması ve değiştirilmesi, başka bağlantı noktası sırasıyla kontrol edin
+- Başka bir monitör ve PC ile deneyerek monitör tarafı ile PC tarafını ayırın
+- Windows genişletilmiş görüntü ve sürücü sıfırlama, parlaklık ve fabrika ayarlarını kontrol edin; düzelmezse model numarası ve belirtileri kaydedip danışın
 
 ## Kaynaklar
 
-- Microsoft «Windows'ta harici monite�r bağlantısının sorun giderilmesi»: [sayfa](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft «Windows'ta boŁEekranın sorun giderilmesi»: [sayfa](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (kontrol edildi: 2026-12-15)
-- Dell «Dell monite�re�ne�n ge�re�nte� veya video sorunlarını nasıl sorun gidereceğiniz»: [sayfa](https://www.dell.com/support/kbdoc/ja-jp/000132354) (kontrol edildi: 2026-12-15)
-- Dell «Bilgisayarın ge�ce� ae�ık ama ge�re�nte� e�ıkmıyor: ekran sorununun sorun giderilmesi»: [sayfa](https://www.dell.com/support/contents/ja-jp/article/product-support/self-support-knowledgebase/monitor-screen-video/monitors-and-screens) (kontrol edildi: 2026-12-15)
-
+- Microsoft «Windows'ta harici monitör bağlantısı sorunlarını giderme»: [sayfa](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (kontrol edildi: 2026-12-15)
+- Microsoft «Windows'ta boş ekran sorunlarını giderme»: [sayfa](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (kontrol edildi: 2026-12-15)
+- Dell «Dell marka monitörlerde ekran veya görüntü sorunlarının nasıl giderileceği»: [sayfa](https://www.dell.com/support/kbdoc/ja-jp/000132354) (kontrol edildi: 2026-12-15)
+- Dell «Bilgisayarın gücü açılıyor ama görüntü gelmiyor: ekran sorunlarını giderme»: [sayfa](https://www.dell.com/support/contents/ja-jp/article/product-support/self-support-knowledgebase/monitor-screen-video/monitors-and-screens) (kontrol edildi: 2026-12-15)

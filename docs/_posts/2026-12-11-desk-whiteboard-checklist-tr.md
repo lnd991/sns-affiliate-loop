@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Masa Beyaz Tahtası Kullanmadan Önce Kontrol — Yerinin ve Yazma Aracının Kontrolü"
-description: "Masa beyaz tahtası kullanmadan önce, yerini, boyutunu, yazma aracını, silme şekli, sabitleme şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Masa Beyaz Tahtası Kullanmadan Önce Kontrol – Yeri ve Yazma Aracı"
+description: "Masa beyaz tahtası kullanmadan önce yerini, boyutunu, yazma aracını, silme yöntemini, sabitleme yöntemini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
 category: desk
 translation_key: desk-whiteboard-checklist
 lang: tr
 permalink: /tr/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde not ve takvimi düzenlemek istediğinizde, masa beyaz tahtası kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve yazma aracını kontrol etmek önemlidir. Masa üstü düzeni için Evden Çalışma Masası Düzeni ve yazma ortamı düzeni için Kitap Standı Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masa üzerinde notları ve takvimi düzenlemek isterseniz, masa beyaz tahtası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve neyle yazacağınızı kontrol edin. Evde masa düzenlemesi için «Evden Çalışma Masa Düzeni» yazısına, yazma ortamını düzenlemek için de «Kitap Standı Kullanmadan Önce Kontrol» yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+## Kullanmadan önce kontrol edilecekler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Kullanmadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek öğe | Neyi onaylayacaksınız |
 | --- | --- |
-| Yer | Masa üzerinde konulacak yer temin edilmiş mi? |
-| Boyut | Yere sığacak boyut mu? |
-| Yazma aracı | Kullanılacak yazma aracı türü kılavuzda onaylandı mı? |
-| Silme yöntemi | Silme yöntemi kılavuzda onaylandı mı? |
-| Sabitleme yöntemi | Sabitleme yöntemi kılavuzda onaylandı mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yer | Masada yerleştirecek yer olup olmadığı |
+| Boyut | Yerleştirmeyi planladığınız yere sığıp sığmadığı |
+| Yazma aracı | Yazma aracının türünün ürün bilgilerinde belirtilip belirtilmediği |
+| Silme yöntemi | Silme yönteminin ürün bilgilerinde belirtilip belirtilmediği |
+| Sabitleme yöntemi | Sabitleme yönteminin ürün bilgilerinde belirtilip belirtilmediği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanmaya başladığınızda, yerini konabildiği ve yazı kolay mı görün. Engel oluyorsa, konumu düzenleyin. Yazmak zor görünüyorsa, açıyı gözden geçirin.
+Kurduktan sonra yerleştirdiğiniz yere sığıp sığmadığını ve yazmak için kolay bir konumda olup olmadığını kontrol edin. Engel oluyorsa yerini ayarlayın. Yazmak zorsa, tahtayı yerleştirdiğiniz açıyı yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, boyutunu, yazma aracını, silme şekli, sabitleme şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra yerini konabildiği ve yazı kolay mı görün
-- Engel oluyorsa, konumu düzenleyin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmadan önce yeri, boyutu, yazma aracını, silme yöntemini, sabitleme yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra yerleştirdiğiniz yere sığıp sığmadığını ve yazmak için kolay bir konumda olup olmadığını kontrol edin
+- Engel oluyorsa yerini ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Hediye ve Yanıltıcı Gösterimler Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

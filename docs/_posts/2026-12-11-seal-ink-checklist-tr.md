@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Mühür mürekkebini kullanmadan önce denetim — doldurma kolaylığı ve saklama kontrolü"
-description: "Mühür mürekkebini kullanmadan önce, kullanılan mühürün kapsamını, doldurma kolaylığını, renk çeşitliliğini, kapak kapanışını, saklama yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Mühür mürekkebi satın almadan önce: doldurma kolaylığı ve saklama kontrolü"
+description: "Mühür mürekkebi edinmeden önce kontrol edilecekler: kullanacağınız mühürlerin kapsamı, doldurma kolaylığı, renk çeşitliliği, kapağın kapanması, saklama yöntemi ve fiyat koşulları."
 category: business
 translation_key: seal-ink-checklist
 lang: tr
 permalink: /tr/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mühür basma sıklığı arttıkça mürekkep inceleşir. Mühür mürekkebi, doldurma kolaylığı ve kapak kapanışına göre uzun süre kullanılabilir miyi değiştirir. Mühür basma tabanı için mühür mürekkebi kullanımdan önce denetimi ve mühür saklama için mühür kutusu kullanımdan önce denetimi makalelerine de bakabilirsiniz. İlgili bir makale olarak birleyici iğni kullanımdan önce denetimi — iğni boyutu ve saklama kontrolü makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Sık sık mühür basıyorsanız damga yastığı zamanla incelir. Mühür mürekkebinde doldurma kolaylığı ve kapağın iyi kapanması, ne kadar uzun süre kullanabileceğinizi değiştirir. Mühür basacağınız zemin için damga matı satın almadan önce kontrol yazısına, mühürleri saklamak için de [Mühür kutusu satın almadan önce: saklayacağınız mühürler ve nerede tutulacağı](/sns-affiliate-loop/tr/2026/12/11/seal-case-checklist/) yazısına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmaya başlamadan önce kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Kullanılan mühürün kapsamı | Basılacak mühürün boyutu belirlendi mi? |
-| Doldurma kolaylığı | Doldurma işlemi anlaşılıyor mu? |
-| Renk çeşitliliği | Kırmızı mı siyah mı, gerekli renk anlaşılıyor mu? |
-| Kapak kapanışı | Kuruması önleyici şekilde kapanıyor mu? |
-| Saklama yöntemi | Doğrudan güneş ışığından kaçınılabilen bir yer var mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Kullanacağınız mühürlerin kapsamı | Basacağınız mühürlerin boyutu belirlendi mi? |
+| Doldurma kolaylığı | Doldurma adımları anlaşılır mı? |
+| Renk çeşitliliği | İhtiyacınız olan renkler (kırmızı veya siyah) net mi? |
+| Kapağın kapanması | Mürekkep kurumayacak şekilde kapanıyor mu? |
+| Saklama | Doğrudan güneş ışığından uzak tutabileceğiniz bir yer var mı? |
+| Fiyat koşulları | Fiyat gösterimi ve ödenecek gerçek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kullanmaya başladıktan sonraki kontrol
 
-Kapayı açıp basıp, mühremin solu olmadığını kontrol edin. Solaysa rehbere göre doldurun. Etrafına yapıştıysa, silip sonra kapaklayın.
+Kapağı açın, bir şey bastırın ve baskının soluk olup olmadığına bakın. Soluksa kılavuza göre doldurun. Mürekkep çevreye bulaştıysa kapağı kapatmadan önce silin.
+
+İlgili bir yazı olarak zımba yedeği satın almadan önce: zımba boyutu ve saklama yazısına da bakabilirsiniz.
 
 ## Özet
 
-- Kullanmadan önce mühürün kapsamını, doldurma kolaylığını, rengi, kapak kapanışını, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra basıp mühremin solu olmadığını kontrol edin
-- Solu olduğunda rehbere göre doldurun
+- Başlamadan önce mühürlerin kapsamını, doldurma kolaylığını, renkleri, kapağın kapanmasını, saklamayı ve fiyat koşullarını kontrol edin
+- Başladıktan sonra bir şey bastırın ve baskının soluk olup olmadığına bakın
+- Soluksa kılavuza göre doldurun
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Yasa ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesini teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

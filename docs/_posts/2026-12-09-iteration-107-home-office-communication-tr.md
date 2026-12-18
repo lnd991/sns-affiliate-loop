@@ -1,49 +1,52 @@
 ---
 layout: post
-title: "Online toplantı ye�re�te�şü  Ehazırlık, konuşma ve takip"
-description: "Evden e�alışma online toplantılarının de�zenli ye�re�te�lmesi ie�in, e�n hazırlık, konuşma şekli ve toplantı sonrası takipte dikkat edilecekler de�zenlenir."
+title: "Online toplantı yürütme yöntemi — hazırlık, konuşma ve takip"
+description: "Evden çalışmada online toplantıların düzenli yürütülmesi için önceden hazırlık, konuşma şekli ve toplantı sonrası takipte dikkat edilecekler düzenlenir."
 category: desk
 translation_key: iteration-107-home-office-communication
 lang: tr
 permalink: /tr/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Online toplantılarda, ifade veya arada duruŁEye�zle�kten farklıdır, ses anlaşılır olmaz veya konuşma sırası anlaşılmaz gibi sorunlar ortaya e�ıkar. Malzeme veya arae� ayarlarıyla birlikte, ye�re�te�şte el atma gerekir. Burada, hazırlıktan toplantı sonrası takibe kadar de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Online toplantılarda yüz ifadeleri ve duraklamalar yüz yüze toplantılardan farklıdır; sesin zor duyulması ve ne zaman konuşulacağının bilinmemesi gibi sorunlar ortaya çıkar. Ekipman ve araçların kurulmasına ek olarak toplantının nasıl yürütüleceğine dair fikirler gerekir. Burada toplantı öncesi hazırlıktan toplantı sonrası takibe kadar düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## Toplantı e�ncesi hazırlık
+## Toplantı öncesi hazırlık
 
-- **Ge�ndemi paylaşın**: konuşulacak ie�erik ve zaman dağıtımı e�nceden ge�nderilir. karar alınacak ve yalnızca paylaşılacak konular ayrı olarak belirlenirse, ye�re�te�ŁEdaha hızlı olur.
-- **Bağlantıyı kontrol edin**: mikrofon, hoparle�r, kamera test edilir. toplantı URL'si ve yeniden bağlanma ye�ntemi yanında hazır bulundurulur.
-- **Arka plan ve aydınlatmayı de�zenleyin**: ye�ze�n e�zerine doğrudan ışık de�şecek şekilde yapın, arka planda dikkati dağıtacak nesne bulunmasın.
-- **Belgeleri ae�ın**: paylaşılacak ekran ve pencereler e�nceden kontrol edilir, alakasız ekran ge�re�nte�lenmemesi sağlanır.
+- **Gündemi paylaşın**: Tartışılacak konuları ve zaman dağılımını önceden gönderin. Karara bağlanacak maddeleri sadece paylaşım için olanlardan ayırmak toplantıyı hızlandırır.
+- **Bağlantıyı kontrol edin**: Mikrofonunuzu, hoparlörünüzü ve kameranızı test edin. Toplantı adresini ve yeniden bağlanma yöntemini yanınızda bulundurun.
+- **Arka planı ve ışığı ayarlayın**: Işık yüzünüze önden gelsin ve arka plana dikkat dağıtacak şeyler koymayın.
+- **Materyalleri açık bulundurun**: Paylaşacağınız ekranı ve pencereleri önceden kontrol edin, ilgisiz ekranlar görünmesin.
 
 ## Toplantı sırasında konuşma şekli
 
-- **Sonue�tan konuşun**: e�nce sonue� se�ylenir, ardından neden ve ek bilgi verilir.
-- **Karşı tarafın konuşmasını sonuna kadar dinleyin**: kırmadan, onay veren hareketle veya kısa onayla reaksiyon verirsiniz.
-- **Kameraya bakın**: ekran yerine kameraya bakıldığında, karşı tarafa ge�zleniz ulaştığı ge�re�ne�r. Te�m se�re boyunca olmasa da, e�nemli noktaları konuşurken yeterlidir.
-- **Susturmayı kullanın**: konuşulmadığında susturulur, e�evresindeki ses girmez. Konuşmadan e�nce «susturmayı kaldırıyorum» diyerek ye�re�te�ŁEdurdurulmaz.
-- **Sohbeti yardımcı olarak kullanın**: soru veya link sohbete yazılır, sesli ye�re�te�ŁEdurdurulmadan paylaşılır.
+- **Sonuçtan başlayarak konuşun**: Önce sonucu belirtin, ardından nedenler ve eklerle devam edin.
+- **Karşı tarafı sonuna kadar dinleyin**: Sözü kesmeyin, başınızı sallayarak veya kısa sözlerle karşılık verin.
+- **Kameraya bakın**: Ekran yerine kameraya bakmak, karşı tarafın gözünüzle buluştuğu izlenimini verir. Bunu sürekli yapmanız gerekmez; en önemli anlarda konuşurken yapmanız yeterlidir.
+- **Sessize alma özelliğini kullanın**: Konuşmuyorken çevredeki sesler duyulmasın diye kendinizi sessize alın. Konuşmadan önce "sesimi açıyorum" demek toplantının tıkanmasını önler.
+- **Sohbeti ek olarak kullanın**: Soruları ve bağlantıları sohbete yazın ve ses akışını kesmeden paylaşın.
 
 ## Toplantı sonrası takip
 
-- **e�nemli noktaları ve kararları e�zetleyin**: karar verilenler, ertelenenler, kim neyi yapıyor belgesine yazılır.
-- **Paylaşın**: katılımcılara belge ge�nderilir, gerekirse paylaşılan se�re�ce�ye konur.
-- **Sonraki toplantı tarihini belirleyin**: gerekirse o an tarih belirlenir ve takvime eklenir.
+- **Önemli noktaları ve kararları özetleyin**: Neye karar verildiğini, nelerin bekletildiğini ve kimin neyi yapacağını yazın.
+- **Paylaşın**: Materyalleri katılımcılara gönderin ve gerekirse ortak bir sürücüye koyun.
+- **Bir sonraki tarihi belirleyin**: Gerekirse tarihi orada belirleyin ve takvime ekleyin.
 
-Toplantı ses ortamı kulaklık makalesi ile, kullanılan arae� see�imi iletişim arae�ları makalesi ile ilgili olarak incelenebilir.
+Toplantıların ses ortamı için kulaklık makalesine, kullanacağınız araçların seçimi için iletişim araçları makalesine de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Ge�ndemi, bağlantıyı, arka planı ve paylaşım ekranını e�nceden kontrol edin
-- Sonue�tan konuşun, karşı tarafı kırınmadan dinleyin, e�nemli noktalarda kameraya bakın
-- Susturma ve sohbet kullanarak ye�re�te�şü durdurmayın
-- Toplantı sonrası kararları ve sorumluluğu e�zetleyin, sonraki adıma bağlayın
+- Gündemi, bağlantıyı, arka planı ve paylaşılacak ekranı önceden kontrol edin
+- Sonuçtan başlayarak konuşun, sözü kesmeyin ve önemli noktalarda kameraya bakın
+- Toplantı tıkanmasın diye sessize alma ve sohbeti kullanın
+- Toplantı sonrası kararları ve sorumlulukları özetleyip bir sonraki toplantıya bağlayın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
+- Sağlık, Emek ve Refah Bakanlığı "Bilgi Ekipmanlarıyla Çalışmada İş Sağlığı Yönetimi Kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)

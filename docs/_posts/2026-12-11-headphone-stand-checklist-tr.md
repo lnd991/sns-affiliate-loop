@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Kulaklık standı seçmeden önce kontrol — yer ve boyut"
-description: "Kulaklık standı kullanmadan önce, yerini, boyutunu, istikrar kılavuzunu, kablonun düzenini, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Kulaklık standı seçmeden önce kontrol – yer ve boyut"
+description: "Kulaklık standı kullanmadan önce yerini, boyutunu, sağlamlık bilgisini, kablo düzenini, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: desk
 translation_key: headphone-stand-checklist
 lang: tr
 permalink: /tr/2026/12/11/headphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde kulaklık kullanmayı düşündüğünüzde kulaklık standı kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve boyutunu kontrol etmek önemlidir. Kulaklık kullanımı için [evde çalışma kulaklık seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/), masa üzerindeki cihazlar için PC hoparlörü seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Masanızda kulaklık kullanıyorsanız kulaklık standı almayı düşünebilirsiniz. Seçmeden önce, standın yerleştirileceği yeri ve boyutunu kontrol etmek önemlidir. Kulaklığın kullanımı için evde çalışmaya uygun kulaklık seçimi makalesine, masanızın çevresindeki ekipmanlar için [PC hoparlörü seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pc-speaker-checklist/) sayfasına göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Yer | Masa üzerinde koyulacak yer temin edilebiliyor mu? |
-| Boyut | Masaya sığabilecek bir boyut mu, yoksaölçü kılavuzunda onaylanıyor mu? |
-| İstikrar | Koyduğumuzda istikrar kılavuzda onaylanıyor mu? |
-| Kablonun düzeni | Kablonun işinize rahatsız etmeyeceği anlaşılıyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanabiliyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Yer | Masada standı koyacak yer var mı? |
+| Boyut | Masaya sığacak bir boyut mu, bu ölçü bilgisinden onaylanabiliyor mu? |
+| Sağlamlık | Koyulduğunda sağlam durup durmayacağı verilen bilgilerden anlaşılıyor mu? |
+| Kablo düzeni | Kablonun işinize engel olmayacağı anlaşılıyor mu? |
+| Saklama | Kullanılmadığında kaldırılıp saklanabiliyor mu? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanmaya başladığınızda, yerleştirilebileceği yerin varlığını ve kablonun işinize rahatsız etmeyeceğini kontrol edin. Boyut uygun değilse, koyulacak pozisyonu gözden geçirin. Saklama yeri yoksa, yerleşimi ayarlayın.
-
-İlgili makaleler olarak masa üzerine ayna seçmeden önce kontrol ve dokunmatik panel seçmeden önce kontrol sayfalarına da göz atabilirsiniz.
+Satın aldıktan sonra, koyulacak yere sığıp sığmadığını ve kablonun engel olup olmadığını kontrol edin. Boyut uymuyorsa koyulacak yeri yeniden düşünün. Saklanacak yer yoksa yerleşimi ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce, yerini, boyutunu, istikrar kılavuzunu, kablonun düzenini, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, yerleştirilebileceği yerin varlığını ve kablonun işinize rahatsız etmeyeceğini kontrol edin
-- Boyut uygun değilse, koyulacak pozisyonu gözden geçirin
+- Satın almadan önce yeri, boyutu, sağlamlık bilgisini, kablo düzenini, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra koyulacak yere sığıp sığmadığını ve kablonun engel olup olmadığını kontrol edin
+- Boyut uymuyorsa koyulacak yeri yeniden düşünün
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Eşya ve Hizmet Kalitesi Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

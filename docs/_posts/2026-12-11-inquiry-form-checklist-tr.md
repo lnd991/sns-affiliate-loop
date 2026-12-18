@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "İletişim formu hazırlığı — alanlar ve kişisel verilerin kontrolü"
-description: "İletişim formu hazırlanırken, giriş alanları, kişisel verilerin işlenmesi, gönderim sonrası yanıt verme, istekli gönderilere karşı önlem ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "İletişim formu hazırlığı – alanlar ve kişisel verilerin kontrolü"
+description: "İletişim formu hazırlarken, giriş alanlarını, kişisel verilerin işlenmesini, gönderim sonrası yanıtı, istenmeyen gönderilere karşı önlemleri ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: business
 translation_key: inquiry-form-checklist
 lang: tr
 permalink: /tr/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
+affiliate_advertiser: "formrun"
 ---
 
-Yan iş web sitesi veya iş tanıtım sayfasında iletişim yöntemi olarak iletişim formu kullanılır. Formu kurmadan önce, toplanacak alanları ve kişisel verilerin işlenmesini, gönderim sonrası yanıt vermeyi belirlemek önemlidir. Web sitesi açılmadan önceki doğrulama için [yan iş web sitesi açılmadan önce teyit edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/), müşteri iletişiminin kaydı için [evde çalışma müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/) sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Yan iş web sitelerinde ve iş tanıtım sayfalarında iletişim formu bir iletişim aracı olarak kullanılır. Formu kurmadan önce, hangi alanların toplanacağını, kişisel verilerin nasıl işleneceğini ve gönderim sonrası nasıl yanıt verileceğini önceden belirlemek önemlidir. Web sitesi açmadan önceki kontroller için «Yan iş için web sitesi açmadan önce kontrol edilecekler» sayfasına, müşteri iletişiminin kaydı için «Uzaktan çalışmada müşteri iletişimi» sayfasına da göz atabilirsiniz.
 
-## Kurulmadan önceki kontrol maddeleri
+## Kurulumdan önce: kontrol maddeleri
 
-Kurulmadan önce, aşağıdaki maddeleri kontrol edin.
+Kurmadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Kurulum amacı | İletişimi almayı amaçlamak ve kabul edilecek içeriğin netleştirilip netleştirilmediği |
+| Kurulum amacı | İletişim almayı amaçlamak ve kabul edilecek içeriğin netleştirilip netleştirilmediği |
 | Giriş alanları | Toplanacak alanların yanıt için gerekli kapsamda olup olmadığı |
 | Kişisel verilerin işlenmesi | Gönderilen bilginin saklama yeri ve kullanım kapsamının anlaşılıp anlaşılmadığı |
-| Gönderim sonrası yanıt | Alınan bilginin yanıt yöntemi ve tahmini dönemin belirlenip belirlenmediği |
-| İsteyici gönderi önlemi | İsteyici gönderilere karşı önlemin, işletmenin kılavuzunda onaylanıp onaylanmadığı |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutarın anlaşılıp anlaşılmadığı |
+| Gönderim sonrası yanıt | Alınan bilgiye yanıt yöntemi ve hedef sürenin belirlenip belirlenmediği |
+| İstenmeyen gönderilere karşı önlem | İstenmeyen gönderilere karşı önlemlerin sağlayıcının bilgilerinden teyit edilip edilemediği |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutarın anlaşılıp anlaşılmadığı |
 
-## İşletim sırasındaki kontrol
+## İşletim sırasında
 
-İşletim başladığında, toplanan alanların yanıt için gerekli kapsamı aşıp aşmadığı kontrol edilir. Gönderilen bilgi iş için gerekli kapsamda saklanır, gerek kalmayan bilginin işlenmesi gözden geçirilir. Yanıt tahmini işlecelere uygun değilse, yanıt akışı ayarlanır.
+İşletim başladığında, toplanan alanların yanıt için gerekli kapsamı aşıp aşmadığını kontrol edin. Gönderilen bilgiyi yalnızca iş için gerekli kapsamda saklayın ve artık gerekli olmayan bilginin nasıl işleneceğini gözden geçirin. Yanıt için hedef süre işe uygun değilse yanıt sürecini ayarlayın.
 
 ## Özet
 
-- Kurulmadan önce, kurulum amacını, giriş alanlarını, kişisel verilerin işlenmesini, gönderim sonrası yanıtı, istekli gönderi önlemini ve fiyat koşullarını kontrol edin
+- Kurmadan önce kurulum amacını, giriş alanlarını, kişisel verilerin işlenmesini, gönderim sonrası yanıtı, istenmeyen gönderilere karşı önlemleri ve fiyat koşullarını kontrol edin
 - Toplanan alanları yanıt için gerekli kapsamda tutun ve gönderilen bilginin saklama kapsamını belirleyin
-- Yanıt tahmini işlecelere uygun değilse, yanıt akışını ayarlayın
+- Yanıt için hedef süre işe uygun değilse yanıt sürecini ayarlayın
 
-Birlikte okunabilir: e-posta imzası hazırlığı ve doğrulama — gönderimden önce yazılması gerekenler ve görünümü, verginin ödeme yönteminin doğrulanması — ödeme yöntemine göre hazırlığın resmi bilgilerle incelenmesi sayfalarına da göz atabilirsiniz.
+İlgili makaleler: [Yan iş web sitesi için alan adı kaydı – kayıt ve yenileme adımlarının kontrolü](/sns-affiliate-loop/tr/2026/12/11/domain-registration-checklist/), [Uygulama geliştirme siparişi – gerekli özelliklerin ve kontrol maddelerinin düzenlenmesi](/sns-affiliate-loop/tr/2026/12/11/app-development-ordering-checklist/), [Makaleye satış ortaklığı reklamı koymadan önce – etiket, içerik ve ortaklık kontrolü](/sns-affiliate-loop/tr/2026/12/10/iteration-142-affiliate-advertising-checklist/)
 
 ## Kaynaklar
 
-- Japonya Kişisel Verileri Koruma Kurumu «Kişisel Verilerin Korunması Kanonu ve diğerleri»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Kişisel Bilgileri Koruma Komisyonu «Kişisel Verilerin Korunması Kanunu ve ilgili düzenlemeler»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Eşya ve Hizmet Kalitesi Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

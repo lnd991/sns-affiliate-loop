@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Stilus kalemini kullanmadan önce denetim — uyumlu cihaz ve şarj yönteminin kontrolü"
-description: "Stilus kalemini kullanmadan önce, uyumlu cihazı, şarj yöntemini, saklama yerini, kalemin ucunun kullanımını, boyutunu ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Stilus kalemi satın almadan önce: uyumlu cihazların ve şarjın kontrolü"
+description: "Stilus kalem edinmeden önce uyumlu cihazları, şarj yöntemini, saklama yerini, kalem ucunun kullanımını, boyutunu ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım özetliyoruz."
 category: device
 translation_key: stylus-pen-checklist
 lang: tr
 permalink: /tr/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Tablette not almak veya işlem yapmak istendiğinde stilus kalemi kullanımı düşünülebilir. Seçmeden önce, uyumlu cihazın caseini ve şarj yöntemini kontrol etmek önemlidir. Tablet hazırlığı için tabletteki kullanımdan önce denetimi ve yerleştirme düzeni için kitap standı kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Tablette not alıyor veya çalışıyorsanız stilus kalem edinmeyi düşünebilirsiniz. Seçim yapmadan önce, uyumlu cihazlara ilişkin kılavuzu ve nasıl şarj edileceğini kontrol etmek önemlidir. Tabletin hazırlanması için satın almadan önce tablet kontrolü, yerleşim için satın almadan önce kitap standı kontrolü yazılarına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Edinmeden önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Kontrol edilecek şey |
 | --- | --- |
-| Uyumlu cihaz | Kullanılacak cihazla uyumlu case rehberde onaylandı mı? |
-| Şarj yöntemi | Şarj yöntemi ve şarj zamanı anlaşılıyor mu? |
-| Saklama yeri | Kullanılmadığında koyulacak yer temin edilmiş mi? |
-| Kalemin ucunun kullanımı | Kalemin ucunun değiştirme prosedürü ve kullanımı anlaşılıyor mu? |
-| Boyut | Elde tutulup kolayca kullanılabilecek boyut anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Uyumlu cihazlar | Kullanacağınız cihazla uyumluluk kılavuzunu kontrol ettiniz mi? |
+| Şarj yöntemi | Şarj yöntemi ve ne zaman şarj edileceği net mi? |
+| Saklama yeri | Kullanmadığınızda koyacağınız yeri temin ettiniz mi? |
+| Kalem ucunun kullanımı | Kalem ucunu değiştirme prosedürü ve nasıl kullanılacağı net mi? |
+| Boyut | Tutması ve kullanması kolay bir boyut mu? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekten ödenecek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Edindikten sonra
 
-Kullandıktan sonra kullanılacak cihazda kullanılabildiğini ve şarj durumunu kontrol edin. Kullanılamıyorsa uyumlu cihazın rehberini gözden geçirin. Şarj olunamıyorsa şarj yöntemini tekrar kontrol edin.
+Edindikten sonra kullandığınız cihazla çalışıp çalışmadığını ve şarj durumunu kontrol edin. Çalışmıyorsa uyumlu cihazlara ilişkin kılavuzu gözden geçirin. Şarj olmuyorsa şarj yöntemini yeniden kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce uyumlu cihazı, şarj yöntemini, saklama yerini, kalemin ucunun kullanımını, boyutunu ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra kullanılacak cihazda kullanılabildiğini ve şarj durumunu kontrol edin
-- Kullanılamıyorsa veya şarj olunamıyorsa rehberi ve şarj yöntemini gözden geçirin
+- Edinmeden önce uyumlu cihazları, şarj yöntemini, saklama yerini, kalem ucunun kullanımını, boyutunu ve fiyat koşullarını kontrol edin
+- Edindikten sonra kullandığınız cihazla çalışıp çalışmadığını ve şarj durumunu kontrol edin
+- Çalışmıyorsa veya şarj olmuyorsa kılavuzu ve şarj yöntemini gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Dürüst Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

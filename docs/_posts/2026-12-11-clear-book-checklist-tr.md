@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Saydam dosya kullanım öncesi denetimi — içine konulacak evrak ve cebet kontrolü"
-description: "Saydam dosya kullanmadan önce, içine konulacak evrakların kapsamı, cebet sayısı, tek cebetin kalınlığı, kapağın sertliği, yerleştirme yeri ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Şeffaf dosya kitabı almadan önce — konulacak belgeler ve ceplerin kontrolü"
+description: "Şeffaf dosya kitabı kullanmaya başlamadan önce konulacak belgelerin kapsamını, cep sayısını, cep başına kalınlığı, kapağın sertliğini, saklama yerini ve fiyat koşullarını adım adım kontrol etme rehberi."
 category: business
 translation_key: clear-book-checklist
 lang: tr
 permalink: /tr/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saydam dosya, birden fazla cebeti bir kitap halinde birleştirip bırakmış olduğu halde belgeleri ayırabilmesi için taşıma ile ilgili çok sayıda belge olduğu zaman kullanışlı bir araçtır. Alışverişten önce, içine konulacak evrakların kapsamı ve cebet sayısının uyumlu olduğundan emin olun, böylece daha sonra değiştirme zorunda kalmazsınız. Belgeleri tek tek ayırma yöntemi için saydam dosya kullanım öncesi denetimi ve belgeleri dik durmakta saklama yöntemi için dosya kutusu kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Şeffaf dosya kitabı, birden fazla cebi tek bir ciltte birleştirirken belgeleri ayrı tutmanızı sağlar; bu nedenle çok sayıda belgeyi yanınızda taşırken kullanışlıdır. Almadan önce belgelerin kapsamı ile cep sayısının örtüştüğünü doğrularsanız sonradan değiştirmek zorunda kalmazsınız. Belgeleri tek tek ayırma yöntemi için [şeffaf dosya almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısı da yardımcı olur; belgeleri dik tutarak saklamak için [dosya kutusu almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazısına göz atabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| İçine konulacak evrak | Birleştirilecek evrak türü ve adedi önce yazılmış mı? |
-| Cebet sayısı | Ayırmak istenen evrak sayısına cebet sayısı yeterli mi? |
-| Tek cebetin kalınlığı | Tek cebete konulacak evrak kalınlığı için boşluk var mı? |
-| Kapağın sertliği | Evrak konulduğunda kapağın fazla sallanmadığı |
-| Yerleştirme yeri | Açılıp genişletilebilecek düz bir yer var mı? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Konulacak belgelerin kapsamı | Düzenlenecek belgelerin türü ve sayısını önceden yazıp netleştirdiniz mi? |
+| Cep sayısı | Ayırmak istediğiniz belge sayısı için cep sayısı yeterli mi? |
+| Cep başına kalınlık | Tek cebe koyacağınız belgelerin kalınlığı için yer var mı? |
+| Kapağın sertliği | Belgeler içindeyken kapak fazla eğilmiyor mu? |
+| Saklama yeri | Açıp yayabileceğiniz düz bir yer var mı? |
+| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Aldıktan sonra
 
-Belgeleri cebete sıkıp cebet ağızını açıp çıkış giriş kolaylığı denetleyin. Kapağın kıvrılarak kapatılması zor olduğunda, tek cebete konulacak miktarı azaltın ve bölme şeklini değiştirin. Taşıdıktan sonra belgelerin kayması varsa, cebet kalınlığı ve evrak kombinasyonunu gözden geçirin.
+Belgeleri koyduktan sonra cep ağızlarından bir şeylerin kolay girip çıktığını kontrol edin. Kapak eğilip kapanması zorsa tek cebe koyduğunuz miktarı azaltın ve ayırma şeklinizi değiştirin. Taşıdıktan sonra belgeler kaydıysa cep kalınlığı ile belge kombinasyonunu gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce, içine konulacak evrakların kapsamı, cebet sayısı, tek cebetin kalınlığı, kapağın sertliği, yerleştirme yeri ve ücret koşullarını kontrol edin
-- Kullandıktan sonra, cebetten çıkış giriş kolaylığını ve kapağın kapatılabilirliğini denetleyin
-- Kıvrıma veya kaymaya dikkat ediliyorsa, tek cebete konulacak miktarı ve bölme şeklini gözden geçirin
+- Almadan önce konulacak belgelerin kapsamını, cep sayısını, cep başına kalınlığı, kapağın sertliğini, saklama yerini ve fiyat koşullarını kontrol edin
+- Aldıktan sonra ceplere bir şeylerin kolay girip çıktığını ve kapağın kolay kapanıp kapanmadığını kontrol edin
+- Eğilme veya kayma sizi rahatsız ediyorsa tek cebe koyduğunuz miktarı ve ayırma şeklinizi gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

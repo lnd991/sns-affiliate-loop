@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Dosya ferfası kullanım öncesi denetimi — bağlanacak evraklar ve boyut kontrolü"
-description: "Dosya ferfası kullanmadan önce bağlanacak evrakların kapsamı, boyutu, bağlama yöntemi, saklama yeri, çıkarma yöntemi ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Dosya klasörü satın almadan önce — tutacağı evrakları ve boyutunu kontrol etme"
+description: "Dosya klasörünün tutacağı evrakları, boyutunu, bağlama yöntemini, saklama yerini, çıkarma yöntemini ve fiyat koşullarını satın almadan önce nasıl kontrol edeceğiniz."
 category: business
 translation_key: binder-checklist
 lang: tr
 permalink: /tr/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Evrakları bağlayarak saklamak istediğinizde dosya ferfası kullanılabilir. Seçmeden önce bağlanacak evrakların kapsamı ve boyutu kontrol etmek önemlidir. Evrak saklaması için evrak kutusu kullanım öncesi denetimini, evrakları dik durmakta tutma için dosya tutucu kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Evrakları bir arada bağlayıp saklamak istediğinizde dosya klasörü kullanmayı düşünebilirsiniz. Bir tane seçmeden önce ne kadar evrak tutacağını ve boyutunu kontrol edin. Evrak saklama için evrak kutusu satın almadan önceki kontrole; evrakları dik tutmak için dosya tutucu satın almadan önceki kontrole bakabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Kullanmadan önceki kontrol maddeleri
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Bağlanacak evrak | Bağlanacak evrak türü ve miktarı belirlenmiş mi? |
-| Boyut | Evrak sığan boyut mu, kılavuzda anlaşılıyor mu? |
-| Bağlama yöntemi | Bağlama şekli anlaşılıyor mu? |
-| Saklama yeri | Dosya ferfası için saklama yeri ayrılmış mı? |
-| Çıkarma yöntemi | Evrak çıkarma şekli anlaşılıyor mu? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Bağlanacak evrak kapsamı | Bağlanacak evrak türleri ve miktarı belirlendi mi? |
+| Boyut | Evraklar için yeterince büyük mü ve bu ürün bilgilerinden anlaşılabiliyor mu? |
+| Bağlama yöntemi | Bağlama yöntemi net mi? |
+| Saklama yeri | Dosya klasörünü saklayacak bir yer sağlanabiliyor mu? |
+| Çıkarma yöntemi | Evrakları çıkarma yöntemi net mi? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Kurulumdan sonraki kontrol
 
-Kullandıktan sonra evrakları bağlayıp açma-kapama yapıp yapamadığınızı ve saklama yerine sığıp sığmadığınızı kontrol edin. Sığmıyorsa bağlanacak evrakların kapsamını gözden geçirin. Açma-kapama zor olduğunda bağlama şeklini tekrar kontrol edin.
-
-İlgili yazı olarak aile ve ekiple takvim paylaşımı — takvim ayarlarını da inceleyebilirsiniz.
+Klasörü edindikten sonra evrakları içine bağlayın; düzgün açılıp kapandığını ve saklama yerine sığdığını kontrol edin. Sığmıyorsa bağlanacak evrak kapsamını yeniden gözden geçirin. Açıp kapatmak zorsa bağlama yöntemini tekrar kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce evrakların kapsamı, boyutu, bağlama yöntemi, saklama yeri, çıkarma yöntemi ve ücret koşullarını kontrol edin
-- Kullandıktan sonra evrakları bağlayıp açma-kapama yapıp yapamadığınızı ve saklama yerine sığıp sığmadığınızı kontrol edin
-- Sığmıyorsa bağlanacak evrakların kapsamını gözden geçirin
+- Satın almadan önce evrak kapsamını, boyutu, bağlama yöntemini, saklama yerini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra evrakları içine bağlayın; düzgün açılıp kapandığını ve saklama yerine sığdığını kontrol edin
+- Sığmıyorsa bağlanacak evrak kapsamını yeniden gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

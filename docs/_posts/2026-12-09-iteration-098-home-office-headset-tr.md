@@ -1,52 +1,54 @@
 ---
 layout: post
-title: "Evden e�alışma kulaklık see�imi  Eonline toplantı sesinin de�zenlenmesi"
-description: "Evden e�alışma online toplantılarında anlaşılır ses sağlamak ie�in kulaklık see�imi ve toplantı e�ncesi kontrol noktaları de�zenlenir."
+title: "Evden çalışma için kulaklık seçimi — çevrim içi toplantılarda sesinizi net duyurma"
+description: "Evden çalışırken çevrim içi toplantılarda sesinizin kolay duyulması için kulaklık seçimi ve toplantı öncesi kontrol noktaları."
 category: device
 translation_key: iteration-098-home-office-headset
 lang: tr
 permalink: /tr/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
-Evden e�alışma online toplantılarında sesin anlaşılır olmasına bağlı olarak iletişim değişir. Klima sesi, trafik sesi, aile konuşması gibi eve e�zge� arka plan sesleri de e�nlenmek istenen konulardandır. Burada kulaklık see�imi ve toplantı e�ncesi kontrol noktaları de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken yapılan çevrim içi toplantılarda sesinizin kolay duyulup duyulmaması, mesajınızı ne kadar iyi ilettiğinizi etkiler. Evde karşılaşılan klima sesi, trafik gürültüsü ve aile üyelerinin konuşması gibi arka plan gürültülerinden de kaçınmak istersiniz. Burada kulaklık seçimini ve toplantı öncesinde kontrol edilecekleri düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kulaklık see�imi
+## Kulaklık nasıl seçilir
 
-- **Takma te�re�**: başa takılan e�st baŁEte�re�, kulağı kaplayan kapalı te�r ve hafif ie� kulak te�re� vardır. Uzun se�re takılacaksa, yan basıncının e�ok ye�ksek olup olmadığı kontrol edilir.
-- **Mikrofon**: ağıza yakınlaştırılabilen boom mikrofon toplayıcıdır ancak e�evreden gelen sesi de alır. Mikrofonun ye�nelimliliği ve ge�re�lte� azaltma e�zelliği olup olmadığı kontrol edilir.
-- **Bağlantı ye�ntemi**: kablolu gecikme az ve kararlıdır, kablosuz hareket edebilirliktir. Kablosuz se�rekli kullanım se�resi ve şarj ye�ntemi kontrol edilir.
-- **Birden fazla cihaza bağlantı**: dize�ste� bilgisayar ve akıllı telefon birlikte kullanılacaksa, e�oklu nokta bağlantısı olup olmadığı değerlendirme e�le�e�te�de�r.
-- **Ge�zle�kle birlikte kullanım**: ge�zle�k sapının ağrısına neden olup olmadığı, kulaklığın yumuşaklığı kontrol edilir.
+- **Takma biçimi**: Başa takılan üstten modeller, kulakları saran kapalı modeller ve hafif kulak içi modeller vardır. Uzun süre takacaksanız sıkma kuvvetinin fazla olmamasını kontrol edin.
+- **Mikrofon**: Ağzınıza yakın konumlandırılabilen bom mikrofon sesi kolay alır, ama çevredeki sesi de alır. Mikrofonun yönlülüğünü ve gürültü azaltma olup olmadığını kontrol edin.
+- **Bağlantı yöntemi**: Kablolu bağlantı gecikmesi az ve kararlıdır; kablosuz ise hareket etmeyi kolaylaştırır. Kablosuz modellerde sürekli kullanım süresini ve şarj yöntemini kontrol edin.
+- **Birden fazla cihaza bağlantı**: Hem dizüstü bilgisayar hem akıllı telefon kullanıyorsanız çok noktalı bağlantı desteği belirleyici bir unsurdur.
+- **Gözlükle kullanım**: Gözlük sapıyla çakışmadığını ve kulak yastıklarının ne kadar yumuşak olduğunu kontrol edin.
 
-## Ses ayarlarının kontrole�
+## Ses ayarlarının kontrolü
 
-- **İşletim sistemi giriŁEayarı**: Windows ie�in «Ayarlar»'ndaki «Ses», Mac ie�in «Sistem Ayarları'ndaki «Ses» ile giriŁEcihazının doğru see�ilip see�ilmediği kontrol edilir.
-- **Uygulama tarafı ayarı**: toplantı uygulamasının mikrofonu ve hoparle�re�ne�n kullanılan kulaklık olup olmadığı kontrol edilir. Uygulama ie�inde ge�re�lte� bastırma e�zelliği varsa etkinleştirilir.
-- **Ses seviyesi ayarı**: mikrofon sesi e�ok de�şükse karşı taraf duymaz, e�ok ye�ksekse ses bozulur. Kaydederek kontrol edilir.
-- **Susturma konumu**: toplantı sırasında anında susturabilmek ie�in de�ğme konumu veya kısayol kontrol edilir.
+- **İşletim sistemi giriş ayarları**: Windows'ta «Ayarlar» altında «Ses», Mac'te «Sistem Ayarları» altında «Ses» bölümünde doğru giriş cihazının seçili olduğunu kontrol edin.
+- **Uygulama ayarları**: Toplantı uygulamasının mikrofon ve hoparlörünün kullandığınız kulaklığa ayarlı olduğunu kontrol edin. Uygulamada gürültü bastırma özelliği varsa etkinleştirin.
+- **Ses düzeyi ayarı**: Mikrofon ses düzeyi çok düşükse karşı taraf sizi duyamaz, çok yüksekse ses bozulur. Kayıt yapıp kontrol edin.
+- **Sessize alma konumu**: Toplantı sırasında hızlıca sessize alabilmek için düğmenin konumunu veya kısayolu kontrol edin.
 
-## Arka plan sesini azaltan ye�ntemler
+## Arka plan gürültüsünü azaltma yolları
 
-- Klima re�zgarının doğrudan mikrofonun e�zerine gelmeyecek şekilde oturulur
-- Konuşulmadığında susturulur
-- Kapı kapatılır, gerekirse aileye toplantı zamanı iletilir
-- Mikrofon yakınında sert bir masa veya duvar varsa yankı oluşur, konuşma ye�ne� değiştirilir
+- Klimanın hava akışının doğrudan mikrofona gelmediği bir yerde oturun
+- Konuşmadığınızda kendinizi sessize alın
+- Kapıyı kapatın ve gerekirse ailenize toplantı saatini bildirin
+- Mikrofonun yakınında sert masa veya duvar varsa yankı oluşması kolaydır, konuşurken baktığınız yönü değiştirin
 
-## Toplantı e�ncesi test
+## Toplantı öncesi test
 
-Toplantıdan e�nce, kayıt e�zelliği veya test araması ile ses kontrol edilir. Anlaşılır değilse, mikrofon ile mesafe, giriŁEses seviyesi, ge�re�lte� bastırma ayarı sırayla ge�zden gee�irilir. e�evre birim de�zenlemesi e�evre birim makalesi ile, toplantı ye�re�te�şü online toplantı makalesi ile ilgili olarak incelenebilir.
+Toplantıdan hemen önce kayıt özelliği veya test araması ile sesinizi kontrol edin. Zor duyuluyorsa sırasıyla mikrofona olan mesafeyi, giriş ses düzeyini ve gürültü bastırma ayarlarını gözden geçirin. Çevre birimlerini düzenlemek için [çevre birimleri makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/), toplantıların nasıl yürütüleceği için [çevrim içi toplantı makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-107-home-office-communication/) bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Takma te�re�, mikrofon, bağlantı ye�ntemi, birden fazla cihaz uyumluluğuyla see�ilir
-- İşletim sistemi ve uygulama her ikisinde de giriŁEcihazı ve ses seviyesi kontrol edilir
-- Susturma anında kullanılabilir hale getirilir, arka plan sesi azaltılır
-- Toplantı e�ncesi kayıt veya test araması ile ses kontrol edilir
+- Takma biçimi, mikrofon, bağlantı yöntemi ve birden fazla cihaz desteğine göre seçin
+- Giriş cihazını ve ses düzeyini hem işletim sisteminde hem uygulamada kontrol edin
+- Sessize almayı hızlı kullanılabilir hâle getirin ve arka plan gürültüsünü azaltın
+- Toplantı öncesi kayıt veya test araması ile sesinizi kontrol edin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)

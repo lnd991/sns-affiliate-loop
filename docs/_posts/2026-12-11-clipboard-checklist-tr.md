@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Klip Takması Kullanmadan Önce Kontrol — Sabitlenen Belgelerin ve Boyutun Kontrolü"
-description: "Klip takması kullanmadan önce, sabitlenen belgenin kapsamını, boyutunu, sabitleme şekli, saklama yerini, çıkarma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Klip tahtası almadan önce — sabitlenecek belgeler ve boyut kontrolü"
+description: "Klip tahtası kullanmaya başlamadan önce sabitlenecek belgelerin kapsamını, boyutunu, sabitleme şeklini, saklama yerini, belge çıkarma şeklini ve fiyat koşullarını adım adım kontrol etme rehberi."
 category: business
 translation_key: clipboard-checklist
 lang: tr
 permalink: /tr/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri sabitleyerek kullanıyorsanız, klip takması kullanmayı düşünebilirsiniz. Seçmeden önce, sabitlenen belgenin kapsamını ve boyutunu kontrol etmek önemlidir. Belge saklama için Belge Kutusu Kullanmadan Önce Kontrol ve belge bağlama yöntemi için Dosya Dosyası Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Belgeleri klipsleyerek kullanıyorsanız klip tahtası kullanmayı düşünebilirsiniz. Seçmeden önce sabitleyeceğiniz belgelerin kapsamını ve boyutunu kontrol etmek önemlidir. Belge saklamak için [belge çantası almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/), belgeleri ciltlemek için [klasör almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazılarına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| Sabitlenen belge kapsamı | Sabitlenecek belgenin büyüklüğü ve sayısı kılavuzda anlaşılıyor mu? |
-| Boyut | Yere sığacak boyut mu, kılavuzda anlaşılıyor mu? |
-| Sabitleme şekli | Sabitleme yöntemi anlaşılıyor mu? |
-| Saklama yeri | Klip takmasının saklanacağı yer temin edilmiş mi? |
-| Çıkarma şekli | Belgenin nasıl çıkarıldığı biliniyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Sabitlenecek belgelerin kapsamı | Sabitleyeceğiniz belgelerin boyutu ve sayısı kılavuzdan net mi? |
+| Boyut | Koyacağınız yere sığacak boyutta mı, kılavuzdan net mi? |
+| Sabitleme şekli | Nasıl sabitlediğini biliyor musunuz? |
+| Saklama yeri | Klip tahtasını saklayacağınız yeri ayırdınız mı? |
+| Belge çıkarma şekli | Belgeleri nasıl çıkaracağınızı biliyor musunuz? |
+| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonra
 
-Kullanıma başladığınızda, belgeyi sabitleyin, sabitlenebildiği ve çıkarılamayıp çıkarılabileceğini kontrol edin. Sabitlemek zor olduğu gibi görünüyorsa, sabitlenen belgenin kapsamını gözden geçirin. Yer uygun değilse, saklama yerini düzenleyin.
+Aldıktan sonra belgeleri klipsleyip tutup tutmadığını ve çıkıp çıkmadığını kontrol edin. Klipslemek zorsa sabitleyeceğiniz belgelerin kapsamını gözden geçirin. Yer uygun değilse saklama yerini ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce belgenin kapsamını, boyutunu, sabitleme şekli, saklama yerini, çıkarma şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra belgeyi sabitleyin, sabitlenebildiği ve çıkarılamayıp çıkarılabileceğini kontrol edin
-- Sabitlemek zor olduğu gibi görünüyorsa, sabitlenen belgenin kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Almadan önce belgelerin kapsamını, boyutunu, sabitleme şeklini, saklama yerini, belge çıkarma şeklini ve fiyat koşullarını kontrol edin
+- Aldıktan sonra belgeleri klipsleyip tutup tutmadığını ve çıkıp çıkmadığını kontrol edin
+- Klipslemek zorsa sabitleyeceğiniz belgelerin kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

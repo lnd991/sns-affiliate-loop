@@ -1,54 +1,78 @@
 ---
 layout: post
-title: "Web kamerası tanınmıyor olduğunda kontrol prosede�re�  Ebağlantı, izin, uygulama, se�re�ce� sırasıyla be�le�nme"
-description: "Web kamerası ge�re�nme�yorsa, kablo ve ue�, Windows kamera izni, uygulama tarafındaki cihaz see�imi, se�re�ce� sırasıyla be�le�nen kontrol prosede�re� de�zenlenir."
+title: "Web kamerası tanınmadığında kontrol adımları — bağlantı, izin, uygulama ve sürücüyü sırayla ayırmak"
+description: "Web kamerası görüntü vermediğinde kablo ve bağlantı noktası, Windows kamera izni, uygulama tarafındaki cihaz seçimi ve sürücü sırasıyla kontrol etme adımlarını özetliyoruz."
 category: device
 translation_key: iteration-146-device-webcam-not-detected
 lang: tr
 permalink: /tr/2026/12/15/iteration-146-device-webcam-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51002.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kamera ge�re�nmediği zaman, arıza kararlaştırmadan e�nce, bağlantı ↁEizin ↁEuygulama ↁEse�re�ce� sırasıyla denetlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�nce «nerede ge�re�nme�yor» be�le�n
+Kamera görüntü vermediğinde, hemen arıza demeyin; bağlantı → izin → uygulama → sürücü sırasıyla kontrol edin.
 
-ge�re�nmeme aralığına ge�re, bakılacak yer be�le�ne�r.
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Web kamerası kontrolü: bağlantı, izin, uygulama, sürücü sırasıyla yapılır">
+<defs><marker id="arr146" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="90" y="82" text-anchor="middle" fill="#ffffff" font-size="16">1. Bağlantı</text>
+<path d="M175 75H205" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr146)"/>
+<rect x="215" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="295" y="82" text-anchor="middle" fill="#ffffff" font-size="16">2. İzin</text>
+<path d="M380 75H410" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr146)"/>
+<rect x="420" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="500" y="82" text-anchor="middle" fill="#ffffff" font-size="16">3. Uygulama</text>
+<path d="M585 75H615" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr146)"/>
+<rect x="625" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="705" y="82" text-anchor="middle" fill="#ffffff" font-size="16">4. Sürücü</text>
+</svg>
+<figcaption>Yukarı akıştan sırayla kontrol edilir.</figcaption>
+</figure>
 
-| belirti | şüphelenilen sebep | e�nce kontrol edilecek yer |
+## Önce «nerede görüntü yok» ayrımını yapın
+
+Görüntünün olmadığı kapsama göre bakılacak yeri ayırın.
+
+| Belirti | Şüphelenilecek neden | İlk kontrol edilecek yer |
 | --- | --- | --- |
-| herhangi bir uygulama ge�re�nme�yor | bağlantı, izin, se�re�ce� | kablonun, Windows ayarları |
-| belirli bir uygulama ge�re�nme�yor | uygulamanın cihaz see�imi | uygulamanın kamera ayarı |
+| Hiçbir uygulamada görüntü yok | Bağlantı, izin, sürücü | Kablo, Windows ayarları |
+| Sadece belirli bir uygulamada görüntü yok | Uygulamanın cihaz seçimi | Uygulamanın kamera ayarları |
 
-«herhangi bir uygulama ge�re�nme�yor» durumunda, kamera Windows tarafından tanınmıyor veya izin ve se�re�ce� tarafında sebep vardır. «belirli bir uygulama ge�re�nme�yor» durumunda, kamera ge�vdesinin e�alışma olasılığı daha ye�ksek olduğu ie�in, e�nce uygulamanın ayarına bakılır.
+«Hiçbir uygulamada görüntü yok» ise kamera Windows tarafından tanınmıyordur veya izin/sürücü tarafında sorun vardır. «Sadece belirli bir uygulamada görüntü yok» ise kamera büyük olasılıkla çalışıyordur; önce o uygulamanın ayarlarına bakın.
 
-## Fiziksel bağlantı ve uca kontrol
+## Fiziksel bağlantıyı ve bağlantı noktasını kontrol edin
 
-kablonun sonuna kadar takıldığı, uca toz olmadığına bakılır. USB donğu e�zerindense, PC ge�vdesine doğrudan takılır. donğu USB hub see�imi makalesine de bakılabilir. kablo ge�re�ne�şle aynı olsa da yalnızca şarj ie�in olanlar vardır. ue�a şeklinin uygun olup olmadığı, zorla ge�e� uygulanmadığı da kontrol edilir.
+Kablonun sonuna kadar takılı olup olmadığını, bağlantı noktasında toz olup olmadığını kontrol edin. USB hub üzerinden bağlıysa doğrudan PC'nin kendisine takın. Hub için USB hub seçiminin kullanım öncesi denetimi de faydalı olur. Kablolar aynı görünse de sadece şarj amaçlı olanlar vardır. Bağlantı noktasının şeklinin uyup uymadığını, zorlayıcı kuvvet uygulanıp uygulanmadığını da kontrol edin.
 
-## Windows kamerası iznini kontrol edin
+## Windows'un kamera iznini kontrol edin
 
-Microsoft'un rehberine ge�re, ayarlardan «gizlilik ve ge�venlik»'den «kamera» ae�ılır, «kamera erişimi» ae�ık tutulur, uygulama bazlı izin de kontrol edilir. tarayıcı veya toplantı uygulaması masae�ste� uygulama olarak sayıldığı ie�in, «masae�ste� uygulamalara kamera erişimine izin ver» de ae�ık tutulur. «uygulamalara kamera erişimine izin ver» ae�ık değilse, aşağıdaki listeden uygulama bazlı izin ae�ılabilir. listede olmayan uygulama, Microsoft Store dışındaki masae�ste� uygulaması olabilir. masae�ste� uygulaması izinleri uygulama bazlı olarak değiştirilemez, genel olarak izin veren ayar kullanılır.
+Microsoft'un kılavuzuna göre Ayarlar'dan «Gizlilik ve güvenlik» bölümünde «Kamera»yı açın, «Kameraya erişim»i açtıktan sonra uygulama bazında izinleri de kontrol edin. Tarayıcılar ve toplantı uygulamaları masaüstü uygulaması sayıldığından «Masaüstü uygulamalarının kameraya erişmesine izin ver»i de açın. «Uygulamaların kameraya erişmesine izin ver» açıksa, altındaki listede uygulama bazında izni açıp kapatabilirsiniz. Listede olmayan uygulamalar Microsoft Store dışından yüklenmiş masaüstü uygulamaları olabilir. Masaüstü uygulamalarının izni uygulama bazında değiştirilemediğinden toplu izin ayarı kullanılır.
 
-## Uygulama tarafındaki kamera see�imini kontrol edin
+## Uygulama tarafındaki kamera seçimini kontrol edin
 
-Google Meet'de, katılmadan e�nceki e�n izlemenin altındaki ae�ılan mene�den, toplantı sırasında kameranın yanındaki ok de�ğmesinden kamera see�ilir. katılmadan e�nceki e�n izleme ekranının alt kısmında mikrofon, hoparle�r, kamera listelenir. kameraya basıldığında test edilebilir, e�n izlemede ge�re�nte� e�ıkıyorsa kamera e�alışmaktadır. toplantı sırasında değiştirilmek istendiğinde, kameranın yanındaki ok de�ğmesine basılır. birden fazla kamera bağlıysa, listeden kullanılan see�ilir. mikrofon Web toplantısı ses kontrole� makalesine de bakılabilir.
+Google Meet'te katılmadan önceki önizlemenin alt kısmındaki açılır listeden, toplantı sırasında ise kamera simgesinin yanındaki oktan kamera seçilebilir. Katılmadan önceki önizleme ekranının altında mikrofon, hoparlör ve kamera sıralanır. Kameraya basınca test yapılır; önizlemede görüntü çıkıyorsa kamera çalışıyor demektir. Toplantı sırasında değiştirmek için kamera simgesinin yanındaki oka basın. Birden çok kamera bağlıysa listeden kullanılacak olanı seçin. Mikrofon için [web toplantısı ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) de faydalı olur.
 
-## Se�re�ce�ye� ge�ncelleyin
+## Sürücüyü güncelleyin
 
-Microsoft'un rehberine ge�re, Windows Update'den e�nerilen se�re�ce� otomatik olarak edinilebilir. «ayarlar»'dan «Windows Update» ae�ılır, «gelişmiŁEsee�enekler»'den «diğer Microsoft e�re�nlerinin ge�ncellemesini al» ae�ılır. sonra «isteğe bağlı ge�ncellemeler»'den se�re�ce� ge�ncellemesi varsa see�ilip «indir ve ye�kle» e�alıştırılır. tamamlandıktan sonra yeniden başlatılmamışsa da yeniden başlatılır. Windows Update'de bulunamazsa, e�reticinin resmi sitesinden kullanılan Windows'a uygun se�re�ce� aranır. yine ge�re�nme�yorsa, farklı kablo, ue�, PC ile denenir, sonue� not alınır. başka bir PC'de ge�re�ne�rse PC tarafı, ge�re�nme�yorsa kamera tarafı sebep olasılığı daha ye�ksektir.
+Microsoft, Windows Update ile önerilen sürücülerin otomatik olarak alınabileceğini belirtiyor. «Ayarlar»daki «Windows Update»ten «Gelişmiş seçenekler»i açın ve «Diğer Microsoft ürünleri için güncellemeler al»ı açın. Ardından «İsteğe bağlı güncellemeler»i açın; sürücü güncellemesi varsa seçip «İndir ve yükle»yi çalıştırın. Tamamlandıktan sonra yeniden başlatma istenmese de yeniden başlatın. Windows Update'te bulunamazsa, üreticinin resmi sitesinden kullandığınız Windows'a uygun sürücüyü arayın. Buna rağmen görüntü yoksa başka bir kablo, bağlantı noktası ve PC ile deneyip sonucu not edin. Başka bir PC'de görüntü geliyorsa PC tarafı, gelmiyorsa kamera tarafı olma olasılığı yüksektir.
 
-## e�zet
+## Özet
 
-- «bağlantı, izin, uygulama, se�re�ce�» sırasıyla be�le�ne�r
-- kamera erişimi ve masae�ste� uygulaması izni kontrol edilir
-- e�n izlemede ge�re�nte� e�ıkıyorsa, kamera ge�vdesi yerine ayar şüphe edilir
-- başka bir PC ile denenip sonue� not alınır, alışveriŁEson e�are
+- «Bağlantı, izin, uygulama, sürücü» sırasıyla ayırın
+- Kameraya erişimi ve masaüstü uygulamaları iznini kontrol edin
+- Önizlemede görüntü çıkıyorsa kamera gövdesinden çok ayarlardan şüphelenin
+- Başka bir PC'de denemenin sonucunu not edin; değiştirme kararını en son verin
+
+Birlikte okumanız önerilir: USB cihazı tanınmadığında — bağlantı noktası ve kablodan sırayla ayırmak, Klavye girişi geciktiğinde veya kendiliğinden tekrarladığında — bağlantıdan sırayla ayırmak, Akıllı telefon internet paylaşımı kararsız olduğunda — sinyal ve yeniden bağlantıdan sırayla ayırmak, Web kamerası görüntüsü karanlık olduğunda kontrol — aydınlatma ve arkadan ışık konumundan düzeltmek, Dokunmatik yüzey tepki vermediğinde kontrol — etkin/devre dışı ayarı ve sürücüden düzeltmek, PC uykudan dönmediğinde kontrol — güç durumu ve harici cihazlardan sırayla bakmak
 
 ## Kaynaklar
 
-- Microsoft Support «Windows'da kamera uygulama izni»: [sayfa](https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Support «donanım se�re�ce�se�ne� alma»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (kontrol edildi: 2026-12-15)
-- Google Meet Yardım «video ve ses bağlantısı»: [sayfa](https://support.google.com/meet/answer/10409699) (kontrol edildi: 2026-12-15)
-
+- Microsoft Support «Kamera uygulama izinleri»: [sayfa](https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows) (kontrol edildi: 2026-12-15)
+- Microsoft Support «Donanım sürücülerini edinme»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (kontrol edildi: 2026-12-15)
+- Google Meet Yardım «Video ve ses bağlantısı» (Connect your video & audio): [sayfa](https://support.google.com/meet/answer/10409699) (kontrol edildi: 2026-12-15)

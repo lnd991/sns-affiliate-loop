@@ -1,45 +1,46 @@
 ---
 layout: post
-title: "Kablo Tutucu Kullanmadan Önce Kontrol — Sabitlenen Kablo ve Yerinin Kontrolü"
-description: "Kablo tutucu kullanmadan önce, sabitlenen kablonun kapsamını, sabitleme yerine, montaj şekli, kablo sayısını, çıkarma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Kablo tutucu satın almadan önce — sabitlenecek kablolar ve yerin kontrolü"
+description: "Kablo tutucu kullanmaya başlamadan önce sabitlenecek kablo kapsamını, yeri, montaj yöntemini, kablo sayısını, çıkarma yöntemini ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: desk
 translation_key: cable-holder-checklist
 lang: tr
 permalink: /tr/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kablo masa üzerinde dağınık görünüyorsa, kablo tutucu kullanmayı düşünebilirsiniz. Seçmeden önce, sabitlenen kablonun kapsamını ve yerini kontrol etmek önemlidir. Şarj etrafındaki düzen için Şarj İstasyonu Kullanmadan Önce Kontrol ve kablo seçimi için USB-C Kablosu Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Masanızda kablolar dağılıyorsa kablo tutucu kullanmayı düşünebilirsiniz. Bir tane seçmeden önce, sabitlenecek kablo kapsamını ve yeri kontrol etmek önemlidir. Şarjla ilgili yerleşim için [Şarj İstasyonu Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/charging-station-checklist/), kablo seçimi için USB-C Kablo Satın Almadan Önce Kontrol yazılarına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyin kontrol edileceği |
 | --- | --- |
-| Sabitlenen kablo | Kablonun türü ve sayısı belirlenmiş mi? |
-| Sabitleme yeri | Tutucunun sabitleneceği yer temin edilmiş mi? |
-| Montaj şekli | Montaj yöntemi anlaşılıyor mu? |
-| Kablo sayısı | Sabitlenebilecek sayı kılavuzda anlaşılıyor mu? |
-| Çıkarma şekli | Çıkarma şekli anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Sabitlenecek kablolar | Sabitlenecek kablo türlerinin ve sayısının belirlenip belirlenmediği |
+| Yer | Tutucunun sabitleneceği bir yerin ayrılıp ayrılmadığı |
+| Montaj yöntemi | Montaj yönteminin net olup olmadığı |
+| Kablo sayısı | Sağlanan bilgilerden tutabileceği kablo sayısının anlaşılıp anlaşılmadığı |
+| Çıkarma yöntemi | Çıkarma yönteminin net olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanıma başladığınızda, kablo sabitleyin, kayıp kaymadığını ve çıkarılamayıp çıkarılabileceğini kontrol edin. Kayarsa, sabitleme yerine düzenleme yapın. Sayı uygun değilse, sabitlenen kablonun kapsamını gözden geçirin.
-
-İlgili makaleler olarak Fare Bantı Kullanmadan Önce Kontrol — Sabitlenen Kablo ve Yerinin Kontrolü ve Prizi Kaplayan Kapağı Kullanmadan Önce Kontrol — Kaplanan Priz ve Açılma/Kapanma Kontrolü yazılarından da yararlanılabilir.
+Kullanmaya başladıktan sonra kabloları sabitleyin ve kaymadıklarını ve çıkarılabildiklerini kontrol edin. Kayıyorsa sabitlemenin yerini ayarlayın. Sayı sığmıyorsa sabitlenecek kablo kapsamını yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce kablonun kapsamını, sabitleme yerini, montaj şekli, kablo sayısını, çıkarma şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra kablo sabitleyin, kayıp kaymadığını ve çıkarılamayıp çıkarılabileceğini kontrol edin
-- Kayarsa, sabitleme yerine düzenleme yapın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmaya başlamadan önce kablo kapsamını, yeri, montaj yöntemini, kablo sayısını, çıkarma yöntemini ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra kabloları sabitleyin ve kaymadıklarını ve çıkarılabildiklerini kontrol edin
+- Kayıyorsa sabitlemenin yerini ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Hediye ve Yanıltıcı Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

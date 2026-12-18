@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Masa Üstü Preve Kullanmadan Önce Kontrol — Yerinin ve Rüzgâr Yönünün Kontrolü"
-description: "Masa üstü preve kullanmadan önce, yerini, rüzgâr yönü ayarını, güç bağlantısını, kablo düzenini, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Masa üstü vantilatör satın almadan önce kontrol — yerleşim ve hava akışı yönü"
+description: "Masa üstü vantilatör edinmeden önce yerleşimi, hava akışı ayarını, güç kaynağını, kablo düzenini, saklamayı ve fiyat koşullarını kontrol etme yöntemi."
 category: desk
 translation_key: desk-fan-checklist
 lang: tr
 permalink: /tr/2026/12/11/desk-fan-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DSL6VZML/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Sıcak dönemlerde masa üzerinde çalışıyorsanız, masa üstü preve kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve rüzgâr yönünü kontrol etmek önemlidir. Masa çevresindeki cihazlar için Masa Üstü Nemlendirici Kullanmadan Önce Kontrol ve ayak altındaki cihaz için Ayak Isıtıcısı Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Sıcak dönemlerde masada çalışırken masa üstü vantilatör edinmeyi düşünebilirsiniz. Birini seçmeden önce yerleşimi ve hava akışı yönünü kontrol etmek önemlidir. Masanızın çevresindeki ekipmanlar için [Masa üstü nemlendirici satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/desk-humidifier-checklist/) yazısına, ayaklarınızın altındaki ekipmanlar için [Ayak ısıtıcısı satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/foot-warmer-checklist/) yazısına da bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: kontrol edilecekler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Ne kontrol edilecek |
 | --- | --- |
-| Yer | Masa üzerinde konulacak yer temin edilebiliyor mu? |
-| Rüzgâr yönü ayarı | Rüzgâr yönü çalışma yönüne doğru ayarlanabiliyor mu, kılavuzda onaylandı mı? |
-| Güç bağlantısı | Güç alınış şekli, kullanım ortamında temin edilebiliyor mu? |
-| Kablo düzeni | Güç kablosu masa üzerindeki çalışmayı engellemiyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanabiliyor mu, boyut kılavuzda anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yerleşim | Masada koyacak yer sağlanabiliyor mu? |
+| Hava akışı ayarı | Ürün bilgilerinde kontrol edildiği üzere hava akışı yönü çalışma alanınıza doğru ayarlanabiliyor mu? |
+| Güç kaynağı | Ortamınızda güç kaynağı yöntemi mevcut mu? |
+| Kablo düzeni | Güç kablosu masanın çevresindeki çalışmayı engellemeyecek mi? |
+| Saklama | Kullanılmadığında saklanabiliyor mu ve boyutu ürün bilgilerinde belirtilmiş mi? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kurduktan sonra
 
-Kullanıma başladığınızda, masa üzerinde konulabildiği ve rüzgâr yönünün çalışma yönüne doğru ayarlanabildiği kontrol edin. Yer veya rüzgâr yönü uygun değilse, konumu veya yönü düzenleyin. Kablo çalışmayı engelliyorsa, düzenini gözden geçirin.
+Kurduktan sonra masaya yerleştirilebildiğini ve hava akışı yönünün çalışma alanınıza doğru ayarlanabildiğini kontrol edin. Yerleşim veya hava akışı yönü uygun değilse konumu ya da yönü ayarlayın. Kablo çalışmanızı engelliyorsa düzenini yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, rüzgâr yönü ayarını, güç bağlantısını, kablo düzenini, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra masa üzerinde konulabildiği ve rüzgâr yönünün ayarlanabildiği kontrol edin
-- Yer veya rüzgâr yönü uygun değilse, konumu veya yönü düzenleyin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yerleşimi, hava akışı ayarını, güç kaynağını, kablo düzenini, saklamayı ve fiyat koşullarını kontrol edin
+- Kurduktan sonra masaya yerleştirilebildiğini ve hava akışı yönünün ayarlanabildiğini kontrol edin
+- Yerleşim veya hava akışı yönü uygun değilse konumu ya da yönü ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun Tele Çalışmanın Teşvikine İlişkin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

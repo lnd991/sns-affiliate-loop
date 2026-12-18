@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kalem çantası satın almadan önce kontrol — içecek yazı aleti ve yer"
-description: "Kalem çantası satın almadan önce içecek yazı aleti kapsamını, yerini, boyutunu, açılış kapatma şeklini, taşıma şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Kalem çantası satın almadan önce: içine koyacağınız yazı araçları ve saklayacağınız yer"
+description: "Kalem çantası satın almadan önce içine koyacağınız yazı araçları aralığını, saklayacağınız yeri, boyutunu, nasıl açılıp kapandığını, nasıl taşındığını ve fiyat koşullarını kontrol etme adımlarını anlatıyoruz."
 category: desk
 translation_key: pen-case-checklist
 lang: tr
 permalink: /tr/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yazı aletleri birleştirilerek yerleştirilmek istenebilir. Kalem çantası düşünüldüğünde seçmeden önce içecek yazı aleti kapsamını ve yerini kontrol etmek önemlidir. Dikilerek depolama yöntemi için kalem tutucu ön kontrolü ve küçük eşya için masa tepsisi ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+Yazı araçlarını bir arada tutmak istediğinizde kalem çantası düşünebilirsiniz. Seçmeden önce içine koyacağınız yazı araçları aralığını ve nereye koyacağınızı kontrol etmek önemlidir. Dik saklama için [Kalem tutucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pen-holder-checklist/), küçük eşyaların saklanması için [Masa tepsisi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) sayfalarına da bakabilirsiniz.
+
+## Satın almadan önce: kontrol edilecekler
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| İçecek yazı aleti kapsamı | İçecek yazı aleti türünün ve adedinin belirlendiği |
-| Yer | Çantanın yerinin temin edildiği |
-| Boyut | Yer içine sığan boyutun kılavuzda bildiği |
-| Açılış kapatma şekli | Açılış kapatma şeklinin bildiği |
-| Taşıma şekli | Taşıma şeklinin bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Yazı araçları aralığı | İçine koyacağınız yazı araçlarının türüne ve sayısına karar verdiniz mi |
+| Yerleşim | Çantayı koyacağınız bir yer sağladınız mı |
+| Boyut | Koyacağınız yere sığıyor mu veya kılavuz bunu netleştiriyor mu |
+| Nasıl açılıp kapandığı | Açma kapama yöntemi net mi |
+| Nasıl taşındığı | Taşıma yöntemi net mi |
+| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar net mi |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Satın aldıktan sonra yazı aletini içeri koyup çıkarma kolaylığını ve açılış kapatılabildiğini kontrol edin. Çıkarma zor muşsa içecek yazı aleti kapsamını gözden geçirin. Yer uygun değilse yeri ayarlayın.
+Aldıktan sonra yazı araçlarınızı içine koyun ve çıkarılmalarının kolay olup olmadığını ve açılıp kapanabildiğini kontrol edin. Çıkarmak zorsa içine koyduğunuz yazı araçları aralığını gözden geçirin. Koyduğunuz yer uygun değilse saklama yerini ayarlayın.
 
 ## Özet
 
-- Satın almadan önce yazı aleti kapsamını, yeri, boyutunu, açılış kapatma şeklini, taşıma şeklini ve fiyat koşullarını kontrol edin
-- Satın sonrasında yazı aletini içeri koyup çıkarma kolaylığını ve açılış kapatılabildiğini kontrol edin
-- Çıkarma zor muşsa yazı aleti kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yazı araçları aralığını, yerleşimi, boyutunu, nasıl açılıp kapandığını, nasıl taşındığını ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra yazı araçlarınızı içine koyun ve çıkarılmalarının kolay olup olmadığını ve açılıp kapanabildiğini kontrol edin
+- Çıkarmak zorsa içine koyduğunuz yazı araçları aralığını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın yaygınlaştırılması için yönergeler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

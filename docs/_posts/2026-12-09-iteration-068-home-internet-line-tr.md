@@ -1,60 +1,62 @@
 ---
 layout: post
-title: "Evdeki fiber hatına başvurmadan e�nce kontrol edilecek 4 nokta  Ehizmet alanı, toplam e�cret, tesisat, gere�ek hız"
-description: "Evden e�alışma ie�in fiber hatı see�erken, hizmet alanını, sağlayıcı dahil e�creti, bağlantı tesisatını ve hız ge�steriminin e�ngerilerini kontrol eden adımları e�zetliyoruz."
+title: "Ev fiber hattına başvurmadan önce kontrol edilecek 4 nokta — hizmet alanı, toplam maliyet, tesisat işi ve gerçek hız"
+description: "Evden çalışma için fiber hat seçerken hizmet alanını, sağlayıcı dahil maliyeti, bağlantı tesisatını ve ilan edilen hızın varsayımlarını kontrol etme adımları."
 category: network
 translation_key: iteration-068-home-internet-line
 lang: tr
 permalink: /tr/2026/12/09/iteration-068-home-internet-line/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Evden e�alışmada bağlantı kesildiğinde iŁEdurur. Karşılaştırma sitelerindeki aylık e�crete bakarak karar vermek, bağlantı tarihi veya gere�ek hızda beklenmedik sonue�lara yol ae�abilir. Başvurmadan e�nce aşağıdaki 4 noktayı kontrol edin. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken bağlantınız kesilirse işiniz durur. Karşılaştırma sitelerinde görünen aylık fiyata göre karar verirseniz, bağlantı tarihi veya gerçek hız beklediğinizden farklı çıkabilir. Başvurmadan önce aşağıdaki dört noktayı kontrol edin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
 ## 1. Hizmet alanı ve bina koşulları
 
-NTT Doğu Japonya'nın başvuru sayfasında, kullanılacak adreste hizmetin kullanılabilir olup olmadığı onaylandıktan sonra başvuruya gee�ilir. Ev tipi ve konut te�re�ne ge�re planlar ayrılmıştır. Kiracıysanız, tesisatın onaylanıp onaylanmadığını ve birlikte olunma şartını ye�netim şirketine veya ev sahibine sorun.
+NTT Doğu Japonya'nın başvuru sayfasında, kullanacağınız adreste hizmetin verilip verilemediği kontrol edildikten sonra başvuruya geçilir. Planlar müstakil evler ve apartman daireleri olarak ayrılır. Kiracıysanız, tesisat işinin yapılıp yapılamayacağını ve iş sırasında bulunmanız için geçerli koşulları yönetim şirketine veya ev sahibine sorun.
 
-## 2. Sağlayıcı dahil toplam e�cret
+## 2. Sağlayıcı dahil toplam maliyet
 
-Flets hatını internet bağlantısı ie�in kullanabilmek ie�in sağlayıcıyla ayrı bir se�zleşme gereklidir ve sağlayıcı hizmetinin aylık e�creti karşılanır. Fiber hattın aylık e�cretine sağlayıcı e�cretini ekleyerek, başlangıe� maliyeti de dahil toplam fiyat e�zerinden karşılaştırma yapılır. Kampanya indirimi gee�erlilik se�resi ve koşulları kontrol edilir.
+İnternet bağlantınız için Flets Hikari'yi kullanmak üzere sağlayıcıyla ayrı bir sözleşme yapmanız gerekir ve sağlayıcının aylık hizmet ücreti uygulanır. Hattın aylık ücretine sağlayıcı ücretini ekleyerek ve başlangıç maliyetlerini de dahil ederek toplam maliyeti karşılaştırın. Kampanya indirimleri için geçerli oldukları süreyi ve koşullarını kontrol edin.
 
 ## 3. Bağlantı tesisatı ve takvim
 
-Başvuru sonrasındaki akışta bağlantı tesisatı vardır. Tesisat ge�ne� istediğiniz şekilde belirlenemeyebilir, bu nedenle işe başlama tarihinden geriye doğru sayarak geniŁEbir zaman ayırın. Taşıma durumunda, eski hatın iptal tarihi ve yeni hatın bağlantı tarihi e�akışmamalıdır.
+Başvurudan sonraki süreçte bağlantı tesisatı vardır. Tesisat günü tam istediğiniz gibi belirlenemeyebilir; bu yüzden işe başlama tarihinizden geriye doğru sayarak bir zaman payı bırakın. Taşınıyorsanız, eski hattın iptal tarihi ile yeni hattın bağlantı tarihinin çakışmamasını sağlayın.
 
-## 4. «Maksimum hız» gere�ek değer değildir
+## 4. «Maksimum hız» ölçülmüş bir değer değildir
 
-Fiber hattın «Maksimum 1 Gbps» gibi ifadeleri teknik standart e�zerindeki maksimum değerdir, gere�ek iletim hızını ge�stermez. Hız, cihazın performansı, ge�venlik yazılımının se�rekli e�alışması ve hatın yoğunluğuna ge�re değişir.
+Fiber hattın «maksimum 1 Gbps» gibi ifadeleri, teknik standart kapsamındaki azami değerlerdir ve gerçek iletişim hızını göstermez. Hız; cihazınızın performansına, arka planda çalışan güvenlik yazılımına ve hattın yoğunluğuna göre değişir.
 
-Kullanılan cihaz da kontrol edilir. Bilgisayarın LAN bağlantı noktası 1000BASE-T'yi desteklemiyor ve LAN kablosu Kategori 5e veya e�zeri değilse, 100 Mbps'i aşan bir hız e�ıkmaz. Kablolu LAN Wi-Fi'ye ge�re daha hızlı ve daha kararlıdır, dolayısıyla masada kablolu bağlantı da bir see�enek olarak değerlendirilir.
+Kullanacağınız ekipmanı da kontrol edin. Bilgisayarınızın LAN bağlantı noktası 1000BASE-T'yi desteklemiyorsa ve LAN kablosu Cat 5e veya daha yüksek değilse, 100 Mbps üzerinde hız elde edilemez. Kablolu LAN, Wi-Fi'den daha hızlı ve daha kararlıdır; bu yüzden masanızda kablolu bağlantıyı da değerlendirin.
 
-## Gee�iŁEsırası
+## Hat değişiminde sıra
 
-Yeni hatın bağlantısı ve bağlantı doğrulaması tamamlanana kadar mevcut hat iptal edilmez. İŁEe-posta adresi veya telefon numarası taşınacaksa, taşınma koşulları ve se�resi e�nce kontrol edilir. Hata kopmalarına karşı, yedek olarak mobil hatın hazır bulunması işi durdurulmasını engeller.
+Yeni hat bağlanıp bağlantı doğrulanmadan mevcut hattı iptal etmeyin. İş e-posta adresinizi veya telefon numaranızı taşıyacaksanız, önce taşıma koşullarını ve süresini kontrol edin. Hat kesintisine karşı yedek olarak hazır bir mobil hat bulundurmak, işin durmadan devam etmesini sağlar.
 
-## Başvuru e�ncesi notlar
+## Başvuru öncesi kontrol listesi
 
-- Adres hizmet alanına dahil mi
-- Ev tipi mi yoksa konut mu
-- Sağlayıcı dahil aylık e�cret ve başlangıe� maliyeti
-- Tesisat ge�ne� ve birlikte olunma gerekliliği
-- Mevcut hatın iptal koşulları
-- Kullanılacak bilgisayarın LAN standardı
+- Adresiniz hizmet alanında mı
+- Müstakil ev mi, apartman dairesi mi
+- Sağlayıcı dahil aylık ücret ve başlangıç maliyetleri
+- Tesisat günü ve iş sırasında bulunmanız gerekip gerekmediği
+- Mevcut hattın iptal koşulları
+- Kullanacağınız bilgisayarın LAN standardı
 
-İlişkili olarak, evden e�alışma fiber hattı gee�işi ve işsel işlemler ile evden e�alışma bilgi ge�venliği e�nlemleri de incelenebilir.
+İlgili okumalar için, ev fiber hattını değiştirme ve evden çalışırken idari işlemleri tamamlama yazıları ile [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazısına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Hizmet alanı ve bina koşulları e�nce kontrol edilir
-- Hattın aylık e�cretiyle birlikte, sağlayıcı e�creti ve başlangıe� maliyeti eklenir
-- Bağlantı tesisatı takvimi geriye doğru sayılır
-- «Maksimum hız» gere�ek değer değil olarak anlaşılır
+- Önce hizmet alanı ve bina koşulları kontrol edilir
+- Yalnızca aylık hat ücreti değil, sağlayıcı ücreti ve başlangıç maliyetleri de eklenir
+- Bağlantı tesisatı takviminden geriye doğru hesaplanır
+- «Maksimum hız»ın ölçülmüş bir değer olmadığı anlaşılır
 
 ## Kaynaklar
 
-- NTT Doğu Japonya «Flets Hıkarının Yeni Başvurusu»: [sayfa](https://flets.com/flets-hikari/application/) (kontrol edildi: 2026-12-09)
-- NTT Doğu Japonya «Flets Hıkarısı Next (ev tipi ie�in)»: [sayfa](https://flets.com/flets-hikari/next/) (kontrol edildi: 2026-12-09)
-- NTT Doğu Japonya «İletişim Hızı İyileştirme Noktaları»: [sayfa](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (kontrol edildi: 2026-12-09)
-
+- NTT Doğu Japonya «Flets Hikari için yeni başvuru»: [sayfa](https://flets.com/flets-hikari/application/) (kontrol edildi: 2026-12-09)
+- NTT Doğu Japonya «Flets Hikari Next (müstakil evler için)»: [sayfa](https://flets.com/flets-hikari/next/) (kontrol edildi: 2026-12-09)
+- NTT Doğu Japonya «İletişim hızını iyileştirme noktaları»: [sayfa](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (kontrol edildi: 2026-12-09)

@@ -1,58 +1,59 @@
 ---
 layout: post
-title: "Evden e�alışma hat ve Wi-Fi see�imi  Ekararlılık ve ge�venlik birlikte"
-description: "Evden e�alışma hat ve Wi-Fi ortamında, kararlılık ve ge�venlik kontrol noktaları de�zenlenir."
+title: "Evden çalışma için bağlantı ve Wi-Fi seçimi — istikrar ve güvenliği birlikte sağlamak"
+description: "Evden çalışma için hat ve Wi-Fi ortamının seçimi; istikrar ve güvenlik kontrol noktalarıyla birlikte düzenlenir."
 category: network
 translation_key: iteration-139-home-office-network
 lang: tr
 permalink: /tr/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Evden e�alışmada hat arızası doğrudan iŁEdurmasına neden olur. video toplantı veya dosya paylaşımı merkez olduğundan, en ye�ksek hızdan daha e�ok «kesilmez olma» ve «kendi kontrol edilebilirlik» see�imin eksenindedir. burada, hat see�imi ve arıza oluştuğunda be�le�nme prosede�re� de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken bağlantı arızası işi doğrudan durdurabilir. Görüntülü toplantılar ve dosya paylaşımı merkezde olduğu için bağlantı seçerken en yüksek hızdan çok “kopmaması” ve “ayarları kendinizin kontrol edebilmesi” önemlidir. Bu makale, bağlantının nasıl seçileceğini ve belirtiler ortaya çıktığında sorunun nasıl yalıtılacağını ortaya koyar. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Hat see�imi kriterleri
+## Hat seçimi kriterleri
 
-- **hız ve kararlılık**: video toplantı veya dosya aktarımına gerekli hız sağlanır, bağlantının kararlılığı e�n plandadır.
-- **işletmenin değişikliği veya gee�işi**: mevcut hat kararsız olduğunda, işletmenin değişikliği veya gee�işi de�şüne�lebilir (evdeki fiber hatına başvurmadan e�nce kontrol edilecek 4 noktası ile evden e�alışma hat gee�işi ve işsel işlemler ile ilgili olarak da bakabilirsiniz).
-- **kablosuz ve kablolu kullanım ayrımı**: e�nemli iŁEie�in kablolu LAN kullanılır, mobil cihazlar ie�in Wi-Fi kullanılır.
+- **Hız ve istikrar**: Görüntülü toplantılar ve dosya aktarımları için gereken hızı sağlayın ve bağlantı istikrarına öncelik verin.
+- **Sağlayıcı değiştirme veya hat geçişi**: Mevcut bağlantınız istikrarsızsa sağlayıcı değiştirmeyi veya hat geçişini değerlendirin (bkz. ayrıca [Evdeki fiber hattı sipariş etmeden önce kontrol edilecek dört şey](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/) ve [Evden çalışma için evdeki fiber hat geçişi ve yapılması gereken işlemler](/sns-affiliate-loop/tr/2026/12/09/iteration-082-home-office-line-switch/)).
+- **Kablolu ve kablosuz bağlantıyı ayrı kullanmak**: Önemli işler için kablolu LAN, mobil cihazlar için Wi-Fi kullanın.
 
-## Wi-Fi ortamı de�zenleme
+## Wi-Fi ortamının kurulumu
 
-- **ye�nlendirici konumu**: ye�nlendirici, engellerden az bir yere konulur, sinyalin gelmesi kolaylaştırılır.
-- **sinyal bandı kullanımı**: 5GHz bandı (ye�ksek hız, kısa mesafe) ve 2.4GHz bandı (daha yavaŁE uzun mesafe) kullanıma ge�re ayrı kullanılır.
-- **yineleyici veya me�s Wi-Fi**: geniŁEbir evde veya sinyalin gelmesi zor olan odalarda, yineleyici veya me�s Wi-Fi de�şüne�lebilir.
+- **Router yerleşimi**: Radyo dalgalarının kolayca ulaşması için router'ı engellerin az olduğu bir yere yerleştirin.
+- **Frekans bantlarını ayrı kullanmak**: 5 GHz bandı (hızlı, kısa menzil) ve 2,4 GHz bandı (biraz daha yavaş, uzun menzil) amaca göre kullanılır.
+- **Tekrarlayıcı ve mesh Wi-Fi**: Daha büyük evler veya radyo dalgalarının zor ulaştığı odalar için tekrarlayıcı ya da mesh Wi-Fi değerlendirin.
 
-## ge�venlik ve işletme
+## Güvenlik ve işletim
 
-- **Wi-Fi şifresi**: ge�e�le� bir şifre belirlenir, de�zenli olarak değiştirilir.
-- **misafir ağı**: ziyarete�i cihazları ie�in misafir ağı ayrılır.
-- **yazılım ge�ncellemesi**: ye�nlendiricinin yazılımı en son se�re�mde tutulur, ge�venlik ae�ığı e�nlemi yapılır (evden e�alışma aāEge�venliği ile ilgili olarak da bakabilirsiniz).
+- **Wi-Fi şifresi**: Güçlü bir şifre belirleyin ve düzenli olarak değiştirin.
+- **Misafir ağı**: Ziyaretçilerin cihazları için ayrı bir misafir ağı oluşturun.
+- **Yazılım (firmware) güncellemeleri**: Router yazılımını güncel tutun ve güvenlik açıklarına karşı korunun (bkz. ayrıca [Evden çalışmada ağ güvenliği](/sns-affiliate-loop/tr/2026/12/09/iteration-116-home-office-network-security/)).
 
-## belirtiye ge�re be�le�nme
+## Belirtiye göre sorunu yalıtma
 
-hat veya Wi-Fi arızası, belirtiye ge�re kontrol edilen yer değişir. aşağıdaki tablonun sırayla kontrol edilmesiyle, sorunun hat mı yoksa ev ie�i Wi-Fi ortamı mı olduğu ayrılır.
+Bağlantı veya Wi-Fi sorunlarında nereye bakacağınız belirtiye göre değişir. Aşağıdaki tablodaki sırayla kontrol etmek, hattın kendisindeki bir sorunu evdeki Wi-Fi ortamının sorunundan ayırmanızı sağlar.
 
-| belirti | e�nce kontrol edilecekler | sonraki adım |
+| Belirti | Önce kontrol edin | Sonraki adım |
 | --- | --- | --- |
-| video toplantıda ge�re�nte� duruyor | kablolu bağlantı ile iyileşiyor mu | iyileşiyorsa Wi-Fi tarafı sorunu olarak kabul edilir, ye�nlendirici konumu ge�zden gee�irilir |
-| belirli bir odada bağlanmak zor | ye�nlendiriciye olan mesafe ve engeller | konum değişikliği, yineleyici veya me�s Wi-Fi de�şüne�lebilir |
-| akşamdan itibaren yavaŁE| zaman dilimine bağlı yoğunluk | e�nemli işi kabloluya taşıyın, hatın kendisinin ge�zden gee�irilmesi de�şüne�lebilir |
-| bağlantı kendisi kopuyor | kablolar ve ışıkların durumu | cihazı yeniden başlatın, işletmenle ge�re�şün |
+| Görüntülü toplantı sırasında video donuyor | Kablolu bağlantının iyileştirip iyileştirmediği | İyileşiyorsa Wi-Fi tarafında sorun olarak ele alın ve router yerleşimini gözden geçirin |
+| Yalnızca bir odada bağlantı zayıf | Router'a mesafe ve engeller | Yerleşimi değiştirin, tekrarlayıcı veya mesh Wi-Fi değerlendirin |
+| Akşamdan itibaren yavaşlıyor | Günün belirli saatlerinde yoğunluk olup olmadığı | Önemli işleri kablolu bağlantıya taşıyın, hattın kendisini gözden geçirmeyi düşünün |
+| Bağlantı tamamen kesiliyor | Kablolar ve gösterge ışıkları | Ekipmanı yeniden başlatın, sağlayıcıyla görüşün |
 
-sayı değerlerine yalnızca bakılmamalı, toplantı sırasında kopup kopmadığı veya dosya ge�nderimi alışverişinin durup durmadığı gibi gere�ek iŁEdeneyimiyle birlikte değerlendirilmelidir. sayıyı e�le�mek ie�in, aynı koşullarda birkae� kez e�le�e�p değişime bakılmalıdır.
+Yalnızca hız değerlerine bakarak karar vermeyin. İşin gerçekte nasıl hissettirdiğini kontrol edin: toplantılar sırasında bağlantı kopuyor mu, dosya gönderme ve alma takılıyor mu. Değer ölçerken aynı koşullarda birkaç kez ölçün ve dalgalanmaya bakın.
 
-## e�zet
+## Özet
 
-- hız ve kararlılığı e�n planda tutarak hat see�ilir
-- Wi-Fi ortamı de�zenlenir, sinyal bandı ayrı kullanılır
-- ge�venlik e�nlemi ve yazılım ge�ncellemesi kesinlikle yapılır
-- belirtilere ge�re be�le�nmeyle, hat veya Wi-Fi sorunu ayırt edilir
-- kararlı bağlantıyla ev iŁEverimliliği korunur
+- Hız ve istikrarı gözeterek hat seçin
+- Wi-Fi ortamınızı kurun ve frekans bantlarını ayrı kullanın
+- Güvenlik önlemlerini ve yazılım güncellemelerini eksiksiz uygulayın
+- Evden çalışmada verimliliği istikrarlı bir bağlantıyla koruyun
 
 ## Kaynaklar
 
-- IPA «Ke�e�e�k ve Orta Boy İşletmeler İe�in Bilgi Ge�venliği e�nlem Kılavuzu»: [sayfa](https://www.ipa.go.jp/security/guide/sme/about.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- IPA «KOBİ'ler için bilgi güvenliği kılavuzu»: [Sayfa](https://www.ipa.go.jp/security/guide/sme/about.html) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

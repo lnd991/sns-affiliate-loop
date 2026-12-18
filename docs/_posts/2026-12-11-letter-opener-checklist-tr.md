@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Mektup açar seçmeden önce kontrol — açılacak posta ve yer"
-description: "Mektup açarı kullanmadan önce, açılacak postanın kapsamını, yerini, kullanım şeklini, boyutunu, saklama yöntemini ve fiyat koşullarını kılavuzda nasıl teyit edeceğinizi adım adım derledik."
+title: "Mektup açacağı satın almadan önce — açacağınız posta ve saklayacağınız yer kontrolü"
+description: "Mektup açacağı satın almadan önce açacağınız postayı, saklayacağınız yeri, kullanım şeklini, boyutunu, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi derledik."
 category: desk
 translation_key: letter-opener-checklist
 lang: tr
-permalink: /tr/2026-12-11/letter-opener-checklist/
+permalink: /tr/2026/12/11/letter-opener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-293.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Postayı açma işlemi gözden geçirildiğinde mektup açarı kullanmayı düşünebilirsiniz. Seçmeden önce, açılacak postayı ve yerini kontrol etmek önemlidir. İlgili doğrulama için kesme makinesi seçmeden önce kontrol ve süreyici seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Postanızı nasıl açtığınızı yeniden düşünüyorsanız bir mektup açacağı edinmeyi düşünebilirsiniz. Birini seçmeden önce hangi postayı açacağınızı ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için [Kağıt kesici satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) ve [Kağıt öğütücü satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/) yazılarına göz atabilirsiniz.
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Açılacak postanın kapsamı | Açılacak postanın türü ve kapsamı kılavuzda anlaşılıyor mu? |
-| Yer | Koyulacak yerin genişliği ve çevresinin durumu anlaşılıyor mu? |
-| Kullanım şekli | Kullanım şekli kılavuzda anlaşılıyor mu? |
-| Boyut | Boyut kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Saklama yöntemi kılavuzda anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Açılacak postanın kapsamı | Açacağınız postanın türü ve kapsamı ürün bilgilerinden anlaşılıyor mu? |
+| Yerleşim | Saklayacağınız noktanın büyüklüğü ve çevresi net mi? |
+| Kullanım şekli | Kullanım şekli ürün bilgilerinden anlaşılıyor mu? |
+| Boyut | Boyut ürün bilgilerinden anlaşılıyor mu? |
+| Saklama | Saklama yöntemi ürün bilgilerinden anlaşılıyor mu? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kullanmaya başladıktan sonra
 
-Kullanmaya başladığınızda, gerçekten postayı açıp, açmanın kolaylığını ve yerden kullanım kolaylığını kontrol edin. Açmak zor olduğu durumlarda, açılacak postanın kapsamını gözden geçirin. Yerleştirmek zor olduğu durumlarda, yerleşimi ayarlayın.
+Elinize geçtiğinde gerçekten birkaç posta açın ve açmanın kolaylığını ve bulunduğu yerde ne kadar iyi iş gördüğünü kontrol edin. Açmak zorsa mektup açacağını kullandığınız posta kapsamını gözden geçirin. Yerleştirmek zorsa tuttuğunuz yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce, açılacak postanın kapsamını, yerini, kullanım şeklini, boyutunu, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, gerçekten postayı açıp, açmanın kolaylığını ve yerden kullanım kolaylığını kontrol edin
-- Açmak zor olduğu durumlarda, açılacak postanın kapsamını gözden geçirin
+- Satın almadan önce açılacak postanın kapsamını, yerleşimi, kullanım şeklini, boyutu, saklamayı ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra gerçekten posta açın ve açmanın kolaylığını ve bulunduğu yerde ne kadar iyi iş gördüğünü kontrol edin
+- Açmak zorsa mektup açacağını kullandığınız posta kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

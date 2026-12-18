@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Teklif Belgesi Kullanmadan Önce Kontrol — Yazılan Maddeçesinin ve Geçerlilik Süresinin Kontrolü"
-description: "Teklif belgesi biçimini düzenlemeden önce, yazılan madde kapsamını, tutar detayını, geçerlilik süresini, alıcıyı, gönderim yöntemini ve fiyat koşullarını kontrol etmek için prosedürü özetliyoruz."
+title: "Teklif Belgesini Göndermeden Önce Kontrol — Yazacağınız Maddeler ve Geçerlilik Süresi"
+description: "Teklif belgesinin biçimini hazırlamadan önce, yazılacak madde kapsamını, tutar dökümünü, geçerlilik süresini, alıcıyı, gönderim yöntemini ve fiyat koşullarını kontrol edin."
 category: business
 translation_key: estimate-sheet-checklist
 lang: tr
 permalink: /tr/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Teklif belgesi, kalem başına detay ve tutarı, alıcıyı ve geçerlilik süresini tek sayfada iletir. Yazılan madde çesini önceden belirlemek, detay eksikliği veya geçerlilik tarihi yazılmayı unutmayı azaltır. Geçerlilik süresi, çıkış tarihinden kaç gün sonra mi yoksa tarih mi olarak yazılacağına karar verilir. Tutar gösterim şekli için Fatura ve Fatura Sistemi ve elden gelen belgelerin düzenlenmesi için Makbuz Dosyası Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Teklif belgesi, kalem başına dökümü ve tutarı, alıcıyı ve geçerlilik süresini tek sayfada ileten bir belgedir. Yazılacak maddeleri önceden belirlemek, eksik döküm ve unutulan geçerlilik tarihi riskini azaltır. Geçerlilik süresinin, düzenleme tarihinden itibaren gün sayısı olarak mı yoksa son tarih olarak mı yazılacağına önceden karar verin. Tutarların nasıl ifade edileceği için fatura ve fatura sistemi kontrolüne, alınan belgelerin düzenlenmesi için makbuz dosyası gönderim öncesi kontrol listesine de bakabilirsiniz.
 
-## Oluşturmadan Önceki Kontrol Maddeleri
+## Yazmadan önce: neleri kontrol etmeli
 
-Teklif belgesi yazılmadan önce, aşağıdaki maddeleri bir liste halinde hazırlayın.
+Teklif belgesi yazmaya başlamadan önce aşağıdaki maddeleri listeleyin ve her biri için yanıtı hazırlayın.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Yazılan madde kapsamı | Ürün adı, miktar, birim fiyat, ara toplam gibi yerleştirilecek kalemler listelenerek eksiklik kontrol edilir mi? |
-| Tutar detayı | Ara toplam, giderler ve indirimler ayrı ayrı yazılarak, toplam tek tek hesaplama ile uyuşuyor mu? |
-| Geçerlilik süresi | Çıkış tarihinden gün sayısı mı yoksa tarih mi olarak geçerlilik süresi belirlenmiş ve geçerlilik süresi geçmiş teklif belgesi nasıl ele alınacağına karar verilmiştir mi? |
-| Alıcı yazımı | Şirket adı, yetkili kişi adı ve unvan konumu belirlenerek resmi isimle yazılacak mı? |
-| Gönderim yöntemi | Posta, e-posta ek dosya veya faks ile gönderilecek ve alıcının alınış yöntemiyle uyumlu mu? |
-| Fiyat koşulları | Tutar kapsamı (kargo, işlem ücreti vb.) ve ek işlem gerçekleştiğinde nasıl ele alınacağı |
+| Yazılacak madde kapsamı | Kalem adı, miktar, birim fiyat, ara toplam gibi dahil edilecek maddeleri eksiksiz olarak listeleyip listelemediğiniz |
+| Tutar dökümü | Ara toplam, masraflar ve indirimleri ayrı ayrı yazıp yazmadığınız ve toplamın tek tek hesapla uyuşup uyuşmadığı |
+| Geçerlilik süresi | Düzenleme tarihinden itibaren gün sayısı mı yoksa tarih mi olduğu ve süresi geçmiş bir teklif belgesini nasıl ele alacağınız |
+| Alıcının yazım şekli | Şirket adına, iletişim kişisine ve hitap unvanının konumuna karar verip resmî adı yazıp yazmadığınız |
+| Gönderim yöntemi | Posta, e-posta eki veya faks ile mi göndereceğiniz ve alıcının alma yöntemine uygun olup olmadığı |
+| Fiyat koşulları | Tutara dahil olan kapsam (kargo, ücretler vb.) ve ek işlem durumunda nasıl davranılacağı |
 
-## Gönderimden Önceki Kontrol
+## Göndermeden önce
 
-Alıcının şirket adı ve unvanı tekrar okunur, tarih ve geçerlilik süresi boş bırakılmamışsa gönderilir. Detaydaki miktar ve birim fiyat tek tek karşılaştırılarak, toplamın hesaplama ile uyduğu teyit edildikten sonra, alıcının istediği şekilde gönderilir. E-posta ile gönderiliyorsa, konu satırına proje adı ve tarih girilir, yeniden gönderilmesi durumunda sürüm ayrı tutulur.
+Alıcının şirket adını ve hitap unvanını yeniden okuyun, tarih ve geçerlilik süresinin boş olmadığını kontrol edin. Dökümdeki miktarları ve birim fiyatları tek tek karşılaştırın, toplamın hesapla uyuştuğunu doğrulayın ve ardından alıcının tercih ettiği yöntemle gönderin. E-posta ile gönderiyorsanız konu satırına proje adını ve tarihi yazın, yeniden gönderirken sürümleri ayrı tutun.
 
 ## Özet
 
-- Yazmadan önce, madde kapsamını, tutar detayını, geçerlilik süresini, alıcıyı, gönderim yöntemini ve fiyat koşullarını bir liste halinde doğrulayın
-- Gönderilmeden önce, alıcıyı ve geçerliliği onaylayın, miktar ve birim fiyatları tek tek karşılaştırın ve toplamın hesabı ile uyduğunu teyit edin
-- Geçerlilik süresi geçmiş teklif belgesini tekrar kullanmayın, yeniden çıkarılacağına karar verin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmadan önce madde kapsamını, tutar dökümünü, geçerlilik süresini, alıcıyı, gönderim yöntemini ve fiyat koşullarını tek bir listede kontrol edin
+- Göndermeden önce alıcı ve son tarih girdilerini, miktar ve birim fiyatların uyuşmasını ve toplam hesabını gözden geçirin
+- Süresi geçmiş teklif belgesini yeniden kullanmayın; yeniden düzenlenip düzenlenmeyeceğine karar verin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

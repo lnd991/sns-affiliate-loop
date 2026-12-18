@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kalem dolgu değişimi kullanmadan önce kontrol — gövde uyumu ve değişim prosedürü"
-description: "Kalem dolgusu değişmeden önce, değişecek dolgunun kapsamını, gövdeyle uyumunu, dolgu uzunluğunu, değişim prosedürünü, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Tükenmez kalem yedek ucu satın almadan önce: gövdeyle uyum ve uç değişimi"
+description: "Tükenmez kalem yedek ucu satın almadan önce kontrol edilecekler: uç kapsamı, gövdeyle uyum, uç uzunluğu, değişim adımları, saklama ve fiyat koşulları."
 category: learn
 translation_key: ballpoint-refill-checklist
 lang: tr
 permalink: /tr/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yazmaya devam ederken mürekkep soluduğunda, gövdeyi değiştirmeden sadece dolguyu değiştirebilirsiniz. Dolgu, gövde modeli ve dolgu uzunluğu uyumlu olduğunda düzgün oturur. Gövde seçimi için [Kalem Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) ve mürekkep doldurması için Süzgeçli Kalem Mürekkebi Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Yazdıkça mürekkep soluklaştığında gövdeyi değiştirmeden yalnızca yedek ucu değiştirme yöntemi vardır. Bir yedek ucun düzgün oturup oturmaması gövdenin modeli ile uç uzunluğunun uyumuna bağlıdır. Gövde seçimi için [tükenmez kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/); mürekkep doldurma için dolma kalem mürekkebi satın almadan önceki kontrole bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Değişecek dolgu | Dolgu modeli gövdeyle uyumlu mu? |
-| Gövde uyumu | Uyum tablosunda model kontrol edildi mi? |
-| Dolgu uzunluğu | Gövdeye sığan uzunluk mu, kılavuzda anlaşılıyor mu? |
-| Değişim prosedürü | Ayrıştırma sırası anlaşılıyor mu? |
-| Saklama yöntemi | Ucu yukarıyla konulabiliyor mu? |
+| Yedek uç kapsamı | Yedek ucun model numarası gövdeyle uyumlu mu? |
+| Gövdeyle uyum | Uyumluluk tablosunda modeli kontrol ettiniz mi? |
+| Uç uzunluğu | Gövdeye uyan uzunluk bilgilerden anlaşılıyor mu? |
+| Değişim adımları | Sökme sırasını anlıyor musunuz? |
+| Saklama | Ucu yukarı bakacak şekilde saklayabiliyor musunuz? |
 | Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
 ## Kullanımdan sonraki kontrol
 
-Değiştirdikten sonra yazarak mürekkep çıkıp çıkmadığını ve dolgunun sallanıp sallanmadığını görün. Çıkmıyorsa, dolgunun en içinde durduğundan emin olun. Sallanıyorsa, gövdeyle uyumu tekrar kontrol edin.
+Değiştirdikten sonra onunla yazın; mürekkebin çıkıp çıkmadığını ve yedek ucun sallanıp sallanmadığını görün. Mürekkep çıkmıyorsa yedek ucun sonuna kadar yerleştirildiğinden emin olun. Sallanıyorsa gövdeyle uyumunu tekrar kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce dolgu modelini, gövde uyumunu, dolgu uzunğunu, değişim prosedürünü, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Değişikten sonra yazarak mürekkep çıkıp çıkmadığını ve sallanıp sallanmadığını görün
-- Çıkmıyorsa, dolgunun en içinde durduğundan emin olun
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yedek ucun model numarasını, gövdeyle uyumunu, uç uzunluğunu, değişim adımlarını, saklamayı ve fiyat koşullarını kontrol edin
+- Değiştirdikten sonra onunla yazın; mürekkebin çıkıp çıkmadığını ve sallanıp sallanmadığını görün
+- Mürekkep çıkmıyorsa yedek ucun sonuna kadar yerleştirildiğinden emin olun
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

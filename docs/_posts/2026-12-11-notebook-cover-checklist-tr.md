@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Defter kılıf satın almadan önce kontrol — depolama kit sayısı ve kapatma"
-description: "Defter kılıf satın almadan önce depolama edilcek defter sayısını, kapatma türünü, kapak kalınlığını, iç sayfaların korunmasını, yeri ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Defter kılıfı satın almadan önce kontrol: kaç defter aldığı ve kapatma şekli"
+description: "Defter kılıfı satın almadan önce neleri kontrol etmeli: kaç defter aldığı, kapatma türü, kapak kalınlığı, sayfaların korunması, koyacağınız yer ve fiyat."
 category: learn
 translation_key: notebook-cover-checklist
 lang: tr
 permalink: /tr/2026/12/11/notebook-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-419.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Birden fazla defteri birlikte taşımak istendiğinde kâp ve iç sayfalar çantada kolay zarar görebilir. Defter kılıfı, depolama edilcek kit sayısı ve kapatma türüne göre çıkarıp koyma kolaylığını belirler. Defter gövdesi seçimi için [defter ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) ve taşıma için dizüstü bilgisayar çantası ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Birkaç defteri birlikte taşıdığınızda kapakları ve sayfaları çantada kolayca zarar görür. Defter kılıfının defterleri kolayca çıkarıp koymayı sağlayıp sağlamaması, kaç defter aldığına ve kapatma türüne bağlıdır. Defterlerin kendisini seçmek için [defter satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) sayfasına, taşıma için [dizüstü bilgisayar çantası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-bag-checklist/) sayfasına göz atabilirsiniz.
 
-## Satın Almadan Önce Kontrol Edilecekler
+## Satın almadan önce nelere bakmalı
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| Depolama edilcek defter sayısı | Birleştirmek istenen kit sayısının belirlendiği |
-| Kapatma türü | Lastik mi kemer mi ve kapatma şeklinin bildiği |
-| Kapak kalınlığı | İç sayfaları koruyacak kalınlığın doğrulanabileceği |
-| İç sayfaların korunması | Köşelerin kıvrılmayacağını gösteren yapı |
-| Yer | Çıkarıp koyma yerinin temin edildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Aldığı defter sayısı | Birlikte taşımak istediğiniz defter sayısını bilip bilmediğiniz |
+| Kapatma türü | Lastik mi kemer mi olduğunu ve nasıl kapandığını bilip bilmediğiniz |
+| Kapak kalınlığı | Sayfaları koruyacak kadar kalın olduğunu kontrol edip etmediğiniz |
+| Sayfa koruması | Yapının köşelerin kıvrılmasını önleyip önlemediği |
+| Koyacağınız yer | İçine koyup çıkarabileceğiniz bir yer olup olmadığı |
+| Fiyat koşulları | Fiyat gösteriminin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Birden fazla defter yerleştirildikten sonra kapatma kapatıp iç sayfaların kaymadığını kontrol edin. Kayarsa sayfa sayısını azaltın veya kapatma konumunu değiştirin. Köşe kıvrılıyorsa yerleştirme sırasını değiştirin.
+Birkaç defteri içine koyduktan sonra kapatmayı kapatın ve sayfaların kayıp kaymadığını kontrol edin. Kayıyorsa defter sayısını azaltın veya kapatmanın konumunu değiştirin. Köşeler kıvrılıyorsa yerleştirme sırasını değiştirmeyi deneyin.
 
 ## Özet
 
-- Satın almadan önce kit sayısını, kapatma türünü, kapak kalınlığını, iç sayfa korumasını, yeri ve fiyat koşullarını kontrol edin
-- Satın sonrasında birden fazla defter yerleştirip iç sayfaların kaymadığını kontrol edin
-- Kayarsa sayfa sayısını azaltın veya kapatma konumunu değiştirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce kaç defter aldığını, kapatmayı, kapak kalınlığını, sayfa korumasını, koyacağınız yeri ve fiyat koşullarını kontrol edin
+- Birkaç defteri içine koyup sayfaların kayıp kaymadığını kontrol edin
+- Kayıyorsa defter sayısını azaltın veya kapatmanın konumunu değiştirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

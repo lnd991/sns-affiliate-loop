@@ -1,45 +1,48 @@
 ---
 layout: post
-title: "Monitör satın almadan önce kontrol — ekran büyüklüğü ve uç tipi"
-description: "Monitör seçmeden önce ekran büyüklüğünü, çözünürlük gösterimini, uç tipi, ayak ayarlamasını, yeri ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Monitör satın almadan önce — ekran boyutu ve bağlantı noktalarının kontrolü"
+description: "Monitör seçmeden önce ekran boyutunu, gösterilen çözünürlüğü, bağlantı noktası tiplerini, stand ayarını, yerleşimi ve fiyat koşullarını kontrol etmek için adım adım rehber."
 category: device
 translation_key: monitor-checklist
 lang: tr
 permalink: /tr/2026/12/11/monitor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-394.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Monitör seçilirken sadece görünen büyüklüğe göre karar verilmez, önce yer ve bağlanacak cihaza uygunluk kontrol edilir. Ekran büyüklüğü ve uç tipi, çalışma kolaylığı ve kablo yönlendirmesiyle doğrudan ilişkilidir. Yükseklik arttırmak için monitör ayak ön kontrolü ve konumu değiştirmek için monitör kol ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Monitör seçerken yalnızca görünüşe göre karar vermeyin; önce koyacağınız yere ve bağlayacağınız cihazlara uyup uymadığını kontrol edin. Ekran boyutu ve bağlantı noktası tipleri, çalışmanın kolaylığını ve kablo düzenini doğrudan etkiler. Yüksekliği artırmak isterseniz [monitör yükseltici satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/monitor-riser-checklist/) yazısına; konumu değiştirmek isterseniz [monitör kolu satın almadan önce](/sns-affiliate-loop/tr/2026/12/09/iteration-086-home-office-monitor-arm/) yazısı da yardımcı olur. Bu sürüm, Japonca sürümde bulunan satış ortaklığı bağlantısını içermez.
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Ekran büyüklüğü | Yere sığan boyut olup olmadığı ve göz ile mesafeyi koruyan büyüklük |
-| Çözünürlük gösterimi | Bağlanacak cihazda ayarlanabilen çözünürlüğün kılavuzda onaylandığı |
-| Uç tipi | PC tarafındaki uçu ve monitör tarafındaki uçun uygun olduğu veya dönüştürücüye ihtiyaç duyması |
-| Ayak ayarlaması | Yüksekliğin ve açının yerleşik ayakla ne kadar değiştirilebildiği |
-| Yer | Masanın derinliğini ve elektrik ve kablonun kaçış alanının temin edilebildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Ekran boyutu | Boyutların koyacağınız yere uyup uymadığı ve gözlerinizle rahat mesafe koruyacak kadar büyük olup olmadığı |
+| Gösterilen çözünürlük | Ürün bilgilerinin bağlayacağınız cihazlarla ayarlanabilen çözünürlükleri göstermiş olup olmadığı |
+| Bağlantı noktası tipleri | PC'deki bağlantı noktalarının monitördekilerle uyuşup uyuşmadığı veya adaptör gerekip gerekmediği |
+| Stand ayarı | Dahili stand ile yükseklik ve açının ne kadar değiştirilebildiği |
+| Yerleşim | Masa derinliğinin monitör ile güç ve kablolar için yer bırakıp bırakmadığı |
+| Fiyat koşulları | Fiyat gösterme yöntemi ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Aldıktan sonra
 
-Teslim alındıktan önce, ucu bağlamadan kablonun uzunluğunu ve takma konumunu kontrol edin. Görünüm çıkarıldıktan sonra, ekran çözünürlüğünün ayarlarda seçilebildiği ve yazı büyüklüğünün görünür olduğu kontrol edilir. Ayak yüksekliği ve açısı, oturduğunuz anda göz yüksekliğine göre yavaşça hareket ettirilerek ayarlanır.
+Ürün geldiğinde bağlantı noktalarını bağlamadan önce kablo uzunluklarını ve nereye takılacağını kontrol edin. Ekran açıldığında ayarlardan ekran çözünürlüğünü seçip seçemediğinizi ve yazı boyutunun okunması kolay olup olmadığını kontrol edin. Otururken göz hizanıza uyacak şekilde stand yüksekliğini ve açısını azar azar ayarlayın.
 
-İlgili diğer makaleler olarak akıllı saat ön kontrolü — ekran büyüklüğü ve şarj yöntemi denetimi ve monitör gizlilik filtresi — ekranı gözden koruma seçimi sayfalarına göz atabilirsiniz.
+İlgili makaleler olarak [Akıllı saat satın almadan önce: ekran boyutu ve şarj şeklinin kontrolü](/sns-affiliate-loop/tr/2026/12/11/smartwatch-checklist/) ve [Monitör gizlilik filtresi: ekranın görülmesini engelleyen nasıl seçilir](/sns-affiliate-loop/tr/2026/12/09/iteration-097-home-office-privacy-filter/) yazılarına da bakabilirsiniz.
 
 ## Özet
 
-- Satın almadan önce ekran büyüklüğünü, çözünürlük gösterimini, uç tipini, ayak ayarlamasını, yeri ve fiyat koşullarını kontrol edin
-- Satın sonrasında kablonun uzunluğunu ve takma konumunu onayladıktan sonra görünüm ve çözünürlük ayarlarını inceleyin
-- Ayak yüksekliği ve açısı, oturduğunuz anda göz yüksekliğine göre ayarlayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Edinmeden önce ekran boyutunu, gösterilen çözünürlüğü, bağlantı noktası tiplerini, stand ayarını, yerleşimi ve fiyat koşullarını kontrol edin
+- Edindikten sonra ekrana ve çözünürlük ayarlarına bakmadan önce kablo uzunluklarını ve takma konumlarını kontrol edin
+- Stand yüksekliğini ve açısını otururken göz hizanıza göre ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

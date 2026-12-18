@@ -1,56 +1,59 @@
 ---
 layout: post
-title: "Elektronik Kitapla Öğrenmeyi Devam Ettirme Yöntemi — Evden Çalışma Okuma ve Not Alma"
-description: "Evden çalışma molalarında elektronik kitapla öğrenirken kitap seçimi, not alma şekli ve ücretsiz deneme şartlarını kontrol etmek için prosedürü özetliyoruz."
+title: "E-kitaplarla öğrenmeye devam etme — evden çalışırken okuma ve not alma"
+description: "Evde iş aralarında öğrenmek için e-kitap kullanırken kitap seçimi, not tutma ve ücretsiz deneme koşullarını kontrol etme yöntemi."
 category: learn
 translation_key: ebook-learning-habit
 lang: tr
 permalink: /tr/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-Evden çalışma molalarında öğrenme için elektronik kitap elverişlidir. Ancak sadece okumakla bitince bellekte kalmıyor ve zaman sadece geçiyor. Burada, kitap seçimi ve not alma şekli ile öğrenimin işe kalmasını sağlayan kullanım şekli düzenlenmiştir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kitap Seçimi
+E-kitap, evden çalışırken iş aralarında öğrenmek için pratik bir yöntemdir. Ancak yalnızca okuyup bırakırsanız aklınızda az şey kalır ve zaman geçip gider. Burada, öğrendiklerinizin işinize yansıması için kitap seçme ve not tutma yöntemlerini düzenliyoruz.
 
-Önce, mevcut işle doğrudan ilgili bir konu belirlenir. İçindekiler'e bakarak, bilmek istediğiniz kapsamı içerdiğini ve bitirebileceğiniz uzunlukta olduğunu doğruladıktan sonra seçilir. Geniş bir konsept okunma dönemi ve bir iş sorununu çözmek için okunma dönemi ayrıldığında, kitap seçiminde kararsızlık azalır. Öğrenim planının kendisi için Evden Çalışma Öğrenim Planı yazısından da yararlanılabilir.
+## Kitap seçimi
 
-## Not Alma Şekli
+Önce mevcut işinizle doğrudan bağlantılı tek bir tema belirleyin. İçindekiler bölümüne bakarak bilmek istediğiniz aralığı kapsayıp kapsamadığını ve bitirebileceğiniz bir uzunlukta olup olmadığını kontrol edin, sonra seçin. Popüler konuları geniş çapta okuduğunuz dönemlerle tek bir pratik sorunu çözmek için okuduğunuz dönemleri ayırmak kitap seçimini kolaylaştırır. Öğrenme planının kendisi için evden çalışma öğrenim planına bakabilirsiniz.
 
-Okunan içerik, sonraki 3 maddeyle yazıldığında daha sonra kullanılabilir.
+## Not tutma
 
-| Öğe | Kalan şey |
+Okuduklarınızı aşağıdaki üç maddede tutmak, sonrasında kullanılabilir olmasını sağlar.
+
+| Madde | Ne kaydedilecek |
 | --- | --- |
-| Dikkat çeken bölüm | Alıntı değil, kendi kelimelerinizle ana nokta tek cümle |
-| İşe uygulama şekli | Kendi işinizin hangi alanında kullanılabileceği |
-| Sonra kontrol edilecek şey | Kitap içeriğiyle anlaşılmayan nokta |
+| Dikkatinizi çeken bir pasaj | Ana fikri, alıntı yerine kendi cümlelerinizle tek satırda |
+| İşinize nasıl uygulanacağı | Kendi işinizin hangi bölümünde kullanabileceğiniz |
+| Sırada neyi kontrol edeceğiniz | Kitabın tek başına açıklamadığı noktalar |
 
-Notlar kitap başına tek bir yere toplanır ve öğrenim kaydıyla eşleştirilir. Bilgi düzenleme şekli için Evden Çalışma Bilgi Yönetimi ve Bilgi Yönetimi yazısında da ele alınmıştır.
+Her kitap için notları tek bir yerde tutun ve öğrenme kaydınıza bağlayın. Bilgiyi düzenleme yöntemi [evden çalışmada bilgi ve bilgi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/) yazısında da ele alınıyor.
 
-## Abonelik Kullanımı Sırasında Kontrol
+## Abonelik koşullarını kontrol etme
 
-Elektronik kitap aboneliği, başvuru öncesinde aşağıdaki koşullar kontrol edilir.
+Bir e-kitap aboneliğine kaydolmadan önce aşağıdaki koşulları kontrol edin.
 
-- Ücretsiz deneme süresi ve sürenin bitişi sonrası ücret
-- Otomatik yenileme varlığı ve iptal şekli
-- Kapsamlı olan kitaplar (okunabilir olan kitaplar mı)
+- Ücretsiz deneme süresi ve deneme bittikten sonraki fiyat
+- Otomatik yenilenip yenilenmediği ve nasıl iptal edileceği
+- Hangi kitapların kapsandığı (sınırsız okuma seçkisine dahil olup olmadıkları)
 
-Görüntülenen koşullar işletmeye göre farklıdır, bu yüzden başvuru ekranındaki açıklamalar doğrulanır ve ücretsiz sürenin bitiş tarihi not edilir, böylece istenmeyen faturalama önlenir.
+Gösterilen koşullar sağlayıcıya göre değişebileceğinden, kayıt ekranında yazanları kontrol edin ve istemeden ücret yansıtılmasını önlemek için ücretsiz sürenin bitiş tarihini not edin.
 
-## Okumayı Alışkanlık Hale Getirme Yöntemi
+## Okumayı alışkanlık haline getirme
 
-Okuma zamanı, iş akışındaki veya geçişin molalarındaki günlük akışa dahil edilen bir yerde yerleştirir. Öğrenmeye başlama zamanı oluşturma şekli için Evden Çalışma ve Yan İş Öğrenme Alışkanlığı yazısından da yararlanılabilir. Okunan kitap sayısı yerine, notların işe kullanıldığından yapılan geri bildirim, kitap seçiminin hassasiyetini artırır.
+Okuma zamanınızı iş görevleri arasındaki mola veya yolculuk süresi gibi günlük akışınıza yerleştirebileceğiniz bir yere koyun. Öğrenmeye başlamak için zaman yaratma yöntemi için evden çalışma ve yan iş öğrenme alışkanlıklarına bakabilirsiniz. Kaç kitap bitirdiğinize göre değil, notlarınızı işinizde kullanıp kullanamadığınıza göre gözden geçirmek, kitap seçiminizi zamanla iyileştirir.
 
 ## Özet
 
-- Kitap, mevcut işle doğrudan ilgili bir konu ile tekilleştirilir, içindekilerden kapsam ve uzunluk doğrulanır ve seçilir
-- Notlar, "ana nokta, işe uygulama şekli ve sonra kontrol edilecek şey" üç maddeyle kalır
-- Abonelik, ücretsiz deneme süresi, otomatik yenileme ve iptal koşulları başvuru öncesinde kontrol edilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Mevcut işinizle doğrudan bağlantılı tek bir temaya daraltarak ve içindekilerden kapsamı ve uzunluğu kontrol ederek kitap seçin
+- Notları üç maddede tutun: ana fikir, işinize nasıl uygulanacağı ve sırada neyi kontrol edeceğiniz
+- Aboneliğe kaydolmadan önce ücretsiz süreyi, otomatik yenilemeyi ve iptal koşullarını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzak Çalışma İlişkili İşler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele çalışmayı teşvikle ilgili proje»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-11)

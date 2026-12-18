@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Eğri Cetvel Kullanmadan Önce Kontrol — Koyma Şekli ve Bakımın Kontrolü"
-description: "Eğri cetvel kullanmadan önce, çizilecek eğrinin kapsamını, yerleştirme sırasını, eğri şeklini, malzemenin esnekliğini, bakımını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Eğri cetvel satın almadan önce kontrol — yerleştirme ve bakımın kontrolü"
+description: "Eğri cetvel satın almadan önce çizilecek eğrilerin kapsamını, yerleştirme sırasını, eğri türlerini, malzemenin esnekliğini, bakımını ve fiyat koşullarını kontrol etme yöntemini özetliyoruz."
 category: learn
 translation_key: curve-ruler-checklist
 lang: tr
 permalink: /tr/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Harita veya grafik gibi, düz çizgiyle çizilemeyecek eğrileri el ile çizmeniz gereken durumlar olur. Eğri cetvel, yerleştirme konumu belirlenip ardından çizgi çizildiğinde, birleşim noktaları daha yumuşak olur. Düz çizgi çizmek için Cetvel Kullanmadan Önce Kontrol ve açı ölçmek için Üçgen Cetvel Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Harita veya grafiklerde olduğu gibi, düz bir çizgiyle çizilemeyen eğrileri elle çizmeniz gereken durumlar olur. Eğri cetvel kullanırken çizgiden önce nereye yerleştireceğinize karar vermek, birleşim yerlerini pürüzsüz yapar. Düz çizgi çizmek için cetvel satın almadan önceki kontrol; açıları kontrol etmek için gönye satın almadan önceki kontrol yazılarına bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Çizilecek eğri kapsamı | Kullanılacak eğri türü belirlenmiş mi? |
-| Yerleştirme sırası | Nereden başlayacağına ilişkin sıralama anlaşılıyor mu? |
-| Eğri şekli | Kullanılabilecek eğri şekli kılavuzda anlaşılıyor mu? |
-| Malzeme esnekliği | Kırılmaya karşı dayanıklılık doğrulandınız mı? |
-| Bakım | Kirliliğin nasıl silindiği anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Çizilecek eğri aralığı | Kullanacağınız eğri türlerine karar verildi mi |
+| Yerleştirme sırası | Önce nereye yerleştirileceği sırası net mi |
+| Eğri türleri | Mevcut eğri şekilleri ürün bilgilerinde belirtiliyor mu |
+| Malzemenin esnekliği | Kolay kırılmadığını kontrol ettiniz mi |
+| Bakım | Kiri silme yöntemi net mi |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Çizgi çizildikten sonra, birleşim noktalarının basamaklı olup olmadığını görün. Basamaklıysa, yerleştirme yerine biraz değişiklik yapıp yeniden çizin. Kirlilik olduğunda, kuru bir bezle silip ardından kullanın.
+Çizgi çizdikten sonra birleşim yerlerinin basamak oluşturup oluşturmadığını kontrol edin. Oluşturuyorsa cetvelin yerini biraz değiştirip yeniden çizin. Üzerine kir bulaşırsa kullanmadan önce kuru bir bezle silin.
 
 ## Özet
 
-- Kullanmadan önce eğrinin kapsamını, yerleştirme sırasını, eğri şeklini, malzeme esnekliğini, bakımını ve fiyat koşullarını kontrol edin
-- Çizgi çizildikten sonra birleşim noktalarının basamaklı olup olmadığını görün
-- Basamaklıysa, yerleştirme yerine değişiklik yapıp yeniden çizin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce eğri aralığını, yerleştirme sırasını, eğri türlerini, esnekliği, bakımı ve fiyat koşullarını kontrol edin
+- Çizgi çizdikten sonra birleşim yerlerinin basamak oluşturup oluşturmadığını kontrol edin
+- Oluşturuyorsa yerini değiştirip yeniden çizin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Prize kapak satın almadan önce kontrol — kapsanan priz ve açılış"
-description: "Prize kapak satın almadan önce kapsanacak priz kapsamını, takma şekli, açılış yöntemini, çıkarıcıyı olup olmadığını, çıkarma şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Priz kapağı satın almadan önce: hangi prizleri kapsadığı ve nasıl açıldığının kontrolü"
+description: "Priz kapağı satın almadan önce kontrol edilecekler: hangi prizleri kapsadığı, nasıl takıldığı, nasıl açılıp kapandığı, fişi yerinde tutup tutmadığı, nasıl çıkarıldığı ve fiyatı."
 category: desk
 translation_key: outlet-cover-checklist
 lang: tr
 permalink: /tr/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-425.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Çocuk veya evcil hayvan bulunduğu ortamlarda kullanılmayan prizleri kapatmak istenebilir. Prize kapak, kapsanan prizin şeklinin ve açılışın kolaylığının uygun olduğu önceden belirlenirse seçim yapmak daha kolaydır. Elektrik düzeni için akü gücü ön kontrolü ve kabloların düzenlenmesi için kablo kapak ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Çocuk veya evcil hayvan bulunan evlerde kullanılmayan prizleri kapatmak isteyebilirsiniz. Priz kapağında, kapsadığı prizlerin şeklinin ve ne kadar kolay açılıp kapandığının ihtiyaçlarınıza uyup uymadığını önceden kontrol ederseniz seçim yapmak kolaylaşır. Priz çevresinin düzenlenmesi için [Priz çoklu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/power-tap-checklist/), kablo yönetimi için [Kablo kapağı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/cable-cover-checklist/) sayfalarına bakabilirsiniz.
+
+## Satın almadan önce kontrol edilecekler
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Kapsanacak priz kapsamı | Priz şekli ve sayısının bildiği |
-| Takma şekli | Takıp koymak mı yoksa yapıştırmak mı |
-| Açılış yöntemi | Gerekli olduğunda açıp açılamayacağı |
-| Çıkarıcıyı olup olmadığı | Prizi sabitleyen bir yapı olup olmadığı |
-| Çıkarma şekli | Çıkarıldığında fazla zorlanmadan doğru yöntemin bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Kapsadığı prizler | Prizlerin şeklini ve sayısını biliyor musunuz |
+| Nasıl takıldığı | Sadece prize takılan tür mü yoksa yapıştırma türü mü |
+| Nasıl açılıp kapandığı | Gerektiğinde açabiliyor musunuz |
+| Fişi yerinde tutup tutmadığı | Fişi sabitleyen bir yapı var mı |
+| Nasıl çıkarıldığı | Fazla zorlamadan çıkarma yöntemini biliyor musunuz |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Takıldıktan sonra kullanılmayan prizin kapatıldığı ve gerekli olduğunda açıp açılamadığı kontrol edilir. Sert ise zorlanmadan çıkarıp doğru yönü kontrol edilir.
+Takıldıktan sonra kullanılmayan prizlerin kapandığını ve gerektiğinde açılabildiğini kontrol edin. Sertse zorlamayın; çıkarma yönünü kontrol edin.
 
 ## Özet
 
-- Satın almadan önce priz şekli ve sayısını, takma şekli, açılış, çıkarıcıyı olup olmadığını, çıkarma şeklini ve fiyat koşullarını kontrol edin
-- Takıldıktan sonra kapatıldığını ve açılabildiğini kontrol edin
-- Sert ise zorlanmadan çıkarıp doğru yöntemi kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce prizlerin şeklini ve sayısını, nasıl takıldığını, nasıl açılıp kapandığını, fişi tutup tutmadığını, nasıl çıkarıldığını ve fiyat koşullarını kontrol edin
+- Takıldıktan sonra prizlerin kapandığını ve açılabildiğini kontrol edin
+- Sertse zorlamayın; çıkarma yönünü kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın yaygınlaştırılması için yönergeler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

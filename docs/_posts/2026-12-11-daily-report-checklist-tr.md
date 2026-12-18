@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Günlük Rapor Kullanmadan Önce Kontrol — İş Sonu Kaydı ve Devredilme Şeklinin Kontrolü"
-description: "Günlük rapor yazmadan önce, kaydedilecek zamanı, işlerin ayrımını, sayıların yazım biçimini, devredilme şekli, gönderim yeri ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Günlük rapor yazmadan önce kontrol — gün sonu notları ve devirlerin kaydı"
+description: "Günlük rapor yazmadan önce kaydedilecek zamanı, işlerin ayrımını, sayıların yazımını, devirlerin yazımını, alıcıyı ve maliyet koşullarını kontrol etmek için adımları özetliyoruz."
 category: business
 translation_key: daily-report-checklist
 lang: tr
 permalink: /tr/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Günün sonunda kısa bir kayıt bırakmak, sonraki sabahın düzenini yapmayı kolaylaştırır. Günlük rapor, hangi saatte neyi yazıp neyi devredeceğine karar verilirse uzun süre sürer. Haftalık özetleme yöntemi için Haftalık Rapor Kullanmadan Önce Kontrol ve toplantı kaydı için Toplantı Defteri Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## İş Sonundan Önce Kontrol Edilecek Maddeler
+Günün sonunda kısa bir kayıt bırakmak, ertesi sabahı planlamayı kolaylaştırır. Günlük rapor, ne zaman neyi yazacağınıza ve neyi devredeceğinize karar verdiğinizde daha uzun ömürlü olur. Haftalık özet için haftalık rapor satın almadan önceki kontrol; toplantı notları için tutanak satın almadan önceki kontrol yazılarına da bakın.
 
-İş bitişinden önce aşağıdaki maddeleri kontrol edin.
+## Gün bitmeden önce kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Kaydedilecek zaman | İş bitişinden önce kaçta yazılacağına karar verilmiştir mi? |
-| İş ayrımı | Tamamlanan iş ve devam eden işler ayrılmış mı? |
-| Sayı yazım biçimi | Sayı ve süre aynı birimle yazılmış mı? |
-| Devredilme şekli | Ertesi gün yapılacak iş ve nedeni yazılmıştır mı? |
-| Gönderim yeri | Kime, hangi yöntemle verildiği biliniyor mu? |
-| Fiyat koşulları | Kağıt ve baskı maliyeti anlaşılıyor mu? |
+| Kaydedilecek zaman | Gün bitmeden saat kaçta yazacağınıza karar verdiniz mi |
+| İşlerin ayrımı | Tamamlanan işleri devam edenlerden ayırdınız mı |
+| Sayıların yazımı | Adetleri ve saatleri aynı birimde yazdınız mı |
+| Devirlerin yazımı | Ertesi gün ne yapılacağını ve nedenini yazdınız mı |
+| Alıcı | Kime ve hangi yöntemle göndereceğinizi biliyor musunuz |
+| Maliyet koşulları | Kâğıt ve baskı maliyetini biliyor musunuz |
 
-## Sabah Kontrolü
+## Ertesi sabahki kontrol
 
-Gönderilen kaydı ertesi sabah tekrar okuyun, devre edilen öğelerin günün planıyla uyuşup uyuşmadığını görün. Sayı birimleri farklıysa, tek bir birime dönüştürüp ardından kullanın. Yazım hatası varsa, aynı gün içinde ekleyip yeniden gönderin.
+Gönderilen kaydı ertesi sabah okuyup devredilen maddelerin güncel planlarınızla uyuşup uyuşmadığına bakın. Sayıların birimleri tutarsızsa kullanmadan önce tek bir birime hizalayın. Atlanan bir şey varsa ekleyip aynı gün yeniden gönderin.
 
 ## Özet
 
-- İş bitişinden önce zamanı, iş ayrımını, sayıları, devredilmeyi, gönderim yeri ve maliyeti teyit edin
-- Ertesi sabah tekrar okuyun, devredilmenin planla uyuşup uyuşmadığını görün
-- Sayı birimlerini tek bir birime dönüştürün
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Gün bitmeden önce zamanı, işlerin ayrımını, sayıları, devirleri, alıcıyı ve maliyeti kontrol edin
+- Ertesi sabah okuyup devirlerin planlarınızla uyuşup uyuşmadığına bakın
+- Sayıları tek bir birime hizalayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

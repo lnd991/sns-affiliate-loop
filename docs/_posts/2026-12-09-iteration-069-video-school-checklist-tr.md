@@ -1,61 +1,63 @@
 ---
 layout: post
-title: "Video de�zenleme okuluna kaydolmadan e�nce kontrol edilecek 5 madde  Ege�sterim, iade, iptal, ek maliyetler"
-description: "Video de�zenleme okuluna kaydolmadan e�nce, yasal olarak istenen ge�sterim, iade ve iptal koşulları, ders materyali ve destek kapsamı, ek maliyetler ve başarı ge�steriminin anlaşılması kontrol edilir."
+title: "Video düzenleme okuluna kaydolmadan önce kontrol edilecek 5 madde — bilgilendirmeler, iadeler, iptal ve ek ücretler"
+description: "Video düzenleme okuluna kaydolmadan önce, yasayla zorunlu bilgilendirmeleri, iade ve iptal koşullarını, materyal ve desteğin kapsamını, ek ücretleri ve başarı iddialarının nasıl okunacağını kontrol edin."
 category: learn
 translation_key: iteration-069-video-school-checklist
 lang: tr
 permalink: /tr/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Video de�zenlemeyi e�ğrenmenin kendiyle e�ğrenme, kitap, online ders ve okul gibi e�eşitli yolları vardır. Dersler, kayıt sonrası iptal veya para iadesinde sorun yaşanmaya causesı olduğundan, kayıt de�ğmesine basmadan e�nce kontrol edilecek maddeler belirlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Video düzenlemeyi öğrenmenin kendi başına öğrenme, kitap, çevrimiçi kurs ve okul gibi birçok yolu vardır. Kurslarda kayıttan sonra iptal veya para iadesi konusunda anlaşmazlıklar çıkabilir; bu yüzden kayıt düğmesine basmadan önce neleri kontrol edeceğinizi belirleyin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## 1. Yasal olarak istenen ge�sterim
+## 1. Yasayla zorunlu bilgilendirmeler
 
-Uzak satıŁEreklamlarında, hizmetin karşılığı, e�deme zamanı ve ye�ntemi, hizmetin sağlanma zamanı, kayıt e�ekilmesi veya iptali ile ilgili konular ge�sterilmek zorundadır (e�zel Ticari İşlemler Kanonu 11. Madde). Kayıt işleminin son onay ekranında da bu konuların miktarı ve bunlar ge�sterilir, yanılştırıcı ge�sterim yapılamaz (Aynı Kanonun 12. Madde'nin 6. fıkrası).
+Postayla satış reklamlarında; hizmetin bedeli, ödemenin ne zaman ve nasıl yapılacağı, hizmetin ne zaman sunulacağı ve başvurunun geri çekilmesi veya iptaline ilişkin hususların gösterilmesi zorunludur (Belirli Ticari İşlemler Kanunu'nun 11. maddesi). Kayıt işleminin son onay ekranında da bu hususlar ve miktarları gösterilmeli ve yanıltıcı gösterim yapılmamalıdır (aynı Kanunun 12-6. maddesi).
 
-e�nce, ders sayfasında işletmenin adı ve iletişim bilgileri, fiyat, e�deme koşulları, sağlanma zamanı, iptal koşulları yazılıp yazılmadığı kontrol edilir. Bulunamazsa, kaydı yapmadan e�nce sorulur ve cevap kaydedilir.
+Önce kurs sayfasında işletmenin adı ve iletişim bilgileri, fiyat, ödeme koşulları, hizmetin sunulma zamanı ve iptal koşullarının yazılı olup olmadığını kontrol edin. Bulamazsanız, kaydolmadan önce sorun ve yanıtı saklayın.
 
 ## 2. İade ve iptal koşulları
 
-İade e�zel şartı reklamda ge�sterilecekse, iadenin me�mke�n olup olmadığı, iade koşulları ve iadeye bağlı kargo gideri, te�keticinin kolayca fark edebileceği bir şekilde ge�sterilmesi gerekir (Te�ketici İşleri Ajansı rehberi). Hizmet olarak verilen derslerde iade değil, iptal koşulları sorundur. Ara iptalin me�mke�nle�ğü, ceza bedeli, para iadesi kapsamı ve iptal bildirim ye�ntemi se�zleşmeden e�nce kontrol edilir.
+Reklamda iadeye ilişkin özel hükümler gösterilecekse, satıcı iadenin mümkün olup olmadığını, iade koşullarını ve iade kargo ücretini kimin ödeyeceğini tüketicinin kolayca fark edebileceği şekilde göstermek zorundadır (Tüketici İşleri Ajansı rehberi). Hizmet kurslarında önemli olan iade değil, iptal koşullarıdır. Sözleşme imzalamadan önce kursun ortasında iptalin mümkün olup olmadığını, iptal cezasını, para iadesinin kapsamını ve iptal için hangi yolla iletişime geçileceğini kontrol edin.
 
-## 3. Ders materyali ve destek kapsamı
+## 3. Materyal ve desteğin kapsamı
 
-Videoların sayısı, izleme se�resi, soru yanıtının sayısı ve se�resi, de�zeltmeyin olup olmadığı kontrol edilir. Ae�ıklama se�zle� olarak alınmaz, kayıt sayfası veya se�zleşmede kalıp kalmadığı ge�re�le�r. Destek se�resi sınırlıysa, e�ğrenme ye�ntemi de aynı şekilde planlanır.
+Videoların sayısını, izleme süresini, soru-cevap desteğinin sayısını ve süresini ve ödevlere geri bildirim verilip verilmediğini kontrol edin. Yalnızca sözlü açıklamaya güvenmeyin; bunun kayıt sayfasında veya sözleşmede yer alıp almadığını kontrol edin. Destek yalnızca sınırlı bir süre sağlanıyorsa, çalışma planınızı buna göre yapın.
 
-## 4. Ge�sterilen fiyat dışındaki maliyetler
+## 4. Gösterilen fiyat dışındaki ücretler
 
-e�yelik e�creti, materyal maliyeti, sınav gideri, gerekli cihaz ve yazılım maliyeti kontrol edilir. Taksitli e�deme durumunda, toplam tutar ve işlem e�creti ge�sterilen fiyatla ayrı ayrı kontrol edilir. Aylık e�cretli dersler ie�in en de�şük kullanım se�resi ve yenileme koşulları da kontrol edilir.
+Kayıt ücretini, materyal ücretlerini, sertifika sınavı ücretlerini ve gerekli ekipman ya da yazılım maliyetini kontrol edin. Taksitle ödeme yapıyorsanız, toplam tutarı ve ücretleri gösterilen fiyattan ayrı olarak kontrol edin. Aylık abonelik kurslarında asgari abonelik süresini ve yenileme koşullarını da kontrol edin.
 
-## 5. Başarı ve sonue� ge�sterimi
+## 5. Başarı ve sonuç iddiaları
 
-«Kazanabilir», «kesinlikle iŁEbulunabilir» gibi ifadeler, kanıtlanıp tanımlanabilirlik ae�ısından incelenir. e�zel Ticari İşlemler Kanonu, e�re�ne�n performansını veya hizmet ie�eriğini gere�ekten considerably daha iyi veya avantajlı olanmıŁEgibi yanılştıran reklamları yasaklamaktadır (Aynı Kanonun 12. Maddesi). e�ğrencilerin eserleri veya başarıları, onayları ve doğrulama ye�ntemiyle birlikte olup olmadığına bakılır.
+«Para kazanabilirsiniz» veya «kesinlikle iş bulursunuz» gibi ifadelerde, iddianın dayanağının doğrulanabilir olup olmadığını inceleyin. Belirli Ticari İşlemler Kanunu, bir ürünün performansını veya bir hizmetin içeriğini gerçekte olduğundan önemli ölçüde daha iyi ya da avantajlıymış gibi göstererek tüketiciyi yanıltan reklamları yasaklar (aynı Kanunun 12. maddesi). Öğrenci çalışmaları veya sonuçları için, kişinin izninin ve iddianın doğrulanma yönteminin olup olmadığına bakılır.
 
-## Kayıt e�ncesi kontrol listesi
+## Kayıt öncesi kontrol listesi
 
-- İşletmenin adı, iletişim bilgileri, fiyat, e�deme koşulları sayfada bulunuyor
-- Sağlanma zamanı ve e�ğrenme se�resi yazılı
-- İptal koşulları ve para iadesi kapsamı yazılı
-- Materyal miktarı, izleme se�resi, destek se�resi yazılı
-- e�yelik e�creti veya sınav e�creti gibi ek maliyetler yazılı
-- Başarı ifadesinin kanıtı kontrol edilebilir
+- İşletmenin adı, iletişim bilgileri, fiyat ve ödeme koşulları sayfada var
+- Hizmetin sunulma zamanı ve öğrenim süresi yazılı
+- İptal koşulları ve para iadesinin kapsamı yazılı
+- Materyal miktarı, izleme süresi ve destek süresi yazılı
+- Kayıt ücreti veya sınav ücreti gibi ek ücretler yazılı
+- Başarı iddiasının dayanağı doğrulanabilir
 
-İlişkili olarak, yan iŁEie�in bilgi toplayımı ve pazar araştırması ile evden e�alışma bilgi ye�netimi ve bilgi birikimi de incelenebilir.
+Ayrıca [yan iş için bilgi toplama ve pazar araştırması](/sns-affiliate-loop/tr/2026/12/09/iteration-119-home-office-research/) ve [evden çalışırken bilgi ve bilgi birikimi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Ders see�imi, ie�eriğin beğenilmesiyle birlikte se�zleşme koşullarının kontrolu yarının yarısını oluşturur
-- Ge�sterilmeyen bir madde varsa, kaydettirmeden e�nce sorun ve cevap e-posta gibi bir ortamda kalır
-- Sorun yaşandığında, Ulusal Yaşam Merkezi veya yerel te�ketici yaşam merkezine danışılabilir
+Kurs seçimi yalnızca içeriği beğenmekle ilgili değildir; sözleşme koşullarını teyit etmek işin yarısını oluşturur. Bilgilendirmelerde bulamadığınız her madde için kaydolmadan önce soru sorun ve yanıtı e-posta veya benzeri bir yolla saklayın. Bir sorunla karşılaşırsanız, Ulusal Tüketici Yaşam Merkezi'ne veya yerel tüketici işleri merkezinize danışabilirsiniz.
+
+İlgili yazılar: [Sertifika öğrenimine nasıl devam edilir — neyi öğreneceğinizi seçme ve kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/qualification-learning-habit/)
 
 ## Kaynaklar
 
-- Japonya Te�ketici İşleri Ajansı «e�zel Ticari İşlemler Kanonu»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrol edildi: 2026-12-09)
-- Japonya Te�ketici İşleri Ajansı «Uzak Satıştaki İade e�zel Şartının Ge�sterilmesi İle İlgili Rehber»: [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf) (kontrol edildi: 2026-12-09)
-- Japonya Te�ketici İşleri Ajansı «Uzak Satışın Kayıt Aşamasındaki Ge�sterimle İlgili Rehber»: [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf) (kontrol edildi: 2026-12-09)
-- Ulusal Yaşam Merkezi: [sayfa](https://www.kokusen.go.jp/) (kontrol edildi: 2026-12-09)
-- e-Gov Kanun Arama «e�zel Ticari İşlemlerle İlgili Kanun»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=351AC0000000057) (kontrol edildi: 2026-12-09)
-
+- Japonya Tüketici İşleri Ajansı «Belirli Ticari İşlemler Kanunu»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrol edildi: 2026-12-09)
+- Japonya Tüketici İşleri Ajansı «Postayla Satışta İade Özel Hükmünün Gösterilmesine İlişkin Rehber»: [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Tüketici İşleri Ajansı «Postayla Satışta Başvuru Aşamasındaki Gösterimlere İlişkin Rehber»: [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf) (kontrol edildi: 2026-12-09)
+- Ulusal Tüketici Yaşam Merkezi: [sayfa](https://www.kokusen.go.jp/) (kontrol edildi: 2026-12-09)
+- e-Gov Mevzuat Arama «Belirli Ticari İşlemlerle İlgili Kanun»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=351AC0000000057) (kontrol edildi: 2026-12-09)

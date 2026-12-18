@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Süzgeçli Kalem Mürekkebi Kullanmadan Önce Kontrol — Doldurma Şekli ve Saklama Kontrolü"
-description: "Süzgeçli kalem mürekkebi kullanmadan önce, kullanılacak mürekkebin kapsamını, şişeden doldurma şekli, renk örneğini, kalemi yıkama şekli, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Dolma kalem mürekkebi satın almadan önce: doldurma ve saklama şekli kontrolü"
+description: "Dolma kalem mürekkebi satın almadan önce kullanacağınız mürekkebin kapsamı, şişeden doldurma şekli, renk örnekleri, kalemi temizleme, saklama ve fiyat koşulları."
 category: learn
 translation_key: fountain-pen-ink-checklist
 lang: tr
-permalink: /tr/2026-12-11/fountain-pen-ink-checklist/
+permalink: /tr/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Süzgeçli kalem mürekkebi seçilirken, önce kullanılacak mürekkebin kapsamını ve şişeden nasıl doldurulacağını doğrulamak rahatlatır. Kalem ucunu yıkama şekli ve saklama şekli de birlikte belirlenir. Dolgu doldurma şekli için Kalem Dolgu Değişimi Kullanmadan Önce Kontrol ve mürekkep doldurma şekli için Mürekkep Damlası Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Aynı zamanda okunması önerilen: Teknik Kalem Kullanmadan Önce Kontrol — Çizgi Kalınlığı ve Mürekkepli Doldurma. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Dolma kalem mürekkebi seçerken önce kullanacağınız mürekkebin kapsamını ve şişeden nasıl dolduracağınızı kontrol etmek içinize siner. Ucu temizleme işlemini ve mürekkebi nasıl saklayacağınızı da aynı anda belirleyin. Yedek uç fikirleri için [tükenmez kalem yedek ucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-refill-checklist/) yazısına, mürekkep takviyesi için mühür mürekkebi satın almadan önce yazısına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kullanılacak mürekkep kapsamı | Defter veya mektap için kullanım senaryosu ve renk kapsamı belirlenmiş mi? |
-| Doldurma şekli | Şişeden emmeyle mi yoksa katrüş değiştirilerek mi doldurulacağına karar verilmiştir mi? |
-| Renk örneği | Kağıda yazılmış örneğe göre kuru şekilde rengi teyit edilebiliyor mu? |
-| Yıkama şekli | Kalem ucu ve sapın suyla yıkama prosedürü ve kuruma süresi hedefi anlaşılıyor mu? |
-| Saklama yöntemi | Doğrudan güneş ışığından kaçınarak şişenin dik olarak konulabileceği yer temin edilmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Kullanılacak mürekkebin kapsamı | Defter veya mektup gibi kullanım durumları ve renk kapsamı belirlendi mi? |
+| Doldurma yöntemi | Şişeden mürekkebi çekme veya kartuş değiştirme gibi işlemin net olup olmadığı |
+| Renk örneği | Kâğıda yazılmış bir örnekle kuruduktan sonraki rengin kontrol edilebilip edilemeyeceği |
+| Temizleme yöntemi | Ucu ve gövdeyi suyla yıkama işlemi ile yaklaşık kuruma süresinin net olup olmadığı |
+| Saklama yöntemi | Şişeyi dik ve doğrudan güneş ışığından uzak saklayacak bir yer olup olmadığı |
+| Fiyat koşulları | Fiyat gösterim şekli ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
 ## Kullanımdan sonraki kontrol
 
-Doldurulduktan sonra, önce deneme yazısı yapılarak kaşınma veya şişme olup olmadığı görülür. Renk, beyaz kağıda kısa bir çizgi çizilerek örneğe karşılaştırılır ve beklenenden renk teyit edilir. Yazım konsantrasyonu ağırsa, suyla hafifçe yıkayıp iyi kurutulur ve yeniden doldurulur.
+Doldurduktan sonra önce deneme yazısı yapın ve atlanan çizgiler veya dağılma olup olmadığını kontrol edin. Renk için beyaz kâğıda kısa bir çizgi çizin, örnekle yan yana koyun ve beklediğiniz renge yakın olup olmadığını kontrol edin. Yazmak ağır geliyorsa suyla hafifçe durulayın, iyice kurutun ve yeniden doldurun.
 
 ## Özet
 
-- Kullanmadan önce kullanılacak mürekkebin kapsamını, doldurma şekli, renk örneğini, yıkama şekli, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Doldurulduktan sonra deneme yazısı yaparak kaşınma veya şişme ve rengi örneğe göre karşılaştırın
-- Yazım konsantrasyonu ağırsa, yıkayıp kurutun ve yeniden doldurun
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce kullanacağınız mürekkebin kapsamını, doldurma yöntemini, renk örneklerini, temizlemeyi, saklamayı ve fiyat koşullarını kontrol edin
+- Doldurduktan sonra deneme yazısı yapın ve atlanan çizgileri, dağılmayı ve rengi örnekle karşılaştırın
+- Yazmak ağır geliyorsa yıkayıp kurutun, ardından yeniden doldurun
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

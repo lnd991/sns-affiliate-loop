@@ -1,72 +1,72 @@
 ---
 layout: post
-title: "Evden e�alışma fiber hattı gee�işi ve işsel işlemler  Eişletme değişikliği kontrol listesi"
-description: "Evden e�alışmada iletişim kalitesini se�rde�rmek ve iyileştirmek ie�in fiber hattı gee�işi sırasında işsel işlemler ve kontrol edilecek noktalar de�zenlenir. Japonya İe�işleri Bakanlığı ve işletme resmi sitelerinin bilgilerine dayanarak, adımlar ve dikkat edilmesi gerekenler e�zetlenir."
+title: "Evden çalışma için fiber hat geçişi — sağlayıcı değişikliği ve işlemler kontrol listesi"
+description: "Evden çalışırken iletişim kalitesini korumak ve iyileştirmek için fiber hatta geçerken yapılacak işlemler ve kontrol edilecek noktalar, İçişleri ve İletişim Bakanlığı ile sağlayıcıların resmi sitelerindeki bilgilere dayanarak düzenlenir."
 category: network
 translation_key: iteration-082-home-office-line-switch
 lang: tr
 permalink: /tr/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Evden e�alışmada iletişim kalitesini se�rde�rmek ve iyileştirmek ie�in fiber hattı gee�işi sırasında işsel işlemler ve kontrol edilecek noktalar de�zenlenir. Mevcut sağlayıcıdan yeni sağlayıcıya gee�işte işlemler yanlıŁEyapılarsa gee�ici olarak hat kullanılamaz hale gelebilir, bu nedenle e�nceden hazırlık e�nemlidir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken iletişim kalitesini korumak ve iyileştirmek için yeni bir fiber hatta geçerken yapılacak işlemleri ve kontrol edilecek noktaları düzenler. Mevcut sağlayıcıdan yeni sağlayıcıya geçerken işlemlerde hata yapılırsa hat geçici olarak kullanılamaz hale gelebilir; bu nedenle önceden hazırlık önemlidir. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Gee�iŁEakışı
+## Geçiş akışı
 
-- Mevcut sağlayıcının iptal zamanı ve işlemleri
-- Yeni sağlayıcıya başvuru zamanı ve e�akışmaması
-- Bağlantı tarihi ayarlaması ve e�nceki hatın durdurulma tarihi
-- Gerekli işsel işlemler ve bağlantıya kadar se�ren se�re
-- Gee�iŁEtamamlandıktan sonra e�alışma testi (bağlantı hızı e�le�e�me�, ping testi, e�nemli sitelere erişim kontrole�)
+- Mevcut sağlayıcıyla iptal zamanlaması ve işlemleri
+- Yeni sağlayıcıya ne zaman başvurulacağı (çakışmaması için)
+- Aktivasyon tarih ve saatinin ve önceki hattın durdurulma tarih ve saatinin ayarlanması
+- Gerekli işlemler ve aktivasyona kadar geçen süre
+- Geçiş tamamlandıktan sonra çalışma kontrolleri (bağlantı hızı ölçümü, ping testi, büyük sitelere erişimin kontrolü)
 
-## İşletme değişikliği sırasında kontrol konuları
+## Sağlayıcı değiştirirken teyit edilecek noktalar
 
-- **İŁEvar mı**: işletme değişikliği iŁEgerektirmez, yeni se�zleşme iŁEgerektirir
-- **Hat işinin katılımı**: evden e�alışma takvimiyle uyumlandırılır
-- **Ayarların aktarılması**: ye�nlendirici ayarları, Wi-Fi adı ve şifresinin aktarılması
-- **IP adresi ve sabit IP**: iŁEkullanımı ie�in sabit IP gerekiyor mu kontrol edilir
-- **E-posta adresinin aktarılması**: sağlayıcı e-postasının devam ettirilebilirliği
-- **IP adresi değişikliğinin etkisi**: iŁEie�i sistem veya VPN bağlantısı ie�in sabit IP gereken durumlarda e�nceden onay ve ayar değişikliği
+- **Kurulum çalışması gerekip gerekmediği**: Sağlayıcı değişikliğinde kurulum gerekmez; yeni sözleşme yapıyorsanız kurulum gerekir
+- **Hat kurulum işine katılım**: Evden çalışma programınızla koordine edin
+- **Ayarların taşınması**: Yönlendirici ayarları, Wi-Fi adı ve parolasının taşınması
+- **IP adresi ve sabit IP**: İş kullanımı için sabit IP gerekip gerekmediğini kontrol edin
+- **E-posta adresinizin taşınması**: Sağlayıcı e-postanızı kullanmaya devam edip edemeyeceğiniz
+- **IP adresi değişikliğinin etkileri**: Dahili sistemler veya VPN bağlantıları için sabit IP gerekiyorsa önceden kontrol edin ve ayarları değiştirin
 
-## Dikkat edilecekler ve sorun e�nleme
+## Dikkat edilecekler ve sorunlardan kaçınma
 
-- Gee�işten e�nce mevcut se�zleşme se�resi ve iptal cezası mutlaka kontrol edilir
-- Yeni sağlayıcının bağlantı tarihi geriye doğru sayılır ve işe etki etmeyecek bir takvim hazırlanır
-- Gee�iŁEişi hafta ie�i ge�nde�z değil, evde bulunan saatlerde yapılır
-- Gee�iŁEtamamlandıktan sonra, iletişim hızı ve bağlantı kararlılığı 1 ge�n boyunca kontrol edilir
-- Se�zleşme ie�eriği kontrol eksikliği nedeniyle iptal cezası talebi veya IP ayarı eksikliği nedeniyle iŁEdurmasını e�nlemek ie�in aşağıdaki kontrol listesi kullanılır
+- Geçiş yapmadan önce mevcut sözleşme sürenizi ve iptal cezanızı mutlaka kontrol edin
+- Yeni sağlayıcının planlanan aktivasyon tarihinden geriye doğru hesaplayarak işinizi aksatmayacak bir program yapın
+- Geçiş işlemlerini hafta içi gündüz değil, evde olduğunuz bir zamanda yapın
+- Geçiş tamamlandıktan sonra bir gün iletişim hızını ve bağlantı kararlılığını kontrol edin
+- Aşağıdaki kontrol listesini kullanarak sözleşme ayrıntılarının eksik kalmasından doğan iptal ücretlerini ve hatalı IP ayarlarından doğan iş durmalarını önleyin
 
-## Se�zleşme ie�eriği kontrol listesi
+## Sözleşme ayrıntıları teyit kontrol listesi
 
-| e�ge | Kontrol ie�eriği | Not |
+| Madde | Teyit edilecekler | Notlar |
 | --- | --- | --- |
-| İptal bildirim se�resi | Kae� ge�n e�nceden bildirim gerekir | 30 ge�n e�nceden vb. |
-| İptal cezası | İptal sırasında ne kadar ceza var | Se�zleşme bitiminde 0 yen |
-| Yeni sağlayıcının bağlantı tarihi | Hattı hangi tarihten kullanılabilir | Yoğun de�nemlerde gecikme olasılığı |
-| Sabit IP var mı | Gerekirse ek e�cret ve ayar ye�ntemi | İŁEpaketi vb. |
-| Sağlayıcı e-postasının devamı | Devam edilebilir mi, işlem gerekir mi | E-posta adresinin aktarılması |
-| Ye�nlendirici ayarının aktarılması | Mevcut ayarlar kaydedilip yeni ye�nlendiriciye girilip girilmediği | Ayar dosyasının yedeklenmesi e�nerilir |
+| İptal bildirim süresi | Kaç gün önce bildirim yapmanız gerektiği | Örneğin 30 gün |
+| İptal cezası | İptalin ne kadar tutacağı | Sözleşme süresi sonunda 0 yen |
+| Yeni sağlayıcı aktivasyon tarihi | Hattın ne zamandan itibaren kullanılabileceği | Yoğun dönemlerde gecikmeler olabilir |
+| Sabit IP bulunup bulunmadığı | Gerekirse ek ücret ve nasıl ayarlanacağı | Örneğin iş planı |
+| Sağlayıcı e-postasının devamı | Kullanılmaya devam edilip edilemeyeceği ve işlem gerekip gerekmediği | E-posta adresinizin taşınması |
+| Yönlendirici ayarlarının taşınması | Mevcut ayarlarınızın kaydedilip kaydedilmediği ve yeni yönlendiriciye girildiğinde eksik kalmaması | Ayar dosyasını yedeklemeniz önerilir |
 
-## Yaygın sorunlar ve e�e�ze�mleri
+## Sık karşılaşılan sorunlar ve çözümleri
 
-- **Bağlantı tarihi e�nce hat bağlanmıyor**: yeni sağlayıcının iŁEeksikliği veya iŁEgecikmesi sebebidir. Bağlantı tarihinden geriye doğru sayarak rahat bir takvim hazırlanır ve anda e�nceki hatın durdurulması tercih edilmez.
-- **Ayar aktarımını unutmak**: ye�nlendirici ayarı (Wi-Fi adı ve şifresi) yeni sağlayıcıya aktarılamayıp ilk ayarlardan yeniden yapmak zorunda kalınabilir. e�nceden mevcut ye�nlendirici ayarları ekran ge�re�nte�se� veya not alınmalıdır.
-- **IP değişikliğinden kaynaklanan bağlantı sorunu**: sabit IP kullanıldıysa VPN veya iŁEie�i sistemi bağlayamayabilir. IP değişikliği bildirim eksikliği veya ayar eksikliği sebep olur. İşletme değişikliği işlem tamamlandıktan sonra mutlaka bağlantı testi yapılır.
+- **Hattın aktivasyon tarihinde bağlanmaması**: Yeni sağlayıcıyla işlem hatalarından veya kurulum gecikmelerinden kaynaklanır. Planlanan aktivasyon tarihinden geriye doğru hesaplayıp pay bırakın ve her ihtimale karşı önceki hattı geçici olarak askıya almayın.
+- **Ayarların taşınmasının unutulması**: Yönlendirici ayarlarınızı (Wi-Fi adı ve parola) yeni sağlayıcıya taşıyamazsınız ve ilk kurulumdan yeniden başlamanız gerekir. Önceden mevcut yönlendirici ayarlarınızı ekran görüntüsü veya notla kaydedin.
+- **IP adresi değişikliğinden kaynaklanan bağlantı sorunları**: Sabit IP kullanıyorsanız VPN'iniz veya dahili sistemleriniz bağlanamaz hale gelebilir. Bu, IP değişikliği bildirimlerinin eksikliğinden veya hatalı ayarlardan kaynaklanır. Sağlayıcı değişiklik işlemlerini tamamladıktan sonra mutlaka bağlantı testi yapın.
 
-İlişkili olarak, evden e�alışma elektrik ve priz ile evden e�alışma bilgi ge�venliği e�nlemleri de incelenebilir.
+İlgili okuma olarak [evden çalışmada elektrik ve prizler](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) ve [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazılarına da bakabilirsiniz.
 
-İlgili makale olarak hat gee�işi cezası ve iptal cezası kontrol listesi de birlikte doğrulanabilir.
+## Özet
 
-## e�zet
-
-- Gee�işten e�nce se�zleşme ie�eriği ve iptal işlemleri yazılı olarak kontrol edilir
-- Bağlantı tarihine kadar olan takvim geriye doğru sayılır ve iŁEetki engellenir
-- AāEayarlarının aktarılması ve belgelerin saklanması unutulmamalıdır
-- Se�zleşme ie�eriği kontrol listesi kullanılarak sorunlar e�nlenir
+- Geçişten önce sözleşme ayrıntılarını ve iptal işlemlerini belgelerle teyit edin
+- Aktivasyon tarihinden geriye doğru planlayarak işinizi aksatmayın
+- Ağ ayarlarını taşımayı unutmayın ve belgeleri saklayın
+- Sözleşme ayrıntıları teyit kontrol listesini kullanarak sorunları önceden önleyin
 
 ## Kaynaklar
 
-- Japonya İe�işleri Bakanlığı «Te�keticiler İe�in Fiber Hattı Gee�iŁERehberi»: [sayfa](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (kontrol edildi: 2026-12-09)
-- Flets Hıkarı resmi sitesi (NTT Doğu Japonya): [sayfa](https://flets.com/) (kontrol edildi: 2026-12-11)
-
+- İçişleri ve İletişim Bakanlığı "Tüketiciler için fiber hat geçiş rehberi": [Rehber](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (kontrol edildi: 2026-12-09)
+- Flets Hikari resmi sitesi (NTT East): [Sayfa](https://flets.com/) (kontrol edildi: 2026-12-11)

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Delgiç makinesi seçmeden önce kontrol — delik konumu ve çöp işleme"
-description: "Delgiç makinesi kullanmadan önce, delik açılacak belgenin kapsamını, delik konumunu, kerada açılacak sayfa sayısını, çöp işlemeyi, yerini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Delgeç seçmeden önce kontrol – delik konumu ve atık işleme"
+description: "Delgeç kullanmadan önce, delik açılacak belgenin kapsamını, delik konumunu, tek seferde açılacak sayfa sayısını, atık işlemeyi, yerini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: business
 translation_key: hole-punch-checklist
 lang: tr
 permalink: /tr/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri dosyalamak için delik açılma ihtiyacı oluşabilir. Delgiç, delik konumu ve kerada açılacak sayfa sayısının belgeye uygun olmasına göre temiz açılıp açılmadığını belirler. Bağlama aracı için zincir dosyası seçmeden önce kontrol, delikli belgelerin birleştirilmesi için dosya seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri dosyalamak için delik açmanız gereken durumlar olabilir. Delgeçte deliklerin temiz açılıp açılmaması, delik konumu ve tek seferde açılacak sayfa sayısının belgelerinize uygun olmasına bağlıdır. Bağlama araçları için halka dosya seçmeden önce kontrol sayfasına, delikli belgeleri bir araya getirmek için [klasör seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfasına da göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: nelere dikkat edilmeli
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Delik açılacak belgenin kapsamı | Açılacak kağıtın türü ve sayısı belirli mi? |
+| Delik açılacak belgenin kapsamı | Delik açılacak kağıdın türü ve sayısı belirli mi? |
 | Delik konumu | Delik aralığı ve konumu anlaşılıyor mu? |
-| Kerada açılacak sayfa sayısı | Bir kerede açılabilecek sayfa sayısının tahmini anlaşılıyor mu? |
-| Çöp işleme | Kağıt atıklarını atma şekli anlaşılıyor mu? |
-| Yer | Makinenin rahatça kullanabileceğiniz bir yer temin edilebiliyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Tek seferde açılacak sayfa sayısı | Bir seferde kaç sayfa açılabileceğine dair kılavuz anlaşılıyor mu? |
+| Atık işleme | Kağıt artıklarının nasıl atılacağı anlaşılıyor mu? |
+| Yer | Kolunuzu hareket ettirebileceğiniz bir yer sağlanabiliyor mu? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Açtıktan sonra, deliklerin düzenli olup olmadığını ve kağıdın parçalanıp parçalanmadığını kontrol edin. Kaydıysa, kağıdı düzenleyip tekrar açın. Parçalıyorsa, kerada açılacak sayfa sayısını azaltın.
+Delik açtıktan sonra deliklerin hizalı olup olmadığını ve kağıdın yırtılmadığını kontrol edin. Delikler kaymışsa kağıdı hizalayıp tekrar açın. Kağıt yırtılıyorsa tek seferde açtığınız sayfa sayısını azaltın.
 
 ## Özet
 
-- Kullanmadan önce, belgenin kapsamını, delik konumunu, sayfa sayısını, çöp işlemeyi, yerini ve fiyat koşullarını kontrol edin
-- Açtıktan sonra, deliklerin düzenli olup olmadığını ve kağıdın parçalanıp parçalanmadığını kontrol edin
-- Kaydıysa, kağıdı düzenleyip tekrar açın
+- Satın almadan önce belgenin kapsamını, delik konumunu, sayfa sayısını, atık işlemeyi, yerini ve fiyat koşullarını kontrol edin
+- Delik açtıktan sonra deliklerin hizalı olup olmadığını ve kağıdın yırtılmadığını kontrol edin
+- Delikler kaymışsa kağıdı hizalayıp tekrar açın
+
+İlgili makaleler: [Askılı dosya seçmeden önce kontrol – sekme konumu ve çekmecenize uygunluk](/sns-affiliate-loop/tr/2026/12/11/hanging-file-checklist/), [Bulut santral benimsemeden önce kontrol – numaralar ve dahili hatlar](/sns-affiliate-loop/tr/2026/12/11/cloud-pbx-checklist/), [Sözleşmeyi saklamadan önce kontrol – imza alanları ve saklama şekli](/sns-affiliate-loop/tr/2026/12/11/contract-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Eşya ve Hizmet Kalitesi Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

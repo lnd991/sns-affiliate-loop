@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Kiralık Ofis ve Toplantı Odası Kullanmadan Önce Kontrol — Toplantı Yeri Seçimi"
-description: "Kiralık ofis veya toplantı odası kullanılırken, amaç, konum ve donanım, kullanım süresi, sözleşme koşulları ve adres gösteriminin işlenmesini kontrol etmek için prosedürü özetliyoruz."
+title: "Kiralık ofis ve toplantı odalarını kullanmadan önce — toplantı yerine karar verme"
+description: "Kiralık ofis veya toplantı odası kullanırken amaç, konum ve olanaklar, kullanılabilir saatler, sözleşme koşulları ve adres kullanımını kontrol etme adımlarını nasıl düzenleyeceğiniz."
 category: business
 translation_key: rental-office-meeting-checklist
 lang: tr
 permalink: /tr/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
+affiliate_advertiser: "Regus"
 ---
 
-Müşteri toplantıları veya yoğun çalışma yerleri olarak kiralık ofis veya toplantı odası kullanılabilir. Başvurmadan önce, amaç ve kullanım koşullarını doğrulamanız, kullanım günü sorunlarını önlemeye yardımcı olur. Müşteri desteği yürütüş şekli için Evden Çalışma Müşteri İlişkileri ve kayıt düzenleme için Freelance Giderleri ve Fatura İşlemleri yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Bir müşteriyle görüşmek veya işe odaklanmak için kiralık ofis ya da toplantı odası kullanabilirsiniz. Başvurmadan önce amacı ve kullanım koşullarını kontrol etmek, gün içinde sorun yaşanmasını önlemeye yardımcı olur. Müşteriyle yazışma sürecini ilerletmek için «Evden çalışmada müşteriyle iletişim», kayıtları düzenlemek için «Serbest çalışan gider muhasebesi ve fatura düzenleme prosedürleri» yazılarına da bakabilirsiniz.
 
-Başvurmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Başvurmadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Amaç | Toplantı, çalışma veya misafir karşılaması gibi kullanım amacı netleşmiştir mi? |
-| Konum | Katılımcılar kolayca hareket edebilecek bir yerde mi, toplanış yeri bilgisi verilebiliyor mu? |
-| Donanım | Toplantı odası genişliği, iletişim ortamı ve ekran paylaşımı için gerekli donanımlar tamamlanmış mı? |
-| Kullanım süresi | Kullanılabilecek zaman aralığı ve rezervasyon son tarihi anlaşılmıştır mi? |
-| Fiyat koşulları | Fiyat gösterimi (saatlik ücret mi yoksa aylık mı) ve gerçekte ödenecek toplam tutar net mi? |
-| Adres gösteriminin işlenmesi | Adresin kılavuz veya kartvizit için kullanılabilirliği ve koşulları işletmeden doğrulanmıştır mı? |
+| Amaç | Toplantı, odaklanmış çalışma veya ziyaretçi kabul etme gibi kullanım amacının net olup olmadığı |
+| Konum | Katılımcıların kolayca ulaşıp ulaşamayacağı ve toplantı yerine yönlendirme yapılıp yapılamayacağı |
+| Olanaklar | Toplantı odasının büyüklüğü, iletişim ortamı ve ekran paylaşımı için gerekli ekipmanın hazır olup olmadığı |
+| Kullanılabilir saatler | Kullanılabilir zaman dilimlerinin ve rezervasyon son tarihinin net olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği (örneğin saatlik ücret veya aylık ücret) ve ödenecek toplam tutarın net olup olmadığı |
+| Adres kullanımı | Adresin yönlendirmede veya kartvizitte kullanılıp kullanılamayacağını ve hangi koşullarda kullanılabileceğini sağlayıcıya doğrulayıp doğrulamadığınız |
 
-## Kullanımdan sonraki kontrol
+## Kullandıktan sonra
 
-Kullanım bittiğinde, donanım durumu ve kullanım süresi doğrulanır ve kayıt tutulur. Adres gösterimi kullanılacaksa, işletmenin belirttiği kapsam içinde gösterilir.
+Mekânı kullanmayı bitirdiğinizde olanakların durumunu ve kullanılan saatleri kontrol edin ve kayıt tutun. Adresi kullanıyorsanız sağlayıcının belirttiği kapsam içinde kullanın.
 
 ## Özet
 
-- Kullanmadan önce amacı, konumu, donanımı, kullanım süresini, fiyat koşullarını ve adres gösteriminin işlenmesini kontrol edin
-- Adres gösterimi kullanılabilirliği işletmenin koşullarını doğrulayın, kapsamı aşan gösterim yapmayın
-- Kullanım sonrası donanım ve kullanım süresini doğrulayın ve kayıt tutun
+- Mekânı kullanmadan önce amacı, konumu, olanakları, kullanılabilir saatleri, fiyat koşullarını ve adres kullanımını kontrol edin
+- Sağlayıcının adres kullanımına ilişkin koşullarını doğrulayın ve izin verilen kapsamın ötesinde yönlendirme yapmayın
+- Kullandıktan sonra olanakları ve kullanılan saatleri kontrol edin ve kayıt tutun
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili yazılar: Sanal ofisi kullanmadan önce kontrol — adres kullanımı ve posta yönlendirmesinin kontrolü, [Rezervasyon öncesi kiralık mekân — küçük bir buluşma için mekân seçimi](/sns-affiliate-loop/tr/2026/12/11/rental-space-checklist/), [İnternet faksı kullanım adımları — gönderme ve almadan önce kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/internet-fax-usage-checklist/)
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun telework'ün teşvik edilmesine ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

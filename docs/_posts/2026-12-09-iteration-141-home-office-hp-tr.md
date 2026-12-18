@@ -1,53 +1,55 @@
 ---
 layout: post
-title: "Yan iŁEHP e�retimi ve me�şteri kazanma sayfası  Eyayın noktasının oluşturulması"
-description: "Ev yan işinde HP sahibi olduğunda, amae� de�zenleme ve sayfa yapısı, yayın sonrası ge�zden gee�irme de�zenlenir."
+title: "Evde yapılan yan iş için web sitesi ve müşteri kazanma sayfası oluşturmak — yayın üssünüzü kurmak"
+description: "Evde yapılan yan iş için web sitesi sahibi olurken amaç, sayfa yapısı ve yayın sonrası gözden geçirme düzenlenir."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: tr
 permalink: /tr/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Ev yan işinde HP, bilgi paylaşım noktasıdır. burada, amae� ve hedef kitle belirlenip yapı de�şüne�le�p, yayın sonrası ge�zden gee�irilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evde yapılan yan iş için web sitesi, bilgi yayınlama üssünüz olur. Burada, amaç ve hedef kitleyi belirlemekten yapıyı planlamaya ve yayın sonrası siteyi gözden geçirmeye kadar olan akışı düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## HP e�retiminin amacı ve ye�ntemi
+## Web sitesi oluşturmanın amacı ve yaklaşımı
 
-- **yayın noktasının sağlanması**: sosyal medya harie�, kendi denetleyebilir bir HP sahibi olmak, ge�venilirlik ve devam edilebilirliği artırır.
-- **hedef kitle netleştirilmesi**: kime, hangi değeri vermek istediğiniz netleştirilir.
-- **basit bir yapı**: e�nce profil, hizmet ie�eriği ve iletişim kısmı minimal yapı ile başlatılır.
+- **Yayın üssü sağlamak**: Yalnızca sosyal medya değil, kendi kontrol ettiğiniz bir web sitesine sahip olmak güvenilirliği ve sürekliliği artırır.
+- **Hedef kitlenizi netleştirmek**: Kime seslendiğinizi ve hangi değeri sunacağınızı açıkça ortaya koyun.
+- **Basit yapı**: Profil, hizmetler ve iletişim bilgileri gibi asgari bir yapıyla başlayın.
 
-## me�şteri kazanma sayfası de�şüncesi
+## Müşteri kazanma sayfasına nasıl yaklaşılır
 
-- **değer sunumu**: ziyarete�iye «bu kişiyle e�alışmak istiyorum» hissi veren bilgi e�ncelikli olarak yerleştirilir.
-- **aksiyon teşvik edici tasarım**: iletişim veya başvuru ie�in yol kolayca konulur.
-- **gere�ekler ve oylar**: gee�miŁEişler veya me�şteri oyları yerleştirilerek, ge�ven kurulur.
+- **Değerinizi sunmak**: Ziyaretçilere “bu kişiye danışmak istiyorum” dedirtecek bilgilere öncelik verin.
+- **Harekete geçiren tasarım**: Size ulaşma veya başvurma yolunu açıkça yerleştirin.
+- **İş geçmişi ve geri bildirimler**: Güven oluşturmak için geçmiş işleri ve müşteri yorumlarını yayınlayın.
 
-## Ev işi ve HP işletmesi
+## Evden çalışma ve web sitesi işletimi
 
-- **ge�ncelleme alışkanlığı**: de�zenli olarak ie�erik ge�ncellenir, bırakılmıŁEbir siteye de�ne�lmemeye e�alışılır.
-- **ge�venlik**: SSL uyumu veya yedekleme gibi minimum ge�venlik e�nlemi alınır (evden e�alışma ge�venlik politikası ile ilgili olarak da bakabilirsiniz).
-- **analiz ve iyileştirme**: ziyarete�i davranışı kontrol edilir, sayfa adım adım iyileştirilir.
+- **Güncellemeyi alışkanlık haline getirmek**: Sitenin ihmal edilmiş hale gelmemesi için içeriği düzenli güncelleyin.
+- **Güvenlik**: SSL desteği ve yedekleme gibi temel güvenlik önlemlerini uygulayın (bkz. ayrıca evden çalışma güvenlik politikası).
+- **Analiz ve iyileştirme**: Ziyaretçi eğilimlerini kontrol edin ve sayfaları küçük adımlarla iyileştirin.
 
-## yayın sonrası ge�zden gee�irme prosede�re�
+## Yayın sonrası gözden geçirme adımları
 
-yayın sona ermez, aşağıdaki sırayla ge�zden gee�irilir.
+Yayınlamakla bırakmayın; aşağıdaki sırayla gözden geçirin.
 
-1. iletişim şekli anlaşılır mı ve iletişim ye�ntemi hatası yok mu kontrol edilir
-2. hizmet ie�eriği veya fiyat gibi bilgi eski mi, de�zenli olarak ge�ncellenir
-3. SSL uyumu veya yedekleme gibi temel koruma sağlanmıŁEmı kontrol edilir
-4. ziyarete�i davranışı incelenerek, iletişim sırası veya bilgi yeri gelişik bir şekilde iyileştirilir
+1. İletişim yolunun anlaşılır olduğunu ve iletişim bilgilerinizde hata olmadığını kontrol edin
+2. Hizmet içeriği ve fiyatların eskimesini önlemek için bilgileri düzenli güncelleyin
+3. SSL desteği ve yedekleme gibi temel korumaların sürdüğünü kontrol edin
+4. Ziyaretçi eğilimlerine bakın ve bilgilerin sunulma sırasını ve yönlendirmelerin yerleşimini kademeli olarak iyileştirin
 
-## e�zet
+## Özet
 
-- kendi yayın noktası olarak HP sahibi olunur
-- hedef kitle uygun yapı ve me�şteri kazanma sayfası tasarlanır
-- ge�ncelleme ve ge�venlik kesinlikle yapılır, ge�ven korunur
-- analiz ve iyileştirmeyle HP, be�ye�me noktası haline getirilir
+- Sizi yansıtan bir yayın üssü olarak web siteniz olsun
+- Yapıyı ve müşteri kazanma sayfalarını hedef kitlenize göre tasarlayın
+- Güncelleme ve güvenliği titizlikle sürdürerek güveni koruyun
+- Analiz ve iyileştirmeyle web sitesini büyüme üssü haline getirin
 
 ## Kaynaklar
 
-- Japonya Te�ketici İşleri Ajansı «Ge�re�ne�şteki Ge�venlik Kanonu»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Tüketici İşleri Ajansı «Adil Etiketleme Yasası»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu çalışma»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Harici SSD seçimi kullanımdan önce denetimi"
-description: "Harici SSD satın almadan önce, saklanacak verinin miktarı, PC tarafındaki uç nokta, hız tahmini, taşınma varlığı, şifreleme yöntemi ve ödenecek toplam tutar sırayla denetlenir."
+title: "Harici SSD seçiminde kullanımdan önce denetim"
+description: "Harici SSD satın almadan önce, saklanacak veri miktarı, PC tarafındaki bağlantı noktası, beklenen hız, taşınabilirlik, şifreleme yöntemi ve toplam ödenecek tutarın sırayla nasıl kontrol edileceğini özetliyoruz."
 category: device
 translation_key: ssd-selection-checklist
 lang: tr
 permalink: /tr/2026/12/12/ssd-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-581.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSSD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Harici SSD, fotoğraf veya video saklama, iş dosyası taşıma ve PC yedeklemesi için kullanılabilir. Aynı kapasite olsa bile bağlantı yöntemi ve hız gösterimi farklıdır ve amaç belirlenmeden seçilirse, sonradan 'düşündüğün kadar aktarım yavaş' veya 'kabel uymuyor' gibi uyumsuzluklar ortaya çıkar. Önce neyi saklayacağınızı ve nereye taşıyacağınızı yazılı olarak belirleyip ardından adayları daraltın. Yedekleme için seçiliyorsa PC yedekleme sürücüsü kullanımdan önce denetimi, büyük kapasiteyi ucuz toplamak isterseniz harici HDD kullanımdan önce denetimi yararlı olacaktır. Bağlantı kablosunun kendi seçimi USB-C kablosu kullanımdan önce denetimi sayfasında denetlenebilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Harici SSD, fotoğraf ve video saklama, iş dosyalarını taşıma, PC yedekleme gibi işlerde kullanılabilir. Aynı kapasitede bile bağlantı yöntemi ve hız ifadeleri farklıdır; amaç belirlenmeden seçim yapılırsa, sonradan «beklediğimden yavaş aktarım» veya «kablo uymuyor» gibi uyumsuzluklar ortaya çıkar. Önce neyi saklayacağınızı ve nereye taşıyacağınızı yazın, sonra adayları daraltın. Yedekleme için seçecekseniz PC yedekleme sürücüsünün kullanım öncesi denetimi, büyük kapasiteyi ucuza toplamak istiyorsanız [harici HDD kullanımından önce denetim](/sns-affiliate-loop/tr/2026/12/11/external-hdd-checklist/) faydalı olur. Bağlantı kablosunun seçimi ise USB-C kablo kullanımından önce denetim başlığında incelenebilir.
 
 ## Kullanmadan önceki kontrol maddeleri
 
 | Kontrol maddesi | Kontrol edilecek şey |
 | --- | --- |
-| Kapasite | Saklanacak verinin toplamına, artacak kısım ve kalıcı birden çok nesil için yer bırakılarak tahmin edilir |
-| Bağlantı yöntemi | PC'nin uç noktası (USB-A/USB-C, Thunderbolt vb.) ile SSD'nin uç noktası ve eklenen kabelin uyumlu olması |
-| Hız | Okuma-yazma hızının gösteriminin anlamı denetlenir, ilk kopyalama ve günlük diferansiyel kopyalamanın bekleme süresi tahmin edilebilir |
-| Dayanıklılık | Masaüstünde mi yoksa taşınarak mı kullanılacağı. Şok ve ısı ele alınışı, garantinin süresi ve kapsamı kılavuzda yazılı mı |
-| Şifreleme | Şifre yöntemi mü veya parmak izi gibi. Anahtar veya şifre farklı bir yerde saklanabiliyor mu |
-| Fiyat | Gövde, kabel ve yazılım dahil toplam tutar. Bulut veya harici HDD ile karşılaştırıldığında kabul edilebilir olmalı |
+| Kapasite | Saklanacak verinin toplamına, gelecekte artacak kısmı ve birden fazla nesli tutmak için pay ekleyerek tahmin edin |
+| Bağlantı yöntemi | PC'nin bağlantı noktası (USB-A / USB-C, Thunderbolt vb.) ile SSD tarafındaki bağlantı noktası ve ürünle gelen kablo uyumlu mu? |
+| Hız | Okuma/yazma hızı ifadesinin ne anlama geldiğini kontrol edip ilk kopyalama ve günlük fark kopyalamaları için bekleme süresini hayal edebiliyor musunuz? |
+| Dayanıklılık | Sabit mi duracak, taşınacak mı? Darbe ve ısı ile ilgili kullanım, garanti süresi ve kapsamı kılavuzda yazıyor mu? |
+| Şifreleme | Parola yöntemi mi, parmak izi mi? Anahtar veya parola başka bir yerde saklanabiliyor mu? |
+| Fiyat | Gövde, kablo ve yazılım dahil toplam tutar. Bulut veya harici HDD ile karşılaştırdığınızda tatmin edici mi? |
 
-Kapasite 'şu anki veri miktarı' değil, 'artan kısım + saklanacak nesil sayısı' üzerinden değerlendirilir. Hız, rakam ne kadar büyükse o kadar hızlı olduğu basit bir olay değildir, çünkü PC tarafındaki uç nokta ve kabel uygun değilse etki görülmez; bu yüzden bağlantı yöntemiyle birlikte denetlenir. Dayanıklılık, masada kalıp kalmayacağına ya da her gün çantaya konup taşınacağına bağlı olarak gerekli seviye değişir.
+Kapasite «şu anki veri miktarı» değil, «artacak kısım + tutulacak nesil sayısı» ile düşünülür. Hız, sayı büyükse hızlı demek gibi basit bir konu değildir; PC tarafındaki bağlantı noktası veya kablo desteklemiyorsa etkisi görülmez, bu yüzden bağlantı yöntemiyle birlikte kontrol edilir. Dayanıklılıkta, masanın üstünde sürekli kalacak mı yoksa her gün çantada taşınacak mı sorusu gereken seviyeyi değiştirir.
 
-## Satın aldıktan sonraki denetim
+## Satın aldıktan sonraki kontrol
 
-Teslim alındığında, önce PC'ye bağlanıp tanınıp tanınmadığı ve boş alanın gösterimle uyuşup uyuşmadığı denetlenir. Küçük bir test dosyası kopyalanır, başka bir klasöre geri alınıp açılabilirliği denenerek sonra önemli veri aktarılır. Şifreleme kullanılacaksa önce ayarlar yapılır ardından ilk yedekleme alınır ve şifre unutulsa bile geri alınabileceği için farklı bir yerde not bırakılır. Düzenli olarak geri yükleme testi yapılır ve SSD dışındaki bir saklama yerine de yedekleme tutulduğunda rahat edilecektir.
+Ürün geldiğinde, önce PC'ye bağlayıp tanınıp tanınmadığını ve boş kapasitenin belirtildiği gibi olup olmadığını kontrol edin. Küçük bir test dosyası kopyalayıp başka bir klasöre geri taşıyıp açılabildiğini denedikten sonra önemli verileri aktarın. Şifreleme kullanacaksanız, ayarları tamamladıktan sonra ilk yedeklemeyi yapın ve parolayı unutsanız bile kurtarılabilecek şekilde başka bir yerde bir kopya bırakın. Düzenli olarak geri yükleme testi yapın ve SSD dışında da bir yedek saklayın; böylece içiniz rahat olur.
 
 ## Özet
 
-- Kapasite, saklanacak veri ve saklanacak nesil sayısından tahmin edilir, bağlantı yöntemi PC'nin uç noktası sayıldığından sonra belirlenir
-- Hız uç nokta ve kabel ile birlikte denetlenir, dayanıklılık masaüstünde mi yoksa taşınarak mı kullanılacağına göre belirlenir
-- Şifreleme anahtarı ayrı bir yerde saklanır, fiyat ek araçlar dahil toplam tutarla karşılaştırılır ve satın aldıktan sonra geri yükleme testi yapılır
+- Kapasiteyi saklanacak veri ve tutulacak nesil sayısından tahmin edin, bağlantı yöntemine PC'nin bağlantı noktalarını saydıktan sonra karar verin
+- Hızı bağlantı noktası ve kabloyla birlikte kontrol edin, dayanıklılığı sabit mi taşınacak mı sorusuna göre belirleyin
+- Şifreleme anahtarını ayrıca saklayın, fiyatı çevre ürünler dahil toplam tutarla karşılaştırın ve satın aldıktan sonra geri yükleme testine kadar yapın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
+- Japonya Tüketici İşleri Ajansı «Haksız Prim ve Yanıltıcı Gösterimlere İlişkin Yasa»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)

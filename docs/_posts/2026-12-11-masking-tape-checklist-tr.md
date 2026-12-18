@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Maske bantı satın almadan önce kontrol — yapıştıracak yer ve boyut"
-description: "Maske bantı satın almadan önce yapıştıracak yerin kapsamını, boyutunu, kaldırma yöntemini, kullanımını, saklamayı ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Maske bandı satın almadan önce — yapıştıracağınız yer ve boyutun kontrolü"
+description: "Maske bandı almadan önce yapıştıracağınız yerin kapsamını, boyutunu, çıkarma yöntemini, kullanımını, saklamayı ve fiyat koşullarını ürün bilgilerinden nasıl kontrol edeceğinizi özetliyoruz."
 category: learn
 translation_key: masking-tape-checklist
 lang: tr
 permalink: /tr/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Not veya belgeleri geçici olarak sabitlemek gerektiğinde maske bantı düşünülebilir. Seçmeden önce yapıştıracak yeri ve boyutu kontrol etmek önemlidir. İlgili diğer kontroller kağıt not ön kontrolü ve defter ön kontrolü sayfalarında incelenebilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Notları veya belgeleri geçici olarak tutturmak istediğinizde maske bandı almayı düşünebilirsiniz. Seçmeden önce yapıştıracağınız yeri ve boyutu kontrol etmek faydalıdır. İlgili kontroller için [Yapışkan not satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) ve [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) yazılarına bakın.
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Yapıştıracak yerin kapsamı | Kapsam ve yapıştıracak yüzeyin durumunun kılavuzda kontrol edildiği |
-| Boyut | Boyutun kılavuzda bildiği |
-| Kaldırma yöntemi | Kaldırma yönteminin kılavuzda bildiği |
-| Kullanım | Kullanımın kılavuzda bildiği |
-| Saklama yöntemi | Saklama yönteminin kılavuzda bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Yapıştırılacak yerin kapsamı | Ürün bilgilerinde yerin kapsamı ve yüzey durumunun kontrol edilip edilmediği |
+| Boyut | Boyutun ürün bilgilerinden net olup olmadığı |
+| Çıkarma yöntemi | Çıkarma yönteminin ürün bilgilerinden net olup olmadığı |
+| Kullanım şekli | Kullanım şeklinin ürün bilgilerinden net olup olmadığı |
+| Saklama | Saklama yönteminin ürün bilgilerinden net olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Aldıktan sonra
 
-Satın aldıktan sonra, gerçekten yapıştırıp, kaldırma şeklini ve yapıştıran yüzeyin durumunu kontrol edin. Yapıştırmak zor muşsa yapıştıracak yerin kapsamını gözden geçirin. Kaldırmak zor muşsa kullanımı ayarlayın.
+Aldıktan sonra gerçekten yapıştırın; nasıl çıktığını ve yapıştırdığınız yüzeyin durumunu kontrol edin. Yapıştırmak zorsa yapıştırılacak yerin kapsamını yeniden değerlendirin. Çıkarmak zorsa kullanım şeklinizi ayarlayın.
 
 ## Özet
 
-- Satın almadan önce yapıştıracak yerin kapsamı, boyutu, kaldırma yöntemi, kullanımı, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Satın sonrasında gerçekten yapıştırıp kaldırma şeklini ve yapıştıran yüzeyin durumunu kontrol edin
-- Yapıştırmak zor muşsa yapıştıracak yerin kapsamını gözden geçirin
+- Satın almadan önce yapıştırılacak yerin kapsamını, boyutu, çıkarma yöntemini, kullanım şeklini, saklamayı ve fiyat koşullarını kontrol edin
+- Aldıktan sonra gerçekten yapıştırıp nasıl çıktığını ve yüzeyin durumunu kontrol edin
+- Yapıştırmak zorsa yapıştırılacak yerin kapsamını yeniden değerlendirin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Çizim şablonu satın almadan önce — kullanacağınız şekiller ve delik boyutlarının kontrolü](/sns-affiliate-loop/tr/2026/12/11/drawing-template-checklist/), [Çizim kâğıdı satın almadan önce — ne çizeceğiniz ve kâğıt kalınlığının kontrolü](/sns-affiliate-loop/tr/2026/12/11/drawing-paper-checklist/), [Kitap kapakları satın almadan önce — kaplanacak kitaplar ve takıp çıkarma kontrolü](/sns-affiliate-loop/tr/2026/12/11/book-cover-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

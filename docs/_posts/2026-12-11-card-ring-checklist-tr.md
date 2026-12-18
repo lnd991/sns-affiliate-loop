@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Kart halkası kullanım öncesi denetimi — bağlanacak kart ve çap kontrolü"
-description: "Kart halkası kullanmadan önce, bağlanacak kartın kapsamı, çapı, adedi, açma-kapama kolaylığı, delik konumu ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Kart halkası satın almadan önce — bir araya toplanacak kartlar ve çapın kontrolü"
+description: "Kart halkası kullanmaya başlamadan önce bir araya toplanacak kart kapsamını, çapı, kart adedini, açma-kapama kolaylığını, delik konumlarını ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: desk
 translation_key: card-ring-checklist
 lang: tr
 permalink: /tr/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kartları birleştirip taşınacaksa, kart halkası üzerinden geçirip birleştirme yöntemi bir seçenek olabilir. Alışverişten önce, birleştirmek istediğiniz kartların delik büyüklüğü ve halkanın çapının uyumlu olduğundan emin olun. Klips veya küçük eşyaları saklamak için klibe kutu kullanım öncesi denetimi ve kağıt yığınını sıkıcıyorsanız kılıç klibi kullanım öncesi denetimi, birleştirme şekli farklıdır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Bir kart demetini taşırken onları kart halkasına geçirmek bir seçenektir. Satın almadan önce, bir araya toplamak istediğiniz kartların delik boyutunun halka çapına uyup uymadığını kontrol edin. Klipsleri ve küçük eşyaları saklamak için Klips Kutusu Kullanmadan Önce Kontrol, bir kâğıt yığınını sıkıştırmak için [Kıskaç Klips Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-clip-checklist/) farklı bir birleştirme yöntemi kullanır.
 
-Kartları geçirmeden önce şu maddeleri sırayla kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Kartları geçirmeden önce aşağıdaki noktaları sırayla kontrol edin.
+
+| Kontrol maddesi | Neyin kontrol edileceği |
 | --- | --- |
-| Bağlanacak kart | Kartvizit veya üyelik kartı gibi, geçirip birleştirmek istediğiniz kart türü ve kalınlığı yazılıp kalmış mı? |
-| Çap | Halkanın iç çapı ve kartın delik çapı karşılaştırıldığında, geçirildiğinde sıkılaşmıyor mu? |
-| Adet | Birleştirmek istediğiniz kartın sayısı sayılmış ve kalınlık arttığında halkasının kapatılabildiği onaylandı mı? |
-| Açma-kapama kolaylığı | Halkayı açarken el gücü ve kapatıldığında boşluk kalıp kalmadığı gerçekte açılıp kapatılarak kontrol ediliyor mu? |
-| Delik konumu | Kartın delikler arasındaki mesafe ve halkanın sayısı veya mesafesi uyumlu mu, kartları birleştirerek kontrol ediliyor mu? |
-| Ücret koşulları | Ücret gösterimi ve kargo ücreti gibi içerilen gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Bir araya toplanacak kart kapsamı | Kartvizit, üyelik kartı gibi geçirip bir araya toplayacağınız kartların türlerini ve kalınlığını yazıp yazmadığınız |
+| Çap | Halkanın iç çapını kart deliği çapıyla karşılaştırıp geçirildiğinde çok sıkışmayacağını kontrol edip etmediğiniz |
+| Kart adedi | Bir araya toplayacağınız kartları sayıp yığın kalınlaştıkça halkanın hâlâ kapanıp kapanamayacağını kontrol edip etmediğiniz |
+| Açma-kapama kolaylığı | Gerçekten açıp kapayarak gereken el kuvvetini ve kapandığında boşluk kalıp kalmadığını görüp görmediğiniz |
+| Delik konumları | Kartları üst üste koyarak kart deliklerinin aralığının halka sayısı ve aralığıyla uyuşup uyuşmadığını kontrol edip etmediğiniz |
+| Fiyat koşulları | Fiyat gösterim şeklinin ve kargo dahil gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanım sonrası denetim
+## Satın aldıktan sonra
 
-Kullanmaya başladığınızda, halkayı açarak kartları tek tek geçirin ve kapatıldığında delik kenarının takılmadığını görün. Kartları çevirdiğinizde halkası kayması veya delikten çıkması olursa, çap ve delik konumunu tekrar ayarlayın. Birleştirilen adet arttıysa, kapatma zorluğu olup olmadığını da denetleyin.
+Kullanmaya başladıktan sonra halkayı açın, kartları tek tek geçirin ve kapandığında delik kenarlarının takılıp takılmadığını gözlemleyin. Kartları çevirdiğinizde halka kayıyor veya deliklerden çıkıyorsa çapı ve delik konumlarını yeniden hizalayın. Üst üste koyduğunuz kart sayısını artırdığınızda, kapatmanın zorlaşıp zorlaşmadığını da kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce, bağlanacak kartın kapsamı, halkanın çapı, adedi, açma-kapama kolaylığı, delik konumu ve ücret koşullarını kontrol edin
-- Kullandıktan sonra, kartı geçirin ve çevirin, delik kenarında takılmadığını görün
-- Halkası kayarsa veya kapatma zor olursa, çap, delik konumu ve birleştirilecek adeti ayarlayın
+- Kullanmaya başlamadan önce bir araya toplanacak kart kapsamını, halka çapını, kart adedini, açma-kapama kolaylığını, delik konumlarını ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra kartları geçirip çevirin ve delik kenarlarına takılıp takılmadığını gözlemleyin
+- Halka kayıyorsa veya kapatmak zorsa çapı, delik konumlarını ve üst üste konan kart sayısını ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Hediye ve Yanıltıcı Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

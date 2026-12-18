@@ -1,39 +1,42 @@
 ---
 layout: post
-title: "Dizüstü bilgisayar soğutma tabanı seçmeden önce kontrol — havalandırma açığı ve yer"
-description: "Dizüstü bilgisayar soğutma tabanı seçmeden önce, dizüstü bilgisayarın havalandırma açığının konumunu, elektrik alınış şeklini, yerini, istikrarını, kablonun düzenini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Dizüstü bilgisayar soğutma tabanı almadan önce kontrol — havalandırma delikleri ve yer"
+description: "Dizüstü bilgisayar soğutma tabanı almadan önce dizüstü bilgisayarın havalandırma deliklerinin konumunu, güç beslemesini, yerleşimi, sağlamlığını ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: device
 translation_key: laptop-cooling-pad-checklist
 lang: tr
-permalink: /tr/2026-12-11/laptop-cooling-pad-checklist/
+permalink: /tr/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dizüstü bilgisayarı uzun süre kullanırken soğutma tabanı kullanmayı düşünebilirsiniz. Seçmeden önce, dizüstü bilgisayarın havalandırma açığının konumu ve yerini kontrol etmek önemlidir. Yükseklik veya koyma şekli kontrolü için [dizüstü bilgisayar standı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/), yerleştirilecek yerin tabanı için masa serbesi seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Dizüstü bilgisayarı uzun süre kullanıyorsanız soğutma tabanı düşünebilirsiniz. Seçmeden önce dizüstü bilgisayarın havalandırma deliklerinin konumunu ve nereye yerleştireceğinizi kontrol edin. Yükseklik ve yerleşimi kontrol etmek için dizüstü bilgisayar standı seçmeden önce kontrol, yerleştirmenin altındaki zemin için [masa matı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-mat-checklist/) yazılarına da göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Almadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Havalandırma açığının konumu | Dizüstü bilgisayarın havalandırma veya emme açığının konumunun, soğutma tabanının koyma şekliyle engellenip engellenmeyeceği |
-| Yer | Masa üzerinde soğutma tabanının koyulabileceği genişlik temin edilebiliyor mu? |
-| Elektrik alınış şekli | Elektriğin alınış şekli kullanım ortamında temin edilebiliyor mu? |
-| İstikrar | Dizüstü bilgisayarı koyduğunuzda titreşim yapıp yapmadığı bir koyma şekli oluştu mu? |
-| Kablonun düzeni | Elektrik kablosunun işinize rahatsız etmeyeceği anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Havalandırma deliklerinin konumu | Dizüstü bilgisayarın çıkış ve giriş deliklerinin konumu, soğutma tabanının yerleştirilme şekliyle engellenmeyecek mi? |
+| Yerleşim | Masada soğutma tabanını koymak için yeterli alan var mı? |
+| Güç beslemesi | Çalışma ortamınızda uygun bir güç besleme yöntemi sağlanabiliyor mu? |
+| Sağlamlık | Dizüstü bilgisayar üzerindeyken sallanmayacak şekilde mi yerleştirildi? |
+| Kablo düzeni | Güç kablosu çalışmanıza engel olmayacak mı? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonraki kontrol
 
-Kullanmaya başladığınızda, dizüstü bilgisayarı koyup havalandırma açığının engellenip engellenmediğini kontrol edin. Titreşim olduğu durumlarda, yerleşimi ayarlayın. Elektrik kablosu işinize rahatsız edici olduğu durumlarda, düzenini gözden geçirin.
+Taktıktan sonra dizüstü bilgisayarı üzerine koyup havalandırma deliklerinin engellenmediğini kontrol edin. Sallanıyorsa yerleşimini ayarlayın. Güç kablosu engel oluyorsa güzergahını yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce, havalandırma açığının konumunu, yerini, elektrik alınış şeklini, istikrarını, kablonun düzenini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, havalandırma açığının engellenip engellenmediğini kontrol edin
-- Titreşim olduğu durumlarda, yerleşimi ayarlayın
+- Almadan önce havalandırma deliklerinin konumunu, yerleşimi, güç beslemesini, sağlamlığını, kablo düzenini ve fiyat koşullarını kontrol edin
+- Taktıktan sonra havalandırma deliklerinin engellenmediğini kontrol edin
+- Sallanıyorsa yerleşimini ayarlayın
 
 ## Kaynaklar
 

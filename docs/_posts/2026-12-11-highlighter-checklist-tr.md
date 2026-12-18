@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Flörsens seçmeden önce kontrol — vurgulama kapsamı ve yer"
-description: "Flörsens kullanmadan önce, vurgulama kapsamını, renk kullanımını, yerini, boyutunu, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Flörsens seçmeden önce kontrol: nereyi işaretleyeceğiniz ve nerede saklayacağınız"
+description: "Flörsens satın almadan önce, işaretleyeceğiniz kapsamı, renkleri nasıl kullanacağınızı, nerede saklayacağınızı, boyutunu, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: learn
 translation_key: highlighter-checklist
 lang: tr
 permalink: /tr/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belge veya deftere işaretleme yaparken flörsens kullanmayı düşünebilirsiniz. Seçmeden önce, vurgulama kapsamını ve yerini kontrol etmek önemlidir. İlgili doğrulama için defter seçmeden önce kontrol ve yapışkan not seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri veya defterleri işaretlerken flörsens almayı düşünebilirsiniz. Seçmeden önce, işaretleyeceğiniz kapsamı ve nerede saklayacağınızı kontrol etmek faydalıdır. İlgili kontroller için defter seçmeden önce kontrol ve yapışkan not seçmeden önce kontrol sayfalarına bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: nelere dikkat edilmeli
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Vurgulama kapsamı | Ne kadarını vurgulayacağınız kılavuzda anlaşılıyor mu? |
-| Renk kullanımı | Renk başına kullanım senaryosu kılavuzda anlaşılıyor mu? |
-| Yer | Gerçekten koyulacak yer kılavuzda anlaşılıyor mu? |
-| Boyut | Boyut kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Saklama şekli kılavuzda anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| İşaretleme kapsamı | Kılavuz ne kadarını işaretleyeceğinizi netleştiriyor mu? |
+| Renk kullanımı | Hangi durumda hangi rengin kullanılacağını kılavuz netleştiriyor mu? |
+| Saklama yeri | Gerçekten nereye koyacağınızı kılavuz netleştiriyor mu? |
+| Boyut | Boyutu kılavuz netleştiriyor mu? |
+| Saklama | Nasıl saklanacağını kılavuz netleştiriyor mu? |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullanmaya başladığınızda, gerçekten işaretleme yapıp, koyduğunuz yerde rahat kullanılıp kullanılmadığını kontrol edin. İşaretleme zor olduğu durumlarda, vurgulama kapsamını gözden geçirin. Yerleştirmek zor olduğu durumlarda, renk kullanımını ayarlayın.
+Elinize geçince gerçekten bir şey işaretleyin ve sakladığınız yerde rahat kullanılıp kullanılmadığını kontrol edin. İşaretlemek zorsa işaretlediğiniz kapsamı gözden geçirin. Yerinde tutmak zorsa renk kullanımınızı ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce, vurgulama kapsamını, renk kullanımını, yerini, boyutunu, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, gerçekten işaretleme yapıp, koyduğunuz yerde rahat kullanılıp kullanılmadığını kontrol edin
-- İşaretleme zor olduğu durumlarda, vurgulama kapsamını gözden geçirin
+- Satın almadan önce işaretleyeceğiniz kapsamı, renkleri nasıl kullanacağınızı, nerede saklayacağınızı, boyutunu, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Elinize geçince gerçekten bir şey işaretleyin ve sakladığınız yerde rahat kullanılıp kullanılmadığını kontrol edin
+- İşaretlemek zorsa işaretlediğiniz kapsamı gözden geçirin
+
+İlgili makaleler: Üçgen cetvel seçmeden önce kontrol – dik açı hizalaması ve işaretler, [Dolma kalem mürekkebi seçmeden önce kontrol: nasıl doldurduğunuz ve nasıl sakladığınız](/sns-affiliate-loop/tr/2026/12/11/fountain-pen-ink-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Eşya ve Hizmet Kalitesi Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

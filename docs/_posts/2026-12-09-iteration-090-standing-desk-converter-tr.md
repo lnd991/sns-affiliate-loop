@@ -1,58 +1,60 @@
 ---
 layout: post
-title: "Ayakta e�alışma masası de�ne�şte�re�ce�  Eoturma ve ayakta e�alışmayı zorlanmadan ayrı ayrı kullanma"
-description: "Mevcut masanın e�zerine konulan ayakta e�alışma masası de�ne�şte�re�ce�ne�n see�imi ve oturma ile ayakta e�alışma arasında gee�iŁEyaparken dikkat edilmesi gerekenler de�zenlenir."
+title: "Ayakta çalışma masası dönüştürücüsü — oturma ve ayakta çalışma arasında zorlanmadan geçiş"
+description: "Mevcut masanın üzerine konulan ayakta çalışma masası dönüştürücüsünün seçimi ve oturma ile ayakta çalışma arasında geçiş yaparken dikkat edilecek noktalar düzenlenir."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: tr
 permalink: /tr/2026/12/09/iteration-090-standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Ayakta e�alışma masası de�ne�şte�re�ce�, mevcut masanın e�zerine konulan ye�ksekliği değiştiren bir arae�tır. Yeni bir masa satın almadan oturma ve ayakta e�alışma arasında gee�iŁEyapılabilir ancak uzun se�reli ayakta durmak amacı değildir. Burada, see�im ve kullanım ayrımıyla ilgili dikkat noktaları de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Ayakta çalışma masası dönüştürücüsü, mevcut masanızın üzerine koyarak yüksekliğini değiştiren bir cihazdır. Yeni bir masa satın almadan oturma ve ayakta çalışma arasında geçiş yapmanızı sağlar, ancak amacı uzun süre ayakta kalmak değildir. Burada, nasıl seçileceğini ve ikisi arasında geçiş yaparken dikkat edilecek noktaları düzenliyoruz. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## See�im
+## Nasıl seçilir
 
-- **Ye�kseklik ayarlama aralığı**: otururken ve ayakta iken ikisinde de dirseğin zorlanmadan yerleşebileceği ye�ksekliğin olup olmadığı kontrol edilir.
-- **Ye�k tavsiyesi**: monite�r, dize�ste� bilgisayar, klavyeler gibi ye�klenecek cihazların toplam ağırlığının ye�k tavsiyesi ie�inde olduğundan emin olunur.
-- **Kararlılık**: ye�ksek konuma e�ıkarıldığında sallanıp sallanmadığı, taban şekli ve ağırlığı kontrol edilir.
-- **e�st tablo genişliği**: klavyeyi ve fareyi koyduğunda rahat bırakıp bırakmadığı kontrol edilir.
-- **Montaj ve taşınma**: sık sık konum değişecekse ağırlık ve tekerleklerin varlığı da kontrol edilir.
+- **Yükseklik ayar aralığı**: Otururken ve ayaktayken her iki durumda da dirseklerinizin rahatça yerleşebileceği yüksekliğin olup olmadığını kontrol edin.
+- **Yük kapasitesi**: Üzerine koyacağınız monitör, dizüstü bilgisayar, klavye vb. cihazların toplam ağırlığının yük kapasitesi içinde kaldığından emin olun.
+- **Kararlılık**: En yüksek konuma kaldırıldığında sallanmadığından emin olmak için tabanın şeklini ve ağırlığını kontrol edin.
+- **Masa üstü alanı**: Klavye ve fareyi koyduğunuzda hâlâ yer kalıp kalmadığını kontrol edin.
+- **Montaj ve taşıma**: Konumunu sık sık değiştirecekseniz ağırlığını ve tekerlek olup olmadığını da kontrol edin.
 
-## Oturma ve ayakta e�alışma arasındaki kullanım ayrımı
+## Oturma ve ayakta çalışma arasında geçiş
 
-- Ayakta e�alışma 30 dakıktan 1 saate kadar bir hedeflenir, yorgunluk hissedilmeden e�nce oturulur.
-- 1 saatte bir ayakta ve oturarak gee�iŁEyapıldığında aynı poste�re�n devam etmesi azalır.
-- Ayakta iken de dirsek yaklaşık 90 derece olacak ye�ksekliğe ayarlanır.
-- Monite�re�n e�st kenarı ge�re�ŁEye�ksekliği veya biraz aşağı olmalıdır.
-- Uzun se�reli ayakta e�alışma, omurga ve ayak ye�ke� oluşturduğundan kae�ınılmalıdır.
+- Ayakta çalışmayı her seferinde yaklaşık 30 dakika ile bir saat arasında kullanın ve yorulmadan önce oturun.
+- Her saat ayakta durma ve oturma arasında geçiş yapmak tek bir duruşun çok uzun sürmesini zorlaştırır.
+- Ayaktayken bile dirsekleriniz yaklaşık 90 derece olacak şekilde yüksekliği ayarlayın.
+- Monitörün üst kısmını göz hizasına veya biraz altına konumlandırın.
+- Uzun süre ayakta durmaktan kaçının; bel ve bacaklarınızı zorlayabilir.
 
-## Dikkat edilmesi gerekenler
+## Dikkat edilecek noktalar
 
-- Ye�ksekliği e�ıkarıldığında, monite�r veya kabloların kararsız olmaması sağlanır
-- Ayak altındaki kabloların basılmaması sağlanarak de�zenlenir
-- Kaygan zeminde, aracın hareket etmemesi sağlanır
-- BaŁEde�nmesi veya ağrı hissedildiğinde, hemen oturulup dinlenilir
+- Yükseklik artırıldığında monitörün ve kabloların kararsız hale gelmediğinden emin olun
+- Üzerine basmamak için kabloları ayaklarınızın altından uzak tutun
+- Kaygan zeminlerde cihazın hareket etmediğinden emin olun
+- Baş dönmesi veya ağrı hissederseniz hemen oturun ve dinlenin
 
-Ayakta e�alışma etkisi kişiden kişiye değişiklik ge�sterir. Sağlığa uygun olarak oturma se�resinin fazla olmasına da zarar yoktur. İlişkili olarak masa ye�ksekliği ve poste�r ile esneme de incelenebilir.
+Ayakta çalışmanın etkileri kişiden kişiye değişir. Kendinizi nasıl hissettiğinize göre zamanın çoğunda oturmanız sorun değildir. İlgili olarak masa yüksekliği ve duruş ile [germe (stretching)](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) yazılarına da bakabilirsiniz.
 
-## Başlamadan e�nce kontrol
+## Kurulum öncesi kontroller
 
-- Mevcut masanın e�st tablo boyutu ve ye�k tavsiyesi kontrol edilir
-- Monite�r kolu kullanılıyorsa, e�akışma olup olmadığı kontrol edilir
-- Ye�ksekliği e�ıkarıldığında kablolamanın rahatlığını kontrol eder
-- Ayakta iken e�alışabilecek bir alanın olup olmadığı kontrol edilir
+- Mevcut masa üstünüzün boyutunu ve yük kapasitesini kontrol edin
+- Monitör kolu kullanıyorsanız engel olup olmadığını kontrol edin
+- Yükseklik artırıldığında kablo payının yeterli olup olmadığını kontrol edin
+- Ayakta çalışmak için yeriniz olduğunu kontrol edin
 
-## e�zet
+## Özet
 
-- Ye�kseklik ayarlama aralığı, ye�k tavsiyesi, kararlılık ve e�st tablo genişliğiyle see�ilir
-- Ayakta e�alışma 30 dakıktan 1 saate kadar hedeflenir, yorgunluktan e�nce oturulur
-- Ayakta iken de dirsek yaklaşık 90 derece olacak ye�ksekliğe ayarlanır
-- Kablolama ve ayak altı ge�venliği kontrol edilir, sağlığa uygun şekilde kullanılır
+- Yükseklik ayar aralığı, yük kapasitesi, kararlılık ve masa üstü alanına göre seçin
+- Ayakta çalışmayı her seferinde yaklaşık 30 dakika ile bir saat arasında kullanın ve yorulmadan önce oturun
+- Ayaktayken bile dirsekleriniz yaklaşık 90 derece olacak şekilde yüksekliği ayarlayın
+- Kabloları ve ayak güvenliğini kontrol edin ve kendinizi nasıl hissettiğinize göre kullanın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Çalışma ve Refah Bakanlığı "Bilgi ekipmanlarıyla çalışmada mesleki sağlık yönetimi kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmayı teşvik kılavuzu": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

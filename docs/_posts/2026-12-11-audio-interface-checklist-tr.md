@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Ses arabirimi kullanmadan önce kontrol — giriş bağlantısı ve yerinin kontrolü"
-description: "Ses arabirimi kullanmadan önce, bağlanacak cihazları, giriş ve çıkış bağlantılarını, yerini, güç bağlantısını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Ses arabirimi satın almadan önce: giriş jaklarını ve yerleşimi kontrol etme"
+description: "Ses arabirimi satın almadan önce kontrol edilecekler: cihazlar, giriş ve çıkış jakları, yerleşim, güç ve fiyat."
 category: device
 translation_key: audio-interface-checklist
 lang: tr
 permalink: /tr/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ses arabirimi almadan önce, önce neyi bağlayacağınızı yazmalısınız. Mikrofon ve enstrümanlar giriş ucuna, hoparlör ve kulaklık çıkış ucuna bağlanacak şekilde, bağlantı sayısı ve şeklinin yeterli olduğundan emin olunmak seçimyi kolaylaştırır. Giriş temel bilgisi için PC Mikrofonu Kullanmadan Önce Kontrol ve kulak üzerinden kontrol için Kulaklık Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Ses arabirimi satın almadan önce, önce neyi bağlayacağınızı yazın. Mikrofonlar ve enstrümanlar giriş jaklarına, hoparlörler ve kulaklıklar çıkış jaklarına gidecek şekilde düşünerek doğru biçimde yeterli jakınız olup olmadığını kontrol etmek seçimi kolaylaştırır. Mikrofon temelleri için [PC mikrofonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısına; kulakla kontrol için kulaklık satın almadan önceki kontrole de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Bir tane satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Bağlanacak cihaz | Mikrofon, enstrüman, hoparlör, kulaklık gibi bağlanmayı planladığınız cihazları yazdığınız? |
-| Giriş bağlantısı | Mikrofon ve enstrüman için bağlantı şekli farklı olduğu gibi görünüyorsa, her cihaza uygun giriş sayısını belirlediniz mi? |
-| Çıkış bağlantısı | Hoparlör ve kulaklığı birlikte kullandığınızda, her birinin bağlantısı ve geçiş yöntemi biliniyor mu? |
-| Yer | Masa üstünde kabloya ulaşılıp, düğme çevrilmesi için genişlik bırakılabilen bir konum var mı? |
-| Güç kaynağı | USB güçleme veya güç adaptörü için boş port ve pintoç temin edilebiliyor mu? |
-| Fiyat koşulları | Eşya dahil olmak üzere fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Bağlanacak cihazlar | Mikrofon, enstrüman, hoparlör, kulaklık gibi bağlamayı planladığınız cihazları yazdınız mı? |
+| Giriş jakları | Mikrofon ve enstrüman jakları farklı biçimlerde olduğundan, her cihaz için kaç uygun giriş olduğunu kontrol ettiniz mi? |
+| Çıkış jakları | Hoparlör ve kulaklığı birlikte kullanırken her birinin jakını ve aralarında nasıl geçiş yapacağınızı biliyor musunuz? |
+| Yerleşim | Masada kabloların ulaştığı ve düğmeleri çevirmek için yer kalan bir konuma koyabiliyor musunuz? |
+| Güç | USB güç mü yoksa güç adaptörü mü kullanıldığına göre boş bir port veya priz sağlanabiliyor mu? |
+| Fiyat koşulları | Aksesuarların dahil olup olmadığı da dahil, fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
 ## Kullanımdan sonraki kontrol
 
-Bağladıktan sonra, giriş ucuna mikrofon veya enstrümanı tek tek bağlayın, düğme (gain) yukarı aşağıdoneğinde ses seviyesinin değiştiğini görün. Hoparlör ve kulaklığı değiştirin, çıkış hedefinin doğru değiştiğini de doğrulayın. Güç için, USB güçleme ise bağlantı noktasının kararlı olduğu, güç adaptörü ise pintoç konumunun görüldüğü kontrol edilir.
+Bağladıktan sonra mikrofonları veya enstrümanları giriş jaklarına tek tek bağlayın ve düğmeyi (gain) yukarı aşağı hareket ettirdiğinizde ses seviyesinin değişip değişmediğini kontrol edin. Hoparlör ve kulaklık arasında geçiş yapın ve çıkış hedefinin doğru değiştiğini doğrulayın. Güç için, USB güçle çalışıyorsa bağlı cihazdaki portun kararlı olup olmadığını; güç adaptörüyle çalışıyorsa priz konumunu kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce bağlanacak cihazı, giriş ve çıkış bağlantılarını, yerini, güç kaynağını ve fiyat koşullarını kontrol edin
-- Bağladıktan sonra her giriş için gain düğmesiyle ses seviyesinin değişip değişmediğini ve çıkış hedefinin değiştirilebildiğini görün
-- Güçleme yöntemine göre boş port ve pintoç konumunu kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce bağlanacak cihazları, giriş ve çıkış jaklarını, yerleşimi, gücü ve fiyat koşullarını kontrol edin
+- Bağladıktan sonra her giriş için gain düğmesinin ses seviyesini değiştirip değiştirmediğini ve çıkış hedefini değiştirip değiştiremediğinizi kontrol edin
+- Güç için, nasıl çalıştığına göre boş portları ve priz konumlarını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

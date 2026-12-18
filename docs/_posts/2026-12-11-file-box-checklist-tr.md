@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Dosya Kutusu Kullanmadan Önce Kontrol — Dik Konulan Belgelerin ve Yerinin Kontrolü"
-description: "Dosya kutusu kullanmadan önce, dik konulan belgelerin kapsamını, derinliğini, bölümlenme şekli, yerini, çıkarma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Dosya Kutusunu Almadan Önce Kontrol — Dik Konulacak Belgeler ve Yer"
+description: "Dosya kutusu almadan önce dik konulacak belgelerin kapsamını, derinliği, bölmeleri olup olmadığını, saklama yerini, çıkarma yöntemini ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: business
 translation_key: file-box-checklist
 lang: tr
 permalink: /tr/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeler dik olarak masanın yanına koyulacaksa, dosya kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, dik konulan belgenin kapsamını ve kutunun derinliğini kontrol etmek önemlidir. Belgenin bölünme şekli için Şeffaf Dosya Kullanmadan Önce Kontrol ve belgeyi dik olarak okuma şekli için Dosya Standı Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri masanızın yanında dik tutarak saklarken dosya kutusu almayı düşünebilirsiniz. Seçmeden önce, dik konulacak belgelerin kapsamını ve kutunun derinliğini kontrol etmek önemlidir. Belgeleri bölümlere ayırma yöntemi için şeffaf dosya satın alma öncesi kontrol listesine, belgeleri dik tutup okuma yöntemi için [dosya standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) de bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Dik konulan belgeler kapsamı | Koyulacak belgenin türü ve miktarı belirlenmiş mi? |
-| Derinlik | Belgenin yüksekliğine uygun derinlik kılavuzda anlaşılıyor mu? |
-| Bölümlenme şekli | İçteki bölümlenme varlığı anlaşılıyor mu? |
-| Yer | Kutunun konulacağı yer veya raf temin edilmiş mi? |
-| Çıkarma şekli | Belgenin çıkarılış yönü anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Dik konulacak belge kapsamı | Saklanacak belgelerin türü ve miktarı belirlendi mi |
+| Derinlik | Belge yüksekliğine uygun derinliğin ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Bölme olup olmadığı | İçeride belgeleri ayırmak için bölmeler olup olmadığı |
+| Saklama yeri | Kutuyu koyacak zemin veya raf sağlanabiliyor mu |
+| Çıkarma yöntemi | Belgelerin çekilme yönünün net olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullanmaya başladığınızda, belgeleri dik olarak koyun, devrilmeden sığabildiği ve çıkarma kolay mı görün. Devirme eğilimi varsa, koyulan belgenin miktarını düzenleyin. Çıkarmak zor görünürse, bölümlenme şeklini gözden geçirin.
+Dosya kutusunu aldıktan sonra belgeleri içine dik olarak yerleştirin; devrilmeden durup durmadıklarını ve kolayca çıkarılıp çıkarılamadıklarını kontrol edin. Devrilme eğilimi varsa koyduğunuz belge miktarını ayarlayın. Çıkarmak zorsa bölmeleri nasıl kullandığınızı yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce belgenin kapsamını, derinliğini, bölümlenme şekli, yerini, çıkarma şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra belgeleri dik olarak koyun, devrilmeden sığabildiği ve çıkarma kolay mı görün
-- Devrilme eğilimi varsa, koyulan belgenin miktarını düzenleyin
+- Almadan önce belgelerin kapsamını, derinliği, bölmeleri olup olmadığını, saklama yerini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
+- Aldıktan sonra belgeleri dik konumda yerleştirip devrilmeden durup durmadıklarını ve kolayca çıkarılıp çıkarılamadıklarını kontrol edin
+- Devrilme eğilimi varsa koyduğunuz belge miktarını ayarlayın
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Kutu dosyaları satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/box-file-checklist/), [Düz dosya satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/flat-file-checklist/), [Delgeç satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/hole-punch-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

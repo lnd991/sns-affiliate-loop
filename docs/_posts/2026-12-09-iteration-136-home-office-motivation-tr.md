@@ -1,44 +1,46 @@
 ---
 layout: post
-title: "Evden e�alışma motivasyon koruma  Eistek bakımı sistemi"
-description: "Evden e�alışmada motivasyonu korumak ie�in, hedef belirleme ve kayıt, mola şekli de�zenlenir. zorlanmayacak ke�e�e�k iyileştirmeler e�zetlenir."
+title: "Evden çalışırken motivasyonu korumak — istek ve hevesi ayakta tutan düzenler"
+description: "Evden çalışırken motivasyonu korumanın yolu; hedef belirleme, kayıt tutma ve molaların düzenlenmesiyle anlatılır. Devam etmeyi kolaylaştıran küçük alışkanlıklar."
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: tr
 permalink: /tr/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işteki ev işinde, motivasyon koruma ve devam etme sonucu etkiler. ofise farklı olarak, kendi ye�netiminin tamamı kendi sorumluluğundadır, bu nedenle motivasyon koruma sisteminin de�zenlenmesi e�nemlidir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken, yan iş dahil, motivasyonu korumak ve devam etmek sonuçlarınızı büyük ölçüde etkiler. Ofisten farklı olarak kendi yönetiminizin tamamı sizin sorumluluğunuzdadır; bu nedenle motivasyonu sürdürecek düzenler kurmak önemlidir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Motivasyon korumanın temel ilkeleri
+## Motivasyonu korumanın temel ilkeleri
 
-- **ke�e�e�k başarı deneyimlerinin biriktirilmesi**: ke�e�e�k başarı deneyimleri biriktirilir, başarı duygusu elde edilir.
-- **hedefin ge�rselleştirilmesi**: hedef ge�rselleştirilir, ilerleme kontrol edilir.
-- **e�de�l ve mola**: başarıldığında, kendi e�de�le� veya mola belirlenerek tazelenir.
+- **Küçük başarıların birikmesi**: Küçük başarıları biriktirerek başarı hissi kazanın.
+- **Hedefleri görünür kılmak**: Hedeflerinizi görünür hale getirin ve ilerlemenizi kontrol edin.
+- **Ödüller ve molalar**: Bir şey başardığınızda kendinizi ödüllendirin veya tazelenmek için mola verin.
 
-## Ev işinde motivasyon koruma
+## Evden çalışırken motivasyonu korumak
 
-- **de�zenli ge�zden gee�irme**: de�zenli olarak ge�zden gee�irme yapılır, be�ye�me hissedilir (evden e�alışma kendi ye�netimi ile ilgili olarak da bakabilirsiniz).
-- **arkadaŁEile bağlantı**: online topluluk veya arkadaŁEile bağlantı kurulur, yalnızlık hissi azaltılır (uzakTA ekip işbirliği ile ilgili olarak da bakabilirsiniz).
-- **e�ğrenme ve be�ye�me**: yeni bir beceri e�ğrenilerek, be�ye�me hissedilir (evden e�alışma ve yan iŁEie�in e�ğrenme alışkanlığı ile ilgili olarak da bakabilirsiniz).
+- **Düzenli değerlendirme**: Kendi gelişiminizi hissetmek için düzenli olarak değerlendirme yapın (bkz. ayrıca [Evden çalışmada öz yönetim](/sns-affiliate-loop/tr/2026/12/09/iteration-130-home-office-self-management/)).
+- **Başkalarıyla bağlantı**: İzolasyon hissini azaltmak için çevrimiçi topluluklar ve akranlarınızla bağlantı kurun (bkz. ayrıca [Uzaktan ekip iş birliği](/sns-affiliate-loop/tr/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Öğrenme ve gelişme**: Yeni beceriler öğrenin ve kendi gelişiminizi hissedin (bkz. ayrıca Evden çalışma ve yan iş için öğrenme alışkanlıkları).
 
-## Ev ortamı ve motivasyon koruma entegrasyonu
+## Ev ortamı ve motivasyon
 
-- **ev ortamı ve motivasyon**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve motivasyon koruma entegre edilir, e�alışması kolay bir ortam sağlanır.
-- **stres ye�netimi ve motivasyon**: stres ye�netimi (evden e�alışma stres ye�netimi ile ilgili olarak da bakabilirsiniz) ve motivasyon koruma entegre edilir, ruhsal ve fiziksel sağlık ile verimlilik birlikte sağlanır.
+- **Ev ortamı ve motivasyon**: Ev ortamınızı (bkz. ayrıca Evde çalışma ortamının bütüncül tasarımı) motivasyonu korumayla bütünleştirerek rahat bir çalışma ortamı sağlayın.
+- **Stres yönetimi ve motivasyon**: Stres yönetimini (bkz. ayrıca [Evden çalışmada stres yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-124-home-office-stress/)) motivasyonu korumayla bütünleştirerek beden ve ruh sağlığını verimlilikle dengeleyin.
 
-## e�zet
+## Özet
 
-- ke�e�e�k başarı deneyimi ve hedef ge�rselleştirmeyle motivasyon korunur
-- de�zenli ge�zden gee�irme ve arkadaŁEile bağlantıyla devam etme ge�ce� artırılır
-- e�ğrenme ve be�ye�meyle motivasyon desteklenir
-- ev ortamı ve stres ye�netimiyle entegre edilir
-- motivasyon koruma ve devam etmeyle se�rde�re�lebilir evden e�alışma sağlanır
+- Küçük başarılar ve hedefleri görünür kılarak motivasyonu koruyun
+- Düzenli değerlendirme ve başkalarıyla bağlantı kurarak devam etme gücünüzü artırın
+- Öğrenme ve gelişmeyle motivasyonu destekleyin
+- Bunu ev ortamı ve stres yönetimiyle bütünleştirin
+- Motivasyonu koruyup devam ederek sürdürülebilir evden çalışmaya ulaşın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu iş»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

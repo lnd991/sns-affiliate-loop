@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Monitör ışık çubuğu satın almadan önce kontrol — monte pozisyonu ve parlaklık"
-description: "Monitör ışık çubuğu satın almadan önce monte pozisyonunu, parlaklık ayarını, elektriğin alınacağı şekli, monitörle uyumluluğunu ve kablonu kontrol etmek için adımları düzenliyoruz."
+title: "Monitör ışık çubuğu satın almadan önce kontrol – montaj konumu ve parlaklık ayarı"
+description: "Monitör ışık çubuğu satın almadan önce montaj konumunu, parlaklık ayarını, elektrik beslemesini, monitörünüzle uyumluluğunu ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım açıklıyoruz."
 category: desk
 translation_key: monitor-light-bar-checklist
 lang: tr
 permalink: /tr/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Monitörün üzerine monte edilen ışık çubuğu düşünüldüğünde monte pozisyonu ve parlaklık ayarını önceden kontrol etmek önemlidir. Takmadan önce monitörle uyumluluğu ve elektriğin alınacağı şekli kontrol edin. Aydınlatmanın genel yerleşimi için evden çalışma aydınlatması ve alt taraf ortamı için ayak yuvası ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Monitörünüzün üzerine monte edilen bir ışık çubuğu düşünüyorsanız, montaj konumunu ve parlaklık ayarını önceden kontrol etmek önemlidir. Takmadan önce monitörünüzle uyumluluğu ve elektriğin nasıl sağlanacağını kontrol edin. Genel aydınlatma düzeni için evden çalışma aydınlatması yazısına, ayaklarınızın çevresindeki ortam için de [ayak desteği satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/footrest-checklist/) sayfasına göz atabilirsiniz.
 
-## Satın Almadan Önce Kontrol Edilecekler
+## Satın almadan önce: nelere bakmalı
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| Monte pozisyonu | Monitörün üzerine monte edilebildiği ve kılavuzda onaylandığı |
-| Parlaklık ayarını | Parlaklık ayarlama yönteminin kılavuzda onaylandığı |
-| Elektriğin alınacağı şekli | Elektriğin alınış şeklinin kullanım ortamında temin edilebildiği |
-| Monitörle uyumluluk | Mevcut monitörde kullanılabilirliğin kılavuzda onaylandığı |
-| Kablo | Kablonun yönlendirmesinin yerini engellememesi |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Montaj konumu | Ürün bilgilerinde monitörün üzerine monte edilebildiğinin belirtilip belirtilmediği |
+| Parlaklık ayarı | Parlaklığı ayarlama yönteminin ürün bilgilerinde belirtilip belirtilmediği |
+| Elektrik beslemesi | Çalışma ortamınızda bir elektrik besleme yönteminin sağlanıp sağlanamayacağı |
+| Monitörünüzle uyumluluk | Mevcut monitörünüzle kullanılıp kullanılamayacağının ürün bilgilerinde belirtilip belirtilmediği |
+| Kablo | Kablo düzeninin çalışma alanınızı engellemeyeceği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra, elin altındaki parlaklığı ve ekranın görünümünü kontrol edin. Parlaklık uygun değilse ayarlama şeklini gözden geçirin. Monte pozisyonu istikrarsızsa takma şekli tekrar kontrol edin.
+Kurulumdan sonra ellerinizin çevresindeki parlaklığı ve ekranın görünümünü kontrol edin. Parlaklık size uygun değilse ayarlama yöntemini yeniden gözden geçirin. Montaj konumu sağlam değilse takma yöntemini tekrar kontrol edin.
 
 ## Özet
 
-- Satın almadan önce monte pozisyonunu, parlaklık ayarını, elektriğin alınacağı şekli, monitörle uyumluluğunu ve kablonu kontrol edin
-- Satın sonrasında elin altındaki parlaklığı ve ekranın görünümünü kontrol edin
-- Monte pozisyonu istikrarsızsa takma şekli tekrar kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce montaj konumunu, parlaklık ayarını, elektrik beslemesini, monitör uyumluluğunu, kabloyu ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra ellerinizin çevresindeki parlaklığı ve ekranın görünümünü kontrol edin
+- Montaj konumu sağlam değilse takma yöntemini tekrar kontrol edin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

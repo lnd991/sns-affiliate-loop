@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Sözleşme Belgesi Saklamadan Önce Kontrol — İmza Alanı ve Saklama Yönteminin Kontrolü"
-description: "Sözleşme belgesini saklamadan önce, imza alanını, tarihi, kopyanın varlığını, saklama yerini ve fiyat koşullarını kontrol edin ve sakladıktan sonra hedef listenin sayfadan çıkarılabilir hale getirilmesi için prosedürü düzenleyin."
+title: "Sözleşmeyi saklamadan önce kontrol — imza alanları ve saklama yönteminin kontrolü"
+description: "Sözleşmeyi saklamadan önce imza alanlarını ve tarihleri, kendi nüshanızın olup olmadığını, nerede saklayacağınızı ve maliyet koşullarını kontrol etmek, sonrasında da bulabilmeniz için bir kayıt defteri tutmak üzere adımları özetliyoruz."
 category: business
 translation_key: contract-checklist
 lang: tr
 permalink: /tr/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Sözleşme belgesi, imzalanan içeriği sonra yeniden doğrulamak için kullanılan bir belgedir, bu yüzden saklamadan önce «neyle imzalandığı» ve «nasıl saklanacağı» kontrol edilir. İmza alanı ve tarih gözden geçirilir, karşı tarafına verilen kopyadan ayrı olarak kendi kopyanızın elinizde olup olmadığı teyit edilir. Saklama kutusu veya yeri belirlenmeden önce, Dosya Kutusu Kullanmadan Önce Kontrol ve Belge Kutusu Kullanmadan Önce Kontrol yazılarında belgenin nasıl duruşlandırılacağı ve saklandığına dair bilgilerden yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Saklamadan önceki kontrol maddeleri
+Sözleşme, daha sonra ne üzerinde anlaşıldığını doğrulamak için kullanılan bir belgedir; bu nedenle kaldırmadan önce neyi imzaladığınızı ve nasıl saklayacağınızı kontrol edin. İmza alanlarını ve tarihleri gözden geçirin, karşı tarafa verdiğiniz nüshadan ayrı olarak kendi nüshanızın bulunduğunu onaylayın. Saklamak için bir kutu veya yer belirlemeden önce, belgelerin nasıl dik tutulacağı ve korunacağı için [dosya kutusu satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) ve [belge çantası satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazılarına göz atın.
 
-Saklamadan önce aşağıdaki maddeleri tek tek teyit edin.
+## Saklamadan önce kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Saklamaya başlamadan önce aşağıdaki maddeleri tek tek kontrol edin ve yanıtları bir notta bırakın.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Saklanacak belge kapsamı | Sözleşme ana belgesi, ekler ve eklenen teklifler listelenir, hangi unsurların bir set olarak saklandığı belirlenir mi? |
-| İmza alanı | Kendi imzanız ve mührü ile karşı tarafın imza alanı doldurulmuş mu, yalnızca imza yapılan alanlar bırakılmamış mı? |
-| Tarih varlığı | Sözleşme tarihi ve ekler veya notların tarihi tamamlanmış mı, boş alan bırakılmamış mı? |
-| Kopyanın varlığı | Karşı tarafa verilen kopyadan ayrı olarak kendi kopyanız var mı ve sayfaların eksikliği veya çıkıntısı yok mu? |
-| Saklama yeri | Kilitlenebilir bir yer mi, nem ve doğrudan güneş ışığından kaçınılabilir mi, kimlerin çıkarabileceği belirlenmiş mi? |
-| Fiyat koşulları | Ödeme zamanı ve tutar gösterimi tekrar okunur, faturayla karşılaştırılabilir durumda mı? |
+| Saklanacak belgelerin kapsamı | Sözleşmenin kendisi, ekleri, iliştirilmiş teklifler vb. listeleniyor ve bir set olarak ne kadarının saklanacağına karar veriliyor mu |
+| İmza alanları | Kendi imzanız ve kaşeniz ile karşı tarafın imza alanları doldurulmuş mu, yalnızca isim yazılmış yerler var mı |
+| Tarihlerin varlığı | Sözleşme tarihi ile ek ve mutabakat muhtıralarının tarihleri eksiksiz mi, boş kalan yer var mı |
+| Kendi nüshanızın varlığı | Karşı tarafa verilen nüshadan ayrı olarak kendi nüshanız var mı, eksik sayfa var mı |
+| Saklama yeri | Kilitlenebilen, nemden ve doğrudan güneş ışığından uzak bir yer mi, oradan kimin bir şey çıkarabileceği belirlenmiş mi |
+| Maliyet koşulları | Ne zaman ve ne kadar ödeneceğini yeniden okuyup fatura ile eşleştirebiliyor musunuz |
 
-## Sakladıktan sonraki kontrol
+## Sakladıktan sonra kontrol edilecekler
 
-Sakladıktan sonra, sözleşme belgesinin bulunduğu kutu veya dosyaya karşı taraf adı ve sözleşme tarihi yazılı bir etiket yapıştırılır, aynı setteki eklerin aynı yerde olduğu açarak teyit edilir. Hedef listenin tarihi ve saklama yeri kaydedilirse, güncelleme veya ödeme zamanında çıkarmak sırasında arama emeği azalır. Elektronik veriyle alınan kısmı, kağıt kopyanızla aynı isimle kaydedin ve hangisinin orijinal olacağına karar verin.
+Sakladıktan sonra kutunun veya çantanın üzerine karşı tarafın adını ve sözleşme tarihini içeren bir etiket yapıştırın ve açıp aynı sete ait eklerin aynı yerde olduğunu onaylayın. Tarihi ve saklama yerini bir kayıt defterine yazmak, yenileme veya ödeme için çıkardığınızda arama zahmetini azaltır. Aldığınız elektronik nüshaları kâğıt nüsha ile aynı ad altında kaydedin ve hangisinin asıl olduğuna karar verin.
 
 ## Özet
 
-- Saklamadan önce, belgenin kapsamını, imza alanını, tarihi, kopyayı, saklama yerini ve fiyat koşullarını tek tek teyit edin
-- Sakladıktan sonra, etiket ve hedef listenin yeri kaydedin, eklerin aynı sette olduğunu açarak teyit edin
-- Kağıt ve elektronik kopya aynı isimle tutulur, hangisinin orijinal olduğu belirlenir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Saklamadan önce belgelerin kapsamını, imza alanlarını, tarihleri, kendi nüshanızı, saklama yerini ve maliyet koşullarını tek tek kontrol edin
+- Sakladıktan sonra yeri etiket ve kayıt defteriyle kaydedin, açıp eklerin aynı sette olduğunu onaylayın
+- Kâğıt ve elektronik nüshaları aynı ad altında tutun ve hangisinin asıl olduğuna karar verin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

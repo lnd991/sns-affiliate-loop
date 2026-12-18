@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Küçük hava temizleyici kullanmadan önce kontrol — yerinin ve bakımın kontrolü"
-description: "Küçük hava temizleyici kullanmadan önce, yerini, bakım yöntemini, elektriğin alınış şekli, filtre yönetimini, kablo düzenini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Küçük hava temizleyici satın almadan önce — yerleşimi ve bakımı kontrol etme"
+description: "Küçük bir hava temizleyici edinmeden önce yerleşim, bakım, güç kaynağı, filtre kullanımı, kablo düzeni ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: desk
 translation_key: air-purifier-checklist
 lang: tr
 permalink: /tr/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa çevresinde küçük hava temizleyici kullanmayı düşünüyorsanız, seçmeden önce yerini ve bakım yöntemini kontrol etmek önemlidir. İlgili diğer kontroller için Masa Üstü Nemlendirici Kullanmadan Önce Kontrol ve Evden Çalışma Masası Düzeni yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Masanızın çevresinde küçük bir hava temizleyici düşünüyorsanız, bir tane seçmeden önce nereye yerleştirileceğini ve nasıl bakım yapılacağını kontrol etmek önemlidir. İlgili kontroller olarak [masa üstü nemlendirici satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-humidifier-checklist/) yazısına ve evden çalışma masası düzenine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Bir tane edinmeden önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Cihazın yeri | Masa üstünde cihazın konulacağı yer kılavuzda kontrol edildi mi? |
-| Bakım yöntemi | Cihazın bakım sıklığı ve yöntemi kılavuzda kontrol edildi mi? |
-| Elektrik bağlantısı | Güç alınacak konum ve bağlantı yöntemi kılavuzda kontrol edildi mi? |
-| Filtre yönetimi | Filtre değişim süresi ve kullanımı kılavuzda kontrol edildi mi? |
-| Kablo düzeni | Kablonun çekileceği rota ve saklanışı anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Cihazın yeri | Masa üstünde cihazın nereye konulacağını kılavuzdan doğruladınız mı? |
+| Bakım | Cihazın ne sıklıkla ve nasıl bakımının yapılacağını kılavuzdan doğruladınız mı? |
+| Güç kaynağı | Gücün nereden alınacağını ve nasıl bağlanacağını kılavuzdan doğruladınız mı? |
+| Filtre kullanımı | Filtrenin ne zaman değiştirileceğini ve nasıl kullanılacağını kılavuzdan doğruladınız mı? |
+| Kablo düzeni | Kablonun güzergâhını ve nasıl saklanacağını biliyor musunuz? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonraki kontrol
 
-Kullanıma başladığınızda, yerini koyduğunuz yerde engel oluşturmadığı ve bakım prosedürünü kontrol edin. Yer uygun değilse konumu ayarlayın, bakım prosedürü anlaşılması zor olduğu gibi görünüyorsa kılavuzu gözden geçirin.
+Kurulumdan sonra yerleşimin engel oluşturmadığını kontrol edin ve bakım prosedürünü doğrulayın. Yerleşim uygun değilse konumunu ayarlayın; bakım prosedürü belirsizse kılavuzu gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, bakım yöntemini, elektriğin alınış şekli, filtre yönetimini, kablo düzenini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra yerini koyduğunuz yerde engel oluşturmadığı ve bakım prosedürünü kontrol edin
-- Yer uygun değilse konumu ayarlayın, bakım prosedürü anlaşılması zor olduğu gibi görünüyorsa kılavuzu gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Edinmeden önce yerleşimi, bakımı, güç kaynağını, filtre kullanımını, kablo düzenini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra yerleşimin engel oluşturmadığını kontrol edin ve bakım prosedürünü doğrulayın
+- Yerleşim uygun değilse konumunu ayarlayın; bakım prosedürü belirsizse kılavuzu gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

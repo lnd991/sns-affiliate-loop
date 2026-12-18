@@ -8,9 +8,14 @@ lang: tr
 permalink: /tr/2026/12/12/speaker-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-501.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masaüstü hoparlörü doğrudan masaya koyulursa ses masa tarafından daha fazla yansır ve kulak yüksekliğinden sapar. Standa koyularak yükseklik ve yön düzenlendiğinde, duyum değişebilir. Ancak stand hoparlörün boyutu ve ağırlığıyla uyumlu değilse, titreme veya düşme nedeni olabilir. Satın almadan önce, kendi hoparlörünüzün ve masanızda kullanılabilirliğini kontrol edin. Hoparlör gövdesinin seçimi için PC hoparlörü kullanımdan önce denetimi, masanın üstündeki yer için masa rafı kullanımdan önce denetimi ve kulaklığın yeriyle ilgili kulaklık standı kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Masaüstü hoparlörü doğrudan masaya koyulursa ses masa tarafından daha fazla yansır ve kulak yüksekliğinden sapar. Standa koyularak yükseklik ve yön düzenlendiğinde, duyum değişebilir. Ancak stand hoparlörün boyutu ve ağırlığıyla uyumlu değilse, titreme veya düşme nedeni olabilir. Satın almadan önce, kendi hoparlörünüzün ve masanızda kullanılabilirliğini kontrol edin. Hoparlör gövdesinin seçimi için [PC hoparlörü kullanımından önce denetim](/sns-affiliate-loop/tr/2026/12/11/pc-speaker-checklist/), masanın üstündeki yer için [masa rafı kullanımından önce denetim](/sns-affiliate-loop/tr/2026/12/11/desk-shelf-checklist/) ve kulaklığın yeriyle ilgili [kulaklık standı kullanımından önce denetim](/sns-affiliate-loop/tr/2026/12/11/headphone-stand-checklist/) makalelerine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -31,7 +36,7 @@ Yükseklik, oturduğunuzda kulak konumunu baz alır. Stand çok yüksekse hoparl
 
 Montaj yaptıktan sonra hoparlörü koyduğunuzda, önce titremediğini kontrol edin. Sol ve sağ hoparlörlerin yüksekliği ve yönü aynı mı ve kablolar çektirilmiyor mu denetlenir. Ses arttırıldığında, titreşimle stand veya hoparlörün hareket etmediğine de bakın.
 
-Titreme varsa kurulum yüzeyinin düz olup olmadığı gözden geçirilir ve kayma önleyicinin konumu ayarlanır. Bunu yapınca da istikrar yoksa, standın taşıma kapasitesi ile hoparlörün ağırlığının uyumlu olmadığı olasılığı vardır bu yüzden zorla kullanılmaz ve farklı bir stand değerlendirilir.
+Titreme varsa kurulum yüzeyinin düz olup olmadığı gözden geçirilir ve kayma önleyicinin konumu ayarlanır. Bunu yapınca da istikrar yoksa, standın taşıma kapasitesi ile hoparlörün ağırlığının uyumlu olmadığı olasılığı vardır; bu yüzden zorla kullanılmaz ve farklı bir stand değerlendirilir.
 
 ## Özet
 
@@ -41,5 +46,5 @@ Titreme varsa kurulum yüzeyinin düz olup olmadığı gözden geçirilir ve kay
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
+- Japonya Tüketici İşleri Ajansı «Haksız Prim ve Yanıltıcı Gösterimlere İlişkin Yasa»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)

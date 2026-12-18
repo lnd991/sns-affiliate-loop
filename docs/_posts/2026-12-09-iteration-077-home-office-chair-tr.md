@@ -1,58 +1,60 @@
 ---
 layout: post
-title: "Evden e�alışma sandalyesi  Emasa ortamının ge�venlik e�nlemleri"
-description: "Evden e�alışmada uzun se�re oturulması durumunda sandalye see�imi ve ayarları sağlığı etkiler. Japonya e�alışma, Sağlık ve Refah Bakanlığı bilgi işlem cihazı e�alışma rehberine dayanarak, sandalye nasıl see�ilir ve nasıl ayarlanır ae�ıklanır."
+title: "Evden çalışma sandalyesi — masa düzeninizin güvenliğini korumak"
+description: "Evden çalışırken uzun süre oturmak durumunda sandalye seçimi ve ayarları sağlığınızı etkiler. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın bilgi işlem cihazlarıyla çalışma rehberine dayanarak, sandalyenin nasıl seçileceği ve ayarlanacağı açıklanır."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: tr
 permalink: /tr/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-Evden iŁEyapıldığında, uzun se�redir oturma olduğu durumlarda omurga ağrısı veposte�r bozukluğu riski vardır. Ofise farklı olarak ekipman ye�neticisi bulunmadığından, kullanıcının kendi sandalyeyi see�mesi ve ayarlaması gerekir. Burada Japonya e�alışma, Sağlık ve Refah Bakanlığı'nın bilgi işlem cihazı e�alışması operasyonel sağlığı rehberine dayanarak, sandalye kontrole� ve ayarları ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken uzun süre oturmak, sırt ağrısı ve duruş bozukluğu riski taşır. Ofisten farklı olarak ekipman yöneticisi bulunmadığından, sandalyenizi kendiniz seçip ayarlamanız gerekir. Burada, Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Rehberi'ne dayanarak sandalyenin kontrolü ve ayarlanması açıklanır. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
 ## Sandalyenin temelleri
 
-Uzun se�reli iŁEie�in, sandalye ayarıylaposte�ryi korumak kolaylaştırılmalıdır. Oturma ye�zeyi, ayak tabanının tamamen yerle temas edecek bir ye�kseklikle ayarlanır ve ayarlanabilir bir sandalye see�ilmesi uygun hale getirmek kolaylaştırır. Sırt tarafı, omurga eğrisini destekleyecek ye�kseklik ve ae�ıyı sağlar. Oturma ye�zeyi malzemesi ve kırpımın durumu da, uzun se�re oturulurken yorgunluk şekliyle birlikte kontrol edilir.
+Uzun süreli iş için sandalye ayarlarıyla duruşunuzu korumayı kolaylaştırmak önemlidir. Oturma yüksekliğini ayak tabanlarınız tamamen yere değecek şekilde ayarlayın; ayarlanabilir bir sandalye seçmek yüksekliği uydurmayı kolaylaştırır. Sırt dayanağı, bel eğrinizi destekleyecek yükseklik ve açıda olmalıdır. Oturma yüzeyi malzemesi ve dolgu durumunu da uzun süre otururken yorgunlukla ilişkisi açısından kontrol edin.
 
 ## Ayarlama adımları
 
-1. Masa ye�ksekliğiyle uyumlu hale getirilir, ayak tabanının tamamen yerle temas etmesi sağlanır
-2. Sırt tarafıyla omurga eğrisi desteklenir
-3. Kırtasiyenin ye�kseklik ve ae�ısının ayarlanabilmesi kontrol edilir
-4. Uzun se�reli işte mola ve poste�r değişikliğiyle değiştirilir
+1. Masa yüksekliğiyle uyumlu hâle getirin, ayak tabanlarının tamamen yere değmesini sağlayın
+2. Sırt dayanağıyla bel eğrinizi destekleyin
+3. Oturma yüksekliğinin ve açısının ayarlanabilir olup olmadığını kontrol edin
+4. Uzun süreli işte mola ve duruş değişikliğiyle değiştirin
 
-## Uzun se�redir oturmak ve sağlık
+## Uzun süre oturmak ve sağlık
 
-Aynıposte�ryle uzun se�re oturulmaya devam edildiğinde omurga ağrısı ve omuz ağrısı gibi sağlık riskleri vardır. Rehberde, uzun se�reli işteposte�r kontrole�ne�n ve mola alınmasının e�nemi ge�sterilmiştir. Sandalye ayarı sadece yeterli olmayabilir durumdadır, ortamın tamamıylaposte�r de�zenlenmesi gerekir.
+Aynı duruşta uzun süre oturmaya devam etmek, sırt ağrısı ve omuz tutulması gibi sağlık riskleri taşır. Rehber, uzun süreli işlerde duruşun kontrol edilmesinin ve mola verilmesinin önemine işaret eder. Bazı durumlarda yalnızca sandalye ayarı yeterli olmayabilir; duruşunuzu tüm ortam düzeyinde gözetmeniz gerekir.
 
-## See�im sırasında kontrol
+## Seçim sırasında kontrol
 
-Sandalye see�ilirken, ayarlama e�zelliği, oturma ye�zeyi malzemesi, sırt tarafının ye�ksekliği ve kararlılık ge�z e�ne�nde bulunur. Evde mevcut sandalyeyi kullanabilen durumda ise, yukarıdaki ayarlarla uzun se�reli işe uygun olup olmadığı kontrol edilir.
+Sandalye seçerken ayarlama özellikleri, oturma yüzeyi malzemesi, sırt dayanağının yüksekliği ve sağlamlığı göz önünde bulundurulur. Evdeki mevcut sandalye kullanılabilecek durumdaysa, yukarıdaki ayarlarla uzun süreli iş için uygun olup olmadığı kontrol edilir.
 
-## Mevcut sandalye yeterli mi kontrole�
+## Mevcut sandalye yeterli mi kontrolü
 
-Değiştirmeden e�nce, mevcut sandalyenin uzun se�reli işe uygun olup olmadığı kontrol edilir. Aşağıdaki tablodaki e�ğelerle, ge�zden gee�irme ile karşılanabilecekler ve değiştirilmesi de�şüne�lebilecekler ayrılır.
+Değiştirmeden önce, mevcut sandalyenizin uzun süreli iş için uygun olup olmadığını kontrol edin. Aşağıdaki tablodaki maddelerle, gözden geçirmeyle çözülebilecekleri ve değiştirilmesi düşünülebilecekleri ayırın.
 
-| Kontrol maddesi | Aynı şekilde kullanılabilir e�neri | Değiştirilmesi de�şüne�lebilecek işaret |
+| Kontrol maddesi | Olduğu gibi kullanılabilir işareti | Değiştirilmesi düşünülebilecek işaret |
 | --- | --- | --- |
-| Oturma ye�zeyi ye�ksekliği | Ayak tabanının tamamen yerle temas edecek şekilde ayarlanabilir | Ye�kseklik sabitlenmiŁE ayak kaldırılıyor veya dirsek daralıyor |
-| Sırt tarafı | Omurga arkası desteklenebilir, ae�ı ayarlanabilir | Sırt tarafı de�şük, omurga kırılmışposte�r oluyor |
-| Kararlılık | Sallanma yok, hareket etmesi kolay | Sallanıyor, tekerlekler takılıyor |
-| Oturma rahatlığı | Uzun se�re oturulsa da oturma ye�zeyi şeklini koruyor | Oturma ye�zeyi de�şük, sert bir be�le�n yapışıyor |
+| Oturma yüksekliği | Ayak tabanları tamamen yere değecek şekilde ayarlanabiliyor | Yükseklik sabit ve ayaklar havada kalıyor ya da dizler sıkışıyor |
+| Sırt dayanağı | Belin arkası desteklenebiliyor, açı ayarlanabiliyor | Sırt dayanağı alçak ve bel kötü bir duruşa kıvrılıyor |
+| Sağlamlık | Sallanmıyor, kolayca hareket ettirilebiliyor | Sallanıyor veya tekerlekler takılıyor |
+| Oturma konforu | Uzun süre oturulsa da oturma yüzeyi şeklini koruyor | Oturma yüzeyi çöküyor ve sert bir bölüm baskı yapıyor |
 
-Ayarlama ile karşılanabilen durumda e�nce ayarlar ge�zden gee�irilir. Buna rağmen omuz veya omurga rahatlığı devam ediyorsa, mola veposte�r değişikliğiyle ye�k dağıtılır ve değiştirilme adayı haline getirilir.
+Ayarlamayla çözülebiliyorsa önce ayarları gözden geçirin. Buna rağmen bel veya omuz rahatsızlığı devam ediyorsa, mola ve duruş değişikliğiyle yükü dağıtın ve sandalyeyi değiştirme adayı olarak değerlendirin.
 
-İlişkili olarak, evden e�alışma masa ortamını de�zenleme kontrol listesi ve evden e�alışma masasında bitki bitmek de incelenebilir.
+Ayrıca evden çalışma masa ortamını düzenleme kontrol listesi ve [evden çalışma masasında bitki](/sns-affiliate-loop/tr/2026/12/09/iteration-101-home-office-plants/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Evden e�alışma sandalyesi, oturma ye�zeyi ye�ksekliği, sırt tarafı ve oturma ye�zeyiyle uzun se�reli işe dayanabilir mi kontrol edilir
-- Masa ye�ksekliğine ge�re ayarlanır ve ayak tabanının tamamen yerde tutulur
-- Uzun se�redir oturulurken mola veposte�r değişikliği birleştirilir
+- Evden çalışma sandalyesinde oturma yüksekliği, sırt dayanağı ve oturma yüzeyinin uzun süreli işe dayanıp dayanamayacağı kontrol edilir
+- Masa yüksekliğine göre ayarlanır ve ayak tabanları tamamen yerde olacak şekilde duruş korunur
+- Uzun süre otururken mola ve duruş değişikliği birleştirilir
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)

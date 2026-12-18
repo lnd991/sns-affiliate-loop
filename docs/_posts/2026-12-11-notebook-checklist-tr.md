@@ -1,45 +1,44 @@
 ---
 layout: post
-title: "Defter satın almadan önce kontrol — yazılacak içerik ve boyut"
-description: "Defter satın almadan önce yazılacak içerik kapsamını, boyutunu, bağlama şeklini, yerini, taşınma şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Defter satın almadan önce kontrol – yazacaklarınız ve boyut"
+description: "Defter almadan önce yazacaklarınızın kapsamını, boyutunu, ciltleme şeklini, koyacağınız yeri, nasıl taşıyacağınızı ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: learn
 translation_key: notebook-checklist
 lang: tr
 permalink: /tr/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kağıt üzerinde yazıp düzenlemek gerektiğinde defter düşünülebilir. Seçmeden önce yazılacak içerik kapsamını ve boyutu kontrol etmek önemlidir. Elektronik cihaz üzerinden yazma yöntemi için elektronik not defteri ön kontrolü ve belgeleri bağlama yöntemi için dosya poşeti ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Kâğıt üzerinde yazıp düzenlemek istediğinizde defter almayı düşünebilirsiniz. Seçmeden önce yazacaklarınızın kapsamını ve boyutunu kontrol etmek faydalı olur. Elektronik cihazda yazmak için [elektronik not defteri satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/electronic-memo-pad-checklist/) sayfasına, belgeleri ciltlemek için [klasör satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfasına göz atabilirsiniz.
 
-## Satın Almadan Önce Kontrol Edilecekler
+## Satın almadan önce: nelere bakmalı
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+Defter almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| Yazılacak içerik kapsamı | Yazılacak içerik ve sayfa sayısının belirlendiği |
-| Boyut | Yer içine sığan boyutun kılavuzda bildiği |
-| Bağlama şekli | Bağlama şeklinin kılavuzda bildiği |
-| Yer | Defterin yerinin temin edildiği |
-| Taşıma şekli | Taşıma şeklinin bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Yazacaklarınızın kapsamı | Yazacaklarınızın ve sayfa sayısının belirlenip belirlenmediği |
+| Boyut | Ürün bilgilerinde belirtildiği üzere koyacağınız yere sığıp sığmadığı |
+| Ciltleme | Ciltleme yönteminin ürün bilgilerinde belirtilip belirtilmediği |
+| Yerleşim | Defteri koyacağınız bir yer olup olmadığı |
+| Taşıma | Nasıl taşıyacağınızı bilip bilmediğiniz |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Satın aldıktan sonra yazıp, yazımın kolay olup olmadığını ve yer içine sığıp sığmadığını kontrol edin. Yazmak zor muşsa yazılacak içerik kapsamını gözden geçirin. Yer uygun değilse yeri ayarlayın.
-
-İlgili diğer makaleler olarak hantal defter ön kontrolü — yazılacak içerik ve açılış şekli denetimi, takvim ön kontrolü — yazılacak plan ve boyut denetimi, kırmızı sayfa ön kontrolü — gizleme kapsamı ve boyut denetimi, şablon ön kontrolü — kullanılacak şekil ve delik büyüklüğü denetimi, defter kılıf ön kontrolü — depolama kit sayısı ve kapatma denetimi ve kum saati ön kontrolü — ölçülebilir süre ve kum miktarı denetimi sayfalarına göz atabilirsiniz.
+Aldıktan sonra içine yazın ve yazmanın kolay olup olmadığını ve koyduğunuz yere sığıp sığmadığını kontrol edin. Yazmak zorsa yazacaklarınızın kapsamını gözden geçirin. Koyduğunuz yere sığmıyorsa yeri ayarlayın.
 
 ## Özet
 
-- Satın almadan önce yazılacak içerik kapsamı, boyut, bağlama şekli, yer, taşıma şekli ve fiyat koşullarını kontrol edin
-- Satın sonrasında yazıp yazımın kolay olup olmadığını ve yer içine sığıp sığmadığını kontrol edin
-- Yazmak zor muşsa yazılacak içerik kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yazacaklarınızın kapsamını, boyutu, ciltlemeyi, yerleşimi, taşımayı ve fiyat koşullarını kontrol edin
+- Aldıktan sonra içine yazıp yazmanın kolay olup olmadığını ve koyduğunuz yere sığıp sığmadığını kontrol edin
+- Yazmak zorsa yazacaklarınızın kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

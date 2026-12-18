@@ -1,39 +1,42 @@
 ---
 layout: post
-title: "Kraft kağıt seçmeden önce kontrol — sarılacak nesne ve kesim şekli"
-description: "Kraft kağıt kullanmadan önce, sarılacak nesnenin kapsamını, kağıtın kalınlığını, kesim şeklini, katlama şeklini, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Kraft kağıt almadan önce kontrol — sarılacak nesne ve kesim şekli"
+description: "Kraft kağıt almadan önce sarılacak nesneyi, kağıdın kalınlığını, kesim şeklini, katlama şeklini, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: desk
 translation_key: kraft-paper-checklist
 lang: tr
-permalink: /tr/2026-12-11/kraft-paper-checklist/
+permalink: /tr/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Hediye veya belgeyi sararken kraft kağıt kullanmak elverişlidir. Sarılacak nesnenin boyutu ve kağıtın kalınlığının uygun olması önceden belirlenirse, kıvrıklarla karşılaşma azalır. Sarım için zarf seçmeden önce kontrol, sarıldıktan sonra saklama için dosya kutu seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Hediye veya belge sararken kraft kağıdın elinizde olması işinizi kolaylaştırır. Sarılacak nesnenin boyutunun kağıt kalınlığıyla uyuşup uyuşmadığını önceden belirlemek kırışma olasılığını azaltır. Sarım için [zarf kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/), sardıktan sonra saklamak için [dosya kutusu kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazılarına da göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Almadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Sarılacak nesnenin kapsamı | Sarılacak nesnenin boyutu belirli mi? |
-| Kağıtın kalınlığı | Kırılmayan bir kalınlık mı, kılavuzda anlaşılıyor mu? |
-| Kesim şekli | Düz kesmek için bir araç belirli mi? |
-| Katlama şekli | Köşelerin katlama sırası anlaşılıyor mu? |
-| Saklama yöntemi | Kıvrılmayı önleyebilecek bir yer var mı? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Sarılacak nesnenin kapsamı | Sarılacak nesnelerin boyutu belirlendi mi? |
+| Kağıdın kalınlığı | Yırtılmaya dayanıklı bir kalınlık mı, ürün bilgilerinde belirtiliyor mu? |
+| Kesim şekli | Düz kesmek için bir araç belirlediniz mi? |
+| Katlama şekli | Köşeleri katlama sırasını biliyor musunuz? |
+| Saklama yöntemi | Kıvrılmaması için saklayacak bir yer var mı? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonraki kontrol
 
-Sardıktan sonra, köşenin kırılıp kırılmadığını ve bantın kaldığı kontrol edilir. Kırılıyorsa, sarılacak nesneye uygun bir boyuta tekrar kesin. Kalıyorsa, yapıştıracak yüzeyi silip ardından sabitleyin.
+Sardıktan sonra köşelerin yırtılmadığını ve bandın kalkmadığını kontrol edin. Kağıt yırtılırsa nesneye uygun bir boyutta yeniden kesin. Bant kalkıyorsa yüzeyi silip bastırın.
 
 ## Özet
 
-- Kullanmadan önce, sarılacak nesneyi, kağıtın kalınlığını, kesim şeklini, katlama şeklini, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Sardıktan sonra, köşenin kırılmasını ve bantın kaldığını kontrol edin
-- Kırılıyorsa, sarılacak nesneye uygun bir boyuta tekrar kesin
+- Almadan önce sarılacak nesneyi, kağıdın kalınlığını, kesim şeklini, katlama şeklini, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Sardıktan sonra köşelerin yırtılıp yırtılmadığını ve bandın kalkıp kalkmadığını kontrol edin
+- Kağıt yırtılırsa nesneye uygun bir boyutta yeniden kesin
 
 ## Kaynaklar
 

@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kiralık Mekân Kullanmadan Önce Kontrol — Küçük Toplantılar İçin Yer Seçimi"
-description: "Kiralık mekân kullanılırken, kişi sayısı, kullanım süresi, donanım, fiyat koşulları ve iptal koşullarını kontrol edip, küçük toplantılar için yeri seçmek için prosedürü özetliyoruz."
+title: "Rezervasyon öncesi kiralık mekân — küçük bir buluşma için mekân seçimi"
+description: "Kiralık mekân kullanmadan önce katılımcı sayısını, kullanılabilir süreyi, olanakları, fiyat koşullarını ve iptal işlemlerini kontrol etme ve küçük bir buluşma için mekâna karar verme yöntemi."
 category: business
 translation_key: rental-space-checklist
 lang: tr
 permalink: /tr/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
+affiliate_advertiser: "インスタベース"
 ---
 
-Küçük bir toplantı veya görüşme yeri olarak kiralık mekân kullanılabilir. Rezervasyon yapmadan önce, kişi sayısı, kullanım süresi ve donanımları doğrulama, günlük hazırlığı kolaylaştırır. Toplantı odası kullanımı için Kiralık Ofis ve Toplantı Odası Kullanmadan Önce Kontrol ve adres düzeni için Sanal Ofis Adresi Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Küçük bir buluşma veya toplantı için mekân olarak kiralık alan kullanabilirsiniz. Rezervasyondan önce katılımcı sayısını, kullanılabilir süreyi ve olanakları kontrol etmek, güne hazırlanmayı kolaylaştırır. Toplantı odası kullanımı için «Kiralık ofis ve toplantı odasını kullanmadan önce kontrol listesi», adresle ilgili hazırlıklar için «Sanal ofisi kullanmadan önce kontrol listesi» yazılarına da bakabilirsiniz.
 
-Rezervasyon yapmadan önce aşağıdaki maddeleri kontrol edin.
+## Rezervasyondan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Rezervasyondan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kişi sayısı | Toplanacak kişi sayısı ve kullanılabilir kişi sayısı üst sınırı anlaşılmıştır mi? |
-| Kullanım süresi | Kullanılabilecek zaman aralığı ve hazırlık için kullanılabilecek süre anlaşılmıştır mi? |
-| Donanım | Gerekli donanımlar tamamlanmış mı, işletmenin kılavuzunda onaylanmıştır mı? |
-| Konum | Katılımcılar kolayca hareket edebilecek bir yerde mi, toplanış yeri bilgisi verilebiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
-| İptal | İptal koşulları ve iletişim yöntemi anlaşılmıştır mi? |
+| Katılımcı sayısı | Buluşmaya katılacak kişi sayısını ve izin verilen azami kapasiteyi bilip bilmediğiniz |
+| Kullanılabilir saatler | Kullanılabilir zaman dilimlerini ve hazırlık için ne kadar süre kullanabileceğinizi bilip bilmediğiniz |
+| Olanaklar | Sağlayıcının bilgilerinde doğrulandığı üzere gerekli olanakların sağlanıp sağlanmadığı |
+| Konum | Katılımcıların ulaşımının kolay olup olmadığı ve buluşma yerine yol tarifi verilip verilemeyeceği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
+| İptal | İptal işlemlerinin ve iletişim yönteminin net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kullandıktan sonra
 
-Kullanım bittikten sonra, donanım durumu ve kullanım süresi doğrulanır ve kayıt tutulur. Katılımcılara verilecek bilgi, işletmenin belirttiği kapsam içinde paylaşılır. Bir sonraki kullanım planlanıyorsa, kişi sayısı ve donanım istekleri kaydedilir.
+Kullanmayı bitirdikten sonra olanakların durumunu ve kullanılan saatleri kontrol edin ve kayıt tutun. Katılımcılar için bilgileri yalnızca sağlayıcının belirttiği kapsamda paylaşın. Tekrar kullanmayı düşünüyorsanız tercih ettiğiniz katılımcı sayısını ve olanakları kaydedin.
 
 ## Özet
 
-- Kullanmadan önce kişi sayısını, kullanım süresini, donanımı, konumu, fiyat koşullarını ve iptali kontrol edin
-- Donanım gerekliliği işletmenin kılavuzunda doğrulayın, katılımcılara verilecek bilgiyi gösterilen kapsamda paylaşın
-- Kullanım sonrası donanım ve kullanım süresini doğrulayın ve kayıt tutun
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Rezervasyondan önce katılımcı sayısını, kullanılabilir saatleri, olanakları, konumu, fiyat koşullarını ve iptali kontrol edin
+- Hangi olanakların gerekli olduğunu sağlayıcının bilgilerinde doğrulayın ve katılımcı bilgilerini yalnızca belirtilen kapsamda paylaşın
+- Kullandıktan sonra olanakları ve kullanılan saatleri kontrol edin ve kayıt tutun
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun telework'ün teşvik edilmesine ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

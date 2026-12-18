@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Gadget çantası seçmeden önce kontrol — içine koyulacak eşyalar ve bölme ayracı"
-description: "Gadget çantası seçmeden önce, içine koyulacak eşyaların kapsamı, bölme ayracı sayısı, kapatma yöntemi, boyut, taşınma şekli ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım özetliyoruz."
+title: "Gadget çantası satın almadan önce: taşınacak eşyalar ve bölme ayırıcılar"
+description: "Gadget çantası seçmeden önce taşınacak eşyaların kapsamı, bölme ayırıcı sayısı, açma kapama şekli, boyut, taşıma şekli ve fiyat koşullarının nasıl kontrol edileceği."
 category: device
 translation_key: gadget-pouch-checklist
 lang: tr
 permalink: /tr/2026/12/11/gadget-pouch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-399.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B087RLFP3C/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Gadget çantası seçerken, görünüşten önce içine koyulacak eşyalar ve bölme ayracının uygun olup olmadığını kontrol etmek önemlidir. Kulaklık, şarj kablosu, dönüştürücü adaptör gibi taşıyacağınız eşyaların sayısı ve şekli belirliyse, bölme ayracı sayısı ve cebin yerleşimini daraltmak daha kolaylaşır. Kabloları bağlamak istiyorsanız kablo bağlama başlığı kontrolü, şarj için yedek batarya taşımak istiyorsanız mobil batarya kontrolü sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Aldan önceki kontrol maddeleri
+Gadget çantası seçerken görünüşten önce içine koyacağınız eşyaların ve bölme ayırıcıların uygun olup olmadığını kontrol edin. Kulaklık, şarj kablosu ve adaptör fişi gibi taşıdığınız şeylerin sayısını ve şeklini bildiğinizde, bölme ayırıcı sayısını ve cep düzenini daraltmak kolaylaşır. Kabloları bir araya toplamak için [kablo bağı satın alma rehberi](/sns-affiliate-loop/tr/2026/12/11/cable-tie-checklist/); yedek şarj cihazı taşımak için [mobil batarya satın alma rehberi](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/) de yardımcı olur.
 
-Almadan önce, aşağıdaki maddeleri kontrol edin.
+## Kullanmadan önceki kontrol maddeleri
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Bir tane edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| İçine koyulacak eşyaların kapsamı | Taşınacak küçük eşyaların tür ve sayısını yazın, büyük olanların boyutlarını ölçün |
-| Bölme ayracı sayısı | Ayrılmasını istediğiniz eşya sayısına göre bölme ayracı veya cebin yeterli olup olmadığını karşılaştırın |
-| Kapatma yöntemi | Fermerin açılış yönü ve açığın ne kadar genişlediğine göre çıkarıp koymanın kolaylığını görebilirsiniz |
-| Boyut | İçine koyacağınız çantanın iç kısmına sığıp sığmadığını, küçük eşyaları koyduktan sonraki kalınlığı tahmin ederek ölçün |
-| Taşınma şekli | El ile mı yoksa çanta içine mi alacağınıza karar verin, ağırlığın hissedilme şeklini düşünün |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutarın anlaşılır olup olmadığını kontrol edin |
+| Eşya kapsamı | Taşıdığınız küçük eşyaların türünü ve sayısını yazın, büyük olanların ölçülerini alın |
+| Bölme ayırıcı sayısı | Ayırmak istediğiniz eşya sayısına göre bölme ayırıcıların ve ceplerin yeterli olup olmadığını karşılaştırın |
+| Açma ve kapama | Fermuarın hangi yöne açıldığına ve ağzın ne kadar genişlediğine göre eşyaları koyup çıkarmanın kolaylığına bakın |
+| Boyut | İçine eşyalar konmuş haldeki kalınlığı tahmin ederek, koyacağınız çantanın içine sığıp sığmadığını ölçün |
+| Taşıma şekli | Elle mi taşıyacağınıza yoksa çantaya mı koyacağınıza karar verin, ağırlığın nasıl hissettireceğini düşünün |
+| Fiyat koşulları | Fiyatın nasıl gösterildiğini ve ödenecek toplam tutarın net olup olmadığını kontrol edin |
 
-## Aldıktan sonraki kontrol
+## Kullanımdan sonraki kontrol
 
-Teslim aldığınızda, planladığınız tüm eşyaları koyup, bölme ayracını geçse bile fermerin zorlanmadan kapanıp kapanmadığını görebilirsiniz. Kapanması zor olduğu zaman, eşyaları azaltabilir veya bölme ayracının yerine yerleştirilip kalınlığı düzleştirebilirsiniz. Taşıdıktan sonra kabloların sıklıkla sarmlandığını görürseniz, bölme ayracı ekleyebilir veya eşyaları ayırmak için küçük çanta ekleyebilirsiniz.
+Elinize ulaştığında planladığınız tüm eşyaları koyun ve bölme ayırıcıların üzerinden geçse bile fermuarın zorlanmadan kapanıp kapanmadığını görün. Kapatmak zorsa içindekileri azaltın veya bölme ayırıcıları kaydırarak kalınlığı düzleştirin. Taşıdıktan sonra kablolar dolaşıyorsa bir bölme ayırıcı veya küçük bir çanta ekleyerek eşyaları ayırın.
 
 ## Özet
 
-- Almadan önce, içine koyulacak eşyaların kapsamı, bölme ayracı sayısı, kapatma yöntemi, boyut, taşınma şekli ve fiyat koşullarını kontrol edin
-- Aldıktan sonra tüm eşyaları koyup, fermerin zorlanmadan kapanıp kapanmadığını görebilirsiniz
-- Kapanması zor olduğunda eşyaları azaltın veya bölme ayracını oynatın; karıştığında eşyaları ayırmak için çanta ekleyin
+- Satın almadan önce eşya kapsamını, bölme ayırıcı sayısını, açma kapama şeklini, boyutu, taşıma şeklini ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra tüm eşyaları koyun ve fermuarın zorlanmadan kapanıp kapanmadığını görün
+- Kapatmak zorsa içindekileri azaltın veya bölme ayırıcıları kaydırın; eşyalar dolaşıyorsa ayırma çantası ekleyin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

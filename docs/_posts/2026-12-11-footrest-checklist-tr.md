@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Ayak Destek Kullanmadan Önce Kontrol — Sandalye Yüksekliği ve Açı Seçimi"
-description: "Ayak destek kullanmadan önce, sandalye yüksekliğini, ayak yerini, açı ayarını, zemin malzemesini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Ayak desteği satın almadan önce: yükseklik ve açı kontrolü"
+description: "Ayak desteği kullanmaya başlamadan önce sandalye yüksekliği, ayak konumu, açı ayarı, zemin malzemesi ve fiyat koşullarının nasıl kontrol edileceği."
 category: desk
 translation_key: footrest-checklist
 lang: tr
 permalink: /tr/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde uzun süre çalışılırken, ayak yerini düzenlemek için ayak desteği kullanmayı düşünebilirsiniz. Yer koymadan önce, sandalye yüksekliği, ayak yerini ve açı ayar şekli kontrol edilmesi önemlidir. Sandalye seçimi için Evden Çalışma Sandalyesi ve duruş gözden geçirme için Evden Çalışma Duruşu yazılarından da yararlanılabilir. Aynı zamanda okunması önerilen: Ayak Destek Açısı Uygun Değildiğinde Kontrol — Ayak Yerini, Sandalye Yüksekliğini ve Kaymayı Sırayla İnceleme. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Masa başında uzun süre çalışırken ayaklarınızı koyabileceğiniz bir yer sağlamak için ayak desteği eklemeyi düşünebilirsiniz. Yerleştirmeden önce sandalye yüksekliğinizi, ayaklarınızı nasıl konumlandırdığınızı ve açının nasıl ayarlandığını kontrol edin. Sandalye seçimi için evden çalışma sandalyesi yazısına, duruşunuzu gözden geçirmek için evden çalışma duruşu yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Sandalye yüksekliği | Sandalye yüksekliğine uygun ayak yerinin yüksekliği anlaşılıyor mu? |
-| Ayak yerini | Ayak konulacak genişlik kullanıma yetiyor mu? |
-| Açı ayar şekli | Açı değiştirilebiliyor mu, kılavuzda onaylandı mı? |
-| Zemin malzemesi | Zemin malzemesinde kayma olmıyor mu, kılavuzda onaylandı mı? |
-| Yer | Masa altına konulacak bir yer temin edilmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Sandalye yüksekliği | Sandalye yüksekliğinize göre ayaklarınızı hangi yükseklikte dinlendirebileceğinizi anlayabiliyor musunuz? |
+| Ayak konumu | Ayaklarınız için yüzey kullanım için yeterince geniş mi? |
+| Açı ayarı | Ürün bilgilerinde belirtildiği gibi açının ayarlanabildiği anlaşılıyor mu? |
+| Zemin malzemesi | Ürün bilgilerinde belirtildiği gibi zemin malzemenizde kayma olasılığının düşük olduğu anlaşılıyor mu? |
+| Yerleşim | Masa altına yerleştirecek yer var mı? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
 ## Kullanımdan sonraki kontrol
 
-Kullanmaya başladığınızda, ayak koyulmuş durumda çalışma kolaylığını görün. Yükseklik veya açı uygun değilse, sandalye yüksekliği de birlikte gözden geçirilir. Zemine göre kayma varsa, konum düzenlenir.
+Kurduktan sonra ayaklarınız üzerindeyken çalışın ve çalışmanın kolay olup olmadığını kontrol edin. Yükseklik veya açı size uygun değilse sandalye yüksekliğini de yeniden gözden geçirin. Zemin malzemesine göre kayıyorsa yerleşimini ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce sandalye yüksekliğini, ayak yerini, açı ayarını, zemin malzemesini, yerini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra ayak koyulmuş durumda çalışma kolaylığını görün
-- Yükseklik veya açı uygun değilse, sandalye yüksekliğini birlikte gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce sandalye yüksekliğini, ayak konumunu, açı ayarını, zemin malzemesini, yerleşimi ve fiyat koşullarını kontrol edin
+- Kurduktan sonra ayaklarınız üzerindeyken çalışın ve çalışmanın kolay olup olmadığını doğrulayın
+- Yükseklik veya açı size uygun değilse sandalye yüksekliğini de yeniden gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

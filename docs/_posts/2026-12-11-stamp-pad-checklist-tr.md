@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Damga mürürecisini kullanmadan önce denetim — kullanılan mühür ve yerinin kontrolü"
-description: "Damga mürürecisini kullanmadan önce, kullanılan mühürün kapsamını, yerini, kullanımını, boyutunu, saklama yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Damga yastığı satın almadan önce: kullanacağınız mühürler ve nerede saklanacağı kontrolü"
+description: "Damga yastığı satın almadan önce ürün bilgilerinde kontrol edilecekler: kullanacağınız mühürlerin kapsamı, saklanacağı yer, kullanım şekli, boyut, saklama ve fiyat koşulları."
 category: business
 translation_key: stamp-pad-checklist
 lang: tr
 permalink: /tr/2026/12/11/stamp-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mühür basarken damga mürürecisi kullanımı düşünülebilir. Seçmeden önce, kullanılan mühürün kapsamını ve yerinin kontrol edilmesi önemlidir. İlgili kontrolleri birleyici kullanımdan önce denetimi ve dosya poşeti kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Mühür basarken damga yastığı edinmeyi düşünebilirsiniz. Seçmeden önce, kullanacağınız mühürlerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için [Zımba makinesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/) ve [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazılarına bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmaya başlamadan önce kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Kullanılan mühürün kapsamı | Hangi mühürün kullanılacağı rehberde anlaşılıyor mu? |
-| Yer | Gerçekten koyulacak yer rehberde anlaşılıyor mu? |
-| Kullanım | Kullanım senaryosu rehberde onaylandı mı? |
-| Boyut | Boyut rehberde anlaşılıyor mu? |
-| Saklama yöntemi | Saklama şekli rehberde onaylandı mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Kullanılacak mühürlerin kapsamı | Kılavuzda hangi mühürleri kullanacağınız anlatılıyor mu? |
+| Saklanacağı yer | Kılavuzda gerçekte nerede saklayacağınız anlatılıyor mu? |
+| Kullanım şekli | Kılavuzda hangi durumlarda kullanacağınızı onayladınız mı? |
+| Boyut | Kılavuz boyutu netleştiriyor mu? |
+| Saklama | Kılavuzda nasıl saklanacağını onayladınız mı? |
+| Fiyat koşulları | Fiyat gösterimi ve ödenecek gerçek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kullanmaya başladıktan sonraki kontrol
 
-Kullandıktan sonra gerçekten mühür basıp koyduğunuz yerde rahat kullanılıp kullanılmadığını kontrol edin. Baskı zor olduğunda kullanılan mühürün kapsamını gözden geçirin. Yer koymak zor olduğunda kullanım yöntemini ayarlayın.
+Edindikten sonra gerçekten bir mühür basın ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin. Basmak zorsa kullandığınız mühürlerin kapsamını gözden geçirin. Yere yerleştirmek zorsa kullanım şeklinizi ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce kullanılan mühürün kapsamını, yerini, kullanımını, boyutunu, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra gerçekten mühür basıp koyduğunuz yerde rahat kullanılıp kullanılmadığını kontrol edin
-- Baskı zor olduğunda kullanılan mühürün kapsamını gözden geçirin
+- Başlamadan önce kullanacağınız mühürlerin kapsamını, saklanacağı yeri, kullanım şeklini, boyutu, saklamayı ve fiyat koşullarını kontrol edin
+- Başladıktan sonra gerçekten bir mühür basın ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin
+- Basmak zorsa kullandığınız mühürlerin kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Yasa ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesini teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

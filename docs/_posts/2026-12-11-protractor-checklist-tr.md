@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Açıölçer Kullanmadan Önce Kontrol — Ölçüm Birimi ve Merkez Ayarlaması"
-description: "Açıölçer kullanmadan önce, ölçülecek açının kapsamını, ölçüm birimini, merkez ayar şekli, boyutu, saydamlığı ve fiyat koşullarını gerçek çizge üzerinde doğrulayan prosedürü özetliyoruz."
+title: "Açıölçer satın almadan önce kontrol — ölçeği okuma ve merkezleme"
+description: "Açıölçer edinmeden önce, ölçeceğiniz açıların aralığını, ölçek birimini, merkezleme yöntemini, boyutu, saydamlığı ve fiyat koşullarını gerçek bir çizim üzerinde nasıl kontrol edeceğiniz."
 category: learn
 translation_key: protractor-checklist
 lang: tr
 permalink: /tr/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Açıölçer, ölçmek istediğiniz açının köşesine merkezi eşleştirerek, 0 derece ölçüm biriminin hangi kenar üzerine geldiğine bağlı olarak okunur. Önce ölçülecek açının kapsamını belirleyin, yarıçap mı yoksa tam çember mi ve iç veya dış hangi ölçüm birimi kullanılacağını çizge kaydedin. Düz çizgi çizmek için Cetvel Kullanmadan Önce Kontrol ve alt çizim kağıdı için Grafik Kağıdı Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Açıölçerde merkezi ölçmek istediğiniz açının köşesine hizalarsınız ve 0 derece ölçeğinin hangi kenara denk geldiğine göre okuma değişir. Önce ölçeceğiniz açı aralığına karar verin; çizim üzerinde yarım daire mi tam daire mi olduğunu ve iç mi dış ölçeği mi okuyacağınızı not ederseniz kafanız karışmaz. Düz çizgi çizmek için cetvel satın almadan önce kontrol; şema çizmek için kâğıt olarak [Grafik kâğıdı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/graph-paper-checklist/) yazısına bakabilirsiniz.
 
-Kullanmadan önce, ölçmek istediğiniz açımı kağıda kaydedip, aşağıdaki maddeleri o çizgeyle karşılaştırarak doğrulayın.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce ölçmek istediğiniz açıyı kâğıda çizin ve aşağıdaki maddeleri o çizimle karşılaştırarak doğrulayın.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Ölçülecek açının kapsamı | 0–180 derece yarıçap yeterli mi, yoksa 360 dereceye kadar ölçülmesi gereken durum var mı, ölçülecek açıyı yazıp doğrulanabilir mi? |
-| Ölçüm birimi | İç ve dış iki ölçüm biriminden, köşeden uzak kenarla mı yakın kenarla mı okunacağına karar verip doğrulanabilir mi? |
-| Merkez ayar şekli | Temel çizginin orta işaretini açının köşesine eşleştirip, kenarı temel çizgiyedaydıktan sonra ölçüm birimi okunabiliyor mu? |
-| Boyut | Ölçülecek çizge veya kağıt sığabiliyor mu, uzun kenarlarda temel çizgi ve ölçüm birimi görülebilir boyutta mı, cetvelle ölçüp doğrulanabilir mi? |
-| Saydamlık | Üst üste koyduğunda alt çizgi görünüyor mu, kalınlıkla gölge düşmeden köşeye bakılabiliyor mu, gerçek kağıt üzerinde denenebilir mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Ölçülecek açı aralığı | 0–180° yarım dairenin yeterli olup olmadığı, 360°'ye kadar ölçmeniz gereken durum olup olmadığı, ölçmek istediğiniz açıları yazarak doğrulanabilir mi |
+| Ölçek birimi | İç ve dış iki ölçek sırasından köşeden uzak mı yakın kenarla mı okunacağına karar verip doğrulanabilir mi |
+| Merkezleme yöntemi | Temel çizginin orta işaretini açının köşesine hizalayıp kenarı temel çizgiyle aynı hizaya getirdikten sonra ölçek okunabiliyor mu |
+| Boyut | Ölçülecek çizim veya kâğıt sığıyor mu, uzun kenarlarda temel çizgi ve ölçek görülebilir boyutta mı, cetvelle ölçüp doğrulanabilir mi |
+| Saydamlık | Üst üste koyduğunuzda alttaki çizgi görünüyor mu, kalınlığın gölgesi olmadan köşeye bakılabiliyor mu, gerçek kâğıt üzerinde denenebilir mi |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonra
 
-Kullanmaya başladığınızda, önce değeri bilinen bir açıya (dik açı veya 45 derece gibi) eşleştirin, iç ve dış hangi ölçüm biriminin doğru geldiğini görün. Köşeden biraz farklı bir yere koyduğunuzda okunan değer nasıl değiştiğini de gözlemleyin, bu şekilde merkez ayarlama alışkanlığınızı öğrenin. Son olarak, şeffaf gövdede çizik veya kirlilik olup olmadığını ve ölçüm biriminin silinip silinmediğini aydınlık bir yerde tekrar gözden geçirin.
+Elinize geçtiğinde önce dik açı veya 45 derece gibi değeri bilinen açılara koyun ve iç mi dış ölçeği mi okuduğunuzda eşleşen değeri verdiğini görün. Köşeden biraz kaydırdığınızda okumanın nasıl değiştiğini gözlemlemek de merkezleme eğilimini gösterir. Son olarak aydınlık bir yerde şeffaf gövdede çizik veya bulanıklık olup olmadığını ve ölçeğin silinip silinmediğini gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce ölçülecek açının kapsamını, ölçüm birimini, merkez ayar şekli, boyutu, saydamlığı ve fiyat koşullarını doğrulayın
-- Kullanımdan sonra değeri bilinen bir açıya eşleştirin, iç ve dış hangi ölçüm biriminin doğru geldiğini görün
-- Merkezden sapıldığında okumanın değişimini ve gövdedeki çizik veya kirliliği kontrol ederek kullanmaya devam edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce ölçeceğiniz açı aralığını, ölçek birimini, merkezleme yöntemini, boyutu, saydamlığı ve fiyat koşullarını doğrulayın
+- Aldıktan sonra değeri bilinen açılara koyun ve iç mi dış ölçeğin mi doğru okuduğunu görün
+- Merkezden kaydığınızda okumanın nasıl değiştiğini ve gövdedeki çizik veya bulanıklığı kontrol ederek kullanmaya devam edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın yaygınlaştırılması için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

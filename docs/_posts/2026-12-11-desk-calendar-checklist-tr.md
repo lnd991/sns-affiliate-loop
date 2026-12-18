@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Masa Takvimi Kullanmadan Önce Kontrol — Yerinin ve Görünümün Kontrolü"
-description: "Masa takvimi kullanmadan önce, yerini, görünüm şeklini, sayfa çevirme şekli, boyutunu, not alma olanağını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Masa takvimi satın almadan önce kontrol — yerleşim ve görünüm"
+description: "Masa takvimi satın almadan önce yerleşimi, görünümün okunabilirliğini, sayfa çevirme biçimini, boyutunu, üzerine yazı yazılabilmesini ve fiyat koşullarını kontrol etme yöntemi."
 category: desk
 translation_key: desk-calendar-checklist
 lang: tr
 permalink: /tr/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde tarihi kontrol etmek istediğinizde, masa takvimi kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve görünüm boyutunu kontrol etmek önemlidir. Saati kontrol etmek için Masa Üstü Saat Kullanmadan Önce Kontrol ve masa üstü düzeni için Evden Çalışma Masası Düzeni yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Masada tarihi kontrol etmek istediğinizde masa takvimi kullanmayı düşünebilirsiniz. Birini seçmeden önce yerleşimi ve görünümün boyutunu kontrol etmek önemlidir. Saati kontrol eden cihazlar için [Masa saati satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-clock-checklist/) yazısına, masanızın çevresini düzenlemek için evden çalışma masası düzeni yazısına bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: kontrol edilecekler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Ne kontrol edilecek |
 | --- | --- |
-| Yer | Masa üzerinde konulacak yer temin edilmiş mi? |
-| Görünüm şekli | Oturulan yerden tarih ve harflerin okunabiliyor mu? |
-| Sayfa çevirme şekli | Tarihi çevirme şekli kılavuzda onaylanmıştır mı? |
-| Boyut | Masanın genişliğine uygun boyut mu, kılavuzda anlaşılıyor mu? |
-| Not alma olanağı | Takvimde not yazılabilir mi, kılavuzda anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yerleşim | Masaya koyacak yer sağlanabiliyor mu? |
+| Görünümün okunabilirliği | Oturduğunuz yerden tarih ve harfler okunabiliyor mu? |
+| Sayfa çevirme biçimi | Ürün bilgilerinde bir sonraki tarihe nasıl geçileceği açıklanıyor mu? |
+| Boyut | Ürün bilgilerinde boyutun masa alanınıza uygun olup olmadığı gösteriliyor mu? |
+| Üzerine yazı yazılabilmesi | Ürün bilgilerinde planları üzerine yazıp yazamayacağınız gösteriliyor mu? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kurduktan sonra
 
-Kullanıma başladığınızda, yerinden tarih ve harflerin okunup okunmadığı ve tarihin çevirmenin kolay olup olmadığı kontrol edin. Görünmüyorsa, konumu düzenleyin, çevirme yönü kullanışlı değilse yönü gözden geçirin.
+Satın aldıktan sonra, koyduğunuz yerden tarih ve harflerin okunup okunmadığını ve bir sonraki tarihe geçmenin kolay olup olmadığını kontrol edin. Okumak zorsa konumunu ayarlayın, sayfa çevirme yönü kullanışsızsa yönünü yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, görünüm şeklini, sayfa çevirme şekli, boyutunu, not alma olanağını ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra yerinden tarih ve harflerin okunup okunmadığı ve çevirme işleminin kolay olup olmadığını kontrol edin
-- Görünmüyorsa, konumu düzenleyin, çevirme yönü kullanışlı değilse yönü gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yerleşimi, görünümün okunabilirliğini, sayfa çevirme biçimini, boyutunu, üzerine yazı yazılabilmesini ve fiyat koşullarını kontrol edin
+- Kurduktan sonra koyduğunuz yerden tarih ve harflerin okunup okunmadığını ve bir sonraki tarihe geçmenin kolay olup olmadığını kontrol edin
+- Okumak zorsa konumunu ayarlayın, sayfa çevirme yönü kullanışsızsa yönünü yeniden gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun Tele Çalışmanın Teşvikine İlişkin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Sayfa işareti satın almadan önce kontrol — sıkılacak sayfa ve saklama"
-description: "Sayfa işareti satın almadan önce sıkılacak sayfa kapsamını, boyutunu, kalınlığını, yazma özelliklerini, saklama şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Sayfa işaretleyici satın almadan önce: sıkıştırılacak sayfaların ve saklamanın kontrolü"
+description: "Sayfa işaretleyici satın almadan önce sıkıştıracağınız sayfa aralığını, boyutunu, tutma gücünü, üzerine yazı yazıp yazmayacağınızı, saklamayı ve fiyat koşullarını kontrol etme adımlarını anlatıyoruz."
 category: learn
 translation_key: page-marker-checklist
 lang: tr
 permalink: /tr/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Sayfa işareti, kitap veya materyalin hedef sayfasına ince bir şekilde sıkılan ve işaretleme yapmak için kullanılan bir araçtır. Kullanmaya başlamadan önce hangi sayfaya sıkılacağı ve kullanılmadığında nasıl saklanacağı belirlenirse kararsızlık azalır. Kağıdı işaretlemek için benzer araçlar olarak sayfa işareti ön kontrolü ve kağıt not ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+Sayfa işaretleyici, kitap veya belgenin hedef sayfasına ince bir şekilde sıkıştırarak işaretleme yapmak için kullanılan bir araçtır. Kullanmaya başlamadan önce hangi sayfalara sıkıştıracağınızı ve kullanmadığınızda nasıl saklayacağınızı belirlemek, kararsızlığı azaltır. Kâğıdı benzer şekilde işaretleyen araçlar Kitap ayracı satın almadan önce ve Yapışkan not satın almadan önce sayfalarında ele alınmaktadır.
+
+## Satın almadan önce: kontrol edilecekler
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Sıklanacak sayfa kapsamı | İşaretlenecek bölüm veya materyal kapsamının belirlendiği |
-| Boyut | Kitap sayfasından taşmayan boyutun kılavuzda bildiği |
-| Kalınlık | İnce sayfalarda bile sıkıldığında kolay çıkmadığı ve kılavuzda onaylandığı |
-| Yazma özelliği | Sayfa numarası veya kısa not yazılmak zorunda olup olmadığı |
-| Saklama şekli | Kullanılmadığında saklama yeri ve nemden kaçınan yerleşimin belirlendiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Sıkıştıracağınız sayfa aralığı | İşaretleyeceğiniz bölüm veya belge aralığı belirlendi mi |
+| Boyut | Kitap sayfasından taşan boyut ürün bilgilerinde net mi |
+| Tutma gücü | Ürün bilgileri ince sayfalarda bile sıkıştığında kolayca çıkmadığını doğrulamanızı sağlıyor mu |
+| Üzerine yazı yazıp yazmayacağınız | Sayfa numarası veya kısa bir not yazmanız gerekiyor mu |
+| Saklama | Kullanmadığınızda saklayacağınız yer ve nemden uzak tutma yöntemi belirlendi mi |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Kullanmaya başlandıktan sonra işaretlenmiş sayfayı açarak hedef sayfaya hızla dönülebiliyor mu kontrol edilir. Kalınlık zayıf hissedilirse sıkılma konumu değiştirilir veya sayfa kapsamı daraltılır. Yazma yapıldıysa sonra okunduğunda anlamlı olup olmadığı kontrol edilir ve saklanmadan önce kirlenme veya kıvrılma incelenir.
+Kullanmaya başladıktan sonra işaretlediğiniz sayfaları gerçekten açın ve istediğiniz sayfaya hızlıca dönüp dönemediğinizi kontrol edin. Tutma gücünü zayıf hissederseniz sıkıştırdığınız yeri değiştirin veya sayfa aralığını daraltın. Üzerine yazdıysanız, daha sonra tekrar okuduğunuzda anlaşılır olup olmadığını kontrol edin; saklama yerine kaldırmadan önce kirlenme veya kırışma olup olmadığına bakın.
 
 ## Özet
 
-- Satın almadan önce sıkılacak sayfa kapsamını, boyutunu, kalınlığını, yazma özelliğini, saklama şeklini ve fiyat koşullarını kontrol edin
-- Satın sonrasında işaretlenmiş sayfayı açarak hedef sayfaya hızla dönülebiliyor mu kontrol edin
-- Kalınlık zayıf ise sıkılma konumunu veya sayfa kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce sıkıştıracağınız sayfa aralığını, boyutunu, tutma gücünü, üzerine yazı yazıp yazmayacağınızı, saklamayı ve fiyat koşullarını kontrol edin
+- Kullandıktan sonra işaretlediğiniz sayfaları açın ve istediğiniz sayfaya hızlıca dönüp dönemediğinizi kontrol edin
+- Tutma gücü zayıfsa sıkıştırdığınız yeri ve sayfa aralığını gözden geçirin; saklamadan önce kirlenme veya kırışma olup olmadığını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın yaygınlaştırılması için yönergeler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

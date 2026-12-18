@@ -1,42 +1,44 @@
 ---
 layout: post
-title: "Taşınabilir güç kaynağı satın almadan önce kontrol — şarj edilecek cihaz ve yer"
-description: "Taşınabilir güç kaynağı satın almadan önce şarj edilecek cihazı, yerini, şarj yöntemini, kablonun yönünü, saklama şeklini ve fiyat koşullarını kontrol etmek için adımları düzenlioruz."
+title: "Taşınabilir güç istasyonu satın almadan önce — neyi şarj edeceğinizi ve nereye koyacağınızı kontrol edin"
+description: "Taşınabilir güç istasyonu edinmeden önce şarj edilecek cihazları, yerleşimi, şarj yöntemini, kablo yönlendirmesini, saklama yöntemini ve fiyat koşullarını kontrol edin."
 category: device
 translation_key: portable-power-checklist
 lang: tr
 permalink: /tr/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kesinti zamanında veya dışarıda cihaz şarj edilmesi gerektiğinde taşınabilir güç kaynağı düşünülebilir. Seçmeden önce şarj edilecek cihazı ve yerini kontrol etmek önemlidir. Elektrik düzeni şekli için evden çalışma elektrik ve priz ve taşınabilir seçenekler için [mobil pil ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/) sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Elektrik kesintisinde veya dışarıdayken cihaz şarj etmeniz gerektiğinde taşınabilir güç istasyonu edinmeyi düşünebilirsiniz. Seçmeden önce şarj edeceğiniz cihazları ve cihazı nereye yerleştireceğinizi kontrol etmek önemlidir. Çalışma alanınızdaki elektrik düzenini kurmak için evden çalışmada elektrik ve prizler, taşınabilir bir seçenek için de mobil pil satın almadan önce kontrol sayfalarına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+## Satın almadan önce kontrol edilecekler
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+Edinmeden önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edirecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Şarj edilecek cihaz | Şarj edilecek cihaz türünün ve sayısının kılavuzda onaylandığı |
-| Yer | Gövdenin yerinin temin edildiği |
-| Şarj yöntemi | Gövdenin şarj yönteminin kılavuzda onaylandığı |
-| Kablonun yönü | Kablonun yönlendirme şeklinin kılavuzda onaylandığı |
-| Saklama şekli | Saklama yerinin ve yönteminin kılavuzda onaylandığı |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Şarj edilecek cihazlar | Şarj etmek istediğiniz cihazları ve cihaz sayısını ürün bilgisinden kontrol etmiş olmanız |
+| Yerleşim | Cihazı yerleştirmek için yer sağlanmış olması |
+| Şarj yöntemi | Cihazın nasıl şarj edileceğini ürün bilgisinden kontrol etmiş olmanız |
+| Kablo yönlendirmesi | Kabloların nasıl yönlendirileceğini ürün bilgisinden kontrol etmiş olmanız |
+| Saklama yöntemi | Nerede ve nasıl saklanacağını ürün bilgisinden kontrol etmiş olmanız |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutarın anlaşılır olması |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra şarj edilecek cihazı gerçekten şarj edebildiğinizi kontrol edin. Yer ve kablonun yönünü kontrol edin, engel oluşturuyorsa ayarlayın.
+Edindikten sonra cihazları gerçekten şarj edebildiğinizi kontrol edin. Yerleşimi ve kablo yönlendirmesini kontrol edin, engel oluyorsa ayarlayın.
 
 ## Özet
 
-- Satın almadan önce şarj edilecek cihazı, yerini, şarj yöntemini, kablonun yönünü, saklama şeklini ve fiyat koşullarını kontrol edin
-- Satın sonrasında şarj edilebildiğini kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Edinmeden önce şarj edilecek cihazları, yerleşimi, şarj yöntemini, kablo yönlendirmesini, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra cihazları şarj edebildiğinizi kontrol edin
+- Sorun varsa yerleşimi ve kablo yönlendirmesini ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

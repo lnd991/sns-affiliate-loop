@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Masa Aynası Kullanmadan Önce Kontrol — Yerinin ve Boyutun Kontrolü"
-description: "Masa aynası kullanmadan önce, yerini, boyutunu, açı ayarını, kararlılığı ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Masa aynası satın almadan önce kontrol — yerleşim ve boyut"
+description: "Masa aynası edinmeden önce yerleşimi, boyutu, açı ayarını, dengesini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
 category: desk
 translation_key: desk-mirror-checklist
 lang: tr
 permalink: /tr/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Arama öncesinde görünümünüzü kontrol etmek istediğinizde, masa aynası kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve boyutunu kontrol etmek önemlidir. Kamera etrafındaki kontroller için Evden Çalışma Web Kamerası ve masa üstü düzeni için Evden Çalışma Masası Düzeni yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Görüşmeden önce görünüşünüzü kontrol ediyorsanız masa aynası edinmeyi düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Kamera çevresindeki kontroller için Evden çalışma web kamerası yazısına, masadaki düzen için Evden çalışma masası düzeni yazısına da bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce kontrol edilecek maddeler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Ne kontrol edilecek |
 | --- | --- |
-| Yer | Masa üzerinde konulacak yer temin edilmiş mi? |
-| Boyut | Kontrol etmek istediğiniz alan görünen boyutta mı, kılavuzda anlaşılıyor mu? |
-| Açı ayarı | Açıyı değiştirme yöntemi var mı, kılavuzda onaylandı mı? |
-| Kararlılık | Konulduğunda devrilemeyecek bir şekilde konulmuş mu? |
-| Saklama yöntemi | Kullanılmadığında saklanabilecek boyutta mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yerleşim | Aynayı masaya koyacak yer sağlanabiliyor mu? |
+| Boyut | Kontrol etmek istediğiniz alanı görebilecek kadar büyük mü ve bu ürün bilgilerinden anlaşılıyor mu? |
+| Açı ayarı | Açıyı ayarlama yolu var mı ve bunu ürün bilgilerinde teyit ettiniz mi? |
+| Denge | Devrilmesi zor olacak şekilde mi yerleştirilmiş? |
+| Saklama | Kullanılmadığında saklanabilecek kadar küçük mü? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kurduktan sonra
 
-Kullanmaya başladığınızda, oturulmuş yerden görünüp görünmediği ve açıyı değiştirebildiği kontrol edin. Görünmüyorsa, konumu düzenleyin. Devrilme eğilimi varsa, konulma şeklini gözden geçirin.
+Kurduktan sonra oturduğunuz yerden görülüp görülmediğini ve açının ayarlanabildiğini kontrol edin. Görmek zorsa yerleşimini ayarlayın. Devrilmeye meyilliyse yerleşim biçimini yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, boyutunu, açı ayarını, kararlılığı, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra oturulmuş yerden görünüp görünmediği ve açıyı değiştirebildiğini kontrol edin
-- Görünmüyorsa, konumu düzenleyin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yerleşimi, boyutu, açı ayarını, dengesini, saklamayı ve fiyat koşullarını kontrol edin
+- Kurduktan sonra oturduğunuz yerden görülüp görülmediğini ve açının ayarlanabildiğini kontrol edin
+- Görmek zorsa yerleşimini ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun Tele Çalışmanın Teşvikine İlişkin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

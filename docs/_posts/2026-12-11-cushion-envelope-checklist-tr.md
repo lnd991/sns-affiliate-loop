@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Pamurlu Zarf Kullanmadan Önce Kontrol — Konulan Şeylerin ve Kapama Şeklinin Kontrolü"
-description: "Pamurlu zarf kullanmadan önce, konulacak şeylerin kapsamını ve boyutunu, koruyucu malzemenin kalınlığını, kapatma şekli, adres yazım şeklini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Balonlu zarf satın almadan önce kontrol — içine konulacaklar ve kapama yönteminin kontrolü"
+description: "Balonlu zarf satın almadan önce içerik aralığını ve boyutunu, dolgu kalınlığını, kapama yöntemini, adres yazımını ve fiyat koşullarını kontrol etme yöntemini özetliyoruz."
 category: business
 translation_key: cushion-envelope-checklist
 lang: tr
 permalink: /tr/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kırılabilir veya kalınlıklı eşya gönderilirken, içeriği sarıp koruyabilen bir zarf olup olmadığı önce doğrulanırsa rahat olur. Pamurlu zarf, konulan şeylerin büyüklüğü ve koruyucu malzemenin kalınlığı ile kapatma şekli uyumlu olduğunda kullanım kolaylığı değişir. Zarflar genelinde için Zarf Kullanmadan Önce Kontrol ve belge saklama için Belge Kutusu Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Kırılabilir veya kalın eşyalar gönderirken zarfın içeriği sarıp koruyup koruyamayacağını önceden kontrol etmek işe yarar. Balonlu zarfta kullanım kolaylığı, içine koyduğunuz şeyin boyutu, dolgu kalınlığı ve kapama şeklinin birbirine uyup uymamasına bağlıdır. Genel zarflar için zarf satın almadan önceki kontrol listesine; belge saklamak için [belge çantası satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Konulan şeyler kapsamı | Gönderilecek eşya türü ve köşe veya çıtga olup olmadığı belirlenmiş mi? |
-| Boyut | Konulan eşya zarfın iç boyutlarına sığabiliyor mu, kılavuzda anlaşılıyor mu? |
-| Koruyucu malzeme kalınlığı | Koruyucu malzemenin nerede bulunduğu ve kalınlığı eşini anlaşılıyor mu? |
-| Kapatma şekli | Yapıştırıcı yapışkan mı yoksa bantla mı kapatılacağı, kapatma prosedürü anlaşılıyor mu? |
-| Adres yazım şekli | Yüzeydeki çıkıntılar dikkate alınarak, el yazısı mı yoksa adres etiketi mi kararlaştırılmış mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| İçerik aralığı | Göndereceğiniz eşya türü ve köşe veya çıkıntı olup olmadığına karar verildi mi |
+| Boyut | Ürün bilgilerinde belirtilen zarf iç ölçülerine eşya sığıyor mu |
+| Dolgu kalınlığı | Dolgunun yeri ve yaklaşık kalınlığı net mi |
+| Kapama yöntemi | Yapışkan mı, bant mı kullanılıyor ve kapama adımları net mi |
+| Adres yazımı | Yüzey pürüzlü olduğundan doğrudan mı yazacaksınız, adres etiketi mi kullanacaksınız |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve gerçekte ödenecek toplam tutar net mi |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Teslim edilen zarf, önce konulacak şeyi geçici olarak yerleştirin, kapatmadan önce sığma ve kalınlığı görün. Yüzeyde çıkıntı olduğunda adres yazılması zor olduğu için, el yazısı mı yoksa adres etiketi mi kararlaştırıp ardından kapatın. Kapatıldıktan sonra, yapışkan veya bant taşmasını ve köşe kıvrımını parmakla basıp kontrol edin.
+Zarflar geldiğinde, önce eşyayı geçici olarak koyup uyumu ve kalınlığı kontrol edin, sonra kapayın. Yüzey pürüzlü olduğundan yazmak zordur; kapamadan önce doğrudan mı yazacağınıza yoksa adres etiketi mi kullanacağınıza karar verin. Kapadıktan sonra parmaklarınızla bastırıp taşan yapışkan veya bant olup olmadığını ve köşelerde kalkan kat izlerini kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce, konulacak şeylerin kapsamını, boyutunu, koruyucu malzemenin kalınlığını, kapatma şekli, adres yazım şeklini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, geçici olarak yerleştirip sığma ve kalınlığı görün ve ardından kapatın
-- Kapatıldıktan sonra, yapışkan veya bant taşmasını ve köşe kıvrımını parmakla basıp kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce içerik aralığını, boyutu, dolgu kalınlığını, kapama yöntemini, adres yazımını ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra eşyayı geçici olarak koyup kapamadan önce uyumu ve kalınlığı kontrol edin
+- Kapadıktan sonra bastırıp taşan yapışkan veya bant olup olmadığını ve köşelerin kalkıp kalkmadığını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

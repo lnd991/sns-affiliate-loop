@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kopya Kağıdı Kullanmadan Önce Kontrol — Kullanım Amacı ve Kağıt Kalınlığının Kontrolü"
-description: "Kopya kağıdı kullanmadan önce, kullanılacak amacın kapsamını, kağıt kalınlığı eşini, yazıcı ile uygunluğu, saklama yöntemi, yerini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Fotokopi kâğıdı satın almadan önce kontrol — kullanım amacı ve kâğıt kalınlığının kontrolü"
+description: "Fotokopi kâğıdı kullanmaya başlamadan önce kullanım amacının kapsamını, hedef kâğıt kalınlığını, baskı ile uyumluluğu, saklama yöntemini, saklama yerini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
 category: desk
 translation_key: copy-paper-checklist
 lang: tr
 permalink: /tr/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yazdırma veya not alma için kullanılacak kağıt, kullanım amacı belirli olduğunda seçim daha kolay olur. Kopya kağıdı, kullanım senaryosu ve kağıt kalınlığının uygun olduğu tarihte, yüzden geçme veya tıkanma riski değişir. Yazdırmak için kullanılan cihazı kontrol etmek için Yazıcı Kullanmadan Önce Kontrol ve yazmak için kağıt seçimi için Defter Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Baskı ve notlar için kullanılan kâğıdı, ne için kullanacağınıza karar verdiğinizde seçmek daha kolaydır. Fotokopi kâğıdında kalınlığın kullanım durumunuza uyup uymaması, arka yüzün görünme ve kâğıt sıkışma olasılığını değiştirir. Yazdırdığınız cihazı kontrol etmek için yazıcı satın almadan önceki kontrol, üzerine yazmak için kâğıt seçmek içinse defter satın almadan önceki kontrol yazılarına da göz atabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Kullanım amacı kapsamı | Yazdırma mı not mu kullanılacağı belirlenmiş mi? |
-| Kalınlık eşini | Kalınlık gösterimi kılavuzda anlaşılıyor mu? |
-| Yazıcı uygunluğu | Kullanılacak cihazla uygunluğu doğruladınız mı? |
-| Saklama yöntemi | Nemden kaçınılabilir bir yer var mı? |
-| Yer | Bündeki kağıt düz olarak konulabilecek bir yer var mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Kullanım aralığı | Baskı için mi, notlar için mi olduğuna karar verdiniz mi |
+| Hedef kâğıt kalınlığı | Kılavuz, kalınlık göstergesini açıkça belirtiyor mu |
+| Baskı ile uyumluluk | Kullandığınız cihazla uyumlu olduğunu kontrol ettiniz mi |
+| Saklama yöntemi | Nemden uzak tutabileceğiniz bir yer var mı |
+| Saklama yeri | Yığını düz olarak koyabileceğiniz bir yer var mı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiğini ve gerçekte ödenecek toplam tutarı anlayabiliyor musunuz |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Açtıktan sonra, kenarın kıvranıp kıvranmadığını düz bir yerde kontrol edin. Kıvranıyorsa, ağırlık koyarak düzleştirin. Yazdırma sırasında tıkanıyorsa, kağıt kalınlığının cihaza uygun olup olmadığını gözden geçirin.
+Açtıktan sonra düz bir yüzeyde kenarların kıvrık olup olmadığını kontrol edin. Kıvrıksa üzerine ağırlık koyarak düzleştirin. Yazdırırken kâğıt sıkışıyorsa kâğıt kalınlığının cihaza uygun olup olmadığını gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce kullanım amacını, kağıt kalınlığını, yazıcı uygunluğunu, saklama yöntemi, yerini ve fiyat koşullarını kontrol edin
-- Açtıktan sonra kenarın kıvranıp kıvranmadığını kontrol edin
-- Tıkanıyorsa, kağıt kalınlığının cihaza uygun olup olmadığını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce kullanım amacını, kâğıt kalınlığını, baskı uyumluluğunu, saklama yöntemini, saklama yerini ve fiyat koşullarını kontrol edin
+- Açtıktan sonra kenarların kıvrık olup olmadığını kontrol edin
+- Sıkışma olursa kâğıt kalınlığının cihaza uygun olup olmadığını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun vb.": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

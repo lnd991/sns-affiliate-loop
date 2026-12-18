@@ -1,51 +1,51 @@
 ---
 layout: post
-title: "Evden e�alışma stres ye�netimi  Eruhsal ve fiziksel sağlığın korunması"
-description: "Evden e�alışmada stres birikmesini e�nlemek ie�in, mola, hareket ve diğer insanlarla bağlantı şekli de�zenlenir."
+title: "Evden çalışmada stres yönetimi — beden ve ruh sağlığını koruma"
+description: "Evden çalışırken stres birikmesini önlemek için dinlenme, hareket ve insanlarla bağlantı kurma yolları."
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: tr
 permalink: /tr/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işteki ev e�alışması, ofise ge�re farklı stres fakte�rlerine sahip olabilir. uzun se�reli ekran e�alışması, yalnızlık hissi, aşırı sorumluluk duygusu, ortam fakte�rleri gibi nedenlerden stres veya ruhsal ve fiziksel bozukluk e�nlenmek ie�in ye�netim ve wellness iyileştirmesi gerekir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Yan iş dahil evden çalışma, ofiste çalışmaktan farklı stres faktörleri içerebilir. Uzun süre ekran başında çalışma, yalnızlık, aşırı sorumluluk duygusu ve çevresel faktörlerin hepsi etkili olabilir; bu nedenle stresi ve beden ile ruh sağlığınıza zarar gelmesini önlemek için stres yönetimi ve iyi olma halinin iyileştirilmesi gerekir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Stres tanıma ve ye�netimi
+## Stresi tanıma ve yönetme
 
-- **Stresin belirlenmesi**: işten kaynaklanan stres fakte�re� tanınır ve kaydedilir. iŁEmiktarı, son tarih, ortam, insan ilişkisi vb. stres kaynağı belirlenir.
-- **Stres kontrole�**: de�zenli stres kontrole� veya kendi ge�zlemiyle stres seviyesi belirlenir.
-- **Stresle me�dahale**: stresi azaltma ye�ntemi (mola, hareket, iletişim, rahatlama) uygulanır.
+- **Stresinizi belirleme**: İşinizdeki stres faktörlerini tanıyın ve kaydedin. İş yükü, son tarihler, ortam ve insanlarla ilişkiler gibi stres kaynaklarını belirleyin.
+- **Stres kontrolleri**: Düzenli stres kontrolleri ve öz gözlem yoluyla stres düzeyinizi kavrayın.
+- **Stresle başa çıkma**: Dinlenme, egzersiz, biriyle konuşma ve gevşeme gibi stresi azaltma yollarını uygulayın.
 
-## Wellness iyileştirmesi
+## İyi olma halini iyileştirme
 
-- **Mola ve geri kazanım**: uzun se�reli işten sonra, uygun mola ve geri kazanım yapılır (masa işi aralıklı esnemesi ile ilgili olarak da bakabilirsiniz).
-- **hareket ve ritim**: de�zenli hareket ve fiziksel etkinlikle ruhsal ve fiziksel sağlık se�rde�re�le�r.
-- **Mindfulness**: mindfulness veya meditasyon gibi teknikler kullanılarak stres ye�netilir.
+- **Dinlenme ve toparlanma**: Uzun saatler çalıştıktan sonra gerektiği gibi dinlenin ve toparlanın ([masa başı çalışma arasında esneme](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) yazısına da bakabilirsiniz).
+- **Egzersiz ve ritim**: Düzenli egzersiz ve fiziksel aktivite yoluyla beden ve ruh sağlığınızı koruyun.
+- **Farkındalık (mindfulness)**: Stresi yönetmek için farkındalık ve meditasyon gibi teknikleri dahil edin.
 
-## Ortam ve wellness
+## Ortam ve iyi olma hali
 
-- **Ortam rahatlığı**: aydınlatma, ge�re�lte�, sıcaklık vb. e�alışma ortamının wellness e�zerindeki etki tanınır. rahat bir ortam sağlanır.
-- **e�zel alan saflaması**: evden e�alışmada e�zel alan yetersiz kalabilir. mola ie�in alan sağlanır (evden e�alışma iŁEyaşam dengesi ile ilgili olarak da bakabilirsiniz).
+- **Çevresel konfor**: Aydınlatma, gürültü ve sıcaklık dahil çalışma ortamınızın iyi olma halinizi etkilediğini kabul edin. Rahat bir ortam sağlayın.
+- **Kişisel alanı güvence altına alma**: Evden çalışırken kişisel alan kolayca daralabilir. Dinlenme için alan ayırın (evden çalışmada iş-yaşam dengesine de bakabilirsiniz).
 
-## Ev ortamı ve stres ye�netimi entegrasyonu
+## Ev ortamınızı ve stres yönetimini bir araya getirme
 
-- **Ortam ve stres**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve stres ye�netimi entegre edilir, stres azaltma ie�in ortam sağlanır.
-- **İŁEve wellness**: iŁEtasarımı (evden e�alışma verimlilik ve kalite ile ilgili olarak da bakabilirsiniz) ve wellness entegre edilir, verimlilik ve sağlık dengesi kurulur.
+- **Ortam ve stres**: Ev ortamınızı (evden çalışmada çalışma ortamının bütünsel tasarımına da bakabilirsiniz) ve stres yönetimini bir araya getirin ve stresi azaltan bir ortam sağlayın.
+- **İş ve iyi olma hali**: İş tasarımını (evden çalışmada verimlilik ve kaliteye de bakabilirsiniz) ve iyi olma halini bir araya getirin; verimlilik ile sağlığı dengeleyin.
 
-İlgili makale olarak evden e�alışma motivasyon koruma  Eistek bakımı sistemi ile evden e�alışma kalite ye�netimi  Ee�ıktıyı koruma standartları ve kontrol de birlikte doğrulanabilir.
+## Özet
 
-## e�zet
-
-- stres fakte�re� tanınır ve ye�netilir
-- mola, hareket ve mindfulness ile wellness iyileştirilir
-- e�alışma ortamı ve e�zel alan sağlanır
-- ortam ve iŁEtasarımı entegre edilir
-- verimlilik, kalite ve wellness dengesini korur
+- Stres faktörlerinizi tanıyın ve yönetin
+- Dinlenme, egzersiz ve farkındalıkla iyi olma halinizi iyileştirin
+- Çalışma ortamınızı ve kişisel alanınızı güvence altına alın
+- Ortamınızı ve iş tasarımınızı bir araya getirin
+- Verimlilik, kalite ve iyi olma halini dengede tutun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Çalışma ve Refah Bakanlığı «Bilgi ekipmanlarıyla yapılan işlerde çalışma hijyeni yönetimi yönergeleri»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik yönergeleri»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

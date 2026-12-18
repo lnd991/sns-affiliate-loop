@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kalem tutucu satın almadan önce kontrol — koyulacak nesne ve yer"
-description: "Kalem tutucu satın almadan önce koyulacak nesne kapsamını, yerini, boyutunu, istikrarını, depolama şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Kalem tutucu satın almadan önce — ne tutacağı ve boyutunun kontrolü"
+description: "Kalem tutucunun ne tutacağını, nereye yerleştirileceğini, boyutunu, dengesini, saklamasını ve fiyat koşullarını satın almadan önce nasıl kontrol edeceğinizi anlatıyoruz."
 category: desk
 translation_key: pen-holder-checklist
 lang: tr
 permalink: /tr/2026/12/11/pen-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yazı aletleri masada birleştirilerek yerleştirilmek istenebilir. Kalem tutucu düşünüldüğünde seçmeden önce koyulacak nesne kapsamını ve yerini kontrol etmek önemlidir. Masanın üstündeki düzen için evden çalışma masa düzeni ve belgelerin depolama için dosya ayak ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+Yazı araçlarını masanızda bir arada tutmak istiyorsanız kalem tutucu düşünebilirsiniz. Seçmeden önce ne tutacağını ve nereye yerleştireceğinizi kontrol edin. Masanızı düzenlemek için evden çalışma masa düzeni makalesine, belgeleri saklamak için dosya standı satın almadan önceki kontrollere bakabilirsiniz.
+
+## Satın almadan önce: kontrol edilecekler
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Koyulacak nesne kapsamı | İçecek yazı aleti türünün ve adedinin belirlendiği |
-| Yer | Kalem tutucunun yerinin temin edildiği |
-| Boyut | Koyulacak nesnenin uzunluğunun sığan boyutun kılavuzda bildiği |
-| İstikrar | Koyulduğunda eğilmeye dayanıklı bir yerleşim |
-| Depolama şekli | Kullanılmadığında depolanabilecek boyut |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Ne tutacağı | İçine koyacağınız yazı araçlarının türleri ve sayısı belirlendi mi |
+| Yerleşim | Masada kalem tutucu için yer sağlanabiliyor mu |
+| Boyut | Tutacağı nesnenin uzunluğuna yetecek kadar büyük mü ve bu ürün bilgilerinden anlaşılabiliyor mu |
+| Denge | Devrilme olasılığı düşük olacak şekilde mi yerleştirilmiş |
+| Saklama | Kullanılmadığında kaldırılabilecek bir boyutta mı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra yazı aletini içeri koyup çıkarma kolaylığını kontrol edin. Eğilmeye açık olduğunda yeri ayarlayın. İçeriye koymak zor muşsa koyulacak nesne kapsamını gözden geçirin.
+Kalem tutucuyu yerleştirdikten sonra yazı araçlarını içine koyun ve çıkarmalarının kolay olup olmadığını kontrol edin. Devrilmeye eğilimliyse yerleşimini ayarlayın. İçine koymak zorsa ne tutacağını yeniden gözden geçirin.
 
 ## Özet
 
-- Satın almadan önce koyulacak nesne kapsamını, yeri, boyutunu, istikrarını, depolama şeklini ve fiyat koşullarını kontrol edin
-- Satın sonrasında yazı aletini içeri koyup çıkarma kolaylığını kontrol edin
-- Eğilmeye açık olduğunda yeri ayarlayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce ne tutacağını, yerleşimi, boyutunu, dengesini, saklamasını ve fiyat koşullarını kontrol edin
+- Yerleştirdikten sonra yazı araçlarını içine koyun ve çıkarmalarının kolay olup olmadığını kontrol edin
+- Devrilmeye eğilimliyse yerleşimini ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın yaygınlaştırılması için yönergeler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Cırğıtma makinesini kullanmadan önce denetim — cırğıtılacak belge ve yerinin kontrolü"
-description: "Cırğıtma makinesini kullanmadan önce, cırğıtılacak belgenin kapsamını, yerini, çöpleri nasıl ele alacağınızı, güç kaynağını ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Kağıt imha makinesi satın almadan önce: imha edilecek belgeler ve yerleşim kontrolü"
+description: "Kağıt imha makinesi edinmeden önce imha edilecek belgelerin kapsamını, yerleşimi, atık yönetimini, güç kaynağını ve fiyat koşullarını nasıl kontrol edeceğinizi özetliyoruz."
 category: desk
 translation_key: shredder-checklist
 lang: tr
 permalink: /tr/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Artık ihtiyaç duymadığınız belgeleri evde işlemek durumunda kalabilirsiniz. Cırğıtma makinesi kullanımı düşünülebilir. Seçmeden önce, cırğıtılacak belgenin kapsamını ve yerinin kontrol edilmesi önemlidir. Bilgi güvenliği için uzaktan çalışma bilgi güvenliği önlemleri makalesine ve masanın üstündeki yerleşim için uzaktan çalışma masası düzeni makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Evde artık ihtiyaç duymadığınız belgeleri işliyorsanız kağıt imha makinesi edinmeyi düşünebilirsiniz. Seçmeden önce, imha edeceğiniz belgelerin kapsamını ve makineyi nereye koyacağınızı kontrol etmek önemlidir. Bilgilerin işlenmesi için evden çalışmada bilgi güvenliği yazısına, masadaki yerleşim için de evden çalışma masası düzeni yazısına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Cırğıtılacak belgeler | Cırğıtılacak belgenin türü ve boyutu anlaşılıyor mu? |
-| Yer | Cırğıtma makinesinin koyulacağı yer temin edilmiş mi? |
-| Çöp ele alınışı | Cırğıdan sonraki çöpün nasıl atılacağı belirlendi mi? |
-| Güç kaynağına nasıl bağlanacağı | Güç kaynağına nasıl bağlanılacağı kullanım ortamında hazırlanabiliyor mu? |
-| Sürekli kullanım | Bir kezde cırğıtılacak miktar anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| İmha edilecek belgeler | İmha edeceğiniz belgelerin türlerini ve boyutlarını biliyor musunuz? |
+| Yerleşim | Makineyi koyacağınız bir yer ayarladınız mı? |
+| Atık yönetimi | İmha edilen atıkların nasıl bertaraf edileceğine karar verdiniz mi? |
+| Güç kaynağı | Ortamınızda güç sağlayabiliyor musunuz? |
+| Sürekli kullanım | Bir seferde ne kadar imha edeceğinizi biliyor musunuz? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra gerçekten bir belgeyi cırğıtabileceğinizi kontrol edin. Yer uygun değilse konumu ayarlayın. Çöp birikme eğilimi varsa, atma sıklığını gözden geçirin.
+Edindikten sonra gerçekten belge imha edip edemediğinizi kontrol edin. Yerleşim uygun değilse konumunu ayarlayın. Atık birikmeye eğilimliyse ne sıklıkta boşaltacağınızı yeniden düşünün.
 
 ## Özet
 
-- Kullanmadan önce cırğıtılacak belgenin kapsamını, yerini, çöp ele alınışını, güç kaynağını, sürekli kullanımı ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra gerçekten bir belgeyi cırğıtabileceğinizi kontrol edin
-- Çöp birikme eğilimi varsa atma sıklığını gözden geçirin
+- Edinmeden önce imha edilecek belgeleri, yerleşimi, atık yönetimini, güç kaynağını, sürekli kullanımı ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra gerçekten belge imha edip edemediğinizi kontrol edin
+- Atık birikmeye eğilimliyse ne sıklıkta boşaltacağınızı yeniden düşünün
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

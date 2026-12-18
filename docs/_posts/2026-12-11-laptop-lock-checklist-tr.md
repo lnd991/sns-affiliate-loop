@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Dizüstü bilgisayar kilidi seçmeden önce kontrol — bağlantı noktası konumu ve kablo"
-description: "Dizüstü bilgisayar kilidi kullanmadan önce, bağlantı noktasının konumunu, kablonun uzunluğunu, düzenini, sabitleme yeri ve anahtar saklama şeklini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Dizüstü bilgisayar kilidi satın almadan önce — kilit yuvası konumu ve kablo kontrolü"
+description: "Dizüstü bilgisayar kilidi kullanmadan önce kilit yuvasının konumunu, kablo uzunluğunu, kablo güzergâhını, sabitleme noktasını, anahtar saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: device
 translation_key: laptop-lock-checklist
 lang: tr
-permalink: /tr/2026-12-11/laptop-lock-checklist/
+permalink: /tr/2026/12/11/laptop-lock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-228.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dizüstü bilgisayarın koyulacağı yer belirlenirken dizüstü bilgisayar kilidi kullanmayı düşünebilirsiniz. Seçmeden önce, bağlantı noktasının konumu ve kablonun uzunluğunu kontrol etmek önemlidir. Evde çalışma güvenlik önlemleri için [evde çalışma bilgiyi güvenliği](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/), dizüstü bilgisayar standı seçmeden önce kontrol için [dizüstü bilgisayar standı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/) sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Dizüstü bilgisayarınızı koyacağınız yeri belirlerken dizüstü bilgisayar kilidi kullanmayı düşünebilirsiniz. Seçmeden önce kilit yuvasının konumunu ve kablo uzunluğunu kontrol etmek önemlidir. Evde çalışma bilgi güvenliği önlemleri ile dizüstü bilgisayar standının satın alma öncesi kontrolüne de göz atabilirsiniz.
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Bağlantı noktası konumu | Dizüstü bilgisayarın bağlantı noktasının konumu anlaşılıyor mu? |
-| Kablonun uzunluğu | Sabitlenecek yerden ulaşabileceği kablonun uzunluğu anlaşılıyor mu? |
-| Düzen | Kablonun düzenlenebileceği bir yol var mı? |
-| Sabitleme yeri | Kablonun sabitlenecek yeri kılavuzda onaylandı mı? |
-| Anahtar saklama şekli | Anahtarın saklanacağı yer ve şekli anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve ödenecek toplam tutar kılavuzda onaylandı mı? |
+| Kilit yuvası konumu | Dizüstü bilgisayarın kilit yuvasının konumu net mi? |
+| Kablo uzunluğu | Sabitleme noktasından ulaşan kablo uzunluğu net mi? |
+| Kablo güzergâhı | Kabloyu geçirmek için bir güzergâh net mi? |
+| Sabitleme noktası | Kablonun sabitleneceği yer ürün bilgilerinden doğrulandı mı? |
+| Anahtar saklama yöntemi | Anahtarın nerede ve nasıl saklanacağı net mi? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar ürün bilgilerinden doğrulandı mı? |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanmaya başladığınızda, bağlantı noktasına takılan durumu ve sabitlenecek yere kadar kablonun ulaşıp ulaşmadığını kontrol edin. Takılma zor olduğu durumlarda, bağlantı noktasının konumu ve kablonun düzenini gözden geçirin. Anahtar saklama yeri de birlikte kontrol edilir.
+Kurulumdan sonra kilit yuvasına takılış durumunu ve kablonun sabitleme noktasına ulaşıp ulaşmadığını kontrol edin. Takmak zorsa kilit yuvası konumunu ve kablo güzergâhını yeniden gözden geçirin. Anahtarın saklandığı yeri de kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce, bağlantı noktasının konumunu, kablonun uzunluğunu, düzenini, sabitleme yerini, anahtar saklama şeklini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, bağlantı noktasına takılan durumu ve kablonun ulaşımını kontrol edin
-- Takılma zor olduğu durumlarda, bağlantı noktasının konumu ve kablonun düzenini gözden geçirin
-
-Birlikte okunabilir: dizüstü bilgisayar şarj olmuyor olduğunda — elektrik, kablo, sıcaklık ve ayarların sırasıyla incelenmesi sayfasına da göz atabilirsiniz.
+- Satın almadan önce kilit yuvası konumunu, kablo uzunluğunu, kablo güzergâhını, sabitleme noktasını, anahtar saklama yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra kilit yuvasına takılış durumunu ve kablonun ulaşıp ulaşmadığını kontrol edin
+- Takmak zorsa kilit yuvası konumunu ve kablo güzergâhını yeniden gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,53 +1,56 @@
 ---
 layout: post
-title: "Evden e�alışma odaklanması  Ee�oklu işlemden kae�ınma ortamı"
-description: "Evden e�alışmada odaklanmayı korumak ie�in, e�oklu işlemden kae�ınma, ortam ve işin ayrılması ye�ntemi de�zenlenir."
+title: "Evden çalışmada odaklanma — çoklu işlemden kaçınan bir ortam"
+description: "Evden çalışmada odaklanmayı korumak için çoklu işlemden kaçınma, ortamın düzenlenmesi ve işler arasında mola verilmesi yöntemi düzenlenir."
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: tr
 permalink: /tr/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışmaya gee�işle, ofiste olduğu gibi fiziksel ortamın odaklanmayı sınırlayıcı etkisi kalmadı. Bunun yerine, kendi odaklanmayı kontrol etmek daha e�nemli hale geldi. Odaklanmayı artırmak, e�oklu işlemi e�nlemek ie�in ortam ve alışkanlık e�nerilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel ortam kısıtlarını ortadan kaldırdı. Bunun yerine kendi konsantrasyonunuzu yönetmek daha önemli hale geldi. Bu makale, konsantrasyonu artıran ve çoklu işlemi önleyen bir ortam ve alışkanlıklar oluşturma yollarını önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## Odaklanma ie�in ortam de�zenleme
+## Odaklanma ortamının oluşturulması
 
-- **Masenin enaflaştırılması**: aynı anda kullanılan şeyler masada kalır, diğerleri depolanır (e�evre birim de�zenleme ve USB hub see�imi ile ergonomik arae�lara da bakabilirsiniz). masada ne kadar az nesne varsa, o kadar dikkat dağılma azalır.
-- **Bildirimlerin ayırımı**: odaklanma zaman diliminde bildirimler gee�ici olarak engellenir, odaklanma e�alışması ie�in zaman ayrılır. bildirim te�re� ve sıklığı de�zenlenir.
-- **Ge�rsel ayırma**: iŁEve e�zel hayat ortamı ge�rsel olarak be�le�nde�ğünde, odaklanmaya gee�iŁEdaha akıcı olur (evden e�alışma iŁEyaşam dengesi ile ilgili olarak da bakabilirsiniz).
+- **Masanın en aza indirilmesi**: Masanıza yalnızca aynı anda kullandıklarınızı koyun, geri kalan her şeyi kaldırın (bkz. [Çevre birimlerinin düzenlenmesi ve USB hub seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) ve [Ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Masanızda ne kadar az şey olursa dikkatinizin dağılma olasılığı o kadar azalır.
+- **Bildirimlerin ayrılması**: Odaklanma dönemlerinde bildirimleri geçici olarak engelleyin ve odaklanmış çalışma için zaman ayırın. Bildirimlerin türlerini ve sıklığını düzenleyin.
+- **Görsel ayrım**: Çalışma ve özel ortamınızı görsel olarak ayırmak, odaklanma moduna geçmeyi kolaylaştırır (bkz. [Evden çalışmada iş-yaşam dengesi](/sns-affiliate-loop/tr/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
-## Odaklanma alışkanlığı
+## Odaklanma alışkanlıkları
 
-- **Pomodoro tekniği**: 25 dakika e�alışma + 5 dakika mola de�nge�se�yle odaklanma artırılır (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz). kısa birimlerde odaklanma gee�işi yapılabilir.
-- **Tek bir ge�reve yoğunlaşma**: e�oklu işlem bırakılır, tek bir ge�rev ie�in odaklanma zamanı ayrılır. ge�rev gee�işinden kaynaklanan dikkat de�şmesi e�nlenir.
-- **De�zenli odaklanma zamanı belirlenir**: her ge�n, odaklanma ie�in kullanılabilecek zaman bloğu belirlenir ve plan olarak kaydedilir. başarı duygusuyla se�rekli odaklanma zamanı e�nemlidir.
-- **Odaklanma ie�in ortam kontrole�**: odaklanmadan e�nce, ortam (aydınlatma, ge�re�lte�, bildirim) kontrol edilir, odaklanmaya engel olup olmadığı de�zenlenir.
+- **Pomodoro Tekniği**: 25 dakika çalışma + 5 dakika dinlenme döngüsüyle odaklanmayı artırın (bkz. [Evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)). Odağı kısa birimlerle değiştirebilirsiniz.
+- **Tek bir göreve dalmak**: Çoklu işlemi bırakın ve tek bir göreve odaklanmak için zaman ayırın. Bu, görevler arasında geçişin yol açtığı dikkat düşüşünü önler.
+- **Düzenli odaklanma zamanı belirlemek**: Her gün odaklanma için zaman bloğu ayırın ve bunu takviminizde bir taahhüt olarak rezerve edin. Başarı hissi veren sürekli odaklanma zamanı önemlidir.
+- **Odaklanma ortamını kontrol etmek**: Odaklanmadan önce ortamınızı (aydınlatma, gürültü, bildirimler) kontrol edin ve odağınıza engel olmayacak şekilde düzenleyin.
 
-## e�oklu işlem e�nleme uygulaması
+## Çoklu işlemi önlemenin pratiğe dökülmesi
 
-- **Ge�rev e�nceliği**: fikir e�retiminden ye�re�tmeye kadar, aşamalar be�le�nerek ilerlenir, derin odaklanma desteklenir.
-- **Odaklanma zamanının paylaşımı**: aile veya eşle odaklanma zamanı paylaşılır, bu se�re iŁEkesilmediği anlaşılır (evden e�alışma iŁEyaşam dengesi ile ilgili olarak da bakabilirsiniz).
-- **e�z-denetim ayarı**: odaklama oturumu sırasında «odaklama moduna» girmek ie�in kendi denetim (kulaklık, durum ge�sterimi vb.) kullanılır.
+- **Görevleri önceliklendirmek**: Fikir üretmeden yürütmeye kadar aşamaları ayırarak derin odaklanmayı destekleyin.
+- **Odaklanma zamanını paylaşmak**: Odaklanma dönemlerinizi ailenizle veya eşinizle paylaşın ve o süre boyunca işi bölmeme anlaşmasına sıkı sıkıya uyun (bkz. [Evden çalışmada iş-yaşam dengesi](/sns-affiliate-loop/tr/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Kendine eşlik eden bir düzenek kurmak**: Odaklanma seanslarında sizi "odaklanma moduna" sokacak öz-kontroller (örneğin kulaklık ve durum göstergeleri) kullanın.
 
-## Odaklanmadan sonra geri kazanım
+## Odaklanma sonrası toparlanma
 
-- **Derin mola**: uzun se�reli odaklamadan sonra, uygun mola ve hareket (masa işi aralıklı esnemesi ile ilgili olarak da bakabilirsiniz) alınarak odaklanma sıfırlanır.
-- **Ge�zden gee�irme**: odaklama oturumunun etkisi ge�zden gee�irilir, odaklanma iyileştirme ie�in kullanılır.
+- **Derin dinlenme**: Uzun odaklanma dönemlerinden sonra uygun molalar verin ve egzersiz yapın (bkz. [Masa başı çalışma seansları arasında esneme](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/)), odağınızı sıfırlayın.
+- **Yansıma**: Odaklanma seanslarınızın etkisine geri dönüp bakın ve bunu konsantrasyonunuzu iyileştirmek için kullanın.
 
-Ticaret arama uygulaması see�imi [odaklanmayı koruma uygulaması see�imi](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) ile de doğrulanabilir.
+## Özet
 
-## e�zet
+- Masayı en aza indirip bildirimleri ayırarak odaklanma ortamı hazırlayın
+- Pomodoro Tekniği ve tek göreve dalma ile derin odaklanma elde edin
+- Odaklanma zamanı bloğu ayırın ve odaklanmaya başlamadan önce ortamınızı kontrol edin
+- Çoklu işlemden kaçının ve aşamaları ayırarak odaklanmayı destekleyin
+- Odaklanma sonrası dinlenme ve yansıma ile konsantrasyonu sürekli iyileştirin
 
-- masenin enaflaştırılması ve bildirimlerin ayırımıyla odaklanma ortamı de�zenlenir
-- Pomodoro tekniği ve tek bir ge�reve yoğunlaşma ile derin odaklanma sağlanır
-- odaklanma zamanı bloğunun belirlenmesi ve ortam kontrole�yle odaklanma başlatılır
-- e�oklu işlemden kae�ınma, aşama be�lme ile odaklanma desteklenir
-- odaklanmadan sonra mola ve ge�zden gee�irme ile odaklanma se�rekli artırılır
+İlgili makaleler: [Evden çalışmada motivasyonu koruma — isteği yüksek tutacak sistemler](/sns-affiliate-loop/tr/2026/12/09/iteration-136-home-office-motivation/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
+- Sağlık, Emek ve Refah Bakanlığı "Bilgi Ekipmanlarıyla Çalışmada İş Sağlığı Yönetimi Kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)

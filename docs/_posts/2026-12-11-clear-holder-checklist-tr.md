@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Saydam tutma dosyası kullanım öncesi denetimi — evrak kalınlığı ve taşıma kontrolü"
-description: "Saydam tutma dosyası kullanmadan önce, içine konulacak evrakların kalınlığı, kapağın sertliği, kapama aletinin varlığı, çıkarma yönü, taşıma şekli ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Şeffaf tutucu almadan önce — belge kalınlığı ve taşıma kontrolü"
+description: "Şeffaf tutucu kullanmaya başlamadan önce içine konulacak belgelerin kalınlığını, kapağın sertliğini, kapama aletinin varlığını, çıkarma yönünü, taşıma şeklini ve fiyat koşullarını adım adım kontrol etme rehberi."
 category: business
 translation_key: clear-holder-checklist
 lang: tr
 permalink: /tr/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dağıtılan belgeleri olduğu gibi taşımak istediğinizde, saydam tutma dosyası belgelerin dağılmasını azaltır. Birden fazla sayfa birleştirilmesi için kalınlık ve kapama aletinin varlığı kullanım kolaylığını etkiler. Tek tek ayırma yöntemi için [saydam dosya kullanım öncesi denetimi](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) ve kaşıkça taşınma yöntemi için evrak kutusu kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Dağıtılan belgeleri olduğu gibi taşımak istediğinizde şeffaf tutucu belgelerin dağılmasını önler. Birden fazla sayfayı bir arada tuttuğu için kalınlık ve kapama aletinin varlığı kullanım kolaylığını etkiler. Sayfaları tek tek ayırmak için [şeffaf dosya almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısı da yardımcı olur; belgeleri hacim yapmadan taşımak için [belge çantası almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazısına göz atabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| İçine konulacak evrakların kalınlığı | Kaç sayıda girebildiği kılavuzda anlaşılıyor mu? |
-| Kapağın sertliği | Eğilmeye karşı mı yoksa yumuşak mı onaylandı mı? |
-| Kapama aletinin varlığı | Çıta veya düğme varlığı anlaşılıyor mu? |
-| Çıkarma yönü | Evrak çıkarılma yönü anlaşılıyor mu? |
-| Taşıma şekli | Çantada sığan büyüklükte mi? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Konulacak belgelerin kalınlığı | Kaç sayfa aldığı kılavuzdan net mi? |
+| Kapağın sertliği | Eğilmeye dayanıklı mı yoksa yumuşak mı kontrol ettiniz mi? |
+| Kapama aletinin varlığı | Çıtçıt mı düğme mi olduğunu biliyor musunuz? |
+| Çıkarma yönü | Belgelerin hangi yönden çıktığını biliyor musunuz? |
+| Taşıma şekli | Çantanıza sığacak boyutta mı? |
+| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Aldıktan sonra
 
-Evrakları içeri koyup kapattıktan sonra, kapama aletinin düzgün kapandığını kontrol edin. Kapama aletinin gevşek olduğu durumda içeri konulan miktarı azaltın. Çanta içinde eğiliyorsa kapağın sertliğinin yeterli olup olmadığını kontrol edin.
+Belgeleri koyup kapattıktan sonra kapama aletinin düzgün kapandığını kontrol edin. Kapama aleti gevşekse koyduğunuz sayfa sayısını azaltın. Çantanızın içinde eğiliyorsa kapağın yeterince sert olup olmadığını kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce evrak kalınlığı, kapağın sertliği, kapama aletini, çıkarma yönünü, taşıma şekli ve ücret koşullarını kontrol edin
-- Kullandıktan sonra kapama aletinin kapandığını ve çanta içinde eğilmediğini görün
-- Gevşek olduğunda içeri konulan miktarı azaltın
+- Almadan önce belgelerin kalınlığını, kapağın sertliğini, kapama aletini, çıkarma yönünü, taşıma şeklini ve fiyat koşullarını kontrol edin
+- Aldıktan sonra kapama aletinin kapanıp kapanmadığını ve çantanızın içinde eğilip eğilmediğini görün
+- Gevşekse koyduğunuz sayfa sayısını azaltın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

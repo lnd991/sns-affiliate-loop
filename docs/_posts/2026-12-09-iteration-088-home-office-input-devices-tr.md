@@ -1,60 +1,64 @@
 ---
 layout: post
-title: "Evden e�alışma fare ve klavye  Epulse ve omuz ye�ke�ne� azaltan see�im"
-description: "Evden e�alışmada uzun se�reli fare ve klavye kullanımında, pulse ae�ısı ve omuz ye�ke�ne� dikkate alarak see�im noktaları de�zenlenir."
+title: "Evden çalışma için fare ve klavye — bilek ve omuz yükünü azaltan seçim"
+description: "Evde uzun saatler fare ve klavye kullanırken bilek açısı ve omuz yükünü dikkate alarak seçim noktaları düzenlenir."
 category: device
 translation_key: iteration-088-home-office-input-devices
 lang: tr
 permalink: /tr/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada fare ve klavyeyi uzun se�re kullanmak, pulse ae�ısının eğilmesi ve omuzun titresilmesi gibi ye�k oluşturur. Arae�ların şekliyle birlikte masa ye�ksekliği ve yerleşimi de dikkate alınarak ayarlanmalıdır. Burada, see�im zamanındaki kontrol noktaları de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken fare ve klavyeyi uzun saatler kullanmak, bilekler büküldüğünde bilekleri ve omuzlar kamburlaştığında omuzları zorlayabilir. Yalnızca araçların şeklini değil masa yüksekliğini ve yerleşimi de ayarlamak önemlidir. İşte seçim yaparken kontrol edilecek noktalar. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Fare see�imi
+## Fare seçimi
 
-- **Elin boyutuna uygun mu**: e�ok ke�e�e�k fare parmak ucuya ge�ce� verir, e�ok be�ye�k fare pulsenin hareket alanı genişler.
-- **Tutma şekline uygun mu**: sarmal tutma, parmak tutma, destekleme vb. kendi tutma şekline uygun şekil see�ilir.
-- **De�ğme yerleşimi**: sık kullanılan geri ve ileri işlemleri atayabilecek yan de�ğme varsa kullanışlıdır.
-- **Sağa sola uygun mu sola mı e�zel**: iki elde de kullanılabilir şekil ve saāEel veya sol el e�zel şekiller vardır.
+- **Elinizin boyutuna uygun mu**: Çok küçük bir fare parmak uçlarınıza yük bindirir, çok büyük bir fare ise bileğinizi hareket ettirdiğiniz mesafeyi artırır.
+- **Tutuş şeklinize uygun mu**: Avuç tutuşu, pençe tutuşu, parmak ucu tutuşu veya benzeri tutuş şeklinize uygun bir şekil seçin.
+- **Düğme yerleşimi**: Sık kullanılan geri ve ileri işlemlerine atanabilecek yan düğmeler kullanışlıdır.
+- **Simetrik mi tek elle mi**: Her iki el için uygun şekiller olduğu gibi yalnızca sağ veya sol el için tasarlanmış şekiller de vardır.
 
-Ye�ksek işlevli fare olsa da, el ile uyuşmuyorsa daha yorgun olur. Me�mke�nse, e�nce dokunarak see�ilir.
+Özellik açısından zengin bir fare bile elinize uymuyorsa sizi daha çabuk yorabilir. Mümkünse seçmeden önce elinizde deneyin.
 
-## Klavye see�imi
+## Klavye seçimi
 
-- **Rakam tuşunun varlığı**: sayı girişi sık yapılıp yapmadığı veya fareye kadar mesafenin kısaltılıp kısaltılmadığına ge�re see�ilir.
-- **TuŁEaralığı ve tuŁEderinliği**: tuşların arası mesafe ve aşağı inme derinliği, kendi giriŁEhızı ve parmak ye�ke�ne uygun mu kontrol edilir.
-- **Dizisi**: Japonya dizisi ve US dizisi arasında sembol pozisyonları farklıdır. Alışık olduğunuz diziyi see�mek giriŁEhatasını azaltır.
-- **Eğim ayarı**: klavye ae�ısı ayarlanabiliyorsa, kalbin e�ok fazla gerilmesini e�nleyebilir.
+- **Sayısal tuş takımı olsun mu olmasın mı**: Sayıları sık gireceğinize veya fareye olan mesafeyi kısa tutmak isteyip istemediğinize göre seçin.
+- **Tuş aralığı ve tuş vuruş derinliği**: Tuşlar arasındaki boşluğun ve tuş yolculuğunun yazma hızınıza ve parmak yükünüze uygun olup olmadığını kontrol edin.
+- **Düzen**: Japon ve ABD düzenlerinde semboller farklı yerlerdedir. Alışkın olduğunuz bir düzen seçmek yazma hatalarını azaltabilir.
+- **Eğim ayarı**: Klavye açısını ayarlayabiliyorsanız bileklerinizi aşırı geriye bükmekten kaçınabilirsiniz.
 
-Be�le�nme�ŁEklavyeler veya ergonometrik şekiller alışıncaya kadar zaman alabilir. İŁEyoğunluğunun ye�ksek olduğu de�nemde ani bir gee�iŁEyapılmaz, rahat bir de�nemde denenir.
+Bölünmüş klavyeler ve ergonomik şekiller alışması zaman alabilir. İşinizin yoğun olduğu bir dönemde aniden geçiş yapmak yerine biraz payınızın olduğu bir zamanda deneyin.
 
-## Ye�kseklik ve pulse yastığı
+## Yükseklik ve bilek dayamaları
 
-- Sandalyeye oturduğunda, dirsek yaklaşık 90 derece olacak ye�ksekliği hedefleyin.
-- Klavye ve�cudun e�ne�ne konur, pulsenin sağa sola e�ok fazla eğilmeden yapılır.
-- Pulse yastığı kalbin kaldırılmadığı kadar desteklenir, ge�e�le� şekilde basılmamalıdır.
-- Fare klavyenin hemen yanına konur, omuz ae�ılı kalırken işlem yapılabilir bir pozisyonda bulunur.
+- Sandalyede otururken dirsekleriniz yaklaşık 90 derece bükülecek bir yükseklik hedefleyin.
+- Klavyeyi doğrudan vücudunuzun önüne yerleştirin ve bileklerinizi çok fazla sola veya sağa bükmekten kaçının.
+- Bilek dayamasını yalnızca bilekleriniz havada kalmayacak kadar destek için kullanın, üzerine sertçe bastırmayın.
+- Fareyi klavyenin hemen yanına, omuzlarınız açık şekilde kullanabileceğiniz bir konuma yerleştirin.
 
-Pulse yastığı see�imi pulse yastığı makalesi ile, masa ye�ksekliği ve poste�r poste�r makalesi ile ayrıntılı olarak ele alınmıştır.
+Bilek dayaması seçimi için [bilek dayaması yazısına](/sns-affiliate-loop/tr/2026/12/09/iteration-093-home-office-wrist-rest/), masa yüksekliği ve duruş için [duruş yazısına](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) bakabilirsiniz.
 
-## Ayarlamaların ge�zden gee�irilmesi
+## Ayarlarınızı gözden geçirme
 
-- İşarete�i hızının e�ok fazla artırılmaması, pulse değil te�m kol ile hareket etmek
-- Klavye tekrarlama hızının kendinize uygun değere ayarlanması
-- Mola sırasında pulse ve omuzun hareket ettirilmesi
-- Ağrı veya karıncalanma devam ediyorsa, zorlanmadan sağlık kurumuna danışılmalıdır
+- İşaretçi hızını çok yüksek ayarlamayın; bileğiniz yerine tüm kolunuzla hareket edin
+- Klavye tekrar hızını size uygun bir değere ayarlayın
+- Molalarda bilek ve omuzlarınızı hareket ettirin
+- Ağrı veya uyuşma devam ederse zorlamayın; bir sağlık kuruluşuna başvurun
 
-## e�zet
+## Özet
 
-- Fare elin boyutu ve tutma şekliyle, klavye dizisi ve tuŁEderinliğiyle see�ilir
-- Dirsek yaklaşık 90 derece olacak ye�ksekliğe ayarlanır, pulse sağa sola e�ok fazla eğilmemeli
-- Pulse yastığı destekleme ie�in kullanılır, ge�e�le basılmamalı
-- Ağrı veya karıncalanma devam ediyorsa uzmana danışılır
+- Fareyi el boyutu ve tutuşa, klavyeyi düzene ve tuş vuruşuna göre seçin
+- Dirsekleriniz yaklaşık 90 derece bükülecek yüksekliğe ayarlayın ve bileklerinizi çok fazla sola veya sağa bükmekten kaçının
+- Bilek dayamasını yalnızca bileklerinizi desteklemek için kullanın, sertçe bastırmayın
+- Ağrı veya uyuşma devam ederse bir uzmana başvurun
+
+İlgili yazılar: [Evden çalışma için masa sandalyeleri ve ergonomi — konfor ve vücudunuza özen](/sns-affiliate-loop/tr/2026/12/09/iteration-091-home-office-chair/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Çalışma ve Refah Bakanlığı "Bilgi ekipmanlarıyla çalışmada mesleki sağlık yönetimi kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmayı teşvik kılavuzu": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

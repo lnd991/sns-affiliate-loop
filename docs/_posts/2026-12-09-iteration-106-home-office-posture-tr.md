@@ -1,62 +1,65 @@
 ---
 layout: post
-title: "Masenin ye�ksekliği ve oturma poste�re�  Eomuz, omurga ve pulse ye�ke�ne� azaltan ayarlama"
-description: "Evden e�alışma masasında, sandalyenin ye�ksekliği, masenin ye�ksekliği, ekranın konumu ve pulsenin yerleştirme şekli sırayla de�zenlenir."
+title: "Masa yüksekliği ve oturma postürü — omuz, sırt ve bileklerdeki yükü azaltacak ayarlar"
+description: "Evden çalışma masasında sandalye yüksekliği, masa yüksekliği, ekran konumu ve bileklerin nasıl yerleştirileceği adım adım düzenlenir."
 category: device
 translation_key: iteration-106-home-office-posture
 lang: tr
 permalink: /tr/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışmada omuz ağrısı veya omurga ağrısı devam ediyorsa, sebep masa ve sandalye ye�ksekliğinin birleşiminde olabilir. Cihazı değiştirmeden e�nce, sandalye ye�ksekliği, masenin ye�ksekliği, ekranın konumu ve pulsenin yerleştirme şekli sırayla kontrol edilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken omuz sertliği veya sırt ağrısı devam ediyorsa, sebep masa ve sandalye yüksekliğinin birleşiminde olabilir. Ekipmanı değiştirmeden önce sandalye yüksekliği, masa yüksekliği, ekran konumu ve bileklerin nasıl dinlendirildiği bu sırayla kontrol edilir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## Sandalıktan ayarlama başlar
+## Sandalyeyi ayarlamakla başlayın
 
-1. **Sandalye ye�ksekliği**: ayak tabanının yerde olduğuna ve dirsek neredeyse dik ae�ıya geldiği ye�kseklikle ayarlanır.
-2. **Sırt desteği**: omurga hafife�e desteklenir şekilde uyarlanır. e�ok derin eğilirse, boyun sadece ileriye doğru e�ıkma eğilimi vardır.
-3. **Kol tutucu**: dirsek ve�cut yanına yakın olduğu anda hafife�e e�zerine gelecek ye�kseklikle ayarlanır. e�ok ye�ksekse omuz sıkılır.
+1. **Sandalye yüksekliği**: Ayak tabanlarınız yerde kalacak ve dizleriniz neredeyse dik açıya gelecek şekilde ayarlayın.
+2. **Sırt desteği**: Beliniz hafifçe desteklenecek şekilde uyarlayın. Çok fazla arkaya yaslanmak, boynun daha kolay öne çıkmasına yol açar.
+3. **Kol dayama**: Dirsekleriniz vücudunuza yakınken dirsekleriniz hafifçe üzerine oturacak yükseklikte ayarlayın. Çok yüksekse omuzlar yukarı kalkar.
 
-Sandalye e�nce belirlenir e�e�nke� masenin ye�ksekliği e�le�me kriteri olur.
+Önce sandalyeyi belirlemek, masa yüksekliğini ölçmek için bir referans noktası verir.
 
-## Masenin ye�ksekliği
+## Masa yüksekliği
 
-Sandalyeyle oturulduğunda, dirsek neredeyse dik ae�ı olacak ye�kseklik hedeflenir. Masa e�ok ye�ksekse kol kalır, e�ok de�şse omuz sıkılır. Ye�kseklik değiştirilemiyorsa, sandalye ye�ksekliği veya ayak destekleme ile ayarlanır.
+Sandalyeye oturduğunuzda, dirseklerinizin neredeyse dik açıda olacağı yükseklik iyi bir ölçüt olur. Masa çok yüksekse kollarınız havada kalır; çok düşükse omuzlarınız yukarı kalkar. Yükseklik değiştirilemiyorsa sandalye yüksekliği veya ayak desteği ile ayarlayın.
 
-- Ayak yere e�ıkmıyorsa, ayak destekleme kullanılır
-- Tavan e�ok ye�ksekse, sandalye ye�kseltilir ve ayak desteklemeyle ayak desteklenir
-- e�ok de�şse, masa altına ayarlama ayak koyulabilir ancak sallanma riski vardır
+- Ayaklarınız yere ulaşmıyorsa ayak desteği kullanın
+- Masa yüzeyi çok yüksekse sandalyeyi yükseltin ve ayaklarınızı ayak desteğiyle destekleyin
+- Çok düşükse masa altına ayarlanabilir ayaklar da ekleyebilirsiniz, ancak sallanmamasına dikkat edin
 
-## Ekranın konumu
+## Ekran konumu
 
-- Ge�zden ekrana kadar, okunabilir mesafe alınır. Japonya e�alışma, Sağlık ve Refah Bakanlığı kılavuzunda 40 cm ve e�zeri hedeflenir.
-- Ekranın e�st kenarı ge�re�ŁEye�ksekliği veya biraz aşağı olmalıdır.
-- Ekran e�ne�ne konur, uzun se�reli olarak yan ae�ıdan bakılmamalıdır.
-- Monite�r kolu kullanıldığında, ye�kseklik ve mesafe daha kolay ayarlanır. Monite�r kol makalesi ile ilgili olarak incelenebilir.
+- Gözlerinizle ekran arasında rahat bir mesafe bırakın. Sağlık, Emek ve Refah Bakanlığı'nın kılavuzu 40 cm ve üzerini ölçüt olarak verir.
+- Ekranın üst kenarını göz hizasına veya biraz altına yerleştirin.
+- Ekranı tam önünüze koyun ve uzun süre yan açıdan bakmaktan kaçının.
+- Monitör kolu yükseklik ve mesafeyi ayarlamayı kolaylaştırır. [Monitör kolu makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-086-home-office-monitor-arm/) de bakabilirsiniz.
 
-## Pulse ve omuz
+## Bilekler ve omuzlar
 
-- Klavye ve�cudun e�ne�ne konur
-- Pulse kaldırılmaz, hafife�e masa veya pulse yastığı e�zerine konur
-- Pulse yastığına pulse ge�e�le basılmamalıdır
-- Fare klavyenin hemen yanına konur, omuz ae�ık kalırken işlem yapılır
+- Klavyeyi doğrudan vücudunuzun önüne yerleştirin
+- Bilekleriniz havada kalmasın; masa üzerine veya bilek desteğine hafifçe oturtun
+- Bileklerinizi bilek desteğine sertçe bastırmayın
+- Fareyi klavyenin hemen yanına koyun ve omuzlarınız açıkken kullanın
 
-Pulse yastığı see�imi pulse yastık makalesi ile, giriŁEcihazları fare ve klavye makalesi ile ele alınmıştır.
+Bilek desteği seçimi [bilek desteği makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-093-home-office-wrist-rest/), giriş cihazları ise [fare ve klavye makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices/) ele alınmıştır.
 
-## Poste�r değişme alışkanlığı
+## Postürü değiştirme alışkanlığı
 
-Ne kadar iyi ayarlanmıŁEolsa da, aynı poste�r devam ederse ye�k birikir. 1 saatte bir kalkın, omuz ve boynu hareket ettirin. Esneme ie�eriği esneme makalesi ile ilgili olarak incelenebilir.
+Kurulumunuz ne kadar iyi ayarlanmış olursa olsun, aynı postürde kalırsanız yük birikir. Saatte bir kalkın ve omuzlarınızı, boynunuzu hareket ettirin. Esneme rutinleri için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Sandalye ye�ksekliği ve sırt desteği e�nce ayarlanır
-- Masa dirseğin neredeyse dik ae�ı olacağı ye�kseklikte ayarlanır
-- Ekran 40 cm ve e�zeri uzakta, e�st kenarı ge�re�ŁEye�ksekliğine ayarlanır
-- Pulse kaldırılmaz, 1 saatte bir poste�r değiştirilir
+- Önce sandalye yüksekliğini ve sırt desteğini ayarlayın
+- Masa yüksekliğini dirsekleriniz neredeyse dik açıda olacak şekilde eşleştirin
+- Ekranı en az 40 cm uzakta tutun ve üst kenarını göz hizasına getirin
+- Bileklerinizi havada bırakmayın ve postürünüzü saatte bir değiştirin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Emek ve Refah Bakanlığı "Bilgi Ekipmanlarıyla Çalışmada İş Sağlığı Yönetimi Kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

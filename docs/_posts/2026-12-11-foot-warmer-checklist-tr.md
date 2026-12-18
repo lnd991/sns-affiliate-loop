@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Ayak Isıtıcısı Kullanmadan Önce Kontrol — Yerinin ve Güç Kaynaklarının Kontrolü"
-description: "Ayak ısıtıcısı kullanmadan önce, yerini, güç bağlantısını, kullanım süresini, kablo düzenini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Ayak Isıtıcısını Almadan Önce Kontrol — Yerleşim ve Güç Kaynağı"
+description: "Ayak ısıtıcısı kullanmaya başlamadan önce yerleşimi, güç kaynağını, kullanım süresine ilişkin kılavuzu, kablo düzenini ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: desk
 translation_key: foot-warmer-checklist
 lang: tr
 permalink: /tr/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Soğuk mevsimlerde masa üzerinde çalışılırken, ayak ısıtıcısı kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve güç bağlantısını kontrol etmek önemlidir. Ayak yerini düzenlemek için Ayak Destek Kullanmadan Önce Kontrol ve masa çevresindeki cihazlar için Masa Üstü Nemlendirici Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Aynı zamanda okunması önerilen: Bardak Isıtıcısı Kullanmadan Önce Kontrol — Yerinin ve Güç Kaynaklarının Kontrolü ve Masa Isıtıcısı Kullanmadan Önce Kontrol — Yerinin ve Güç Kaynaklarının Kontrolü. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Soğuk mevsimde masa başında çalışıyorsanız ayak ısıtıcısı almayı düşünebilirsiniz. Birini seçmeden önce, nereye yerleştireceğinizi ve güce nasıl bağlayacağınızı kontrol etmek önemlidir. Ayak yerleşimi için ayak desteği satın alma öncesi kontrol listesine, masanızın çevresindeki ekipman için masa üstü nemlendirici satın alma öncesi kontrol listesine de bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Yer | Sandalye altındaki veya ayak altındaki yer temin edilmiş mi? |
-| Güç bağlantısı | Güç alınış şekli, kullanım ortamında temin edilebiliyor mu? |
-| Kullanım süresi | Bir seferlik kullanım süresi kılavuzda onaylandı mı? |
-| Kablo düzeni | Güç kablosu sandalye hareketini engellemiyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanabilecek boyutta mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yerleşim | Sandalyenizin altında veya ayaklarınızın dibinde koyacak bir yer sağlayıp sağlamadığınız |
+| Güç kaynağı | Kullanım ortamınızda güç sağlayıp sağlayamadığınız |
+| Kullanım süresi | Kılavuzda her seferinde ne kadar kullanılacağına dair bir ölçüt belirtilip belirtilmediği |
+| Kablo düzeni | Güç kablosunun sandalye hareketini engelleyip engellemeyeceği |
+| Saklama | Kullanılmadığında saklanabilecek boyutta olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanmaya başladığınızda, ayak altında koyulabildiği ve kablonun engel olup olmadığı kontrol edilir. Yer uygun değilse, konumu düzenlenir. Saklama yeri yoksa, konum gözden geçirilir.
+Kurduktan sonra ayaklarınızın dibine uyup uymadığını ve kablonun engel olup olmadığını kontrol edin. Yerleşim uygun değilse konumunu ayarlayın. Saklayacak yer yoksa nereye yerleştirdiğinizi yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, güç bağlantısını, kullanım süresini, kablo düzenini, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra ayak altında koyulabildiği ve kablonun engel olup olmadığı kontrol edilir
-- Yer uygun değilse, konumu düzenlenir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Almadan önce yerleşimi, güç kaynağını, kullanım süresine ilişkin kılavuzu, kablo düzenini, saklamayı ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra ayaklarınızın dibine uyup uymadığını ve kablonun engel olup olmadığını kontrol edin
+- Yerleşim uygun değilse konumunu ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Akıllı saati kullanmadan önce denetim — ekran boyutu ve şarj yönteminin kontrolü"
-description: "Akıllı saati kullanmadan önce, ekran boyutunu, band türünü, şarj yöntemini, bildirim ayarlarını, giyiş hisisini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Akıllı saat satın almadan önce: ekran boyutu ve şarj yöntemi kontrolü"
+description: "Akıllı saat satın almadan önce ekran boyutu, kordon çeşitleri, şarj yöntemi, bildirim ayarları, oturuş hissi ve fiyat koşullarını kontrol etme adımlarını düzenliyoruz."
 category: device
 translation_key: smartwatch-checklist
 lang: tr
 permalink: /tr/2026/12/11/smartwatch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-421.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNN8LBQJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Bekte saat ve bildirime bakabilmek, çalışırken ekranı değiştirme sayısını azaltır. Akıllı saat, ekran boyutunun ve şarj yönteminin yaşam tarzına uygunluğuna göre sürekli kullanım kolaylığı değiştirir. Masanın üstündeki saat için masa saati kullanımdan önce denetimi ve çalışma ortamının gözden geçirilmesi için uzaktan çalışma duruşu makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Bileğinizde saati ve bildirimleri kontrol edebilmek, çalışırken ekran değiştirme sıklığınızı azaltır. Akıllı saatte kullanmaya devam etmenin kolaylığı, ekran boyutu ve şarj yönteminin yaşamınıza uyup uymamasına bağlıdır. Masanızdaki saat için [Masa saati satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-clock-checklist/), çalışma ortamınızı gözden geçirmek için de [Evden çalışırken duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazısına bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmaya başlamadan önce kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Ekran boyutu | Beka uygun boyutta mı ve rehberde anlaşılıyor mu? |
-| Band türü | Değiştirilebiliyor ve malzemesi anlaşılıyor mu? |
-| Şarj yöntemi | Şarj uçucu ve zaman tahmini anlaşılıyor mu? |
-| Bildirim ayarları | Gerekli bildirimler filtrelenebiliyor mu? |
-| Giyiş hissi | Çok sıkıcı olmuyor mu ve onaylandı mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Ekran boyutu | Kılavuzda boyutun bileğinize uyup uymadığı anlatılıyor mu? |
+| Kordon tipi | Değiştirilebiliyor mu ve malzemesi net mi? |
+| Şarj yöntemi | Şarj terminali ve yaklaşık süre net mi? |
+| Bildirim ayarları | Yalnızca ihtiyacınız olan bildirimlere daraltabiliyor musunuz? |
+| Oturuş | Çok sıkmadığını kontrol ettiniz mi? |
+| Fiyat koşulları | Fiyat gösterimi ve ödenecek gerçek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kullanmaya başladıktan sonraki kontrol
 
-Giyip birkaç gün kullandıktan sonra, çok sıkıcı olmadığını ve şarjın zahmetli olmadığını kontrol edin. Sıkıysa bandın deliğini bir tane genişletin. Şarj zahmetliyse şarj yapılacak saat dilimini belirleyip alışkanlık haline getirin.
+Birkaç gün taktıktan sonra çok sıkıp sıkmadığına ve şarjın zahmetli hale gelip gelmediğine bakın. Çok sıkıyorsa kordonu bir delik gevşetin. Şarj zahmetliyse günün belirli bir saatini şarj için belirleyip alışkanlık haline getirin.
 
 ## Özet
 
-- Kullanmadan önce ekran boyutunu, bandı, şarj yöntemini, bildirim ayarlarını, giyiş hisisini ve fiyat koşullarını kontrol edin
-- Birkaç gün kullandıktan sonra sıkma ve şarj zamanını kontrol edin
-- Sıkıysa bandın deliğini genişletin
+- Başlamadan önce ekran boyutunu, kordonu, şarj yöntemini, bildirim ayarlarını, oturuşu ve fiyat koşullarını kontrol edin
+- Birkaç gün takın ve sıklığın ve şarj zahmetinin nasıl hissettirdiğine bakın
+- Çok sıkıyorsa kordonu bir delik gevşetin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Yasa ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesini teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

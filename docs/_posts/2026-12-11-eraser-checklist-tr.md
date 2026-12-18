@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Silgi Kullanmadan Önce Kontrol — Düzeltenecek İçeriğin ve Yerinin Kontrolü"
-description: "Silgi kullanmadan önce, düzenlenecek içeriğin kapsamını, yerini, kullanım şekli, boyutunu, saklama yöntemi ve fiyat koşullarını kılavuzda kontrol etmek için prosedürü özetliyoruz."
+title: "Silgi satın almadan önce: neyi düzelteceğinizi ve nerede saklayacağınızı kontrol etme"
+description: "Silgi satın almadan önce kontrol edilecekler: düzelteceğiniz şeylerin kapsamı, saklama yeri, kullanım şekli, boyut, depolama ve fiyat koşulları."
 category: learn
 translation_key: eraser-checklist
 lang: tr
 permalink: /tr/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yazı veya çizgi düzeltileceğinde, silgi kullanmayı düşünebilirsiniz. Seçmeden önce, düzenlenecek içeriğin kapsamını ve yerini kontrol etmek önemlidir. İlgili kontroller için Defter Kullanmadan Önce Kontrol ve Parlak Kalem Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Harfleri veya çizgileri düzeltirken bir silgi edinmeyi düşünebilirsiniz. Bir tane seçmeden önce, düzelteceğiniz şeylerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için defter satın almadan önce ve fosforlu kalem satın almadan önce yazılarına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kılavuzda kontrol edin.
+## Satın almadan önceki kontrol maddeleri
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Düzenlenecek içerik kapsamı | Ne kadarının düzeltileceği kılavuzda anlaşılıyor mu? |
-| Yer | Gerçekten konulacak yer kılavuzda anlaşılıyor mu? |
-| Kullanım şekli | Kullanım senaryosu kılavuzda anlaşılıyor mu? |
-| Boyut | Boyut kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Saklama şekli kılavuzda anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| Düzelteceğiniz şeylerin kapsamı | Bilgiler ne kadar düzelteceğinizi gösteriyor mu? |
+| Saklama yeri | Bilgiler gerçekten koyacağınız yeri gösteriyor mu? |
+| Kullanım şekli | Bilgiler kullanım durumlarını gösteriyor mu? |
+| Boyut | Bilgiler boyutu gösteriyor mu? |
+| Depolama | Bilgiler nasıl saklanacağını gösteriyor mu? |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullanmaya başladığınızda, gerçekten düzeltin, konulmuş yerde kullanışlı olup olmadığını kontrol edin. Düzenlemek zor görünüyorsa, düzenlenecek içeriğin kapsamını gözden geçirin. Yerde koymak zor görünüyorsa, kullanım şeklini düzenleyin.
+Ürünü edindikten sonra gerçekten bir şey düzeltin ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin. Düzeltmek zorsa düzelteceğiniz şeylerin kapsamını gözden geçirin. Yere koymak zorsa kullanım şeklinizi ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce düzenlenecek içeriğin kapsamını, yerini, kullanım şekli, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra gerçekten düzeltin, konulmuş yerde kullanışlı olup olmadığını kontrol edin
-- Düzenlemek zor görünüyorsa, düzenlenecek içeriğin kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce düzelteceğiniz şeylerin kapsamını, saklama yerini, kullanım şeklini, boyutu, depolamayı ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra gerçekten bir şey düzeltin ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin
+- Düzeltmek zorsa düzelteceğiniz şeylerin kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

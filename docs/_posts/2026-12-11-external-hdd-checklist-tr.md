@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Harici HDD Kullanmadan Önce Kontrol — Kaydedilecek Verinin ve Bağlantı Şeklinin Kontrolü"
-description: "Harici HDD kullanmadan önce, kaydedilecek verinin kapsamını, bağlantı şekli, yerini, kablo düzenini, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Harici HDD'yi Almadan Önce Kontrol — Saklanacak Veri ve Bağlantı Şekli"
+description: "Harici HDD kullanmaya başlamadan önce saklanacak verinin kapsamını, bağlantı yöntemini, yerleşimi, kablo düzenini, saklamayı ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: device
 translation_key: external-hdd-checklist
 lang: tr
 permalink: /tr/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Fotoğraf veya belge gibi veriler kaydedileceğinde, harici HDD kullanmayı düşünebilirsiniz. Seçmeden önce, kaydedilecek verinin kapsamını ve bağlantı şekli kontrol edilir. Harici depolama karşılaştırması için Harici SSD Kullanmadan Önce Kontrol ve bilgisayar içi veri işleme için Evden Çalışma PC Yedeği yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Fotoğraf ve belge gibi verileri saklarken harici HDD almayı düşünebilirsiniz. Birini seçmeden önce, saklanacak verinin kapsamını ve nasıl bağlanacağını kontrol etmek önemlidir. Harici depolama karşılaştırması için [harici SSD satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), bilgisayarınızdaki verilerin işlenmesi için evden çalışma PC yedekleme yazısına da bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Kaydedilecek veri kapsamı | Kaydedilecek verinin türü ve kapsamı kılavuzda anlaşılıyor mu? |
-| Bağlantı şekli | Bilgisayarla bağlantı yöntemi kılavuzda onaylanabilir mi? |
-| Yer | Kurulum yeri temin edilebiliyor mu? |
-| Kablo düzeni | Kablo zorlanmadan düzenlenebiliyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanacak yer temin edilebiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| Saklanacak veri kapsamı | Saklanacak verinin türleri ve kapsamının ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Bağlantı yöntemi | Bilgisayara nasıl bağlanacağının ürün bilgisinden doğrulanıp doğrulanamadığı |
+| Yerleşim | Kurulum için alan sağlanıp sağlanamadığı |
+| Kablo düzeni | Kabloların zorlanmadan düzenlenip düzenlenemeyeceği |
+| Saklama | Kullanılmadığında saklamak için yer olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın ürün bilgisinden net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanmaya başladığınızda, bağlantı şekli uygun şekilde sağlanabiliyor mu kontrol edilir. Yer sığmıyorsa, kurulum yeri düzenlenir. Kablo düzeni zor görünüyorsa, kablolama yönü gözden geçirilir.
+Kurduktan sonra bağlantı yöntemine göre doğru bağlanabildiğini kontrol edin. Yerleşim alanına sığmıyorsa kurulum yerini ayarlayın. Kablo düzeni zorsa kablolama yönünü yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce kaydedilecek verinin kapsamını, bağlantı şekli, yerini, kablo düzenini, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra doğru bağlantı sağlanabildiği kontrol edilir
-- Sığmıyorsa veya düzen zor görünüyorsa, yer ve kablolama düzenlenir
+- Almadan önce saklanacak verinin kapsamını, bağlantı yöntemini, yerleşimi, kablo düzenini, saklamayı ve fiyat koşullarını kontrol edin
+- Kurduktan sonra doğru şekilde bağlanabildiğini kontrol edin
+- Sığmıyorsa veya kablo düzeni zorsa yerleşimi ve kablolamayı ayarlayın
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Harici SSD'yi almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), [KVM switch satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/kvm-switch-checklist/), [Harici DVD sürücüsünü almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/external-dvd-drive-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
