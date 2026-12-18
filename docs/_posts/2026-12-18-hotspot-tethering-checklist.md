@@ -46,7 +46,7 @@ affiliate_advertiser: "フレッツ光"
 - 容量と速度を普段から測る
 - 緊急時に5分で開始できる準備
 
-あわせて読みたい: [IPv6接続の確認](/sns-affiliate-loop/2026/12/18/ipv6-checklist/)
+あわせて読みたい: [QoS設定の設計](/sns-affiliate-loop/2026/12/18/qos-setting-checklist/)
 
 この記事にはアフィリエイト広告を含みます。
 
