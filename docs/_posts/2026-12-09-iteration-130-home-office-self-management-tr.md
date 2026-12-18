@@ -1,44 +1,46 @@
 ---
 layout: post
-title: "Evden e�alışma kendi ye�netimi  Ekendi ye�netimi ve devam etme sistemi"
-description: "Evden e�alışmada kendi ye�netimini se�rde�rmek ie�in, hedef, zaman ve sağlık de�zenleme de�zenlenir. zorlanmayacak ge�zden gee�irme alışkanlığı sunulur."
+title: "Evden çalışmada kendi kendini yönetme — devam etmek için kendini yönetme ve sistem kurma"
+description: "Evden çalışırken kendi kendini yönetmeyi sürdürmek için hedeflerin nasıl belirleneceği, zamanın nasıl yönetileceği ve durumun nasıl korunacağı düzenlenir. Aşırı zorlamayan bir gözden geçirme alışkanlığı sunulur."
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: tr
 permalink: /tr/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işteki ev işinde, kendi ye�netimi ve devam etme ge�ce� sonucu etkiler. ofise farklı olarak, kendi ye�netiminin tamamı kendi sorumluluğundadır, bu nedenle kendi ye�netim sisteminin de�zenlenmesi e�nemlidir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Yan iş dahil evden çalışırken, kendi kendini yönetme ve devam etme gücü sonuçları belirler. Ofisten farklı olarak, kendi kendini yönetmenin tamamı kendi sorumluluğunuzdadır; bu nedenle kendi kendini yönetme sistemlerini devreye almak önemlidir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kendi ye�netiminin temel ilkeleri
+## Kendini yönetmenin temel ilkeleri
 
-- **Kendi sorumluluğu ve kendi de�zeni**: kendi zamanı ve işini ye�netme sorumluluğunu alınır, kendi de�zeni kazanılır.
-- **Hedef belirleme ve ilerleme ye�netimi**: ae�ık bir hedef belirlenir, de�zenli olarak ilerleme kontrol edilir.
-- **Alışkanlık haline getirme**: kendi ye�netimi alışkanlık haline getirilir, zorlanmadan devam edilebilir bir sistem kurulur.
+- **Öz sorumluluk ve öz disiplin**: Kendi zamanınızı ve işinizi yönetme sorumluluğunu üstlenin ve öz disiplin geliştirin.
+- **Hedef belirleme ve ilerleme yönetimi**: Net hedefler belirleyin ve ilerlemeyi düzenli olarak kontrol edin.
+- **Alışkanlık haline getirme**: Kendini yönetmeyi alışkanlık haline getirin ve kendinizi aşırı zorlamadan devam etmenizi sağlayan sistemler kurun.
 
-## Ev işinde kendi ye�netim
+## Evden çalışırken kendini yönetme
 
-- **Zaman bloğu**: e�alışma zamanı bloğuna ayrılır, odaklanma se�resi ve mola se�resi net olarak be�le�ne�r (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz).
-- **Ge�rev ge�rselleştirme**: ToDo listesi veya kanban panosu gibi arae�larla ge�rev ge�rselleştirilir, ilerleme takip edilir (evden e�alışma veri ye�netimi ile ilgili olarak da bakabilirsiniz).
-- **Ge�zden gee�irme ve iyileştirme**: de�zenli olarak ge�zden gee�irme yapılır, kendi ye�netiminin iyileştirme noktası belirlenir.
+- **Zaman bloklama**: Çalışma zamanınızı bloklara ayırın ve odaklanmış zaman ile mola zamanını net biçimde ayırın (evden çalışmada zaman yönetimine de bakabilirsiniz).
+- **Görevleri görünür kılma**: İlerlemeyi kavramak için görevleri yapılacaklar listesi, kanban panosu veya benzeri bir araçla görselleştirin (evden çalışmada veri yönetimine de bakabilirsiniz).
+- **Gözden geçirme ve iyileştirme**: İşinizi düzenli olarak gözden geçirin ve kendini yönetmenizde iyileştirilecek noktaları belirleyin.
 
-## Ev ortamı ve kendi ye�netim entegrasyonu
+## Ev ortamını ve kendini yönetmeyi bütünleştirme
 
-- **Ev ortamı ve kendi ye�netim**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve kendi ye�netim entegre edilir, kendi ye�netim desteklenir.
-- **Stres ye�netimi ve kendi ye�netim**: stres ye�netimi (evden e�alışma stres ye�netimi ile ilgili olarak da bakabilirsiniz) ve kendi ye�netim entegre edilir, ruhsal ve fiziksel sağlık ile verimlilik birlikte sağlanır.
+- **Ev ortamı ve kendini yönetme**: Kendini yönetmeyi desteklemek için ev ortamınızı (evden çalışma ortamının bütünsel tasarımına da bakabilirsiniz) kendini yönetmeyle bütünleştirin.
+- **Stres yönetimi ve kendini yönetme**: Ruh ve beden sağlığını verimlilikle dengelemek için stres yönetimini (evden çalışmada stres yönetimine de bakabilirsiniz) kendini yönetmeyle bütünleştirin.
 
-## e�zet
+## Özet
 
-- kendi sorumluluğu ve kendi de�zenle kendi ye�netim kurulur
-- zaman bloğu ve ge�rev ge�rselleştirmeyle ilerleme ye�netilir
-- ge�zden gee�irme ve iyileştirmeyle devam etme ge�ce� artırılır
-- ev ortamı ve stres ye�netimiyle entegre edilir
-- kendi ye�netim ve devam etme ge�ce�yle se�rde�re�lebilir evden e�alışma sağlanır
+- Öz sorumluluk ve öz disiplinle kendini yönetmeyi oluşturun
+- İlerlemeyi zaman bloklama ve görev görselleştirmeyle yönetin
+- Gözden geçirme ve iyileştirmeyle devam etme gücünüzü artırın
+- Bunu ev ortamınız ve stres yönetimiyle bütünleştirin
+- Kendini yönetme ve devam etme gücüyle sürdürülebilir evden çalışmayı gerçekleştirin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik yönergeleri»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
+- Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu istihdam»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

@@ -1,58 +1,60 @@
 ---
 layout: post
-title: "Evden e�alışma masa ortamını de�zenleme kontrol listesi  EJaponya e�alışma, Sağlık ve Refah Bakanlığı rehberiyle 6 madde"
-description: "Masa, sandalye, ekran, aydınlatma, mola ve temizleme 6 maddesini, Japonya e�alışma, Sağlık ve Refah Bakanlığı'nın bilgi işlem cihazı e�alışma rehberi ile denetliyoruz."
+title: "Evden çalışma masa kontrol listesi — Sağlık, Çalışma ve Refah Bakanlığı rehberinden 6 madde"
+description: "Masa, sandalye, ekran, aydınlatma, mola ve temizliği, Sağlık, Çalışma ve Refah Bakanlığı'nın bilgi ekipmanlarıyla çalışma rehberine göre kontrol edin."
 category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: tr
 permalink: /tr/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-Şirket ofisine farklı olarak, ev masa ortamını sizin kendiniz belirleyebilirsiniz. e�te yandan, denetleyecek kimse yoktur. Japonya e�alışma, Sağlık ve Refah Bakanlığı'nın «Bilgi İşlem Cihazı e�alışması İe�in İŁESağlığı ve Ge�venliği Ye�netimi Rehberi», bilgisayar e�alışmasının ortamını ve e�alışma ye�ntemini de�zenleme fikrini ge�sterir. Sandalye veya masayı değiştirmeden e�nce, mevcut ortamı 6 maddeyle kontrol edin. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Şirket ofisinden farklı olarak, evinizdeki masa düzeninize kendiniz karar verebilirsiniz. Öte yandan, bunu sizin için denetleyen kimse yoktur. Sağlık, Çalışma ve Refah Bakanlığı'nın «Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi», bilgisayarla çalışma ortamının ve çalışma yöntemlerinin nasıl düzenleneceğini ortaya koyar. Sandalye veya masayı değiştirmeden önce, mevcut düzeninizi altı alanda kontrol edin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## 1. Masanın boyutu ve ye�ksekliği
+## 1. Masanın boyutu ve yüksekliği
 
-Masa veya iŁEmasası, cihaz ve belge koyulabilecek boyutta olmalıdır. Ye�kseklik işçiye ge�re ayarlanır, masanın altı ayakların hareket edebileceği boyutta olmalıdır. Tablet veya akıllı telefonla uzun se�re e�alışma yapılıyorsa, rehberde dışarıdan takılan klavye gibi arae�ların kullanılması e�nerilmektedir.
+Masa veya çalışma yüzeyi, ekipmanınız ve belgeleriniz için yeterince geniş olmalıdır. Yüksekliği çalışana göre ayarlayın ve masanın altında bacaklarınızı hareket ettirebileceğiniz yeterli alan bırakın. Tablet veya akıllı telefonla uzun süre çalışıyorsanız, rehber harici klavye ve benzeri cihazların kullanılmasından da söz eder.
 
 ## 2. Sandalye
 
-Sandalye, sabit şekilde oturulabilen ve hareket etmesi kolay olan see�ilir. Oturma ye�zeyi ye�ksekliği ve sırt tarafı ayarlanabilir olduğunda, ve�cut yapısı ve iŁEie�eriğe uygun hale getirilir. Otururken sandalyenin derin kısmına oturun, ayak tabanının tamamı yer temas edecek şekilde yapın. Uzun se�re aynı pozisyonda durmayın, aralıklarla kalkın.
+Sabit oturabildiğiniz ve kolayca hareket edebildiğiniz bir sandalye seçin. Oturma yüksekliği ve sırt dayanağı ayarlanabiliyorsa, sandalyeyi vücut yapınıza ve yaptığınız işe uydurmak daha kolay olur. Otururken sandalyenin derin kısmına oturun ve ayak tabanlarınızın tamamı yere değsin. Uzun süre aynı duruşta kalmayın, zaman zaman ayağa kalkın.
 
 ## 3. Ekran
 
-Ekran ge�zden 40 cm ve e�zeri uzakta tutulur, ekranın e�st kenarı ge�z ye�ksekliğine getirilir. Konum, ae�ı ve parlaklık ayarlanır. Belgeyle sırayla bakılan işlerde, belge ge�z yorulmayacak bir konuma konur. Parlaklık ve kontrast ayarlanabilen cihazı see�mek de bir see�enektir.
+Ekranı gözlerinizden en az 40 cm uzakta tutun ve ekranın üst kenarını göz hizanıza getirin. Konumu, açıyı ve parlaklığı ayarlayın; belgelerle ekran arasında gidip geliyorsanız, belgeleri gözlerinizi yormayacak bir yere yerleştirin. Parlaklığı ve kontrastı ayarlanabilen bir cihaz seçmek de bir seçenektir.
 
 ## 4. Aydınlatma
 
-İe� meke�n, aydınlık ve karanlık arasında be�ye�k karşıtlık olmayan aydınlatmalı olmalıdır. Dolaylı aydınlatma ge�z yorgunluğunu e�nlemede etkilidir. Masa e�ste� aydınlık seviyesi 300 le�ks ve e�zeri hedeflenir. Ge�nışığının giriŁEyaptığı zamanlarda, pencerede perde kullanılır.
+Odanın aydınlık ve karanlık bölgeleri arasında güçlü bir kontrast oluşturmayan aydınlatma kullanın. Dolaylı aydınlatma, göz kamaşmasını önlemede etkilidir. Masa yüzeyi aydınlık düzeyi için 300 lüks veya üzeri bir ölçüt olarak kullanılır. Güneş ışığının girdiği saatlerde pencerede perde kullanın.
 
-## 5. e�alışma se�resi ve mola
+## 5. Çalışma süresi ve molalar
 
-Ge�nle�k e�alışma se�resi e�ok uzun olmamalıdır. 1 saatten az bir de�nge� kabul edilir, de�nge�ler arasında 10-15 dakikalık iŁEduruşu alınır. De�nge� ie�inde de 1-2 kez kısa mola verilir. Zamanlayıcı kullanılarak be�le�nmesi uygulanmasını kolaylaştırır.
+Günlük çalışma sürenizi çok uzun tutmayın. Bir saat veya daha kısa süreyi bir döngü olarak kabul edin ve döngüler arasında 10–15 dakikalık ara verin. Döngü içinde de bir-iki kısa mola verin. İşi bölmek için zamanlayıcı kullanmak, buna uymayı kolaylaştırır.
 
-## 6. Denetleme ve temizleme
+## 6. Kontrol ve temizlik
 
-İşe başlamadan e�nce, iŁEye�zeyi ve ekranın parlaklığı, cihazlar, sandalye ve masa denetlenir. e�alışma yeri ve bilgi işlem cihazları, ge�nle�k ve de�zenli olarak temizlenir. Toz ve kir cihaz arızasına ve sağlık riskine yol ae�tığından, bezle silme temizliği zamanı belirlenir.
+İşe başlamadan önce çalışma yüzeyinin ve ekranın parlaklığını, cihazları, sandalyeyi ve masayı kontrol edin. Çalışma alanını ve bilgi işlem cihazlarını günlük ve düzenli olarak temizleyin. Toz ve kir, cihaz arızalarına ve sağlık risklerine yol açabilir; bu yüzden silme temizliği için bir zaman belirleyin.
 
-## Sağlık kontrole� kapsamına giren e�alışma şekli
+## Sağlık kontrolü kapsamına giren çalışma şekilleri
 
-Rehberde, ekran ve klavyeyi se�rekli kullanan işlerin ge�nde 4 saatten fazla yapıldığı durumlarda gibi, işveren tarafından bilgi işlem cihazı e�alışması sağlık denetimi talep edilmektedir. Uygun e�alışma şekli ise, işveren veya se�zleşme tarafıyla onaylanır. Ge�z veya omuz ağrısı devam ediyorsa, kendi kararinizi vermeyin, sağlık kurumuna danışın.
+Rehber, ekran ve klavye kullanılan işin sürekli olarak günde dört saat veya daha fazla yapıldığı durumlar gibi koşullarda, işverenin bilgi işlem cihazlarıyla çalışma için sağlık kontrolü yaptırması gerektiğini belirtir. Çalışma şekliniz bu kapsama giriyorsa, işvereniniz veya sözleşme karşı tarafıyla teyit edin. Göz veya omuz ağrısı devam ediyorsa, kendi başınıza karar vermeyin; bir sağlık kuruluşuna danışın.
 
-İlişkili olarak, evden e�alışma sandalyesi ve evden e�alışma odaklanması da incelenebilir.
+Ayrıca [evden çalışma sandalyesi](/sns-affiliate-loop/tr/2026/12/09/iteration-077-home-office-chair/) ve evden çalışmada odaklanma yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Masa boyutu, ye�ksekliği ve ayak alanı kontrol edilir
-- Sandalye oturma ye�zeyi ve sırt tarafı ayarlanır, ayak tabanının tamamı yerde olur
-- Ekran 40 cm ve e�zeri uzakta, e�st kenarı ge�z ye�ksekliğine
-- Aydınlatma 300 le�ks ve e�zeri hedeflenir, aydınlık-karanlık farkı azaltılır
-- 1 saatten az be�le�ne�r, 10-15 dakika duruŁEalınır
-- İŁEe�ncesi denetleme ve de�zenli temizleme alışkanlık haline getirilir
+- Masanın boyutu, yüksekliği ve bacak alanı kontrol edilir
+- Sandalyenin oturma yüzeyi ve sırt dayanağı ayarlanır, ayak tabanlarının tamamı yere basar
+- Ekran en az 40 cm uzakta tutulur, üst kenarı göz hizasına getirilir
+- 300 lüks veya üzeri hedeflenir, aydınlık-karanlık farkı azaltılır
+- Bir saat veya daha kısa döngülerle çalışılır, 10–15 dakikalık aralar verilir
+- İş öncesi kontrol ve düzenli temizlik alışkanlık hâline getirilir
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması İe�in İŁESağlığı ve Ge�venliği Ye�netimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «İŁEGe�venliği ve Sağlığı İle İlgili Broşürler vb. Liste»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Mesleki Güvenlik ve Sağlıkla İlgili Broşürler vb. Listesi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (kontrol edildi: 2026-12-09)

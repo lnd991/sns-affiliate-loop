@@ -1,45 +1,46 @@
 ---
 layout: post
-title: "İş Seferi Raporu Hazırlanmadan Önce Kontrol — Rotanın ve Giderlerin Karşılaştırılması"
-description: "İş seferi raporu toplanmadan önce, yazılacak madde kapsamı, rotanın düzenlenmesi, giderlerle eşleştirme, fatura varlığı, gönderim yeri ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "İş seyahati raporu yazmadan önce — rota ile giderlerin karşılaştırılması"
+description: "İş seyahati raporunu hazırlamadan önce yazılacak kapsamı, rotanın düzenlenmesini, giderlerle karşılaştırmayı, fişlerin varlığını, sunulacak kişiyi ve maliyet koşullarını kontrol etme adımları."
 category: business
 translation_key: business-trip-report-checklist
 lang: tr
 permalink: /tr/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-İş seferinden döndükten sonra, rotalama tablosu ve eldeki giderleri karşılaştırarak, gittiğiniz yer, tarih ve harcanan miktarı açıklanabilir hale getirin. Rapor, hareket kaydı ve harcama kaydı aynı sırayla takip edilebiliyorsa okuyucu için daha rahat kontrol edilir. Seyahat masrafı toplanması için Gider Tutarı Raporu Kullanmadan Önce Kontrol ve makbuz düzenleme için Makbuz Dosyası Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Aynı zamanda okunması önerilen: Teklif Uyuşmadığında Yeniden Teklif — İndirimden Önce Koşulları Eşitlemek.
+İş seyahatinden döndükten sonra, nereye, hangi tarihlerde ve ne kadar harcayarak gittiğinizi açıklayabilmek için rotanızı elinizdeki giderlerle birlikte sıralayın. Seyahat kaydı ile harcama kaydı aynı sırayla takip edilebildiğinde rapor, okuyucunun kontrol etmesi için daha kolay olur. Seyahat maliyetlerini toplamak için Gider Tablosu Kullanmadan Önce Kontrol, fişleri düzenlemek için Fiş Dosyası Kullanmadan Önce Kontrol yazılarına da bakabilirsiniz.
 
-## Oluşturulmadan Önceki Kontrol Maddeleri
+## Yazmadan önce kontrol edilecekler
 
-Oluşturulmadan önce aşağıdaki maddeleri rotalama tablosu ile karşılaştırarak doldurun.
+Yazmaya başlamadan önce aşağıdaki maddeleri rotayla karşılaştırarak doldurun.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol maddesi | Neyin kontrol edileceği |
 | --- | --- |
-| Yazılacak madde kapsamı | Seyahat amacı, süresi, ziyaret edilen yer, sonuç ve sonra yapacaklar tek sayfada takip edilebilen kapsamda mı? |
-| Rotanın düzenlenmesi | Kalkış ve varış saatleri, aktarmalar ve konaklanan günler, program ile gerçek sırayla uyuşuyor mu? |
-| Giderlerle eşleştirme | Ulaşım, konaklama, yemek gibi toplamlar, seyahat takvimindeki her günle karşılıklı mı? |
-| Makbuz varlığı | Konaklama, ulaşım, restoran makbuzları tamamı mı ve okunamayan tutarlar açıklanabiliyor mu? |
-| Gönderim yeri | Üst iş, muhasebe veya bağlı departmanın kimine, kağıt mı veri mi, hangi formatla verildiği biliniyor mu? |
-| Fiyat koşulları | Baskı, posta, çözme ile ilgili kağıt gibi masraflar hesaba alınarak toplam tutar hazırlanabiliyor mu? |
+| Yazılacak kapsam | Seyahatin amacı, dönemi, gidilen yerler, sonuçlar ve sonraki adımların takip edilebilir tek bir sayfaya sığıp sığmadığı |
+| Rotanın düzenlenmesi | Kalkış ve varış saatleri, aktarmalar ve kalınan günlerin planlanan ve gerçekleşen sıraya göre düzenlenip düzenlenmediği |
+| Giderlerle karşılaştırma | Ulaşım, konaklama, yemek vb. toplamların rotanın her gününe karşılık gelip gelmediği |
+| Fişlerin varlığı | Konaklama, ulaşım ve iş yemeklerine ait fişlerin hepsinin olup olmadığı ve okunamayan tutarların açıklanıp açıklanamayacağı |
+| Sunulacak kişi | Kimin alacağı (yönetici, muhasebe, departmanınız), kâğıt mı veri mi olduğu ve hangi formatta olduğu |
+| Maliyet koşulları | Yazdırma, posta ve geri ödemeye eklenen formlar gibi maliyetleri tahmin edip toplam tutarı hazırlayıp hazırlayamayacağınız |
 
-## Gönderimden Önceki Kontrol
+## Sunmadan önceki kontrol
 
-Yazım bittikten sonra, rotalama tablosunun her günü üzerinden takip ederek, o güne ait hareket ve harcama aynı satırda mı kontrol edin. Makbuzsuz harcamalar, tutar ve nedeni metin altına eklenirse inceleyen orada durmaz. Gönderim formatı ve onay sırası da gönderilmeden önce gözden geçirin.
+Rapor yazıldıktan sonra rotanın her gününü baştan gözden geçirin ve o günün seyahati ile harcamasının aynı satırda olduğunu doğrulayın. Fişi olmayan harcamalar için tutarı ve nedenini raporun gövdesine not etmek, kontrol eden kişinin orada takılmasını önler. Göndermeden hemen önce sunulacak kişinin formatını ve onay sırasını da gözden geçirin.
 
 ## Özet
 
-- Oluşturulmadan önce, yazım kapsamı, rota, gider, makbuz, gönderim yeri ve fiyat koşullarını rotalama tablosu ile karşılaştırın
-- Gönderimden önce, her güne ait hareket ve harcanın karşılıklı olduğu ve makbuzsuz kısmın açıklaması tekrar okunur
-- Gönderim formatı ve onay sırası teyit edildikten sonra gönderin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmadan önce kapsamı, rotayı, giderleri, fişleri, sunulacak kişiyi ve maliyet koşullarını rotayla karşılaştırın
+- Sunmadan önce her günün seyahati ile harcamasının karşılık gelip gelmediğini ve fişsiz tutarların açıklamasını yeniden okuyun
+- Göndermeden önce sunulacak kişinin formatını ve onay sırasını doğrulayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Hediye ve Yanıltıcı Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

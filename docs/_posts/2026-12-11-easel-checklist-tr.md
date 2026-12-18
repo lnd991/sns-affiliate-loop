@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "İzel Kullanmadan Önce Kontrol — Konulan Şeylerin ve Yerinin Kontrolü"
-description: "İzel kullanmadan önce, konulan şeylerin kapsamını, yerini, açıyı, yüksekliği, dayanabileceği ağırlığı ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Şövale satın almadan önce: neyi sergileyeceğinizi ve nereye kuracağınızı kontrol etme"
+description: "Şövale satın almadan önce neyi sergileyeceğinizi, kurulum yerini, açıyı, yüksekliği, taşıyabileceği ağırlığı ve fiyat koşullarını kontrol etme yöntemi."
 category: desk
 translation_key: easel-checklist
 lang: tr
 permalink: /tr/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belge veya pano çıkarmak istediğinizde, izel kullanmak ellerinizi boşaltır. Konulan şeylerin büyüklüğü ve yerinin genişliği seçim noktasıdır. Dik olarak okumak için Kitap Standı Kullanmadan Önce Kontrol ve gösterim ipuçları için Ad Kutusu Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Malzemeleri göstermek için dik tutmak istediğinizde şövale, onları elle tutmaktan kurtarır. Sergileyeceğiniz şeyin boyutunun kuracağınız alanla uyuşup uyuşmadığı seçimin anahtarıdır. Okumak için bir şeyleri dik tutmak için [kitap standı satın alma rehberine](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/), sergileme fikirleri için kartvizit standı satın alma yazısına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önceki kontrol maddeleri
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Konulan şeyler kapsamı | Konulan belge veya panonun büyüklüğü belirlenmiş mi? |
-| Yer | Bacaların genişleyeceği yerden veya masadaki genişlik temin edilmiş mi? |
-| Açı | Dik açısı değiştirilebiliyor mu, kılavuzda anlaşılıyor mu? |
-| Yükseklik | Göz seviyesine uygun yükseklikte ayarlanabiliyor mu? |
-| Dayanabileceği ağırlık | Konulan nesnenin ağırlığı kılavuzda anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Neyi sergileyeceğiniz | Sergileyeceğiniz malzeme veya panonun boyutu belirlendi mi? |
+| Kurulum yeri | Ayakları açmak için yeterli zemin veya masa alanı var mı? |
+| Açı | Durma açısı değiştirilebiliyor mu ve ürün bilgilerinde bu yazıyor mu? |
+| Yükseklik | Göz hizanıza uygun yüksekliğe ayarlanabiliyor mu? |
+| Ağırlık kapasitesi kılavuzu | Ürün bilgilerinde sergileyeceğiniz şeyin ağırlığı için bir kılavuz var mı? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kullanmaya başladıktan sonra
 
-Koyduktan sonra, bacaların sallanıp sallanmadığını ve açıyı değiştirdiğinde devrilmediğini görün. Sallanıyorsa, bacaların genişlediği yeri düzenleyin. Ağırlık uygun değilse, konulan şeyleri ayırıp koyun.
+Bir şey yerleştirdikten sonra ayakların sallanmadığını ve açıyı değiştirdiğinizde devrilmediğini kontrol edin. Sallanıyorsa ayakların açıldığı yeri ayarlayın. Ağırlık uygun değilse sergilediğiniz şeyi parçalara ayırarak yerleştirin.
 
 ## Özet
 
-- Kullanmadan önce konulan şeyleri, yerini, açıyı, yüksekliği, ağırlık hedefini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra bacaların sallanıp sallanmadığını ve devrilmediğini görün
-- Sallanıyorsa, bacaların genişlediği yeri düzenleyin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce neyi sergileyeceğinizi, kurulum yerini, açıyı, yüksekliği, ağırlık kapasitesi kılavuzunu ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra ayakların sallanmadığını ve devrilmediğini kontrol edin
+- Sallanıyorsa ayakların açıldığı yeri ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

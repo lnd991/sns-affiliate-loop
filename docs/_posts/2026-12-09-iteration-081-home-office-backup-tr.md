@@ -1,51 +1,53 @@
 ---
 layout: post
-title: "Evden e�alışma bilgisayar yedeği ve geri ye�kleme  Everileri koruma, ani sorunlara hazırlık"
-description: "Evden e�alışmada kullanılan bilgisayarın verilerini korumak ie�in yedekleme ve sistem geri ye�kleme adımları ae�ıklanır. Microsoft yedekleme e�zelliği ve geri ye�kleme arae�larına dayanarak, ilk ayarlamadan sorun anındaki me�dahaleye kadar de�zenlenir."
+title: "Evden çalışma için bilgisayar yedeği ve geri yükleme — verilerinizi koruyun, ani sorunlara hazırlanın"
+description: "Evden çalışmada kullanılan bilgisayarın verilerini korumak için yedekleme ve sistem geri yükleme adımlarını, Microsoft'un yedekleme özellikleri ve geri yükleme araçlarına dayanarak ilk kurulumdan sorun anında müdahaleye kadar düzenler."
 category: device
 translation_key: iteration-081-home-office-backup
 lang: tr
 permalink: /tr/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada kullanılan bilgisayarın verilerini korumak ie�in yedekleme ve sistem geri ye�kleme adımları de�zenlenir. Windows 11'de ilk ayarlamada kullanılabilir yedekleme e�zelliği bulunur. Burada Microsoft kılavuzuna dayanarak, e�nceden yedekleme ayarı ve sistem sorununda geri ye�kleme adımları ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışmada kullanılan bilgisayarın verilerini korumak için yedekleme ve sistem geri yükleme adımları düzenlenir. Windows 11'de ilk kurulumdan hemen sonra kullanıma hazır yedekleme özellikleri bulunur. Bu yazı, Microsoft'un kılavuzlarına dayanarak önceden yapılan yedekleme ayarlarını ve sistem sorunlarında geri yükleme prosedürlerini kapsar. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Yedekleme te�rleri ve amacı
+## Yedekleme türleri ve amaçları
 
-- **Dosya yedeklemesi**: belgelere, resimlere, videolara gibi kişisel verileri kaydeder. YanlıŁEişlem, vire�s enfeksiyonu veya donanım arızasına karşı veriyi korumak ie�in uygundur.
-- **Sistem imajı**: Windows sistem dosyalarına, kurulu uygulamalara, ayarlara ve deftere te�me�ne� kaydeder. Sabit diskte fiziksel arıza veya sistem bozulması olduğunda tek bir geri ye�kleme ile ortamı e�nceki haline de�nde�re�r.
+- **Dosya yedeklemesi**: Belgeler, görseller ve videolar gibi kişisel verileri kaydeder. Yanlışlıkla silme, virüs bulaşması ve donanım arızasına karşı verileri korumak için uygundur.
+- **Sistem görüntüsü**: Sistem dosyaları, kurulu uygulamalar, ayarlar ve kayıt defteri dahil Windows'un tamamını kaydeder. Fiziksel sabit disk arızası veya sistem bozulması durumunda tek bir geri yükleme ile ortamı eski haline döndürür.
 
-## Ayarlama adımları
+## Kurulum adımları
 
-1. **Depolama sağlanması**
-   - Harici sabit disk veya NAS'e kaydedilir. Kayıt kapasitesi, kullanılan verilerin 2-3 katı olduğunda rahatlık vardır.
-2. **Dosya gee�mişinin etkinleştirilmesi**
-   - «Ayarlar» ↁE«Sistem» ↁE«Depolama» ↁE«Dosya gee�mişi»nden harici se�re�ce� see�ilip etkinleştirilir. Belgeler, resimler, me�zik ve masae�ste� ana klase�rleri otomatik olarak kaydedilir.
-3. **Sistem imajının oluşturulması**
-   - Kontrol panelinin «Sistem ve ge�venlik» ↁE«Yedekleme ve geri ye�kleme»nden «Sistem imajı oluştur» tıklanır. Kayıt hedef se�re�ce� see�ilip oluşturma başlatılır. De�zenli oluşturma e�nerilir.
+1. **Güvenli depolama**
+   - Harici sabit diske veya NAS'a kaydedin. Kullandığınız alanın iki-üç katı depolama alanına sahip olmak rahat bir pay bırakır.
+2. **Dosya Geçmişi'ni etkinleştirme**
+   - "Ayarlar" → "Sistem" → "Depolama" → "Dosya Geçmişi" bölümünden harici sürücüyü seçin ve açın. Belgeler, Resimler, Müzik ve Masaüstü gibi ana klasörler otomatik olarak kaydedilir.
+3. **Sistem görüntüsü oluşturma**
+   - Denetim Masası'nda "Sistem ve Güvenlik" → "Yedekleme ve Geri Yükleme" bölümünden "Sistem görüntüsü oluştur"a tıklayın. Hedef sürücüyü seçin ve oluşturmayı başlatın. Düzenli olarak oluşturmanız önerilir.
 
-## Sorunda geri ye�kleme adımları
+## Sorun oluştuğunda geri yükleme adımları
 
-1. **e�nye�kleme onarım diski hazırlanması**
-   - Sistem imajı oluşturulurken «Sistem onarım diski oluştur» e�alıştırıldığında bilgisayar başlatılamadığı anda kurtarıcı olur.
-2. **Yedeklemeden geri ye�kleme**
-   - Bilgisayar yeniden başlatılır, F11 veya Shift + ge�e� de�ğmesiyle «Sorun giderme» ↁE«GelişmiŁEsee�enekler» ↁE«Sistem imajı geri ye�kleme» sırasıyla ilerlenir. Ge�re�nte�lenen adımlara uygun olarak geri ye�kleme yapılır.
-3. **Dosya gee�mişinden geri ye�kleme**
-   - «Ayarlar» ↁE«Ge�ncelleme ve ge�venlik» ↁE«Yedekleme» ↁE«Dosya gee�mişi»nden «Kişisel dosyaları geri ye�kle» tıklanır, kaynaktan gerekli dosyalar see�ilip geri ye�klenir.
+1. **Başlangıç onarım diski hazırlama**
+   - Sistem görüntüsü oluştururken "Sistem onarım diski oluştur"u çalıştırırsanız, bilgisayar açılmadığında işinize yarar.
+2. **Yedekten geri yükleme**
+   - Bilgisayarı yeniden başlatın ve F11 veya Shift + güç düğmesi ile "Sorun gider" → "Gelişmiş seçenekler" → "Sistem görüntüsü kurtarma" bölümüne gidin. Gösterilen adımları izleyerek geri yükleyin.
+3. **Dosya Geçmişi'nden geri yükleme**
+   - "Ayarlar" → "Güncelleştirme ve Güvenlik" → "Yedekleme" → "Dosya Geçmişi" bölümünden "Kişisel dosyaları geri yükle"ye tıklayın ve ihtiyacınız olan dosyaları hedef konumdan seçerek geri yükleyin.
 
-İlişkili olarak, evden e�alışma bilgisayarının ge�ncellemesi ve bakımı ile masanın e�ekmece de�zenlemesi de incelenebilir.
+Ayrıca [evden çalışma için bilgisayar güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve [masa çekmecesi düzenlemesi](/sns-affiliate-loop/tr/2026/12/09/iteration-103-home-office-drawer-organization/) yazılarına bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Verinin e�nemine ge�re dosya yedeklemesi ve sistem imajı ikisi de hazır bulundurulur
-- Kayıt yeri dıŁEcihaz olmalı ve bilgisayar ge�vdesinden ayrı tutulmalıdır
-- e�nye�kleme onarım diski erken oluşturulmalıdır
-- De�zenli kontrol ve oluşturma takvimi belirlenmelidir
+- Verilerin önemine göre hem dosya yedeklemesi hem de sistem görüntüsü hazırlayın
+- Hedef olarak bilgisayarın kendisinden ayrı bir harici aygıt kullanın
+- Başlangıç onarım diskini erkenden oluşturun
+- Yedeklemeleri kontrol etme ve oluşturma için düzenli bir takvim belirleyin
 
 ## Kaynaklar
 
-- Microsoft «Windows 11 Yedekleme ve Geri Ye�kleme»: [sayfa](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrol edildi: 2026-12-09)
-- Microsoft «Windows 10, Windows 8.1, Windows 7 Desteği Sonu»: [sayfa](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrol edildi: 2026-12-09)
-
+- Microsoft "Windows 11'de yedekleme ve kurtarma": [Sayfa](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrol edildi: 2026-12-09)
+- Microsoft "Windows 10, Windows 8.1 ve Windows 7 için destek sonu": [Sayfa](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrol edildi: 2026-12-09)

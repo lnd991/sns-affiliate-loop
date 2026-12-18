@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Çekmece Düzeni Kullanmadan Önce Kontrol — Konulan Küçük Eşyaların ve Yerinin Kontrolü"
-description: "Çekmece düzeni kullanmadan önce, konulan küçük eşyaların kapsamını, yerini, boyutunu, ayırıcı sayısını, çıkarma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Çekmece düzenleyici satın almadan önce: neyi saklayacağınız ve nereye koyacağınız"
+description: "Çekmece düzenleyici kullanmaya başlamadan önce saklanacak küçük eşyaların kapsamını, yerleşimini, boyutunu, bölme sayısını, eşyaların nasıl çıkarılacağını ve fiyat koşullarını kontrol etme yöntemi."
 category: desk
 translation_key: drawer-organizer-checklist
 lang: tr
 permalink: /tr/2026/12/11/drawer-organizer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Çekmece içinde küçük eşyaları ayırmak istediğinizde, çekmece düzeni kullanmayı düşünebilirsiniz. Seçmeden önce, konulan küçük eşyaların kapsamını ve yerini kontrol etmek önemlidir. Küçük eşyaları koyma yöntemi için Masa Tepsi Kullanmadan Önce Kontrol ve yazı aletleri saklaması için Kalemlik Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Çekmece içindeki küçük eşyaları ayırmak istediğinizde bir çekmece düzenleyici düşünebilirsiniz. Bir tane seçmeden önce, saklayacağınız küçük eşyaların kapsamını ve düzenleyicinin nereye konacağını kontrol etmek önemlidir. Küçük eşyaları yerleştirme yöntemleri için [masa tepsisi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) yazısına, yazı gereçlerini saklamak için [kalem kutusu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pen-case-checklist/) yazısına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Konulan küçük eşyalar kapsamı | Konulan küçük eşya türü ve sayısı belirlenmiş mi? |
-| Yer | Düzeni konulacak çekmece temin edilmiş mi? |
-| Boyut | Çekmeceye sığacak boyut kılavuzda anlaşılıyor mu? |
-| Ayırıcı sayısı | Ayırıcı sayısı kılavuzda anlaşılıyor mu? |
-| Çıkarma şekli | Küçük eşyaların nasıl çıkarıldığı anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Saklanacak küçük eşyaların kapsamı | Saklanacak küçük eşya türleri ve sayısı belirlendi mi? |
+| Yerleşim | Düzenleyicinin konulacağı bir çekmece ayrıldı mı? |
+| Boyut | Çekmeceye sığacak boyut ürün bilgilerinden anlaşılıyor mu? |
+| Bölme sayısı | Bölme sayısı ürün bilgilerinden anlaşılıyor mu? |
+| Eşyaların nasıl çıkarılacağı | Küçük eşyaların nasıl çıkarılacağı anlaşılıyor mu? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonraki kontrol
 
-Kullanmaya başladığınızda, küçük eşyaları koyun, çıkarma kolay mı ve çekmeceye sığar mı görün. Çıkarmak zor görünürse, konulan küçük eşyaların kapsamını gözden geçirin. Boyut uygun değilse, konulan yeri düzenleyin.
+Ürünü edindikten sonra küçük eşyaları yerleştirin ve kolayca çıkarılıp çıkarılmadığını, çekmeceye sığıp sığmadığını kontrol edin. Zor çıkarılıyorsa sakladığınız eşyaların kapsamını gözden geçirin. Boyut uygun değilse yerleşimi ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce küçük eşyaların kapsamını, yerini, boyutunu, ayırıcı sayısını, çıkarma şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra küçük eşyaları koyun, çıkarma kolay mı ve çekmeceye sığar mı görün
-- Çıkarmak zor görünürse, konulan küçük eşyaların kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce küçük eşyaların kapsamını, yerleşimini, boyutunu, bölme sayısını, eşyaların nasıl çıkarılacağını ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra küçük eşyaları yerleştirin ve kolay çıkarılıp çıkarılmadığını, çekmeceye sığıp sığmadığını kontrol edin
+- Zor çıkarılıyorsa sakladığınız eşyaların kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

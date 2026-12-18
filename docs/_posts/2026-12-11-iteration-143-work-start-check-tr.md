@@ -1,54 +1,57 @@
 ---
 layout: post
-title: "Evden e�alışma işe başlamadan e�nce kontrol  E5 dakikada ge�e�, iletişim, malzeme"
-description: "Evden e�alışma işe başlamadan e�nce 5 dakikada ge�e�, şarj, iletişim, giriŁEcihazı, malzeme ve poste�r kontrol edilir, sırayla denetlenir."
+title: "Evden çalışmada işe başlamadan önce kontrol – beş dakikada güç, iletişim ve malzeme"
+description: "Uzaktan çalışma için adım adım iş öncesi kontrol: işe başlamadan önce beş dakikada güç ve şarj, iletişim, giriş cihazları, malzeme ve duruşun nasıl denetleneceği."
 category: desk
 translation_key: iteration-143-work-start-check
 lang: tr
 permalink: /tr/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Evden e�alışmada, işe başlamadan e�nceki ke�e�e�k bir arıza sabahın e�alışmasını durdurabilir. ge�e� kablosunun temas sorunu, hatın kararsız olması, ae�ılması gereken malzemenin bulunamaması gibi sorunlar, iŁEsonrasında bir araya toplanıp araştırıldığında e�ok zaman alır, bu nedenle işe başlamadan e�nce birkae� dakika sırayla denetlemek ayırımı daha hızlı yapar. burada, ge�nde 5 dakikada biten işe başlamadan e�nce kontrol şekli de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Uzaktan çalışmada, işe başlamadan önceki küçük bir arıza sabah çalışmanızı durdurabilir. Gevşek bir güç kablosu, kararsız bir bağlantı, açılması gereken ama bulunamayan bir belge. İş başladıktan sonra bunları araştırmak zaman alır; bu nedenle başlamadan önceki birkaç dakikada sırayla kontrol etmek sorun gidermeyi hızlandırır. Bu makale, günde beş dakikada tamamlanabilecek bir iş öncesi kontrolü sunar.
 
-## İşe başlamadan e�nce kontrole�n 5 maddesi
+## İş öncesi kontrolün beş maddesi
 
-kontrol, aşağıdaki 5 maddeden her sefer aynı sırayla yapılır. anormal durum varsa, yerinde de�zeltilir, de�zelmiyorsa işin sırasını değiştirmek ie�in bir karar arae�ı olarak kullanılır.
+Kontrolü her seferinde aynı sırayla aşağıdaki beş maddeyi izleyerek yapın. Bir sorun varsa yerinde düzeltin, düzeltilemiyorsa işin sırasını değiştirmeye karar vermek için bir dayanak olarak kullanın.
 
-| e�ge | kontrol ie�eriği | anormal olduğunda bir sonraki adım |
+| Madde | Ne kontrol edilecek | Sorun varsa sonraki adım |
 | --- | --- | --- |
-| ge�e� şarj | kablonun bağlantısı, piliremaining | tekrar bağlanın, şarj ederken e�alışın |
-| iletişim | hat bağlantısı, hız ge�stergesi | kablolu bağlantıya gee�in, bekledikten sonra tekrar deneyin |
-| giriŁEcihazı | klavyenin ve fareyei cevabı | pili veya bağlantıyı kontrol edin |
-| malzeme arae� | buge�n kullanılacak malzeme ve ana arae� başlatma | alternatif ye�ntem (kağıt not vb.) ile ilerleyin |
-| poste�r aydınlatma | sandalye ye�ksekliği, ekran ge�re�ne�me� | işe başlamada bir kez ayarlayın |
+| Güç ve şarj | Kablo bağlantıları, kalan pil | Yeniden bağlanın, şarj ederken çalışın |
+| İletişim | Hattaki bağlantı, yaklaşık hız | Kablolu bağlantıya geçin, bekleyip yeniden deneyin |
+| Giriş cihazları | Klavye ve farenin tepkisi | Pili veya bağlantı hedefini kontrol edin |
+| Malzeme ve araçlar | Bugün kullanacağınız malzemeler ve ana araçların açılması | Alternatif (kağıt not gibi) bir yöntemle ilerleyin |
+| Duruş ve aydınlatma | Sandalye yüksekliği, ekranın nasıl göründüğü | İşe başlarken bir kez ayarlayın |
 
-## Ge�e� ve şarj kontrole�
+## Güç ve şarj kontrolü
 
-e�nce ge�e� etrafı kontrol edilir. dize�ste� bilgisayar ie�in piliremaining bakmakla kalmaz, şarj kablosunun ge�venli bir şekilde bağlı olduğu da kontrol edilir. masae�ste� bilgisayar veya ekran ie�in sadece ge�re�nte�ne�n ae�ılması değil, kablonun masa ayakları veya e�ekmecelere takılıp takılmadığı da kontrol edilir. ısınma ihtimali olan bir cihaz ie�in, emanet deliklerinin etrafında nesne olup olmadığı da birlikte kontrol edilir. ge�e� etrafındaki denetim ge�e� ve prizin kontrole� makalesinde de ele alınmıştır.
+Önce güç kaynağının çevresini kontrol edin. Dizüstü bilgisayar için kalan pili kontrol etmenin yanı sıra şarj kablosunun sağlam şekilde bağlı olduğundan emin olun. Masaüstü bilgisayar veya monitör için yalnızca görüntünün gelmesini değil, kablonun masa ayaklarına veya çekmecelere takılıp takılmadığını da kontrol edin. Isınma ihtimali olan bir cihaz için havalandırma deliklerinin çevresinde nesne olup olmadığını da kontrol edin. Güç tarafındaki kontroller [güç ve priz kontrolü](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) makalesinde de ele alınmıştır.
 
-## İletişim ve arae� kontrole�
+## İletişim ve araç kontrolü
 
-sonra iletişim kontrol edilir. bağlantıya bağlanabildiği kadar, e-posta veya sohbet gibi ana arae�ların başlatıldığı ve bildirim geldiği durum kontrol edilir. Web toplantısı planlı olan ge�n, toplantı aracının ae�ıldığı, kamera ve mikrofon see�iminin doğru olduğu da bu se�ree�te ge�re�nte�lenir, toplantı e�ncesinin acıya de�nmesini e�nler. iletişim kararsız olduğunda, e�nce bağlantıyı gee�meyi, beklemeyi deneyerek be�le�ne�r, sebep bulunamazsa işin sırasını iletişim gerektirmeyen işlerle değiştirin.
+Sonra iletişimi kontrol edin. Bağlantının yanı sıra e-posta veya sohbet gibi ana araçların açıldığını ve bildirimlerin geldiğini teyit edin. Web toplantısı planlanmış günde, toplantı aracının açıldığını, kamera ve mikrofon seçiminin doğru olduğunu bu aşamada kontrol etmek son dakika telaşını önler. İletişim kararsızsa sırayla sorun giderin: önce bağlantıyı değiştirin, sonra bir süre bekleyin; neden tespit edilemezse işin sırasını iletişim gerektirmeyen işlerle başlayacak şekilde değiştirin.
 
-## Malzeme ve iŁEyerinin hazırlığı
+## Malzeme ve çalışma ortamının hazırlanması
 
-işte kullanılacak malzemenin ae�ılabilir durumda olduğu da kontrol edilir. paylaşılan klase�r veya buluttaki dosyalar, isim değil tarih veya proje adı ile aranabilir şekilde tek bir ae�ılıŁEşekliyle ayarlanırsa arama se�resi azalır. masada, buge�n kullanılacak nesneler yalnızca kalır, e�nceki ge�ne�n geri kalanı toplanır. ekran konumu ve sandalye ye�ksekliği, oda aydınlatması, işe başlamada bir kez de�zenlenir. masa de�zenleme makalesinde ae�ıklanan yerleşim ipue�larıyla birleştirildiğinde, her sabah hazırlık daha kararlı hale gelir.
+İş için kullanacağınız malzemelerin hemen açılabilir durumda olduğunu kontrol edin. Paylaşılan klasörler ve bulut dosyaları için tek bir açma yöntemi belirlemek, özel isimler yerine tarih veya proje adına göre arama yapabilmek arama süresini azaltır. Masada yalnızca bugün kullanacaklarınızı bırakın, önceki günden kalanları toplayın. Ekran konumunu, sandalye yüksekliğini ve oda aydınlatmasını işe başlarken bir kez ayarlayın. [Masa düzeni makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) anlatılan yerleşim ipuçlarıyla birleştirildiğinde sabah hazırlığınız daha istikrarlı hale gelir.
 
-## Kontrole� devam ettirme ipue�ları
+## Kontrolü sürdürme ipuçları
 
-denetim maddeleri, ge�ze�ne e�arpan bir yerde kağıt not veya ekran yanındaki yapışkan not ile sabitlenir. madde sayısı arttığında, her ge�n ge�re�nmesi gerekenler ve haftada bir ie�in yeterli olanlar be�le�ne�r. e�rneğin yazılım ge�ncellemesi her ge�n değil haftada bir kontrol edilebilir şekilde gee�irilir, ge�e� ve iletişim temel kontrole� her ge�ne�n maddesinde kalır. anormal olduğu bir madde, aynı ge�n neden ve me�dahale kısaca not alınarak, aynı arızanın tekrarlandığında be�le�nme daha hızlı yapılır. masa ortamı denetim listesi de, ayarlama sırasında denetim olarak birlikte kullanılabilir.
+Kontrol maddelerini görünür bir yere, örneğin ekranın yanındaki kağıt nota veya yapışkan nota sabitleyin. Liste büyüdükçe, her gün kontrol edilecekler ve haftada bir kontrolün yeterli olduğu maddeler olarak ayırın. Örneğin yazılım güncellemelerini her gün yerine haftada bir kontrole taşıyın, temel güç ve iletişim kontrolünü günlük maddelerde tutun. Anormal olan bir madde için aynı gün nedenini ve müdahaleyi kısaca not alın; aynı arıza tekrarlarsa sorun giderme daha hızlı yapılır. [Masa ortamı kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) de kurulum sırasında kontrol olarak birlikte kullanılabilir.
 
-## e�zet
+## Özet
 
-- işe başlamadan e�nce kontrol, «ge�e� şarj iletişim giriŁEcihazı malzeme poste�r aydınlatma» 5 maddeden her sefer aynı sırayla yapılır
-- anormal durum varsa, e�geye ge�re bir sonraki adım belirlenir
-- her ge�n kontrol edilen madde ve haftada bir ie�in yeterli olan madde be�le�ne�r, denetim listesi ge�ze�ne e�arpan yerde sabitlenir
-- masa ortamı denetim listesiyle birlikte de kullanılabilir
+- İş öncesi kontrol «güç, iletişim, giriş cihazları, malzeme, duruş ve aydınlatma» olmak üzere beş maddeden her seferinde aynı sırayla yapılır
+- Bir sorun varsa her madde için önceden bir sonraki adım belirleyin: yeniden bağlanmak veya geçiş yapmak gibi
+- Maddeleri günlük kontroller ve haftalık kontroller olarak ayırın ve kontrol listesini görünür bir yere sabitleyin
+
+İlgili makaleler: [Evden çalışmada kalite yönetimi – çıktıları korumak için standartlar ve kontroller](/sns-affiliate-loop/tr/2026/12/09/iteration-125-home-office-quality/), [Uzaktan çalışmada müşteri iletişimi – temas ve kayıtlarla güveni korumak](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/), [Yan iş için fatura sistemi ve giderler – kontrol edilecek vergi noktaları](/sns-affiliate-loop/tr/2026/12/09/iteration-133-home-office-invoice/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-11)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
-
+- Sağlık, Çalışma ve Refah Bakanlığı «Bilgi İşlem Cihazlarıyla Çalışmada Çalışma Sağlığı Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

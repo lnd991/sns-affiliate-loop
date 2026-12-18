@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "İplikle bağlanan dosyayı kullanmadan önce denetim — bağlanacak belge ve iplik yapısının kontrolü"
-description: "İplikle bağlanan dosyayı kullanmadan önce, bağlanacak belgenin kapsamını, iplik yapısının kullanımını, belge girip çıkarmanın yönünü, kapak sertliğini, yerini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "İplikli dosya satın almadan önce: ipliğin ve belgelerin giriş çıkış yönünün kontrolü"
+description: "İplikli dosya satın almadan önce bağlanacak belgelerin kapsamını, ipliğin kullanımını, belgelerin giriş çıkış yönünü, kapak sertliğini, saklama yerini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım özetliyoruz."
 category: business
 translation_key: string-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%BF%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saklama için belgeleri açmadan birleştirmek istediğiniz durumlar olabilir. İplikle bağlanan dosya, iplik yapısının ve belge girip çıkarmak yönünün uygun olup olmamasına göre belgenin zarar görmesini değiştirir. Kilitli biçimde dosya için dosya kılıfı kullanımdan önce denetimi ve belgeleri ayrı ayrı bölme yöntemi için indeks sekmesi kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Belgeleri açıp kapatmadan saklamak için bir arada tutmak istediğiniz durumlar olabilir. İplikli dosyada belgelerin zarar görmeden tutulup tutulmaması, ipliğin kullanımı ile belgelerin giriş çıkış yönünün uygun olup olmamasına bağlıdır. Bağlayıcılı formlar için [satın almadan önce dosya kılıfı](/sns-affiliate-loop/tr/2026/12/11/case-file-checklist/), belgeleri daha ince gruplara ayırma yöntemleri için [satın almadan önce indeks sekmeleri](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) yazılarına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Başlamadan önceki kontroller
+
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Kontrol edilecek şey |
 | --- | --- |
-| Bağlanacak belgenin kapsamı | Bağlanacak belgenin türü belirlendi mi? |
-| İplik yapısının kullanımı | İpliğin doğru sırayla takıldığı anlaşılıyor mu? |
-| Belge girip çıkarmanın yönü | Belgenin girileceği yön anlaşılıyor mu? |
-| Kapak sertliği | İçeriğin korunacağı sertlikte mi ve onaylandı mı? |
-| Yer | Düz yığınlanacak bir yer var mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Bağlanacak belgelerin kapsamı | Bağlanacak belgelerin türleri belirlendi mi? |
+| İpliğin kullanımı | İpliği dolama sırası net mi? |
+| Giriş çıkış yönü | Belgelerin yerleştirileceği yön net mi? |
+| Kapak sertliği | İçeriği koruyacak kadar sert olduğunu kontrol ettiniz mi? |
+| Saklama yeri | Düz olarak üst üste koyacağınız bir yer var mı? |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekten ödenecek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kullanmaya başladıktan sonraki kontroller
 
-Belgeyi içip ipliği taktıktan sonra, belgenin kaymadığını kontrol edin. Kayarsa, ipliği takmadan önce belgeleri düzleştirin. İplik gevşeyse, takma şeklini değiştirin.
+Belgeleri yerleştirip ipliği doladıktan sonra belgelerin kayıp kaymadığına bakın. Kayıyorsa ipliği dolamadan önce belgeleri hizalayın. İplik gevşekse dolama şeklini değiştirmeyi deneyin.
 
 ## Özet
 
-- Kullanmadan önce belgenin kapsamını, ipliği, belge girip çıkarmak yönünü, kapak sertliğini, yerini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra belgenin kaymadığını kontrol edin
-- Kayarsa ipliği takmadan önce belgeleri düzleştirin
+- Başlamadan önce belgelerin kapsamını, ipliği, belgelerin giriş çıkış yönünü, kapak sertliğini, saklama yerini ve fiyat koşullarını kontrol edin
+- Başladıktan sonra belgelerin kayıp kaymadığına bakın
+- Kayıyorsa ipliği dolamadan önce belgeleri hizalayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Haksız Kazançlar ve Yanıltıcı Gösterimler Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

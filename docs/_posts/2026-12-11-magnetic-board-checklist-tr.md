@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Mağnıt panosu satın almadan önce kontrol — sabitlenecek nesne ve takma"
-description: "Mağnıt panosu satın almadan önce sabitlenecek nesnenin kapsamını, takma yöntemini, yerini, boyutunu, yüzey bakımını ve fiyat koşullarını sırayla kontrol etmek için adımları düzenliyoruz."
+title: "Mıknatıslı pano satın almadan önce — tutturulacak nesne ve montaj kontrolü"
+description: "Mıknatıslı pano satın almadan önce tutturulacak nesneyi, montaj yöntemini, yerleşimi, boyutu, yüzey bakımını ve fiyat koşullarını nasıl kontrol edeceğinizi derledik."
 category: desk
 translation_key: magnetic-board-checklist
 lang: tr
 permalink: /tr/2026/12/11/magnetic-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-340.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mağnıt panosu, sabitlemek istediğiniz nesneyi önceden belirlemek gereken yüzey genişliğini ve takma yöntemini daraltmanıza yardımcı olur. Duvara mi yoksa masanın yanına mi dikileceğine karar vermeden önce, panoyu destekleyebilecek bir yer olup olmadığını ve sabitlenecek nesnenin ağırlığına uygun bir kullanım olup olmadığını kontrol edin. Yakın amaçlı düzenleme için masaüstü beyaz tahta ön kontrolü ve [mağnıt ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/magnet-checklist/) sayfaları birleştirilmiştir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Mıknatıslı panoda önce neyi tutturacağınıza karar vermek, ihtiyacınız olan yüzey alanını ve montaj yöntemini daraltmayı kolaylaştırır. Duvara mı asacağınıza yoksa masanızın yanına mı koyacağınıza karar vermeden önce, yerin panoyu taşıyıp taşıyamayacağını ve kullanımınızın tutturacağınız nesnelerin ağırlığına uygun olup olmadığını kontrol edin. Benzer kullanımları düzenlemek için [Masaüstü beyaz tahta satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) ve [Mıknatıs satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/magnet-checklist/) yazılarına göz atabilirsiniz.
 
-Satın almadan önce, aşağıdaki 6 maddeyi gerçek yerde sırayla kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Satın almadan önce, koyacağınız gerçek yerde aşağıdaki altı maddeyi kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Sabitlenecek nesnenin kapsamı | Sabitlemek istediğiniz nesnenin türü ve sayısının belirlendiği ve kağıt, küçük eşya, anahtar gibi yüzeye eklenecek nesnenin ağırlığının tahmin edildiği |
-| Takma yöntemi | Duvarla vida ile sabitlenip sabitlenmeyeceği veya kanca ve yapıştırıcıyla mı ekleneceği ile birlikte takma prosedürünün kılavuzda onaylandığı |
-| Yer | Takma yüzeyin yüksekliğini ve genişliğini temin edebildiğiniz ve elle ulaşarak değiştirebildiğiniz veya yazı yazabildiğiniz yer |
-| Boyut | Sabitlenecek nesne ve yazmak için bırakılan boşluk yan yana durduğunda panonun boyutunun yer içinde sığıp sığmadığı |
-| Yüzey bakımı | Yüzeyi silmek için araç ve sıklığın belirlendiği ve zırnatmadan temizleme prosedürünün kılavuzda onaylandığı |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve kargo dahil ödenecek toplam tutarın anlaşıldığı |
+| Tutturulacak nesnenin kapsamı | Tutturulacak nesnelerin türü ve sayısına karar verdiniz mi ve kağıt, küçük eşya, anahtar gibi yüzeye eklenecek şeylerin ağırlığı hakkında fikir sahibi misiniz? |
+| Montaj yöntemi | Duvara vidalamakla kanca veya yapıştırıcıyla takmak arasında karar verdiniz mi ve montaj adımları ürün bilgilerinde doğrulandı mı? |
+| Yerleşim | Montaj yüzeyinin yüksekliğini ve genişliğini sağlayabiliyor musunuz, eşya değiştirmek veya yazmak için rahatça ulaşabiliyor musunuz? |
+| Boyut | Tutturulacak nesneleri ve yazı alanını yerleştirdiğinizde panonun ölçüleri yere sığıyor mu? |
+| Yüzey bakımı | Yüzeyi silmek için araç ve sıklığa karar verdiniz mi ve çizilmeyi önleyen temizlik adımları ürün bilgilerinde doğrulandı mı? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve kargo dahil ödenecek toplam tutar net mi? |
 
-## Satın Sonra Kontrol
+## Kullanmaya başladıktan sonra
 
-Takıldıktan sonra, nesneyi üstüne koyduğunuz halde panonun eğilip eğilmediğini veya düşüp düşmediğini elle hafifçe basarak kontrol edin. Yüzeyde toz veya yağ varsa nesneler daha kolay kayar, bu nedenle önce kuru bir bezle silip tekrar sabitleyin, yine durmuyorsa yer ve boyutu gözden geçirin.
+Takıldıktan sonra üzerinde eşyalar varken panonun eğilmediğini veya düşmediğini elinizle hafifçe bastırarak kontrol edin. Yüzeyde toz veya yağ varsa eşyalar kolayca kayar; bu yüzden önce kuru bir bezle silin ve yeniden tutturun; hâlâ durmuyorsa yerleşimi ve boyutu gözden geçirin.
 
 ## Özet
 
-- Satın almadan önce sabitlenecek nesnenin kapsamı, takma yöntemi, yeri, boyutu, yüzey bakımı ve fiyat koşullarını kontrol edin
-- Takıldıktan sonra nesneyi üstüne koyduğunuz halde panonun eğilip eğilmediğini veya düşüp düşmediğini kontrol edin
-- Yüzey kuru bezle silinir, nesne sığmıyorsa yer ve boyut gözden geçirilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce tutturulacak nesnenin kapsamını, montaj yöntemini, yerleşimi, boyutu, yüzey bakımını ve fiyat koşullarını kontrol edin
+- Takıldıktan sonra üzerinde eşyalar varken panonun eğilmediğini veya düşmediğini kontrol edin
+- Yüzeyi kuru bezle silin, eşyalar durmuyorsa yerleşimi ve boyutu gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

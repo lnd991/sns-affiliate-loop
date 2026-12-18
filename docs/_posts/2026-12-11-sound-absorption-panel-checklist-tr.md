@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Ses emici panelini kullanmadan önce denetim — monte edilecek yer ve boyutun kontrolü"
-description: "Ses emici panelini kullanmadan önce, monte edileceği yeri, boyutunu, monte etme yöntemini, adedini, çıkarma yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Ses yutucu panel satın almadan önce: kurulacağı yer ve boyut kontrolü"
+description: "Ses yutucu panel satın almadan önce kurulacağı yeri, boyutunu, montaj yöntemini, panel sayısını, sökme yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi özetliyoruz."
 category: desk
 translation_key: sound-absorption-panel-checklist
 lang: tr
 permalink: /tr/2026/12/11/sound-absorption-panel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-258.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Web toplantısı sesi odada yansıyorsa ses emici paneli kullanımı düşünülebilir. Seçmeden önce, monte edileceği yeri ve boyutunu kontrol etmek önemlidir. Sesle ilgili genel denetim için web toplantısı ses denetimi makalesine ve çalışma ortamının ayrımı için uzaktan çalışma odaklılığı makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Web toplantıları sırasında sesiniz odada yankılanıyorsa ses yutucu panel kurmayı düşünebilirsiniz. Seçmeden önce, nereye kuracağınızı ve boyutunu kontrol etmek önemlidir. Sesin genel kontrolü için web toplantısı ses kontrolü yazısına, çalışma ortamınızı ayırmak için de evden çalışırken odaklanma yazısına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Kurmadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Monte edilecek yer | Panelin monte edileceği yer temin edilebiliyor mu? |
-| Boyut | Monte edilecek yere sığacak boyutta mı ve rehberde anlaşılıyor mu? |
-| Monte etme yöntemi | Monte etme yöntemi anlaşılıyor mu? |
-| Adet | Monte edilecek adet belirlendi mi? |
-| Çıkarma yöntemi | Çıkarma yöntemi anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Kurulum yeri | Paneli monte etmek için yer ayarladınız mı? |
+| Boyut | Kurulum yerine uygun bir boyut bilgilerde bulunabiliyor mu? |
+| Montaj yöntemi | Montaj yöntemi net mi? |
+| Panel sayısı | Kurulacak panel sayısı belirlendi mi? |
+| Sökme yöntemi | Sökme yöntemi net mi? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek gerçek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra paneli monte edip monte edilebildiğini ve engel oluşturmadığını kontrol edin. Monte etmek zor olduğunda monte etme yolunu gözden geçirin. Yer uygun değilse monte edileceği yeri ayarlayın.
+Kurulumdan sonra paneli monte edin ve monte edilip edilemediğini, engelleyip engellemediğini kontrol edin. Monte etmek zorsa montaj yöntemini gözden geçirin. Konum uygun değilse kurulum yerini ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce monte edileceği yeri, boyutunu, monte etme yöntemini, adedini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra paneli monte edip monte edilebildiğini ve engel oluşturmadığını kontrol edin
-- Monte etmek zor olduğunda monte etme yolunu gözden geçirin
+- Kurmadan önce kurulum yerini, boyutu, montaj yöntemini, panel sayısını, sökme yöntemini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra paneli monte edin ve monte edilip edilemediğini, engelleyip engellemediğini kontrol edin
+- Monte etmek zorsa montaj yöntemini gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

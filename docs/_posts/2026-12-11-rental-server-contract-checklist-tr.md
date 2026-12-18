@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Yan İş Web Sitesi İçin Kiralık Sunucu — Sözleşmeden Önce Kontrol Prosedürü"
-description: "Yan iş web sitesi için kiralık sunucu sözleşmesi yapılırken, kullanım amacı, sözleşme süresi, yenileme koşulları, alan adı entegrasyonu ve destek kapsamını kontrol etmek için adımları özetliyoruz."
+title: "Yan iş web sitesi için kiralık sunucu — kaydolmadan önce kontrol adımları"
+description: "Yan iş web sitesi için kiralık sunucuya kaydolmadan önce amaç, sözleşme süresi, yenileme koşulları, alan adı entegrasyonu ve destek kapsamını kontrol etme yöntemi."
 category: business
 translation_key: rental-server-contract-checklist
 lang: tr
 permalink: /tr/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Yan iş web sitesi açılırken, alan adı kaydıyla birlikte, web sitesinin barındırılacağı kiralık sunucu sözleşme koşulları doğrulanır. Web sitesinin kendisiyle ilgili kontrol maddeleri için Yan İş için Web Sitesi Yapmadan Önce Kontrol ve alan adı alma prosedürü için Yan İş Web Sitesi Alan Kaydı yazılarında toplanmıştır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Sözleşmeden önceki kontrol maddeleri
+Yan iş web sitesi açarken, alan adı alımıyla birlikte sitenin barındırılacağı kiralık sunucunun sözleşme koşullarını da kontrol edin. Sitenin kendisine dair kontrol noktaları için «Yan iş web sitesi açmadan önce kontrol edilecekler», alan adı alma adımları için «Yan iş web sitesi için alan adı alma» yazılarına bakın.
 
-Başvurmadan önce, işletmenin kılavuzunda aşağıdaki maddeleri doğrulayın.
+## Kaydolmadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Kaydolmadan önce sağlayıcının bilgilerinde aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kullanım amacı ve özellikler | Web sitesi kurulumu, e-posta adresi kullanımı gibi gerekli özellikler plan içinde mi? |
-| Sözleşme süresi ve ücret | Sözleşme süresi ayrımı ve ücret gösterimi (aylık mı yoksa sözleşme süresi toplamı mı) anlaşılmıştır mi? |
-| Yenileme koşulları | Sözleşmenin otomatik yenilenip yenilenmediği ve yenilemeden önce nasıl bilgilendirildiği anlaşılmıştır mi? |
-| İptal koşulları | İptal prosedürü ve iptal sonrası verinin işlenme şekli anlaşılmıştır mi? |
-| Alan adı entegrasyonu | Özel alan ayarlama prosedürü ve ayarla ilgili gerekli bilgiler anlaşılmıştır mi? |
-| Destek kapsamı | İletişim yöntemi ve destek kapsamı (işletim kılavuzu, arıza yanıtı gibi) anlaşılmıştır mi? |
+| Amaç ve özellikler | Web sitesi barındırma ve e-posta adresi kullanımı gibi ihtiyaç duyduğunuz özelliklerin plana dahil olup olmadığı |
+| Sözleşme süresi ve fiyat | Sözleşme süresi seçeneklerinin ve fiyatın nasıl gösterildiğinin (aylık gösterim veya sözleşme süresi toplamı) net olup olmadığı |
+| Yenileme koşulları | Sözleşmenin otomatik yenilenip yenilenmediği ve yenilemeden önce nasıl bildirim yapıldığı |
+| İptal koşulları | Nasıl iptal edileceği ve iptal sonrası verilerinizin nasıl ele alınacağı |
+| Alan adı entegrasyonu | Kendi alan adınızı bağlamak için adımlar ve kurulumda gereken bilgiler |
+| Destek kapsamı | Desteğe nasıl ulaşılacağı ve destek kapsamı (kullanım yönlendirmesi ve kesinti müdahalesi gibi) |
 
-## Yayınlanmadan sonraki kontrol
+## Yayınlandıktan sonra
 
-Sözleşme tamamlandıktan sonra, web sitesinin görüntülenip görüntülenmediği ve özel alan üzerinden erişimin sağlanıp sağlanmadığı doğrulanır. İletişim formu veya e-posta adresi kurulacaksa, gönderim ve alınış gerçek olarak denenir. Yenileme son tarihi unutulmaması için kaydedilir.
+Kaydolduktan sonra web sitesinin görüntülendiğini ve kendi alan adınız üzerinden erişilebildiğini kontrol edin. İletişim formu veya e-posta adresleri kurduysanız gönderme ve almayı gerçekten test edin. Yenileme son tarihini unutmamak için kaydedin.
 
 ## Özet
 
-- Sözleşmeden önce kullanım amacını ve özelliklerini, sözleşme süresini ve ücret gösterimini, yenileme ve iptal koşulları, alan adı entegrasyonunu ve destek kapsamını doğrulayın
-- Ücret gösteriminin gerçek ödenecek toplam tutarla uyuşup uymadığını doğrulayın
-- Yayınlanma sonrası görüntüyü, özel alan üzerinden erişimi ve e-posta veya form çalışmasını doğrulayın, yenileme son tarihini kaydedin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kaydolmadan önce amacı ve özellikleri, sözleşme süresini ve fiyat gösterimini, yenileme ve iptal koşullarını, alan adı entegrasyonunu ve destek kapsamını kontrol edin
+- Fiyat gösteriminin gerçekte ödenecek toplam tutardan farklı olmadığını kontrol edin
+- Yayınlandıktan sonra gösterimi, kendi alan adınız üzerinden erişimi, e-posta ve formların çalışmasını kontrol edin ve yenileme son tarihini kaydedin
 
 ## Kaynaklar
 
-- JPRS (Japonya Kayıt Hizmeti): [sayfa](https://jprs.jp/) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- JPRS (Japonya Kayıt Hizmetleri): [sayfa](https://jprs.jp/) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

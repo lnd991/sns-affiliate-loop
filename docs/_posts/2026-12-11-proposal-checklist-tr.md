@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Teklif Belgesi Kullanmadan Önce Kontrol — Yazılacak Maddeçesinin ve Yapıyönün Kontrolü"
-description: "Teklif belgesi yazılmadan önce, içerilecek madde kapsamını, sorunun düzenlenmesini, dayanışı, maliyet gösterimini, gönderim yöntemini ve fiyat koşullarını doğrulayan prosedürü özetliyoruz."
+title: "Teklif yazmadan önce kontrol — bölümler ve yapı"
+description: "Teklif yazmadan önce ele alınacak bölümlerin kapsamını, müşterinin sorunlarının nasıl düzenleneceğini, kanıtları, maliyet sunumunu, gönderim yöntemini ve fiyat koşullarını doğrulamak için adım adım kılavuz."
 category: business
 translation_key: proposal-checklist
 lang: tr
 permalink: /tr/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Teklif belgesi, karşı tarafın sorununu nasıl anladığınızı ve hangi çözümle çözeceğinizi sınırlı sayfa sayısında iletir. Yazmaya başlamadan önce, neyi koyacağınızı ve hangi sırada düzenleyeceğinizi belirlemek, iddiayı ve dayanışı uyumlandırır. Madde eksikliğini doğrulama prosedürü için Teklif Belgesi Kullanmadan Önce Kontrol ve yazılanın sonradan okunması için Rapor Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Oluşturmadan önceki kontrol maddeleri
+Teklif, karşı tarafın sorunlarını nasıl anladığınızı ve hangi çözümün bunları çözdüğünü sınırlı bir alanda ileten bir belgedir. Yazmaya başlamadan önce neyi hangi sırayla koyacağınıza karar verirseniz iddialarınız ve kanıtlarınız uyumlu olur. Eksik maddeleri kontrol etmek için [Teklif belgesini göndermeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/estimate-sheet-checklist/); yazdıktan sonra tekrar okumak için [Rapor kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) da faydalıdır.
 
-Yazmaya başlamadan önce, aşağıdaki maddeleri birleştirip, her birinin cevabını hazırlayın.
+## Yazmadan önce: neleri kontrol etmeli
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Yazmaya başlamadan önce aşağıdaki maddeleri sıraya dizin ve her biri için bir cevap hazırlayın.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Yazılacak madde kapsamı | Arka plan, sorun, teklif içeriği, maliyet, yapı vb. bölüm başına yerleştirilecek madde listelenip, talep amacına göre eksik ve fazlalık bakılır mı? |
-| Sorunun düzenlenmesi | Karşı tarafın taşıdığı sorun gerçek ve varsayım olarak ayrı yazılıp, kimin hangi senaryoda yaşadığı bir cümleyle açıklanabilir mi? |
-| Teklif dayanışı | Her teklife, araştırılan kaynaklar, hesaplamalar veya geçmiş örnekler gibi dayanışlar eklenip, kaynak takip edilebilir şekilde kalır mı? |
-| Maliyet gösterimi | İlk maliyet ve devam eden maliyet ayrı yazılıp, neyin dahil olduğu neyin dahil olmadığı notlanır ve hesaplama ön koşulları birlikte yazılır mı? |
-| Gönderim yöntemi | Kağıt mı veri mi, karşı tarafın alınış yöntemi ve son tarih uygun şekilde, sadece en son sürümün ulaşması için dosya adı belirlenir mi? |
-| Fiyat koşulları | Teklifin geçerlilik süresi, ek işlem veya değişiklik durumunda nasıl ele alınacağı ve ödeme koşulları teklif belgesinin hangi bölümünde yazılır mı? |
+| Bölümlerin kapsamı | Arka plan, sorunlar, teklif içeriği, maliyet ve ekip gibi her bölüm için maddeleri listeleyip talebin amacıyla karşılaştırarak eksik veya fazla olup olmadığını görmek |
+| Sorunların düzenlenmesi | Karşı tarafın karşılaştığı sorunları gerçek ve tahmin olarak ayırarak yazmak ve her birinin kimin durumunda yaşandığını tek cümleyle açıklayıp açıklayamayacağını görmek |
+| Teklifin kanıtı | Her teklife araştırılmış belgeler, fiyat teklifleri veya geçmiş örnekler gibi destek eklemek ve kaynakları izlenebilir biçimde tutmak |
+| Maliyetlerin sunumu | Başlangıç ve devam maliyetlerini ayırmak, nelerin dahil olup olmadığını belirtmek ve tahminin varsayımlarını yazmak |
+| Gönderim yöntemi | Kâğıt veya veriyi alıcının alma yöntemine ve son tarihe uydurmak, yalnızca en son sürümün ulaşması için dosya adını belirlemek |
+| Fiyat koşulları | Teklifin geçerlilik süresini, ek iş veya değişikliklerde nasıl davranılacağını ve ödeme koşullarını teklifin neresine yazacağınıza karar vermek |
 
-## Gönderimden önceki kontrol
+## Göndermeden önce
 
-Gönderilmeden önce, alıcının adı ve teklifin kapsam süresinin güncel olduğunu tekrar okuyun. Metindeki iddiayla dayanışın aynı bölümde karşılık olup olmadığını ve tutarın metin ve tabloda uyuşup uymadığını tek tek karşılaştırın. Karşı tarafın okuyacağı sırayla sonuç önce konulmuş ve bölümler bu sıraya göre düzenlenmiş mi teyit edin.
+Göndermeden önce, alıcının adını ve teklifin kapsadığı dönemin güncel olup olmadığını okuyarak kontrol edin. Metindeki iddiaların ve kanıtların aynı bölümde karşılık gelip gelmediğini ve maliyet rakamlarının tablo ile metin arasında tutarsız olup olmadığını tek tek eşleştirin. Ayrıca yapının, karşı tarafın okuma sırası varsayılarak sonucu önce koyup koymadığını kontrol edin.
 
 ## Özet
 
-- Yazmadan önce, içerilecek madde kapsamını, sorunun düzenlenmesini, dayanışı, maliyet gösterimini, gönderim yöntemini ve fiyat koşullarını bir liste halinde doğrulayın
-- Gönderilmeden önce, alıcıyı ve kapsam süresini, iddiayla dayanışın karşılığını ve tutarın birliği üzerinde tekrar gözden geçirin
-- Sonucu önce koyun ve bölümleri okuma sırasıyla yeniden düzenleyip ardından gönderin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmadan önce bölümlerin kapsamını, sorunların nasıl düzenlendiğini, kanıtları, maliyetlerin sunumunu, gönderim yöntemini ve fiyat koşullarını bir liste halinde kontrol edin
+- Göndermeden önce alıcıyı ve kapsanan dönemi, iddialar ile kanıtların karşılıklılığını ve maliyet rakamlarının tutarlılığını gözden geçirin
+- Sonucu önce koyun, bölümleri okuma sırasına göre yeniden düzenleyin ve ardından gönderin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

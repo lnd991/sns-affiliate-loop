@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Rapor Kullanmadan Önce Kontrol — Sonucun Yerinin ve Dayanışın Yazılış Şeklinin Kontrolü"
-description: "Rapor yazılmadan önce, yazılacak madde kapsamını, sonucun yerini, dayanışın yazılış şekli, grafik tablonun varlığını, gönderim yöntemini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Rapor yazmadan önce kontrol — sonucun yeri ve kanıtın yazım şekli"
+description: "Rapor yazmadan önce bölümlerin kapsamını, sonucun konumunu, kanıtın nasıl yazılacağını, şekil ve tabloların eklenip eklenmeyeceğini, teslim yöntemini ve fiyat koşullarını kontrol etmek için adım adım rehber."
 category: business
 translation_key: report-checklist
 lang: tr
 permalink: /tr/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Araştırma sonuçları kısa bir şekilde toplanıp iletildiğinde, rapor yapısının belirlenmiş olması okuyucunun şaşırmasını önler. Sonucun önce mi yoksa dayanışın sonra mı yazılacağına karar verilirse yazım daha kolay olur. Toplantı kaydı için Toplantı Defteri Kullanmadan Önce Kontrol ve teklif şekli için Teklif Belgesi Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Araştırma sonuçlarını kısaca özetlerken, oturmuş bir rapor yapısı okuyucunun kaybolmasını önler. Sonucun başa mı yoksa kanıtın sonraya mı konacağına baştan karar vermek yazmayı kolaylaştırır. Toplantı tutanakları için [tutanak kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/minutes-checklist/); teklifin şekli için [teklif yazmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/proposal-checklist/) yazısı da faydalı olur.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Yazmadan önce kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Yazmadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Yazılacak madde kapsamı | Amaç, sonuç ve sorun tamamlanmış mı? |
-| Sonucun yeri | Başa mı yoksa sona mı koyulacağına karar verilmiş mi? |
-| Dayanışın yazılış şekli | Sayı dayanağı gösterilebiliyor mu? |
-| Grafik tablonun varlığı | Tablo veya grafik eklenecek mi karar verilmiştir mi? |
-| Gönderim yöntemi | Baskı mı veri mi, talep var mı? |
-| Fiyat koşulları | Baskı maliyeti anlaşılmıştır mi? |
+| Bölümlerin kapsamı | Amaç, sonuç ve sorunların hepsinin ele alınıp alınmadığı |
+| Sonucun konumu | Başa mı yoksa sona mı konacağına karar verilip verilmediği |
+| Kanıtın yazım şekli | Rakamların kaynağını gösterip gösteremeyeceğiniz |
+| Şekiller ve tablolar | Tablo veya grafik eklenmesine karar verilip verilmediği |
+| Teslim yöntemi | Basılı mı yoksa veri olarak mı istendiğinin belirtilip belirtilmediği |
+| Fiyat koşulları | Basım maliyetinin net olup olmadığı |
 
-## Gönderimden önceki kontrol
+## Teslim etmeden önce
 
-Yazım bittikten sonra, sonuç ile dayanışın uyuşup uymadığını tekrar okuyun. Sayıların metin ve tabloda uyuşmadığını da doğrulayın. Uzun olduğunda, özetin baştan eklenip ardından gönderin.
+Yazmayı bitirdikten sonra geri okuyarak sonuç ile kanıtın birbirine karşılık geldiğini kontrol edin. Rakamların metin ile tablo arasında çelişmediğini de kontrol edin. Uzunsa, teslim etmeden önce başa bir özet ekleyin.
 
 ## Özet
 
-- Yazmadan önce madde kapsamını, sonucun yerini, dayanışı, grafik tablonun varlığını, gönderim yöntemini ve maliyeti kontrol edin
-- Gönderilmeden önce, sonucu ve dayanışı, metin ve tablodaki sayıları tekrar okuyun
-- Uzun olduğunda, özeti başta ekleyin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmadan önce bölümlerin kapsamını, sonucun konumunu, kanıtı, şekil ve tabloları, teslim yöntemini ve maliyeti kontrol edin
+- Teslim etmeden önce sonuç ile kanıtı ve metin ile tablodaki rakamları geri okuyun
+- Uzunsa başa bir özet ekleyin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün Uygun Şekilde Yaygınlaştırılması ve Uygulanması için Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

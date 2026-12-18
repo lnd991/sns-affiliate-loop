@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "AI içerik üretim aracı kullanmadan önce kontrol — taslak kaynak doğrulama ve gerçeklik denetimi"
-description: "AI içerik üretim aracıyla taslak oluştururken, kaynak denetimi, rakam ve özel ad doğrulaması, ifade gözden geçirme adımlarını özetliyoruz."
+title: "Yapay zekâ makale yazma araçları: kaynakları kontrol etme ve taslağı doğrulama"
+description: "Yapay zekâ makale yazma aracıyla taslak hazırlarken kaynakları kontrol etme, sayıları ve özel adları doğrulama ve ifadeleri gözden geçirme adımları."
 category: business
 translation_key: ai-article-writing-checklist
 lang: tr
 permalink: /tr/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
-AI içerik üretim aracıyla taslak hazırlansa bile, yayınlanmadan önceki kontrol prosedürü kişinin yapması zorunludur. Özellikle rakam ve özel adların dayanağına bakılmalı, ifadelerdeki gösterim ve koşullar gerçek içerikle çakışmıyor mu gözden geçirilmelidir. İçerik pazarlama için İçerik pazarlamasının yürütülme şekli ve reklamlı makale kontrolü için Makaleye reklam eklenmeden önce görüntü, içerik ve ortaklık kontrolü yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Taslak yapay zekâ makale yazma aracıyla hazırlansa bile, yayın öncesi kontrolleri bir kişinin yapması gerekir. Özellikle sayıların ve özel adların dayanağını doğrulayın; gösterim ve koşullarla ilgili ifadelerin gerçek bilgilerle örtüşüp örtüşmediğini gözden geçirin. Ne yayınlayacağınızı planlamak için içerik pazarlamasını nasıl yürüteceğinize, reklam içeren makaleler için de bir makaleye satış ortaklığı reklamı eklemeden önce gösterim, içerik ve ortaklık koşullarını kontrol etmeye bakabilirsiniz.
 
 ## Yayınlamadan önceki kontrol maddeleri
 
-Taslak hazır olduktan sonra aşağıdaki maddeleri kontrol edin.
+Taslak hazır olduktan sonra aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kaynak | İddiayanın dayanağı olan birincil kaynak doğrulanmış ve kontrol tarihi kaydedilmiş mi? |
-| Rakam | Rakamlar ve istatistikler, kaynaktaki yazımla uyuşmak üzere aktarılmış mı? |
-| Özel ad | Şirket adı, ürün adı, kişi adı gibi yazıtlarda hata yok mu? |
-| Koşul ifadesi | Ücret, süre, koşul gibi gösterimler gerçek içerikle çakışmıyor mu? |
-| Kesinleştirme ifadesi | Dayanağı yoksa kesinleştirme, etki garantisi, sıralama iddiası içeriyor mu? |
-| Metin düzeni | Okuyucuya uygun sıra ve tekrarlayan açıklama yok mu? |
+| Kaynak | Bir iddianın arkasındaki birincil materyal doğrulanabiliyor ve kontrol tarihi kaydedilmiş mi? |
+| Sayılar | Sayılar ve istatistikler kaynaktaki ifadeyle aynen aktarılmış mı? |
+| Özel adlar | Şirket adları, ürün adları, kişi adları ve diğer özel adlar doğru yazılmış mı? |
+| Koşul ifadeleri | Fiyat, süre, koşul gibi gösterimler gerçek bilgilerle örtüşüyor mu? |
+| Kesinlik ifadeleri | Dayanaksız iddialar, etkinlik garantileri veya sıralama iddiaları içeriyor mu? |
+| Yazım ve yapı | Sıralama anlamı okuyucuya açık biçimde aktarıyor ve tekrarlanan açıklama yok mu? |
 
-## Gözden geçirme şekli
+## İnceleme nasıl yapılır
 
-Kontrol, gerçeklik denetimi ve metin incelemesi olarak iki ayrı aşamaya ayrılır. Önce kaynak ve rakamlar karşılaştırılır, sonra koşul ve kesinleştirme ifadeleri incelenir. Son olarak, okunup anlaşılması zor bölümler düzenlenir. Görüntüleme yaklaşımı için Japonya Tüketici İşleri Ajansı kaynaklarından da yararlanabilirsiniz.
+Doğrulamayı yazının incelenmesinden ayırın. Önce kaynakları ve sayıları çapraz kontrol edin, ardından koşul ifadelerini ve kesin iddiaları inceleyin. Son olarak taslağın tamamını okuyup anlaşılması zor bölümleri düzeltin. Gösterimlerin nasıl ele alınması gerektiği için Tüketici İşleri Ajansı materyallerine de başvurabilirsiniz.
 
 ## Özet
 
-- Yayınlamadan önce kaynak, rakam, özel ad, koşul ifadesi, kesinleştirme ifadesi ve metin düzenini kontrol edin
-- Gerçeklik karşılaştırması ve metin incelemesini ayırarak, dayanağı yoksa kesinleştirmeyi bırakmayın
-- Reklam içeren makalelerde gösterim ve ortaklık koşullarını da birlikte kontrol edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yayınlamadan önce kaynakları, sayıları, özel adları, koşul ifadelerini, kesinlik ifadelerini ve yazım ile yapıyı kontrol edin
+- Doğrulamayı yazının incelenmesinden ayırın ve dayanaksız iddia bırakmayın
+- Reklam içeren makaleler için gösterim ve ortaklık koşullarını da kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Kumaş Bantı Kullanmadan Önce Kontrol — Yapıştırılan Yüzeyin ve Kesme Şeklinin Kontrolü"
-description: "Kumaş bantı kullanmadan önce, yapıştırılan yüzeyin kapsamını, bant genişliğini, kesme şekli, çıkarma şekli, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Kumaş bant almadan önce — yapıştırılacak yüzey ve kesme şekli kontrolü"
+description: "Kumaş bant kullanmaya başlamadan önce yapıştırılacak yüzeyin kapsamını, bant genişliğini, kesme şeklini, soyma şeklini, saklama yöntemini ve fiyat koşullarını adım adım kontrol etme rehberi."
 category: desk
 translation_key: cloth-tape-checklist
 lang: tr
 permalink: /tr/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kutu kapatmak veya zemindeki kablolara geçici olarak sabitlemek için kullanılan kumaş bantı, yapıştırılan yüzeyin türünü ve elle mi yoksa bir aletle mi kesileceğini önce belirlemek yeniden yapıştırmayı azaltır. Kumaş tabanlı bant elle parçalanabilirken, kesim keskin olma eğiliminde olduğu için, kesme yönü ve uzunluk kullanılmadan önce belirlenmelidir. Malı birleştirmeden önce Kraft Kağıdı Kullanmadan Önce Kontrol ve gönderirken kullanılan kap için Zarf Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın almadan önceki kontrol maddeleri
+Kumaş bant, karton kutuları kapatırken veya zemine serilen kabloları geçici olarak sabitlerken kullanılır. Yapıştıracağınız yüzeyin türünü ve elle mi aletle mi keseceğinizi önceden belirlemek yeniden yapıştırmayı azaltır. Kumaş tabanlı bant elle yırtılabilir, ancak kesim kenarı eğik kalma eğilimindedir; bu nedenle kesme yönünü ve hedef uzunluğu kullanmadan önce belirleyin. Eşyaları paketlemeden önce kraft kağıt almadan önce kontrol ve gönderirken kullanılan kap için zarf almadan önce kontrol yazılarına da göz atabilirsiniz.
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Almadan önce aşağıdaki maddeleri sırayla belirleyin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| Yapıştırılan yüz kapsamı | Karton, plastik, metal veya boyalı yüzeylerin hangisine yapıştırılacağı belirlenmiş mi? |
-| Bant genişliği | Sabitlenecek nesnenin büyüklüğüne uygun genişlik kılavuzdan seçilebiliyor mu? |
-| Kesme şekli | Elle mi yoksa makas veya cutler kullanılıp kullanılacağına karar verilmiştir mi? |
-| Çıkarma şekli | Yavaşça çekilip, yapıştırma izinin az bırakacağı yön doğrulanmıştır mı? |
-| Saklama yöntemi | Kesilen uç kalmaksızın kuru bir yerde saklanabiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yapıştırılacak yüzeyin kapsamı | Karton, plastik, metal veya boyalı yüzeylerden hangisine yapıştıracağınızı belirlediniz mi? |
+| Bant genişliği | Sabitleyeceğiniz nesnenin boyutuna uygun genişliği kılavuzdan seçebiliyor musunuz? |
+| Kesme şekli | Elle mi yoksa makas ya da maket bıçağı mı kullanacağınıza karar verdiniz mi? |
+| Soyma şekli | Yavaşça çekildiğinde yapışkan izini az bırakacak yönü doğruladınız mı? |
+| Saklama yöntemi | Kesilen ucu katlamadan kuru bir yerde saklayabiliyor musunuz? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiğini ve gerçekte ödenecek toplam tutarı net görebiliyor musunuz? |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonra
 
-Yapıştıktan sonra, uçları parmakla basıp kıvranıp kıvranmadığını görün. Elle kesildiğinde, keskinin eğik olup olmadığını kontrol edin, eğikse bir sonraki sefer parçalama yönünü değiştirin. Kaldırırken yüzeyi zarar görmemesi için, yavaşça ve düşük açıyla çekin.
+Yapıştırdıktan sonra kenarlara parmağınızla bastırıp kalkıp kalkmadığını kontrol edin. Elle kestiğinizde kesim kenarının eğik olup olmadığını kontrol edin; eğikse bir sonraki sefer yırtma yönünü değiştirin. Sökerken yüzeye zarar vermemek için yavaşça ve düşük açıyla çekin.
 
 ## Özet
 
-- Kullanmadan önce, yapıştırılan yüzeyin kapsamını, bant genişliğini, kesme şekli, çıkarma şekli, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Yapıştıktan sonra, uçların kıvranıp kıvranmadığını ve keskinin eğik olup olmadığını görün
-- Kaldırırken yüzeyi zarar görmemesi için, yavaşça ve düşük açıyla çekin
+- Almadan önce yapıştırılacak yüzeyin kapsamını, bant genişliğini, kesme şeklini, soyma şeklini, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Yapıştırdıktan sonra kenarın kalkıp kalkmadığını ve kesim kenarının eğik olup olmadığını kontrol edin
+- Sökerken yüzeye zarar vermemek için yavaşça ve düşük açıyla çekin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Şeffaf bant almadan önce kontrol — yapıştırılacak nesne ve yüzey](/sns-affiliate-loop/tr/2026/12/11/cellophane-tape-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

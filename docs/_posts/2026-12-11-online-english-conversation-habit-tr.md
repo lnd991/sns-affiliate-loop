@@ -1,47 +1,48 @@
 ---
 layout: post
-title: "Çevrimiçi İngilizce konuşturmaya devam etme yöntemi — evden çalışma arasında öğrenme prosedürü"
-description: "Evden çalışma arasında çevrimiçi İngilizce konuşturmaya devam ederken, ders zaman diliminin belirlenmesi, ses ortamının kontrolü ve ön hazırlık ile gözden geçirme prosedürünü düzenliyoruz."
+title: "Çevrimiçi İngilizce konuşma derslerini sürdürülebilir kılmak – evden çalışma aralarında çalışma adımları"
+description: "Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders saatlerini nasıl belirleyeceğinizi, ses ortamınızı nasıl kontrol edeceğinizi ve nasıl hazırlanıp gözden geçireceğinizi açıklıyoruz."
 category: learn
 translation_key: online-english-conversation-habit
 lang: tr
 permalink: /tr/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
-Evden çalışma sırasında çevrimiçi İngilizce konuşturmaya devam etmek için ders zaman dilimi ve hazırlık prosedürünü önceden belirlemek, iş akışını bozmadan öğrenmeye devam etmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrası kontrol maddelerini düzenliyoruz. Öğrenme zamanının düzenlenmesi için evden çalışma öğrenme planı ve okuma ile not alışkanlığı için çevrimiçi kitapla öğrenmeye devam etme yöntemi sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders zaman aralığını ve hazırlık adımlarını önceden belirlemek, işin akışını bozmadan öğrenmeyi sürdürmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrasında kontrol edilecek maddeleri sıralıyoruz. Çalışma süresini nasıl düzenleyeceğiniz için evden çalışma öğrenme planı yazısına, okuma ve not alma alışkanlıkları için de e-kitaplarla öğrenmeyi sürdürme yöntemi yazısına göz atabilirsiniz.
 
-## Ders Öncesi Karar Verilecekler
+## Dersten önce karar verin
 
 Önce aşağıdaki maddeleri belirleyin.
 
-| Kontrol Maddesi | Karar Verilecekler |
+| Kontrol maddesi | Karar verilecekler |
 | --- | --- |
-| Amaç | Dersle edinilmek istenen şey (toplantıda konuşma, materyal açıklaması gibi) net mi |
-| Zaman dilimi | İşin kesim noktasında zorlanmadan alınabilecek bir zaman dilimi mi |
-| Ortam | Sessiz bir yer ve stabilize edilmiş iletişim ortamı temin edilebiliyor mu |
-| Ekipman | Mikrofon ve hoparlör (veya kulaklık) işlevinin kontrol edildiği |
+| Amaç | Derslerden kazanmak istediğinizin net olup olmadığı (toplantıda konuşmak veya materyal açıklamak gibi) |
+| Zaman aralığı | İşinizdeki doğal bir molaya denk gelen, zorlanmadan ders alabileceğiniz bir zaman olup olmadığı |
+| Ortam | Sessiz bir yer ve istikrarlı bir bağlantı sağlayıp sağlayamayacağınız |
+| Ekipman | Mikrofon ve hoparlörün (veya kulaklığın) çalıştığını kontrol edip etmediğiniz |
 
-Ses kontrol prosedürü için web toplantısı ses denetimi sayfasına göz atabilirsiniz.
+Ses kontrolü prosedürü için web toplantısı ses kontrolü yazısına da göz atabilirsiniz.
 
-## Ders İçindeki Kontrol
+## Ders sırasındaki kontrol
 
-Ders sırasında karşılıktan konuşulan sesin seviyesini ve mikrofon konumunu kontrol edin, anlaşılamıyorsa yerinde tekrar isteyin. Anlaşılamayan ifadeleri not edip sonra kontrol edebilir hale getirin.
+Ders sırasında ses düzeyinin karşınızdakini duymanızı sağlayıp sağlamadığını ve mikrofon konumunun doğru olup olmadığını kontrol edin; duyamıyorsanız anında tekrar etmesini isteyin. Anlamadığınız ifadeleri not alın ki sonrasında kontrol edebilin.
 
-## Ders Sonrası Gözden Geçirme
+## Ders sonrası gözden geçirme
 
-Ders sonrasında not alınan ifadeleri kontrol edin ve sonraki ders için kullanılacak ifadelere karar verin. Ders kayıtlarını öğrenme planıyla birlikte tutmak devam etmeyi kolaylaştırır. İş arası öğrenme progresörü verirken Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın evden çalışma ile ilgili materyallerinden de faydalanabilirsiniz.
+Ders sonrasında not aldığınız ifadeleri gözden geçirin ve bir sonraki derste kullanacağınız ifadelere karar verin. Ders kayıtlarını öğrenme planınızla birlikte tutmak devam etmeyi kolaylaştırır. İşler arasında öğrenmede ilerlerken Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın evden çalışmanın nasıl yürütüleceğine ilişkin materyallerinden de yararlanabilirsiniz.
 
 ## Özet
 
-- Amaç, ders zaman dilimi, ortam ve ekipmanı önceden belirleyip ders öncesi ses işlevini kontrol edin
-- Ders sırasında anlaşımları ve konuşma durumunu kontrol edin, anlaşılamayan ifadeleri not edin
-- Ders sonrasında not alınan ifadeleri gözden geçirin ve sonraki ders için ifadelere karar verin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Amacı, ders zaman aralığını, ortamı ve ekipmanı önceden belirleyin ve dersten önce sesin çalıştığını kontrol edin
+- Ders sırasında dinleme ve konuşma durumunu kontrol edin, anlamadığınız ifadeleri not alın
+- Ders sonrasında not aldığınız ifadeleri gözden geçirin ve bir sonraki derste kullanacağınız ifadelere karar verin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワーク関連情報»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışma (Telework) ile İlgili Bilgiler»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

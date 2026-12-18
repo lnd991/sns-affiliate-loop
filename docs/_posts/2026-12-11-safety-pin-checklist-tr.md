@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Güvenlik ignesi kullanmadan önce kontrol — sabitlenecek eşya ve yerinin kontrolü"
-description: "Güvenlik ignesini kullanmadan önce, sabitlenecek eşyanın kapsamını, yerini, kullanımını, boyutunu, açma-kapama yolunu ve fiyat koşullarını rehberde nasıl kontrol edeceğinizi adım adım özetliyoruz."
+title: "Çengelli iğne kullanmaya başlamadan önce: neyi tutturacağınızı ve nerede saklayacağınızı kontrol"
+description: "Çengelli iğne kullanmaya başlamadan önce kılavuzda nelerin doğrulanacağına dair rehber: tutturulacakların kapsamı, saklama yeri, kullanım şekli, boyut, açma-kapama yöntemi ve fiyat koşulları."
 category: desk
 translation_key: safety-pin-checklist
 lang: tr
 permalink: /tr/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeler veya küçük eşyaları sabitlemek için güvenlik ignesini kullanmayı düşünebilirsiniz. Seçmeden önce, sabitleyeceğiniz eşyanın kapsamını ve yerleştirileceği yeri kontrol etmek önemlidir. İlgili kontrolleri, itici pin kullanımdan önce kontrolü ve maske bantı kullanımdan önce kontrolü makalelerinde de inceleyebilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Belgeleri veya küçük eşyaları tutturmak için çengelli iğne düşünebilirsiniz. Seçmeden önce, neyi tutturacağınızın kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için [Raptiye almadan önce: neyi tutturacağınız ve nereye koyacağınız](/sns-affiliate-loop/tr/2026/12/11/push-pin-checklist/) ve [Maskeleme bandı almadan önce: nereye yapıştıracağınız ve boyut kontrolü](/sns-affiliate-loop/tr/2026/12/11/masking-tape-checklist/) yazılarına bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmaya başlamadan önceki kontroller
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Sabitlenecek eşyanın kapsamı | Sabitlenecek nesne belgede belirtilmiş mi? |
-| Yerleştirme yeri | Gerçekten koyulacak yer belgeden anlaşılıyor mu? |
-| Kullanım | Kullanım talimatları belgeden onaylanabiliyor mu? |
-| Büyüklük | Büyüklük belgeden anlaşılıyor mu? |
-| Açma-kapama yöntemi | Açma-kapama yöntemi belgeden onaylanabiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Tutturulacakların kapsamı | Kılavuzun hangi eşyaları tutturacağınızı netleştirip netleştirmediği |
+| Saklama yeri | Kılavuzun gerçekten nereye koyacağınızı netleştirip netleştirmediği |
+| Kullanım şekli | Kullanım adımlarını kılavuzda doğrulayıp doğrulayamadığınız |
+| Boyut | Kılavuzun boyutu netleştirip netleştirmediği |
+| Açma ve kapama | Açma ve kapamanın nasıl yapıldığını kılavuzda doğrulayıp doğrulayamadığınız |
+| Fiyat koşulları | Fiyat gösteriminin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullandıktan sonraki kontrol
+## Kullanmaya başladıktan sonraki kontrol
 
-Kullandıktan sonra gerçekten bir nesneyi sabitleyip koyduğunuz yerde rahat kullanılabilirliğini kontrol edin. Açma-kapama zor olduğunda, kullanım yöntemini veya yerleştirme yerini gözden geçirin.
+Kullanmaya başladığınızda gerçekten birkaç eşya tutturun ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin. Açıp kapatmak zorsa kullanım şeklinizi ve saklama yerinizi gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce sabitlenecek eşyanın kapsamını, yerleştirme yerini, kullanımını, büyüklüğünü, açma-kapama yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra gerçekten nesneyi sabitleyip koyduğunuz yerde rahat kullanılabilirliğini kontrol edin
-- Açma-kapama zor olduğunda kullanım yöntemini veya yerleştirme yerini gözden geçirin
+- Başlamadan önce tutturulacakların kapsamını, saklama yerini, kullanım şeklini, boyutu, açma-kapama yöntemini ve fiyat koşullarını kontrol edin
+- Başladıktan sonra eşyaları gerçekten tutturun ve koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin
+- Açıp kapatmak zorsa kullanım şeklinizi ve saklama yerinizi gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde yaygınlaştırılması ve uygulanmasına ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Sketch defterini kullanmadan önce denetim — kullanılan boyama malzemesi ve kağıt kalınlığının kontrolü"
-description: "Sketch defterini kullanmadan önce, kullanılan boyama malzemesini, kağıt kalınlığını, bağlama yolunu, sayfa sayısını, saklama yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Sketch defteri satın almadan önce — kullandığınız boyama malzemesi ve kâğıt kalınlığının kontrolü"
+description: "Sketch defteri edinmeden önce kullandığınız boyama malzemesini, kâğıt kalınlığını, cildi, sayfa sayısını, saklamayı ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: learn
 translation_key: sketchbook-checklist
 lang: tr
 permalink: /tr/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Öğrendikleriği resimle özetlerken sıraya bakmadan tek bir deftere yazabilmek düzenlemeyi kolaylaştırır. Sketch defteri, kullanılan boyama malzemesi ile kağıt kalınlığının uygun olup olmamasına göre yazım keyfi değişir, bu yüzden önce karar verilir. Kağıtın altına koyulacak araç için yazma tahtası kullanımdan önce denetimi ve yazım devam eden kağıdı sabitlemek için panoya yapıştırma cihazı kullanımdan önce denetimi makalelerine de bakabilirsiniz. İlgili makaleler olarak kılıfına kapatılabilir defter kullanımdan önce denetimi — sarmak istenen kitap ve çıkarılıp takılması kontrolü ve durdurma cihazı kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Öğrendiklerinizi şemalarla özetlerken sıraya bakmadan tek bir deftere yazabilmek düzenlemeyi çok kolaylaştırır. Sketch defterinde kullandığınız boyama malzemesi ile kâğıt kalınlığı uyumlu olup olmamasına göre yazma deneyimi değişir; bu yüzden önce bunlara karar verin. Kâğıdın altına koyacak bir şey için yazma tahtası kullanımdan önce denetimi, gevşek sayfaları sabitlemek için panoya yapıştırma cihazı kullanımdan önce denetimi makalelerine bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Kullanılan boyama malzemesi | Kurşun kalemi mi yoksa su kullanan malzeme mi? |
-| Kağıt kalınlığı | Arka yüzüne sızmaz kalınlıkta mı? |
-| Bağlama yolu | Açıldığında düz durabiliyor mu? |
-| Sayfa sayısı | Yazılmak istenen miktar için yeterli mi? |
-| Saklama yöntemi | Yazım biten sayfa kapatılarak koyulabiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Çizim malzemesi | Kurşun kalem mi yoksa su bazlı bir malzeme mi kullanılacak |
+| Kâğıt kalınlığı | Arka yüze geçmeyecek kadar kalın mı |
+| Cilt | Açıldığında tam yatıyor mu |
+| Sayfa sayısı | Doldurmayı planladığınız miktar için yeterli mi |
+| Saklama | Bitmiş sayfaları kapatıp kaldırabiliyor musunuz |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar açık mı |
 
-## Kullanıma başladıktan sonraki kontrol
+## Kullanmaya başladıktan sonra
 
-Yazmaya başladığınızda, ön ve arka yüzde aynı malzemeyi deneyerek sızdırış şeklini kontrol edin. Su kullanan malzemeyle kağıt dalgalansa, sıkıp kurutun. Yazım biten sayfa kapatılarak düz bir yere koyulur ve köşesinin katlanmaması sağlanır.
+Yazmaya başlayınca aynı malzemeyi bir sayfanın her iki yüzünde deneyin ve ne kadar geçtiğine bakın. Su bazlı malzeme kullanınca kâğıt dalgalanıyorsa bastırıp kurumaya bırakın. Bitmiş sayfaları, köşeleri bükülmesin diye defteri düz bir yere koymadan önce kapatın.
 
 ## Özet
 
-- Kullanmadan önce kullanılan boyama malzemesini, kağıt kalınlığını, bağlama yolunu, sayfa sayısını, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Yazmaya başladığında ön ve arka yüzde sızdırış şeklini kontrol edin
-- Dalgalansa sıkıp kurutun ve düz bir yere saklayın
+- Satın almadan önce çizim malzemesini, kâğıt kalınlığını, cildi, sayfa sayısını, saklamayı ve fiyat koşullarını kontrol edin
+- Kullanmaya başlayınca her iki yüzde geçirgenliği kontrol edin
+- Kâğıt dalgalanırsa bastırıp kurutun, sonra düz şekilde saklayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Yanıltıcı Gösterim Yasası vb.»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)

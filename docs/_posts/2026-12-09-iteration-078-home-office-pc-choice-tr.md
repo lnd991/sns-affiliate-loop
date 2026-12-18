@@ -1,51 +1,53 @@
 ---
 layout: post
-title: "Evden e�alışma dize�ste� bilgisayar ve masae�ste� bilgisayar  Ekullanıma ge�re see�im"
-description: "Evde uzun se�reli iŁEyapıldığında, dize�ste� bilgisayar veya masae�ste� bilgisayar e�zerinde karar verilmesi gerekir. İşletim sistemi gereksinimleri ve iŁEie�eriğine ge�re see�im noktaları ae�ıklanır."
+title: "Evden çalışma için dizüstü mü masaüstü bilgisayar mı — kullanım durumuna göre seçim"
+description: "Evde uzun süre çalışırken dizüstü bilgisayar ile masaüstü bilgisayar arasında karar vermeniz gerekir. İşletim sistemi gereksinimleri ve yaptığınız işe göre kontrol edilecek noktaları düzenler."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: tr
 permalink: /tr/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evde iŁEyapıldığında, dize�ste� bilgisayar mı yoksa masae�ste� bilgisayar mı see�ileceği iŁEie�eriğine ge�re değişir. Hareketlilik isteniyorsa dize�ste� bilgisayar, genişletilebilirlik veya performans isteniyorsa masae�ste� bilgisayar daha uygundur. Burada işletim sistemi gereksinimleri ve iŁEie�eriğine ge�re karar verme noktaları ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evde çalışırken dizüstü bilgisayar mı yoksa masaüstü bilgisayar mı seçeceğiniz, yaptığınız işe bağlıdır. Hareketliliğe ihtiyacınız varsa dizüstü bilgisayar size uygundur; genişletilebilirlik veya performans gerekiyorsa masaüstü bilgisayar uygundur. Bu yazı, işletim sistemi gereksinimlerine ve yaptığınız işe göre karar verme noktalarını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
 ## İşletim sistemi gereksinimleri
 
-İŁEbilgisayarı olsa bile, işletim sistemi destek durumu ve e�alışma gereksinimleri kontrol edilmelidir. Microsoft, Windows 10 desteğini 2025 Ekim 14'te sona erdirmiŁEve Windows 11'i temel almaktadır. Windows 11'de CPU, TPM 2.0, Ge�venli e�nye�kleme gibi gereksinimleri karşılamak gerekir.
+İş bilgisayarı olsa bile işletim sisteminin destek durumunu ve çalışma gereksinimlerini kontrol etmeniz gerekir. Microsoft, Windows 10 desteğini 14 Ekim 2025'te sona erdirdi ve Windows 11'i temel aldı. Windows 11'de CPU, TPM 2.0 ve Güvenli Önyükleme gibi gereksinimleri karşılamanız gerekir.
 
-## Kullanıma ge�re de�şünce şekli
+## Kullanım durumuna göre düşünme
 
-- Belge oluşturma veya ofis ie�indeki hafif işler, hareket sırasında iŁEyapılması durumunda dize�ste� bilgisayar yeterli olabilir
-- Video de�zenleme veya aynı anda birden fazla yazılım kullanımı, genişletilebilirlik istenen durumlarda masae�ste� bilgisayar değerlendirilir
+- Belge hazırlama, hafif ofis içi işler veya hareket halindeyken çalışma için dizüstü bilgisayar yeterli olabilir.
+- Video düzenleme, aynı anda birkaç programla çalışma veya genişletilebilirlik gerektiğinde masaüstü bilgisayar düşünün.
 
-## Onay adımları
+## Kontrol prosedürü
 
-1. İŁEie�eriğine ge�re dize�ste� bilgisayar mı masae�ste� bilgisayar mı kararı verilir
-2. İşletim sistemi destek sonu ve e�alışma gereksinimleri kontrol edilir
-3. Satın e�nceden garanti ve iade koşulları birden kontrol edilir
+1. Yaptığınız işe göre dizüstü bilgisayar ile masaüstü bilgisayar arasında karar verin
+2. İşletim sistemi destek sonunu ve çalışma gereksinimlerini kontrol edin
+3. Satın almadan önce garanti ve iade koşullarını yukarıdakilerle birlikte kontrol edin
 
-## Kullanımdan geriye doğru doğru see�im
+## Kullanım durumundan geriye doğru seçim
 
-Model see�ilmeden e�nce, iŁEie�eriği yazıya de�ke�le�r.
+Model seçmeden önce yaptığınız işi yazıya dökün.
 
-1. Hareket sırasında veya dışarıda iŁEyapılacaksa dize�ste� bilgisayar temel alınarak değerlendirilir
-2. Aynı anda birden fazla yazılım kullanımı, genişletilebilirlik e�n planda e�ıkarsa masae�ste� bilgisayar değerlendirilir
-3. Her ikisi ie�in de, işletim sistemi destek durumu ve e�alışma gereksinimleri karşılanıyor mu kontrol edilir
-4. Garanti ve iade koşulları kontrol edildikten sonra satın alma kararı verilir
+1. Hareket halindeyken veya dışarıda çalışıyorsanız dizüstü bilgisayarı başlangıç noktası olarak düşünün
+2. Aynı anda birkaç programla çalışıyorsanız veya genişletilebilirliğe önem veriyorsanız masaüstü bilgisayar düşünün
+3. Her iki durumda da işletim sistemi destek durumunun ve çalışma gereksinimlerinin karşılandığını kontrol edin
+4. Garanti ve iade koşullarını kontrol ettikten sonra satın alma kararını verin
 
-İlişkili olarak, evden e�alışma bilgisayarının ge�ncellemesi ve bakımı ile evden e�alışma fare ve klavye de incelenebilir.
+İlgili okuma: [Evden çalışma için bilgisayar güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve evden çalışma için fare ve klavye.
 
-## e�zet
+## Özet
 
-- Evden e�alışma bilgisayar see�imi, hareketlilik mi genişletilebilirlik mi e�zerinde dize�ste� bilgisayar mı masae�ste� bilgisayar mı kararı verir
-- İşletim sistemi destek sonu ve e�alışma gereksinimleri kontrol edilir, satın e�nceden gereksinim karşılanıp karşılanmadığı doğrulanır
-- Masae�ste� bilgisayar performans ve genişletilebilirlik, dize�ste� bilgisayar taşınabilirlik temel alınarak see�ilir
+- Evden çalışma için bilgisayar seçiminde hareketlilik ile genişletilebilirlik arasında dizüstü bilgisayar mı masaüstü bilgisayar mı olacağına karar verin
+- İşletim sistemi destek sonunu ve çalışma gereksinimlerini kontrol edin, satın almadan önce karşılandığını doğrulayın
+- Performans ve genişletilebilirlik için masaüstü bilgisayar, taşınabilirlik için dizüstü bilgisayar seçin
 
 ## Kaynaklar
 
-- Microsoft «Windows 11 e�zellikleri ve Sistem Gereksinimleri»: [sayfa](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrol edildi: 2026-12-09)
-- Microsoft «Windows 10, Windows 8.1, Windows 7 Desteği Sonu»: [sayfa](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrol edildi: 2026-12-09)
-
+- Microsoft "Windows 11 özellikleri ve sistem gereksinimleri": [Sayfa](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrol edildi: 2026-12-09)
+- Microsoft "Windows 10, Windows 8.1 ve Windows 7 için destek sonu": [Sayfa](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrol edildi: 2026-12-09)

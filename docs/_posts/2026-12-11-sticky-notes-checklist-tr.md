@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Yapışkan notu kullanmadan önce denetim — yapıştırmak istenen yer ve boyutun kontrolü"
-description: "Yapışkan notu kullanmadan önce, yapıştırmak istenen yeri, boyutunu, kullanımını, adedini, saklama yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Yapışkan notlar satın almadan önce: yapıştırılacak yerin ve boyutun kontrolü"
+description: "Yapışkan not satın almadan önce yapıştıracağınız yeri, boyutu, nasıl kullanacağınızı, adedi, saklamayı ve fiyat koşullarını ele alan bir rehber."
 category: learn
 translation_key: sticky-notes-checklist
 lang: tr
 permalink: /tr/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Yapışkan not kullanılacaksa, seçmeden önce yapıştırmak istenen yeri ve boyutunu kontrol etmek önemlidir. Yapıştırmak istenen yere ve boyuta göre gereken adet ve saklama şekli de aynı şekilde düşünülürse, kullanımdan sonra daha kolay kullanılabilir. Aynı zamanda masa kullanımı beyaz tahta kullanımdan önce denetimi ve defter kullanımdan önce denetimi makalelerine de bakabilirsiniz. İlgili makaleler olarak kızıl sayfa kullanımdan önce denetimi — saklamak istenen bölüm ve boyutun kontrolü, takvim kullanımdan önce denetimi — yazmak istenen plan ve boyutun kontrolü, renkli mürekkep kalemi kullanımdan önce denetimi — kullanılacak renk sayısı ve mine sertliğinin kontrolü, şablon kullanımdan önce denetimi — kullanılacak şekil ve delik boyutunun kontrolü, kum saati kullanımdan önce denetimi — ölçülebilir süre ve kum miktarının kontrolü ve video senaryosu çizimi kullanımdan önce denetimi — amaç ve kare parçasının ayrıntısının önceden belirlenmesi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Yapışkan notları edinirken, seçim yapmadan önce bunları nereye yapıştıracağınızı ve hangi boyutu kullanacağınızı kontrol etmek önemlidir. Gereken adedi ve nasıl saklayacağınızı da yere ve boyuta uygun şekilde önceden düşünürseniz, aldıktan sonra kullanımı kolaylaşır. İlgili fikirler için [satın almadan önce masa beyaz tahtası](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) ve satın almadan önce defter yazılarına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Kontrol edilecek şey |
 | --- | --- |
-| Yapıştırmak istenen yer | Yapıştırmak istenen yer belirlendi mi? |
-| Boyut | Boyut rehberde anlaşılıyor mu? |
-| Kullanım | Kullanıma uygun tür rehberde anlaşılıyor mu? |
-| Adet | Gerekli adet rehberde anlaşılıyor mu? |
-| Saklama yöntemi | Saklanacak yer temin edilmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve ödenecek toplam tutar rehberde onaylanabiliyor mu? |
+| Yapıştırılacak yer | Yapıştıracağınız yeri belirlediniz mi? |
+| Boyut | Boyut kılavuzdan net mi? |
+| Kullanım şekli | Kullanım şeklinize uygun türün kılavuzdan net olup olmadığı |
+| Adet | Gereken adedin kılavuzdan net olup olmadığı |
+| Saklama | Saklayacağınız yeri temin ettiniz mi? |
+| Fiyat koşulları | Fiyat gösterimi ve ödenecek toplam tutarın kılavuzda kontrol edilip edilemeyeceği |
 
-## Kullandıktan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullandıktan sonra yapıştırmak istenen yeri ve boyutu kontrol edin. Yapıştırmak istenen yere uygun değilse yeri ayarlayın. Kalan azsa, adedi kontrol edin.
+Yapışkan notları aldıktan sonra yapıştıracağınız yeri ve boyutu kontrol edin. Yere uymuyorsa yapıştırma yerini ayarlayın. Azalıyorsa adedi kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce yapıştırmak istenen yeri, boyutu, kullanımını, adedini, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra yapıştırmak istenen yeri ve boyutu kontrol edin
-- Uygun değilse yeri veya adedini ayarlayın
+- Satın almadan önce yeri, boyutu, kullanım şeklini, adedi, saklamayı ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra yeri ve boyutu kontrol edin
+- Uymuyorsa yeri veya adedi ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Dürüst Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Makarı kullanmadan önce denetim — kesilecek nesne ve yerinin kontrolü"
-description: "Makarı kullanmadan önce, kesilecek nesnenin kapsamını, yerini, kullanımını, boyutunu, saklama yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Makas almadan önce kontrol — neyi keseceğiniz ve nerede saklayacağınız"
+description: "Makas almadan önce kesileceklerin kapsamını, yerleşimi, kullanım şeklini, boyutu, saklamayı ve fiyat koşullarını kontrol etme yöntemi."
 category: desk
 translation_key: scissors-checklist
 lang: tr
 permalink: /tr/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kağıt veya bant kesileceğinde makar kullanımı düşünülebilir. Seçmeden önce, kesilecek nesnenin kapsamını ve yerinin kontrol edilmesi önemlidir. Birden fazla parçayı kesme yöntemi için kağıt kesme makinesi kullanımdan önce denetimi, bant kesme için bant kesici makine kullanımdan önce denetimi makalelerine de bakabilirsiniz. İlgili bir makale olarak seitleme çatıları kullanımdan önce denetimi — yükleyilecek nesne ve yerinin kontrolü makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Kâğıt veya bant keserken makas almayı düşünebilirsiniz. Bir makas seçmeden önce, neyi keseceğinizin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. Toplu kesim için [Kâğıt kesici almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/); bant kesimi için «Bant dağıtıcısı almadan önce kontrol» yazısı da yardımcı olur.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Makas almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kesilecek nesnenin kapsamı | Kesilecek nesnenin türü ve boyutu belirlenmiş mi? |
-| Yer | Makarın koyulacağı yer temin edilmiş mi? |
-| Kullanım | Kesme işlemi anlaşılıyor mu? |
-| Boyut | Yerleştirilecek yerde sığacak boyut rehberde anlaşılıyor mu? |
-| Saklama yöntemi | Saklama yöntemi anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Kesileceklerin kapsamı | Keseceğiniz şeylerin türlerine ve boyutlarına karar verip vermediğiniz |
+| Yerleşim | Makası koyacak bir yer sağlayıp sağlamadığınız |
+| Kullanım şekli | Kesim işlemini bilip bilmediğiniz |
+| Boyut | Yerleşime uygun boyutun ürün bilgilerinden net olup olmadığı |
+| Saklama | Saklama yönteminin net olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullandıktan sonraki kontrol
+## Aldıktan sonra
 
-Kullandıktan sonra gerçekten kesip kesim kolaylığı ve yerleştirileceğini kontrol edin. Kesim zor olduğunda kesilecek nesnenin kapsamını gözden geçirin. Yer uygun değilse koyulacak yeri ayarlayın.
+Aldıktan sonra gerçekten bir şeyler kesin ve kesmenin kolay olup olmadığını ve sakladığınız yere uyup uymadığını kontrol edin. Kesmek zorsa kesileceklerin kapsamını yeniden değerlendirin. Yerleşim uymuyorsa sakladığınız yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce kesilecek nesnenin kapsamını, yerini, kullanımını, boyutunu, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra gerçekten kesip kesim kolaylığı ve yerleştirileceğini kontrol edin
-- Kesim zor olduğunda kesilecek nesnenin kapsamını gözden geçirin
+- Satın almadan önce kesileceklerin kapsamını, yerleşimi, kullanım şeklini, boyutu, saklamayı ve fiyat koşullarını kontrol edin
+- Aldıktan sonra gerçekten bir şeyler kesin ve kesmenin kolay olup olmadığını ve sakladığınız yere uyup uymadığını kontrol edin
+- Kesmek zorsa kesileceklerin kapsamını yeniden değerlendirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun telework'ün teşvik edilmesine ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

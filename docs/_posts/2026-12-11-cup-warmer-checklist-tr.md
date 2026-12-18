@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Bardak Isıtıcısı Kullanmadan Önce Kontrol — Yerinin ve Güç Kaynaklarının Kontrolü"
-description: "Bardak ısıtıcısı kullanmadan önce, yerini, güç bağlantısını, uyumlu kabı, kablo düzenini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Bardak ısıtıcısı satın almadan önce kontrol — yerleşim ve güç kaynağının kontrolü"
+description: "Bardak ısıtıcısı satın almadan önce yerleşimi, güç kaynağını, uyumlu bardakları, kablo düzenini, saklamayı ve fiyat koşullarını kontrol etme yöntemini özetliyoruz."
 category: desk
 translation_key: cup-warmer-checklist
 lang: tr
 permalink: /tr/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-İçecekleri masa üzerinde tutmak istediğinizde, bardak ısıtıcısı kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve güç bağlantısını kontrol etmek önemlidir. Masa çevresindeki cihazlar için Masa Üstü Nemlendirici Kullanmadan Önce Kontrol ve masa üstü düzeni için Evden Çalışma Masası Düzeni yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+İçeceğinizi masada bırakıyorsanız bir bardak ısıtıcısı almayı düşünebilirsiniz. Birini seçmeden önce nereye konacağını ve nasıl besleneceğini kontrol etmek önemlidir. Masa ekipmanları için [Satın almadan önce: masa nemlendirici](/sns-affiliate-loop/tr/2026/12/11/desk-humidifier-checklist/), masanızdaki eşyaları düzenlemek için "Evden çalışırken masanızı düzenlemek" yazısına bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Yer | Masa üzerinde bardak ısıtıcısının konulacağı yer temin edilmiş mi? |
-| Güç bağlantısı | Güç alınış şekli, kullanım ortamında temin edilebiliyor mu? |
-| Uyumlu kap | Konulacak bardak büyüklüğü uygun mu, kılavuzda anlaşılıyor mu? |
-| Kablo düzeni | Kablo, işin engel olmuyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanabilecek boyutta mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yerleşim | Masada bardak ısıtıcısını koyacak yer var mı |
+| Güç kaynağı | Çalışma ortamınızda güç kaynağı sağlanabiliyor mu |
+| Uyumlu bardaklar | Ürün bilgilerinde belirtildiği gibi konulacak bardağın boyutu uyuyor mu |
+| Kablo düzeni | Kablo çalışmanızı engelliyor mu |
+| Saklama | Kullanmadığınızda saklanabilecek kadar küçük mü |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Kullanıma başladığınızda, bardak konabildiği ve kablonun engel olup olmadığını kontrol edin. Yer uygun değilse, konumu düzenleyin. Bardak uygun değilse, konulan kapı gözden geçirin.
+Kurduktan sonra bardağın üzerine konulabildiğini ve kablonun engel olmadığını kontrol edin. Yerleşim uygun değilse konumunu ayarlayın. Bardak oturmuyorsa üzerine koyduğunuz kabı yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, güç bağlantısını, uyumlu kabı, kablo düzenini, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra bardak konabildiği ve kablonun engel olup olmadığını kontrol edin
-- Yer uygun değilse, konumu düzenleyin
+- Satın almadan önce yerleşimi, güç kaynağını, uyumlu bardakları, kablo düzenini, saklamayı ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra bardağın üzerine konulabildiğini ve kablonun engel olmadığını kontrol edin
+- Yerleşim uygun değilse konumunu ayarlayın
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Masa ısıtıcıları satın almadan önce — yerleşim ve gücün kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-heater-checklist/), Mutfak zamanlayıcısı satın almadan önce — süre aralığı ve alarm sesinin kontrolü
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşvik edilmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

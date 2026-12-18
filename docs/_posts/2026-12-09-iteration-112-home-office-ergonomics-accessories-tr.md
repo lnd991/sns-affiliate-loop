@@ -1,63 +1,66 @@
 ---
 layout: post
-title: "Ergonometrik arae�lar  Ehangisinden başlamalı"
-description: "Evden e�alışma e�alışma ortamı de�zenlenirken, klavyeyi, fareyi, monite�r kolunu ve sandalye etrafındaki aracın hangi sırayla değerlendirileceği de�zenlenir."
+title: "Ergonomik aksesuarlar — hangisinden başlamalı"
+description: "Evden çalışma ortamı düzenlenirken klavye, fare, monitör kolu ve sandalye çevresindeki araçların hangi sırayla değerlendirileceği düzenlenir."
 category: device
 translation_key: iteration-112-home-office-ergonomics-accessories
 lang: tr
 permalink: /tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-e�alışma ortamı de�zenlenmeye e�alışıldığında, e�eşitli arae�lar karşınıza e�ıkar. Ancak, aracı arttırmak her zaman rahatlık sae�lamaz. e�nce ye�ksekliği ve konumu ayarlayın, hala kalan sorunları aracı ile tamamlayın, bu gere�eke�i bir sırayla yapılır. Burada, değerlendirme sırası ve kontrol noktaları de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Çalışma ortamınızı kurmaya çalıştığınızda her türlü araç gözünüze çarpar. Ancak daha fazla araç eklemek işleri mutlaka daha rahat hale getirmez. Pratik bir sıra, önce yükseklik ve konumu ayarlamak, sonra hâlâ eksik kalanları araçlarla tamamlamaktır. Burada araçların hangi sırayla değerlendirileceği ve kontrol edilecek noktalar düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## e�nce ayarlayın
+## Önce ayarlayın
 
-1. **Sandalye ye�ksekliği**: ayak tabanının yerde durduğuna ve dirsek neredeyse dik ae�ıda olduğu ye�kseklikle ayarlanır.
-2. **Masa ye�ksekliği**: dirsek neredeyse dik ae�ı olacak ye�kseklikle uyarlanır.
-3. **Ekran konumu**: e�st kenarı ge�re�ŁEye�ksekliğine veya biraz aşağı yapın.
-4. **Klavye ve fare pozisyonu**: ve�cudun e�ne�ne konur, omuz ae�ık kalırken işlem yapılabilir.
+1. **Sandalye yüksekliği**: Ayak tabanlarınız yere değecek ve dizleriniz neredeyse dik açıda olacak şekilde ayarlayın.
+2. **Masa yüksekliği**: Dirseklerinizin neredeyse dik açıda olacağı yüksekliğe eşleştirin.
+3. **Monitör konumu**: Üst kenarı göz hizanıza veya biraz altına ayarlayın.
+4. **Klavye ve fare konumu**: Omuzlarınız açıkken kullanabileceğiniz şekilde doğrudan vücudunuzun önüne yerleştirin.
 
-Bu 4 ile e�e�ze�lecek ye�kler de vardır. Arae�, ayarladıktan sonra hala kalan sorunlar ie�in see�ilir.
+Bazı zorlanmalar bu dört ayarla çözülebilir. Ayarlamadan sonra kalan sorunlar için araç seçin.
 
-## GiriŁEcihazları
+## Giriş cihazları
 
-- **Klavye**: dizisi, tuŁEaralığı ve eğim ayarı olup olmadığı kontrol edilir. be�le�nme�ŁEtip alışıncaya kadar zaman alabilir.
-- **Fare**: elin boyutu ve tutma şekline uygun mu kontrol edilir. se�rge� fare, kolun hareket alanını azaltmak isteyenler ie�in bir see�enektir.
-- **Pulse yastığı**: pulseyi destekleme olarak kullanılır, ge�e�le basılmamalıdır.
+- **Klavye**: Düzeni, tuş aralığını ve eğimin ayarlanabilir olup olmadığını kontrol edin. Bölünmüş klavyelere alışmak zaman alır.
+- **Fare**: El büyüklüğünüze ve tutuşunuza uyup uymadığını kontrol edin. Kolunuzu hareket ettirme mesafesini azaltmak istiyorsanız trackball bir seçenektir.
+- **Bilek desteği**: Yalnızca bileklerinizi destekleyecek kadar kullanın ve üzerine sertçe bastırmayın.
 
-See�im detayları fare ve klavye makalesi ile pulse yastık makalesi ile ele alınmıştır.
+Seçim hakkındaki ayrıntılar [fare ve klavye makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices/) ve [bilek desteği makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-093-home-office-wrist-rest/) ele alınmıştır.
 
-## Ekran ve masa etrafı
+## Monitörler ve masanın çevresi
 
-- **Monite�r kolu**: ye�kseklik ve mesafe hassas bir şekilde ayarlanabilir. monite�re�n ağırlığı ve boyutu ye�k kapsamı ie�inde olup olmadığı kontrol edilir.
-- **Masa e�rte�se�**: masa ye�zeyinin yara veya kaymasını azaltır. e�ok kalın olduğunda fare kararsız olur.
-- **Kablo bandı**: ayak alandaki kabloları azaltır, kalkmayı kolaylaştırır.
+- **Monitör kolu**: Yükseklik ve mesafeyi ince ayarlamanızı sağlar. Monitörün ağırlığının ve boyutunun taşıma kapasitesi içinde olduğunu kontrol edin.
+- **Masa matı**: Masa yüzeyindeki çizikleri ve kaymayı azaltır. Çok kalınsa fare kararsız hale gelir.
+- **Kablo tepsisi**: Ayaklarınızın etrafındaki kabloları azaltır ve ayağa kalkmayı kolaylaştırır.
 
 ## Sandalye
 
-- **Lomber destek**: omurga eğrisini destekler. ge�e�le bastırılınca tam tersi yorgunluk e�ıkarabilir.
-- **Kol tutucu**: dirsek rahat oturacak ye�kseklikle ayarlanır.
-- **Oturma ye�zeyi derinliği**: oturma ye�zeyin e�n kısmı ve dirsek'in arkası arasında zorlanmayacak yer bırakılır.
+- **Bel desteği**: Bel eğrinizi destekler. Sertçe bastırmak aslında sizi yorabilir.
+- **Kol dayamalar**: Dirseklerinizin rahatça oturacağı yüksekliğe ayarlayın.
+- **Oturak derinliği**: Oturağın ön kenarı ile dizlerinizin arkası arasında rahat bir boşluk bırakın.
 
 ## Aydınlatma
 
-Masa lambası, ekrana ışığın yansıtmaması şekilde konur. renk sıcaklığı ayarlanabiliyorsa, ge�ne�n zamanına ge�re değiştirilir. ke�r parmaklık kalıyorsa, perde veya ekran parlaklığı ge�zden gee�irilir.
+Masa lambanızı, ışığı ekrana yansımayacak şekilde yerleştirin. Renk sıcaklığını ayarlayabiliyorsanız günün saatine göre değiştirebilirsiniz. Parlama devam ediyorsa stor perdelerinizi ve monitör parlaklığını da yeniden düşünün.
 
-## Toplanma sırası e�rneği
+## Ne alınacağına dair sıra kılavuzu
 
-ağrı veya yorgunluğun e�ıktığı yere ge�re, e�nceliklendirilen aracı değişir. boyun veya omuz ise ekranın konumu, pulse ise giriŁEcihazları, omurga ise sandalye ayarları e�nce kontrol edilir. değiştirmeden e�nce, sadece birkae� ge�n konumu değiştirerek denerseniz, gerekip gerekmediğini daha kolay değerlendirebilirsiniz.
+Önceliklendirilecek araçlar, ağrının veya yorgunluğun nerede ortaya çıktığına göre değişir. Boyun ve omuzlar için önce monitör konumunu; bilekler için giriş cihazlarını; bel için sandalye ayarlarını kontrol edin. Bir şeyi değiştirmeden önce konumunu birkaç gün değiştirmeyi deneyin; bu, gerçekten ihtiyacınız olup olmadığını anlamayı kolaylaştırır.
 
-## e�zet
+## Özet
 
-- sandalye, masa, ekran ve giriŁEcihazlarının konumu e�nce ayarlanır
-- kalan ye�kle uygun olan aracı see�in
-- monite�r kolu ye�k kapsamı, e�rte� kalınlığı, sandalye ayarlama aralığı kontrol edilir
-- ağrının e�ıktığı yere ge�re, toplanma sırası belirlenir
+- Önce sandalyenizin, masanızın, monitörünüzün ve giriş cihazlarınızın konumlarını ayarlayın
+- Kalan zorlanmaya uygun araçlar seçin
+- Monitör kolu için taşıma kapasitesini, mat için kalınlığı, sandalye için ayar aralığını kontrol edin
+- Ne alınacağına dair sırayı ağrının nerede ortaya çıktığına göre belirleyin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Emek ve Refah Bakanlığı "Bilgi Ekipmanlarıyla Çalışmada İş Sağlığı Yönetimi Kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

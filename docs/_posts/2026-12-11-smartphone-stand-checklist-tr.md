@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Akıllı telefon standını kullanmadan önce denetim — yerleştirme şekli ve şarj kablosunun düzeni"
-description: "Akıllı telefon standını kullanmadan önce, yerleştirme şeklinin türünü, açı ayarını, şarj kablosunun düzenini, kayma önleyiciyi ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Akıllı telefon standı satın almadan önce: yerleşim ve şarj kablosu düzeni"
+description: "Akıllı telefon standı edinmeden önce stand tipi, açı ayarı, şarj kablosu düzeni, kaymazlık ve fiyat koşullarını kontrol etme adımlarını düzenliyoruz."
 category: desk
 translation_key: smartphone-stand-checklist
 lang: tr
 permalink: /tr/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Web toplantısı veya çekim için akıllı telefon kullanılacaksa stand kullanımı düşünülebilir. Koymadan önce, yerleştirme şeklinin türünü ve şarj kablosunun düzenini kontrol etmek önemlidir. Kamera seçimi için uzaktan çalışma web kamera makalesine ve ses kontrolü için web toplantısı ses denetimi makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Web toplantıları veya çekim için akıllı telefon kullanıyorsanız bir stand edinmeyi düşünebilirsiniz. Telefonunuzu yerleştirmeden önce, standın tipini ve şarj kablosunun nasıl döşeneceğini kontrol etmek önemlidir. Kamera seçimi için uzaktan çalışma için web kamerası yazısına, ses kontrolü için de web toplantısı ses kontrolü yazısına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Edinmeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Yerleştirme şeklinin türü | Yerleştirme şeklinin türü masanın genişliğiyle uyumlu mu? |
-| Açı ayarı | Açı ayarlanabiliyor ve rehberde onaylandı mı? |
-| Şarj kablosunun düzeni | Şarj kablosu bağlandı halde koyulabiliyor mu? |
-| Kayma önleyici | Masanın üzerinde kayması zor mu ve rehberde onaylandı mı? |
-| Saklama | Kullanılmadığında saklanabiliyor ve yerde onaylandı mı? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Stand tipi | Stand tipi masanızın boyutuna uygun mu? |
+| Açı ayarı | Ürün bilgilerinde belirtildiği gibi açı ayarlanabiliyor mu? |
+| Şarj kablosu düzeni | Telefon şarj kablosu bağlıyken yerleştirilebiliyor mu? |
+| Kaymazlık | Ürün bilgilerinde belirtildiği gibi masada kayması zor mu? |
+| Saklama | Kullanılmadığında kaldırılıp saklanabiliyor mu ve nerede saklanacak? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra ekranın görünürlüğünü ve şarj kablosunun düzenini kontrol edin. Açı uygun değilse yerleştirme şeklini gözden geçirin. Toplantıda kullanacaksanız kamera konumunu da birlikte kontrol edin.
+Standı edindikten sonra ekranın nasıl göründüğünü ve şarj kablosunun nasıl döşendiğini kontrol edin. Açı size uygun değilse stand tipini yeniden değerlendirin. Toplantıda kullanırken kamera konumunu da kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce yerleştirme şeklinin türünü, açı ayarını, şarj kablosunun düzenini, kayma önleyiciyi, saklamayı ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra ekranın görünürlüğünü ve şarj kablosunun düzenini kontrol edin
-- Açı uygun değilse yerleştirme şeklini gözden geçirin
+- Satın almadan önce stand tipini, açı ayarını, şarj kablosu düzenini, kaymazlığı, saklamayı ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra ekranın nasıl göründüğünü ve şarj kablosunun nasıl döşendiğini kontrol edin
+- Açı size uygun değilse stand tipini yeniden değerlendirin
+
+İlgili yazılar: [Akıllı ev cihazları satın almadan önce: evden çalışma düzenine entegre etmek](/sns-affiliate-loop/tr/2026/12/11/smart-home-device-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

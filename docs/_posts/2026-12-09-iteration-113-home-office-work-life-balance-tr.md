@@ -1,51 +1,54 @@
 ---
 layout: post
-title: "Evden e�alışma iŁEyaşam dengesi  EiŁEve aile zamanının ayrılması"
-description: "Evden e�alışmada iŁEve e�zel hayat arasındaki sınırı oluşturmak, aileyle gee�irilen se�reyi sağlamak ie�in be�le�nme şekli de�zenlenir."
+title: "Evden çalışmada iş-yaşam dengesi — iş ve aile zamanının ayrılması"
+description: "Evden çalışmada iş ile özel hayat arasındaki sınırı oluşturmak ve aileyle geçirilen süreyi korumak için bölünmenin nasıl yapılacağı düzenlenir."
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: tr
 permalink: /tr/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışmanın yaygınlaşmasıyla, iŁEve e�zel hayat arasındaki sınır belirgin olabilir. Masayı yalnızca iŁEyeri olarak belirlemekle kalmaz, aileyle gee�irilen şekil ve zaman de�zenlenerek, iŁEodaklanması korunurken aile ilişkileri de iyi tutulur. Burada, be�le�nme şekli de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışma yerleştikçe iş ile özel hayat arasındaki sınır bulanıklaşma eğilimindedir. Masanızı yalnızca çalışma yeriniz olarak sabitlemekle kalmayıp ailenizle zamanı nasıl geçireceğinizi ve zamanınızı nasıl kullanacağınızı da düzenleyerek, işteki konsantrasyonunuzu korurken ailenizle iyi ilişkiler sürdürebilirsiniz. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## İŁEve e�zel hayat arasındaki sınır
+## İş ile özel hayat arasındaki sınır
 
-- **Masenin fiziksel ayrımı**: me�mke�nse iŁEmasası ve mola alanı ayrılır. iŁEaracı kapatılabilir depolama alanında konulur, psikoolojik gee�iŁEsağlanır.
-- **Yerlerin ayrımı**: tatil ge�nleri veya mola se�resinde masadan kae�ınılır, başka bir yerde (oturma odası, mola alanı vb.) gee�irilir, iŁEortamı değiştirilir.
-- **Zaman diliminin netleştirilmesi**: iŁEsaati sabitlenir, bu se�re ailesine «odaklanma sırasında» işareti (kulaklık veya yerin dolu olması) verilerek paylaşılan kural belirlenir.
+- **Masa etrafında fiziksel ayrım**: Mümkünse çalışma masanızı dinlenme alanınızdan ayırın. Örneğin çalışma araçlarını açılıp kapanması gereken bir dolapta saklamak, kafa yapınızı değiştirmenize yardımcı olur.
+- **Yerleri farklı kullanma**: Tatil günlerinde ve molalarda masadan uzak durun ve başka yerlerde (örneğin oturma odası veya dinlenme alanı) vakit geçirerek çalışma ortamınızdan çıkın.
+- **Zaman dilimlerini netleştirme**: Çalışma saatlerinizi sabitleyin ve bu saatlerde aile üyelerine "konsantre oluyorum" işareti verme (kulaklık takmak veya koltuğu işgal etmek) gibi ortak kurallar üzerinde anlaşın.
 
-## Aileye duyuru ve işbirliği
+## Aileye bildirme ve işbirliğini kazanma
 
-- **e�nceki anlaşma**: aile ile iŁEşekli hakkında e�nceden anlaşılır, paylaşılan kural (e�rneğin: odaklanma se�resi sırasında sessizlik, bildirim şekli) belirlenir.
-- **Ge�zetim ve sınır**: e�ğle mola se�resi veya ailesinin yaşam ritmi dikkate alınarak de�zenlenir. mola se�resinde masadan ayrılma alışkanlığı kazanılır.
-- **İşaret paylaşımı**: odaklanma sırasında ge�steren işaret (kulaklık, yerin etiketi, sohbet durumu) ailesine anlaşılırsa, beklenmedik kesintiler azalır.
+- **Önceden anlaşma**: Nasıl çalışacağınızı ailenizle önceden görüşün ve ortak kurallara karar verin (örneğin konsantrasyon saatlerinde sessiz kalmak ve birbirini nasıl haberdar edeceği).
+- **Gözetim ve sınırlar**: Öğle molasına ve ailenizin günlük ritmine saygı göstererek ayarlama yapın. Molalarda masadan kalkmayı alışkanlık haline getirin.
+- **İşaretleri paylaşma**: Aileniz, konsantre olduğunuzu gösteren işaretleri (kulaklık, koltuğun üzerindeki etiket, sohbet durumu) anladığında istenmeyen kesintiler azalır.
 
-## Mola ve e�zel zamanın sağlanması
+## Molaların ve özel zamanın korunması
 
-- **Mola se�resinin sağlanması**: e�ğle mola, kısa mola ve bitiŁEzamanında masadan ayrılma alışkanlığı kazanılır. masenin de�zenlenmesi (e�ekmece de�zenleme makalesi ile ilgili olarak da incelenebilir) ve mola se�resi birden yapılır.
-- **Zamanlı olmayan iletişim**: aile veya ekibin duruma ge�re, senkronize iletişim ve zamanlı olmayan iletişim kullanılır, işin engellenmesi e�nlenir.
-- **hobi veya kişisel gelişme se�resi**: iŁEdışı hobi, spor veya kişisel gelişme se�resi sağlanır, yaşam kalitesi artırılır. uyku ve mola da yeterli alınır, iŁEve mola arasında denge sağlanır.
+- **Molaları kesinleştirme**: Öğle yemeğinde, kısa molalarda ve işi bitirdiğinizde masadan kalkma alışkanlığı edinin. Bunu masanızı toplamayla (bkz. [Masa çekmecesi düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-103-home-office-drawer-organization/)) ve mola zamanını korumayla birlikte yapın.
+- **Eşzamansız iletişim**: Ailenizle ve ekibinizle, iletişim işinize engel olmasın diye duruma göre eşzamanlı ve eşzamansız iletişimi kullanın.
+- **Hobi ve kişisel gelişim zamanı**: Yaşam kalitenizi artırmak için iş dışında hobiler, egzersiz ve kişisel gelişim için zaman ayırın. Yeterince uyuyun ve dinlenin, iş ile dinlenme arasında net bir ritim koruyun.
 
-## Yan iŁEve ana işin birden kullanılma
+## Yan iş ile ana işin dengelenmesi
 
-- **Zaman be�te�esi**: ana iŁEve yan iŁEikisi varsa, zaman be�te�esi e�nceden tahmin edilir, gee�iŁErutinleri kurulur.
-- **Yan işin zaman dilimi sınırlandırılır**: tatil ge�nleri veya boŁEzamanlarla sınırlanır, ana iŁEsaati yan iŁEtarafından kullanılmaması sağlanır. e�alışma ortamı (ergonomik arae�lar makalesi ile ilgili olarak da incelenebilir) yan iŁEve ana iŁEie�in ayrı tutulur.
-- **ge�zden gee�irme fırsatı**: de�zenli olarak iŁE yan iŁEve e�zel hayat zaman dağıtımı ge�zden gee�irilir, ye�k tek tarafa doğruysa de�zenlenir.
+- **Zaman bütçeleme**: Hem ana iş hem de yan iş yapıyorsanız önceden bir zaman bütçesi tahmin edin ve bir geçiş rutini oluşturun.
+- **Yan iş saatlerini sınırlama**: Yan iş çalışmalarını tatil günleri ve boş zamanlarla sınırlayın ki ana iş saatlerinizi yemesin. Ayrıca yan iş ile ana iş arasında çalışma ortamınızı ayırmayı da düşünün (bkz. [Ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Gözden geçirme fırsatları**: Zamanı iş, yan iş ve özel hayat arasında nasıl böldüğünüzü düzenli olarak gözden geçirin ve yük dengesizleşiyorsa ayarlayın.
 
-## e�zet
+## Özet
 
-- masa, zaman dilimi ve yer ile iŁEve e�zel hayat sınırı netleştirilir
-- aile ile paylaşılan kural e�nceden anlaşılır, odaklanma sırasında işaret sağlanır
-- mola se�resi, zamanlı olmayan iletişim ve hobi se�resi sağlanır
-- yan iŁEile birden kullanıldığında zaman be�te�esi ve gee�iŁErutinleri belirlenir
-- mola ve mola sağlanarak yaşam kalitesi korunur
+- İş/özel hayat sınırını masanız, zaman dilimleriniz ve yer aracılığıyla netleştirin
+- Ailenizle ortak kurallar üzerinde önceden anlaşın ve konsantrasyon işaretlerine uyun
+- Mola zamanını, eşzamansız iletişimi ve hobi zamanını koruyun
+- Yan işi dengelerken zaman bütçesi ve geçiş rutini belirleyin
+- Yaşam kalitenizi korumak için molaları ve dinlenmeyi güvenceye alın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışma Yaygınlaştırma İlişkili İşler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
+- Sağlık, Emek ve Refah Bakanlığı "Telework teşvik projeleri": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-10)

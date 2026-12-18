@@ -1,57 +1,59 @@
 ---
 layout: post
-title: "Evden e�alışma e�ğrenme planı  Ebeceri artırmanın de�zenlenmesi"
-description: "Evden e�alışma ve yan iŁEaralarında beceriyi geliştirmek ie�in, e�ğrenme planının oluşturulması ve ge�zden gee�irilmesi de�zenlenir."
+title: "Evden çalışmada öğrenme planı — beceri geliştirmeyi sürdürecek bir rutin kurmak"
+description: "Evden çalışma ve yan iş arasında beceri geliştirmeyi sürdürmek için öğrenmenin nasıl planlanacağı ve gözden geçirileceği düzenlenir."
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: tr
 permalink: /tr/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Evden e�alışma veya yan işi se�rde�re�rken yeni bir beceri kazanmak ie�in, zaman ayırma ve devam etme ye�ntemi ikisi de gerekir. e�ğrenme hedefi koyulsa da, yoğunluk nedeniyle plan bozulan kişi az değildir. burada, zorlanmadan devam edilebilecek e�ğrenme planı şekli ve kayıt ile ge�zden gee�irme ye�ntemi de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışmayı veya yan işi sürdürürken yeni bir beceri öğrenmek için hem zaman ayırmak hem de devam etme yöntemi gerekir. Pek çok kişi öğrenme hedefi koyar ama işler yoğunlaştığında planları dağılır. Burada, kendinizi aşırı zorlamadan sürdürülebilir bir öğrenme planının nasıl yapılacağını, nasıl kaydedileceğini ve gözden geçirileceğini düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## e�ğrenme planının şekli
+## Öğrenme planı nasıl yapılır
 
-- **hedef belirleme**: neyi e�ğrenmek istediğiniz, hangi tarihe kadar tamamlamak istediğiniz net bir şekilde belirlenir.
-- **e�nceliklendirme**: ev işiyle doğrudan ilgili beceriden e�nce e�ğrenilir.
-- **zaman dağıtımı**: haftalık e�ğrenme saati sağlanır, zorlanmayacak bir plan oluşturulur (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz).
+- **Hedef belirleyin**: Ne öğrenmek istediğinizi ve bunu ne zamana kadar başarmak istediğinizi somut olarak belirleyin.
+- **Önceliklendirin**: Önce evden yaptığınız işle doğrudan bağlantılı becerileri öğrenin.
+- **Zaman ayırın**: Haftalık öğrenme süresini güvence altına alın ve gerçekçi bir plan yapın (bkz. ayrıca [Evden çalışma için zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)).
 
-## Becerinin artırılma şekli
+## Beceriler nasıl geliştirilir
 
-- **giriŁEve e�ıkıŁE*: video materyal veya makaleyle e�ğrenilen şey, el ile yapılarak e�ıkıŁEyapılır.
-- **ke�e�e�k proje**: gere�ek işe yakın bir ke�e�e�k proje yapılır, beceri sağlamlaştırılır.
-- **geri bildirim**: elde edilen e�ıktı başkasına ge�sterilir veya kendi ge�zden gee�irilerek iyileştirme noktası bulunur.
+- **Girdi ve çıktı**: Video kurslarından ve makalelerden öğrendiklerinizi bir şey üreterek gerçekten pratiğe dökün.
+- **Küçük projeler**: Becerinin kalıcı olması için gerçek işe yakın küçük projeler üzerinde çalışın.
+- **Geri bildirim**: Ürettiğinize birinin bakmasını isteyin veya kendiniz gözden geçirerek geliştirilecek noktaları bulun.
 
-## e�ğrenme ortamının de�zenlenmesi
+## Öğrenme ortamının kurulumu
 
-- **odaklanabilir yer**: e�ğrenme ie�in e�zel bir alan sağlanır, odaklanabilecek bir ortam de�zenlenir (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz).
-- **cihaz ve arae�**: e�ğrenme ie�in gerekli cihaz ve yazılım hazırlanır (evden e�alışma cihaz see�imi ve bakımı ile ilgili olarak da bakabilirsiniz).
-- **kayıt ve ge�zden gee�irme**: e�ğrenilen ie�erik kaydedilir ve de�zenlenir, sonradan ge�zden gee�irilebilir şekilde tutulur (evden e�alışma bilgi ye�netimi ve bilgi birikimi ile evden e�alışma veri ye�netimi ile ilgili olarak da bakabilirsiniz).
+- **Odaklanabileceğiniz bir yer**: Öğrenme için ayrı bir alan ayırın ve odaklanabileceğiniz bir ortam oluşturun (bkz. ayrıca Evden çalışma ortamı tasarımı).
+- **Cihazlar ve araçlar**: Öğrenme için ihtiyacınız olan cihaz ve yazılımları hazırlayın (bkz. ayrıca [Evden çalışma için cihaz seçimi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Kayıt ve gözden geçirme**: Öğrendiklerinizi daha sonra geri dönüp bakabilmek için kaydedin ve düzenleyin (bkz. ayrıca [Evden çalışma için bilgi ve bilgi birikimi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/), [Evden çalışma için veri yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/)).
 
-## Haftalık ge�zden gee�irme ile e�ğrenme kaydı
+## Öğrenme kaydını haftalık gözden geçirmek
 
-planın devam edip etmediği, haftada bir ge�zden gee�irme ile belirlenir. kayıt aşağıdaki 4 maddeyi ie�erir, hafta sonunun kısa bir se�rede ge�zden gee�irilir.
+Bir planın sürüp sürmeyeceğini haftalık gözden geçirme belirler. Kaydınızda yalnızca aşağıdaki dört maddeyi tutun ve hafta sonu kısa bir oturumda bunları gözden geçirin.
 
-| kayıt e�ğesi | tutulacak ie�erik | ge�zden gee�irmede kullanım şekli |
+| Kayıt maddesi | Neyin tutulacağı | Gözden geçirmede nasıl kullanılacağı |
 | --- | --- | --- |
-| e�ğrenilen ie�erik | materyal adı veya tema tek kelimeyle | sonraki sıranın belirlenmesi |
-| el ile yapılmıŁEe�ıktı | hazırlanan dosya veya nota referans | yapılabileceğinin onaylanması |
-| sıkıntı yaşanan nokta | anlaşılmayan be�lge | sonraki hafta soru veya araştırma konusu |
-| sonraki hafta planı | alınacak ie�erik ve ayrılan saat | iŁEplanıyla e�akışıp e�akmadığının kontrole� |
+| Ne öğrendiniz | Kurs adı veya konu, tek satırda | Sırada neyle ilgileneceğinizin sırasını belirleyin |
+| Ürettiğiniz çıktı | Oluşturduğunuz dosya veya nota bir referans | Artık neler yapabildiğinizi teyit edin |
+| Nerede takıldınız | Anlamadığınız kısım | Bunu gelecek hafta için bir soru veya araştırma konusuna dönüştürün |
+| Gelecek haftanın planı | Neyle çalışacağınız ve ne kadar zaman ayıracağınız | İş takviminizle çakışmadığını kontrol edin |
 
-kayıt bir not defteri veya belge dosyası olabilir ancak, sonradan aranabilmesi ie�in tek bir yerde toplanır. plan bozulmuŁEbir hafta, kayıt alanına «ne sebep oldu» tek kelime eklenirse, sonraki plan ie�in aynı hata tekrarlanma azalır.
+Kaydınız bir defter veya bir belge dosyası olabilir; ancak daha sonra bulabilmek için hepsini tek bir yerde tutun. Planınızın dağıldığı bir haftada, nedenini tek satırlık bir not olarak eklemek, bir sonraki planınızda aynı hatayı tekrarlamaktan kaçınmanızı kolaylaştırır.
 
-## e�zet
+## Özet
 
-- hedef belirlenir, e�ncelikle e�ğrenilir
-- giriŁEve e�ıkıŁEtekrarlanarak, beceri sağlamlaştırılır
-- e�ğrenme ortamı de�zenlenir, kayıt ve ge�zden gee�irme alışkanlığı kazanılır
-- se�rekli e�ğrenmeyle evden e�alışma ve yan iŁEdeğeri artırılır
+- Hedef belirleyin, önceliklendirin ve bu sırayla öğrenin
+- Becerilerin kalıcı olması için girdi ve çıktıyı dönüşümlü yapın
+- Öğrenme ortamınızı kurun, kayıt ve gözden geçirmeyi alışkanlık haline getirin
+- Evden çalışma ve yan işte değerinizi artırmak için sürekli öğrenin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışma Yaygınlaştırma İlişkili İşler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu çalışma»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmayı yaygınlaştırma projeleri»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-10)

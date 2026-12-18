@@ -1,45 +1,50 @@
 ---
 layout: post
-title: "HDMI kablosu seçmeden önce kontrol — standart ve bant genişliği"
-description: "HDMI kablosu satın almadan önce, standart ve bant genişliği, çözünürlük ve yenileme hızı, uzunluk, bağlayıcı şekli ve dayanıklılık ile fiyatın cihaz özellikleriyle karşılaştırılmasını adım adım derledik."
+title: "HDMI kablosu seçiminde satın almadan önce kontrol"
+description: "HDMI kablosu satın almadan önce kural ve bant genişliği, çözünürlük ve yenileme hızı, uzunluk, bağlayıcı şekli, dayanıklılık ve fiyat olmak üzere 6 maddeyi cihaz özellikleriyle karşılaştırma adımlarını derledik."
 category: device
 translation_key: hdmi-cable-selection-checklist
 lang: tr
-permalink: /tr/2026-12-12/hdmi-cable-selection-checklist/
+permalink: /tr/2026/12/12/hdmi-cable-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-712.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FHDMI%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Monitör veya televizyonu bağlamak için kullanılan HDMI kablosu, görünüşü aynı olsa da destekleyebileceği görüntü aralığı farklıdır. Ucuz kabloya geçince ekranın çıkmaması veya ayarlanan yenileme hızının seçilememesi gibi takılmalar, uç tarafı değil kablo tarafındaki özellikten kaynaklanır. Önce bağlanacak cihazın ucu monitör bağlantı ucu seçimi sayfasında kontrol edilir, monitörün tamamının seçimi ise dış monitör seçimi sayfasına göz atılır. USB-C üzerinden görüntü çıkış yapılıyorsa USB-C hub seçimi de birlikte okunursa dönüşüm gerekliliği düzenlenir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Monitör veya televizyona bağlanan HDMI kablosu, görünümü aynı olsa da iletebileceği görüntü aralığı farklıdır. Ucuz bir kabloya geçince ekranın görünmemesi ya da ayarlanan yenileme hızının seçilememesi gibi aksaklıklar, uçta değil kablo tarafındaki özellikten kaynaklanır. Önce bağlanacak cihazın ucunu satın almadan önce monitör bağlantı ucunun seçimi yazısında kontrol edin; monitörün tamamının seçimi için satın almadan önce harici monitör seçimi yazısına göz atın. USB-C üzerinden görüntü çıkıyorsa satın almadan önce USB-C hub yazısını da birlikte okursanız dönüştürme gerekip gerekmediğini netleştirebilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri
 
-Satın almadan önce, aşağıdaki maddeler sırayla kontrol edilir. Sayılar kablo veya cihazın açıklama kılavuzu ve üreticinin açıkladığı değerlere göre alınır, hafıza veya itiraza dayanarak karar verilmez.
+Satın almadan önce aşağıdaki maddeleri sırayla kontrol edin. Değerler kablonun veya cihazın açıklama kılavuzu ve üreticinin açıkladığı değerlere göre alınır; hafızaya veya duyuma dayanarak karar verilmez.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Standart ve bant genişliği | Kabloya yazılmış standart adı ve kablo türü ile PC ve monitör tarafının ucu standardının uygunluğu |
-| Çözünürlük ve yenileme hızı | Kullanılmak istenen çözünürlük ve yenileme hızının, kablo tarafından desteklendiği açıkça belirtilmiş mi |
-| Uzunluk | Cihazlar arasındaki gerçek mesafenin ölçülüp, düzenleme için gereken marjın eklendiği bir uzunluğun seçilebilmesi |
-| Bağlayıcı şekli | Her iki uç HDMI Type A mı, Mini, Micro veya USB-C gibi bir dönüştürmeye ihtiyaç var mı |
-| Dayanıklılık | Bağlayıcının yapısı, büküleceği yön, kablonun kalınlığı ve düzenleme kolaylığının kontrolü |
-| Fiyat | Aynı yazıma rağmen fiyat farkının, uzunluk, sertifika ve garanti farkından açıklanabilmesi |
+| Kural ve bant genişliği | Kablo üzerinde yazılı standart adı ve kablo türü ile PC ve monitör tarafındaki ucun standardının uyumu |
+| Çözünürlük ve yenileme hızı | Kullanmak istediğiniz çözünürlük ve yenileme hızını kablonun desteklediğini açıkça belirtip belirtmediği |
+| Uzunluk | Cihazlar arasındaki gerçek mesafeyi ölçüp düzenleme payını eklediğiniz bir uzunluğun seçilebilmesi |
+| Bağlayıcı şekli | Her iki ucun HDMI Type A olup olmadığı, Mini, Micro veya USB-C gibi bir dönüştürücüye ihtiyaç olup olmadığı |
+| Dayanıklılık | Bağlayıcının yapısı, bükülme yönü, kablonun kalınlığı ve düzenleme kolaylığının kontrolü |
+| Fiyat | Aynı görünse de fiyat farkının uzunluk, sertifika ve garanti farkıyla açıklanabilmesi |
 
-Standart ve bant genişliği, kablonun paketindeki adıyla değil, bağlanacak her iki cihazın aynı standartı destekleyip desteklemediğiyle değerlendirilir. Sadece bir taraf üst standartta olsa da, gücünü belirleyen desteklenmeyen tarafıdır. Çözünürlük ve yenileme hızı, normalde kullanılan ayar ve video düzenleme gibi kullanılan ayarın her ikisinin de yazılıp koyulması, sonradan bu kabloyla seçilemez gibi bir hatayı azaltır.
+Kural ve bant genişliği, kablonun ambalajında yazan adla değil, bağlanacak her iki cihazın aynı standardı destekleyip desteklemediğine göre değerlendirilir. Yalnızca bir taraf üst standardı desteklese bile gerçek performansı belirleyen, desteği düşük olan taraftır. Çözünürlük ve yenileme hızında, normalde kullandığınız ayar ile video düzenleme gibi işlerde kullandığınız ayarın ikisini de not ederseniz, sonradan «bu kabloyla seçilemiyor» gibi hayal kırıklıklarını azaltabilirsiniz.
 
-Uzunluk kısalıyor düzenleme kolay olsa da, gerçekten ölçülen mesafeye fazla marj eklenirse kablonun ağırlığı bağlayıcıya yük getirir. Bağlayıcı şekli, uç yanındaki sembol veya açıklama kılavudundaki yazıyla kontrol edilir, dönüştürücü adaptörün devreye sokulması durumunda görüntüyü destekleyen birini seçilir. Dayanıklılık, takıp çıkarma sayısının fazla olduğu yer veya hareket etmediği yer düşünülarak değerlendirilir, fiyat ise görünen fiyatla değil kargo ve garanti ile birlikte karşılaştırılır.
+Uzunluk kısa oldukça düzenlemesi kolaydır, ancak ölçülen mesafeye gereğinden fazla pay eklerseniz kablonun ağırlığı bağlayıcıya yük bindirir. Bağlayıcı şekli, ucun yanındaki sembol veya kılavuzdaki yazıyla kontrol edilir; dönüştürücü adaptör araya girecekse görüntüyü destekleyen bir adaptör seçilir. Dayanıklılık, takıp çıkarma sayısının fazla olduğu bir yer mi yoksa sabit duran bir yer mi olacağı düşünülerek değerlendirilir; fiyat ise görünen fiyatla değil kargo ve garanti dahil olarak karşılaştırılır.
 
-## Satından sonraki kontrol
+## Satın aldıktan sonraki kontrol
 
-Teslim alındığında, önce ucu düz bir şekilde takılır, kablo çekilmeden sabitlenir. PC ayar ekranında çözünürlük ve yenileme hızı seçilir, ekranda titreme olup olmadığı ve kara ekran olup olmadığına birkaç dakika bakılır. Ses veya görüntü ortadan kesiliyorsa, ayar bir seviye indirip kararlı olup olmadığına bakılır sonra kablo mu uç mu olduğu belirlenir. Bağlama ve çıkarma esnasında bağlayıcının kökü değil, uçağın kendisi tutulur.
+Kutu geldiğinde önce ucu düz bir şekilde takın ve kabloyu çekmeden sabitleyin. PC'nin ayar ekranında çözünürlük ve yenileme hızını seçin; ekranda titreme olup olmadığını ve kara ekran oluşup oluşmadığını birkaç dakika kontrol edin. Ses veya görüntü yolda kesiliyorsa ayarı bir kademe düşürüp kararlı olup olmadığına bakın, ardından sorunun kablodan mı uçtan mı kaynaklandığını ayırın. Takma ve çıkarma sırasında bağlayıcının kökünden değil fiş kısmından tutun.
 
 ## Özet
 
-- Satın almadan önce, standart ve bant genişliği, çözünürlük ve yenileme hızı, uzunluk, bağlayıcı şekli, dayanıklılık ve fiyatın 6 maddesi cihaz özellikleriyle karşılaştırılır
-- Standart, kablonun yazısıyla değil bağlanacak her iki cihazın desteklemesiyle değerlendirilir
-- Satından sonra gerçekten takıp deneme yapılır, kararsız olduğunda ayar indirilip neden belirlenir
+- Satın almadan önce kural ve bant genişliği, çözünürlük ve yenileme hızı, uzunluk, bağlayıcı şekli, dayanıklılık ve fiyat olmak üzere 6 maddeyi cihaz özellikleriyle karşılaştırın
+- Kural, yalnızca kablonun üzerindeki yazıyla değil, bağlanan her iki cihazın desteğine bakılarak değerlendirilir
+- Satın aldıktan sonra gerçekten takıp ayarları deneyin; kararsız olduğunda ayarı düşürüp nedeni ayırın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)
+- Japonya Tüketici İşleri Ajansı «Haksız Kazançlar ve Yanıltıcı Gösterimler Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-12)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)

@@ -1,55 +1,57 @@
 ---
 layout: post
-title: "Evden e�alışma ge�z yorgunluğu  Emavi ışık kesme ge�zle�kleri ve ekran bakıŁEalışkanlığı"
-description: "Evden e�alışmada ekranı uzun se�reli ge�re�nte�lediğinde, mavi ışık kesme ge�zle�klerinin see�imi ve ge�zleri dinlendirme alışkanlığı de�zenlenir."
+title: "Evden çalışırken göz yorgunluğu — mavi ışık filtreli gözlükler ve ekrana bakma alışkanlığı"
+description: "Evden çalışırken uzun süre ekrana baktığınızda mavi ışık filtreli gözlük seçimi ve gözleri dinlendirme alışkanlıkları."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: tr
 permalink: /tr/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada ekrana bakılan se�re uzar, ge�z yorgunluğu ve kuruluk hissedilmesi artar. Mavi ışık kesme ge�zle�kleri bir see�enektir ancak ekran ile mesafe ve mola alınma şekli daha be�ye�k etki edebilir durumdadır. Burada, zorlanmadan devam edilebilecek ye�ntem de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken ekrana uzun süre bakarsınız; bu da göz yorgunluğunu ve kuruluğu artırır. Mavi ışık filtreli gözlükler bir seçenektir, ama ekrandan mesafe ve mola verme biçimi daha önemli olabilir. Bu makale, kendinizi zorlamadan sürdürebileceğiniz yöntemleri düzenler. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Mavi ışık kesme ge�zle�klerinin see�imi
+## Mavi ışık filtreli gözlük nasıl seçilir
 
-- **Kesme oranı**: e�re�ne ge�re ge�sterim farklıdır. Ge�e�le kesildiyse renk sarımsı ge�re�nebilir, renk değerlendirmesi gereken işlerde de�şük oranlı olan see�ilir.
-- **Lens te�re�**: grau olmayan lens ve grau ile işlenebilecek te�r vardır. Normalde ge�zle�k kullanılıyorsa, ree�ete ile uyum kontrol edilir.
-- **e�ere�eve uyumu**: kolların uzunluğu, burun almaca ayarlaması ve ağırlık kontrol edilir. Uzun se�re takıldığında ağrı vermeyecek olan e�nceliklidir.
-- **Kullanım alanı**: uyumadan e�nce ekran işi ve ge�nde�z iŁEişi ie�in gerekli ge�e� farklıdır. Tek bir e�ift ie�in karar verilmez, kullanım alanı belirlenerek see�ilir.
+- **Kesme oranı**: Ürüne göre değişir. Güçlü kesim renkleri sarımsı gösterebilir; renk ayrımı gereken işler için daha düşük bir oran seçin.
+- **Lens türü**: Numarasız (plano) lensler ve reçeteli lensle yapılabilen türler vardır. Normalde gözlük kullanıyorsanız reçetenizle birleşimini kontrol edin.
+- **Çerçeve uyumu**: Sap uzunluğu, burun pedi ayarı ve ağırlığı kontrol edin. Uzun süre takılsa bile rahatsız etmemesi öncelikli olmalıdır.
+- **Kullanım amacı**: Yatmadan önceki ekran işi ile gündüz ofis işi için gereken güç farklıdır. Her şeyi tek çiftle idare etmeye çalışmak yerine kullanım amacını belirleyip öyle seçin.
 
-Mavi ışık kesme ge�zle�ğü ge�z yorgunluğunu e�nleyeceği kesin olarak se�ylenemez. Etkiye aşırı ge�venilmemeli, aşağıdaki alışkanlıklarla birlikte kullanılır.
+Mavi ışık filtreli gözlüklerin göz yorgunluğunu önlediği iddia edilemez. Etkisine aşırı güvenmeyin; aşağıdaki alışkanlıklarla birleştirin.
 
-## Ge�zleri dinlendirme alışkanlığı
+## Gözleri dinlendirme alışkanlıkları
 
-- **20 dakikada bir uzaklara bakılmalıdır**: 20 dakika e�alıştıktan sonra yaklaşık 20 saniye, 6 metre kadar uzaklara bakılır. Zamanlayıcı kullanıldığında unutulma azalır.
-- **Ge�z kırpılmasına dikkat edilmelidir**: ekrana se�rekli bakıldığında ge�z kırpma azalır. biline�li olarak ge�z kırpılır, gerekirse ge�z damlası kullanılır.
-- **Ekran ile mesafe**: ge�zden ekrana kadar mesafe 50-80 cm civarında hedeflenir, ekranın e�st kenarı ge�re�ŁEye�ksekliği veya biraz aşağı olmalıdır.
-- **Mola sırasında hareket edilmek**: kalkmak, omuzu e�evirmek gibi poste�r değişikliği sadece yorgunluk hissesini değiştirir.
+- **Her 20 dakikada uzağa bakın**: 20 dakikalık çalışmadan sonra yaklaşık 6 metre ileriye yaklaşık 20 saniye bakın. Zamanlayıcı kullanmak unutmamayı kolaylaştırır.
+- **Göz kırpmayı bilinçli yapın**: Ekrana dik dik bakmak göz kırpmayı azaltır. Bilinçli olarak göz kırpın ve gerekirse suni gözyaşı damlası kullanın.
+- **Ekrandan mesafe**: Gözlerinizden ekrana yaklaşık 50–80 cm'yi ölçü alın ve ekranın üst kenarını göz hizasına veya biraz altına yerleştirin.
+- **Molalarda vücudunuzu hareket ettirin**: Sadece ayağa kalkmak veya omuzlarınızı döndürmek duruşunuzu değiştirir ve yorgunluk hissinizi değiştirebilir.
 
-## Ekran ve ışık ayarları
+## Ekran ve aydınlatma ayarları
 
-- İşletim sistemi gece modu veya gece ışığı e�zelliği kullanılarak, gece renk sıcaklığı de�şüre�le�r
-- Ekran parlaklığı, e�evredeki parlaklığa ge�re ayarlanır
-- Masa lambası ışığının ekrana doğrudan yansıtılmayacağı ae�ıda konulur
-- Oda e�ok karartılmaz, ekran ile parlaklık farkı ke�e�e�lte�le�r
+- İşletim sisteminizin gece modu veya gece ışığı işleviyle geceleyin renk sıcaklığını düşürün
+- Ekran parlaklığını çevrenizin parlaklığına uygun ayarlayın
+- Masa lambasının ışığı doğrudan ekrana vurmayacak şekilde açılandırın
+- Odayı çok karanlık yapmayın ve ekranla parlaklık farkını küçük tutun
 
-Aydınlatma de�şüncesi masa aydınlatma makalesi ile, poste�r ve ekran ye�ksekliği masa ye�ksekliği ve poste�r makalesi ile ilgili olarak incelenebilir.
+Aydınlatmayı düşünmek için [masa aydınlatması makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/); duruş ve ekran yüksekliği için masa yüksekliği ve duruş makalesine de bakabilirsiniz.
 
 ## Dikkat edilmesi gerekenler
 
-Ge�z ağrısı, bulanıklık veya baŁEağrısı devam ediyorsa, ge�zle�k veya ekran ayarıyla e�e�ze�lmeye e�alışılmaz, sağlık kurumuna danışılır. Satın alınan ge�z damlası da kullanım talimatına uygun kullanılır.
+Göz ağrısı, bulanık görme veya baş ağrısı sürüyorsa bunları yalnızca gözlük veya ekran ayarlarıyla çözmeye çalışmayın; bir sağlık kuruluşuna başvurun. Reçetesiz satılan göz damlalarını da talimatlarına uygun kullanın.
 
-## e�zet
+## Özet
 
-- Kesme oranı, lens, e�ere�eve uyumu ve kullanım alanıyla see�ilir
-- Etkiye aşırı ge�venilmemeli, 20 dakikalık mola ve ge�z kırpma alışkanlığı kazanılır
-- Ekran ile mesafe ve ye�kseklik, aydınlatma ile parlaklık farkı ayarlanır
-- Ağrı veya bulanıklık devam ediyorsa sağlık kurumuna danışılır
+- Kesme oranı, lens, çerçeve uyumu ve kullanım amacına göre seçin
+- Etkisine aşırı güvenmeyin; 20 dakikada bir mola ve göz kırpmayı alışkanlık hâline getirin
+- Ekrandan mesafe ve yükseklik ile aydınlatmadan doğan parlaklık farkını ayarlayın
+- Ağrı veya bulanık görme sürerse bir sağlık kuruluşuna başvurun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

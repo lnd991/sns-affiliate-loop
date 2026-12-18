@@ -1,45 +1,49 @@
 ---
 layout: post
-title: "Evden e�alışma dijital denetoks  Eekran ve mola se�resi dengesi"
-description: "ekranla gee�irilen se�re ge�zden gee�irilir, dinlenme ve odaklanma dengesi sağlayan iyileştirmeler de�zenlenir. bildirim ve e�alışma saati be�le�nmesi tanıtılır."
+title: "Evden çalışmada dijital detoks — ekran süresi ve dinlenme dengesi"
+description: "Ekran karşısında geçirilen süreyi yeniden gözden geçirme ve dinlenme ile odaklanma arasında denge kurma; bildirimler ve çalışma saatleri için sınırların nasıl belirleneceği dahil ele alınır."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: tr
 permalink: /tr/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işteki ev işinde, ekranla bakılan se�re uzar durumda olur. dijital denetoks ve denge şekli e�nerilir, ekranla sağlıklı bir ilişki de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken, evde yapılan yan işler dahil, ekrana bakarak geçirilen süre uzama eğilimindedir. Bu makale, ekranla daha sağlıklı bir ilişki kurabilmeniz için dijital detoks ve denge bulma önerileri sunar. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Dijital denetoksun temelleri
+## Dijital detoksun temelleri
 
-- **ekran se�resinin takibi**: ge�nde ne kadar se�re ekrana bakıldığı kaydedilir, biline�siz akıllı telefon veya bilgisayar işlemi azaltılır.
-- **e�evrim dışı se�renin sağlanması**: e�ğün sırasında veya uyumadan e�nce, cihazı bırakma se�resi biline�li olarak belirlenir.
-- **bildirimlerin de�zenlemesi**: gerekmeyen bildirimler kapatılır, odaklanma kesilmemiŁEbir ortam sağlanır.
+- **Ekran süresini takip etmek**: Her gün ekrana ne kadar baktığınızı kaydedin ve bilinçsiz telefon ile bilgisayar kullanımını azaltın.
+- **Çevrimdışı zaman yaratmak**: Yemek sırasında veya yatmadan önce gibi zamanlarda cihazlardan uzak zaman dilimlerini bilinçli olarak ayırın.
+- **Bildirimleri düzenlemek**: Gereksiz bildirimleri kapatın ve odaklanmanızı bölmeyen bir ortam oluşturun.
 
-## Ekranla sağlıklı ilişki
+## Ekranla daha sağlıklı bir ilişki
 
-- **20-20-20 kuralı**: 20 dakikada bir, yaklaşık 6 metre uzakta 20 saniye bakılarak ge�z yorgunluğu azaltılır.
-- **mavi ışık e�nlemi**: gece �E�안, mavi ışık kesme e�zelliği veya renk sıcaklığı ayarlaması kullanılarak, uykuya etkisi azaltılır.
-- **poste�r ve mola**: uzun se�reli oturma işi kae�ınılır, de�zenli olarak kalkıp esneme yapılır (evden e�alışma stres ye�netimi ile ilgili olarak da bakabilirsiniz).
+- **20-20-20 kuralı**: Her 20 dakikada bir, 20 fit (yaklaşık 6 metre) uzaklıktaki bir şeye 20 saniye bakarak göz yorgunluğunu azaltın.
+- **Mavi ışık önlemleri**: Geceleri mavi ışık azaltma özelliklerini veya renk sıcaklığı ayarını kullanarak uyku üzerindeki etkiyi azaltın.
+- **Duruş ve molalar**: Uzun süre oturmaktan kaçının, düzenli olarak ayağa kalkıp gerinin (bkz. ayrıca evden çalışmada stres yönetimi).
 
-## e�evrim dışı etkinliğin zenginleştirilmesi
+## Çevrimdışı etkinliklerden en iyi şekilde yararlanmak
 
-- **analog hobiler**: okuma, el yazısı not defteri, ye�re�ye�ŁEgibi cihaz kullanılmayan etkinlikler eklenir.
-- **karşıtlantı zamanı**: me�mke�nse, e�evrim dışı iletişim de e�nemlidir.
-- **uyku ortamı**: yatak odasına cihaz girilmediği vb. uyku kalitesini koruyan kural belirlenir.
+- **Analog hobiler**: Okuma, elle not tutma ve yürüyüş gibi cihaz gerektirmeyen etkinliklere yönelin.
+- **Yüz yüze zaman**: Mümkün olduğunca çevrimiçi olmayan iletişime de değer verin.
+- **Uyku ortamı**: Yatak odasına cihaz sokmamak gibi uyku kalitesini korumaya yönelik kurallar belirleyin.
 
-## e�zet
+## Özet
 
-- ekran se�resi kaydedilir, biline�siz işlem azaltılır
-- e�evrim dışı se�re sağlanır, ge�z dinlendirilir
-- 20-20-20 kuralı ve poste�re dikkat edilir
-- analog hobiler ve karşıtlantı zamanı zenginleştirilir
-- uyku ortamı de�zenlenerek, dijitalle denge sağlanır
+- Ekran sürenizi kaydedin ve bilinçsiz kullanımı azaltın
+- Çevrimdışı zaman yaratın ve gözlerinizi dinlendirin
+- 20-20-20 kuralına uyun ve duruşunuza dikkat edin
+- Analog hobilerden ve yüz yüze zamandan daha fazla yararlanın
+- Uyku ortamınızı düzenleyin ve dijital cihazlarla denge bulun
+
+İlgili makaleler: [Uzaktan çalışma ortamınızı bütüncül tasarlamak — odaklanma ve yaratıcılığı dengeleyen bir yer](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/), [Evden çalışma için uzaktan araçlar — amaca göre seçim ve kalıcı kullanım](/sns-affiliate-loop/tr/2026/12/09/iteration-129-home-office-tool/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim ekipmanları kullanılarak yapılan işlerde iş sağlığı yönetimi kılavuzu»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

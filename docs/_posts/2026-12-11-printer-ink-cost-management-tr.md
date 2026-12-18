@@ -1,53 +1,54 @@
 ---
 layout: post
-title: "Evden çalışma baskı maliyeti yönetimi — mürekkep seçimi ve kontrol prosedürü"
-description: "Evden çalışmada yazıcı kullanılırken baskı miktarını belirlemek, mürekkep seçimi, uygun model ve maliyetin görünür hale getirilmesi prosedürünü düzenliyoruz."
+title: "Evden çalışırken baskı maliyetlerini yönetmek — mürekkep seçimi ve kontrol edilecekler"
+description: "Evde yazıcı kullanırken ne kadar baskı yaptığınızı nasıl takip edeceğiniz, mürekkep nasıl seçeceğiniz ve uyumlu model ile maliyetleri nasıl kontrol edeceğiniz."
 category: device
 translation_key: printer-ink-cost-management
 lang: tr
 permalink: /tr/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
+affiliate_advertiser: "インク革命.com"
 ---
 
-Evden çalışmada belgeler yazdırılması nadir değildir ancak mürekkep tüketici ürünüdür ve alınması unutulursa iş durur. Burada baskı miktarını belirlemek, mürekkep seçiminde kontrol maddeleri ve maliyetin görünür hale getirilmesi prosedürünü düzenliyoruz.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Baskı Miktarını Belirlemek
+Evden çalışırken belge yazdırma durumları az değildir, ancak mürekkep bir sarf malzemesidir ve satın alınması unutulursa iş durur. Burada ne kadar baskı yaptığınızı takip etmeyi, mürekkep seçerken neleri kontrol edeceğinizi ve maliyetleri nasıl görünür hale getireceğinizi düzenliyoruz.
 
-Önce bir ayda ortalama kaç sayfa baskı yapıldığını belirleyin. Toplantı materyalleri veya sözleşme belgeleri gibi kullanım amacı başına sayıları kağıt üzerinde not ederseniz gerekli mürekkep miktarı ortaya çıkar. Baskı sıklığı düşükse mürekkep kuruması veya tıkanıcına da dikkat edilmelidir.
+## Ne kadar baskı yaptığınızı bilin
 
-## Mürekkep Seçerken Kontrol Edilecekler
+Önce ayda yaklaşık kaç sayfa baskı yaptığınızı tahmin edin. Toplantı materyalleri ve sözleşmeyle ilgili belgeler gibi amaçlara göre sayfa sayısını kabaca kaydetmek, ihtiyaç duyacağınız mürekkep miktarını netleştirir. Seyrek baskı yapıyorsanız mürekkebin kuruması veya tıkanması konusuna da dikkat edin.
 
-Mürekkep seçilirken satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Mürekkep seçerken neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Mürekkep seçerken satın almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Uygun model | Kullanılan yazıcı modeliyle uyumlu mu |
-| Fiyat gösterimi | Tek başına fiyat mı yoksa çoklu paket fiyatı mı |
-| Kargo gibi koşullar | Sipariş tutarı veya miktara bağlı koşul farkları |
-| Garanti ve iade koşulları | Yanlış alım durumu ve ürün garanti kapsamı |
+| Uyumlu model | Kullandığınız yazıcının model numarasıyla uyumlu olup olmadığı |
+| Fiyat gösterimi | Fiyatın kartuş başına mı yoksa çoklu kartuş paketi için mi olduğu |
+| Kargo ve diğer koşullar | Koşulların sipariş tutarına veya miktara göre nasıl değiştiği |
+| Garanti ve iade koşulları | Yanlış satın alımın nasıl ele alındığı ve ürün garantisinin neleri kapsadığı |
 
-Orijinal mürekkep veya uyumlu mürekkep seçilse de uygun model kontrolü aynıdır. Uyumlu ürün seçiliyorsa uygun model etiketinin kendi yazıcınızla eşleştiği satış sayfasında kesinlikle kontrol edin. Kalite ve baskı görüntüsü ürün ve kullanım amacına göre değişir, bu nedenle önemli belgelerde önceden deneme baskısı yaparak kontrol edin.
+İster orijinal mürekkep ister uyumlu mürekkep seçin, uyumlu model kontrolü aynıdır. Uyumlu bir ürün seçerseniz, uyumlu model ibaresinin yazıcınızla eşleştiğini mutlaka satış sayfasında kontrol edin. Algılanan kalite ve baskı görünümü ürüne ve kullanıma göre değişir; bu nedenle önemli belgelerde önceden deneme baskısı yaparak kontrol edin.
 
-## Mürekkep Kalan Miktarının Yönetimi
+## Kalan mürekkebi yönetmek
 
-Mürekkep kalan miktar gösterimi bir taahhüttür ve gerçek baskı yapılabilir sayıya eş değildir. Kalan miktar azalmaya başladığında önemli belgelerin baskı öncesi kalan miktar kontrol edilir ve gerekirse yedek temin edilir. Değişim kartuşu açılmadan önce saklama süresi de dahil olmak üzere kontrol edilir.
+Kalan mürekkep göstergesi yalnızca bir tahmindir ve gerçekte yazdırabileceğiniz sayfa sayısını göstermez. Azalmaya başladığında önemli belgeleri yazdırmadan önce kalan mürekkebi kontrol edin ve gerekirse yedek hazırlayın. Değişim kartuşları için açmadan önce saklama süresi ve benzeri bilgileri kontrol edin.
 
-## Maliyet Kaydı
+## Maliyetleri kaydetmek
 
-Mürekkep maliyetini görünür hale getirmek için alınan ay ve tutar kaydedilir. Baskı sayısı ile birlikte tutulursa aylık baskı maliyeti tahmin edilebilir. Yan cihazların düzenlenmesiyle ilgili yan cihaz düzenleme ve USB hub seçimi prosedürü sayfası mevcut ancak Türkçe versiyon yok.
-
-İlgili diğer makaleler olarak evden çalışma PC bakımı — toz, sıcaklık ve boş alan yönetimi ve evden çalışma çalışma alışkanlığı — başlangıç ve bitiş rutinleri sayfalarına göz atılabilir.
+Mürekkep maliyetlerini görünür hale getirmek için satın alınan ayı ve tutarı kaydedin. Bunları sayfa sayılarınızla birlikte tutmak, aylık baskı maliyetiniz için bir tahmin verir. Çevre birimlerini genel olarak düzenlemek için "Çevre birimlerini düzenleme ve USB hub nasıl seçilir" yazısına da bakabilirsiniz.
 
 ## Özet
 
-- Baskı miktarını kullanım amacı başına belirleyip gerekli mürekkep miktarı tahminine sahip olun
-- Mürekkep seçiminde uygun model, fiyat gösterimi, kargo koşulları ve garanti veya iade koşullarını kontrol edin
-- Kalan miktar gösterimini bir tahmin olarak değerlendirin, önemli baskı öncesi kontrol ve yedek temin edin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Amaçlara göre ne kadar baskı yaptığınızı takip edin ve ihtiyaç duyacağınız mürekkep miktarına dair bir tahmine sahip olun
+- Mürekkep seçerken uyumlu modeli, fiyat gösterimini, kargo koşullarını ve garanti ile iade koşullarını kontrol edin
+- Kalan mürekkep göstergesini bir tahmin olarak değerlendirin, önemli baskılardan önce kontrol edin ve yedek hazırlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın yaygınlaştırılması için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

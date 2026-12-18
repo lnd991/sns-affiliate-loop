@@ -1,52 +1,54 @@
 ---
 layout: post
-title: "Evden e�alışma masasında se�s bitkisi  Eyerleştirme ve bakım"
-description: "Evden e�alışma e�alışma alanına se�s bitkisi eklenirken, yer, su verme ve bakım de�şüncesi de�zenlenir."
+title: "Evden çalışma masanızda süs bitkisi — seçim ve bakım"
+description: "Evden çalışma alanınıza süs bitkisi eklerken yerleşim, sulama ve bakım konusunda düşünülmesi gerekenler."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: tr
 permalink: /tr/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Masada yeşil olduğunda, ekrandan bakışın e�ekildiğinde ruh hali değişir daha kolay olur. Ancak, yer veya su verme ye�netimi yanlıŁEolduğunda, yapraklar hasarlanabilir, toprak veya su masayı kirletebilir. Burada, evden e�alışma masasında bitki koyulurken de�şünce de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Masanızda yeşillik olması, ekrandan uzağa baktığınızda ruh hâlinizi değiştirmeyi kolaylaştırabilir. Öte yandan yanlış yer seçimi veya sulamanın yanlış yapılması yapraklara zarar verebilir ya da toprak ve suyla masanızı kirletebilir. Burada evden çalışma masanıza bitki yerleştirmeyi nasıl düşüneceğinizi düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Koymadan e�nce kontrol edilecekler
+## Bitki yerleştirmeden önce
 
-- **Işık miktarı**: pencereden uzaklık ve ye�ne�ne ge�re de�şen ışık ge�ce� değişir. Doğrudan ge�neŁEışığı uzun se�reli aşağılanıp yaprak yakılma olası bitkiler de vardır.
-- **Klima re�zgarı**: soğuk veya sıcak re�zgar doğrudan aşağıldığında, yapraklar daha kolay hasarlanır.
-- **Su verme kolaylığı**: masanın e�zerinde su verilirse, de�ke�le�p cihaza gee�me riski vardır. Taşınabilir saksı veya se�pe�rge kullanılır.
-- **Alan**: monite�r veya klavyenin işletilmesini engellemeyen ye�kseklik ve derinlikte yerleştirilir.
+- **Işık miktarı**: Işığın gücü pencereden uzaklığa ve yöne göre değişir. Bazı bitkiler uzun süre doğrudan güneş ışığı alırsa kolayca yanar.
+- **Klima hava akışı**: Soğuk veya sıcak hava doğrudan yapraklara vurursa yapraklar daha kolay zarar görür.
+- **Sulama kolaylığı**: Masada sulama yapmak cihazlara su dökme riski taşır. Taşınabilir bir saksı veya tabak kullanın.
+- **Alan**: Monitörünüzün veya klavyenizin kullanımını engellemeyecek yükseklik ve derinlikte tutun.
 
-## Bitki see�imi
+## Bitki seçimi
 
-- **Ge�neŁEışığı**: parlak dolaylı ışığı tercih eden bitkiler, pencereden biraz uzakta yerler.
-- **Su verme sıklığı**: yoğun de�nemlerde, kuruğa dayanıklı te�rler ye�netilmesi daha kolaydır.
-- **Boyut**: masanın e�zerine koyulacak ke�e�e�k bir bitki mi yoksa zemine koyulacak be�ye�k bir bitki mi karar verilir.
-- **Evcil hayvan veya e�ocuk**: e�iğnendiğinde tehlikeli bitkiler de olduğu ie�in, aile yapısına ge�re see�ilir.
+- **Güneş ışığı**: Parlak dolaylı ışığı seven bitkiler pencereden biraz uzak bir konuma uygundur.
+- **Sulama sıklığı**: Yoğun dönemlerde kuraklığa dayanıklı türlerin bakımı daha kolaydır.
+- **Boyut**: Masaüstü için küçük bir bitki mi yoksa yerde duracak büyük bir bitki mi olacağına karar verin.
+- **Evcil hayvanlar ve çocuklar**: Bazı bitkiler çiğnenirse tehlikelidir; hanenize göre seçin.
 
-## Bakım temel ilkesi
+## Temel bakım
 
-- Toprak ye�zey kuruduğunda su verilir
-- Yapraklardaki toz yumuşak bezle silinir
-- Kuruyan yapraklar e�ıkarılır
-- Be�ye�me de�nemine ge�re ge�bre verilir, kışta azaltılır
-- Saksı se�pe�rgesinde su kalmamalıdır
+- Toprağın yüzeyi kuruduktan sonra sulayın
+- Yapraklardaki tozu yumuşak bir bezle silin
+- Kurumuş yaprakları temizleyin
+- Büyüme mevsimine göre gübreleyin, kışın az gübreleyin
+- Saksının altındaki tabakta su bırakmayın
 
-## Aşırı beklenti tutulmamalı
+## Çok fazla şey beklemeyin
 
-Se�s bitkilerinin havayı temizlediği se�ylenebilir, ancak ie� mekan hava kalitesi havalandırmadan e�ok etkilenir, bitkiyle yalnızca iyileştirilemez. De�zenli havalandırma ve nem ile sıcaklık ye�netimi e�nceliklidir. Masa ortamının tamamı ie�in masa de�zenleme makalesi ile, mola şekli ie�in esneme makalesi ile ilgili olarak incelenebilir.
+Süs bitkilerinin havayı temizlediği bazen söylenir, ancak iç mekân hava kalitesi büyük ölçüde havalandırmadan etkilenir ve tek başına bir bitki bunu iyileştirmez. Düzenli havalandırma ile nem ve sıcaklık yönetimine öncelik verin. Genel masa ortamınızı gözden geçirmek için masa düzenleme makalesine, mola verme biçimi için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Işık, klima re�zgarı, su verme kolaylığı ve alan kontrol edilip sonra konulur
-- Ge�neŁEışığı ve bakım sıklığına uygun bitki see�ilir
-- Su verme ve yaprak bakımı zorlanmayacak sıklıkla devam edilir
-- Hava kalitesi havalandırmayı e�ncelikli tutar, bitki etkisine aşırı ge�venilmemeli
+- Bitki yerleştirmeden önce ışığı, klima hava akışını, sulama kolaylığını ve alanı kontrol edin
+- Güneş ışığına ve bakımına ne sıklıkla zaman ayırabileceğinize uygun bir bitki seçin
+- Sulama ve yaprak bakımını sürdürebileceğiniz sıklıkta devam ettirin
+- Hava kalitesi için havalandırmaya öncelik verin ve bitkinin etkisini abartmayın
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

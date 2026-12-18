@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Masa Saati Kullanmadan Önce Kontrol — Yerinin ve Görünümün Kontrolü"
-description: "Masa saati kullanmadan önce, yerini, görünüm şeklini, güç bağlantısını, saat ayarlama şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Masa saati satın almadan önce kontrol — yerleşim ve görünüm"
+description: "Masa saati edinmeden önce yerleşimi, görünümün görünürlüğünü, güç seçeneklerini, saat ayarını, dengesini ve fiyat koşullarını kontrol etme yöntemi."
 category: desk
 translation_key: desk-clock-checklist
 lang: tr
 permalink: /tr/2026/12/11/desk-clock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde saati kontrol etmek istediğinizde, masa saati kullanmayı düşünebilirsiniz. Seçmeden önce, yerini ve görünüm şeklini kontrol etmek önemlidir. Masa üstü düzeni için Evden Çalışma Masası Düzeni ve not alma yeri için Masa Üstü Beyaz Tahta Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Masada saati kontrol etmek istediğinizde masa saati edinmeyi düşünebilirsiniz. Birini seçmeden önce nereye konulacağını ve görünümün ne kadar iyi görülebildiğini kontrol etmek önemlidir. Evden çalışırken masa düzeni için evden çalışma masası düzeni yazısına, not koyacak yer için [Masa beyaz tahtası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazısına bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: kontrol edilecekler
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Edinmeden önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Ne kontrol edilecek |
 | --- | --- |
-| Yer | Masa üzerinde konulacak yer temin edilmiş mi? |
-| Görünüm şekli | Oturulan yerden saatin okunabilecek boyutta olup olmadığı kılavuzda onaylanmıştır mı? |
-| Güç bağlantısı | Güç alınış şekli, kullanım ortamında temin edilebiliyor mu? |
-| Saat ayarlama | Saatin nasıl ayarlanacağı anlaşılıyor mu? |
-| Kararlılık | Konulduğunda devrilmeyecek bir şekilde konulabilen mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yerleşim | Masada saati koyacak yer var mı? |
+| Görünümün görünürlüğü | Saatin rakamları oturduğunuz yerden görülecek kadar büyük mü, verilen bilgilerde teyit edildi mi? |
+| Güç kaynağı | Kurulumunuzda güç sağlama yolu hazırlanabiliyor mu? |
+| Saat ayarı | Saatin nasıl ayarlanacağını biliyor musunuz? |
+| Denge | Devrilmesi zor olacak şekilde yerleştirilebiliyor mu? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kurduktan sonra
 
-Kullanıma başladığınızda, oturulmuş yerden saatin görünüp görünmediği ve saatin doğru olup olmadığı kontrol edin. Görünmüyorsa, konumu düzenleyin. Devrilme eğilimi varsa, konulma şeklini gözden geçirin.
+Edindikten sonra oturduğunuz yerden saatin görülüp görülmediğini ve saatin doğru olup olmadığını kontrol edin. Görmek zorsa konumunu ayarlayın. Devrilmeye meyilliyse yerleşim biçimini yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce yerini, görünüm şeklini, güç bağlantısını, saat ayarlama şekli, kararlılığı ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra oturulmuş yerden saatin görünüp görünmediği ve saatin doğru olup olmadığını kontrol edin
-- Görünmüyorsa, konumu düzenleyin
+- Edinmeden önce yerleşimi, görünümün görünürlüğünü, güç kaynağını, saat ayarını, dengesini ve fiyat koşullarını kontrol edin
+- Edindikten sonra oturduğunuz yerden saatin görülüp görülmediğini ve saatin doğru olup olmadığını kontrol edin
+- Görmek zorsa konumunu ayarlayın
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili yazılar: Termo-higrometre satın almadan önce — yerleşim ve görünümün okunması, Duvar saati satın almadan önce — montaj konumu ve görünüm
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun Tele Çalışmanın Teşvikine İlişkin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

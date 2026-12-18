@@ -1,45 +1,48 @@
 ---
 layout: post
-title: "Mesh Wi-Fi satın almadan önce kontrol — yer ve bağlanacak cihaz"
-description: "Mesh Wi-Fi satın almadan önce yerini, bağlanacak cihazı, monte edilecek sayıyı, kablonun yönünü, elektriği alınacağı yeri ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Mesh Wi-Fi satın almadan önce — kurulum yeri ve bağlanacak cihazların kontrolü"
+description: "Mesh Wi-Fi almadan önce kurulum yeri, bağlanacak cihazlar, ünite sayısı, kablo güzergâhı, güç kaynağı ve fiyat koşullarının nasıl kontrol edileceği."
 category: network
 translation_key: mesh-wifi-checklist
 lang: tr
 permalink: /tr/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Evde veya iş yerinde iletişim ortamı gözden geçirileceği zaman Mesh Wi-Fi düşünülebilir. Seçmeden önce yeri ve bağlanacak cihazı kontrol etmek önemlidir. Yan cihazların bağlantısı için anahtarlayıcı hub ön kontrolü ve dışarıda iletişim yöntemi için mobil Wi-Fi yönlendirici ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Evde veya işte ağ düzeninizi gözden geçirirken mesh Wi-Fi kurulumunu düşünebilirsiniz. Seçmeden önce kurulum yerini ve bağlayacağınız cihazları kontrol etmek önemlidir. Çevre birimlerinin nasıl bağlanacağı için anahtar hub satın alma öncesi kontrol listesine, ev veya ofis dışındaki bağlantı için de taşınabilir Wi-Fi yönlendirici satın alma öncesi kontrol listesine bakabilirsiniz.
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Yer | Yer ve yüksekliğin kılavuzda bildiği |
-| Bağlanacak cihaz | Bağlanacak cihaz türünün ve sayısının kılavuzda bildiği |
-| Monte edilecek sayı | Monte edilecek sayının tahmininin kılavuzda bildiği |
-| Kablonun yönü | Kablonun uzunluğunun ve yönlendirme yolunun kılavuzda bildiği |
-| Elektriğin alınacağı yer | Elektriğin alınacağı yerin ve yöntemin kılavuzda bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve ödenecek toplam tutarın kılavuzda bildiği |
+| Kurulum yeri | Ürün bilgilerinin nereye ve hangi yükseklikte kurulacağını belirtip belirtmediği |
+| Bağlanacak cihazlar | Ürün bilgilerinin bağlanacak cihazların türünü ve sayısını belirtip belirtmediği |
+| Ünite sayısı | Ürün bilgilerinin kaç ünite kurulacağına dair bir gösterge verip vermediği |
+| Kablo güzergâhı | Ürün bilgilerinin kablo uzunluklarını ve güzergâhını belirtip belirtmediği |
+| Güç kaynağı | Ürün bilgilerinin elektriğin nereden ve nasıl alınacağını belirtip belirtmediği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın ürün bilgilerinde net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra, yer ve bağlanacak cihazı kontrol edin. Bağlanmayan cihaz varsa, yer ve sayıyı ayarlayın. Kabel rahatsız ediyorsa, yönlendirme yolunu gözden geçirin.
-
-İlgili diğer makale olarak Wi-Fi sinyalinin ulaşmadığı yerde karşılaşılan durumlar — yerden sırayla kontrol etmek sayfasına göz atabilirsiniz.
+Kurulumdan sonra yerleşimi ve bağladığınız cihazları kontrol edin. Bağlanmayan bir cihaz varsa yerleşimi ve ünite sayısını ayarlayın. Kablolar engel oluyorsa güzergâhı gözden geçirin.
 
 ## Özet
 
-- Satın almadan önce yeri, bağlanacak cihazı, monte edilecek sayıyı, kablonun yönünü, elektriğin alınacağı yeri ve fiyat koşullarını kontrol edin
-- Satın sonrasında yeri ve bağlanacak cihazı kontrol edin
-- Bağlanmayan cihaz varsa yeri ve sayıyı ayarlayın
+- Satın almadan önce kurulum yerini, bağlanacak cihazları, kurulacak ünite sayısını, kablo güzergâhını, güç kaynağını ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra yerleşimi ve bağlanan cihazları kontrol edin
+- Bağlanmayan bir cihaz varsa yerleşimi ve ünite sayısını ayarlayın
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [Anahtar hub satın almadan önce — bağlanacak cihazlar ve yerleşimin kontrolü](/sns-affiliate-loop/tr/2026/12/11/switching-hub-checklist/), [LAN test cihazı satın almadan önce — test edilecek kablolar ve bağlantı şeklinin kontrolü](/sns-affiliate-loop/tr/2026/12/11/lan-tester-checklist/), [Taşınabilir Wi-Fi yönlendirici satın almadan önce — sözleşme içeriği ve kullanım yerinin kontrolü](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Makbuz Dosyası Kullanmadan Önce Kontrol — Saklanacak Kapsamın ve Bölümlenmenin Kontrolü"
-description: "Makbuz dosyası kullanmadan önce, saklanacak makbuzların kapsamını, bölümlenme sayısını, saklama süresini, yerini, çıkarma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Makbuz dosyası satın almadan önce — neleri saklayacaksınız ve bölümler"
+description: "Makbuz dosyası edinmeden önce saklanacak makbuzların kapsamını, bölüm sayısını, saklama süresini, nerede tutacağınızı, makbuzları nasıl çıkaracağınızı ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: business
 translation_key: receipt-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Makbuz, alındığı gibi bırakıldığında, hangi tarihe ait olduğu bilinmez. Dosyada birleştirilmeden önce, hangi makbuzların saklanacağını ve nasıl bölüneceğini önceden belirlemek, sonra aramayı kolaylaştırır. Fatura işleme için Fatura ve Fatura Sistemi ve dosya kutusu seçimi için Dosya Kutusu Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Dosyayı almadan önceki kontrol maddeleri
+Makbuzları aldığınız gibi bırakırsanız hangi döneme ait olduklarını kaybedersiniz. Dosyada bir araya getirmeden önce hangi makbuzları saklayacağınıza ve nasıl ayıracağınıza karar vermek, sonra bulmayı kolaylaştırır. Faturalarla ilgilenmek için [Faturalar ve fatura sistemi](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/); dosya kutusu seçmek için [Dosya kutusu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) da faydalıdır.
 
-Dosyayı satın almadan önce, aşağıdaki altı maddeyi yazıp, her birinin cevabını hazırlayın.
+## Satın almadan önce: neleri kontrol etmeli
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Bir dosya satın almadan önce aşağıdaki altı maddeyi yazın ve her biri için bir cevap hazırlayın.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Saklanacak makbuz kapsamı | Mağaza, ulaşım, iletişim vb. hangi makbuzların saklanacağına önce karar verilmiş mi? |
-| Bölümlenme sayısı | Aylık veya iş ortağı başına bölünecek şekilde yeterli bölümlenme var mı? |
-| Saklama süresi | Kaç yıl aynı dosyada tutulacak, süresi geçenler nasıl çıkarılacak? |
-| Yer | Nemden kaçınılabilir ve gerekli olduğunda elinize ulaşan bir raf var mı? |
-| Çıkarma şekli | Ayın sonlarından bir sonraki güne veya tarihe göre arama sırası belirlenmiş mi? |
-| Fiyat koşulları | Görüntülenen fiyatta kargo veya ayrı bölümlenme eklenip eklenmediği ve ödenecek toplam tutar net mi? |
+| Saklanacak makbuz kapsamı | Mağaza, ulaşım veya iletişim gibi hangi makbuzların saklanacağına önceden karar vermek |
+| Bölüm sayısı | Ay veya müşteri gibi ayırmak istediğiniz birimler için yeterli bölüm olup olmadığı |
+| Saklama süresi | Kaç yıllık makbuzun aynı dosyada duracağı ve süresi geçenleri nasıl çıkaracağınız |
+| Saklama yeri | Nemden uzak, dik durabilen ve gerektiğinde erişilebilen bir raf olup olmadığı |
+| Makbuz çıkarma yöntemi | Ay veya tarih gibi hangi sırayla arayacağınıza karar verip vermediğiniz |
+| Fiyat koşulları | Gösterilen fiyata kargo veya bölümlerin dahil olup olmadığı ve ödenecek toplam tutara göre karar vermek |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Doldurduktan sonra, farklı aylara ait makbuzların aynı bölümlenmeye karışmış olup olmadığını, birkaç tane çıkarıp doğrulayın. Ararken şaşırsanız, bölümlenme başlıklarını yeniden yazın veya çıkarma sırasını ayın sonundan tarihe göre değiştirin. Dolu ve kapatılması zor olduğunda, saklama süresi geçenleri başka bir yere taşımadan önce, gerçekten gerekli olmayanları tek tek gözden geçirin.
+Doldurduktan sonra, farklı aylara ait makbuzların aynı bölüme karışıp karışmadığını birkaç makbuz çıkararak kontrol edin. Ararken kaybolursanız bölüm başlıklarını yeniden yazın veya sıralamayı aya göre olandan tarihe göre olana çevirmeyi deneyin. Dolup kapatılması zorlaşırsa, saklama süresi geçen makbuzları başka bir yere taşımadan önce gerçekten artık gerekli olup olmadıklarını tek tek gözden geçirin.
+
+İlgili makaleler: [Mektup dosyası satın almadan önce kontrol — konulacak belgeler ve bölümler](/sns-affiliate-loop/tr/2026/12/11/letter-file-checklist/), [Proje dosyası satın almadan önce kontrol — projeleri ayırma ve taşıma yöntemi](/sns-affiliate-loop/tr/2026/12/11/project-file-checklist/), [Tartı satın almadan önce kontrol — ölçülecek nesnenin ağırlığı ve gösterim birimi](/sns-affiliate-loop/tr/2026/12/12/scale-checklist/); dosya göndermeden önce e-posta eki kontrolü: dosya, alıcı ve boyuta sırayla bakmak ve masraf makbuzu bulunamadığında kontrol: alternatif bir kayıt bulma yollarını sırayla denemek yazıları da gözden geçirmeye değer.
 
 ## Özet
 
-- Kullanmadan önce, saklanacak makbuz kapsamını, bölümlenme sayısını, saklama süresini, yerini, çıkarma şekli ve fiyat koşullarını yazın
-- Kullanımdan sonra, farklı aylara aitlerin aynı bölümlenmeye karışmış olup olmadığını ve hedef makbuzu bulma kolaylığını doğrulayın
-- Şaşırsanız, bölümlenme başlıklarını veya çıkarma sırasını yeniden ayarlayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce saklanacak makbuz kapsamını, bölüm sayısını, saklama süresini, saklama yerini, makbuz çıkarma yöntemini ve fiyat koşullarını yazın
+- Satın aldıktan sonra farklı aylara ait olanların aynı bölüme karışıp karışmadığını ve istediğiniz makbuzu bulmanın kolay olup olmadığını kontrol edin
+- Kaybolduğunuzda bölüm başlıklarını veya makbuz çıkarma sırasını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,67 +1,98 @@
 ---
 layout: post
-title: "Akıllı telefon ve bilgisayar arasında dosya taşıma ye�ntemi  EUSB · bulut · yakınlık paylaşımının kullanımı"
-description: "Akıllı telefon ve bilgisayar arasında dosya taşınırken, USB kablosu · bulut depolama · yakınlıkta kablosuz paylaşım, miktar · karşı tarafın cihazı · hassasiyet ie�in farklılaştırılan prosede�r de�zenlenir."
+title: "Telefon ve PC arasında dosya taşıma yöntemi — USB, bulut ve yakın paylaşımı kullanma"
+description: "Telefon ve PC arasında dosya taşırken USB kablosu, bulut depolama ve yakın kablosuz paylaşımı; miktar, karşı tarafın cihazı ve gizlilik durumuna göre nasıl seçeceğinizi düzenliyoruz."
 category: device
 translation_key: iteration-153-device-smartphone-pc-transfer
 lang: tr
 permalink: /tr/2026/12/15/iteration-153-device-smartphone-pc-transfer/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51009.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
-Akıllı telefonla e�ekilen fotoğraf, bilgisayarda hazırlanan belge, dışarıda alınan PDF. cihazı gee�erken «nasıl aktaracağım» sorusu ortaya e�ıkar. ye�ntem 3 gruba ayrılır: kablo ile bağlanmak, bulut e�zerinden gee�mek, yakın cihaza kablosuz olarak ge�ndermek. see�im, dosya miktarı, karşı tarafın cihazı, ie�erik hassasiyetiyle değişir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�nce karar verilecek 3 koşul
+Telefonla çekilen fotoğraflar, PC'de hazırlanan belgeler, dışarıda alınan PDF'ler... Cihazlar arasında her geçişte «nasıl aktaracağım» diye düşünürüz. Yöntemler üç ana gruba ayrılır: kabloyla bağlamak, bulut üzerinden geçirmek ve yakındaki cihaza kablosuz göndermek. Seçim; dosya miktarına, karşı tarafın cihazına ve içeriğin gizliliğine göre değişir.
 
-e�nce, miktar ve be�ye�kle�k, karşı tarafın cihazı, hassasiyet belirlenir. karar verilmeden başlatmak, ileride ye�ntem değişip aynı dosyayı iki kez ye�netmeye yol ae�abilir.
+<figure class="article-figure">
+<svg viewBox="0 0 800 200" width="100%" role="img" aria-label="Telefon ve PC arasındaki dosya aktarımı USB kablo, bulut depolama ve yakın kablosuz paylaşım olarak üçe ayrılır">
+<defs><marker id="arr153" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="70" width="150" height="60" rx="10" fill="#312e81"/>
+<text x="85" y="106" text-anchor="middle" fill="#ffffff" font-size="16">Telefon</text>
+<rect x="280" y="14" width="240" height="48" rx="10" fill="#1e1b4b" stroke="#4c1d95"/>
+<text x="400" y="44" text-anchor="middle" fill="#ffffff" font-size="15">USB kablo</text>
+<rect x="280" y="76" width="240" height="48" rx="10" fill="#1e1b4b" stroke="#4c1d95"/>
+<text x="400" y="106" text-anchor="middle" fill="#ffffff" font-size="15">Bulut depolama</text>
+<rect x="280" y="138" width="240" height="48" rx="10" fill="#1e1b4b" stroke="#4c1d95"/>
+<text x="400" y="168" text-anchor="middle" fill="#ffffff" font-size="15">Yakın kablosuz paylaşım</text>
+<rect x="640" y="70" width="150" height="60" rx="10" fill="#312e81"/>
+<text x="715" y="106" text-anchor="middle" fill="#ffffff" font-size="16">PC</text>
+<path d="M160 100H215" stroke="#a855f7" stroke-width="3" fill="none"/>
+<path d="M215 38V162" stroke="#a855f7" stroke-width="3" fill="none"/>
+<path d="M215 38H270" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+<path d="M215 100H270" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+<path d="M215 162H270" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+<path d="M520 38H570" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+<path d="M520 100H570" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+<path d="M520 162H570" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+<path d="M570 38V162" stroke="#a855f7" stroke-width="3" fill="none"/>
+<path d="M570 100H630" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr153)"/>
+</svg>
+<figcaption>Üç yol da iki yönde kullanılabilir. Taşınacak miktara ve karşı cihaza göre seçin; gizlilik önemliyse önce yolu ve paylaşım kapsamını belirleyin.</figcaption>
+</figure>
 
-- miktar ve be�ye�kle�k: tek bir fotoğraf ie�in paylaşım mene�se�, video veya klase�r ie�in kablo veya bulut daha kolaydır
-- karşı tarafın cihazı: Windows ve Android, Mac ve iPhone arasında kullanılabilir e�zellikler farklıdır
-- hassasiyet: iŁEbelgeleri ie�in paylaşım alanı ve saklama yeri e�nceden belirlenir
+## Önce belirlenecek üç koşul
 
-| ye�ntem | uygun durum | temel dikkatler |
+Önce miktar ve boyut, karşı tarafın cihazı ve gizlilik belirlenir. Bunları belirlemeden başlarsanız, yarı yolda yöntem değiştirip aynı dosyayı iki kez yönetme eğilimi doğar.
+
+- Miktar ve boyut: Tek bir fotoğraf için paylaşım menüsü; video veya klasör için kablo ya da bulut daha rahattır.
+- Karşı tarafın cihazı: Windows ile Android, Mac ile iPhone farklı özellikler kullanır.
+- Gizlilik: İş belgelerinde önce paylaşım kapsamı ve saklama yeri belirlenir.
+
+| Yöntem | Uygun olduğu durum | Başlıca dikkat edilecekler |
 | --- | --- | --- |
-| USB kablosu | be�ye�k dosyaları birden taşımak | veri aktarımına uygun kablo, bağlantı modu |
-| bulut depolama | birden fazla cihazdan erişmek, sonra e�ıkarmak | boŁEalan, aynı isimli dosyanın e�zerine yazma, paylaşım alanı |
-| yakınlıkta kablosuz paylaşım | yakındaki bir tek cihaza hızlı ge�ndermek | uyumlu OS kombinasyonu, genel ayar |
-| bağlantı uygulaması · mesaj | fotoğraf veya bildirimi elden ge�rmek | eklenebilecek dosya boyutu, bildirimde ge�sterim |
+| USB kablo | Büyük dosyaları toplu taşımak | Veri aktarımı destekli kablo mu, bağlantı modu |
+| Bulut depolama | Birden fazla cihazda kullanmak, sonra almak | Boş alan, aynı adlı dosyanın üzerine yazılması, paylaşım kapsamı |
+| Yakın kablosuz paylaşım | Yakındaki tek cihaza hızlıca göndermek | Uyumlu işletim sistemi kombinasyonu, görünürlük ayarı |
+| Bağlantılı uygulama · mesaj | Fotoğraf ve bildirimleri elde görmek | Eklenebilecek boyut, bildirimde gösterimi |
 
-## USB kablosu ile bağlanmak
+## USB kabloyla bağlanma
 
-en ge�venli ye�ntem, doğrudan kablo ile bağlanmaktır. veri aktarımına uygun kablo ile bağlanır, akıllı telefon e�zerinde bağlantı amacı sorulduğunda «dosya aktarımı» see�ilir. bilgisayar tarafında ortam ge�re�nme�yorsa, kablo · ue� · bağlantı modu sırasıyla değiştirilip be�le�ne�r. Windows gezgininde akıllı telefonun adı ge�re�ne�rse, dahili depolama mı yoksa hafıza kartı mı ae�ıldığına bakıp kopyalama yapılır. kablo ���준u [USB-C kablosu kontrol listesine de bakılabilir].
+En güvenilir yol kabloyla doğrudan bağlanmaktır. Veri aktarımını destekleyen bir kabloyla bağlanın ve telefonda bağlantı amacını soran bir ekran çıkarsa «Dosya aktarımı»nı seçin. PC'de içerik görünmüyorsa kablo, bağlantı noktası ve bağlantı modunu sırayla değiştirerek ayırın. Windows Gezgini'nde telefonun adı belirdiğinde, dahili depolamayı mı SD kartı mı açtığınızı kontrol edip kopyalayın. Kablo standardı için USB-C kablo kontrol listesine de bakabilirsiniz.
 
-## Bulut depolaması e�zerinden gee�mek
+## Bulut depolama üzerinden geçirme
 
-bulut depolamanın avantajı, bilgisayar ve akıllı telefon ikisinden aynı dosyaya erişilebilmesidir. Google Drive'da, bilgisayar tarayıcısında drive.google.com ae�ılır. «yeni» denip «dosya ye�kle» see�ilir veya klase�r e�zerine se�re�kle bırakılır. bilgisayar se�re�ce�se� ye�kle�yse, bilgisayardaki klase�rle koymak yeterli olur. ye�klenen dosya kendi Drive alanının boŁEalanını kullanır, boŁEalanı e�nceden kontrol edin. aynı isimli dosya ye�klendiğinde, mevcut dosyanın yeni se�re�me� olarak ele alınır, eski ie�erik e�zerine yazılır. gerekirse ismi değiştirin veya «her iki dosyayı da koru» see�in. paylaşım ayarları [bulut depolama kullanım e�ncesi kontrol prosede�re�nde] de�zenlenmiştir.
+Bulut depolamanın avantajı, aynı dosyayı hem PC'den hem telefondan görebilmenizdir. Google Drive'da PC tarayıcısında drive.google.com açılır. «Yeni»den «Dosya yükleme» seçilir ya da dosya bir klasöre sürüklenip bırakılır. Bilgisayar sürümü kuruluysa, PC'deki klasöre koymak yeterli olur, otomatik eşitlenir. Yüklenen kısım kendi Drive kotanızı kullandığı için önce boş alanı kontrol edin. Aynı adlı dosyayı yüklerseniz mevcut dosyanın yeni sürümü sayılır ve özgün içeriğin üzerine yazılır. Gerekirse adı değiştirin ya da «Her iki dosyayı da koru»yu seçin. Paylaşım ayarları [bulut depolama kullanımı öncesi kontrol adımlarında](/sns-affiliate-loop/tr/2026/12/11/cloud-storage-sharing-checklist/) düzenlenmiştir.
 
-## Yakındaki cihaza kablosuz olarak ge�ndermek
+## Yakındaki cihaza kablosuz gönderme
 
-Android ve Windows bilgisayar kombinasyonunda, Google'ın Quick Share kullanılabilir. Windows ie�in uygulama ye�klenir, her iki cihazda Wi-Fi ve Bluetooth etkinleştirilir, cihazlar 5m yakınlaştırılır. ge�nderen taraf dosyayı see�er, genel ayar kontrol edilir, karşı cihaz see�ilir, alıcı onay verdiğinde aktarım başlar. aktarım ue�tan uca şifrelenir, guidance'a ge�re. Samsung bilgisayarında, Google se�re�me� yerine Samsung'ın Quick Share kullanılması e�nerilir.
+Android ve Windows PC kombinasyonunda Google Quick Share kullanılabilir. Windows uygulamasını kurun, iki cihazda da Wi-Fi ve Bluetooth'u açın ve cihazları 5 m yakınlığa getirin. Gönderen tarafta dosyayı seçin, görünürlük ayarını kontrol edip karşı cihazı belirtin; alan taraf onaylayınca aktarım başlar. Aktarımın uçtan uca şifrelendiği belirtilir. Samsung üretimi PC'lerde Google sürümü yerine Samsung Quick Share kullanılması önerilir.
 
-Apple e�re�nleri arasında ise AirDrop kullanılabilir. iPhone · iPad'den yakın Apple cihazına ge�nderme işlevi, Windows PC hedef dışındır. iPhone'dan Windows'a taşınmak istenirse, bulut, kablo veya bağlantı uygulaması kullanılır. AirDrop her iki tarafta da Wi-Fi ve Bluetooth ae�ık olmalıdır, «hie�kime (10 dakika)» ayarı belirli bir se�re sonra sıfırlanır.
+Apple ürünleri arasında AirDrop kullanılabilir. iPhone ve iPad'den yakındaki Apple ürünlerine gönderme özelliğidir, Windows PC kapsam dışıdır. iPhone'dan Windows'a aktarırken bulut, kablo veya bağlantılı uygulama kullanılır. AirDrop için iki tarafta da Wi-Fi ve Bluetooth açık olmalıdır; «Herkes (yalnızca 10 dakika)» ayarı süre geçince eski hâline döner.
 
-Windows'un «akıllı telefonla bağlantı» uygulaması, Android veya iPhone'un bildirim, mesaj, fotoğrafları bilgisayarda işlemek ie�indir. Android fotoğrafları son 2.000'e kadar ge�sterilir, se�re�kle bırakla taşınabilir. be�ye�k dosya sayısı ie�in USB veya bulut daha uygundur.
+Windows'un «Telefon bağlantısı» uygulaması, Android veya iPhone'un bildirimlerini, mesajlarını ve fotoğraflarını PC'de yönetmek içindir. Android fotoğrafları en son 2.000 tanesine kadar görüntülenebilir ve sürükleyip bırakarak aktarılabilir. Büyük dosya yığınları için USB veya bulut daha uygundur.
 
-## e�alışmadığında be�le�n
+## İşler yolunda gitmediğinde ayırma
 
-- kablo ve ue�: veri aktarımına uygun mu, başka kablo · başka ue� denenir. ue�taki toz kuru bezle alınır.
-- bağlantı modu ve ekran kilidi: yalnızca şarj modunda mı, ekran kilidi ae�ıldıktan sonra izin iletişim kutusuna cevap veriliyor mu.
-- kablosuz: aynı Wi-Fi'ye bağlı mı, Bluetooth ve konum bilgisi ae�ık mı, mesafe 5m ie�inde mi.
-- saklama yeri: bilgisayar ve akıllı telefon boŁEalanı, dosya adında izin verilmeyen karakter, yol uzunluğu.
-- izin: iŁEcihazı ye�netim yazılımıyla kısıtlanmıŁEolabilir. kişisel cihazda [akıllı telefon ge�venlik ayarı kontrol listesine de bakılabilir].
+- Kablo ve bağlantı noktası: Veri aktarımını destekliyor mu, başka bir kablo ve başka bir bağlantı noktasıyla da deneyin. Bağlantı noktasındaki tozu kuru bir bezle alın.
+- Bağlantı modu ve ekran kilidi: Yalnızca şarj modunda kalmış olabilir; ekran kilidini açıp izin penceresine yanıt verin.
+- Kablosuz: Aynı Wi-Fi ağında mısınız, Bluetooth ve konum açık mı, mesafe 5 m içinde mi?
+- Kayıt yeri: PC ve telefonun boş alanı, dosya adında kullanılamayan karakterler, yol uzunluğu.
+- Yetkiler: İş cihazları yönetim yazılımıyla kısıtlanmış olabilir. Kişisel cihazda da [telefon güvenlik ayarlarını](/sns-affiliate-loop/tr/2026/12/12/smartphone-security-settings-checklist/) kontrol edin.
 
-## e�zet
+## Özet
 
-- miktar · karşı tarafın cihazı · hassasiyet e�nce belirlenip ye�ntem see�ilir
-- Android ve Windows ie�in Quick Share, Apple e�re�nleri arasında AirDrop, fotoğraf merkezli ise bağlantı uygulaması
-- bulutta boŁEalan, aynı isimli dosyanın e�zerine yazma, paylaşım alanı dikkat edilir
-- taşınan sonra, e�ğe sayısı ve be�ye�kle�ğü kontrol edildikten sonra orijinal dosya silinir
+- Miktarı, karşı cihazı ve gizliliği önce belirleyip sonra yöntem seçin
+- Android ve Windows için Quick Share, Apple arasında AirDrop, fotoğraf ağırlıklıysa bağlantılı uygulama
+- Bulutta boş alana, aynı adlı dosyanın üzerine yazılmasına ve paylaşım kapsamına dikkat edin
+- Aktardıktan sonra dosya sayısını ve boyutunu doğrulamadan orijinali silmeyin
 
 ## Kaynaklar
 
-- Apple «iPhone veya iPad'de AirDrop kullanma»: [sayfa](https://support.apple.com/ja-jp/119857) (kontrol edildi: 2026-12-15)
-- Google «Google Drive'a dosya veya klase�r ye�kleme»: [sayfa](https://support.google.com/drive/answer/2424368?hl=ja) (kontrol edildi: 2026-12-15)
-- Android «Windows PC ile Quick Share ile paylaşma»: [sayfa](https://www.android.com/intl/ja_jp/quick-share/with-windows-pc/) (kontrol edildi: 2026-12-15)
-- Microsoft «akıllı telefon ve bilgisayarı eşitleme»: [sayfa](https://www.microsoft.com/ja-jp/windows/sync-across-your-devices) (kontrol edildi: 2026-12-15)
-
+- Apple «iPhone veya iPad'de AirDrop nasıl kullanılır»: [sayfa](https://support.apple.com/ja-jp/119857) (kontrol edildi: 2026-12-15)
+- Google «Google Drive'a dosya ve klasör yükleme»: [sayfa](https://support.google.com/drive/answer/2424368?hl=ja) (kontrol edildi: 2026-12-15)
+- Android «Windows PC ile Quick Share'de paylaşım»: [sayfa](https://www.android.com/intl/ja_jp/quick-share/with-windows-pc/) (kontrol edildi: 2026-12-15)
+- Microsoft «Telefon ile bilgisayarı eşitleme»: [sayfa](https://www.microsoft.com/ja-jp/windows/sync-across-your-devices) (kontrol edildi: 2026-12-15)

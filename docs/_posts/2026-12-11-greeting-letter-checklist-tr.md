@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Selamla mektubu seçmeden önce kontrol — yazılacak içerik ve gönderim zamanı"
-description: "Selamla mektubu göndermeden önce, yazılacak içeriğin kapsamını, adresi, gönderim zamanı, baskı, gönderim yöntemini ve fiyat koşullarını teyit eder, göndermeden önce tarihi ve adresi yeniden okumanın adımlarını derledik."
+title: "Selamlama mektubu göndermeden önce: yazılacak içerik ve gönderim zamanı"
+description: "Selamlama mektubu göndermeden önce yazılacak içeriğin kapsamı, muhatap, zamanlama, baskı, gönderim yöntemi ve fiyat koşullarını doğrulayıp postalamadan önce tarih ve muhatabı yeniden okuma."
 category: business
 translation_key: greeting-letter-checklist
 lang: tr
 permalink: /tr/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Selamla mektubu, mevsimlik sözleri ve karşıtaki kişiye gösterilen saygıyı kısa bir metinle birleştirip gönderen bir belgedir. Yazmaya başlamak önce, neye yazılacağını ve ne zaman gönderileceğini belirlemek, metnin ve dönemin uyumlu olmasını sağlar. Metnin düzenlenmesi için teşekkür mektubu seçmeden önce kontrol, duyuru unsurları için duyuru mektubu seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Oluşturmadan önceki kontrol maddeleri
+Selamlama mektubu, mevsimlik ifadeleri ve muhataba duyulan saygıyı kısa bir mesajla ileten bir belgedir. Yazmaya başlamadan önce neyi yazacağınızı ve ne zaman göndereceğinizi belirlemek, ifadelerin ve zamanlamanın uyumlu olmasına yardımcı olur. İfadeleri nasıl bir araya getireceğiniz için teşekkür mektubu göndermeden önce kontrol listesine, duyuru unsurları için duyuru mektubu göndermeden önce kontrol listesine de bakabilirsiniz.
 
-Kağıtın önüne geçmeden önce, aşağıdaki alt maddeyi yazıp, her birine cevap verirsiniz.
+## Yazmadan önceki kontrol maddeleri
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Kırtasiyenin karşısına geçmeden önce aşağıdaki altı maddeyi yazın ve her birinin cevabına karar verin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Yazılacak içeriğin kapsamı | Mevsimsel selam, son durum, konu ve son sözler gibi mevsimle uygun ifadeleri seçip, karşıtaki kişi ile ilişkiye göre çıkarılacak paragrafları belirlemek |
-| Adresin yazılışı | Şirket adı, departman adı, ünvan ve ad sırasını teyit etmek, bireysel veya kurumsal adrese göre saygıla (sama / gochū) seçip, zarf ve metinde uyumlu tutmak |
-| Gönderim zamanı | Mevsimsel selam zaman dışına çıkınca doğal olmaz, bu yüzden mevsimlik tahmini ve karşıtaki kişinin yoğun dönemini karşılaştır, gecikme durumunda ekleyeceğiniz bir cümleyi de hazırlamak |
-| Baskının olup olmaması | El yazısı mı yoksa baskı mı, gönderen ve tarihinin yerini, kağıt veya kalemin rengini belirlemek ve sadece adresi el yazısıyla mı yazılacağını da belirlemek |
-| Gönderim yöntemi | Posta, bildirim kartı ya da e-posta ile gönderilip gönderilmeyeceğini karşıtaki kişinin alışkanlığına uygun olarak belirlemek ve ek eğer varsa bir liste oluşturmak |
-| Fiyat koşulları | Pul masrafı, baskı masrafı, zarf ve kağıt maliyetini tahmin etmek ve birden çok sayıda gönderilen ve son tarihten toplam tutarı teyit etmek |
+| Yazılacak içeriğin kapsamı | Mevsimsel selam, son gelişmeler, ana konu ve kapanış sözleri gibi mevsimsel ifadeleri seçmek, muhatap ile ilişkinize göre hangi paragrafların çıkarılacağını belirlemek |
+| Muhatabın yazılışı | Şirket adı, departman, unvan ve isim sırasını doğrulamak, bireysel veya kurumsal muhataplara göre hitap şeklini seçmek ve zarf ile metinde tutarlı tutmak |
+| Gönderim zamanı | Mevsimsel selam mevsimi dışında doğal olmaz; bu yüzden mevsimsel zamanlamayı muhatabın yoğun dönemiyle karşılaştırın, gecikme durumunda ekleyeceğiniz bir cümleyi de hazırlayın |
+| Baskı olup olmayacağı | El yazısı mı baskı mı, gönderen ve tarihin yeri, kâğıt veya yazı aracının rengi ve yalnızca muhatabın el yazısıyla mı yazılacağını belirlemek |
+| Gönderim yöntemi | Posta, kartpostal veya e-postadan hangisinin muhatabın alışkanlığına uygun olduğunu belirlemek ve ekler varsa liste yapmak |
+| Fiyat koşulları | Pul, baskı, zarf ve kırtasiye maliyetini tahmin etmek ve birlikte gönderilen adet ile son teslim tarihinden toplam tutarı doğrulamak |
 
-## Gönderilmeden önceki kontrol
+## Göndermeden önceki kontrol
 
-Bırakmadan önce, tarih ve mevsimsel selamin gerçekten gönderilecekteki günde de uygun olup olmadığını tekrar okurun. Metindeki adres ve zarfadresini yan yana getirin, saygıla ve ünvanın, adresin bina numarasının bir harf kadar aynı olduğunu teyit edin. Ek eğer varsa listeyi ve zarfin içeriğini karşılaştırıp sonra kapatın.
+Postalamadan önce, tarih ve mevsimsel selamın gerçekten göndereceğiniz güne uyup uymadığını yeniden okuyun. Metindeki muhatap ile zarfın üzerindeki muhatabı yan yana koyun; hitap şekli, unvan ve adres numaralarının birebir aynı olduğunu harf harf kontrol edin. Ekler varsa, zarfı kapatmadan önce listeyi zarfın içeriğiyle karşılaştırın.
 
 ## Özet
 
-- Yazmadan önce, içeriğin kapsamını, adresin yazılışını, gönderim zamanı, baskının olup olmaması, gönderim yöntemini ve fiyat koşullarını bir listede teyit etmek
-- Göndermeden önce, tarihi ve mevsimsel sözleri, metin ve zarfadresini, eki karşılaştırmak
-- Mevsimlik tahmini dışına çıkmamak için, gönderilecekteki günden sonra metni tamamlamak
+- Yazmadan önce içeriğin kapsamını, muhatabın yazılışını, gönderim zamanını, baskı olup olmayacağını, gönderim yöntemini ve fiyat koşullarını tek bir listede kontrol edin
+- Göndermeden önce tarih ve mevsimsel ifadeleri, metindeki ve zarf üzerindeki muhatabı, ekleri eşleştirin
+- Mevsimsel zamanı kaçırmamak için önce gönderim gününü belirleyin, sonra ifadeleri tamamlayın
+
+İlgili yazılar: [Tahmin formu göndermeden önce: yazılacak maddeler ve geçerlilik süresi](/sns-affiliate-loop/tr/2026/12/11/estimate-sheet-checklist/), [Ön yazı göndermeden önce: ekler ve muhatap kontrolü](/sns-affiliate-loop/tr/2026/12/11/cover-letter-checklist/), [Masraf raporu vermeden önce: fiş ekleme ve toplam kontrolü](/sns-affiliate-loop/tr/2026/12/11/expense-sheet-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

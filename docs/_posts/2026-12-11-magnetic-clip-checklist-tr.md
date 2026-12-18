@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Mağnıt klipsi satın almadan önce kontrol — sabitlenecek nesne ve yüzey"
-description: "Mağnıt klipsi satın almadan önce sabitlenecek nesnenin kapsamını, yüzeyin metal olup olmadığını, sıkılan kalınlığı, boyutu, çıkarma yöntemini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Mıknatıs klipsi satın almadan önce — tutturulacak nesne ve yüzey kontrolü"
+description: "Mıknatıs klipsi satın almadan önce tutturulacak nesneyi, yüzeyin metal olup olmadığını, sıkıştırılacak kalınlığı, boyutu, çıkarma yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi derledik."
 category: desk
 translation_key: magnetic-clip-checklist
 lang: tr
 permalink: /tr/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-326.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Mağnıt klipsi, belgeleri veya küçük eşyaları sıkıp metal yüzeye yapıştırmak için kullanılır. Seçmeden önce sabitlenecek nesnenin kalınlığı ve yüzeyin metal olup olmadığını kontrol etmek seçim yapmanızı kolaylaştırır. Yalnızca mıknatısla sabitleme yöntemi için [mağnıt ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/magnet-checklist/) ve yalnızca sıkma yöntemi için klasör klipsi ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edilecekler
+Mıknatıs klipsi belgeleri veya küçük eşyaları tutar ve metal yüzeylere yapışır. Birini seçmeden önce tutturacağınız nesnenin kalınlığını ve yüzeyin metal olup olmadığını kontrol ederseniz işiniz kolaylaşır. Yalnızca mıknatısla tutturma için [Mıknatıs satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/magnet-checklist/), yalnızca sıkıştırma için de [Bağlayıcı klips satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-clip-checklist/) yazısına göz atabilirsiniz.
 
-Satın almadan önce, aşağıdaki 6 maddeyi gerçek nesne ve yüzey üzerinde kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Satın almadan önce aşağıdaki altı maddeyi gerçek nesne ve yüzey üzerinde kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Sabitlenecek nesnenin kapsamı | Sıkılmak istenen belgelerin veya küçük eşyaların türü ve sabitlenecek nesnenin mıknatısta tutulup tutulmadığının kontrol edildiği |
-| Yüzey | Yüzeyin metal olup olmadığı ve boyası veya düzensizliği olup olmadığının gerçek yüzeyde kontrol edildiği |
-| Sıklanan kalınlık | Sabitlenecek nesnenin kalınlığının klipsin ağıyla zorlanmadan sıkılabilecek bir aralıkta olduğu |
-| Boyut | Sıkılacak nesnenin genişliği ve yüzey genişliği karşığında klipsin boyutunun uygun olduğu |
-| Çıkarma yöntemi | Sabitlenen nesneyi çekmeden, klipsi bastırarak yanarsa kaydırarak çıkarma prosedürünün kılavuzda onaylandığı |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Tutturulacak nesnenin kapsamı | Sıkıştırmak istediğiniz belgelerin ve küçük eşyaların türünü kontrol ettiniz mi ve tutturulacak nesneler mıknatıslı mı? |
+| Yüzey | Yüzey metal mi ve boya veya pürüz içermiyor mu, gerçek yüzeyde kontrol edildi mi? |
+| Sıkıştırılacak kalınlık | Nesnelerin kalınlığı klipsin ağzına zorlanmadan sığıyor mu? |
+| Boyut | Klipsin ölçüleri sıkıştıracağınız nesnenin genişliğine ve yüzeyin alanına uygun mu? |
+| Çıkarma şekli | Tutturulan nesneyi çekmeden klipsi tutup yana kaydırarak çıkarma adımları ürün bilgilerinde doğrulandı mı? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve gerçekte ödenecek toplam tutar net mi? |
 
-## Satın Sonra Kontrol
+## Kullanmaya başladıktan sonra
 
-Satın aldıktan sonra, metal yüzeye sıkılmak istenen nesneyi sıkıp yapıştırıp, kaymadan desteklendiğini kontrol edin. Sıklanan kalınlık uygun değilse eğilme oluyorsa, sabitlenecek nesnenin miktarını veya kalınlığını gözden geçirin. Çıkarırken, belgeyi değil klips yönünü bastırarak, yüzeye paralel olarak yanarsa kaydırın.
+Elinize geçtikten sonra tutmak istediğinizi metal yüzeye sıkıştırın ve kaymadan tuttuğunu kontrol edin. Kalınlık uymadığı için eğiliyorsa sıkıştırdığınız nesne sayısını veya kalınlığı gözden geçirin. Çıkarırken belgeleri değil klipsi tutun ve yüzey boyunca yana kaydırın.
 
 ## Özet
 
-- Satın almadan önce sabitlenecek nesnenin kapsamı, yüzey, sıkılan kalınlık, boyut, çıkarma yöntemi ve fiyat koşullarını kontrol edin
-- Satın sonrasında metal yüzeye yapıştırıp sıkılan nesnenin kaymadan desteklendiğini kontrol edin
-- Eğilme oluyorsa sıkılan kalınlığı, çıkarılamıyorsa kaydırarak çıkarma prosedürünü gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce tutturulacak nesnenin kapsamını, yüzeyi, sıkıştırılacak kalınlığı, boyutu, çıkarma şeklini ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra metal yüzeye yapıştırın ve sıkıştırılan nesnelerin kaymadan tuttuğunu kontrol edin
+- Eğiliyorsa sıkıştırdığınız kalınlığı, çıkarmak zorsa kaydırarak çıkarma adımlarını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

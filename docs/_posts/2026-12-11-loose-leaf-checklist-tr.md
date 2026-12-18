@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Lozlu yaprak seçmeden önce kontrol — delik aralığı ve dosyalayıcı uyumu"
-description: "Lozlu yaprak kullanmadan önce, delik aralığını, kağıt boyutunu, dosyalayıcıyla uyumu, yazılacak içeriğin kapsamını, sayfa değiştirme sırasını ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Delikli yaprak satın almadan önce — delik aralığını dosyalayıcınıza uydurma"
+description: "Delikli yaprak satın almadan önce delik aralığını, kağıt boyutunu, dosyalayıcı uyumunu, üzerine ne yazacağınızı, sayfa sırasını ve fiyat koşullarını nasıl kontrol edeceğinizi derledik."
 category: learn
 translation_key: loose-leaf-checklist
 lang: tr
-permalink: /tr/2026-12-11/loose-leaf-checklist/
+permalink: /tr/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Notu değiştirerek kullanmak, sıralamanın değiştirilmesini ve yazının yeniden yazılmasını kolaylaştırır. Lozlu yaprak, delik aralığının dosyalayıcıyla uygun olduğunda sayfa çevirme keyfi değişir. Not türünün tamamının seçimi için defter seçmeden önce kontrol, yazım için kalem seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Sayfaları değiştirerek kullanmak notları yeniden sıralamayı ve yeniden yazmayı kolaylaştırır. Delikli yaprakta, delik aralığı dosyalayıcınızla eşleştiğinde sayfa çevirme keyfi değişir. Defterin tamamını seçmek için [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), yazmak için bir kalem içinse [Tükenmez kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) yazılarına göz atabilirsiniz.
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Delik aralığı | Kullanılacak dosyalayıcının delik konumuna uygun mu, kılavuzda anlaşılıyor mu? |
-| Kağıt boyutu | A5 veya B5 gibi, yerleştirilecek yere uygun bir boyut mu? |
-| Dosyalayıcıyla uyum | Halka sayısı ve kağıt delik sayısının uyup uymadığı |
-| Yazılacak içeriğin kapsamı | Bir sayfaya yazılacak içerik ve miktar belirli mi? |
-| Sayfa değiştirme sırası | Sayfanın değiştirilme adımları anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Delik aralığı | Kullandığınız dosyalayıcının delik konumlarına uyuyor mu, ürün bilgilerinden anlaşılıyor mu? |
+| Kağıt boyutu | A5, B5 veya başka bir boyut sakladığınız yere uyuyor mu? |
+| Dosyalayıcı uyumu | Halka sayısı kağıttaki delik sayısıyla eşleşiyor mu? |
+| Ne yazacağınız | Bir sayfaya neyi ve ne kadar yazacağınıza karar verdiniz mi? |
+| Sayfa sırası | Sayfaları yeniden sıralama adımlarını biliyor musunuz? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kullanmaya başladıktan sonra
 
-Dosyalayıcıya geçirdikten sonra, çevirdiğinizde takılma olup olmadığını kontrol edin. Takılma olduğu durumlarda, delik aralığının uygun olup olmadığını teyit edin. Değiştirme zor olduğu durumlarda, bir sayfaya yazılacak miktarı azaltıp sayfa sayısını böleriniz.
+Sayfalar dosyalayıcıya girdikten sonra çevirin ve takılıp takılmadıklarına bakın. Takılıyorlarsa delik aralığının eşleştiğini kontrol edin. Yeniden sıralamak zahmetliyse her sayfaya daha az yazın ve içeriği daha fazla sayfaya bölün.
 
 ## Özet
 
-- Kullanmadan önce, delik aralığını, kağıt boyutunu, dosyalayıcıyla uyumu, yazılacak içeriği, sayfa değiştirme sırasını ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, çevirdiğinizde takılma olup olmadığını kontrol edin
-- Takılma olduğu durumlarda, delik aralığını teyit edin
+- Satın almadan önce delik aralığını, kağıt boyutunu, dosyalayıcı uyumunu, ne yazacağınızı ve sayfa sırasını kontrol edin
+- Kullanmaya başladıktan sonra sayfaları çevirirken takılmadıklarını kontrol edin
+- Takılıyorlarsa delik aralığını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

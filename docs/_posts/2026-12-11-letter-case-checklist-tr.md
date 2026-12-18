@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Posta dosya kutusu seçmeden önce kontrol — posta kapsamı ve yer"
-description: "Posta dosya kutusu kullanmadan önce, koyulacak postanın kapsamını, yerini, boyutunu, bölme ayracı sayısını, çıkarma şeklini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Posta dosya kutusu satın almadan önce — alacağı posta ve konulacağı yer kontrolü"
+description: "Posta dosya kutusu satın almadan önce koyacağınız postanın kapsamını, konulacağı yeri, boyutunu, bölme sayısını, postayı çıkarma şeklinizi ve fiyat koşullarını nasıl kontrol edeceğinizi derledik."
 category: desk
 translation_key: letter-case-checklist
 lang: tr
-permalink: /tr/2026-12-11/letter-case-checklist/
+permalink: /tr/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-276.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Posta ve zarfları bir arada koymak için posta dosya kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, koyulacak postanın kapsamı ve yerini kontrol etmek önemlidir. Belgeleri dik duracak şekilde koyma için dosya tutucu seçmeden önce kontrol, küçük eşyaların yerli için masa tepsisi seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Posta ve zarfları tek yerde bir arada tutmak istediğinizde posta dosya kutusu kullanmayı düşünebilirsiniz. Seçmeden önce koyacağınız postanın kapsamını ve kutunun konulacağı yeri kontrol etmek önemlidir. Belgeleri dik tutan bir saklama için [dosya standı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/), küçük eşyalar için bir yer arıyorsanız da [masa tepsisi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) yazılarına göz atabilirsiniz.
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Koyulacak postanın kapsamı | Koyulacak postanın türü ve miktarı belirli mi? |
-| Yer | Kutunun koyulacağı yer temin edilebiliyor mu? |
-| Boyut | Yerleştirilecek yere sığabilecek bir boyut mu, kılavuzda anlaşılıyor mu? |
-| Bölme ayracı sayısı | Bölme ayracı sayısı kılavuzda anlaşılıyor mu? |
-| Çıkarma şekli | Postayı çıkarma şekli anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Alacağı postanın kapsamı | Koyacağınız postanın türü ve miktarı belirli mi? |
+| Konulacağı yer | Kutu için bir yer sağlandı mı? |
+| Boyut | Ürün bilgilerinde belirtildiği gibi boyut, ayırdığınız yere uygun mu? |
+| Bölme sayısı | Bölme sayısı ürün bilgilerinde belirtilmiş mi? |
+| Postayı çıkarma şekli | Postayı nasıl çıkaracağınız net mi? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonra
 
-Kullanmaya başladığınızda, postayı koyup, çıkarmanın kolay olup olmadığını ve yerin içine sığıp sığmadığını kontrol edin. Çıkarma zor olduğu durumlarda, koyulacak postanın kapsamını gözden geçirin. Yer uygun değilse, koyulma yerini ayarlayın.
+Elinize geçtiğinde postayı içine koyun ve çıkarmanın kolay olup olmadığını, kutunun koymak istediğiniz yere sığıp sığmadığını kontrol edin. Çıkarmak zorsa koyduğunuz postanın kapsamını gözden geçirin. Yer uygun değilse koyduğunuz yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce, postanın kapsamını, yerini, boyutunu, bölme ayracı sayısını, çıkarma şeklini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, postayı koyup, çıkarmanın kolay olup olmadığını ve yerin içine sığıp sığmadığını kontrol edin
-- Çıkarma zor olduğu durumlarda, koyulacak postanın kapsamını gözden geçirin
+- Satın almadan önce postanın kapsamını, konulacağı yeri, boyutunu, bölme sayısını, postayı çıkarma şeklinizi ve fiyat koşullarını kontrol edin
+- Aldıktan sonra postayı içine koyun ve çıkarmanın kolay olup olmadığını, kutunun istediğiniz yere sığıp sığmadığını kontrol edin
+- Çıkarmak zorsa koyduğunuz postanın kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

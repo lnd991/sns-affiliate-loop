@@ -1,41 +1,44 @@
 ---
 layout: post
-title: "Ev NAS yedekleme seçmeden önce kontrol — yedekleme amacı"
-description: "Ev NAS'i yedekleme depolama alanı olarak kullanırken, kaydedilecek verinin kapsamını, erişim izinlerini ve diğer depolama alanıyla birlikte kullanımını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Ev NAS'ı seçmeden önce kontrol – yedekleme hedefi olarak değerlendirme"
+description: "Ev NAS'ı yedekleme hedefi olarak kullanırken, kaydedilecek verinin kapsamını, erişim izinlerini ve diğer depolama alanlarıyla birlikte kullanımını nasıl kontrol edeceğinizi adım adım derledik."
 category: device
 translation_key: home-nas-backup-checklist
 lang: tr
 permalink: /tr/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS"
 ---
 
-Ev NAS'i, yedekleme verilerini aynı ağ üzerinde tutan bir depolama alanı olarak değerlendirilir. Kullanmadan önce, kaydedilecek verinin kapsamını ve diğer depolama alanıyla birlikte rol ayrımını belirlemek, kurtarma yolunu sağlamayı kolaylaştırır. Yedeklemenin temeli için [evde çalışma PC yedekleme ve kurtarma](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/), bulut tarafındaki depolama için evde çalışma dosya paylaşımı sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Ev NAS'ı, yedekleme verilerini aynı ağ üzerinde tutmak için bir hedef olarak değerlendirilir. Kullanmaya başlamadan önce, kaydedilecek verinin kapsamını ve diğer hedeflerle rollerin nasıl ayrılacağını belirlemek, kurtarma yolunu güvenceye almayı kolaylaştırır. Yedeklemenin temelleri için evde çalışma PC yedekleme ve kurtarma sayfasına, bulut tarafındaki depolama için evde çalışma dosya paylaşımı sayfasına da göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: nelere dikkat edilmeli
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
 | Kaydedilecek veri | Yedeklenecek verinin kapsamı (çalışma dosyaları, ayarlar, fotoğraflar vb.) net mi? |
-| Depolama alanının rolü | NAS ve bulut depolaması gibi diğer depolama alanıyla rol ayrımı yapılmış mı? |
-| Erişim izni | Depolama alanına erişebilecek cihaz ve kişiler, gerekli kapsamla sınırlı mı? |
-| İlk ayar | İlk ayar ve hesap oluşturma adımları, üreticinin kılavuzunda onaylandı mı? |
-| İşletim adımları | Yedekleme dönemi ve başarılı / başarısız durumu nasıl kontrol edileceği belirli mi? |
-| Arızaya karşı önlem | Depolama alanı kendisi kullanılamaz hale geldiğinde alternatif bir yol düşünüldü mü? |
+| Her hedefin rolü | Bulut depolama gibi diğer hedeflerle rol ayrımı yapıldı mı? |
+| Erişim izinleri | Depolama alanına erişebilecek cihaz ve kişiler gerekli kapsamla sınırlı mı? |
+| İlk kurulum | İlk kurulum ve hesap oluşturma adımlarını üreticinin kılavuzundan kontrol ettiniz mi? |
+| İşletim prosedürü | Yedekleme zamanlaması ve başarılı / başarısız durumun nasıl kontrol edileceği belirli mi? |
+| Arızaya hazırlık | Depolama alanının kendisi kullanılamaz hale gelirse alternatif bir yol düşünüldü mü? |
 
-## İşletim sırasındaki kontrol
+## İşletim sırasında
 
-İşletim başladığında, yedeklemenin başarılı olduğu düzenli olarak kontrol edilir ve kaydedilen verinin kapsamı değiştiğinde ayarlar gözden geçirilir. Kaydedilen dosyada müşteri bilgisi gibi içerik varsa, erişilebilen alan gerekli en düşük düzeyde tutulur. Verilerin düzeni kişisel bilgilerin düşüncesiyle de desteklenebilir.
+İşletim başladığında, yedeklemelerin başarılı olup olmadığını düzenli olarak kontrol edin ve kaydedilen verinin kapsamı değiştiğinde ayarları gözden geçirin. Kaydedilecek dosyalarda müşteri bilgisi gibi içerik varsa, erişebilecekleri gerekli en düşük düzeyde tutun. Verilerin düzeni için kişisel bilgilere ilişkin düşüncelere de bakabilirsiniz.
 
 ## Özet
 
-- Kullanmadan önce, kaydedilecek veriyi, depolama alanıların birbirindeki rol ayrımını, erişim iznini, ilk ayarı, işletim adımlarını ve arıza önlemini kontrol edin
-- Yedeklemenin başarısını düzenli olarak kontrol edin ve veri kapsamındaki değişikliklere göre ayarları gözden geçirin
-- Depolama alanının tek bir yerde olmamasını sağlamak için, başka bir depolama alanıyla birlikte kullanmayı düşünün
+- Satın almadan önce kaydedilecek veriyi, hedefler arasındaki rol ayrımını, erişim izinlerini, ilk kurulumu, işletim prosedürünü ve arızaya hazırlığı kontrol edin
+- Yedeklemelerin başarılı olduğunu düzenli olarak kontrol edin ve veri kapsamı değiştikçe ayarları gözden geçirin
+- Verinin tek bir yerde olmaması için başka bir hedefle birlikte kullanmayı düşünün
 
 ## Kaynaklar
 
-- Japonya Kişisel Verileri Koruma Kurumu: [sayfa](https://www.ppc.go.jp/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Kişisel Bilgileri Koruma Komisyonu: [sayfa](https://www.ppc.go.jp/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

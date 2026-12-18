@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Kareli kağıt seçmeden önce kontrol — kare aralığı ve yazılacak içerik"
-description: "Kareli kağıt kullanmadan önce, kare aralığı, kağıt boyutu, yazılacak içeriğin kapsamı, kullanılacak yazı aracı, saklama yöntemi ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Kareli kâğıt satın almadan önce: kare aralığı ve yazılacak içerik"
+description: "Kareli kâğıt satın almadan önce kare aralığı ve kâğıt boyutu, yazılacak içeriğin kapsamı, kullanılacak yazı araçları, saklama ve fiyat koşullarının adım adım kontrolü."
 category: learn
 translation_key: graph-paper-checklist
 lang: tr
 permalink: /tr/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kareli kağıt, çizgi aralığının doğrudan çizim ve tablonun boyut referansı olduğu için, neyi ne kadar hassasiyetle yazacağınızı önceden belirlemek, sonraki düzeltme işlemini azaltır. Önce kare aralığını ölçün, yazılacak içeriğin tek kareye sığıp sığmadığını ve kaç kareye yayılacağını taslakla kontrol ettikten sonra seçin. Kareli kağıtın farklı kullanımları için defter seçmeden önce kontrol ve çizgi ölçümü için cetvel seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Kareli kâğıtta kare aralığı, çizim ve tabloların ölçü referansı olur; bu yüzden neyi çizeceğinizi ve ne kadar hassas olması gerektiğini önceden kararlaştırmak sonradan yeniden yazma işini azaltır. Önce kare aralığını ölçün; yazacağınız şeyin bir kareye sığıp sığmadığını ve kaç kare kullanacağınızı taslakta kontrol ettikten sonra seçin. Kareli kâğıdın kullanım şeklini seçmek için defter satın almadan önce kontrol listesine, ölçüleri okumak için cetvel satın almadan önce kontrol listesine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Kareli kâğıt kullanım amacına göre farklı incelikte kare gerektirdiğinden, aşağıdaki noktaları elleriyle çalışarak kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kare aralığı | Bir karenin aralığını cetvelle ölçüp, ince çizim ve yazı için uygun olup olmadığını taslakla deneyebilir misiniz? |
-| Kağıt boyutu | Çizmek istediğiniz çizim ve tablonun tek bir sayfaya sığıp sığmadığını, kolay birleştirilip kesilebileceğini görebilir misiniz? |
-| Yazılacak içeriğin kapsamı | Çizim, tablo veya metinden hangisini yazacağını ve kaç kare kullanacağını önceden sayabilir misiniz? |
-| Kullanılacak yazı aracı | Kalem, topkalp kalemi veya ince uç kalemiyle çizgi çekip, siymeme, öbür sayfaya sıçrama ve silme kolaylığını kenarda deneyebilir misiniz? |
-| Saklama yöntemi | Katlanma izi ve nemden kaçınarak, yuvarlatmadan düz bir şekilde yerleştirebileceğiniz bir yer var mı? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Kare aralığı | Bir karenin aralığını cetvelle ölçüp ince çizim veya yazıya uygun olup olmadığını taslakta deneyebiliyor musunuz? |
+| Kâğıt boyutu | Çizmek istediğiniz şema veya tablonun tek yaprağa sığıp sığmadığı ve ekleme ya da kesmenin kolay olup olmadığı |
+| Yazılacak içeriğin kapsamı | Çizim, tablo veya metinden hangisini yazacağınızı ve kaç kare kullanacağınızı önceden sayabiliyor musunuz? |
+| Yazı araçları | Kalem, tükenmez veya ince uçlu kalemle kenarda çizgi çekip mürekkep dağılmasını, arkaya geçmeyi ve silme kolaylığını deneyebiliyor musunuz? |
+| Saklama | Yuvarlamadan, katlamadan, kırışık ve nemden kaçınarak düz saklayacak bir yer var mı? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
 ## Kullanımdan sonraki kontrol
 
-Yazmayı bitirdikten sonra, çektiğiniz çizginin cetvel aralığına göre düzgün olup olmadığını cetvelle tekrar kontrol edin. İnce çizgilerin üzerine çizim yapılmış yerlerde silgiyi hafifçe sürerek karelerin çok azalmamış olup olmadığını da görebilirsiniz. Hatalı sayfayı kesip çıkartabilir veya yapıştırarak sadece gerekli kısmı bırakabilirsiniz, bu şekilde düzenlemek daha kolaylaşır.
+Yazmayı bitirdikten sonra cetveli çizdiğiniz çizgilere dayayarak karelere göre düzgün olup olmadıklarını kontrol edin. İnce çizgileri üst üste çizdiğiniz yerlerde silgiyi hafifçe uygulayıp karelerin fazla silinmediğini kontrol edin. Yanlış yazdığınız sayfaları kesip çıkarmak veya üzerlerine kâğıt yapıştırıp yalnızca gereken kısmı bırakmak, kullanımı kolaylaştırır.
 
 ## Özet
 
-- Kullanmadan önce, kare aralığı, kağıt boyutu, yazılacak içeriğin kapsamı, kullanılacak yazı aracı, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, çektiğiniz çizginin çizgi aralığına uygun olup olmadığını ve silinen yerlerde karelerin bozulmadığını kontrol edin
-- Kullanılmayan kısmı katlamadan, nemden kaçınarak düz bir şekilde saklayın
+- Satın almadan önce kare aralığını, kâğıt boyutunu, yazılacak içeriğin kapsamını, yazı araçlarını, saklamayı ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra çizdiğiniz çizgilerin kare aralığına uyup uymadığını ve silmenin kareleri bozup bozmadığını kontrol edin
+- Kullanılmayan kâğıdı katlamadan, nemden kaçınarak düz saklayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

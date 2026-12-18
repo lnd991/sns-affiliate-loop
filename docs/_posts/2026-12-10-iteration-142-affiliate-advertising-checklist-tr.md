@@ -1,63 +1,67 @@
 ---
 layout: post
-title: "Makaleye afilye reklamını eklemeden e�nce, ge�sterim, ie�erik ve ortaklık kontrole�"
-description: "yan iŁEveya evden e�alışma bilgi paylaşımında afilye reklamı kullanıldığında, reklam ge�sterimi, gere�ek ve tavsiye ayrımı, ortaklık koşulları, kaynak ve kontrol tarihi de�zenlenir. belirli bir e�re�n veya hizmet tavsiye edilmez."
+title: "Bir makaleye satış ortaklığı reklamı eklemeden önce — gösterim, içerik ve ortaklık kontrolleri"
+description: "Yan iş ve evden çalışma bilgi yayıncılığında satış ortaklığı reklamı kullanıldığında reklam gösteriminin, gerçek ile tavsiye ayrımının, ortaklık koşullarının ve kontrol tarihli kaynakların düzenlenmesi. Belirli bir ürün veya hizmet tavsiye edilmez."
 category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 lang: tr
 permalink: /tr/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Afilye reklamı, okuyucunun e�zge�r ve makul bir şekilde see�ebileceği bir durumda tutulması e�nemlidir. makalede reklamın olduğu, gere�ek doğrulanabildiği kapsam, tavsiye dayanağı, onaylanmamıŁEkoşullar ayrı tutulur. burada, e�n yayın kontrol sırası de�zenlenir. belirli bir e�re�n veya hizmet tavsiye edilmez. bu makalenin kendisinde de reklam ge�steriliyorsa, o reklam ve makalenin ie�eriği ayrı olarak okunmalıdır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## 1. reklamın, anlaşılır bir yerde reklam olduğunu ge�sterin
+Satış ortaklığı reklamlarında, okuyucunun özgür ve makul bir şekilde seçim yapabilmesini sağlamak önemlidir. Bir makalede reklam bulunup bulunmadığı, gerçeklerin doğrulanabildiği kapsam, herhangi bir tavsiyenin dayanağı ve doğrulanmamış koşullar ayrı ayrı ele alınır. Burada, belirli bir ürün veya hizmet tavsiye etmeden, yayınlamadan önce yapılması gereken kontrolleri düzenliyoruz. Bu makalede reklam gösteriliyorsa, o reklamı makaledeki değerlendirmelerden ayrı olarak okuyun.
 
-- afilye reklamı ie�eren makalede, «bu makalede afilye reklamı bulunur» vb. ge�sterilir. «reklam», «tanim», «promosyon», «PR» gibi, geniŁEte�keticinin işletmenin ge�stergesi anlayabileceği terimler veya ce�mleler kullanılabilir.
-- hangi link veya bannerın reklam olduğunu, makale ge�vdesinden ayırt edilebilir şekilde yapın. ge�sterim ie�eriğinin tamamından anlaşılması e�nemlidir, harf be�ye�kle�ğü veya renk, yerleşim kontrol edilir.
-- sayfa başında «bu site reklam kullanıyor» yazıldığı halde, bireysel bir makale veya ge�nderiyi ge�rde�ğüne�zde işletmenin ge�stergesi anlaşılıp anlaşılmadığı kontrol edilir. karışıklık olabilecek bazı be�le�mlerde, yakınta reklam sahibinden sağlanan veya istenen olduğu ge�sterilir.
-- reklam sahibinin talep, sağlama, e�cret, karşılık veya de�zenleme ie�eren bir ge�nderi, yorum veya inceleme, me�şterinin bağımsız sesi olarak yanlıŁEanlaşılmamalıdır. «işletmenin ge�stergesi» olarak değerlendiriliyorsa net olarak ge�sterilir, «işletmenin ge�stergesi» olup olmadığına bağlı olmaksızın, sağlama, talep, e�cret, karşılık veya de�zenleme vb. gere�ekleri gizlemez. e�cretsiz sağlama veya sadece bir ge�nderi talebi her zaman aynı ekranda ge�sterilmesi gerekli değildir,CAA'nın e�zel halleri ve işlem durumu, ASP veya reklam sahibinin koşullarını kontrol edin.
+## 1. Reklam olduğunu, anlaşılır bir konumda gösterin
 
-## 2. gere�ek ve tavsiye ayırın, dayanağı olmayan iddialardan kae�ının
+- Satış ortaklığı reklamı içeren makalede «Bu makale satış ortaklığı reklamı içerir.» gibi ifadeler gösterilir. «Reklam», «tanıtım», «promosyon», «PR» gibi sıradan tüketicinin bir işletmenin gösterimi olarak anlayabileceği terimler ve cümleler kullanılabilir.
+- Hangi bağlantıların veya bannerların reklam olduğunu makale gövdesinden ayırt edilebilecek biçimde yapın. Önemli olan, gösterimin bütününden bunun anlaşılabilmesidir; yazı boyutunu, rengini ve yerleşimini de kontrol edin.
+- Sayfanın başında yalnızca «bu site reklam kullanmaktadır» yazsanız bile, tekil bir makale veya gönderi görüldüğünde bunun bir işletmenin gösterimi olduğunun anlaşılıp anlaşılmadığını kontrol edin. Başka bir şeyle karıştırılabilecek bölümlerde, bunların reklamveren tarafından sağlandığını veya talep edildiğini yakınında belirtin.
+- Reklamverenin talebi, sağlaması, ücreti, karşılığı veya düzenlemesini içeren bir gönderiyi, yorumu ya da incelemeyi müşterinin özgür sesiymiş gibi göstermeyin. Bunun bir «işletme gösterimi» olduğu durumlarda bunu açıkça gösterin; «işletme gösterimi» olup olmadığından bağımsız olarak sağlama, talep, ücret, karşılık veya düzenleme gibi olguları gizlemeyin. Ücretsiz sağlama veya yalnızca gönderi talebi her zaman aynı ek gösterimi gerektirmez; Tüketici İşleri Ajansı'nın (CAA) tekil istisnalarını, fiili işlemi ve ASP ile reklamverenin koşullarını kontrol edin.
 
-- **me�kemmelliği yanlıŁEye�nlendirme**: e�re�n veya hizmetin kalitesi, standartları vb. ie�eriği hakkında, (1) gere�ekten considerably daha iyi olduğunu ge�steren bir ge�sterim, veya (2) benzer veya aynı te�rde bir e�re�n veya hizmeti sağlayan rekabet eden işletme ile gere�ekten farklı olduğu ge�steren bir ge�sterim ie�in, geniŁEte�keticinin e�zge�r ve makul bir see�im yapmasını engelleyen bir ihtimal olabilecek bir ge�sterim yapmayın.
-- **avantajlıyı yanlıŁEye�nlendirme**: fiyat veya diğer işlem koşulları hakkında, (1) gere�ekten iŁEortak tarafına considerably daha avantajlı olduğunu ge�steren bir ge�sterim, veya (2) rekabet eden bir işletmenin iŁEortak tarafı ile ilgili olanı ge�steren bir ge�sterim ie�in, geniŁEte�keticinin e�zge�r ve makul bir see�im yapmasını engelleyen bir ihtimal olabilecek bir ge�sterim yapmayın.
-- «en iyi», «kesinlikle», «her zaman», «sınırlı», «e�cretsiz», «para iadesi», «No.1» gibi ifadeler, kapsam, karşılaştırma koşulu, dayanak, gee�erlilik se�resi, istisna kontrol edilebildiği durumda sadece kullanılır. dayanak yoksa şartlı bir ae�ıklama yapılır veya ae�ıklama bırakılır.
-- **No.1 ge�sterimi**: bu No.1 ge�steriminin te�re�ne bağlı olarak, kapsam, karşılaştırma koşulu, dayanak, kontrol tarihindeki durum, gee�erlilik se�resi, istisna kontrol edilebildiği durumda sadece kullanılır. **No.1 ge�sterimlerinden, e�e�e�nce� tarafın subjektif değerlendirmesini dayanak alan No.1 ge�sterimi** (e�rneğin: me�şteri memnuniyeti No.1), makul bir dayanak olarak, (1) karşılaştırılan e�re�n vb. uygun şekilde see�ilmesi, (2) araştırma katılımcılarının uygun şekilde see�ilmesi, (3) araştırmanın adil bir ye�ntemle gere�ekleştirilmesi, (4) ge�sterim ie�eriği ve araştırma sonue�larının uygun olarak karşıladığı kontrol edilir. CAA Q27'deki 4 koşul, te�m No.1 ge�sterimlerine tek ve aynı şekilde uygulanmaz.
-- gere�ek, edite�re�n kararı, tavsiye, reklam sahibinin iddiası, onaylanmamıŁEbilgiyi ayırın. kişisel kullanım deneyimi veya değerlendirmesini, hene�z doğrulanmamıŁEbir e�re�ne değerlendirme olarak aktarmayın.
-- bir e�re�n veya hizmeti tavsiye ederken, kime, hangi amac ie�in, hangi koşullar altında, hangi dayanak ve kontrol tarihine dayalı olduğunu ge�sterin. te�m okuyucular ie�in uygun olarak genellemeyin. e�re�n adı, hedef kitle, be�lge, se�re�m, e�cret, kapasite, zaman vb. farklı olduğunda ek olarak kontrol edin.
+## 2. Gerçekleri tavsiyelerden ayırın ve dayanaksız iddialardan kaçının
 
-## 3. yayın onayıyla birlikte, reklam sahibi, e�re�n ve programın koşullarını kontrol edin
+- **Yanıltıcı üstünlük iddiaları**: Bir ürün veya hizmetin kalitesi, özellikleri ya da diğer içeriği hakkında (1) gerçekte olduğundan belirgin biçimde daha üstünmüş gibi yanlış gösteren veya (2) benzer ya da aynı türde ürün veya hizmet sunan rakip bir işletmeninkinden belirgin biçimde daha üstünmüş gibi yanlış gösteren ve bununla müşteriyi haksız biçimde yönlendirerek sıradan tüketicilerin özgür ve makul seçimini engelleme riski taşıyan bir gösterim yapmayın.
+- **Yanıltıcı avantaj iddiaları**: Fiyat veya diğer işlem koşulları hakkında (1) gerçekte olduğundan belirgin biçimde karşı taraf için daha avantajlı sanılmaya yol açan veya (2) rakip bir işletmenin koşullarından belirgin biçimde daha avantajlı sanılmaya yol açan ve bununla müşteriyi haksız biçimde yönlendirerek sıradan tüketicilerin özgür ve makul seçimini engelleme riski taşıyan bir gösterim yapmayın.
+- «En iyi», «kesinlikle», «garantili», «sınırlı», «ücretsiz», «para iadesi», «No.1» gibi ifadeler yalnızca kapsamın, karşılaştırma koşullarının, dayanağın, geçerlilik süresinin ve istisnaların doğrulanabildiği durumlarda kullanılmalıdır. Dayanak yoksa ifadeyi koşullu hale getirin veya çıkarın.
+- **No.1 iddiası**, iddianın türüne göre yalnızca kapsam, karşılaştırma koşulları, dayanak, doğrulama zamanı, geçerlilik süresi ve istisnaların doğrulanabildiği durumlarda kullanılmalıdır. **Üçüncü tarafın öznel değerlendirmesine dayanan No.1 iddiaları** için (örneğin «müşteri memnuniyetinde No.1») makul bir dayanak olarak ayrıca (1) karşılaştırılan ürünlerin uygun şekilde seçildiğini, (2) anket katılımcılarının uygun şekilde seçildiğini, (3) anketin adil bir yöntemle yürütüldüğünü ve (4) iddianın anket sonuçlarıyla uygun biçimde örtüştüğünü doğrulayın. CAA Q27'deki dört koşulu her No.1 iddiasına aynı şekilde uygulamayın.
+- Gerçekleri, editörün yargısını, tavsiyeleri, reklamverenin iddialarını ve doğrulanmamış bilgileri ayırın. Kişisel kullanım deneyimini veya değerlendirmesini, henüz doğrulanmamış bir ürünün değerlendirmesi gibi aktarmayın.
+- Bir ürün veya hizmeti tavsiye ederken kime, hangi amaçla, hangi koşullar altında ve hangi dayanak ile kontrol tarihine göre tavsiye edildiğini belirtin. Tüm okuyuculara uygunmuş gibi genellemeyin. Ürün adı, hedef kullanıcılar, bölge, sürüm, fiyat, kapasite, zamanlama gibi unsurlar farklı olabileceği durumlarda ek kontroller yapın.
 
-buradan, yukarıdaki ge�re�ne�şteki kanunun ge�sterim ye�netimi dışında, reklam işletme, se�zleşme, bireysel program koşullarının kontrole� yapılır. se�zleşme ihlali veya diğer kanun gereklilikleri varsa, bu sitenin kontrol maddeleri ve CAA'nın tek yasal gereklilikleri karıştırılmaz.
+## 3. Yayın izninden ayrı olarak reklamvereni, ürünü ve program koşullarını kontrol edin
 
-- reklam sahibi, e�re�n veya hizmet, bireysel programın ortaklık ve yayın onayının gere�ekten alınmıŁEolup olmadığı, işletim kayıtları ve gee�erli ye�netim paneliyle kontrol edilir. site sahibinin «onaylandı» dediği, reklam malzemesi teslim edildiği, makaleye tema uygun olduğu gibi durumlar, ortaklık koşulunun kontrole�ne� gee�ermez.
-- reklam sahibi, ASP, bireysel programın kurallarını okuyun, gerekli ge�sterim, yasaklı ifade, link veya ge�rsel koşulu, sağlanan malzemenin değiştirilebilirliği, sonue� koşulu, se�re, e�cret ve e�deme koşulu, hedef be�lge veya hedef kitleyi kontrol edin.
-- reklamı makalenin CTA'sına veya sponsor alanına koyarken, makale teması ile e�re�n veya hizmetin uygunluğu, okuyucu ie�in amacı, link sayfasının ae�ılması, link sayfasının ie�eriği ile ae�ıklamaların eşleşmesi ve reklam olduğunu ge�sterimin kontrole� yapılır.
-- e�cretin e�deneceği şeyi e�re�n veya hizmet see�imi veya tavsiyenin dayanağına kırmayın, okuyucunun kullanım amacı ve birincil kaynağı da kontrol edin. doğrulanamayan koşul «doğrulanmadı» olarak bırakılır, yayın uygunluğu veya ifade şartlı yapılır.
+Buradan itibaren kontroller, yukarıda sözü edilen Ödül ve Gösterim Yasası kapsamındaki gösterim düzenlemelerinden ayrı olarak reklam işletimi, sözleşmeler ve bireysel program koşullarına ilişkindir. Sözleşme ihlalini veya diğer yasalar kapsamındaki gereklilikleri ve bu siteye özgü kontrolleri CAA kapsamındaki tek tip yasal gerekliliklerle karıştırmamaya dikkat edin.
 
-## 4. kaynak, kontrol tarihi, tekrar kontrol, yayın durdurma tutun
+- Reklamveren, ürün veya hizmet ve bireysel programdan ortaklık ile yayın izninin gerçekten alınıp alınmadığını işletim kayıtlarınızda ve güncel yönetim ekranında doğrulayın. Site sahibinin izin verildiğini söylemesi, reklam materyallerinin gelmesi veya makale temasının uygun görünmesi ortaklık koşullarının doğrulanmasının yerine geçmez.
+- Reklamverenin, ASP'nin ve bireysel programın koşullarını okuyun; gerekli gösterimi, yasaklı ifadeleri, bağlantı ve görsel koşullarını, sağlanan materyallerin değiştirilip değiştirilemeyeceğini, performans koşullarını, süreleri, ücret ve ödeme koşullarını, uygun bölgeleri ve uygun kişileri kontrol edin.
+- Reklamı makalenin eylem çağrısına veya sponsorluk alanına yerleştirirken makale teması ile ürün ya da hizmetin uyumunu, okuyucu için kullanım amacını, bağlantı hedefinin açıldığını, bağlantı hedefi içeriğinin açıklamasıyla örtüştüğünü ve reklamın açıklandığını kontrol edin.
+- Ücret ödenecek olmasını ürün veya hizmet seçiminin ya da tavsiyenin dayanağı yapmayın; okuyucunun kullanım amacını ve birincil kaynakları da kontrol edin. Doğrulayamadığınız koşulları «doğrulanmadı» olarak bırakın, yayınlanabilirlik ve ifadeleri koşullu hale getirin.
 
-- e�re�n, hizmet, kanun, kural, kampanya vb. iddiaları, reklam sahibi veya resmi kurum vb. birincil kaynağın URL'sini ge�sterin, kontrol tarihini `YYYY-MM-DD` bie�iminde tutun. kaynak başlığı ve bu kaynaktan neyin doğrulandığını ayırın.
-- gere�ek, tavsiye, doğrulanmamıŁEşeyi karıştırmayın. e�cret, stok, kampanya, ortaklık koşulu, sonue� koşulu, link adresi vb. değişken konular, kontrol tarihine bağlı olarak ae�ıke�a belirtin, gerekirse tekrar kontrol edin.
-- yayın onayının geri alımı, program sonu, link adresi veya sağlanma koşulundaki değişiklik, gere�ek ile uyuşmazlık, gerekli ge�sterimin eksikliği, uygunluğun kaybolması belirlendiğinde, reklam ve ilgili ifade durdurulur, kaynak veya ge�sterim de�zeltilir. durdurma koşulu makale tarafında ve işletim kaydında tutulur.
-- **GA4'nin `affiliate_click`**: yalnızca reklam bağlantısının tıklanmasını ge�sterir. satın alma veya başvuru de�ne�şüme�, kesin sonue�, kesin getiriyi ge�stermez.
-- **satın alma veya başvuru de�ne�şüme�**: satın alma veya başvurunun kesinleşen olayı ayrı olarak doğrulanır. `affiliate_click`'den tahmin edilemez. GA4'de satın alma veya başvuru ie�in ayrı bir olay yoksa, sonue� 0 olarak ge�sterilmez, «doğrulanmadı» olarak ayrılır.
-- **aāEkesin sonucu ve kesin getiri**: A8 vb. ie�in kesin sonucu, ilgili olduğunda kesin getiri veya getiri miktarını ayrı olarak doğrulanır. tıklama sayısı, GA4'deki tıklama, satın alma veya başvuru de�ne�şüme�, kesin sonue� e�zerinden getiri tahmin edilemez. kesin sonue� ve kesin getiri karıştırılmaz.
-- **A8 kontrolleri**: A8 ye�netim panelinde, ortaklık onayı, gerekli ge�sterim, yasaklı ifade, sonue� koşulu, e�cret ve e�deme koşulu, hedef kitle ve hedef be�lge, tıklama, kesin sonue�, kesin getiri, se�re ve saat dilimi, doğrulanmamıŁEkonular kontrol edilir, GA4'ten ayrı bir hesaplama yapılır. hesaba erişilemeyen sayılar «doğrulanmadı» olarak tutulur.
+## 4. Kaynakları, kontrol tarihlerini, yeniden kontrolleri ve yayından kaldırma koşullarını tutun
 
-## e�zet
+- Ürünler, hizmetler, yasa ve yönetmelikler, koşullar ve kampanyalar hakkındaki iddialar için reklamveren veya bir kamu kurumu gibi birincil kaynağın URL'sini verin ve kontrol tarihini `YYYY-MM-DD` biçiminde kaydedin. Kaynağın başlığını, o kaynaktan neyin doğrulanabildiğinden ayırın.
+- Gerçekleri, tavsiyeleri ve doğrulanmamış konuları karıştırmayın. Fiyatlar, stok, kampanyalar, ortaklık koşulları, performans koşulları ve bağlantı hedefleri gibi kolay değişen konular için bunların kontrol tarihi itibarıyla geçerli olduğunu belirtin ve gerektiğinde yeniden kontrol edin.
+- Yayın izninin geri alındığını, bir programın sona erdiğini, bağlantı hedefinde veya sağlama koşullarında değişiklik olduğunu, gerçeklerle çelişki bulunduğunu, gerekli gösterimin eksik olduğunu ya da uygunluğun kaybolduğunu öğrenirseniz reklamı ve ilgili ifadeleri durdurun, kaynak ve gösterimi düzeltin. Yayından kaldırma koşullarını hem makalede hem de işletim kayıtlarınızda tutun.
+- **GA4 `affiliate_click`**: yalnızca reklam bağlantılarına yapılan tıklamaları gösterir. Satın alma veya başvuru dönüşümünü, kesinleşmiş performansı ya da kesinleşmiş geliri göstermez.
+- **Satın alma ve başvuru dönüşümleri**: Satın alma ve başvuru teyit olaylarını ayrı ayrı doğrulayın. Bunları `affiliate_click` üzerinden tahmin etmeyin. GA4'te ayrı bir satın alma veya başvuru olayı yoksa bunu sıfır sonuç olarak göstermeyin; «doğrulanmadı» olarak ayrı tutun.
+- **Kesinleşmiş ağ performansı ve kesinleşmiş gelir**: Kesinleşmiş performansı ve geçerli olduğunda kesinleşmiş ücret ile gelir tutarını, örneğin A8 ile ayrı ayrı doğrulayın. Geliri tıklama sayısından, GA4 tıklamalarından, satın alma ve başvuru dönüşümlerinden veya kesinleşmiş performanstan tahmin etmeyin. Kesinleşmiş performans ile kesinleşmiş geliri karıştırmayın.
+- **A8 kontrolleri**: A8 yönetim ekranında ortaklık onayını, gerekli gösterimi, yasaklı ifadeleri, performans koşullarını, ücret ve ödeme koşullarını, uygun kişileri ve bölgeleri, tıklamaları, kesinleşmiş performansı, kesinleşmiş geliri, dönemi ve saat dilimini ve doğrulanmamış konuları kontrol edin ve GA4'ten ayrı olarak hesaplayın. Hesap erişiminiz olmadığı için ulaşamadığınız rakamlar «doğrulanmadı» olarak kalır.
 
-1. afilye reklamı bulunduğu ve hangi linkin reklam olduğu anlaşılır bir şekilde ge�sterilir.
-2. gere�ek, tavsiye, reklam sahibinin iddiası, doğrulanmadı ayırılır, dayanağı olmayan e�ste�n ya da avantajlı ifade kullanılmaz.
-3. reklam sahibi, e�re�n ve programın onayı, ASP, reklam sahibi ve bireysel program koşulları ayrı ayrı kontrol edilir.
-4. birincil kaynak, kontrol tarihi, tekrar kontrol, yayın durdurma koşulu tutulur, değişken ie�erik de�zenli olarak ge�zden gee�irilir.
+## Özet
+
+1. Bir makalenin satış ortaklığı reklamı içerdiğini ve reklamın nerede olduğunu açıkça gösterin.
+2. Gerçekleri, tavsiyeleri, reklamverenin iddialarını ve doğrulanmamış konuları ayırın; dayanaksız üstünlük ve avantaj ifadelerinden kaçının.
+3. Reklamveren, ürün ve program onayını ASP'nin, reklamverenin ve bireysel programın koşullarından ayrı olarak kontrol edin.
+4. Birincil kaynakları, kontrol tarihlerini, yeniden kontrolleri ve yayından kaldırma koşullarını tutun; kolay değişen içerikleri düzenli olarak gözden geçirin.
 
 ## Kaynaklar
 
-- Japonya Te�ketici İşleri Ajansı «1 Ekim 2023'den itibaren gizli pazarlama ge�re�ne�şteki ge�venlik kanunu ihlali olur»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (kontrol edildi: 2026-12-10)
-- Japonya Te�ketici İşleri Ajansı «gizli pazarlama ile ilgili S&C»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (kontrol edildi: 2026-12-10)
-- Japonya Te�ketici İşleri Ajansı «ge�sterim ye�netimi genel bakış»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (kontrol edildi: 2026-12-10)
-- Japonya Te�ketici İşleri Ajansı «ge�re�ne�şteki ge�venlik kanonu»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
-
+- Japonya Tüketici İşleri Ajansı «1 Ekim 2023'ten itibaren gizli pazarlama, Ödül ve Gösterim Yasası'na aykırılık oluşturur»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (kontrol edildi: 2026-12-10)
+- Japonya Tüketici İşleri Ajansı «Gizli pazarlama hakkında Soru-Cevap»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (kontrol edildi: 2026-12-10)
+- Japonya Tüketici İşleri Ajansı «Gösterim düzenlemelerine genel bakış»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (kontrol edildi: 2026-12-10)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)

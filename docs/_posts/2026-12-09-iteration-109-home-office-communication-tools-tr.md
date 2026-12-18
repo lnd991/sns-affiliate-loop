@@ -1,62 +1,63 @@
 ---
 layout: post
-title: "Evden e�alışma iletişim arae�ları  Ekullanıma ge�re see�im"
-description: "Evden e�alışmada kullanılan video toplantı, sohbet ve proje ye�netimi arae�larını, amae� ve ekibin boyutuna uygun olarak see�erken kontrol noktaları de�zenlenir."
+title: "Evden çalışma iletişim araçları — kullanım amacına göre seçim"
+description: "Evden çalışmada kullanılan video toplantı, sohbet ve proje yönetimi araçlarını, amaç ve ekip büyüklüğüne uygun olarak seçerken kontrol edilecek noktalar düzenlenir."
 category: desk
 translation_key: iteration-109-home-office-communication-tools
 lang: tr
 permalink: /tr/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışmada, iletişim, toplantı, dosya paylaşımı ve ilerleme ye�netimi arae�la yapılır. e�ok sayıda uygun arae� vardır ancak amae� belirsiz olduğu durumda iletişim birden fazla yerde dağınıklaşır. Burada, amaca ge�re kontrol edilecek noktalar de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken iletişim, toplantı, dosya paylaşımı ve ilerleme yönetimi için araçlar kullanırsınız. Kullanışlı araçlar çoktur, ancak amacı netleştirmeden uygulamaya koyarsanız iletişim birden fazla yere dağılır. Burada her amaç için kontrol edilecek noktalar düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
-## Video toplantı arae�ları
+## Video konferans araçları
 
-- **Katılımcı sayısı ve zaman sınırı**: be�ye�k miktarda toplantı veya uzun se�ren toplantılar karşılanıp karşılanmadığı kontrol edilir.
-- **Ekran paylaşımı ve kayıt**: paylaşılabilir alan, kayıt uygunluğu ve kayıt yeri kontrol edilir.
-- **Ge�venlik**: bekleme odası, şifre ve katılımcı ye�netim e�zelliği olup olmadığı kontrol edilir.
-- **Mevcut arae�larla entegrasyon**: takvim veya sohbet ile entegrasyon varsa, toplantı bağlantısı oluşturma daha kolaydır.
+- **Katılımcı sayısı ve süre sınırları**: Aracın büyük toplantıları ve uzun toplantıları destekleyip desteklemediğini kontrol edin.
+- **Ekran paylaşımı ve kayıt**: Hangi aralığın paylaşılabildiğini, kaydın mümkün olup olmadığını ve kayıtların nerede saklandığını kontrol edin.
+- **Güvenlik**: Bekleme odası, şifre ve katılımcı yönetimi özelliklerinin olup olmadığını kontrol edin.
+- **Mevcut araçlarla entegrasyon**: Takvim veya sohbetle entegrasyon, toplantı adresi oluşturmayı kolaylaştırır.
 
-## Sohbet ve mesajlaşma arae�ları
+## Sohbet ve mesajlaşma araçları
 
-- **Bildirim ayarları**: e�nem derecesine ge�re bildirim değiştirilebilir mi kontrol edilir. Bildirim e�ok fazla olduğunda odaklanma kesilir.
-- **Arama ve dosya paylaşımı**: gee�miŁEiletişim aranabilir mi, dosya paylaşılabilir mi kontrol edilir.
-- **Kanal tasarımı**: amae� bazında konuşma be�le�nebilir mi kontrol edilir. e�ok fazla be�le�nde�ğünde ge�zden kae�ma artar, dolayısıyla e�alışma kuralı gerekir.
+- **Bildirim ayarları**: Bildirimlerin öneme göre farklılaştırılıp farklılaştırılamayacağını kontrol edin. Çok fazla bildirim konsantrasyonunuzu bozar.
+- **Arama ve dosya paylaşımı**: Geçmiş konuşmaların aranabilir olup olmadığını ve dosya paylaşılıp paylaşılamadığını kontrol edin.
+- **Kanal tasarımı**: Konuşmaların amaca göre ayrılıp ayrılamayacağını kontrol edin. Çok fazla ayırmak da gözden kaçırmaları artırdığı için kullanım kuralları gerekir.
 
-## Proje ye�netimi arae�ları
+## Proje yönetimi araçları
 
-- **İlerleme ge�re�ne�me�**: pano, liste veya gantt grafik gibi ekibin okunabilir bie�imi see�ilir.
-- **Sorumluluk ve son tarih**: kim neyi ne zaman yapacağının kaydedilebilmesi kontrol edilir.
-- **DıŁEentegrasyon**: sohbet veya takvim ile entegrasyon varsa, ge�ncelleme e�abası azalır.
+- **İlerlemenin görünürlüğü**: Ekip olarak kolayca görülebilecek biçimde pano, liste veya Gantt şeması gibi bir gösterim seçin.
+- **Sorumlu kişiler ve son tarihler**: Kimin neyi ne zamana kadar yapacağının kaydedilip kaydedilemeyeceğini kontrol edin.
+- **Harici entegrasyon**: Sohbet veya takvimle entegrasyon, güncelleme yükünü azaltır.
 
-## Uygulama şekli
+## Araçlar nasıl devreye alınır
 
-1. **Sorun yaşamadaki se�reci belirleyin**: iletişim kayıpları, dosya dağınıklığı veya ilerleme belirsizliği gibi hangi sorunun e�e�ze�leceği karar verilir.
-2. **Ke�e�e�k deneyin**: birtakım e�ye veya tek bir proje ile denenir.
-3. **Kurallar belirlenir**: hangi iletişim hangi arae�la yapılır, cevap verme se�resi belirlenir.
-4. **Ge�zden gee�irin**: 6 ay veya 1 yıl aralığında, kullanım durumu ve şikayetler kontrol edilir.
+1. **Sorunlu süreci belirleyin**: Kaçırılan mesajlar, dağınık dosyalar veya belirsiz ilerleme gibi hangi sorunun çözüleceğine karar verin.
+2. **Küçük ölçekte deneyin**: Birkaç üyeyle veya tek bir projede deneyin.
+3. **Kuralları belirleyin**: Hangi tür iletişim için hangi aracın kullanılacağına ve yanıt süresi için bir ölçüte karar verin.
+4. **Gözden geçirin**: Altı ayda bir ile yılda bir civarında, nasıl kullanıldığını ve memnuniyetsizlikleri kontrol edin.
 
-## Dikkat edilecekler
+## Dikkat edilecek noktalar
 
-- e�cretsiz plan, saklama se�resi veya katılımcı sayısı sınırı olabilir
-- gizli bilgi işlenecek durumda, saklama yeri ve erişim izni kontrol edilir
-- arae� e�ok fazla artırıldığında, kontrol edilen yerler artar ve ye�k olur
+- Ücretsiz planlarda saklama süresi ve katılımcı sayısı sınırları olabilir.
+- Gizli bilgi işliyorsanız saklama yerini ve erişim izinlerini kontrol edin.
+- Çok fazla araç eklemek, kontrol etmeniz gereken yer sayısını artırır ve yük olur.
 
-Toplantı ye�re�te�şü online toplantı makalesi ile, ses ortamı kulaklık makalesi ile ilgili olarak incelenebilir.
+Toplantıların nasıl yürütüleceği için [online toplantı makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-107-home-office-communication/), ses ortamı için [kulaklık makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) bakabilirsiniz.
 
-İlgili makale olarak evden e�alışma uzak arae� kullanımı  Eamaca ge�re see�im ve kalıcılık ile evden e�alışma odaklanma BGM ve beyaz ge�re�lte� see�imi de birlikte doğrulanabilir.
+## Özet
 
-## e�zet
-
-- toplantı, sohbet ve ilerleme ye�netimi amae� bazında be�le�nerek see�ilir
-- katılımcı sayısı, bildirim, arama, entegrasyon, izin kontrol edilir
-- sorun yaşanan se�ree� belirlenip ke�e�e�k e�le�ekte denenir
-- iletişim kuralı belirlenir, 6 ay veya 1 yılda ge�zden gee�irilir
+- Toplantı, sohbet ve ilerleme yönetimi araçlarını amaca göre ayrı ayrı seçin
+- Katılımcı sayısı, bildirimler, arama, entegrasyon ve izinleri kontrol edin
+- Hangi sürecin sorun çıkardığını belirleyip küçük ölçekte deneyin
+- İletişim araçları için kurallar belirleyin ve altı ay ile bir yıl içinde gözden geçirin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Emek ve Refah Bakanlığı "Uygun Telework Uygulamasının Teşvik Edilmesi Kılavuzu": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
+- Sağlık, Emek ve Refah Bakanlığı "Bilgi Ekipmanlarıyla Çalışmada İş Sağlığı Yönetimi Kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)

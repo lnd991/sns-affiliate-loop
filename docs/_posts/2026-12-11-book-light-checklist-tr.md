@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Kitap ışığı kullanım öncesi denetimi — monte edilecek yer ve parlaklık kontrolü"
-description: "Kitap ışığı kullanmadan önce monte edilecek yer, parlaklık ayarı, güç bağlantısı, yerleştirme yeri ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Kitap ışığı satın almadan önce — montaj yeri ve parlaklık kontrolü"
+description: "Kitap ışığı satın almadan önce montaj yeri, parlaklık ayarı, güç beslemesi, yerleşim ve fiyat koşullarının nasıl kontrol edileceğini düzenliyoruz."
 category: desk
 translation_key: book-light-checklist
 lang: tr
 permalink: /tr/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kitap ışığı kullanmayı düşünüyorsanız, seçmeden önce monte edilecek yeri ve parlaklık ayarını kontrol etmek önemlidir. Kitabın konumuna uygun olarak kitap tabanı kullanım öncesi denetimini, masa genel aydınlatma yaklaşımı için evden çalışma masa ışığını yazılarını okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Kitap ışığı almayı düşünüyorsanız, seçmeden önce montaj yerini ve parlaklık ayarını kontrol etmek önemlidir. Kitabı koyduğunuz yere göre [kitap standı kontrol yazısına](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) da bakabilirsiniz. Masa genelinde aydınlatma için evden çalışma masa aydınlatması yazısına da göz atabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Monte edilecek yer | Işığın monte edileceği yer ve yöntem kılavuzda anlaşılıyor mu? |
-| Parlaklık ayarı | Parlaklık ayarlanma yöntemi kılavuzda anlaşılıyor mu? |
-| Güç bağlantısı | Güç alınma şekli ve gerekli bağlantı yöntemi kılavuzda anlaşılıyor mu? |
-| Yerleştirme yeri | Kitap veya elin konulacağı yeri engellemeyen yer mi? |
-| Kablo düzeni | Kablonun geçireceği rota temin edilebiliyor mu? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Montaj yeri | Ürün bilgilerinde ışığın nereye ve nasıl monte edileceği açıkça belirtilmiş mi? |
+| Parlaklık ayarı | Ürün bilgilerinde parlaklığın nasıl ayarlanacağı açıkça belirtilmiş mi? |
+| Güç beslemesi | Ürün bilgilerinde gücün nasıl verileceği ve hangi bağlantıların gerektiği açıkça belirtilmiş mi? |
+| Yerleşim | Yerleşim, kitabınızı veya ellerinizi koyduğunuz yeri engellemiyor mu? |
+| Kablo düzeni | Kablo için bir güzergâh sağlayabiliyor musunuz? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Kurulum sonrası
 
-Kurulduktan sonra monte ettiğin yerin kararlı olup olmadığını kontrol edin. Parlaklık ayarım yöntemini onaylayın, görünüş zor olduğunda yönü veya yerini ayarlayın. Kablo takılıyorsa geçiş şeklini gözden geçirin.
-
-İlgili yazı olarak klips ışığı kullanım öncesi denetimi — sıkılan yer ve aydınlatılan alanı da inceleyebilirsiniz.
+Kurulumdan sonra montaj yerinin sağlam olduğunu kontrol edin. Parlaklığın nasıl ayarlanacağını onaylayın; sayfa zor görünüyorsa açıyı veya yerleşimi ayarlayın. Kablo bir yere takılıyorsa güzergâhını yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce monte edilecek yeri, parlaklık ayarını, güç bağlantısını, yerleştirme yerini, kablo düzenini ve ücret koşullarını kontrol edin
-- Kurulduktan sonra monte edilen yerin kararlı olup olmadığını kontrol edin
-- Görünüş zor olduğunda veya kablo takılıyorsa yerini veya geçiş şeklini ayarlayın
+- Satın almadan önce montaj yerini, parlaklık ayarını, güç beslemesini, yerleşimi, kablo düzenini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra montaj yerinin sağlam olduğunu kontrol edin
+- Sayfa zor görünüyorsa veya kablo takılıyorsa yerleşimi ya da kablo güzergâhını ayarlayın
+
+İlgili yazılar: [Klavye tepsisi satın almadan önce — montaj yeri ve yükseklik](/sns-affiliate-loop/tr/2026/12/11/keyboard-tray-checklist/), [Klipsli ışık satın almadan önce — nereye takılacağı ve neyi aydınlatacağı](/sns-affiliate-loop/tr/2026/12/11/clip-light-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

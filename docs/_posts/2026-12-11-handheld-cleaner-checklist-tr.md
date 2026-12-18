@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "El süpürgesi seçmeden önce kontrol — emme alanı ve yer"
-description: "El süpürgesi kullanmadan önce, emme alanını, yerini, şarj yöntemini, çöp işlemeyi, saklama yöntemini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "El süpürgesi satın almadan önce: temizlik alanı ve yerleşim"
+description: "El süpürgesi kullanmaya başlamadan önce temizlik alanı, yerleşim, şarj yöntemi, tozun işlenmesi, saklama ve fiyat koşullarının nasıl kontrol edileceği."
 category: desk
 translation_key: handheld-cleaner-checklist
 lang: tr
 permalink: /tr/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa etrafına düşen ince çoplari temizlemek için el süpürgesi kullanmayı düşünebilirsiniz. Seçmeden önce emme alanını ve yerini kontrol etmek önemlidir. Masa etrafının düzenlenmesi için [evde çalışma masası düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) ve kağıtların yönetimi için süreyici seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Masanızın çevresine dökülen küçük toz ve kırıntıları temizlerken el süpürgesi kullanmayı düşünebilirsiniz. Birini seçmeden önce temizlik alanını ve yerleşimini kontrol etmek önemlidir. Masanızın çevresini düzenlemek için evden çalışma masası düzeni yazısına, kâğıt belgeleri yönetmek için [kâğıt imha makinesi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/) yazısına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Emme alanı | Temizlemek istediğiniz yerin, kılavuzdan anlaşılıyor mu? |
-| Yer | Koyulacak yerin adaylarının, kılavuzdan anlaşılıyor mu? |
-| Şarj yöntemi | Şarj yönteminin, kılavuzda onaylanabilir mi? |
-| Çöp işleme | Çopun çıkarma şeklinin, kılavuzdan anlaşılıyor mu? |
-| Saklama yöntemi | Saklanırken koyma şeklinin, kılavuzdan anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutarın, kılavuzdan anlaşılıyor mu? |
+| Temizlik alanı | Temizlemek istediğiniz yerlerin ürün bilgilerinden anlaşılıp anlaşılmadığı |
+| Yerleşim | Aday yerleşim yerlerinin ürün bilgilerinden anlaşılıp anlaşılmadığı |
+| Şarj yöntemi | Şarj etme şeklinin ürün bilgilerinden doğrulanıp doğrulanamayacağı |
+| Tozun işlenmesi | Tozun nasıl boşaltılacağının ürün bilgilerinden net olup olmadığı |
+| Saklama | Nasıl saklanacağının ürün bilgilerinden net olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın ürün bilgilerinden net olup olmadığı |
 
 ## Kullanımdan sonraki kontrol
 
-Kullanmaya başladığınızda, temizlemek istediğiniz yeri gerçekten emebilir olup olmadığını kontrol edin. Çıkarma zor olduğu durumlarda koyulacak yeri ayarlayın ve saklama pozisyonunu da gözden geçirin.
+Kullanmaya başladıktan sonra temizlemek istediğiniz yerleri gerçekten temizleyip temizleyemediğini kontrol edin. Çıkarmak zorsa yerleşimini ayarlayın ve nerede saklandığını yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce, emme alanını, yerini, şarj yöntemini, çöp işlemeyi, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, temizlemek istediğiniz yeri gerçekten emebilir olup olmadığını kontrol edin
-- Çıkarma zor olduğu durumlarda koyulacak yeri ayarlayın ve saklama pozisyonunu gözden geçirin
+- Kullanmaya başlamadan önce temizlik alanını, yerleşimi, şarj yöntemini, tozun işlenmesini, saklamayı ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra temizlemek istediğiniz yerleri gerçekten temizleyebildiğini kontrol edin
+- Çıkarmak zorsa yerleşimini ayarlayın ve saklama yerini yeniden gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

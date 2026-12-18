@@ -1,49 +1,54 @@
 ---
 layout: post
-title: "İş yılbaşı kartı basımı kontrol prosedürleri — dış kaynak verme önce adres, metin ve teslim süresini düzenlemek"
-description: "İş yılbaşı kartı basımı dış kaynak verilirken, adres yüzü, metin, adet ve teslim süresi gösterimini kontrol eden prosedürü düzenliyoruz."
+title: "İş yılbaşı kartı baskısı kontrolü — dış kaynak kullanmadan önce adres, metin ve teslim süresinin hazırlanması"
+description: "İş yılbaşı kartı baskısını dış kaynağa verirken adres yüzü, metin, adet ve teslim süresi bilgilerinin kontrol edilmesi adımları."
 category: business
 translation_key: business-new-year-card-printing
 lang: tr
 permalink: /tr/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
+affiliate_advertiser: "Rakpo"
 ---
 
-İş yılbaşı kartları, yıl sonu yoğun döneminde birleştirip hazırlanması gerekecektir. Baskı dış kaynak veriliyorsa, verilerin hatası veya teslim süresinin gözden kaçması doğrudan alıcının izlenimini etkiler. Burada, dış kaynak vermeden önce adres, metin, adet ve teslim süresini kontrol eden prosedürü düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Adres listesinin hazırlanması
+İş yılbaşı kartları genellikle yıl sonunun yoğun döneminde hep birlikte hazırlanır. Baskıyı dış kaynağa verdiğinizde verilerdeki hatalar veya teslim süresinin kaçırılması alıcı üzerindeki izleniminizi doğrudan etkiler. Bu makalede dış kaynak kullanmadan önce adresleri, metni, adedi ve teslim sürelerini kontrol etme adımlarını düzenliyoruz.
 
-Önce gönderilecek listenin düzenlenmesi yapılır. Adres defterinde tekrarlayanlar ve işten ayrılan, taşınan vb. nedenle eskimiş adresler kontrol edilir. Şirket veya yetkili adının ifadesi, müşteri bazında resmi ifade ile tutarlı tutulur. Adres yüzü baskısı dış kaynak verilecekse, posta kodu, adres ve isim sırası ve uzun adreslerin de postkart çerçevesine sığıp sığmadığı kontrol edilir.
+## Adres listenizin hazırlanması
 
-## Metin ve tasarım kontrolü
+Önce alıcı listenizi hazırlayın. Adres defterinizde tekrarları ve emeklilik, taşınma vb. nedenlerle eskimiş adresleri kontrol edin. Şirket adlarını ve yetkili kişi adlarını her iş ortağı için resmi ifadeleriyle standartlaştırın. Adres yüzünün baskısını dış kaynağa veriyorsanız posta kodu, adres ve isim sırasını ve çok karakterli bir adresin bile kartpostal çerçevesine sığıp sığmadığını kontrol edin.
 
-Metin, alıcıyla olan ilişkiye uygun içerikle hazırlanır. Üst yetkili müşteri ile düzenli işlemde olan karşılığa göre kelime kullanımı farklı tutulur. Tasarım seçilirken, selamlama metninin okunabilir büyüklükte yer alıp almadığı ve şirket veya iş unvanının yerinin kontrolü yapılır. Fotoğraf veya ilustrasyon kullanılacaksa, baskı sonrası görünüş baskı onayı verisiyle kontrol edilir.
+## Metin ve tasarımın kontrolü
 
-## Adet ve teslim süresi kontrolü
+Metni her alıcıyla ilişkinize uygun hale getirin. Resmi saygı borçlu olduğunuz iş ortakları ile düzenli olarak görüştüğünüz kişiler için farklı ifadeler kullanın. Tasarım seçerken selamlama metninin okunabilir bir boyuta sığıp sığmadığını ve şirket adının veya ticari unvanın nerede görüneceğini kontrol edin. Fotoğraf veya illüstrasyon kullanacaksanız prova verisinde baskıdan sonra nasıl görüneceğini kontrol edin.
 
-Adet, alıcı sayısına fazlalık eklenerek belirlenir. Baskı hizmetinin başvuru ekranında şu maddeler kontrol edilir.
+## Adet ve teslim süresinin kontrolü
+
+Adedi alıcı sayısına yedek ekleyerek belirleyin. Bir baskı hizmetinin başvuru ekranında aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Adet ve ücret | Adete göre ücrette, postkart kodu ve kargo ücreti dahil mi? |
-| Teslim süresi | Siparişten teslime kadar olan tahmini süre ve yıl sonu yıl başı kabul sonu tarihi |
-| Adres baskısı varlığı | Adres yüzü de baskıya dahil mi? |
-| Onay yöntemi | Veri gönderim sonrası kontrol yöntemi ve düzeltme imkanı |
+| Adet ve ücret | Her adet için fiyata kartpostal ücreti ve kargo dahil mi? |
+| Teslim süresi | Siparişten teslimata kadar beklenen süre ve yıl sonu-yıl başı başvuru son tarihleri |
+| Adres baskısı dahil mi | Adres yüzünün baskısı da dahil mi? |
+| Prova yöntemi | Verileri gönderdikten sonra kontrol yöntemi ve düzeltme imkânı olup olmadığı |
 
-Gösterilen koşullar hizmetten habire değiştiği için, başvuru önce resmi kılavuzda onaylanır. Teslim süresi, tesliminden sonra adresleri sınıflandırmak için de süre göz önüne alınarak belirlenir.
+Gösterilen koşullar hizmete göre değiştiği için başvurmadan önce resmi kılavuzdan kontrol edin. Teslim süresini belirlerken kartları adreslere göre sıralamak için teslimattan sonra ihtiyaç duyacağınız süreyi de hesaba katın.
 
-## Baskı onayı kontrolü
+## Prova kontrolü
 
-Gönderim sonrası, baskı onayında adres hataları veya metin yanlışları mutlaka kontrol edilir. Özellikle rakam içeren adresler veya bina adları, yetkili isimleri gözden kaçınabileceği için orijinal listeyle tek tek karşılaştırılır. Düzeltme gerekirse, son tarihten önce istenir.
+Verileri gönderdikten sonra provada adres ve metin hatalarını mutlaka kontrol edin. Rakam içeren adresler, bina adları ve yetkili kişi adları özellikle gözden kaçmaya açıktır; bu yüzden orijinal listenizle tek tek eşleştirin. Düzeltme gerekirse son tarihten önce talep edin.
 
 ## Özet
 
-- Adres listesinde tekrarlayan ve eski adresler çıkarılarak ifade tutarlılığı sağlanarak verilir
-- Metin, karşı taraf ile ilişkiye göre kelime kullanımı ayrı tutulur ve okunabilir tasarım seçilir
-- Adet, ücret detayı, teslim süresi, adres baskısı varlığı, başvuru önce resmi kılavuzda onaylanır
+- Listeden tekrarları ve eskimiş adresleri çıkarın, adların biçimlerini standartlaştırın ve sonra iletin
+- Metni her alıcıyla ilişkinize uyarlayın ve okunması kolay bir tasarım seçin
+- Adedi, ücret dökümünü, teslim süresini ve adres baskısının dahil olup olmadığını başvurmadan önce resmi kılavuzda kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan İş ve Birlikte Çalışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan İşler ve Ek İşler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-11)

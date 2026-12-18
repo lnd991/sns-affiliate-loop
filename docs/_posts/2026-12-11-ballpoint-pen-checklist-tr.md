@@ -1,45 +1,46 @@
 ---
 layout: post
-title: "Kalem kullanmadan önce kontrol — yazım içeriği ve yerinin kontrolü"
-description: "Kalem kullanmadan önce, yazım içeriğinin kapsamını, yerini, dolgu değişimini, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Tükenmez kalem satın almadan önce: ne yazacağınızı ve nerede saklayacağınızı kontrol etme"
+description: "Tükenmez kalem satın almadan önce kontrol edilecekler: yazılacakların kapsamı, saklama yeri, yedek uç değişimi, boyut, saklama yöntemi ve fiyat koşulları."
 category: learn
 translation_key: ballpoint-pen-checklist
 lang: tr
 permalink: /tr/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Defter veya belgelere yazmak durumunda kalabilirsiniz. Seçmeden önce, yazım içeriğinin kapsamını ve yerini kontrol etmek önemlidir. Yazıya hazırlık için Defter Kullanmadan Önce Kontrol ve yazı aletleri saklaması için Kalemlik Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Defterlere veya belgelere yazarken tükenmez kalem edinmeyi düşünebilirsiniz. Bir tane seçmeden önce ne yazacağınızın kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Yazı alanı hazırlamak için defter satın almadan önceki kontrole; yazı araçlarını saklamak için kalem kutusu satın almadan önceki kontrole bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Yazım içeriği | Yazılacak içerik ve miktar belirlenmiş mi? |
-| Yer | Kalemin konulacağı yer temin edilmiş mi? |
-| Dolgu değişimi | Dolgunun nasıl değişeceği anlaşılıyor mu? |
-| Boyut | Yere sığacak boyut kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Dik durmadan saklanma yöntemi biliniyor mu? |
+| Yazılacakların kapsamı | Yazacağınız içerik ve miktar belirlendi mi? |
+| Saklama yeri | Tükenmez kalemi koyacak bir yer sağladınız mı? |
+| Değişim yöntemi | Yedek ucu değiştirme adımlarını anlıyor musunuz? |
+| Boyut | Saklama yerinize uyan boyut bilgilerden anlaşılıyor mu? |
+| Saklama yöntemi | Yan yatmadan saklama yöntemini biliyor musunuz? |
 | Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
 ## Kullanımdan sonraki kontrol
 
-Kullanıma başladığınızda, gerçekten yazarak yazılıp yazılmadığı ve yerin sığıp sığmadığını kontrol edin. Yazmakta zorluk varsa, yazım içeriğinin kapsamını gözden geçirin. Yer uygun değilse, konumu ayarlayın.
-
-İlgili makale olarak Teknik Kalem Kullanmadan Önce Kontrol — Çizgi Kalınlığı ve Mürekkepli Doldurma yazısından da yararlanılabilir.
+Kalemi edindikten sonra onunla yazın ve yazması rahat mı, saklama yerinize uyuyor mu kontrol edin. Yazması zorsa yazacağınız şeylerin kapsamını gözden geçirin. Saklama yerine uymuyorsa yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce yazım içeriğinin kapsamını, yerini, dolgu değişimini, boyutunu, saklama yöntemi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra gerçekten yazarak yazılıp yazılmadığını ve yerin sığıp sığmadığını kontrol edin
-- Yazmakta zorluk varsa, yazım içeriğinin kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce yazılacakların kapsamını, saklama yerini, yedek uç değişimini, boyutu, saklama yöntemini ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra onunla yazın ve yazması rahat mı, saklama yerinize uyuyor mu kontrol edin
+- Yazması zorsa yazacağınız şeylerin kapsamını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

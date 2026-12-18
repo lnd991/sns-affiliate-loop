@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "Maaş hesaplama outsourcing sipariş prosedürü — iş kapsamı ve ilerleme"
-description: "Maaş hesaplama outsourcing siparişi verirken, hedef iş kapsamını, bilgi paylaşım şeklini, fiyat koşullarını, sözleşme süresini ve kişisel verilerin işlenmesini kontrol etmek için adımları düzenliyoruz."
+title: "Bordro hesaplama dış kaynağı siparişi — iş kapsamı ve ilerleyişin kontrolü"
+description: "Bordro dış kaynağı siparişi vermeden önce iş kapsamını, bilgilerin nasıl paylaşılacağını, fiyat koşullarını, sözleşme süresini ve kişisel bilgilerin işlenmesini nasıl kontrol edeceğinizi anlatıyoruz."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: tr
 permalink: /tr/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Çalışan işe alındığında maaş hesaplama iş hacmi artabilir. Dışarıya devredilirse hedef iş kapsamı ve bilgi paylaşım şekli önceden kontrol edilmelidir. Açılış hazırlığı için iş açılış beyanı sunum prosedürü ve gider düzeni için serbest çalışanın gider kaydı ve faturalandırma prosedürü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Sipariş Öncesi Kontrol Maddeleri
+Personel çalıştırmaya başladığınızda bordro işi artabilir. Bu işi dışarıya verirseniz, kapsanan iş kapsamını ve bilgilerin nasıl paylaşılacağını önceden teyit etmek önemlidir. İş açma hazırlıkları için [İş açılış bildirimi sunum prosedürü](/sns-affiliate-loop/tr/2026/12/11/business-opening-notification-checklist/), giderlerin düzenlenmesi için serbest çalışan gider kaydı ve faturalandırma prosedürüne bakabilirsiniz.
+
+## Sipariş öncesi: kontrol edilecek maddeler
 
 Sipariş vermeden önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Hedef iş kapsamı | Maaş hesaplamasının hangi kısmının devredileceği |
-| Bilgi paylaşım şekli | Çalışan bilgilerinin ve iş bilgilerinin aktarılma şekli ve zamanı |
-| Kişisel verilerin işlenmesi | Kişisel verilerin saklama yeri ve kullanım kapsamı |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar |
-| Sözleşme süresi | Minimum sözleşme süresi ve iptal prosedürü |
-| Onay akışı | Hesaplama sonuçlarının onay yöntemi ve düzeltme talebi yöntemi |
+| Kapsanan iş kapsamı | Dışarıya verdiğiniz bordro işinin kapsamı net mi |
+| Bilgilerin nasıl paylaşılacağı | Çalışan bilgilerinin ve devam bilgilerinin aktarılma yöntemi ve zamanı belirlendi mi |
+| Kişisel bilgilerin işlenmesi | Kişisel bilgilerin saklama yeri ve kullanım kapsamı net mi |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekte ödenecek toplam tutar net mi |
+| Sözleşme süresi | Asgari sözleşme süresi ve iptal prosedürü net mi |
+| Onay akışı | Hesaplama sonuçlarının onay yöntemi ve düzeltme talep yöntemi net mi |
 
-## Sipariş Sonrası Kontrol
+## Sipariş sonrası
 
-Devredilmeden sonra bilgi aktarımının iş akışına uygun olup olmadığını kontrol edin. Hedef iş kapsamı değişirse devredilmeden önce kapsam ve fiyat koşulları kontrol edilir. Kişisel veriler iş gereği kapsamında işlenir ve artık gerekli olmayan bilgilerin işlenmesi gözden geçirilir.
+Dış kaynak başladıktan sonra bilgi devrinin iş akışına uygun olup olmadığını kontrol edin. Kapsanan iş kapsamı değişirse, değişiklik talebinde bulunmadan önce kapsamı ve fiyat koşullarını teyit edin. Kişisel bilgileri yalnızca iş için gerekli olduğu ölçüde işleyin ve artık gerekli olmayan bilgilerin nasıl ele alındığını gözden geçirin.
 
 ## Özet
 
-- Sipariş vermeden önce iş kapsamını, bilgi paylaşım şeklini, kişisel verilerin işlenmesini, fiyat koşullarını, sözleşme süresini ve onay akışını kontrol edin
-- İş kapsamı değişirse devredilmeden önce kapsam ve fiyat koşullarını kontrol edin
-- Kişisel veriler iş gereği kapsamında işlenir, gerekli olmayan bilgilerin işlenmesi gözden geçirilir
+- Sipariş vermeden önce kapsanan iş kapsamını, bilgilerin nasıl paylaşılacağını, kişisel bilgilerin işlenmesini, fiyat koşullarını, sözleşme süresini ve onay akışını kontrol edin
+- İş kapsamı değişirse değişiklik talebinde bulunmadan önce kapsamı ve fiyat koşullarını teyit edin
+- Kişisel bilgileri yalnızca iş için gerekli olduğu ölçüde işleyin ve artık gerekli olmayan bilgilerin nasıl ele alındığını gözden geçirin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili makaleler: [İş dışarıya verilmeden önce nasıl kontrol edilir — gereksinimlerin, teslim tarihlerinin ve revizyon koşullarının netleştirilmesi](/sns-affiliate-loop/tr/2026/12/11/freelance-work-ordering-checklist/), [AI makale yazma araçları: kaynakların kontrolü ve taslağın doğrulanması](/sns-affiliate-loop/tr/2026/12/11/ai-article-writing-checklist/)
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «副業・兼業»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Yan işler ve çift kariyer (birden fazla iş)»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-11)
+- Tüketici Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

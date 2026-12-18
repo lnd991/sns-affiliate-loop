@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Sınav Çalışması Yöntemi — Öğrenme Hedefinin Seçimi ve Kontrol Maddeçesi"
-description: "Sınav çalışması başlatılırken, öğrenme hedefinin seçimi, 1 haftalık öğrenme süresi, ders materyalinin kontrolü, fiyat koşulları ve iptal prosedürünü düzenleyen maddeleri özetliyoruz."
+title: "Sınav çalışması nasıl yürütülür — öğrenme hedefini seçmek ve kontrol maddeleri"
+description: "Sınav çalışmasına başlarken öğrenme hedefini nasıl seçeceğiniz, haftalık çalışma süresi, materyaller, fiyat koşulları ve iptal prosedürünü düzenleyen kontrol maddeleri."
 category: learn
 translation_key: qualification-learning-habit
 lang: tr
 permalink: /tr/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
-Sınava hazırlanmayı hedefliyorsanız, hangi sınavı hedefleyeceğinize ve öğrenmeye ayıracağınız süreyi önceden belirlemek önemlidir. Başvurmadan önce, öğrenme hedefi, fiyat koşulları ve iptal prosedürünü doğrulayın. Teknik alan dersleri için Evde Teknik Ders Öğrenme ve öğrenim planı düzenleme için Evden Çalışma Öğrenim Planı yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Başlamadan önceki kontrol maddeleri
+Bir sınava hazırlanmayı hedefliyorsanız, hangi sınavı hedefleyeceğinize ve çalışmaya nasıl zaman ayıracağınıza önceden karar vermek önemlidir. Kayıt olmadan önce öğrenme konusunu, fiyat koşullarını ve iptal prosedürünü kontrol edin. Teknik kurslar için evde teknik ders öğrenimi, çalışma planı düzenlemek için evden çalışma öğrenim planı yazılarına da bakabilirsiniz.
+
+## Başlamadan önce: kontrol maddeleri
 
 Başlamadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Öğrenme hedefi | Hedeflenen sınav ve mevcut bilgi arasındaki mesafe anlaşılıyor mu? |
-| Öğrenme süresi | Bir haftada öğrenmeye ayırabileceğiniz süre belirlenmiş mi? |
-| Ders materyal kapsamı | Öğrenilecek ders materyalinin kapsamı ve kullanım kılavuzu anlaşılıyor mu? |
-| Kayıt şekli | Öğrenme ilerlemesinin kaydedileceği yöntem belirlenmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
-| İptal prosedürü | İptal işlemleri ve iptal sonrası durum anlaşılıyor mu? |
+| Öğrenme konusu | Hedeflenen sınavın ve mevcut bilginizden ne kadar uzak olduğunun net olup olmadığı |
+| Çalışma süresi | Her hafta çalışmaya ayırabileceğiniz sürenin belirlenip belirlenmediği |
+| Materyallerin kapsamı | Çalışacağınız materyallerin kapsamının ve nasıl kullanılacağına dair yönlendirmenin net olup olmadığı |
+| İlerlemeyi kaydetme yöntemi | Çalışma ilerlemenizi kaydetmek için bir yöntemin belirlenip belirlenmediği |
+| Fiyat koşulları | Ücretin nasıl gösterildiği ve gerçekte ödenecek toplam tutarın net olup olmadığı |
+| İptal prosedürü | İptal prosedürünün ve iptal sonrasında nasıl işlem yapılacağının net olup olmadığı |
 
-## Devam etme yöntemi
+## Devam etme ipuçları
 
-Öğrendikten sonra, ilerlenen kapsamı kısa bir şekilde kaydedin. Kayıt tutmak, sonraki öğreneceğiniz kapsamı seçmeyi kolaylaştırır. Öğrenme süresi iş akışında değişiyorsa, zor olmaz bir saate yeniden yerleştirin. Hedeflenen sınav değişiyorsa, ders materyalinin kapsamını doğruladıktan sonra değiştirin.
+Çalıştıktan sonra kapsadığınız alanı kısaca kaydedin. Kayıt tutmak bir sonraki çalışacağınız konuyu seçmeyi kolaylaştırır. İş nedeniyle çalışma süreniz değişirse, sürdürülebilir bir saate taşıyın. Hedeflenen sınav değişirse, materyallerin kapsamını kontrol ettikten sonra değiştirin.
 
 ## Özet
 
-- Başlamadan önce öğrenme hedefini, öğrenme süresini, ders materyalinin kapsamını, kayıt şekli, fiyat koşullarını ve iptal prosedürünü kontrol edin
-- Öğrendikten sonra ilerlenen kapsamı kaydedin ve sonraki öğreneceğiniz kapsamı seçin
-- Öğrenme süresi değişiyorsa, zor olmaz bir saate yeniden yerleştirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Başlamadan önce öğrenme konusunu, çalışma süresini, materyallerin kapsamını, ilerlemeyi kaydetme yöntemini, fiyat koşullarını ve iptal prosedürünü kontrol edin
+- Çalıştıktan sonra kapsadığınız alanı kaydedin ve bir sonraki çalışacağınız konuyu seçin
+- Hedeflenen sınav değişirse, materyallerin kapsamını kontrol ettikten sonra değiştirin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın yaygınlaştırılması için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

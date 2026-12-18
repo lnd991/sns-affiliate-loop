@@ -1,39 +1,42 @@
 ---
 layout: post
-title: "Klavye tepsisi seçmeden önce kontrol — monte konumu ve yükseklik"
-description: "Klavye tepsisi kullanmadan önce, monte konumunu, yüksekliği, boyutunu, istikrarını, kablonun düzenini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "Klavye tepsisi almadan önce kontrol — montaj konumu ve yükseklik"
+description: "Klavye tepsisi almadan önce montaj konumunu, yüksekliğini, boyutunu, sağlamlığını, kablo düzenini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: desk
 translation_key: keyboard-tray-checklist
 lang: tr
 permalink: /tr/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Klavyeyi masanın alt tarafına koymak için klavye tepsisi kullanmayı düşünebilirsiniz. Seçmeden önce, monte konumunu ve yüksekliği kontrol etmek önemlidir. Girdi cihazı seçimi için [evde çalışma fare ve klavye](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices/), masa ortamı kontrolü için [evde çalışma masası düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Klavyeyi masanın altına yerleştirmek için klavye tepsisi almayı düşünebilirsiniz. Bir tane seçmeden önce montaj konumunu ve yüksekliğini kontrol etmek önemlidir. Girdi cihazlarının nasıl seçileceği için uzaktan çalışma için fare ve klavye, masa düzeninizi kontrol etmek için evde çalışma masası ortamını kurma kontrol listesi yazılarına da göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Almadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Monte konumu | Masanın altına monte edilecek bir yer temin edilebiliyor mu? |
-| Yükseklik | Klavyenin koyulacağı yüksekliğin ayarlanabileceği anlaşılıyor mu? |
-| Boyut | Koyulacak klavyenin sığabileceği bir boyut mu, kılavuzda anlaşılıyor mu? |
-| İstikrar | Klavyeyi koyduğunuzda titreşim yapıp yapmadığı anlaşılıyor mu? |
-| Kablonun düzeni | Kablonun işinize rahatsız etmeyeceği anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Montaj konumu | Masanın altına monte etmek için yer sağlanabiliyor mu? |
+| Yükseklik | Klavyenin konulacağı yüksekliğin nasıl ayarlanacağı net mi? |
+| Boyut | Klavyenin üzerine sığacağı kadar büyük mü, ürün bilgilerinde belirtiliyor mu? |
+| Sağlamlık | Klavye üzerine konduğunda sallanıyor mu? |
+| Kablo düzeni | Kablolar çalışmanıza engel oluyor mu? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Kullanımdan sonraki kontrol
+## Taktıktan sonraki kontrol
 
-Kullanmaya başladığınızda, klavyeyi koyup yükseklik ve istikrarı kontrol edin. Titreşim olduğu durumlarda, monte konumunu ayarlayın. Yükseklik uygun değilse, koyma şeklini gözden geçirin.
+Taktıktan sonra klavyeyi üzerine koyup yüksekliği ve sağlamlığı kontrol edin. Sallanıyorsa montaj konumunu ayarlayın. Yükseklik size uymuyorsa yerleştirme şeklini yeniden gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce, monte konumunu, yüksekliği, boyutunu, istikrarını, kablonun düzenini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, klavyeyi koyup yükseklik ve istikrarı kontrol edin
-- Titreşim olduğu durumlarda, monte konumunu ayarlayın
+- Almadan önce montaj konumunu, yüksekliğini, boyutunu, sağlamlığını, kablo düzenini ve fiyat koşullarını kontrol edin
+- Taktıktan sonra klavyeyi üzerine koyup yüksekliği ve sağlamlığı kontrol edin
+- Sallanıyorsa montaj konumunu ayarlayın
 
 ## Kaynaklar
 

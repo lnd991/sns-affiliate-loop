@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Harici DVD Sürücü Kullanmadan Önce Kontrol — Okunacak Diskin ve Bağlantı Şeklinin Kontrolü"
-description: "Harici DVD sürücü kullanmadan önce, okunacak diskin türünü, bağlanacak cihazı, bağlantı şekli, yerini, kablo düzenini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Harici DVD Sürücüsünü Almadan Önce Kontrol — Okuyacağınız Diskler ve Bağlantı Şekli"
+description: "Harici DVD sürücüsü kullanmaya başlamadan önce okuyacağınız disk türlerini, bağlanacağınız cihazı, bağlantı yöntemini, yerleşimi, kablo düzenini ve fiyat koşullarını kontrol etmek için adımlar."
 category: device
 translation_key: external-dvd-drive-checklist
 lang: tr
 permalink: /tr/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Harici DVD sürücü kullanmayı düşünüyorsanız, okunacak diskin türünü ve bağlantı şekli önceden doğrulamak önemlidir. Bağlantı hazırlığı için USB Bellek Kullanmadan Önce Kontrol ve okuma düzeni için SD Kart Okuyucu Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Harici DVD sürücüsü almayı düşünüyorsanız, okuyacağınız disk türlerini ve nasıl bağlanacağınızı önceden kontrol etmek önemlidir. Bağlantı hazırlığı için USB bellek satın alma öncesi kontrol listesine, okuduklarınızı düzenlemek için [SD kart okuyucu satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/sd-card-reader-checklist/) de bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Okunacak diskin türü | Okunmak istenen disk türü kılavuzda anlaşılıyor mu? |
-| Bağlanacak cihaz | Bağlanacak cihaza uyumluluk durumu kılavuzda anlaşılıyor mu? |
-| Bağlantı şekli | Bağlantı ucu türü ve bağlantı prosedürü kılavuzda anlaşılıyor mu? |
-| Yer | Sürücünün konulacağı yer genişliği temin edilmiş mi? |
-| Kablo düzeni | Kablonun düzenlenebilecek esnekliği temin edilmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Okuyacağınız disk türleri | Okumak istediğiniz disk türlerinin ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Bağlanacağınız cihaz | Bağlayacağınız cihazla uyumluluğun ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Bağlantı yöntemi | Konektör türünün ve bağlantı adımlarının ürün bilgisinden anlaşılıp anlaşılmadığı |
+| Yerleşim | Sürücüyü yerleştirmek için yeterli alan olup olmadığı |
+| Kablo düzeni | Kabloyu düzenlemek için yeterli alan olup olmadığı |
+| Fiyat koşulları | Fiyat gösteriminin ve ödenecek gerçek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Kurduktan sonra
 
-Kullanmaya başladığınızda, okunmak istenen diskin okunabildiği ve bağlantı yapılan cihazda tanınıp tanınmadığı kontrol edilir. Bağlantı istikrarsız olduğunda, bağlantı şekli gözden geçirilir.
+Kurduktan sonra, okumak istediğiniz diski okuyabildiğinizi kontrol edin. Bağlanan cihazın sürücüyü tanıdığını da doğrulayın. Bağlantı kararsızsa bağlantı yöntemini gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce okunacak diskin türünü, bağlanacak cihazı, bağlantı şekli, yerini, kablo düzenini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra diskin okunabildiğini ve cihazda tanınabildiğini kontrol edin
-- Bağlantı istikrarsız olduğunda, bağlantı şekli gözden geçirilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kurmadan önce okuyacağınız disk türlerini, bağlanacağınız cihazı, bağlantı yöntemini, yerleşimi, kablo düzenini ve fiyat koşullarını kontrol edin
+- Kurduktan sonra disk okuma ve cihaz tarafından tanınmayı kontrol edin
+- Bağlantı kararsızsa bağlantı yöntemini gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

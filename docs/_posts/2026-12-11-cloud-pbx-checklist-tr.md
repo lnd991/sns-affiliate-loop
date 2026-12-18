@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Bulut PBX Kullanmadan Önce Kontrol — Numara ve Dahili Numaraların Kontrol Prosedürü"
-description: "Bulut PBX kullanmadan önce, kullanılacak telefon numarası, dahili numara kapsamını, çağrı akışını, fiyat koşullarını ve iptal prosedürünü düzenleyen maddeleri özetliyoruz."
+title: "Bulut PBX kullanmaya başlamadan önce — numara ve dahili numara kontrolü"
+description: "Bulut PBX kullanmaya başlamadan önce kullanılacak telefon numaralarını, dahili numara kapsamını, çağrı yapma ve alma akışını, fiyat koşullarını ve iptal prosedürünü kontrol edin."
 category: business
 translation_key: cloud-pbx-checklist
 lang: tr
 permalink: /tr/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
+affiliate_advertiser: "ナイセンクラウド"
 ---
 
-İş telefon numaralarının her yerden kullanılabilir olması için bulut PBX kullanılır. Kullanmadan önce, kullanılacak numara ve dahili numara kapsamını ve çağrı akışını kontrol etmek önemlidir. Çağrı yönlendirme kullanımı için Çağrı Yönlendirme Kullanım Prosedürü ve müşteri desteği kayıtları için Evden Çalışma Müşteri İlişkileri yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Bulut PBX, iş telefonu numarasını konumdan bağımsız kullanmanın bir yolu olarak kullanılabilir. Kullanmaya başlamadan önce kullanacağınız numarayı, dahili numara kapsamını ve çağrı yapma ve alma akışını doğrulamak önemlidir. Çağrı yönlendirme adımları ve müşteri görüşmelerini evden yürütme konularına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmaya başlamadan önceki kontroller
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| Kullanılacak numara | Kullanılacak telefon numarası türü belirlenmiş mi? |
-| Dahili numara kapsamı | Dahili numarayı kullanan kişilerin kapsamı belirlenmiş mi? |
-| Çağrı akışı | Çağrı alındıktan sonra geri aranana kadar olan akış anlaşılıyor mu? |
-| Kullanılacak cihaz | Çağrı yapmak veya almak için kullanılan cihaz türü belirlenmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
-| İptal prosedürü | İptal işlemleri ve numara durumu anlaşılıyor mu? |
+| Kullanılacak numara | Kullanılacak telefon numarasının türü belirlendi mi? |
+| Dahili numara kapsamı | Dahili numaraları kullanacak kişilerin kapsamı belirlendi mi? |
+| Çağrı yapma ve alma akışı | Çağrı alındıktan sonra geri aramaya kadar olan akış net mi? |
+| Kullanılacak cihaz | Çağrı yapmak veya almak için kullanılacak cihaz türü belirlendi mi? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi? |
+| İptal prosedürü | İptal işlemleri ve numaranın durumu net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kullanmaya başladıktan sonra
 
-Kullanıma başladığınızda, çağrı akışının işe uygun olup olmadığını kontrol edin. Kullanılan kişilerin kapsamı değişiyorsa, dahili numara kapsamını gözden geçirin. Arama kayıtları iş gerekçesiyle ilgili kapsamda saklanır, artık gerekli olmayan kayıtların durumu gözden geçirilir.
+Kullanmaya başladıktan sonra çağrı akışının işinize uygun olup olmadığını kontrol edin. Kullanan kişilerin kapsamı değişiyorsa dahili numara kapsamını gözden geçirin. Çağrı kayıtlarını iş gerekçesiyle ilgili kapsamda saklayın ve artık gerekmeyen kayıtların nasıl ele alınacağını gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce kullanılacak numarayı, dahili numara kapsamını, çağrı akışını, kullanılacak cihazı, fiyat koşullarını ve iptal prosedürünü kontrol edin
-- Kullanılan kişilerin kapsamı değişiyorsa, dahili numara kapsamını gözden geçirin
-- Arama kayıtlarını iş gerekçesiyle ilgili kapsamda saklayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmaya başlamadan önce kullanılacak numarayı, dahili numara kapsamını, çağrı yapma ve alma akışını, kullanılacak cihazı, fiyat koşullarını ve iptal prosedürünü kontrol edin
+- Kullanan kişilerin kapsamı değişiyorsa dahili numara kapsamını gözden geçirin
+- Çağrı kayıtlarını yalnızca iş için gerekli kapsamda saklayın
 
 ## Kaynaklar
 
-- Japonya Kişisel Veri Koruma Kurumu «Kişisel Verilerin Korunması Kanunu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Kişisel Bilgi Koruma Komisyonu (Personal Information Protection Commission) «Kişisel Verilerin Korunması Kanunu ve ilgili kurallar»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

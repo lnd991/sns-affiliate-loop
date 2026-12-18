@@ -1,51 +1,53 @@
 ---
 layout: post
-title: "Evden e�alışma elektrik ve priz  Ege�venli e�alışmaya devam etmek ie�in kablolama ve cihaz see�imi"
-description: "Evden e�alışmada kullanılan bilgisayar, monite�r ve e�evre birimlerin elektrik ve priz see�imi, ge�venli kablolama noktaları de�zenlenir. Elektrik ge�venliği temel bilgisi ve gere�ek kablolama uygulamasına dayanarak, yangın riski veya cihaz arızasını e�nlemek ie�in kontrol listesi sunulur."
+title: "Evden çalışmada elektrik ve prizler — güvenli çalışmak için kablolama ve cihaz seçimi"
+description: "Evden çalışmada kullanılan bilgisayar, monitör ve çevre birimleri için elektrik ve priz seçimi ile güvenli kablolamanın önemli noktaları, yangın riskini ve cihaz arızalarını önlemek için düzenlenir."
 category: network
 translation_key: iteration-083-home-office-power
 lang: tr
 permalink: /tr/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışmada kullanılan bilgisayar, monite�r, yazıcı gibi e�evre birimlerin elektrik ve priz see�imi, ge�venli kablolama noktaları de�zenlenir. Ev prize bağlı e�ok fazla cihaz bağlanmak aşınma ve yangın riskine neden olabilir. Burada elektrik ge�venliği temel bilgisi ve ev ikametgahına uygun kablolama cihazı see�imi sunulur. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu yazı, evden çalışmada kullanılan bilgisayar, monitör, yazıcı ve diğer çevre birimleri için elektrik ve priz seçimini ve güvenli kablolamanın önemli noktalarını düzenler. Ev prizinin kapasitesini aşan cihaz bağlamak, aşırı ısınma ve yangın riski oluşturur. İşte elektrik güvenliğinin temelleri ve ev ofisine uygun kablolama cihazı seçimi. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Prizin temel bilgisi ve ye�k hesaplama
+## Prizin temelleri ve yük hesabı
 
-- **15A/20A devre sınırı**: tipik Japonya ev prizinin e�st sınırı 15A (yaklaşık 1800W) veya 20A (yaklaşık 2400W)'dır. Bilgisayar, monite�r, yazıcı, hoparle�r bağlanıldığında farkına varılmadan e�st sınırına ulaşıldığı olabilir.
-- **Priz ekleme ve şubeleme**: devre ye�ke� ye�ksek olduğunda yeni bir devre (anahtar bulunan) eklenmesi de�şüne�lebilir. Yapım kendiliğinde yapmak elektrik yasasını ihlal etme riski ie�erir, bu nedenle elektrik me�hendisine başvurulması e�nerilir.
-- **Dalga gee�ici kesici ve aşırı ye�k koruması**: priz şasesine dalga gee�ici kesici e�zelliği verilir ve aşırı akımda anahtarın de�şeceği te�r kullanılır. Ucuz şase aşırı ye�k koruması ie�ermeyebilir.
+- **15A/20A devre sınırları**: Tipik bir Japon ev prizi 15A (yaklaşık 1.800W) veya 20A (yaklaşık 2.400W) ile sınırlıdır. Bilgisayar, monitör, yazıcı, hoparlör vb. bağlandığında farkına varmadan sınıra ulaşabilirsiniz.
+- **Priz ekleme ve dallandırma**: Devre yükü yüksekse yeni bir devre (sigortalı) eklemeyi düşünün. Bu işi kendiniz yapmak elektrik mevzuatını ihlal riski taşır; lisanslı bir elektrikçiye yaptırmanız önerilir.
+- **Dalgalanma koruyucu ve aşırı yük koruması**: Aşırı akımda sigortayı attıran dalgalanma korumalı bir priz çoklusu kullanın. Ucuz çoklular aşırı yük koruması içermeyebilir.
 
-## Ge�venli kablolama noktaları
+## Güvenli kablolama için önemli noktalar
 
-- **Tek diret yanlıŁEtakma**: prizin direktini (eksi ve artı) doğru şekilde eşleştirin, gevşek olup olmadığını kontrol edin.
-- **Kablonun karışıklığı ve gevmesi**: kablo zemin veya mobilya ile karışırsa ısınma nedeni olabilir. kablo de�zenleme klipsi veya kablo kasesi ile sabitlenir.
-- **Cihaz sırası**: ye�ksek ge�e� cihazı (ısıtıcı veya be�ye�k yazıcı) prize doğrudan bağlanır, ke�e�e�k cihaz şaseye bağlanır. Şase zincili (şasenin birbirine bağlı olması) yangın riskini ye�klediğinden yasaktır.
+- **Kutuplu fiş yönü**: Fişin kutuplarının (artı ve eksi) doğru eşleştiğini ve fişin gevşek olmadığını kontrol edin.
+- **Kablonun dolaşması ve sarkması**: Yerde veya mobilyanın etrafında dolaşan kablolar ısı üretebilir. Bunları kablo klipsleri veya kablo kanallarıyla sabitleyin.
+- **Cihaz sırası**: Yüksek güçlü cihazları (ısıtıcılar veya büyük yazıcılar) doğrudan prize, küçük cihazları çokluya bağlayın. Çokluların zincirlenmesi (çokluları birbirine bağlama) yüksek yangın riski taşır ve asla yapılmamalıdır.
 
-## Ev ikametgahına uygun cihaz see�imi
+## Ev ofisi için cihaz seçimi
 
-- **Dalga korumalı şase**: aşırı akım kesici e�zelliği bulunan şase see�ilir, de�zenli olarak denetlenir.
-- **Uzatma kablosunun kapasite ge�sterimi**: kabloda yazılı değerlendirme (e�rneğin 15A/1800W) aşılmayan kapsamda kullanılır.
-- **Yer kesme anahtarı (GFCI/ELCB) varlığı**: su kaynaklı alan veya masanın altındaki prizde ELCB kurulu mu kontrol edilir. De�şke�nle�ğü e�nlemede etkilidir.
+- **Dalgalanma korumalı çoklular**: Aşırı akım sigortası işlevi olan bir çoklu seçin ve düzenli olarak kontrol edin.
+- **Uzatma kablosu kapasite değerleri**: Uzatma kablolarını kablo üzerinde yazan değer (örneğin 15A/1800W) dahilinde kullanın.
+- **Kaçak akım rölesi (GFCI/ELCB)**: Su yakınındaki veya masanın altındaki prizlerde kaçak akım rölesi bulunup bulunmadığını kontrol edin. Elektrik çarpmasını önlemeye yardımcı olur.
 
-## Sorunda me�dahale
+## Sorun durumunda ne yapmalı
 
-- **Anahtar de�şte�ğünde**: sebep olan te�m cihazları prizden e�ıkarın, bir kez sıfırlayın sonra tek tek cihazları bağlayarak ye�ke� kontrol edin.
-- **Prizden koku veya şekil değişikliği**: hemen cihazı prizden e�ıkarın ve elektrik me�hendisine denetime başvurun. Kendi tamir etmek tehliklidir.
+- **Sigorta atarsa**: Tüm cihazları prizlerden çıkarın, sigortayı bir kez resetleyin, ardından yükü kontrol ederek cihazları tek tek yeniden bağlayın.
+- **Prizde koku veya deformasyon**: Cihazı hemen prizden çıkarın ve lisanslı bir elektrikçiden kontrol etmesini isteyin. Kendiniz tamir etmek tehlikelidir.
 
-İlişkili olarak, evden e�alışma fiber hattı gee�işi ve işsel işlemler ile evden e�alışma kablosu de�zenlemesi de incelenebilir.
+İlgili okuma olarak [ev internet hattını değiştirme ve işlemler](/sns-affiliate-loop/tr/2026/12/09/iteration-082-home-office-line-switch/) ve [evden çalışma için kablo düzenlemesi](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Prizin e�st sınır kapasitesi (15A/20A, yaklaşık 1800W/2400W) biliniyor, cihazların toplam ye�ke� kontrol edilir
-- Dalga korumalı ve aşırı akım korumalı şase kullanılır, şaselerin zincli kullanımı kae�ınılır
-- Uzatma kablosunun değeri uyulur, kablonun karışması ve gevmesi e�nlenir
-- Anormal durum (koku, şekil değişikliği, anahtar de�şmesi) varsa hemen uzmana danışılır
+- Prizin kapasite sınırını (15A/20A, yaklaşık 1.800W/2.400W) bilin ve cihazlarınızın toplam yükünü kontrol edin
+- Dalgalanma korumalı ve aşırı yük korumalı çoklu kullanın, çokluları birbirine bağlamayın
+- Uzatma kablosu değerini aşmayın, kabloların dolaşmasını ve sarkmasını önleyin
+- Anormallik (koku, deformasyon veya atan sigorta) varsa hemen bir uzmana başvurun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Çalışma ve Refah Bakanlığı "Bilgi ekipmanlarıyla çalışmada mesleki sağlık yönetimi kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmayı teşvik kılavuzu": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

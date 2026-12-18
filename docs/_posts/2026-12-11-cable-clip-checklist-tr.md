@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kablo Klipsi Kullanmadan Önce Kontrol — Yapıştırılan Yüzey ve Geçirilen Kablonun Kontrolü"
-description: "Kablo klipsi kullanmadan önce, geçirilen kablonun kapsamını, yapıştırılan yüzeyi, boyutunu, montaj şekli, çıkarma şekli ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Kablo klipsi satın almadan önce — yapıştırılacak yüzey ve geçirilecek kabloların kontrolü"
+description: "Kablo klipsi kullanmaya başlamadan önce geçirilecek kablo kapsamını, yapıştırılacak yüzeyi, boyutu, takma yöntemini, çıkarma yöntemini ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: desk
 translation_key: cable-clip-checklist
 lang: tr
 permalink: /tr/2026/12/11/cable-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-357.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G1HNTS8D/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masanın kenarında kablo düşüyorsa, kablo klipsiyle sabitlemek düzenlemeyi kolaylaştırır. Yapıştırılan yüzeyin malzemesi ve geçirilen kablonun kalınlığının önce uygun olduğu doğrulanırsa başarısızlık riski azalır. Kablo birleştirme yöntemi için Kablo Bağlayıcısı Kullanmadan Önce Kontrol ve masa altı kablolama için Kablo Tavası Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Kablolar masanızın kenarından düştüğünde, onları kablo klipsleriyle tutmak kabloların düzenlenmesini kolaylaştırır. Önce yapıştırılacak yüzeyin malzemesi ile geçireceğiniz kabloların kalınlığının uyumlu olup olmadığını kontrol etmek, başarısızlık ihtimalini azaltır. Kabloları bir araya toplamak için [Kablo Bağı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/cable-tie-checklist/), masa altı kablolama için Kablo Tavası Kullanmadan Önce Kontrol de yardımcı olur.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Neyin kontrol edileceği |
 | --- | --- |
-| Geçirilen kablo kapsamı | Kablonun sayısı ve kalınlığı belirlenmiş mi? |
-| Yapıştırılan yüz | Yüzeyin malzemesi biliniyor mu? |
-| Boyut | Kablonun geçtiği iç çap kılavuzda anlaşılıyor mu? |
-| Montaj şekli | Yapıştırmadan önce yüzün nasıl silindiği biliniyor mu? |
-| Çıkarma şekli | Kaldırırken dikkat edilecekler biliniyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Geçirilecek kablo kapsamı | Geçirilecek kabloların sayısının ve kalınlığının belirlenip belirlenmediği |
+| Yapıştırılacak yüzey | Yapıştırılacak yüzeyin malzemesini bilip bilmediğiniz |
+| Boyut | Kılavuzda kablonun geçeceği iç çapın gösterilip gösterilmediği |
+| Takma yöntemi | Yapıştırmadan önce yüzeyi silme adımını bilip bilmediğiniz |
+| Çıkarma yöntemi | Sökerken dikkat edileceklerin bilinip bilinmediği |
+| Fiyat koşulları | Fiyat gösterim şeklinin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Yapıştıktan sonra kabloyu geçirin, dökülüp dökülmediğini görün. Dökülüyorsa, yüzeyi tekrar silip yeniden yapıştırın. Kablo sıkı olduğu gibi görünüyorsa, kalınlığı farklı olan klipse geçin veya sayıyı azaltın.
+Yapıştırdıktan sonra kabloyu geçirin ve kayıp çıkmadığını gözlemleyin. Düşüyorsa yapıştırılacak yüzeyi tekrar silin ve yeniden yapıştırın. Kablo sıkışıyorsa farklı kalınlıkta bir klipse geçin veya kablo sayısını azaltın.
 
 ## Özet
 
-- Kullanmadan önce kablonun kapsamını, yapıştırılan yüzeyi, boyutu, montaj şekli, çıkarma şekli ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra kabloyu geçirin, dökülüp dökülmediğini görün
-- Dökülüyorsa, yüzeyi tekrar silip yeniden yapıştırın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmaya başlamadan önce kablo kapsamını, yapıştırılacak yüzeyi, boyutu, takma yöntemini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra kabloyu geçirin ve kayıp çıkmadığını gözlemleyin
+- Düşüyorsa yapıştırılacak yüzeyi tekrar silin ve yeniden yapıştırın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Hediye ve Yanıltıcı Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

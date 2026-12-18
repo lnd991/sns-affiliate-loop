@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "E-posta dağıtımı kullanım öncesi kontrol — bülten dağıtım süreci ve kontrol maddeleri"
-description: "E-posta dağıtımı kullanmadan önce dağıtım listesinin kaynak ve onayı, dağıtım sıklığı, dağıtım durdurma prosedürü, kişisel verilerin işlenmesi ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "E-posta gönderimi kullanmadan önce — bülten yürütme ve kontrol maddeleri"
+description: "E-posta gönderimini kullanmadan önce alıcı listenizi nasıl elde ettiğinizi ve onayı, gönderim sıklığını, abonelikten çıkma prosedürlerini, kişisel bilgilerin işlenmesini ve fiyat koşullarını kontrol edin."
 category: business
 translation_key: mail-delivery-checklist
 lang: tr
 permalink: /tr/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
+affiliate_advertiser: "める配くん"
 ---
 
-Evden çalışma veya yan iş paylaşımlarında okuyucu veya müşterilere e-posta ile bilgi verilmesi gerekebilir. E-posta dağıtımı kullanmadan önce dağıtım listesinin kaynak ve onay alma yöntemi, dağıtım durdurma prosedürünü kontrol etmek önemlidir. Yayın planlaması için içerik pazarlama süreci ve müşteri iletişimi kaydı için evden çalışma müşteri iletişimi sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım Öncesi Kontrol Maddeleri
+Uzaktan çalışma veya yan iş için yayın yaparken okuyuculara veya müşterilere duyuruları e-posta ile iletebilirsiniz. E-posta gönderimini kullanmadan önce alıcı listenizi nasıl elde ettiğinizi ve onayı nasıl aldığınızı, abonelikten çıkma prosedürünü kontrol etmek önemlidir. Yayın planlamanız için İçerik pazarlaması nasıl yürütülür, müşteri yazışmalarını kaydetmek için de Uzaktan çalışmada müşteri iletişimi yazılarına göz atabilirsiniz.
 
-Kullanımaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmaya başlamadan önce kontrol edilecekler
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Dağıtım amacı | Bildirilecek içerik ve dağıtım amacının netleştirildiği |
-| Dağıtım listesi | Listenin kaynak ve dağıtım için onay alma yönteminin bildiği |
-| Dağıtım sıklığı | Dağıtım aralığı ve dağıtım dönemi tarafından belirlenmiş olduğu |
-| Dağıtım durdurma | Dağıtım durdurma prosedürünün alıcıya açıklanabileceği |
-| Kişisel verilerin işlenmesi | E-posta adresi vb. depolama yeri ve kullanım kapsamının bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Gönderim amacı | Duyurulacak içerik ve gönderme amacı net mi? |
+| Alıcı listesi | Listenin nasıl elde edildiğini ve gönderim onayının nasıl alındığını biliyor musunuz? |
+| Gönderim sıklığı | Gönderim aralığı ve gönderme zamanlamasına karar verildi mi? |
+| Abonelikten çıkma | Alıcıları abonelikten çıkma prosedürüne yönlendirebiliyor musunuz? |
+| Kişisel bilgilerin işlenmesi | E-posta adreslerinin ve benzeri verilerin nerede saklandığını ve kullanım kapsamını biliyor musunuz? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve gerçekte ödenecek toplam tutar net mi? |
 
-## Dağıtımdan Önce Kontrol
+## Göndermeden önce kontrol
 
-Dağıtım başladıktan sonra dağıtım listesinin onay alınan kapsam içinde olup olmadığını kontrol edin. Dağıtım durdurma talebi geldiği takdirde, açıklanan prosedürle hareket edilir. Liste kaynağı belirsizse dağıtım gözden geçirilir.
+Göndermeye başladıktan sonra alıcı listesinin onay alınan kapsam içinde olduğunu kontrol edin. Biri abonelikten çıkmak isterse sunduğunuz prosedüre uygun yanıt verin. Listenin nasıl elde edildiği belirsizse gönderimi yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce dağıtım amacı, dağıtım listesi kaynağı ve onayı, dağıtım sıklığı, dağıtım durdurma, kişisel verilerin işlenmesi ve fiyat koşullarını kontrol edin
-- Dağıtım listesi onay alınan kapsamla sınırlı olarak işlenir, liste kaynağı belirsizse gözden geçirilir
-- Dağıtım durdurma talebine açıklanan prosedürle hareket edilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmadan önce gönderim amacını, alıcı listesinin nasıl elde edildiğini ve onayı, gönderim sıklığını, abonelikten çıkmayı, kişisel bilgilerin işlenmesini ve fiyat koşullarını kontrol edin
+- Alıcıları onay alınan kapsamla sınırlayın, verileri işleyin ve listenin nasıl elde edildiği belirsizse yeniden değerlendirin
+- Abonelikten çıkma taleplerine sunduğunuz prosedüre uygun yanıt verin
 
 ## Kaynaklar
 
-- Japonya Kişisel Verilerin Korunması Kurumu «個人情報保護法等»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Kişisel Bilgileri Koruma Komisyonu «Kişisel Bilgilerin Korunması Kanunu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası vb.»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

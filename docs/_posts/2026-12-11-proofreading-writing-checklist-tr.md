@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Metin İyileştirme ve Doğrulama Prosedürü — İş Metinlerini Düzenleme Kontrol Maddeler"
-description: "İş metinlerini iyileştirip doğrularken, yazım bütünlüğü, yazım hatası kontrolü, dayanış照合 ve okuyucuya göre gözden geçirme prosedürünü düzenler."
+title: "İş metinlerini düzeltme ve gözden geçirme — metni düzenleme kontrol maddeleri"
+description: "İş metinlerini düzeltirken ve gözden geçirirken tutarlı yazım, yazım hatası kontrolü, kaynak doğrulama ve okuyucuya uyarlama sürecinin nasıl düzenleneceği."
 category: business
 translation_key: proofreading-writing-checklist
 lang: tr
 permalink: /tr/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
-İş metinleri, iyileştirme ve doğrulama prosedüründen sonra yazım hataları veya okunma zorluğu önlenebilir. Yayın içeriği metni veya müşteri iletişimi bile aynı kontrol akışı kullanılabilir. Yayın içeriği planlaması için İçerik Pazarlamasının Yürütülme Şekli ve müşteri desteği için Evden Çalışma Müşteri İlişkileri yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Doğrulama Kontrol Maddeleri
+İş metinleri yazıldıktan sonra düzeltilip gözden geçirilirse hatalar ve okunması zor bölümler önlenebilir. Aynı kontrol akışı yayın için yazılan metinlerde ve müşterilerle iletişimde de kullanılabilir. Yayınlanan içeriği planlamak için içerik pazarlamasının nasıl yürütüleceğine, müşteriyle ilgilenmek için evden çalışırken müşteri ilişkilerine bakabilirsiniz.
 
-İyileştirme ve doğrulama aşağıdaki maddeleri kontrol eder.
+## Düzeltirken kontrol edilecek maddeler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Düzeltme ve gözden geçirme yaparken aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Yazım hatası | Aynı kelimenin tekrarlanması, dönüştürme hatası veya eksik harf var mı? |
-| Yazım bütünlüğü | Özel ad veya terimlerin yazımı belge içinde tekilleştirilmiş mi? |
-| Sayı ve tarih | Sayı, tarih ve tutar dayanak kaynak ile uyuşuyor mu? |
-| Koşul ifadesi | Ücret, süre ve kapsam gibi koşullar gerçek içerikle çakışmıyor mu? |
-| Kesinleştirme gücü | Dayanaka karşılık gelen ifade çok kesinleştirici mi veya etki garantisi veriyor mu? |
-| Okunabilirlik | Başlık sırası, cümle uzunluğu ve tekrarlayan açıklama düzenlenmiş mi? |
+| Yazım hataları ve eksik karakterler | Tekrarlanan kelimeler, dönüştürme hataları veya eksik karakterler olup olmadığı |
+| Tutarlı yazım | Özel adların ve teknik terimlerin belge boyunca tutarlı kullanılıp kullanılmadığı |
+| Sayılar ve tarihler | Sayıların, tarihlerin ve tutarların kaynak belgelerle eşleşip eşleşmediği |
+| Koşulların ifadesi | Ücret, süre ve kapsam gibi koşulların gerçek içerikten farklı olup olmadığı |
+| İddiaların gücü | İddiaların kanıta göre çok güçlü olup olmadığı veya etki garantisi anlamına gelip gelmediği |
+| Okunabilirlik | Başlık sırasının, cümle uzunluğunun ve tekrarlanan açıklamaların düzenlenip düzenlenmediği |
 
-## Gözden Geçirme Şekli
+## Gözden geçirme yöntemi
 
-Doğrulama, içerik doğrulaması ve metin doğrulaması olarak iki ayrı aşamaya ayrılır. Önce sayı veya koşul gibi gerçeklik unsurları karşılaştırılır, sonra yazım bütünlüğü ve yazım hatası kontrol edilir. Son olarak, okunup anlaşılması zor bölümler düzenlenir. Evden çalışma iş akışının yürütüş şekli için Japonya Sağlık, Çalışma ve Refah Bakanlığı kaynaklarından da yararlanılabilir.
+İçeriği kontrol etmek ile metni kontrol etmeyi ayırın. Önce sayılar ve koşullar gibi gerçekleri kaynaklarla karşılaştırın, ardından tutarlı yazımı ve yazım hatalarını kontrol edin, son olarak tüm metni baştan sona okuyup okunması zor bölümleri düzeltin. Evden çalışırken işin nasıl yürütüleceği için Sağlık, Çalışma ve Refah Bakanlığı materyallerine de bakabilirsiniz.
 
 ## Özet
 
-- Doğrulama yazım hatası, yazım bütünlüğü, sayı ve tarih, koşul ifadesi, kesinleştirme gücü ve okunabilirlik kontrol eder
-- Gerçeklik doğrulaması ve metin doğrulaması ayrı ayrı yapılır, düzeltmeden sonra tekrar okunur
-- Müşteri yönelik metinlerde, alıcıya uyan sırayla son kontrol yapılır
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Düzeltirken yazım hatalarını ve eksik karakterleri, tutarlı yazımı, sayıları ve tarihleri, koşulların ifadesini, iddiaların gücünü ve okunabilirliği kontrol edin
+- Gerçekleri kontrol etmek ile metni kontrol etmeyi ayırın ve düzeltme sonrası tüm metni baştan sona okuyun
+- Müşteriye yönelik metinlerde, son olarak okuyucuya ulaşacak şekilde sıralanıp sıralanmadığını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın yaygınlaştırılması için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

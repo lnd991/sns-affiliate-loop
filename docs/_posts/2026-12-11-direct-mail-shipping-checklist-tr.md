@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Doğrudan Pazarlama Postası Dış Verme Siparişi Prosedürü — Gönderi Nesnesinin Kontrolü ve Yöntemi"
-description: "Doğrudan pazarlama postası dış verme siparişi verirken, gönderi nesnesi türünü, alıcı verilerinin işlenmesini, gönderim tarihini, miktarı, fiyat koşullarını ve kişisel verilerin işlenmesini kontrol etmek için adımları özetliyoruz."
+title: "Doğrudan Posta Gönderim Aracısı Siparişi Prosedürü – Gönderi Nesnesinin Kontrolü ve İzlenecek Yol"
+description: "Doğrudan posta gönderim aracısına sipariş verirken gönderi nesnesi türünü, adres verilerinin işlenmesini, gönderim zamanlamasını, miktarı, fiyat koşullarını ve kişisel bilgilerin işlenmesini kontrol etmek için adımları özetliyoruz."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: tr
 permalink: /tr/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
+affiliate_advertiser: "一括.jp"
 ---
 
-Duyuru mektur gibi şeyleri birleştirip göndermek istediğinizde, gönderi işlerini dış kaynaklı destek almayı düşünebilirsiniz. Sipariş vermeden önce, gönderi nesnesi türünü ve alıcı verilerinin işlenmesini, gönderim tarihini belirlemek önemlidir. E-posta üzerinden duyuru için E-posta Dağıtımı Kullanmadan Önce Kontrol ve ürün depolama ve gönderimi için Lojistik Deposu Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Davet mektupları ve benzeri öğeleri toplu halde göndermek isterseniz, gönderim işini dışarıdan hizmet alarak yapmayı düşünebilirsiniz. Sipariş vermeden önce, gönderi nesnesi türünü, adres verilerinin nasıl işleneceğini ve gönderim zamanlamasını belirlemek önemlidir. E-posta ile davet için posta dağıtımını kullanmadan önceki kontrollere, ürünleri depolama ve gönderme için de [lojistik deposu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/logistics-warehouse-checklist/) yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Sipariş vermeden önceki kontrol maddeleri
+## Sipariş vermeden önce kontrol edilecekler
 
-Sipariş vermeden önce aşağıdaki maddeleri kontrol edin.
+Sipariş vermeden önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek öğe | Neyi onaylayacaksınız |
 | --- | --- |
-| Gönderi nesnesi türü | Gönderilecek duyuru mekturu gibi şey türü ve miktarı belirlenmiş mi? |
-| Alıcı verileri | Alıcı verisi formatı ve aktarım şekli kararlaştırılmış mı? |
-| Gönderim tarihi | Gönderilecek zaman ve alıcının ulaştığı tahmini tarih anlaşılıyor mu? |
-| İş kapsamı | Sıraya sokma veya etiket yapıştırma gibi talep edilen iş kapsamı anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
-| Kişisel veri işlemi | Alıcı verisinin saklama yeri ve kullanım kapsamı anlaşılıyor mu? |
+| Gönderi nesnesi türü | Gönderilecek davet mektubu ve benzeri öğelerin türü ve miktarı belirlendi mi |
+| Adres verileri | Adres verilerinin biçimi ve nasıl teslim edileceği kararlaştırıldı mı |
+| Gönderim zamanlaması | Gönderim zamanı ve alıcılara tahmini ulaşma tarihi net mi |
+| İş kapsamı | Zarflama ve etiketleme gibi talep edilen iş kapsamı net mi |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
+| Kişisel bilgilerin işlenmesi | Adres verilerinin saklandığı yer ve kullanım kapsamı net mi |
 
-## Sipariş verdikten sonraki kontrol
+## Sipariş verdikten sonra
 
-Talep başladığında, gönderi nesnesi miktarı ve alıcı verilerinin belirtilen şekilde olup olmadığı kontrol edilir. Gönderim süreci iş akışına uygun değilse, süreyi gözden geçirin. Alıcı verileri iş gerekçesiyle ilgili kapsamda paylaşılır, artık gerekli olmayan verinin durumu gözden geçirilir.
+İş başladığında, gönderi nesnesi miktarının ve adres verilerinin belirtildiği gibi olup olmadığını kontrol edin. Gönderim zamanlaması işinizin akışına uymuyorsa zamanlamayı yeniden gözden geçirin. Adres verilerini yalnızca işiniz için gerekli kapsamda paylaşın ve artık ihtiyaç duyulmayan verilerin nasıl ele alınacağını gözden geçirin.
 
 ## Özet
 
-- Sipariş vermeden önce gönderi nesnesi türünü, alıcı verilerini, gönderim tarihini, iş kapsamını, fiyat koşullarını ve kişisel veri işlemini kontrol edin
-- Gönderi nesnesi miktarı ve alıcı verilerinin belirtilen şekilde olup olmadığını kontrol edin
-- Alıcı verilerini iş gerekçesiyle ilgili kapsamda paylaşın, artık gerekli olmayan verinin durumunu gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Sipariş vermeden önce gönderi nesnesi türünü, adres verilerini, gönderim zamanlamasını, iş kapsamını, fiyat koşullarını ve kişisel bilgilerin işlenmesini kontrol edin
+- Gönderi nesnesi miktarının ve adres verilerinin belirtildiği gibi olup olmadığını kontrol edin
+- Adres verilerini yalnızca işiniz için gerekli kapsamda paylaşın ve artık ihtiyaç duyulmayan verilerin nasıl ele alınacağını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Kişisel Veri Koruma Kurumu «Kişisel Verilerin Korunması Kanunu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Japonya Kişisel Veri Koruma Komisyonu «Kişisel Verilerin Korunması Hakkında Kanun ve ilgili kurallar»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Hediye ve Yanıltıcı Gösterimler Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

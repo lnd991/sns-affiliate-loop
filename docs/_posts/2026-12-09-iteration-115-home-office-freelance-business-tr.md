@@ -1,52 +1,55 @@
 ---
 layout: post
-title: "Serbest e�alışanın gider kaydı ve fatura işlemleri  Egelirin korunması"
-description: "Serbest e�alışan olarak gider kaydı ve fatura işlemleri sırasında işletmeyi korumak ie�in gerekli kontroller de�zenlenir."
+title: "Serbest çalışanın gider kaydı ve fatura işlemleri — gelirin korunması için pratik adımlar"
+description: "Serbest çalışan olarak gider kaydı ve fatura işlemleri sırasında işletmeyi korumak için gerekli kontroller düzenlenir."
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: tr
 permalink: /tr/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden e�alışma veya yan iŁEile gelir kazanan serbest e�alışanlar ie�in, gider kaydı ve fatura işlemleri işletmeyi korumak ie�in e�nemli gere�eklerdir. Uygun gider kaydı ve de�zenli fatura akışı, vergi sorunlarını veya işletme karışıklığını e�nler. Evden e�alışma gider ye�netimi ve fatura işlemleri gere�ekleri sunulur. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışma veya yan işten gelir elde eden serbest çalışanlar için gider kaydı ve fatura işlemleri, işletmeyi koruyan önemli pratik görevlerdir. Uygun gider kaydı ve akıcı bir fatura akışı, vergi sorunlarını ve işletmenin yürütülmesindeki karışıklığı önler. Bu makale, evden çalışırken gider yönetimi ve fatura işlemleri için pratik adımlar önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
 ## Gider kaydının temelleri
 
-- **Giderlerin takibi**: evden e�alışmada kullanılan masa, sandalye, bilgisayar, e�evre birimler, ekran, aydınlatma, kitap, yazılım vb. işle ilgili harcamalar takip edilir. Satın almadan e�nce «gider olarak kullanılabilir mi» bakıŁEae�ısı (ergonomik arae�lar ile e�evre birim de�zenlemesi ve USB hub see�imine de bakabilirsiniz) e�nemlidir.
-- **Makbuzun saklanması**: iŁEile ilgili harcamalar ie�in makbuz veya e�deme kayıtları de�zenli olarak saklanır. Makbuz olmayan harcamalar gider olarak kaydetmek zor olabilir.
-- **Gider sınıflandırması**: arae� maliyeti, seyahat gideri, iletişim e�creti, te�ketim malzemesi vb. vergi gideri kategorilerine be�le�nerek de�zenlenir. muhasebe yazılımı veya elektronik tablo kullanımı da de�şüne�lebilir.
+- **Giderlerin takibi**: Evden çalışırken kullanılan masa, sandalye, bilgisayar, çevre birimleri, monitör, aydınlatma, kitaplar ve yazılım gibi işle ilgili harcamaları belirleyin. Bir şeyin iş gideri olarak sayılıp sayılamayacağını satın almadan önce kontrol etmek önemli bir bakış açısıdır (bkz. [Ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/) ve [Çevre birimlerinin düzenlenmesi ve USB hub seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Fişlerin saklanması**: İşle ilgili harcamalar için fişleri ve ödeme kayıtlarını düzenleyin ve saklayın. Fişi olmayan harcamaların iş gideri olarak kaydedilmesi zor olabilir.
+- **Giderlerin sınıflandırılması**: Harcamaları alet maliyetleri, seyahat giderleri, iletişim giderleri ve sarf malzemeleri gibi vergi gider kategorilerine ayırın. Muhasebe yazılımı veya elektronik tablo kullanmayı düşünün.
 
-## Evden e�alışma harcaması ye�netimi
+## Evden çalışırken harcamaların yönetimi
 
-- **Masa ortamı harcaması**: evden e�alışmada alınan bilgisayar, ekran, sandalye, masa, aracı (ergonomik arae�lara da bakabilirsiniz) iŁEkullanımı mı kontrol edilir ve gider olarak kaydedilebilir mi değerlendirilir.
-- **Ev aleti ve mobilya satın alma**: iŁEiyileştirmesi ie�in yapılan harcamanın iŁEgideri olup olmadığı, kişisel ve iŁEkullanım oranına ge�re değerlendirilir. oran hesaplama istenebilir.
-- **İletişim e�creti**: ye�ksek maliyetli iletişim ortamı (evdeki fiber hatına başvurmadan e�nce kontrol edilecek 4 noktaya da bakabilirsiniz) veya internet hattı, mobil iletişimin iŁEkullanımı be�le�me� kaydedilir.
+- **Masa ortamı harcamaları**: Evden çalışmak için alınan bilgisayar, monitör, sandalye, masa ve aksesuarların (bkz. [Ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) iş amaçlı olup olmadığını kontrol edin ve iş gideri olarak kaydedilip kaydedilemeyeceğine karar verin.
+- **Cihaz ve mobilya alımı**: Çalışma şeklinizi iyileştirmek için yapılan harcamaların iş gideri sayılıp sayılmayacağı, kişisel ve iş kullanımı arasındaki orana göre değerlendirilir. Oransal hesaplama gerekebilir.
+- **İletişim giderleri**: Pahalı iletişim kurulumları (bkz. [Ev fiber hattı siparişi vermeden önce kontrol edilecek dört şey](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/)), internet hatları ve mobil iletişimin iş kullanım payını kaydedin.
 
-## Fatura işlemlerinin gere�ekleri
+## Pratik fatura işlemleri
 
-- **Fatura zamanı**: hizmet sağlandıktan sonra son tarih belirlenerek de�zenli bir rutin kurulur. verenle e�deme koşulları netleştirilir.
-- **Faturanın yazılması**: konu, ie�erik, miktar, tutar, e�deme koşulları, te�ketim vergisi (varsa) ae�ıke�a yazılır.
-- **e�deme takibi**: fatura, sipariŁEve e�deme kayıtları ye�netilir, tahsil edilmemeyi e�nler. teslimattan sonra da e�deme son tarihini ye�neten bir sistem bulunur.
+- **Fatura zamanlaması**: Belirli bir teslim süresiyle hizmet verdikten sonra fatura kesmek gibi tutarlı bir rutin oluşturun. Ödeme koşullarını müşteriyle netleştirin.
+- **Faturaya yazılacak kalemler**: Konu, ayrıntı, miktar, tutar, ödeme koşulları ve (uygunsa) tüketim vergisini açıkça belirtin.
+- **Ödemelerin takibi**: Ödenmemiş tutarları önlemek için düzenlenen faturaların, alınan siparişlerin ve ödemelerin kayıtlarını yönetin. Teslimattan sonra da ödeme son tarihlerini yönetecek bir sistem kurun.
 
-## Yan iŁEve ana iŁEarasındaki gere�ekler
+## Yan işi ana işle birleştirmenin pratik adımları
 
-- **Giderlerin ayrılması**: ana iŁEve yan iŁEgiderleri uygun olarak ayrı olarak kaydedilir, her biri ayrı bir işletme olarak kaydedilir.
-- **Kayıtların kesinliği**: evden e�alışma harcamaları, kira veya elektrik gibi kişisel ye�kle ayrılması zor olduğu ie�in, doğru kayıt tutulması e�nemlidir.
-- **Vergi indirmesi ve uyumluluk**: gider kaydı ve vergi indirme ye�ntemlerinde yasal ve vergi kısıtlamaları olduğu ie�in, uzman (muhasebeci, vergisel danışman) tavsiyesine başvurulur.
+- **Giderlerin ayrılması**: Giderleri ana işiniz ile yan işiniz arasında uygun şekilde ayırın ve her birini ayrı işletme olarak kaydedin.
+- **Titiz kayıt tutma**: Evden çalışırken yapılan harcamaları kira ve faturalar gibi kişisel maliyetlerden ayırt etmek zordur, bu nedenle doğru kayıt tutmak önemlidir.
+- **Vergi tasarrufu ve uyum**: Gider kaydı ve vergi tasarrufu yöntemleri yasal ve vergisel kısıtlamalara tabidir, bu nedenle uzmanların (mali müşavirler ve sertifikalı sosyal sigorta ve iş danışmanları) tavsiyelerine başvurun.
 
-## e�zet
+## Özet
 
-- evden e�alışma harcamaları takip edilir, gider kategorilerine be�le�nerek kaydedilir
-- makbuz ve e�deme kayıtları uygun olarak saklanır
-- evden e�alışma ev aleti, mobilya ve iletişim e�cretinin iŁEgideri olup olmadığı kontrol edilir
-- de�zenli fatura akışı ve faturanın yazılması kurulur
-- e�deme takibi ve ana iŁEile yan iŁEgideri ayrılığı netleştirilir
-- uzman tavsiyesiyle uyumluluk korunur
+- Evden çalışırken yapılan harcamaları belirleyin ve gider kategorisine göre kaydedin
+- Fişleri ve ödeme kayıtlarını düzgün şekilde saklayın
+- Evden çalışma için alınan cihaz, mobilya ve iletişim giderlerinin iş gideri sayılıp sayılmadığını kontrol edin
+- Tutarlı bir fatura akışı ve fatura kalemleri oluşturun
+- Ödemeleri takip edin ve ana iş ile yan iş arasındaki gider ayrımını netleştirin
+- Uzman tavsiyesi alın ve uyumu koruyun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-- e-Gov Kanun Arama «Te�ketim Vergisi Kanonu»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Emek ve Refah Bakanlığı "Yan işler ve çoklu istihdam": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
+- e-Gov Mevzuat Arama "Tüketim Vergisi Kanunu": [sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)

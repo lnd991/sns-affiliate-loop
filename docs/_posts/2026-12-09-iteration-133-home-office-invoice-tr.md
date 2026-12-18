@@ -1,52 +1,54 @@
 ---
 layout: post
-title: "Yan iŁEfatura sistemi ve gider  Evergi e�ste� kontrol konuları"
-description: "Yan iŁEfatura sistemi ve gider işlemi hakkında, kontrol edilmesi gereken gere�ek noktalar de�zenlenir."
+title: "Yan iş için fatura sistemi ve giderler — kontrol edilmesi gereken vergi noktaları"
+description: "Yan iş için fatura sistemi ve gider işlemleriyle ilgili kontrol edilmesi gereken pratik noktalar düzenlenir."
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: tr
 permalink: /tr/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Evden e�alışma veya yan işteki ev işinde fatura sistemi ve gider işlemi e�nemlidir. vergi e�ste� kontrol konuları e�nerilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden yan iş yaparken fatura sistemi ve giderlerin işlenmesi önemlidir. Bu makale, kontrol edilmesi gereken vergi noktalarını ortaya koyar. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Fatura sistemi temelleri
+## Fatura sisteminin temelleri
 
-- **Fatura sistemi genel bakışı**: uygun fatura e�ıkararak işletmenin kaydı ve uygun fatura e�ıkarma kontrol edilir.
-- **Giderle ilişki**: gider ile fatura sistemi arasındaki ilişki anlaşılır, uygun şekilde me�dahale edilir.
-- **İşletmenin durumu**: bireysel işletmenin durumu kontrol edilir, kaydın gerekip gerekmediği değerlendirilir.
+- **Fatura sistemine genel bakış**: Nitelikli fatura düzenleyicisi olarak kayıt ve nitelikli fatura düzenlenmesi teyit edilir.
+- **Giderlerle ilişkisi**: Giderler ile fatura sistemi arasındaki ilişki anlaşılır ve uygun şekilde hareket edilir.
+- **İşletmeci olarak karar**: Şahıs işletmesi olarak konumunuz teyit edilir ve kayıt gerekip gerekmediği değerlendirilir.
 
-## Giderin işlenmesi
+## Giderlerin işlenmesi
 
-- **Gider kaydı**: giderler doğru şekilde kaydedilir, vergi e�ste� işlem yapılır (serbest e�alışanın gider kaydı ve fatura işlemleri ile ilgili olarak da bakabilirsiniz).
-- **Be�te�e planlaması ve gider**: be�te�e planlaması (yan iŁEgelir-gider ye�netimi ve be�te�e planlaması ile ilgili olarak da bakabilirsiniz) ve gider entegre edilir, nakit akışı ye�netilir.
+- **Giderlerin kaydedilmesi**: Giderler doğru şekilde kaydedilir ve uygun vergi işlemi uygulanır (bkz. ayrıca «Serbest çalışanlar için gider beyanı ve fatura süreçleri»).
+- **Finansal planlama ve giderler**: Finansal planlama (bkz. ayrıca «Yan iş için gelir-gider yönetimi ve finansal planlama») giderlerle bütünleştirilerek nakit akışı yönetilir.
 
-## Ev işi ve fatura sistemi
+## Evden çalışma ve fatura sistemi
 
-- **Ev işinde gider**: ev işinde oluşan giderler doğru şekilde kaydedilir ve kontrol edilir.
-- **vergi uzmanıyla işbirliği**: vergi danışmanı vb. uzman ile işbirliği yapılır, fatura sistemi uyumu kontrol edilir.
+- **Evden çalışma giderleri**: Evden çalışırken ortaya çıkan giderler uygun şekilde kaydedilir ve kontrol edilir.
+- **Vergi uzmanıyla çalışma**: Fatura sistemine nasıl karşılık verileceğini teyit etmek için mali müşavir veya başka bir uzmanla çalışılır.
 
-## Uygulama şekli
+## Nasıl ilerlenir
 
-sisteme uyum, işverenin gerekliliği ve kendi durumu ayrı ayrı kontrol edilir.
+Sisteme karşılık verirken müşterilerinizin taleplerini kendi konumunuzdan ayırın.
 
-1. ana işverenin uygun fatura e�ıkarmayı istediği kontrol edilir
-2. kaydın gerekip gerekmediği, işlenen iŁEie�eriği ve e�le�eğe ge�re değerlendirilir
-3. kayıt yapıldığında, faturaya kayıt numarası yazılması vb. e�ıkaran tarafın işlemleri de�zenlenir
-4. alınan faturanın da saklanması gereken belge kapsamı kontrol edilir
-5. karar verilemediği durumda, vergi danışmanı vb. uzmanla onaylandıktan sonra karar verilir
+1. Ana müşterilerinizin nitelikli fatura teslimi isteyip istemediğini kontrol edin
+2. İşlemlerinizin türüne ve ölçeğine göre kayıt gerekip gerekmediğini değerlendirin
+3. Kayıt olacaksanız, faturada kayıt numarasını belirtmek dahil, düzenleyici olarak hazırlıklarınızı yapın
+4. Aldığınız faturalar için hangi belgeleri saklamanız gerektiğini de teyit edin
+5. Nasıl değerlendireceğinizden emin değilseniz, karar vermeden önce mali müşavire veya başka bir uzmana danışın
 
-## e�zet
+## Özet
 
-- fatura sistemi genel bakışı kontrol edilir, uygun şekilde me�dahale edilir
-- gider doğru şekilde kaydedilir, vergi e�ste� işlem yapılır
-- be�te�e planlaması ve gider entegre edilir
-- vergi uzmanıyla işbirliği yapılır, fatura sistemi uyumu kontrol edilir
+- Fatura sistemine genel bakışı kontrol edin ve uygun şekilde karşılık verin
+- Giderleri doğru kaydedin ve uygun vergi işlemini uygulayın
+- Finansal planlamayı giderlerle bütünleştirin
+- Vergi uzmanıyla çalışarak nasıl karşılık vereceğinizi teyit edin
 
 ## Kaynaklar
 
-- e-Gov Kanun Arama «Te�ketim Vergisi Kanonu»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- e-Gov Mevzuat Arama «Tüketim Vergisi Kanunu»: [Sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu istihdam»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

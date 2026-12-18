@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Veri Girişi Dış Verme Siparişi Prosedürü — İş Kapsamının Kontrolü ve Yöntemi"
-description: "Veri girişi dış verme siparişi verirken, hedef iş kapsamını, giriş biçimini, kontrol yöntemini, kişisel verilerin işlenmesini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Veri girişi dış kaynak sipariş süreci — iş kapsamının ve ilerleme yönteminin kontrolü"
+description: "Veri girişi dış kaynak siparişi verirken iş kapsamını, giriş biçimi tanımını, doğrulama yöntemini, kişisel bilgilerin işlenmesini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: tr
 permalink: /tr/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Belge girişi işleri arttığında, dış kaynaklı destek alınmayı düşünebilirsiniz. Sipariş vermeden önce, hedef iş kapsamını, giriş biçimini ve kontrol yöntemini belirlemek önemlidir. Outsourcingin genel yürütülüşü için İş Dışarı Verildiğinde Kontrol Adımları ve veri düzenleme için Evden Çalışma Veri Yönetimi yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belge veri girişi işi arttığında, bu işi bir dış sağlayıcıya vermeyi düşünebilirsiniz. Sipariş vermeden önce iş kapsamını, giriş biçimini ve doğrulama yöntemini belirlemek önemlidir. Genel olarak dış kaynak kullanımına nasıl ilerleneceği için işi dışarıya verirken kontrol adımlarına, verileri düzenlemek için ise evden çalışmada veri yönetimine bakabilirsiniz.
 
-## Sipariş vermeden önceki kontrol maddeleri
+## Sipariş vermeden önce: kontrol edilecekler
 
-Sipariş vermeden önce aşağıdaki maddeleri kontrol edin.
+Sipariş vermeden önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Ne kontrol edilecek |
 | --- | --- |
-| Hedef iş kapsamı | Giriş yapılması istenen belge ve kapsam anlaşılıyor mu? |
-| Giriş biçimi | Giriş yapılacak format ve belirtilen öğeler kararlaştırılmış mı? |
-| Teslim şekli | Teslim edilecek verinin formatı ve alınış şekli anlaşılıyor mu? |
-| Kontrol yöntemi | Giriş sonrası kontrol yöntemi ve düzeltme talebi şekli anlaşılıyor mu? |
-| Kişisel veri işlemi | Belge içinde bulunan kişisel verinin saklama yeri ve kullanım kapsamı anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| İş kapsamı | Girişi yapılacak belgeler ve isteğin kapsamı net mi? |
+| Giriş biçimi | Girişin yapılacağı yerin biçimi ve belirtilecek öğeler kararlaştırıldı mı? |
+| Teslim biçimi | Teslim edilen verinin biçimini ve nasıl teslim alınacağını biliyor musunuz? |
+| Doğrulama yöntemi | Tamamlandıktan sonra girişin nasıl kontrol edileceğini ve düzeltmelerin nasıl isteneceğini biliyor musunuz? |
+| Kişisel bilgilerin işlenmesi | Belgelerdeki kişisel bilgilerin nerede saklandığını ve kullanım kapsamını biliyor musunuz? |
+| Fiyat koşulları | Fiyat nasıl gösteriliyor ve ödenecek toplam tutar net mi? |
 
-## Sipariş verdikten sonraki kontrol
+## Sipariş ettikten sonra
 
-Talep başladığında, giriş biçimine uygun olarak teslim edildiği kontrol edilir. Hedef iş kapsamı değişiyorsa, talep etmeden önce kapsam ve fiyat koşulları kontrol edilir. Belgeler iş gerekçesiyle ilgili kapsamda paylaşılır, artık gerekli olmayan belgelerin durumu gözden geçirilir.
+İstek başladıktan sonra, verilerin giriş biçiminde belirtildiği gibi teslim edilip edilmediğini kontrol edin. İş kapsamı değişirse, istekte bulunmadan önce kapsamı ve fiyat koşullarını teyit edin. Belgeleri yalnızca iş için gerekli olduğu ölçüde paylaşın ve artık gerekmeyen belgelerin nasıl ele alınacağını yeniden gözden geçirin.
 
 ## Özet
 
-- Sipariş vermeden önce hedef iş kapsamını, giriş biçimini, teslim şekli, kontrol yöntemini, kişisel veri işlemini ve fiyat koşullarını kontrol edin
-- Teslim edilen verinin belirtilen şekilde olup olmadığını kontrol edin ve düzeltme şeklini belirleyin
-- Belgeleri iş gerekçesiyle ilgili kapsamda paylaşın, artık gerekli olmayan belgelerin durumunu gözden geçirin
+- Sipariş vermeden önce iş kapsamını, giriş biçimini, teslim biçimini, doğrulama yöntemini, kişisel bilgilerin işlenmesini ve fiyat koşullarını kontrol edin
+- Teslim edilen verilerin belirtildiği gibi olup olmadığını kontrol edin ve düzeltmelerin nasıl yapılacağını kararlaştırın
+- Belgeleri yalnızca iş için gerekli olduğu ölçüde paylaşın ve artık gerekmeyen belgelerin nasıl ele alınacağını yeniden gözden geçirin
 
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İlgili yazılar: [Bordro hesaplamasında dış kaynak kullanımı — iş kapsamının ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/payroll-outsourcing-checklist/), [Doğrudan posta gönderim acentesi sipariş süreci — gönderilerinizin ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/direct-mail-shipping-checklist/), [Online baskı sipariş süreci — el yazması verilerinizin hazırlanması ve kontrol edilecek noktalar](/sns-affiliate-loop/tr/2026/12/11/online-printing-checklist/)
 
 ## Kaynaklar
 
-- Japonya Kişisel Veri Koruma Kurumu «Kişisel Verilerin Korunması Kanunu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Kişisel Bilgileri Koruma Komisyonu (Personal Information Protection Commission) «Kişisel Bilgilerin Korunması Hakkında Kanun ve ilgili kurallar»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

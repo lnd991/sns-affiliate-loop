@@ -1,50 +1,53 @@
 ---
 layout: post
-title: "Uzaktan e�alışmada iŁEsaati ye�netimi ve uzun se�reli işin e�nlenmesi"
-description: "Uzaktan e�alışmada izlenmesi zor olduğu ie�in iŁEsaatinin takibi ve ye�netimi gereklidir. Japonya e�alışma, Sağlık ve Refah Bakanlığı uzaktan e�alışma kılavuzuna dayanarak, uzun se�reli işi e�nlemek ie�in gerekli kontrolleri e�zetliyoruz."
+title: "Uzaktan çalışmada çalışma saatlerinin yönetimi ve uzun çalışma sürelerinin önlenmesi"
+description: "Uzaktan çalışma doğrudan gözlemlemeyi zorlaştırdığından çalışma saatlerinin takip edilmesi ve yönetilmesi gerekir. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın uzaktan çalışma kılavuzuna dayanarak, uzun çalışma sürelerini önlemek için kontrol edilecek noktalar özetlenmiştir."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: tr
 permalink: /tr/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Uzaktan e�alışma ye�ntemi uygulandığında, ofis ve ev arasında iŁEsaatini nasıl ye�neteceğiniz sorunu ortaya e�ıkar. Japonya e�alışma, Sağlık ve Refah Bakanlığı, uzaktan e�alışmanın uygun şekilde başlatılması ve ye�re�te�lmesi ie�in bir kılavuz yayınlamıştır.
+Uzaktan çalışma uygulandığında, ofis ile ev arasında çalışma saatlerinin nasıl yönetileceği sorunu ortaya çıkar. Sağlık, Çalışma ve Refah Bakanlığı, uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesini teşvik etmek için bir kılavuz yayımlamıştır.
 
-Uzun se�reli iŁE sağlık sorunları riskini artırdığından, uzaktan e�alışma başlangıcında iŁEsaati ye�netimi dahil olmak e�zere kontrollerin yapılması e�nemlidir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Uzun çalışma süreleri sağlık sorunları riskini artırdığından, uzaktan çalışmaya geçerken çalışma saatlerinin yönetimi dahil çeşitli hususların kontrol edilmesi önemlidir.
 
-## İŁEsaati nasıl takip edilir?
+## Çalışma saatleri nasıl takip edilir?
 
-Uzaktan e�alışmada, işverenin ge�zlemleyemeyeceği durumlar olabileceğinden, iŁEsaati takibi ie�in e�abanın kullanılması gerekir. Kılavuz, bilgisayarın kullanım se�resinin kaydı gibi amae�lı kayıtlar temel alınarak, işe başlama ve bitiŁEsaatlerinin kontrol edilmesi ye�ntemini e�nermektedir. Bilgi iletişim cihazları veya uydu ofislerinde kayıt kalıyorsa, iŁEsaati bu kayda dayanarak takip edilebilir.
+Uzaktan çalışmada işverenin işi doğrudan gözlemleyemediği durumlar olabileceğinden, çalışma saatlerini takip etmek için çaba gösterilmesi gerekir. Kılavuz, bilgisayar kullanım süresi kayıtları gibi objektif kayıtları dayanak alarak işe başlama ve bitiş saatlerinin teyit edilmesi yöntemini önerir. Bilgi ve iletişim cihazlarında veya uydu ofislerde kayıt kalıyorsa, çalışma saatleri bu kayda dayanarak takip edilebilir.
 
-e�te yandan, bilgi iletişim cihazlarını kullanıyorsak bile kayıt işe başlama ve bitişi yansıtamıyorsa, işçinin kendi beyanıyla takip ye�ntemi de de�şüne�lebilir.
+Öte yandan, bilgi ve iletişim cihazları kullanılsa bile kayıtlar işe başlama ve bitişi yansıtmıyorsa, çalışanın kendi beyanına dayalı takip yöntemi de düşünülebilir.
 
-## Ye�ntem ve uzun se�reli işin e�nlenmesi
+## Yönetim yöntemleri ve uzun çalışma sürelerinin önlenmesi
 
-Uzaktan e�alışmada iŁEsaati ye�netimi ye�nteminin e�nceden netleştirilmesi tercih edilir. Uzun se�reli iŁEortaya e�ıkma ihtimali olan işçiler veya tatil ge�nlerinde ve iŁEdışında gece işi oluşan işçiler ie�in, işverenin uyarısı veya iŁEye�netim sisteminde uyarı ge�re�nte�lenmesi gibi ye�ntemler de�şüne�lebilir.
+Uzaktan çalışmada çalışma saati yönetimi yönteminin önceden netleştirilmesi tercih edilir. Uzun süre çalışma ihtimali olan çalışanlar veya tatil günlerinde ya da mesai dışında gece çalışması yapan çalışanlar için işverenin uyarısı veya iş yönetim sisteminde uyarı gösterilmesi gibi yöntemler düşünülebilir.
 
-e�alışma arası ara, uzun se�reli işi sınırlamak ie�in uzaktan e�alışmada da etkili bir ye�ntemden biridir. Aynı zamanda, fazla mesai zaman dilimi ve sayısının e�nceden belirlenmesi de me�mke�nde�r.
+Vardiyalar arası dinlenme arası da uzun çalışma sürelerini sınırlamanın bir aracı olarak uzaktan çalışmada etkili bir yöntemdir. Ayrıca fazla mesai süresi ve sıklığı önceden belirlenebilir.
 
-## Kayıt ye�nteminin belirlenmesi adımları
+## Kayıt yöntemini belirleme adımları
 
-Uygulamadan e�nce, aşağıdaki sırayla karar vermek işletmenin sapmasını azaltır.
+Uygulamaya geçmeden önce aşağıdaki sırayla karar vermek, işleyişin sapmasını azaltır.
 
-1. Amae�lı kayıt kalır bir ye�ntem (bilgisayar kullanım se�resi kaydı vb.) olup olmadığının kontrol edilmesi
-2. Kayıtla işe başlama ve bitiŁEtakip edilemiyorsa, kendi beyan ye�ntemi ve kontrol sıklığının belirlenmesi
-3. Tatil işi, gece işi veya iŁEdışı iŁEdevam ettiği durumda uyarı ye�nteminin belirlenmesi
-4. e�alışma arası arayla birlikte, fazla mesai e�st sınırı gibi uzun se�reli işi e�nleyecek mekanizmanın aynı zamanda de�zenlenmesi
+1. Objektif kayıt bırakan bir yöntemin (bilgisayar kullanım süresi kaydı vb.) olup olmadığını kontrol edin
+2. Kayıtlardan işe başlama ve bitiş takip edilemiyorsa, kendi beyan yöntemini ve kontrol sıklığını belirleyin
+3. Tatil günü, gece veya mesai dışı çalışmanın devam ettiği durumda uyarı yöntemini belirleyin
+4. Vardiyalar arası dinlenme arası ve fazla mesai sınırı gibi uzun çalışmayı önleyecek mekanizmaları birlikte düzenleyin
 
-İlişkili olarak, evden e�alışma giderleri ve yan iŁEie�in web sitesi ae�madan e�nce kontrol edilecekler de incelenebilir.
+Ayrıca evden çalışma giderleri ve [yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Uzaktan e�alışmada amae�lı kayıt ve işçinin kendi beyanıyla iŁEsaati takip edilir
-- Ye�ntem e�nceden netleştirilir ve uzun se�reli işi uyarabilen bir mekanizma hazırlanır
-- e�alışma arası ara veya fazla mesai e�nceden belirlenerek uzun se�reli iŁEe�nlenir
-- Uzun se�reli işten kaynaklanan sağlık etkileri, işletmenin sağlık ye�netimi ve uyarısının kapsamına girer
+- Uzaktan çalışmada objektif kayıtlar ve çalışanın kendi beyanıyla çalışma saatleri takip edilir
+- Yöntem önceden netleştirilir ve uzun çalışmayı uyarabilecek bir mekanizma hazırlanır
+- Vardiyalar arası dinlenme arası veya önceden belirlenmiş fazla mesai ile uzun çalışma önlenir
+- Uzun çalışma sürelerinin sağlık etkileri, işverenin sağlık yönetimi ve uyarılarının kapsamına girer
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

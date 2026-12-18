@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Fare bungee satın almadan önce kontrol — sabitlenecek kablo ve yer"
-description: "Fare bungee satın almadan önce sabitlenecek fare kablosunun kapsamını, klipsin şeklini, yerini, kaymazlığı, fare hareket alanını ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Fare bungee satın almadan önce kontrol – sabitlenecek kablo ve yerleşim"
+description: "Fare bungee kullanmaya başlamadan önce sabitlenecek fare kablosunu, klips şeklini, yerleşimi, kaymaz tabanı, farenin hareket alanını ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: desk
 translation_key: mouse-bungee-checklist
 lang: tr
 permalink: /tr/2026/12/11/mouse-bungee-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-356.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Fare kablosu masada takıldığında hareket ettirileceğinde direncin hissedilmesi normale geçer. Fare bungee, kablosu klipsle kaldırarak sabitler ve fareyi yakın duruma getirerek kablonun fare hareketini takip etmesini sağlayan bir araçtır. Satın almadan önce sabitlenecek kablonun kalınlığını ve bungee'nin yerini önceden ölçmek seçim yapmanızı kolaylaştırır. Kablo toplama şekli için kablo bağcı ön kontrolü ve fareyi hareket ettiren yüz için fare paketi ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Fare kablosu masaya takıldığında fareyi her hareket ettirişinizde bir direnç hissedersiniz. Fare bungee, kabloyu bir klipsle kaldırıp sabit tutan ve fareye yakın durarak kablonun farenin hareketini izlemesini sağlayan bir araçtır. Satın almadan önce sabitlenecek kablonun kalınlığını ve bungee'yi koyacağınız konumu ölçmek seçimi kolaylaştırır. Kablo toplama için [kablo bağı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/cable-tie-checklist/) sayfasına, fareyi hareket ettirdiğiniz yüzey için de [fare altlığı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mouse-pad-checklist/) sayfası faydalıdır.
 
-## Satın Almadan Önce Kontrol Edilecekler
+## Satın almadan önce: nelere bakmalı
 
-Bungee satın almadan önce aşağıdaki maddeleri sırayla kontrol edin.
+Bungee satın almadan önce aşağıdaki maddeleri sırasıyla kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| Sabitlenecek kablo kapsamı | Fare kablosunun kalınlığının ve bırakılan uzunluğun ölçülmesi |
-| Klips şekli | Kabloya sıkılan kısmın şeklinin kullanılan kabloyla uygunluğu |
-| Yer | Bungee'nin yerinin fare hareket alanının uçlarında sığması |
-| Kaymazlık | Tabanın masayı zırtlamaması ve hareket ettirildiğinde kaymama |
-| Fare hareket alanı | Kablo sabitlendikten sonra fareyi uçlara kadar hareket ettirebilmek |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Sabitlenecek kablo | Fare kablosunun kalınlığını ve bırakılacak boşluğun uzunluğunu ölçüp ölçmediğiniz |
+| Klips şekli | Kabloyu tutan kısmın şeklinin kullanacağınız kabloya uyup uymadığı |
+| Yerleşim | Bungee konumunun farenin hareket alanının kenarına uyup uymadığı |
+| Kaymaz taban | Tabanın masaya zarar vermeyeceği ve hareket ettirildiğinde kaymayacağı |
+| Farenin hareket alanı | Kablo sabitlendiğinde fareyi kenara kadar hareket ettirecek kadar boşluk olup olmadığı |
+| Fiyat koşulları | Fiyatın gösterilme şekli ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Yerleştirildikten sonra fareyi ucla hareket ettirip kablonun çekilme noktasında durup durmadığını kontrol edin. Kablo gerilmişse klipsin konumunu fare tarafına yaklaştırın veya bırakılan uzunluğu artırın. Taban kayarsa kaymazlıklı bir yere yeniden yerleştirin.
+Yerleştirdikten sonra fareyi kenara hareket ettirin ve kablo gerilmeden önce durup durmadığına bakın. Kablo gerginse klipsi fareye yaklaştırın veya daha fazla boşluk bırakın. Taban kayıyorsa kaymaz yüzey üzerinde yeniden yerleştirin.
 
 ## Özet
 
-- Satın almadan önce sabitlenecek kablo kapsamını, klips şeklini, yerini, kaymazlığı, fare hareket alanını ve fiyat koşullarını kontrol edin
-- Yerleştirildikten sonra fareyi ucla hareket ettirip kablonun çekilmediğini kontrol edin
-- Çekiliyorsa klips konumunu ve bırakılan uzunluğu ayarlayın, kayarsa yeri gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmaya başlamadan önce sabitlenecek kabloyu, klips şeklini, yerleşimi, kaymaz tabanı, farenin hareket alanını ve fiyat koşullarını kontrol edin
+- Yerleştirdikten sonra fareyi kenara hareket ettirip kablonun gerilip gerilmediğine bakın
+- Gerginse klips konumunu ve boşluğu ayarlayın; kayıyorsa yerleşimi gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

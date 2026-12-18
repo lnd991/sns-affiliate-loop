@@ -1,56 +1,79 @@
 ---
 layout: post
-title: "Masa kenarındaki mantar ve buharlık — nem kaynağını azaltarak kurutma sırası"
-description: "Evden çalışma masa kenarında buharlık veya mantar bulunduğunda, nem kaynağını azaltıp, havalandırma, silme ve kurutma, nem yönetimi sırasıyla denetlenen prosedür düzenlenir."
+title: "Masa çevresinde küf ve yoğuşma önlemleri — nem kaynağını azaltıp kurutma sırası"
+description: "Evden çalışırken masa çevresinde yoğuşma veya küf fark ettiğinizde, nem kaynağını azaltıp havalandırma, silme ve nem yönetimi sırasıyla kontrol etme adımlarını düzenliyoruz."
 category: desk
 translation_key: iteration-155-desk-mold-condensation
 lang: tr
 permalink: /tr/2026/12/15/iteration-155-desk-mold-condensation/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51011.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E5%89%A4&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kış sabahı, pencerenin yanındaki masa kenarının sadece nemli olduğunu görmek. bu buharlık, havadaki buharlığın soğuyan yüzeyle temas ederek su damlası haline geldiği olaydır. Plak etmezse, mantar veya dezenin nedeni olur. Panasonic'in açıklamasına göre, mantar ve dezenin nem %60'ın üzerinde olduğu ortamda aktif olarak çoğalması bildirilmektedir. Masa kenarında pencere, monitör, kablolama, toz gibi nem biriktirici unsurlar toplanır. Burada, sebep onaylandıktan sonra müdahale sırası düzenlenir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Masa kenarında nem biriktirici alanlar
+Kış sabahı pencere kenarındaki masanın yalnızca üst tablası ıslak olur. Bu yoğuşma, havadaki su buharının soğuk yüzeye değip su damlasına dönüşmesidir. Bırakılırsa küf ve akarlara zemin hazırlar. Panasonic'in açıklamasına göre küf ve akarlar %60'ı aşan nem ortamında etkin biçimde ürer. Masa çevresinde pencere, monitör, kablolar, nemlendirici gibi nemin birikmesine uygun pek çok şey toplanır. Burada önce nedeni doğrulayıp sonra müdahale etme sırasını düzenliyoruz.
 
-Önce, su damlası veya toz kalması olası yerler listelenir. Hepsini aynı anda temizlemeye çalışmayın, görebileceğiniz kapsamdan başlayarak denetleyin.
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Küf ve yoğuşma önlemleri nem kaynağını azaltmak, havalandırmak, silip kurutmak ve nemi dengede tutmak sırasıyla yapılır">
+<defs><marker id="arr155" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="90" y="82" text-anchor="middle" fill="#ffffff" font-size="16">1. Kaynağı azalt</text>
+<path d="M175 75H205" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr155)"/>
+<rect x="215" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="295" y="82" text-anchor="middle" fill="#ffffff" font-size="16">2. Havalandırma</text>
+<path d="M380 75H410" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr155)"/>
+<rect x="420" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="500" y="82" text-anchor="middle" fill="#ffffff" font-size="16">3. Sil ve kurut</text>
+<path d="M585 75H615" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr155)"/>
+<rect x="625" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="705" y="82" text-anchor="middle" fill="#ffffff" font-size="16">4. Nemi dengede tut</text>
+</svg>
+<figcaption>Önlemleri «azalt → değiştir → kurut → ölç» sırasıyla yaparsanız nedeni gözden kaçırmazsınız.</figcaption>
+</figure>
 
-| Yer | Nem biriktirme sebebi | Denetim ve müdahale |
+## Masa çevresinde nemin biriktiği yerler
+
+Önce su damlası ve tozun kaldığı yerleri listeleyin. Hepsini bir anda toplamaya çalışmadan, gözden geçirebildiğiniz alandan başlayın.
+
+| Yer | Nemin birikme nedeni | Kontrol ve müdahale |
 | --- | --- | --- |
-| Pencerenin yanındaki masa kenarı · pencere kirişi | Dış hava ile soğuyor, su damlası yapar | Silinir, pencerenin altındaki su kanalının temizliği |
-| Monitörün arka · masa'nın altı | Hava circulation zor | Toz temizlenir, duvardan uzaklaştırılır |
-| Kablo · güç şasesinin etrafı | Toz ve nem birleşir | Kuru bezle silinir, nem bırakılmaz |
-| Sandalye · zemin matı | Uzun süre oturulur, kurutulması zor | Ayrılışta havalandırma yapılır |
-| Nem kaynağı etrafı | Su buharlığı üretir | Pencere'den uzaklaştırılır, sürekli açık bırakılmaz |
-| Depolama · çekmece | Kapalı tutulur, hava circulation yok | Buhurucu koyulur, bazen açılır |
+| Pencere kenarındaki tabla ve çerçeve | Dış hava nedeniyle kolay soğur, su damlası olur | Silmek, sürgü kanalının tahliyesini temizlemek |
+| Monitör arkası ve masa altı | Hava dolaşımı zor | Tozu almak, duvardan uzaklaştırmak |
+| Kablo ve priz çevresi | Toz ile nem birleşir | Kuru bezle silmek, nem bırakmamak |
+| Sandalye ve zemin matı | Uzun süre oturulunca kurumaz | Masadan kalkınca havalandırmak |
+| Nemlendirici çevresi | Su buharının kaynağı olur | Pencereden uzaklaştırmak, sürekli açık bırakmamak |
+| Dolap ve çekmece | Kapalı kalır, hava hareket etmez | Nem alıcı koymak, ara ara açmak |
 
-## Nem kaynağını azaltmak
+## Nem kaynağını azaltın
 
-Buharlığı azaltmak için en kolay yol, odadaki buharlığı fazla arttırmamaktır. Nem, odada en çok soğuyan pencerenin yakınında olmamalıdır. Pencerenin yanında nem arttırılırsa, diğer yere göre daha çok buharlık yapar. Sürekli açık bırakılmamalı, nemölçer bakılarak durdurma zamanı belirlenir.
+Yoğuşmayı azaltmanın kısa yolu, odadaki su buharını aşırı artırmamaktır. Nemlendirici, odanın en kolay soğuyan yeri olan pencereden uzağa konur. Pencere kenarında nemi yükseltmek, diğer yerlere göre yoğuşmayı kolaylaştırır. Sürekli açık bırakmayın; nem ölçere bakarak kapatacağınız zamanı da belirleyin.
 
-Petrol sobası veya gaz sobası, yanma sırasında su buharlığı üretir, buharlık endişesi varsa klima vb. elektrik ısıtıcısı daha uygundur. Isıtıcının ayarlanan sıcaklığı 20℃ civarını hedefler, fazla yükseltilmemelidir. Odada kurulan çamaşır, bitki, akvaryum, içecek kasesi de su buharlığı üretir. Bitki duvarın yanında olmamalı, hava değişimi olan yerde yerleştirilmelidir.
+Petrol veya gazlı sobalar yanma sırasında su buharı çıkardığı için, yoğuşma sizi rahatsız ediyorsa klima gibi elektrikli ısıtma daha uygundur. Isıtma sıcaklığını yaklaşık 20 °C hedefleyin ve fazla yükseltmeyin. İçeride kurutulan çamaşır, saksı bitkileri, akvaryum, içecek bardağı da su buharı kaynağıdır. Saksı bitkilerini duvar dibine değil, havanın dolaştığı bir yere koyun.
 
-## Havalandırma ve hava circulation
+## Havalandırma ve hava dolaşımını belirleyin
 
-Havalandırma, nemi en kolay azaltma yöntemidir. 24 saatlik havalandırma durdurulmadan çalışır, günde 1-2 kez pencere açılıp hava değişimi yapılır. Soğuk günde kısa süreli olabilir. Masada, turbinin rüzgarını pencerenin yanında ve odanın merkezine doğru akıştıracak şekilde kurallandırın, sıcaklık farkını azaltın. Dolap veya depolama kapısı da bazen açılıp kurutulur. Pencereyi açmak zor olan günlerde, evden çalışma odası sıcaklığı ve havalandırma kontrol listesine de bakabilirsiniz gibi havalandırma zamanını belirlemek devam ettirici olur.
+Havalandırma, nemi azaltmanın en kolay yollarından biridir. 24 saat havalandırmayı durdurmadan çalıştırın; günde 1-2 kez pencereyi açıp havayı değiştirin. Soğuk günlerde kısa süre yeterlidir. Masada vantilatörün rüzgârını pencere kenarına ve odanın ortasına doğru yönlendirerek sıcaklık farklarını azaltın. Dolap ve depolama kapaklarını da ara sıra açıp kurutun. Pencereyi açmakta zorlandığınız günlerde, AI ile evden çalışma odası sıcaklığı ve havalandırmasını düzenleme kontrol listesindeki gibi havalandırma zamanını önceden belirlemek sürdürmeyi kolaylaştırır.
 
-## Bulunduğunda silme ve temizleme
+## Fark ettiğinizde silme ve dezenfeksiyon
 
-Buharlık veya mantar bulunduğunda, önce nem silinip kurutulur. Pencere süpürge ile silinir, pencere kirişi altındaki toplanan su da alınır. Mantar için, jeftin etanol bezle ıslatılarak silinme yöntemi önerilir. Sodyum hipoklorit mantar kırıcısı, suyla akıtılabilecek yerde kullanılır, açıklandıktan sonra bozulur, 3 ay içinde kullanılmalıdır. Sitrik asit veya sodyum bikarbonat, mantar giderme için etkili sayılmaz. Silinen bez suyla yıkanmaz, torba içine konup ağzı bağlanıp atılır. İlaç, etikete uygun kullanılır, havalandırma yapılırken yapılır. Masa kenarı veya klavye silme şekli masa kenarını silme · astırılma kontrol listesinde toplanmıştır.
+Yoğuşma veya küf bulduğunuzda önce nemi alıp kurutun. Pencerede sileceği kullanın, sürgü kanalının altında biriken suyu da alın. Küf için beze dezenfeksiyon amaçlı etanol döküp silme yöntemi önerilir. Sodyum hipoklorit içeren küf gidericiler, suyla durulanabilen yerlerde kullanılmalı; açıldıktan sonra bozulduğu için yaklaşık 3 ay içinde tüketilmelidir. Sitrik asit ve karbonatın küf gidermede neredeyse etkisiz olduğu belirtilir. Sildiğiniz bezi suyla yıkamadan poşete koyup ağzını kapatarak atın. Kimyasalları etiketindeki gibi kullanın ve havalandırma yaparak çalışın. Üst tablayı ve klavyeyi silme yöntemi masa yüzeyini silme ve dezenfekte etme kontrol listesinde toplanmıştır.
 
-## Nem hedefini her gün görmek
+## Nemin hedefini her gün izleyin
 
-Oda nemi 40-60% aralığı rahatlık kabul edilir, mantar önlemi için %60'nın altında tutulmaya çalışılır. Nemölçer, klima gösterisi değil, kendi oturduğunuz masanın yüksekliğine konulur. Mantarın hoşlandığı koşul 25-30℃, nem %60-80 olarak bildirilmiştir. Yağmurlu gün veya çamaşır yıkama günlerinde, havalandırma ve buhurucu birleştirilir. Buhurucunun yerleştirilmesi ve tankının yönetimi buhurucu kontrol listesinde düzenlenmiştir.
+Kapalı alanda konforlu kabul edilen nem %40-60 aralığıdır; küf önleminde %60'ın altında kalmaya özen gösterin. Nem ölçeri klimanın göstergesine değil, oturduğunuz masanın yüksekliğine koyun. Küfün sevdiği koşullar 25-30 °C ve %60-80 nem olarak belirtilir. Yağmurlu günlerde veya içeride çamaşır kuruttuğunuzda havalandırma ile nem alma bir arada yapılır. Nem alma cihazının yeri ve haznenin kullanımı [nem alma cihazı kullanımı öncesi kontrolde](/sns-affiliate-loop/tr/2026/12/11/dehumidifier-checklist/) düzenlenmiştir.
 
 ## Özet
 
-- Buharlık · mantar, nem kaynağı · havalandırma · silme ve kurutma sırasıyla denetlenir
-- Nem pencerenin yanında, ısıtıcı 20℃ civarında tutulur
-- Nem %60'nın altında hedeflenir, nemölçer masanın yüksekliğine konulur
+- Yoğuşma ve küfte nem kaynağı, havalandırma, silme ve kurutma sırasını izleyin
+- Nemlendiriciyi pencereden uzaklaştırın, ısıtmayı yaklaşık 20 °C hedefleyip fazla yükseltmeyin
+- Nemi %60'ın altında tutmayı hedefleyin, nem ölçeri masa yüksekliğine koyun
 
 ## Kaynaklar
 
-- Panasonic «Pencerede buharlık neden oluşur? Buharlık önlemi 8 öneri»: [sayfa](https://panasonic.jp/joshitsu/contents/condensation.html) (kontrol edildi: 2026-12-15)
-- Panasonic «Oda mantar önleme kılavuzu! Nedenlerden etkili önleme ve kaldırma yöntemine kadar»: [sayfa](https://panasonic.jp/life/air/170117.html) (kontrol edildi: 2026-12-15)
-- Asahi Kasei Homes Asu-haus «Buharlık neden oluşur? Mekanizma ve önleme tedbirleri açıkça açıklanır»: [sayfa](https://www.asahi-kasei.co.jp/asu/learning/article1008/index.html) (kontrol edildi: 2026-12-15)
+- Panasonic «Pencerede yoğuşmanın nedeni nedir? 8 önlem önerisi»: [sayfa](https://panasonic.jp/joshitsu/contents/condensation.html) (kontrol edildi: 2026-12-15)
+- Panasonic «Oda küfü önlem rehberi! Nedenlerden etkili önleme ve giderme yöntemlerine»: [sayfa](https://panasonic.jp/life/air/170117.html) (kontrol edildi: 2026-12-15)
+- Asahi Kasei Homes Asu-haus «Yoğuşmanın nedenleri? Oluşum mekanizması ve önleme yöntemlerini kolayca anlatıyoruz»: [sayfa](https://www.asahi-kasei.co.jp/asu/learning/article1008/index.html) (kontrol edildi: 2026-12-15)

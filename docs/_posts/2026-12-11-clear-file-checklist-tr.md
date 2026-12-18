@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Saydam dosya kullanım öncesi denetimi — içine konulacak evrak ve çıkarma yöntemi kontrolü"
-description: "Saydam dosya kullanmadan önce, içine konulacak evrakların büyüklüğü, cebet sayısı, başlık ekleme yöntemi, çıkarma yöntemi, yerleştirme yeri ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Şeffaf dosya almadan önce — içine konulacak belgeler ve çıkarma yöntemi kontrolü"
+description: "Şeffaf dosya kullanmaya başlamadan önce belge boyutunu, cep sayısını, başlık ekleme yöntemini, çıkarma yöntemini, yerleşimi ve fiyat koşullarını adım adım kontrol etme rehberi."
 category: business
 translation_key: clear-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri ayırarak taşımak istediğinizde saydam dosya kullanılabilir. Seçmeden önce, içine konulacak evrakların büyüklüğü ve cebet sayısı kontrol etmek önemlidir. Evrakları bağlama yöntemi için [dosya ferfası kullanım öncesi denetimi](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve belgeleri dik durmakta saklama yöntemi için dosya tutucu kullanım öncesi denetimi okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Belgeleri ayrı ayrı taşırken şeffaf dosya kullanmayı düşünebilirsiniz. Seçmeden önce içine koyacağınız belgelerin boyutunu ve cep sayısını kontrol etmek önemlidir. Ciltleme yöntemleri için [klasör almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/), belgeleri dik tutarak saklamak için [dosya standı almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazılarına bakabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Ne kontrol edilecek |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| İçine konulacak evrak | A4 veya B5 gibi evrak boyutları kılavuzda anlaşılıyor mu? |
-| Cebet sayısı | Ayırmak istenen evrak sayısına yeterli mi? |
-| Başlık ekleme yöntemi | Başlık yazılacak yer belirlenmiş mi? |
-| Çıkarma yöntemi | Cebetten çıkarma yönü anlaşılıyor mu? |
-| Yerleştirme yeri | Düz bir şekilde konulacak yer ayrılmış mı? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Konulacak belgelerin boyutu | A4 veya B5 gibi belge ölçüleri ürün bilgilerinden net mi? |
+| Cep sayısı | Ayırmak istediğiniz belge sayısı için yeterli mi? |
+| Başlık ekleme | Başlık yazılacak yer belirlendi mi? |
+| Çıkarma yöntemi | Belgeleri ceplerden çekme yönü net mi? |
+| Yerleşim | Koymak için düz bir yer sağlayabiliyor musunuz? |
+| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Aldıktan sonra
 
-Kullandıktan sonra evrakları içeri koyup çıkış giriş kolaylığı ve başlıkla bulunabilirliği kontrol edin. İçermek zor olduğunda evrak büyüklüğünün cebete uygun olup olmadığını gözden geçirin. Bulunması zor olduğunda başlık ekleme şeklini ayarlayın.
-
-İlgili yazılar olarak cebetli dosya kullanım öncesi denetimi — cebet sayısı ve çıkarma yöntemi kontrolü, mektup dosyası kullanım öncesi denetimi — içine konulacak evrak ve bölücü kontrolünü ve asma dosyası kullanım öncesi denetimi — sekme konumu ve çekmece kombinasyonunu da inceleyebilirsiniz.
+Kullanmaya başladıktan sonra belgeleri koyup kolay girip çıktıklarını ve başlıkla kolay bulunduklarını kontrol edin. Koymak zorsa belge boyutunun ceplere uyup uymadığını gözden geçirin. Bulmak zorsa başlık ekleme şeklinizi ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce evrakların büyüklüğü, cebet sayısı, başlık ekleme yöntemi, çıkarma yöntemi, yerleştirme yeri ve ücret koşullarını kontrol edin
-- Kullandıktan sonra evrakları içeri koyup çıkış giriş kolaylığı ve başlıkla bulunabilirliği kontrol edin
-- İçermek zor olduğunda evrak büyüklüğünün cebete uygun olup olmadığını gözden geçirin
+- Kullanmaya başlamadan önce belge boyutunu, cep sayısını, başlık ekleme yöntemini, çıkarma yöntemini, yerleşimi ve fiyat koşullarını kontrol edin
+- Kullanmaya başladıktan sonra belgeleri koyup kolay girip çıktıklarını ve başlıkla kolay bulunduklarını kontrol edin
+- Bulmak zorsa başlık ekleme şeklinizi ayarlayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

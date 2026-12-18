@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Elektronik Sözleşme Kullanmadan Önce Kontrol — Sözleşme İşlemlerinin Yöntemi ve Kontrol Maddeçesi"
-description: "Elektronik sözleşme kullanmadan önce, karşı tarafın onayını, doğrulama şekli, belge saklama, değişiklik ve iptal prosedürünü düzenleyen maddeleri özetliyoruz."
+title: "Elektronik sözleşmeleri kullanmadan önce: nasıl ilerlenir ve nelere dikkat edilir"
+description: "Elektronik sözleşme kullanmadan önce kontrol edilecekler: karşı tarafın onayı, kimlik doğrulama yöntemi, belgelerin saklanması, değişiklik ve iptal prosedürleri."
 category: business
 translation_key: electronic-contract-checklist
 lang: tr
 permalink: /tr/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
+affiliate_advertiser: "KANBEI SIGN"
 ---
 
-Evden çalışırken müşteri ile iş yürütülürken, sözleşme gönderimi ve değişimi zorlukları doğurur. Elektronik sözleşme kullanıldığında da, imzalamadan önce karş taraf ile anlaşılan içeriğin, kimlik doğrulama şekli ve imzalama sonrası saklama şekli kontrol edilmesi önemlidir. Müşteri ilişkileri yürütülüş şekli için Evden Çalışma Müşteri İlişkileri ve fatura düzenleme için Freelance Giderleri ve Fatura İşlemleri yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Evden müşterilerle çalışırken sözleşmeleri göndermek ve karşılıklı değiştirmek zahmetli olabilir. Elektronik sözleşme kullanırken, karşı tarafla üzerinde anlaşılan içeriği, kimlik doğrulama yöntemini ve sözleşme sonrasında belgelerin nasıl saklanacağını sonuçlandırmadan önce teyit etmek de önemlidir. Müşteri yazışmalarını ele alma yöntemi için evden çalışmada müşteri iletişimine, faturalandırmayı düzenleme için serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
-Başvurmadan önce aşağıdaki maddeleri kontrol edin.
+Başvurmadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Karş taraf onayı | Elektronik olarak imzalanmak uygun mu, karş taraf tarafından doğrulandı mı? |
-| Kimlik doğrulama | İmzalayan kişinin yetkisi ve kimlik doğrulama şekli anlaşılıyor mu? |
-| Hedef belge | İmzalanacak belge kapsamı ve eklenecek belgeler anlaşılıyor mu? |
-| Saklama ve arama | İmzalama sonrası saklama yeri, saklama süresi ve arama şekli anlaşılıyor mu? |
-| Değişiklik ve iptal | Sözleşme değişikliği ve iptal prosedürü, kayıtların nasıl tutulacağı anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Karşı tarafın onayı | Elektronik olarak sonuçlandırmanın uygun olduğunu karşı tarafla teyit ettiniz mi? |
+| Kimlik doğrulama | İmza sahibinin yetkisi ve kimlik doğrulama yöntemi net mi? |
+| Kapsanan belgeler | Sonuçlandırılacak belgelerin kapsamı ve eklenecek belgeler net mi? |
+| Saklama ve arama | Sonuçlandırmadan sonra saklama yeri, saklama süresi ve arama yöntemi net mi? |
+| Değişiklik ve iptal | Sözleşmeyi değiştirme veya iptal etme prosedürleri ve kayıtların nasıl tutulacağı net mi? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutar net mi? |
 
-## İşlem Yöntemi
+## Nasıl ilerlenir
 
-Önce hedef belge ve karş taraf doğrulanır, ardından elektronik olarak imzalanmak uygun olup olmadığı karş taraf ile tartışılır. Sonra, imzalayan kişinin yetkisi ve kimlik doğrulama şekli doğrulandıktan sonra işlem ilerletilir. İmzalamadan sonra, saklama yeri ve saklama süresi kaydedilir, gerekli olduğunda aranabilir hale getirilir. Sözleşme içeriğinin kendisine karar, işlem içeriğine göre değerlendirilerek ilerletilmelidir.
+Önce kapsanan belgeleri ve karşı tarafı teyit edin, elektronik olarak sonuçlandırmanın uygun olup olmadığı konusunda karşı tarafla anlaşın. Ardından imza sahibinin yetkisini ve kimlik doğrulama yöntemini teyit ederek ilerleyin. Sonuçlandırmadan sonra saklama yerini ve saklama süresini kaydedin ve gerektiğinde belgeleri aranabilir hale getirin. Sözleşmenin içeriğini işlemin niteliğine göre teyit ederken değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce karş taraf onayı, kimlik doğrulama, hedef belge, saklama ve arama, değişiklik ve iptal, fiyat koşullarını kontrol edin
-- İmzalayan kişinin yetkisi ve kimlik doğrulama şekli, işlemden önce karş taraf ile doğrulanır
-- İmzalandıktan sonra, saklama yeri ve saklama süresi kaydedilir ve aranabilir hale getirilir
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmadan önce karşı tarafın onayını, kimlik doğrulamayı, kapsanan belgeleri, saklama ve aramayı, değişiklik ve iptali ve fiyat koşullarını kontrol edin
+- İlerlemeden önce imza sahibinin yetkisini ve kimlik doğrulama yöntemini karşı tarafla teyit edin
+- Sonuçlandırmadan sonra saklama yerini ve saklama süresini kaydedin ve belgeleri aranabilir hale getirin
 
 ## Kaynaklar
 
-- Japonya Kişisel Veri Koruma Kurumu «Kişisel Verilerin Korunması Kanonu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Kişisel Bilgi Koruma Komisyonu «Kişisel Bilgilerin Korunması Yasası ve ilgili kurallar»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

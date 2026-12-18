@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Ağırlık sayfa satın almadan önce kontrol — bastırılacak belge ve yer"
-description: "Ağırlık sayfa satın almadan önce bastırılacak belge kapsamını, yerini, boyutunu, ağırlık tahminini, kullanım şeklini ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Kâğıt ağırlığı satın almadan önce: bastırdığı belgeler ve konacağı yer"
+description: "Kâğıt ağırlığı satın almadan önce kontrol edilecekler: tutacağı belge aralığı, nereye koyacağınız, boyutu, ağırlık kılavuzu, nasıl kullanılacağı ve fiyatı."
 category: desk
 translation_key: paperweight-checklist
 lang: tr
-permalink: /tr/2026-12-11/paperweight-checklist/
+permalink: /tr/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgelerin hareket etmemesi için bastırılmak istenebilir. Ağırlık sayfa düşünüldüğünde seçmeden önce bastırılacak belge kapsamını ve yerini kontrol etmek önemlidir. Belgeleri bağlama yöntemi için dosya poşeti ön kontrolü ve belgeleri kesme için [kesme makinesi ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+Belgelerin hareket etmemesi için üzerlerine bastırmak isteyebilirsiniz. Kâğıt ağırlığı almayı düşünüyorsanız seçmeden önce tutacağı belge aralığını ve nereye koyacağınızı kontrol etmek önemlidir. Belgeleri bağlama yöntemleri için [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/), belgeleri düzenlemek için [Kâğıt kesme makinesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) sayfalarına bakabilirsiniz.
+
+## Satın almadan önce kontrol edilecekler
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Bastırılacak belge kapsamı | Bastırılacak belge türünün ve sayısının belirlendiği |
-| Yer | Ağırlık sayfanın yerinin temin edildiği |
-| Boyut | Yer içine sığan boyutun kılavuzda bildiği |
-| Ağırlık tahmini | Ağırlık tahmininin kılavuzda bildiği |
-| Kullanım şekli | Yerleştirme dikkat noktalarının bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Bastıracağı belge aralığı | Tutacağı belge türünü ve sayısını biliyor musunuz |
+| Nereye koyacağınız | Kâğıt ağırlığı için bir yer sağladınız mı |
+| Boyut | Boyut yerine uyuyor mu, ürün bilgilerinde gösterildiği gibi |
+| Ağırlık kılavuzu | Ağırlık kılavuzu ürün bilgilerinden net mi |
+| Nasıl kullanılacağı | Yerleştirirken dikkat edilecek noktalar net mi |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Satın aldıktan sonra belgeye koyup belgenin hareket etmediğini ve yer içine sığınıp sığmadığını kontrol edin. Hareket ediyorsa bastırılacak belge kapsamını gözden geçirin. Yer uygun değilse yeri ayarlayın.
+Satın aldıktan sonra belgelerin üzerine koyun ve belgelerin hareket etmediğini ve koyduğunuz yere sığdığını kontrol edin. Belgeler hâlâ kolayca kayıyorsa tuttuğunuz belge aralığını gözden geçirin. Sığmıyorsa koyduğunuz yeri ayarlayın.
 
 ## Özet
 
-- Satın almadan önce belge kapsamını, yeri, boyutu, ağırlık tahminini, kullanım şeklini ve fiyat koşullarını kontrol edin
-- Satın sonrasında belgeye koyup belgenin hareket etmediğini ve yer içine sığınıp sığmadığını kontrol edin
-- Hareket ediyorsa bastırılacak belge kapsamını gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce belge aralığını, nereye koyacağınızı, boyutunu, ağırlık kılavuzunu, nasıl kullanılacağını ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra belgelerin üzerine koyun ve hareket etmediğini ve koyduğunuz yere sığdığını kontrol edin
+- Belgeler kolayca kayıyorsa tuttuğunuz belge aralığını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın yaygınlaştırılması için yönergeler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,45 +1,48 @@
 ---
 layout: post
-title: "Evden Çalışma Dosya Paylaşımı — Bulut Depolama Kullanmadan Önce Kontrol Prosedürü"
-description: "Evden çalışmada bulut depolama kullanarak dosya paylaşılırken, paylaşım kapsamını, yetkileri, yedeklemeyi ve sözleşme sonlandırmasındaki durumu kontrol etmek için prosedürü özetliyoruz."
+title: "Evden çalışırken dosya paylaşımı — bulut depolama kullanmadan önce kontrol adımları"
+description: "Evden çalışırken bulut depolama ile dosya paylaşırken paylaşım kapsamını, izinleri, yedeklemeyi ve sözleşme sonundaki durumu nasıl kontrol edeceğiniz."
 category: device
 translation_key: cloud-storage-sharing-checklist
 lang: tr
 permalink: /tr/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
+affiliate_advertiser: "XServerドライブ"
 ---
 
-Evden çalışırken dosya paylaşılırken, bulut depolama paylaşım kapsamını ve erişim ayarlarını kontrol etmek, gereksiz paylaşımı ve yanlışla açıklanan içeriği engellemeye yardımcı olur. Burada, kullanmadan önce kontrol edilecek maddeleri ve kullanım süresi kontrol prosedürünü özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Evden çalışırken dosya paylaşırken bulut depolamanın paylaşım kapsamını ve izin ayarlarını kontrol etmek, gereksiz paylaşımı ve yanlışlıkla ifşa edilen içeriği önlemeye yardımcı olur. Burada kullanmadan önce kontrol edilecek maddeleri ve kullanım sırasındaki gözden geçirme adımlarını açıklıyoruz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Kullanmadan önce kontrol edilecek maddeler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
+
+| Kontrol maddesi | Neyi kontrol edeceksiniz |
 | --- | --- |
-| Paylaşım kapsamı | Klasör veya dosya paylaşılacak kişiler, iş gerekliliği kapsamında mı sınırlandırılmış? |
-| Yetki | Sadece görüntüleme mi yoksa düzenleme de mi, her karşı taraf için kullanıma uygun yetki verilmiştir mi? |
-| Açık ayar | İstenmeyen açık ayar (bağlantı paylaşımı gibi) etkinleştirilmemiş mi? |
-| Saklama yeri | İş ortağı veya müşteri bilgilerini içeren dosyalar, paylaşılan klasörde tutulabilir mi? |
-| Yedekleme | Buluttaki dosya ve cihaz tarafındaki yedekleme rollerinin bölümü kararlaştırılmış mı? |
-| Sözleşme sonrası durum | Sözleşme sona erdiğinde, verinin dışa aktarımı veya silinme prosedürü anlaşılmıştır mı? |
+| Paylaşım kapsamı | Klasör veya dosyaları paylaşacağınız kişiler, işin gerekliliği kapsamıyla sınırlandırıldı mı? |
+| İzinler | Yalnızca görüntüleme mi yoksa düzenleme de mi, her kişi için amaca uygun izin verildi mi? |
+| İfşa ayarları | Bağlantı paylaşımı gibi istenmeyen ifşa ayarları etkinleştirilmedi mi? |
+| Saklama yeri | İş ortakları veya müşteri bilgilerini içeren dosyaların paylaşılan klasörde durması uygun mu? |
+| Yedekleme | Buluttaki dosyalar ile cihazdaki yedeklemenin rolleri ayrı ayrı belirlendi mi? |
+| Sözleşme sonu | Sözleşme bittiğinde verilerin dışa aktarılması veya silinmesi prosedürünü biliyor musunuz? |
 
-## Kullanım Süresi Kontrolü
+Cihaz tarafındaki yedekleme için evden çalışmada bilgisayar yedekleme ve geri yükleme, genel veri yönetimi için evden çalışmada veri yönetimi yazılarına da bakabilirsiniz.
 
-Kullanım başladığında, paylaşılan kişi değiştiğinde veya yetkili kişi değiştiğinde, paylaşım ayarları gözden geçirilir. Dosyada bulunan iletişim bilgileri veya isimler gibi bilgiler kişisel veriye aykırı olabileceği için, paylaşım kapsamı ve saklama yerine dikkat edilmelidir. Kişisel veri konusu için Japonya Kişisel Veri Koruma Kurumu kaynaklarından yararlanılabilir.
+## Kullanım sırasındaki kontrol
 
-Aynı zamanda okunması önerilen: Akıllı Telefon ve Bilgisayar Arası Dosya Aktarma Yöntemi — USB, Bulut ve Yakın Mesafe Paylaşımının Kullanım Farkları.
+Kullanım başladıktan sonra, paylaştığınız kişiler veya sorumlu kişi değiştiğinde paylaşım ayarlarını gözden geçirin. Dosyalardaki iletişim bilgileri ve isimler gibi bilgiler kişisel veri sayılabilir; bu nedenle paylaşım kapsamı ve saklama yerine dikkat edin. Kişisel veri konusundaki düşünceler için Kişisel Bilgi Koruma Komisyonu'nun materyallerine de başvurabilirsiniz.
 
 ## Özet
 
-- Kullanmadan önce paylaşım kapsamını, yetkileri, açık ayarı, saklama yerini, yedekleme rolünü ve sözleşme sonrasındaki durumu kontrol edin
-- Paylaşılan kişi veya yetkili kişi değiştiğinde ayarları gözden geçirin ve bilgi türüne göre paylaşım kapsamını belirleyin
-- Buluttaki dosya ve cihaz tarafındaki yedeklemeyi birlikte kullanın, geri yükleme yöntemini sağlayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmadan önce paylaşım kapsamını, izinleri, ifşa ayarlarını, saklama yerini, yedekleme ile rol dağılımını ve sözleşme sonundaki durumu kontrol edin
+- Paylaştığınız kişiler veya sorumlu kişi değiştiğinde ayarları gözden geçirin ve bilgi türüne göre paylaşım kapsamını belirleyin
+- Buluttaki dosyaları cihazınızdaki yedeklemeyle birlikte kullanın ve geri yükleme imkânını hazır tutun
 
 ## Kaynaklar
 
-- Japonya Kişisel Veri Koruma Kurumu: [sayfa](https://www.ppc.go.jp/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Kişisel Bilgi Koruma Komisyonu: [sayfa](https://www.ppc.go.jp/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

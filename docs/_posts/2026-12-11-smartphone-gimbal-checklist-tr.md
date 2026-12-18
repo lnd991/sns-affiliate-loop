@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Akıllı telefon için gimbali kullanmadan önce denetim — monte edilecek telefon ve bağlantı yönteminin kontrolü"
-description: "Akıllı telefon için gimbali kullanmadan önce, monte edilecek telefonun boyutunu, bağlantı yöntemini, kullanımını, bataryayı nasıl ele alacağınızı, saklama yöntemini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Akıllı telefon gimbalı satın almadan önce: telefon boyutu ve bağlantı yöntemi kontrolü"
+description: "Akıllı telefon gimbalı satın almadan önce monte edilecek telefonun boyutunu, bağlantı yöntemini, kullanım şeklini, pil yönetimini, saklamayı ve fiyat koşullarını nasıl kontrol edeceğinizi özetliyoruz."
 category: device
 translation_key: smartphone-gimbal-checklist
 lang: tr
 permalink: /tr/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Çekim veya yayın için akıllı telefon kullanılacaksa akıllı telefon için gimbal kullanımı düşünülebilir. Seçmeden önce, monte edilecek akıllı telefonun boyutunu ve bağlantı yöntemini kontrol etmek önemlidir. Sabitlenerek çekim yapma yöntemi için akıllı telefon üçbileği kullanımdan önce denetimi ve bilgisayarla çekim ortamı için uzaktan çalışma web kamerası makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Çekim veya yayın için akıllı telefon kullanıyorsanız akıllı telefon gimbalı almayı düşünebilirsiniz. Seçmeden önce, monte edeceğiniz telefonun boyutunu ve nasıl bağlandığını kontrol etmek önemlidir. Sabit bir çekim düzeni için [Akıllı telefon tripodunu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/smartphone-tripod-checklist/); bilgisayar kullanan bir çekim düzeni için evden çalışırken web kamerası kullanımına bakın.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Monte edilecek telefonun boyutu | Monte edilecek akıllı telefonun boyutu rehberde anlaşılıyor mu? |
-| Bağlantı yöntemi | Akıllı telefonla bağlantı yöntemi rehberde anlaşılıyor mu? |
-| Kullanım | Montaj yöntemi ve işletim prosedürü rehberde anlaşılıyor mu? |
-| Bataryanın ele alınışı | Şarj yöntemi ve batarya ele alınışı rehberde anlaşılıyor mu? |
-| Saklama yöntemi | Kullanılmadığında saklanacak yer ve yöntem anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve ödenecek toplam tutar rehberde anlaşılıyor mu? |
+| Monte edilecek telefonun boyutu | Monte edilecek telefonun boyutu ürün bilgilerinde net mi? |
+| Bağlantı yöntemi | Telefona nasıl bağlandığı ürün bilgilerinde net mi? |
+| Kullanım şekli | Montaj ve kullanım adımları ürün bilgilerinde net mi? |
+| Pil yönetimi | Şarj yöntemi ve pil yönetimi ürün bilgilerinde net mi? |
+| Saklama | Kullanılmadığında nerede ve nasıl saklanacağı net mi? |
+| Fiyat koşulları | Fiyat gösterimi ve ödenecek toplam tutar ürün bilgilerinde net mi? |
 
-## Kullandıktan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullandıktan sonra akıllı telefonu monte edip bağlanabildiğinizi kontrol edin. Monte etmek zor olduğunda montaj yöntemini rehberde tekrar kontrol edin. Bağlanamıyorsa bağlantı yöntemini rehberde kontrol edin.
+Satın aldıktan sonra telefonunuzu monte edin ve bağlandığını kontrol edin. Montaj zorsa ürün bilgilerindeki montaj adımlarına tekrar bakın. Bağlanmıyorsa ürün bilgilerindeki bağlantı yöntemini kontrol edin.
 
 ## Özet
 
-- Kullanmadan önce monte edilecek telefonun boyutunu, bağlantı yöntemini, kullanımını, bataryayı nasıl ele alacağınızı, saklama yöntemini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra akıllı telefonu monte edip bağlanabildiğinizi kontrol edin
-- Monte etmek zor olduğunda montaj yöntemini, bağlanamıyorsa bağlantı yöntemini rehberde tekrar kontrol edin
+- Satın almadan önce monte edilecek telefonun boyutunu, bağlantı yöntemini, kullanım şeklini, pil yönetimini, saklamayı ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra telefonunuzu monte edin ve bağlandığını onaylayın
+- Montaj zorsa montaj adımlarını yeniden kontrol edin; bağlanmıyorsa ürün bilgilerindeki bağlantı yöntemini yeniden kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

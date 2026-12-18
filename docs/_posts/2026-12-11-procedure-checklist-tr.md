@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "İş Talimatı Kullanmadan Önce Kontrol — Yazılacak Adımların ve Kontrol Maddeçesinin Yerleştirilmesi"
-description: "İş talimatı yazılmadan önce, işlenen iş kapsamını, adımların sırasını, kontrol maddelerinin yerleştirilmesini, hata durumundaki davranışı, güncelleme şekli ve fiyat koşullarını doğrulayan prosedürü özetliyoruz."
+title: "İş talimatı yazmadan önce kontrol: adımlar ve kontrol noktalarının yeri"
+description: "İş talimatı yazmadan önce neleri kontrol etmeli: işin kapsamı, adımların sırası, kontrol noktalarının yeri, hata durumlarının yazımı, güncelleme yöntemi ve fiyatlandırma."
 category: business
 translation_key: procedure-checklist
 lang: tr
 permalink: /tr/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Aynı işi tekrar tekrar yapıyorsanız, iş talimatına not almak, sorumluluk değişse de aynı sonucu yeniden üretmeyi kolaylaştırır. Yazmaya başlamadan önce, hangi işlerin tek bir talimat olarak toplanacağı ve nereye kontrol noktaları koyulacağına karar verilirse, sonra düzeltme emekleri azalır. Günlük kayıt düzenleme için Günlük Rapor Kullanmadan Önce Kontrol ve iletişim sırası düzenleme için Rapor Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Oluşturmadan önceki kontrol maddeleri
+Aynı işi defalarca tekrarlıyorsanız, bunu bir iş talimatı olarak yazmak, sorumlu kişi değişse bile aynı sonucu yeniden üretmeyi kolaylaştırır. Yazmaya başlamadan önce işin ne kadarını tek bir talimat olarak kapsayacağınıza ve kontrol noktalarını nereye koyacağınıza karar vermek, sonradan düzeltme çabasını azaltır. Günlük kayıtları düzenlemek için [Günlük rapor satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/daily-report-checklist/); ilettiğiniz şeyi yapılandırmak için [Rapor satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) yazısına da bakabilirsiniz.
 
-Yazmaya başlamadan önce aşağıdaki maddeleri sırayla doğrulayın.
+## Yazmadan önce: neleri kontrol etmeli
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Yazmaya başlamadan önce aşağıdaki maddeleri baştan sona kontrol edin.
+
+| Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
-| Yazılacak adım kapsamı | Hangi işlerden nereden nereye tek bir talimat oluşturulacağına karar verilmiştir mi? |
-| Sıralama şekli | Adımlara seri numarası verilmiş ve önceki-ilerki ilişki anlaşılabilir durumda mı? |
-| Kontrol maddesi yerleştirme | Her adımda sonuç nerede teyit edileceği gösterilmiştir mi? |
-| Hata durumundaki davranış | Başarısız olduğunda geri dönüş adresi ve iletişim bilgileri yazılmıştır mı? |
-| Güncelleme şekli | Düzeltme yapan kişi ve yansıtma zamanı belirlenmiştir mi? |
-| Fiyat koşulları | Baskı veya dağıtım maliyeti anlaşılmıştır mı? |
+| Talimatın kapsamı | Hangi işin nereden nereye tek bir belgede kapsanacağına karar verilip verilmediği |
+| Adımların numaralandırılması | Her adımın sırasının okunabilmesi için seri numarası olup olmadığı |
+| Kontrol noktalarının yeri | Her adımda sonucun nerede doğrulanacağının gösterilip gösterilmediği |
+| Hata durumlarının yazımı | Bir sorun olduğunda nereye dönüleceğinin veya kiminle iletişime geçileceğinin yazılıp yazılmadığı |
+| Güncelleme yöntemi | Kimin düzelteceği ve değişikliklerin ne zaman geçerli olacağına karar verilip verilmediği |
+| Fiyat koşulları | Yazdırma ve dağıtım maliyetinin net olup olmadığı |
 
-## Oluşturulduktan sonraki kontrol
+## Yazdıktan sonra
 
-Yazım bittikten sonra, gerçekten üstten alta sırayla izleyin. Numarada eksiklik olup olmadığı ve kontrol noktalarının sonuçları üretmeden önce veya sonra doğru yerde mi teyit edildiğini görün, böylece takılma yerleri açık hale gelir. Elle durulan yerlere, o an ekleme yapıp sonraki okuyanın şaşırmamasını sağlayın.
+Yazı bittikten sonra gerçekten baştan sona takip edin. Numaraların atlanıp atlanmadığını ve kontrol noktalarının bir sonuç üretmeden önce ve sonra doğru yerde olup olmadığını kontrol etmek, işin nerede tıkandığını netleştirir. Tıkandığınız yerde o anda bir not ekleyin.
 
 ## Özet
 
-- Yazdırmadan önce, adım kapsamını, sıralamayı, kontrol maddelerini, hata durumundaki davranışı, güncelleme şekli ve maliyeti kararlaştırın
-- Yazdıktan sonra, gerçekten üstten alta izleyin ve numara ile kontrol noktalarının yerini teyit edin
-- Takılma yerlerine, o an ekleme yaparak sonraki okuyanın şaşırmamasını sağlayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmaya başlamadan önce talimatın kapsamına, sırasına, kontrol noktalarına, hata durumuna, güncellemeye ve maliyete karar verin
+- Yazdıktan sonra gerçekten takip edin ve numaraları ve kontrol noktalarının yerini kontrol edin
+- Tıkandığınız yerde o anda not ekleyin ki bir sonraki okuyan kaybolmasın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Adil Etiketleme Kanunu ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın yaygınlaştırılması için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

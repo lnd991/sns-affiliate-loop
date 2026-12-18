@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Tarayıcıyı kullanmadan önce denetim — bağlantı yöntemi ve yerinin kontrolü"
-description: "Tarayıcıyı kullanmadan önce, bağlantı yöntemi, yeri, güç kaynağına nasıl bağlanacağı, okunacak yazıların boyutu, kabloların düzeni ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Tarayıcı almadan önce kontrol — bağlantı yöntemi ve yerleşim"
+description: "Satın almadan önce tarayıcının bağlantı yöntemini, yerleşimini, güç kaynağını, taranacak belgelerin boyutunu, kablo düzenini ve fiyat koşullarını kontrol etme yöntemi."
 category: device
 translation_key: scanner-checklist
 lang: tr
 permalink: /tr/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri elektronik veri olarak kullanmak durumunda kalabilirsiniz. Tarayıcı kullanımına karar vermeden önce, bağlantı yöntemi ve yerinin kontrol edilmesi önemlidir. Veri saklama hakkında PC yedekleme ve kurtarma makalesine, bağlantı cihazları hakkında USB-C hub kullanımdan önce denetimi makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Belgeleri elektronik veri olarak işlemek istediğinizde tarayıcı düşünebilirsiniz. Seçmeden önce bağlantı yöntemini ve yerleşimi kontrol etmek önemlidir. İşlediğiniz verileri saklamak için «Bilgisayar yedekleme ve kurtarma», bağlantı çevresindeki ekipman için USB-C hub almadan önce kontrol yazısına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Bağlantı yöntemi | Kullanılan bilgisayara bağlanma yöntemi rehberde anlaşılıyor mu? |
-| Yer | Koyulacak yer temin edilebiliyor ve çevresinde boşluk bırakılıyor mu? |
-| Güç kaynağına bağlanma | Güç kaynağına nasıl bağlanılacağı kullanım ortamında hazırlanabiliyor mu? |
-| Okunacak belgelerin boyutu | Okunmak istenen belgelerin boyutuna uygun olup, rehberde onaylandı mı? |
-| Kabloların düzeni | Kabloların çalışma veya cihaz yerleşimini engellemeyeceği anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Bağlantı yöntemi | Kullanacağınız bilgisayara bağlantı yönteminin ürün bilgilerinden net olup olmadığı |
+| Yerleşim | Çevresinde boşluk bırakarak yerleştirecek alanı sağlayıp sağlayamayacağınız |
+| Güç kaynağı | Kullanım ortamınızda güç temin etme yolu hazırlayıp hazırlayamayacağınız |
+| Taranacak belgelerin boyutu | Ürün bilgilerinde doğrulandığı üzere taramak istediğiniz belge boyutunu destekleyip desteklemediği |
+| Kablo düzeni | Kabloların çalışmanızı veya ekipman yerleşimini engellemeyeceği |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra bağlantı yöntemi ve yerinin kontrol edin ve okunmak istenen belgelerin yerleşip yerleşmeyeceğini kontrol edin. Bağlantı veya yer uygun değilse, yerleşimi veya kabloların düzenini gözden geçirin.
+Kurduktan sonra bağlantı yöntemini ve yerleşimi kontrol edin ve taramak istediğiniz belgeleri yerleştirebildiğinizi doğrulayın. Bağlantı veya yerleşim uygun değilse düzeni ve kablo güzergâhını yeniden değerlendirin.
 
 ## Özet
 
-- Kullanmadan önce bağlantı yöntemi, yer, güç kaynağına bağlanma yöntemi, okunacak yazıların boyutu, kabloların düzeni ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra bağlanıp bağlanamayacağını ve yerleştirilebileceğini kontrol edin
-- Bağlantı veya yer uygun değilse yerleşimi veya kabloların düzenini gözden geçirin
+- Satın almadan önce bağlantı yöntemini, yerleşimi, güç kaynağını, taranacak belgelerin boyutunu, kablo düzenini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra konumunda bağlanabildiğini ve yerleştirilebildiğini doğrulayın
+- Bağlantı veya yerleşim uygun değilse düzeni ve kablo güzergâhını yeniden değerlendirin
+
+İlgili yazılar: [Projektör almadan önce kontrol — yerleşim ve bağlantı yöntemi](/sns-affiliate-loop/tr/2026/12/11/projector-checklist/), [Taşınabilir monitör almadan önce kontrol — bağlantı ve yerleşim](/sns-affiliate-loop/tr/2026/12/11/portable-monitor-checklist/), Trackball almadan önce kontrol — yerleşim ve bağlantı yöntemi
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun telework'ün teşvik edilmesine ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

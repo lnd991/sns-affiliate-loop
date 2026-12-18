@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Kartlı Kelime Çalışması Kullanmadan Önce Kontrol — Yazılacak İçeriğin ve Bağlama Şeklinin Kontrolü"
-description: "Kartlı kelime çalışması kullanmadan önce, yazılacak içeriğin kapsamını, sayısını, bağlantı şekli, yüz-arka kullanım şekli, yerini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Kelime Kartlarını Almadan Önce Kontrol — Yazacağınız İçerik ve Bağlama Şekli"
+description: "Kelime kartları kullanmaya başlamadan önce yazacağınız içeriğin kapsamını, kart sayısını, bağlama şeklini, ön-arka kullanımını, yerleşimi ve fiyat koşullarını kontrol etmek için adımlar."
 category: learn
 translation_key: flashcard-checklist
 lang: tr
 permalink: /tr/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ezilecek içeriği küçük kartlara ayırıp taşınabilir hale getirmek istediğinizde, kartlı kelime çalışması kullanmayı düşünebilirsiniz. Bir kartta yazılacak miktar ve bağlantı şekli kararlandığında kullanım kolaylığı değişir. Defterde toplanma şekli için Defter Kullanmadan Önce Kontrol ve işaretleme şekli için Parlak Kalem Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Aynı zamanda okunması önerilen: Hafıza Kartı Kullanmadan Önce Kontrol — Ezilecek Kapsamın ve Saklama Şeklinin Kontrolü ve Japonca Sözlük Kullanmadan Önce Kontrol — Aranacak Kelimenin ve Arama Şeklinin Kontrolü. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Hatırlamak istediğiniz içeriği küçük kartlara ayırmak onları taşımayı ve gözden geçirmeyi kolaylaştırır. Kelime kartlarında kullanım kolaylığı, her karta yazılacak miktara ve kartların nasıl bağlanacağına karar verilip verilmemesine göre değişir. Defterde düzenlemek için defter satın alma öncesi kontrol listesine, işaretleyip gözden geçirmek için [fosforlu kalem satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Satın almadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Yazılacak içerik kapsamı | Bir kartta yazılacak içerik ve miktar belirlenmiş mi? |
-| Sayfa sayısı | Hazırlanacak kart sayısı belirlenmiş mi? |
-| Bağlantı şekli | Halkalı zincir sırası anlaşılıyor mu? |
-| Yüz-arka kullanım şekli | Ön yüzde soru, arka yüzde cevap yazılacak mı kararlaştırılmış mı? |
-| Yer | Kartların konulacak yer temin edilmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Yazılacak içerik kapsamı | Her karta ne yazılacağına ve ne kadar yazılacağına karar verilip verilmediği |
+| Kart sayısı | Hazırlanacak kart sayısının belirlenip belirlenmediği |
+| Bağlama şekli | Halkanın geçirilme sırasının net olup olmadığı |
+| Ön-arka kullanımı | Sorunun öne, cevabın arkaya yazılmasına karar verilip verilmediği |
+| Yerleşim | Kartları koymak için alan olup olmadığı |
+| Fiyat koşulları | Fiyat gösteriminin ve gerçek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonra
 
-Kartları ters çevirin, bağlantı sırasıyla geri dönebildiğinizi görün. Geri döndürmek zor görünürse, bağlamadan önce sırayla sıralayıp doğrulayın. Yazma sırası geniş olduğunda, bir karta yazılan miktarı azaltın.
+Kartları çevirin ve bağlandıkları sıraya geri döndürüp döndüremediğinizi görün. Geri döndürmek zorsa bağlamadan önce sıraya dizip kontrol edin. Yazmak dar geliyorsa her karta yazdığınız miktarı azaltın.
 
 ## Özet
 
-- Kullanmadan önce yazılacak içeriğin kapsamını, sayısını, bağlantı şekli, yüz-arka kullanım şekli, yerini ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, kartları ters çevirip bağlantı sırasıyla geri dönebildiğinizi görün
-- Geri döndürmek zor görünürse, bağlamadan önce sırayla sıralayıp doğrulayın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Almadan önce yazacağınız içeriği, kart sayısını, bağlama şeklini, ön-arka kullanımını, yerleşimi ve fiyat koşullarını kontrol edin
+- Aldıktan sonra kartları çevirip bağlama sırasına geri döndürebildiğinizi doğrulayın
+- Geri döndürmek zorsa bağlamadan önce sırayı kontrol edin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

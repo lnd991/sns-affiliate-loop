@@ -1,52 +1,54 @@
 ---
 layout: post
-title: "e�evre birim de�zenleme ve USB hub see�imi  Emasa kablosunun azaltılması"
-description: "Evden e�alışmada artan e�evre birimler ve kablolar de�zenlenir, USB hub see�iminde kontrol edilecek konular ae�ıklanır."
+title: "Çevre birimleri düzenleme ve USB hub seçimi — masa kablolarını azaltma"
+description: "Evden çalışırken çoğalan çevre birimleri ve kabloların düzenlenmesi, USB hub seçerken kontrol edilecek noktalar."
 category: device
 translation_key: iteration-105-home-office-peripherals
 lang: tr
 permalink: /tr/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Fare, klavye, dıŁEse�re�ce�, kamera gibi e�evre birimler arttıke�a kablo da artar. USB hub kullanıldığında bağlantılar toplanabilir ancak see�im yanlıŁEyapıldığında hız e�ıkmayabilir veya şarj olamayabilir durum da ortaya e�ıkar. Burada de�zenleme adımları ve hub kontrol noktaları ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Fare, klavye, harici disk ve kamera gibi çevre birimleri ekledikçe kablolarınız da çoğalır. USB hub bağlantılarınızı bir araya toplayabilir, ama yanlış olanı seçmek yavaş hızlar veya şarj olmayan cihazlarla kalmanıza neden olabilir. Burada toparlama adımlarını ve hub için kontrol edilecek noktaları düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�evre birim de�zenleme adımları
+## Çevre birimlerini düzenleme adımları
 
-1. **Te�me�ne� e�ıkar**: masa etundaki cihazlar ve kablolar kontrol edilir.
-2. **Kullanım sıklığıyla be�le�ne�r**: ge�nle�k kullanılanlar, bazen kullanılanlar, kullanılmayanlar olarak be�le�ne�r.
-3. **Se�rekli bağlanma ve e�ıkartma ayrılır**: se�rekli bağlı tutulan cihazlar ve gerekli olduğunda yalnızca bağlananlar ayrılır.
-4. **Kablolar etiketlenir**: hangi cihaza bağlandığı belli olur.
+1. **Her şeyi çıkarın**: Masanızın çevresindeki ekipman ve kabloları kontrol edin.
+2. **Kullanım sıklığına göre ayırın**: Her gün kullandıklarınızı, ara sıra kullandıklarınızı ve kullanmadıklarınızı ayırın.
+3. **Sürekli bağlı olanları ihtiyaç anında bağlananlardan ayırın**: Sürekli takılı kalan ekipmanı yalnızca gerektiğinde bağladıklarınızdan ayırın.
+4. **Kablolarınızı etiketleyin**: Her kablonun hangi cihaza ait olduğunu netleştirin.
 
-Kullanılmayan cihazlar e�ekmece veya başka bir depolama yerine taşınır. Masa e�ste�nde yalnızca mevcut iŁEie�in kullanılanlar bırakılır.
+Kullanmadığınız ekipmanı çekmeceye veya başka bir saklama alanına kaldırın. Masada yalnızca mevcut işiniz için gerekeni bırakın.
 
-## USB hub see�imi
+## USB hub nasıl seçilir
 
-- **Port sayısı ve te�re�**: USB-A ve USB-C kombinasyonu, ge�re�nte� e�ıkışı olup olmadığı kontrol edilir. Eksik portu tamamlamak ie�in mi yoksa toplamak ie�in mi kullanıldığına ge�re see�im değişir.
-- **Aktarım hızı**: dıŁESSD veya be�ye�k dosya işleniyorsa, USB 3.0 ve e�zeri gibi hız ge�sterimi kontrol edilir. Bağlı cihaz tarafı da aynı standartı desteklemelidir.
-- **Şarj kapasitesi**: dize�ste� bilgisayar şarj edilirken kullanılacaksa, ge�e� teslimi uyumu ve sağlanan ge�e� ge�sterimi kontrol edilir.
-- **Isı ve kararlılık**: ke�e�e�k hublar ısınabilir durumda olabilir. Se�rekli kullanım kararlılığı e�re�n ae�ıklamasında kontrol edilir.
-- **Yerleştirme ye�ntemi**: masaya sabitlenebilen tip, kablonun kısa olduğu tip vb. kablolanması kolay forma see�ilir.
+- **Bağlantı noktası sayısı ve türleri**: USB-A ve USB-C bağlantı noktalarının dağılımını ve görüntü çıkışının desteklenip desteklenmediğini kontrol edin. Eksik portları mı eklemek istiyorsunuz yoksa bağlantılarınızı mı birleştirmek istiyorsunuz, seçiminizi bu değiştirir.
+- **Aktarım hızı**: Harici bir SSD veya büyük dosyalarla çalışıyorsanız USB 3.0 veya üzeri gibi hız değerini kontrol edin. Bağladığınız cihazların da aynı standardı desteklemesi gerekir.
+- **Güç sağlama kapasitesi**: Dizüstü bilgisayarınızı kullanırken şarj etmek istiyorsanız Power Delivery desteğini ve nominal güç çıkışını kontrol edin.
+- **Isı ve kararlılık**: Küçük hub'lar ısınabilir. Sürekli kullanımda kararlılığı için ürün bilgilerini kontrol edin.
+- **Kurulum biçimi**: Masaya sabitlenebilen tür veya kısa kablo çıkışlı tür gibi kablolaması kolay bir şekil seçin.
 
-## Kabloların toplanması
+## Kabloları bir araya toplama
 
-- kablo bandı masanın arka tarafına takılır, zeme doğrudan e�rte�lmez
-- klip ile masanın kenarına boyunca sabitlenir, asılmamalıdır
-- ge�e� kablosu ve veri kablosu me�mke�n olduğunca ayrı tutulur
-- fazla kablo gevşeke�e toplanıp sabitlenir
+- Kablolar doğrudan zeminde dolaşmasın diye masanın altına kablo tepsisi takın
+- Kabloları sarkmasın diye klipslerle masanın kenarından geçirin
+- Güç kabloları ile veri kablolarını mümkün olduğunca ayrı tutun
+- Artan kabloyu gevşek bağlayın ve sabitleyin
 
-Kablolama detayları kablo de�zenleme makalesi ile, ge�e� etrafındaki kontrol ge�e� ve priz makalesi ile ilgili olarak incelenebilir.
+Kablolama ayrıntıları için kablo düzenleme makalesine, güç bağlantılarını kontrol etmek için güç ve priz makalesine de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- cihazlar kullanım sıklığıyla ve se�rekli bağlanma/e�ıkartma ile be�le�ne�r
-- hub port sayısı, te�re�, hızı, şarj kapasitesi, ısıyla see�ilir
-- bağlı cihaz tarafının standartı da kontrol edilir
-- bandı ve klip ile kablolar toplanır, ayak alanı ge�venli tutulur
+- Ekipmanı kullanım sıklığına ve sürekli bağlı olup olmamasına göre ayırın
+- Hub'ı port sayısı ve türleri, hız, güç sağlama kapasitesi ve ısıya göre seçin
+- Bağladığınız cihazların aynı standardı desteklediğini de kontrol edin
+- Kabloları tepsi ve klipslerle toplayın ve ayaklarınızın güvenliğini koruyun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

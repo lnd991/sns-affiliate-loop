@@ -1,50 +1,52 @@
 ---
 layout: post
-title: "Yan iŁEbilgi toplama ve pazar araştırması  Earaştırma sırası ve bilgi değerlendirme"
-description: "Yan iŁEplanı ie�in bilgi toplama ve pazar araştırması hakkında, araştırma sırası ve bilginin değerlendirilmesi de�zenlenir."
+title: "Yan iş için bilgi toplama ve pazar araştırması — araştırma sırası ve bilgiyi değerlendirme"
+description: "Yan iş planlamasında kullanılan bilgi toplama ve pazar araştırmasının sırasını ve bilginin nasıl değerlendirileceğini düzenler."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: tr
 permalink: /tr/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Evden e�alışma veya yan iŁEbaşlatılırken, bilgi toplama ve pazar araştırması başarının anahtarıdır. evde başlatılan yan işi desteklemek ie�in araştırma ye�ntemi ve bilgiyi kullanan karar alma se�reci e�nerilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışmaya veya yan işe başlarken bilgi toplama ve pazar araştırması başarının anahtarıdır. Bu makale, evden yan iş başlatmayı destekleyen araştırma yöntemlerini ve bilgiyi kullanarak karar verme sürecini önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Bilgi toplamaya ilişkin temel ilkeler
+## Bilgi toplamanın temelleri
 
-- **Kendi analizi**: kendi beceri, ilgi, ge�e�le� yan, zaman, kaynaklar belirlenir. yan iŁEye�ne�ne� belirlemek ie�in temel oluşturur.
-- **Pazar araştırması**: hedef pazarın be�ye�kle�ğü, be�ye�me eğilimi, rekabet durumu, me�şteri ihtiyacı belirlenir. pazar araştırma ye�ntemi (anket, me�lakat, ae�ık veri analizi vb.) de�şüne�lebilir.
-- **Rekabet analizi**: mevcut hizmet veya yan iŁErekabet durumu analiz edilir, ayrıcalık fakte�re� de�şüne�lebilir.
+- **Kendini analiz**: Kendi becerilerinizi, ilgi alanlarınızı, güçlü yönlerinizi, zamanınızı ve kaynaklarınızı anlayın. Bu, yan işinizin yönünü belirlemeniz için temel oluşturur.
+- **Pazar araştırması**: Hedef pazarın büyüklüğünü, büyüme eğilimlerini, rekabet durumunu ve müşteri ihtiyaçlarını anlayın. Anketler, görüşmeler ve kamuya açık verilerin analizi gibi pazar araştırma yöntemlerini değerlendirin.
+- **Rakip analizi**: Mevcut hizmetleri ve yan işlerdeki rekabet durumunu analiz edin ve sizi farklılaştıracak faktörleri değerlendirin.
 
-## Araştırma ye�re�şü
+## Araştırma nasıl yürütülür
 
-- **Araştırma amacı belirlenmesi**: araştırma amacı netleştirilir, gerekli bilgiler e�nceliklendirilir.
-- **Bilgi kaynağı belirlenmesi**: resmi istatistik, sekte�r raporu, kullanıcı me�lakatı, uzman ge�re�şü gibi e�eşitli kaynaklardan bilgi toplanır.
-- **Veri de�zenleme**: toplanan bilgi de�zenlenir, kalıp veya ipucu e�ıkarılır. araştırma sonue�ları kullanılarak varsayım oluşturulur.
+- **Araştırma amacını belirleme**: Araştırmanın amacını netleştirin ve ihtiyaç duyduğunuz bilgilere öncelik verin.
+- **Kaynakları belirleme**: Resmi istatistikler, sektör raporları, kullanıcı görüşmeleri ve uzman görüşleri gibi çeşitli kaynaklardan bilgi toplayın.
+- **Verileri düzenleme**: Topladığınız bilgileri düzenleyin, kalıpları ve çıkarımları belirleyin. Araştırma sonuçlarını kullanarak varsayımlar oluşturun.
 
-## Araştırma ve e�ğrenmenin entegrasyonu
+## Araştırma ve öğrenmeyi bütünleştirme
 
-- **e�ğrenme ve araştırma de�nge�se�**: araştırma ile elde edilen sorun veya ihtiyae�, e�ğrenme konusuna yansıtılır, gerekli beceri e�ğrenilir (evden e�alışma ve yan iŁEie�in e�ğrenme alışkanlığı ile ilgili olarak da bakabilirsiniz).
-- **Uygulama ve geri bildirim**: araştırma veya plana dayanarak, ke�e�e�k bir uygulama (test) yapılır, geri bildirim alınır ve plan ge�ncellenir (evden yan iŁEbaşlatma ile ilgili olarak da bakabilirsiniz).
-- **Se�rekli araştırma**: pazar veya ihtiyae�taki değişikliklere ge�re, se�rekli bilgi toplanma ve araştırma yapılır.
+- **Öğrenme ve araştırma döngüsü**: Araştırma yoluyla belirlenen sorunları ve ihtiyaçları öğrenme temalarınıza yansıtın ve ihtiyaç duyduğunuz becerileri öğrenin (evden çalışma ve yan iş için öğrenme alışkanlıklarına da bakabilirsiniz).
+- **Uygulama ve geri bildirim**: Araştırmanıza ve planlarınıza dayanarak küçük uygulamalar (testler) yapın, geri bildirim alın ve planı güncelleyin (evden yan iş başlatmaya da bakabilirsiniz).
+- **Sürekli araştırma**: Pazardaki ve ihtiyaçlardaki değişikliklere göre bilgi toplamaya ve araştırma yapmaya devam edin.
 
-## Ev ortamı ve araştırma arasındaki ilişki
+## Ev ortamı ve araştırma
 
-- **Araştırma ie�in ortam**: odaklanma ortamı (evden e�alışma odaklanması ile ilgili olarak da bakabilirsiniz) de�zenlenir, araştırma ve e�ğrenmeye konsantre edilebilecek ortam sağlanır.
-- **Zaman ye�netimi**: araştırma ve e�ğrenme zamanı planlı olarak sağlanır, ana iŁEile yan iŁEbirden ye�re�te�le�r (evden e�alışma iŁEyaşam dengesi ile ilgili olarak da bakabilirsiniz).
+- **Araştırma için ortam**: Konsantrasyon için bir ortam hazırlayın (evden çalışmada odaklanmaya da bakabilirsiniz) ve araştırma ile öğrenmeye odaklanabileceğiniz bir ortam sağlayın.
+- **Zaman yönetimi**: Araştırma ve öğrenme için zaman planlayın ve ayırın; bunu ana işiniz ve yan işinizle dengeleyin (evden çalışmada iş-yaşam dengesine de bakabilirsiniz).
 
-## e�zet
+## Özet
 
-- kendi analizi ve pazar araştırmasıyla yan iŁEye�ne� ve hazırlık netleştirilir
-- araştırma amacı belirlenir, bilgi kaynağı belirlenir ve veri de�zenlenir
-- araştırma sonucu e�ğrenme konusuna yansıtılır, uygulama ve geri bildirimle plan ge�ncellenir
-- se�rekli araştırma ve e�ğrenme ile pazar değişikliğe uyulur
-- ev ortamı (ergonomik arae�lar ile evden e�alışma odaklanması) ve zaman ye�netimi (evden e�alışma iŁEyaşam dengesi ile evden yan iŁEbaşlatma) birleştirilerek ye�re�te�le�r
+- Kendini analiz ve pazar araştırmasıyla yan işinizin yönünü ve hazırlığını netleştirin
+- Araştırma amacını belirleyin, kaynakları belirleyin ve verileri düzenleyin
+- Araştırma sonuçlarını öğrenme temalarına yansıtın ve uygulama ile geri bildirim yoluyla planı güncelleyin
+- Sürekli araştırma ve öğrenmeyle pazar değişikliklerine uyum sağlayın
+- Ev ortamınızı ([ergonomi aksesuarları](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), evden çalışmada konsantrasyon) ve zaman yönetimini ([evden çalışmada iş-yaşam dengesi](/sns-affiliate-loop/tr/2026/12/09/iteration-113-home-office-work-life-balance/); evden yan iş başlatma) birleştirin ve uygulamaya koyun
 
 ## Kaynaklar
 
-- He�ke�met İstatistikleri Genel Penceresi (e-Stat): [sayfa](https://www.e-stat.go.jp/) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- e-Stat (Devlet İstatistikleri Genel Portalı): [sayfa](https://www.e-stat.go.jp/) (kontrol edildi: 2026-12-10)
+- Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu istihdam»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

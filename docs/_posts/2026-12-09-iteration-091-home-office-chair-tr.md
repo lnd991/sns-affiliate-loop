@@ -1,46 +1,48 @@
 ---
 layout: post
-title: "Evden e�alışma masa sandalyesi ve ergonometrik  Eoturma rahatlığı ve fiziksel dikkat"
-description: "Evden e�alışma masa sandalyesi hakkında, oturma ye�zeyi, sırt tarafı ve kol tutucu ayarlama noktaları ve see�im de�zenlenir."
+title: "Evden çalışma için masa sandalyesi ve ergonomi — konfor ve bedeninize özen"
+description: "Evden çalışma için masa sandalyesi seçimi; oturma yüzeyi, sırt dayanağı ve kolçakların ayar noktalarının düzenlenmesi."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: tr
 permalink: /tr/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada uzun se�reli oturma işi, omurga ağrısı, omuz ağrısı ve kan akışına neden olabilir. Uygun masa sandalyesi see�imi ve ergonometrik oturma şekli ile fiziksel ye�k azaltılır ve iŁEverimliliği artırılır. Burada arae� ve ye�ntem de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken uzun süre oturmak bel ağrısına, omuz tutulmasına ve kan dolaşımının bozulmasına yol açabilir. Bu makale, uygun bir masa sandalyesi seçmeniz ve ergonomik oturma alışkanlığı kazanmanız için bedeninizdeki yükü azaltan araç ve yöntemleri düzenler. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Masa sandalyesi see�imi
+## Masa sandalyesi nasıl seçilir
 
-- **Ayarlama e�zelliği**: oturma ye�zeyi ye�ksekliği, kol tutucu ye�ksekliği ve ae�ısı, geriye eğme e�zelliğinin ayarlama aralığı olup olmadığı kontrol edilir. Kendi fiziksel boyutuna uygun hassas ayar yapılabilir olması e�nemlidir.
-- **Yumuşaklık**: oturma ye�zeyi yastık kalınlığı ve sertliği, uzun se�re oturulurken yorgunluğu azaltacak denge olup olmadığı kontrol edilir. De�şük refleksli veya ye�ksek refleksli ke�pe�k te�rleri vardır.
-- **Sırt tarafı şekli**: omurganın doğal eğrisini destekleyen şekil olup olmadığı, geriye eğmeyle sırt tarafı ae�ısının değişip değişmediği kontrol edilir. Lomber destek (omurga desteği) varlığı da e�nemlidir.
-- **Tekerlekler ve taban**: tekerleklerin kayıştığı ve tabanın kararlılığı kontrol edilir. Zemin malzemesine uygun tekerlek see�ilir, 5 ayak taban devrilme riskini azaltır.
+- **Ayar özellikleri**: Oturma yüksekliği, kolçak yüksekliği ve açısı ile geriye yatma işlevi için ayar aralığı olup olmadığını kontrol edin. Kendi beden ölçülerinize göre ince ayar yapılabilmesi önemlidir.
+- **Yastıklama**: Oturma yüzeyinin kalınlığı ve sertliği, uzun süre otursanız bile yorulmamanızı sağlayacak dengede mi kontrol edin. Düşük esnekli ve yüksek esnekli sünger türleri vardır.
+- **Sırt dayanağının şekli**: Şeklin omurganızın doğal eğrisini destekleyip desteklemediğini ve geriye yatma ile sırt dayanağı açısının değişip değişmediğini kontrol edin. Bel desteğinin bulunması da önemlidir.
+- **Tekerlekler ve taban**: Tekerleklerin akıcı dönüp dönmediğini ve tabanın ne kadar kararlı olduğunu kontrol edin. Zemin malzemenize uygun tekerlek seçin; beş ayaklı taban devrilme riskini azaltır.
 
-## Ergonometrik oturma şekli
+## Ergonomik oturma
 
-- **Oturma ye�ksekliği**: dirsek yaklaşık 90 derece olur ve ayak tabanının yerde olduğu ye�kseklikle ayarlanır. Masa ye�ksekliği ile de denge kontrol edilir.
-- **Ayak yerleştirme**: ayak tabanının yerde e�ıkmaması durumunda, ayak destekleme (ayak destekleme) kullanılır. Ayak, dirsek ye�ksekliği e�zerinde aşağı de�şmez.
-- **Ekran konumu**: ekranın e�st kenarı ge�re�ŁEye�ksekliği veya biraz aşağıya ayarlanır, boynyza ye�k azaltılır. Masa sandalyesinin geriye eğme e�zelliğiyle birlikte kullanıldığında, poste�r değişikliği daha kolay yapılır.
-- **Sıklıkla poste�r değişikliği**: 1 saatte bir kalkmak veya oturma ye�zeyi ae�ısını hassas ayarlamak gibi, de�zenli olarak poste�r değişen alışkanlık edinilir.
+- **Oturma yüksekliği**: Dizleriniz yaklaşık 90 derece olacak ve ayak tabanlarınız yere basacak şekilde yüksekliği ayarlayın. Masa yüksekliği ile dengeyi de kontrol edin.
+- **Ayak yerleşimi**: Ayak tabanlarınız yere yetişmiyorsa ayak desteği kullanın. Ayaklarınızın diz yüksekliğinin altına düşmemesine dikkat edin.
+- **Ekran konumu**: Ekranın üst kenarını göz hizasına veya biraz altına ayarlayarak boynunuzdaki yükü azaltın. Masa sandalyesinin geriye yatma işleviyle birlikte kullandığınızda duruşunuzu değiştirmek kolaylaşır.
+- **Sık sık duruş değiştirme**: Her saat başı ayağa kalkmak veya oturma açısına ince ayar yapmak gibi, duruşunuzu düzenli olarak değiştirme alışkanlığı edinin.
 
 ## Masa ortamıyla birlikte kullanım
 
-- **Masa ye�ksekliği**: sandalyenin ayarlama aralığı ile masa ye�ksekliğinin uygun olup olmadığı kontrol edilir. Ayakta e�alışma masası ile birlikte kullanıldığında, ye�kseltme mekanizmasının akıcı e�alışıp e�alışmadığı kontrol edilir.
-- **Kablo ye�netimi**: sandalye tekerleklerinin kabloları sarmamasını e�nlemek ie�in kablo de�zenleme makalesinde ae�ıklanan ye�ntemle kablolar sabitlenir.
-- **Kol tutucu ve masa arası boşluk**: kol tutucu genişliği ve masa derinliği ile yeterli e�alışma alanı sağlanıp sağlanmadığı kontrol edilir.
+- **Masa yüksekliği**: Sandalyenin ayar aralığının masa yüksekliğiyle uyumlu olup olmadığını kontrol edin. Ayakta çalışma masası ile birlikte kullanmayı düşünüyorsanız, yükseltme mekanizmasının yukarı ve aşağı akıcı hareket edip etmediğini kontrol edin.
+- **Kablo yönetimi**: Sandalye tekerleklerinin kablolara takılmasını önlemek için kabloları, kablo yönetimi makalesinde anlatılan yöntemle sabitleyin.
+- **Kolçaklar ve masa arasındaki boşluk**: Kolçakların genişliği ve masanın derinliği ile yeterli çalışma alanı sağlanıp sağlanamadığını kontrol edin.
 
-## e�zet
+## Özet
 
-- Kendi fiziksel yapısına uygun ayarlama e�zelliği olan masa sandalyesi see�ilir, ye�kseklik ve ae�ı optimize edilir
-- Ergonometrik oturma şekli (dirsek 90 derece, ayak tabanı yerde, ekran ge�re�ŁEkonumu) uygulanır
-- De�zenli poste�r değişikliği alışkanlığı kazanılır ve ayak destekleme ile kan akışı desteklenir
-- Masa ortamı (ye�kseklik, kablo, ekran konumu) ile birlikte total e�alışma alanı de�zenlenir
+- Bedeninize uygun ayar özellikleri olan bir masa sandalyesi seçin ve yükseklik ile açıları optimize edin
+- Ergonomik oturmayı uygulayın (dizler 90 derece, ayak tabanları yerde, ekran göz hizasında)
+- Düzenli duruş değiştirmeyi alışkanlık hâline getirin ve ayak desteğiyle kan dolaşımını destekleyin
+- Masa ortamınızla (yükseklik, kablolar, ekran konumu) birlikte tüm çalışma alanınızı düzenleyin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)

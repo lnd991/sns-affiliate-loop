@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Mantar Pano Kullanmadan Önce Kontrol — Sabitlenecek Şeylerin ve Yüzey Bakımının Kontrolü"
-description: "Mantar pano kullanmadan önce, sabitlenecek şeylerin kapsamını, gümüş pin türünü, yerini, boyutunu, yüzey bakımını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Mantar pano satın almadan önce kontrol — asılacaklar ve yüzey bakımının kontrolü"
+description: "Mantar pano kullanmaya başlamadan önce asılacak şeylerin kapsamını, raptiye türünü, yerini, boyutunu, yüzey bakımını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
 category: desk
 translation_key: cork-board-checklist
 lang: tr
 permalink: /tr/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Notlar ve takvimler duvara yapıştırıldığında görme sıklığı artar. Mantar pano, sabitlenecek şeylerin ağırlığı ve gümüş pin türüne göre kullanım kolaylığı değişir. Sıkma pimi seçimi için Sıkma Pimi Kullanmadan Önce Kontrol ve yapışkan not ipuçları için Yapışkan Not Defteri Kullanmadan Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Notları ve programları duvara asmak, gözünüze çarpma sıklığını artırır. Mantar panoda asılan şeylerin ağırlığının raptiye türüne uyup uymaması, kullanım rahatlığını değiştirir. Raptiye seçimi için raptiye satın almadan önceki kontrol, asacağınız notlar için fikir olarak da [yapışkan not satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) yazısına göz atabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Ne onaylanacak |
 | --- | --- |
-| Sabitlenecek şeyler kapsamı | Sabitlenecek kağıt veya fotoğraf türleri belirlenmiş mi? |
-| Gümüş pin türü | Kullanılacak gümüş pinin baş şekli anlaşılıyor mu? |
-| Yer | Duvar veya masada yerleştirilecek yer temin edilmiş mi? |
-| Boyut | Yapıştırılmak istenen miktara uygun boyut mu? |
-| Yüzey bakımı | Mantak tirşaklarının temizleme yöntemi anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Asılacakların kapsamı | Asacağınız kâğıt ve fotoğraf türlerine karar verdiniz mi |
+| Raptiye türü | Kullanacağınız raptiyelerin baş şeklini biliyor musunuz |
+| Yer | Duvar veya masada yer ayırdınız mı |
+| Boyut | Boyut, asmak istediğiniz miktara uygun mu |
+| Yüzey bakımı | Mantar kırıntılarının nasıl temizleneceğini biliyor musunuz |
+| Fiyat koşulları | Fiyatın nasıl gösterildiğini ve gerçekte ödenecek toplam tutarı anlayabiliyor musunuz |
 
-## Kullanımdan sonraki kontrol
+## Satın aldıktan sonra
 
-Yapıştıktan sonra birkaç gün bekleyin, sabitlenecek şeylerin düşüp düşmediğini görün. Düşüyorsa, gümüş pini daha derin yazın veya yapıştırılan yeri değiştirin. Yüzey örgüye başladığında, aynı yere devam etmeyin, konumu değiştirin.
+Astıktan sonra birkaç gün bekleyip astığınız şeylerin düşüp düşmediğine bakın. Düşüyorlarsa raptiyeleri daha derine batırın veya yerlerini değiştirin. Yüzey yıpranmaya başladığında aynı noktaya batırmaya devam etmeyin; konumu kaydırın.
 
 ## Özet
 
-- Kullanmadan önce sabitlenecek şeyleri, gümüş pin türünü, yerini, boyutunu, yüzey bakımını ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra birkaç gün bekleyin, sabitlenecek şeylerin düşüp düşmediğini görün
-- Düşüyorsa, gümüş pini daha derin yazın veya yapıştırılan yeri değiştirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce asılacakları, raptiye türünü, yeri, boyutu, yüzey bakımını ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra birkaç gün bekleyip astıklarınızın düşüp düşmediğine bakın
+- Düşüyorlarsa raptiyeleri daha derine batırın veya yerlerini değiştirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Haksız Primler ve Yanıltıcı Gösterimlere Karşı Kanun vb.": [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Tele çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz": [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

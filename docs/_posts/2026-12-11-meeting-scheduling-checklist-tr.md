@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Toplantı tarihi ayarlama — toplantı tarih önerisi ve kontrol maddeleri"
-description: "Evden çalışma sırasında toplantı tarihi ayarlarken, tarih önerilerinin belirlenmesi, süre ve öncesindeki/sonrasındaki boşluk, yanıt süresi ve değişiklik durumunda iletişim prosedürünü düzenliyoruz."
+title: "Toplantı tarihi nasıl ayarlanır — aday tarihlerin önerilmesi ve kontrol edilecekler"
+description: "Evden çalışırken toplantı tarihi önerirken süre ile öncesi ve sonrası boşluk, yanıt süresi ve değişikliklerin katılımcılara nasıl bildirileceği dahil kontrol edilecek noktalar."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: tr
 permalink: /tr/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-Evden çalışmada müşteri veya ilişki sahipleriyle toplantı tarihi ayarlamak zaman alabilir. Tarih önerilerinin belirlenmesi ve onay prosedürünü önceden karar vermek iletişim tur sayısını azaltmaya yardımcı olur. Günün düzenlenmesi için evden çalışma zaman yönetimi ve müşteri iletişimi kaydı için evden çalışma müşteri iletişimi sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Tarih Önerisinin Belirlenmesinden Önce Kontrol Maddeleri
+Evden çalışırken müşterilerle ve diğer paydaşlarla toplantı tarihi ayarlamak zaman alabilir. Aday tarihlerin nasıl önerileceğini ve teyit adımlarını önceden belirlemek, yazışma sayısını azaltabilir. Gününüzü düzenlemek için evden çalışmada zaman yönetimi yazısına, müşteri görüşmelerini kaydetmek için evden çalışmada müşteri iletişimi yazısına bakabilirsiniz.
 
-Tarih önerilerini sunmadan önce aşağıdaki maddeleri kontrol edin.
+## Aday tarihleri önermeden önce kontrol edilecek maddeler
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+Aday tarihleri önermeden önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol edilecek madde | Teyit edilecek nokta |
 | --- | --- |
-| Amaç ve süre | Toplantının amacı ve planlanan sürenin katılımcılara iletildiği |
-| Tarih önerileri | Başlangıç ve bitişinin bildiği birden fazla tarih önerisinin sunulduğu |
-| Önceki ve sonraki boşluk | Önceki ve sonraki etkinliklerle çakışmamak için boşluğun temin edildiği |
-| Yanıt süresi | Önerilere yönelik yanıt süresinin netleştirildiği |
-| Paylaşım kapsamı | Takvimde gösterilen bilginin kapsamının katılımcılarla paylaşıldığı |
-| Değişiklik ve iptal | Tarih değişikliği veya durdurma durumunda iletişim yönteminin belirlendiği |
+| Amaç ve süre | Toplantının amacı ve planlanan sürenin katılımcılara iletilip iletilmediği |
+| Aday tarihler | Başlangıç ve bitiş saatleri net birden fazla aday tarihin önerilip önerilemeyeceği |
+| Öncesi ve sonrası boşluk | Aday tarihlerin önceki ve sonraki etkinliklerle çakışmaması için boşluk bırakılıp bırakılmadığı |
+| Yanıt süresi | Adaylara yanıt verme son tarihinin belirtilip belirtilmediği |
+| Paylaşım kapsamı | Takvimde gösterilen bilgilerin kapsamının katılımcılarla paylaşılıp paylaşılmadığı |
+| Değişiklik ve iptal | Saat değişikliği veya iptal için iletişim yönteminin belirlenip belirlenmediği |
 
-## Ayarlama Süreci
+## Tarih ayarlama nasıl ilerler
 
-Önce toplantının amacı ve süresi iletilir, tarih önerileri sunulur. Yanıt süresi netleştirilir, karar verilen tarih katılımcılara onaylayarak iletilir. Değişiklik gerekirse erken aşamada iletişim kurulur ve yeni tarih önerileri sunulur. Takvimde gösterilen bilgi, iş gereği gereken kapsamda tutulur.
+Önce toplantının amacını ve süresini iletin, aday tarihleri önerin. Yanıt süresi belirtin ve tarih kesinleşince katılımcılarla teyit edin. Değişiklik gerekirse katılımcılarla erken iletişime geçin ve yeni aday tarihler önerin. Takvimde gösterilen bilgileri iş amacı için gerekli kapsamda tutun.
 
 ## Özet
 
-- Sunmadan önce amaç ve süre, tarih önerileri, önceki ve sonraki boşluk, yanıt süresi, paylaşım kapsamı, değişiklik iletişimini kontrol edin
-- Yanıt süresini netleştirin, karar verilen tarihi katılımcılara onaylayarak iletin
-- Değişiklik veya durdurma durumunda erken iletişim kurun ve yeni tarih önerileri sunun
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Adayları önermeden önce amaç ve süreyi, aday tarihleri, öncesi ve sonrası boşluğu, yanıt süresini, paylaşım kapsamını ve değişikliklerin katılımcılara nasıl bildirileceğini kontrol edin
+- Yanıt süresi belirtin ve tarih kesinleşince katılımcılarla teyit edin
+- Değişiklik veya iptal gerekirse katılımcılarla erken iletişime geçin ve yeni aday tarihler önerin
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
-- Japonya Kişisel Verilerin Korunması Kurumu «個人情報保護法等»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Telework'ün uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Kişisel Bilgi Koruma Komisyonu «Kişisel Bilgilerin Korunması Hakkında Kanun vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-11)

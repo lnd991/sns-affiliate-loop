@@ -1,55 +1,58 @@
 ---
 layout: post
-title: "Evden e�alışma dolandırıcı e�nlemleri  Eedinmesi gereken minimum e�nlemler"
-description: "Evden iŁEyapıldığında, e-posta veya web sitesi gibi dolandırıcılık ye�ntemleriyle karşılaşılabilir. Japonya İe�işleri Bakanlığı'nın vatandaşlar ie�in siber ge�venlik sitesinden dolandırıcılık e�nlemleri ae�ıklanır."
+title: "Evden çalışmada oltalama saldırılarına karşı korunma — alınması gereken asgari önlemler"
+description: "Evden çalışırken e-posta ve web sitelerini taklit eden oltalama dolandırıcılıklarıyla karşılaşabilirsiniz. Bu makale, Japonya İçişleri ve İletişim Bakanlığı'nın Vatandaşlar için Siber Güvenlik Sitesi'nde gösterilen önlemleri açıklar."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: tr
 permalink: /tr/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-Evden iŁEyapıldığında, ev ie�i cihazlar ve iletişim iŁEie�in bilgi işleme kullanılır. Bu nedenle, e-posta veya web sitesi gibi dolandırıcılık ye�ntemlerine karşı e�nlemler alınması e�nemlidir. Japonya İe�işleri Bakanlığı'nın yayınladığı «Vatandaşlar İe�in Siber Ge�venlik Sitesi»'nde dolandırıcılık ve hedefli saldırılarına ye�nelik e�nlemler ge�sterilmiştir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken iş bilgilerini evdeki cihazlar ve ağlarla işlersiniz. Bu nedenle e-posta ve web sitelerini taklit eden oltalama dolandırıcılıklarına karşı önlem almak önemlidir. Japonya İçişleri ve İletişim Bakanlığı'nın «Vatandaşlar için Siber Güvenlik Sitesi»nde oltalama dolandırıcılıklarına ve hedefli saldırılara yönelik önlemler gösterilmiştir.
 
-## Dolandırıcılığa ilişkin temel biline�
+## Oltalama dolandırıcılığı hakkında temel bilinç
 
-Dolandırıcılık, diğer birinin kimliğinden yararlanarak bilgi toplamaya veya yetkisiz erişim girişiminde bulunmaya ye�nelik bir saldırıdır. E-posta veya web sitesinde ge�venilir bir kuruluŁEveya kişi olarak ge�re�nerek kişisel bilgilerin girilmesi veya yetkisiz işlemlerin yapılması gibi ye�ntemler vardır. Evden iŁEyapıldığında, aile veya ev Wi-Fi ortamında iŁEcihazı kullanıldığından, saldırı hedefi artma eğilimi vardır.
+Oltalama dolandırıcılığı, bir başkasının kimliğine bürünerek bilgi toplamaya veya yetkisiz erişim girişiminde bulunmaya yönelik bir saldırıdır. E-postada veya web sitesinde güvenilir bir kurum ya da kişi gibi görünerek kişisel bilgilerin girilmesini veya yetkisiz işlemler yapılmasını sağlama gibi yöntemler vardır. Evden çalışırken iş cihazı evdeki aile Wi-Fi ortamında kullanıldığından, saldırganların hedefleyebileceği unsur sayısı artma eğilimindedir.
 
-## Karşıdan korunma ve e�nleme temelleri
+## Karşı koyma ve önlemenin temelleri
 
-Japonya İe�işleri Bakanlığı'nın ge�sterdiği e�nlem ye�ne� olarak, e-posta ge�nderen ve URL'nin kontrole�, şüpheli iletişimlere karşı el atma, hesap koruma, cihaz koruma, veri koruma ve yedekleme, olay anındaki ilk me�dahale bulunur. Evden e�alışıldığında, iŁEcihazında e�ok fakte�rle� kimlik doğrulamanın etkinleştirilmesi ve erişim kontrole�ne�n doğrulanması temel olarak alınır, şüpheli bir durum oluştuğunda ise hızla bildirim ve me�dahale yapılır.
+Japonya İçişleri ve İletişim Bakanlığı'nın gösterdiği önlem yönergeleri olarak e-postanın göndericisi ile URL'nin kontrolü, şüpheli iletişimlere karşı önlem alma, hesap koruma, cihaz koruma, veri koruma ve yedekleme ile olay anındaki ilk müdahale yer alır. Evden çalışırken iş cihazınızda çok faktörlü kimlik doğrulamayı etkinleştirmek ve erişim kontrolünü doğrulamak temel kabul edilir; şüpheli bir durum oluşursa hızla bildirim ve müdahale yapılır.
 
-## Yaygın ye�ntemler ve dikkat edilmesi gerekenler
+## Yaygın yöntemler ve dikkat edilmesi gerekenler
 
-Bir tıklamalı dolandırıcılık veya destek dolandırıcılığında, resmi pencereden girilmiŁEgibi iletişimle bilgi istenen ye�ntemler vardır. Bu durumda, ge�nderen adresi ve iletişim ye�nteminin kontrole�, resmi pencerede doğrulama yapılması gerekir. Yetkisiz erişimin işareti olarak, iŁEe-postasının kaybolması veya cihazın davranıŁEdeğişimi varsa, hızla tespit ve rapor yapılır.
+Tek tıkla dolandırıcılık veya destek dolandırıcılığında, resmî iletişim noktası gibi görünen iletişimlerle bilgi istenen yöntemler vardır. Bu durumda gönderen adresi ve iletişim yöntemi kontrol edilmeli, resmî iletişim noktası üzerinden doğrulama yapılmalıdır. Yetkisiz erişim belirtisi olarak iş e-postasının kaybolması veya cihazın davranışının değişmesi söz konusuysa, hızla tespit edilip bildirilir.
 
-## Şüpheli iletişime ilk me�dahale
+## Şüpheli iletişimde ilk müdahale
 
-Şüpheli bir e-posta veya iletişimle karşılaşıldığında, aşağıdaki sırayla me�dahale edilir. Linkten korkmadan, talimatlara uyulmadan e�nce, onay sırası sabitlenir.
+Şüpheli bir e-posta veya iletişimle karşılaşıldığında aşağıdaki sırayla müdahale edilir. Bağlantıyı açmadan veya talimatlara uymadan önce onay sırasını önceden sabitleyin.
 
-1. Bağlantı veya eklenti ae�ılmadan, ge�nderen adresi ve konu kontrol edilir
-2. İe�erikteki talimata dayanarak karar verilmez, resmi site veya resmi pencere ile bilgi uyumlu mu kontrol edilir
-3. Bilgi zaten girilmişse, ilgili hesabın şifresi değiştirilir
-4. İŁEcihazında kullanılıyorsa, ilgili kişilere bildirim ve aile ile bilgi paylaşımı yapılarak zarar genişlemesi e�nlenir
+1. Bağlantıyı veya eki açmadan gönderen adresini ve konuyu kontrol edin
+2. İçerikteki talimata dayanarak karar vermeyin; resmî site veya resmî iletişim noktasındaki bilgiyle uyumlu olup olmadığını kontrol edin
+3. Bilgileri zaten girdiyseniz, ilgili hesabın şifresini değiştirin
+4. İş cihazınızı ilgilendiriyorsa, ilgili kişilere bildirin ve zararın yayılmasını önlemek için ailenizle bilgi paylaşın
 
-Ye�ntem başına kontrol noktaları aşağıdaki gibidir.
+Yöntem bazında kontrol noktaları aşağıdaki gibidir.
 
-| Ye�ntem | Ge�re�nen hedef | Kontrol noktası |
+| Yöntem | Taklit ettiği şey | Kontrol noktası |
 | --- | --- | --- |
-| Dolandırıcılık e-postası | Kurum veya hizmet olarak ge�re�nen e-posta | Ge�nderen adresi ve URL'nin uyumu, resmi pencerede dayanak |
-| Destek dolandırıcılığı | Destek penceresi olarak ge�re�nen iletişim | İletişim ye�nteminin resmi olması, ekranda ge�sterilen numarayı doğrudan inanmamak |
-| Bir tıklamalı dolandırıcılık | Kullanım e�creti gibi ge�re�nen fatura | Fatura ie�eriği ve se�zleşme durumu uyumlu mu, resmi sayfa ile doğrulama |
+| Oltalama e-postası | Kurum veya hizmet gibi görünen e-posta | Gönderen adresi ile URL'nin uyumu, resmî iletişim noktasından doğrulama |
+| Destek dolandırıcılığı | Destek masası gibi görünen iletişim | İletişim yönteminin resmî olup olmadığı; ekranda gösterilen numaraya doğrudan inanmamak |
+| Tek tıkla dolandırıcılık | Kullanım ücreti gibi görünen fatura | Fatura içeriğinin sözleşme durumunuzla uyumlu olup olmadığı, resmî hesap sayfanızdan doğrulama |
 
-İlişkili olarak, evden e�alışma bilgi ge�venliği e�nlemleri ve ev Wi-Fi ge�venliğinin ayarlanması de incelenebilir.
+Ayrıca [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) ve [ev Wi-Fi güvenliğinin ayarlanması](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Evden e�alışmada dolandırıcılık nedeniyle bilgi sızıntısı veya yetkisiz erişime dikkat edilmeli
-- E-posta ge�nderen kontrole�, URL kontrole�, e�ok fakte�rle� kimlik doğrulama, hesap ye�netimi ve erişim kontrole� temel alınmalı
-- Şüpheli durumda, cihaz kontrole�, şifre değişikliği, yedekleme ve olay me�dahale adımları izlenmelidir
+- Evden çalışmada oltalama nedeniyle bilgi sızıntısına veya yetkisiz erişime dikkat edilmelidir
+- E-posta göndereninin ve URL'nin kontrolü, çok faktörlü kimlik doğrulama, hesap yönetimi ve erişim kontrolü temel alınmalıdır
+- Şüpheli bir durumda cihaz kontrolü, şifre değişikliği, yedekleme ve olaya müdahale adımları izlenmelidir
 
 ## Kaynaklar
 
-- Japonya İe�işleri Bakanlığı «Vatandaşlar İe�in Siber Ge�venlik Sitesi»: [sayfa](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (kontrol edildi: 2026-12-09)
-
+- Japonya İçişleri ve İletişim Bakanlığı «Vatandaşlar için Siber Güvenlik Sitesi»: [Vatandaşlar için Siber Güvenlik Sitesi](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (kontrol edildi: 2026-12-09)

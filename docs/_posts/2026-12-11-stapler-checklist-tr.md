@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Birleyiciyi kullanmadan önce denetim — toplanacak belge ve yerinin kontrolü"
-description: "Birleyiciyi kullanmadan önce, toplanacak belgenin kapsamını, yerini, iğnenin yerleştirilmesini, boyutunu, kullanımını ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Zımbalayıcı satın almadan önce: zımbalanacak belgelerin ve saklama yerinin kontrolü"
+description: "Zımbalayıcı satın almadan önce zımbalanacak belgelerin kapsamını, saklama yerini, zımbanın nasıl takılacağını, boyutunu, kullanımını ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım özetliyoruz."
 category: desk
 translation_key: stapler-checklist
 lang: tr
 permalink: /tr/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri birleştirmek istendiğinde birleyici kullanımı düşünülebilir. Seçmeden önce, toplanacak belgenin kapsamını ve yerinin kontrol edilmesi önemlidir. Belgeleri sırtlama yöntemi için dosya poşeti kullanımdan önce denetimi ve belgeleri kesme yöntemi için kağıt kesme makinesi kullanımdan önce denetimi makalelerine de bakabilirsiniz. İlgili makaleler olarak kağıt ağırlığı kullanımdan önce denetimi — baskılanan belge ve yerinin kontrolü ve kağıt klip kullanımdan önce denetimi — birleştirilecek belge ve yerinin kontrolü makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Belgeleri bir araya getirirken zımbalayıcı kullanmayı düşünebilirsiniz. Seçim yapmadan önce, zımbalanacak belgelerin kapsamını ve zımbalayıcıyı nerede saklayacağınızı kontrol etmek önemlidir. Belgeleri ciltleme yöntemi için [satın almadan önce dosya klasörü kontrolü](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazısına, belgeleri kesme yöntemi için [satın almadan önce kâğıt kesme makinesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) yazısına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Kontrol edilecek şey |
 | --- | --- |
-| Toplanacak belgenin kapsamı | Toplanacak belgenin türü ve sayısı belirlendi mi? |
-| Yer | Birleyicinin koyulacağı yer temin edilmiş mi? |
-| İğnenin yerleştirilmesi | İğnenin yerleştirme prosedürü anlaşılıyor mu? |
-| Boyut | Yerleştirilecek yerde sığacak boyut rehberde anlaşılıyor mu? |
-| Kullanım | Bastırma konumunun tahmini anlaşılıyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçek ödenecek toplam tutar anlaşılıyor mu? |
+| Zımbalanacak belgelerin kapsamı | Zımbalanacak belgelerin türü ve sayısı belirlendi mi? |
+| Saklama yeri | Zımbalayıcının konulacağı yer temin edildi mi? |
+| Zımbanın takılması | Zımbanın takılma prosedürü net mi? |
+| Boyut | Yerleştirilecek yerde sığacak boyut ürün bilgisinden anlaşılıyor mu? |
+| Kullanım | Zımbalanacak konumun kılavuzu net mi? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve gerçekten ödenecek toplam tutar net mi? |
 
-## Kullandıktan sonraki kontrol
+## Satın aldıktan sonra
 
-Kullandıktan sonra belgeleri birleştirip bastırma konumunun uygun olup olmadığını ve yerleştirileceğini kontrol edin. Konum uygun değilse kullanım yolunu gözden geçirin. Yer uygun değilse koyulacak yeri ayarlayın.
+Zımbalayıcıyı aldıktan sonra belgeleri zımbayıp zımbama konumunun doğru olup olmadığını ve saklama yerine sığıp sığmadığını kontrol edin. Konum hatalıysa kullanım şeklinizi gözden geçirin. Saklama yerine sığmıyorsa koyacağınız yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce belgenin kapsamını, yerini, iğnenin yerleştirilmesini, boyutunu, kullanımını ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra belgeleri birleştirip bastırma konumunun uygun olup olmadığını ve yerleştirileceğini kontrol edin
-- Konum uygun değilse kullanım yolunu gözden geçirin
+- Satın almadan önce belgelerin kapsamını, saklama yerini, zımbanın takılmasını, boyutunu, kullanımını ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra belgeleri zımbayıp zımbama konumunun doğru olup olmadığını ve saklama yerine sığıp sığmadığını kontrol edin
+- Konum hatalıysa kullanım şeklinizi gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Dürüst Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Fare satın almadan önce kontrol — el boyutuna uygun ve bağlantı yöntemi"
-description: "Fare satın almadan önce el boyutuna uygunluğu, tıklama sesini, bağlantı yöntemini, pil veya şarj olma şekli, yeri ve fiyat koşullarını kontrol etmek için adımları düzenliyoruz."
+title: "Fare satın almadan önce kontrol – elinize uyan boyut ve bağlantı yöntemi"
+description: "Fare kullanmaya başlamadan önce elinize uyan boyutu, tıklama sesini, bağlantı yöntemini, pil mi şarjlı mı olduğunu, yerleşimi ve fiyat koşullarını kontrol etmek için adım adım kılavuz."
 category: device
 translation_key: mouse-checklist
 lang: tr
 permalink: /tr/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-392.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Günlük kullanılan fare, elin boyutuna uygun olunca yorulma şekli değişir. Seçilirken tıklama sesi ve bağlantı yöntemi de birlikte kontrol edilirse satın sonrasındaki kullanım kolaylığı daha iyi hayal edilebilir. Giriş cihazlarının genel bakışı için evden çalışma fare ve klavye ve kaydırma düzenleme yöntemi için fare paketi ön kontrolü sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Her gün kullandığınız farede ne kadar yorulduğunuz, elinize uyup uymadığına bağlıdır. Seçerken tıklama sesini ve bağlantı yöntemini de kontrol etmek, satın aldıktan sonra nasıl hissedeceğinizi daha iyi hayal etmenizi sağlar. Giriş cihazlarını bir bütün olarak düşünmek için [evden çalışma için fare ve klavye](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices/) sayfasına, kaydırmayı rahatlatmak için de [fare altlığı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mouse-pad-checklist/) sayfası faydalıdır.
 
-## Satın Almadan Önce Kontrol Edilecekler
+## Satın almadan önce: nelere bakmalı
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edilecekler |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| El boyutuna uygun büyüklük | Tutulduğunda parmakların ulaştığı büyüklük |
-| Tıklama sesi | Ses büyüklüğünün kılavuzda bildiği |
-| Bağlantı yöntemi | Kablolu veya kablosuz olduğu ve alıcının varlığı |
-| Pil mi şarj mı | Enerji kaynağı türü |
-| Yer | Hareket ettirmek için boşluğun temin edildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Elinize uyan boyut | Tutuşta parmaklarınızın yetişebildiği bir boyut olup olmadığı |
+| Tıklama sesi | Ürün bilgilerinde sesin ne kadar yüksek olduğunun gösterilip gösterilmediği |
+| Bağlantı yöntemi | Kablolu mu kablosuz mu olduğu ve alıcısının bulunup bulunmadığı |
+| Pil mi şarjlı mı | Güç kaynağı türünün net olup olmadığı |
+| Yerleşim | Hareket ettirmek için yeterli alanınız olup olmadığı |
+| Fiyat koşulları | Fiyatın gösterilme şekli ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra
 
-Kullanıldıktan sonra tıklamanın çok hafif olup olmadığını ve imlecin hedef konumda durup durmadığını kontrol edin. Ağır ise fare paketinin üzerine deneyin. Pil çok erken bitiyorsa enerji kaynağı türünün kullanım amaçına uygunluğu gözden geçirilir.
+Kullandığınızda tıklamaların çok hafif olup olmadığını ve imlecin hedeflediğiniz yerde durup durmadığını kontrol edin. Ağır geliyorsa fare altlığı üzerinde deneyin. Pil hızla bitiyorsa güç kaynağı türünün kullanımınıza uygun olup olmadığını gözden geçirin.
 
 ## Özet
 
-- Satın almadan önce el boyutuna uygun büyüklük, tıklama sesi, bağlantı yöntemi, enerji kaynağı, yer ve fiyat koşullarını kontrol edin
-- Kullanıldıktan sonra tıklama ağırlığını ve imlecin durduğu yeri kontrol edin
-- Ağır ise fare paketinin üzerine deneyin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Kullanmaya başlamadan önce elinize uyan boyutu, tıklama sesini, bağlantı yöntemini, güç kaynağını, yerleşimi ve fiyat koşullarını kontrol edin
+- Kullandığınızda tıklama ağırlığını ve imlecin nasıl durduğunu kontrol edin
+- Ağır geliyorsa fare altlığı üzerinde deneyin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

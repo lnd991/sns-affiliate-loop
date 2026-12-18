@@ -1,41 +1,48 @@
 ---
 layout: post
-title: "Kartvizit dosyası kullanım öncesi denetimi — konulacak kartvizit ve saklama yeri kontrolü"
-description: "Kartvizit dosyası kullanmadan önce konulacak kartvizitin kapsamı, büyüklüğü, saklama yeri, açma-kapama yöntemi, çıkarma yöntemi ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Kartvizitlik satın almadan önce — konulacak kartvizitler ve saklama yeri kontrolü"
+description: "Kartvizitlik edinmeden önce konulacak kartvizitlerin kapsamı, boyut, saklama yeri, açma-kapama yöntemi, çıkarma yöntemi ve fiyat koşullarının nasıl kontrol edileceğini düzenliyoruz."
 category: business
 translation_key: business-card-case-checklist
 lang: tr
 permalink: /tr/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kartvizit dosyası seçmeden önce konulacak kartvizit ve saklama yeri kontrol etmek önemlidir. Kartvizit siparişi için iş kartviziti sipariş prosedürünü, evrak saklaması için evrak kutusu kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Kartvizitlik seçmeden önce içine konulacak kartvizitleri ve saklama yerini kontrol etmek önemlidir. İş için kartvizit siparişi verecekseniz iş kartviziti sipariş adımlarına, belgeleri saklamak için belge kutusu edinmeden önce kontrol yazısına bakabilirsiniz.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Konulacak kartvizit | Konulacak kartvizitin kapsamı kılavuzda anlaşılıyor mu? |
-| Büyüklük | Konulacak kartvizit büyüklüğüne uygun genişlik kılavuzda anlaşılıyor mu? |
-| Saklama yeri | Saklanacak yer ayrılmış mı? |
-| Açma-kapama yöntemi | Açma-kapama şekli kılavuzda anlaşılıyor mu? |
-| Çıkarma yöntemi | Gerekli olduğunda çıkarma şekli anlaşılıyor mu? |
-| Ücret koşulları | Ücret gösterimi ve gerçek ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| Konulacak kartvizitler | Kılavuzda konulacak kartvizitlerin kapsamı net mi? |
+| Boyut | Kılavuzda konulacak kartvizit boyutuna yeterli genişlik olduğu net mi? |
+| Saklama yeri | Saklanacağı yer ayrıldı mı? |
+| Açma-kapama yöntemi | Açma-kapama şekli kılavuzda net mi? |
+| Çıkarma yöntemi | Gerekli olduğunda kartvizitin nasıl çıkarılacağını biliyor musunuz? |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve kılavuzdan gerçekte ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanım sonrası denetim
+## Kurulum sonrası
 
-Kullandıktan sonra kartvizitin sığıp saklama yerine girdiğini onaylayın. Açma-kapama veya çıkarma zor olduğunda konulma sırası ve düzenini gözden geçirin.
+Edindikten sonra kartvizitlerin sığıp sığmadığını ve saklama yerine uyup uymadığını kontrol edin. Açma-kapama veya kartvizit çıkarma zorsa kartvizitlerin konulma sırasını ve nasıl kaldırıldığını gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce konulacak kartvizitin kapsamı, büyüklüğü, saklama yeri, açma-kapama yöntemi, çıkarma yöntemi ve ücret koşullarını kontrol edin
-- Kullandıktan sonra kartvizitin sığıp saklama yerine girdiğini onaylayın
-- Açma-kapama veya çıkarma zor olduğunda konulma sırası ve düzenini gözden geçirin
+- Satın almadan önce konulacak kartvizitlerin kapsamını, boyutu, saklama yerini, açma-kapama yöntemini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
+- Edindikten sonra kartvizitlerin sığıp sığmadığını ve saklama yerine uyup uymadığını kontrol edin
+- Açma-kapama veya kartvizit çıkarma zorsa konulma sırasını ve kaldırılma şeklini gözden geçirin
+
+İlgili yazılar: [Kartvizit klasörü satın almadan önce — cep katmanları ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/business-card-folder-checklist/)
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

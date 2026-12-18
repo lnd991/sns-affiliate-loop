@@ -1,60 +1,62 @@
 ---
 layout: post
-title: "Masa e�rte�se� ve pulse yastığı  Epulseyi destekleyen aracın see�imi"
-description: "Evden e�alışmada uzun se�reli yazı yazma sırasında pulse ye�ke�ne� e�nlemek ie�in masa e�rte�se� ve pulse yastığı see�imi de�zenlenir."
+title: "Masa matı ve bilek desteği — bileklerinizi destekleyen araçların seçimi"
+description: "Evden çalışırken uzun süre yazı yazarken bileklerinizi zorlamamak için masa matı ve bilek desteği seçimi."
 category: device
 translation_key: iteration-093-home-office-wrist-rest
 lang: tr
 permalink: /tr/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada uzun se�reli yazı yazma sırasında pulse ve e�n koluna ye�k bindi. Masa e�rte�se� ve pulse yastığı, pulseyi desteklemek veya masa ye�zeyinin yaralanmasını ve kaymasını engellemek ie�in arae�tır. Ancak, yanlıŁEkullanıldığında ye�k artabilir. Burada see�im ve kullanım de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken uzun süre yazı yazmak bileklerinizi ve ön kollarınızı zorlar. Masa matı ve bilek desteği, bileklerinizi destekleyen ve masa yüzeyinde çizilmeyi ve kaymayı önlemeye yardımcı olan araçlardır. Ancak yanlış kullanıldıklarında yükü artırabilirler. Burada nasıl seçileceklerini ve kullanılacaklarını düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Masa e�rte�se� see�imi
+## Masa matı nasıl seçilir
 
-- **Boyut**: klavyeyi ve fareyi koyduğunda rahat bırakıp bırakmadığı kontrol edilir.
-- **Kalınlık**: e�ok kalın olduğunda fare kararsız olur, e�ok ince olduğunda yumuşaklık yetersiz olur. 2-5 mm civarı hedeflenir, gere�ek kullanım koluluğuna ge�re see�ilir.
-- **Malzeme**: lastik e�re�n kaymayı azaltır, kumaŁEe�re�n el dokunumu daha yumuşak eğilimindedir.
-- **Arka ye�zey kayma e�nlemi**: masa e�zerinde hareket etmemesi kontrol edilir.
-- **Temizleme koluluğu**: kirlenme silinip alınabilir malzeme see�ilir.
+- **Boyut**: Klavye ve farenizi üzerine koyduktan sonra hâlâ yer kalıyor mu kontrol edin.
+- **Kalınlık**: Çok kalın olursa fare dengesizleşir; çok ince olursa yastıklama eksik kalır. Yaklaşık 2–5 mm'yi ölçü alın ve gerçek kullanım kolaylığına göre seçin.
+- **Malzeme**: Kauçuk kaymaya daha dirençli, kumaş ise daha yumuşak bir his verir.
+- **Kaymaz taban**: Masanın üzerinde hareket etmediğini kontrol edin.
+- **Temizlik kolaylığı**: Kiri kolayca silinebilen bir malzeme seçin.
 
-## Pulse yastığı see�imi
+## Bilek desteği nasıl seçilir
 
-- **Ye�kseklik**: klavyenin e�ne�nde, pulse doğal olarak yerleştirebileceği ye�kseklik see�ilir.
-- **Sertlik**: e�ok yumuşak olduğunda pulse boğulur, e�ok sert olduğunda basıne� hissi e�ıkar.
-- **Malzeme**: jel veya e�retan ke�pe�k, basıncı dağıtmayı kolaylaştıran malzemelerdir.
-- **Kaparın yıkama**: e�ıkarılıp yıkanabiliyorsa, temiz tutmak daha kolaydır.
-- **Konum**: klavyenin hemen e�ne�nde konur, pulse ge�e�le basılmamalıdır.
+- **Yükseklik**: Bileklerinizin klavyenin önünde doğal biçimde dinlenebileceği bir yükseklik seçin.
+- **Sertlik**: Çok yumuşak olursa bilekleriniz içine gömülür; çok sert olursa baskı hissi verir.
+- **Malzeme**: Jel ve üretan sünger basıncı kolay dağıtır.
+- **Yıkanabilir kılıf**: Kılıf çıkarılıp yıkanabiliyorsa temiz tutmak daha kolaydır.
+- **Konum**: Klavyenin hemen önüne yerleştirin ve bileklerinizi üzerine sertçe bastırmayın.
 
-## Ye�kseklik ayarlama
+## Yüksekliğin uyumlaştırılması
 
-- Sandalyeye oturulur, dirsek yaklaşık 90 derece olacak şekilde masa ayarlanır.
-- Klavye ve�cudun e�ne�ne konur.
-- Pulse yastığı, pulse kalmadığı kadar destekleyen konumda konur.
-- Yazı yazma sırasında pulse pulse yastığına bastırılmaz, hafife�e e�ste�nde gevşek tutulur.
+- Sandalyenize oturun ve dirsekleriniz yaklaşık 90 derece olacak yüksekliğe masayı ayarlayın.
+- Klavyeyi bedeninizin tam önüne yerleştirin.
+- Bilek desteğini, bilekleriniz havada kalmadan desteklenecek şekilde yerleştirin.
+- Yazarken bileklerinizi bilek desteğine bastırmayın; hafifçe üzerinde dinlendirin.
 
-Masa e�rte�se� ve pulse yastığı bir araya getirildiğinde ye�kseklik e�ok e�ıkabilir. Birleştirmeden e�nce pulse ae�ısı kontrol edilir.
+Masa matı ve bilek desteğini birlikte kullanmak yüksekliği fazla artırabilir. Birleştirmeden önce bilek açınızı kontrol edin.
 
 ## Dikkat edilmesi gerekenler
 
-- Pulse ağrısı veya karıncalanma devam ediyorsa, kullanım durdurulur ve sağlık kurumuna danışılır
-- Pulse yastığına e�ok fazla ge�venilmemeli, mola sırasında pulse hareket ettirilmeli
-- Masa e�rte�se� e�zerinde fare e�ok fazla kayabiliyorsa, fare taşması ile birlikte kullanılmalıdır
-- De�zenli olarak kapran yıkansın, toz silinsin
+- Bilek ağrısı veya uyuşma sürerse kullanmayı bırakın ve bir sağlık kuruluşuna başvurun
+- Bilek desteğine fazla güvenmeyin; molalarda bileklerinizi hareket ettirin
+- Fare masa matı üzerinde çok kayıyorsa ayrıca fare altlığı kullanın
+- Kılıfı düzenli olarak yıkayın ve tozunu silin
 
-İlişkili olarak, fare ve klavyenin see�imi ile masa ye�ksekliği ve poste�r de incelenebilir.
+Ayrıca fare ve klavye seçimi ile masa yüksekliği ve duruş makalelerine de bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Masa e�rte�se� boyut, kalınlık, kayma e�nlemi ve temizlenebilirlikle see�ilir
-- Pulse yastığı ye�ksekliği ve sertliği kontrol edilir, pulse ge�e�le basılmamalı
-- Dirsek yaklaşık 90 derece olacak ye�ksekliğe ayarlanır, pulse doğal ae�ıda tutulur
-- Ağrı veya karıncalanma devam ediyorsa kullanım durdurulur ve danışılır
+- Masa matını boyut, kalınlık, kaymaz taban ve temizlik kolaylığına göre seçin
+- Bilek desteğinde yükseklik ve sertliği kontrol edin ve bileklerinizi üzerine sertçe bastırmayın
+- Dirsekleriniz yaklaşık 90 derece olacak yüksekliğe ayarlayın ve bileklerinizi doğal açıda tutun
+- Ağrı veya uyuşma sürerse kullanmayı bırakın ve bir uzmana başvurun
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada İş Sağlığı Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

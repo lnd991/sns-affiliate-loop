@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Duyuru Mektubu Kullanmadan Önce Kontrol — Tarih ve Yanıt Adresinin Kontrolü"
-description: "Duyuru mektubu yazmadan önce, duyurulacak içeriğin kapsamını, tarih yazım şekli, mekan yazım şekli, yanıt adresinin onayını, gönderim tarihini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Duyuru mektubu yazmadan önce kontrol: tarih, saat ve yanıt iletişimi"
+description: "Duyuru mektubu yazmadan önce neleri kontrol etmeli: ayrıntıların kapsamı, tarih ve saatin nasıl yazılacağı, yerin nasıl yazılacağı, yanıt iletişimi, ne zaman gönderileceği ve fiyat."
 category: business
 translation_key: notice-letter-checklist
 lang: tr
 permalink: /tr/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Toplantı veya prosedür davetiyesi gönderilirken, tarih ve yanıt adresinin net olduğu alıcı hareketini değiştirir. Duyuru mektubu, yazılacak içeriğin sırası belirlenirse eksiklik azalır. Teşekkür mektubu için Teşekkür Mektubu Kullanmadan Önce Kontrol ve gönderim metni için Gönderim Mektubu Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Bir toplantı veya işlem hakkında duyuru gönderdiğinizde tarih, saat ve yanıt adresinin ne kadar net yazıldığı, alıcının davranışını değiştirir. Duyuru mektubunda yazacaklarınızın sırasını belirlemek eksiklikleri azaltır. Teşekkür notları için teşekkür mektubu yazmadan önce kontrol yazısına, ön yazılar için de [ön yazı göndermeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/cover-letter-checklist/) sayfasına göz atabilirsiniz.
 
-## Yazmadan önceki kontrol maddeleri
+## Yazmadan önce nelere bakmalı
 
 Yazmadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol maddesi | Onaylanacak nokta |
 | --- | --- |
-| Duyurulacak içerik kapsamı | Amaç, tarih, yer ve getirilecekler tamamlanmış mı? |
-| Tarih yazım şekli | Gün adı yazılıp yazılmayacağına karar verilmiş mi? |
-| Mekan yazım şekli | Adres ve bina adı doğru mu? |
-| Yanıt adresi onayı | Yanıt yöntemi ve son tarih belirlenmiş mi? |
-| Gönderim tarihi | Ulaşma tarihinden geri doğru hesaplanmıştır mı? |
-| Fiyat koşulları | Kağıt ve posta maliyeti anlaşılmıştır mi? |
+| Duyurunun kapsamı | Amaç, tarih ve saat, yer ve getirileceklerin hepsinin yer alıp almadığı |
+| Tarih ve saatin yazımı | Haftanın gününü yazıp yazmayacağınıza karar verip vermediğiniz |
+| Yerin yazımı | Adres ve bina adının doğru olup olmadığı |
+| Yanıt iletişimi | Yanıt yöntemi ve son tarihinin net olup olmadığı |
+| Gönderim zamanı | Ulaşması gereken günden geriye doğru hesaplayıp hesaplamadığınız |
+| Fiyat koşulları | Kâğıt ve posta maliyetinin net olup olmadığı |
 
-## Gönderimden önceki kontrol
+## Göndermeden önce
 
-Gönderilmeden önce, tarih ve mekanı takvimle karşılaştırın. Yanıt adresinin iletişim yöntemi hala geçerli olduğundan emin olun. Katılım durumu farklı yazılıyorsa, her iki metin de hazırlandıktan sonra gönderin.
+Göndermeden önce tarih, saat ve yeri takviminizle karşılaştırın. Yanıt iletişim yönteminin hâlâ çalıştığını doğrulayın. Katılım durumuna göre farklı metinler yazıyorsanız ikisini de göndermeden önce hazırlayın.
 
 ## Özet
 
-- Yazmadan önce içeriği, tarihi, mekanı, yanıt adresini, gönderim tarihini ve maliyeti kontrol edin
-- Gönderilmeden önce, tarihi ve mekanı takvimle karşılaştırın
-- Yanıt adresinin iletişim yöntemi geçerli olduğundan emin olun
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Yazmadan önce içeriği, tarih ve saati, yeri, yanıt iletişimini, gönderim zamanını ve maliyeti kontrol edin
+- Göndermeden önce tarih, saat ve yeri takviminizle karşılaştırın
+- Yanıt iletişim yönteminin çalıştığını doğrulayın
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Uzaktan Çalışmanın (Telework) Teşviki İçin Kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,41 +1,44 @@
 ---
 layout: post
-title: "İnternet faks kullanımı — gönderim alma öncesinde kontrol"
-description: "İnternet faks kullanırken, numara elde etme, gönderme alma işlevi testini, alınan verinin saklanmasını ve iptal durumundaki işlemleri nasıl kontrol edeceğinizi adım adım derledik."
+title: "İnternet faks kullanımı – gönderme ve almadan önce kontrol edilecekler"
+description: "İnternet faks hizmeti kullanırken, numara elde etmeyi, gönderme ve alma testini, alınan verinin saklanmasını ve iptal işlemlerini nasıl kontrol edeceğinizi adım adım derledik."
 category: business
 translation_key: internet-fax-usage-checklist
 lang: tr
 permalink: /tr/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
+affiliate_advertiser: "秒速FAX Plus"
 ---
 
-Belgelerin gönderilmesi ve alınması için faks kullanıldığında, evde çalışma için internet faks yöntemi tercih edilebilir. Kullanmaya başlamadan önce, numara elde etme yöntemi ve alınan verinin işlenmesini kontrol etmek, işletimi kararlılaştırır. Fatura gibi belgelerin yönetimi için [yan iş fatura ve ödeme yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-134-home-office-invoicing/) sayfasına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgelerin gönderilmesi ve alınması için faks kullanıyorsanız, evden çalışırken internet faks hizmetinden yararlanmanın bir yolu vardır. Kullanmaya başlamadan önce, numara elde etme yöntemini ve alınan verinin nasıl işlendiğini kontrol etmek, işletimin istikrarlı sürmesine yardımcı olur. Fatura gibi belgelerin yönetimi için yan iş fatura ve ödeme yönetimi sayfasına da göz atabilirsiniz.
 
-## Kullanım öncesindeki kontrol maddeleri
+## Kullanmadan önce: kontrol maddeleri
 
-Kullanmaya başlamadan önce, aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol maddesi | Ne kontrol edeceksiniz |
+| Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Gönderme alma amacı | Gönderme ve alma arasında hangisinin gerekli olduğu, kullanım senaryosu netleştirilip netleştirilmediği |
-| Numara elde etme | Kullanılacak numaranın elde etme yöntemi ve gösterilen numaranın işlemi anlaşılıp anlaşılmadığı |
-| Gönderme yöntemi | Alıcı numarasının giriş yöntemi ve gönderimden önce içeriğin teyit edilme adımlarının anlaşılıp anlaşılmadığı |
-| Alma yöntemi | Alınan verinin neresinde alınıp teyit edildiği anlaşılıp anlaşılmadığı |
-| Saklama yöntemi | Alınan verinin saklama yeri ve saklama süresinin nasıl belirlendiğinin belirlenip belirlenmediği |
-| İptal işlemi | İptal prosedürü ve iptal sonrasında veriye erişilebilip erişilemediği anlaşılıp anlaşılmadığı |
+| Gönderme ve alma amacı | Gönderme, alma veya her ikisine ihtiyaç duyup duymadığınız ve kullanım senaryolarının net olup olmadığı |
+| Numara elde etme | Kullanacağınız numaranın nasıl elde edileceğini ve size gösterilen numaranın nasıl işlendiğini anlıyor musunuz? |
+| Gönderme yöntemi | Alıcı numarasının nasıl girileceğini ve göndermeden önce içeriğin nasıl kontrol edileceğini anlıyor musunuz? |
+| Alma yöntemi | Alınan veriyi nerede alıp kontrol edeceğinizi biliyor musunuz? |
+| Saklama yöntemi | Alınan verinin saklama yeri ve saklama süresinin nasıl belirleneceği belirli mi? |
+| İptal işlemleri | İptal prosedürünü ve iptal sonrasında veriye erişip erişemeyeceğinizi anlıyor musunuz? |
 
-## İşlev testi
+## Çalışıp çalışmadığının kontrolü
 
-Ayarlar bittiğinde, kendi numaranıza test gönderimi ve alımı yapılarak, resim veya metnin okunabilir bir durumda ulaşıp ulaşılamadığı kontrol edilir. Alınan belge, saklama yeri belirlenip düzenlenir. Verilerin tamamının düzeni için [evde çalışma veri yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/) sayfasına da göz atabilirsiniz.
+Kurulum tamamlandıktan sonra, örneğin kendi numaranıza bir test mesajı gönderip alın ve görüntü veya metnin okunabilir bir durumda ulaşıp ulaşmadığını kontrol edin. Alınan belgeleri nerede saklayacağınıza karar verin ve düzenli tutun. Verilerin genel düzeni için evde çalışma veri yönetimi sayfasına da göz atabilirsiniz.
 
 ## Özet
 
-- Kullanmadan önce, amacı, numara elde etme, gönderme alma yöntemini, saklama yöntemini ve iptal durumundaki işlemleri kontrol edin
-- Ayarlardan sonra test gönderme alma ile içeriğin okunabilir durumda ulaştığını kontrol edin
-- Alınan veriyi saklama yeri ve saklama süresini belirleyerek düzenleyin
+- Kullanmadan önce amacı, numara elde etmeyi, gönderme ve alma yöntemlerini, saklama yöntemini ve iptal işlemlerini kontrol edin
+- Kurulumdan sonra test gönderme ve alma yaparak içeriğin okunabilir bir durumda ulaştığını kontrol edin
+- Alınan verinin saklama yerini ve saklama süresini belirleyip düzenli tutun
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
-- Japonya Kişisel Verileri Koruma Kurumu: [sayfa](https://www.ppc.go.jp/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Kişisel Bilgileri Koruma Komisyonu: [sayfa](https://www.ppc.go.jp/) (kontrol edildi: 2026-12-11)

@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Kitap sesi kullanım öncesi denetimi — koyulacak kitabın büyüklüğü ve yer kontrolü"
-description: "Kitap sesi kullanmadan önce koyulacak kitabın büyüklüğü, yerleştirme yeri, kararlılık, monte etme yöntemi, saklama yöntemi ve ücret koşullarını kontrol eden prosedürü düzenliyoruz."
+title: "Kitap desteği satın almadan önce — kitap boyutu ve yerleşim kontrolü"
+description: "Kitap desteği satın almadan önce kitap boyutu, yerleşim, sağlamlık, kurulum ve fiyat koşullarının nasıl kontrol edileceğini düzenliyoruz."
 category: desk
 translation_key: bookend-checklist
 lang: tr
 permalink: /tr/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Kitaplık veya masa üzerinde kitapları yeniden sıraladığınızda kitap sesi kullanılabilir. Seçmeden önce koyulacak kitabın büyüklüğü ve konumu kontrol etmek önemlidir. Birlikte kitap tabanı kullanım öncesi denetimi ve dosya tutucu kullanım öncesi denetimini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanım öncesi kontrol maddeleri
+Kitaplığınızda veya masanızda kitapları yeniden düzenlediğinizde kitap desteği kullanmayı düşünebilirsiniz. Bir takım seçmeden önce kitapların boyutunu ve nerede duracaklarını kontrol edin.
 
-Kullanmadan önce şu maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
+
+Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |
-| Koyulacak kitap | Koyulacak kitabın büyüklüğü kılavuzda anlaşılıyor mu? |
-| Yerleştirme yeri | Kitapların sıralanacağı yer ayrılmış mı? |
-| Kararlılık | Kitapların devrime meyilli bir şekilde konulup konulmadığı |
-| Monte etme yöntemi | Kurulum prosedürü kılavuzda onaylandı mı? |
-| Saklama yöntemi | Kullanılmadığında saklanabilecek bir büyüklükte mi? |
-| Ücret koşulları | Gerçek ödenecek toplam tutar kılavuzda anlaşılıyor mu? |
+| Kitap boyutu | Tutulacak kitapların boyutu ürün bilgilerinde belirtilmiş mi? |
+| Yerleşim | Kitapların durduğu yerde bunlar için yer var mı? |
+| Sağlamlık | Kitapların devrilmemesini sağlayacak şekilde mi tasarlanmış? |
+| Kurulum | Kurulum adımları ürün bilgilerinde belirtilmiş mi? |
+| Saklama | Kullanılmadığında saklanacak kadar küçük mü? |
+| Fiyat koşulları | Ürün bilgilerinden gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanım sonrası denetim
+## Kurulum sonrası
 
-Kullandıktan sonra kitap konulduğunda eğim olup olmadığını kontrol edin. Eğim varsa koyulacak kitabın sıralama şekli ve kurulum konumunu gözden geçirin.
-
-İlgili yazı olarak kitaplık kullanım öncesi denetimi — koyulacak kitap ve yer kontrolü, masa çöp kutusu kullanım öncesi denetimi — büyüklük ve yer kontrolü ve masa kitap sessi kullanım öncesi denetimi — kitap miktarı ve yere göre seçimi de incelenebilir.
+Kitapları bunlara yasladıktan sonra hiçbirinin eğilmediğini kontrol edin. Bir kitap eğiliyorsa kitapların düzenini ve kitap desteklerinin durduğu yeri gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce koyulacak kitabın büyüklüğü, yerleştirme yeri, kararlılık, monte etme yöntemi, saklama yöntemi ve ücret koşullarını kontrol edin
-- Kullandıktan sonra kitap konulduğunda eğim olup olmadığını kontrol edin
-- Eğim varsa koyulacak kitabın sıralama şekli ve kurulum konumunu gözden geçirin
+- Satın almadan önce kitap boyutunu, yerleşimi, sağlamlığı, kurulumu, saklamayı ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra kitapların eğilmediğini kontrol edin
+- Bir kitap eğiliyorsa düzeni ve konumu gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Adil Gösterim Yasası ve İlgili Kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

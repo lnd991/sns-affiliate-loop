@@ -1,72 +1,77 @@
 ---
 layout: post
-title: "Ekran kaydı hazırlığı ve denetimi — eğitim malzemesi ve online ders çekmeden önce denetim maddeleri"
-description: "Eğitim veya online öğrenme için ekran kaydı başlamadan önce, amaç ve çıktı biçimi, çözünürlük ve kare hızı, sesin ayrılması, yetki ve boş alan, bildirim ve kişisel bilgi, 30 saniyelik deneme kaydı, dosya yönetimi, düzenleme hazırlığı ve çevredeki kişilerin onayı nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Ekran kaydı hazırlığı ve denetimi — eğitim materyali ve çevrimiçi ders çekmeden önce kontrol maddeleri"
+description: "Eğitim veya çevrimiçi öğrenme için ekran kaydına başlamadan önce amacı ve çıktı biçimini, çözünürlük ve kare hızını, sesin ayrılmasını, izinler ve boş alanı, bildirimler ve kişisel bilgileri, 30 saniyelik deneme kaydını, dosya yönetimini, düzenlemeye hazırlığı ve çevredeki kişilerin onayını nasıl kontrol edeceğinizi adım adım özetliyoruz."
 category: learn
 translation_key: screen-recording-checklist
 lang: tr
 permalink: /tr/2026/12/12/screen-recording-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-869.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ekran kaydı tek bir düğmeyle başlatılabilir ancak çekim bittikten sonra 'ses kaydedilmemiş', 'yazı okunmuyor', 'bildirim görüntülendi' gibi bir durum gözden kaçırırsa tekrar çekilmesi gerekir. Eğitim malzemesi veya online derslerde kısa videolar çok fazla yapıldığı için, önce karar vermek sabitlemek sonraki işlemleri kolaylaştırır. Ekran paylaşımı sırasında görünüş için ekran paylaşımı güvenlik denetimi ve çekilen malzemenin düzenlemesi için video düzenleme yazılımı seçimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## 1. Amaç ve çıktı biçimi önce belirlenir
+Ekran kaydı tek düğmeyle başlatılabilir, ancak çektikten sonra «ses kaydedilmemiş», «yazı okunmuyor», «bildirim görüntüye girdi» gibi bir durum fark edilirse yeniden çekmek gerekir. Eğitim materyali veya çevrimiçi derslerde çok sayıda kısa video üretildiği için önce karar verilecek şeyleri sabitlemek sonraki işleri kolaylaştırır. Ekran paylaşımı sırasındaki görünüm için [ekran paylaşımı güvenlik denetimi](/sns-affiliate-loop/tr/2026/12/12/screen-sharing-safety-checklist/), çekilen materyalin düzenlenmesi için video düzenleme yazılımı seçimi makalelerine de bakabilirsiniz.
 
-Kime gösterileceği ve nerede oynatılacağına bağlı olarak gerekli ayarlar değişir. Çekmeden önce şu 3 nokta not edin:
+## Önce amaç ve çıktı biçimini belirleyin
 
-- Bir videosunun uzunluğu ve tüm yapısı (kaç bölüme ayrılacağı)
+Kime gösterileceği ve nerede oynatılacağı gerekli ayarları değiştirir. Aşağıdaki 3 noktayı not edip çekime başlayın.
+
+- Bir videonun uzunluğu ve genel yapı (kaç bölüme ayrılacak)
 - Dağıtım yeri (video sitesi, öğrenme yönetim sistemi, şirket içi paylaşım vb.)
-- Gerekli format (MP4 vb.) ve kapasite üst sınırı
+- Gerekli biçim (MP4 vb.) ve boyut üst sınırı
 
-Windows'un Snipping Tool'ı ekranın bir kısmının videosunu kaydedebilirken, Mac'in Screenshot (Shift-Command-5) ekranı tamamı, penceresi veya bir kısmını kaydedebilir. OBS Studio hem kaydı hem de yayını destekler ve ilk kez otomatik ayar sihirbazıyla yaklaşık ayarları belirlenebilir.
+Windows'un Snipping Tool'u ekranın bir bölümünün videosunu çekebilir; Mac'in Screenshot'ı (Shift-Command-5) tüm ekranı, pencereyi veya bir bölümü kaydedebilir. OBS Studio hem kayıt hem yayın için kullanılabilir; ilk açılışta otomatik ayar sihirbazıyla temel ayarları belirleyebilirsiniz.
 
-## 2. Çözünürlük ve kare hızı
+## Çözünürlük ve kare hızı
 
-Öncelik, ekrandaki yazının okunabilmesidir. 1920×1080 baz alınır ve malzemenin yazısı küçük olduğunda ekran görüntüsü veya yazı boyutu artırılıp sonra çekim yapılır. Kare hızı, konuştuğu kişi veya fare hareketi gösterilecekse 30fps, sabit ekran odaklıysa daha az yük altı ayarı yeterlidir. Fazla arttırıldığında dosya boyutu ve PC yükü artar.
+En önemlisi ekrandaki yazının okunabilmesidir. 1920×1080 temel alın; belgedeki yazı küçükse görüntüleme oranını veya yazı boyutunu büyütüp öyle çekin. Kare hızı, konuşmacı veya fare hareketi gösterecekseniz 30 fps, ağırlıklı olarak sabit ekran varsa daha düşük yük getiren bir ayar da yeterlidir. Gereğinden yükseğe çıkarmak dosya boyutunu ve bilgisayar yükünü artırır.
 
-## 3. Ses sistem sesi ve mikrofon ile ayrılır
+## Sesi sistem sesi ve mikrofon olarak ayırın
 
-Demo sesi (uygulama efekt sesleri veya video oynatma sesleri) ve kendi açıklamanız ayrı ayrı kaydedilmesi temel prensiptir. OBS ses karıştıcısıyla masaüstü sesi ve mikrofon seviyesinin hareket ettiğini kontrol edin. Kulaklık kullanarak hoparlör sesinin mikrofon geri dönmesini önleyin. Sessiz bir ortamda kısa bir süre konuşun ve gürültüden sonra asıl çekime girin.
+Demo sesi (uygulama ses efektleri, video oynatma sesi) ile kendi anlatımınızı ayrı kaydetmek temeldir. OBS'nin ses mikserinde masaüstü sesi ve mikrofon seviyelerinin hareket edip etmediğini kontrol edin. Kulaklık kullanarak hoparlör sesinin mikrofona geri dönmesini önleyin. Sessiz bir ortamda kısa bir konuşma yapıp gürültüyü dinledikten sonra asıl çekime geçin.
 
-## 4. Yetki ve saklama kapasitesi kontrol edilir
+## İzinleri ve depolama alanını kontrol edin
 
-İlk kayıtta mikrofon veya ekran kaydı kullanım izni istenebilir. Her uygulama için izin durumunu kontrol edin. Reddedildiğinde ses veya ekran kaydedilmeyebilir. Boş alan 'dakika başına kapasite × planlanan uzunluk × tekrar çekim' olarak tahmin edilir ve kaydetme sürücüsü önceki zamanda kontrol edilir.
+İlk kayıtta mikrofon ve ekran kaydı için kullanım izni istenebilir. İzin durumunu uygulama bazında kontrol edin. Reddedilmiş kalırsa ses veya görüntü kaydedilmeyebilir. Boş alanı «dakika başına boyut × planlanan süre × yeniden çekim payı» ile tahmin edin ve kayıt yerini önceden kontrol edin.
 
-## 5. Bildirim ve kişisel bilgi gizlenir
+## Bildirimleri ve kişisel bilgileri gizleyin
 
-Kaydetmeden önce bildirimler kapatılır ve e-posta veya sohbet önizlemeleri durdurulur. Odak modu veya Rahatsız Etmeyin modu kullanılır. Tarayıcı sekmesi, yer imleri, geçmiş, şifre alanı, müşteri adı, adres, tutar, giriş yapmış hesap adı gibi bilgiler görüntülenmemeli ve demo hesabı veya örnek veri hazırlanmalıdır.
+Kayıttan önce bildirimleri kapatın, e-posta ve sohbet önizlemelerini durdurun. Odaklanma veya rahatsız etme modundan yararlanın. Tarayıcı sekmeleri, yer imleri, geçmiş, parola alanları, müşteri adı, adres, tutar, oturum açılmış hesap adı da görünmesin; demo için ayrı hesap veya örnek veri hazırlayın.
 
-## 6. 30 saniyelik deneme kaydı ve oynatma
+## 30 saniyelik deneme kaydı ve oynatma
 
-1. Çekmek istediğiniz ekranda 30 saniye kaydedin.
-2. Sonuna kadar oynatın ve ses sağ-sol, büyüklük, zamanlama shifted'i, yazı okunabilirliği, fare konumu, bildirim görüntülenmesini kontrol edin.
+1. Çekmek istediğiniz ekranda yalnızca 30 saniye kaydedin.
+2. Sonuna kadar oynatın; sesin sağ-sol dengesi, yüksekliği, zamanlama kayması, yazının okunabilirliği, fare konumu ve bildirim yansımasını gözden geçirin.
 3. Sorun yoksa asıl çekimi yapın.
 
-OBS resmi hızlı başlangıç kılavuzu da, asıl çekimden önce birkaç dakikalık test kaydı yapmayı güçlü bir şekilde önermektedir.
+OBS'nin resmi hızlı başlangıç kılavuzu da asıl çekimden önce birkaç dakikalık deneme kaydını kesinlikle önerir.
 
-## 7. Dosya adı ve yedekleme
+## Dosya adı ve yedekleme
 
-`2026-12-12_lesson03_kayit-testi.mp4` gibi tarih, ders, bölüm ve sürümün belirdiği bir dosya ismi kullanın. Tekrar çekimde sürüm numarası arttırılır ve orijinal dosya silinmez. Kaydı sırasında güce bağlanın ve bitiminde başka bir sürücüye veya buluta kopyalayıp açılabildiğini kontrol edin.
+`2026-12-12_ders03_kayit-testi.mp4` gibi tarih, ders, bölüm ve sürümün anlaşıldığı bir ad verin. Yeniden çekimlerde sürüm numarasını yükseltin ve özgün dosyayı silmeyin. Kayıt sırasında güç kablosunu takın; bitince başka bir sürücüye veya buluta kopyalayıp açılabildiğini doğrulayın.
 
-## 8. Düzenleme ve kısaltma temelleri
+## Düzenleme ve kesme temelleri
 
-İlk 'eee', bekleme süresi ve başarısız alınları silmek bile görüntüyü daha okunabilir hale getirir. Kesimin ön ve ardından sesin kaybolup kaybolmadığını ve ekran geçişinin doğal olup olmadığını kontrol edin. Gereksiz kısımlar silinse bile orijinal dosya korunur ve altyazı eklenirse önceki zaman terimleri ve rakamlar gözden geçirilir.
+Baştaki «ee» sesleri, bekleme süreleri ve başarısız çekimleri kesmek bile izlenebilirliği artırır. Kesim öncesi ve sonrasında sesin atlamadığını, ekran geçişinin doğal görünüp görünmediğini kontrol edin. Gereksiz kısımları silseniz de asıl dosyayı koruyun; altyazı ekleyecekseniz önce terimleri ve sayıları gözden geçirin.
 
-## 9. Başka kişinin yüzü veya sesi kaydedilirken
+## Başkalarının yüzünü ve sesini kaydederken
 
-Meslektaş, alışan veya müşteri görünecek veya duyulacaksa, başlamadan önce kayıt amacı, yayın kapsamı, saklama süresi ve düzenlemede silinecek kısımlar bildirilerek onay alınır. Online ders de yüz çıkarma gerekip gerekmediği ve sohbetin ele alınması konusunda bilgi verilir.
+İş arkadaşları, kursiyerler veya müşteriler görünecek ya da duyulacaksa başlamadan önce kaydın amacını, yayın kapsamını, saklama süresini ve düzenlemede silinecek kısımları anlatıp onay alın. Çevrimiçi derslerde de yüz gösterme gerekip gerekmediği ve sohbetin nasıl ele alınacağı önceden duyurulmalıdır.
 
 ## Özet
 
-- Amaç, dağıtım yeri ve biçimi önce belirlenir, çözünürlük ve kare hızı yazı okunabilirliğe öncelik verilir
-- Sistem sesi ve mikrofon ayrılır, yetki, kapasite, bildirim ve kişisel bilgi kayıttan önce kontrol edilir
-- 30 saniyelik deneme kaydı oynatılır, dosya adı ve yedekleme düzenlenip sonra düzenlemeye girilir
-- Başka kişinin yüzü veya sesi, amaç, yayın kapsamı ve saklama süresi bildirilerek onay alınır
+- Amaç, dağıtım yeri ve biçimi önceden belirleyin; çözünürlük ve kare hızında yazının okunabilirliğini önceliklendirin.
+- Sistem sesini ve mikrofonu ayırın; izinleri, alanı, bildirimleri ve kişisel bilgileri kayıttan önce kontrol edin.
+- 30 saniyelik deneme kaydını oynatın; dosya adını ve yedeği düzenleyip sonra düzenlemeye geçin.
+- Başkalarının yüzü ve sesi için amacı, yayın kapsamını ve saklama süresini anlatıp onay alın.
 
 ## Kaynaklar
 
-- Microsoft «Ekran Görüntüsü Yakalamak İçin Snipping Tool'ı Kullanın»: [sayfa](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b) (kontrol edildi: 2026-12-12)
-- Apple «Mac'te Ekran Görüntüsü veya Ekran Kaydı Alın»: [sayfa](https://support.apple.com/guide/mac-help/take-a-screenshot-mh26782/mac) (kontrol edildi: 2026-12-12)
-- OBS Project «Hızlı Başlangıç Kılavuzu»: [sayfa](https://obsproject.com/kb/quick-start-guide) (kontrol edildi: 2026-12-12)
+- Microsoft «Use Snipping Tool to capture screenshots»: [sayfa](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b) (kontrol edildi: 2026-12-12)
+- Apple «Take screenshots or screen recordings on Mac»: [sayfa](https://support.apple.com/guide/mac-help/take-a-screenshot-mh26782/mac) (kontrol edildi: 2026-12-12)
+- OBS Project «Quick Start Guide»: [sayfa](https://obsproject.com/kb/quick-start-guide) (kontrol edildi: 2026-12-12)

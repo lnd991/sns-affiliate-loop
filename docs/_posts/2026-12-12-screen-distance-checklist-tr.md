@@ -1,72 +1,73 @@
 ---
 layout: post
-title: "Ekranın mesafesini, yüksekliğini ve açıyı ev masasında ayarlama kontrol listesi"
-description: "Monitör'e olan mesafe kol uzunluğundan ölçülür, ekran üst kenar yüksekliği ve eğimi ayarlanır, sandalye, masa ve aydınlatma yansıması sırayla kontrol edilir. Kaynaklara göre sayısal değerler değiştiği için hedef olarak kullanılır ve ağrı veya görme bozukluğu devam ediyorsa danışma yerleri de düzenlenir."
+title: "Ekran mesafesi, yüksekliği ve açısını ev masasında ayarlama kontrol listesi"
+description: "Monitöre olan mesafeyi kol uzunluğundan ölçün, ekranın üst kenarının yüksekliğini ve eğimini ayarlayın, sandalye, masa ve aydınlatmanın yansımasını sırayla kontrol edin. Kaynaklara göre sayısal değerler değiştiği için bunları yol gösterici olarak kullanın; ağrı veya bulanık görme devam ederse başvurulacak yerleri de derledik."
 category: desk
 translation_key: screen-distance-checklist
 lang: tr
 permalink: /tr/2026/12/12/screen-distance-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-868.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
-Ev masası, ofis gibi birinin düzenini denetlemez. Ekran çok yakın veya çok yüksek olduğunda fark edilmesi zor olup, sonraki zamanda boyun omuz ağrısı veya göz yorgunluğu olarak ortaya çıkar. Burada mesafe, yükseklik ve açı sırasıyla, ölçüp düzeltme prosedürü toplanmıştır. Bu genel bir çalışma ortamı bilgisi olup tanı veya tedavinin yerine değildir.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## 1. Mesafe kol uzunluğundan ölçülür
+Ev masası, ofis gibi birinin düzenini denetlemez. Ekran çok yakın veya çok yüksek olsa bile fark edilmesi zordur; sonradan boyun-omuz tutulması veya göz yorgunluğu olarak ortaya çıkar. Burada mesafe, yükseklik ve açı sırasıyla ölçme ve düzeltme adımlarını derledik. Bu genel bir çalışma ortamı bilgisidir, tanı veya tedavinin yerine geçmez.
 
-Derin oturun, sırt yastığına yanaşın ve kolunu düz ileriye uzatın. Parmak ucu ekrana hafifçe dokunduğu müzekkere ilk hedef olarak kullanılır. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın bilgi işlem cihazı çalışma kılavuzu, ekranın gözden 40 cm ve daha fazla mesafe olmasını talep eder. Diğer yandan Kanada'nın CCOHS, örnek bir figür olarak 40–74 cm aralığını göstermekte, kol uzunluğunu yaklaşık bir hedef olarak sunarken, öneri değerinin kaynaktan kaynağa oldukça farklılaştığını açıklamaktadır.
+## 1. Mesafeyi «kol uzunluğu»ndan ölçün
 
-Çok yakın olduğunda göz odaklanma yükü artar, çok uzak olduğunda yazı okunması zorlaşır. Okunması zor olduğunda ekranı zorla yakınlaştırmak yerine, yazı veya ekran boyutunu büyütün. Gözlük veya lent türü ve yaşla ilgili görme kaybı ilerleyişine göre rahat mesafe değiştiği için, sayısal değere mutlak bakmayın ve rahat okuyabileceğiniz konumu arayın.
+Sandalyeye iyice oturun, arkalığa yaslanın ve kolunuzu dümdüz öne uzatın. Parmak uçlarınızın ekrana hafifçe değmesi ilk ölçüt olsun. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın bilgi ekipmanı çalışmaları kılavuzu, ekranın gözden en az 40 cm uzakta olmasını ister. Kanada CCOHS ise örnek şekilde yaklaşık 40–74 cm gösterir; kol uzunluğunu kaba bir ölçüt olarak kullanırken önerilen değerlerin kaynağa göre epey değiştiğini açıklar.
 
-## 2. Yükseklik ekran üst kenarı baz alınarak ayarlanır
+Çok yakın olursa gözün odaklanma yükü artar, çok uzak olursa yazı zor okunur. Okumakta zorlanıyorsanız ekranı zorla yaklaştırmak yerine yazıyı veya görüntüyü büyütün. Gözlük veya lens türü, presbiyopinin ilerleyişi de rahat mesafeyi değiştirir; sayıları mutlak görmeyin, rahat okuyabildiğiniz konumu arayın.
 
-Doğru öne bakarken göz yüksekliğini bant veya kitapla masanın arkasına işaretleyin. Ekranın üst kenarı bu yüksekliği eşitse veya biraz aşağı olsun. OSHA iş istasyonu açıklaması da 'ekranın üst kenarı göz yüksekliğinde veya biraz aşağı' olarak gösterir.
+## 2. Yükseklik için ekranın üst kenarını esas alın
 
-Çok yüksekse yukarı bakış durumu, çok aşağı ise baş eğilmesi artar. Dizüstü bilgisayar tek başına ekranı düşük bırakırsa, harici monitör veya stand kullanılır ve klavyenin el altında tutulması temel prensiptir. Stand seçimi dizüstü bilgisayar standı kullanımdan önce denetim makalesinde toplanmıştır.
+Dümdüz ileri baktığınızdaki göz hizanızı bant veya kitapla masanın arkasına işaretleyin. Ekranın üst kenarı bu hizayla aynı veya biraz altında olsun. OSHA'nın çalışma istasyonu açıklaması da «monitörün üst kenarı göz hizasında ya da biraz altında» der.
 
-Ekranı yükseltmeden önce, ayak tabanının yere temas ettiğini ve dirseğin yaklaşık 90 derece ile masaya ulaştığını kontrol edin. Masa çok yüksekse sandalyeyi yükseltin, ayak havada kalıyorsa ayak tepesi veya kenar tavanı ile destekleyin. Sandalye çok aşağı ise tacaklara basıyorsa, oturma yüksekliği ve derinliği gözden geçirin. Sandalye ve duruş考え hakkında masa yüksekliği ve duruş makalesinde toplanmıştır.
+Çok yüksek olursa yukarı bakma duruşu oluşur, çok alçak olursa baş eğikliği artar. Dizüstü bilgisayar tek başına kullanıldığında ekran genelde alçak kalır; harici monitör veya stand kullanmak, klavyeyi de elinizin altına koymak temel yaklaşımdır. Stand seçimi [dizüstü bilgisayar standı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/) makalesinde derlenmiştir.
 
-Sandalye düzenlendikten sonra da ekran çok yüksekse, ayarları değiştirmek yerine monitör tablo veya kol ile ekranın konumunu aşağı indirmek daha kolaydır.
+## 3. Açıyı yansıma ve boyun yönüne göre belirleyin
 
-## 3. Açı yansıma ve boyun yönüne göre belirlenir
+Ekranı dikeye yakın durumdan, üst kenarı biraz arkaya yatacak şekilde eğin; bakışınız ile ekran mümkün olduğunca dik açıya yaklaşsın. CCOHS, yataydan yaklaşık 15 derece aşağı bakmayı rahat bir örnek olarak verir. Ekranın tamamını önünüzde yakalayıp boynunuzu sağa sola çevirmeden durabiliyor musunuz ona da bakın. Geniş ekranlarda veya birden fazla ekranda üst kenar yüksekliğini ve eğimi hizalarsanız bakışın taşınması kolaylaşır.
 
-Ekran dikeye yakın duruma bakılırken, üst kenar biraz geriye eğik bir şekilde éğdirilir ve aşağı bakış ile ekran mümkün olduğunca dik açıya yaklaştırılır. CCOHS, yataydan yaklaşık 15 derece aşağı açıyı rahat bir örnek olarak göstermektedir. Tüm ekranın ön tarafı ile karşı karşıya kalıp, boyunun sola sağa dönmesi gerekip gerekmediği de kontrol edilir. Geniş ekran veya çoklu ekranlarda, üst kenar yüksekliği ve eğimi eşleştirilirse göz hareketleri daha rahat olur.
+## 4. Önce sandalye ve masa yüksekliğini düzenleyin
 
-## 4. Önce sandalye ve masa yüksekliği düzenlenir
+Ekranı yükseltmeden önce ayak tabanlarınızın yere bastığını ve dirseklerinizin yaklaşık 90 dereceyle masaya ulaştığını kontrol edin. Masa çok yüksekse sandalyeyi yükseltin; ayaklar havada kalıyorsa ayak desteği veya bir kutu ile destekleyin. Sandalye çok alçaksa ve uyluklarınız sıkışıyorsa oturma yüzeyinin yüksekliğini ve derinliğini gözden geçirin. Sandalye ve duruş hakkında [masa yüksekliği ve duruş makalesi](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) de yardımcı olur.
 
-Ekranı yükseltmeden önce, ayak tabanının yere temas ettiğini ve dirseğin yaklaşık 90 derece ile masaya ulaştığını kontrol edin. Masa çok yüksekse sandalyeyi yükseltin, ayak havada kalıyorsa ayak tepesi veya kenar tavanı ile destekleyin. Sandalye çok aşağı ise tacaklara basıyorsa, oturma yüksekliği ve derinliği gözden geçirin. Sandalye ve duruş考え hakkında masa yüksekliği ve duruş makalesinde toplanmıştır.
+Sandalye düzenlense bile ekran çok yüksek kalıyorsa ayak kısmını değiştirmek yerine monitör yükselticisi veya kolu ile ekranın konumunu indirmek daha kolaydır.
 
-Sandalye düzenlendikten sonra da ekran çok yüksekse, ayarları değiştirmek yerine monitör tablo veya kol ile ekranın konumunu aşağı indirmek daha kolaydır.
+## 5. Aydınlatma ve yansımayı kontrol edin
 
-## 5. Aydınlatma ve yansıtma kontrol edilir
+Pencere arkanızda olursa ekran karanlık görünür, pencere önünüzde olursa ekrana yansır. Ekran ile arka planın parlaklığını birbirine yaklaştırın, aydınlatmayı ekrana doğrudan yansımayacak konuma yönlendirin. Bakanlık kılavuzu, masa üzerindeki aydınlık düzeyi için 300 lüks ve üzerini ölçüt alır ve endirekt aydınlatma ya da perde kullanımını önerir.
 
-Pencereye sırtlanınca ekran koyu görünür, pencere doğru önde ise ekrana yansıma olur. Ekran ile arkaplan arasındaki parlaklık yaklaştırılır ve aydınlatma ekrana doğrudan yansımayacak bir konuma yönlendirilir. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın kılavuzu, masa üstü ışığının 300 lüks ve üzerini hedef olarak göstermekte ve dolaylı ışık ile perde kullanımını önermektedir.
+## 6. Ölçüp deneme adımları
 
-## 6. Ölçüp denemek prosedürü
+1. Oturduğunuz duruşta gözden ekrana olan mesafeyi mezura ile ölçün.
+2. Ekranın üst kenarı ile göz hizanızı kitap veya kutuyla geçici olarak ayarlayıp karşılaştırın.
+3. Eğimi azar azar değiştirerek yansımayı ve boyun açısını gözleyin.
+4. Her defasında yalnızca birkaç santimetre değiştirin ve 1 saat kadar çalışıp rahatsızlığı kontrol edin.
+5. Uymayan noktaları not alın ve sandalye, ekran, aydınlatma sırasıyla düzeltin.
 
-1. Oturma pozisyonunda, gözden ekrana kadar olan mesafe metre ile ölçülür.
-2. Ekran üst kenarı ile göz yüksekliği kitap veya kutu ile geçici olarak ayarlanarak karşılaştırılır.
-3. Eğim azarları değişerek yansıtma ve boyun açısı kontrol edilir.
-4. Bir seferde birkaç santimetre değişerek yaklaşık bir saat çalışma yapılır ve rahatsızlık kontrol edilir.
-5. Uygun olmayan noktalar not alınır ve sandalye, ekran, aydınlatma sırasıyla düzeltilir.
+## 7. Sağlık kuruluşuna başvurma ölçütü
 
-## 7. Tıbbi kuruma danışma hedefi
+Göz ağrısı, bulanıklık, kızarıklık, ışığa hassasiyet veya baş ağrısı devam ediyorsa göz doktoruna; boyun, omuz, bel ağrısı veya elde uyuşma sürüyorsa ortopedi uzmanına ya da işyeri hekimine başvurun. Birkaç gün ayar denemenize rağmen iyileşmiyorsa, belirtiler şiddetleniyorsa, uyuşma veya güç kaybı varsa kendi kendinize karar vermeyin, vakit kaybetmeden muayene olun.
 
-Göz ağrısı, bulanıklık, dolgunluk, parıltı veya baş ağrısı devam ediyorsa göz doktoruna, boyun omuz bel ağrısı veya elde karıncalanma devam ediyorsa cerrahi veya iş yerinin endüstriyel doktora danışılır. Ayarları birkaç gün denemekle iyileşme olmazsa, belirtiler şiddetlenirse, karıncalanma veya güç eksikliği varsa, kendi kararınızla yürümeyin ve erken muayene olunuz.
-
-İlgili makaleler olarak masanın üstünü silmek ve bakteri temizlemek kontrol listesi, sandalye ekran monitör yüksekliğini ölçüp uyarlamak kontrol listesi ve masanın üstündeki belgeleri kağıtsıza çevirmek kontrol listesi makalelerine de bakabilirsiniz.
+İlgili konular olarak masa üstünü silme ve dezenfekte etme kontrol listesi, masa-sandalye-monitör yüksekliğini ölçüp ayarlama kontrol listesi ve masaüstündeki belgeleri kâğıtsızlaştırma kontrol listesi konularına da göz atabilirsiniz.
 
 ## Özet
 
-- Mesafe kol uzunluğunu başlangıç olarak alırken, 40 cm ve üzerini koruyup okunabilirliğe göre ince ayar yapın
-- Ekran üst kenarı göz yüksekliğinde veya biraz aşağı, açı yaklaşık 15 derece aşağı bakış olarak alın
-- Sandalye ve masayı düzenledikten sonra ekran yüksekliği ve aydınlatma düzeltin
-- Birkaç santimetre씩 değişerek yaklaşık bir saat deneyin, belirtiler devam ediyorsa tıbbi kuruma veya endüstriyeli doktora danışın
+- Mesafeyi kol uzunluğundan başlatın, 40 cm ve üzerini korurken okunabilirliğe göre ince ayar yapın
+- Ekranın üst kenarı göz hizasında ya da biraz altında, açı yaklaşık 15 derece aşağı bakış olarak ayarlansın
+- Önce sandalye ve masayı düzenleyin, sonra ekran yüksekliğini ve aydınlatmayı düzeltin
+- Birkaç santimetre değiştirip 1 saat deneyin; belirtiler sürerse sağlık kuruluşuna veya işyeri hekimine başvurun
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilgi İşlem Cihazı Çalışması İçin İş Sağlığı ve Güvenliği Yönetimi Kılavuzu» Yayın Sayfası: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (kontrol edildi: 2026-12-12)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilgi Ekipmanı Çalışmalarında İş Sağlığı Yönetimi İçin Kılavuz» sayfası: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (kontrol edildi: 2026-12-12)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-12)
-- Canadian Centre for Occupational Health and Safety «Ofis Ergonomisi - Ekran Yerleştirme»: [sayfa](https://www.ccohs.ca/oshanswers/ergonomics/office/monitor_positioning.html) (kontrol edildi: 2026-12-12)
-- OSHA «Bilgisayar Çalışma İstasyonları»: [sayfa](https://www.osha.gov/computer-workstations) (kontrol edildi: 2026-12-12)
-- OSHA «Bilgisayar Çalışma İstasyonları eTool»: [sayfa](https://www.osha.gov/etools/computer-workstations) (kontrol edildi: 2026-12-12)
+- Canadian Centre for Occupational Health and Safety «Office Ergonomics - Positioning the Monitor»: [sayfa](https://www.ccohs.ca/oshanswers/ergonomics/office/monitor_positioning.html) (kontrol edildi: 2026-12-12)
+- OSHA «Computer Workstations»: [sayfa](https://www.osha.gov/computer-workstations) (kontrol edildi: 2026-12-12)
+- OSHA «Computer Workstations eTool»: [sayfa](https://www.osha.gov/etools/computer-workstations) (kontrol edildi: 2026-12-12)

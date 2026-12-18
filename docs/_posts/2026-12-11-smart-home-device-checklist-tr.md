@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Akıllı ev cihazını kullanmadan önce denetim — uzaktan çalışma ortamına entegrasyon yöntemi"
-description: "Akıllı ev cihazını uzaktan çalışma ortamına entegre ederken, kullanım amacını, iletişim yöntemini, otomasyon ayarlarını ve güç yönetimini nasıl kontrol edeceğinizi adım adım özetliyoruz."
+title: "Akıllı ev cihazları satın almadan önce: evden çalışma düzenine entegre etmek"
+description: "Evden çalışma ortamında akıllı ev cihazları edinirken amaç, iletişim yöntemi, otomasyon ayarları ve güç yönetimini nasıl kontrol edeceğinize dair adımlar."
 category: desk
 translation_key: smart-home-device-checklist
 lang: tr
 permalink: /tr/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
+affiliate_advertiser: "SwitchBot"
 ---
 
-Akıllı ev cihazları, aydınlatma ve ev aletlerinin işlemlerinin otomatikleştirilmesi yöntemi olarak uzaktan çalışma ortamına da entegre edilebilir. Kullanmadan önce kullanım amacı ve ayarların nasıl düşünüleceğine karar verirseniz, yanlış çalışma veya kullanım zorluğu önlenebilir. Aydınlatma seçimi için uzaktan çalışma aydınlatma makalesine ve güç yönetimi düzeni için uzaktan çalışma güç yönetimi makalesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Akıllı ev cihazları, aydınlatma ve cihazları otomatikleştirmenin bir yolu olarak evden çalışma ortamına da entegre edilebilir. Edinmeden önce amacı ve ayarlara yaklaşımı belirlemek, istenmeyen çalışmayı ve rahatsızlığı önlemeye yardımcı olur. Aydınlatma seçimi için evden çalışma aydınlatması yazısına, güç düzeni için de evden çalışma güç yönetimi yazısına bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Satın almadan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol maddesi | Doğrulanacak şey |
 | --- | --- |
-| Kullanım amacı | Otomatikleştirmek istenen işlem (aydınlatmanın açılması, ev aletinin başlatılması vb.) net mi? |
-| Uyumlu cihaz | İşlem hedefi cihazın ürün rehberinde uyumlu cihaz olarak belirtilmiş mi? |
-| İletişim yöntemi | Ev içi iletişim ortamında kullanılabilen bir yöntem mi ve gerekli bağlantı cihazı anlaşılıyor mu? |
-| Otomasyon ayarları | Otomatik çalışma koşulu ve durdurma yöntemi anlaşılıyor mu? |
-| Güç ve kurulum yeri | Güç kaynağına nasıl bağlanacağı ve kurulum yeri işin engeli olmuyor mu? |
-| Elle işletme | Otomasyon kullanılamıyorsa geleneksel şekilde elle işletilebiliyor mu? |
+| Amaç | Otomatikleştirilecek işlemler (ışıkları açmak, cihazları başlatmak vb.) net mi? |
+| Uyumlu cihazlar | Kontrol edilecek cihazlar ürün bilgilerinde uyumlu olarak listeleniyor mu? |
+| İletişim yöntemi | Yöntem ev ağınızda kullanılabilir mi ve gerekli bağlantı cihazları net mi? |
+| Otomasyon ayarları | Otomatik çalışma koşulları ve nasıl durdurulacağı net mi? |
+| Güç ve yerleşim | Güç kaynağı ve yerleşim çalışmayı engellemiyor mu? |
+| Manuel kullanım | Otomasyon kullanılamadığında cihazlar her zamanki gibi elle çalıştırılabiliyor mu? |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra otomasyon ayarlarının amaçlandığı gibi çalışıp çalışmadığını kontrol edin ve gereksiz otomasyonları gözden geçirin. Ailenin paylaştığı cihazlar için kimin operasyon yapabileceği belirlenirse, istenmeyen değişiklikler önlenebilir.
+Kurulumdan sonra otomasyon ayarlarının amaçlandığı gibi çalışıp çalışmadığını kontrol edin ve gereksiz otomasyonları gözden geçirin. Aile üyeleriyle paylaşılan cihazlar için kimin kullanabileceğine karar vermek, istenmeyen değişiklikleri önlemeye yardımcı olur.
 
 ## Özet
 
-- Kullanmadan önce kullanım amacını, uyumlu cihazı, iletişim yöntemini, otomasyon ayarlarını, güç ve kurulum yerini ve elle işletme imkanını kontrol edin
-- Otomatikleştirme koşulunu ve durdurma yöntemini kontrol edin, kullanıldıktan sonra amaçlandığı gibi çalışıp çalışmadığını deneyin
-- Paylaşılan cihazlar için kimin operasyon yapabileceği belirleyin ve gereksiz otomasyonları gözden geçirin
+- Satın almadan önce amacı, uyumlu cihazları, iletişim yöntemini, otomasyon ayarlarını, güç ve yerleşimi ve manuel kullanımın mümkün olup olmadığını kontrol edin
+- Otomasyon koşullarını ve nasıl durdurulacağını onaylayın, kurulumdan sonra amaçlandığı gibi çalışıp çalışmadığını test edin
+- Paylaşılan cihazlar için kimin kullanabileceğine karar verin ve gereksiz otomasyonları gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun uzaktan çalışmayı teşvik için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

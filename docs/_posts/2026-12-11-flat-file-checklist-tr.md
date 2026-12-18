@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Düz Dosya Kullanmadan Önce Kontrol — Bağlanacak Belgelerin ve Bağlayıcının Kontrolü"
-description: "Düz dosya kullanmadan önce, bağlanacak belgenin kapsamını, bağlayıcıyı, kapak sertliğini, sırt genişliğini, yerini ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Düz Dosyayı Almadan Önce Kontrol — Bağlanacak Belgeler ve Bağlama Mekanizması"
+description: "Düz dosya almadan önce bağlanacak belge aralığını, bağlama mekanizmasını, kapak sertliğini, sırt genişliğini, yerleşimi ve fiyat koşullarını nasıl kontrol edeceğiniz."
 category: business
 translation_key: flat-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri kalın bir halde saklamak istediğinizde, düz dosya bağlayıcısının ve kapak sertliğinin önceden incelenmesi seçimyi kolaylaştırır. Düz bir bağlayıcı, belgeleri birleştirdiğinde sıkıştırmalı bir şekilde kullanıldığı için, bağlanacak belgenin kalınlığı ve kapsamı belirlenip uygun olanı seçilir. İlgili kontroller için Dosya Dosyası Kullanmadan Önce Kontrol ve Şeffaf Kitap Kullanmadan Önce Kontrol yazılarında toplanmıştır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri kalın bir demet olarak saklıyorsanız, önce bağlama mekanizmasına ve kapak sertliğine bakarsanız düz dosya seçimi kolaylaşır. Düz bağlama mekanizması, üst üste konmuş sayfaları aralarına sıkıştırarak tutar; bu nedenle bağlanacak belgelerin kalınlığına ve aralığına karar verip uygun olanı arayın. İlgili kontroller [halkalı klasör satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [şeffaf kitap satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) toplanmıştır.
 
-## Kullanmadan önceki kontrol maddeleri
+## Satın almadan önce: neleri kontrol etmeli
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol edilecek madde | Neyi doğrulamalı |
 | --- | --- |
-| Bağlanacak belge kapsamı | Bağlanacak belgenin türü ve birleştirilecek kalınlık hedefi belirlenmiş mi? |
-| Bağlayıcı | Düz bağlayıcının basma şekli ve belgeyi ekleme prosedürü anlaşılıyor mu? |
-| Kapak sertliği | Sırtlanmaya karşı dayanıklılık olup olmadığı kılavuzda anlaşılıyor mu? |
-| Sırt genişliği | Bağlandığında sırtın çok açılıp açılmadığı ve belgenin kalınlığıyla uygun olup olmadığı anlaşılıyor mu? |
-| Yer | Dik ya da yatay olarak konulabilecek bir yer temin edilmiş mi? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Belge aralığı | Bağlanacak belge türleri ve bir arada tutulacak hedef kalınlığın belirlenip belirlenmediği |
+| Bağlama mekanizması | Düz mekanizmanın belgeleri tutma şeklinin ve belgeleri yerleştirme prosedürünün net olup olmadığı |
+| Kapak sertliği | Ürün bilgisinde belirtildiği üzere kapağın üst üste konduğunda eğilmeye dirençli olup olmadığı |
+| Sırt genişliği | Bağlandığında sırtın çok fazla açılıp açılmadığı ve belge kalınlığıyla uyumlu olup olmadığı |
+| Yerleşim | Dik veya yatay saklamak için alan olup olmadığı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın net olup olmadığı |
 
-## Kullanımdan sonraki kontrol
+## Aldıktan sonra
 
-Bağlayıcıyı kapattıktan sonra, sırt kaldırıldığında belgelerin kaymış olup olmadığını doğrulayın. Kapak kıvranıyorsa, bağlanacak belgenin sayısını ayırıp sırt genişliğini gözden geçirin. Rafte dik olarak durdurulurken sırt görünümünün okunabilir olması da birlikte kontrol edilebilir.
+Bağlama mekanizmasını kapattıktan sonra dosyayı sırtından kaldırdığınızda belgelerin kayıp kaymadığını kontrol edin. Kapak eğiliyorsa bağladığınız sayfa sayısını bölerek sırt genişliğinin yeterli olup olmadığını yeniden değerlendirin. Dosya rafta dururken sırt etiketinin okunabilir olup olmadığını da kontrol ederseniz sonra bulmanız kolaylaşır.
 
 ## Özet
 
-- Kullanmadan önce bağlanacak belgenin kapsamını, bağlayıcıyı, kapak sertliğini, sırt genişliğini, yerini ve fiyat koşullarını kontrol edin
-- Bağlayıcıyı kapattıktan sonra, sırt kaldırıldığında belgeler kaymış olup olmadığını doğrulayın
-- Kapak kıvranıyorsa, bağlanacak belgenin sayısını ayırıp sırt genişliğini gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Almadan önce bağlanacak belge aralığını, bağlama mekanizmasını, kapak sertliğini, sırt genişliğini, yerleşimi ve fiyat koşullarını kontrol edin
+- Bağlama mekanizmasını kapattıktan sonra dosyayı kaldırdığınızda belgelerin kayıp kaymadığını kontrol edin
+- Kapak eğiliyorsa bağladığınız sayfa sayısını bölerek sırt genişliğini yeniden değerlendirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Tüketici İşleri Ajansı "Dürüst Etiketleme Yasası ve ilgili kurallar": [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmanın teşviki için kılavuz": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,51 +1,54 @@
 ---
 layout: post
-title: "İş Dış Verildiğinde Kontrol Adımları — İhtiyaçlar, Teslim Tarihi ve Değişiklik Şartlarının Belirlenmesi"
-description: "Web sitesi製作, tasarım, yazarlık, video製作 gibi işler dış verildiğinde, sipariş vermeden önce düzenlemek gereken ihtiyaçlar, teslim tarihi, değişiklik şartları ve iletişim yöntemini özetliyoruz."
+title: "İş dışarıya verilirken kontrol: ihtiyaçlar, teslim tarihi ve değişiklik koşullarının netleştirilmesi"
+description: "Web sitesi yapımı, tasarım, yazarlık, video prodüksiyonu gibi işler dışarıya verilirken ihtiyaçlar, teslim tarihi, değişiklik koşulları ve iletişim yönteminin sipariş öncesinde nasıl doğrulanacağı."
 category: business
 translation_key: freelance-work-ordering-checklist
 lang: tr
 permalink: /tr/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
+affiliate_advertiser: "ココナラ"
 ---
 
-Web sitesi製作, tasarım, yazarlık, video製作 gibi işler dış verildiğinde, sipariş vermeden önce ihtiyaçlar ve koşulları düzenlemek, algı sapmasını önlemeye yardımcı olur. Burada, sipariş esnasında kontrol edilecek maddeler ve talep metnine yazılması gereken şeyler düzenlenmiştir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Dış Verme Önceki Ön Koşulların Kontrolü
+Web sitesi yapımı, tasarım, yazarlık, video prodüksiyonu ve benzeri işleri dışarıya verirken, sipariş vermeden önce ihtiyaçlarınızı ve koşullarınızı netleştirmek yanlış anlamaları önlemeye yardımcı olur. Burada sipariş sırasında kontrol edilecek maddeleri ve talebinize neler yazmanız gerektiğini düzenledik.
 
-Önce, sipariş verilecek işin amacı ve sonucu netleştirilir. Web sitesi製作 veya iyileştirme konusunda Yan İş Web Sitesi Yapmadan Önce Kontrol ve yayın içeriği planlaması için İçerik Pazarlamasının Yürütülme Şekli yazılarından da yararlanılabilir. Yan iş olarak iş alan tarafın yürütüş şekli için Yan İşe Başlama Şekli yazısında ele alınmıştır.
+## Dışarıya vermenin ön koşullarını doğrulama
 
-## Sipariş Vermeden Önce Düzenlenecek Maddeler
+Önce sipariş edeceğiniz işin amacını ve teslim edilecekleri netleştirin. Web sitesi yapımı ve iyileştirmesi için [yan iş olarak web sitesi yapmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-141-home-office-hp/) yazısına, yayınlayacağınız içeriğin planlaması için [içerik pazarlamasının yürütülme şekli](/sns-affiliate-loop/tr/2026/12/09/iteration-132-home-office-content-marketing/) yazısına da bakabilirsiniz. Yan iş olarak iş alan tarafın nasıl ilerleyeceği, yan işe başlama şekli yazısında ele alınmıştır.
 
-Sipariş vermeden önce aşağıdaki maddeler düzenlenir.
+## Sipariş vermeden önce düzenlenecek maddeler
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Sipariş vermeden önce aşağıdaki maddeleri düzenleyin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Sonuç | Üretilen şey (sayfa sayısı, yazı sayısı, dosya biçimi gibi) net mi? |
-| İhtiyaçlar | İçeriklenecek bilgi, örnek olarak alınmak istenen durumlar ve kaçınılması gereken ifadeler anlaşılıyor mu? |
-| Teslim tarihi | İstenen teslim tarihi ve onay için gerekli süreyi düşükten çıkarıldığında bir program oluşturulabiliyor mu? |
-| Değişiklik şartları | Değişiklik sayısı ve değişiklik talebi yapılabilecek kapsam ve süre belirlenmiş mi? |
-| İletişim yöntemi | İletişimde kullanılan araç ve yanıt verilecek sürenin hedefi paylaşılmış mı? |
-| Maliyet koşulları | Teklif tutarına dahil iş ve dahil olmayan iş ayrılmıştır mi? |
+| Teslim edilecekler | Üretilecek şey (sayfa sayısı, makale sayısı, dosya biçimi vb.) net mi? |
+| İhtiyaçlar | Dahil edilecek bilgiler, referans almak istediğiniz örnekler ve kaçınılması gereken ifadeler anlaşıldı mı? |
+| Teslim tarihi | İstediğiniz teslim tarihinden kontrol için gereken süre çıkarıldığında bir takvim oluşturulabiliyor mu? |
+| Değişiklik koşulları | Değişiklik sayısı ile değişiklik talep edilebilecek kapsam ve süre belirlendi mi? |
+| İletişim yöntemi | İletişim aracı ve beklenen yanıt süresi paylaşıldı mı? |
+| Maliyet koşulları | Teklif tutarına dahil olan ve olmayan işler ayrıldı mı? |
 
-## Talep Metnine Yazılacak Şeyler
+## Talebinize yazılacaklar
 
-Talep metnine, amacı, sonucu, ihtiyaçları, teslim tarihi hedefini, değişiklik şartlarını ve iletişim yöntemini kısa bir şekilde yazın. Tutar veya koşulu göstermek durumundaysa, dayanağı olmayan sayı veya kesin ifadelerden kaçının ve gerçek koşullarla çakışmadığına dikkat edin. Görüntüleme yaklaşımları için Japonya Tüketici İşleri Ajansı kaynaklarından da yararlanılabilir.
+Talebinize amacı, teslim edilecekleri, ihtiyaçları, yaklaşık teslim tarihini, değişiklik koşullarını ve iletişim yöntemini kısaca yazın. Tutar veya koşul belirtirken dayanaksız rakamlardan ve kesin ifadelerden kaçının; gerçek koşullarla çelişen bir şey olup olmadığını kontrol edin. Gösterim yaklaşımları için Japonya Tüketici İşleri Ajansı kaynaklarına da bakabilirsiniz.
 
-## Yürütücü Kontrolü
+## İş sürerken kontrol
 
-İş başladığında, aşama aşama sonuçlar onaylanır ve değişiklik ihtiyacı süresi içinde iletilir. Ek iş gerçekleşirse, tutar ve teslim tarihi üzerindeki etkisi kontrol edilip ardından talep edilir. İşlem veya kayıt düzenlemesi için Freelance Giderleri ve Fatura İşlemleri yazısından da yararlanılabilir.
+Üretim başladığında, her aşamada teslim edilecekleri kontrol edin ve değişiklik gerekip gerekmediğini süresi içinde iletin. Ek iş doğarsa, maliyet ve teslim tarihi üzerindeki etkisini doğruladıktan sonra talep edin. İşlemleri ve kayıtları düzenlemek için serbest çalışan giderlerinin kaydı ve fatura işlemleri yazısına da bakabilirsiniz.
 
 ## Özet
 
-- Sipariş vermeden önce amacın ve sonucun netleştirilmesi, ihtiyaçların, teslim tarihinin, değişiklik şartlarının, iletişim yönteminin ve maliyet koşullarının düzenlenmesi
-- Talep metni koşulları kısa yazılmalı, gösterim ve gerçek koşullar arasında çakışma olup olmadığı kontrol edilmeli
-- Yürütücü aşamada, aşama aşama onay yapılmalı, ek iş maliyet ve teslim tarihi üzerindeki etkisi kontrol edildikten sonra talep edilmeli
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Sipariş vermeden önce amacı ve teslim edilecekleri netleştirin; ihtiyaçları, teslim tarihini, değişiklik koşullarını, iletişim yöntemini ve maliyet koşullarını düzenleyin
+- Talebinizde koşulları kısaca belirtin ve göstergenin gerçek koşullarla çelişmediğini kontrol edin
+- İş sürerken her aşamada kontrol edin ve ek iş talep etmeden önce maliyet ile teslim tarihi üzerindeki etkisini doğrulayın
 
 ## Kaynaklar
 
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

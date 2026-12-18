@@ -1,50 +1,52 @@
 ---
 layout: post
-title: "Yan iŁEgelir-gider ye�netimi ve be�te�e planlaması  Erakamlarla işin temeli"
-description: "Yan iŁEgelir ve giderinin takibi, be�te�e planlaması sırasında kayıt maddeleri ve de�şünce şekli de�zenlenir. aylık gelir-gider ge�zden gee�irme ye�ntemi sunulur."
+title: "Yan iş gelir-gider yönetimi ve bütçe planlaması — işletmenizin temelini rakamlarla görme"
+description: "Yan iş gelir ve giderlerinin nasıl takip edileceği ve bütçe planının nasıl yapılacağı, kayıt maddeleri ve düşünme süreci düzenlenerek aylık gelir-gider gözden geçirme yöntemi sunulur."
 category: business
 translation_key: iteration-120-home-office-finance
 lang: tr
 permalink: /tr/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Evden e�alışma veya yan iŁEile gelir kazanıyorsanız, gelir-gider ye�netimi ve be�te�e planlaması işletmeyi korumak ie�in e�nemlidir. yan işin ekonomik temeli kurulur ve se�rde�re�lebilir bir ye�netim hedeflenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışarak veya yan iş yaparak gelir elde ediyorsanız, gelir-gider yönetimi ve bütçe planlaması işletmenizi korumak için önemlidir. Bu makale, yan işiniz için ekonomik bir temel kurmanın ve sürdürülebilir yönetimi hedeflemenin yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Gelir-gider ye�netiminin temelleri
+## Gelir-gider yönetiminin temelleri
 
-- **Gelirin takibi**: yan iŁEgeliri de�zenli olarak takip edilir, satıŁEve gelir kalıbı belirlenir. yalnızca satıŁEdeğil, gelir-gider (gelir - gider) de takip edilir.
-- **Giderin takibi**: yan işle ilgili harcamalar (cihaz, iletişim e�creti, reklam e�creti, gider vb.) takip edilir (serbest e�alışanın gider kaydı ve fatura işlemleri ile ilgili olarak da bakabilirsiniz).
-- **Gelir-gider hesaplaması**: aylık ve yıllık gelir-gider hesaplanır, karlılık ve nakit akışı belirlenir.
+- **Geliri takip etme**: Yan iş gelirinizi düzenli olarak takip edin ve satış ile kazançlardaki kalıpları kavrayın. Yalnızca satışları değil, gelir-gider bakiyesini (gelir eksi gider) de takip edin.
+- **Giderleri takip etme**: Yan işinizle ilgili giderleri (ekipman, iletişim masrafları, reklam masrafları, işletme giderleri vb.) takip edin (serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz).
+- **Bakiyeyi hesaplama**: Kârlılığı ve nakit akışını kavramak için aylık ve yıllık gelir-gideri hesaplayın.
 
-## Be�te�e planlaması
+## Finansman planları
 
-- **Başlangıe� yatırımını tahmin etme**: yan işi başlatmak ie�in gerekli başlangıe� yatırımı (cihaz, ortam de�zenlemesi vb.) planlı olarak sağlanır (e�evre birim de�zenlemesi ve USB hub see�imi ile ergonomik arae�lara da bakabilirsiniz).
-- **Fonun aktarımı**: yan iŁEgelirinin nasıl be�te�eye aktarılacağı (yan işin yatırımı, yaşam masrafı, tasarruf) planlanır.
-- **Tasarruf ve gider ye�netimi**: yan iŁEgiderleri ye�netilir, gerekmeyen harcamalar azaltılır.
+- **Başlangıç yatırımını tahmin etme**: Yan işe başlamak için gereken başlangıç yatırımı (ekipman, ortam kurulumu vb.) için düzenli bir birikim planlayın ([çevre birimlerini düzenleme ve USB hub seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) ve ergonomi aksesuarlarına da bakabilirsiniz).
+- **Fonları ileriye taşıma**: Yan iş kazançlarınızı fon olarak nasıl ileriye taşıyacağınızı (yan iş yatırımı, yaşam giderleri ve birikim) planlayın.
+- **Birikim ve gider yönetimi**: Yan iş giderlerinizi yönetin ve gereksiz harcamaları azaltın.
 
-## Yan iŁEkarlılığı ve be�ye�me
+## Yan iş kârlılığı ve büyüme
 
-- **Gelir modeli incelenir**: yan iŁEgelir modeli (birim fiyat, satıŁE kar marjı) incelenir, be�ye�me stratejisi oluşturulur.
-- **Yatırım getirisi**: yan işin genişletilmesi ie�in gerekli yatırım ve beklenen gelir karşılaştırılır, yatırım kararı verilir.
-- **Be�te�e hedefi belirlenir**: yan iŁEhedefi (gelir artışı, tasarruf, yatırım) netleştirilir, be�te�e planlamada yansıtılır.
+- **Gelir modeli düşünme**: Yan işiniz için bir gelir modeli (birim fiyat, satış ve kâr marjı) düşünün ve bir büyüme stratejisi oluşturun.
+- **Yatırım getirisi**: Yan işinizi büyütmek için gereken yatırımı beklenen getiriyle karşılaştırın ve yatırım kararları alın.
+- **Finansman hedefleri belirleme**: Yan iş hedeflerinizi (geliri artırmak, birikim yapmak ve yatırım yapmak) netleştirin ve bunları finansman planınıza yansıtın.
 
-## Vergi, hukuk ve finans
+## Vergi, hukuki işler ve finans
 
-- **Vergi dikkatleri**: yan iŁEgelir ve giderleri uygun olarak kaydedilir, vergi işlemi yapılır (serbest e�alışanın gider kaydı ve fatura işlemleri ile ilgili olarak da bakabilirsiniz).
-- **Uzmanla işbirliği**: muhasebe, vergi ve hukuk uzmanlarıyla işbirliği yapılır, finansal ve vergisel danışmanlık alınır.
+- **Vergi değerlendirmeleri**: Yan iş gelir ve giderlerinizi uygun şekilde kaydedin ve vergi işlemlerini yürütün (serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz).
+- **Uzmanlarla çalışma**: Muhasebe, vergi ve hukuk uzmanlarıyla çalışın ve mali ile vergi konularında danışmanlık alın.
 
-## e�zet
+## Özet
 
-- yan iŁEgeliri ve gideri takip edilir, gelir-gider ye�netilir
-- başlangıe� yatırımı ve be�te�e aktarımı planlı olarak sağlanır
-- karlılık ve be�ye�me stratejisi incelenir, yatırım kararı verilir
-- vergi ve hukuki konularda uzmanla işbirliği yapılır
-- be�te�e planlamaya dayanarak se�rde�re�lebilir yan iŁEye�netimi sağlanır
+- Yan iş gelir ve giderlerinizi takip edin ve bakiyeyi yönetin
+- Başlangıç yatırımını ve ileriye taşınacak fonları planlı biçimde güvence altına alın
+- Kârlılığı ve büyüme stratejisini değerlendirin ve yatırım kararları alın
+- Vergi, hukuk ve finans uzmanlarıyla çalışarak işleri uygun şekilde yürütün
+- Finansman planınıza dayalı sürdürülebilir yan iş yönetimini gerçekleştirin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-- e-Gov Kanun Arama «Te�ketim Vergisi Kanonu»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)
-
+- Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu istihdam»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
+- e-Gov Mevzuat Arama «Katma Değer Vergisi Kanunu»: [sayfa](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (kontrol edildi: 2026-12-10)

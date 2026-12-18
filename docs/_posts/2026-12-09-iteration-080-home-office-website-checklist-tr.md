@@ -1,53 +1,53 @@
 ---
 layout: post
-title: "Yan iŁEie�in web sitesi ae�madan e�nce kontrol edilecekler  Eweb sitesi e�retim kontrol listesi"
-description: "Yan iŁEveya bireysel işletme ie�in web sitesi ae�ılırken veya e�retim ie�in başvurulduğunda, amae�, yapı, ge�re�nte�leme ve kişisel verilerin kontrole� gerekir. Japonya Te�ketici İşleri Ajansı ve Kişisel Verilerin Korunması Komitesi'nin yayınladığı materyallere dayanarak, ae�madan e�nceki kontrol listesi de�zenlenir."
+title: "Yan iş için web sitesi açmadan önce — web sitesi kontrol listesi"
+description: "Yan iş veya şahıs işletmesi için web sitesi açarken ya da yaptırırken amacını, yapısını, etiketlemesini ve kişisel verileri kontrol etmeniz gerekir. Bu yazı, Tüketici İşleri Ajansı ve Kişisel Bilgilerin Korunması Komisyonu'nun yayımladığı materyallere dayanarak yayın öncesi kontrol listesini düzenler."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: tr
 permalink: /tr/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Yan iŁEveya bireysel işletme ie�in web sitesi ae�ılırken, tasarımla birlikte ne ie�in, kime ve neyi ifade etmek gerektiği e�nce de�zenlendiyse, e�retim ve işletmedeki sonradan de�zeltmeler azaltılır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Yan iş veya şahıs işletmesi için web sitesi açarsanız, önce tasarımı değil ne için, kime ve neyi iletmek istediğinizi düzenlemek, üretim ve işletmede sonradan yetişme ihtiyacını azaltabilir. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Amae� ve yapı
+## Amaç ve yapı
 
-- Amae�: me�şteri kazanma, tanıtım, satıŁEveya iletişimden hangisi
-- Hedef kitle: kime ye�nelik bilgi, e�re�n veya hizmet
-- Yapı: ana sayfa, işletmenin bilgileri, e�re�n ve hizmetler, iletişim, gizlilik politikasının bulunup bulunmaması
+- Amaç: müşteri kazanma, tanıtım, satış ya da iletişimden hangisine ağırlık verileceği
+- Hedef kitle: bilgi, ürün veya hizmetin kimlere yönelik olduğu
+- Yapı: ana sayfa, işletme bilgileri, ürün ve hizmetler, iletişim sayfası ve gizlilik politikasının bulunup bulunmadığı
 
-## Ge�re�nte�leme ve işlem
+## Etiketleme ve işlemler
 
-e�re�n veya hizmet satıŁEyapılırsa, işlem şekline ge�re e�zel ticari işlemler kanonuna dayalı ge�sterim vb. gereklilikler kontrol edilir. Japonya Te�ketici İşleri Ajansı, e�zel ticari işlemler kanonu hakkında, ziyaret satışı, uzak satıŁE zincir satışı işlemleri gibi te�keticilerin sorun yaşaması olası belirli işlem te�rlerini hedef alarak, işlemin de�zenlenmesi hedeflendiğini ifade etmektedir.
+Ürün veya hizmet satıyorsanız, işlem biçimine göre Belirli Ticari İşlemler Yasası gibi mevzuat kapsamında etiketleme gerekip gerekmediğini kontrol edin. Tüketici İşleri Ajansı, Belirli Ticari İşlemler Yasası'nın kapıdan satış, posta ile satış ve çok katlı pazarlama işlemleri gibi tüketici sorunlarının çıkması muhtemel belirli işlem biçimlerinde adil işlemleri sağlamayı amaçladığını belirtmektedir.
 
-İşletmenin bilgileri, satıŁEkoşulları ve iletişim bilgileri, doğrulama yaptıktan sonra doğru şekilde yazılır ve sonradan değişiklik varsa ge�ncellenir.
+İşletme bilgilerini, satış koşullarını, iletişim bilgilerini ve benzeri bilgileri gerçekleri kontrol ettikten sonra doğru şekilde yazın ve sonradan bir değişiklik olursa güncelleyin.
 
-## Kişisel veriler
+## Kişisel bilgiler
 
-İletişim formu veya e�ye kaydı gibi durumlarda kişisel veriler alınırsa, alınan bilgi, kullanım amacı, saklama ye�ntemi, iletişim penceresi ve gizlilik politikası ie�eriği kontrol edilir. Kişisel Verilerin Korunması Komitesi, kişisel verilerin korunması kanonu vb. kanun ve kılavuzları yayımlamaktadır.
+Soru formu, üyelik kaydı veya benzeri yollarla kişisel bilgi topluyorsanız, topladığınız bilgileri, kullanım amacını, nasıl saklandığını, iletişim noktasını ve gizlilik politikanızın içeriğini kontrol edin. Kişisel Bilgilerin Korunması Komisyonu, Kişisel Bilgilerin Korunması Yasası ile ilgili yasaları, kılavuzları ve diğer materyalleri yayımlamaktadır.
 
-## e�retim başvurusu ve kontrol
+## Üretimi sipariş etme ve kontrol
 
-e�retime başvurulacaksa, sonue� (sayfa sayısı, ekleme ve de�zeltme sayısı, teslim bie�imi), takvim, maliyet, bakım kapsamı, işletme sorumluluğu, etki alanı ve sunucu ayarı ile maliyeti e�nceden kontrol edilir.
+Üretimi sipariş ederseniz, teslimatları (sayfa sayısı, ekleme ve düzeltme sayısı, teslimat formatı), takvimi, maliyeti, bakım kapsamını, işletme sorumluluğunu ve alan adı ile sunucu ayarları ve maliyetlerini önceden teyit edin.
 
 ## İşletme
 
-Yayınlanmadan e�nce, iletişim bilgileri, kopuk bağlantılar, ge�re�nte� bozukluğu ve akıllı telefon ge�re�nte�leme kontrol edilir, yayınlandıktan sonra bilgi ge�ncelleme ve bakım belirlenir. Kendi e�retiminde de hak ge�sterimi ve kullanım yetkisi kontrol edilir, yetkisi olmayan metin, ge�re�nte� veya malzeme kopyalanmaz.
+Yayından önce iletişim bilgilerini, bozuk bağlantıları, görüntüleme sorunlarını ve akıllı telefon görünümünü kontrol edin; yayından sonra bilgilerin nasıl güncelleneceğine ve bakımının nasıl yapılacağına karar verin. Siteyi kendiniz üretseniz bile hak bildirimlerini ve kullanım haklarını kontrol edin; izniniz olmayan metin, görsel veya materyali yeniden yayımlamayın.
 
-İlişkili olarak, fatura ve fatura sistemi ile yan iŁEie�in web sitesi e�retimi ve me�şteri kazanma sayfası da incelenebilir.
+İlgili olarak Faturalar ve fatura sistemi ile [yan iş için web sitesi oluşturma ve müşteri kazanma sayfaları](/sns-affiliate-loop/tr/2026/12/09/iteration-141-home-office-hp/) yazılarına da bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Amae�, hedef kitle ve yapı e�nce belirlenir
-- İşletmenin bilgileri ve satıŁEkoşullarının doğruluğu, ge�sterim gereklilikleri kontrol edilir
-- Kişisel verilerin alınması, gizlilik politikası, bakım, hak ge�sterimi ve kullanım yetkisi kontrol edilir
-
-Ayrıca, se�zleşme yenilemesinden e�nce kontrol edilecekler  Ekoşullar ve iletişim ye�nteminin kontrole� ile e�deme onayı ie�in ileti metni hazırlanırken kontrol edilecekler de okunabilir.
+- Amaç, hedef kitle ve yapıya önce karar verin
+- İşletme bilgileri ve satış koşullarının doğruluğunu ve etiketleme gerekliliklerini kontrol edin
+- Kişisel bilgi toplamayı ve gizlilik politikasını, bakımı, hak bildirimleri ve kullanım haklarını kontrol edin
 
 ## Kaynaklar
 
-- Japonya Te�ketici İşleri Ajansı «e�zel Ticari İşlemler Kanonu»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrol edildi: 2026-12-09)
-- Kişisel Verilerin Korunması Komitesi «Kişisel Verilerin Korunması Kanonu vb.»: [sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-09)
-
+- Tüketici İşleri Ajansı "Belirli Ticari İşlemler Yasası": [Sayfa](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrol edildi: 2026-12-09)
+- Kişisel Bilgilerin Korunması Komisyonu "Kişisel Bilgilerin Korunması Yasası vb.": [Sayfa](https://www.ppc.go.jp/personalinfo/) (kontrol edildi: 2026-12-09)

@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Şablon Kullanmadan Önce Kontrol — Kullanılan Şeklin ve Deligin Büyüklüğünün Kontrolü"
-description: "Şekil şablonu kullanmadan önce, çizilecek şeklin kapsamını, deligin büyüklüğünü, ölçülerin varlığını, malzemenin sertliğini, yazma aracıyla uygunluğu ve fiyat koşullarını kontrol etmek için prosedürü özetliyoruz."
+title: "Çizim şablonu satın almadan önce: kullanacağınız şekilleri ve delik boyutlarını kontrol etme"
+description: "Çizim şablonu satın almadan önce, kâğıdı önünüze alarak çizeceğiniz şekillerin kapsamını, delik boyutlarını, ölçü işaretlerini, malzemenin sertliğini, kalem uyumluluğunu ve fiyat koşullarını kontrol etme yöntemi."
 category: learn
 translation_key: drawing-template-checklist
 lang: tr
 permalink: /tr/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Şekil şablonu, daire, üçgen, kare gibi deliklerde yazma aracını geçirip, kenarla göre kontur çizmek için kullanılan bir araçtır. Çizmek istediğiniz şekli önceden yazıp, kullanılan kalemin gövdesinin deliğe gittiğini ve delginin büyük olmasıyla çizginin sapıp sapmadığını kağıt üzerinde deneyerek seçim daha kolay olur. Düz çizgi ve açı ölçmek için Üçgen Cetvel Kullanmadan Önce Kontrol ve açıölçer için Açıölçer Kullanmadan Önce Kontrol yazılarından da yararlanılabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Çizim şablonu, daire, üçgen, kare vb. şekillerdeki deliklerden bir yazı gereci geçirip kenar boyunca dış hattı çizmeye yarayan bir araçtır. Önce çizmek istediğiniz şekilleri yazmak ve kullanacağınız kalemin gövdesinin delikten geçip geçmediğini, deliğin çizginin titremesine yol açacak kadar büyük olup olmadığını kâğıt üzerinde denemek seçimi kolaylaştırır. Düz çizgileri ve açıları ölçen araçlar için gönye satın almadan önce ve açıölçer satın almadan önce yazılarına da bakabilirsiniz.
 
-Kullanmadan önce, çizmek istediğiniz şekli kağıda yazıp, aşağıdaki maddeleri o kağıtla karşılaştırarak doğrulayın.
+## Satın almadan önceki kontrol maddeleri
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+Satın almadan önce çizmek istediğiniz şekilleri kâğıda yazın ve aşağıdaki maddeleri o kâğıtla karşılaştırarak kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Kullanılan şeklin kapsamı | Çizmek istediğiniz şekli yazıp, daire, üçgen, kare, altıgen gibi deliklerin tek bir plakta olup olmadığını, eksik şekillerin başka bir aracıyla tamamlanıp tamamlanamayacağını doğrulanabilir mi? |
-| Deligin büyüklüğü | Kullanılan kalemin gövdesinin deliğe geçip geçmediğini ve delginin büyük olmasıyla kenar üzerinden çizginin sapıp sapmadığını gerçek kağıt üzerinde çizip karşılaştırabilir misiniz? |
-| Ölçülerin varlığı | Deligin kenarında boyut veya açı ölçüleri olup olmadığını ve ölçüyü okuyarak şeklin büyüklüğünü belirleyebilir misiniz? |
-| Malzemenin sertliği | Ellerle ince ve esnek mi yoksa sert ve kırılgan mı olduğunu doğrulayın, cetvel olarak düz çizgiyle karşılaştırıldığında kenarın kıvranıp kıvranmadığını kontrol edin |
-| Yazma aracıyla uygunluk | Kurdele kalemi, tüpsel kalem veya ince kalem gibi kullanılan yazma aracını deliğe geçirip, çizgi kalınlığını ve kaşınmayı doğrulayabilir misiniz? |
+| Şekil kapsamı | Çizmek istediğiniz şekilleri yazıp daire, üçgen, kare, altıgen vb. deliklerin tek bir plakada olup olmadığını veya eksik şekillerin başka bir araçla karşılanıp karşılanmayacağını doğrulayabiliyor musunuz? |
+| Delik boyutu | Kaleminizin gövdesi delikten geçiyor mu ve delik kenardan çizginin titremesine yol açacak kadar büyük mü, gerçek kâğıt üzerinde çizerek karşılaştırdınız mı? |
+| Ölçü işaretleri | Delik kenarlarında ölçü veya açı işaretleri var mı ve bir şeklin boyutuna karar vermek için bunları okuyabiliyor musunuz? |
+| Malzeme sertliği | İnce ve esnek mi yoksa sert ve kırılmaya yatkın mı, elle kontrol ettiniz mi; düz bir çizgi boyunca cetvel olarak kullandığınızda kenar kalkıyor mu? |
+| Kalem uyumluluğu | Kurşun kalem, uçlu kalem veya ince uçlu kalem gibi kullanacağınız yazı gereçlerini deliklerden geçirip çizgi kalınlığını ve atlama olup olmadığını kontrol edebiliyor musunuz? |
 | Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonra
 
-Teslim alındıktan sonra, aynı şekli kurdele kalemi ve ince kalemle tek tek çizin, delginin kenarına yaslandığında çizgi kalınlığını ve köşelerde kalemin takılıp takılmadığını görün. Şekli çevirerek devamlı çizin, birleşim noktası kaymaya başlarsa, plakın basıldığı yeri ve yazma aracının açısını değiştirip deneyin. Deligin iç kısmındaburu veya kirlilik varsa, esnek bir bezle silip ardından kullanın.
+Ürün geldiğinde aynı şekli bir kez kurşun kalemle, bir kez de ince uçlu kalemle çizin; delik kenarını takip ederken çizgi kalınlığını ve kalemin köşelerde takılıp takılmadığını kontrol edin. Şekli döndürerek çizmeye devam edin; birleşim yerleri kayıyorsa plakayı tuttuğunuz yeri ve kalemin açısını değiştirmeyi deneyin. Deliklerin içinde çapak veya kir varsa kullanmadan önce yumuşak bir bezle silin.
 
 ## Özet
 
-- Kullanmadan önce kullanılan şeklin kapsamını, deligin büyüklüğünü, ölçülerin varlığını, malzemenin sertliğini, yazma aracıyla uygunluğu ve fiyat koşullarını doğrulayın
-- Teslim alındıktan sonra aynı şekli kurdele kalemi ve ince kalemle çizin, çizgi kalınlığını ve köşedeki takılmayı görün
-- Birleşim noktası kaymaya başlarsa basma şeklini ve açısını değiştirin, delginin içindeki bükümlere silip ardından kullanın
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce şekil kapsamını, delik boyutlarını, ölçü işaretlerini, malzeme sertliğini, kalem uyumluluğunu ve fiyat koşullarını kontrol edin
+- Ürün geldiğinde aynı şekli kurşun kalemle ve ince uçlu kalemle çizip çizgi kalınlığını ve köşelerde takılmayı kontrol edin
+- Birleşim yerleri kayıyorsa tutuş şeklinizi ve açıyı değiştirin; deliklerdeki çapakları silin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edild i: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edild i: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -1,44 +1,46 @@
 ---
 layout: post
-title: "UzakTA ekip işbirliği  Eiletişim, paylaşım ve toplantı kuralları"
-description: "UzakTA ekip işbirliğini de�zenli hale getirmek ie�in, iletişim, paylaşım ve toplantı kuralları de�zenlenir. bilginin tek bir yerde tutulma şekli tanıtılır."
+title: "Uzaktan ekip iş birliği — iletişim, paylaşım ve toplantı kuralları"
+description: "Uzaktan ekip iş birliğini düzenli hale getirmek için iletişim, paylaşım ve toplantı kurallarının düzenlenmesi. Bilginin tek bir yerde tutulması fikri tanıtılır."
 category: desk
 translation_key: iteration-131-home-office-collaboration
 lang: tr
 permalink: /tr/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işteki ev işinde, ekip e�yeleri veya me�şterilerle uzakTA işbirliği e�nemlidir. ekip işbirliği ye�ntemi e�nerilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışırken, yan iş dahil, ekip üyeleri ve müşterilerle uzaktan iş birliği önemlidir. Bu makale, ekip olarak iş birliği yapma yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Ekip işbirliğinin temel ilkeleri
+## Ekip iş birliğinin temel ilkeleri
 
-- **Net iletişim**: amacı ve beklenti paylaşılır, yanlıŁEanlama e�nlenir.
-- **Rol be�le�me� ve sorumluluk**: rol ve sorumluluk netleştirilir, kim neyi yapacağı paylaşılır.
-- **Şeffaflık**: ilerleme ve durum ge�rselleştirilir, e�yeler arasında paylaşılır.
+- **Net iletişim**: Amaç ve beklentiler paylaşılarak yanlış anlamalar önlenir.
+- **Rol ve sorumluluklar**: Roller ve sorumluluklar netleştirilir, kimin neyi yapacağı paylaşılır.
+- **Şeffaflığın sağlanması**: İlerleme ve durum görünür hale getirilir ve ekip üyeleri arasında paylaşılır.
 
-## UzakTA işbirliği uygulaması
+## Uzaktan iş birliğini uygulamaya koymak
 
-- **De�zenli toplantılar**: de�zenli online toplantı yapılır, ilerleme ve sorun paylaşılır (online toplantı ye�re�te�şü ile ilgili olarak da bakabilirsiniz).
-- **Dosya ve belge paylaşımı**: bulut depolama veya belge ye�netimi entegre edilir, dosya paylaşımı akıcı hale getirilir (evden e�alışma veri ye�netimi ile ilgili olarak da bakabilirsiniz).
-- **Ge�rev ye�netimi**: proje ye�netim aracı veya ge�rev ye�netim aracı kullanılır, ge�rev ve son tarih ge�rselleştirilir (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz).
+- **Düzenli toplantılar**: İlerleme ve sorunları paylaşmak için düzenli çevrimiçi toplantılar yapılır (bkz. ayrıca [Çevrimiçi toplantılar nasıl yürütülür](/sns-affiliate-loop/tr/2026/12/09/iteration-107-home-office-communication/)).
+- **Dosya ve belge paylaşımı**: Bulut depolama ve belge yönetimi merkezileştirilerek dosya paylaşımı akıcı hale getirilir (bkz. ayrıca [Evden çalışırken veri yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/)).
+- **Görev yönetimi**: Proje yönetimi ve görev yönetimi araçları kullanılarak görevler ve son tarihler görünür hale getirilir (bkz. ayrıca [Evden çalışırken zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)).
 
-## Ev ortamı ve ekip işbirliği entegrasyonu
+## Ev ortamının ekip iş birliğiyle bütünleştirilmesi
 
-- **Ev ortamı ve işbirliği**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve ekip işbirliği entegre edilir, işbirliği desteklenir.
-- **Zaman ye�netimi ve işbirliği**: zaman ye�netimi (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz) ve işbirliği entegre edilir, verimli işbirliği sağlanır.
+- **Ev ortamı ve iş birliği**: Ev ortamı (bkz. ayrıca Evden çalışma ortamının bütüncül tasarımı) ekip iş birliğiyle bütünleştirilerek birlikte çalışma desteklenir.
+- **Zaman yönetimi ve iş birliği**: Zaman yönetimi (bkz. ayrıca [Evden çalışırken zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)) iş birliğiyle bütünleştirilerek verimli iş birliği sağlanır.
 
-## e�zet
+## Özet
 
-- net iletişim ve rol be�le�me�yle işbirliğine dayanak
-- de�zenli toplantı ve dosya paylaşımıyla ilerleme ge�rselleştirilir
-- ge�rev ye�netimiyle son tarih ve ilerleme ye�netilir
-- ev ortamı ve zaman ye�netimiyle entegre edilir
-- uzakTA işbirliği sistemiyle takım sonucu artırılır
+- Net iletişim ve tanımlanmış rollerle iş birliğinin temeli atılır
+- Düzenli toplantılar ve dosya paylaşımıyla ilerleme görünür hale getirilir
+- Görev yönetimiyle son tarihler ve ilerleme yönetilir
+- İş birliği, ev ortamı ve zaman yönetimiyle bütünleştirilir
+- Uzaktan iş birliği sistemleriyle ekip sonuçları iyileştirilir
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışma Yaygınlaştırma İlişkili İşler»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-10)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmanın uygun şekilde başlatılması ve yürütülmesi için kılavuz»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-10)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan çalışmayı yaygınlaştırma ile ilgili projeler»: [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrol edildi: 2026-12-10)

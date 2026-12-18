@@ -1,59 +1,61 @@
 ---
 layout: post
-title: "Masenin e�ekmece de�zenlemesi  Ekullanım sıklığıyla depolama kuralı"
-description: "Evden e�alışma masası e�ekmeceleri, kullanım sıklığı ve iŁEakışına uygun olarak de�zenlenme adımları ve se�rde�rmek ie�in kural de�zenlenir."
+title: "Masa çekmecelerinin düzenlenmesi — kullanım sıklığına göre saklama kuralı"
+description: "Evden çalışma masasının çekmecelerini kullanım sıklığı ve iş akışınıza göre düzenleme adımları ve düzeni koruma kuralları."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: tr
 permalink: /tr/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Masanın e�ste�ne� geniŁEtutmak ie�in e�ekmece kullanımı etkili olur. Her şeyi ie�ine saklamak gereken şeyin bulunmasını zorlaştırır, tersi de depolama artırılması arama zamanını uzatır. Burada, e�ekmecenin de�zenlenmesi adımları ve se�rde�rmek ie�in kural de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Çekmecelerinizi nasıl kullandığınız, masa yüzeyinizi açık tutmayı etkiler. Her şeyi içeri kaldırırsanız ihtiyacınız olanı bulamazsınız; aşırı depolama eklerseniz aslında aramak için daha fazla zaman harcayabilirsiniz. Burada çekmecelerinizi toparlama adımlarını ve bunları koruma kurallarını düzenliyorum. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## De�zenleme adımları
+## Düzenleme adımları
 
-1. **Te�me�ne� e�ıkarın**: e�ekmecedeki te�m eşyalar e�ıkarılır, nelerin olduğunu kontrol edilir.
-2. **Ayırın**: «ge�nle�k kullanıyorum», «bazen kullanıyorum», «neredeyse kullanmıyorum», «e�e�pe atılacak» olarak be�le�ne�r.
-3. **Geri koyma yeri belirlenir**: kullanım sıklığı ye�ksek olanlar e�nde, de�şük olanlar arka tarafta yerleştirilir.
-4. **Etiket yapılır**: ie�erik bildiği ie�in etiket yapıştırılır.
+1. **Her şeyi çıkarın**: Çekmecenin içindekilerin tümünü çıkarın ve neler olduğunu kontrol edin.
+2. **Ayırın**: Eşyaları «her gün kullanılan», «ara sıra kullanılan», «neredeyse hiç kullanılmayan» ve «atılacak» olarak ayırın.
+3. **Geri konulacak yeri belirleyin**: Sık kullanılanları öne, az kullanılanları arkaya koyun.
+4. **Etiketleyin**: İçinde ne olduğu anlaşılsın diye etiket yapıştırın.
 
-## e�ekmece rolleri
+## Her çekmecenin rolü
 
-- **e�st be�le�m e�nde**: kalem, yapışkan not, klips vb. ge�nle�k kullanılan kırtasiye
-- **Orta be�le�m**: devam eden belgeler, defter, şarj kablosu
-- **Alt be�le�m arka**: saklama belgeleri, yedek te�ketim malzemesi, bazen kullanılan arae�lar
+- **Üst çekmece, ön**: Kalem, yapışkan not ve ataç gibi her gün kullandığınız kırtasiye
+- **Orta çekmece**: Devam eden belgeler, not defterleri ve şarj kabloları
+- **Alt çekmece, arka**: Saklanacak belgeler, yedek sarf malzemeleri ve ara sıra kullandığınız araçlar
 
-e�ekmece sayısı az olduğunda, tek bir e�ekmece be�le�ce�yle be�le�ne�r. Be�le�ce� olmadan doldurulursa, ae�ma kapama sırasında ie�erik karışır.
+Çekmeceniz azsa bir çekmeceyi bölmelerle ayırın. Bölme olmadan tıkıştırırsanız her açıp kapatışınızda içindekiler karışır.
 
-## Depolama aracı kullanımı
+## Saklama araçlarının seçimi
 
-- **Be�le�ce� tepsi**: ke�e�e�k kırtasiye veya aksesuar sınıflandırmaya uygundur
-- **Dosya tavanı**: belgeleri dik olarak saklar, derinliği verimli kullanır
-- **Ke�e�e�k be�le�mle� kasa**: klips ya da kablo gibi ke�e�e�k eşyaları ayırır
-- **Etiket kağıdı**: ie�erik yazılır, arama zamanı azalır
+- **Bölmeli tepsiler**: Küçük kırtasiye ve aksesuarları ayırmak için uygundur
+- **Dosya tutucular**: Belgeleri dik tutar ve derinlikten iyi yararlanır
+- **Küçük eşya kutuları**: Ataç ve kablo gibi küçük eşyaları ayırır
+- **Etiket çıkartmaları**: İçeriği üzerine yazarak arama süresini azaltır
 
-Depolama aracı, ie�ine konacak şeyin boyutu e�le�e�lde�kten sonra alınır. e�ekmece ie� e�le�e�se� kontrol edilmeden alınırsa, sığmayabilir durumda olabilir.
+Saklama aracı satın almadan önce saklayacağınız eşyaların boyutunu ölçün. Çekmecenin iç ölçülerini kontrol etmeden alırsanız sığmayabilir.
 
-## Se�rde�rmek ie�in kural
+## Düzeni koruma kuralları
 
-- İŁEbittiğinde, kullanılan kırtasiye eski yerine geri konur
-- e�ekmece e�ste�ne nesne konulmaz
-- 3 ayda bir ie�erik ge�zden gee�irilir, gerekmeyenler silinir
-- Yeni bir şey satın almadan e�nce, konulma yeri belirlenir
+- İşiniz bittiğinde kullandığınız kırtasiyeyi yerine koyun
+- Çekmecelerin üzerine eşya koymayın
+- Üç ayda bir içeriği gözden geçirin ve artık ihtiyaç duymadıklarınızı elden çıkarın
+- Yeni bir şey almadan önce nereye konacağına karar verin
 
-Masa tam de�zeni masa de�zenleme makalesi ile, belge işi belge ye�netim makalesi ile ilgili olarak incelenebilir.
+Masanızın tamamını düzenlemek için masa düzenleme makalesine, belgelerle ilgilenmek için [belge yönetimi makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/) bakabilirsiniz.
 
-## e�zet
+## Özet
 
-- Te�me�ne� e�ıkarın, kullanım sıklığıyla 4 kategoriye be�le�n
-- e�nde ge�nle�k kullanılanlar, arda saklama olanlar yerleştirilir
-- Be�le�ce� ve etiketle geri koyma yeri belirlenir
-- 3 ayda bir ge�zden gee�irilir, şey arttırmadan e�nce yer belirlenir
+- Her şeyi çıkarıp kullanım sıklığına göre dört gruba ayırın
+- Her gün kullandıklarınızı öne, saklanacakları arkaya koyun
+- Bölmeler ve etiketlerle bir şeyin nereye ait olduğunu netleştirin
+- Üç ayda bir gözden geçirin ve yeni bir şey eklemeden önce yerini belirleyin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada İş Sağlığı Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

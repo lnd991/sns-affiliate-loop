@@ -1,63 +1,63 @@
 ---
 layout: post
-title: "Evden e�alışma masası de�zenleme  Emasa e�ste�ne�n depolama ve yerleşimi"
-description: "Evden e�alışma masasının e�zerine genişelen bilgisayar, kırtasiye ve belgelere, kullanım sıklığına ge�re be�le�nerek depolama ye�ntemi de�zenlenir."
+title: "Ev ofisi masasını düzenleme — masanın üstünü açık tutmak için depolama ve yerleşim"
+description: "Ev ofisi masasına yayılan bilgisayar, kırtasiye ve belgeleri kullanım sıklığına göre sınıflandırarak düzenleme yöntemi."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: tr
 permalink: /tr/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada bilgisayar, monite�r, kırtasiye ve belgelere masa e�ste� yaygınlaşır. e�alışma alanı daralırsa, belge arama se�resi artar ve odaklanma da kesintiye uğrar. Burada, kullanım sıklığını temel alarak masa e�ste�ne�n de�zenlenme ye�ntemi ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Uzaktan çalışmada bilgisayar, monitör, kırtasiye, belgeler ve diğer öğeler masaya yayılır. Çalışma alanı daraldığında belge arama süresi artar ve konsantrasyon daha kolay kesilir. Burada, kullanım sıklığına göre masa üstünün nasıl toplanacağını düzenliyorum. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Mevcut durumu anlamak
+## Mevcut durumu değerlendirin
 
-e�nce, masa e�ste�nde olan her şey kontrol edilir. Bilgisayar ve monite�r gibi hareket etmeyenler ile kırtasiye, belge ve ke�e�e�k eşyalar gibi hareket edebilenler ayrılır. Ardından, aşağıdaki 3 kategoriye be�le�ne�r.
+Önce masanın üzerindeki her şeyi kontrol edin. Bilgisayar ve monitör gibi hareket etmeyen öğeleri kırtasiye, belgeler ve küçük eşyalar gibi taşınabilen öğelerden ayırın. Ardından aşağıdaki üç kategoriye ayırın.
 
-- **Ge�nle�k kullanılanlar**: klavye, fare, sık kullanılan kalem, not defteri
-- **Bazen kullanılanlar**: yazıcı, ek kablo, belirli işlerde kullanılan belgeler
-- **Neredeyse kullanılmayanlar**: eski belgeler, kullanılmayan kırtasiye, tamir planlanmayan cihazlar
+- **Her gün kullanılanlar**: klavye, fare, sık kullanılan kalemler, not defteri
+- **Ara sıra kullanılanlar**: yazıcı, ek kablolar, belirli işlerde kullanılan belgeler
+- **Nadiren kullanılanlar**: eski belgeler, kullanılmayan kırtasiye, onarım planı olmayan ekipman
 
-## Kullanım sıklığına ge�re yer belirlenir
+## Kullanım sıklığına göre yerleşim kararı
 
-- **Ge�nle�k kullanılanlar**: ellerin uzandığına kadar olan alana yerleştirilir. Ancak, klavyenin e�ne�ne� kapatmayacak şekilde yapılır.
-- **Bazen kullanılanlar**: e�ekmece, masa arkası veya rafa yerleştirilir.
-- **Neredeyse kullanılmayanlar**: başka bir depolama yerine taşınır, gerekli olduğunda e�ıkarılebilir.
+- **Her gün kullanılanlar**: Kolunuzun yettiği yere koyun. Ancak klavyenin önünü kapatmayın.
+- **Ara sıra kullanılanlar**: Çekmecede, masanın arkasında veya raf üzerinde saklayın.
+- **Nadiren kullanılanlar**: Gerektiğinde çıkarabileceğiniz farklı bir saklama yerine taşıyın.
 
-Masa e�ste�nde yalnızca mevcut iŁEie�in gerekli olanlar bırakılır. İŁEdeğiştiğinde, kullanılanlar değiştirilir.
+Masanın üzerinde yalnızca o anki işin gerektirdiklerini tutun. İş değiştiğinde kullandığınız öğeleri değiştirin.
 
-## Depolama arae�ları boyuta ge�re see�ilir
+## Boyuta göre depolama araçları seçin
 
-- **Tepsi ve sepet**: kırtasiye ve ke�e�e�k eşyaları toplamaya uygundur.
-- **Dosya kutusu**: belgeleri dik olarak depolamak ve derinliği verimli kullanmak ie�in uygundur.
-- **Kalem tutucu**: kalem ve cetveli birleştirir, yan yana yuvarlanmasını engeller.
-- **Ke�e�e�k be�le�mle� kasa**: klips veya kablo gibi ke�e�e�k eşyaları sınıflandırır.
-- **Etiket**: ie�erik bildiğinde arama se�resi azalır.
+- **Tepsiler ve sepetler**: Kırtasiye ve küçük eşyaları bir arada gruplamak için uygundur.
+- **Dosya kutuları**: Belgeleri dik olarak saklamanızı ve derinliği verimli kullanmanızı sağlar.
+- **Kalemlikler**: Kalem ve cetvelleri bir arada tutar ve yana yuvarlanmalarını önler.
+- **Küçük saklama kutuları**: Klips ve kablolar gibi küçük öğeleri ayırın.
+- **Etiketler**: İçeriği açıkça etiketlemek arama süresini azaltır.
 
-Depolama aracını e�nce satın almak yerine, ie�ine konacak şeyin boyutu e�le�e�lde�kten sonra see�ilir, gereksiz şeyler artmaz. e�ekmece de�zeni e�ekmece de�zenleme makalesi ile, e�evre birim de�zeni e�evre birim makalesi ile ayrıntılı olarak ele alınmıştır.
+Depolama araçlarını önce satın almak yerine saklayacağınız şeylerin boyutunu ölçüp sonra seçin; böylece gereksiz eşyalarla kalmazsınız. Çekmece düzenlemesi [çekmece düzenleme yazısında](/sns-affiliate-loop/tr/2026/12/09/iteration-103-home-office-drawer-organization/), çevre birim düzenlemesi ise [çevre birimleri yazısında](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) ayrıntılı olarak ele alınır.
 
-## De�zenliğin korunması
+## Düzeni sürdürme
 
-- İŁEbittiğinde, kullanılan kırtasiye ve belgeler eski yerine geri koyulur
-- Haftada bir, masa e�ste�nde kalanlar kontrol edilir
-- Yeni bir şey satın almadan e�nce, yer belirlenir
-- Belgeler «işlenmemiş», «devam eden», «saklanan» olarak be�le�ne�r
+- İş bitiminde kullandığınız kırtasiye ve belgeleri yerlerine koyun
+- Haftada bir masanın üzerinde kalanları kontrol edin
+- Bir şeyi satın almadan önce nereye konacağına karar verin
+- Belgeleri "işlenmemiş", "devam ediyor" ve "arşivlendi" olarak ayırın
 
-Tamamen de�zenlemeye e�alışılmaksızın, işe başlaması kolay durumun korunması e�nerilir.
+Mükemmel bir düzen hedeflemek yerine, masayı işe kolayca başlayabileceğiniz bir durumda tutmayı önceliklendirin.
 
-İlişkili makale olarak evden e�alışma masa sandalyesi ve ergonometrik oturma rahatlığı ile fiziki dikkat de birlikte doğrulanabilir.
+## Özet
 
-## e�zet
-
-- Masa e�ste�ndeki şeyler ge�nle�k kullanılan, bazen kullanılan ve neredeyse kullanılmayan olarak be�le�ne�r
-- Kullanım sıklığına ge�re, elin altında, e�ekmecede veya başka bir depolama yerine yerleştirilir
-- Depolama aracı, ie�ine konacak şeyin boyutu e�le�e�lde�kten sonra see�ilir
-- İŁEbittiğinde geri koyma yeri belirlenir ve haftada bir ge�zden gee�irilir
+- Masadaki öğeleri her gün kullanılan, ara sıra kullanılan ve nadiren kullanılan olarak ayırın
+- Kullanım sıklığına göre elinizin altına, çekmeceye veya farklı bir saklama yerine yerleştirin
+- Depolama araçlarını saklayacağınız şeylerin boyutunu ölçtükten sonra seçin
+- İş bitiminde eşyaların yerini belirleyin ve haftada bir gözden geçirin
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Sağlık, Çalışma ve Refah Bakanlığı "Bilgi ekipmanları çalışmasında çalışma sağlığı yönetimi kılavuzu": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Sağlık, Çalışma ve Refah Bakanlığı "Uygun tele çalışmayı teşvik kılavuzu": [Sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

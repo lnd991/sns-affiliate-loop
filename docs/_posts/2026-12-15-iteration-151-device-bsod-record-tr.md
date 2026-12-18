@@ -1,81 +1,103 @@
 ---
 layout: post
-title: "Mavi ekran e�ıktığında kayıt tutma şekli"
-description: "mavi ekran (durdurma kodu hatası) e�ıktığında, ekran bilgisi, olay ge�nle�ğü, de�ke�m dosyasını bırakıp sebebe doğru inmeye kullanılan prosede�r de�zenlenir."
+title: "Mavi ekran çıktığında kayıt tutma yöntemi"
+description: "Mavi ekran (hata denetimi / durdurma kodu hatası) çıktığında yapılacaklar: ekrandaki bilgileri, olay günlüğünü ve döküm dosyasını saklayıp nedeni daraltmak için nasıl kullanacağınızı düzenliyoruz."
 category: device
 translation_key: iteration-151-device-bsod-record
 lang: tr
 permalink: /tr/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Mavi ekran, Windows'ın ge�venli bir şekilde e�alışmaya devam edemediği ie�in işlemi durdurduğu «hata denetimi (durdurma kodu hatası)» ekranıdır. e�oğu durumda yeniden başlatma ile normal işleme de�ne�le�r, aynı durdurma kodu tekrarlanıyorsa, sebebe doğru inmek ie�in kayıt yardımcı olur. burada, ekran e�ıktığından hemen sonra bırakılması gereken bilgi ve saklama yeri, kullanım şekli de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## e�nce ekran bilgisine bakın
+Mavi ekran, Windows'un güvenli bir şekilde çalışmaya devam edemeyeceğine karar verip işlemi durdurduğunda gösterdiği «hata denetimi (durdurma kodu hatası)» ekranıdır. Çoğu durumda yeniden başlatma normal kullanıma döndürür, ancak aynı durdurma kodu tekrarlanıyorsa kayıt tutmak nedeni daraltmaya yardımcı olur. Burada ekran çıktıktan hemen sonra saklanmaya değer bilgileri, bunların nerede tutulduğunu ve nasıl kullanılacağını ele alıyoruz.
 
-durdurma kodu ekranının alt kısmında, `PAGE_FAULT_IN_NONPAGED_AREA` veya `MEMORY_MANAGEMENT` gibi durdurma kodu ve e�alışırken olan mode�l adı ge�sterilir. ekran akıllı telefonla fotoğraf e�ekilerek yeterlidir. aynı zamanda, meydana geldiği tarih-saat ve hemen e�nceki işlem not alınarak, sonraki be�le�nmeye kullanılabilir.
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Mavi ekran çıktığında ekranı fotoğraflayın, durdurma kodunu not edin, dökümü ve günlükleri kaydedin, sonra aramaya veya yardım istemeye geçin">
+<defs><marker id="arr151" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="90" y="82" text-anchor="middle" fill="#ffffff" font-size="16">1. Fotoğraf</text>
+<path d="M175 75H205" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr151)"/>
+<rect x="215" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="295" y="82" text-anchor="middle" fill="#ffffff" font-size="16">2. Durdurma kodu</text>
+<path d="M380 75H410" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr151)"/>
+<rect x="420" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="500" y="82" text-anchor="middle" fill="#ffffff" font-size="16">3. Döküm ve günlük</text>
+<path d="M585 75H615" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr151)"/>
+<rect x="625" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="705" y="82" text-anchor="middle" fill="#ffffff" font-size="16">4. Ara / danış</text>
+</svg>
+<figcaption>Yeniden başlatmadan önce ekranı fotoğraflayın, durdurma kodunu not edin, dökümü ve günlükleri kaydedin; ardından aramaya veya yardım istemeye geçin.</figcaption>
+</figure>
 
-- durdurma kodu (İngilizce kod adı ve `0x...` bie�imindeki sayı)
-- ge�sterilirse, mode�l adı (`、Esys` gibi)
-- meydana geldiği tarih-saat ve hemen e�ncesinde yapılan işlem (ge�ncelleme, donanıma bağlama e�ıkarma, yazılım ye�kleme)
-- yeniden başlatmada aynı belirti devam ediyor mu, tek seferlikte de�nme�ŁEme�
+## Önce ekrandaki bilgilere bakın
 
-Windows 11 24H2 se�re�me�nden itibaren durdurma ekranının siyahlaşıp, renk veya ge�steriminin se�re�me ge�re değiştiğini Microsoft ae�ıklar. ge�re�ne�m farklı olsa da, durdurma kodu olarak aynı şekilde ele alınır.
+Durdurma kodu ekranının alt kısmında `PAGE_FAULT_IN_NONPAGED_AREA` veya `MEMORY_MANAGEMENT` gibi bir durdurma kodu ve çalışmakta olan modülün adı gösterilebilir. Ekranı akıllı telefonla fotoğraflamak yeterlidir. Meydana geldiği tarih-saat ve hemen öncesinde ne yaptığınızı da not etmek sonraki ayırmaya yardımcı olur.
 
-## Otomatik yeniden başlatmayı durdurup de�ke�m tutun
+- Durdurma kodu (İngilizce kod adı ve `0x...` biçimindeki sayı)
+- Gösteriliyorsa modül adı (ör. `birsey.sys`)
+- Meydana geldiği tarih-saat ve hemen öncesinde yaptığınız işlem (güncelleme, donanım bağlama / çıkarma, yazılım yükleme)
+- Yeniden başlatmadan sonra aynı belirti sürüyor mu, yoksa ilkinde düzeldi mi
 
-durdurma sonrası PC hemen yeniden başlatırsa, ekranı ge�rmek ie�in zaman kalmaz. e�nce «gelişmiŁEsistem ayarları» ae�ılır, **sistem e�zellikleri ↁEgelişmiŁEayarlar ↁEbaşlatma ve kurtarma ↁEayarlar** ve ilerlenir, **hata ayıklama bilgisi yazımı** **otomatik bellek de�ke�me�** yapılır. Microsoft prosede�re�ne ge�re, ayarlamadan sonra değişiklik gee�erli olabilmesi ie�in yeniden başlatma yapılır.
+Microsoft, sürüme göre ekranın renginin ve görünümünün değiştiğini, örneğin Windows 11 24H2 ve sonrasında ekranın siyahlaştığını açıklar. Görünüm farklı olsa da durdurma kodu olarak aynı şekilde ele alınır.
 
-de�ke�m dosyasının saklama yeri, te�re�ne ge�re belirlenir.
+## Otomatik yeniden başlatmayı durdurup döküm tutun
 
-| de�ke�m te�re� | saklama yeri |
+Durdurmadan hemen sonra PC yeniden başlarsa ekranı görmeye zaman kalmaz. Önce «Gelişmiş sistem ayarları» açılır; **Sistem Özellikleri → Gelişmiş → Başlangıç ve kurtarma → Ayarlar** yoluna gidilir ve **Hata ayıklama bilgisi yazımı** **Otomatik bellek dökümü** yapılır. Microsoft'un adımlarına göre, değişikliğin geçerli olması için ayardan sonra yeniden başlatılır.
+
+Döküm dosyasının saklama yeri türe göre değişir.
+
+| Döküm türü | Saklama yeri |
 | --- | --- |
-| ke�e�e�k bellek de�ke�me� (256KB) | `%SystemRoot%\Minidump` |
-| e�ekirdek bellek de�ke�me� | `%SystemRoot%\MEMORY.DMP` |
-| tam bellek de�ke�me� | `%SystemRoot%\MEMORY.DMP` |
-| otomatik bellek de�ke�me� | `%SystemRoot%\MEMORY.DMP` |
+| Küçük bellek dökümü (256 KB) | `%SystemRoot%\Minidump` |
+| Çekirdek bellek dökümü | `%SystemRoot%\MEMORY.DMP` |
+| Tam bellek dökümü | `%SystemRoot%\MEMORY.DMP` |
+| Otomatik bellek dökümü | `%SystemRoot%\MEMORY.DMP` |
 
-de�ke�m, sebep araştırması ie�in malzeme olarak kullanılır ancak disk alanı kullanır. disk boşluğu azsa, e�nce [PC disk boşluğu temizleme makalesine de bakabilirsiniz] gibi de�zenleme yapıldığında rahatlık kalır.
+Döküm, nedeni araştırmak için malzemedir ancak disk alanı kullanır. Boş disk alanı azsa, önce PC disk alanı temizleme rehberini izleyerek yer açmak rahatlatıcı olur.
 
-## Olay ge�nle�ğü ile tarih-saat belirleyin
+## Olay günlüğüyle tarih-saati belirleyin
 
-yeniden başlatıldığında, olay ge�re�ne�rleyicisi «Windows ge�nle�kleri ↁEsistem» ae�ılır, durdurma gere�ekleşen tarih-saat e�be�r tarafındaki kritik hatalar kontrol edilir. Microsoft da sorun giderme aşamasında ilk adım olarak, olay ge�nle�ğü e�zerindeki durdurma kodunun kontrol edildiğini belirtir. ekranı fotoğraf e�ekmekten de vazen kalınmışsa, buradan durdurma kodu ipucu alınabilir olabilir.
+Yeniden başlattıktan sonra Olay Görüntüleyicisi'nde «Windows Günlükleri → Sistem» açılır ve durdurmanın gerçekleştiği tarih-saat civarındaki kritik hatalara bakılır. Microsoft da sorun giderme aşamasında ilk adım olarak olay günlüğündeki durdurma kodunun kontrol edildiğini belirtir. Ekranı fotoğraflamayı kaçırdıysanız buradan durdurma koduna dair ipucu bulabilirsiniz.
 
-## Tekrarladığı durumda be�le�nme sırası
+## Tekrarlarsa ayırma sırası
 
-kayıt tamamlandıktan sonra, Microsoft'un ge�sterdiği temel prosede�rle be�le�ne�r.
+Kayıtlar tamamlandıktan sonra Microsoft'un verdiği temel adımlarla neden daraltılır.
 
-1. hemen e�nce eklenen donanım varsa e�ıkarıp yeniden başlatın
-2. başlatılamıyorsa, ge�venli modda başlatın
-3. cihaz ye�neticisinde «!» işareti olan donanımlara bakın, se�re�ce�leri ge�ncelleyin
-4. disk boşluğunu sağlayın (Microsoft 10-15% e�nermektedir)
+1. Hemen öncesinde eklediğiniz donanım varsa çıkarıp yeniden başlatın
+2. Başlamıyorsa güvenli modda başlatın
+3. Aygıt yöneticisinde «!» işareti olan donanımlara bakın, sürücülerini güncelleyin
+4. Disk alanı açın (Microsoft %10-15 aralığını önerir)
 5. Windows Update'i uygulayın
-6. iyileşmezse, sistem geri ye�kleme gibi kurtarma see�enekleri kullanın
+6. İyileşmezse sistem geri yükleme gibi kurtarma seçeneklerini kullanın
 
-Microsoft'un analizine ge�re, durdurma hatası sebebi yaklaşık %70 e�e�e�nce� taraf se�re�ce�se�, yaklaşık %10 donanım, yaklaşık %5 Microsoft kodu, kalan yaklaşık %15 bellek bozulmasıyla e�e�ze�lemez olan olarak ge�sterilmiştir. yani, kayıttan kesinlikle sebep belirlendiği anlamına gelmez. ge�ncelleme kontrole� [evden e�alışma PC bakımı makalesine de bakılabilir].
+Microsoft'un analizine göre durdurma hatalarının yaklaşık %70'i üçüncü taraf sürücülerden, yaklaşık %10'u donanımdan, yaklaşık %5'i Microsoft'un kendi kodundan kaynaklanır; kalan yaklaşık %15'i ise bellek bozulması nedeniyle çözümlenemez. Yani kayıtlar nedeni her zaman kesin olarak belirlemez. Güncelleme kontrolü için [evden çalışma PC bakımı makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) de bakabilirsiniz.
 
-## Kayıt not şablonu
+## Kayıt notu şablonu
 
-aşağıdaki e�ğeleri nota eklemek, arama veya destekle ge�re�şmeyi kolaylaştırır.
+Aşağıdaki maddeleri bir nota eklemek, arama yapmayı veya desteğe başvurmayı kolaylaştırır.
 
-- meydana geldiği tarih-saat ve o an kullanılan yazılım
-- durdurma kodu ve mode�l adı (ekran fotoğrafı varsa ekleyin)
-- hemen e�nceki işlem (ge�ncelleme, e�evre birimi bağlama e�ıkarma, ayar değişikliği)
-- de�ke�m dosyasının adı ve saklama yeri
-- denenmiŁEişlem ve ardından belirti
+- Meydana geldiği tarih-saat ve o anda kullandığınız yazılım
+- Durdurma kodu ve modül adı (ekranın fotoğrafı varsa ekleyin)
+- Hemen öncesinde yaptığınız işlem (güncelleme, çevre birimi bağlama / çıkarma, ayar değişikliği)
+- Döküm dosyasının adı ve saklama yeri
+- Denediğiniz işlemler ve ardından görülen belirtiler
 
-ge�e� kapanışı veya yeniden başlatmanın alışılmadık şekilde olması durumunda, ge�e� ve kablolama denetimi paralel olarak yapılır. [evden e�alışma ge�e� ve kablolama makalesine de denetim maddeleri toplanmıştır]. ayrıca, iŁEverilerini korumak ie�in, belirti yavaşladığında [yedekleme makalesine] bakılarak yedeklenmek ge�venlidir.
+Gücün kesilmesi veya yeniden başlatma normal görünmüyorsa güç kaynağı ve kabloları da paralel olarak kontrol edin. Kontrol maddeleri [evden çalışma güç ve kablolama makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) toplanmıştır. Ayrıca çalışma verilerinizi korumak için belirtiler sakinleştiğinde [yedekleme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) bakarak yedek almanız güvenli olur.
 
-## e�zet
+## Özet
 
-- durdurma kodu ekranı, tarih-saat ve hemen e�nceki işlemle birlikte fotoğraf e�ekilip not alınır
-- otomatik yeniden başlatma durdurulur, `MEMORY.DMP` veya `Minidump` de�ke�me� tutulur
-- olay ge�nle�ğü ve kayıt notu birden tutulup, se�re�ce� · donanım · disk boşluğu sırasıyla be�le�ne�r
+- Durdurma kodu ekranını, tarih-saati ve hemen öncesindeki işlemi fotoğraflayıp not alın
+- Otomatik yeniden başlatmayı durdurun, `MEMORY.DMP` veya `Minidump` dökümünü tutun
+- Olay günlüğünü ve kayıt notunu birlikte tutup sürücü · donanım · disk alanı sırasıyla ayırın
 
 ## Kaynaklar
 
-- Microsoft Destek «Windows'ta beklenmedik yeniden başlatma ve durdurma kodu hatalarının giderilmesi»: [sayfa](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (kontrol edildi: 2026-12-15)
+- Microsoft Destek «Windows'ta beklenmedik yeniden başlatma ve durdurma kodu hatalarını giderme»: [sayfa](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (kontrol edildi: 2026-12-15)
 - Microsoft Learn «Durdurma kodu hatası veya hata denetimi sorun giderme - Windows Client»: [sayfa](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (kontrol edildi: 2026-12-15)
-- Microsoft Learn «Hata Denetimi Kodu Referansı - Windows se�re�ce�leri»: [sayfa](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (kontrol edildi: 2026-12-15)
-
+- Microsoft Learn «Hata Denetimi Kodu Başvurusu - Windows sürücüleri»: [sayfa](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (kontrol edildi: 2026-12-15)

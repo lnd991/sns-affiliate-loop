@@ -1,39 +1,42 @@
 ---
 layout: post
-title: "LAN testeri seçmeden önce kontrol — kablo kapsamı ve bağlantı şekli"
-description: "LAN testeri kullanmadan önce, test edilecek kablonun kapsamını, bağlantı şeklini, yerini, pil işlemeyi ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
+title: "LAN testeri almadan önce kontrol — test edilecek kablolar ve bağlantı şekli"
+description: "LAN testeri almadan önce test edilecek kablo kapsamını, testereyi bağlama şeklini, yerleşimi, pil kullanımını, saklama şeklini ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım derledik."
 category: network
 translation_key: lan-tester-checklist
 lang: tr
 permalink: /tr/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-LAN kablosunun bağlantısını kontrol etmek istediğinizde LAN testeri kullanmayı düşünebilirsiniz. Seçmeden önce, test edilecek kablonun kapsamı ve bağlantı şeklini kontrol etmek önemlidir. Kablo hazırlığı için [LAN kablosu seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/lan-cable-checklist/), bağlantı düzeni için switching hub seçmeden önce kontrol sayfalarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. LAN kablolarının doğru bağlanıp bağlanmadığını kontrol ederken LAN testeri edinmeyi düşünebilirsiniz. Seçmeden önce test edeceğiniz kablo kapsamını ve testereyi nasıl bağlayacağınızı kontrol etmek önemlidir. Kabloları hazırlamak için LAN kablosu seçmeden önce kontrol, bağlantıları düzenlemek için switch hub seçmeden önce kontrol yazılarına da göz atabilirsiniz.
 
-## Kullanmadan önceki kontrol maddeleri
+## Almadan önceki kontrol maddeleri
 
-Kullanmadan önce, aşağıdaki maddeleri kontrol edin.
+Almadan önce aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edeceksiniz |
 | --- | --- |
-| Test edilecek kablonun kapsamı | Test edilecek kablonun türü kılavuzda anlaşılıyor mu? |
-| Bağlantı şekli | Testereyi bağlama şekli anlaşılıyor mu? |
-| Yer | Testereyi koyulacak yer temin edilebiliyor mu? |
-| Pil işleme | Pil işleme şekli kılavuzda anlaşılıyor mu? |
-| Saklama yöntemi | Saklama şekli anlaşılıyor mu? |
-| Fiyat koşulları | Ücretin gösterim şekli ve gerçekte ödenecek toplam tutar anlaşılıyor mu? |
+| Test edilecek kablonun kapsamı | Test edebileceği kablo türleri ürün bilgilerinde belirtiliyor mu? |
+| Bağlantı şekli | Testereyi nasıl bağlayacağınız net mi? |
+| Yerleşim | Testereyi koyacak yer var mı? |
+| Pil kullanımı | Pillerin nasıl kullanılacağı ürün bilgilerinde belirtiliyor mu? |
+| Saklama | Nasıl saklanacağı net mi? |
+| Fiyat koşulları | Fiyatın gösterim şekli ve ödenecek toplam tutar anlaşılıyor mu? |
 
-## Kullanımdan sonraki kontrol
+## Kurulumdan sonraki kontrol
 
-Kullanmaya başladığınızda, kabloya bağlandıktan sonra kontrol adımının ilerleyip ilerlemediğini kontrol edin. Kontrol edilemediği durumlarda, bağlama şeklini gözden geçirin. Yer uygun değilse, saklamak için yeri ayarlayın.
+Edindikten sonra bir kabloya bağlayıp test işleminin ilerleyip ilerlemediğini kontrol edin. Test yapamıyorsanız bağlantı şeklini gözden geçirin. Yerleşim uygun değilse sakladığınız yeri ayarlayın.
 
 ## Özet
 
-- Kullanmadan önce, kablonun kapsamını, bağlantı şeklini, yerini, pil işlemeyi ve fiyat koşullarını kontrol edin
-- Kullanımdan sonra, kabloya bağlandıktan sonra kontrol adımının ilerleyip ilerlemediğini kontrol edin
-- Kontrol edilemediği durumlarda, bağlama şeklini gözden geçirin
+- Almadan önce kablo kapsamını, bağlantı şeklini, yerleşimi, pil kullanımını, saklama şeklini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra bir kabloya bağlayıp test işleminin ilerleyip ilerlemediğini kontrol edin
+- Test yapamıyorsanız bağlantı şeklini gözden geçirin
 
 ## Kaynaklar
 

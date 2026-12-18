@@ -1,51 +1,55 @@
 ---
 layout: post
-title: "Evden e�alışma bilgisayar bakımı  Etoz, ısı ve boŁEkapasite ye�netimi"
-description: "Evden e�alışmada kullanılan bilgisayarın performansını se�rde�rmek ie�in, temizleme, ısı ye�netimi ve yazılım ge�ncellemesi kontrol noktaları de�zenlenir."
+title: "Evden çalışma için bilgisayar bakımı — toz, ısı ve boş alan yönetimi"
+description: "Evden çalışmada kullanılan bilgisayarı iyi durumda tutmak için temizlik, ısı önlemleri ve yazılım güncelleme kontrollerinin düzenlenmesi."
 category: device
 translation_key: iteration-100-home-office-pc-maintenance
 lang: tr
 permalink: /tr/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Evden e�alışmada bilgisayar her ge�n kullanıldığında, toz birikir, emisyon ke�te�leşir ve boŁEkapasite azalır. Be�ye�k bir arıza e�ıkıp sonra me�dahale etmek yerine, de�zenli olarak durum kontrol edildiğinde, işin kesintisi azalır. Burada, ge�nle�k olarak yapılabilecek bakım de�zenlenir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalışma için bilgisayarı her gün kullanıyorsanız toz birikir, egzoz hava akışı kötüleşir ve boş alan azalır. Büyük bir sorun çıkana kadar beklemek yerine durumunu düzenli kontrol etmek, işinizin kesintiye uğramasını azaltabilir. Burada rutin olarak yapabileceğiniz bakımı düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
 ## Donanım temizliği
 
-- **Klavye**: toz veya yemek pare�aları tuşların arası birikir. Ge�e� kesildikten sonra, hava te�feksi kısaca e�fletilir. Sıvı temizleyici doğrudan verilmez.
-- **Monite�r**: toz veya parmak izi ge�re�ne�rle�ğü de�şüre�r. Ge�e� kesilip soğutulduktan sonra, mikrofibre bezle nazarlice silinir. Alkolle� temizleyici kullanılabilir mi, ekran spesifikasyonundan kontrol edilir.
-- **Ge�vde emisyon delikleri**: emisyon delikleri kapatıldığında soğutma verimliliği de�şer. Ge�e� kesilip prizden e�ıkarıldıktan sonra, dıştaki toz alınır. İe� temizleme be�le�nmeyi gerektirdiğinden, emin değilse uzman şirkete başvurulur.
-- **Yerleştirme yeri**: duvar veya mobilya ile boşluk bırakılır, emisyonun toplanması e�nlenir. KumaŁEveya giysi ile cihaz kapatılmıŁEkullanılmaz.
+- **Klavye**: Tuşların arasında toz ve kırıntı birikir. Gücü kapatın, ardından basınçlı hava spreyiyle kısa darbeler hâlinde temizleyin. Sıvı temizleyiciyi doğrudan üzerine püskürtmeyin.
+- **Monitör**: Toz ve parmak izleri ekranın görülmesini zorlaştırır. Gücü kapatın, soğumasını bekleyin, ardından mikrofiber bezle nazikçe silin. Alkollü temizleyicinin kullanılıp kullanılamayacağını ekran özelliklerinden kontrol edin.
+- **Gövdedeki havalandırma delikleri**: Egzoz deliklerini kapatmak soğutma verimini düşürür. Gücü kapatın, fişi çekin, ardından dışarıdan tozunu alın. İç temizlik sökme işlemi gerektirir; kendinize güvenmiyorsanız bir uzmana danışın.
+- **Yerleşim**: Egzoz havasının sıkışmaması için bilgisayar ile duvar veya mobilya arasında boşluk bırakın. Cihazı bez veya giysiyle örtülü hâldeyken kullanmayın.
 
-## Yazılım kontrole�
+## Yazılım kontrolleri
 
-- **İşletim sistemi ve uygulama ge�ncellemesi**: ge�venlik ge�ncellemeleri uygulanır. Ge�ncellemeden sonra yeniden başlatma gerekebilir.
-- **BoŁEkapasite**: gee�ici dosyalar veya kullanılmayan uygulamalar de�zenlenir. BoŁEkapasite e�ok az olduğunda, ge�ncelleme veya işte bozukluk e�ıkabilir.
-- **Başlangıe� uygulamaları**: ge�rev ye�neticisinde otomatik başlayan uygulamalar kontrol edilir, gerekmeyenleri devre dışı bırakılır.
-- **Vire�s karşıtı**: tanımlamalar en son se�re�me getirilir, de�zenli olarak tarama yapılır. Taraşma sırasında işlem yavaşlayabilir.
-- **Yedekleme**: e�nemli dosyalar harici se�re�ce� veya bulutta saklanır. Yedekleme yedekleme makalesi ile ilgili olarak incelenebilir.
+- **İşletim sistemi ve uygulama güncellemeleri**: Güvenlik güncellemelerini uygulayın. Güncellemeden sonra yeniden başlatmak gerekebilir.
+- **Boş alan**: Geçici dosyaları ve kullanılmayan uygulamaları düzenleyin. Boş alan aşırı azsa güncellemeler ve işiniz aksayabilir.
+- **Başlangıç uygulamaları**: Görev Yöneticisi'nden otomatik başlayan uygulamaları kontrol edin ve gereksiz olanları devre dışı bırakın.
+- **Antivirüs**: Tanımları güncel tutun ve düzenli tarama yapın. Tarama bilgisayarı yavaşlatabilir.
+- **Yedekleme**: Önemli dosyaları harici diske veya buluta kaydedin. Yedekleme için yedekleme makalesine de bakabilirsiniz.
 
-## Isı ve elektrik dikkatleri
+## Isı ve güç ile ilgili notlar
 
-Dize�ste� bilgisayar, battaniye veya yastığın e�zerine kullanıldığında emisyon delikleri kapatılır. AC adapte�re� de ısı verir, bu nedenle e�evresine nesne konulmaz. Ses, koku ani ge�e� de�şmesi olduğu durumda, kullanım durdurulup denetime başvurulur.
+Dizüstü bilgisayar yatak veya minderde kullanılırsa egzoz delikleri kapanır. AC adaptörü de ısı yayar; çevresine eşya koymayın. Anormal ses, koku veya ani güç kaybı varsa bilgisayarı kullanmayı bırakın ve kontrol talep edin.
 
-## Kontrol aralığı
+## Bakım sıklığı
 
-- Haftada bir: klavye ve monite�r tozu temizlenir, ge�ncelleme kontrol edilir
-- Aylık bir: emisyon deliklerinin dışı temizlenir, boŁEkapasite ve başlangıe� uygulamaları ge�zden gee�irilir
-- Yıllık bir: yedekleme ie�eriği kontrol edilir, gerekirse ie� temizleme veya denetime başvurulur
+- Haftada bir: Klavye ve monitörün tozunu alın, güncellemeleri kontrol edin
+- Ayda bir: Egzoz deliklerinin dışını temizleyin, boş alanı ve başlangıç uygulamalarını gözden geçirin
+- Yılda bir: Yedeklerinizin içeriğini kontrol edin, gerekirse iç temizlik veya bakım talep edin
 
-## e�zet
+## Özet
 
-- Ge�e� kesildikten sonra, klavye, monite�r ve emisyon deliğindeki toz alınır
-- İşletim sistemi ve uygulamalar ge�ncellenir, boŁEkapasite ve başlangıe� uygulamaları kontrol edilir
-- Emisyon delikleri kapatılmaz, ses, koku veya ani ge�e� de�şmesi varsa kullanım durdurulur
-- Hafta, ay ve yıl aralıkları belirlenir, yedekleme ve denetime devam edilir
+- Gücü kapatıp klavye, monitör ve egzoz deliklerinin tozunu alın
+- İşletim sistemini ve uygulamaları güncelleyin, boş alanı ve başlangıç uygulamalarını kontrol edin
+- Egzoz deliklerini kapatmayın; anormal ses veya güç kaybı varsa kullanmayı bırakın
+- Haftalık, aylık ve yıllık sıklık belirleyin, yedekleme ve kontrolleri sürdürün
+
+İlgili makaleler: [Evden çalışırken çalışma alışkanlıkları — işe başlama ve bitirme rutinleri](/sns-affiliate-loop/tr/2026/12/09/iteration-104-home-office-productivity/), [Evden çalışırken yazdırma maliyetlerinin yönetimi — mürekkep seçimi ve kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/printer-ink-cost-management/), [Evden çalışma için dizüstü veya masaüstü bilgisayar — kullanım amacına göre seçim](/sns-affiliate-loop/tr/2026/12/09/iteration-078-home-office-pc-choice/)
 
 ## Kaynaklar
 
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Bilgi İşlem Cihazı e�alışması Operasyonel Sağlığı Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Uzaktan e�alışmanın Uygun Şekilde Başlatılması ve Ye�re�te�lmesi İe�in Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)
-
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Bilişim Cihazlarıyla Çalışmada İş Sağlığı Yönetimi Rehberi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrol edildi: 2026-12-09)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun Tele Çalışmanın Yaygınlaştırılması Rehberi»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-09)

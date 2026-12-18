@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Güç taşısı satın almadan önce kontrol — takılacak cihaz ve yer"
-description: "Güç taşısı satın almadan önce takılacak cihazı, yerini, kablonun uzunluğunu, priz sayısını, anahtarın olup olmadığını ve fiyat koşullarını kontrol etmek için adımları düzenlioruz."
+title: "Çoklu priz satın almadan önce — neyi takacağınızı ve nereye koyacağınızı kontrol edin"
+description: "Çoklu priz edinmeden önce takılacak cihazları, yerleşimi, kablo uzunluğunu, priz sayısını, anahtar olup olmadığını ve fiyat koşullarını kontrol edin."
 category: desk
 translation_key: power-tap-checklist
 lang: tr
 permalink: /tr/2026/12/11/power-tap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Masa etrafında güç taşısı kullanılırken önce takılacak cihazı ve yerini kontrol etmek önemlidir. Takılacak cihaz türünü ve sayısını, yer çevresindeki boşluğu düzenlemek seçim yapmanızı kolaylaştırır. Tüm kablolama şekli için evden çalışma elektrik ve priz ve farklı güç kaynağı için [taşınabilir güç kaynağı ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/portable-power-checklist/) sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masanızın çevresinde çoklu priz kullanırken, seçmeden önce takacağınız cihazları ve prizi nereye yerleştireceğinizi kontrol etmek önemlidir. Takacağınız cihazların türlerini ve sayısını ve yerleştireceğiniz alanı düzenlemek seçim yapmanızı kolaylaştırır. Genel kablo düzeni için evden çalışmada elektrik ve prizler, güç konusunda başka bir seçenek için de [taşınabilir güç istasyonu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/portable-power-checklist/) sayfasına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+## Satın almadan önce kontrol edilecekler
 
-Satın almadan önce aşağıdaki maddeleri kontrol edin.
+Edinmeden önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edirecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Takılacak cihaz | Takılmak istenen cihaz türünün ve sayısının bildiği |
-| Yer | Yerleştirilmek istenen yerin ve çevresindeki boşluğun bildiği |
-| Kablonun uzunluğu | Prizden yere kadar olan uzunluğun kılavuzda bildiği |
-| Priz sayısı | Takılmak istenen cihaz sayısına gerekli priz sayısının bildiği |
-| Anahtarın olup olmadığı | Anahtarın varlığı ve geçiş şeklinin kılavuzda bildiği |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve ödenecek toplam tutarın kılavuzda bildiği |
+| Takılacak cihazlar | Takmayı planladığınız cihazların türlerini ve sayısını bilmeniz |
+| Yerleşim | Nereye yerleştirmeyi planladığınızı ve çevresindeki alanı bilmeniz |
+| Kablo uzunluğu | Ürün bilgisinde prizden yerleştireceğiniz yere kadar olan uzunluğun belirtilmesi |
+| Priz sayısı | Takmayı planladığınız cihaz sayısı için gereken priz sayısını bilmeniz |
+| Anahtar olup olmadığı | Ürün bilgisinde anahtarın olup olmadığının ve nasıl çalıştırılacağının belirtilmesi |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ürün bilgisinde ödenecek toplam tutarın anlaşılır olması |
 
-## Satın Sonra Kontrol
+## Kurulumdan sonra
 
-Satın aldıktan sonra gerçek cihazı takıp yer içine sığınıp sığınıp sığmadığını kontrol edin. Yerleştirmek zor muşsa yeri ayarlayın, kablonun boşluğu yoksa düzeni gözden geçirin.
+Edindikten sonra gerçekten kullanacağınız cihazları takın ve yerleştireceğiniz yere sığıp sığmadığını kontrol edin. Yerleştirmek zorsa konumu ayarlayın, kablonun payı yoksa düzeni gözden geçirin.
 
 ## Özet
 
-- Satın almadan önce takılacak cihazı, yerini, kablonun uzunluğunu, priz sayısını, anahtarın olup olmadığını ve fiyat koşullarını kontrol edin
-- Satın sonrasında cihazı gerçekten takıp yer içine sığıp sığmadığını kontrol edin
-- Yerleştirmek zor muşsa yeri ayarlayın, kablonun boşluğu yoksa düzeni gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Edinmeden önce takılacak cihazları, yerleşimi, kablo uzunluğunu, priz sayısını, anahtar olup olmadığını ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra gerçekten kullanacağınız cihazları takın ve yerleştireceğiniz yere sığıp sığmadığını kontrol edin
+- Yerleştirmek zorsa konumu ayarlayın, kablonun payı yoksa düzeni gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

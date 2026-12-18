@@ -1,43 +1,45 @@
 ---
 layout: post
-title: "Ev yan iŁEpazarlaması  Eme�şteri kazanmaya ye�nelik değer aktarımı"
-description: "Ev yan işinde me�şteri kazanmak ie�in, değer aktarımı ve yayın de�zeni de�zenlenir. kime neyi se�yleyeceğinin e�nce belirlenmesi sunulur."
+title: "Ev yan işinde pazarlama — müşteri kazanmaya yol açan değeri aktarma"
+description: "Ev yan işinde müşteri kazanmak için değeri nasıl aktaracağınız ve yayınınızı nasıl yapılandıracağınız. Önce kime ulaşacağınıza ve ne anlatacağınıza karar verme sırasını açıklar."
 category: desk
 translation_key: iteration-128-home-office-marketing
 lang: tr
 permalink: /tr/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alışma veya yan işteki ev işinde pazarlama ve me�şteri kazanma, yan işin be�ye�mesi ie�in zorunludur. evde başlatılan yan işi genişletmek ie�in ye�ntem e�nerilir. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evde çalışma ve yan işlerde evden çalışırken pazarlama ve müşteri kazanma, yan işin büyümesi için esastır. Bu makale, evde başlattığınız yan işi genişletmenin yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
 ## Pazarlamanın temel ilkeleri
 
-- **Net değer teklifi**: ne sağlanacağı, hangi değerin sağlanacağı netleştirilir ve pazarlamada kullanılır.
-- **Hedef kitle**: hedef me�şteri netleştirilir, pazarlama mesajı optimize edilir.
-- **Mesaj tutarlılığı**: tutarlı bir mesajla marka kurulur.
+- **Net bir değer önerisi**: Ne sunduğunuzu ve hangi değeri sağladığınızı netleştirin ve bunu pazarlamanızda kullanın.
+- **Hedef belirleme**: Hedef müşterilerinizi netleştirin ve pazarlama mesajınızı optimize edin.
+- **Mesaj tutarlılığı**: Tutarlı bir mesajla marka oluşturun.
 
-## Me�şteri kazanma ye�ntemi
+## Müşteri kazanma yolları
 
-- **Online me�şteri kazanma**: web sitesi, blog, sosyal medya, reklam vb. online me�şteri kazanma de�şüne�lebilir. online me�şteri kazanma ev işinde gere�ekleştirilebilir.
-- **Tavsiye ve aāE*: tavsiye ve aāEkullanılarak ge�ven tabanlı me�şteri kazanma hedeflenir (evden e�alışma me�şteri ilişkileri ile ilgili olarak da bakabilirsiniz).
-- **İe�erik pazarlaması**: yararlı bilgi sağlanarak marka bilinirlik ve ge�ven kurulur (yan iŁEbilgi toplama ve pazar araştırması ile ilgili olarak da bakabilirsiniz).
+- **Çevrimiçi müşteri kazanma**: Web sitesi, blog, sosyal medya, reklam vb. aracılığıyla çevrimiçi müşteri kazanmayı düşünün. Çevrimiçi müşteri kazanma, evden çalışırken gerçekleştirilebilir.
+- **Yönlendirmeler ve ağlar**: Güvene dayalı olarak müşteri kazanmak için yönlendirmeleri ve ağları kullanın (evde çalışmada müşteri ilişkilerine de bakabilirsiniz).
+- **İçerik pazarlaması**: Yararlı bilgiler sunun ve marka bilinirliği ile güven oluşturun (yan iş için bilgi toplama ve pazar araştırmasına da bakabilirsiniz).
 
-## Pazarlamanın ev ortamıyla entegrasyonu
+## Pazarlamayı ev ortamıyla bütünleştirme
 
-- **Ev ortamı ve pazarlama**: evden e�alışma ortamı (evden e�alışma e�alışma ortamının tasarımı ile ilgili olarak da bakabilirsiniz) ve pazarlama entegre edilir, pazarlama etkinliği desteklenir.
-- **Zaman ye�netimi ve pazarlama**: zaman ye�netimi (evden e�alışma zaman ye�netimi ile ilgili olarak da bakabilirsiniz) ve pazarlama entegre edilir, se�rde�re�lebilir pazarlama etkinliği sağlanır.
+- **Ev ortamı ve pazarlama**: Pazarlama faaliyetlerinizi desteklemek için pazarlamayı ev ortamınızla (evde çalışma ortamının bütünsel tasarımına da bakabilirsiniz) bütünleştirin.
+- **Zaman yönetimi ve pazarlama**: Sürdürülebilir pazarlama faaliyetleri yürütmek için zaman yönetimini (evde çalışmada zaman yönetimine de bakabilirsiniz) pazarlamayla bütünleştirin.
 
-## e�zet
+## Özet
 
-- net değer teklifi ve hedef kitleyle pazarlama tasarlanır
-- online, tavsiye ve ie�erik me�şteri kazanma birleştirilir
-- ev ortamı ve zaman ye�netimiyle entegre edilir
-- ge�ven ilişkisi ve pazarlama birlikte sağlanır
+- Pazarlamanızı net bir değer önerisi ve hedef belirlemeyle tasarlayın
+- Çevrimiçi, yönlendirme ve içerik temelli müşteri kazanmayı birleştirin
+- Pazarlamayı ev ortamınız ve zaman yönetimiyle bütünleştirin
+- Güven ilişkileri ile pazarlamayı dengeleyin
 
 ## Kaynaklar
 
-- Japonya Te�ketici İşleri Ajansı «Ge�re�ne�şteki Ge�venlik Kanonu»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
-- Japonya e�alışma, Sağlık ve Refah Bakanlığı «Yan İŁEve Birlikte e�alışma»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)
-
+- Tüketici İşleri Ajansı «Adil Etiketleme Kanunu»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)
+- Sağlık, Çalışma ve Refah Bakanlığı «Yan işler ve çoklu istihdam»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrol edildi: 2026-12-10)

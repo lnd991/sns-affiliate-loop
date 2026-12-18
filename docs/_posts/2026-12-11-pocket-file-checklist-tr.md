@@ -1,43 +1,44 @@
 ---
 layout: post
-title: "Cüzdan dosyası satın almadan önce kontrol — ceplerin sayısı ve çıkarma şekli"
-description: "Cüzdan dosyası satın almadan önce yerleştirilecek belge kapsamını, ceplerin sayısını ve yönünü, tek tek çıkarma şeklini, yerini ve fiyat koşullarını kontrol etmek için adımları düzenlioruz."
+title: "Cep dosya satın almadan önce: cep sayısını ve belgeleri ne kadar kolay çıkaracağınızı kontrol edin"
+description: "Cep dosya satın almadan önce neleri kontrol etmeli: belge kapsamı, cep sayısı ve yönü, tek tek çıkarma, saklama yeri ve fiyat koşulları."
 category: business
 translation_key: pocket-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cüzdan dosyası, bir ceplerin içinde tek tek belge tutarak gerekli belgeyi hızlı çıkarmak için kullanılan bir araçtır. Satın almadan önce bölmek istenen belge sayısına karşılık gelen ceplerin sayısı ve belgenin hangi yönle çıkacağını önceden kontrol etmek kullanım başlangıcında kararsızlığı azaltır. Belgeleri birleştirme yöntemi için [aymaz dosya ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) ve tek tek bölünerek taşınma yöntemi için [sayfa dosyası ön kontrolü](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) sayfalarına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Cep dosya, her cebe bir belge koyarak ihtiyacınız olanı hızlıca çıkarmanızı sağlayan bir araçtır. Satın almadan önce ayırmak istediğiniz belgeler için cep sayısının yeterli olup olmadığını ve belgelerin hangi yönde çıkacağını kontrol ederseniz, kullanmaya başladığınızda karışıklık yaşamazsınız. Belgeleri bir arada ciltlemek için [şeffaf sunum dosyası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/), sayfaları ayrı ayrı taşımak için de [şeffaf dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) sayfasına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Satın Almadan Önce Kontrol Edirecekler
+## Satın almadan önce kontrol edilecekler
 
 Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol Maddesi | Kontrol Edirecekler |
+| Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |
-| Yerleştirilecek belge kapsamı | Ceplerin içine konulacak belge türünün ve sayısının önceden yazılıp belirlendiği |
-| Ceplerin sayısı | Tek tek bölünmek istenen belge sayısına ceplerin sayısının yetip yetmediği |
-| Ceplerin yönü | Belgelerin dikey mi yatay mı konulacağına göre ağız konumunun uygunluğu |
-| Çıkarma şekli | Hedef belgenin açmadan mı yoksa açıldıktan mı çıkarıldığı |
-| Yer | Ceplerin ağızlarının açık olduğu çıkarıp koyma yapıldığı düz yer |
-| Fiyat koşulları | Fiyat gösterim yöntemi ve gerçekte ödenecek toplam tutarın anlaşılabilir olduğu |
+| Belge kapsamı | Ceplere koyacağınız belgelerin türlerini ve sayısını önce listeleyip listelememeniz |
+| Cep sayısı | Tek tek ayırmak istediğiniz belgeler için cep sayısının yeterli olması |
+| Ceplerin yönü | Belgeleri dikey mi yatay mı koyacağınıza göre ağız konumunun uygun olması |
+| Çıkarma biçimi | İstediğiniz belgeyi açmadan mı yoksa açtıktan sonra mı çıkaracağınız |
+| Saklama yeri | Cepleri açıp belge koyabileceğiniz ve çıkarabileceğiniz düz bir yer olması |
+| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutarın anlaşılır olması |
 
-## Satın Sonra Kontrol
+## Satın aldıktan sonra kontrol
 
-Belgeleri bir ceplerin içinde tek tek yerleştirdikten sonra hedef belgeyi hangi yönde çıkarabileceğinizi gerçekten deneyin. Ağız sıkıysa çıkarma zor oluyorsa bir ceplerin içine konulacak belge sayısını artırmayın, belgeyi bölmek için cep değiştirin. Yanlış yerleştirme çok oluyorsa cep yönünün belge yerleştirme şekliyle uyumlu olup olmadığını gözden geçirin.
+Her cebe bir belge koyduktan sonra istediğinizi hangi yönde çıkarabildiğinizi gerçekten deneyin. Ağız dar ve çıkarmak zorsa bir cebe koyduğunuz belge sayısını artırmayın; bunun yerine her belge için kullandığınız cebi değiştirin. Belgeleri sık karıştırıyorsanız cep yönünün belgeleri yerleştirme biçiminizle uyumlu olup olmadığını kontrol edin.
 
 ## Özet
 
-- Satın almadan önce belge kapsamını, ceplerin sayısını, ceplerin yönünü, çıkarma şeklini, yerini ve fiyat koşullarını kontrol edin
-- Satın sonrasında bir ceplerin içinde tek tek yerleştirip hedef belgeyi hemen çıkarabileceğinizi kontrol edin
-- Çıkarma zor olduğunda ceplerin içine konulacak belge sayısını ve belge bölme şeklini gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Satın almadan önce belge kapsamını, cep sayısını, ceplerin yönünü, çıkarma biçimini, saklama yerini ve fiyat koşullarını kontrol edin
+- Satın aldıktan sonra her cebe bir belge koyup istediğinizi hızlıca çıkarabildiğinizi kontrol edin
+- Çıkarmak zorsa cep başına belge sayısını ve belgeleri ayırma biçiminizi gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «景品表示法等»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «テレワークの適切な導入及び実施の推進のためのガイドライン»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

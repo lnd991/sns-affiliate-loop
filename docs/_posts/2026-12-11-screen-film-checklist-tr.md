@@ -1,41 +1,46 @@
 ---
 layout: post
-title: "Ekran koruma filmini kullanmadan önce denetim — uygun cihaz ve yapıştırmayı kontrol etmek"
-description: "Ekran koruma filmini kullanmadan önce, uygun cihazı, boyutu, yapıştırmayı, çıkarmayı, depolama yerini ve fiyat koşullarının nasıl kontrol edileceğini adım adım özetliyoruz."
+title: "Ekran koruyucu film almadan önce kontrol — uyumlu cihazlar ve uygulama şekli"
+description: "Satın almadan önce uyumlu cihazları, boyutu, ekran koruyucu filmin uygulanma ve çıkarılma şeklini, saklama yerini ve fiyat koşullarını kontrol etme yöntemi."
 category: device
 translation_key: screen-film-checklist
 lang: tr
 permalink: /tr/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ekran koruma filmi kullanılması durumunda, seçmeden önce öncelikle uygun cihazı ve yapıştırmayı kontrol etmek önemlidir. Boyutu ve çıkarma yöntemini de aynı zamanda kontrol etmek, kullanımdan sonraki adımları daha kolay öğrenmenizi sağlar. Yan cihazlarla yerleşim ilişkisi için tablet çantası kullanımdan önce denetimi ve web kamerası kapak kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
 
-## Kullanmadan önceki kontrol maddeleri
+Ekran koruyucu film düşünüyorsanız, seçmeden önce hangi cihazla uyumlu olduğunu ve nasıl uygulanacağını kontrol etmek önemlidir. Boyutu, nasıl çıkarılacağını ve nerede saklanacağını da kontrol etmek, kurulum sonrası adımları anlamayı kolaylaştırır. Diğer çevre birimleriyle yerleşim için «Tablet kılıfı kurulum öncesi kontrol» ve «Web kamerası kapağı kurulum öncesi kontrol» yazılarına da bakabilirsiniz.
 
-Kullanmadan önce aşağıdaki maddeleri kontrol edin.
+## Satın almadan önce: kontrol edilecekler
 
-| Kontrol maddesi | Kontrol edilecek şey |
+Kurulumdan önce aşağıdaki noktaları kontrol edin.
+
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Uygun cihaz | Hedef cihazın model numarası ürün rehberinde anlaşılıyor mu? |
-| Boyut | Ekran boyutuna uygun boyut ürün rehberinde anlaşılıyor mu? |
-| Yapıştırma | Yapıştırma işlemi ürün rehberinde anlaşılıyor mu? |
-| Çıkarma | Çıkarma işlemi ürün rehberinde anlaşılıyor mu? |
-| Yer | Kullanılmayan filmlerin saklanacağı yer temin edilebiliyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve ödenecek toplam tutar rehberde anlaşılıyor mu? |
+| Uyumlu cihaz | Hedeflenen cihazın model numarasının ürün bilgilerinde bulunup bulunmadığı |
+| Boyut | Ekran boyutuna uygun bir boyutun ürün bilgilerinde bulunup bulunmadığı |
+| Uygulama şekli | Uygulama adımlarının ürün bilgilerinde bulunup bulunmadığı |
+| Çıkarma şekli | Çıkarma adımlarının ürün bilgilerinde bulunup bulunmadığı |
+| Saklama yeri | Kullanılmayan film için saklama yeri sağlanıp sağlanamayacağı |
+| Fiyat koşulları | Fiyatın nasıl gösterildiği ve ödenecek toplam tutarın bilgilerde net olup olmadığı |
 
-## Kullandıktan sonraki kontrol
+## Kurulumdan sonra
 
-Kullandıktan sonra hedef cihazın ekranına yapıştırabileceğinizi kontrol edin. Yeniden yapıştırılması gerekiyorsa yapıştırma işlemini gözden geçirin.
+Kurduktan sonra hedef cihazın ekranına uygulanabildiğini kontrol edin. Yeniden uygulanması gerekiyorsa uygulama adımlarını gözden geçirin.
 
 ## Özet
 
-- Kullanmadan önce uygun cihazı, boyutu, yapıştırmayı, çıkarmayı, depolama yerini ve fiyat koşullarını kontrol edin
-- Kullandıktan sonra hedef cihazın ekranına yapıştırabileceğinizi kontrol edin
-- Yeniden yapıştırılması gerekiyorsa yapıştırma işlemini gözden geçirin
+- Kurmadan önce uyumlu cihazı, boyutu, uygulama şeklini, çıkarma şeklini, saklama yerini ve fiyat koşullarını kontrol edin
+- Kurulumdan sonra hedef cihazın ekranına uygulanabildiğini kontrol edin
+- Yeniden uygulanması gerekiyorsa uygulama adımlarını gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «Tübelik ve Yanıcılatan Uygulamalar Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Tüketici İşleri Ajansı «Etiketleme Adaleti Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
+- Sağlık, Çalışma ve Refah Bakanlığı «Uygun telework'ün teşvik edilmesine ilişkin kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

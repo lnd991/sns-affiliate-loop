@@ -1,43 +1,46 @@
 ---
 layout: post
-title: "Uygulama geliştirme siparişi prosedürü — gerekli özelliklerin belirlenmesi ve kontrol maddeleri"
-description: "Uygulama geliştirme siparişi verirken, gerekli özellikleri, kullanım ortamını, verilerin işlenmesini, bakım kapsamını ve fiyat koşullarını kontrol etmek için adımları özetliyoruz."
+title: "Uygulama geliştirme siparişi — gerekli özellikleri ve kontrol maddelerini düzenleme"
+description: "Uygulama geliştirme siparişi verirken gerekli özellikler, kullanım ortamı, veri işleme, bakım kapsamı ve fiyat koşullarını kontrol etmek için adımların düzenlenmesi."
 category: business
 translation_key: app-development-ordering-checklist
 lang: tr
 permalink: /tr/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Yan iş veya işletme için uygulama geliştirme dışarıya outsourcing edilebilir. Sipariş vermeden önce, gerekli özellikleri, kullanım ortamını ve bakım kapsamını düzenlemek önemlidir. Dış verme işlemlerinin genel şekli için İş Dışarı Verildiğinde Kontrol Adımları ve sunucu sözleşmesi için Yan İş Web Sitesi Kiralık Sunucu Sözleşmesinden Önce Kontrol yazılarından yararlanabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+
+Yan işinizi veya işletmenizi ilerletmek için uygulama geliştirmeyi dışarıya yaptırabilirsiniz. Sipariş vermeden önce gerekli özellikleri, kullanım ortamını ve bakım kapsamını önceden düzenlemek önemlidir. Genel dış kaynak kullanımının işleyişi için dışarıya iş verme kontrol listesine, sunucu sözleşmeleri için yan iş web sitesi kiralık sunucu sözleşmesi öncesi kontrol listesine de bakabilirsiniz.
 
 ## Sipariş vermeden önceki kontrol maddeleri
 
 Sipariş vermeden önce aşağıdaki maddeleri kontrol edin.
 
-| Kontrol öğesi | Ne kontrol edilecektir |
+| Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Gerekli özellik | Uygulamaya gerekli özelliklerin ve gerekli olmayan özelliklerin ayrımı yapılmış mı? |
-| Kullanım ortamı | Kullanacak kişinin ortamı ve uyumlu cihaz kapsamı belirlenmiş mi? |
-| Veri işleme | Saklanacak bilgi türü ve saklama yeri belirlenmiş mi? |
-| Ekran içeriği | Kullanıcıya verilecek bilgi ve gösterilecek bilgiler hazırlanmış mı? |
-| Bakım kapsamı | Yayın sonrası bakım kapsamı ve iletişim yöntemi biliniyor mu? |
-| Fiyat koşulları | Fiyat gösterimi ve gerçekte ödenecek toplam tutar net mi? |
+| Gerekli özellikler | Uygulamanın gerekli özellikleri belirlenip gerekmeyen özelliklerden ayrıldı mı? |
+| Kullanım ortamı | Kullanacak kişilerin ortamı ve desteklenen cihaz kapsamı belirlendi mi? |
+| Veri işleme | Saklanacak bilgi türleri ve saklama yerleri belirlendi mi? |
+| Ekran yönlendirmesi | Kullanıcılar için yönlendirme metinleri ve gösterilecek bilgiler hazırlandı mı? |
+| Bakım kapsamı | Yayın sonrası bakım kapsamı ve başvuru yöntemi net mi? |
+| Fiyat koşulları | Ücretin nasıl gösterildiği ve gerçekte ödenecek toplam tutar net mi? |
 
 ## Sipariş verdikten sonraki kontrol
 
-Geliştirme başladığında, gerekli özelliklerin spesifikasyona uygun şekilde hazırlandığı kontrol edilir. Özellik ekleme veya değişiklik olduğu gibi görünüyorsa, istekten önce kapsam ve fiyat koşulları kontrol edilir. Yayın sonrası iletişim akışı da birlikte gözden geçirilir.
+Geliştirme başladığında gerekli özelliklerin belirtildiği gibi hazırlandığını kontrol edin. Özellik eklenir veya değiştirilirse, talep etmeden önce kapsamı ve fiyat koşullarını doğrulayın. Yayın sonrası soruların nasıl ele alınacağını da gözden geçirin.
 
 ## Özet
 
-- Sipariş vermeden önce gerekli özellikleri, kullanım ortamını, verileri, ekran içeriğini, bakım kapsamını ve fiyat koşullarını kontrol edin
-- Özellik ekleme veya değişikliklerde, istekten önce kapsam ve fiyat koşullarını kontrol edin
-- Yayın sonrası iletişim akışını da birlikte gözden geçirin
-
-Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+- Sipariş vermeden önce gerekli özellikleri, kullanım ortamını, veri işlemeyi, ekran yönlendirmesini, bakım kapsamını ve fiyat koşullarını kontrol edin
+- Eklenen veya değişen özellikler için talep etmeden önce kapsamı ve fiyat koşullarını doğrulayın
+- Yayın sonrası soruların nasıl ele alınacağını da gözden geçirin
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Yarsal Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uygun tele çalışmanın teşviki için kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

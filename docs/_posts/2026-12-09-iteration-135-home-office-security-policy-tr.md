@@ -1,54 +1,56 @@
 ---
 layout: post
-title: "Evden e�alışma ge�venlik politikası  Ecihaz, veri ve hesap kuralları"
-description: "Evden e�alışma ge�venlik kuralları, cihaz, veri ve hesap ye�ne�nden nasıl belirlenir de�zenlenir."
+title: "Evden çalışmada güvenlik politikası — cihaz, veri ve hesaplar için kurallar"
+description: "Evden çalışma güvenlik kurallarının cihaz, veri ve hesap açısından nasıl belirleneceği düzenlenir."
 category: desk
 translation_key: iteration-135-home-office-security-policy
 lang: tr
 permalink: /tr/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden e�alıştığında, cihaz, veri ve hesap ye�netiminin daha e�ok kendi sorumluluğunda olduğu durumlar artar. burada, bilgi korunması, erişim ye�netimi, olay me�dahalesi sırasıyla de�zenlenmesi istenen kurallar ae�ıklanır. Bu Te�rke�e se�re�m, Japonca se�re�mdeki satıŁEortaklığı bağlantısını ie�ermez.
+Evden çalıştığınızda cihaz, veri ve hesap yönetimini daha çok kendiniz üstlenmek durumunda kalırsınız. Burada, bilgi koruma, erişim yönetimi ve olaya müdahale sırasıyla belirlenmesi gereken kuralları düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
 
-## Ge�venlik politikasının temel ilkeleri
+## Güvenlik politikasının temel ilkeleri
 
-- **Bilgi korunması**: işlenen bilginin e�nem derecesine ge�re, koruma seviyesi belirlenir.
-- **erişim ye�netimi**: yalnızca gerekli kişilerin erişebileceği şekilde, erişim izni ye�netilir.
-- **olay me�dahalesi**: ge�venlik olayı ortaya e�ıktığında, me�dahale prosede�re� de�zenlenir.
+- **Bilgi koruma**: İşlediğiniz bilginin önemine göre bir koruma seviyesi belirleyin.
+- **Erişim yönetimi**: Bilgiye yalnızca ihtiyaç duyan kişilerin erişebilmesi için erişim yetkilerini yönetin.
+- **Olaya müdahale**: Bir güvenlik olayı meydana geldiğinde izlenecek müdahale prosedürlerini önceden hazırlayın.
 
-## Ev işinde ge�venlik
+## Evden çalışırken güvenlik
 
-- **veri korunması**: ev işinde işlenen veri uygun şekilde korunur, sızdırılmayı e�nler (evden e�alışma veri ye�netimi ile ilgili olarak da bakabilirsiniz).
-- **aāEge�venliği**: aāEge�venliği sağlanarak, ge�venli iletişim yapılır (evden e�alışma aāEge�venliği ile ilgili olarak da bakabilirsiniz).
-- **cihaz ge�venliği**: kullanılan cihazın ge�venliği sağlanır, vire�s karşıtlığı ve ge�ncelleme yapılır.
+- **Veri koruması**: Evden çalışırken işlenen verileri uygun şekilde koruyun ve sızıntıları önleyin (bkz. ayrıca Evden çalışmada veri yönetimi).
+- **Ağ güvenliği**: Ağ güvenliğini sağlayın (bkz. ayrıca Evden çalışmada ağ güvenliği) ve güvenli iletişim yürütün.
+- **Cihaz güvenliği**: Kullandığınız cihazların güvenliğini sağlayın, virüs koruması ve güncellemeleri yapın.
 
-## uyumluluk ve de�zenlemeler
+## Uyum ve mevzuat
 
-- **yasal uyumluluk**: ilgili kanunlara uygun olarak iŁEyapılır.
-- **de�zenleme oluşturma**: kendi işletme veya yan işin de�zenlemesi oluşturulur, uyulur.
-- **uzmanla işbirliği**: ge�venlik veya hukuk uzmanıyla işbirliği yapılır, de�zenleme kontrol edilir.
+- **Yasal uyum**: İşinizi ilgili yasa ve düzenlemelere uygun şekilde yürütün.
+- **Kuralların hazırlanması**: Kendi şirketinizin veya yan iş müşterinizin kurallarını hazırlayın ve bunlara uyun.
+- **Uzmanlarla çalışma**: Güvenlik ve hukuk uzmanlarıyla çalışın ve kurallarınızı onlara gözden geçirtin.
 
-## kural oluşturma adımları
+## Kuralları belirleme adımları
 
-politika kağıta de�ke�lmeden e�nce, aşağıdaki sırayla envanter yapılır.
+Politikayı yazıya dökmeden önce aşağıdaki sırayla bir envanter çalışması yapın.
 
-1. kullanılan cihaz ve hesaplar listelenir, ye�netici belirlenir
-2. işlenen veri te�re�ne ge�re, kayıt yeri ve paylaşım kapsamı belirlenir
-3. erişebilecek kişi gerekli kapsamı daraltılır, yetki ge�zden gee�irilir
-4. olay ortaya e�ıktığında, iletişim adresi ve me�dahale prosede�re� belirlenir
-5. de�zenleme ie�eriği, ilgili kanun veya uzman onayıyla ge�zden gee�irilir
+1. Kullanacağınız cihazları ve hesapları listeleyin, bunları kimin yöneteceğini belirleyin
+2. İşlediğiniz her veri türü için nerede saklandığını ve kimlerle paylaşıldığını tanımlayın
+3. Erişebilecek kişileri gerekli kapsamla sınırlayın ve yetkileri gözden geçirin
+4. Bir olay meydana gelirse kiminle iletişime geçileceğini ve hangi müdahale prosedürlerinin izleneceğini önceden belirleyin
+5. İlgili yasaları kontrol edip uzmanlara danıştıktan sonra kurallarınızın içeriğini gözden geçirin
 
-## e�zet
+## Özet
 
-- bilgi korunması ve erişim ye�netimiyle ge�venlik sağlanır
-- aāEve cihaz ge�venliği sağlanır
-- yasal uyumluluk ve de�zenleme oluşturma ile uyumluluk sağlanır
-- uzmanla işbirliğiyle ge�venli işletme sağlanır
+- Bilgi koruma ve erişim yönetimiyle güvenliği sağlayın
+- Ağ güvenliğini ve cihaz güvenliğini sağlayın
+- Yasal uyum ve kuralların hazırlanmasıyla uyumu sağlayın
+- Güvenli işletim için uzmanlarla çalışın
 
 ## Kaynaklar
 
-- IPA «Ke�e�e�k ve Orta Boy İşletmeler İe�in Bilgi Ge�venliği e�nlem Kılavuzu»: [sayfa](https://www.ipa.go.jp/security/guide/sme/about.html) (kontrol edildi: 2026-12-10)
-- IPA «Bilgi Ge�venliği 10 Be�ye�k Tehdit»: [sayfa](https://www.ipa.go.jp/security/10threats/) (kontrol edildi: 2026-12-10)
-
+- IPA «KOBİ'ler için bilgi güvenliği önlemleri kılavuzu»: [Sayfa](https://www.ipa.go.jp/security/guide/sme/about.html) (kontrol edildi: 2026-12-10)
+- IPA «Bilgi güvenliğinde 10 büyük tehdit»: [Sayfa](https://www.ipa.go.jp/security/10threats/) (kontrol edildi: 2026-12-10)
