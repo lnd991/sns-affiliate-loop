@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50173-ai-desk-earthquake-preparation-checklist.svg
 translation_key: ai-desk-earthquake-preparation-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://yahoo.jp/RWtvHG"
 affiliate_advertiser: "Yahoo!ショッピング"
 ---
-
 
 在宅ワークの机まわりには、モニター、プリンター、本棚、配線など倒れたり落ちたりする物があります。固定は大きな地震の前に少しずつ進め、分からないことは管理会社や専門店に相談してください。
 
@@ -131,8 +127,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 賃貸では管理会社に相談する
 - AIには氏名・住所・間取り・契約内容を入れすぎない
 - 半年ごとに固定と避難経路を点検する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

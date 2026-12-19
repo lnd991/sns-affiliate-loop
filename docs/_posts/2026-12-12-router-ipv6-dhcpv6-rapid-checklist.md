@@ -72,8 +72,6 @@ DHCPv6を無効にする場合は、Mフラグを1のままにしないように
 - 端末の待ち時間は再送で伸びる。数秒と数分を分けて考え、タイマー変更は最後にする。
 - 変更前の値を控え、一度に一つだけ変えて戻せる状態にする。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8415) (確認日: 2026-12-13)

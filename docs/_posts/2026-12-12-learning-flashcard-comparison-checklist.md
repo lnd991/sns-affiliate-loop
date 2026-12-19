@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 裏は共通点を短く述べ、違う点を1つに絞って具体例を添える
 - 混同しやすい点は「〜ではない」と残し、作った後に声に出して見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

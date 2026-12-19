@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 一周して終われる長さにし、各教材は手を動かしたかで終わりを判断する
 - 使った後は記録を見て、重複や簡単すぎる教材を削って短く保つ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

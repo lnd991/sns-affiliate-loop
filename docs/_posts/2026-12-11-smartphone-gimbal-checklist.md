@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後はスマートフォンを取り付けて、接続できることを確認する
 - 取り付けにくい場合は取り付け方を、接続できない場合は接続方法を案内で確認し直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

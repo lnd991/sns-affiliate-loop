@@ -52,8 +52,6 @@ affiliate_advertiser: "楽天市場"
 - link-addressはクライアント側リンク。プールとサブネットを一致させる
 - 2台構成はプールの重複・重複転送・link-addressの誤りに注意する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://www.rfc-editor.org/rfc/rfc8415.html) (確認日: 2026-12-13)

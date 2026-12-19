@@ -310,6 +310,7 @@
   - Amazon（経費精算書）: **1**（2026-12-11追加。下記「自動追加の基準と第1回選定」を参照）
   - Amazon（出張報告書）: **1**（2026-12-11追加。下記「自動追加の基準と第1回選定」を参照）
   - Amazon（売上報告書）: **1**（2026-12-11追加。下記「自動追加の基準と第1回選定」を参照）
+  - Amazon（アフィリエイト広告検索）: **1**（2026-12-11追加。iteration-142 affiliate-advertising-checklist で使用。`tag=loopbg-22`）
   - Amazon（三角定規）: **1**（2026-12-11追加。下記「自動追加の基準と第1回選定」を参照）
   - Amazon（曲線定規）: **1**（2026-12-11追加。下記「自動追加の基準と第1回選定」を参照）
   - Amazon（テンプレート）: **1**（2026-12-11追加。下記「自動追加の基準と第1回選定」を参照）
@@ -1182,6 +1183,7 @@
   - リングライト検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-web-meeting-lighting-checklist`
   - ケーブルボックス検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-cable-box-checklist`
   - 腰当てクッション検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2585%25B0%25E5%25BD%2593%25E3%2581%25A6%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-chair-lumbar-support-checklist`
+  - シュレッダー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25A5%25E3%2583%25A5%25E3%2583%25A5%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-09-iteration-076-home-office-fraud`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。手順は `RAKUTEN.md` 参照。
 
 ## 2026-12-13 楽天アフィリエイト 広告リンク（バッチ4）
@@ -1342,6 +1344,7 @@
   - 楽天市場 デスク収納検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-organizer-checklist`
   - 楽天市場 書類トレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-paper-organizer-checklist`
   - 楽天市場 ケーブルオーガナイザー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-organizer-checklist`
+- 楽天市場 デスク用品検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B5%25E3%2582%25AF%25E3%2583%259E%25E3%2583%259E%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-11-iteration-143-work-start-check`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
 
 ## 2026-12-13 アフィリエイト広告リンク（バッチ12（Amazon・楽天ミックス）: Amazon 9 / 楽天市場 5）

@@ -65,8 +65,6 @@ AIが出した手順は、実際の画面や道具で1つずつ検証します�
 
 記事づくりの確認は[AI記事ライティングチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、推敲の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Word help & learning」: [ページ](https://support.microsoft.com/en-us/word) (確認日: 2026-12-15)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 必要ユニバース数は、照明機器の合計チャンネル数を512で割って数える
 - 点灯しないときは、ネットワーク、ケーブル、ユニバース番号、DMXアドレスの順に切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ESTA（Entertainment Services and Technology Association）: [ページ](https://tsp.esta.org/) (確認日: 2026-12-12)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - USB-Cは形が同じでも映像に対応しない端子があり、アダプター側も映像対応の表記を確認する
 - 購入後は映像、充電、音声、設定値を順に確かめ、映らないときは端子とケーブルを変えて切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

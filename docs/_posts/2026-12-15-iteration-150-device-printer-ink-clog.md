@@ -70,8 +70,6 @@ affiliate_advertiser: "インク革命.com"
 
 あわせて読みたい: [プリンターの紙詰まりと再発防止 — 電源を切ってから取る順に確認する](/sns-affiliate-loop/2026/12/15/printer-paper-jam/), [プリンターの色ずれ・かすれの確認 — インク残量と印刷設定から順に直す](/sns-affiliate-loop/2026/12/15/printer-color-shift/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - エプソン「サポート&ダウンロード」: [ページ](https://www.epson.jp/support/) (確認日: 2026-12-15)

@@ -54,8 +54,6 @@ affiliate_advertiser: "Amazon"
 - 表は問い、例えはヒント側に置き、思い出す練習として使う
 - 一つの例えを使い回さず、数日後に解き直して定義とずれていないか見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

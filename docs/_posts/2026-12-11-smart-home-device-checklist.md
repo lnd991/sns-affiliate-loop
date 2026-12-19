@@ -36,8 +36,6 @@ affiliate_advertiser: "SwitchBot"
 - 自動化の条件と中止方法を確認し、意図どおりに動くかを導入後に試す
 - 共有する機器は操作できる人を決め、不要な自動化は見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

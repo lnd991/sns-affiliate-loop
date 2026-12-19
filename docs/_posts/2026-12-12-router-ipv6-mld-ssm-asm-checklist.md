@@ -46,8 +46,6 @@ MLDv2の INCLUDE/EXCLUDE は MLDv1 の扱いと互換性がある一方、送信
 - 機器側の MLD バージョンとスヌーピングのエントリ制限を確認してから設定を投入する
 - 送信元切り替えとエントリの消去まで試し、戻し方を記録に残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810 Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [テキスト](https://www.rfc-editor.org/rfc/rfc3810.txt) (確認日: 2026-12-13)

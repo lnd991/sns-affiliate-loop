@@ -68,8 +68,6 @@ CAN FD（CAN with Flexible Data-rate）は、クラシックCANのフレーム�
 - 変換チップとプロトコル、終端抵抗、対応OSとドライバー、給電・絶縁、料金の6項目をデータシートと突き合わせる
 - 購入後はCAN_HとCAN_L間の抵抗値を測って二重終端を防ぎ、低い速度から通信ログで確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ISO「ISO 11898-1:2015: Road vehicles — Controller area network (CAN) — Part 1: Data link layer and physical signalling」: [ページ](https://www.iso.org/standard/63648.html) (確認日: 2026-12-13)

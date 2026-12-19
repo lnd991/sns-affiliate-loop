@@ -112,8 +112,6 @@ Anthropicのガイドは「〜するな」より「〜の形で書いて」と�
 - 返ってきた回答は「要約」「重複削除」で段階的に削る
 - 短すぎたら、足りない観点だけを名指しで追加する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Prompt engineering」: [ページ](https://platform.openai.com/docs/guides/prompt-engineering) (確認日: 2026-12-15)

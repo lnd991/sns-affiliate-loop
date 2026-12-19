@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50181-ai-freelance-pension-health-insurance-checklist.svg
 translation_key: ai-freelance-pension-health-insurance-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 
 フリーランスは、年金と健康保険の手続きを自分で行うことが多くなります。制度や金額は人によって違うため、AIの説明は参考にとどめ、最終的には日本年金機構や市区町村の窓口で確認してください。
 
@@ -131,8 +127,6 @@ affiliate_advertiser: "楽天市場"
 - 引っ越しのときに住所変更を確認する
 - AIには氏名・基礎年金番号・保険証番号を入れない
 - 金額や加入の最終判断は公式の窓口で確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

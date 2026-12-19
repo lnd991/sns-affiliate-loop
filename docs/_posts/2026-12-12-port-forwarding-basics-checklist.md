@@ -56,8 +56,6 @@ affiliate_advertiser: "Amazon"
 - 転送先のIPを固定し、パスワードや更新を整えてから最小限のポートだけを開ける
 - 設定を控え、使い終わったら無効化して外部から接続できないことまで確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

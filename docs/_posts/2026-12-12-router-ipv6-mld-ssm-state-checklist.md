@@ -82,8 +82,6 @@ MLDで受信者が確認されると、ルーターはPIMで（S,G）のJoinを�
 - 送信元指定クエリのSフラグはタイマー更新の抑止で、リストを書き換えるものではない
 - 確認はレポート→端末→スイッチ→ルーターの順に行い、戻すときはプロセスを止めてから設定を戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

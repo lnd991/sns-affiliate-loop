@@ -60,8 +60,6 @@ affiliate_advertiser: "楽天市場"
 - 再起動は端末からONUへ順に行い、入れ直しはONUから。更新中は電源を切らない
 - 日時と変更内容を記録し、設定は一度に一つだけ変えて、改善しないときは記録を添えて相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

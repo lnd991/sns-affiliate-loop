@@ -45,8 +45,6 @@ affiliate_advertiser: "PC WRAP"
 - 起動修復ディスクは早めに作成しておく
 - 定期的な確認と作成スケジュールを設定する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows 11 のバックアップと復旧」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日: 2026-12-09)

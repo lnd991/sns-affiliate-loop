@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は紙の反りや裏抜けがないか、乾いてから見る
 - にじみや波打ちがあったら、次に使う紙の厚さと画材の組み合わせを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

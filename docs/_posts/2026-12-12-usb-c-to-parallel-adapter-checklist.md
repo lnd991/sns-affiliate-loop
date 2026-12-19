@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - プリンターの型番とOSを書き出し、メーカーの対応表で確認してから候補を絞る
 - 購入後はアダプター単体の認識、ドライバ、テスト印刷の順に確かめ、問題を切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

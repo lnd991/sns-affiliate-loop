@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 
 発送前後の書類の見直しは[請求書・納品書などの書類確認](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、納品書の控えの扱いは[納品書の確認と保管](/sns-affiliate-loop/2026/12/15/delivery-note-check/)、開業後の発送まわりの管理は[在宅ワークの請求・発送まわりの整理](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ヤマト運輸「送り状（伝票）の準備」: [ページ](https://www.kuronekoyamato.co.jp/ytc/customer/send/preparations/invoice/) (確認日: 2026-12-15)

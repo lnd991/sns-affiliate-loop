@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - 粘着の強さと跡の残りやすさは天板の素材で変わるため、試せる範囲を考えておく
 - 耐熱と料金の総額を確認し、購入後は清掃と貼り付け方を守る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

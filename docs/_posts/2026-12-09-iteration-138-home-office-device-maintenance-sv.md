@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・ヰ繧､繧ｹ驕ｸ螳壹→謇句・繧・窶・髟ｷ縺丈ｽｿ縺・◆繧√・閠・∴譁ｹ"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ讖溷勣繧帝聞縺丈ｽｿ縺・◆繧√・縲・∈螳壽凾縺ｮ遒ｺ隱咲せ縺ｨ譌･蟶ｸ縺ｮ謇句・繧後ｒ謨ｴ逅・＠縺ｾ縺吶ょｮ壽悄遒ｺ隱阪・鬆・岼繧剃ｸ螳壹↓縺吶ｋ譁ｹ豕輔ｒ邏ｹ莉九＠縺ｾ縺吶・
+title: "Enhetsval och underhåll för hemarbete — Tankar för långvarigt bruk"
+description: "Vi ordnar kontrollpunkter vid val och dagligt underhåll för hemarbete, för att bygga en verktygsmiljö som kan användas länge."
 category: device
 translation_key: iteration-138-home-office-device-maintenance
 date: 2026-12-09 00:00:00 +0900
@@ -13,21 +13,36 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-138-home-office-device-maintenance/
 ---
 
-[translation pending: sv]
+Vid hemarbete och hemma sidolinje blir dator, periferutrustning, etc. arbetets bas. Vi ordnar tankarna kring enhetsval och underhåll, för att bygga en verktygsmiljö som kan användas länge.
 
+## Urvalskriterier för enheter
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｧ縺ｯ縲￣C繝ｻ蜻ｨ霎ｺ讖溷勣縺ｪ縺ｩ縺ｮ繝・ヰ繧､繧ｹ縺御ｽ懈･ｭ縺ｮ蝓ｺ逶､縺ｨ縺ｪ繧翫∪縺吶ゅョ繝舌う繧ｹ驕ｸ螳壹→繝｡繝ｳ繝・リ繝ｳ繧ｹ縺ｮ閠・∴譁ｹ繧呈署譯医＠縲・聞縺丈ｽｿ縺医ｋ驕灘・迺ｰ蠅・ｒ讒狗ｯ峨＠縺ｾ縺吶・
-## 繝・ヰ繧､繧ｹ驕ｸ螳壹・蝓ｺ貅・
-- **逕ｨ騾斐↓蜷医ｏ縺帙◆驕ｸ螳・*: 蝨ｨ螳・ｽ懈･ｭ縺ｮ蜀・ｮｹ・井ｺ句漁縲∝虚逕ｻ邱ｨ髮・√・繝ｭ繧ｰ繝ｩ繝溘Φ繧ｰ縺ｪ縺ｩ・峨↓蜷医ｏ縺帙※縲∝ｿ・ｦ√↑繧ｹ繝壹ャ繧ｯ繧定ｦ区･ｵ繧√∪縺吶・- **荳ｭ蜿､繝ｻ繝ｪ繝ｦ繝ｼ繧ｹ蜩√・豢ｻ逕ｨ**: 繧ｳ繧ｹ繝医ｒ謚代∴縺､縺､蜩∬ｳｪ繧堤｢ｺ菫昴☆繧九◆繧√∽ｸｭ蜿､PC繧・Μ繝ｦ繝ｼ繧ｹ蜩√ｂ驕ｸ謚櫁い縺ｫ蜈･繧後∪縺呻ｼ・荳ｭ蜿､PC繧呈･ｭ蜍吶↓菴ｿ縺・燕縺ｫ](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)繧ょ盾辣ｧ・峨・- **諡｡蠑ｵ諤ｧ縺ｨ菫ｮ逅・庄閭ｽ諤ｧ**: 繝｡繝｢繝ｪ繧・せ繝医Ξ繝ｼ繧ｸ縺ｮ蠅苓ｨｭ縺悟庄閭ｽ縺九∽ｿｮ逅・ヱ繝ｼ繝・′蜈･謇九＠繧・☆縺・°繧堤｢ｺ隱阪＠縺ｾ縺吶・
-## 繝｡繝ｳ繝・リ繝ｳ繧ｹ縺ｨ髟ｷ蟇ｿ蜻ｽ蛹・
-- **螳壽悄逧・↑貂・祉**: 繧ｭ繝ｼ繝懊・繝峨√・繧ｦ繧ｹ縲√Δ繝九ち繝ｼ縲￣C蜀・Κ縺ｮ縺ｻ縺薙ｊ繧貞ｮ壽悄逧・↓貂・祉縺励∪縺吶・- **繧ｽ繝輔ヨ繧ｦ繧ｧ繧｢譖ｴ譁ｰ**: OS縺ｨ繧｢繝励Μ繧ｱ繝ｼ繧ｷ繝ｧ繝ｳ繧呈怙譁ｰ縺ｫ菫昴■縲√そ繧ｭ繝･繝ｪ繝・ぅ縺ｨ諤ｧ閭ｽ繧堤ｶｭ謖√＠縺ｾ縺吶・- **繝舌ャ繧ｯ繧｢繝・・**: 驥崎ｦ√↑繝・・繧ｿ繧貞ｮ壽悄逧・↓繝舌ャ繧ｯ繧｢繝・・縺励∵腐髫懈凾縺ｮ繝ｪ繧ｹ繧ｯ繧呈ｸ帙ｉ縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮPC繝舌ャ繧ｯ繧｢繝・・縺ｨ蠕ｩ譌ｧ](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)繧ょ盾辣ｧ・峨・
-## 蜻ｨ霎ｺ讖溷勣縺ｨ縺ｮ騾｣謳ｺ
+- **Val enligt syfte": Enligt innehållet i hemarbete (kontor, videoredigering, programmering, etc.) bestäm nödvändiga specifikationer.
+- **Användning av begagnade/återställda produkter": För att pressa kostnader medan kvalitet säkerställs, överväg också begagnade datorer och återställda produkter ([användning av begagnad dator för arbete](/sv/2026/12/09/iteration-066-used-pc-windows11/) kan också vara användbar).
+- **Utbyggbarhet och reparerbarhet": Kontrollera om minne och lagring kan utökas, om reservdelar är tillgängliga.
 
-- **繝｢繝九ち繝ｼ縺ｨ蜻ｨ霎ｺ讖溷勣**: 繝｢繝九ち繝ｼ繧｢繝ｼ繝縲√く繝ｼ繝懊・繝峨√・繧ｦ繧ｹ縺ｪ縺ｩ縲∽ｽ懈･ｭ蜉ｹ邇・↓逶ｴ邨舌☆繧句捉霎ｺ讖溷勣繧呈紛縺医∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝｢繝九ち繝ｼ繧｢繝ｼ繝縺ｨ繝・せ繧ｯ蜻ｨ繧翫お繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)縲ー蜻ｨ霎ｺ讖溷勣縺ｮ謨ｴ逅・→USB繝上ヶ縺ｮ驕ｸ縺ｳ譁ｹ](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)繧ょ盾辣ｧ・峨・- **繧ｱ繝ｼ繝悶Ν邂｡逅・*: 繧ｱ繝ｼ繝悶Ν繧呈紛逅・＠縲∬ｪ､縺｣縺ｦ謚懊＞縺溘ｊ蛯ｷ縺､縺代◆繧翫＠縺ｪ縺・ｈ縺・・諷ｮ縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繧ｱ繝ｼ繝悶Ν謨ｴ逅・(/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)繧ょ盾辣ｧ・峨・- **髮ｻ貅千ｮ｡逅・*: 荳崎ｦ√↑繝・ヰ繧､繧ｹ縺ｮ髮ｻ貅舌ｒ蛻・ｋ縺ｪ縺ｩ縲・崕貅千ｮ｡逅・ｒ蠕ｹ蠎輔＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 逕ｨ騾斐↓蜷医ｏ縺帙◆繝・ヰ繧､繧ｹ繧帝∈螳壹＠縲∽ｸｭ蜿､繝ｻ繝ｪ繝ｦ繝ｼ繧ｹ蜩√ｂ讀懆ｨ弱☆繧・- 螳壽悄逧・↑貂・祉縺ｨ繧ｽ繝輔ヨ繧ｦ繧ｧ繧｢譖ｴ譁ｰ縺ｧ髟ｷ蟇ｿ蜻ｽ蛹悶ｒ蝗ｳ繧・- 蜻ｨ霎ｺ讖溷勣縺ｨ繧ｱ繝ｼ繝悶Ν邂｡逅・〒菴懈･ｭ蜉ｹ邇・ｒ鬮倥ａ繧・- 繝舌ャ繧ｯ繧｢繝・・縺ｨ髮ｻ貅千ｮ｡逅・〒繝ｪ繧ｹ繧ｯ繧呈ｸ帙ｉ縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Underhåll och förlängning av livslängd
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
+- **Regelbunden rengöring": Tangentbord, mus, skärm, datorns inre rengörs regelbundet.
+- **Programvaruuppdateringar": OS och applikationer hålls på senaste versionen, upprätthåll säkerhet och prestanda.
+- **Säkerhetskopiering": Viktig data säkerhetskopieras regelbundet, minskar risken vid fel ([säkerhetskopiering och återställning av dator för hemarbete](/sv/2026/12/09/iteration-081-home-office-backup/) kan också vara användbar).
+
+## Samarbete med periferutrustning
+
+- **Skärm och periferutrustning": Skärmarm, tangentbord, mus, etc., periferutrustning som direkt relaterar till arbeteffektivitet, ordnas ([skärmarm och ergonomi arbetsplats för hemarbete](/sv/2026/12/09/iteration-086-home-office-monitor-arm/), [ordning av periferutrustning och val av USB-hub](/sv/2026/12/09/iteration-105-home-office-peripherals/) kan också vara användbara).
+- **Kabelhantering": Kablage ordnas, så att de inte lossnar eller skadas av misstag ([kabelhantering för hemarbete](/sv/2026/12/09/iteration-085-home-office-cable-management/) kan också vara användbar).
+- **Strömhantering": Onödiga enheter stängs av, etc., strömhantering genomförs noggrant.
+
+## Sammanfattning
+
+- Välj enhet enligt syfte, överväg också begagnad/återställd
+- Regelbunden rengöring och programvaruuppdateringar för förlängning av livslängd
+- Periferutrustning och kabelhantering för ökning av arbeteffektivitet
+- Säkerhetskopiering och strömhantering för riskminskning
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Arbetsmiljöverket "Riktlinjer för arbetsmiljöledning vid arbete med informationsutrustning": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrollerad: 2026-12-10)
+- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (kontrollerad: 2026-12-10)

@@ -46,8 +46,6 @@ Freedom については誤解のないよう明記します。**Freedom はす�
 
 時間の使い方まで確認したいときは [タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) が参考になります。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Forest 公式サイト: [ページ](https://www.forestapp.cc/) (確認日: 2026-12-16)

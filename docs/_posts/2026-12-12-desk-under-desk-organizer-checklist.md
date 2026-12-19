@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 取り付け後は、ぐらつきと天板のたわみ、開閉の引っかかりを確かめる
 - 重い物は奥、よく使う物は手前に置き、ねじやテープの緩みを定期的に見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

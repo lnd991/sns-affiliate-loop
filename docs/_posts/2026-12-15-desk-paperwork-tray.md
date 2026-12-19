@@ -63,8 +63,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 デスク全体の整え方は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、座り方の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool – Desks」: [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)

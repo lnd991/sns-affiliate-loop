@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Náklady na home office — PC, stůl a komunikace do jaké míry lze uplatnit jako podnikatelské výdaje"
-description: "Náklady na home office pro PC, stůl a komunikaci uspořádáváme ze čtyř hledisek: nezbytné výdaje, rozčlenění soukromí/podnikání, malý majetek a daňový doklad."
+title: "Náklady při práci z domova — PC, stůl, komunikační náklady: co lze uhradit"
+description: "My uspořádáme účetní zpracování PC, stolu, komunikačních nákladů při práci z domova z 4 bodů: potřebné náklady, domácí poměr, malý majetek, fakturační systém."
 category: business
 translation_key: iteration-070-home-office-expenses
 date: 2026-12-09 00:00:00 +0900
@@ -13,48 +13,48 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-070-home-office-expenses/
 ---
 
-Náklady na home office se posuzují podle toho, zda byly nezbytné pro podnikání. Nicméně náklady na domácnost se mísí s životem a podnikáním. Na základě informací Národního daňového úřadu uspořádáme zacházení s výdaji na PC, stůl a komunikaci.
+Náklady při práci z domova se posuzují podle toho, „zda byly nutné pro podnikání“. Avšak náklady domácnosti se mísí život a práce. Na základě informací Finanční správy uspořádáme zacházení s PC, celem, komunikačními náklady.
 
-## 1. Základy nezbytných výdajů
+## 1. Základ potřebných nákladů
 
-Při výpočtu výše příjmu z podnikání lze do nezbytných výdajů zařadit: náklady na prodej odpovídající celkovým výnosům, jiné přímé náklady a prodejní náklady, obecné manažerské náklady a další podnikatelské výdaje daného roku (Národní daňový úřad č. 2210). Částka se vztahuje na závazky, které byly v daném roce stanoveny.
+Při výpočtu částky podnikatelského příjmu se do potřebných nákladů započítá náklad zboje odpovídající celkovému příjmu a další přímě vyžadované náklady, a náklady na prodej, všeobecné řízení a další podnikatelské náklady, které vznikly v daném roce (Finanční správa č. 2210). Částka se stává cílem, u níž se v daném roce ustálil dluh.
 
-## 2. Domácí výdaje se rozčleňují
+## 2. Domácí související náklady se rozdělují
 
-Nájem, vodné, energetické náklady, komunikace atd., které se týkají sowohl života, tak podnikání, jsou domácí výdaje. Do nezbytných výdajů spadají pouze ty části, které je na základě záznamů transakcí jasně možno odlišit jako přímo nezbytné pro provedení podnikání (č. 2210). U komunikace uchovávejte základ pro rozčlenění, jako je doba použití nebo účel linky, u nájmu plochu vyhrazené zóny.
+Nájem, vodné a energetické náklady, komunikační náklady atd., které se týkají života i podnikání, jsou domácí související náklady. Do potřebných nákladů patří jen ta část, která lze na základě evidence obchodů atd. jasně oddělit jako přímo nutnou pro podnikání (č. 2210). U komunikačních nákladů čas využití a účel linky, u nájmu plocha vyhrazeného prostoru atd., základ rozdělení si uložte.
 
-## 3. Předměty pod 100 000 jenů
+## 3. Zásobní položky do 100 tis. Kč
 
-Předměty s dobou používání kratší než 1 rok, nebo s pořizovací cenou pod 100 000 jeny, lze celou pořizovací cenu zařadit do nezbytných výdajů roku, ve kterém byly pořízeny (č. 2100). Malé doplňky kolem stolu nebo levné periferie mohou tento způsob využití v některých případech využít.
+Co má dobu použitelnosti kratší než 1 rok, nebo nabytá cena je do 100 tis. Kč, lze celou nabytou částku započítat do potřebných nákladů roku, ve kterém bylo začleněno do podnikání (č. 2100). U malých věcí okolo stolu a levných periferií může toto zacházení být použito.
 
-## 4. PC, stůl nad 100 000 jeny
+## 4. PC, stůl nad 100 tis. Kč
 
-Odpisovatelný majetek mezi 100 000 a 200 000 jeny může být za určitých podmínek zařazen do nezbytných výdajů v jedné třetině celkové pořizovací ceny po dobu 3 let (č. 2100). Dále, ciertos poplatníci podávající modré přiznání, kteří splňují určité podmínky, mohou zařadit pořizovací cenu do nezbytných výdajů daného roku až do výše 3 000 000 jení ročně pro odpisovatelný majetek v hodnotě 100 000 až 400 000 jení, pořízený mezi 1. dubnem 2006 a 31. březnem 2029 (č. 2100). Pokud byl pořízen před 31. březnem 2026, je cílovým rozsahem 100 000 až 300 000 jení.
+Odpisovací majetek 100 tis. Kč a více, do 200 tis. Kč, za určitých podmínek lze třetinu součtu nabyté ceny započítat do potřebných nákladů po 3 roky (č. 2100). Dále, u modrých přiznavačů splňujících určité podmínky, existuje zvláštní ustanovení, že u odpisovacího majetku 100 tis. Kč a více, do 400 tis. Kč, nabytého od 1. 4. 2006 do 31. 3. 2029, lze nabytou cenu do ročního limitu 3 mil. Kč započítat do potřebných nákladů daného roku (č. 2100). U majetku nabytého do 31. 3. 2026 je cíl 100 tis. Kč a více, do 300 tis. Kč.
 
-Zda PC, stůl, židle spadají do tohoto režimu, závisí na pořizovací ceně, době pořízení a způsobu daňového přiznání. Pokud je rozhodnutí sporné, obraťte se na finanční úřad nebo daňového poradce.
+Zda PC, stůl, židle spadnou do kterého zacházení, se mění nabytou cenou, časem nabytí, způsobem přiznání. V případě pochybností se ověřte u finančního úřadu nebo daňového poradce.
 
-## 5. Systém daňových dokladů
+## 5. Fakturační systém
 
-Systém daňových dokladů začal 1. října 2023. Pro uplatnění odpočtu daně na vstupu je zásadně nutné uchovávat daňový doklad (Národní daňový úřad). Existují také případy, kdy uchovávání není nutné, například při použití zjednodušeného systému daně nebo výjimek 2 % a 3 %. Do konce září 2031 platí přechodné opatření, které umožňuje odečíst určité procento i bez daňového dokladu.
+Fakturační systém začal 1. 10. 2023. Pro odečítání daně z příjmu je原则として úschova faktur nutná (Finanční správa). Existují případy, kdy úschova není nutná, např. při zjednodušeném zdanění nebo 20 % / 30 % zvláštním ustanovením. Do 30. 9. 2031 existuje přechodné opatření, kdy i bez faktury lze určité procento odečíst.
 
-## 6. Způsob uchovávání záznamů
+## 6. Způsob zanechání evidence
 
-Uchovávejte účtenky, faktury, datum nákupu, účel, základ pro rozčlenění jako celek. I malé předměty zakoupené v hotovosti si zaznamenejte tak, aby bylo možné je vysvětlit jako podnikatelské výdaje. Nečekejte až na roční daňové přiznání, ale zaznamenávejte v měsíci nákupu.
+Doklady o příjmu, faktury, nákupní den, účel, základ rozdělení uložte jako sadu. I hotovostně koupený malý majetek uložte tak, aby bylo vysvětlit, že je pro podnikání. Než se předložením daňového přiznání hromadně uspořádáte, uložte v měsíci nákupu.
 
-Související články: [Faktura a systém daňových dokladů](/cs/2026/12/09/iteration-071-invoice-practice/) a [Správa pracovní doby v home office a prevence přepracování](/cs/2026/12/09/iteration-072-telework-work-hours/) mohou být užitečné.
+Souvisejícím článkem je [fakturace a fakturační systém](/sns-affiliate-loop/cs/2026/12/09/iteration-071-invoice-practice/) a [správa pracovního času telework a prevence nadměrné práce](/sns-affiliate-loop/cs/2026/12/09/iteration-072-telework-work-hours/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- Nezbytné výdaje jsou podnikatelské výdaje. Zaúčtujte je v roce, kdy závazek vznikl
-- Domácí výdaje, pouze část nezbytná pro podnikání se rozčleňuje
-- Pod 100 000 jeny lze v některých případech zaúčtovat jako plnou částku
-- Nad 100 000 jeny může podléhat odpisům nebo výjimce
-- Zkontrolujte uchovávání daňových dokladů a přechodná opatření
+- Potřebné náklady jsou podnikatelské náklady. Započítává se v roce ustání dluhu.
+- Domácí související náklady, jen podíl nutný pro podnikání, se rozdělí.
+- Do 100 tis. Kč lze celou částku započítat do potřebných nákladů v některých případech.
+- Nad 100 tis. Kč je cílem odpisování a zvláštní ustanovení.
+- Ověřte úschovu faktur a přechodná opatření.
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Národní daňový úřad „Č. 2210 Znalosti nezbytných výdajů“: [stránka](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (ověřeno: 2026-12-09)
-- Národní daňový úřad „Č. 2100 Základní přehled odpisů“: [stránka](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm) (ověřeno: 2026-12-09)
-- Národní daňový úřad „O systému daňových dokladů“: [stránka](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (ověřeno: 2026-12-09)
+- Finanční správa „Č. 2210 Znátky potřebných nákladů“: [stránka](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (zkontrolováno: 2026-12-09)
+- Finanční správa „Č. 2100 Přehled odpisování“: [stránka](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm) (zkontrolováno: 2026-12-09)
+- Finanční správa „O fakturačním systému“: [stránka](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (zkontrolováno: 2026-12-09)

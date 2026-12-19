@@ -63,8 +63,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重はモニター・台座・クランプ・ケーブルの合計で比べ、引っ張る力も考える
 - 料金は台とクランプをセットにし、送料と付属品も含めて比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

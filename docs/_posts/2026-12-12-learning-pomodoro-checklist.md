@@ -52,8 +52,6 @@ affiliate_advertiser: "楽天市場"
 - 一般的な25分・5分は目安とし、記録を見て自分に合う長さに調整する
 - 中断したセットを失敗と数えず、週次の見直しで1つずつ変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

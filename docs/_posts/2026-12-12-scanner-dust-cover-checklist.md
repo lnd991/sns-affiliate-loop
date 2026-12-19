@@ -50,8 +50,6 @@ affiliate_advertiser: "楽天市場"
 - 通電中は掛けず、外したカバーを置く場所も確保しておく
 - 届いたら排気口をふさがないか確かめ、結露や汚れが出たら洗って完全に乾かす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

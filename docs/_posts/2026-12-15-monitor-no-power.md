@@ -67,8 +67,6 @@ HDMIやDisplayPortケーブルを両端とも挿し直します。モニター�
 
 あわせて読みたい: [モバイルモニターの電源をどう確保するか](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Troubleshoot external monitor connections in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (確認日: 2026-12-15)

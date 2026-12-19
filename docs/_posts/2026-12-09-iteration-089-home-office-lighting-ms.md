@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Pencahayaan Meja Kerja Jarak Jauh — Cererah dan Penempatan yang Nyaman untuk Mata"
-description: "Pencahayaan meja kerja untuk kerja jarak jauh: kecerahan, suhu warna dan cara menghindari kilat. Kami jelaskan cara memisahkan kecerahan skrin dan permukaan kerja."
+title: "Pencahayaan Meja Kerja di Rumah — Kecerahan Mesra Mata dan Kedudukan"
+description: "Kami menyusun idea asas pencahayaan meja kerja untuk kerja di rumah: kecerahan, suhu warna, pencegahan silau. Memperkenalkan cara memikirkan kecerahan skrin dan kecerahan tangan secara berasingan."
 category: device
 translation_key: iteration-089-home-office-lighting
 date: 2026-12-09 00:00:00 +0900
@@ -13,51 +13,51 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-089-home-office-lighting/
 ---
 
-Untuk kerja jarak jauh yang memeriksa monit lama, cara mata lesu bergantung kepada kecerahan dan arah pencahayaan. Terlalu cerah atau terlalu gelap menjadi beban, oleh itu sesuaikan mengikut penggunaan dan masa hari. Di sini kami susun pendekatan asas kepada pencahayaan meja kerja.
+Apabila memandang monitor untuk masa panjang dalam kerja di rumah, keletihan mata berubah mengikut kecerahan dan arah pencahayaan. Terlalu terang atau terlalu gelap, kedua-duanya beban, maka diselaraskan mengikut kandungan kerja dan masa. Di sini kami menyusun pemikiran asas pencahayaan meja kerja.
 
 ## Kecerahan dan Suhu Warna
 
-- **Kecerahan**: Pastikan kecerahan supaya teks mudah dibaca, dan kurangkan perbezaan antara monit dan persekitaran.
-- **Suhu warna**: Pada siang hari, cahaya yang agak putih lebih mudah digunakan, pada malam hari, cahaya yang lebih kepada warna hangat lebih mudah digunakan. Beralih mengikut masa kerja.
-- **Fungsi penyesuaian kecerahan dan warna**: Jika kecerahan dan warna boleh disesuaikan, anda boleh mengubah persekitaran antara pagi dan malam.
+- **Kecerahan**: pastikan kecerahan di mana teks mudah dibaca, dan kurangkan kontras dengan monitor.
+- **Suhu Warna**: pada siang hari cahaya putih lebih sesuai, pada malam cahaya warna hangat lebih sesuai. Tukar mengikut masa kerja.
+- **Fungsi Redah dan Tukar Warna": apabila boleh melaras kecerahan dan warna, boleh menukar persekitaran pada pagi dan malam.
 
-Angka bergantung kepada produk, oleh itu ưu tiênkan kemudahan pandangan permukaan kerja sebenar.
+Nombor berbeza mengikut produk, maka keutamaan diberi kepada kebolehbacaan sebenar permukaan kerja.
 
-## Penempatan Cahaya
+## Kedudukan Lampu
 
-- Letakkan supaya cahaya tidak memantul terus pada monit.
-- Terangkan dari seberang tangan dominan, bayangan tangan akan lebih sulit terbentuk.
-- Lampu meja mudah dipasang, lampu klip memberi lebih banyak ruang permukaan meja.
-- Lampu monit hendaklah disesuaikan dengan sudut supaya tidak menerangi skrin terlalu terang.
+- Letakkan supaya cahaya tidak dipantulkan terus ke monitor
+- Cahayakan dari sisi bertentangan dengan tangan dominan, supaya bayangan tangan tidak wujud
+- Jenis berdiri (stand) mudah dipasang, jenis clamp membolehkan guna ruang meja yang lebih luas
+- Lampu monitor (monitor light) laraskan sudut supaya tidak terlalu menyinari skrin
 
-Jika anda merasakan kilat, ubah sudut pencahayaan atau kurangkan kecerahan monit.
+Apabila rasa silau, tukar sudut lampu atau kurangkan kecerahan monitor.
 
-## Cahaya Semulajadi dan Cahaya Tidak Langsung
+## Cahaya Semula Jadi dan Pencahayaan Tidak Langsung
 
-Siang hari anda boleh menggunakan cahaya semulajadi dari tingkap, tetapi jika cahaya langsung pada skrin, pandangan menjadi susah. Sesuaikan dengan tirai atau tirisan. Malam hari, alih-alih bergantung hanya kepada pencahayaan atap, gabungan pencahayaan meja dan pencahayaan tidak langsung membolehkan mengurangkan perbezaan cerah gelap lebih mudah.
+Pada siang hari boleh guna cahaya semula jadi dari tingkap, tetapi apabila terus menyentuh monitor, sukar dibaca. Laraskan tirai atau blind. Pada malam, apabila hanya bergantung pada pencahayaan langit-langit, kombinasi lampu meja dan pencahayaan tidak langsung memudahkan mengurangkan kontras terang/gelap.
 
-- **Pencahayaan langsung**: Menerangi permukaan kerja
-- **Pencahayaan tidak langsung**: Mengurangkan perbezaan cahaya gelap di seluruh bilik
-- **Gabungan**: Mendekatkan kecerahan skrin dan permukaan kerja
+- **Pencahayaan Langsung**: menerangi tangan
+- **Pencahayaan Tidak Langsung": melunurkan kontras terang/gelap di seluruh bilik
+- **Kombinasi": mendekatkan kecerahan skrin dan kecerahan tangan
 
-## Istirahatkan Mata
+## Rehat Mata
 
-Walaupun pencahayaan telah disesuaikan, kerja berterusan lama menyebabkan lesu. Istirahat 20 saat setiap 20 minit, lihat ke jauh, membolehkan menukarkan ketegangan mata dengan lebih mudah. Penting juga untuk memastikan berkedip tidak berkurang. Jika lesu atau sakit mata berterusan, jangan hanya memutuskan berdasarkan pencahayaan, bersediar kepada pusat kesihatan.
+Walaupun pencahayaan disusun, kerja berterusan panjang membawa kepada keletihan. Setiap 20 minit pandang ke jauh selama 20 saat, supaya ketegangan mata mudah ditukar. Sedar berkedip juga penting. Jika keletihan atau sakit mata berterusan, jangan putuskan hanya berdasarkan pencahayaan, rujuk doktor.
 
-Berkaitan: [Cahaya Biru dan Perawatan Mata](/ms/2026/12/09/iteration-099-home-office-blue-light/) dan [Ketinggian Meja dan Postur](/ms/2026/12/09/iteration-106-home-office-posture/) juga boleh dirujuk.
+Artikel berkaitan ialah [cahaya biru dan penjagaan mata](/sns-affiliate-loop/ms/2026/12/09/iteration-099-home-office-blue-light/) dan [ketinggian meja dan postur](/sns-affiliate-loop/ms/2026/12/09/iteration-106-home-office-posture/) yang juga boleh disemak.
 
-Berkaitan: [Kerusi Kerja Jarak Jauh dan Ergonomi — Kesan Duduk dan Perhatian kepada Badan](/ms/2026/12/09/iteration-091-home-office-chair/) juga boleh dirujuk.
+Artikel berkaitan ialah [kerusi dan ergonomi untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-091-home-office-chair/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Pastikan kecerahan supaya teks mudah dibaca, kurangkan perbezaan antara monit dan persekitaran
-- Letakkan lampu supaya cahaya tidak memantul terus pada skrin
-- Pada hari, gunakan cahaya semulajadi, pada malam, gabungkan pencahayaan meja dan pencahayaan tidak langsung
-- Berhenti setiap 20 minit dan pastikan berkedip, jika sakit berterusi, bersediar kepada pakar
+- Pastikan kecerahan untuk membaca mudah, kurangkan kontras dengan monitor
+- Letakkan lampu pada kedudukan yang tidak dipantulkan ke monitor
+- Siang cahaya semula jadi, malam lampu meja dan pencahayaan tidak langsung dikombinasi
+- Rehat 20 minit dan berkedip sedar, sakit berterusan rujuk doktor
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-09)

@@ -50,8 +50,6 @@ AIに渡した資料には、氏名、メールアドレス、学校名、顧客
 - アプリの版、区切り記号、穴埋め記法、タグを揃え、デッキ名に版番号を入れる
 - 取り込み手順とバックアップの注意を書き添え、受け取った側で確認してもらう
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Creative Commons「Recommended practices for attribution」: [ページ](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution) (確認日: 2026-12-13)

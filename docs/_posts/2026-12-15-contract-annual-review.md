@@ -69,8 +69,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [見積書を年1回見直す — 単価・記載事項・条件・版をまとめて点検](/sns-affiliate-loop/2026/12/15/estimate-annual-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 公正取引委員会「フリーランス法がわかる特設サイト」: [ページ](https://www.jftc.go.jp/freelancelaw_2026/index.html) (確認日: 2026-12-15)

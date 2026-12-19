@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝槭え繧ｹ縺ｨ繧ｭ繝ｼ繝懊・繝・窶・謇矩ｦ悶→閧ｩ縺ｮ雋諡・ｒ謚代∴繧矩∈縺ｳ譁ｹ"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ髟ｷ譎る俣菴ｿ縺・・繧ｦ繧ｹ縺ｨ繧ｭ繝ｼ繝懊・繝峨ｒ縲∵焔鬥悶・隗貞ｺｦ縺ｨ閧ｩ縺ｮ雋諡・ｒ雕上∪縺医※驕ｸ縺ｶ繝昴う繝ｳ繝医ｒ謨ｴ逅・＠縺ｾ縺吶・
+title: "Myš a klávesnice pro práci z domova — výběr pro snížení zátěže zápěstí a ramen"
+description: "My uspořádáme body kontroly pro výběr myši a klávesnice při dlouhodobé práci z domova s ohledem na úhel zápěstí a zátěž ramen."
 category: device
 translation_key: iteration-088-home-office-input-devices
 date: 2026-12-09 00:00:00 +0900
@@ -13,30 +13,52 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-088-home-office-input-devices/
 ---
 
-[translation pending: cs]
+Při dlouhodobém používání myši a klávesnice při práci z domova se úhel zápěstí a zhmoždění ramen stává zátěží. Nejen tvar nástroje, ale i výška stolu a způsob umísťování je důležité přizpůsobit. Zde uspořádáme kontrolní body pro výběr.
 
+## Výběr myši
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ髟ｷ譎る俣繝槭え繧ｹ縺ｨ繧ｭ繝ｼ繝懊・繝峨ｒ菴ｿ縺・→縲∵焔鬥悶・譖ｲ縺後ｊ繧・か縺ｮ縺吶￥縺ｿ縺瑚ｲ諡・↓縺ｪ繧翫∪縺吶る％蜈ｷ縺ｮ蠖｢縺縺代〒縺ｪ縺上√ョ繧ｹ繧ｯ縺ｮ鬮倥＆縺ｨ鄂ｮ縺肴婿繧貞性繧√※隱ｿ謨ｴ縺吶ｋ縺薙→縺悟､ｧ蛻・〒縺吶ゅ％縺薙〒縺ｯ縲・∈縺ｶ縺ｨ縺阪・遒ｺ隱咲せ繧呈紛逅・＠縺ｾ縺吶・
-## 繝槭え繧ｹ縺ｮ驕ｸ縺ｳ譁ｹ
+- **Shoda s velikostí ruky**: příliš malá myš nutí k napětí prstů, příliš velká myši zvyšuje rozsah pohybu zápěstí.
+- **Shoda s typem chycení**: překryvné chycení, špičkové chycení, opěrné chycení atd. – vyberte tvar odpovídající vlastnímu způsobu chycení.
+- **Rozložení tlačítek": postranní tlačítka, kterým lze přiřadit často používané operace zpět/vpřed, jsou užitečné.
+- **Symetrická nebo pro pravou/levou ruku": existuje tvar použitelný oběma rukama a tvar určený jen pro pravou nebo levou ruku.
 
-- **謇九・繧ｵ繧､繧ｺ縺ｫ蜷医≧縺・*: 蟆上＆縺吶℃繧九・繧ｦ繧ｹ縺ｯ謖・・縺ｫ蜉帙′蜈･繧翫∝､ｧ縺阪☆縺弱ｋ繝槭え繧ｹ縺ｯ謇矩ｦ悶ｒ蜍輔°縺咏ｯ・峇縺悟ｺ・′繧翫∪縺吶・- **謠｡繧頑婿縺ｫ蜷医≧縺・*: 縺九・縺帶戟縺｡縲√▽縺ｾ縺ｿ謖√■縲∵ｷｻ縺域戟縺｡縺ｪ縺ｩ縲∬・蛻・・謖√■譁ｹ縺ｫ蜷医≧蠖｢迥ｶ繧帝∈縺ｳ縺ｾ縺吶・- **繝懊ち繝ｳ驟咲ｽｮ**: 繧医￥菴ｿ縺・綾繧九・騾ｲ繧謫堺ｽ懊ｒ蜑ｲ繧雁ｽ薙※繧峨ｌ繧九し繧､繝峨・繧ｿ繝ｳ縺後≠繧九→萓ｿ蛻ｩ縺ｧ縺吶・- **蟾ｦ蜿ｳ蟇ｾ遘ｰ縺句ｷｦ蜿ｳ蟆ら畑縺・*: 蟾ｦ蜿ｳ縺ｩ縺｡繧峨〒繧ゆｽｿ縺医ｋ蠖｢迥ｶ縺ｨ縲∝承謇九・蟾ｦ謇句ｰら畑縺ｮ蠖｢迥ｶ縺後≠繧翫∪縺吶・
-鬮俶ｩ溯・縺ｪ繝槭え繧ｹ縺ｧ繧ゅ∵焔縺ｫ蜷医ｏ縺ｪ縺代ｌ縺ｰ逍ｲ繧後ｄ縺吶￥縺ｪ繧翫∪縺吶ょ庄閭ｽ縺ｧ縺ゅｌ縺ｰ縲∝ｮ滄圀縺ｫ隗ｦ繧後※縺九ｉ驕ｸ縺ｳ縺ｾ縺吶・
-## 繧ｭ繝ｼ繝懊・繝峨・驕ｸ縺ｳ譁ｹ
+I vysoce funkční myš, když nesedí v ruce, snadně unaví. Pokud je to možné, vyberte po reálném dotyku.
 
-- **繝・Φ繧ｭ繝ｼ縺ｮ譛臥┌**: 謨ｰ蟄怜・蜉帙ｒ鬆ｻ郢√↓陦後≧縺九√・繧ｦ繧ｹ縺ｾ縺ｧ縺ｮ霍晞屬繧堤洒縺上＠縺溘＞縺九〒驕ｸ縺ｳ縺ｾ縺吶・- **繧ｭ繝ｼ繝斐ャ繝√→繧ｭ繝ｼ繧ｹ繝医Ο繝ｼ繧ｯ**: 繧ｭ繝ｼ縺ｮ髢馴囈縺ｨ豐医∩霎ｼ縺ｿ縺ｮ豺ｱ縺輔′縲∬・蛻・・蜈･蜉幃溷ｺｦ縺ｨ謖・・雋諡・↓蜷医≧縺狗｢ｺ隱阪＠縺ｾ縺吶・- **驟榊・**: 譌･譛ｬ隱樣・蛻励→US驟榊・縺ｧ縺ｯ縲∬ｨ伜捷縺ｮ菴咲ｽｮ縺檎焚縺ｪ繧翫∪縺吶よ・繧後※縺・ｋ驟榊・繧帝∈縺ｶ縺ｨ蜈･蜉帙Α繧ｹ繧呈ｸ帙ｉ縺帙∪縺吶・- **蛯ｾ譁懆ｪｿ謨ｴ**: 繧ｭ繝ｼ繝懊・繝峨・隗貞ｺｦ繧定ｪｿ謨ｴ縺ｧ縺阪ｋ縺ｨ縲∵焔鬥悶ｒ蜿阪ｉ縺励☆縺弱★縺ｫ貂医∩縺ｾ縺吶・
-蛻・牡繧ｭ繝ｼ繝懊・繝峨ｄ繧ｨ繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ蠖｢迥ｶ縺ｯ縲∵・繧後ｋ縺ｾ縺ｧ譎る俣縺後°縺九ｋ蝣ｴ蜷医′縺ゅｊ縺ｾ縺吶ゆｻ穂ｺ九・郢∝ｿ呎悄縺ｫ諤･縺ｫ蛻・ｊ譖ｿ縺医ｋ縺ｮ縺ｧ縺ｯ縺ｪ縺上∽ｽ呵｣輔・縺ゅｋ譎よ悄縺ｫ隧ｦ縺励∪縺吶・
-## 鬮倥＆縺ｨ繝ｪ繧ｹ繝医Ξ繧ｹ繝・
-- 讀・ｭ舌↓蠎ｧ縺｣縺溘→縺阪∬ｘ縺檎ｴ・0蠎ｦ縺ｫ縺ｪ繧矩ｫ倥＆繧堤岼螳峨↓縺励∪縺吶・- 繧ｭ繝ｼ繝懊・繝峨・菴薙・豁｣髱｢縺ｫ鄂ｮ縺阪∵焔鬥悶ｒ蟾ｦ蜿ｳ縺ｫ譖ｲ縺偵☆縺弱↑縺・ｈ縺・↓縺励∪縺吶・- 繝ｪ繧ｹ繝医Ξ繧ｹ繝医・謇矩ｦ悶′豬ｮ縺九↑縺・ｨ句ｺｦ縺ｫ謾ｯ縺医∝ｼｷ縺乗款縺励▽縺代↑縺・ｈ縺・↓縺励∪縺吶・- 繝槭え繧ｹ縺ｯ繧ｭ繝ｼ繝懊・繝峨・縺吶＄讓ｪ縺ｫ鄂ｮ縺阪∬か繧帝幕縺・◆縺ｾ縺ｾ謫堺ｽ懊〒縺阪ｋ菴咲ｽｮ縺ｫ縺励∪縺吶・
-繝ｪ繧ｹ繝医Ξ繧ｹ繝医・驕ｸ縺ｳ譁ｹ縺ｯ[繝ｪ繧ｹ繝医Ξ繧ｹ繝医・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)縲√ョ繧ｹ繧ｯ縺ｮ鬮倥＆縺ｨ蟋ｿ蜍｢縺ｯ[蟋ｿ蜍｢縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)縺ｧ隧ｳ縺励￥謇ｱ縺｣縺ｦ縺・∪縺吶・
-## 險ｭ螳壹ｒ隕狗峩縺・
-- 繝昴う繝ｳ繧ｿ繝ｼ縺ｮ騾溷ｺｦ繧剃ｸ翫￡縺吶℃縺壹∵焔鬥悶〒縺ｯ縺ｪ縺剰・蜈ｨ菴薙〒蜍輔°縺・- 繧ｭ繝ｼ繝懊・繝峨・繝ｪ繝斐・繝磯溷ｺｦ繧定・蛻・↓蜷医▲縺溷､縺ｫ隱ｿ謨ｴ縺吶ｋ
-- 莨第・荳ｭ縺ｫ謇矩ｦ悶→閧ｩ繧貞虚縺九☆
-- 逞帙∩繧・＠縺ｳ繧後′邯壹￥蝣ｴ蜷医・縲∫┌逅・ｒ縺帙★蛹ｻ逋よｩ滄未縺ｫ逶ｸ隲・☆繧・
-## 縺ｾ縺ｨ繧・
-- 繝槭え繧ｹ縺ｯ謇九・繧ｵ繧､繧ｺ縺ｨ謠｡繧頑婿縲√く繝ｼ繝懊・繝峨・驟榊・縺ｨ繧ｭ繝ｼ繧ｹ繝医Ο繝ｼ繧ｯ縺ｧ驕ｸ縺ｶ
-- 閧倥′邏・0蠎ｦ縺ｫ縺ｪ繧矩ｫ倥＆縺ｫ隱ｿ謨ｴ縺励∵焔鬥悶ｒ蟾ｦ蜿ｳ縺ｫ譖ｲ縺偵☆縺弱↑縺・- 繝ｪ繧ｹ繝医Ξ繧ｹ繝医・謾ｯ縺医ｋ遞句ｺｦ縺ｫ菴ｿ縺・∝ｼｷ縺乗款縺励▽縺代↑縺・- 逞帙∩繧・＠縺ｳ繧後′邯壹￥蝣ｴ蜷医・蟆る摩螳ｶ縺ｫ逶ｸ隲・☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Výběr klávesnice
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+- **Přítomnost numerické části": podle toho, zda často zadáváte čísla, nebo chcete zkrátit vzdálenost k myši.
+- **Rozteč kláves a hloubka stisknutí": interval mezi klávesami a hloubka ponoření, zda sedí vaší rychlosti zadávání a zátěži prstů.
+- **Rozložení": japanské a US rozložení se liší pozicí symbolů. Vyberte rozložení, na kterém jste zvyklí, abyste snížili zadávací chyby.
+- **Nastavení naklonení": když lze naklonění klávesnice nastavit, nemusíte přepínat zápěstí navíc.
+
+Rozdělené klávesnice a ergonomické tvary mohou vyžadovat čas na zvyknutí. Neměňte je náhle v pracovní špičce, ale zkuste je v klidnějším období.
+
+## Výška a opěrka zápěstí
+
+- Cílejte na výšku, při které je loket při sezení zhruba 90 stupňů.
+- Klávesnici umístěte před tělo, abyste příliš nekruhali zápěstím do stran.
+- Opěrka zápěstí (palm rest) podpoří zápěstí tak, aby neviselo, ale netlačte ji silně.
+- Myš umístěte těsně vedle klávesnice, abyste mohli ovládat s rameny v otevřené poloze.
+
+Výběr opěrky zápěstí je v [článku o opěrce zápěstí](/sns-affiliate-loop/cs/2026/12/09/iteration-093-home-office-wrist-rest/), výška stolu a póza v [článku o póze](/sns-affiliate-loop/cs/2026/12/09/iteration-106-home-office-posture/).
+
+## Přezkoumání nastavení
+
+- Rychlost ukazatele nepříliš zvyšujte, pohybujte celou ruku, nejen zápěstí.
+- Rychlost opakování klávesnice přizpůsobte podle svého pocitu.
+- V přestávkách hýbejte zápěstím a rameny.
+- Pokud bolest nebo zmatek potrvává, nepříliš se natěžujte a poraďte se s lékařem.
+
+## Shrnutí
+
+- Myš podle velikosti ruky a způsobu chycení, klávesnice podle rozložení a hloubky stisknutí
+- Loket zhruba 90 stupňů, nekruhejte zápěstím do stran
+- Opěrka zápěstí jen podpoří, netlačte silně
+- Pokud bolest nebo zmatek potrvává, poraďte se se specialistou
+
+Tento článek obsahuje affiliateskou reklamu.
+
+## Zdroje
+
+- Ministerstvo práce a sociálních věcí „Příručka k managementu pracovní hygieny při práci s informačními zařízeními“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (zkontrolováno: 2026-12-09)
+- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (zkontrolováno: 2026-12-09)

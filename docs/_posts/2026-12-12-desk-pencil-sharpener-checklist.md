@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 削りたい鉛筆を並べて芯径を比べ、使用頻度から音と屑の容量の許容範囲を決める
 - 購入後は試し削りで芯の折れと削りすぎを確かめ、屑入れと刃の汚れをこまめに見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

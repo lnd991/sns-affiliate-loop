@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 料金は本体の代金だけでなく、送料や付属品も含めた総額で比べる
 - 使い始めたら短い計測で開始・停止・ラップ・リセットを試し、結果を当日のうちに書き残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

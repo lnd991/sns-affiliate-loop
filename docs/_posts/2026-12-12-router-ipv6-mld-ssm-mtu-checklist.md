@@ -68,8 +68,6 @@ MTUやMLDの設定を変えていたら、控えた値に一つずつ戻し、�
 - MRCは応答を分散するタイミングの値で、MTUや送信元数の上限を変えない
 - 変更前の値を記録し、一つずつ戻して参加と再生を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

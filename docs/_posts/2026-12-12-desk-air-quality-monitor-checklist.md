@@ -36,8 +36,6 @@ affiliate_advertiser: "楽天市場"
 - 購入後は暖機と初期化を行い、窓を開け閉めして数値の動きを確かめる
 - 数値は一回で判断せず、時間帯ごとの傾向と換気のタイミングに使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

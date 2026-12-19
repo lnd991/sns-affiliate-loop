@@ -75,8 +75,6 @@ USB4では、データと映像を同じUSB-C接続でやり取りできます�
 - 不安定なときはハブを外し、付属アダプターで切り分ける
 - バッテリー駆動は出力上限と明るさなどの設定を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「USB Charger (USB Power Delivery)」: [ページ](https://www.usb.org/usb-charger-pd) (確認日: 2026-12-15)

@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 条件と具体例を裏に添え、相関と因果を書き分ける
 - 混同しやすい組み合わせを混ぜて確かめ、曖昧な問いを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

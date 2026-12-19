@@ -56,8 +56,6 @@ IPv6のファイアウォールは、外から機器へ入る通信を通すか�
 - 遮断の多さだけで判断せず、時刻・端末・宛先を照らし、1行ではなくまとまりで見る
 - 対応は記録の保存を先に行い、公開せず、パスワード保護した場所に保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4890: Recommendations for Filtering ICMPv6 Messages in Firewalls」: [ページ](https://www.rfc-editor.org/rfc/rfc4890.txt) (確認日: 2026-12-13)

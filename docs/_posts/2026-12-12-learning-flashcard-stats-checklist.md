@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 1日の数字ではなく1週間の傾向で見て、見直したら具体的な行動を一つ決める
 - 記録は日付・正答率・枚数・苦手カードの数だけに絞り、設定を変えた前後で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

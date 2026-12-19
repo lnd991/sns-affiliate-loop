@@ -54,8 +54,6 @@ AIの採点は、同じ答案でも言い回しや頼み方を変えると点が
 - 抜けは要素だけを足し、説明できない一文は削る
 - 最後はAIを閉じ、問い・結論・根拠・用語・字数を読み直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

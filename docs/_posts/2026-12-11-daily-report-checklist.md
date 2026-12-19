@@ -34,8 +34,6 @@ affiliate_advertiser: "Amazon"
 - 翌朝に読み返し、持ち越しが予定と合っているか見る
 - 数字の単位は1つにそろえる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

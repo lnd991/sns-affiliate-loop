@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら同じ図形を鉛筆と細字ペンで描き、線の太さと角での引っかかりを見る
 - つなぎ目がずれるときは押さえ方と角度を変え、穴のバリは拭き取る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

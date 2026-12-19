@@ -81,8 +81,6 @@ Outlookのルールは一覧の上から順に適用され、「その他のル�
 
 あわせて読みたい: [メールの検索とフォルダ分けの工夫 — ラベルと検索条件を使い分ける](/sns-affiliate-loop/2026/12/15/email-folder-organization/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Gmail ヘルプ「メールのフィルタルールの作成」: [ページ](https://support.google.com/mail/answer/6579?hl=ja) (確認日: 2026-12-12)

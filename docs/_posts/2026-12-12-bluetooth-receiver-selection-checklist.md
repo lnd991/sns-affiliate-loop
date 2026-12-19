@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 端子は形だけでなく極数まで、対応プロファイルは音楽と通話を分けて確認する
 - 購入後は有線接続から確かめ、再生・マイク・再接続をひとつずつ試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - 最初の1枚は覚えている範囲で描き、教材と照らして足りない関係を別の色で書き足す
 - 図を閉じて描き直せるかで復習し、日付とテーマを付けて残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

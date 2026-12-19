@@ -70,8 +70,6 @@ affiliate_advertiser: "Amazon"
 
 取扱説明書には、器具ごとの手入れ方法と禁止事項が書かれています。ここで紹介した手順は一般的な考え方なので、まずは手元の説明書を優先してください。机まわりは[ホームデスクのチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)で、照明以外の周辺機器は[エルゴノミクスアクセサリーの記事](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)で確認できます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 一般社団法人日本照明工業会「LED照明に関するご注意」: [ページ](https://www.jlma.or.jp/anzen/chui/index.htm) (確認日: 2026-12-15)

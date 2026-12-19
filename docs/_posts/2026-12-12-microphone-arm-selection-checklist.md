@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重はマイクだけでなく、ホルダー、ケーブル、風防を含めた合計で見積もる
 - 設置後は、自重で下がらないか、クランプの緩みとたるみを確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

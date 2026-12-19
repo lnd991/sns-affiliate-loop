@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 提案書は、読み手が「頼める」と判断するための資料です。AIは抜けの指摘や文章の短縮に使えますが、金額、納期、実績の事実は自分で確認してください。
 
 ## 1. 読み手と目的を決める
@@ -121,8 +120,6 @@ affiliate_advertiser: "Value AI Writer"
 - AIには顧客名・未公開情報・個人情報を入れない
 - 数字と実績は自分で確認する
 - 送信前に宛名・添付・金額・期限を確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

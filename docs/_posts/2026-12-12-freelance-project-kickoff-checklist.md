@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 初回連絡で前提を復唱し、素材の受領日時と決定事項を記録に残す
 - 変更依頼は影響を書き出してから受け、納品前に納品物リストと照合する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

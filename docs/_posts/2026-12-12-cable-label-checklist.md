@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 貼った後は、動かないか、文字の向きが正しいかを一端ずつ確認する
 - 同じ種類が多いときは機器名と差し口を添え、端がめくれたら貼る位置をずらす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -48,7 +48,5 @@ IFTTT や Zapier は、無料プランで案内されている自動化サービ
 
 ## 参考資料
 
-この記事にはアフィリエイト広告を含みます。
-
 - 経済産業省「DX推進ガイドライン」: [METI](https://www.meti.go.jp/policy/it_policy/dxguideline.html)（確認日: 2026-12-17）
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-17）

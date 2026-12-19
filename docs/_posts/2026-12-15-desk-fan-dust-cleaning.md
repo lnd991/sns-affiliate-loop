@@ -65,8 +65,6 @@ affiliate_advertiser: "Amazon"
 
 デスクまわりの家電の手入れは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)、季節の室温対策は[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 日本電機工業会(JEMA)「点検・お手入れ」: [ページ](https://www.jema-net.or.jp/living/senpu-ki/tenken.html) (確認日: 2026-12-15)

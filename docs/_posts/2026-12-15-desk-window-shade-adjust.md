@@ -69,8 +69,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて、[窓際のデスクの夏の対策](/sns-affiliate-loop/2026/12/15/window-desk-summer/)、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool - Workstation Environment」: [ページ](https://www.osha.gov/etools/computer-workstations/workstation-environment) (確認日: 2026-12-15)

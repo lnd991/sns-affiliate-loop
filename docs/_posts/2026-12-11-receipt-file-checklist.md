@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は、月をまたいで混ざっていないかと、目当ての領収書を探しやすいかを確かめる
 - 迷うときは、仕切りの見出しか取り出し順を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

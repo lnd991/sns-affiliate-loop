@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は用紙を切って、切り方と置き場所に入るか確認する
 - 切り方が分かりにくい場合は、切り方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

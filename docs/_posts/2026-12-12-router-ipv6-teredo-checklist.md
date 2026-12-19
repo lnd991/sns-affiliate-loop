@@ -49,8 +49,6 @@ Windowsでは`netsh interface teredo show state`で状態を確認できます�
 - NATの種類・MTU・更新間隔を理解し、安定性が要る用途では使わない
 - 管理されたネットワークでは無理に有効化せず、変更前の状態を控えて戻せるようにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - RFC 4380「Teredo: Tunneling IPv6 over UDP through Network Address Translations (NATs)」: [ページ](https://www.rfc-editor.org/rfc/rfc4380) (確認日: 2026-12-13)

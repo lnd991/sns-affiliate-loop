@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 同期は削除も配るため、開始前の書き出しを別の場所に残しておく
 - テスト用デッキで、別端末への反映、通信を切った復習、競合時の表示を一度ずつ試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

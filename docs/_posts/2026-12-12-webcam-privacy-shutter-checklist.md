@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 貼ったあとは、閉じた状態と開けた状態の両方で映像を確かめ、端の欠けや影を見る
 - 会議の前後は開閉状態と映像を照らし合わせ、閉じたつもりで映る失敗を防ぐ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

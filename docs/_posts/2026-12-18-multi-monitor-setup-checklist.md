@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [昇降デスクの選び方](/sns-affiliate-loop/2026/12/18/standing-desk-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）

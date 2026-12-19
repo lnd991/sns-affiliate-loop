@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [学習計画を始める前の確認 — 目的・現在地・教材・時間を揃える](/sns-affiliate-loop/2026/12/15/study-plan-before-start/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

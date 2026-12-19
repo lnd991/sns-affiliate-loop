@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら予備のスイッチで差し込みと取り出しを試し、無理な力をかけない
 - 作業中は部品を分けて管理し、潤滑剤を拭き取りながら使い、終わったら定位置に戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

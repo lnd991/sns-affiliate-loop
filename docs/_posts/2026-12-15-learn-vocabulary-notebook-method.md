@@ -63,8 +63,6 @@ affiliate_advertiser: "楽天市場"
 
 学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、間違えた内容の残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 文部科学省「外国語教育」: [ページ](https://www.mext.go.jp/a_menu/kokusai/gaikokugo/index.htm) (確認日: 2026-12-15)

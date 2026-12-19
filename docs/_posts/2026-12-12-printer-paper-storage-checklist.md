@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 開封後は端の反りを確かめ、使いかけは袋かふた付きの箱に平らに入れる
 - 詰まるときは、用紙の反りと保管場所の湿気、用紙の厚さを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

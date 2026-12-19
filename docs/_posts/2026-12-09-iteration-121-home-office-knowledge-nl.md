@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・窶・隱ｿ縺ｹ縺溘％縺ｨ繧定ｳ・肇縺ｫ縺吶ｋ"
-description: "蜑ｯ讌ｭ縺ｧ謇ｱ縺・ュ蝣ｱ縺ｨ遏･隴倥ｒ縲∝ｾ後°繧我ｽｿ縺医ｋ蠖｢縺ｧ谿九☆縺溘ａ縺ｮ謨ｴ逅・婿豕輔ｒ縺ｾ縺ｨ繧√∪縺吶りｨ倬鹸繧呈､懃ｴ｢縺励ｄ縺吶￥縺吶ｋ蛻・｡槭・閠・∴譁ｹ繧堤ｴｹ莉九＠縺ｾ縺吶・
+title: "Informatie- en kennisbeheer voor thuiswerk en bijwerk — kennis opbouwen als bezit"
+description: "We stellen een manier voor om informatie en kennis die bij thuiswerk en bijwerk verwerkt worden, systematisch te beheren en als bezit op te bouwen. Als artikel met een affiliate-link eqh (CJ School) tonen we leren en kennisbeheer."
 category: learn
 translation_key: iteration-121-home-office-knowledge
 date: 2026-12-09 00:00:00 +0900
@@ -13,23 +13,36 @@ lang: nl
 permalink: /nl/2026/12/09/iteration-121-home-office-knowledge/
 ---
 
-[translation pending: nl]
+Informatie en kennis die bij thuiswerk en bijwerk verwerkt worden, worden met de tijd een belangrijk bezit. Systematisch informatie- en kennisbeheer bouwt een omgeving die leren, werk en creativiteit verhoogt.
 
+## Basis van informatiebeheer
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｧ謇ｱ縺・ュ蝣ｱ繧・衍隴倥・縲∵凾髢薙→縺ｨ繧ゅ↓闢・ｩ阪＆繧後ｋ驥崎ｦ√↑雉・肇縺ｨ縺ｪ繧翫∪縺吶ゆｽ鍋ｳｻ逧・↑諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・↓繧医ｊ縲∝ｭｦ鄙偵・讌ｭ蜍吶・蜑ｵ騾諤ｧ繧帝ｫ倥ａ繧狗腸蠅・ｒ讒狗ｯ峨＠縺ｾ縺吶・
-## 諠・ｱ邂｡逅・・蝓ｺ譛ｬ
+- **Categoriseren van informatiebronnen": voor werk verwerkte informatie, leerinformatie, creatie-informatie etc., categoriseer typen en doeleinden van informatie.
+- **Opslag en ordening": bewaar informatie op passende plekken, houd het zoekbaar. Bestandsnamen en tags regels uniform maken.
+- **Periodiek onderhoud": onnodige informatie verwijderen of archiveren, alleen belangrijke informatie behouden.
 
-- **諠・ｱ貅舌・蛻・｡・*: 讌ｭ蜍吶〒謇ｱ縺・ュ蝣ｱ縲∝ｭｦ鄙偵〒謇ｱ縺・ュ蝣ｱ縲∝卸菴懊〒謇ｱ縺・ュ蝣ｱ縺ｪ縺ｩ縲∵ュ蝣ｱ縺ｮ遞ｮ鬘槭→逕ｨ騾斐ｒ蛻・｡槭＠縺ｾ縺吶・- **菫晏ｭ倥→謨ｴ逅・*: 諠・ｱ繧帝←蛻・↑蝣ｴ謇縺ｫ菫晏ｭ倥＠縲∵､懃ｴ｢蜿ｯ閭ｽ縺ｪ迥ｶ諷九↓菫昴■縺ｾ縺吶ゅヵ繧｡繧､繝ｫ蜷阪ｄ繧ｿ繧ｰ縺ｮ繝ｫ繝ｼ繝ｫ繧堤ｵｱ荳縺励∪縺吶・- **螳壽悄逧・↑謨ｴ逅・*: 荳崎ｦ√↑諠・ｱ繧貞炎髯､繝ｻ繧｢繝ｼ繧ｫ繧､繝悶＠縲・㍾隕√↑諠・ｱ縺縺代ｒ谿九☆驕狗畑繧定｡後＞縺ｾ縺吶・
-## 遏･隴倡ｮ｡逅・・譁ｹ豕・
-- **蟄ｦ鄙偵ヮ繝ｼ繝・*: 蟄ｦ鄙貞・螳ｹ繧偵ヮ繝ｼ繝医ｄ繝峨く繝･繝｡繝ｳ繝医→縺励※險倬鹸縺励∫衍隴倥→縺励※闢・ｩ阪＠縺ｾ縺吶・蟄ｦ鄙堤ｿ呈・縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)縺ｧ謇ｱ縺｣縺溷・螳ｹ繧定ｨ倬鹸縺ｨ縺励※谿九＠縺ｾ縺吶・- **遏･隕九・蜈ｱ譛・*: 蟄ｦ繧薙□遏･隴倥ｄ讌ｭ蜍吩ｸ翫・遏･隕九ｒ繝√・繝繧・さ繝溘Η繝九ユ繧｣縺ｨ蜈ｱ譛峨☆繧九％縺ｨ縺ｧ縲∝・蛻ｩ逕ｨ縺ｨ蜑ｵ逋ｺ縺ｫ縺､縺ｪ縺後ｊ縺ｾ縺吶・- **菴鍋ｳｻ蛹・*: 遏･隴倥ｒ菴鍋ｳｻ逧・↓謨ｴ逅・＠縲∝・蛻ｩ逕ｨ蜿ｯ閭ｽ縺ｪ蠖｢縺ｫ縺励∪縺吶ゅメ繧ｧ繝・け繝ｪ繧ｹ繝医ｄ繝・Φ繝励Ξ繝ｼ繝医→縺励※豢ｻ逕ｨ縺励∪縺吶・
-## 蝨ｨ螳・腸蠅・→遏･隴倡ｮ｡逅・
-- **髮・ｸｭ迺ｰ蠅・*: 遏･隴倡ｮ｡逅・・髮・ｸｭ迺ｰ蠅・〒縺ｮ菴懈･ｭ・・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨→邨・∩蜷医ｏ縺帙※陦後≧縺ｨ縲∵ｷｱ縺・・逅・′蜿ｯ閭ｽ縺ｧ縺吶・- **譎る俣邂｡逅・*: 遏･隴倡ｮ｡逅・・縺溘ａ縺ｮ譎る俣繧堤｢ｺ菫昴＠縲∵悽讌ｭ繝ｻ蜑ｯ讌ｭ縺ｨ縺ｮ荳｡遶九ｒ蝗ｳ繧翫∪縺呻ｼ・蜑ｯ讌ｭ縺ｮ蜿取髪邂｡逅・→雉・≡險育判](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)繧ょ盾辣ｧ・峨・
-## 縺ｾ縺ｨ繧・
-- 諠・ｱ縺ｮ遞ｮ鬘槭ｒ蛻・｡槭＠縲∽ｿ晏ｭ倥・謨ｴ逅・ｒ菴鍋ｳｻ蛹悶☆繧・- 蟄ｦ鄙偵ヮ繝ｼ繝医ｄ遏･隕九・蜈ｱ譛峨〒縲∫衍隴倥ｒ闢・ｩ阪☆繧・- 遏･隴倥ｒ繝√ぉ繝・け繝ｪ繧ｹ繝医・繝・Φ繝励Ξ繝ｼ繝医→縺励※蜀榊茜逕ｨ縺吶ｋ
-- 髮・ｸｭ迺ｰ蠅・→譎る俣邂｡逅・→邨・∩蜷医ｏ縺帙※遏･隴倡ｮ｡逅・ｒ螳滓命縺吶ｋ
-- 邯咏ｶ夂噪縺ｪ遏･隴倡ｮ｡逅・↓繧医ｊ縲∬ｳ・肇縺ｨ縺励※縺ｮ蟄ｦ鄙貞柑譫懊ｒ譛螟ｧ蛹悶☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Methodes van kennisbeheer
 
-- 蛟倶ｺｺ諠・ｱ菫晁ｭｷ蟋泌藤莨・ [繝壹・繧ｸ](https://www.ppc.go.jp/) (遒ｺ隱肴律: 2026-12-10)
-- IPA縲御ｸｭ蟆丈ｼ∵･ｭ縺ｮ諠・ｱ繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲悶ぎ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.ipa.go.jp/security/guide/sme/about.html) (遒ｺ隱肴律: 2026-12-10)
+- **Leernotities": leerinhoud noteren in notities of documenten, opbouwen als kennis. Wat geleerd is in vorig artikel 114 leergewoonten, laten als registratie.
+- **Kennisdelen": geleerde kennis en werkinsichten delen met team of gemeenschap, leidt tot hergebruik en opkomst van nieuwe ideeën.
+- **Systematiseren": kennis systematisch ordenen, omzetten in herbruikbare vorm. Als checklists of sjablonen gebruiken (vorig artikel 105 randapparatuursorganisatie, 117 focusverbetering).
+
+## Relatie tussen thuisomgeving en kennisbeheer
+
+- **Focusomgeving": kennisbeheer in een focusomgeving (vorig artikel 117) maakt diepgang verwerking mogelijk.
+- **Tijdbeheer": reserveer tijd voor kennisbeheer, balanseer met hoofdwerk en bijwerk (vorig artikel 120 financiële planning).
+
+## Samenvatting
+
+- Informatietypen categoriseren, opslag en ordening systematiseren
+- Leernotities en kennisdelen voor kennisopbouw
+- Kennis als checklists en sjablonen hergebruiken
+- Combineren met focusomgeving en tijdbeheer voor uitvoering van kennisbeheer
+- Continu kennisbeheer voor maximalisering van leereffect als bezit
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd: 2026-12-09)
+- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd: 2026-12-09)

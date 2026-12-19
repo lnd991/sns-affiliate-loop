@@ -54,8 +54,6 @@ affiliate_advertiser: "Amazon"
 - 分からない語は止める基準を決め、要点は段落ごとに自分の言葉で残す
 - 問題で確かめ、間違いの種類を記録して次の練習に反映する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

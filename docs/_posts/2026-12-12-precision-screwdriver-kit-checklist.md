@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - ビットは本数より、手元の機器のネジ頭に合う形が入っているかで選ぶ
 - 購入後は合うビットを試し、空回り・締めすぎ・先端の傷がないかを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

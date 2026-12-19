@@ -52,8 +52,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [女性の賃金カーブ](/sns-affiliate-loop/2026/12/18/female-wage-curve-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「賃金構造基本統計調査（令和7年）」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/9-23-2.html)（確認日: 2026-12-17）

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は実際に円を描いて、針がずれずに中心を保てるかと、半径の目盛りが合っているかを確認する
 - 芯が折れやすい場合は、芯の出し方と針を立てる場所を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

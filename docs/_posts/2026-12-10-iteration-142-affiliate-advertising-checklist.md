@@ -55,8 +55,6 @@ affiliate_advertiser: "Amazon"
 3. 広告主・商品・プログラムの承認と、ASP・広告主・個別プログラムの条件を別に確認する。
 4. 一次資料、確認日、再確認、掲載停止条件を残し、変化しやすい内容を定期的に見直す。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「令和5年10月1日からステルスマーケティングは景品表示法違反となります。」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (確認日: 2026-12-10)

@@ -49,8 +49,6 @@ DNS over HTTPS（DoH）は、Webサイトの名前を住所に変換するDNSの
 - ルーター・OS・ブラウザのどこで設定するかを絞り、対応状況と優先順位を確認する
 - 速度・互換性・プライバシーへの影響を見積もり、戻し方を決めてから有効にする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8484: DNS Queries over HTTPS (DoH)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8484) (確認日: 2026-12-12)

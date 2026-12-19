@@ -56,8 +56,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 領収書の書式は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、紙の保管は[領収書の保管方法](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)、経費の考え方は[在宅ワークの経費](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「No.2210 必要経費の知識」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (確認日: 2026-12-15)

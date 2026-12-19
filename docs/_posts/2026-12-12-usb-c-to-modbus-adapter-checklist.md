@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - Modbus TCPの機器には、シリアル変換アダプターがそのまま使えないことがあるため、接続方式を先に決める
 - 購入後はドライバを先に入れ、低い速度・1台から順に、配線・終端・設定を切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

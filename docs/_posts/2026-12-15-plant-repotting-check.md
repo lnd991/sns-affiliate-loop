@@ -67,8 +67,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [卓上扇風機のほこりを取るときの確認 — 電源を抜いてから羽根とガードを見る](/sns-affiliate-loop/2026/12/15/desk-fan-dust-cleaning/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ハイポネックス Plantia「【観葉植物の水やり】「土が乾いたら」「たっぷりと」って、具体的にいつ・どのくらいあげればいいの？」: [ページ](https://www.hyponex.co.jp/plantia/plantia-15291/) (確認日: 2026-12-15)

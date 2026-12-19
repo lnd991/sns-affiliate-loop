@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [スクショの整理](/sns-affiliate-loop/2026/12/18/screenshot-organizer-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 独立行政法人IPA「情報セキュリティ10大脅威」: [IPA](https://www.ipa.go.jp/)（確認日: 2026-12-18）

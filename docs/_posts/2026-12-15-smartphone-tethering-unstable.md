@@ -65,8 +65,6 @@ PC側では、Wi-Fiを一度オフ・オンし、ホットスポットへの再�
 
 会議中の接続確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Pixel ヘルプ「Share a mobile connection by tethering or hotspot on Pixel」: [ページ](https://support.google.com/pixelphone/answer/2812516?hl=en) (確認日: 2026-12-15)

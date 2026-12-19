@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - はんだ付けされた基板はプラーで外さず、まずホットスワップ対応かを説明書で確かめる
 - 届いたら端のスイッチで試し、真上へ引き、ピンとソケットの傷を確認してから全体に広げる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

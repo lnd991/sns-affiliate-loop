@@ -75,8 +75,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [キーボードの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/keyboard-before-reset/)、[マイクの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/microphone-before-reset/)、[マウスの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/mouse-before-reset/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Change your screen resolution and layout in Windows」: [ページ](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (確認日: 2026-12-15)

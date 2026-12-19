@@ -63,8 +63,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 内訳・数量・単価・条件・有効期限を書き、含む作業と含まない作業を分けます。承認の連絡を保存し、請求時に見積と照合します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-13)

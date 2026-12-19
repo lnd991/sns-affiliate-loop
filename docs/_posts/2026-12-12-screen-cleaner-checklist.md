@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 洗浄液は画面に直接かけず、布に少量付けて拭く
 - 使用後は乾かし、ムラや変色、縁の液だまりがないか確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

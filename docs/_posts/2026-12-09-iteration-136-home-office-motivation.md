@@ -38,8 +38,6 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 在宅環境とストレス管理と統合する
 - モチベーション維持と継続で、持続可能な在宅ワークを実現する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

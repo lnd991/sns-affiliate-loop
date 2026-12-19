@@ -76,8 +76,6 @@ IKEAの組み立てガイドは、同社の家具の多くが解体を前提に�
 - 縫い目とキャスターの異物を拭き取り、ポケットの硬い物を出してから座る
 - 直射日光と湿気を避け、ネジは説明書の範囲で締め、金具の異常はメーカーへ相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool – Chairs」: [ページ](https://www.osha.gov/etools/computer-workstations/components/chairs) (確認日: 2026-12-15)

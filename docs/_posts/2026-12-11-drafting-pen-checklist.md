@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら同じ太さの線を並べて引き、乾き具合と濃さを見比べる
 - かすれやにじみが出たら、先端を洗って乾かし、補充し直して引き直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

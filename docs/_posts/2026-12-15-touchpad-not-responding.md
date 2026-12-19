@@ -67,8 +67,6 @@ Microsoftの「Fix touchpad problems in Windows」では、タッチパッドが
 
 PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)、維持の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix touchpad problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/fix-touchpad-problems-in-windows) (確認日: 2026-12-15)

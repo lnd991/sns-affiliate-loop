@@ -68,8 +68,6 @@ affiliate_advertiser: "いつでも書店"
 
 読書の再開は、気合いではなく、忙しい日にも実行できる小さな設計から始まります。積読から1冊を選び、10分だけ読み、1行を残す。この3つを数日繰り返すと、本を開くまでの距離が縮まります。読む時間と量を調整しながら、自分に合うペースを見つけてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - The Learning Scientists「Spaced Practice」: [ページ](https://www.learningscientists.org/spaced-practice) (確認日: 2026-12-15)

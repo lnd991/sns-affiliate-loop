@@ -61,8 +61,6 @@ Gmailのラベルは、公式ヘルプ「Create & manage labels in Gmail」で�
 
 申告に使う記録を探す準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Gmail ヘルプ「Create & manage labels in Gmail - Computer」: [ページ](https://support.google.com/mail/answer/118708) (確認日: 2026-12-15)

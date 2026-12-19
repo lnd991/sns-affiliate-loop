@@ -36,8 +36,6 @@ affiliate_advertiser: "LanCul"
 - 練習後は扱った話題と気になった表現を記録し、次回の話題選びに使う
 - 練習時間は業務の流れに合わせて、無理のない時間帯に置き直す
 
-この記事にはアフィリエイト広告を含みます。
-
 あわせて読みたい: [学習時間の記録方法の確認 — 続けるための最小記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/), [話す練習を録音して聞き直すときの確認](/sns-affiliate-loop/2026/12/15/learn-speaking-recording-review/)
 
 ## 参考資料

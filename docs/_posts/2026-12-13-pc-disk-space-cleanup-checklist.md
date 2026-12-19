@@ -58,8 +58,6 @@ affiliate_advertiser: "Amazon"
 
 ストレージ設定で使用量を確認し、ごみ箱 → ダウンロード → キャッシュ → アプリ → 大きなファイルの順で整理します。システムとバックアップは残します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-13)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Sebelum Menggunakan PC Bekas untuk Kerja — Semak Keperluan Windows 11 dan Tarikh Tamat Sokongan"
-description: "Sebelum menggunakan PC bekas untuk kerja, semak tarikh tamat sokongan Windows 10 dan keperluan minimum Windows 11."
+title: "Sebelum Menggunakan PC Terpakai untuk Kerja — Menyemak Keperluan dan Sokongan Windows 11"
+description: "Kami menyusun prosedur menyemak tamat sokongan Windows 10 dan keperluan minimum Windows 11 sebelum menggunakan PC terpakai untuk kerja."
 category: device
 translation_key: iteration-066-used-pc-windows11
 date: 2026-12-09 00:00:00 +0900
@@ -13,59 +13,59 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-066-used-pc-windows11/
 ---
 
-PC bekas model yang sama boleh mempunyai tempoh guna yang bergantung kepada sistem operasi dan sokongan. Sebelum membuat keputusan berdasarkan harga sahaja, semak tarikh tamat sokongan OS dan keperluan Windows 11.
+PC terpakai boleh berbeza tempoh kegunaannya mengikut keadaan OS dan status sokongan, walaupun model yang sama. Sebelum memutuskan berdasarkan harga, semak tarikh tamat sokongan OS dan keperluan Windows 11.
 
-## Semak dahulu tarikh tamat sokongan
+## Pertama Semak Tarikh Tamat Sokongan
 
-Microsoft menyatakan sokongan Windows 10 berakhir pada 14 Oktober 2025. Kemas kini fungsi dan keselamatan biasa tidak lagi disediakan. Pengecualian seperti kemas kini keselamatan lanjutan terdapat, tetapi sasaran dan terma bergantung kepada bentuk penggunaan. Jika anda menggunakan PC untuk kerja, terma termasuk sehingga bila tarikh PC yang dirancang akan menerima kemas kini.
+Microsoft memberitahu bahawa sokongan Windows 10 tamat pada 14 Oktober 2025. Kemas kini fungsi biasa dan kemas kini keselamatan tidak disediakan. Walaupun ada pengecualian seperti kemas kini keselangan dilanjutkan, skop dan syaratnya berbeza mengikut cara kegunaan. Untuk kerja, masukkan sebagai syarat tempoh masa PC yang akan dibeli menerima kemas kini.
 
 ## Keperluan Minimum Windows 11
 
-Keperluan minimum Windows 11 yang diterbitkan oleh Microsoft seperti berikut:
+Microsoft mengeluarkan keperluan minimum Windows 11 seperti berikut.
 
-- Prosesor serembat 64-bit (atau SoC) dengan 1 GHz atau lebih dan sekurang-kurangnya 2 inti
-- Memori 4 GB atau lebih
-- Ruang storan 64 GB atau lebih
-- UEFI dan Secure Boot
+- Prosesor 64-bit yang sesuai (atau SoC) 1 GHz dan ke atas, 2 inti dan ke atas
+- Memori 4 GB dan ke atas
+- Penyimpanan 64 GB dan ke atas
+- Sokongan UEFI dan Secure Boot
 - TPM 2.0
-- Grafik serembat DirectX 12 atau lebih (drivers WDDM 2.0)
-- Skrin dengan menjanjang sekurang-kurangnya 9 inci dan 720p atau lebih
+- Grafik yang menyokong DirectX 12 atau yang lebih baru (pemandu WDDM 2.0)
+- Paparan 9 inci dan ke atas pada sudut, ketegangan 720p dan ke atas
 
-Ini adalah had bawah untuk pemasangan. Bergantung kepada kerja sebenar, memori dan storan yang diperlukan boleh berbeza.
+Ini adalah had bawah untuk pemasangan. Memori dan penyimpanan yang sebenarnya diperlukan berubah mengikut kandungan kerja.
 
-## Langkah Semak PC Bekas
+## Prosedur Pengecekan PC Terpakai
 
-1. Semak nombor model dan prosesor dan lihat sama ada prosesor disokong oleh Windows 11
-2. Dengan alat semak serupaan Microsoft, semak sama ada keperluan dipenuhi
-3. Di bawah «Pengurusan TPM», semak sama ada TPM 2.0 diaktifkan
-4. Semak kapasiti sebenar memori dan storan, serta kemungkinan penambahan
-5. Semak bentuk lesen OS dan keunangan drive pemulihan
-6. Semak tempoh jaminan, terma pengembalian, danStatus bateri
+1. Semak model dan CPU, sama ada dalam senarai prosesor yang disokong Windows 11.
+2. Semak menggunakan alat semak keserasian Microsoft sama ada keperluan dipenuhi.
+3. Dalam "Pengurusan TPM" semak sama ada TPM 2.0 diaktifkan.
+4. Semak kapasiti sebenar memori dan penyimpanan dan kebolehdilatasan.
+5. Semak bentuk lesen OS dan kewujudan pemacu pemulihan.
+6. Semak tempoh waranti, syarat pengembalian dan keadaan bateri.
 
-Di kedai, anda boleh memulakan dan memeriksa sehingga skrin tetapan. Untuk pembelian jarak jauh, catat nombor model, OS, memori, storan, dan jaminan.
+Di kedai anda boleh memulakan sehingga tetapan dan menyemak. Untuk pembelian jarak jauh, catat data tentang model, OS, memori, penyimpanan dan waranti.
 
-## Memenuhi Keperluan Tidak Cukup
+## Memenuhi Keperluan Sahaja Tidak Mencukupi
 
-Walaupun Windows 11 berfungsi, boleh menjadi tidak mencukupi untuk pengeditan video atau operasi banyak tab. Memori, SSD, saiz skrin difikirkan mengikut penggunaan. Untuk kerja,kira juga masa untuk tetapan awal dan pemindahan data.
+Walaupun Windows 11 berfungsi, pada pengeditan video atau pembukaan tab secara mass mungkin kekurangan ruang. Memori, SSD, saiz skrin pertimbangkan mengikut tujuan. Untuk kerja, anggarkan masa tetapan awal dan pemindahan data.
 
-## Kerja yang Perlu Dilakukan selepas Pembelian
+## Kerja Diperlukan Selepas Pembelian
 
-Selepas penghantaran, terlebih dahulu terapkan kemas kini Windows Update dan cipta drive pemulihan. Sebelum memindahkan akaun kerja dan data, semak ruang kosong dan sasaran backup. PC bekas boleh mempunyai tetapan pengguna sebelumnya; semak sama ada sistem ditetapkan semula dan akaun pengurusan hanya anda.
+Apabila sampai, pertama sekali gunakan Windows Update dan cipta pemacu pemulihan. Sebelum memindahkan akaun dan data kerja, semak ruang bebas dan sasaran sandaran. Dalam PC terpakai tetapan pengguna sebelum mungkin kekal, oleh itu semak sama ada telah diinisialisasi dan anda adalah pentadbir tunggal.
 
-Tetapkan pengurusan kata laluan dan enkripsi cakera juga sebelum menangani data kerja. Terma jaminan dan pengembalian mudah diperiksa nanti jika anda mengambil foto dan nota sebelum tetapan awal.
+Tetapan pengurusan kata laluan dan penyulitan cakera juga selesaikan sebelum mengurus data kerja. Syarat waranti dan pengembalian ambil gambar dan catat sebelum memulakan tetapan awal, supaya mudah disemak kemudian.
 
-Baca juga: [Keperluan PC untuk pengeditan video](/ms/2026/12/09/iteration-074-video-edit-pc/) dan [Kemaskini dan penyelenggaraan PC di pejabat rumah](/ms/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Artikel berkaitan ialah [pengesahan keperluan PC untuk pengeditan video](/ms/2026/12/09/iteration-074-video-edit-pc/) dan [kemas kini dan penyelenggaraan PC untuk kerja di rumah](/ms/2026/12/09/iteration-079-home-office-pc-maintenance/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Sokongan biasa Windows 10 telah tamat
-- Windows 11 mempunyai keperluan kepada CPU, TPM, Secure Boot dan lebih
-- Untuk PC bekas, semak nombor model, OS, jaminan dan terma pengembalian bersama
-- Keperluan minimum adalah had bawah operasi. Kira simpanan yang sesuai secara terpisah
+- Sokongan biasa Windows 10 sudah tamat.
+- Windows 11 mempunyai keperluan CPU, TPM, Secure Boot dan lain-lain.
+- Pada PC terpakai semak model, OS, waranti, syarat pengembalian secara bersamaan.
+- Keperluan minimum adalah "had bawah berfungsi". Ruang untuk tujuan pertimbangkan secara berasingan.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Microsoft «Spesifikasi dan Sistem Keperluan Windows 11»: [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (semak pada: 2026-12-09)
-- Microsoft «Tamat Sokongan Windows 10, Windows 8.1, dan Windows 7»: [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (semak pada: 2026-12-09)
+- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (disemak: 2026-12-09)
+- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (disemak: 2026-12-09)

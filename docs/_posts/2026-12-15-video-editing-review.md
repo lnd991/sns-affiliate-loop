@@ -78,8 +78,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 内容、音、字幕、画面、書き出しを別の工程として分けて確認する
 - 直す量を絞り、振り返りは3行で記録して次回に1つだけ活かす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Blackmagic Design「DaVinci Resolve – Training」: [ページ](https://www.blackmagicdesign.com/products/davinciresolve/training) (確認日: 2026-12-15)

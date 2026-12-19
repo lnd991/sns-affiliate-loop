@@ -40,8 +40,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 文面には金額・支払日・振込先・回答期限を入れ、再送の間隔を決めておく
 - 送った日付と相手の反応を残し、長期化したら費用と相談先を検討する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

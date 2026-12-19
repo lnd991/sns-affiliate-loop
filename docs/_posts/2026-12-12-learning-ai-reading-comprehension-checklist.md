@@ -58,8 +58,6 @@ AIの答えは、自信ありげな口調でも誤りを含みます。特に、
 - 語は本文での使われ方まで聞き、最後はAIを閉じて自分の言葉で説明し直す
 - 確かめられない断定は未確認として残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

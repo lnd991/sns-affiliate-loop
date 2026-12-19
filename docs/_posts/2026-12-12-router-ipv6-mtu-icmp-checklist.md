@@ -63,8 +63,6 @@ IPv6は、どのリンクも1280バイト以上のMTUを持つことを前提に
 - type 2 を遮断すると、小さい通信は通るのに大きい通信だけ止まる。NATやステートフルなファイアウォールでも同じ症状になる
 - 最小MTUは1280（pingのデータで1232）。分割禁止pingで境目を測り、type 2 とNDを通し、変更は一度に一か所、元の値と戻し方を記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8200: Internet Protocol, Version 6 (IPv6) Specification」: [ページ](https://www.rfc-editor.org/rfc/rfc8200.txt) (確認日: 2026-12-13)

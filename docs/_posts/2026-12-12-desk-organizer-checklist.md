@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - 内寸や耐荷重の表記がない場合は、自分の物を測ってから比較する
 - 導入後1週間は、取り出しやすさと机の圧迫、小物のたまり具合を見て配置を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

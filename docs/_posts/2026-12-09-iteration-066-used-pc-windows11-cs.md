@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Před použitím repasovaného počítače pro práci — ověřte požadavky Windows 11 a datum ukončení podpory"
-description: "Před použitím repasovaného počítače pro práci si ověřte ukončení podpory Windows 10 a minimální požadavky Windows 11."
+title: "Před použitím gebrauchte PC pro práci — ověření požadavků a podpory Windows 11"
+description: "My uspořádáme postup ověření konce podpory Windows 10 a minimálních požadavků Windows 11 před použitím gebrauchte PC pro práci."
 category: device
 translation_key: iteration-066-used-pc-windows11
 date: 2026-12-09 00:00:00 +0900
@@ -13,59 +13,59 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-066-used-pc-windows11/
 ---
 
-Repasovaný počítač stejného modelu může mít unterschiedlichě dlouhou použitelnou dobu v závislosti na stavu operačního systému a podpoře. Nerozhodujte pouze podle ceny; nejprve si ověřte datum ukončení podpory operačního systému a požadavky Windows 11.
+Gebrauchte PC se i při stejném typu liší dobou použitelnosti podle stavu OS a podpory. Než se rozhodnete podle ceny, ověřte termín podpory OS a požadavky Windows 11.
 
-## Nejprve si ověřte datum ukončení podpory
+## Nejdříve podívejte se na termín podpory
 
-Microsoft uvádí, že podpora Windows 10 skončila 14. října 2025. Běžné aktualizace funkcí a zabezpečení již nejsou poskytovány. Existují výjimky, jako jsou rozšířené bezpečnostní aktualizace, ale cílová skupina a podmínky závisí na způsobu použití. Pokud počítač používáte pro práci, zahrňte do podmínek, do jakého data bude plánovaný počítač dostávat aktualizace.
+Microsoft uvádí, že podpora Windows 10 skončila 14. října 2025. Běžné funkční a bezpečnostní aktualizace nejsou poskytovány. I když existují výjimky jako rozšířené bezpečnostní aktualizace, jejich rozsah a podmínky se liší podle způsobu využití. Pro práci zanechte jako podmínku, jak dlouho bude kupovaný PC dostávat aktualizace.
 
 ## Minimální požadavky Windows 11
 
-Minimální požadavky na Windows 11 publikované společností Microsoft jsou následující:
+Microsoft uvádí následující minimální požadavky Windows 11.
 
-- 64bitově kompatibilní procesor (nebo SoC) s frekvencí 1 GHz nebo více a alespoň 2 jádry
-- Operační paměť 4 GB nebo více
-- Úložiště 64 GB nebo více
-- UEFI a Secure Boot
+- 64bitový kompatibilní procesor (nebo SoC) 1 GHz a více, 2 a více jader
+- Paměť 4 GB a více
+- Úložiště 64 GB a více
+- Podpora UEFI a Secure Boot
 - TPM 2.0
-- Grafika kompatibilní s DirectX 12 nebo vyšším (ovladače WDDM 2.0)
-- Displej s úhlopříčkou alespoň 9 palců a 720p nebo více
+- Grafika podporující DirectX 12 nebo novější (ovladač WDDM 2.0)
+- Displej 9 palců a více v úhlopříčce, rozlišení 720p a více
 
-Tyto hodnoty jsou dolní mezí pro instalaci. V závislosti na skutečné práci se může lišit potřebná paměť a úložiště.
+Toto jsou dolní hranice pro instalaci. Skutečně potřebná paměť a úložiště se mění podle obsahu práce.
 
-## Kroky kontroly repasovaného počítače
+## Postup ověření gebrauchte PC
 
-1. Zkontrolujte číslo modelu a procesor a zjistěte, zda procesor podporuje Windows 11
-2. Pomocí nástroje pro kontrolu kompatibility od Microsoftu zkontrolujte, zda jsou požadavky splněny
-3. V části „Správa TPM“ zkontrolujte, zda je TPM 2.0 povoleno
-4. Zkontrolujte skutečnou kapacitu paměti a úložiště a možnosti rozšíření
-5. Zkontrolujte formát licence operačního systému a přítomnost disku pro obnovení
-6. Zkontrolujte dobu trvání záruky, podmínky vrácení a stav baterie
+1. Ověřte typ a CPU, zda je v seznamu podporovaných procesorů Windows 11.
+2. Ověřte nástrojem Microsoft pro kontrolu kompatibility, zda jsou požadavky splněny.
+3. V „Správa TPM“ ověřte, zda je TPM 2.0 povoleno.
+4. Ověřte skutečnou kapacitu paměti a úložiště a možnost rozšíření.
+5. Ověřte formu licence OS a existenci zotavovacího disku.
+6. Ověřte dobu záruky, podmínky vrácení a stav baterie.
 
-V obchodě můžete spustit a zkontrolovat až do obrazovky nastavení. Při nákupu na dálku si poznamenejte údaje o čísle modelu, operačním systému, paměti, úložišti a záruce.
+V prodejně můžete spustit až do nastavení a ověřit. Při nákupu na dálku si poznamenejte údaje o typu, OS, paměti, úložišti a záruce.
 
 ## Splnění požadavků nestačí
 
-I když Windows 11 funguje, může být při úpravě videa nebo mnoha otevřených karet nedostatek prostředků. Paměť, SSD a velikost obrazovky zvažte podle účelu. Pro práci si vypočítejte také čas pro počáteční nastavení a migraci dat.
+I když Windows 11 běží, při editaci videa nebo masovém otevírání karet může chybět rezerva. Paměť, SSD, velikost displeje zvažte podle účelu. Pro práci odhadněte i čas počátečního nastavení a migrace dat.
 
-## Nezbytné práce po nákupu
+## Požadovaná práce po nákupu
 
-Po dodání nejprve použijte aktualizace Windows Update a vytvořte disk pro obnovení. Před přenesením pracovního účtu a dat zkontrolujte volné místo a cíl zálohy. Na repasovaných počítačích mohou zůstat nastavení předchozího majitele; zkontrolujte, zda byl systém obnoven do továrního nastavení a zda účet správce patří pouze vám.
+Po doručení nejprve aplikujte Windows Update a vytvořte zotavovací disk. Před přesunem pracovního účtu a dat ověřte volné místo a záložní cíl. V gebrauchte PC může zůstat nastavení předchozího uživatele, proto ověřte, zda byl inicializován a zda jste jediný správce.
 
-Nastavte správu hesel a šifrování disku také předtím, než začnete pracovat s pracovními daty. Podmínky záruky a vrácení je snazší zkontrolovat později, pokud pořídíte fotky a poznámky před počátečním nastavením.
+Nastavení správy hesel a šifrování disku také proveďte před zpracováním pracovních dat. Podmínky záruky a vrácení si pofotografujte a zapište před začátkem počátečního nastavení, abyste je snadno ověřili později.
 
-Související články: [Požadavky na počítač pro úpravu videa](/cs/2026/12/09/iteration-074-video-edit-pc/) a [Aktualizace a údržba počítače v kanceláři doma](/cs/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Souvisejícím článkem je [ověření požadavků PC pro editaci videa](/cs/2026/12/09/iteration-074-video-edit-pc/) a [aktualizace a údržba PC pro práci z domova](/cs/2026/12/09/iteration-079-home-office-pc-maintenance/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- Běžná podpora Windows 10 skončila
-- Windows 11 má požadavky na procesor, TPM, Secure Boot a další
-- Při nákupu repasovaného počítače si společně ověřte model, operační systém, záruku a podmínky vrácení
-- Minimální požadavky jsou „dolní mezí provozu". Samostatně zvažte vhodnou rezervu
+- Běžná podpora Windows 10 již skončila.
+- Windows 11 má požadavky na CPU, TPM, Secure Boot atd.
+- U gebrauchte PC ověřte typ, OS, záruku, podmínky vrácení v souvislosti.
+- Minimální požadavky jsou „dolní hranice fungování“. Rezervu pro účel zvažte zvlášť.
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Microsoft „Specifikace a systémové požadavky Windows 11“: [stránka](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (ověřeno: 2026-12-09)
-- Microsoft „Ukončení podpory Windows 10, Windows 8.1 a Windows 7“: [stránka](https://www.microsoft.com/ja-jp/windows/end-of-support) (ověřeno: 2026-12-09)
+- Microsoft „Specifikace a systémové požadavky Windows 11“: [stránka](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (zkontrolováno: 2026-12-09)
+- Microsoft „Konec podpory Windows 10, Windows 8.1, Windows 7“: [stránka](https://www.microsoft.com/ja-jp/windows/end-of-support) (zkontrolováno: 2026-12-09)

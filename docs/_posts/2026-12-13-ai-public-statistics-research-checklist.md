@@ -11,7 +11,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-
 統計は、記事や提案書の根拠になります。AIは用語の整理や表の説明に役立ちますが、数字そのものは公式の統計サイトで確認してください。
 
 ## 1. 目的を決める
@@ -107,8 +106,6 @@ affiliate_advertiser: "Amazon"
 - AIには公開情報だけを渡す
 - 定義・調査年・単位・速報値を確認する
 - 出典を記録し、AIの要約と元の表を照合する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

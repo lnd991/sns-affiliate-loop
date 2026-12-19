@@ -78,8 +78,6 @@ Windowsでは、`powercfg /batteryreport` でバッテリーの使用状況の�
 
 あわせて読みたい: [モニターの電源が入らないとき — 電源ケーブルと入力切替から確認する](/sns-affiliate-loop/2026/12/15/monitor-no-power/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「USB Charger (USB Power Delivery)」: [ページ](https://www.usb.org/usb-charger-pd) (確認日: 2026-12-15)

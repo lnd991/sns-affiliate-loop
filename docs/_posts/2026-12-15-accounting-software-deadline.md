@@ -77,8 +77,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 通知が届いたら表を更新し、特例は申請の有無と控えで確かめる
 - 四半期ごとに「納付まで済んだか」で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「No.2020 確定申告」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2020.htm) (確認日: 2026-12-15)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Sebelum Membuka Laman Web untuk Perniagaan Sampingan — Senarai Semak Pembuatan Laman Web"
-description: "Untuk membuka atau memesan pembuatan laman web untuk perniagaan sampingan atau perniagaan peribadi, perlu memeriksa tujuan, struktur, paparan dan perlindungan maklumat peribadi. Kami susun senarai semak sebelum membuka berdasarkan bahan Agensi Pengguna dan Jawatankuasa Perlindungan Maklumat Peribadi."
+title: "Semak Sebelum Membuka HP untuk Sampingan — Senarai Semak Pembuatan Laman Web"
+description: "Apabila membuka atau memerintahkan pembuatan laman web untuk sampingan atau perniagaan perorangan, perlu mengesahkan matlamat, pasukan, paparan, maklumat peribadi. Berasaskan bahan terbitan Agensi Pengguna dan Jawatankuasa Perlindungan Data Peribadi, kami menyusun senarai semak sebelum pembukaan."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 date: 2026-12-09 00:00:00 +0900
@@ -13,45 +13,43 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-080-home-office-website-checklist/
 ---
 
-Untuk membuka laman web untuk perniagaan sampingan atau perniagaan peribadi, bukan sekadar rekabentuk, baru tetapkan tujuan, untuk siapa, apa yang akan disampaikan sebelum ini, untuk mengurangkan penangguhan pembuatan dan operasi.
+Apabila membuka laman web untuk sampingan atau perniagaan perorangan, bukan hanya reka bentuk, tetapi tujuan, untuk siapa, apa yang ingin disampaikan — jika disusun terlebih dahulu, boleh mengurangkan kerja ulangan dalam pembuatan dan operasi.
 
-## 1. Tujuan dan Struktur
+## Matlamat dan Struktur
 
-- Tujuan: mendapatkan pelanggan, perkenalan, jualan,Hubungi mana yang efektif
-- Sasaran: siapa yang menjadi sasaran maklumat, produk, perkhidmatan
-- Struktur: adanya laman utama, maklumat perniagaan, produk/perkhidmatan,Hubungi, dasar privasi
+- Matlamat: tarikan pelanggan, perkenalan, jualan, hubungi — mana yang berkesan
+- Sasaran: untuk siapa maklumat, produk, perkhidmatan
+- Struktur: halaman utama, maklumat peniaga, produk dan perkhidmatan, pertanyaan, dasar privasi
 
-## 2. Paparan dan Transaksi
+## Paparan dan Transaksi
 
-Jika menjual produk atau perkhidmatan, perlu memeriksa keperluan paparan berdasarkan Undang-Undang Perdagangan Komersial Spesikut mengikut bentuk transaksi. Agensi Pengguna menyatakan bahawa Undang-Undang Perdagangan Komersial Spesikut adalah untuk mengoptimalkan kebenaran transaksi terhadap bentuk transaksi tertentu di mana masalah pengguna mudah berlaku, seperti jualan lawatan, jualan sepandai-pandainya, jualan rantai jualan dan lain-lain.
+Apabila menjual produk atau perkhidmatan, semak mengikut bentuk transaksi sama ada paparan berasaskan Akta Transaksi Komersial Tertentu diperlukan. Agensi Pengguna menyatakan bahawa Akta Transaksi Komersial Tertentu bertujuan memperbaiki ketelusan transaksi, dan menumpukan pada bentuk transaksi tertentu seperti jualan dari pintu ke pintu, jualan jauh, jualan berantai, di mana masalah pengguna mudah timbul, sebagai sasaran.
 
-Maklumat perniagaan, syarat jualan, maklumat perhubungan dan lain-lain hendaklah dimuatkan dengan betul selepas semak fakta, dan kemaskini jika ada perubahan kemudian.
+Maklumat peniaga, syarat jualan, hubungi dll. semak berdasarkan fakta dan catat dengan tepat, kemas kini apabila ada perubahan.
 
-## 3. Maklumat Peribadi
+## Maklumat Peribadi
 
-Jika mendapatkan maklumat peribadi melalui borangHubungi atau pendaftaran ahli, perlu memeriksa maklumat apa yang akan diperoleh, tujuan penggunaan, cara penyimpanan, laluanHubungi, kandungan dasar privasi. Jawatankuasa Perlindungan Maklumat Peribadi menerbitkan undang-undang seperti Undang-Undang Perlindungan Maklumat Peribadi dan garis panduan.
+Apabila memperoleh maklumat peribadi melalui borang pertanyaan atau pendaftaran ahli dll., semak maklumat yang diperoleh, tujuan kegunaan, kaedah simpanan, cawangan pertanyaan, kandungan dasar privasi. Jawatankuasa Perlindungan Data Peribadi menerbitkan undang-undang seperti Akta Perlindungan Data Peribadi, garis panduan dll.
 
-## 4. Pemesanan Pembuatan dan Semakan
+## Permintaan Pembuatan dan Pemeriksaan
 
-Jika memesan pembuatan, perlu memeriksa sebelum ini hasil (bilangan laman, bilangan tambahan/permintaan, format penghantaran), jadual, kos, lingkungan penyelenggaraan, tanggungjawab operasi, pengaturan domain & pelayan dan kos.
+Apabila memerintahkan pembuatan, semak terlebih dahulu output (bilangan halaman, bilangan tambahan dan ubahsuai, format penyerahan), jadual, kos, skop penyelenggaraan, tanggungjawab operasi, tetapan dan kos domain dan server.
 
-## 5. Operasi
+## Operasi
 
-Sebelum penerbitan, semak maklumat perhubungan, pautan yang rusak, paparan yang rosak, paparan telefon pintar, selepas penerbitan tetapkan kemaskini maklumat dan penyelenggaraan. Anda juga jika membuat sendiri, perlu memeriksa hak cipta dan kebenaran penggunaan, dan tidak menyalin teks, imej, bahan tanpa kebenaran.
+Sebelum penerbitan, semak hubungi, pautan putus, paparan rosak, paparan telefon pintar, dan selepas penerbitan tetapkan kemas kini maklumat dan penyelenggaraan. Apabila buat sendiri juga, semak tanda hak dan keizinan guna, dan jangan menyalin teks, imej, bahan tanpa keizinan.
 
-Terkait: [Bil dan Sistem Inbois untuk Perniagaan Sampingan](/ms/2026/12/09/iteration-071-invoice-practice/) dan [Pembuatan Laman Web untuk Perniagaan Sampingan dan Halaman Menaikkan Pelanggan](/ms/2026/12/09/iteration-141-home-office-hp/) juga boleh dirujuk.
+Artikel berkaitan ialah [invois dan sistem invois](/sns-affiliate-loop/ms/2026/12/09/iteration-071-invoice-practice/) dan [pembuatan laman web dan halaman tarikan untuk sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-141-home-office-hp/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Tetapkan sebelum ini tujuan, sasaran dan struktur
-- Semak kebenaran maklumat perniagaan dan syarat jualan, keperluan paparan
-- Semak perolehan maklumat peribadi dan dasar privasi, penyelenggaraan, hak cipta dan kebenaran penggunaan
+- Matlamat, sasaran, struktur tentukan terlebih dahulu
+- Maklumat peniaga dan syarat jualan ketepatan, keperluan paparan semak
+- Perolehan maklumat peribadi dan dasar privasi, penyelenggaraan, tanda hak dan keizinan guna semak
 
-Artik ini mengandungi iklan afiliasi.
-
-A juga baca: [Semak sebelum Kemaskini Perjanjian — Semak Syarat dan Cara Hubungi](/ms/2026-12-15/contract-renewal-check/), [Persediaan Teks Notis Pengesahan Pembayaran — Apa yang Perlu Semak](/ms/2026-12-15/payment-confirmation-email/)
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Agensi Pengguna «Undang-Undang Perdagangan Komersial Spesikut»: [Undang-Undang Perdagangan Komersial Spesikut](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (semak pada: 2026-12-09)
-- Jawatankuasa Perlindungan Maklumat Peribadi «Undang-Undang Perlindungan Maklumat Peribadi dan lain-lain»: [Undang-Undang Perlindungan Maklumat Peribadi dan lain-lain](https://www.ppc.go.jp/personalinfo/) (semak pada: 2026-12-09)
+- Agensi Pengguna "Akta Transaksi Komersial Tertentu": [halaman](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (disemak: 2026-12-09)
+- Jawatankuasa Perlindungan Data Peribadi "Akta Perlindungan Data Peribadi dll.": [halaman](https://www.ppc.go.jp/personalinfo/) (disemak: 2026-12-09)

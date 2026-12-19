@@ -67,8 +67,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [発送伝票に書く前の確認 — 宛先・差出人・内容品を順に見る](/sns-affiliate-loop/2026/12/15/shipping-label-check/)、[仕事の締切忘れを防ぐ確認 — 一覧化と前倒しの順に見る](/sns-affiliate-loop/2026/12/15/deadline-miss-prevention/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁 タックスアンサー「No.7100 課税文書に該当するかどうかの判断」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7100.htm) (確認日: 2026-12-15)

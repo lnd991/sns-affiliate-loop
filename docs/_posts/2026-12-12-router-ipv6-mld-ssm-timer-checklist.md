@@ -77,8 +77,6 @@ SSMのINCLUDEでは、送信元をリストから外すブロックの報告を�
 - 報告でグループタイマー、特定クエリで送信元タイマーが更新される
 - 消えるまでの時間が2秒か260秒かで、どちらのタイマーかを切り分けられる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

@@ -74,8 +74,6 @@ AppleのFinal Cut Proのユーザガイドでは、編集内容は作業中に�
 - 記録は日付と版、変更点、理由、書き出し設定、素材の出典の5項目に絞る
 - 1回3行のログを週に一度読み返し、版の整理とバックアップの確認まで行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「Save and back up projects in Final Cut Pro for Mac」: [ページ](https://support.apple.com/guide/final-cut-pro/save-and-back-up-projects-ver79aa3d71/mac) (確認日: 2026-12-15)

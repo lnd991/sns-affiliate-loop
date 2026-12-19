@@ -60,7 +60,5 @@ affiliate_advertiser: "楽天市場"
 
 ## 参考資料
 
-この記事にはアフィリエイト広告を含みます。
-
 - 厚生労働省「令和7年賃金構造基本統計調査 結果の概要」: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html)（確認日: 2026-12-17）
 - 厚生労働省「賃金構造基本統計調査」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/9-23-2.html)（確認日: 2026-12-17）

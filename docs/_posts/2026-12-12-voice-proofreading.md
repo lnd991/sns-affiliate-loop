@@ -68,8 +68,6 @@ affiliate_advertiser: "Amazon"
 - 同音異義語、固有名詞、数字は元の資料と照合する
 - 機密文書は端末内の読み上げを優先する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Edge「Read aloud」: [ページ](https://www.microsoft.com/en-us/edge/features/read-aloud) (確認日: 2026-12-12)

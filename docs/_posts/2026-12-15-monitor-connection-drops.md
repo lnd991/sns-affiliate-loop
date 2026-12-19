@@ -75,8 +75,6 @@ affiliate_advertiser: "Amazon"
 - ドライバーのリセット・ロールバック・再インストールを試す
 - 別ケーブル・別端子・別モニター・別PCで、モニター側かPC側かを決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Windows での画面のちらつきのトラブルシューティング」: [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-screen-flickering-in-windows) (確認日: 2026-12-15)

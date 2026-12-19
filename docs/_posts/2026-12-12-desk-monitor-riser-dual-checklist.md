@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重は2台の合計と搭載位置、たわみは板の厚みと脚の位置で判断する
 - 設置後は1台ずつ載せ、中央の沈み、ずれ、きしみを見てから使い続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

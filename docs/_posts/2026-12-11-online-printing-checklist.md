@@ -36,8 +36,6 @@ affiliate_advertiser: "いろぷり"
 - 納品後は仕上がりサイズと内容が指定どおりか確認する
 - 原稿データと発注内容は、次回発注のために保管しておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

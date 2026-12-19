@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 必要なファイルはバックアップし、戻せることを確かめてから削除する
 - バックアップ→削除→アプリ整理→再起動の順で進み、最後に容量と動作を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 納品は受け取り返信を記録し、未請求は金額と期限を送って入金まで追う
 - アクセス権の解除は先方にも確認し、控えは保存期間を決めて保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

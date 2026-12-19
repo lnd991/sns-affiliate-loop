@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使い始めたら、ゼロ表示と数字が止まるのを待ってから読む
 - 値がずれるときは、置き場所の傾きと計量台への触れを見直し、表示の単位も毎回確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

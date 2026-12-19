@@ -58,8 +58,6 @@ USB Power Delivery（USB PD）は、給電する方向と電力を機器の間�
 - USB-Cは形が同じでも能力が違うため、データ通信対応のケーブル・アダプターと給電の合計を確認する
 - 対応OS、無線の充電とペアリング、料金は本体＋付属品＋ソフトの合計で比べ、届いたら実コードで試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「USB Type-C® Cable and Connector Specification」: [ページ](https://www.usb.org/usb-type-cr-cable-and-connector-specification) (確認日: 2026-12-13)

@@ -11,7 +11,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%B4%E7%81%BD%E4%BF%9D%E9%99%
 affiliate_advertiser: "Amazon"
 ---
 
-
 フリーランスは労働者ではないため、労災保険に当然に加入する立場ではありません。しかし、特別加入の制度を使えば、仕事中や通勤中のケガや病気、死亡に対して補償を受けられます。2024年11月1日からは、企業等から業務委託を受けるフリーランスも、業種・職種を問わず対象になりました（[厚生労働省](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)）。
 
 ## 1. 特別加入の仕組みを確認する
@@ -81,8 +80,6 @@ affiliate_advertiser: "Amazon"
 - 消費者のみから委託を受ける場合は対象外
 - 加入は特別加入団体を通して行い、住所地に関係なく申し込める
 - 給付基礎日額・保険料・給付内容を確認してから決める
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -44,8 +44,6 @@ WireGuardの接続先を決めるのが Endpoint です。IPv6ではアドレス
 - ポートはUDPで両側を揃え、IPv6ではファイアウォールの許可として扱う
 - ホスト名はAAAAレコードとDDNSの更新主体を確認し、変更後の再読み込みと切り戻しを用意する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

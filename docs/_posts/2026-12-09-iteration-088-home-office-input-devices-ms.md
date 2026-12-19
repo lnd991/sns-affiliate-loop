@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Tetikus dan Papan Ketik untuk Kerja Jarak Jauh — Cara Memilih Mengurangkan Beban Pergelangan Tangan dan Bahu"
-description: "Cara memilih tetikus dan papan ketik untuk kerja jarak jauh yang digunakan lama, berdasarkan sudut pergelangan tangan dan beban bahu."
+title: "Tetikus dan Papan Kekunci untuk Kerja di Rumah — Pemilihan untuk Mengurangkan Beban Pergelangan Tangan dan Bahu"
+description: "Kami menyusun perkara semak untuk pemilihan tetikus dan papan kekunci untuk penggunaan panjang dalam kerja di rumah, dengan mengambil kira sudut pergelangan tangan dan beban bahu."
 category: device
 translation_key: iteration-088-home-office-input-devices
 date: 2026-12-09 00:00:00 +0900
@@ -13,52 +13,52 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-088-home-office-input-devices/
 ---
 
-Untuk kerja jarak jauh yang menggunakan tetikus dan papan ketik lama, penggeruman pergelangan tangan dan bahu menjadi beban. Penting untuk menyesuaikan bukan sekadar bentuk alat, tetapi juga ketinggian meja dan cara penempatannya. Di sini kami susun titik pemeriksaan semasa memilih.
+Apabila menggunakan tetikus dan papan kekunci untuk masa panjang dalam kerja di rumah, kelengkungan pergelangan tangan dan bahu yang terkecup menjadi beban. Bukan hanya bentuk alat, tetapi ketinggian meja dan cara letak juga perlu diselaraskan. Di sini kami menyusun perkara semak untuk pemilihan.
 
-## Cara Memilih Tetikus
+## Pemilihan Tetikus
 
-- **Sama ada sepadan dengan saiz tangan**: Tetikus yang terlalu kecil akan membuat jari berusaha lebih banyak, tetikus yang terlalu besar akan meluaskan julat pergelangan tangan.
-- **Sama ada sepadan dengan cara pegangan**: Pilih bentuk yang sepadan dengan cara pegangan anda, seperti pegangan penutuh, pegangan jari, pegangan selimut dan lain-lain.
-- **Penatakan butang**: Butang sisi yang boleh ditetapkan untuk operasi balik dan ke depan yang kerap digunakan akan lebih selesa.
-- **Sama ada simmetri atau khusus kiri/kanan**: Terdapat bentuk yang boleh digunakan kedua-dua tangan dan bentuk khusus tangan kanan atau tangan kiri.
+- **Sepadan dengan Saiz Tangan**: tetikus terlalu kecil menyebabkan jari berkuat, tetikus terlalu besar meluaskan julat gerak pergelangan tangan.
+- **Sepadan dengan Cara Pegangan**: pegangan menutupi, pegangan ujung jari, pegangan menyamping, pilih bentuk yang sepadan dengan cara pegangan sendiri.
+- **Kedudukan Butang**: butang sisi yang boleh ditugaskan operasi sering kembali/maju adalah berguna.
+- **Simetri atau Khusus Kiri/Kanan**: ada bentuk yang boleh digunakan oleh kedua-dua tangan, dan bentuk khas untuk tangan kanan/kiri.
 
-Walaupun tetikus berfungsi tinggi, jika tidak sepadan dengan tangan, akan lebih mudah lesu. Jika mungkin, pilih selepas menyentuhnya terlebih dahulu.
+Tetikus berfungsi tinggi pun, jika tidak sepadan dengan tangan, mudah meletihkan. Jika boleh, pilih selepas menyentuhnya.
 
-## Cara Memilih Papan Ketik
+## Pemilihan Papan Kekunci
 
-- **Kehadiran nombor nombor**: Pilih sama ada anda kerap memasukkan nombor, atau mahu memendahkan jarak ke tetikus.
-- **Ketinggian dan ke dalaman papan ketik**: Semak sama ada jarak di antara kunci dan kedalaman tenggelam kunci sepadan dengan kelajuan memasukkan anda dan beban jari.
-- **Susunan**: Susunan Jepun dan US mempunyai kedudukan simbol yang berbeza. Pilih susunan yang anda biasa untuk mengurangkan kesilapan memasukkan.
-- **Penyesuaian kemiringan**: Jika sudut papan ketik boleh disesuaikan, pergelangan tangan tidak perlu dibengkokkan terlalu jauh.
+- **Kewujudan Nombor Pad**: mengikut kekerapan memasukkan nombor, atau mahu memendekkan jarak ke tetikus.
+- **Jarak Kunci dan Kedalaman Tekan**: jarak antara kunci dan kedalaman tekan, sama ada sepadan dengan kelajuan menaip dan beban jari.
+- **Susunan Atur": susunan Jepun dan US berbeza kedudukan simbol. Pilih susunan atur yang biasa digunakan untuk mengurangkan kesilapan memasukkan.
+- **Laras Condong": boleh melaras condong papan kekunci, pergelangan tangan tidak perlu terlalu condong.
 
-Papan ketik terbahagi atau bentuk ergonomi mungkin memerlukan waktu untuk biasa. Jangan beralih secara mendadak semasa musim sibuk kerja, cuba semasa tempat yang lebih longgar.
+Papan kekunci berpecah dan bentuk ergonomik mungkin memerlukan masa untuk biasa. Jangan tukar tiba-tiba pada masa sibuk, cuba pada masa yang lebih longgar.
 
-## Ketinggian dan Penyamaran Pergelangan Tangan
+## Ketinggian dan Penyelepung Pergelangan Tangan
 
-- Apabila duduk pada kerusi, gunakan ketinggian di mana luruh bagi sudut 90 derajat sebagai panduan.
-- Letakkan papan ketik di hadapan badan, jangan membengkokkan pergelangan tangan terlalu kepada kiri atau kanan.
-- Penyamaran pergelangan tangan hendaklah menyokong pergelangan tangan sehingga tidak terangkat, tetapi jangan ditekan terlalu kuat.
-- Letakkan tetikus di sebelah segera papan ketik, pada posisi yang boleh dioperasikan dengan bahu terbuka.
+- Sasarkan ketinggian di mana siku pada masa duduk kira-kira 90 darjah.
+- Papan kekunci diletakkan di hadapan badan, supaya pergelangan tangan tidak terlalu condong ke kiri/kanan.
+- Penyelepung pergelangan tangan (palm rest) menyokong pergelangan tangan supaya tidak tergantung, tetapi jangan tekan dengan kuat.
+- Tetikus diletakkan di sisi papan kekunci, supaya boleh dikawal dengan bahu yang terbuka.
 
-Cara memilih penyamaran pergelangan tangan dibincangkan dalam artikel [Penyamaran Pergelangan Tangan untuk Kerja Jarak Jauh](/ms/2026/12/09/iteration-093-home-office-wrist-rest/), ketinggian meja dan postur dibincangkan dalam artikel [Postur untuk Kerja Jarak Jauh](/ms/2026/12/09/iteration-106-home-office-posture/).
+Pemilihan penyelepung pergelangan tangan dibincangkan dalam [artikel penyelepung pergelangan tangan](/sns-affiliate-loop/ms/2026/12/09/iteration-093-home-office-wrist-rest/), ketinggian meja dan postur dalam [artikel postur](/sns-affiliate-loop/ms/2026/12/09/iteration-106-home-office-posture/).
 
-## Semak semula tetapan
+## Semak Semula Tetapan
 
-- Jangan naikkan kelajua penunjuk terlalu tinggi, gerakkan bukan hanya dengan pergelangan tangan, tetapi seluruh lengan.
-- Semak semula kelajuan ulangan papan ketik kepada nilai yang sepadan dengan anda.
-- Semasa cuti, gerakkan pergelangan tangan dan bahu.
-- Jika sakit atau mati rasa berterusan, jangan paksa, bersediar kepada pusat kesihatan.
+- Kelajuan penunjuk tidak terlalu dinaikkan, gerakkan seluruh lengan, bukan hanya pergelangan tangan.
+- Kelajuan ulang papan kekunci dilaraskan mengikut keselesaan sendiri.
+- Rehatkan pergelangan tangan dan bahu semasa rehat.
+- Jika sakit atau kesemutan berterusan, jangan memaksa, rujuk institusi perubatan.
 
 ## Ringkasan
 
-- Pilih tetikus berdasarkan saiz tangan dan cara pegangan, pilih papan ketik berdasarkan susunan dan kedalaman kunci.
-- Sesuaikan ketinggian sehingga luruh bagi sudut 90 derajat, jangan membengkokkan pergelangan tangan terlalu kepada kiri atau kanan.
-- Gunakan penyamaran pergelangan tangan sejauh menyokong, jangan menekan terlalu kuat.
-- Jika sakit atau mati rasa berterusan, bersediar kepada pakar.
+- Tetikus mengikut saiz tangan dan cara pegangan, papan kekunci mengikut susunan atur dan kedalaman tekan
+- Siku kira-kira 90 darjah, elakkan pergelangan tangan condong terlalu ke kiri/kanan
+- Penyelepung pergelangan tangan hanya menyokong, jangan tekan dengan kuat
+- Jika sakit atau kesemutan berterusan, rujuk pakar
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-09)

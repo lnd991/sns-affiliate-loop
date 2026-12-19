@@ -69,8 +69,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)、[チェアマットの配置確認](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool - Desks」: [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)

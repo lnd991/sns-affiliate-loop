@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Kerusi Kerja Jarak Jauh dan Ergonomi — Kesan Duduk dan Perhatian kepada Badan"
-description: "Pemilihan kerusi kerja jarak jauh, titik penyesuaian permukaan duduk, penunggang dan lengan penyokong, serta cara memilih."
+title: "Kerusi Meja untuk Kerja di Rumah dan Ergonomi — Kesesuaian Duduk dan Pertimbangan Badan"
+description: "Kami menyusun perkara pelarasan dan pemilihan kerusi meja untuk kerja di rumah: ketinggian tempat duduk, penyandar belakang, penyelepung lengan."
 category: device
 translation_key: iteration-091-home-office-chair
 date: 2026-12-09 00:00:00 +0900
@@ -13,38 +13,38 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-091-home-office-chair/
 ---
 
-Kerja jarak jauh yang duduk lama menyebabkan sakit pinggang, bahu dan sirkulasi darah yang buruk. Memilih kerusi yang sesuai dan mempraktikkan cara duduk ergonomi boleh mengurangkan beban badan dan meningkatkan kecekapan kerja. Di sini kami susun alat dan kaedah.
+Duduk lama dalam kerja di rumah boleh menjadi punca sakit pinggang, ketegangan bahu, dan aliran darah yang terganggu. Dengan memilih kerusi meja yang sesuai dan mengamalkan cara duduk ergonomik, beban fizikal boleh dikurangkan dan kecekapan kerja ditingkatkan. Di sini kami menyusun alat dan kaedah.
 
-## Cara Memilih Kerusi Kerja
+## Pemilihan Kerusi Meja
 
-- **Fungsi penyesuaian**: Semak sama ada terdapat fungsi penyesuaian ketinggian permukaan duduk, ketinggian dan sudut penunggang, serta julat penyesuaian recline. Penting untuk boleh melakukan penyesuaian halus mengikut saiz badan anda.
-- **Kelembutan**: Semak sama ada ketebalan dan ketegangan bantal permukaan duduk memberikan keseimbangan yang tidak mudah lesu selepas duduk lama. Terdapat jenis busa rendah dan busa tinggi.
-- **Bentuk penunggang**: Semak sama ada bentuk itu menyokeng lengkung tulang belakang yang semulajadi, atau sudut penunggang berubah mengikut recline. Kehadiran sokongan pinggang (lumbar support) juga penting.
-- **Roda dan asas**: Semak kecepatan gerak roda dan stabiliti asas. Pilih roda yang sepadan dengan bahan lantai, dan asas lima kaki boleh mengurangkan risiko terluncur.
+- **Fungsi Laras**: semak julat laras ketinggian tempat duduk, ketinggian dan sudut penyelepung lengan, julat laras condong ke belakang. Penting sama ada boleh dilaraskan dengan halus mengikut badan sendiri.
+- **Penyelepung": ketebalan dan kekerasan tempat duduk, sama ada seimbang supaya duduk lama tidak meletihkan. Terdapat jenis dengan busa memori (memory foam) taraf pantulan rendah atau tinggi.
+- **Bentuk Penyandar Belakang": semak sama ada bentuk menyokong kelengkungan semulajadi tulang belakang, sama ada sudut penyandar berubah mengikut condongan. Kewujudan penyokong pinggang (lumbar support) juga penting.
+- **Roda dan Asas": semak kelincahan roda dan kestabilan asas. Pilih roda yang sepadan dengan bahan lantai, asas 5 kaki mengurangkan risiko terbalik.
 
-## Cara Duduk Ergonomi
+## Cara Duduk Ergonomik
 
-- **Ketinggian duduk**: Atur sehingga lutut bagi sudut 90 derajat, seluruh telapak kaki menyentuh lantai. Semak keseimbangan dengan ketinggian meja.
-- **Cara menempatkan kaki**: Jika seluruh telapak kaki tidak menyentuh lantai, gunakan sokong kaki (footrest). Jangan bagi kaki terjatuh di bawah aras lutut.
-- **Posisi monit**: Atur sehingga tepi atas monit pada ketinggian pandangan atau sedikit lebih rendah, untuk mengurangkan beban leher. Penggabungan dengan fungsi recline kerusi kerja membolehkan perubahan postur lebih mudah.
-- **Ubah postur dengan kerap**: Buat kebiasaan untuk mengubah postur secara berkala, seperti berdiri setiap 1 jam, atau menyesuaikan sudut permukaan duduk sedikit-sedikit.
+- **Ketinggian Duduk**: laraskan supaya lutut kira-kira 90 darjah, tapak kaki sentuh lantai. Semak juga keseimbangan dengan ketinggian meja.
+- **Letak Kaki**: apabila tapak kaki tidak sentuh lantai, gunakan penyelepung kaki (footrest). Elakkan lutut turun di bawah ketinggiannya.
+- **Kedudukan Monitor**: hujung atas monitor dilaraskan pada ketinggian pandangan atau sedikit lebih rendah, untuk mengurangkan beban leher. Dalam kombinasi dengan fungsi condong ke belakang kerusi, postur mudah ditukar.
+- **Tukar Postur Sering**: setiap jam bangun, atau laraskan sudut tempat duduk dengan halus, jadikan kebiasaan menukar postur secara berkala.
 
-## Penggabungan dengan Persekitaran Meja Kerja
+## Kerjasama dengan Persekitaran Meja
 
-- **Ketinggian meja**: Semak sama ada julat penyesuaian kerusi sepadan dengan ketinggian meja. Jika berencana menggunakan bersama meja berdiri, semak sama ada perjalanan balik mekanisma peningkatan adalah halus.
-- **Pengurusan kabel**: Agar roda kerusi tidak terkait kabel, selaraskan kabel dengan cara yang dibincangkan dalam artikel [Pengurusan Kabel untuk Kerja Jarak Jauh](/ms/2026/12/09/iteration-085-home-office-cable-management/).
-- **Ruang antara penunggang dan meja**: Semak sama ada lebar penunggang dan kedalam meja memberikan ruang kerja yang mencukupi.
+- **Ketinggian Meja**: semak sama ada julat laras kerusi dan ketinggian meja sepadan. Apabila pertimbangkan guna meja berdiri, semak kelicinan gerak naik/turun.
+- **Pengurusan Kabel**: supaya roda kerusi tidak mengikat kabel, gekatkan kabel dengan kaedah dari [artikel penyusunan kabel](/sns-affiliate-loop/ms/2026/12/09/iteration-085-home-office-cable-management/).
+- **Jarak Penyelepung Lengan dan Meja": semak sama ada lebar penyelepung lengan dan kedalaman meja memastikan ruang kerja yang mencukupi.
 
 ## Ringkasan
 
-- Pilih kerusi kerja dengan fungsi penyesuaian yang sepadan dengan badan anda, dan optimasikan ketinggian dan sudut.
-- Praktekkan cara duduk ergonomi (lutut 90 derajat, seluruh telapak kaki di lantai, pandangan monit).
-- Buat kebiasaan untuk mengubah postur secara berkala, gunakan sokong kaki untuk meningkatkan sirkulasi darah.
-- Gabungkan dengan persekitaran meja kerja (ketinggian, kabel, posisi monit), untuk mencipta persekitaran kerja yang utuh.
+- Pilih kerusi meja dengan fungsi laras yang sepadan dengan badan, optimumkan ketinggian dan sudut
+- Amalkan cara duduk ergonomik (lutut 90 darjah, tapak kaki sentuh lantai, monitor pada ketinggian pandangan)
+- Jadikkan tukar postur kebiasaan, gunakan penyelepung kaki untuk promosi aliran darah
+- Gabungkan dengan persekitaran meja (ketinggian, kabel, kedudukan monitor) untuk ruang kerja menyeluruh
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-10)

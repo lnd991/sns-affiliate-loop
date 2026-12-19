@@ -64,8 +64,6 @@ AIチャットを使うと決めたあとも、頼み方で結果は変わりま
 
 あわせて読みたい: [AI画像生成の使い分け — 挿絵・図解・写真・画面写真の選び方](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)、[AI議事録の使い分け — 向く会議と、人が書くべき会議](/sns-affiliate-loop/2026/12/15/ai-minutes-when-to-use/)、[AIコーディングの使い分け — 任せる作業と、人が確認する作業](/sns-affiliate-loop/2026/12/15/ai-coding-when-to-use/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Prompt engineering」: [ページ](https://platform.openai.com/docs/guides/prompt-engineering) (確認日: 2026-12-15)

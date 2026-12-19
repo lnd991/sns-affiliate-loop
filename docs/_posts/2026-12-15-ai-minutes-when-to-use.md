@@ -69,8 +69,6 @@ AIに向くのは、量の多い作業です。文字起こし、発言ごとの
 
 あわせて読みたい: [AI翻訳の使い分け — 読む・伝える・残すの3つで道具と人を分ける](/sns-affiliate-loop/2026/12/15/ai-translation-when-to-use/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Meet ヘルプ「ビデオ会議を録画する」: [ページ](https://support.google.com/meet/answer/9308681) (確認日: 2026-12-15)

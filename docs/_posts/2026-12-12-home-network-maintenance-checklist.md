@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 作業後は、更新後の版、測定値、機器の増減、交換の有無を同じ記録に残す
 - 間隔は随時・月次・半年次に分け、カレンダーに予定として入れておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

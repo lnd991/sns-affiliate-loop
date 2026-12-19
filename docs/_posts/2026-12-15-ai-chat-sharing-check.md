@@ -65,8 +65,6 @@ AIとの会話をリンクで共有したり、引用して資料に載せたり
 
 文章づくりの確認は[AI記事ライティングチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、推敲の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI Help Center「How your data is used to improve model performance」: [ページ](https://help.openai.com/en/articles/5722486-how-chatgpt-and-our-language-models-are-developed) (確認日: 2026-12-15)

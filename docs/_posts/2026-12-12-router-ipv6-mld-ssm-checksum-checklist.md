@@ -85,8 +85,6 @@ ethtoolは `tx on rx on`、Windowsは `Enable-NetAdapterChecksumOffload`、Wires
 - [invalid]の多くは送信側のチェックサムオフロードによる見かけ
 - オフロードを一時的に切って手計算と照合し、最後は設定を元に戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-14)

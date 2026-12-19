@@ -62,8 +62,6 @@ affiliate_advertiser: "楽天市場"
 - 講座は受講期間・解約・返金の条件を規約で読む
 - 公的支援は最新の公式ページで対象と要件を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「人材開発」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/index.html) (確認日: 2026-12-15)

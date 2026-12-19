@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使い始めたら、ゼロ表示と電力の計算が合うかを確かめ、ケーブルと差し込みを順に疑う
 - 残量や充電の段階で値は変わるため、一度の表示で決めず、上限を超える使い方は避ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

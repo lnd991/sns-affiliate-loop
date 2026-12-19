@@ -64,8 +64,6 @@ affiliate_advertiser: "楽天市場"
 
 15〜20分、15時まで、アラーム2つ、起きたら光と水と軽い運動。夜の睡眠を優先し、眠気が強い日が続く場合は医療機関に相談します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「健康づくりのための睡眠ガイド」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/suimin/index.html) (確認日: 2026-12-13)

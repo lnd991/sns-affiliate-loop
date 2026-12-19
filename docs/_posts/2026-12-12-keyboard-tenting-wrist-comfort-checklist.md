@@ -53,8 +53,6 @@ affiliate_advertiser: "楽天市場"
 
 傾きは手首の角度、ひじの高さ、肩の位置をセットで見て決めます。足を立てるかどうかより、打鍵中に手首がまっすぐかを優先し、変えたら数日単位で記録します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

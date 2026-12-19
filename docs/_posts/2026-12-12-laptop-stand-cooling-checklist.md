@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 通気口は裏返して位置を探し、載せたときにふさがらない形かを確かめる
 - 使い始めたら、熱さ・ファンの音・ぐらつきを室温とあわせて記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

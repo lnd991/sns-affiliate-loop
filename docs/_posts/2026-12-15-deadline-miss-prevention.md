@@ -56,8 +56,6 @@ affiliate_advertiser: "Amazon"
 
 メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)、請求まわりの日程は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google カレンダー ヘルプ「Get started with Google Calendar」: [ページ](https://support.google.com/calendar/answer/2465776?hl=ja) (確認日: 2026-12-15)

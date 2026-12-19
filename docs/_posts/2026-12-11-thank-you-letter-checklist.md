@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 出す前に、宛名と連名、日付と出来事の事実、届く時期を見直す
 - 感謝の対象を一文で言えるようにしてから、封を閉じる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

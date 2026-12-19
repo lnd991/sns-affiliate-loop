@@ -48,8 +48,6 @@ AIの壁打ちは「相手が均一な答えを出す」のが弱点です。目
 
 あわせて読みたい: [学習ログの付け方](/sns-affiliate-loop/2026/12/18/learning-log-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）

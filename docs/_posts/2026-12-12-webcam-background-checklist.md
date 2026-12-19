@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - まず片づけ・覆い・明るさを物理的に整え、そのうえで機能を使うか決める
 - 設定後は録画で見返し、時間帯を変えて光と負荷を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

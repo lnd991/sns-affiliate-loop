@@ -52,8 +52,6 @@ affiliate_advertiser: "Amazon"
 - Thunderbolt 4のPCIeは32Gbps、5は64Gbps。USB4はPCIeの最低要件がなく、BIOSで無効な場合もある
 - 購入後は承認、ドライバー、外付けモニター直結の順に確認し、取り外し前にデータを安全に扱う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Intel「Thunderbolt Technology」: [ページ](https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html) (確認日: 2026-12-13)

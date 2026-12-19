@@ -50,8 +50,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 最初の連絡は事実と確認事項に絞り、遅延分を請求する場合は根拠と計算を示す
 - 証拠を一か所にまとめ、長期化する前に費用と相談先を調べておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

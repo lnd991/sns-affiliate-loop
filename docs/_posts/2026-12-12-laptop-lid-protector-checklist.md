@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 貼る前に位置を合わせ、ほこりを落として端から気泡を逃がす
 - 貼った後は端の浮きと放熱の変化を見て、気になれば早めに貼り直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

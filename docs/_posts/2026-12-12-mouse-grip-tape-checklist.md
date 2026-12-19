@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - 貼る前に対応箇所を測り、貼った後はボタン・端子・センサーと握り心地を試す
 - はがすときは表面を傷つけず、糊が残ったら取扱説明書に従って掃除する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

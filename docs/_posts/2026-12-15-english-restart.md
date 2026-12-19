@@ -91,8 +91,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [読書の挫折からの再開 — 1冊・10分から読み直す](/sns-affiliate-loop/2026/12/15/reading-restart/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

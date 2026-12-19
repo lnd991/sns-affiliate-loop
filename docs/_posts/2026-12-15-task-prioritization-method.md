@@ -61,8 +61,6 @@ affiliate_advertiser: "楽天市場"
 
 経費まわりの用事の洗い出しは[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、申告前の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Tasks ヘルプ「Learn about Google Tasks」: [ページ](https://support.google.com/tasks/answer/7675772) (確認日: 2026-12-15)

@@ -74,8 +74,6 @@ NTT東日本は、通信サービスの故障・障害・災害に関するお�
 
 あわせて読みたい: [有線LANの障害かどうかを確かめる — ケーブル・ポート・回線を順に切り分ける](/sns-affiliate-loop/2026/12/15/wired-lan-outage-check/)、[光回線の障害かどうかを確かめる — ONUのランプと工事・故障情報で切り分ける](/sns-affiliate-loop/2026/12/15/fiber-line-outage-check/)、[VPNの障害かどうかを確かめる — 切り分けの順番と記録する項目](/sns-affiliate-loop/2026/12/15/vpn-outage-check/), [中継機の障害かどうかを確かめる — 親機・中継機・回線を順に切り分ける](/sns-affiliate-loop/2026/12/15/repeater-outage-check/)、[ONUの障害かどうかを確かめる — 電源・ランプ・ケーブルを順に点検する](/sns-affiliate-loop/2026/12/15/onu-outage-check/)、[メッシュWi-Fi機器の障害かどうかを確かめる — 子機オフラインと回線停止を分ける手順](/sns-affiliate-loop/2026/12/15/mesh-device-outage-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NTT東日本「故障・障害・災害について」: [ページ](https://www.ntt-east.co.jp/info/trouble.html) (確認日: 2026-12-15)

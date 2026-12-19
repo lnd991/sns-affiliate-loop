@@ -53,8 +53,6 @@ AIに渡す前に、元の手順書を「番号付きの一覧」に直してお
 - 分岐・戻り先・中断と再開は「もし〜なら」の形で別のカードにする
 - 白紙に書く・並べ替える見直しをし、数日後に再現できるかで増やすか決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

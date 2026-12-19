@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - カット率だけでなく、色の見え方が変わることを理解して場面を絞る
 - 使って疲れや頭痛が出たら無理をせず、休憩と画面の明るさも見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

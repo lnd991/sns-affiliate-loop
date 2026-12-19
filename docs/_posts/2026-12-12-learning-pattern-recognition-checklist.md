@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - ルールは新しい例と例外で確かめ、広すぎ・狭すぎを条件の追加と削除で直す
 - 練習問題で判定と理由を試し、外れた理由を記録して次の書き換えに使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

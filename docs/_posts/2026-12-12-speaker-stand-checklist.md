@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 設置後は、ぐらつき、左右の高さと向き、ケーブルの張り、振動によるずれを確認する
 - ぐらつく場合は、設置面と滑り止めを見直し、それでも安定しなければ別のスタンドを検討する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

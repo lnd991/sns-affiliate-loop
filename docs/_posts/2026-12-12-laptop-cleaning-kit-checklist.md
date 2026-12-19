@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 付属品、通気口の掃除方法、キーボードの拭き方、料金条件もあわせて確認する
 - 使用後は拭き跡とキーの動作を確かめ、異常があればサポートに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 打鍵音・静音性は、通話・家族・夜の作業など実際の置き場所で確かめる
 - タクタイルとリニアは試打で比べ、料金は送料・保証込みの総額で見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

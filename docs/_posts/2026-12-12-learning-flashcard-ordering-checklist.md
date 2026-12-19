@@ -49,8 +49,6 @@ affiliate_advertiser: "楽天市場"
 - 理由・まとまり・紛らわしいペアを組み合わせ、順番を説明しながら覚える
 - 白紙や並べ替えで見直し、結果に応じて枚数と問い方を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

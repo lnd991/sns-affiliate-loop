@@ -63,8 +63,6 @@ Macの8ピンはRS-422が代表的です。RS-422は2線の電圧差、RS-232は
 - MacはRS-422が代表的で、RS-232とは信号規格が合わないことがある
 - チップの型番から公式ドライバの対応表を確認し、料金は総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Wikipedia「Mini-DIN connector」: [ページ](https://en.wikipedia.org/wiki/Mini-DIN_connector) (確認日: 2026-12-13)

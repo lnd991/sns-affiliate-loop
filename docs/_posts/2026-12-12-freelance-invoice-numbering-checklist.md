@@ -42,8 +42,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 一度使った番号は再利用せず、訂正のときの枝番の扱いも先に決めておく
 - 月末に欠番と重複を確認し、入金日を記録してバックアップの復元まで試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

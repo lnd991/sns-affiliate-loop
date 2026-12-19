@@ -75,8 +75,6 @@ IPアドレスが169.254で始まる場合、DHCPからアドレスを取得で�
 
 あわせて読みたい: [有線LANの設定を元に戻せるようにする — PC側アダプター設定の控え方と切り戻し](/sns-affiliate-loop/2026/12/15/wired-lan-rollback/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Get-NetAdapter」: [ページ](https://learn.microsoft.com/ja-jp/powershell/module/netadapter/get-netadapter) (確認日: 2026-12-15)

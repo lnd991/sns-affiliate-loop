@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 貼ったあとは、端の浮きと切り口の斜めを見る
 - はがすときは、面を傷めないよう、ゆっくり低い角度で引く
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

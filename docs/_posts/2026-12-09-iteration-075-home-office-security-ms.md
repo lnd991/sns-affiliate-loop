@@ -1,65 +1,65 @@
 ---
 layout: post
-title: "Langkah Keselamatan Maklumat untuk Kerja Jarak Jauh — Langkah Minimum yang Perlu Diketahui"
-description: "Untuk kerja di rumah, terminal dan komunikasi rumah digunakan untuk pemprosesan maklumat kerja, oleh itu diperlukan semak langkah keselamatan maklumat. Kami susun langkah minimum daripada garis panduan Lembaga Komunikasi untuk rakyat."
+title: "Langkah Keselamatan Maklumat untuk Kerja di Rumah — Langkah Minimum untuk Diamalkan"
+description: "Apabila bekerja dari rumah, peranti rumah dan komunikasi digunakan untuk pemprosesan maklumat perniagaan, maka perlu mengesahkan langkah keselamatan maklumat. Kami menyusun langkah minimum yang ditunjukkan oleh laman web Keselamatan Siber untuk Rakyat Kementerian Dalam Negeri dan Komunikasi."
 category: network
 translation_key: iteration-075-home-office-security
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
 affiliate: true
-affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%82%A2%E3%82%AF%E3%83%88%2F"
 affiliate_advertiser: "楽天市場"
 lang: ms
 permalink: /ms/2026/12/09/iteration-075-home-office-security/
 ---
 
-Untuk kerja di rumah, komputer, telefon pintar, dan Wi-Fi rumah digunakan untuk pemprosesan maklumat kerja. Berbeza dengan pejabat, anda perlu mengurus terminal dan melindungi komunikasi sendiri, oleh itu pemeriksaan langkah keselamatan maklumat adalah penting.
+Apabila bekerja dari rumah, pemprosesan maklumat perniagaan dilakukan menggunakan komputer, telefon pintar, Wi-Fi rumah. Berbeza dengan pejabat, pengurusan peranti dan perlindungan komunikasi perlu dilakukan sendiri, maka penting untuk mengesahkan langkah keselamatan maklumat.
 
-## Langkah Minimum untuk Pengguna
+## Langkah Minimum untuk Pengguna Am
 
-Garis panduan Lembaga Komunikasi «Laman Keselamatan Siber untuk Rakyat» menunjuk langkah minimum berikut:
+Kementerian Dalam Negeri dan Komunikasi mengeluarkan di laman web "Laman Keselamatan Siber untuk Rakyat" langkah berikut untuk pengguna am.
 
-1. Jangan menggunakan kata laluan yang mudah diramal
-2. Jangan buka pautan (URL) yang tidak dikenal
-3. Jangan menggunakan perisian yang tempoh sokongan tamat
-4. Gunakan perisian keselamatan
-5. Jangan menggunakan peralatan Wi-Fi lama
-6. Jangan mengeluarkan maklumat identiti peribadi (PII) dengan ceroboh
-7. Jangan meninggalkan peralatan yang tidak digunakan
+1. Jangan gunakan kata laluan yang mudah diteka.
+2. Jangan buka pautan (URL) yang tidak dikenali.
+3. Jangan gunakan perisian yang tamat sokongan.
+4. Gunakan perisian keselamatan.
+5. Jangan gunakan peranti Wi-Fi tua.
+6. Jangan mendedahkan maklumat pencenalan peribadi (PII) dengan tidak berhati-hati.
+7. Jangan tinggalkan peranti yang tidak digunakan tanpa pengawasan.
 
 ## Langkah untuk Melindungi Maklumat dan Data
 
-Tambahan, langkah untuk melindungi maklumat dan data termasuk tetapan dan pengurusan kata laluan selamat, perlindungan daripada penghantaran emel yang salah, perlindungan dan backup data, langkah semasa membawa data keluar, dan buang data selamat.
+Tambahan lagi, sebagai langkah untuk melindungi maklumat dan data, dinyatakan tetapan dan pengurusan kata laluan selamat, langkah anti-penghantaran e-mel silap, pelindungan dan sandaran data, langkah pada masa membawa keluar data, pelupusan data selamat.
 
-## Asas Terminal Kerja Jarak Jauh
+## Asas sebagai Peranti Telework
 
-Terminal untuk kerja jarak jauh memerlukan kemaskini perisian dan langkah perlindungan daripada perisian berbahaya. Terminal yang mengandungi maklumat kerja memerlukan perlindungan yang sama atau lebih daripada penggunaan peribadi.
+Pada peranti untuk kerja di rumah, dikehendaki kemas kini perisian dan langkah anti-malware. Peranti yang mengandungi maklumat perniagaan memerlukan perlindungan sama atau lebih dari penggunaan peribadi.
 
-## Surutan Semak Langkah
+## Tertib Pemeriksaan Langkah
 
-Langkah disarankan untuk diperiksa dalam susunan 5 bidang berikut untuk mengurang kekosongan. Di setiap bidang, tentukan bersama „apa yang perlu diperiksa” dan „tindakan jika ada kecelakaan”.
+Langkah diperiksa mengikut tertib 5 bidang berikut, supaya tidak terlepas. Di setiap bidang, tentukan terlebih dahulu "perkara disemak" dan "tindak balas jika anomali".
 
-| Bidang | Apa yang perlu diperiksa | Tindakan jika ada kecelakaan |
+| Bidang | Perkara Disemak | Tindak Balas Jika Anomali |
 | --- | --- | --- |
-| Kata laluan | Sama ada kata laluan mudah diramal digunakan | Tukar, hentikan penggunaan bersama |
-| Pautan·Emel | Sama ada pautan yang tidak dikenal dibuka | Jangan buka, padam, semak melalui laluan rasmi |
-| Perisian | Sama ada perisian yang tempoh sokongan tamat digunakan | Kemaskiri, jika tidak boleh kemaskiri hentikan penggunaan |
-| Peralatan | Sama ada peralatan Wi-Fi lama atau peralatan yang tidak digunakan ditinggalkan | Tukar, peralatan yang tidak digunakan tetapkan semula dan buang |
-| Maklumat yang dikeluarkan | Sama ada maklumat identiti peribadi dikeluarkan dengan ceroboh | Semak semula julat penerbitan, buang maklumat yang tidak perlu |
+| Kata Laluan | Sama ada menggunakan kata laluan yang mudah diteka | Tukar, berhenti guna semula |
+| Pautan, E-mel | Sama ada membuka pautan yang tidak dikenali | Jangan buka, padam, semak di kaunter rasmi |
+| Perisian | Sama ada menggunakan perisian tamat sokongan | Kemas kini, jika tidak boleh kemas kini, berhenti guna |
+| Peranti | Sama ada meninggalkan peranti Wi-Fi tua atau peranti tidak digunakan | Tukar, peranti tidak perlu diinisialisasi dan dilupuskan |
+| Maklumat Awam | Sama ada mendedahkan maklumat pencenalan peribadi tanpa berhati-hati | Semak skop pendedahan, padam maklumat tidak perlu |
 
-Semak juga kehadiran perisian keselamatan, dan jika tidak dipasang, pertimbangkan untuk memasang. Pemeriksaan tidak boleh tamat sekali, buat kebiasaan untuk semak semula apabila tukar peralatan atau perisian.
+Kewujudan perisian keselamatan juga disemak, dalam kes tiada, pertimbangkan pelaksanaan. Pemeriksaan tidak ditamatkan sekali, jadikan kebiasaan untuk semak semula pada waktu perubahan peranti atau perisian.
 
-Terkait: [Langkah perlindungan daripada penipuan untuk kerja jarak jauh](/ms/2026/12/09/iteration-076-home-office-fraud/) dan [Langkah menetapkan keselamatan Wi-Fi rumah](/ms/2026/12/09/iteration-073-home-wifi-security/) juga boleh dirujuk.
+Artikel berkaitan ialah [tindakan anti-phishing kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-076-home-office-fraud/) dan [tetapan keselamatan Wi-Fi rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-073-home-wifi-security/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Untuk kerja di rumah, terminal dan komunikasi rumah digunakan untuk kerja, oleh itu pemeriksaan langkah keselamatan maklumat adalah perlu
-- Kelak minimum pengurusan kata laluan, pautan, perisian yang sokongan tamat, perisian keselamatan, peralatan lama, penerbitan maklumat
-- Tambah langkah untuk penghantaran emel yang salah, perlindungan data, backup data, dan buang data
-- Untuk terminal kerja jarak jauh, lakukan kemaskini perisian dan perlindungan daripada perisian berbahaya
+- Dalam kerja di rumah, peranti rumah dan komunikasi digunakan untuk perniagaan, maka pengesahan langkah keselamatan maklumat adalah wajib
+- Kata laluan, pautan, perisian tamat sokongan, perisian keselamatan, peranti tua, pengurusan pendedahan maklumat dilaksanakan minimum
+- Langkah anti-penghantaran e-mel silap, pelindungan data, sandaran, pelupusan juga dilaksanakan
+- Peranti telework melaksanakan kemas kini perisian dan langkah anti-malware
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Lembaga Komunikasi «Laman Keselamatan Siber untuk Rakyat»: [laman keselamatan siber untuk rakyat](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (semak pada: 2026-12-09)
+- Kementerian Dalam Negeri dan Komunikasi "Laman Keselamatan Siber untuk Rakyat": [Laman Keselamatan Siber untuk Rakyat](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (disemak: 2026-12-09)

@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 出典・権利・クレジットの要否を記録し、表示する画面で見やすさを確かめる
 - 使った後に難易度を見直し、答えが1つに決まる表記と元画像の保管を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

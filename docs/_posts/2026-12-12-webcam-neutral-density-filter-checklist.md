@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - レンズの外径を測り、アダプターやホルダーを含めた総額で比べる
 - 購入後はプレビューで、四隅の暗さ、色かぶり、オートフォーカスを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

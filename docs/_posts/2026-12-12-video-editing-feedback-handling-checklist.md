@@ -36,8 +36,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 必須・確認・次回の区分と、修正に含まれる範囲を依頼者と共有する
 - 修正前の版を残し、納品前に新旧を見比べて変更点の一覧を送る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

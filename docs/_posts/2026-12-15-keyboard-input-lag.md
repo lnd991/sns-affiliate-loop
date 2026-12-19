@@ -67,8 +67,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 あわせて読みたい: [モニターの接続が切れるときの切り分け — 一瞬消える・繰り返す場合の確認順](/sns-affiliate-loop/2026/12/15/monitor-connection-drops/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

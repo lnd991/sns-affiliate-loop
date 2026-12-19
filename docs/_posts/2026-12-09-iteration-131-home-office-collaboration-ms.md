@@ -1,35 +1,48 @@
 ---
 layout: post
-title: "繝ｪ繝｢繝ｼ繝医メ繝ｼ繝縺ｮ繧ｳ繝ｩ繝懊Ξ繝ｼ繧ｷ繝ｧ繝ｳ 窶・騾｣邨｡繝ｻ蜈ｱ譛峨・莨夊ｭｰ縺ｮ繝ｫ繝ｼ繝ｫ"
-description: "繝ｪ繝｢繝ｼ繝医〒縺ｮ繝√・繝蜊泌ロ繧貞・貊代↓縺吶ｋ縺溘ａ縺ｮ縲・｣邨｡繝ｻ蜈ｱ譛峨・莨夊ｭｰ縺ｮ繝ｫ繝ｼ繝ｫ繧呈紛逅・＠縺ｾ縺吶よュ蝣ｱ縺ｮ鄂ｮ縺榊ｴ謇繧堤ｵｱ荳縺吶ｋ閠・∴譁ｹ繧堤ｴｹ莉九＠縺ｾ縺吶・
+title: "Kolaborasi pasukan jauh — Peraturan hubungan, perkongsian, mesyuarat"
+description: "Kami menyusun peraturan hubungan, perkongsian, mesyuarat untuk kolaborasi jauh yang lancar. Memperkenalkan pendekatan untuk menyatukan tempat simpanan maklumat."
 category: desk
 translation_key: iteration-131-home-office-collaboration
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: ms
 permalink: /ms/2026/12/09/iteration-131-home-office-collaboration/
 ---
 
-[translation pending: ms]
+Dalam kerja di rumah dan sampingan, kolaborasi jauh dengan ahli pasukan dan pelanggan adalah penting. Kami mencadangkan kaedah kolaborasi pasukan.
 
+## Prinsip Asas Kolaborasi Pasukan
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｧ縺ｯ縲√メ繝ｼ繝繝｡繝ｳ繝舌・繧・け繝ｩ繧､繧｢繝ｳ繝医→縺ｮ繝ｪ繝｢繝ｼ繝亥鵠蜒阪′驥崎ｦ√〒縺吶ゅメ繝ｼ繝繧ｳ繝ｩ繝懊Ξ繝ｼ繧ｷ繝ｧ繝ｳ縺ｮ譁ｹ豕輔ｒ謠先｡医＠縺ｾ縺吶・
-## 繝√・繝繧ｳ繝ｩ繝懊Ξ繝ｼ繧ｷ繝ｧ繝ｳ縺ｮ蝓ｺ譛ｬ蜴溷援
+- **Komunikasi yang Jelas**: Kongsikan matlamat dan jangkaan, elakkan kesilapan faham.
+- **Pembahagian Peranan dan Tanggung Jawab**: Nyatakan peranan dan tanggung jawab dengan jelas, kongsikan siapa yang melakukan apa.
+- **Penjagaan Ketelusan**: Visualisasikan kemajuan dan status, kongsikan dalam pasukan.
 
-- **譏守｢ｺ縺ｪ繧ｳ繝溘Η繝九こ繝ｼ繧ｷ繝ｧ繝ｳ**: 逶ｮ逧・→譛溷ｾ・､繧貞・譛峨＠縲∬ｪ､隗｣繧帝亟縺弱∪縺吶・- **蠖ｹ蜑ｲ蛻・球縺ｨ雋ｬ莉ｻ**: 蠖ｹ蜑ｲ縺ｨ雋ｬ莉ｻ繧呈・遒ｺ縺ｫ縺励∬ｪｰ縺御ｽ輔ｒ縺吶ｋ縺九ｒ蜈ｱ譛峨＠縺ｾ縺吶・- **騾乗・諤ｧ縺ｮ遒ｺ菫・*: 騾ｲ謐励→迥ｶ豕√ｒ蜿ｯ隕門喧縺励√Γ繝ｳ繝舌・髢薙〒蜈ｱ譛峨＠縺ｾ縺吶・
-## 繝ｪ繝｢繝ｼ繝亥鵠蜒阪・螳溯ｷｵ
+## Amalan Kolaborasi Jauh
 
-- **螳壽悄逧・↑繝溘・繝・ぅ繝ｳ繧ｰ**: 螳壽悄逧・↑繧ｪ繝ｳ繝ｩ繧､繝ｳ繝溘・繝・ぅ繝ｳ繧ｰ繧定｡後＞縲・ｲ謐励→隱ｲ鬘後ｒ蜈ｱ譛峨＠縺ｾ縺呻ｼ・繧ｪ繝ｳ繝ｩ繧､繝ｳ繝溘・繝・ぅ繝ｳ繧ｰ縺ｮ騾ｲ繧∵婿](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/)繧ょ盾辣ｧ・峨・- **繝輔ぃ繧､繝ｫ縺ｨ繝峨く繝･繝｡繝ｳ繝医・蜈ｱ譛・*: 繧ｯ繝ｩ繧ｦ繝峨せ繝医Ξ繝ｼ繧ｸ繧・ラ繧ｭ繝･繝｡繝ｳ繝育ｮ｡逅・ｒ邨ｱ蜷医＠縲√ヵ繧｡繧､繝ｫ蜈ｱ譛峨ｒ繧ｹ繝繝ｼ繧ｺ縺ｫ縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・・繧ｿ邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)繧ょ盾辣ｧ・峨・- **繧ｿ繧ｹ繧ｯ邂｡逅・*: 繝励Ο繧ｸ繧ｧ繧ｯ繝育ｮ｡逅・ヤ繝ｼ繝ｫ繧・ち繧ｹ繧ｯ邂｡逅・ヤ繝ｼ繝ｫ繧呈ｴｻ逕ｨ縺励√ち繧ｹ繧ｯ縺ｨ譛滄剞繧貞庄隕門喧縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)繧ょ盾辣ｧ・峨・
-## 蝨ｨ螳・腸蠅・→繝√・繝繧ｳ繝ｩ繝懊Ξ繝ｼ繧ｷ繝ｧ繝ｳ縺ｮ邨ｱ蜷・
-- **蝨ｨ螳・腸蠅・→蜊泌ロ**: 蝨ｨ螳・腸蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨→繝√・繝繧ｳ繝ｩ繝懊Ξ繝ｼ繧ｷ繝ｧ繝ｳ繧堤ｵｱ蜷医＠縲∝鵠蜒阪ｒ謾ｯ謠ｴ縺励∪縺吶・- **譎る俣邂｡逅・→蜊泌ロ**: 譎る俣邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)繧ょ盾辣ｧ・峨→蜊泌ロ繧堤ｵｱ蜷医＠縲∝柑邇・噪縺ｪ蜊泌ロ繧貞ｮ溽樟縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 譏守｢ｺ縺ｪ繧ｳ繝溘Η繝九こ繝ｼ繧ｷ繝ｧ繝ｳ縺ｨ蠖ｹ蜑ｲ蛻・球縺ｧ蜊泌ロ繧貞渕逶､蛹悶☆繧・- 螳壽悄逧・↑繝溘・繝・ぅ繝ｳ繧ｰ縺ｨ繝輔ぃ繧､繝ｫ蜈ｱ譛峨〒騾ｲ謐励ｒ蜿ｯ隕門喧縺吶ｋ
-- 繧ｿ繧ｹ繧ｯ邂｡逅・〒譛滄剞縺ｨ騾ｲ謐励ｒ邂｡逅・☆繧・- 蝨ｨ螳・腸蠅・→譎る俣邂｡逅・→邨ｱ蜷医☆繧・- 繝ｪ繝｢繝ｼ繝亥鵠蜒阪・莉慕ｵ・∩縺ｧ縲√メ繝ｼ繝縺ｮ謌先棡繧帝ｫ倥ａ繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Mesyuarat Berkala**: Adakan mesyuarat dalam talian secara berkala, kongsikan kemajuan dan isu ([cara menjalankan mesyuarat dalam talian](/ms/2026/12/09/iteration-107-home-office-communication/) juga boleh berguna).
+- **Perkongsian Fail dan Dokumen**: Integrasikan storan awan dan pengurusan dokumen, mudahkan perkongsian fail ([pengurusan data kerja di rumah](/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
+- **Pengurusan Tugas**: Manfaatkan alat pengurusan projek atau tugas, visualisasikan tugas dan tarikh jatuh tempo ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
 
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ譎ｮ蜿贋ｿ・ｲ髢｢騾｣莠区･ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (遒ｺ隱肴律: 2026-12-10)
+## Integrasi Persekitaran Rumah dan Kolaborasi Pasukan
+
+- **Persekitaran Rumah dan Kolaborasi**: Integrasi persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan kolaborasi pasukan untuk menyokong kolaborasi.
+- **Pengurusan Masa dan Kolaborasi**: Pengurusan masa ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan kolaborasi untuk kolaborasi yang berkesan.
+
+## Ringkasan
+
+- Komunikasi yang jelas dan pembahagian peranan untuk asas kolaborasi
+- Mesyuarat berkala dan perkongsian fail untuk visualisasi kemajuan
+- Pengurusan tugas untuk pengurusan tarikh jatuh tempo dan kemajuan
+- Integrasi persekitaran rumah dan pengurusan masa
+- Mekanisma kolaborasi jauh untuk meningkatkan hasil pasukan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/telework.html) (disemak: 2026-12-10)

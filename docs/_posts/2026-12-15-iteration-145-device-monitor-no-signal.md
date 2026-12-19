@@ -77,8 +77,6 @@ Windowsキー + Ctrl + Shift + Bでグラフィックドライバーをリセッ
 - 別のモニターとPCで試して、モニター側かPC側かを切り分ける
 - Windowsの拡張表示とドライバーのリセット、明るさと工場出荷時設定を確認し、直らなければ型番と症状を記録して相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows での外部モニター接続のトラブルシューティング」: [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (確認日: 2026-12-15)

@@ -62,8 +62,6 @@ affiliate_advertiser: "Amazon"
 - 障害物を避け、有線バックホールが使えるなら優先して検討する
 - 設置前と設置後を同じ条件で測り、変更は一度に一つだけ行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

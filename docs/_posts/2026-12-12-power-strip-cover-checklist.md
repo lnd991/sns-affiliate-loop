@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 届いたら空の状態で入れて、コードの出口と差し込み口の干渉を見る
 - 使ったあとは内側の熱とほこりを定期的に確かめ、熱がこもるときはカバーを外す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 表に問い、裏に答えを書き、タグで分野をそろえる
 - 1回に作る枚数を決め、作った後と数日後の見直しの日を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

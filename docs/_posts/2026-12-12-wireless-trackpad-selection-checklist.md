@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - クリック方式・サイズ・バッテリーは、持ち方と充電の手間を基準に、寸法と表記を比べる
 - 料金は付属品・保証・設定ソフトまで含めた総額で比べ、購入後は操作をひとつずつ試して確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

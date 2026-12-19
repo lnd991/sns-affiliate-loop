@@ -71,8 +71,6 @@ AIの要約をそのままカードにすると、読んでも思い出せませ
 - 見出し・数字・否定・条件を元の文章と照合し、原文に無い補足は区別する
 - 画面を閉じて自分の言葉で書き直し、見直し日と修正の基準を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Anthropic「Prompting best practices」: [ページ](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) (確認日: 2026-12-13)

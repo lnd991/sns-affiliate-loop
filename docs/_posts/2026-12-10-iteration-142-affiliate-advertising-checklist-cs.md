@@ -1,39 +1,67 @@
 ---
 layout: post
-title: "繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧定ｨ倅ｺ九↓蜈･繧後ｋ蜑阪・陦ｨ遉ｺ繝ｻ蜀・ｮｹ繝ｻ謠先声遒ｺ隱・
-description: "蜑ｯ讌ｭ繝ｻ蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ逋ｺ菫｡縺ｧ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧剃ｽｿ縺・→縺阪∝ｺ・相陦ｨ遉ｺ縲∽ｺ句ｮ溘→謗ｨ螂ｨ縺ｮ蛻・屬縲∵署謳ｺ譚｡莉ｶ縲∝・蜈ｸ縺ｨ遒ｺ隱肴律繧呈紛逅・☆繧九ら音螳壼膚蜩√・謗ｨ螂ｨ縺励↑縺・・
+title: "Kontrolní seznam před vložením afiliátní reklamy do článku — zobrazení, obsah, kontrola partnerství"
+description: "Při používání afiliátní reklamy v informačním projevu z práce z domova/podnikání uspořádáme zobrazení reklamy, oddělení faktů a doporučení, partnerství podmínky, zdroje a datumy ověření. Konkrétní produkty nedoporučujeme."
 category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%83%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 lang: cs
 permalink: /cs/2026/12/10/iteration-142-affiliate-advertising-checklist/
 ---
 
-[translation pending: cs]
+Affiliátní reklama je důležitá pro to, aby čtenář mohl samostatně a racionálně vybírat. V článku s reklamou oddělíme to, že je to reklama, fakta v potvrzeném rozsahu, základ doporučení, nepotvrzené podmínky. Zde uspořádáme pořadí ověření před publikací. Tento článek sám může obsahovat reklamu; v takovém případě oddělte reklamu a posouzení článku.
 
+## 1. Ukažte, že jde o reklamu, na snadno viditelném místě
 
-繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相縺ｯ縲∬ｪｭ閠・′閾ｪ荳ｻ逧・°縺､蜷育炊逧・↓驕ｸ縺ｹ繧狗憾諷九ｒ菫昴▽縺薙→縺碁㍾隕√〒縺吶りｨ倅ｺ九↓蠎・相縺後≠繧九％縺ｨ縲∽ｺ句ｮ溽｢ｺ隱阪〒縺阪◆遽・峇縲∵耳螂ｨ縺ｮ譬ｹ諡縲∵悴遒ｺ隱阪・譚｡莉ｶ繧貞・縺代※縺翫″縺ｾ縺吶ゅ％縺薙〒縺ｯ迚ｹ螳壹・蝠・刀繝ｻ繧ｵ繝ｼ繝薙せ繧呈耳螂ｨ縺帙★縲∝・髢句燕縺ｮ遒ｺ隱埼・ｒ謨ｴ逅・＠縺ｾ縺吶ゅ％縺ｮ險倅ｺ玖・菴薙↓繧ょｺ・相縺瑚｡ｨ遉ｺ縺輔ｌ繧句ｴ蜷医・縲√◎縺ｮ蠎・相縺ｨ險倅ｺ九・蛻､譁ｭ繧貞・縺代※隱ｭ繧薙〒縺上□縺輔＞縲・
-## 1. 蠎・相縺ｧ縺ゅｋ縺薙→繧偵∝・縺九ｊ繧・☆縺・ｽ咲ｽｮ縺ｧ遉ｺ縺・
-- 繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相縺悟性縺ｾ繧後ｋ險倅ｺ九〒縺ｯ縲√後％縺ｮ險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶ゅ阪↑縺ｩ縺ｨ陦ｨ遉ｺ縺吶ｋ縲ゅ悟ｺ・相縲阪悟ｮ｣莨昴阪後・繝ｭ繝｢繝ｼ繧ｷ繝ｧ繝ｳ縲阪訓R縲阪↑縺ｩ縲∽ｸ闊ｬ豸郁ｲｻ閠・↓縺ｨ縺｣縺ｦ莠区･ｭ閠・・陦ｨ遉ｺ縺縺ｨ蛻・°繧狗畑隱槭ｄ譁・ｫ縺御ｽｿ縺医ｋ縲・- 縺ｩ縺ｮ繝ｪ繝ｳ繧ｯ繧・ヰ繝翫・縺悟ｺ・相縺九∬ｨ倅ｺ区悽譁・→隕句・縺代ｉ繧後ｋ蠖｢縺ｫ縺吶ｋ縲り｡ｨ遉ｺ蜀・ｮｹ蜈ｨ菴薙°繧牙・縺九ｋ縺薙→縺碁㍾隕√〒縲∵枚蟄励・螟ｧ縺阪＆繧・牡縲・・鄂ｮ繧ら｢ｺ隱阪☆繧九・- 繝壹・繧ｸ蜀帝ｭ縺ｫ縺薙・繧ｵ繧､繝医・蠎・相繧貞茜逕ｨ縺励※縺・ｋ縺ｨ縺縺第嶌縺丞ｴ蜷医〒繧ゅ∝句挨縺ｮ險倅ｺ九ｄ謚慕ｨｿ繧定ｦ九◆譎らせ縺ｧ莠区･ｭ閠・・陦ｨ遉ｺ縺縺ｨ蛻・°繧九°繧堤｢ｺ隱阪☆繧九よｷｷ蜷後＆繧後ｋ縺翫◎繧後′縺ゅｋ荳驛ｨ縺ｫ縺ｯ縲∬ｿ代￥縺ｧ蠎・相荳ｻ縺九ｉ縺ｮ謠蝉ｾ帙ｄ萓晞ｼ縺縺ｨ遉ｺ縺吶・- 蠎・相荳ｻ縺ｮ萓晞ｼ繝ｻ謠蝉ｾ帙・蝣ｱ驟ｬ繝ｻ蟇ｾ萓｡繝ｻ邱ｨ髮・′縺ゅｋ謚慕ｨｿ繝ｻ繧ｳ繝｡繝ｳ繝医・繝ｬ繝薙Η繝ｼ縺ｯ縲∬・荳ｻ逧・↑縺雁ｮ｢讒倥・螢ｰ縺縺ｨ隱､隗｣縺輔○縺ｪ縺・ゅ御ｺ区･ｭ閠・・陦ｨ遉ｺ縲阪↓蠖薙◆繧句ｴ蜷医・譏守椚縺ｫ遉ｺ縺励√御ｺ区･ｭ閠・・陦ｨ遉ｺ縲阪°蜷ｦ縺九→縺ｯ蛻･縺ｫ縲∵署萓帙・萓晞ｼ繝ｻ蝣ｱ驟ｬ繝ｻ蟇ｾ萓｡繝ｻ邱ｨ髮・↑縺ｩ縺ｮ莠句ｮ溘ｒ髫縺輔↑縺・ら┌蜆滓署萓帙ｄ蜊倥↑繧区兜遞ｿ萓晞ｼ縺縺代〒縲∝ｸｸ縺ｫ蜷後§霑ｽ蜉陦ｨ遉ｺ縺悟ｿ・ｦ√↓縺ｪ繧九ｏ縺代〒縺ｯ縺ｪ縺・◆繧√，AA縺ｮ蜷・ｾ句､悶→蜿門ｼ募ｮ滓・縲、SP繝ｻ蠎・相荳ｻ縺ｮ隕冗ｴ・ｒ遒ｺ隱阪☆繧九・
-## 2. 莠句ｮ溘→謗ｨ螂ｨ繧貞・縺代∵ｹ諡縺ｮ縺ｪ縺・ｨｴ豎ゅｒ驕ｿ縺代ｋ
+- V článku s afiliátní reklamou uveďte „Tento článek obsahuje affiliateskou reklamu.“ nebo podobné. Použijte termíny jako „reklama“, „propagace“, „promo“, „PR“, které jsou pro spotřebitele zřetelné jako označení podnikatele.
+- Jasně oddělte, který odkaz/banner je reklama, od textu článku. Důležité je, že to vyplývá z celého obsahu; velikost písma, barva, umístění také ověřte.
+- Pokud na začátku stránky jen napíšete, že web používá reklamu, ověřte, zda u konkrétního článku/ příspěvku je poznatelné, že jde o zobrazování podnikatele. U rizikových částí uveďte blízko, že jde o poskytnutí/doporučení od inzerenta.
+- Příspěvky, komentáře, recenze na žádost/za odměnu/za provizi/za úpravu/úpravu od inzerenta nesmí předvádět jako spontánní hlasy zákazníků. Pokud jde o „zobrazení podnikatele“, uveďte to jasně, a oddělte to od toho, zda jde o „zobrazení podnikatele“; oddělte fakta o poskytnutí/žádosti/odměně/úplate/úpravě atd. Bezplatné poskytnutí nebo pouhá žádost o příspěvek nemusí vždy vyžadovat stejné dodatečné zobrazení, proto ověřte výjimky CAA a obchodní realitu, smlouvy ASP/inzerenta.
 
-- **蜆ｪ濶ｯ隱､隱・*: 蝠・刀繝ｻ繧ｵ繝ｼ繝薙せ縺ｮ蜩∬ｳｪ縲∬ｦ乗ｼ縺昴・莉悶・蜀・ｮｹ縺ｫ縺､縺・※縲・1)螳滄圀繧医ｊ繧り送縺励￥蜆ｪ濶ｯ縺ｧ縺ゅｋ縺ｨ遉ｺ縺呵｡ｨ遉ｺ縲∝処縺ｯ(2)莠句ｮ溘↓逶ｸ驕輔＠縺ｦ蜷檎ｨｮ繝ｻ鬘樔ｼｼ縺ｮ蝠・刀繝ｻ繧ｵ繝ｼ繝薙せ繧剃ｾ帷ｵｦ縺吶ｋ遶ｶ莠我ｺ区･ｭ閠・↓菫ゅｋ繧ゅ・繧医ｊ繧り送縺励￥蜆ｪ濶ｯ縺ｧ縺ゅｋ縺ｨ遉ｺ縺呵｡ｨ遉ｺ縺ｧ縲∽ｸ榊ｽ薙↓鬘ｧ螳｢繧定ｪ伜ｼ輔＠縲∽ｸ闊ｬ豸郁ｲｻ閠・・閾ｪ荳ｻ逧・°縺､蜷育炊逧・↑驕ｸ謚槭ｒ髦ｻ螳ｳ縺吶ｋ縺翫◎繧後′縺ゅｋ陦ｨ遉ｺ繧偵＠縺ｪ縺・・- **譛牙茜隱､隱・*: 萓｡譬ｼ縺昴・莉門叙蠑墓擅莉ｶ縺ｫ縺､縺・※縲・1)螳滄圀繧医ｊ繧ょ叙蠑慕嶌謇区婿縺ｫ闡励＠縺乗怏蛻ｩ縺ｧ縺ゅｋ縺ｨ隱､隱阪＆繧後ｋ陦ｨ遉ｺ縲∝処縺ｯ(2)遶ｶ莠我ｺ区･ｭ閠・↓菫ゅｋ繧ゅ・繧医ｊ繧ょ叙蠑慕嶌謇区婿縺ｫ闡励＠縺乗怏蛻ｩ縺ｧ縺ゅｋ縺ｨ隱､隱阪＆繧後ｋ陦ｨ遉ｺ縺ｧ縲∽ｸ榊ｽ薙↓鬘ｧ螳｢繧定ｪ伜ｼ輔＠縲∽ｸ闊ｬ豸郁ｲｻ閠・・閾ｪ荳ｻ逧・°縺､蜷育炊逧・↑驕ｸ謚槭ｒ髦ｻ螳ｳ縺吶ｋ縺翫◎繧後′縺ゅｋ陦ｨ遉ｺ繧偵＠縺ｪ縺・・- 縲梧怙鬮倥阪檎ｵｶ蟇ｾ縲阪悟ｿ・★縲阪碁剞螳壹阪檎┌譁吶阪瑚ｿ秘≡縲阪君o.1縲阪↑縺ｩ縺ｮ陦ｨ迴ｾ縺ｯ縲∝ｯｾ雎｡遽・峇縲∵ｯ碑ｼ・擅莉ｶ縲∬ｨｼ諡縲∵怏蜉ｹ譛滄剞縲∽ｾ句､悶ｒ遒ｺ隱阪〒縺阪ｋ蝣ｴ蜷医□縺台ｽｿ縺・よｹ諡縺後↑縺代ｌ縺ｰ譚｡莉ｶ莉倥″縺ｮ隱ｬ譏弱↓縺吶ｋ縺九∬ｨ倩ｿｰ繧偵ｄ繧√ｋ縲・- **No.1陦ｨ遉ｺ**縺ｯ縲√◎縺ｮNo.1縺ｮ遞ｮ鬘槭↓蠢懊§縺溷ｯｾ雎｡遽・峇縲∵ｯ碑ｼ・擅莉ｶ縲∬ｨｼ諡縲∫｢ｺ隱肴律譎らせ縲∵怏蜉ｹ譛滄剞縲∽ｾ句､悶ｒ遒ｺ隱阪〒縺阪ｋ蝣ｴ蜷医□縺台ｽｿ縺・・*No.1陦ｨ遉ｺ縺ｮ縺・■縲∫ｬｬ荳芽・・荳ｻ隕ｳ逧・ｩ穂ｾ｡繧呈欠讓吶→縺吶ｋNo.1陦ｨ遉ｺ**・井ｾ・ 鬘ｧ螳｢貅雜ｳ蠎ｦ No.1・峨〒縺ｯ縲∝粋逅・噪縺ｪ譬ｹ諡縺ｨ縺励※縲・1)豈碑ｼ・☆繧句膚蜩∫ｭ峨′驕ｩ蛻・↓驕ｸ螳壹＆繧後※縺・ｋ縺薙→縲・2)隱ｿ譟ｻ蟇ｾ雎｡閠・′驕ｩ蛻・↓驕ｸ螳壹＆繧後※縺・ｋ縺薙→縲・3)隱ｿ譟ｻ縺悟・蟷ｳ縺ｪ譁ｹ豕輔〒螳滓命縺輔ｌ縺ｦ縺・ｋ縺薙→縲・4)陦ｨ遉ｺ蜀・ｮｹ縺ｨ隱ｿ譟ｻ邨先棡縺碁←蛻・↓蟇ｾ蠢懊＠縺ｦ縺・ｋ縺薙→繧定ｿｽ蜉遒ｺ隱阪☆繧九・AA Q27縺ｮ4譚｡莉ｶ繧偵√☆縺ｹ縺ｦ縺ｮNo.1陦ｨ遉ｺ縺ｫ荳蠕矩←逕ｨ縺励↑縺・・- 莠句ｮ溘∫ｷｨ髮・・・蛻､譁ｭ縲∵耳螂ｨ縲∝ｺ・相荳ｻ縺ｮ險ｴ豎ゅ∵悴遒ｺ隱阪・諠・ｱ繧貞・縺代ｋ縲ょ倶ｺｺ縺ｮ菴ｿ逕ｨ菴馴ｨ薙ｄ隧穂ｾ｡繧偵∝ｮ滄圀縺ｫ遒ｺ隱阪＠縺ｦ縺・↑縺・膚蜩√∈縺ｮ隧穂ｾ｡縺ｫ霆｢逕ｨ縺励↑縺・・- 蝠・刀繝ｻ繧ｵ繝ｼ繝薙せ繧呈耳螂ｨ縺吶ｋ蝣ｴ蜷医・縲∬ｪｰ縺ｫ縲√←縺ｮ逕ｨ騾斐〒縲√←縺ｮ譚｡莉ｶ縺ｮ繧ゅ→縲√←縺ｮ譬ｹ諡縺ｨ遒ｺ隱肴律縺ｫ蝓ｺ縺･縺上°繧堤､ｺ縺吶ゅ☆縺ｹ縺ｦ縺ｮ隱ｭ閠・↓蜷医≧縺ｨ荳闊ｬ蛹悶＠縺ｪ縺・ょ膚蜩∝錐縲∝ｯｾ雎｡閠・∝慍蝓溘∫沿縲∵侭驥代∝ｮｹ驥上∵凾譛溘↑縺ｩ縺後★繧後ｋ蝣ｴ蜷医・霑ｽ蜉遒ｺ隱阪☆繧九・
-## 3. 謗ｲ霈芽ｨｱ蜿ｯ縺ｨ縺ｯ蛻･縺ｫ縲∝ｺ・相荳ｻ繝ｻ蝠・刀繝ｻ繝励Ο繧ｰ繝ｩ繝縺ｮ譚｡莉ｶ繧堤｢ｺ隱阪☆繧・
-縺薙％縺九ｉ縺ｯ縲∽ｸ願ｨ倥・譎ｯ蜩∬｡ｨ遉ｺ豕穂ｸ翫・陦ｨ遉ｺ隕丞宛縺ｨ縺ｯ蛻･縺ｮ縲∝ｺ・相驕狗畑繝ｻ螂醍ｴ・・蛟句挨繝励Ο繧ｰ繝ｩ繝譚｡莉ｶ縺ｮ遒ｺ隱阪〒縺吶ょ･醍ｴ・＆蜿阪ｄ蛻･豕穂ｸ翫・隕∽ｻｶ縺後≠繧句ｴ蜷医→縲∵悽繧ｵ繧､繝医・遒ｺ隱埼・岼繧偵，AA縺ｮ荳蠕区ｳ慕噪隕∽ｻｶ縺ｨ豺ｷ蜷後＠縺ｪ縺・ｈ縺・↓縺励∪縺吶・
-- 蠎・相荳ｻ縲∝膚蜩√・繧ｵ繝ｼ繝薙せ縲∝句挨繝励Ο繧ｰ繝ｩ繝縺ｮ謠先声繝ｻ謗ｲ霈画価隱阪′螳滄圀縺ｫ蠕励ｉ繧後※縺・ｋ縺九・°逕ｨ險倬鹸縺ｨ迴ｾ蝨ｨ縺ｮ邂｡逅・判髱｢縺ｧ遒ｺ隱阪☆繧九ゅし繧､繝域園譛芽・′縲瑚ｨｱ蜿ｯ貂医∩縲阪→莨昴∴繧九％縺ｨ縲∝ｺ・相邏譚舌′螻翫＞縺ｦ縺・ｋ縺薙→縲∬ｨ倅ｺ九∈縺ｮ繝・・繝樣←蜷医□縺代〒縺ｯ縲∵署謳ｺ譚｡莉ｶ縺ｮ遒ｺ隱阪ｒ莉｣譖ｿ縺励↑縺・・- 蠎・相荳ｻ縲、SP縲∝句挨繝励Ο繧ｰ繝ｩ繝縺ｮ隕冗ｴ・ｒ隱ｭ縺ｿ縲∝ｿ・ｦ∬｡ｨ遉ｺ縲∫ｦ∵ｭ｢陦ｨ迴ｾ縲√Μ繝ｳ繧ｯ繝ｻ逕ｻ蜒上・譚｡莉ｶ縲∵署萓帷ｴ譚舌・謾ｹ螟牙庄蜷ｦ縲∵・譫懈擅莉ｶ縲∵悄髯舌∝ｱ驟ｬ繝ｻ謾ｯ謇墓擅莉ｶ縲∝ｯｾ雎｡蝨ｰ蝓溘ｄ蟇ｾ雎｡閠・ｒ遒ｺ隱阪☆繧九・- 蠎・相繧定ｨ倅ｺ気TA繧・せ繝昴Φ繧ｵ繝ｼ譫縺ｫ鄂ｮ縺丞ｴ蜷医・縲∬ｨ倅ｺ九ユ繝ｼ繝槭→蝠・刀繝ｻ繧ｵ繝ｼ繝薙せ縺ｮ驕ｩ蜷医∬ｪｭ閠・↓縺ｨ縺｣縺ｦ縺ｮ逕ｨ騾斐√Μ繝ｳ繧ｯ蜈医′髢九￥縺薙→縲√Μ繝ｳ繧ｯ蜈医・蜀・ｮｹ縺ｨ隱ｬ譏弱′荳閾ｴ縺吶ｋ縺薙→縲∝ｺ・相縺ｧ縺ゅｋ縺薙→縺ｮ髢狗､ｺ繧堤｢ｺ隱阪☆繧九・- 蝣ｱ驟ｬ縺梧髪謇輔ｏ繧後ｋ縺薙→縺縺代ｒ蝠・刀繝ｻ繧ｵ繝ｼ繝薙せ驕ｸ螳壹ｄ謗ｨ螂ｨ縺ｮ譬ｹ諡縺ｫ縺帙★縲∬ｪｭ閠・・逕ｨ騾斐→荳谺｡雉・侭繧ら｢ｺ隱阪☆繧九ら｢ｺ隱阪〒縺阪↑縺・擅莉ｶ縺ｯ縲梧悴遒ｺ隱阪阪→縺励※谿九＠縲∵軸霈牙庄蜷ｦ繧・｡ｨ迴ｾ繧呈擅莉ｶ莉倥″縺ｫ縺吶ｋ縲・
-## 4. 蜃ｺ蜈ｸ繝ｻ遒ｺ隱肴律繝ｻ蜀咲｢ｺ隱阪・謗ｲ霈牙●豁｢繧呈ｮ九☆
+## 2. Oddělte fakta a doporučení, vyhýbejte se nadvládným tvrzení bez důkazů
 
-- 蝠・刀縲√し繝ｼ繝薙せ縲∵ｳ穂ｻ､縲∬ｦ冗ｴ・√く繝｣繝ｳ繝壹・繝ｳ縺ｫ髢｢縺吶ｋ荳ｻ蠑ｵ縺ｯ縲∝ｺ・相荳ｻ縺ｾ縺溘・蜈ｬ逧・ｩ滄未縺ｪ縺ｩ縺ｮ荳谺｡雉・侭縺ｮURL繧堤､ｺ縺励∫｢ｺ隱肴律繧・`YYYY-MM-DD` 蠖｢蠑上〒谿九☆縲ょ・蜈ｸ縺ｮ繧ｿ繧､繝医Ν縺ｨ縲√◎縺ｮ蜃ｺ蜈ｸ縺ｧ菴輔′遒ｺ隱阪〒縺阪◆縺九ｒ蛻・￠繧九・- 莠句ｮ溘∵耳螂ｨ縲∵悴遒ｺ隱阪ｒ豺ｷ縺懊↑縺・よ侭驥代∝惠蠎ｫ縲√く繝｣繝ｳ繝壹・繝ｳ縲∵署謳ｺ譚｡莉ｶ縲∵・譫懈擅莉ｶ縲√Μ繝ｳ繧ｯ蜈医↑縺ｩ螟牙喧縺励ｄ縺吶＞莠矩・・縲∫｢ｺ隱肴律譎らせ縺縺ｨ譏守､ｺ縺励∝ｿ・ｦ√↓蠢懊§縺ｦ蜀咲｢ｺ隱阪☆繧九・- 謗ｲ霈芽ｨｱ蜿ｯ縺ｮ謦､蝗槭√・繝ｭ繧ｰ繝ｩ繝邨ゆｺ・√Μ繝ｳ繧ｯ蜈医・謠蝉ｾ帶擅莉ｶ縺ｮ螟画峩縲∽ｺ句ｮ溘→縺ｮ荳堺ｸ閾ｴ縲∝ｿ・ｦ∬｡ｨ遉ｺ縺ｮ荳榊ｙ縲・←蜷域ｧ縺ｮ蝟ｪ螟ｱ縺悟・縺九▲縺溷ｴ蜷医・縲∝ｺ・相縺ｨ隧ｲ蠖楢｡ｨ迴ｾ繧呈ｭ｢繧√∝・蜈ｸ繧・｡ｨ遉ｺ繧剃ｿｮ豁｣縺吶ｋ縲ょ●豁｢譚｡莉ｶ縺ｯ險倅ｺ句・縺ｫ繧る°逕ｨ險倬鹸縺ｫ繧よｮ九☆縲・- **GA4縺ｮ `affiliate_click`**: 蠎・相繝ｪ繝ｳ繧ｯ縺ｮ繧ｯ繝ｪ繝・け縺ｮ縺ｿ縲りｳｼ蜈･繝ｻ逕ｳ霎ｼ縺ｿCV縲∫｢ｺ螳壽・譫懊∫｢ｺ螳壼庶逶翫ｒ遉ｺ縺輔↑縺・・- **雉ｼ蜈･繝ｻ逕ｳ霎ｼ縺ｿCV**: 雉ｼ蜈･繝ｻ逕ｳ霎ｼ縺ｿ縺ｮ遒ｺ螳壹う繝吶Φ繝医ｒ蛻･騾皮｢ｺ隱阪☆繧九Ａaffiliate_click` 縺九ｉ縺ｯ謗ｨ螳壹＠縺ｪ縺・・A4縺ｫ雉ｼ蜈･繝ｻ逕ｳ霎ｼ縺ｿ縺ｮ蛻･繧､繝吶Φ繝医′辟｡縺・％縺ｨ繧偵∝ｮ溽ｸｾ縺・縺縺ｨ陦ｨ遉ｺ縺帙★縲梧悴遒ｺ隱阪阪→蛻・￠繧九・- **繝阪ャ繝医Ρ繝ｼ繧ｯ遒ｺ螳壽・譫懊・遒ｺ螳壼庶逶・*: A8遲峨〒遒ｺ螳壽・譫懊∬ｩｲ蠖薙☆繧句ｴ蜷医・遒ｺ螳壼ｱ驟ｬ繝ｻ蜿守寢鬘阪ｒ蛻･騾皮｢ｺ隱阪☆繧九ゅけ繝ｪ繝・け謨ｰ縲；A4縺ｮ繧ｯ繝ｪ繝・け縲∬ｳｼ蜈･繝ｻ逕ｳ霎ｼ縺ｿCV縲∫｢ｺ螳壽・譫懊°繧牙庶逶翫ｒ謗ｨ螳壹＠縺ｪ縺・ら｢ｺ螳壽・譫懊→遒ｺ螳壼庶逶翫ｒ豺ｷ蜷後＠縺ｪ縺・・- **A8 checks**: A8邂｡逅・判髱｢縺ｧ謠先声謇ｿ隱阪∝ｿ・ｦ∬｡ｨ遉ｺ縲∫ｦ∵ｭ｢陦ｨ迴ｾ縲∵・譫懈擅莉ｶ縲∝ｱ驟ｬ繝ｻ謾ｯ謇墓擅莉ｶ縲∝ｯｾ雎｡閠・・蟇ｾ雎｡蝨ｰ蝓溘√け繝ｪ繝・け縲∫｢ｺ螳壽・譫懊∫｢ｺ螳壼庶逶翫∵悄髢薙・繧ｿ繧､繝繧ｾ繝ｼ繝ｳ縲∵悴遒ｺ隱堺ｺ矩・ｒ遒ｺ隱阪＠縲；A4縺ｨ縺ｯ蛻･髮・ｨ医☆繧九ゅい繧ｫ繧ｦ繝ｳ繝医↓繧｢繧ｯ繧ｻ繧ｹ縺ｧ縺阪↑縺・焚蛟､縺ｯ縲梧悴遒ｺ隱阪阪・
-## 縺ｾ縺ｨ繧・
-1. 繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相縺悟性縺ｾ繧後ｋ縺薙→縺ｨ縲√←縺薙′蠎・相縺九ｒ蛻・°繧翫ｄ縺吶￥遉ｺ縺吶・2. 莠句ｮ溘∵耳螂ｨ縲∝ｺ・相荳ｻ縺ｮ險ｴ豎ゅ∵悴遒ｺ隱阪ｒ蛻・￠縲∵ｹ諡縺ｮ縺ｪ縺・━濶ｯ繝ｻ譛牙茜陦ｨ迴ｾ繧帝∩縺代ｋ縲・3. 蠎・相荳ｻ繝ｻ蝠・刀繝ｻ繝励Ο繧ｰ繝ｩ繝縺ｮ謇ｿ隱阪→縲、SP繝ｻ蠎・相荳ｻ繝ｻ蛟句挨繝励Ο繧ｰ繝ｩ繝縺ｮ譚｡莉ｶ繧貞挨縺ｫ遒ｺ隱阪☆繧九・4. 荳谺｡雉・侭縲∫｢ｺ隱肴律縲∝・遒ｺ隱阪∵軸霈牙●豁｢譚｡莉ｶ繧呈ｮ九＠縲∝､牙喧縺励ｄ縺吶＞蜀・ｮｹ繧貞ｮ壽悄逧・↓隕狗峩縺吶・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Omylné představení kvality**: u produktu/služby o kvalitě, specifikaci atd. (1) zobrazení, že je výrazně lepší než ve skutečnosti, anebo (2) zobrazení, že je výrazně lepší než u konkurenta nabízejícího podobný produkt/službu, za které se nedá odůvodnit přesvědčit zákazníky a bránit jejich samostatnou racionální volbu.
+- **Omylné představení výhodnosti**: u ceny a dalších obchodních podmínek (1) zobrazení, že je pro protistranu výrazně výhodnější než ve skutečnosti, anebo (2) zobrazení, že je výrazně výhodnější než u konkurenta, za které se nedá odůvodnit přesvědčit zákazníky a bránit jejich samostatnou racionální volbu.
+- Výrazy „nejlepší“, „absolutně“, „zaručeně“, „omezené“, „zdarma“, „vrácení peněz“, „No.1“ atd. používejte jen tehdy, když lze ověřit rozsah srovnání, podmínky srovnání, důkazy, lhůtu platnosti, výjimky. Bez důkazů používejte podmíněné vysvětlení nebo text vynechejte.
+- **Zobrazení „No.1“** používejte jen tehdy, když lze ověřit druh No.1, rozsah srovnání, podmínky srovnání, důkazy, datum ověření, platnost, výjimky. **Zobrazení „No.1“, kde ukazatelem je subjektivní hodnocení třetích stran** (např. spokojenost zákazníků No.1) vyžaduje jako racionální základ: (1) srovnávané produkty jsou vhodně vybrány, (2) respondenti jsou vhodně vybráni, (3) průzkum byl proveden spravedlivým způsobem, (4) zobrazený obsah a výsledky průzkumu odpovídají. 4 podmínky CAA Q27 se nevztahují jednotně na všechna zobrazení „No.1“.
+- Rozdělte fakta, redakční úsudek, doporučení, prosazení inzerenta, neověřené informace. Osobní zkušenost a hodnocení nepřenášejte na hodnocení produktu, který jste neověřili.
+- Při doporučení produktu/služby uveďte: komu, k jakému účelu, za jakých podmínek, na jakém základu a ověřovacím datu. Negeneralizujte, že to platí pro všechny čtenáře. Název produktu, cílová skupina, region, verze, poplatek, kapacita, termín atd. — při posunu ověřte znovu.
 
-- 豸郁ｲｻ閠・ｺ√御ｻ､蜥・蟷ｴ10譛・譌･縺九ｉ繧ｹ繝・Ν繧ｹ繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ縺ｯ譎ｯ蜩∬｡ｨ遉ｺ豕暮＆蜿阪→縺ｪ繧翫∪縺吶ゅ・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (遒ｺ隱肴律: 2026-12-10)
-- 豸郁ｲｻ閠・ｺ√後せ繝・Ν繧ｹ繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ縺ｫ髢｢縺吶ｋQ&A縲・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (遒ｺ隱肴律: 2026-12-10)
-- 豸郁ｲｻ閠・ｺ√瑚｡ｨ遉ｺ隕丞宛縺ｮ讎りｦ√・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (遒ｺ隱肴律: 2026-12-10)
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕輔・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-10)
+## 3. Odděleně od povolení k publikování ověřte inzerenta, produkt, podmínky programu
+
+Odtud jde o ověření podmínek provozu reklamy/smlouvy/individuálního programu, které je odlišné od výše uvedených regulací景品表示法. Nesmíme zaměňovat porušení smlouvy nebo požadavky jiného zákona s položkami kontroly na této stránce a CAA jednotnými právními požadavky.
+
+- Zda inzerent, produkt/služba, individuální program partnerství/schválení k publikování jsou skutečně získány, ověřte v provozních záznamích a v aktuálním správcovém rozhraní. To, že vlastník webu prohlásí „povoleno“, a že reklamní materiály dorazily, a že článek je tématicky vhodný, nenahrazuje ověření podmínek partnerství.
+- Čtěte pravidla inzerenta, ASP, individuálního programu a ověřte: povinné zobrazení, zakázané výrazy, podmínky odkazu/obrázku, povolené úpravy materiálu, podmínky výsledku, lhůta, odměna/platba, cílová oblast/cílová skupina.
+- Při umístění reklamy do článku CTA nebo sponzorovaného rámečku ověřte: shodu tématu článku a produktu/služby, užitečnost pro čtenáře, zda se odkaz otevírá, zda se cíl odkazu a popis shodují, zda je zřejmé, že jde o reklamu.
+- Nespoléhejte se jen na to, že se zaplatí provize, jako na základ výběru produktu/služby a doporučení; ověřte užitek pro čtenáře i primární zdroje. Nepotvrzené podmínky nechte jako „nepotvrzené“ a rozhodnutí o publikaci/vyjádření učiněte podmíněným.
+
+## 4. Zdroj, datum ověření, znovu ověření, zastavení publikace
+
+- Tvrdění o produktech, službách, zákonech, pravidlech, kampaních podpořte URL primárního zdroje (inzerent nebo veřejná ústava) a datum ověření ve formátu `YYYY-MM-DD`. Oddělte název zdroje a to, co se v něm ověřilo.
+- Fakta, doporučení, neověřené informace nemíchejte. Cena, zásoby, kampaň, podmínky partnerství, podmínky výsledku, odkazy atd. — snadno se měnící položky jasně označte jako stav k datu ověření a v případě potřeby znovu ověřte.
+- Zrušení povolení k publikování, konec programu, změna cíle odkazu/podmínek poskytnutí, rozpor s fakty, chybějící povinné zobrazení, ztráta shody — v takovém případě reklamu i dotyčný výraz zastavíte, zdroje a zobrazení opravíte. Podmínky zastavení uložte do článku i do provozních záznamů.
+- **GA4 `affiliate_click`**: jen kliknutí na reklamní odkaz. Není odvozováno nákup/přihlášení CV, potvrzený výsledek, potvrzený zisk.
+- **Nákup/přihlášení CV**: potvrzenou událost nákupu/přihlášení ověřte samostatně. Z `affiliate_click` neodvozujte. Když v GA4 není samostatná událost nákupu/přihlášení, neukazujte 0 jako reálnou hodnotu, ale „nepotvrzeno“.
+- **Síťově potvrzený výsledek/zisk**: v A8 atd. potvrzený výsledek, v suité potvrzenou odměnu/zisk extra ověřte. Kliknutí, GA4 kliknutí, nákup/přihlášení CV, potvrzený výsledek — nezodpovídáte zisku z potvrzeného výsledku. Potvrzený výsledek a potvrzený zisk nemíchejte.
+- **A8 kontroly**: v A8 správě ověříte schválení partnerství, povinná zobrazení, zakázané výrazy, podmínky výsledku, odměnu/platbu, cíl/cíl. oblast, kliknutí, potvrzený výsledek, potvrzený zisk, období/časové pásmo, nepotvrzené položky, a ověříte odděleně od GA4. Hodnoty nepřístupné pro účet jsou „nepotvrzené“.
+
+## Shrnutí
+
+1. Zobrazte, že obsahuje afiliátní reklamu a kde je reklama, jasně.
+2. Rozdělte fakta, doporučení, prosazení inzerenta, neověřené, vyhýbejte se nadvládným kvalitním/výhodným výrazům bez důkazů.
+3. Schválení inzerenta/produktu/programu a podmínek ASP/inzerenta/individuálního programu ověřte zvlášť.
+5. Primární zdroj, datum ověření, znovu ověření, podmínky zastavení uložte, snadno se měnící obsah pravidelně přehodnocujte.
+
+Tento článek obsahuje affiliateskou reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Od 1. 10. 2025 je skrytý marketing porušením zákona o zobrazování reklamy“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (zkontrolováno: 2026-12-10)
+- Úřad pro ochranu spotřebitele „Q&A ke skrytému marketingu“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (zkontrolováno: 2026-12-10)
+- Úřad pro ochranu spotřebitele „Přehled regulací zobrazování“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (zkontrolováno: 2026-12-10)
+- Úřad pro ochranu spotřebitele „Zákon o zobrazování reklamy“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-10)

@@ -36,8 +36,6 @@ affiliate_advertiser: "bookrun"
 - 回答期限を明示し、決まった日時を参加者へ確定連絡する
 - 変更や中止の場合は早めに連絡し、新しい候補日時を提示する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

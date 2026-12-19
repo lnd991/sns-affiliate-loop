@@ -71,8 +71,6 @@ Windowsでは、管理者権限のコマンドプロンプトで `ipconfig /rele
 
 あわせて読みたい: [名前解決ができないときの切り分け — DNSから順に確認する](/sns-affiliate-loop/2026/12/15/dns-not-resolving/)、[夜に回線が遅くなるときの切り分け — 有線とWi-Fiを比べる](/sns-affiliate-loop/2026/12/15/evening-internet-slow/), [IPアドレスの競合が疑われるときの確認 — 同じ番号が重なっていないか見る](/sns-affiliate-loop/2026/12/15/ip-address-conflict/), [モバイルルーターの再接続が頻発するときの切り分け手順](/sns-affiliate-loop/2026/12/15/mobile-router-reconnects/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Fix Wi-Fi connection issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c) (確認日: 2026-12-15)

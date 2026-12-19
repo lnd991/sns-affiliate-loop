@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 封をする前に、書類が折れていないか、糊しろが足りるかを見る
 - 窓付きは宛名の位置を確かめ、書き損じたら次は位置を先に決めて書く
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

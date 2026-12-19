@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 風量は数字だけで決めず、ノートPCの吸気口・排気口の位置と風の向きが合うかを見る
 - 購入後は、振動・動作音・排気口のふさがり・天板のたわみを確かめ、合わなければ位置や電源を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

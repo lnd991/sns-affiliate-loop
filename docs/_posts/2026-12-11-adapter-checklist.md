@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は、接続先の端子へ正しく接続できているか確認する
 - 接続しにくい場合は、つなぎ直して接続方法を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

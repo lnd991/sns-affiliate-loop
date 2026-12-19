@@ -65,8 +65,6 @@ AIで画像の説明文を作るときは、きれいな文よりも「重要な
 
 文章の直し方は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Accessibility help & learning」: [ページ](https://support.microsoft.com/en-us/accessibility) (確認日: 2026-12-15)

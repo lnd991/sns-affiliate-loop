@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 用語と説明の向きを全カードで揃え、例は1つに絞る
 - 紛らわしい用語は分けるか違いを書き、使った後の誤りをもとに見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -75,8 +75,6 @@ SSMのアプリは通常INCLUDE(S)で参加するため、クエリの送信元�
 - MLDv1クエリアの混在は互換モードでSSMを崩すため、バージョンも確認する
 - 変更前の値を記録し、一つずつ戻してから再生を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

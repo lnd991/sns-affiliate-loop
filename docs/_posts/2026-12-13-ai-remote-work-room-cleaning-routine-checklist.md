@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50202-ai-remote-work-room-cleaning-routine-checklist.svg
 translation_key: ai-remote-work-room-cleaning-routine-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%83%E9%99%A4%E6%A9%9F&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 掃除は一度に全部やろうとすると続きません。汚れる場所と頻度を記録し、短い時間で終わる順番を決めると、仕事の合間にも回せます。ほこりやカビで体調が悪いときは換気をし、症状が続くなら医師に相談してください。
 
@@ -127,8 +123,6 @@ affiliate_advertiser: "Amazon"
 - 5分・10分で区切る
 - 家族の分担を決める
 - AIには氏名・病名・間取りの写真を入れない
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

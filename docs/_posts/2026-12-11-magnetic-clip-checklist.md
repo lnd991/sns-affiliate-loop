@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は金属の面に貼り、はさんだ物がずれずに支えられるかを確認する
 - 傾く場合ははさむ厚みを、外しにくい場合は滑らせて外す手順を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

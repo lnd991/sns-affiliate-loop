@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 下段に置く場合は棚の耐荷重と安定性を、床置きなら脚の広さと転倒しにくさを確かめる
 - 設置後は低音での揺れと放熱板の熱を見て、問題があれば防振材の位置やすき間を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

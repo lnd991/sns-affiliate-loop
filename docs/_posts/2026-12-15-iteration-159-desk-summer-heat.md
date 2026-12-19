@@ -66,8 +66,6 @@ Appleは、Macノートブックを周辺温度10〜35℃、相対湿度0〜95%�
 
 あわせて読みたい: [ケーブルに引っ掛けて落とさない配線の工夫 — 余裕と固定の順に整える](/sns-affiliate-loop/2026/12/15/cable-fall-prevention/)、[換気不足で眠くなるときの対策 — 空気の入れ替えから整える](/sns-affiliate-loop/2026/12/15/ventilation-drowsiness/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「Macノートブックの動作時温度を適正範囲に保つ」: [ページ](https://support.apple.com/ja-jp/102336) (確認日: 2026-12-15)

@@ -70,8 +70,6 @@ OSHA のキーボードの資料は、椅子の高さと作業面の高さを調
 
 あわせて読みたい: [キーボードトレーの掃除と手入れ — ほこり・レール・高さを順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-tray-cleaning/)、[キーボードトレーを長持ちさせる — 固定・可動部・清掃の順に点検する](/sns-affiliate-loop/2026/12/15/keyboard-tray-long-life/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool: Keyboards」: [ページ](https://www.osha.gov/etools/computer-workstations/components/keyboards) (確認日: 2026-12-15)

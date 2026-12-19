@@ -44,8 +44,6 @@ Webサイト制作、デザイン、ライティング、動画制作などを�
 - 依頼文には条件を簡潔に書き、表示と実際の条件に食い違いがないか確認する
 - 進行中は節目ごとに確認し、追加作業は費用と納期への影響を確認してから依頼する
 
-この記事にはアフィリエイト広告を含みます。
-
 あわせて読みたい: [納期が遅れそうなときの連絡 — 早めに伝え、選択肢を出す手順](/sns-affiliate-loop/2026/12/15/iteration-176-business-delay-contact/)、[消費税を請求するときの表示 — 税率ごとの区分と端数処理の整え方](/sns-affiliate-loop/2026/12/15/iteration-174-business-consumption-tax-billing/)、[仕事を断るときの伝え方 — 結論・理由・代替案・お礼の順で書く](/sns-affiliate-loop/2026/12/15/iteration-170-business-decline-work/)
 
 ## 参考資料

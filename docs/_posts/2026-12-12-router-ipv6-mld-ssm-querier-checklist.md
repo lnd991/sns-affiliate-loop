@@ -64,8 +64,6 @@ SSMでは離脱が遅れると不要な（S,G）転送が残るため、設定�
 - QRVは0〜7で、0は未指定。大きいほどMALIが延び離脱の反映が遅れる
 - MLDv1クエリアが混在すると互換モードになり、SSMの送信元情報が失われる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

@@ -72,8 +72,6 @@ Windowsの「設定 > ネットワークとインターネット」で接続の�
 
 あわせて読みたい: [光回線のセキュリティ確認 — ONU・接続情報・契約を順に点検する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、[VPNのセキュリティ確認 — 守れる範囲・認証・通信の漏れ・更新を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-security-check/), [ONUのセキュリティ確認 — 設置場所・設定画面・接続情報を順に点検する](/sns-affiliate-loop/2026/12/15/onu-security-check/)、[Wi-Fi中継機のセキュリティ確認 — 管理画面・暗号化・動作モードを順に点検する](/sns-affiliate-loop/2026/12/15/repeater-security-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「テレワークにおけるセキュリティ確保」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/telework/) (確認日: 2026-12-15)

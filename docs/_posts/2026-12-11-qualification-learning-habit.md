@@ -36,8 +36,6 @@ affiliate_advertiser: "オンスク.JP"
 - 学習後は進んだ範囲を記録し、次に学習する範囲を選ぶ
 - 学習対象が変わる場合は、教材の範囲を確認してから切り替える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

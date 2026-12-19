@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 送る前に、宛先と期限の記入、数量と単価の突き合わせ、合計の計算を見直す
 - 期限を過ぎた見積書は使い回さず、再発行するかどうかを決める
 
-この記事にはアフィリエイト広告を含みます。
-
 あわせて読みたい: [見積書の有効期限の伝え方 — 期限と条件を書面でそろえる](/sns-affiliate-loop/2026/12/15/estimate-validity-period/), [見積書を送った後の連絡の確認 — 回答を待つ期間と次の連絡を決める](/sns-affiliate-loop/2026/12/15/estimate-followup-check/)
 
 ## 参考資料

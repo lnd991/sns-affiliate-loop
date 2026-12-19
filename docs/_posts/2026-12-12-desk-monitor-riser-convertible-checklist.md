@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重はモニターと上に置く物、下にしまう物を合わせて考える
 - 届いたら空の状態で切替と開け閉めを試し、物を入れたあとも安定を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

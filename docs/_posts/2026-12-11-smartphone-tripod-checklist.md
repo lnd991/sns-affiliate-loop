@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は置きたい場所に設置できるかと、必要な高さや角度に調整できるか確認する
 - ぐらつく場合は、置き場所や脚の開き方を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

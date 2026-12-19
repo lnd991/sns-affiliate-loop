@@ -56,8 +56,6 @@ WireGuardでトンネルを張れていても、DNSの問い合わせだけが�
 - 接続前後で端末のDNSの値、`nslookup` の応答元、IPv6の名前解決、漏えいテストを順に比べる
 - 防ぐ設定を入れたあとも、回線や機器の変更のたびに同じ手順で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

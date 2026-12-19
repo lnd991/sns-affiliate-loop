@@ -75,8 +75,6 @@ affiliate_advertiser: "オフィスコム"
 - 耐荷重を守り、重い物は下に置く
 - 壁から離し、固定とキャスターを点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - サンワサプライ「RAC-EC36N スタンダードラック」: [ページ](https://www.sanwa.co.jp/product/syohin?code=RAC-EC36N) (確認日: 2026-12-15)

@@ -78,8 +78,6 @@ DNSは、問い合わせを代行するリゾルバーと、ドメインの情�
 - 変更は一つずつ行い、キャッシュ消去と名前・IPの両方での確認をセットにする
 - 問題があれば元の値に戻し、変更日・値・理由を更新する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google for Developers「Get Started | Public DNS」: [ページ](https://developers.google.com/speed/public-dns/docs/using) (確認日: 2026-12-15)

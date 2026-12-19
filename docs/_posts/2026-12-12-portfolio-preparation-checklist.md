@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 公開後は、リンク切れ、表示、フォームの送信テストを行い、届く場所まで確認する
 - 事例を足したら、一覧と古い数字を見直し、問い合わせの記録から次の改善を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -78,8 +78,6 @@ FloortexのAFS-TEX向け手入れガイドは、家具や重い物でマット�
 
 チェアマット全体の選び方と手入れは[チェアマットを長持ちさせる](/sns-affiliate-loop/2026/12/15/chair-mat-long-life/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Floortex「Floortex Chair Mats」: [ページ](https://www.floortex.com/usa-chair-mats) (確認日: 2026-12-15)

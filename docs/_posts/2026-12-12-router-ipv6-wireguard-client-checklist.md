@@ -40,8 +40,6 @@ IPv6アドレスは再起動で変わります。名前でEndpointを指定し�
 - Endpointは `[IPv6アドレス]:ポート` で書き、AllowedIPs とDNSを決める
 - ハンドシェイクと通信量を確かめ、変更前の設定と戻し手順を用意する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -67,8 +67,6 @@ iPhoneでは、ネットワークの詳細画面で「自動接続」をオフ�
 
 あわせて読みたい: [スマホのWi-Fi設定を見直す — 保存ネットワーク・自動接続・プライベートアドレス](/sns-affiliate-loop/2026/12/15/smartphone-wifi-settings-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN(Wi-Fi)の安全な利用(セキュリティ確保)について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

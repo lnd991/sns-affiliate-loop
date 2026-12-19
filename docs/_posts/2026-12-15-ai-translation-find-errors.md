@@ -78,8 +78,6 @@ MQM は翻訳品質を評価するための枠組みで、誤りを7つの大き
 
 あわせて読みたい: [AI議事録の間違いを見つける — 決定・数字・名前・否定を原文と照合する手順](/sns-affiliate-loop/2026/12/15/ai-minutes-find-errors/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - MQM Council「The MQM Error Typology」: [ページ](https://themqm.org/mqm-pillars/typology/) (確認日: 2026-12-15)

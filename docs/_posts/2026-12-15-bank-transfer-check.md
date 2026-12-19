@@ -56,8 +56,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 請求書の確認は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、入金の催促は[入金督促の電話](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)、契約まわりの確認は[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 全国銀行協会「金融犯罪に遭った場合のご相談・連絡先」: [ページ](https://www.zenginkyo.or.jp/hanzai/information/) (確認日: 2026-12-15)

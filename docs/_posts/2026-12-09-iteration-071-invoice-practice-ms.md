@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Bil dan Sistem Inbois — Senarai Semak Amalan untuk Pekerja Bebas"
-description: "Selepas 1 Oktober 2023, sistem inbois cukai penjualan bermula, dan menggunakan potongan cukai pembelian memerlukan penyimpanan bil. Kami mengatur perkara yang perlu dinyatakan dalam bil dan cara penyimpanan."
+title: "Invois dan Sistem Invois — Senarai Semak Praktikal untuk Freelancer"
+description: "Mula Oktober 2023, sistem invois Cukai Perkhidmatan bermula, dan untuk menggunakan potongan cukai input, penyimpanan invois adalah syarat. Kami menyusun butiran yang diperlukan pada invois dan cara penyimpanan."
 category: business
 translation_key: iteration-071-invoice-practice
 date: 2026-12-09 00:00:00 +0900
@@ -13,52 +13,52 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-071-invoice-practice/
 ---
 
-Apabila pekerja bebas meluarkan dan menerima bil, ini adalah masa untuk memastikan kesesuaian dengan sistem inbois. Selepas 1 Oktober 2023, sistem inbois cukai penjualan bermula.
+Apabila freelancer mula mengeluarkan dan menerima invois, inilah masanya untuk mengesahkan persediaan sistem invois. Pada 1 Oktober 2023, sistem invois Cukai Perkhidmatan bermula.
 
-## Mengapa inbois diperlukan
+## Mengapa Invois Diperlukan
 
-Jika menggunakan potongan cukai pembelian untuk jualan atau perbelanjaan, jumlah cukai dihitung dengan menolak cukai dibeli dari cukai yang diterima pada masa jualan. Syarat bagi potongan ini ialah bil atau resit seperti inbois disimpan. Jika tiada inbois, prinsipnya potongan cukai pembelian tidak diberikan. Jika menggunakan sistem cukai ringan atau pengecualian 2% dan 3%, potongan boleh diterima walaupun tanpa inbois.
+Apabila menggunakan potongan cukai input dalam jualan atau perbelanjaan, amaun cukai dikira dengan menolak cukai perkhidmatan yang dibayar semasa pembelian daripada cukai perkhidmatan yang diterima semasa jualan. Potongan ini bersyarat invois atau resit dll. disimpan sebagai invois. Tanpa invois, potongan cukai input tidak boleh diterima pada prinsipnya. Dalam kes sistem cukai mudah atau pengecualian khas 2%/3%, potongan boleh diterima walaupun tiada invois.
 
-## Perkara yang Perlu Dinyatakan dalam Bil
+## Butiran Yang Diperlukan Pada Invois
 
-Inbois memerlukan perkara berikut dinyatakan:
+Dalam invois, butiran berikut perlu dicatatkan.
 
-1. Nama atau syarikat penerima inbois
-2. Nama atau syarikat jualan (syarikat sendiri) dan nombor pendaftaran pengeluar inbois
+1. Nama atau syarikat pihak yang menerima invois
+2. Nama atau syarikat penjual (perniagaan sendiri) dan nombor pendaftaran pengeluarkan invois
 3. Tarikh transaksi
-4. Kandungan transaksi (isyarat barang yang menjadi subjek kadar dikurangkan)
-5. Jumbal garis harga bagi setiap kadar cukai dan jumlah cukai
+5. Kandungan transaksi (sama ada barang kadar cukai rendah)
+5. Jumlah balasan dan amaun cukai perkhidmatan bagi setiap kadar cukai
 
-## Inbois Ringan dan Cara Penyimpanan
+## Invois Mudah dan Pemikiran Penyimpanan
 
-Jika menjual kepada ramai pembeli, inbois ringan boleh dikeluarkan. Penerima boleh dihilangkan, dan jika salah satu daripada kadar cukai atau jumlah cukai dinyatakan, penyata jumlah cukai tidak perlu dinyatakan. Untuk transaksi individual, siapkan bil yang mencatatkan jumlah cukai yang tepat bagi setiap kadar.
+Dalam jualan kepada pembeli yang tidak spesifik secara besar-besaran, invois mudah boleh dikeluarkan. Penerima boleh dilikati, hanya perlu mencatatkan kadar cukai atau amaun cukai, dan pencatatan amaun cukai perkhidmatan dll. tidak diperlukan. Dalam transaksi individu, sediakan invois dengan amaun cukai perkhidmatan yang tepat bagi setiap kadar cukai.
 
-## Prosedur Perniagaan Terkait
+## Prosedur Permulaan Perniagaan dan Penyata Cukai Berkaitan
 
-Jika perniagaan peribadi melibatkan transaksi dengan bil, prosedur tambahan seperti pendaftaran permulaan perniagaan baru atau permohonan kelulusan pengisytiharan biru mungkin diperlukan.
+Apabila menjalankan perniagaan dengan invois, prosedur seperti pemberitahuan permulaan perniagaan baharu atau permohonan kelulusan penyata cukai biru mungkin diperlukan secara berasingan.
 
-## Langkah Semakan Penerbitan dan Penyimpanan
+## Prosedur Pengesahan Pada Penerbitan dan Penyimpanan
 
-Sebelum penerbitan dan penyimpanan, semak dalam susunan berikut:
+Sebelum penerbitan dan penyimpanan, semak mengikut tertib berikut.
 
-1. Sama ada nama penerima atau syarikat dan nombor pendaftaran tidak ada yang terlepas
-2. Sama ada tarikh dan kandungan transaksi sepadan dengan transaksi sebenar
-3. Untuk setiap kadar cukai, jumalah garis harga dan jumlah cukai dinyatakan berasingan
-4. Simpan salinan bil yang dikeluarkan dan simpan bil yang diterima juga
-5. Sama ada potongan boleh diterima atau pengecualian digunakan, semak dengan maklumat Lembaga Hasil Dalam Negeri bagi setiap bentuk transaksi
+1. Sama ada nama atau syarikat rakan niaga dan nombor pendaftaran tidak terlepas
+2. Sama ada tarikh transaksi dan kandungan transaksi sepadan dengan transaksi sebenar
+3. Sama ada bagi setiap kadar cukai, jumlah balasan dan amaun cukai perkhidmatan dicatatkan berasingan
+4. Simpan salinan invois yang dikeluarkan, dan simpan juga invois yang diterima
+5. Boleh atau tidak potongan dan aplikasi pengecualian khas, semak mengikut jenis transaksi dalam maklumat LHDN
 
-Terkait: [Semak sebelum membuka laman web untuk perniagaan sampingan](/ms/2026/12/09/iteration-080-home-office-website-checklist/) dan [Amalan Belanja Pekerja Bebas dan Prosedur Bil](/ms/2026/12/09/iteration-115-home-office-freelance-business/) juga boleh dirujuk.
+Artikel berkaitan ialah [semak sebelum membuka HP untuk sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-080-home-office-website-checklist/) dan [perbelanjaan dan pengebilan freelancer](/sns-affiliate-loop/ms/2026/12/09/iteration-115-home-office-freelance-business/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Jika menggunakan potongan cukai penjualan, syarat ialah menyimpan bil (inbois)
-- Bil mesti mempunyai 6 perkara: penerima, jualan, nombor pendaftaran, tarikh transaksi, kandungan, kadar cukai, jumlah cukai
-- Jualan kepada ramai pembeli boleh menggunakan inbois ringan
-- Perniagaan dengan bil dan cukai tahunan, semak secara berasingan di halaman prosedur Lembaga Hasil Dalam Negeri
+- Untuk menggunakan potongan cukai perkhidmatan, penyimpanan invois (invois) adalah syarat
+- Dalam invois dicatatkan 6 butiran: penerima, penjual, nombor pendaftaran, tarikh transaksi, kandungan, kadar cukai, amaun cukai
+- Dalam jualan kepada pembeli tidak spesifik secara besar-besaran, invois mudah boleh digunakan
+- Permulaan perniagaan dan penyata cukai dengan invois, semak di laman LHDN
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliasi.
 
 ## Rujukan
 
-- Lembaga Hasil Dalam Negeri «Tentang Sistem Inbois»: [sistem inbois tentang sistem inbois](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (semak pada: 2026-12-09)
-- Lembaga Hasil Dalam Negeri «Prosedur Pendaftaran dan Penamatan Perniagaan Peribadi»: [perniagaan peribadi prosedur pendaftaran dan penamatan](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (semak pada: 2026-12-09)
+- Lembaga Hasil Dalam Negeri "Tentang Sistem Invois": [Tentang Sistem Invois](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (semak pada: 2026-12-09)
+- Lembaga Hasil Dalam Negeri "Prosedur Pemberitahuan Permulaan Perniagaan, Penutupan Perniagaan dll. untuk Freelancer": [Prosedur Pemberitahuan Permulaan Perniagaan](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (semak pada: 2026-12-09)

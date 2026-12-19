@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [打ち合わせのキャンセル連絡を送る前の確認 — 日時・相手・代替案から順に見る](/sns-affiliate-loop/2026/12/15/meeting-cancellation-notice/)、[メールでCCに入れる相手を決めるとき — 役割から順に確認する](/sns-affiliate-loop/2026/12/15/email-cc-decision-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Gmail ヘルプ「Create a Gmail signature - Computer」: [ページ](https://support.google.com/mail/answer/8395?hl=ja) (確認日: 2026-12-15)

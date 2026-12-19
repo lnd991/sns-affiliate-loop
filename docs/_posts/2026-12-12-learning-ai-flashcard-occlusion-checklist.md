@@ -56,8 +56,6 @@ Ankiの画像隠しには、全部の範囲を隠して1つずつ答える「Hid
 - 出典・作者・ライセンスを記録し、改変が許されない画像は使わない
 - 数・向き・順番・名称を元資料と照合し、使った後の難しさで直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Anki Manual「Adding/Editing（Image Occlusion）」: <https://docs.ankiweb.net/editing.html#image-occlusion> (確認日: 2026-12-13)

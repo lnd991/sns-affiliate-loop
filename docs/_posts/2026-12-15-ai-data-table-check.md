@@ -61,8 +61,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [AIでマニュアルを作成するときの確認 — 手順と責任者](/sns-affiliate-loop/2026/12/15/ai-manual-creation-check/), [AIに表からグラフを作らせる前の確認](/sns-affiliate-loop/2026/12/15/ai-chart-creation-check/)、[AIに調べものを頼む前に条件を揃える確認](/sns-affiliate-loop/2026/12/15/ai-research-brief-check/), [AIに作らせた練習問題の答えを確認するときの確認 — 範囲・条件・出典の順に照らす](/sns-affiliate-loop/2026/12/15/ai-practice-question-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Get help with Copilot」: [ページ](https://support.microsoft.com/en-us/microsoft-copilot/) (確認日: 2026-12-15)

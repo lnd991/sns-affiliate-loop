@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は取り付けて、画面が映るかと、蓋を開け閉めできるか確認する
 - 位置がずれる場合は、取り付け位置を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

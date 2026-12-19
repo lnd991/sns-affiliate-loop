@@ -69,8 +69,6 @@ PCやモニター、電源タップの熱がデスク周りにこもると、空
 
 あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、[窓際のデスクの夏の対策](/sns-affiliate-loop/2026/12/15/window-desk-summer/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool - Workstation Environment」: [ページ](https://www.osha.gov/etools/computer-workstations/workstation-environment) (確認日: 2026-12-15)

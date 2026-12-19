@@ -65,8 +65,6 @@ affiliate_advertiser: "オフィスコム"
 
 机と椅子の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢との関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IKEA「組み立てのコツ」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)

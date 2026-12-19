@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - ヒントの順番と部分点の扱いは、作り始める前に規則として決めておく
 - 作った後は、止まった空欄の番号を記録し、同じ空欄で止まるならカードを分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

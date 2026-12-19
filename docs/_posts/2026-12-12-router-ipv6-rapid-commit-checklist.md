@@ -59,8 +59,6 @@ Windowsなら `ipconfig /all`、macOSなら `ifconfig` と `scutil --dns`、Linu
 - サーバーとクライアントの両方が対応し、端末が要求した場合にだけ成立する。
 - 有効化前に現在値と戻し方を控え、不具合時は無効に戻して通常交換で動くかを比べる。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8415) (確認日: 2026-12-13)

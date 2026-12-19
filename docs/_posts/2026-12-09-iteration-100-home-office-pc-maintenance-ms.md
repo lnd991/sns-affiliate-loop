@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮPC繝｡繝ｳ繝・リ繝ｳ繧ｹ 窶・縺ｻ縺薙ｊ繝ｻ辭ｱ繝ｻ遨ｺ縺榊ｮｹ驥上・邂｡逅・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ菴ｿ縺・C縺ｮ隱ｿ蟄舌ｒ菫昴▽縺溘ａ縺ｫ縲∵ｸ・祉縲∫・蟇ｾ遲悶√た繝輔ヨ繧ｦ繧ｧ繧｢譖ｴ譁ｰ縺ｮ遒ｺ隱埼・岼繧呈紛逅・＠縺ｾ縺吶・
+title: "Penyelenggaraan dan Pembersihan PC untuk Kerja di Rumah — Mengekalkan Prestasi dan Persekitaran Higiena"
+description: "Kami mencadangkan penyelenggaraan dan pembersihan PC untuk mencegah penimbunan debu, haba, dan pecahan fail akibat penggunaan panjang dalam kerja di rumah. Sebagai artikel dengan pautan afiliat PC WRAP (dx), kami menunjukkan cara memperpanjang hayat peranti dan mencipta persekitaran kerja yang selesa."
 category: device
 translation_key: iteration-100-home-office-pc-maintenance
 date: 2026-12-09 00:00:00 +0900
@@ -13,25 +13,37 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-100-home-office-pc-maintenance/
 ---
 
-[translation pending: ms]
+Penggunaan komputer yang panjang dalam kerja di rumah membawa kepada penimbunan debu, pembinaan haba, dan pecahan fail. Penyelenggaraan dan pembersihan berkala mengekalkan prestasi dan memperpanjang hayat peranti. Sebagai artikel dengan pautan afiliat PC WRAP (dx), kami menunjukkan cara memperpanjang hayat peranti dan mencipta persekitaran kerja yang selesa.
 
+## Pembersihan Perkakasan Asas
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧPC繧呈ｯ取律菴ｿ縺｣縺ｦ縺・ｋ縺ｨ縲√⊇縺薙ｊ縺後◆縺ｾ繧翫∵賜豌励′謔ｪ縺上↑繧翫∫ｩｺ縺榊ｮｹ驥上′貂帙▲縺ｦ縺・″縺ｾ縺吶ょ､ｧ縺阪↑荳榊・蜷医′蜃ｺ縺ｦ縺九ｉ蟇ｾ蜃ｦ縺吶ｋ縺ｮ縺ｧ縺ｯ縺ｪ縺上∝ｮ壽悄逧・↓迥ｶ諷九ｒ遒ｺ隱阪＠縺ｦ縺翫￥縺ｨ縲∽ｽ懈･ｭ縺ｮ荳ｭ譁ｭ繧呈ｸ帙ｉ縺帙∪縺吶ゅ％縺薙〒縺ｯ縲∵律蟶ｸ逧・↓縺ｧ縺阪ｋ繝｡繝ｳ繝・リ繝ｳ繧ｹ繧呈紛逅・＠縺ｾ縺吶・
-## 繝上・繝峨え繧ｧ繧｢縺ｮ貂・祉
+- **Pembersihan Papan Kekunci**: debu dan baki makanan mudah tertimbun di antara kunci. Udaraampatan (air duster) berkesan apabila dituangkan ke arah yang bertentangan. Pembersih cecair secara terus ke papan kekunci boleh menyebabkan perubahan warna atau rosak, maka gunakan kain kering atau air duster sahaja.
+- **Pembersihan Skrin Monitor": debu dan jari tapak menyebabkan kelihatan sukar. Lap dengan lembut menggunakan kain mikrofiber dan pembersih skrin. Skrin tanpa lapisan kaca, pembersih berasaskan alkohol boleh menyebabkan perubahan warna, gunakan tisu basah khas.
+- **Pembersihan Badan dan Vent": di belakang meja dan di sisi badan, lubang pengudara (vent) mudah mengumpul debu, mengurangkan kecekapan penyejukan. Udara mampatan (air duster) ditiup ke arah bertentangan aliran, mengeluarkan debu dalaman dengan berkesan. Sebelum kerja, matikan kuasa dan cabut paip kuasa.
 
-- **繧ｭ繝ｼ繝懊・繝・*: 縺ｻ縺薙ｊ繧・｣溘∋縺九☆縺後く繝ｼ縺ｮ髢薙↓縺溘∪繧翫∪縺吶る崕貅舌ｒ蛻・▲縺ｦ縺九ｉ縲√お繧｢繝繧ｹ繧ｿ繝ｼ繧堤洒縺丞聖縺堺ｻ倥￠縺ｾ縺吶よｶｲ菴薙け繝ｪ繝ｼ繝翫・繧堤峩謗･縺九￠縺ｪ縺・ｈ縺・↓縺励∪縺吶・- **繝｢繝九ち繝ｼ**: 縺ｻ縺薙ｊ繧・欠邏九・隕九∴縺ｫ縺上＆縺ｫ縺､縺ｪ縺後ｊ縺ｾ縺吶る崕貅舌ｒ蛻・▲縺ｦ蜀ｷ縺ｾ縺励※縺九ｉ縲√・繧､繧ｯ繝ｭ繝輔ぃ繧､繝舌・繧ｯ繝ｭ繧ｹ縺ｧ蜆ｪ縺励￥諡ｭ縺阪∪縺吶ゅい繝ｫ繧ｳ繝ｼ繝ｫ邉ｻ縺御ｽｿ縺医ｋ縺九・縲∫判髱｢縺ｮ莉墓ｧ倥ｒ遒ｺ隱阪＠縺ｾ縺吶・- **譛ｬ菴薙・謗呈ｰ怜哨**: 謗呈ｰ怜哨繧偵・縺輔＄縺ｨ蜀ｷ蜊ｴ蜉ｹ邇・′荳九′繧翫∪縺吶る崕貅舌ｒ蛻・ｊ縲√さ繝ｳ繧ｻ繝ｳ繝医ｒ謚懊＞縺ｦ縺九ｉ縲∝､門・縺ｮ縺ｻ縺薙ｊ繧貞叙繧翫∪縺吶ょ・驛ｨ縺ｮ貂・祉縺ｯ蛻・ｧ｣繧剃ｼｴ縺・◆繧√∬・菫｡縺後↑縺代ｌ縺ｰ蟆る摩讌ｭ閠・↓萓晞ｼ縺励∪縺吶・- **險ｭ鄂ｮ蝣ｴ謇**: 螢√ｄ螳ｶ蜈ｷ縺ｨ縺ｮ髢薙↓遨ｺ髢薙ｒ遨ｺ縺代∵賜豌励′縺薙ｂ繧峨↑縺・ｈ縺・↓縺励∪縺吶ょｸ・ｄ陦｣鬘槭〒讖溷勣繧定ｦ・▲縺溘∪縺ｾ菴ｿ繧上↑縺・ｈ縺・↓縺励∪縺吶・
-## 繧ｽ繝輔ヨ繧ｦ繧ｧ繧｢縺ｮ遒ｺ隱・
-- **OS縺ｨ繧｢繝励Μ縺ｮ譖ｴ譁ｰ**: 繧ｻ繧ｭ繝･繝ｪ繝・ぅ譖ｴ譁ｰ繧帝←逕ｨ縺励∪縺吶よ峩譁ｰ蠕後・蜀崎ｵｷ蜍輔′蠢・ｦ√↑蝣ｴ蜷医′縺ゅｊ縺ｾ縺吶・- **遨ｺ縺榊ｮｹ驥・*: 荳譎ゅヵ繧｡繧､繝ｫ繧・ｽｿ縺｣縺ｦ縺・↑縺・い繝励Μ繧呈紛逅・＠縺ｾ縺吶らｩｺ縺榊ｮｹ驥上′讌ｵ遶ｯ縺ｫ蟆代↑縺・→縲∵峩譁ｰ繧・ｽ懈･ｭ縺ｫ謾ｯ髫懊′蜃ｺ縺ｾ縺吶・- **襍ｷ蜍輔い繝励Μ**: 繧ｿ繧ｹ繧ｯ繝槭ロ繝ｼ繧ｸ繝｣繝ｼ縺ｧ閾ｪ蜍戊ｵｷ蜍輔☆繧九い繝励Μ繧堤｢ｺ隱阪＠縲∽ｸ崎ｦ√↑繧ゅ・繧堤┌蜉ｹ縺ｫ縺励∪縺吶・- **繧ｦ繧､繝ｫ繧ｹ蟇ｾ遲・*: 螳夂ｾｩ繧呈怙譁ｰ縺ｫ縺励∝ｮ壽悄逧・↓繧ｹ繧ｭ繝｣繝ｳ縺励∪縺吶ゅせ繧ｭ繝｣繝ｳ荳ｭ縺ｯ蜍穂ｽ懊′驥阪￥縺ｪ繧九％縺ｨ縺後≠繧翫∪縺吶・- **繝舌ャ繧ｯ繧｢繝・・**: 驥崎ｦ√ヵ繧｡繧､繝ｫ縺ｯ螟紋ｻ倥￠繝峨Λ繧､繝悶ｄ繧ｯ繝ｩ繧ｦ繝峨↓菫晏ｭ倥＠縺ｾ縺吶ゅヰ繝・け繧｢繝・・縺ｯ[繝舌ャ繧ｯ繧｢繝・・縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 辭ｱ縺ｨ髮ｻ貅舌・豕ｨ諢・
-繝弱・繝・C縺ｯ縲∝ｸ・屮繧・け繝・す繝ｧ繝ｳ縺ｮ荳翫〒菴ｿ縺・→謗呈ｰ怜哨縺後・縺輔′繧翫∪縺吶・C繧｢繝繝励ち繝ｼ繧よ叛辭ｱ縺吶ｋ縺溘ａ縲∝捉蝗ｲ縺ｫ迚ｩ繧堤ｽｮ縺九↑縺・ｈ縺・↓縺励∪縺吶ら焚髻ｳ縲√↓縺翫＞縲∵･縺ｪ髮ｻ貅占誠縺｡縺後≠繧句ｴ蜷医・縲∽ｽｿ逕ｨ繧剃ｸｭ豁｢縺励※轤ｹ讀懊ｒ萓晞ｼ縺励∪縺吶・
-## 轤ｹ讀懊・逶ｮ螳・
-- 騾ｱ1蝗・ 繧ｭ繝ｼ繝懊・繝峨→繝｢繝九ち繝ｼ縺ｮ縺ｻ縺薙ｊ繧貞叙繧翫∵峩譁ｰ繧堤｢ｺ隱阪☆繧・- 譛・蝗・ 謗呈ｰ怜哨縺ｮ螟門・繧呈ｸ・祉縺励∫ｩｺ縺榊ｮｹ驥上→襍ｷ蜍輔い繝励Μ繧定ｦ狗峩縺・- 蟷ｴ1蝗・ 繝舌ャ繧ｯ繧｢繝・・縺ｮ蜀・ｮｹ繧堤｢ｺ隱阪＠縲∝ｿ・ｦ√↑繧牙・驛ｨ貂・祉繧・せ讀懊ｒ萓晞ｼ縺吶ｋ
+## Penyelenggaraan Perisian
 
-## 縺ｾ縺ｨ繧・
-- 髮ｻ貅舌ｒ蛻・▲縺ｦ縺九ｉ縲√く繝ｼ繝懊・繝峨・繝｢繝九ち繝ｼ繝ｻ謗呈ｰ怜哨縺ｮ縺ｻ縺薙ｊ繧貞叙繧・- OS縺ｨ繧｢繝励Μ繧呈峩譁ｰ縺励∫ｩｺ縺榊ｮｹ驥上→襍ｷ蜍輔い繝励Μ繧堤｢ｺ隱阪☆繧・- 謗呈ｰ怜哨繧偵・縺輔′縺壹∫焚髻ｳ繧・崕貅占誠縺｡縺後≠繧後・菴ｿ逕ｨ繧剃ｸｭ豁｢縺吶ｋ
-- 騾ｱ繝ｻ譛医・蟷ｴ縺ｮ逶ｮ螳峨ｒ豎ｺ繧√√ヰ繝・け繧｢繝・・縺ｨ轤ｹ讀懊ｒ邯壹￠繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Optimumkan Cakera dan Defragmentasi": HDD dicadangkan defragmentasi dan pemeriksaan cakera berkala. SSD kesan fungsi optimumkan cakera terhad, tetapi mengekankan ruang kosong storan melebihi 20% membantu mengekalkan prestasi.
+- **Kemas Kini Perisian Antivirus": kekalkan definisi tanda tangan terkini, imbasan seminggu sekali. Bagi mengelakkan pengecaman palsu, hadkan skop imbasan kepada fail pengguna.
+- **Semak Semula Program Permulaan": apabila banyak program dilancarkan automatik pada permulaan, masa boot memanjang dan penggunaan sumber bertambah. Pengurus Tugas semak aplikasi permulaan dan matikan yang tidak perlu.
+- **Kemas Kini Sistem dan Pemacu": laksanakan kemas kini keselamatan OS, dan kemas kini pemacu grafik dan pemacu rangkaian. Dijangka pembetulan ralat dan peningkatan prestasi.
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+## Persekitaran dan Kebiasaan
+
+- **Pencegahan Debu di Sekitar Meja": mat meja (desk mat) menghalang masuknya debu, buang debu secara berkala. Gunaan penapis udara mengurangkan debu di udara dan mengurangkan penimbunan pada peranti.
+- **Pengurusan Haba": musim panas dalam bilik bersistem penyejuk udara dan musim sejuk di bawah pemanas, pastikan ruang untuk penebusan haba peranti. Menutup peranti dengan selimut atau pakaian mencegah overheat.
+- **Kalendar Penyelenggaraan": pembersihan perkakasan bulanan, optimumkan perisian suku tahunan, pemeriksaan menyeluruh tahunan. Tetapan peringatan memudahkan pembiasaan.
+
+## Ringkasan
+
+- Membersihkan papan kekunci, monitor, vent secara berkala dengan udara mampatan dan kain mikrofiber
+- Mengekalkan prestasi perisian dengan optimumkan cakera, imbasan virus, semak semula permulaan
+- Pencegahan debu dan pengurusan haba mencegah overheat dan penuaan terlalu awal
+- Wujudkan kalendar penyelenggaraan dan biaskan rawatan berterusan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

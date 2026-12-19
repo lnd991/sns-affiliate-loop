@@ -63,8 +63,6 @@ AIに作らせた練習問題は、問題の形が整っていても、答えが
 
 出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、間違いの残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)、学習の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NIST「SI Risk Management Framework」: [ページ](https://www.nist.gov/itl/ai-risk-management-framework) (確認日: 2026-12-15)

@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 求人票は、応募する人が「自分に合うか」を判断する最初の資料です。AIは文章を整えたり、抜けを指摘したりできますが、労働条件は正確に、実際の雇用と一致させてください。
 
 ## 1. 募集する仕事を整理する
@@ -110,8 +109,6 @@ affiliate_advertiser: "Value AI Writer"
 - 労働条件は実際の雇用と一致させる
 - 誇張や差別的な表現を避ける
 - 掲載後の反応を見て見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

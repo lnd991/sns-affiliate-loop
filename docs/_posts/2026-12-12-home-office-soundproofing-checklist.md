@@ -67,8 +67,6 @@ affiliate_advertiser: "楽天市場"
 - 測定アプリは前後の比較用の目安として使う
 - 賃貸は取り外せる対策から。工事は大家・管理会社に相談し、契約と原状回復を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 東京都環境局「生活騒音」: [ページ](https://www.kankyo.metro.tokyo.lg.jp/noise/noise_vibration/daily_life_noises) (確認日: 2026-12-12)

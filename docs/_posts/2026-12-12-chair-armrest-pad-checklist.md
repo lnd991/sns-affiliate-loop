@@ -50,8 +50,6 @@ affiliate_advertiser: "楽天市場"
 - サイズは肘置きを実測し、可動範囲の端まで動かして干渉を見る
 - 取り付けたあとは密着と滑りを確かめ、合わなければ無理せず交換する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

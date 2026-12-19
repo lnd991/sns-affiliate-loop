@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 倍率が高いほど見える範囲は狭くなるため、作業内容に合うかで選ぶ
 - 購入後は、見え方、周辺の歪み、疲れ方、取り外しの跡を数日使って比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

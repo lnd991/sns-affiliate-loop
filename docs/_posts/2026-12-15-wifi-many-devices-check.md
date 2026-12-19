@@ -65,8 +65,6 @@ affiliate_advertiser: "Amazon"
 
 夜間に遅くなる場合は[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple Support「Recommended settings for Wi-Fi routers and access points」: [ページ](https://support.apple.com/en-us/102766) (確認日: 2026-12-15)

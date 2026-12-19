@@ -58,8 +58,6 @@ Windowsでは、設定 > システム > 通知 のアプリ一覧から、アプ
 - 電話は主要な顧客だけ鳴るようにし、それ以外は折り返す
 - 終業前に通知センターをまとめて確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows の通知と応答不可」: [ページ](https://support.microsoft.com/ja-jp/windows/experience/notifications-and-do-not-disturb-in-windows) (確認日: 2026-12-12)

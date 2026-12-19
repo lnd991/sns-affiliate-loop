@@ -78,8 +78,6 @@ AIの人物や風景を実在のように見せず、「イメージ映像」と
 - 見せたいものと必要な正確さを先に決め、雰囲気はAI、実演・実物・数字は撮影・画面収録・図解を優先する
 - 短いカットを組み合わせ、公開前に連続性・権利・記録を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Cloud「Generate videos」: [ページ](https://cloud.google.com/vertex-ai/generative-ai/docs/video/generate-videos) (確認日: 2026-12-15)

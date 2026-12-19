@@ -65,8 +65,6 @@ affiliate_advertiser: "Amazon"
 
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Caring for your Surface battery」: [ページ](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (確認日: 2026-12-15)

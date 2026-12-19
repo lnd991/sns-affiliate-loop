@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 差し込んでから、接続先が見えるかと、切れずにつながるか確かめる
 - 切れるときは、アンテナの向きと置き場所を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

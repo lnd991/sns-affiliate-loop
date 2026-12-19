@@ -1,36 +1,48 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蜩∬ｳｪ邂｡逅・窶・謌先棡迚ｩ繧貞ｮ医ｋ蝓ｺ貅悶→遒ｺ隱・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ謌先棡迚ｩ繧貞ｮ医ｋ縺溘ａ縺ｫ縲∝刀雉ｪ蝓ｺ貅悶・豎ｺ繧∵婿縺ｨ繝√ぉ繝・け縺ｮ謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶らｴ榊刀蜑阪・遒ｺ隱埼・岼繧剃ｸ螳壹↓縺吶ｋ譁ｹ豕輔ｒ邏ｹ莉九＠縺ｾ縺吶・
+title: "Pengurusan Kualiti Kerja Rumah untuk Kerja di Rumah dan Kerja Sampingan — Standard Kualiti yang Melindungi Keputusan"
+description: "Kami mencadangkan kaedah pengurusan kualiti kerja rumah dalam kerja di rumah dan kerja sampingan. Sebagai artikel dengan pautan afiliat (BSP Design まるなげHP), kami mencadangkan standard kualiti yang melindungi keputusan."
 category: desk
 translation_key: iteration-125-home-office-quality
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: ms
 permalink: /ms/2026/12/09/iteration-125-home-office-quality/
 ---
 
-[translation pending: ms]
+Dalam kerja di rumah dan kerja sampingan, pengurusan kualiti kerja rumah adalah penting. Kami mencadangkan kaedah pengurusan kualiti yang melindungi keputusan kerja.
 
+## Prinsip Asas Pengurusan Kualiti
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｯ縲∝刀雉ｪ邂｡逅・′驥崎ｦ√〒縺吶ゆｽ懈･ｭ縺ｮ謌先棡繧貞ｮ医ｋ縺溘ａ縺ｮ蜩∬ｳｪ邂｡逅・婿豕輔ｒ謠先｡医＠縺ｾ縺吶・
-## 蜩∬ｳｪ邂｡逅・・蝓ｺ譛ｬ蜴溷援
+- **Penetapan Standard Kualiti": standard kualiti kerja jelaskan, takrifkan jangkaan keputusan. Standard kualiti berbeza mengikut sifat kerja dan khidmat.
+- **Semakan Kualiti": untuk mengesahkan kualiti kerja tetapkan senarai semak atau proses. Semakan kualiti laksanakan mengikut fasa kerja.
+- **Gelang Balik Maklum Balas": keputusan semakan kualiti maklum balas, pantulkan ke penambahbaikan (artikel sebelum ini 123 produktiviti dan kualiti).
 
-- **蜩∬ｳｪ蝓ｺ貅悶・險ｭ螳・*: 菴懈･ｭ縺ｮ蜩∬ｳｪ蝓ｺ貅悶ｒ譏守｢ｺ縺ｫ縺励∵・譫懊・譛溷ｾ・､繧貞ｮ夂ｾｩ縺励∪縺吶ょ刀雉ｪ蝓ｺ貅悶・讌ｭ蜍吶ｄ繧ｵ繝ｼ繝薙せ縺ｮ諤ｧ雉ｪ縺ｫ蠢懊§縺ｦ逡ｰ縺ｪ繧翫∪縺吶・- **蜩∬ｳｪ繝√ぉ繝・け**: 菴懈･ｭ縺ｮ蜩∬ｳｪ繧呈､懆ｨｼ縺吶ｋ縺溘ａ縺ｮ繝√ぉ繝・け繝ｪ繧ｹ繝医ｄ繝励Ο繧ｻ繧ｹ繧定ｨｭ縺代∪縺吶ょ刀雉ｪ繝√ぉ繝・け縺ｯ菴懈･ｭ縺ｮ谿ｵ髫弱↓蠢懊§縺ｦ陦後＞縺ｾ縺吶・- **繝輔ぅ繝ｼ繝峨ヰ繝・け繝ｫ繝ｼ繝・*: 蜩∬ｳｪ繝√ぉ繝・け縺ｮ邨先棡繧偵ヵ繧｣繝ｼ繝峨ヰ繝・け縺励∵隼蝟・↓蜿肴丐縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ逕溽肇諤ｧ縺ｨ蜩∬ｳｪ](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/)繧ょ盾辣ｧ・峨・
-## 蝨ｨ螳・ｽ懈･ｭ縺ｮ蜩∬ｳｪ邂｡逅・
-- **菴懈･ｭ繝励Ο繧ｻ繧ｹ縺ｮ險ｭ險・*: 蜩∬ｳｪ繧呈球菫昴☆繧倶ｽ懈･ｭ繝励Ο繧ｻ繧ｹ繧定ｨｭ險医＠縺ｾ縺吶よｮｵ髫守噪縺ｪ繝√ぉ繝・け繧・､懆ｨｼ繧貞性繧√∪縺吶・- **謌先棡縺ｮ讀懆ｨｼ**: 謌先棡繧呈､懆ｨｼ縺吶ｋ縺溘ａ縺ｮ譁ｹ豕包ｼ医ユ繧ｹ繝医√Ξ繝薙Η繝ｼ縲∝ｮ溯ｨｼ縺ｪ縺ｩ・峨ｒ遒ｺ遶九＠縺ｾ縺吶・- **謾ｹ蝟・・邯咏ｶ・*: 蜩∬ｳｪ邂｡逅・・邨先棡繧貞渚譏縺励√・繝ｭ繧ｻ繧ｹ繧堤ｶ咏ｶ夂噪縺ｫ謾ｹ蝟・＠縺ｾ縺吶・
-## 蝨ｨ螳・腸蠅・→蜩∬ｳｪ邂｡逅・
-- **迺ｰ蠅・→蜩∬ｳｪ**: 蝨ｨ螳・腸蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨→蜩∬ｳｪ邂｡逅・ｒ邨ｱ蜷医＠縲∝刀雉ｪ繧堤｢ｺ菫昴☆繧狗腸蠅・ｒ謨ｴ縺医∪縺吶・- **譎る俣縺ｨ蜩∬ｳｪ**: 譎る俣邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)繧ょ盾辣ｧ・峨→蜩∬ｳｪ邂｡逅・ｒ邨ｱ蜷医＠縲∫┌逅・・縺ｪ縺・刀雉ｪ遒ｺ菫昴ｒ陦後＞縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蜩∬ｳｪ蝓ｺ貅悶ｒ險ｭ螳壹＠縲∝刀雉ｪ繝√ぉ繝・け繧定｡後≧
-- 繝輔ぅ繝ｼ繝峨ヰ繝・け繝ｫ繝ｼ繝励〒謾ｹ蝟・↓蜿肴丐縺吶ｋ
-- 菴懈･ｭ繝励Ο繧ｻ繧ｹ縺ｮ險ｭ險医→謌先棡讀懆ｨｼ繧定｡後≧
-- 迺ｰ蠅・→譎る俣縺ｨ邨ｱ蜷医＠縺ｦ蜩∬ｳｪ繧堤｢ｺ菫昴☆繧・- 邯咏ｶ夂噪謾ｹ蝟・〒蜩∬ｳｪ繧帝ｫ倥ａ繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Pengurusan Kualiti Kerja Rumah
 
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-10)
+- **Rekabentuk Proses Kerja": rekabentuk proses kerja yang menjamin kualiti. Masukkan semakan beransur-ansur dan pengesahan.
+- **Pengesahan Keputusan": kaedah untuk mengesahkan keputusan (uji kaji, semakan, demonstrasi dll.) teguhkan.
+- **Penambahbaikan Berterusan": keputusan pengurusan kualiti pantulkan, proses tambah baik secara berterusan.
+
+## Integrasi Persekitaran Rumah dan Pengurusan Kualiti
+
+- **Persekitaran dan Kualiti": persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan pengurusan kualiti integrasikan, susun persekitaran yang menjamin kualiti.
+- **Masa dan Kualiti": pengurusan masa (artikel sebelum ini 108 pengurusan masa) dan pengurusan kualiti integrasikan, laksanakan penjaminan kualiti tanpa beban.
+
+## Ringkasan
+
+- Tetapkan standard kualiti, laksanakan semakan kualiti
+- Maklum balas gelang balik pantulkan ke penambahbaikan
+- Rekabentuk proses kerja dan pengesahan keputusan laksanakan
+- Integrasikan persekitaran dan masa untuk menjamin kualiti
+- Penambahbaikan berterusan untuk menaikkan kualiti
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

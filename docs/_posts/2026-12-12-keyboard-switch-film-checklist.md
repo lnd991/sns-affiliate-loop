@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - フィルムは静音化ではなく、ガタつきや音の印象を変える部品として目的を決めておく
 - 1個で仮組みし、ケースの閉まりと打鍵を確かめてから全体に広げ、合わなければ返品条件を見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

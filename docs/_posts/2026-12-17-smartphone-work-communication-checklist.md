@@ -58,8 +58,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「情報通信白書」: [総務省](https://www.soumu.go.jp/johotsusintokei/whitepaper/)（確認日: 2026-12-17）

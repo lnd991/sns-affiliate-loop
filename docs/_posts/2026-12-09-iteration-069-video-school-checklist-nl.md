@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蜍慕判邱ｨ髮・せ繧ｯ繝ｼ繝ｫ繧堤筏縺苓ｾｼ繧蜑阪↓遒ｺ隱阪☆繧・鬆・岼 窶・陦ｨ遉ｺ繝ｻ霑泌刀繝ｻ隗｣邏・・霑ｽ蜉雋ｻ逕ｨ"
-description: "蜍慕判邱ｨ髮・せ繧ｯ繝ｼ繝ｫ縺ｮ逕ｳ霎ｼ縺ｿ蜑阪↓縲∵ｳ募ｾ九〒豎ゅａ繧峨ｌ繧玖｡ｨ遉ｺ縲∬ｿ泌刀繝ｻ隗｣邏・擅莉ｶ縲∵蕗譚舌→繧ｵ繝昴・繝医・遽・峇縲∬ｿｽ蜉雋ｻ逕ｨ縲∝ｮ溽ｸｾ陦ｨ遉ｺ縺ｮ隕区婿繧堤｢ｺ隱阪＠縺ｾ縺吶・
+title: "5 controlepunten voor inschrijving bij een video-editingschool — verplichte weergave, retour, opzegging, extra kosten"
+description: "Voordat u zich inschrijft voor een video-editingschool, verifiëren we de wettelijk verplichte weergave, retour- en opzegvoorwaarden, omvang van lesmateriaal en ondersteuning, extra kosten en de weergave van resultaten."
 category: learn
 translation_key: iteration-069-video-school-checklist
 date: 2026-12-09 00:00:00 +0900
@@ -13,42 +13,51 @@ lang: nl
 permalink: /nl/2026/12/09/iteration-069-video-school-checklist/
 ---
 
-[translation pending: nl]
+De manieren om video-editing te leren zijn diverse: zelfstudie, boeken, online cursussen, scholen, etc. Cursussen leiden na inschrijving gemakkelijk tot geschillen over opzegging en terugbetaling, daarom stellen we voordat u op de inschrijfknop drukt vast wat er gecontroleerd moet worden.
 
+## 1. Wettelijk verplichte weergave
 
-蜍慕判邱ｨ髮・ｒ蟄ｦ縺ｶ譁ｹ豕輔・縲∫峡蟄ｦ縲∵嶌邀阪√が繝ｳ繝ｩ繧､繝ｳ隰帛ｺｧ縲√せ繧ｯ繝ｼ繝ｫ縺ｪ縺ｩ縺輔∪縺悶∪縺ｧ縺吶りｬ帛ｺｧ縺ｯ逕ｳ霎ｼ縺ｿ蠕後・隗｣邏・ｄ霑秘≡縺ｧ繝医Λ繝悶Ν縺ｫ縺ｪ繧翫ｄ縺吶＞縺溘ａ縲∫筏霎ｼ繝懊ち繝ｳ繧呈款縺吝燕縺ｫ遒ｺ隱阪☆繧矩・岼繧呈ｱｺ繧√※縺翫″縺ｾ縺吶・
-## 1. 豕募ｾ九〒豎ゅａ繧峨ｌ縺ｦ縺・ｋ陦ｨ遉ｺ
+In reclame voor afstandsverkoop is het verplicht de tegenprestatie, betaaltijd en -wijze, leveringtijd van de dienst, zaken met betrekking tot intrekking van de inschrijving of ontbinding van de overeenkomst, etc. te tonen (Wet op de specifieke handelstransacties artikel 11). Ook op het definitieve bevestigingsscherm van de inschrijvingsprocedure worden de inhoud en deze zaken getoond, en mag er geen bedrogende weergave worden gemaakt (dezelfde wet artikel 12 lid 6).
 
-騾壻ｿ｡雋ｩ螢ｲ縺ｮ蠎・相縺ｧ縺ｯ縲∝ｽｹ蜍吶・蟇ｾ萓｡縲∵髪謇輔・譎よ悄縺ｨ譁ｹ豕輔∝ｽｹ蜍吶・謠蝉ｾ帶凾譛溘∫筏霎ｼ縺ｿ縺ｮ謦､蝗槭ｄ隗｣髯､縺ｫ髢｢縺吶ｋ莠矩・↑縺ｩ繧定｡ｨ遉ｺ縺吶ｋ縺薙→縺檎ｾｩ蜍吶▼縺代ｉ繧後※縺・∪縺呻ｼ育音螳壼膚蜿門ｼ墓ｳ慕ｬｬ11譚｡・峨ら筏霎ｼ縺ｿ謇狗ｶ壹・譛邨ら｢ｺ隱咲判髱｢縺ｧ繧ゅ∝・驥上→縺薙ｌ繧峨・莠矩・ｒ陦ｨ遉ｺ縺励∬ｪ､隱阪＆縺帙ｋ陦ｨ遉ｺ繧偵＠縺ｦ縺ｯ縺ｪ繧翫∪縺帙ｓ・亥酔豕慕ｬｬ12譚｡縺ｮ6・峨・
-縺ｾ縺壹∬ｬ帛ｺｧ縺ｮ繝壹・繧ｸ縺ｫ莠区･ｭ閠・錐繧・｣邨｡蜈医∽ｾ｡譬ｼ縲∵髪謇墓擅莉ｶ縲∵署萓帶凾譛溘∬ｧ｣邏・擅莉ｶ縺梧嶌縺九ｌ縺ｦ縺・ｋ縺狗｢ｺ隱阪＠縺ｾ縺吶りｦ九▽縺九ｉ縺ｪ縺・ｴ蜷医・縲∫筏縺苓ｾｼ繧蜑阪↓蝠上＞蜷医ｏ縺帙※蝗樒ｭ斐ｒ菫晏ｭ倥＠縺ｾ縺吶・
-## 2. 霑泌刀繝ｻ隗｣邏・・譚｡莉ｶ
+Controleer eerst of op de cursuspagina de naam van de ondernemer, contactgegevens, prijs, betalingsvoorwaarden, leveringtijd, opzegvoorwaarden staan. Als u ze niet vindt, vraag het voordat u zich inschrijft en bewaar het antwoord.
 
-霑泌刀迚ｹ邏・ｒ蠎・相縺ｫ陦ｨ遉ｺ縺吶ｋ蝣ｴ蜷医・縲∬ｿ泌刀縺ｮ蜿ｯ蜷ｦ縲∬ｿ泌刀縺ｮ譚｡莉ｶ縲∬ｿ泌刀縺ｫ菫ゅｋ騾∵侭雋諡・ｒ縲∵ｶ郁ｲｻ閠・′螳ｹ譏薙↓隱崎ｭ倥〒縺阪ｋ繧医≧縺ｫ陦ｨ遉ｺ縺吶ｋ蠢・ｦ√′縺ゅｊ縺ｾ縺呻ｼ域ｶ郁ｲｻ閠・ｺ√・繧ｬ繧､繝峨Λ繧､繝ｳ・峨ょｽｹ蜍吶・隰帛ｺｧ縺ｧ縺ｯ縲∬ｿ泌刀縺ｧ縺ｯ縺ｪ縺剰ｧ｣邏・擅莉ｶ縺悟撫鬘後↓縺ｪ繧翫∪縺吶る比ｸｭ隗｣邏・・蜿ｯ蜷ｦ縲・＆邏・≡縲∬ｿ秘≡縺ｮ遽・峇縲∬ｧ｣邏・・騾｣邨｡譁ｹ豕輔ｒ螂醍ｴ・燕縺ｫ遒ｺ隱阪＠縺ｾ縺吶・
-## 3. 謨呎攝縺ｨ繧ｵ繝昴・繝医・遽・峇
+## 2. Retour- en opzegvoorwaarden
 
-蜍慕判縺ｮ譛ｬ謨ｰ縲∬ｦ冶・譛滄剞縲∬ｳｪ蝠丞ｯｾ蠢懊・蝗樊焚縺ｨ譛滄俣縲∵ｷｻ蜑翫・譛臥┌繧堤｢ｺ隱阪＠縺ｾ縺吶りｪｬ譏弱ｒ蜿｣鬆ｭ縺縺代〒蜿励￠縺壹∫筏霎ｼ繝壹・繧ｸ繧・･醍ｴ・嶌縺ｫ谿九▲縺ｦ縺・ｋ縺九ｒ隕九∪縺吶ゅし繝昴・繝医′譛滄俣髯仙ｮ壹↑繧峨∝ｭｦ鄙偵・騾ｲ繧∵婿繧ょ粋繧上○縺ｦ險育判縺励∪縺吶・
-## 4. 陦ｨ遉ｺ萓｡譬ｼ莉･螟悶・雋ｻ逕ｨ
+Wanneer in de reclame een speciale retourvoorwaarde wordt getoond, is het nodig te tonen of retour mogelijk is, de retourvoorwaarden, wie de verzendkosten bij retour draagt, zodat de consument dit gemakkelijk kan herkennen (richtlijnen van het Consumentenagentschap). Bij een dienstencursus is het probleem de opzegvoorwaarden in plaats van retour. Voor het sluiten van de overeenkomst controleert u of vroege opzegging mogelijk is, boete, omvang van terugbetaling, manier van opzegmelding.
 
-蜈･莨夐≡縲∵蕗譚占ｲｻ縲∬ｪ榊ｮ夊ｩｦ鬨薙・蜿鈴ｨ捺侭縲∝ｿ・ｦ√↑讖滓攝繧・た繝輔ヨ縺ｮ雋ｻ逕ｨ繧堤｢ｺ隱阪＠縺ｾ縺吶ょ・蜑ｲ謇輔＞縺ｮ蝣ｴ蜷医・縲∫ｷ城｡阪→謇区焚譁吶ｒ陦ｨ遉ｺ萓｡譬ｼ縺ｨ蛻･縺ｫ遒ｺ隱阪＠縺ｾ縺吶よ怦鬘榊宛縺ｮ隰帛ｺｧ縺ｯ縲∵怙菴主茜逕ｨ譛滄俣縺ｨ譖ｴ譁ｰ譚｡莉ｶ繧ら｢ｺ隱阪＠縺ｾ縺吶・
-## 5. 螳溽ｸｾ繝ｻ謌先棡縺ｮ陦ｨ遉ｺ
+## 3. Omvang van lesmateriaal en ondersteuning
 
-縲檎ｨｼ縺偵ｋ縲阪悟ｿ・★譯井ｻｶ縺悟叙繧後ｋ縲阪→縺・▲縺溯｡ｨ迴ｾ縺ｯ縲∵ｹ諡繧堤｢ｺ隱阪〒縺阪ｋ縺九ｒ隕九∪縺吶ら音螳壼膚蜿門ｼ墓ｳ輔・縲∝膚蜩√・諤ｧ閭ｽ繧・ｽｹ蜍吶・蜀・ｮｹ縺ｫ縺､縺・※縲∝ｮ滄圀繧医ｊ闡励＠縺丞━濶ｯ縺ｾ縺溘・譛牙茜縺縺ｨ隱､隱阪＆縺帙ｋ蠎・相繧堤ｦ∵ｭ｢縺励※縺・∪縺呻ｼ亥酔豕慕ｬｬ12譚｡・峨ょ女隰幄・・菴懷刀繧・ｮ溽ｸｾ縺ｯ縲∵悽莠ｺ縺ｮ險ｱ隲ｾ縺ｨ遒ｺ隱肴婿豕輔′縺ゅｋ縺九ｒ隕九∪縺吶・
-## 逕ｳ霎ｼ蜑阪・繝√ぉ繝・け繝ｪ繧ｹ繝・
-- 莠区･ｭ閠・錐繝ｻ騾｣邨｡蜈医・萓｡譬ｼ繝ｻ謾ｯ謇墓擅莉ｶ縺後・繝ｼ繧ｸ縺ｫ縺ゅｋ
-- 謠蝉ｾ帶凾譛溘→蟄ｦ鄙呈悄髢薙′譖ｸ縺九ｌ縺ｦ縺・ｋ
-- 隗｣邏・擅莉ｶ縺ｨ霑秘≡縺ｮ遽・峇縺梧嶌縺九ｌ縺ｦ縺・ｋ
-- 謨呎攝縺ｮ驥上∬ｦ冶・譛滄剞縲√し繝昴・繝域悄髢薙′譖ｸ縺九ｌ縺ｦ縺・ｋ
-- 蜈･莨夐≡繧・ｩｦ鬨捺侭縺ｪ縺ｩ霑ｽ蜉雋ｻ逕ｨ縺梧嶌縺九ｌ縺ｦ縺・ｋ
-- 謌先棡陦ｨ迴ｾ縺ｮ譬ｹ諡繧堤｢ｺ隱阪〒縺阪ｋ
+Controleer het aantal video's, de kijkeinddatum, het aantal en de periode van vraagbeantwoording, of correctie inbegrepen is. Accepteer geen uitleg alleen mondeling, controleer of het op de inschrijvpagina of in de overeenkomst staat. Als de ondersteuning tijdsgebonden is, plan dan ook de leerweg.
 
-髢｢騾｣縺励※縲ー蜑ｯ讌ｭ縺ｮ諠・ｱ蜿朱寔縺ｨ蟶ょｴ隱ｿ譟ｻ](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)繧Ъ蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・(/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-隰帛ｺｧ驕ｸ縺ｳ縺ｯ縲∝・螳ｹ縺ｮ螂ｽ縺ｿ縺縺代〒縺ｪ縺上∝･醍ｴ・擅莉ｶ縺ｮ遒ｺ隱阪′蜊雁・謇矩俣縺ｧ縺吶り｡ｨ遉ｺ縺瑚ｦ九▽縺九ｉ縺ｪ縺・・岼縺ｯ縲∫筏縺苓ｾｼ繧蜑阪↓雉ｪ蝠上＠縲∝屓遲斐ｒ繝｡繝ｼ繝ｫ縺ｪ縺ｩ縺ｧ谿九＠縺ｾ縺吶ょ峅縺｣縺溘→縺阪・縲∝嵜豌醍函豢ｻ繧ｻ繝ｳ繧ｿ繝ｼ繧・慍蝓溘・豸郁ｲｻ逕滓ｴｻ繧ｻ繝ｳ繧ｿ繝ｼ縺ｫ逶ｸ隲・〒縺阪∪縺吶・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## 4. Kosten naast de getoonde prijs
 
-- 豸郁ｲｻ閠・ｺ√檎音螳壼膚蜿門ｼ墓ｳ輔・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (遒ｺ隱肴律: 2026-12-09)
-- 豸郁ｲｻ閠・ｺ√碁壻ｿ｡雋ｩ螢ｲ縺ｫ縺翫￠繧玖ｿ泌刀迚ｹ邏・・陦ｨ遉ｺ縺ｫ縺､縺・※縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 豸郁ｲｻ閠・ｺ√碁壻ｿ｡雋ｩ螢ｲ縺ｮ逕ｳ霎ｼ縺ｿ谿ｵ髫弱↓縺翫￠繧玖｡ｨ遉ｺ縺ｫ縺､縺・※縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蝗ｽ豌醍函豢ｻ繧ｻ繝ｳ繧ｿ繝ｼ: [繝壹・繧ｸ](https://www.kokusen.go.jp/) (遒ｺ隱肴律: 2026-12-09)
-- e-Gov豕穂ｻ､讀懃ｴ｢縲檎音螳壼膚蜿門ｼ輔↓髢｢縺吶ｋ豕募ｾ九・ [繝壹・繧ｸ](https://elaws.e-gov.go.jp/document?lawid=351AC0000000057) (遒ｺ隱肴律: 2026-12-09)
+Controleer inschrijfgeld, lesmateriaalkosten, examen geld voor certificering, kosten van benodigde apparatuur en software. Bij betaling in termijnen controleert u het totale bedrag en de kosten gescheiden van de getoonde prijs. Bij een cursus met maandelijkse betaling controleert u ook de minimale gebruiksperiode en de verlengingsvoorwaarden.
+
+## 5. Weergave van resultaten en successen
+
+Uitdrukkingen als "u verdient geld", "u krijgt zeker een opdracht" etc. — controleer of de basis geverifieerd kan worden. De Wet op de specifieke handelstransacties verbiedt reclame die leidt tot de wanovertuiging dat de prestaties van het product of de inhoud van de dienst aanzienlijk beter of gunstiger zijn dan in de werkelijkheid (dezelfde wet artikel 12). Werken en resultaten van deelnemers — controleer of er toestemming van de deelneming is en een verificatiemethode.
+
+## Controlelijst voor inschrijving
+
+- Op de pagina staan de naam van de ondernemer, contactgegevens, prijs, betalingsvoorwaarden
+- Leveringtijd en leerperiode staan vermeld
+- Opzegvoorwaarden en omvang van terugbetaling staan vermeld
+- Hoeveelheid lesmateriaal, kijkeinddatum, ondersteuningsperiode staan vermeld
+- Inschrijfgeld, examen geld etc. extra kosten staan vermeld
+- De basis voor de weergave van resultaten kan geverifieerd worden
+
+Een verwant artikel is [informatieverzameling en marktonderzoek voor bijverdienste](/sns-affiliate-loop/nl/2026/12/09/iteration-119-home-office-research/) en [informatie- en kennisbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-121-home-office-knowledge/), die u ook kunt controleren.
+
+## Samenvatting
+
+De keuze van een cursus gaat niet alleen over inhoudsvoorkeuren, verificatie van de overeenkomstsvoorwaarden is helft van de inspanning. Items waarvan de weergave niet gevonden wordt, vraagt u voordat u zich inschrijft en bewaart u het antwoord per e-mail etc. Bij problemen kunt u terecht bij het landelijk consumentenleefcentrum of het lokale consumentencentrum.
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap "Wet op de specifieke handelstransacties": [pagina](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (gecontroleerd op: 2026-12-09)
+- Consumentenagentschap "Richtlijnen voor weergave van speciale retourvoorwaarde in afstandsverkoop": [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf) (gecontroleerd op: 2026-12-09)
+- Consumentenagentschap "Richtlijnen voor weergave in de inschrijffase van afstandsverkoop": [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf) (gecontroleerd op: 2026-12-09)
+- Landelijk consumentenleefcentrum: [pagina](https://www.kokusen.go.jp/) (gecontroleerd op: 2026-12-09)
+- e-Gov wetten zoeken "Wet op specifieke handelstransacties": [pagina](https://elaws.e-gov.go.jp/document?lawid=351AC0000000057) (gecontroleerd op: 2026-12-09)

@@ -52,8 +52,6 @@ MフラグとOフラグはRAに入っており、DHCPv6サーバー側の設定�
 - M/OフラグはRA側、配布範囲や貸出期間はDHCPv6サーバー側。フラグとサーバーの両方を確認する。
 - 変更前の値と戻し手順を控え、端末をWi-Fiと有線で分けて確認する。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8415) (確認日: 2026-12-12)

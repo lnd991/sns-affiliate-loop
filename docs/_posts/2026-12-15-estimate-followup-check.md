@@ -56,8 +56,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 見積もりの有効期間は[見積書の有効期間](/sns-affiliate-loop/2026/12/15/estimate-validity-period/)、発行前の確認は[見積書の発行前チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、支払いの催促は[入金督促の電話](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 公正取引委員会「フリーランス法がわかる特設サイト」: [ページ](https://www.jftc.go.jp/freelancelaw_2026/) (確認日: 2026-12-15)

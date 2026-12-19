@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 共有前に、数字の出どころと先週の課題の結果を確かめる
 - 長い場合は、最初に3行の要約を置く
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

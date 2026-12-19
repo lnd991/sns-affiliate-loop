@@ -67,8 +67,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「No.1900 給与所得者で確定申告が必要な人」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm) (確認日: 2026-12-15)

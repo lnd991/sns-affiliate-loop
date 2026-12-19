@@ -1,61 +1,61 @@
 ---
 layout: post
-title: "Beveiliging van thuis-Wi-Fi instellen — 5 beveiligingspunten"
-description: "Bij gebruik van thuis-Wi-Fi kan de inhoud van de communicatie worden onderschept, daarom controleren we de encryptie- en beheersmaatregelen. We ordnen de maatregelen uit de thuis-Wi-Fi richtlijn van het ministerie van Communicatie."
+title: "Beveiliging van thuis-Wi-Fi instellen — 5 maatregelpunten"
+description: "Ook bij thuis-Wi-Fi kan communicatie worden afgeluisterd, daarom controleren we de versleutelings- en beheerinstellingen. We ordenen de maatregelen volgens de richtlijnen van het Ministerie van Binnenlandse Zaken en Communicatie voor thuis-Wi-Fi-gebruikers."
 category: network
 translation_key: iteration-073-home-wifi-security
+date: 2026-12-09 00:00:00 +0900
+image: /assets/img/post-073.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
-date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-073.svg
 lang: nl
 permalink: /nl/2026/12/09/iteration-073-home-wifi-security/
 ---
 
-Bij gebruik van Wi-Fi thuis voor werkzaamheden, controleert u het beheer van verbonden apparaten en de encryptie-instellingen. Omdat draadloze netwerken de kabel vervangen, bestaat er gevaar dat de communicatie-inhoud wordt onderschept. In tegenstelling tot een bedrijfskantoor is er geen beheerder die de apparatuur inspecteert, dus de gebruiker moet zelf de instellingen controleren.
+Bij het gebruik van thuis-Wi-Fi voor werk, controleert u het beheer van aangesloten terminals en de versleutelingsinstellingen. Draadloos LAN vervangt kabels, dus er is risico op afhören van communicatie. In tegenstelling tot een zakelijk kantoor, waar een faciliteitsbeheerder controleert, wordt het de verantwoordelijkheid van de gebruiker om de instellingen te verifiëren.
 
-## Maatregelen voor gebruikers van thuis-Wi-Fi
+## Maatregelen voor thuis-Wi-Fi-gebruikers
 
-De richtlijn van het ministerie van Communicatie voor gebruikers van thuis-Wi-Fi vermeldt de volgende maatregelen:
+Het Ministerie van Binnenlandse Zaken en Communicatie geeft in de richtlijnen voor thuis-Wi-Fi-gebruikers de volgende maatregelen aan.
 
-1. Kies de beveiligingsmethode WPA2 of WPA3. Gebruik WEP niet, omdat er methoden zijn ontdekt om WEP binnen korte tijd te kraken, en het kan niet als veilig worden beschouwd.
-2. Maak een wachtwoord dat moeilijk te raden is voor derden.
-3. Gebruik een Wi-Fi-router die nog binnen de ondersteuningsperiode valt.
+1. Beveiligingsmethode: kies WPA2 of WPA3. Voor WEP is een krakmethode ontdekt in korte tijd, het is niet veilig, gebruik het niet.
+2. Wachtwoord: stel een wachtwoord in dat moeilijk te raden is voor derden.
+3. Gebruik een Wi-Fi-router binnen de ondersteuningstermijn.
 4. Werk de firmware bij naar de nieuwste versie.
 5. Controleer de instellingen van de Wi-Fi-router regelmatig.
 
-## Controle bij gebruik van meerdere apparaten
+## Controle bij exploitatie van meerdere terminals
 
-Als u Wi-Fi gebruikt op meerdere apparaten, zoals smartphone, tablet en laptop, controleert u de consistentie van de Wi-Fi-instellingen en encryptie op elk apparaat.
+Als u Wi-Fi gebruikt met meerdere terminals zoals smartphone, tablet, laptop, verifieert u de consistentie van de Wi-Fi-instellingen en versleuteling per terminal.
 
-## Gebruik van openbaar Wi-Fi
+## Bij gebruik van publiek Wi-Fi
 
-Bij gebruik van openbaar Wi-Fi is het belangrijk om het toegangspunt te controleren, de juiste URL met HTTPS-communicatie te gebruiken en de functie voor bestandendelen uit te schakelen. Als u op een andere plaats dan thuis werkt, kan het gebruik van een VPN de communicatie versleutelen.
+Bij publiek Wi-Fi is het belangrijk het toegangspunt te verifiëren, HTTPS-communicatie met de juiste URL te gebruiken, de bestandsdeelfunctie uit te schakelen. Bij werk buiten huis kunt u een VPN gebruiken die de communicatie versleutelt.
 
-## Procedure om instellingen te controleren
+## Procedure voor controle van instellingen
 
-Controleer op het instellingsscherm van de router in de volgende volgorde:
+In het instellingenscherm van de router controleert u in de volgende volgorde.
 
-1. Controleer of de beveiligingsmethode WPA2 of WPA3 is (gebruik WEP niet)
+1. Controleer of de beveiligingsmethode WPA2 of WPA3 is (WEP niet gebruiken)
 2. Controleer of het wachtwoord moeilijk te raden is
-3. Controleer of de router nog binnen de ondersteuningsperiode valt
-4. Controleer of de firmware actueel is, en werk bij indien nodig
-5. Controleer na wijziging van instellingen of de aangesloten apparaten nog kunnen communiceren
+3. Controleer of de router binnen de ondersteuningstermijn valt
+4. Controleer of de firmware de nieuwste versie is, zo nodig bijwerken
+5. Na wijziging van instellingen, controleer of aangesloten terminals kunnen communiceren
 
-Bij gebruik van openbaar Wi-Fi geeft u prioriteit aan de controle van het toegangspunt en HTTPS-communicatie, en controleert u ook het uitschakelen van de functie voor bestandendelen.
+Bij gebruik van publiek Wi-Fi geeft u prioriteit aan verificatie van het toegangspunt en HTTPS-communicatie, en herziet u ook de uitschakeling van de bestandsdeelfunctie.
 
-Gerelateerd: [Informatiebeveiligingsmaatregelen voor thuiswerk](/nl/2026/12/09/iteration-075-home-office-security/) en [Bescherming tegen fraude voor thuiswerk](/nl/2026/12/09/iteration-076-home-office-fraud/) zijn ook nuttig.
+Een verwant artikel is [informatiebeveiliging voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-075-home-office-security/) en [anti-phishing voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-076-home-office-fraud/), die u ook kunt controleren.
 
 ## Samenvatting
 
-- Stel encryptie in op thuis-Wi-Fi met WPA2 of WPA3
-- Beheer wachtwoordinstellingen en firmware-updates
-- Bij openbaar Wi-Fi, controleer HTTPS en bestandendelen
-- Bij gebruik van meerdere apparaten, controleer de consistentie van instellingen
+- Thuis-Wi-Fi stelt versleuteling in op WPA2 of WPA3
+- Beheer wachtwoordinstelling en firmware-update
+- Publiek Wi-Fi verifieert HTTPS en bestandsdeelfunctie
+- Bij exploitatie van meerdere terminals verifieert u consistentie van instellingen
 
 Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Communicatie „Over het veilig gebruik van draadloze LAN (Wi-Fi) (beveiliging waarborgen)": [over het veilig gebruik van draadloze LAN (Wi-Fi) (beveiliging waarborgen)](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (gecontroleerd op: 2026-12-09)
+- Ministerie van Binnenlandse Zaken en Communicatie "Veilig gebruik van draadloos LAN (Wi-Fi) (beveiliging)": [Veilig gebruik van draadloos LAN (Wi-Fi)](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (gecontroleerd op: 2026-12-09)

@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 月次レポートは、仕事の進み具合を顧客と共有する資料です。AIは文章の整理や比較の下書きに使えますが、数字と事実は元の記録で確認してください。
 
 ## 1. 目的と読み手を決める
@@ -101,8 +100,6 @@ affiliate_advertiser: "Value AI Writer"
 - AIには顧客情報や契約金額を入れない
 - 成果・課題・次の計画を具体的に書く
 - 誤りを確認してから送り、記録する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

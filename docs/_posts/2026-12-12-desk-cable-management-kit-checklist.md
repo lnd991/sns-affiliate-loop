@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 結束バンドは固定用、面ファスナーは開閉用、クリップは貼る面で選ぶ
 - 取り外しやすさと、セット内容・送料込みの料金を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

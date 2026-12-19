@@ -75,8 +75,6 @@ affiliate_advertiser: "Amazon"
 - つながらないときは有線で入り直し、復元か初期化と再設定に備える
 - 戻したあとも接続と設定を確認し、記録を更新する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple Support「Recommended settings for Wi-Fi routers and access points」: [ページ](https://support.apple.com/en-us/102766) (確認日: 2026-12-15)

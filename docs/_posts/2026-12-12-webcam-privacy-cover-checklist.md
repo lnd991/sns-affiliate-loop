@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - サイズはレンズの直径と中心位置まで測り、貼付面は平らで乾いた場所を選ぶ
 - 貼った後は開閉両方の映り方をプレビューで確かめ、浮いたら剥がして貼り直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

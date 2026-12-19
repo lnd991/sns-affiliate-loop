@@ -10,11 +10,7 @@ affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F"
 affiliate_advertiser: "楽天市場"
 
-
-
-
 ---
-
 
 ノートパソコンを机に置いたまま作業すると、画面が低く首が前に出やすくなります。スタンドで画面を上げ、キーボードは別に使うと姿勢を整えやすくなります。痛みが続くときは医師や専門家に相談してください。
 
@@ -124,8 +120,6 @@ affiliate_advertiser: "楽天市場"
 - 放熱と安定性を長時間で試す
 - AIには氏名・病名・型番を入れない
 - 1か月後に首や肩の調子を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -49,8 +49,6 @@ affiliate_advertiser: "楽天市場"
 - 苦手カードは基準を一つに決めて候補を出させ、元のカードで判断する
 - 改善策は一つだけ試し、1週間後に同じ条件で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

@@ -41,8 +41,6 @@ affiliate_advertiser: "楽天市場"
 - 導入前に、ホルダーの寸法、耐荷重、出し入れ、角度調整、サイズ、料金を実測値で確認する
 - メモは束の厚みまで測り、購入後は角度の固定、台のぐらつき、熱のこもりを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

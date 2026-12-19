@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [事業用口座を分ける前の確認 — 入出金を私用と混ぜない整え方](/sns-affiliate-loop/2026/12/15/business-bank-account-separation/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

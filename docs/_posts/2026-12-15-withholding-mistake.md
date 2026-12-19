@@ -69,8 +69,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [契約書の間違いに気づいたとき — 修正の依頼と記録の残し方](/sns-affiliate-loop/2026/12/15/contract-mistake/)、[源泉徴収の期限管理 — 翌月10日と納期の特例を分けて覚える](/sns-affiliate-loop/2026/12/15/withholding-deadline/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁 No.2506「源泉所得税を納め過ぎたとき」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2506.htm) (確認日: 2026-12-15)

@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 端子の位置とケーブルの余裕は、アームを動かした状態で想像してから決める
 - 購入後は機器をひとつずつつなぎ、充電・入力・転送・温度・ケーブルの引っ張りの順に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

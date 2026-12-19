@@ -80,8 +80,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 あわせて読みたい: [マイクが認識されないときの確認順 — 入力先・許可・アプリ・ドライバーを順に切り分ける](/sns-affiliate-loop/2026/12/15/microphone-not-detected/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

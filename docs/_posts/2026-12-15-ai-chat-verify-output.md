@@ -79,8 +79,6 @@ OpenAIによると、言語モデルは次の語を予測する形で学習す�
 
 あわせて読みたい: [AI議事録の出力を検証する — 要約・決定事項・数値・話者を原文と照合する](/sns-affiliate-loop/2026/12/15/ai-minutes-verify-output/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Anthropic「Reduce hallucinations」: [ページ](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) (確認日: 2026-12-15)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - はめ込みと抜けやすさの両方を見て、持ち運び中に外れないか確かめる
 - 購入後は干渉と排気口を確認し、取り外すときはプラグを持つ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

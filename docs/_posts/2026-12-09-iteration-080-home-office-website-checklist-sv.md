@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Innan du öppnar en webbplats för en extrainkomst — checklista för webbplatsutveckling"
-description: "Innan du öppnar eller beställer webbplatsutveckling för en extrainkomst eller enskild firma måste syfte, uppbyggnad, information och personuppgiftsskydd kontrolleras. Vi ordnar checklistan före öppning utifrån material från Konsumentverket och Datainspektionen."
+title: "Vad att kontrollera innan öppning av hemsida för sidolinje — kontrolllista för webbplatsproduktion"
+description: "Vid öppning eller beställning av webbplatsproduktion för sidolinje eller enskild firma, måste man verifiera syfte, team, visning, personuppgifter. Baserat på publiceringar från Konsumentverket och Integritetsskyddsmyndigheten ordnar vi kontrolllistan före öppning."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 date: 2026-12-09 00:00:00 +0900
@@ -13,45 +13,43 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-080-home-office-website-checklist/
 ---
 
-När du öppnar en webbplats för en extrainkomst eller enskild firma handlar det inte bara om designen; du måste i förväg bestämma: för vilket syfte, för vem och vad ska förmedlas, för att minska efterarbete vid utveckling och drift.
+Vid öppning av en hemsida för sidolinje eller enskild firma handlar det inte bara om design, utan även varför, för vem, vad man vill överföra — om man ordnar detta i förväg kan man minska omarbete i produktion och drift.
 
-## 1. Syfte och uppbyggnad
+## Syfte och struktur
 
-- Syfte: kundanskaffning, introduktion, försäljning eller kontakt
-- Målgrupp: för vem är informationen, produkten eller tjänsten avsedd
-- Uppbyggnad: förekomst av startsida, företagsinformation, produkter/tjänster, kontaktformulär, integritetspolicy
+- Syfte: kundvinnande, presentation, försäljning, kontakt — för vilken av dessa ska det verka
+- Målgrupp: för vem är informationen, produkten, tjänsten
+- Struktur: startsida, företagsinformation, produkter och tjänster, kontaktformulär, integritetspolicy
 
-## 2. Information och transaktioner
+## Visning och transaktioner
 
-Om du säljer produkter eller tjänster måste du kontrollera om informationslämning enligt lagen om särskild kommersiell handel behövs, beroende på transaktionsform. Konsumentverket anger att lagen om särskild kommersiell handel är inriktad på att förbättra korrektheten vid transaktioner för vissa transaktionsformer där konsumentproblem lätt uppstår, såsom distanshandel, postorderhandel, kedjehandel med mera.
+Vid försäljning av produkter eller tjänster kontrollerar man enligt transaktionsform om visning på basis av Lagen om specifika handelstransaktioner krävs. Konsumentverket anger att Lagen om specifika handelstransaktioner syftar till att främja rättvisa transaktioner, och riktar sig mot specifika transaktionsformer som försäljning hemma hos, distansförsäljning, kedjeförsäljning, där konsumentproblem lätt uppstår, som mål.
 
-Företagsinformation, försäljningsvillkor, kontaktuppgifter med mera ska anges korrekt efter faktakontroll, och uppdateras om det senare sker förändringar.
+Företagsinformation, försäljningsvillkor, kontaktuppgifter etc. kontrollerar man på fakta och antecknar noggrant, och uppdaterar vid förändring.
 
-## 3. Personuppgifter
+## Personuppgifter
 
-Om du samlar in personuppgifter via ett kontaktformulär eller medlemskapsregistrering måste du kontrollera vilken information som samlas in, ändamål med användningen, sparande, kontaktpunkt och innehåll i integritetspolicyn. Datainspektionen publicerar lagar såsom personuppgiftslagen med mera samt riktlinjer.
+Vid förvärv av personuppgifter via kontaktformulär eller medlemsregistrering etc., kontrollerar man den information som ska förvärvas, användningssyftet, förvaringsmetoden, kontaktpunkten, innehållet i integritetspolicyn. Integritetsskyddsmyndigheten publicerar lagar som Personuppgiftslagen, riktlinjer etc.
 
-## 4. Beställning och kontroll
+## Beställning av produktion och kontroll
 
-Om du beställer webbplatsutveckling, kontrollera i förväg resultatet (antal sidor, antal tillägg/ändringar, leveransformat), schema, kostnad, supportomfattning, driftsansvar, domän- och serverinställningar samt kostnad.
+Vid beställning avproduktion kontrollerar man i förväg leveranser (antal sidor, antal tillägg och korrigeringar, leveransformat), schemaläggning, kostnader, underhållsomfattning, driftsansvar, inställningar och kostnader för domän och server.
 
-## 5. Drift
+## Drift
 
-Innan publicering, kontrollera kontaktinformation, trasiga länkar, visningsfel, visning på mobiltelefon; efter publicering, bestäm uppdatering av information och drift. Även om du utvecklar själv, kontrollera rättighetsvisning och användningsrättigheter, och kopiera inte texter, bilder, material utan tillstånd.
+Före publicering kontrollerar man kontaktuppgifter, trasiga länkar, visningsbrott, mobilvisning, och efter publicering fastställer man informationsuppdatering och underhåll. Även vid egen produktion kontrollerar man rättighetsmärkning och användarrättigheter, och kopierar inte texter, bilder, material utan behörighet.
 
-Relaterat: [Faktura och momsfakturasystemet för en extrainkomst](/sv/2026/12/09/iteration-071-invoice-practice/) och [Utveckling av en webbplats för en extrainkomst och kundanskaffningssida](/sv/2026/12/09/iteration-141-home-office-hp/) är också användbara.
+En relaterad artikel är [fakturor och faktureringssystem](/sns-affiliate-loop/sv/2026/12/09/iteration-071-invoice-practice/) och [webbplatsproduktion och dragande sidor för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-141-home-office-hp/), som också kan kontrolleras.
 
 ## Sammanfattning
 
-- Bestäm i förväg syfte, målgrupp och uppbyggnad
-- Kontrollera riktigheten av företagsinformation och försäljningsvillkor, informationslämning
-- Kontrollera insamling av personuppgifter och integritetspolicy, drift, rättighetsvisning och användningsrättigheter
+- Fastställ syfte, målgrupp, struktur i förväg
+- Kontrollera noggrannhet i företagsinformation och försäljningsvillkor, visningskrav
+- Kontrollera förvärv av personuppgifter och integritetspolicy, underhåll, rättighetsmärkning och användarrättigheter
 
 Denna artikel innehåller affiliate-annonser.
 
-Även läs: [Kontroll före avtalsförlängning — kontroll av villkor och kontaktväg](/sv/2026-12-15/contract-renewal-check/), [Förbereda bekräftelsetext för betalningsmottagning — vad du ska kontrollera](/sv/2026-12-15/payment-confirmation-email/)
-
 ## Källor
 
-- Konsumentverket „Lagen om särskild kommersiell handel": [Lagen om särskild kommersiell handel](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrollerad: 2026-12-09)
-- Datainspektionen „Personuppgiftslagen med mera": [Personuppgiftslagen med mera](https://www.ppc.go.jp/personalinfo/) (kontrollerad: 2026-12-09)
+- Konsumentverket "Lagen om specifika handelstransaktioner": [sida](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrollerad: 2026-12-09)
+- Integritetsskyddsmyndigheten "Personuppgiftslagen etc.": [sida](https://www.ppc.go.jp/personalinfo/) (kontrollerad: 2026-12-09)

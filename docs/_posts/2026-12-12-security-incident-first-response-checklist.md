@@ -11,7 +11,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-
 在宅ワークでは、異変に気づくのも、その場で判断するのも自分ひとりになりがちです。だからこそ、慌てて何かを消したり、そのまま使い続けたりせず、決まった順番で動けるようにしておきます。ここでは「不審なメールの添付を開いた」「端末や書類をなくした」「アカウントの漏えいが疑われる」の3つを、時系列で整理します。
 
 ## 1. 気づいた直後: まず「広げない」
@@ -57,8 +56,6 @@ affiliate_advertiser: "Amazon"
 - 紛失時に連絡する窓口一覧を、紙でも1枚用意しておく
 
 関連して、[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)、[セキュリティキーの導入前確認](/sns-affiliate-loop/2026/12/11/security-key-checklist/)、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にしてください。
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

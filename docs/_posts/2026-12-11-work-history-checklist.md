@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 書き終えたら、期間の空白と数字の裏付けを確かめる
 - 読みにくい箇所は、項目名をそろえてから書き直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

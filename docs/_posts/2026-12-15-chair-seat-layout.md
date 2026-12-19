@@ -73,8 +73,6 @@ affiliate_advertiser: "オフィスコム"
 - 傾きは水平に近づけて骨盤を立て、前縁の当たりと硬さも確認する
 - 最後にデスクと足置きを調整し、肘と手首、目の高さを続けて確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool – Chairs」: [ページ](https://www.osha.gov/etools/computer-workstations/components/chairs) (確認日: 2026-12-15)

@@ -1,53 +1,73 @@
 ---
 layout: post
-title: "蜑ｯ讌ｭ縺ｮ隲区ｱよ嶌縺ｨ謾ｯ謇輔＞邂｡逅・窶・蜈･驥代∪縺ｧ繧貞ｮ牙ｮ壹＆縺帙ｋ"
-description: "蜑ｯ讌ｭ縺ｮ隲区ｱよ嶌逋ｺ陦後°繧牙・驥醍｢ｺ隱阪∪縺ｧ縲∝屓蜿弱ｒ螳牙ｮ壹＆縺帙ｋ縺溘ａ縺ｮ謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶よ悄譌･縺ｮ邂｡逅・→譛ｪ蜈･驥第凾縺ｮ騾｣邨｡縺ｮ豬√ｌ繧堤ｴｹ莉九＠縺ｾ縺吶・
+title: "Faktury a správa plateb pro podnikatele — stabilita do příjmu platby"
+description: "My uspořádáme proceduru od vystavení faktury až po potvrzení platby, abychom stabilizovali vymáhání. Představíme správu termínů a proces kontaktu při neuhrazené platbě."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: cs
 permalink: /cs/2026/12/09/iteration-134-home-office-invoicing/
 ---
 
-[translation pending: cs]
+Když roste počet obchodů pro podnikatele, vystavování faktur a potvrzování plateb často bývá odkládáno. Neuhrazená platba po termínu neovlivňuje pouze peněžní tok, ale i vztahy s dodavateli. Zde ukazujeme, jak sledovat platbu za každou fakturu a postup v případě neuhrazené platby.
 
+## Základní principy správy faktur
 
-蜑ｯ讌ｭ縺ｧ蜿門ｼ輔′蠅励∴繧九→縲∬ｫ区ｱよ嶌縺ｮ逋ｺ陦後→蜈･驥醍｢ｺ隱阪・蟇ｾ蠢應ｻ倥￠縺悟ｾ悟屓縺励↓縺ｪ繧翫′縺｡縺ｧ縺吶よ悄譌･繧帝℃縺弱※縺九ｉ豌励▼縺乗悴蜈･驥代・縲∬ｳ・≡郢ｰ繧翫□縺代〒縺ｪ縺丞叙蠑募・縺ｨ縺ｮ髢｢菫ゅ↓繧ょｽｱ髻ｿ縺励∪縺吶ゅ％縺薙〒縺ｯ縲∬ｫ区ｱよ嶌縺斐→縺ｫ蜈･驥代ｒ霑ｽ霍｡縺吶ｋ譁ｹ豕輔→縲∵悴蜈･驥第凾縺ｮ騾｣邨｡縺ｮ豬√ｌ繧呈紛逅・＠縺ｾ縺吶・
-## 隲区ｱよ嶌邂｡逅・・蝓ｺ譛ｬ蜴溷援
+- **Forma a údaje faktury**: Nastavte formu a údaje faktury správně, aby ji příjemce obdržel přesně.
+- **Správa termínů splatnosti**: Spravujte termíny splatnosti, abyste předešli zpoždění.
+- **Monitorování neuhrazených faktur**: Monitorujte neuhrazené faktury a jednejte včas.
 
-- **隲区ｱよ嶌縺ｮ蠖｢蠑上→險倩ｼ我ｺ矩・*: 隲区ｱよ嶌縺ｮ蠖｢蠑上→險倩ｼ我ｺ矩・ｒ謨ｴ縺医∝叙蠑募・縺ｫ豁｣遒ｺ縺ｫ螻翫￠縺ｾ縺吶・- **謾ｯ謇輔＞譛滓律縺ｮ邂｡逅・*: 謾ｯ謇輔＞譛滓律繧堤ｮ｡逅・＠縲・≦蟒ｶ繧帝亟縺弱∪縺吶・- **譛ｪ蝗槫庶縺ｮ逶｣隕・*: 譛ｪ蝗槫庶縺ｮ隲区ｱよ嶌繧堤屮隕悶＠縲∵掠譛溘↓蟇ｾ蠢懊＠縺ｾ縺吶・
-## 謾ｯ謇輔＞邂｡逅・・譁ｹ豕・
-- **謾ｯ謇輔＞繧ｹ繧ｱ繧ｸ繝･繝ｼ繝ｫ**: 謾ｯ謇輔＞繧ｹ繧ｱ繧ｸ繝･繝ｼ繝ｫ繧堤ｮ｡逅・＠縲∬ｳ・≡郢ｰ繧翫ｒ險育判縺励∪縺呻ｼ・蜑ｯ讌ｭ縺ｮ蜿取髪邂｡逅・→雉・≡險育判](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)繧ょ盾辣ｧ・峨・- **謾ｯ謇輔＞謇区ｮｵ縺ｮ驕ｸ謚・*: 謾ｯ謇輔＞謇区ｮｵ繧帝∈謚槭＠縲∵焔謨ｰ譁吶ｄ繧ｿ繧､繝溘Φ繧ｰ繧定・・縺励∪縺吶・- **蜈･驥代・遒ｺ隱・*: 蜈･驥代ｒ遒ｺ隱阪＠縲∵悴蝗槫庶繧呈掠譛溘↓隗｣豸医＠縺ｾ縺吶・
-## 蝨ｨ螳・ｽ懈･ｭ縺ｨ隲区ｱよ嶌邂｡逅・
-- **蝨ｨ螳・ｽ懈･ｭ縺ｧ縺ｮ隲区ｱ・*: 蝨ｨ螳・ｽ懈･ｭ縺ｧ逋ｺ逕溘☆繧玖ｫ区ｱよ嶌繧帝←蛻・↓邂｡逅・＠縲∫｢ｺ隱阪＠縺ｾ縺吶・- **莠句漁繧ｵ繝ｼ繝薙せ縺ｨ縺ｮ騾｣謳ｺ**: 隲区ｱよ嶌逋ｺ陦後ｄ謾ｯ謇輔＞邂｡逅・ｒ謾ｯ謠ｴ縺吶ｋ繧ｵ繝ｼ繝薙せ縺ｨ騾｣謳ｺ縺吶ｋ縺薙→繧よ､懆ｨ弱＠縺ｾ縺吶・
-## 蜈･驥醍｢ｺ隱阪・謇矩・
-隲区ｱゅ・蜿悶ｊ縺薙⊂縺励ｒ貂帙ｉ縺吶◆繧√∵ｬ｡縺ｮ鬆・〒邂｡逅・＠縺ｾ縺吶・
-1. 隲区ｱよ嶌縺斐→縺ｫ逋ｺ陦梧律縺ｨ謾ｯ謇墓悄譌･繧定ｨ倬鹸縺吶ｋ
-2. 譛滓律縺瑚ｿ代▼縺・◆隲区ｱよ嶌繧剃ｸ隕ｧ縺ｧ遒ｺ隱阪＠縲∝・驥代・譛臥┌繧堤・蜷医☆繧・3. 譛滓律繧帝℃縺弱※繧ょ・驥代′遒ｺ隱阪〒縺阪↑縺・ｴ蜷医・縲∵掠縺・ｮｵ髫弱〒騾｣邨｡縺吶ｋ
-4. 蜈･驥代′遒ｺ隱阪〒縺阪◆繧峨∬ｫ区ｱよ嶌縺ｨ蜈･驥代・險倬鹸繧貞ｯｾ蠢懊▼縺代※谿九☆
+## Způsoby správy plateb
 
-## 隲区ｱよ嶌縺斐→縺ｮ邂｡逅・｡ｨ縺ｮ萓・
-蜈･驥醍ｮ｡逅・・縲∬ｫ区ｱよ嶌1莉ｶ縺斐→縺ｫ谺｡縺ｮ鬆・岼繧剃ｸ隕ｧ縺ｧ謖√▽縺ｨ霑ｽ縺・ｄ縺吶￥縺ｪ繧翫∪縺吶り｡ｨ險育ｮ励た繝輔ヨ縺ｧ繧らｴ吶・蜿ｰ蟶ｳ縺ｧ繧よｧ九＞縺ｾ縺帙ｓ縺後∵悴蜈･驥代・陦後ｒ濶ｲ莉倥￠縺吶ｋ縺ｪ縺ｩ縲∽ｸ逶ｮ縺ｧ蛻・°繧句ｽ｢縺ｫ縺励∪縺吶・
-| 蜿門ｼ募・ | 逋ｺ陦梧律 | 謾ｯ謇墓悄譌･ | 驥鷹｡・| 蜈･驥醍｢ｺ隱・|
+- **Plán plateb**: Spravujte plán plateb a plánujte peněžní tok ([finanční plánování podnikatele](/cs/2026/12/09/iteration-120-home-office-finance/) může být také užitečné).
+- **Volba způsobu platby**: Zvolte způsob platby s ohledem na poplatky a časování.
+- **Potvrzení platby**: Potvrďte platbu a včas vyřešte neuhrazené částky.
+
+## Práce z domova a správa faktur
+
+- **Vystavování faktur při práci z domova**: Správně spravujte faktury, které vznikají při práci z domova.
+- **Spolupráce s administrativními službami**: Zvažte spolupráci se službami, které pomáhají s vystavováním faktur a správou plateb.
+
+## Postup potvrzení platby
+
+Chcete-li minimalizovat neuhrazené platby, postupujte takto.
+
+1. Zaznamenejte datum vystavení a termín splatnosti pro každou fakturu.
+2. Zkontrolujte seznam faktur, jejichž termín splatnosti se blíží, a ověřte platbu.
+3. Pokud platba po termínu nebyla potvrzena, jednejte v rané fázi.
+4. Po potvrzení platby propojte fakturu s platebním záznamem.
+
+## Příklad tabulky pro správu faktur
+
+Pro usnadnění správy plateb udržujte pro každou fakturu samostatně seznam následujících položek. Můžete použít tabulkový procesor nebo papírovou knihu, ale řádky s neuhrazenou platbou zvýrazněte barvou, aby byly hned viditelné.
+
+| Zákazník | Datum vystavení | Termín splatnosti | Částka | Potvrzení platby |
 | --- | --- | --- | --- | --- |
-| 蜿門ｼ募・A・郁ｨ伜・萓具ｼ・| 2026蟷ｴ笳区怦笳区律 | 2026蟷ｴ笳区怦笳区律 | 笳銀雷,笳銀雷笳句・ | 蜈･驥代ｒ遒ｺ隱榊ｾ後∵律莉倥ｒ險伜・ |
+| ZákazníkA (příklad) | 2026-○○-○○ | 2026-○○-○○ | ○○,○○○ Kč | Datum zaznamenání po potvrzení platby |
 
-譛滓律繧帝℃縺弱※繧ょ・驥代′遒ｺ隱阪〒縺阪↑縺・ｴ蜷医・縲∵ｬ｡縺ｮ隕∫ｴ繧貞性繧√※騾｣邨｡縺励∪縺吶・
-- 莉ｶ蜷阪↓隲区ｱよ嶌縺ｮ逋ｺ陦梧律縺ｾ縺溘・逡ｪ蜿ｷ縺ｪ縺ｩ縲∫嶌謇九′迚ｹ螳壹〒縺阪ｋ逶ｮ蜊ｰ繧貞・繧後ｋ
-- 謾ｯ謇墓悄譌･縺ｨ驥鷹｡阪ｒ譛ｬ譁・↓譏手ｨ倥☆繧・- 蜈･驥大・縺ｮ蜿｣蠎ｧ諠・ｱ縺ｫ隱､繧翫′縺ｪ縺・°縲√％縺｡繧牙・縺ｧ繧ら｢ｺ隱阪＠縺ｦ縺九ｉ騾√ｋ
-- 騾｣邨｡縺励◆譌･莉倥ｒ邂｡逅・｡ｨ縺ｫ谿九＠縲∵ｬ｡蝗槭・遒ｺ隱肴凾譛溘ｒ豎ｺ繧√ｋ
+Pokud platba po termínu nebyla potvrzena, kontaktujte s následujícími prvky.
 
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー蜑ｯ讌ｭ縺ｮ繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｨ邨瑚ｲｻ 窶・遞主漁荳翫・遒ｺ隱堺ｺ矩・(/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 隲区ｱよ嶌縺ｮ蠖｢蠑上→險倩ｼ我ｺ矩・ｒ謨ｴ縺医ｋ
-- 謾ｯ謇輔＞譛滓律縺ｨ蜈･驥代ｒ邂｡逅・＠縲∵悴蝗槫庶繧帝亟縺・- 謾ｯ謇輔＞繧ｹ繧ｱ繧ｸ繝･繝ｼ繝ｫ縺ｨ雉・≡險育判繧堤ｵｱ蜷医☆繧・- 譛ｪ蝗槫庶縺ｮ逶｣隕悶→譌ｩ譛溷ｯｾ蠢懊〒蝗槫庶繧ｵ繧､繧ｯ繝ｫ繧貞ｮ牙ｮ壹＆縺帙ｋ
+- Do předmětu zprávy uveďte datum vystavení faktury nebo číslo faktury, aby příjemce mohl identifikovat.
+- Do těla zprávy uveďte termín splatnosti a částku.
+- Před odesláním zkontrolujte, zda nejsou v platebních údajích na naší straně chyby.
+- Uložte datum kontaktu do tabulky správy a určete čas další kontroly.
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Souvisejícím článkem je [Fakturační systém a náklady pro domácí práce — daňové body ke kontrole](/cs/2026/12/09/iteration-133-home-office-invoice/), který lze také zkontrolovat.
 
-- e-Gov豕穂ｻ､讀懃ｴ｢縲梧ｶ郁ｲｻ遞取ｳ輔・ [繝壹・繧ｸ](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-10)
+## Shrnutí
+
+- Nastavte formu a údaje faktury.
+- Spravujte termíny splatnosti a platby, abyste předešli neuhrazeným platbám.
+- Integrujte plán plateb a finanční plánování.
+- Monitorujte neuhrazené platby a واحدةjte včas pro stabilizaci cyklu vymáhání.
+
+Tento článek obsahuje affiliateskou reklamu.
+
+## Zdroje
+
+- e-GV vyhledávání zákonů „Zákon o dani z přidané hodnoty“: [stránka](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (zkontrolováno: 2026-12-10)
+- Ministerstvo práce a sociálních věcí „Vedlejší činnost a společná práce“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (zkontrolováno: 2026-12-10)

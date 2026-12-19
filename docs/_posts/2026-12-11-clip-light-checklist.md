@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は照らしたい所に光が届くか見る
 - 届かないときは、挟む位置を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

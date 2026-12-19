@@ -52,8 +52,6 @@ affiliate_advertiser: "Amazon"
 - 数字・固有名詞・否定・同音異義語を、原稿・音声・元の資料で照合する
 - 間と繰り返しを入れ、文字に切り替えられるようにして、数日後に音声だけで見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

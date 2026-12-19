@@ -11,7 +11,6 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-
 停電や災害のとき、在宅ワークで大切なのは作業を止めないことではなく、安全と連絡を優先することです。起きたときの動きに絞って整理します。電源まわりは[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、[UPSの導入前確認](/sns-affiliate-loop/2026/12/11/ups-checklist/)も参照してください。
 
 ## 1. 作業を続けるか、止めるか
@@ -73,8 +72,6 @@ affiliate_advertiser: "楽天市場"
 - データはクラウドと控えの二重化
 - 連絡手段を複数用意し、171を練習
 - 復旧までは作業の優先順位を決める
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

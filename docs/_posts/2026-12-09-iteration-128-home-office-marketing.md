@@ -37,8 +37,6 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 在宅環境と時間管理と統合する
 - 信頼関係とマーケティングを両立させる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-10)

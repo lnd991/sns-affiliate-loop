@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - 設定直後は、各端末の接続帯域と、普段使う場所での切れ・速度を比べる
 - 症状が出たら無効化してSSIDを分け、控えた設定に戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

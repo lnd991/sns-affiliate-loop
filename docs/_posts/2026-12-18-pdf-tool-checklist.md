@@ -48,8 +48,6 @@ PDFは「見てもらうための最終形」なので、結合・分割・文�
 
 あわせて読みたい: [字幕作成ツール](/sns-affiliate-loop/2026/12/18/subtitle-tool-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）

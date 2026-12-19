@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は印字する物に貼れるかと、必要な文字の大きさで印字できるか確認する
 - 貼る場所や印字の内容が合わない場合は、テープの種類や印字する内容を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

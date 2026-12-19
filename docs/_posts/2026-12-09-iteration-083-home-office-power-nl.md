@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Stroomvoorziening en stopcontacten voor thuiswerk — bedrading en keuze van apparaten om veilig verder te werken"
-description: "De keuze van stroomvoorziening en stopcontacten voor pc, monitor, printer en andere randapparatuur die voor thuiswerk worden gebruikt, en punten voor veilige bedrading. Op basis van kennis over elektrische veiligheid en de praktijk van bedrading, presenteren we een checklist om brandrisico en apparatuurproblemen te voorkomen."
+title: "Stroom en stopcontacten voor thuiswerk — 배선 en apparaatkeuze voor veilig werken"
+description: "We ordenen de keuze van stroom en stopcontacten voor pc, monitor, randapparatuur die voor thuiswerk worden gebruikt, punten voor veilige 배선. Op basis van elektriciteitsveiligheidsrichtlijnen en praktische 배선-ervaring presenteren we een controlelijst ter preventie van brandrisico en apparatuurproblemen."
 category: network
 translation_key: iteration-083-home-office-power
 date: 2026-12-09 00:00:00 +0900
@@ -13,43 +13,43 @@ lang: nl
 permalink: /nl/2026/12/09/iteration-083-home-office-power/
 ---
 
-De keuze van stroomvoorziening en stopcontacten voor pc, monitor, printer en andere randapparatuur die voor thuiswerk worden gebruikt, en punten voor veilige bedrading. Als u apparaten aansluit die de capaciteit van het huishoudelijke stopcontact overschrijden, bestaat er gevaar op oververhitting en brand. Hier presenteren we basiskennis over elektrische veiligheid en de keuze van bedradingsapparatuur die geschikt is voor een thuiswerkplek.
+Bij thuiswerk gebruikt u pc, monitor, printer en andere randapparatuur. De keuze van stroom en stopcontacten en veilige 배선 zijn belangrijk. Overschrijding van de capaciteit van huishoudelijke stopcontacten brengt risico op oververhitting en brand. Hier ordenen we de basiskennis van elektriciteitsveiligheid en de keuze van geschikte 배선-apparatuur voor de thuiskantoor.
 
-## Basiskennis over stopcontacten en belastingberekening
+## Basiskennis van stopcontacten en belastingberekening
 
-- **Limiet van 15A/20A-circuit**: Een normaal huishoudelijk stopcontact heeft een limiet van 15A (ongeveer 1.800W) of 20A (ongeveer 2.400W). Als u pc, monitor, printer, speakers enz. aansluit, kunt u onbedoeld de limiet bereiken.
-- **Uitbreiden en aftakken van het circuit**: Bij een hoge circuitbelasting kunt u overwegen om een nieuw circuit (met automatische schakelaar) aan te leggen. Doe-het-zelf-uitbreiding kan in strijd zijn met de Elektriciteitswet, daarom raden we aan een elektricien in te schakelen.
-- ** overspanningsbeveiliging en overbelastingsbeveiliging**: Kies een stekkerdoos met overspanningsbeveiliging, en gebruik een type waar de automatische schakelaar omslaat bij overstroom. Goedkope stekkerdozen hebben soms geen overbelastingsbeveiliging.
+- **Limiet van 15A/20A-circuit**: algemene Japanse huishoudelijke stopcontacten hebben een limiet van 15A (ca. 1.800 W) of 20A (ca. 2.400 W). Als u pc, monitor, printer, speakers etc. aansluit, kunt u ongemerkt de limiet bereiken.
+- **Toevoegen en vertakken van stopcontacten**: bij hoge circuitbelasting overweegt u het toevoegen van een nieuw circuit (met zekering). Zelf toevoegen loopt risico op schending van de elektriciteitswet, wij adviseren een elektricien in te schakelen.
+- **Pieksbescherming en overbelastingbescherming**: gebruik een stopcontactenstrip met pieksbeschermingsfunctie, het type waarbij de zekering afgaat bij stroompieken. Goedkope strips kunnen overbelastingbescherming missen.
 
-## Punten voor veilige bedrading
+## Punten voor veilige 배선
 
-- **Oriëntatie van de stekkerpoot**: Stem de pool van de stekker (plus en min) correct af en controleer of deze niet los zit.
-- **Kabels in de war en doorhangen**: Als kabels in de war raken of over de vloer of meubels doorhangen, kan dit de oorzaak zijn van opwarming. Bevestig kabels met kabelclips of kabelgoten.
-- **Volgorde van apparaten**: Sluit apparaten met hoog stroomverbruik (verwarmers of grote printers) direct aan op het stopcontact, en kleine apparaten op een stekkerdoos. Het schakelen van stekkerdozen (stekkerdozen in serie schakelen) is verboden vanwege het hoge brandrisico.
+- **Richting van eenpolige losse stekker**: de richting van de polen van de stekker (plus, min) correct instellen en controleren of ze niet loszitten.
+- **Verstrengeling en doorbuiging van kabels**: kabels die op de vloer of meubels verstrengeld raken, worden warm. Bevestig ze met kabelklemmen of kabelkanalen.
+- **Volgorde van apparaten": hoogvermogensapparaten (verwarmers, grote printers) sluit u direct aan op het stopcontact, kleine apparaten op de strip. Ketenen van strips (koppeling van multitaps) verhoogt brandrisico, verboden.
 
-## Keuze van apparatuur voor de thuiswerkplek
+## Geschikte apparatuur voor thuiskantoor
 
-- **Stekkerdoos met overspanningsbeveiliging**: Kies een stekkerdoos met automatische schakelaarfunctie bij overstroom, en inspecteer regelmatig.
-- **Capaciteitsaanduiding van verlengsnoer**: Gebruik de verlengsnoer binnen het nominatievermogen dat op de snoer staat vermeld (bijvoorbeeld 15A/1800W).
-- **Aardlekschakelaar (GFCI/ELCB)**: Controleer of er een aardlekschakelaar is geïnstalleerd bij stopcontacten in de buurt van water of onder het bureau. Dit is effectief ter preventie van schokken.
+- **Strip met piekspanningbescherming": kies een strip met overstroomzekeringsfunctie, controleer periodiek.
+- **Capaciteitsaanduiding verlengkabel": gebruikt binnen de bereik die de aangegeven waarde niet overschrijdt (bijv. 15A/1800W).
+- **Aanwezigheid van aardlekschakelaar (GFCI/ELCB)**: controleer of bij stopcontacten in watergebieden en onder het bureau een ELCB is geïnstalleerd. Effectief tegen stoot.
 
-## Aanpak bij problemen
+## Reactie bij storing
 
-- **Automatische schakelaar is omgeslagen**: Trek alle apparaten uit het stopcontact, reset eenmaal, en sluit vervolgens de apparaten één voor één aan terwijl u de belasting controleert.
-- **Geur of vervorming uit het stopcontact**: Trek onmiddellijk het apparaat uit het stopcontact en schakel een elektricien in voor inspectie. Zelf repareren is gevaarlijk.
+- **Als de zekering uitschakelt": haal alle oorzakenapparaten uit de stopcontacten, reset eenmaal, sluit daarna apparaten één voor één aan terwijl u de belasting controleert.
+- **Geur of vervorming van stopcontact": haal apparaten onmiddellijk uit het stopcontact en vraag een elektricien om te controleren. Zelf reparatie is gevaarlijk.
 
-Gerelateerd: [Overschakelen naar glasvezel thuis voor thuiswerk en administratieve procedures](/nl/2026/12/09/iteration-082-home-office-line-switch/) en [Informatiebeveiligingsmaatregelen voor thuiswerk](/nl/2026/12/09/iteration-075-home-office-security/) zijn ook nuttig.
+Een verwant artikel is [overschakelen van glasvezelprovider voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-082-home-office-line-switch/) en [kabelbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-085-home-office-cable-management/), die u ook kunt controleren.
 
 ## Samenvatting
 
-- Kijk naar het bovenlimietvermogen van het stopcontact (15A/20A – ongeveer 1.800W/2.400W) en controleer het totale belastingvermogen van de apparaten
-- Gebruik een stekkerdoos met overspanningsbeveiliging en overbelastingsbeveiliging, en schakel stekkerdozen niet in serie
-- Houd u aan het nominatievermogen van verlengsnoeren en voorkom kabels in de war en doorhangen
-- Bij afwijkingen (geur, vervorming, automatische schakelaar omslaat), schakel onmiddellijk een specialist in
+- Bepaal de bovengrens van het stopcontact (15A/20A, ca. 1.800 W/2.400 W), controleer de totale belasting van apparaten.
+- Gebruik een strip met piekspanningbescherming en overbelastingbescherming, vermijd ketens van strips.
+- Houd je aan de nominalwaarde van de verlengkabel, voorkom verstrengeling en doorbuiging van kabels.
+- Bij afwijking (geur, vervorming, zakking zekering) raadpleeg onmiddellijk een specialist.
 
 Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Arbeid en Sociale Zaken „Richtlijn arbeidshygiëne bij het werken met apparatuur voor informatieverwerking": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-10)
-- Ministerie van Arbeid en Sociale Zaken „Richtlijn voor het juiste invoeren en uitvoeren van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (gecontroleerd op: 2026-12-10)

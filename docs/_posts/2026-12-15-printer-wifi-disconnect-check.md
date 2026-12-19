@@ -65,8 +65,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 色ずれが気になる場合は[プリンターの色がずれて見えるときの確認](/sns-affiliate-loop/2026/12/15/printer-color-shift/)、印刷自体が遅い場合は[プリンターの印刷が遅いときの確認](/sns-affiliate-loop/2026/12/15/printer-printing-slow/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix printer connection and printing problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (確認日: 2026-12-15)

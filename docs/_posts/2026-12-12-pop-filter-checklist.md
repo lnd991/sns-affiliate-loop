@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 設置後は、実際に録音して破裂音が和らいだかを聞き比べ、位置を少しずつ調整する
 - マイクへの接触、ケーブルとの干渉、手入れ方法もあわせて確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

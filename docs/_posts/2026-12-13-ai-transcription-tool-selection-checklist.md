@@ -7,13 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50208-ai-transcription-tool-selection-checklist.svg
 translation_key: ai-transcription-tool-selection-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 文字起こしは、あとで読む・探す・共有するために使います。AIの精度は音声や用語で変わるので、自分の素材で試し、機密の音声を入れてよいサービスかを先に確認してください。
 
@@ -128,8 +125,6 @@ affiliate_advertiser: "Amazon"
 - 音声の保存期間と学習利用を確認する
 - AIには音声・氏名・顧客名・未公開の内容を入れない
 - 1か月後に誤りと時間の短縮を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

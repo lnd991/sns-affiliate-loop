@@ -65,8 +65,6 @@ Windows Updateやグラフィックスドライバーの更新の直後から変
 
 モニター選びの全体像は[モニターの購入前チェックリスト](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、画面が暗いままの場合の確認は[モニターの画面が暗いまま戻らないときの確認](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Change your screen resolution and layout in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (確認日: 2026-12-15)

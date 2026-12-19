@@ -67,8 +67,6 @@ Webカメラで自分の顔だけ暗く写るときは、カメラの性能よ�
 
 会議の映り方の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、聞き取り環境は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Manage app permissions for a camera in Windows」: [ページ](https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows) (確認日: 2026-12-15)

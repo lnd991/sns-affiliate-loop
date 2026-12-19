@@ -56,8 +56,6 @@ Appleは、コンピューターを「下と周囲に十分な空気の流れが
 - ケーブルは端子の位置と本数を書き出し、開口の大きさと取り回しを確認する
 - サイズと料金は、送料や返品条件まで含めた総額と実測値で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - [OSHA Computer Workstations eTool: Monitors](https://www.osha.gov/etools/computer-workstations/components/monitors)（確認日: 2026-12-13）

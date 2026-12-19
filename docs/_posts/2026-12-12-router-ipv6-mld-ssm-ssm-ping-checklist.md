@@ -102,8 +102,6 @@ IPv6のSSM範囲は `ff3x::/32`（xはスコープ）です。`ff32::/32` はリ
 - 応答がないときは、参加、スヌーピング、mroute、RPF、フィルター、戻り経路を分けて確認する
 - 変更前の値を記録し、一時変更は必ず戻してから再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4443: Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification」: [ページ](https://datatracker.ietf.org/doc/rfc4443/) (確認日: 2026-12-13)

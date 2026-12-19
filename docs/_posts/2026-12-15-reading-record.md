@@ -78,8 +78,6 @@ affiliate_advertiser: "いつでも書店"
 - 読み終わりは本を閉じて3行書き、そのあと本文で照合する
 - 週に一度見返し、次に使うものを1つ決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - The Learning Scientists「Learn how to Study Using... Retrieval Practice」: [ページ](https://www.learningscientists.org/blog/2016/6/23-1) (確認日: 2026-12-15)

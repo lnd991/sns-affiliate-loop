@@ -58,8 +58,6 @@ affiliate_advertiser: "楽天市場"
 
 短い集中が必要ならポモドーロ、見通しと優先順位が必要ならタイムブロッキングです。朝に時間帯、集中の枠で区切り、終わりに記録を付けると、自分のペースが見えます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Francesco Cirillo「Pomodoro Technique」: [ページ](https://francescocirillo.com/) (確認日: 2026-12-12)

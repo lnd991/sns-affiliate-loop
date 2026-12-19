@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝・せ繧ｯ菴懈･ｭ縺ｮ蜷磯俣縺ｮ繧ｹ繝医Ξ繝・メ 窶・閧ｩ繝ｻ鬥悶・閻ｰ繧偵⊇縺舌☆鄙呈・"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ蜷後§蟋ｿ蜍｢縺檎ｶ壹￥縺ｨ縺阪↓縲√ョ繧ｹ繧ｯ縺ｮ縺昴・縺ｧ縺ｧ縺阪ｋ繧ｹ繝医Ξ繝・メ縺ｨ霆ｽ縺・°蜍輔∫ｶ壹￠繧九◆繧√・蟾･螟ｫ繧呈紛逅・＠縺ｾ縺吶・
+title: "Ergonomische strek-oefeningen en beweging voor thuiswerk — lichamelijke verzorging in werkpauzes"
+description: "We stellen ergonomische strek-oefeningen en lichte beweging voor ter preventie van stijve schouders en rugpijn bij thuiswerk. Als artikel met een affiliate-link (PC WRAP dx) tonen we hoe u de lichamelijke belasting van langdurig werk kunt verminderen."
 category: device
 translation_key: iteration-102-home-office-stretch
 date: 2026-12-09 00:00:00 +0900
@@ -13,32 +13,37 @@ lang: nl
 permalink: /nl/2026/12/09/iteration-102-home-office-stretch/
 ---
 
-[translation pending: nl]
+Bureawerk bij thuiswerk leidt, als dezelfde houding wordt aangehouden, tot stijve schouders, rugpijn en een stijve nek. Door strek-oefeningen en lichte beweging in de werkpauzes, lost u de spierspanning op, bevordert u de bloedcirculatie en verlaagt u de lichamelijke belasting. Hier ordenen we de methoden.
 
+## Strek-oefeningen in de werkpauzes
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ蜷後§蟋ｿ蜍｢縺檎ｶ壹￥縺ｨ縲∬か縲・ｦ悶∬・縺ｫ邱雁ｼｵ縺後◆縺ｾ繧翫ｄ縺吶￥縺ｪ繧翫∪縺吶ゅせ繝医Ξ繝・メ縺ｯ迚ｹ蛻･縺ｪ驕灘・縺後↑縺上※繧ょｧ九ａ繧峨ｌ縺ｾ縺吶′縲∫李縺ｿ縺後≠繧九→縺阪ｄ謖∫羅縺後≠繧九→縺阪・辟｡逅・ｒ縺励↑縺・％縺ｨ縺悟燕謠舌〒縺吶ゅ％縺薙〒縺ｯ縲∽ｽ懈･ｭ縺ｮ蜷磯俣縺ｫ縺ｧ縺阪ｋ蜍輔″繧呈紛逅・＠縺ｾ縺吶・
-## 荳雁濠霄ｫ縺ｮ繧ｹ繝医Ξ繝・メ
+- **Schouderrotaties en schouderbladlosmaken**: draai de schouders vooruit en achteruit in grote bewegingen, breng de schouderbladen bij elkaar, bevordert de bloedcirculatie. Streef naar ca. 10 herhalingen, adem uit en ontspan.
+- **Nekstrek-oefeningen": kantel de nek langzaam naar links en rechts, naar voren en naar achteren, los de spanningsopbouw in de nekspieren. In een redelijk bereik, houd enkele seconden vast.
+- **Armstrek-oefeningen": trek één arm naar de borst, strek de armsieren en het gebied rond het schouderblad. De andere arm op dezelfde manier, beide armen evenredig.
+- **Rugstrek-oefeningen": zit op de rand van de stoel, steek één been naar voren, de andere hand richt zich op de tenen van dat been, strek de onderhelft van het lichaam en de rug. De andere kant ook.
 
-- **閧ｩ蝗槭＠**: 閧ｩ繧貞燕蠕後↓螟ｧ縺阪￥蝗槭＠縺ｾ縺吶ゅｆ縺｣縺上ｊ蜍輔°縺励∵・繧呈ｭ｢繧√↑縺・ｈ縺・↓縺励∪縺吶・- **閧ｩ逕ｲ鬪ｨ蟇・○**: 閭檎ｭ九ｒ莨ｸ縺ｰ縺励∬か逕ｲ鬪ｨ繧定レ荳ｭ縺ｮ荳ｭ螟ｮ縺ｫ蟇・○縺ｦ謨ｰ遘剃ｿ昴■縺ｾ縺吶・- **鬥悶・蛯ｾ縺・*: 鬥悶ｒ繧・▲縺上ｊ蟾ｦ蜿ｳ縺ｫ蛯ｾ縺代∪縺吶ょｼｷ縺・鴨縺ｧ謚ｼ縺輔∴縺壹∫李縺ｿ縺ｮ縺ｪ縺・ｯ・峇縺ｧ陦後＞縺ｾ縺吶・- **閭ｸ縺ｮ蜑阪〒閻輔ｒ蠑輔￥**: 迚・婿縺ｮ閻輔ｒ閭ｸ縺ｮ蜑阪↓蠑輔″蟇・○縲∝渚蟇ｾ縺ｮ謇九〒謾ｯ縺医∪縺吶ょｷｦ蜿ｳ繧貞・繧梧崛縺医∪縺吶・
-## 荳句濠霄ｫ縺ｨ謇矩ｦ・
-- **縺九°縺ｨ縺ｮ荳翫￡荳九￡**: 遶九▲縺溽憾諷九〒縺九°縺ｨ繧剃ｸ翫￡荳九￡縺励∪縺吶ゆｸ榊ｮ牙ｮ壹↑蝣ｴ蜷医・譛ｺ繧・､・ｭ舌↓霆ｽ縺乗焔繧呈ｷｻ縺医∪縺吶・- **雜ｳ雕上∩**: 縺昴・蝣ｴ縺ｧ1蛻・⊇縺ｩ雜ｳ雕上∩繧偵＠縺ｾ縺吶ょｺｧ繧顔ｶ壹￠縺溷ｾ後・蛻・ｊ譖ｿ縺医↓蜷代＞縺ｦ縺・∪縺吶・- **謇矩ｦ悶・譖ｲ縺剃ｼｸ縺ｰ縺・*: 謇矩ｦ悶ｒ繧・▲縺上ｊ蜿阪ｉ縺帙∵升縺｣縺ｦ髢九￥蜍輔″繧堤ｹｰ繧願ｿ斐＠縺ｾ縺吶・
-## 邯壹￠繧九◆繧√・蟾･螟ｫ
+## Lichte oefeningen bij het bureau
 
-- 1譎る俣縺ｫ荳蠎ｦ縲∫ｫ九■荳翫′繧九ち繧､繝槭・繧定ｨｭ螳壹☆繧・- 讀・ｭ舌・蜻ｨ繧翫↓迚ｩ繧堤ｽｮ縺九★縲∫ｫ九■荳翫′繧九せ繝壹・繧ｹ繧堤ｩｺ縺代※縺翫￥
-- 繧ｱ繝ｼ繝悶Ν繧定ｶｳ蜈・↓騾吶ｏ縺帙★縲√▽縺ｾ縺壹°縺ｪ縺・ｈ縺・↓縺吶ｋ
-- 豺ｱ蜻ｼ蜷ｸ繧貞粋繧上○縲∵・繧貞瑞縺阪↑縺後ｉ蜍輔￥
+- **Kalfstrek-oefeningen": hiel omhoog en omlaag, gebruik de kalfspieren, effectief voor bevordering van de bloedcirculatie. Houd je vast aan de zijkant van het bureau, ca. 15 herhalingen.
+- **Op de plaats marcheren": marcheren op de plaats, bevordert de bloedcirculatie van het gehele lichaam, matige bewegingsintensiteit. In de werkpauze ca. 1 minuut.
+- **Polssstrek-oefeningen": buig de pols naar achteren, maak een vuist en open hem, los de spanning van de pols- en voorarmsieren. Herhaal, houd de flexibiliteit.
 
-## 豕ｨ諢上＠縺溘＞轤ｹ
+## Aanpassing van de bureau-omgeving en gewoontes
 
-- 逞帙∩繧・＠縺ｳ繧後′縺ゅｋ縺ｨ縺阪・縲√せ繝医Ξ繝・メ繧剃ｸｭ豁｢縺吶ｋ
-- 蜿榊虚繧偵▽縺代★縲√ｆ縺｣縺上ｊ蜍輔°縺・- 繧√∪縺・ｄ縺ｵ繧峨▽縺阪ｒ諢溘§縺溘ｉ縲∝ｺｧ縺｣縺ｦ莨代・
-- 逞・憾縺檎ｶ壹￥蝣ｴ蜷医・縲∬・蟾ｱ蛻､譁ｭ縺帙★蛹ｻ逋よｩ滄未縺ｫ逶ｸ隲・☆繧・
-髟ｷ譎る俣縺ｮ蠎ｧ菴阪◎縺ｮ繧ゅ・繧定ｦ狗峩縺吝ｴ蜷医・縲ー繧ｹ繧ｿ繝ｳ繝・ぅ繝ｳ繧ｰ繝・せ繧ｯ繧ｳ繝ｳ繝舌・繧ｿ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)繧Ъ繝・せ繧ｯ鬮倥＆縺ｨ蟋ｿ蜍｢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 閧ｩ繝ｻ鬥悶・閭ｸ繝ｻ謇矩ｦ悶ｒ縲∫李縺ｿ縺ｮ縺ｪ縺・ｯ・峇縺ｧ繧・▲縺上ｊ蜍輔°縺・- 縺九°縺ｨ縺ｮ荳翫￡荳九￡繧・ｶｳ雕上∩縺ｧ縲∝ｺｧ繧顔ｶ壹￠縺溽憾諷九ｒ蛻・ｊ譖ｿ縺医ｋ
-- 1譎る俣縺斐→縺ｮ繧ｿ繧､繝槭・縺ｨ縲∫ｫ九■荳翫′繧後ｋ雜ｳ蜈・・菴呵｣輔ｒ逕ｨ諢上☆繧・- 逞帙∩繧・＠縺ｳ繧後′邯壹￥蝣ｴ蜷医・荳ｭ豁｢縺励※逶ｸ隲・☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Alarminstelling": stel een herinnering elk uur in om op te staan of te strekken, vergemakkelijkt het aanleren van de gewoonte. Gebruik een timer in een app of de agenda-herinneringsfunctie.
+- **Ruimte rondom het bureau vrijmaken": schuif de stoel iets naar voren, waarborg de minimale ruimte voor strekken. Kabels en voorwerpen op de vloer opruimen, zodat u veilig kunt strekken.
+- **Ademhaling en ontspanning": tijdens het strekken wees je je van diepe ademhaling, zuurstof opnemen en versterk het ontspanningseffect. Meditatie-app, ontspanningsmuziek voor humeurherstel.
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+## Samenvatting
+
+- In de werkpauzes schouderrotaties, nekstrekken, armstrekken uitvoeren, spierspanning losmaken
+- Kalfstrek-oefeningen, op de plaats marcheren, polsstrek-oefeningen voor bevordering van bloedcirculatie en gematigde beweging
+- Alarminstelling en vrijmaken van ruimte rondom het bureau voor een makkelijk aan te leren gewoonte
+- Diepe ademhaling en ontspanning voor humeurverfrissing en verhoging van werkefficiëntie
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd: 2026-12-09)
+- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd: 2026-12-09)

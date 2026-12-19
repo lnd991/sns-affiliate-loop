@@ -34,8 +34,6 @@ affiliate_advertiser: "楽天市場"
 - 測定は作業する場所・同じ端末・同じ時間帯で行い、変更前後を比べる
 - アプリの数値だけで判断せず、体感や有線接続との比較を合わせる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

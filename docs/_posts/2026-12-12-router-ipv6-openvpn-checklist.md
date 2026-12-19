@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - エンドポイントはAAAAのDDNS、ポート、プロトコルまで具体的に決め、ファイアウォールは対象を絞って許可し、ICMPv6を丸ごと止めない
 - 速度は導入前後で測って記録し、設定のバックアップと戻す順番を用意してから変更する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

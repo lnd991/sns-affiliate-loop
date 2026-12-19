@@ -82,8 +82,6 @@ affiliate_advertiser: "いつでも書店"
 
 あわせて読みたい: [資格試験の教材の選び方 — 公式情報から逆算して絞る](/sns-affiliate-loop/2026/12/15/exam-materials/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

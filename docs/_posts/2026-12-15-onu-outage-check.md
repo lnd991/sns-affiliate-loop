@@ -75,8 +75,6 @@ NTT西日本は、まず再起動を案内しています。電源プラグの�
 
 あわせて読みたい: [光回線の障害かどうかを確かめる](/sns-affiliate-loop/2026/12/15/fiber-line-outage-check/)、[ルーターの障害かどうかを確かめる](/sns-affiliate-loop/2026/12/15/router-outage-check/)、[光回線のセキュリティ確認](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NTT西日本「インターネットの接続に関するトラブル解決」: [ページ](https://www.ntt-west.co.jp/trouble/notconnect_selfcheck/) (確認日: 2026-12-15)

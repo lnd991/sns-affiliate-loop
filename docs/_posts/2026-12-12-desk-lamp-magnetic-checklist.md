@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - アームを伸ばした重さに耐える磁力か、光量・色温度・給電方法が用途に合うかを見る
 - 取り付け後は、滑り・傾き・影・まぶしさ・ケーブルの届きを確かめ、位置のずれをときどき見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

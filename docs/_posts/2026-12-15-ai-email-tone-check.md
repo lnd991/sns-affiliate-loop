@@ -56,8 +56,6 @@ AIが書いたメール文は、ていねいに見えても、相手との立場
 
 推敲の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、署名の確認は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NIST「SI Risk Management Framework」: [ページ](https://www.nist.gov/itl/ai-risk-management-framework) (確認日: 2026-12-15)

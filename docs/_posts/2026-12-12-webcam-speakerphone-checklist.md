@@ -52,8 +52,6 @@ affiliate_advertiser: "Amazon"
 - 集音範囲は人数と距離、接続方式は端子と電源、エコーキャンセルは本体とアプリのどちらで使うかを決める
 - 購入後は席を変えて録音し、ハウリング時は置き場所と設定を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

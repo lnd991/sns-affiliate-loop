@@ -65,8 +65,6 @@ IPv6のマルチキャスト映像や会議が、チャンネルを変えた直�
 - 2台同時視聴とWiresharkの特定クエリで、有効かどうかを実際に確かめる
 - 変更前の値を記録し、戻した後に映像と離脱時間を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4541: Considerations for IGMP and MLD Snooping Switches」: [ページ](https://datatracker.ietf.org/doc/rfc4541/) (確認日: 2026-12-13)

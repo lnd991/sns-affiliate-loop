@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 角度の調整幅・安定性・滑り止め・取り付け方法・送料込みの料金を、姿勢と机に合わせて確認する
 - 購入後はぐらつきと滑りを確かめ、角度は少しずつ変えて無理のない姿勢を探す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

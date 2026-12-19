@@ -51,8 +51,6 @@ AIの提案は、いったんメモに移してから、自分で短く書き直
 - 重複と曖昧な問いを直し、答えは元資料と照らして確かめる
 - 自分の言葉に書き直して変更前後を残し、次の復習日を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

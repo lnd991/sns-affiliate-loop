@@ -72,8 +72,6 @@ AI動画生成は、短いクリップでも1秒に何十枚ものフレーム�
 
 あわせて読みたい: [AI画像生成の出力を検証する — 用途・文字・形・指示・来歴の順に確かめる](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Cloud「Video generation」: [ページ](https://cloud.google.com/vertex-ai/generative-ai/docs/video/generate-videos) (確認日: 2026-12-15)

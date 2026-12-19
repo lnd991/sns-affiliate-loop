@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 重さはカバーやマイクを含めて見積もり、耐荷重と接続部の規格を説明書で突き合わせる
 - 設置後はぐらつき、映り方、ケーブルのたるみを確かめ、角度が下がる場合は無理に締めない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

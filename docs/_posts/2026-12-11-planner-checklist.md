@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は書く予定を記入しやすいか、置き場所に合うか確認する
 - 持ち運びにくい場合は、入れる場所を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

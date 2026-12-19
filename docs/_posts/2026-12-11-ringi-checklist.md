@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 提出前に、金額と見積書を読み合わせる
 - 実施時期は、最短と最長を書き分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

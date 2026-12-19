@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 レビューへの返信は、書いた人だけでなく、これから買う人も読んでいます。AIは文面を整えるのに使えますが、事実の確認と、約束できる対応は人が決めてください。
 
 ## 1. レビューを読む
@@ -105,8 +104,6 @@ affiliate_advertiser: "Value AI Writer"
 - お礼・確認・対応・連絡方法の順に短く書く
 - 悪質な投稿は記録して相談する
 - 不満の傾向を商品や説明の改善に活かす
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

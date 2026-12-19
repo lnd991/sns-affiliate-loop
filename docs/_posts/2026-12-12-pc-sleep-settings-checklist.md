@@ -51,8 +51,6 @@ affiliate_advertiser: "Amazon"
 
 「画面オフ」「スリープ」「USB省電力」「カバー」「バッテリー」の5つを分けて確認し、1つずつ変更します。変更前の値をメモしておくと、問題を切り分けやすくなります。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-12)

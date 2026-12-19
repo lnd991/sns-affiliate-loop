@@ -58,8 +58,6 @@ MLDv2のホストは、マルチキャストを受けるすべてのインター
 - 抑制がなくても、応答はMRC/LLQIの範囲でランダムに遅れる
 - 抑制はインターフェース単位で、片方のレポートが見えないときは参加方法・バージョン・スヌーピングも分けて確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

@@ -82,8 +82,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [動画講座の記録の残し方 — 見ただけにしないメモと復習の整理](/sns-affiliate-loop/2026/12/15/video-course-record/)、[オンライン英会話の記録の残し方 — 直された表現を次の1回につなげる](/sns-affiliate-loop/2026/12/15/online-english-record/)、[電子書籍の記録の残し方 — ハイライト・メモ・購入履歴を手元に集める](/sns-affiliate-loop/2026/12/15/ebook-record/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - マナパス（文部科学省）: [ページ](https://manapass.mext.go.jp/) (確認日: 2026-12-15)

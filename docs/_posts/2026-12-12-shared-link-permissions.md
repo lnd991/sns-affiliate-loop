@@ -62,8 +62,6 @@ Google ドライブの有効期限は仕事用・学校用アカウントで1年
 
 全般的な共有前チェックは[機密ファイルの外部共有前に確認すること](/sns-affiliate-loop/2026/12/12/secure-file-sharing-for-remote-work/)、クラウドストレージの選び方は[クラウドストレージでファイルを共有する前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google ドライブ ヘルプ「Google ドライブのファイルやフォルダの共有とアクセス権の管理について」: [ページ](https://support.google.com/drive/answer/7166529?hl=ja) (確認日: 2026-12-12)

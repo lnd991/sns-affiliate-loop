@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - サイズは外寸ではなく内寸で見て、キーボードと付属品を並べた合計で確かめる
 - 購入後はファスナーの開閉と中での動きを確認し、持ち手の縫い目にも無理をかけない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝ｯ繝ｼ繧ｯ繧ｹ繝・・繧ｷ繝ｧ繝ｳ縺ｮ隕狗峩縺・窶・螳壽悄逧・↓菴懈･ｭ迺ｰ蠅・ｒ轤ｹ讀懊☆繧・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・ｒ螳壽悄逧・↓轤ｹ讀懊☆繧九◆繧√↓縲√ョ繧ｹ繧ｯ繝ｻ讀・ｭ舌・繝｢繝九ち繝ｼ繝ｻ蜻ｨ霎ｺ讖溷勣縺ｮ遒ｺ隱埼・岼繧呈紛逅・＠縺ｾ縺吶・
+title: "Penilaian dan Optimisasi Stesen Kerja untuk Kerja di Rumah — Semakan Ulang dan Penambahbaikan Tetapan Ergonomik"
+description: "Kami menilai tetapan stesen kerja untuk kerja di rumah dan mencadangkan penambahbaikan ergonomik. Sebagai artikel dengan pautan afiliat PC WRAP (dx), kami menunjukkan cara membina persekitaran yang mengurangkan beban fizikal dan meningkatkan kecekapan kerja."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 date: 2026-12-09 00:00:00 +0900
@@ -13,37 +13,39 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-110-home-office-workstation-assessment/
 ---
 
-[translation pending: ms]
+Kerja meja lama dalam kerja di rumah, sekiranya tetapan tidak optimum, boleh menyebabkan bahu tegang, sakit pinggang, kelelahan visual. Kami menilai stesen kerja dan mencadangkan titik penambahbaikan, untuk mengurangkan beban fizikal dan meningkatkan kecekapan kerja melalui perubahan tetapan ergonomik.
 
+## Senarai Semak Penilaian Stesen Kerja
 
-菴懈･ｭ迺ｰ蠅・・縲∽ｸ蠎ｦ謨ｴ縺医ｌ縺ｰ邨ゅｏ繧翫〒縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲よ､・ｭ舌・蠎ｧ繧雁ｿ・慍縺悟､峨ｏ縺｣縺溘ｊ縲√Δ繝九ち繝ｼ繧貞｢励ｄ縺励◆繧翫∝ｭ｣遽縺ｧ譛崎｣・′螟峨ｏ縺｣縺溘ｊ縺吶ｋ縺ｨ縲∝粋縺｣縺ｦ縺・◆險ｭ螳壹′蜷医ｏ縺ｪ縺上↑繧翫∪縺吶ゅ％縺薙〒縺ｯ縲∝ｮ壽悄逧・↓轤ｹ讀懊☆繧九→縺阪・遒ｺ隱埼・岼繧呈紛逅・＠縺ｾ縺吶・
-## 讀・ｭ舌→繝・せ繧ｯ
+- **Ketinggian Meja**: semak sama ada dalam duduk siku kira-kira 90 darjah. Bolak kaki meja melaraskan ketinggian dengan halus. Jika siku terlalu rendah, bahu terangkat, jika terlalu tinggi, lengan tergantung.
+- **Kedudukan Monitor": hujung atas monitor pada ketinggian pandangan atau sedikit lebih rendah. Lengan monitor (artikel sebelum ini 086) membolehkan larasan ketinggian yang lebih fleksibel. Jarak mata ke monitor 50-80 cm dicadangkan.
+- **Tetapan Kerusi": semak ketinggian kerusi supaya lutut kira-kira 90 darjah. Bantal pinggang atau gulungan menyokong kelengkungan semulajadi pinggang. Ketinggian penyelepung lengan supaya siku dalam keadaaan rehat.
+- **Letak Kaki": apabila tapak kaki menyentuh lantai, lutut kira-kira 90 darjah, menggalakkan peredaran darah. Apabila kaki tidak sampai ke lantai, gunakan penyelepung kaki (footrest) supaya lutut tidak turun di bawah ketinggiannya.
+- **Kedudukan Papan Kekunci dan Tetikus": letakkan papan kekunci di hadapan badan, tetikus di kedudukan intuitif di sisi papan kekunci. Penyelepung pergelangan tangan (artikel sebelum ini 103) menyokong supaya pergelangan tangan tidak tergantung.
 
-- 雜ｳ陬上′蠎翫↓縺､縺阪∬・縺後⊇縺ｼ逶ｴ隗偵↓縺ｪ縺｣縺ｦ縺・ｋ縺・- 閧倥′縺ｻ縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺ｫ繝・せ繧ｯ縺後≠繧九°
-- 閭後ｂ縺溘ｌ縺瑚・繧呈髪縺医※縺・ｋ縺・- 繧｢繝ｼ繝繝ｬ繧ｹ繝医′鬮倥☆縺弱※閧ｩ縺後☆縺上ｓ縺ｧ縺・↑縺・°
-- 遶九■荳翫′繧九せ繝壹・繧ｹ縺檎｢ｺ菫昴＆繧後※縺・ｋ縺・
-## 繝｢繝九ち繝ｼ縺ｨ辣ｧ譏・
-- 逕ｻ髱｢縺ｮ荳顔ｫｯ縺瑚ｦ也ｷ壹・鬮倥＆縲√∪縺溘・繧・ｄ荳九↓縺ゅｋ縺・- 逶ｮ縺九ｉ逕ｻ髱｢縺ｾ縺ｧ縲∬ｦ九ｄ縺吶＞霍晞屬縺悟叙繧後※縺・ｋ縺・- 逕ｻ髱｢縺ｫ辣ｧ譏弱ｄ遯薙・蜈峨′譏繧願ｾｼ繧薙〒縺・↑縺・°
-- 驛ｨ螻九→逕ｻ髱｢縺ｮ譏取囓蟾ｮ縺悟､ｧ縺阪☆縺弱↑縺・°
-- 逵ｼ髀｡繧・さ繝ｳ繧ｿ繧ｯ繝医・蠎ｦ謨ｰ縺悟粋縺｣縺ｦ縺・ｋ縺・
-## 蜈･蜉帶ｩ溷勣
+## Larasan Khusus untuk Penambahbaikan
 
-- 繧ｭ繝ｼ繝懊・繝峨′菴薙・豁｣髱｢縺ｫ縺ゅｋ縺・- 繝槭え繧ｹ縺碁□縺吶℃縺ｪ縺・°
-- 謇矩ｦ悶′豬ｮ縺・◆縺ｾ縺ｾ髟ｷ譎る俣蜈･蜉帙＠縺ｦ縺・↑縺・°
-- 繧ｱ繝ｼ繝悶Ν縺瑚ｶｳ蜈・〒邨｡縺ｾ縺｣縺ｦ縺・↑縺・°
+- **Larasan Ketinggian Meja**: meja elektrik atau bolak kaki membolehkan perubahan ketinggian secara bebas. Tukar ketinggian mengikut kandungan kerja, tingkatkan produktiviti.
+- **Pelaksanaan Lengan Monitor": ketinggian dan sudut monitor boleh dilaraskan secara bebas, beban leher dikurangkan. Spring gas membolehkan larasan sudut yang lebih licin. Pilih lengan dengan daya tahan mengikut saiz dan berat monitor.
+- **Penukaran Kerusi": apabila kerusi semasa tidak memenuhi standard ergonomik, tukar kepada kerusi dengan fungsi larasan yang kaya. Bantal pinggang, penyelepung lengan, fungsi condong — pilih mengikut keutamaan.
+- **Penyusunan Peranti Pinggir": letakkan papan kekunci dan tetikus di hadapan badan, penyelepung pergelangan tangan (artikel sebelum ini 103) memastikan sokongan pergelangan tangan. Kabel disusun dengan tray kabel, klip kabel.
 
-繝ｪ繧ｹ繝医Ξ繧ｹ繝医・菴ｿ縺・婿縺ｯ[繝ｪ繧ｹ繝医Ξ繧ｹ繝医・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)縲√Δ繝九ち繝ｼ縺ｮ菴咲ｽｮ縺ｯ[繝｢繝九ち繝ｼ繧｢繝ｼ繝縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 轤ｹ讀懊・鬆ｻ蠎ｦ
+## Tips untuk Optimisasi Stesen Kerja
 
-- **豈取律**: 菴懈･ｭ蜑阪↓縲∵､・ｭ舌・鬮倥＆縺ｨ繝・せ繧ｯ縺ｮ荳翫・迥ｶ諷九ｒ遒ｺ隱阪☆繧・- **譛・蝗・*: 繧ｱ繝ｼ繝悶Ν縺ｨ蜻ｨ霎ｺ讖溷勣縺ｮ驟咲ｽｮ繧定ｦ狗峩縺・- **3縺区怦縺ｫ1蝗・*: 霄ｫ菴薙・隱ｿ蟄舌→菴懈･ｭ蜀・ｮｹ縺ｮ螟牙喧繧定ｸ上∪縺医∬ｨｭ螳壹ｒ隱ｿ謨ｴ縺吶ｋ
-- **蟷ｴ1蝗・*: 讀・ｭ舌ｄ讖溷勣縺ｮ蜉｣蛹悶ｒ遒ｺ隱阪＠縲∽ｺ､謠帙′蠢・ｦ√°蛻､譁ｭ縺吶ｋ
+- **Semakan Berkala**: setiap 3 bulan semak tetapan stesen kerja, mengikut keadaan fizikal dan perubahan kecekapan kerja laraskan tetapan. Tindak balas secara fleksibel terhadap perubahan musiman dan projek.
+- **Personalisasi": utamakan tetapan mengikut badan sendiri dan gaya kerja. Garis panduan umum hanya orientasi, perasaan sendiri adalah keutamaan. Duduk cuba dan kerja cuba untuk mencari kedudukan optimum.
+- **Senaman dan Protahan": setiap jam bangun atau protahan (artikel sebelum ini 102) untuk menggalakkan peredaran darah dan reset otot, protahan untuk mengekalkan kelikasan.
 
-## 菴薙・螟牙喧繧貞━蜈医☆繧・
-荳闊ｬ逧・↑謨ｰ蛟､縺ｯ逶ｮ螳峨〒縺ゅｊ縲∽ｽ捺ｼ繧・ｽ懈･ｭ蜀・ｮｹ縺ｫ繧医▲縺ｦ蜷医≧險ｭ螳壹・逡ｰ縺ｪ繧翫∪縺吶ら李縺ｿ繧・＠縺ｳ繧後′縺ゅｋ蝣ｴ蜷医・縲∵焚蛟､縺ｫ蜷医ｏ縺帙ｋ縺薙→繧医ｊ繧ゅ∽ｽ薙・諢溯ｦ壹ｒ蜆ｪ蜈医＠縺ｾ縺吶ら裸迥ｶ縺檎ｶ壹￥蝣ｴ蜷医・縲∽ｽ懈･ｭ迺ｰ蠅・・隱ｿ謨ｴ縺縺代〒隗｣豎ｺ縺励ｈ縺・→縺帙★縲∝現逋よｩ滄未縺ｫ逶ｸ隲・＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 讀・ｭ舌・繝・せ繧ｯ繝ｻ繝｢繝九ち繝ｼ繝ｻ蜈･蜉帶ｩ溷勣縺ｮ鬆・↓遒ｺ隱阪☆繧・- 豈取律繝ｻ譛・蝗槭・3縺区怦繝ｻ蟷ｴ1蝗槭・鬆ｻ蠎ｦ縺ｧ轤ｹ讀懊☆繧・- 謨ｰ蛟､縺ｯ逶ｮ螳峨→縺励∽ｽ薙・諢溯ｦ壹ｒ蜆ｪ蜈医☆繧・- 逞帙∩繧・＠縺ｳ繧後′邯壹￥蝣ｴ蜷医・蛹ｻ逋よｩ滄未縺ｫ逶ｸ隲・☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Ringkasan
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+- Senarai semak penilaian stesen kerja mengangkat masalah tetapan semasa dan menentukan titik penambahbaikan
+- Larasan ketinggian meja, kedudukan monitor, tetapan kerusi mengoptimumkan tetapan yang mengurangkan beban fizikal dan meningkatkan kecekapan kerja
+- Pengurusan kabel dan penyusunan peranti pinggir untuk persekitaran kerja yang kemas dan sokongan fokus
+- Semakan berkala dan personalisasi mengekalkan stesen kerja yang selesa dan berkesan secara panjang jangka
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

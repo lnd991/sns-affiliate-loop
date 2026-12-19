@@ -52,8 +52,6 @@ affiliate_advertiser: "Amazon"
 - COM番号は割り当てが変わり得る前提で、接続する端子と順番を固定し、ソフト側の指定番号をメモする
 - ハブはセルフパワーを基本にし、1つのポートを複数ソフトで同時に開かないようにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Serial Controller Driver Design Guide」: [ページ](https://learn.microsoft.com/en-us/windows-hardware/drivers/serports/) (確認日: 2026-12-13)

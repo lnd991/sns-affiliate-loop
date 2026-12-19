@@ -74,8 +74,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [集中を始める前の確認 — 作業・時間・通知・体を先に整える](/sns-affiliate-loop/2026/12/15/focus-before-start/)、[ノートを始める前の確認 — 目的・範囲・道具を先に決める](/sns-affiliate-loop/2026/12/15/note-before-start/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google カレンダー ヘルプ「Get started with Google Calendar」: [ページ](https://support.google.com/calendar/answer/2465776) (確認日: 2026-12-15)

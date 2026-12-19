@@ -1,62 +1,62 @@
 ---
 layout: post
-title: "Stol för hemmakontoret — säkerhetsåtgärder för skrivbordet"
-description: "Vid långvarigt sittande vid hemarbete påverkar val och inställning av stolen hälsan. Enligt Arbetsmiljöverkets riktlinjer ordnar vi hur du väljer och ställer in stolen."
+title: "Stol för hemarbete — säkerhetsåtgärder för skrivbordsmiljön"
+description: "Vid långvarigt sittande vid hemarbete påverkar valet och inställningen av stolen hälsan. Baserat på Arbetsmiljöverkets riktlinjer för arbete med informationsutrustning ordnar vi hur man väljer och inställer en stol."
 category: desk
 translation_key: iteration-077-home-office-chair
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "ОфісКом"
+affiliate_advertiser: "オフィスコム"
 lang: sv
 permalink: /sv/2026/12/09/iteration-077-home-office-chair/
 ---
 
-Vid hemarbete, om du sitter länge i sträck ökar risken för ryggbesvär och hållningsproblem. Till skillnad från kontoret finns det ingen utrustningsförvaltare som tillhandahåller utrustning, så du måste själv välja och ställa in stolen. Här ordnar vi kontroll och inställning av stolen enligt Arbetsmiljöverkets riktlinjer för arbete med bildskärmsutrustning.
+Vid hemarbete kan långvarigt sittande öka risken för ryggsmärta och hållningsstörningar. Till skillnad från kontoret förbereder inte anläggningsansvarig utrustningen, så användaren måste själv välja och inställa stolen. Här ordnar vi kontrollen och inställningen av stolen baserat på Arbetsmiljöverkets riktlinjer för arbetsmiljöledning vid arbete med informationsutrustning.
 
-## Grunden för stolen
+## Grunderna för stolen
 
-Vid långvarigt arbete är det viktigt att stolen kan justeras för att du ska kunna behålla en bra hållning. Sitshöjden ska ställas in så att hela fotsulorna når golvet, och en stol med justerbar sits är lättare att anpassa. Ryggstödet ska stödja ryggens kurva på rätt höjd och vinkel. Sitsens material och skick på kudden kontrolleras också i samband med hur trött man blir efter långvarigt sittande.
+Vid långvarigt arbete är det viktigt att stolen inställning underlättar upprätthållandet av hållningen. Sittytan ställs in på den höjd där hela fotbottenna rör golvet, och man väljer en stol med inställbar höjd för enklare anpassning. Ryggstödet säkerställer höjd och vinkel för stöd av ländryggsbågen. Materialet i sittytan och sköten tillstånd kontrolleras också i enlighet med tröttheten vid långvarigt sittande.
 
-## Inställningar
+## Inställningsprocedur
 
-1. Justera skrivbordshöjden så att hela fotsulorna når golvet
-2. Ryggstödet stödjer ryggens kurva
-3. Kontrollera om sitshöjd och vinkel kan justeras
-4. Vid långvarigt arbete, variera hållningen med pauser och stretching
+1. Anpassa till skrivbordets höjd, så att hela fotbottenna rör golvet
+2. Stöd ländryggsbågen med ryggstödet
+3. Kontrollera om sittytans höjd och vinkel är inställbara
+4. Vid långvarigt arbete byter man hållning med pauser och sträckövningar
 
 ## Långvarigt sittande och hälsa
 
-Om du sitter kvar i samma ställning länge kan det leda till hälsorisker som rygg- och axelbesvär. Riktlinjerna visar vikten av hållningskontroll och pauser vid långvarigt arbete. Att justera stolen räcker inte alltid; hela miljön behöver anpassas för att korrigera hållningen.
+Vid långvarigt upprätthållande av samma hållning finns hälsorisker som ryggsmärta och axelspänningar. Riktlinjerna visar vikten av hållningskontroll vid långvarigt arbete och vikten av pauser. Endast stolen inställning behöver inte alltid räcka, man måste ordna hållningen i hela miljön.
 
-## Val vid val av stol
+## Kontroll vid val
 
-När du väljer en stol, ta hänsyn till justeringsmöjligheter, sitsens material, ryggstödets höjd och stabilitet. Om du har en befintlig stol hemma som kan användas, kontrollera om den med ovanstående inställningar klarar långvarigt arbete.
+Vid val av stol överväger man inställningsfunktioner, sittytans material, ryggstödets höjd, stabilitet. Om den befintliga stolen hemma räcker, kontrollerar man enligt ovanstående inställningar om den klarar långvarigt arbete.
 
-## Skillnad: använd befintlig stol eller köp ny
+## Avgörande om den befintliga stolen räcker
 
-Innan du köper en ny, kontrollera om din befintliga stol fungerar för långvarigt arbete. Dela nedanstående tabell i punkter som kan åtgärdas med inställningar och punkter där du bör överväga att köpa en ny.
+Före byte kontrollerar man om den nuvarande stolen klarar långvarigt arbete. Följande tabell delar upp punkter i de som kan hanteras genom omprövning, och de som bör övervägas för byte.
 
-| Kontrollpunkt | Kan användas som den är | Tecken på att du bör överväga att köpa ny |
+| Kontrollpunkt | Mått för användning som den är | Tecken på att byte bör övervägas |
 | --- | --- | --- |
-| Sitthöjd | Kan ställas in så att hela fotsulorna når golvet | Höjd är fast, fötterna hänger eller knäna blir trånga |
-| Ryggstöd | Stöder ryggens kurva, vinkel kan justeras | Ryggstöd är för lågt, rygg blir böjd |
-| Stabilitet | Inget vobblande, lätt att flytta | Vobblar, hjul fastnar |
-| Sitskomfort | Efter långvarigt sittande behåller sitsen sin form | Sitsen sjunker, hårda delar trycker |
+| Sittytans höjd | Kan ställas in så att hela fotbottenna rör golvet | Höjden är fix, benen hänger, eller knäna är trängda |
+| Ryggstöd | Ländryggen stöds, vinkel kan ställas in | Ryggstödet är lågt, ryggnen böjs |
+| Stabilitet | Inga skakningar, lätt att flytta | Skakar, hjulen fastnar |
+| Sittkomfort | Även vid långvarigt sittande behåller sittytan formen | Sittytan sänker sig, hård del träffar |
 
-Om det kan åtgärdas med inställningar, kontrollera inställningarna först. Om rygg- eller axelbesvär ändå kvarstår, fördela belastningen med pauser och hållningsförändringar och överväg att köpa en ny stol.
+Om det kan åtgärdas genom inställning, gör man först en omprövning av inställningarna. Ändå, om rygg- och axelvärken kvarstår, fördelar man belastningen med pauser och hållningsförändringar, och lägger till som kandidater för byte.
 
-Relaterat: [Checklista för skrivbordet vid hemarbete](/sv/2026/12/09/iteration-067-home-desk-checklist/) och [Krukväxt för skrivbordet vid hemarbete](/sv/2026/12/09/iteration-101-home-office-plants/) är också användbara.
+En relaterad artikel är [kontrollista för inrättning av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-067-home-desk-checklist/) och [växter på hemarbetsbordet](/sns-affiliate-loop/sv/2026/12/09/iteration-101-home-office-plants/), som också kan kontrolleras.
 
 ## Sammanfattning
 
-- Stol för hemarbete: kontrollera om stolen klarar långvarigt sittande baserat på sitshöjd, ryggstöd och sits
-- Justera skrivbordshöjden så att hela fotsulorna når golvet
-- Vid långvarigt sittande, kombinera pauser och hållningsförändringar
+- Stol för hemarbete kontrollerar man sittytans höjd, ryggstöd, sittytan för långvarigt arbete
+- Anpassar till skrivbordets höjd, upprätthåller hållning med hela fotbotten på golvet
+- Vid långvarigt sittande kombinerar man pauser och hållningsförändringar
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Arbetsmiljöverket „Riktlinjer för arbete med bildskärmsutrustning": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrollerad: 2026-12-09)
+- Arbetsmiljöverket "Riktlinjer för arbetsmiljöledning vid arbete med informationsutrustning": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrollerad: 2026-12-09)

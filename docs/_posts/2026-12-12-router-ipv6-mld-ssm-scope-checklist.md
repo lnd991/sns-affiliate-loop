@@ -71,8 +71,6 @@ SSMの参加はインターフェース単位です（RFC 4607のSubscribeはint
 - 送信元アドレスのスコープも到達範囲を狭める
 - 変更前の値を記録し、一つずつ戻して参加と再生を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4607: Source-Specific Multicast for IP」: [ページ](https://datatracker.ietf.org/doc/rfc4607/) (確認日: 2026-12-13)

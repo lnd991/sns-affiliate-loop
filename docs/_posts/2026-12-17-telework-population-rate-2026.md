@@ -61,8 +61,6 @@ affiliate_advertiser: "楽天市場"
 
 テレワーク環境が整ったら、転職・副業のタイミング判断は [有効求人倍率とGDPのデータで見る転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) を、休みの設計のデータは [有給休暇取得率66.9%のデータ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) を参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国土交通省「テレワーク実施率、安定基調で推移～令和7年度のテレワーク人口実態調査結果を公表します～」（2026年3月4日）: [国土交通省](https://www.mlit.go.jp/report/press/toshikankyoteleworkr7.html)（確認日: 2026-12-17）

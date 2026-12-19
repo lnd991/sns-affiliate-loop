@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後に本体の重さを量り、使う機器を端子につないで足りない変換がないか確かめる
 - 充電器は、持ち運ぶ日数に合わせて用意する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

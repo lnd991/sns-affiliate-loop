@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 受信箱が増えると、大事なメールを見落としやすくなります。AIは分類や要約を手伝えますが、顧客情報や添付ファイルの扱いには注意してください。
 
 ## 1. 目的を決める
@@ -96,8 +95,6 @@ affiliate_advertiser: "Value AI Writer"
 - 返信は事実・宛先を人に確認する
 - 誤分類を定期的に見直す
 - 処理の時間を決めてアーカイブする
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

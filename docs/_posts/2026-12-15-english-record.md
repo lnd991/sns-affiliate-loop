@@ -73,8 +73,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [オンライン講座の記録の残し方 — 修了証・領収書・学習メモを1か所にまとめる](/sns-affiliate-loop/2026/12/15/online-course-record/)、[動画編集の記録の残し方 — あとで再現・修正できる作業メモの作り方](/sns-affiliate-loop/2026/12/15/video-editing-record/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

@@ -7,13 +7,10 @@ date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50214-ai-neighborhood-association-circular-checklist.svg
 translation_key: ai-neighborhood-association-circular-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 回覧板は、地域の連絡を回すための仕組みですが、長い文章や期限の不明確さで読まれないことがあります。短く、期限をはっきりし、氏名や住所の扱いに気をつけると伝わりやすくなります。
 
@@ -126,8 +123,6 @@ affiliate_advertiser: "Amazon"
 - 紙とデジタルを組み合わせる
 - AIには氏名・住所・名簿・個別の相談内容を入れない
 - 回した記録を残し、次回1つだけ見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -59,8 +59,6 @@ affiliate_advertiser: "Amazon"
 2. 費用は総額で把握し、活動の頻度は自分の使える時間と照らし合わせる。
 3. 参加後はルールと請求を確かめ、合わないときは期限を過ぎないうちに手続きをする。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -47,8 +47,6 @@ affiliate_advertiser: "CJ School"
 - 振り返りと記録で学習の継続を支える仕組みを構築する
 - 学習と休息・仕事のバランスを保ち、持続可能な習慣にする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-10)

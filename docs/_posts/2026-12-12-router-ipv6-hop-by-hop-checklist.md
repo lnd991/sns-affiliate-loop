@@ -56,8 +56,6 @@ Jumbo Payloadオプション（型番号0xC2）は、16ビットのPayload Lengt
 - Router AlertはMLDで必須。遮断するとマルチキャストの登録が止まり、環境によってはルーター広告の受信にも影響し得る
 - ジャンボペイロードはMTUが65,575バイト超の環境向けで、自宅では不要。遮断を戻すときは追加した規則を削除し、MLD・既定ルート・通信を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8200 IPv6 Specification」: [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.txt) (確認日: 2026-12-13)

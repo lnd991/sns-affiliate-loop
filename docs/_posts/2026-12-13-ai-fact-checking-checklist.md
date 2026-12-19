@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 AIは、もっともらしい文章で誤った情報を出すことがあります。OpenAIの利用規約も、出力は常に正確とは限らず、唯一の情報源や専門的助言の代わりにしないよう求めています。公開・納品の前に確認してください。
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)）
@@ -96,8 +95,6 @@ AIは、もっともらしい文章で誤った情報を出すことがありま
 - 確認の記録を残す
 
 あわせて読みたい: [AIの回答の出典確認を習慣にする方法 — 一次情報に戻る手順](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

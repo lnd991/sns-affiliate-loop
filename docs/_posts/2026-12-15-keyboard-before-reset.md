@@ -76,8 +76,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - まず別のキーボードやPCで症状を切り分け、アクセシビリティの切り替えやリマップをオフにして戻せるか試す
 - 設定を記録・書き出してから初期化し、再接続と設定の読み込みまでを1組の作業として行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Remap Keys and Shortcuts with PowerToys Keyboard Manager」: [ページ](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) (確認日: 2026-12-15)

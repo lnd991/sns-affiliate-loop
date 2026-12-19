@@ -64,8 +64,6 @@ REACHABLEは最近応答を確認できた項目、STALEは再確認が必要な
 - スヌーピング、端末分離、ICMPv6の135・136のフィルタはNS/NAを静かに落とす
 - NS/NAのパケット、IPv4との比較、有線との比較で切り分け、変更は一つずつ戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4861 Neighbor Discovery for IPv6」: [ページ](https://www.rfc-editor.org/rfc/rfc4861) (確認日: 2026-12-13)

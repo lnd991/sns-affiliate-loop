@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 解像度は出力ごとの変換の有無、HDCPは入力と出力の両方の規格、音声分離は対応形式と組み合わせを確認する
 - 購入後は機器を1台ずつつなぎ、映像・HDCP・音声・給電の順に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

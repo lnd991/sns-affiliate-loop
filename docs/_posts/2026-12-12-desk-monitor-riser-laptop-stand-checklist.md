@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重は「スタンドを机に直接置くか、台の下段に置くか」で変わる。角度と通気は説明書の排気口の位置まで確認する
 - 設置後は空の状態でぐらつきを確かめ、少しずつ載せて、熱と画面の高さを座った状態で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

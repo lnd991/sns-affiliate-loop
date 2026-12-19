@@ -76,8 +76,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [モニターアームの配置を見直す — 画面の高さ・距離・干渉を順に確認する](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool: Workstation Environment」: [ページ](https://www.osha.gov/etools/computer-workstations/workstation-environment) (確認日: 2026-12-15)

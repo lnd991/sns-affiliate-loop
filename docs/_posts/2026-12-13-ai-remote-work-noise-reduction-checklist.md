@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50200-ai-remote-work-noise-reduction-checklist.svg
 translation_key: ai-remote-work-noise-reduction-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%80%B3%E6%A0%93&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 音の問題は、すべてを防音で解決しようとすると高くつきます。まず何がいつ鳴るかを記録し、時間をずらす・場所を変える・小さくする順番で考えると、低い費用で試せます。耳の不快な症状が続くときは医師に相談してください。
 
@@ -127,8 +123,6 @@ affiliate_advertiser: "Amazon"
 - 耳鳴りや痛みがあれば医師に相談する
 - AIには氏名・病名・ご近所の人の名前を入れない
 - 1週間後に1つだけ変えて見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

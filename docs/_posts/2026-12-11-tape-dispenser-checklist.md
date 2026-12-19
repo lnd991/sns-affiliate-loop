@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後はテープを取り付けて、置き場所に置けるかと、取り出しやすいか確認する
 - 替え方が分かりにくい場合は、案内を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

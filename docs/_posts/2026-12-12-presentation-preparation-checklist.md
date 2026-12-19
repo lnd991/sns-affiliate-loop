@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 一度声に出して通し、時間を測り、超過分は内容か枚数を減らして調整する
 - 当日の形式に合わせて機器と控えを用意し、想定質問の練習まで済ませる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

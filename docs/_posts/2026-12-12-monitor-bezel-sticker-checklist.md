@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 貼る前はベゼルの幅を測り、ほこりを落として仮合わせし、端から押さえて気泡を逃がす
 - 貼った後は画面の表示と端の浮きを確認し、気になる点は返品条件と照らし合わせる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

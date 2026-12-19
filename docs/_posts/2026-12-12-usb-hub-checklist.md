@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 給電、映像出力、データ転送の規格を端子ごとに確認する
 - 導入後は機器ごとに動作を確かめ、問題があれば直接接続で切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

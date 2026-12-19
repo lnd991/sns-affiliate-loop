@@ -57,8 +57,6 @@ PowerToys の Keyboard Manager は、PowerToys が動いている間だけ有効
 
 戻し方はツールごとに用意します。macOS は「デフォルトに戻す」、PowerToys は設定の削除か無効化、ファームウェアは書き込み前の設定ファイルを保管します。ログイン画面では Keyboard Manager は動かないため、パスワードに使うキーを変えるときは別のキーボードや画面上のキーボードを使えるようにしてからにします。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「キーとショートカットを再割り当て PowerToys Keyboard Manager」: [ページ](https://learn.microsoft.com/ja-jp/windows/powertoys/keyboard-manager) (確認日: 2026-12-12)

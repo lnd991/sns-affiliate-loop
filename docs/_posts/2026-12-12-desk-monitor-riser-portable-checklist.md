@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重は画面本体だけでなく、スタンドや変換プレートなどの付属品も含めて考える
 - 購入後は、ロックのかかり方、高低位置でのぐらつき、滑り止め、畳んだ状態での固定を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

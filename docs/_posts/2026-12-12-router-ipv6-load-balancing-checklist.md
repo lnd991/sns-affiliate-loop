@@ -49,8 +49,6 @@ affiliate_advertiser: "Amazon"
 - 回線ごとのプレフィックスと、アドレス変化で止まる機器、切れると困るセッションを先に洗い出す
 - 変更前の値を控え、変更は一つずつ、問題があれば戻して両回線の通信を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

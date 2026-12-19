@@ -65,8 +65,6 @@ AIが出した日付と曜日、祝日、相手の参加可否、会議室やリ
 
 学習計画と日程の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google カレンダー ヘルプ「Get started with Google Calendar」: [ページ](https://support.google.com/calendar/answer/2465776) (確認日: 2026-12-15)

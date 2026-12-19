@@ -51,8 +51,6 @@ AIの文をそのまま覚えると、読んで分かったつもりになりや
 - 用語・数字・人名・否定・手順を元の資料と照合し、推測は混ぜない
 - 自分の言葉で説明し直し、表を見て思い出せるかを試して、数日後に見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

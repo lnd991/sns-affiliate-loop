@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [配色ツールの選び方](/sns-affiliate-loop/2026/12/18/color-palette-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 文化庁「著作物が自由に使える場合」: [文化庁](https://www.bunka.go.jp/seisaku/chosakuken/)（確認日: 2026-12-18）

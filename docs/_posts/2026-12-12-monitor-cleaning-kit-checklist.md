@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 液は画面に直接かけず、布に少量付けて一方向に軽く拭く
 - 購入後は端で試し、ムラや変色、縁の液だまりを確認してから全体を拭く
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

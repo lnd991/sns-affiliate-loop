@@ -72,8 +72,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 手元まわりをまとめて掃除する場合は、[リストレストの清掃](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)もあわせて参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「Apple製品のお手入れ方法」: [ページ](https://support.apple.com/ja-jp/HT204172) (確認日: 2026-12-15)

@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 場面ごとに必要な雛形の数を決め、固定する部分と差し替える部分を分けておく
 - 送信後は送信済みフォルダで宛先と添付を確かめ、使わない雛形は整理する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 講師の経歴はサイト外の情報でも確かめ、料金は追加費用を含めた総額で見る
 - 購入後は規約と領収書を保存し、返金の期限を控えてから受講を始める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

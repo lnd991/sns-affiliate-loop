@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は書類を留めて、留められるかと、取り外せるか確認する
 - 留めにくい場合は、留める書類の範囲を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

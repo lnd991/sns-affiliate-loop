@@ -50,8 +50,6 @@ DVIの種類は、モニターのコネクタの表記と説明書の入力仕�
 - DVIはDVI-D（デジタル）、DVI-I（デジタルとアナログ）、DVI-A（アナログ）があり、モニターの入力がデジタルかを先に見る
 - 購入後は入力切り替え、解像度、音声、給電、ケーブルの種類を変えて順に安定性を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「Document Library (USB Type-C / DisplayPort Alternate Mode)」: [ページ](https://www.usb.org/documents) (確認日: 2026-12-13)

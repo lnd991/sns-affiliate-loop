@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 
 回線そのものの確認は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、電波の届きにくさは[メッシュWi-Fiの確認リスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、途切れる症状は[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Why is my Internet connection so slow?」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow) (確認日: 2026-12-15)

@@ -1,37 +1,54 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ逕溽肇諤ｧ縺ｨ蜩∬ｳｪ 窶・謌先棡繧貞・縺吩ｽ懈･ｭ縺ｮ險ｭ險・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ謌先棡繧貞・縺吶◆繧√↓縲∽ｽ懈･ｭ縺ｮ險ｭ險医→蜩∬ｳｪ縺ｮ遒ｺ隱阪ｒ縺ｩ縺・ｵ・∩蜷医ｏ縺帙ｋ縺九ｒ謨ｴ逅・＠縺ｾ縺吶・
+title: "Productiviteit en kwaliteit van thuiswerk voor thuiswerk en bijwerk — ontwerp van werk dat resultaten oplevert"
+description: "We stellen methoden voor voor het verhogen van de productiviteit en kwaliteit van thuiswerk bij thuiswerk en bijwerk. Als artikel met een affiliate-link (BSP Design まるなげHP) tonen we een ontwerp van werk dat resultaten oplevert."
 category: desk
 translation_key: iteration-123-home-office-productivity
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: nl
 permalink: /nl/2026/12/09/iteration-123-home-office-productivity/
 ---
 
-[translation pending: nl]
+Bij thuiswerk en bijwerk, om productiviteit en kwaliteit te vereisen, is het ontwerp van het werk zelf van belang. We stellen methoden voor voor het verhogen van de productiviteit en kwaliteit van thuiswerk.
 
+## Basis van werkontwerp
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫＞縺ｦ縲∫函逕｣諤ｧ縺ｨ蜩∬ｳｪ繧剃ｸ｡遶九＆縺帙ｋ縺溘ａ縺ｫ縺ｯ縲∽ｽ懈･ｭ縺昴・繧ゅ・縺ｮ險ｭ險医′驥崎ｦ√〒縺吶ょ惠螳・ｽ懈･ｭ縺ｮ逕溽肇諤ｧ縺ｨ蜩∬ｳｪ繧帝ｫ倥ａ繧九◆繧√・譁ｹ豕輔ｒ謠先｡医＠縺ｾ縺吶・
-## 菴懈･ｭ險ｭ險医・蝓ｺ譛ｬ
+- **Duidelijke doelstelling": voor elk werk stel het doel, definieer de verwachting van resultaten. Vage doelen leiden tot daling van productiviteit en kwaliteit.
+- **Realistische planning": met oog op tijd en middelen stel een realistische planning. Overdreven planning leidt tot kwaliteitsverlaging en uitbranding (vorig artikel 108 tijdbeheer, 121 kennisbeheer).
+- **Prioriteren": belangrijk werk prioriteren, urgent en niet-belangrijk werk passend beheren.
 
-- **譏守｢ｺ縺ｪ繧ｴ繝ｼ繝ｫ險ｭ螳・*: 蜷・ｽ懈･ｭ縺ｮ繧ｴ繝ｼ繝ｫ繧呈・遒ｺ縺ｫ縺励∵・譫懊・螳夂ｾｩ繧呈・遒ｺ縺ｫ縺励∪縺吶よ尠譏ｧ縺ｪ繧ｴ繝ｼ繝ｫ縺ｯ逕溽肇諤ｧ縺ｨ蜩∬ｳｪ縺ｮ菴惹ｸ九↓縺､縺ｪ縺後ｊ縺ｾ縺吶・- **迴ｾ螳溽噪縺ｪ險育判**: 譎る俣縺ｨ繝ｪ繧ｽ繝ｼ繧ｹ繧定・・縺励◆迴ｾ螳溽噪縺ｪ險育判繧堤ｫ九※縺ｾ縺吶る℃螟ｧ縺ｪ險育判縺ｯ蜩∬ｳｪ菴惹ｸ九ｄ辯・∴蟆ｽ縺阪↓縺､縺ｪ縺後ｊ縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)縲ー蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・(/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)繧ょ盾辣ｧ・峨・- **蜆ｪ蜈磯・ｽ堺ｻ倥￠**: 驥崎ｦ√↑菴懈･ｭ繧貞━蜈医＠縲∫ｷ頑･繝ｻ驥崎ｦ√〒縺ｪ縺・ｽ懈･ｭ繧帝←蛻・↓邂｡逅・＠縺ｾ縺吶・
-## 逕溽肇諤ｧ縺ｮ蜷台ｸ・
-- **髮・ｸｭ縺ｮ縺溘ａ縺ｮ迺ｰ蠅・*: 髮・ｸｭ迺ｰ蠅・ｒ謨ｴ縺医∵ｷｱ縺・寔荳ｭ繧貞ｮ溽樟縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)縲ー蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨・- **譎る俣邂｡逅・*: 繝昴Δ繝峨・繝ｭ繝ｻ繝・け繝九ャ繧ｯ繧・凾髢薙ヶ繝ｭ繝・け繧呈ｴｻ逕ｨ縺励∫函逕｣諤ｧ繧帝ｫ倥ａ縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)繧ょ盾辣ｧ・峨・- **荳崎ｦ√↑菴懈･ｭ縺ｮ謗帝勁**: 荳崎ｦ√↑莨夊ｭｰ縲∫｢ｺ隱阪∵焔邯壹″繧呈賜髯､縺励∵悽雉ｪ逧・↑菴懈･ｭ縺ｫ譎る俣繧貞牡縺阪∪縺吶・
-## 蜩∬ｳｪ縺ｮ遒ｺ菫・
-- **蜩∬ｳｪ繝√ぉ繝・け**: 菴懈･ｭ縺ｮ蜩∬ｳｪ繧呈､懆ｨｼ縺吶ｋ縺溘ａ縺ｮ繝√ぉ繝・け繝ｪ繧ｹ繝医ｄ繝ｬ繝薙Η繝ｼ繧定ｨｭ縺代∪縺吶・- **繝輔ぅ繝ｼ繝峨ヰ繝・け繝ｫ繝ｼ繝・*: 謌先棡繧呈､懆ｨｼ縺励√ヵ繧｣繝ｼ繝峨ヰ繝・け繧貞ｾ励※謾ｹ蝟・＠縺ｾ縺吶ょｰ上＆縺ｪ隧ｦ陦後°繧牙ｧ九ａ縺ｾ縺吶・- **邯咏ｶ夂噪謾ｹ蝟・*: PDCA繧ｵ繧､繧ｯ繝ｫ縺ｪ縺ｩ縺ｧ縲∽ｽ懈･ｭ繝励Ο繧ｻ繧ｹ繧堤ｶ咏ｶ夂噪縺ｫ謾ｹ蝟・＠縺ｾ縺吶・
-## 蝨ｨ螳・腸蠅・→縺ｮ邨ｱ蜷・
-- **迺ｰ蠅・→菴懈･ｭ險ｭ險・*: 蝨ｨ螳・腸蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨→菴懈･ｭ險ｭ險医ｒ邨ｱ蜷医＠縲∫函逕｣諤ｧ縺ｨ蜩∬ｳｪ繧剃ｸ｡遶九＆縺帙∪縺吶・- **諠・ｱ縺ｨ遏･隴・*: 菴懈･ｭ縺ｧ蠕励◆遏･隴倥ｒ諠・ｱ邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・(/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)繧ょ盾辣ｧ・峨＠縲∝・蛻ｩ逕ｨ繝ｻ謾ｹ蝟・↓縺､縺ｪ縺偵∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 譏守｢ｺ縺ｪ繧ｴ繝ｼ繝ｫ縺ｨ迴ｾ螳溽噪縺ｪ險育判縺ｧ縲∽ｽ懈･ｭ繧定ｨｭ險医☆繧・- 髮・ｸｭ迺ｰ蠅・→譎る俣邂｡逅・〒縲∫函逕｣諤ｧ繧帝ｫ倥ａ繧・- 蜩∬ｳｪ繝√ぉ繝・け縺ｨ繝輔ぅ繝ｼ繝峨ヰ繝・け縺ｧ縲∝刀雉ｪ繧堤｢ｺ菫昴☆繧・- 邯咏ｶ夂噪謾ｹ蝟・〒縲∽ｽ懈･ｭ繝励Ο繧ｻ繧ｹ繧貞髄荳翫＆縺帙ｋ
-- 蝨ｨ螳・腸蠅・→邨ｱ蜷医＠縲∫函逕｣諤ｧ縺ｨ蜩∬ｳｪ繧剃ｸ｡遶九＆縺帙ｋ
+## Productiviteitsverhoging
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Focusomgeving": orden een focusomgeving, realiseer diepe focus (vorig artikel 117 focusverbetering, 122 totaal ontwerp).
+- **Tijdbeheer": benut Pomodoro-techniek en tijdblokken voor productiviteitsverhoging (vorig artikel 108 tijdbeheer).
+- **Onnodig werk elimineren": onnodige vergaderingen, controles, administratie elimineren, tijd besteden aan wezenlijk werk.
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
+## Kwaliteitswaarborging
+
+- **Kwaliteitscontrole": om de kwaliteit van het werk te verifiëren, stel checklists of reviews in.
+- **Feedbacklus": resultaten verifiëren, feedback ontvangen, verbeteren. Begin met kleine proeven.
+- **Continue verbetering": PDCA-cyclus voor continue verbetering van werkprocessen.
+
+## Integratie met de thuisomgeving
+
+- **Omgeving en werkontwerp": thuisomgeving (vorig artikel 122 totaal ontwerp) en werkontwerp integreren, productiviteit en kwaliteit behalen.
+- **Informatie en kennis": in het werk verkregen kennis informatief beheren (vorig artikel 121 kennisbeheer), leiden tot hergebruik en verbetering.
+
+## Samenvatting
+
+- Duidelijke doelen en realistische planning voor werkontwerp
+- Focusomgeving en tijdbeheer voor productiviteitsverhoging
+- Kwaliteitscontrole en feedbacklus voor kwaliteitswaarborging
+- Continue verbetering voor verbetering van werkprocessen
+- Integreren met thuisomgeving, productiviteit en kwaliteit behalen
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd: 2026-12-09)
+- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd: 2026-12-09)

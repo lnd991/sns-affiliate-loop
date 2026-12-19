@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 推薦状は、自分では書けない第三者の評価です。AIは依頼文や材料の整理、下書きに使えますが、最終的な内容は推薦者が自分の言葉で確認・署名するものです。
 
 ## 1. 必要な場面を確認する
@@ -104,8 +103,6 @@ affiliate_advertiser: "Value AI Writer"
 - 依頼メールと材料をセットで渡す
 - AIの下書きは推薦者が確認・修正する
 - お礼をして、テンプレートを保存する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

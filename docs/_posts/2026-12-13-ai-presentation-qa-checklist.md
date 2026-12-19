@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 想定質問を事前に考えると、発表が落ち着きます。AIは質問を大量に出すのが得意ですが、回答の根拠は自分で確認してください。
 
 ## 1. 発表の目的と聴衆を伝える
@@ -102,8 +101,6 @@ affiliate_advertiser: "Value AI Writer"
 - 回答は根拠を確認し、長さを決める
 - 答えてはいけない情報を決めておく
 - 声に出してリハーサルする
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 - クロスの要否は機器がDTEかDCEかと使う制御線で決め、DB9とDB25はピン配列表で確認する
 - 購入後はCOMポートの認識、ループバック、通信設定の順に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Wikipedia「RS-232」: [ページ](https://en.wikipedia.org/wiki/RS-232) (確認日: 2026-12-13)

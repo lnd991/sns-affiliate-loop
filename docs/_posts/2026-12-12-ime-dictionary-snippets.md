@@ -57,8 +57,6 @@ Microsoft IMEのユーザー辞書ツールでは、［ツール］→［一覧�
 
 登録は一度に増やさず、1週間使って候補が邪魔になったものから直します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Microsoft 日本語 IME」: [ページ](https://support.microsoft.com/ja-jp/windows/hardware/input-devices/microsoft-japanese-ime) (確認日: 2026-12-12)

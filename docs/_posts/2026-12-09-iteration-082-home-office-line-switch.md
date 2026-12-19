@@ -66,8 +66,6 @@ affiliate_advertiser: "とくとくBB光 mini"
 - ネットワーク設定の引き継ぎと書類の保管を忘れない
 - 契約内容確認チェックリストを利用し、トラブルを未然に防ぐ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「消費者のための光回線乗り換えガイド」: [ガイド](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (確認日: 2026-12-09)

@@ -48,7 +48,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-この記事にはアフィリエイト広告を含みます。
-
 - 国立研究開発法人情報通信研究機構「パスワード管理の基本」: [NICT](https://www.nict.go.jp/security/portal/mgn_pw.html)（確認日: 2026-12-17）
 - 経済産業省「サイバーセキュリティ経営ガイドライン」: [METI](https://www.meti.go.jp/policy/netsecurity/downloadfiles/guideline_v2.0.pdf)（確認日: 2026-12-17）

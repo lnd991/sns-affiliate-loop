@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Semak Keperluan Komputer untuk Pengeditan Video — Keputusan daripada Spesifikasi Sistem Rasmi"
-description: "Sebelum memilih komputer untuk pengeditan video, perlu memeriksa keperluan operasi perisian pengeditan video dan keadaan sokongan OS. Kami susun langkah pemeriksaan keperluan."
+title: "Pengesahan Keperluan PC untuk Pengeditan Video — Penilaian daripada Keperluan Sistem Rasmi"
+description: "PC untuk pengeditan video perlu diputuskan untuk dibeli selepas mengesahkan keperluan sistem rasmi perisian pengeditan dan status sokongan OS. Kami menyusun prosedur pengesahan keperluan."
 category: device
 translation_key: iteration-074-video-edit-pc
 date: 2026-12-09 00:00:00 +0900
@@ -13,43 +13,43 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-074-video-edit-pc/
 ---
 
-Sebelum membuat keputusan membeli komputer untuk pengeditan video, perlu memeriksa keperluan operasi perisian pengeditan video. Di sini kami susun titik penilaian daripada keadaan sokongan OS dan spesifikasi sistem perisian pengeditan video.
+PC untuk pengeditan video perlu diputuskan untuk dibeli selepas mengesahkan keperluan operasi perisian pengeditan. Di sini kami menyusun sudut pandang pengesahan status sokongan OS dan keperluan sistem perisian pengeditan.
 
-## Keperluan OS dan Perisian untuk Pengeditan Video
+## OS dan Keperluan Perisian untuk Pengeditan Video
 
-Di laman web rasmi perisian pengeditan video, anda boleh memeriksa OS yang disokong dan ciri-ciri minimum. Untuk Blackmagic Design DaVinci Resolve, Windows 10 Creators Update dan Windows 11 ditunjukkan sebagai OS yang disokongan.
+Di laman web rasmi perisian pengeditan, boleh disemak OS yang disokong dan spesifikasi minimum. Bagi DaVinci Resolve milik Blackmagic Design, Windows 10 Creators Update, Windows 11 dinyatakan sebagai OS yang disokong.
 
-Selain itu, Microsoft telah tamat sokongan Windows 10 pada 14 Oktober 2025, dan Windows 11 adalah asas. Untuk komputer yang digunakan untuk pengeditan video dalam kerja, anda perlu memilih OS yang sesuai.
+Selain itu, Microsoft tamatkan sokongan Windows 10 pada 14 Oktober 2025 dan Windows 11 adalah asasnya. Bagi PC pengeditan video untuk kerja, perlu memilih OS yang disokong.
 
-## Hubungan Keperluan Minimum dan Penggunaan
+## Hubungan Keperluan Minimum dan Kegunaan
 
-Keperluan minimum rasmi hanyalah had bawah untuk operasi. Keperluan memori, storan dan grafik untuk pengeditan video bergantung kepada penggunaan.
+Keperluan minimum rasmi hanyalah "had bawah untuk operasi". Memori, penyimpanan, dan keperluan grafik untuk pengeditan video berubah mengikut kandungan kerja.
 
-## Penggunaan Komputer Bekas untuk Pengeditan Video
+## Apabila Menggunakan PC Terpakai untuk Pengeditan Video
 
-Menggunakan komputer bekas untuk pengeditan video juga perlu memeriksa kedua-duanya: tamat sokongan OS dan keperluan perisian. Sebelum membeli, semak kesesuaian dan syarat jaminan serta pengembalian.
+Apabila menggunakan PC terpakai untuk pengeditan video, semak kedua-dua tamat sokongan OS dan keperluan perisian. Sebelum pembelian, semak keserasian dan waranti serta syarat pengembalian secara bersamaan.
 
-## Senarai Semak Sebelum Membeli
+## Senarai Semak Sebelum Pembelian
 
-Sebelum menapis calon, semak dalam susunan berikut:
+Sebelum mengecilkan calon, semak mengikut tertib berikut.
 
-1. Mengikut spesifikasi sistem rasmi perisian pengeditan, semak OS yang disokong dan keperluan minimum
-2. Semak keadaan sokongan OS, dan jangan asumsi menggunakan OS yang sokongannya tamat
-3. Mengikut penggunaan, angka sama ada perlu penambahbaikan daripada keperluan minimum
-4. Untuk komputer bekas, bersama-sama dengan kesesuaian, sebelum membeli semak syarat jaminan dan pengembalian
+1. Dalam keperluan sistem rasmi perisian pengeditan yang digunakan, semak OS yang disokong dan keperluan minimum
+2. Semak status sokongan OS, dan tidak membina pada OS yang sokongan sudah tamat
+3. Anggar sama ada perlu penguatan dari keperluan minimum mengikut kandungan kerja
+4. Bagi PC terpakai, semak sebelum pembelian keserasian dan waranti serta syarat pengembalian
 
-Berkaitan: [Kemaskini dan penyelenggaraan komputer untuk kerja jarak jauh](/ms/2026/12/09/iteration-079-home-office-pc-maintenance/) dan [Sebelum Menggunakan Komputer Bekas untuk Kerja](/ms/2026/12/09/iteration-066-used-pc-windows11/) juga boleh dirujuk.
+Artikel berkaitan ialah [kemas kini dan penyelenggaraan PC untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-079-home-office-pc-maintenance/) dan [sebelum menggunakan PC terpakai untuk kerja](/sns-affiliate-loop/ms/2026/12/09/iteration-066-used-pc-windows11/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Untuk pengeditan video, perlu memeriksa spesifikasi sistem rasmi perisian pengeditan video dan keadaan sokongan OS
-- Sokongan Windows 10 telah tamat, oleh itu untuk pengeditan video semak Windows 11
-- Keperluan minimum adalah had bawah, spesifikasi ditambah mengikut penggunaan
+- Untuk pengeditan video, pengesahan keperluan sistem rasmi perisian pengeditan dan status sokongan OS adalah wajib
+- Windows 10 sokongan sudah tamat, maka untuk pengeditan video semak Windows 11
+- Keperluan minimum adalah had bawah, mengikut kegunaan kuatkan spesifikasi
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Microsoft «Spesifikasi dan Sistem Keperluan Windows 11»: [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (semak pada: 2026-12-09)
-- Microsoft «Tamat Sokongan Windows 10, Windows 8.1, dan Windows 7»: [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (semak pada: 2026-12-09)
-- Blackmagic Design «DaVinci Resolve – Tech Specs»: [DaVinci Resolve – Tech Specs](https://www.blackmagicdesign.com/products/davinciresolve/techspecs) (semak pada: 2026-12-09)
+- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (disemak: 2026-12-09)
+- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (disemak: 2026-12-09)
+- Blackmagic Design "DaVinci Resolve – Tech Specs": [DaVinci Resolve – Tech Specs](https://www.blackmagicdesign.com/products/davinciresolve/techspecs) (disemak: 2026-12-09)

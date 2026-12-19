@@ -54,8 +54,6 @@ affiliate_advertiser: "楽天市場"
 - 台の下とボックスの中は熱がこもりやすいので通気を確保し、異常な熱や臭いがあれば使わない
 - ケーブルの出し入れと画面の高さは、設置後に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - つないだら、入力ごとにゲインのつまみで音の大きさが変わるか、出力先の切り替えができるかを見る
 - 電源は給電方法に合わせて、空きポートやコンセントの位置を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

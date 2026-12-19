@@ -36,8 +36,6 @@ affiliate_advertiser: "XServerドライブ"
 - 契約後は同期対象を絞り、別端末での共有とオフラインでの開き方を試す
 - 二段階認証と復旧コードを設定し、解約前には別の場所へバックアップする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

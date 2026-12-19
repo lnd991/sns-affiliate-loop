@@ -53,8 +53,6 @@ affiliate_advertiser: "Amazon"
 
 2台目を足したら、1週間ほど使ってから配置と拡大率を見直すと、肩や目の疲れに気づきやすくなります。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows) (確認日: 2026-12-12)

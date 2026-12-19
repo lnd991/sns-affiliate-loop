@@ -67,8 +67,6 @@ IPアドレスの取得が自動設定の場合、DNSサーバーもルーター
 
 あわせて読みたい: [VPNに接続できないときの確認 — 回線・ログイン情報・アプリ設定・社内連絡の順に切り分ける](/sns-affiliate-loop/2026/12/15/vpn-connection-fails/)、[LANケーブルのランプがつかないときの確認 — 挿し込み・ポート・ケーブル・設定の順に見る](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/)、[リモートデスクトップの遅延の切り分け — 回線・相手先PC・表示負荷・時間帯の順に見る](/sns-affiliate-loop/2026/12/15/remote-desktop-lag/), [IPv6でつながらないとき — 回線・ルーター・端末を切り分ける](/sns-affiliate-loop/2026/12/15/ipv6-connection-trouble/)、[5GHzのSSIDが見えないとき — 端末とルーターの両方を確認する](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「ipconfig」: [ページ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (確認日: 2026-12-15)

@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 
 録画データの納品まわりは [大容量ファイルの送信・受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/) も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OBS Studio 公式サイト: [ページ](https://obsproject.com/) (確認日: 2026-12-16)

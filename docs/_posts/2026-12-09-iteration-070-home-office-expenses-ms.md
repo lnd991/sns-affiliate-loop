@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Belanja Kerja Jarak Jauh — PC, Meja, Komunikasi Hingga Mana Boleh Dirakir sebagai Belanja Perniagaan"
-description: "Belanja untuk kerja jarak jauh untuk PC, meja, komunikasi diatur dari 4 sudut: belanja perlu, pembahagian rumah tangga, aset kecil, dan inbois."
+title: "Perbelanjaan Kerja di Rumah — PC, Meja, Kos Komunikasi: Sejauh Mana Boleh Dikekalkan"
+description: "Kami menyusun pemprosesan perakaunan PC, meja, kos komunikasi dalam kerja di rumah dari 4 mata: perbelanjaan perlu, pembahagian isi rumah, aset kecil, sistem invois."
 category: business
 translation_key: iteration-070-home-office-expenses
 date: 2026-12-09 00:00:00 +0900
@@ -13,48 +13,48 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-070-home-office-expenses/
 ---
 
-Belanja kerja jarak jauh ditentukan berdasarkan «apakah memerlukan untuk perniagaan». Tetapi, belanja rumah dicampur dengan kehidupan dan kerja. Berdasarkan maklumat Lembaga Hasil Dalam Negeri, kami susun belanja PC, meja, komunikasi.
+Perbelanjaan kerja di rumah dinilai mengikut "sama ada perlu untuk perniagaan". Walau bagaimanapun, perbelanjaan rumah bercampur hidup dan kerja. Berasaskan maklumat Lembaga Hasil Dalam Negeri, kami menyusun penanganan PC, meja, kos komunikasi.
 
-## 1. Asas Belanja Perlu
+## 1. Asas Perbelanjaan Perlu
 
-Pada pengiraan jumlah pendapatan perniagaan, yang boleh dimasukkan ke dalam belanja perlu ialah kos jualan yang berkaitan dengan pendapatan keseluruhan dan lagi caj langsung, serta caj jualan, pengurusan am dan caj perniagaan lain tahun ini (Lembaga Hasil Dalam Negeri No.2210). Jumlah adalah yang utangnya ditepati dalam tahun itu.
+Apabila mengira amaun pendapatan perniagaan, boleh dimasukkan ke dalam perbelanjaan perlu ialah kos jualan yang sepadan dengan jumlah pendapatan dan kos langsung lain yang diperlukan, serta kos jualan, pengurusan am dan kos perniagaan lain yang timbul dalam tahun itu (LHDN No.2210). Amaun itu menjadi sasaran yang hutang ditegakkan dalam tahun itu.
 
-## 2. Belanja Rumah Tangga Dibahagikan
+## 2. Perbelanjaan Berkaitan Isi Rumah Dibahagikan
 
-Sewa, utiliti, komunikasi, dan lain-lain yang melibatkan kehidupan dan kerja adalah belanja rumah tangga. Yang menjadi belanja perlu hanya bahagian yang jelas boleh dibahagikan berdasarkan rekod transaksi yang diperlukan langsung dalam pelaksanaan perniagaan (No.2210). Untuk komunikasi, simpan asas pembahagian seperti masa penggunaan atau penggunaan lini, untuk sewa, luas bahagian khas.
+Sewa, kos elektrik air, kos komunikasi, dll., yang melibatkan kedua-dua hidup dan perniagaan adalah perbelanjaan berkaitan isi rumah. Hanya bahagian yang boleh dipisahkan dengan jelas sebagai perlu terus untuk perniagaan berdasarkan rekod urus niaga dll. boleh menjadi perbelanjaan perlu (No.2210). Bagi kos komunikasi, masa penggunaan dan tujuan talian, bagi sewa, luas ruang yang khusus, simpan asas pembahagian.
 
-## 3. Barang di Bawah 100,000 Yen
+## 3. Peralatan Kurang dari 100,000 Yen
 
-Barang yang tempoh guna kurang 1 tahun, atau harga perolehan kurang 100,000 yen, amaun perolehan penuh boleh dimasukkan ke dalam belanja perlu tahun barang diperoleh (No.2100). Aksesori di sekitar meja atau peranti perisian murah mungkin boleh menggunakan perlakuan ini.
+Apabila tempoh kegunaan kurang dari 1 tahun, atau harga perolehan kurang dari 100,000 yen, amaun penuh perolehan boleh dimasukkan ke dalam perbelanjaan perlu tahun dimana ia dimulakan untuk perniagaan (No.2100). Barang-barang kecil di sekeliling meja dan peralatan pinggil murah mungkin boleh menggunakan penanganan ini.
 
-## 4. PC, Meja di Atas 100,000 Yen
+## 4. PC, Meja Lebih 100,000 Yen
 
-Aset penyusutan antara 100,000 hingga 200,000 yen, di bawah syarat tertentu, satu pertiga jumlah amaun perolehan boleh dimasukkan ke dalam belanja perlu sepanjang 3 tahun (No.2100). Tambahan, pemohon biru tertentu yang mematuhi syarat, boleh memasukkan amaun perolehan sehingga 3,000,000 yen setahun untuk aset penyusutan antara 100,000 hingga 400,000 yen, yang diperoleh dari 1 April 2006 hingga 31 Mac 2029 (No.2100). Jika diperoleh sebelum 31 Mac 2026, objek ialah antara 100,000 hingga 300,000 yen.
+Aset susut nilai 100,000 yen dan ke atas, kurang 200,000 yen, di bawah syarat tertentu, pertiga jumlah harga perolehan boleh dimasukkan ke perbelanjaan perlu selama 3 tahun (No.2100). Lebih lanjut, bagi penyelenggara pembetulan biru yang memenuhi syarat tertentu, ada peruntukan khas bagi aset susut nilai 100,000 yen dan ke atas, kurang 400,000 yen, yang diperolehi dari 1 April 2006 hingga 31 Mac 2029, di mana harga perolehan sehingga had tahunan 3 juta yen boleh dimasukkan ke perbelanjaan perlu tahun itu (No.2100). Bagi aset yang diperolehi sebelum 31 Mac 2026, sasaran ialah 100,000 yen dan ke atas, kurang 300,000 yen.
 
-Adakah PC, meja, kerusi termasuk kategori ini bergantung kepada harga perolehan, masa perolehan, dan cara cukai. Jika ada persoalan, semak dengan jabatan cukai atau pakar cukai.
+Sama ada PC, meja, kerusi jatuh ke penanganan yang mana, berubah mengikut harga perolehan, masa perolehan, kaedah pelaporan. Jika ragu, semak di pejabat cukai atau penasihat cukai.
 
-## 5. Sistem Inbois
+## 5. Sistem Invois
 
-Sistem inbois bermula dari 1 Oktober 2023. Untuk menerima potongan cukai pembelian, prinsipnya perlu menyimpan inbois (Lembaga Hasil Dalam Negeri). Ada kes yang simpanan tidak diperlukan seperti menggunakan sistem cukai ringan atau pengecualian 2% dan 3%. Hingga 30 September 2031, terdapat langkah peralihan yang membolehkan potongan peratusan tanpa inbois.
+Sistem invois bermula 1 Oktober 2023. Bagi menerima potongan cukai input, pada prinsipnya penyimpanan invois adalah perlu (LHDN). Terdapat kes di mana penyimpanan tidak perlu, contohnya khi menggunakan sistem cukai mudah atau pengecualian khas 20%/30%. Sehingga 30 September 2031, ada langkah peralihan di mana kecadar tertentu boleh dipotong walaupun tiada invois.
 
 ## 6. Cara Menyimpan Rekod
 
-Simpan resit, bil, tanggal pembelian, penggunaan, asas pembahagian bersama. Barang murah dibeli tunah juga catat supaya boleh dijelaskan sebagai perbelanjaan perniagaan. Jangan menunggu sehingga cukai tahunan, catat pada bulan pembelian.
+Resit, invois, tarikh pembelian, tujuan, asas pembahagian disimpan sebagai set. Peralatan kecil yang dibeli dengan tunai juga direkodkan supaya boleh diterangkan bahawa ia untuk perniagaan. Jangan menguruskan kesemuanya sekurang-kurangnya sebelum penyata cukai, rekodkan pada bulan pembelian.
 
-Berkaitan: [Bil dan Sistem Inbois](/ms/2026/12/09/iteration-071-invoice-practice/) dan [Pengurusan Masa Kerja Jarak Jauh dan Pencegahan Kerja Lemah Masa Panjang](/ms/2026/12/09/iteration-072-telework-work-hours/) juga boleh dirujuk.
+Artikel berkaitan ialah [invois dan sistem invois](/sns-affiliate-loop/ms/2026/12/09/iteration-071-invoice-practice/) dan [pengurusan masa kerja telework dan pencegahan kerja berlebihan](/sns-affiliate-loop/ms/2026/12/09/iteration-072-telework-work-hours/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Belanja perlu ialah belanja perniagaan. Masukkan dalam tahun utang ditepati
-- Belanja rumah tangga, hanya bahagian yang perlu untuk perniagaan dibahagikan
-- Bawah 100,000 yen boleh menjadi amaun penuh belanja
-- Di atas 100,000 yen boleh menjadi objek penyusutan atau pengecualian
-- Semak simpanan inbois dan langkah peralihan
+- Perbelanjaan perlu adalah perbelanjaan perniagaan. Dikekalkan pada tahun hutang ditegakkan.
+- Perbelanjaan berkaitan isi rumah, hanya bahagian perlu perniagaan dibahagikan.
+- Kurang 100,000 yen boleh masukkan amaun penuh ke perbelanjaan perlu dalam kes tertentu.
+- Lebih 100,000 yen menjadi sasaran susut nilai dan pengecualian khas.
+- Semak penyimpanan invois dan langkah peralihan.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliasi.
 
 ## Rujukan
 
-- Lembaga Hasil Dalam Negeri «No.2210 Pengetahuan Belanja Perlu»: [halaman](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (semak pada: 2026-12-09)
-- Lembaga Hasil Dalam Negeri «No.2100 Gambaran Umum Penyusutan»: [halaman](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm) (semak pada: 2026-12-09)
-- Lembaga Hasil Dalam Negeri «Tentang Sistem Inbois»: [halaman](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (semak pada: 2026-12-09)
+- Lembaga Hasil Dalam Negeri "No.2210 Pengetahuan Perbelanjaan Perlu": [halaman](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (semak pada: 2026-12-09)
+- Lembaga Hasil Dalam Negeri "No.2100 Ringkasan Susut Nilai": [halaman](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm) (semak pada: 2026-12-09)
+- Lembaga Hasil Dalam Negeri "Tentang Sistem Invois": [halaman](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (semak pada: 2026-12-09)

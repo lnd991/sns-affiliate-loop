@@ -51,8 +51,6 @@ affiliate_advertiser: "とくとくBB光 mini"
 - セキュリティ対策とファームウェア更新を徹底する
 - 安定した接続で、在宅作業の生産性を守る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IPA「中小企業の情報セキュリティ対策ガイドライン」: [ページ](https://www.ipa.go.jp/security/guide/sme/about.html) (確認日: 2026-12-10)

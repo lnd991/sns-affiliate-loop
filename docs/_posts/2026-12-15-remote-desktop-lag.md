@@ -63,8 +63,6 @@ affiliate_advertiser: "Amazon"
 
 回線そのものの見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワークは[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Connect to Remote Desktop Services in Windows Server」: [ページ](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-clients) (確認日: 2026-12-15)

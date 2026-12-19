@@ -69,8 +69,6 @@ Appleは、変更前のバックアップと、変更後に各端末でネット
 - つながらないときは端末で「忘れる」→有線で管理画面→初期化の順
 - 戻したあとに接続を確認し、メモと設定ファイルを更新する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple Support「Recommended settings for Wi-Fi routers and access points」: [ページ](https://support.apple.com/en-us/102766) (確認日: 2026-12-15)

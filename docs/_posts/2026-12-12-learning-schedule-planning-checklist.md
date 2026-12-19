@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 復習の日を最初から組み込み、遅れたときに削るものを決めておく
 - 毎週の記録を見て、翌週の配分と目標の期限を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

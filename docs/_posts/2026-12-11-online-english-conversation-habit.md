@@ -40,8 +40,6 @@ affiliate_advertiser: "レアジョブ英会話"
 - 受講中は聞き取りと発言の状態を確認し、分からない表現は書き留める
 - 受講後に書き留めた表現を見直し、次の受講で使う言い回しを決めておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワーク関連情報」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (確認日: 2026-12-11)

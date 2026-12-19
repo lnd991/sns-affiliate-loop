@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 外寸と内寸を分けて測り、取っ手の耐荷重は表示で確かめる
 - 購入後1週間は、持ち運びやすさ、仕切りのずれ、中身のたまり具合を見て配置を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

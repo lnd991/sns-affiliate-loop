@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 針の型番と寸法は、本体の表示と手持ちの針を突き合わせて比べる
 - 届いたら試し留めで押し込みと留まりを確かめ、針の保管場所と買い足す量を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

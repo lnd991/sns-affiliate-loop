@@ -57,8 +57,6 @@ affiliate_advertiser: "Amazon"
 
 Enterの形・記号の位置・変換キーで配列を見分け、OSの設定と実際の入力を照合します。買う前は配列表記と接続方式を確認し、設定変更は戻せるようにします。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-13)

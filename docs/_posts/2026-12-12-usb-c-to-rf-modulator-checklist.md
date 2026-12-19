@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - USB-CからRFまでに何段の変換が必要かを書き出し、買い足す部品を先に見積もる
 - 購入後は、チャンネル設定、解像度、音声、給電元を変えての安定性の順に試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「Document Library (USB Type-C Cable and Connector Specification)」: [ページ](https://www.usb.org/documents) (確認日: 2026-12-13)

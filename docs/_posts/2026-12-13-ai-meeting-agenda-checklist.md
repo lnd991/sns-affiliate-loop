@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 アジェンダは、会議で何を決めるかを示す設計図です。AIは、議題の抜けを確認したり、短い文に整えたりするのに使えます。最後は主催者が確認してください。
 
 ## 1. 目的と種類を決める
@@ -96,8 +95,6 @@ affiliate_advertiser: "Value AI Writer"
 - 1議題1目的で、決めたいことを書く
 - AIは抜けの確認と整形に使う
 - 決定事項と次アクションを議事録に引き継ぐ
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

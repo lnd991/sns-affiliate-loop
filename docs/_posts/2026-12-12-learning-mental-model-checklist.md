@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - 説明は教材を閉じて行い、詰まった箇所に印を付けて、そこから戻る
 - 応用問題は条件を一つ変えて作り、予想と結果のずれを次の見直しに使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -77,8 +77,6 @@ Windows側で許可されていても、アプリ側に権限がないと使え�
 - Windowsの許可と、アプリ・サイトごとの許可の両方を見る
 - ドライバーを入れ直し、別PC・別マイクで切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix microphone problems」: [ページ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (確認日: 2026-12-15)

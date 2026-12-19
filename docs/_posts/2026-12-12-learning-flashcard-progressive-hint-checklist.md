@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 1段目は最小限の手がかりにし、最後の段でも答えそのものは書かない
 - 上限とヒント使用時の扱いを決め、使った後は止まった段を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

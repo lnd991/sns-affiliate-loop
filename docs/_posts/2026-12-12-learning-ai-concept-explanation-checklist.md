@@ -70,8 +70,6 @@ AIの画面を閉じて、何も見ずに3〜5行で説明し直します。人�
 - 数字・固有名詞・否定・条件は元資料と照合し、未確認は区別する
 - AIを閉じて自分の言葉で説明し直し、誤りの兆候があれば同じ質問を言い換えて再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Anthropic「Prompting best practices」: [ページ](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) (確認日: 2026-12-13)

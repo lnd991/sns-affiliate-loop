@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は指を動かし、端まで行って戻りやすいか見る
 - 戻りにくいときは、置き場所を手前にずらす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

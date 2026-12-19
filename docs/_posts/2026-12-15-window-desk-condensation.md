@@ -72,8 +72,6 @@ affiliate_advertiser: "Amazon"
 - カビはエタノールで消毒し、布は袋ごと捨てる。
 - 完全に乾くまで物を戻さず、壁から離して湿度60%以下を保つ。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - パナソニック「窓に結露ができる原因は？結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)

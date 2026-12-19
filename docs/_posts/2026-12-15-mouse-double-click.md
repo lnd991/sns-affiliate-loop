@@ -63,8 +63,6 @@ Windowsでは「設定」→「Bluetoothとデバイス」→「マウス」を�
 
 ポインタの移動や追従の確認は[マウスのポインタがずれる・ドリフトするときの確認](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、認識しない場合の切り分けは[マウスが認識されないときの確認](/sns-affiliate-loop/2026/12/15/mouse-not-detected/)、周辺機器全体の選び直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Change mouse settings」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (確認日: 2026-12-15)

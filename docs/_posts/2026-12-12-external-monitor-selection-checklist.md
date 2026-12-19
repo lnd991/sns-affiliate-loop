@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - リフレッシュレートはPC・ケーブル・モニターの対応が揃っているかを対応表で見る
 - 購入後は外形寸法、表示設定、台座の高さとぐらつきを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50171-ai-appliance-manual-warranty-checklist.svg
 translation_key: ai-appliance-manual-warranty-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 説明書と保証書は、故障や引っ越し、処分のときに必要になります。紙とPDFを同じルールで整理すると、探す時間が減ります。製品の不具合や事故の相談は、メーカーや国民生活センターなどの公式窓口を使ってください。
 
@@ -130,8 +126,6 @@ affiliate_advertiser: "Amazon"
 - ファイル名のルールをそろえる
 - AIには氏名・住所・レシート画像・シリアル番号を入れない
 - 1年に1回、期限とリコールを見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

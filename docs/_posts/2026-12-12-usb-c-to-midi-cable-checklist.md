@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 - TRSはType A/Bの区別を確認し、ケーブルのINは機器のOUT、OUTは機器のINへつなぐ
 - 購入後はケーブル単体の認識、ノートオン・オフ、ペダル、ノイズの切り分けの順に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

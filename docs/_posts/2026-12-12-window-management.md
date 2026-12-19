@@ -67,8 +67,6 @@ Windowsなら、PowerToysのFancyZonesで独自のゾーンを作れます。エ
 - FancyZonesで型を固定し、キーボードで切り替える。
 - 1デスクトップに1役割。増えたら減らす。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Keyboard shortcuts in Windows」: [ページ](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) (確認日: 2026-12-12)

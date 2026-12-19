@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 1枚に主役を1つ決め、色の意味と文字との役割分担を先に決めておく
 - 作成後は表示画面で読みやすさを確かめ、間違えやすい図を直して記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 寸法はケーブルを差した状態で測り、通気口を塞がない配置を考える
 - 届いたら、ぐらつき、天面のたわみ、ケーブルの引っ張り、ドックの温度を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 米国労働安全衛生庁（OSHA）「Computer Workstations eTool - Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-13)

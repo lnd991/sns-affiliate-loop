@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 引き出し付きは、開けたときの手前の逃げ幅まで確かめる
 - 導入後は、出し入れのしやすさと画面の隠れを見て、足りなければ物を減らすか向きを変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

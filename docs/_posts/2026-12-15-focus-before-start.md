@@ -80,8 +80,6 @@ affiliate_advertiser: "楽天市場"
 - 水・姿勢・換気・睡眠を確認してから座る
 - 手が動かない日は2分の一歩から始める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple サポート「集中モードを設定する」: [ページ](https://support.apple.com/ja-jp/guide/iphone/iphd6288a67f/ios) (確認日: 2026-12-15)

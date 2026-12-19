@@ -52,8 +52,6 @@ EXCLUDEが1つでもあればモードはEXCLUDEで、リストは「EXCLUDE各�
 - フィルタモードはインターフェースとグループごとの状態で、空リストの意味がINCLUDEとEXCLUDEで逆になる
 - ALLOW/BLOCKは現在のモードで効果が逆なので、モードとセットで読む
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810 (MLDv2)」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

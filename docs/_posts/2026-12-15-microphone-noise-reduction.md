@@ -79,8 +79,6 @@ Windowsは「設定」→「システム」→「サウンド」→「入力」�
 - テスト録音で条件を記録し、位置と向き、入力レベル、ケーブルとUSB、許可と抑制機能の順に確認する
 - どのPCでも同じ症状なら、試した内容を添えてメーカーに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Fix sound or audio problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (確認日: 2026-12-15)

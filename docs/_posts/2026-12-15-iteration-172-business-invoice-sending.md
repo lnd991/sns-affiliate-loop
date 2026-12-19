@@ -71,8 +71,6 @@ affiliate_advertiser: "弥生シリーズ"
 - メールで送った請求書も送信控えと電子データの保存を残す
 - 締め日と支払期日から逆算し、期日の1週間前にも一度確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

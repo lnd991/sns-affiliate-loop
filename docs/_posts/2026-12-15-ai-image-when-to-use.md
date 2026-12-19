@@ -74,8 +74,6 @@ AI画像生成は、ブログのアイキャッチや資料の挿絵を短時間
 
 あわせて読みたい: [AI動画生成の使い分け — 雰囲気はAI、実演と証拠は撮影・画面収録で](/sns-affiliate-loop/2026/12/15/ai-video-when-to-use/)、[AI音楽生成の使い分け — BGM・効果音・曲づくりで任せる範囲を決める](/sns-affiliate-loop/2026/12/15/ai-music-when-to-use/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Image prompting」: [ページ](https://developers.openai.com/api/docs/guides/image-prompting) (確認日: 2026-12-15)

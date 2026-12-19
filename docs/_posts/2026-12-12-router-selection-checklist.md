@@ -62,8 +62,6 @@ affiliate_advertiser: "Amazon"
 - 設定はSSID・パスワード・接続情報・固定IP・ポート開放を控え、プロバイダの書類も用意する
 - 購入後は端末ごとの接続と有線・無線の速度を比べ、数日使って安定性を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

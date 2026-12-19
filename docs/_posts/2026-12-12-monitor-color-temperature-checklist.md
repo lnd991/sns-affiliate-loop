@@ -55,8 +55,6 @@ affiliate_advertiser: "Amazon"
 
 色温度は用途と照明に合わせて選び、明るさ・距離・休憩とセットで見直します。変更は1つずつ、数日単位で記録し、目の症状が続く場合は医療機関に相談します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-12)

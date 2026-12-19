@@ -65,8 +65,6 @@ AI動画生成は、短い指示から数秒の映像を作れ、在宅ワーク
 
 あわせて読みたい: [AI画像生成を安全に使う確認](/sns-affiliate-loop/2026/12/15/ai-image-safety-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Usage policies」: [ページ](https://openai.com/policies/usage-policies/) (確認日: 2026-12-15)

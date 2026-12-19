@@ -68,8 +68,6 @@ Bluetoothのヘッドセットは、電源が入り、充電され、PCの近く
 
 ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、USB接続の切り分けは[USB機器が認識しないとき](/sns-affiliate-loop/2026/12/15/usb-device-not-recognized/)、会議前の音声確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix missing or undetected audio output device in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (確認日: 2026-12-15)

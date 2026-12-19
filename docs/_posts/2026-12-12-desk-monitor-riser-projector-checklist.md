@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 寸法はレンズや端子の出っ張りを含め、台の内側の有効寸法と比べる
 - 購入後は、ぐらつき、振動、排気のこもりを確かめ、熱がこもるときは配置を変えて風通しを確保する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - VESA「Flat Display Mounting Interface Standard (FDMI) MIS-D, 100, C」: [ページ](https://www.vesa.org/vesa-standards/flat-panel-display-mounting-interface/) (確認日: 2026-12-13)

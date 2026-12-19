@@ -63,8 +63,6 @@ Windowsのイベントビューアーで、電源が落ちた時刻の前後に�
 
 スリープからの復帰で止まる場合は[PCがスリープから復帰しないときの確認](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)、作業環境全体の見直しは[周辺機器の整理とUSBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Troubleshooting Windows unexpected restarts and stop code errors」: [ページ](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (確認日: 2026-12-15)

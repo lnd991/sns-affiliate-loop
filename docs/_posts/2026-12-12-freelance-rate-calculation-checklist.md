@@ -42,8 +42,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 経費と税、稼働日数、予備費から年間の必要売上を出す
 - 必要売上を請求可能時間で割って下限を出し、見直し時期を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

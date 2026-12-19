@@ -38,8 +38,6 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 在宅環境とストレス管理と統合する
 - 自己管理と継続力で、持続可能な在宅ワークを実現する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-10)

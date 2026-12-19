@@ -84,8 +84,6 @@ IPAの情報処理技術者試験では、合格発表・成績照会のペー�
 
 あわせて読みたい: [過去問を時間配分つきで解くときの確認](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)、[間違いノートを付けるときの確認](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)、[資格試験の再受験準備の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/), [英語学習の振り返り方 — 1行の記録を次の1週間に変える手順](/sns-affiliate-loop/2026/12/15/english-review/)、[資格試験の学習記録の残し方 — 振り返りに使える記録の設計](/sns-affiliate-loop/2026/12/15/exam-record/)、[動画編集の振り返り方 — 書き出した1本を工程ごとに見直す](/sns-affiliate-loop/2026/12/15/video-editing-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IPA「過去問題」: [ページ](https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html) (確認日: 2026-12-15)

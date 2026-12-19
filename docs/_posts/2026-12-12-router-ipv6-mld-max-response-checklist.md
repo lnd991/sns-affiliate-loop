@@ -64,8 +64,6 @@ RFC 3810も、レポートの平均レートは「応答する端末数÷最大�
 - 値が大きくなるほど刻みが粗くなり、MALI＝RV×QI+QRIも連動する
 - 変更前の値を記録し、一つずつ戻して主要機能を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

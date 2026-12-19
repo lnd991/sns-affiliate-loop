@@ -7,13 +7,10 @@ date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50212-ai-food-label-reading-checklist.svg
 translation_key: ai-food-label-reading-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 食品表示は、安全と購入の判断に役立ちます。読みにくいときはAIに用語を説明してもらえますが、アレルギーや健康の心配は自己判断せず、必要なら医師や販売店、消費者庁の窓口に確認してください。
 
@@ -128,8 +125,6 @@ affiliate_advertiser: "Amazon"
 - 100gあたりか1個あたりかを確かめる
 - AIには氏名・病名・アレルギーの詳細・商品写真を入れすぎない
 - 食べてよいかの判断はAIに任せない
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

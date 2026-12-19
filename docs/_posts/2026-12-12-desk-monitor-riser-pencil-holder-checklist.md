@@ -50,8 +50,6 @@ affiliate_advertiser: "楽天市場"
 - 鉛筆を入れた状態の高さで測り、台の下のすき間と指の余裕を足して比べる
 - 設置後は、ぐらつき、取り出しやすさ、熱のこもりを確かめ、必要なら配置を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

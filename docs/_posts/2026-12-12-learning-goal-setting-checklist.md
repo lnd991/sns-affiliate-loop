@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 大きな目標は週単位の中間目標に分け、最初の一つを今週できる大きさにする
 - 2週間ごとに見直し、進みが悪いときは刻みか時間を調整して続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

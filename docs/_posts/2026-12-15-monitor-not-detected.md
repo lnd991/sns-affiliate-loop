@@ -73,8 +73,6 @@ PCは動いているのにモニターが出てこないときは、Windows側�
 - 別のモニター・別のPCで、モニター側かPC側かを切り分ける
 - Windowsキー + P、ドライバーのリセット・更新・再起動を試し、直らなければ記録してサポートへ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows での外部モニター接続のトラブルシューティング」: [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (確認日: 2026-12-15)

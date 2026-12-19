@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 置いたあとは、マウスを端まで動かし、ケーブルが引っ張られないか見る
 - 突っ張るときはクリップの位置と余らせる長さを調整し、ずれるときは置き場所を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

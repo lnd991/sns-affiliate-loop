@@ -63,8 +63,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [業務マニュアルの書類チェック — 配布前に版・手順・図・用語を確かめる](/sns-affiliate-loop/2026/12/15/work-manual-document-check/)、[単価表の書類チェック — 単位・税・範囲・版をそろえる手順](/sns-affiliate-loop/2026/12/15/rate-card-document-check/)、[屋号の書類チェック — 名義の表記ゆれを洗い出す手順](/sns-affiliate-loop/2026/12/15/trade-name-document-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

@@ -57,8 +57,6 @@ Appleは、コンピューターを「下と周囲に十分な空気の流れが
 - 高さは画面の上端が目の高さ以下になる範囲に収める
 - 料金は送料と返品条件まで含めた総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - [OSHA Computer Workstations eTool: Monitors](https://www.osha.gov/etools/computer-workstations/components/monitors)（確認日: 2026-12-13）

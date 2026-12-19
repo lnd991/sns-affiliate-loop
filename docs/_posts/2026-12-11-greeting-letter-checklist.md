@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 送る前に、日付と時候の言葉、本文と封筒の宛名、同封物を突き合わせる
 - 季節の目安を外さないよう、出す日を決めてから文面を仕上げる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

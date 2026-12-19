@@ -56,8 +56,6 @@ affiliate_advertiser: "楽天市場"
 
 年間の給与水準（民間給与実態統計調査）の読み方は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、年齢階級別の賃金カーブは [年齢別賃金のカーブは45〜49歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) にまとめています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「毎月勤労統計調査 2026年9月分結果確報」: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2609r/2609r.html)（確認日: 2026-12-16）

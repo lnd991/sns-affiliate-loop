@@ -52,8 +52,6 @@ affiliate_advertiser: "Amazon"
 - 例え話は「似ているもの・働き・違い」の順に作り、穴が見つかったら元の教材に戻る
 - 説明できた範囲・詰まった箇所・次に戻る項目を一行で記録し、短い時間で続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

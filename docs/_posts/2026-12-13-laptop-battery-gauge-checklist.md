@@ -58,8 +58,6 @@ affiliate_advertiser: "Amazon"
 
 設計容量と現在の容量、使用時間、充電の停止、温度を数日分記録します。膨張・発熱・異臭があれば使用を中止し、メーカーに相談します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-13)

@@ -76,8 +76,6 @@ AI翻訳は「とりあえず訳す」道具としては便利ですが、用途
 - 契約・申請・公開文は人や専門家に渡す
 - 機密情報は無料版に貼らず、版と規約を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Translate Help「Translate documents & websites」: [ページ](https://support.google.com/translate/answer/2534559) (確認日: 2026-12-15)

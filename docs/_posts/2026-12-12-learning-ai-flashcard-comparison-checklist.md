@@ -53,8 +53,6 @@ AIが書いた違いは、必ず元の資料と照らします。数字・条件
 - 共通点を1行残し、違いだけの暗記にしない
 - AIの記述は元の資料と照合し、表だけ見て言い直せるかで見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

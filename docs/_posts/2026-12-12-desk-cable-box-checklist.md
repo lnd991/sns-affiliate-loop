@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 発熱するアダプタは詰め込みすぎず、通気を確保する
 - 設置後は箱の中の温度と出し入れのしやすさを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

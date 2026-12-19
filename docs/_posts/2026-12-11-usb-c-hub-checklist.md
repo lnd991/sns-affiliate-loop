@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は接続する機器がすべて使えるか確認する
 - 使う機器が変わる場合は、必要な端子を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

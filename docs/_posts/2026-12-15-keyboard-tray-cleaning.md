@@ -69,8 +69,6 @@ affiliate_advertiser: "Amazon"
 - レールの異物を取り除き、注油は説明書の範囲にとどめる
 - 掃除のついでに高さ・傾き・ネジ・引き出しの重さを点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool: Keyboards」: [ページ](https://www.osha.gov/etools/computer-workstations/components/keyboards) (確認日: 2026-12-15)

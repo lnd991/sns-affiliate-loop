@@ -81,8 +81,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [仕事を断る前の確認と伝え方 — 契約と納期を見てから連絡する](/sns-affiliate-loop/2026/12/15/declining-work-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「フリーランス・トラブル110番」: [ページ](https://freelance110.mhlw.go.jp/) (確認日: 2026-12-15)

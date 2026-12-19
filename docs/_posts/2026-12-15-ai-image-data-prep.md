@@ -65,8 +65,6 @@ AIに渡す前に、形式、画素数、縦横比、ファイルサイズを確
 - 形式・画素・サイズの制限を確認し、元ファイルは保全する
 - 人物・権利・個人情報の確認と、生成の記録をセットで残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Image prompting」: [ページ](https://developers.openai.com/api/docs/guides/image-prompting) (確認日: 2026-12-15)

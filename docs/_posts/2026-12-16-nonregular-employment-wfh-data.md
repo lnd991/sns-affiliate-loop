@@ -62,8 +62,6 @@ affiliate_advertiser: "楽天市場"
 
 雇用と自営の人口構造（労働力調査基本集計）は [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) に、育児との両立のデータは [育児休業取得率と管理職データ](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/) にまとめています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「労働力調査詳細集計 2026年7〜9月期平均」: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/4hanki/dt/index.html)（確認日: 2026-12-16）

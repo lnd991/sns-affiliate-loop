@@ -67,8 +67,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 あわせて読みたい: [マウスカーソルが勝手に動くとき — センサーと設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、[スピーカーのノイズ・ハム音が気になるとき — ケーブルと電源から順に確認する](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、[キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する](/sns-affiliate-loop/2026/12/15/keyboard-key-repeat/), [マウスのスクロールが飛ぶとき — 設定と接続、ホイール周りから順に確認する](/sns-affiliate-loop/2026/12/15/mouse-scroll-jump/)、[マウスのクリックが二重になるとき — 設定と別マウスで順に確認する](/sns-affiliate-loop/2026/12/15/mouse-double-click/)、[PCの時計がずれたとき — 自動設定とタイムゾーンから順に確認する](/sns-affiliate-loop/2026/12/15/pc-time-drift/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

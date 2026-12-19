@@ -57,8 +57,6 @@ affiliate_advertiser: "楽天市場"
 - 最初から全部を用意せず、記録と締切から小さく動かしてみる
 - 1〜2週間ごとに負担と遅れを見直し、続けられる形に調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

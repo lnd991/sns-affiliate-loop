@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重はモニター以外の小物も含め、対応幅は脚の外周の寸法で測る
 - 届いたら脚のぐらつきと滑り止めを確かめ、載せたあとに中央が沈まないか見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

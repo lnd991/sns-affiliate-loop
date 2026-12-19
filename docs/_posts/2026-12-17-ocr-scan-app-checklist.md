@@ -48,7 +48,5 @@ Microsoft Lens や Adobe Scan は、無料で利用を開始できると案内�
 
 ## 参考資料
 
-この記事にはアフィリエイト広告を含みます。
-
 - 国立研究開発法人産業技術総合研究所「OCR技術の現状と課題」: [AIST](https://www.aist.go.jp/aist_j/research_innovation/ai_tech/ocr.html)（確認日: 2026-12-17）
 - JIS X 7101「情報技術－光学式文字認識（OCR）の品質評価方法」: [JSA](https://www.jsa.or.jp/jis-kijun/jisx7101.html)（確認日: 2026-12-17）

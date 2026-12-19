@@ -83,8 +83,6 @@ MLDスヌーピングを有効にすると、スイッチはグループごと�
 - クエリアとレポートの流れを確認し、エイジングによる項目の消失と容量不足を区別する
 - クリアは一時的に配信を止めうるため、記録と再確認をセットで行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4541: Considerations for IGMP and MLD Snooping Switches」: [ページ](https://datatracker.ietf.org/doc/rfc4541/) (確認日: 2026-12-13)

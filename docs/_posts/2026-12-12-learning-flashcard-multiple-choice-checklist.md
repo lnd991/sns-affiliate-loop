@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - 正解の位置は固定せず、誤答はよくある勘違いに対応させる
 - 選んだ後は理由まで確認し、思い出せるようになったら通常カードに切り替える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

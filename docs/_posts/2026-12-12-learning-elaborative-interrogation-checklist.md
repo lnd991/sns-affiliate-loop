@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 教材を開く前に自分で理由を書き、問いをずらして候補を増やす
 - 答えは教材・定義・具体例で根拠を確かめ、記録は詰まった題材と未確認の根拠に絞って続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

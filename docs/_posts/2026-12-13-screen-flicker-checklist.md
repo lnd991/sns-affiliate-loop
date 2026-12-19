@@ -57,8 +57,6 @@ affiliate_advertiser: "Amazon"
 
 ケーブル → 設定 → ドライバー → 省電力 → 照明 → 別機器の順で切り分けます。保証期間中の分解は避け、症状を記録して修理に出します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-13)

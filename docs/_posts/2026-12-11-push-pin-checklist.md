@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は実際に物を留めてみて、留めた場所で留めやすいかを確認する
 - 留めにくい場合は、留める場所や使い方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は実際に郵便物を開けて、開けやすさと置き場所での使い勝手を確認する
 - 開けにくい場合は、開ける郵便物の範囲を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -60,8 +60,6 @@ affiliate_advertiser: "楽天市場"
 - 有線と無線、時間帯、端末をそろえ、条件の違う結果を比べない
 - 日時と条件を記録し、変更は一つずつ行って前後を比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

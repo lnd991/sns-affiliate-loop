@@ -67,8 +67,6 @@ affiliate_advertiser: "GMOとくとくBB"
 
 あわせて読みたい: [スマホのデータ通信量を確認するとき — 端末の表示とアプリ別内訳から見る](/sns-affiliate-loop/2026/12/15/mobile-data-usage-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「電気通信消費者情報コーナー｜消費者保護ルール」: [ページ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (確認日: 2026-12-15)

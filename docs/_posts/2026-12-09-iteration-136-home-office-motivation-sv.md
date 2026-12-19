@@ -1,35 +1,48 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖・窶・諢乗ｬｲ繧剃ｿ昴▽莉慕ｵ・∩"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ諢乗ｬｲ繧剃ｿ昴▽縺溘ａ縺ｫ縲∫岼讓呵ｨｭ螳壹→險倬鹸縲∽ｼ第・縺ｮ蜿悶ｊ譁ｹ繧呈紛逅・＠縺ｾ縺吶らｶ壹￠繧・☆縺・ｰ上＆縺ｪ蟾･螟ｫ繧偵∪縺ｨ繧√∪縺吶・
+title: "Motivationsupprätthållande för hemarbete — Mekanism för att behålla viljan"
+description: "Vi ordnar hur man sätter upp mål, registrering, pauser för att upprätthålla motivation vid hemarbete. Föreslår en behaglig övning för fortsättning."
 category: desk
 translation_key: iteration-136-home-office-motivation
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: sv
 permalink: /sv/2026/12/09/iteration-136-home-office-motivation/
 ---
 
-[translation pending: sv]
+Vid hemarbete och hemma sidolinje bestämmer upprätthållande av motivation och uthållighet resultatet. Eftersom, till skillnad från kontorsarbete, allt självledning är eget ansvar, är det viktigt att bygga en mekanism för upprätthållande av motivation.
 
+## Grundläggande principer för upprätthållande av motivation
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｧ縺ｯ縲√Δ繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖√→邯咏ｶ壹′謌先棡繧貞ｷｦ蜿ｳ縺励∪縺吶ゅが繝輔ぅ繧ｹ縺ｨ逡ｰ縺ｪ繧願・蟾ｱ邂｡逅・′縺吶∋縺ｦ閾ｪ蛻・・雋ｬ莉ｻ縺ｨ縺ｪ繧九◆繧√√Δ繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖√・莉慕ｵ・∩繧呈紛縺医ｋ縺薙→縺碁㍾隕√〒縺吶・
-## 繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖√・蝓ｺ譛ｬ蜴溷援
+- **Ackumulering av små framgångserfarenheter": Ackumulerar små framgångserfarenheter, uppnår känsla av prestation.
+- **Visualisering av mål": Visualisera mål, kontrollera framsteg.
+- **Belöning och paus": Vid uppnådda mål, ge sig själv en belöning eller paus, refresha sig.
 
-- **蟆上＆縺ｪ謌仙粥菴馴ｨ薙・遨阪∩驥阪・**: 蟆上＆縺ｪ謌仙粥菴馴ｨ薙ｒ遨阪∩驥阪・縲・＃謌先─繧貞ｾ励∪縺吶・- **逶ｮ讓吶・蜿ｯ隕門喧**: 逶ｮ讓吶ｒ蜿ｯ隕門喧縺励・ｲ謐励ｒ遒ｺ隱阪＠縺ｾ縺吶・- **蝣ｱ驟ｬ縺ｨ莨第・**: 驕疲・縺励◆髫帙↓縺ｯ閾ｪ蛻・∈縺ｮ蝣ｱ驟ｬ繧・ｼ第・繧定ｨｭ縺代√Μ繝輔Ξ繝・す繝･縺励∪縺吶・
-## 蝨ｨ螳・ｽ懈･ｭ縺ｧ縺ｮ繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖・
-- **螳壽悄逧・↑謖ｯ繧願ｿ斐ｊ**: 螳壽悄逧・↓謖ｯ繧願ｿ斐ｊ繧定｡後＞縲∵・髟ｷ繧貞ｮ滓─縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繧ｻ繝ｫ繝輔・繝阪ず繝｡繝ｳ繝・(/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/)繧ょ盾辣ｧ・峨・- **莉ｲ髢薙→縺ｮ縺､縺ｪ縺後ｊ**: 繧ｪ繝ｳ繝ｩ繧､繝ｳ繧ｳ繝溘Η繝九ユ繧｣繧・ｻｲ髢薙→縺､縺ｪ縺後ｊ縲∝ｭ､迢ｬ諢溘ｒ霆ｽ貂帙＠縺ｾ縺呻ｼ・繝ｪ繝｢繝ｼ繝医メ繝ｼ繝縺ｮ繧ｳ繝ｩ繝懊Ξ繝ｼ繧ｷ繝ｧ繝ｳ](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)繧ょ盾辣ｧ・峨・- **蟄ｦ鄙偵→謌宣聞**: 譁ｰ縺励＞繧ｹ繧ｭ繝ｫ繧貞ｭｦ縺ｳ縲∵・髟ｷ繧貞ｮ滓─縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｨ蜑ｯ讌ｭ縺ｮ蟄ｦ鄙堤ｿ呈・](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)繧ょ盾辣ｧ・峨・
-## 蝨ｨ螳・腸蠅・→繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖・
-- **蝨ｨ螳・腸蠅・→繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ**: 蝨ｨ螳・腸蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨→繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖√ｒ邨ｱ蜷医＠縲∽ｽ懈･ｭ縺励ｄ縺吶＞迺ｰ蠅・ｒ遒ｺ菫昴＠縺ｾ縺吶・- **繧ｹ繝医Ξ繧ｹ邂｡逅・→繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ**: 繧ｹ繝医Ξ繧ｹ邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繧ｹ繝医Ξ繧ｹ邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/)繧ょ盾辣ｧ・峨→繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖√ｒ邨ｱ蜷医＠縲∝ｿ・ｺｫ縺ｮ蛛･蠎ｷ縺ｨ逕溽肇諤ｧ繧剃ｸ｡遶九＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆上＆縺ｪ謌仙粥菴馴ｨ薙→逶ｮ讓吝庄隕門喧縺ｧ繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ繧堤ｶｭ謖√☆繧・- 螳壽悄逧・↑謖ｯ繧願ｿ斐ｊ縺ｨ莉ｲ髢薙→縺ｮ縺､縺ｪ縺後ｊ縺ｧ邯咏ｶ壼鴨繧帝ｫ倥ａ繧・- 蟄ｦ鄙偵→謌宣聞縺ｧ繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ繧呈髪縺医ｋ
-- 蝨ｨ螳・腸蠅・→繧ｹ繝医Ξ繧ｹ邂｡逅・→邨ｱ蜷医☆繧・- 繝｢繝√・繝ｼ繧ｷ繝ｧ繝ｳ邯ｭ謖√→邯咏ｶ壹〒縲∵戟邯壼庄閭ｽ縺ｪ蝨ｨ螳・Ρ繝ｼ繧ｯ繧貞ｮ溽樟縺吶ｋ
+## Upprätthållande av motivation vid hemarbete
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Regelbunden utvärdering": Utvärdera regelbundet tillväxten ([självledning för hemarbete](/sv/2026/12/09/iteration-130-home-office-self-management/) kan också vara användbar).
+- **Koppling till kollegor": Anslut till online-communities eller kollegor, minska ensamhet ([samarbete i fjärrteam](/sv/2026/12/09/iteration-131-home-office-collaboration/) kan också vara användbart).
+- **Lärande och tillväxt": Lär nya färdigheter, upplev tillväxt ([lärandevanor för hemarbete och hemma sidolinje](/sv/2026/12/09/iteration-114-home-office-learning/) kan också vara användbara).
 
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
+## Hemmiljö och upprätthållande av motivation
+
+- **Hemmiljö och motivation": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och motivation för att säkerställa en miljö där man kan arbeta bra.
+- **Stresshantering och motivation": Integrera stresshantering ([stresshantering för hemarbete](/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar) och motivation för att balansera psykisk/fysisk hälsa och produktivitet.
+
+## Sammanfattning
+
+- Små framgångserfarenheter och visualisering av mål för upprätthållande av motivation
+- Regelbunden utvärdering och koppling till kollegor för kontinuitetens kraft
+- Lärande och tillväxt för stöd av motivation
+- Integration av hemmiljö och stresshantering
+- Hållbart hemarbete baserat på motivation och uthållighet
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Arbetsmiljöverket "Sidolinje och gemensamt arbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrollerad: 2026-12-10)
+- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (kontrollerad: 2026-12-10)

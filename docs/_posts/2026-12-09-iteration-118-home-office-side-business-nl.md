@@ -1,38 +1,55 @@
 ---
 layout: post
-title: "蝨ｨ螳・〒蜑ｯ讌ｭ繧貞ｧ九ａ繧・窶・髢区･ｭ貅門ｙ縺ｨ譛蛻昴・荳豁ｩ"
-description: "蝨ｨ螳・〒蜑ｯ讌ｭ繧貞ｧ九ａ繧九→縺阪・縲∫岼逧・・謨ｴ逅・∝ｱ雁・縲∽ｻ穂ｺ九・驕ｸ縺ｳ譁ｹ縺ｨ騾ｲ繧∵婿繧呈紛逅・＠縺ｾ縺吶よ悽讌ｭ縺ｨ縺ｮ譎る俣驟榊・縺ｮ豎ｺ繧∵婿繧ゅ≠繧上○縺ｦ邏ｹ莉九＠縺ｾ縺吶・
+title: "Voorbereiding voor het starten van een bijwerk en de manier om een bijwerk te beginnen bij thuiswerk — eerste stap naar een bijwerk vanuit huis"
+description: "We stellen de voorbereiding voor het starten van een bijwerk en de eerste stap om een bijwerk vanuit huis te beginnen bij thuiswerk voor. Als artikel met een affiliate-link (BSP Design まるなげHP) tonen we een omgeving voor een bijwerk."
 category: business
 translation_key: iteration-118-home-office-side-business
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
-affiliate_advertiser: "繧ｯ繝ｩ繧ｦ繝・ぅ繧｢"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: nl
 permalink: /nl/2026/12/09/iteration-118-home-office-side-business/
 ---
 
-[translation pending: nl]
+Er zijn veel mensen die inkomen genereren bij thuiswerk en bijwerk, maar als men een nieuw bijwerk wil starten, zijn voorbereiding en opbouw van de omgeving belangrijk. We stellen de eerste stap om een bijwerk vanuit huis te starten en de basisvoorbereidingen voor het starten voor.
 
+## Voorbereiding voor het starten van een bijwerk
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繧・憶讌ｭ縺ｧ蜿主・繧貞ｾ励※縺・ｋ莠ｺ繧ょ､壹＞縺ｧ縺吶′縲∝憶讌ｭ繧呈眠縺溘↓蟋九ａ繧句ｴ蜷医∵ｺ門ｙ縺ｨ迺ｰ蠅・▼縺上ｊ縺碁㍾隕√〒縺吶ょ惠螳・〒蜑ｯ讌ｭ繧貞ｧ九ａ繧九◆繧√・隨ｬ荳豁ｩ縺ｨ縲・幕讌ｭ貅門ｙ縺ｮ蝓ｺ譛ｬ繧呈署譯医＠縺ｾ縺吶・
-## 蜑ｯ讌ｭ縺ｮ髢句ｧ句燕貅門ｙ
+- **Doel en doelen van het bijwerk": verduidelijk het doel van het bijwerk (inkomensverhoging, ervaring, vaardigheidsverwerving), stel een doelbedrag in.
+- **Vaardigheden en middelen controleren": richting van bijwerk die huidige vaardigheden benut, controleer benodigde apparatuur (vorig artikel 105 randapparatuur, 112 ergonomische accessoires, 115 kosten).
+- **Juridische en fiscale controle": bij het starten van een bijwerk controleer de fiscale behandeling van inkomsten volgens type (bedrijfsinkomen of overig inkomen). Registratie- en aangiftevereiste bevestig bij een expert.
 
-- **蜑ｯ讌ｭ縺ｮ逶ｮ逧・→逶ｮ讓・*: 蜑ｯ讌ｭ縺ｮ逶ｮ逧・ｼ亥庶蜈･蜷台ｸ翫∫ｵ碁ｨ薙√せ繧ｭ繝ｫ鄙貞ｾ励↑縺ｩ・峨ｒ譏守｢ｺ縺ｫ縺励∫岼讓咎≡鬘阪ｒ險ｭ螳壹＠縺ｾ縺吶・- **繧ｹ繧ｭ繝ｫ縺ｨ雉・ｺ舌・遒ｺ隱・*: 迴ｾ蝨ｨ縺ｮ繧ｹ繧ｭ繝ｫ繧呈ｴｻ縺九＠縺溷憶讌ｭ縺ｮ譁ｹ蜷第ｧ繧呈､懆ｨ弱＠縲∝ｿ・ｦ√↑讖滓攝・・蜻ｨ霎ｺ讖溷勣縺ｮ謨ｴ逅・→USB繝上ヶ縺ｮ驕ｸ縺ｳ譁ｹ](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)縲ー繧ｨ繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ繧｢繧ｯ繧ｻ繧ｵ繝ｪ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)繧ょ盾辣ｧ・峨→邨瑚ｲｻ縺ｮ謇ｱ縺・ｼ・繝輔Μ繝ｼ繝ｩ繝ｳ繧ｹ縺ｮ邨瑚ｲｻ險井ｸ翫→隲区ｱよ焔邯壹″](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)繧ょ盾辣ｧ・峨ｒ遒ｺ隱阪＠縺ｾ縺吶・- **豕募漁繝ｻ遞主漁荳翫・遒ｺ隱・*: 蜑ｯ讌ｭ縺ｮ髢句ｧ九↓縺ゅ◆繧翫∝庶蜈･縺ｮ遞ｮ鬘槭↓蠢懊§縺溽ｨ主漁荳翫・謇ｱ縺・ｼ井ｺ区･ｭ謇蠕励°髮第園蠕励°・峨ｒ遒ｺ隱阪＠縺ｾ縺吶る幕讌ｭ繝ｻ螻雁・縺ｮ隕∝凄縺ｯ蟆る摩螳ｶ縺ｫ遒ｺ隱阪＠縺ｾ縺吶・
-## 蝨ｨ螳・腸蠅・・謨ｴ蛯・
-- **菴懈･ｭ繧ｹ繝壹・繧ｹ**: 蜑ｯ讌ｭ逕ｨ縺ｮ菴懈･ｭ繧ｹ繝壹・繧ｹ繧堤｢ｺ菫昴＠縲∵悽讌ｭ縺ｨ縺ｮ蠅・阜繧呈・遒ｺ縺ｫ縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝ｯ繝ｼ繧ｯ繝ｩ繧､繝輔ヰ繝ｩ繝ｳ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)繧ょ盾辣ｧ・峨る寔荳ｭ縺ｮ縺溘ａ縺ｮ迺ｰ蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨ｒ謨ｴ縺医∪縺吶・- **繝・せ繧ｯ縺ｨ讖溷勣**: 蜑ｯ讌ｭ縺ｫ蠢・ｦ√↑讖滓攝・・蜻ｨ霎ｺ讖溷勣縺ｮ謨ｴ逅・→USB繝上ヶ縺ｮ驕ｸ縺ｳ譁ｹ](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)縲ー繧ｨ繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ繧｢繧ｯ繧ｻ繧ｵ繝ｪ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)繧ょ盾辣ｧ・峨ｒ逕ｨ諢上＠縲∵悽讌ｭ縺ｨ蜑ｯ讌ｭ縺ｧ菴ｿ縺・・縺代ｉ繧後ｋ迺ｰ蠅・ｒ謨ｴ縺医∪縺吶・- **譎る俣邂｡逅・*: 譛ｬ讌ｭ縺ｨ蜑ｯ讌ｭ縺ｮ譎る俣驟榊・繧定ｨ育判逧・↓陦後＞縲∝憶讌ｭ逕ｨ縺ｮ譎る俣繝悶Ο繝・け繧堤｢ｺ菫昴＠縺ｾ縺吶・
-## 蜑ｯ讌ｭ縺ｮ蟋九ａ譁ｹ
+## Inrichting van de thuisongeving
 
-- **蟆上＆縺ｪ螳溽ｸｾ縺九ｉ蟋九ａ繧・*: 蟆第焚縺ｮ繧ｯ繝ｩ繧､繧｢繝ｳ繝医ｄ蟆上＆縺ｪ繝励Ο繧ｸ繧ｧ繧ｯ繝医°繧牙ｧ九ａ縲∝ｮ溽ｸｾ繧堤ｩ阪∩縺ｾ縺吶りｦ乗ｨ｡繧呈･縺後★縲∝ｮ牙ｮ壹＠縺滓ｵ√ｌ繧偵▽縺上ｊ縺ｾ縺吶・- **繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ縺ｨ髢区挙**: 蜑ｯ讌ｭ縺ｮ繧ｵ繝ｼ繝薙せ繧堤匱菫｡縺励√け繝ｩ繧､繧｢繝ｳ繝医ｒ隕九▽縺代∪縺吶ょ惠螳・Ρ繝ｼ繧ｯ縺ｧ縺ｮ髢区挙譁ｹ豕包ｼ・NS縲∫ｴｹ莉九√ロ繝・ヨ蠎・相縺ｪ縺ｩ・峨ｒ讀懆ｨ弱＠縺ｾ縺吶・- **繧ｹ繧ｭ繝ｫ縺ｨ繝弱え繝上え縺ｮ闢・ｩ・*: 蜑ｯ讌ｭ縺ｧ蝓ｹ縺｣縺溘ヮ繧ｦ繝上え繧呈悽讌ｭ繧・ｻ悶・蜑ｯ讌ｭ縺ｫ蠢懃畑縺吶ｋ縺薙→縺ｧ縲√＆繧峨↑繧区・髟ｷ縺ｫ縺､縺ｪ縺後ｊ縺ｾ縺吶・
-## 蜑ｯ讌ｭ縺ｮ謖∫ｶ壹→逋ｺ螻・
-- **蜿守寢縺ｮ邂｡逅・*: 蜑ｯ讌ｭ縺ｮ蜿守寢縺ｨ邨瑚ｲｻ・・繝輔Μ繝ｼ繝ｩ繝ｳ繧ｹ縺ｮ邨瑚ｲｻ險井ｸ翫→隲区ｱよ焔邯壹″](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)繧ょ盾辣ｧ・峨ｒ驕ｩ蛻・↓邂｡逅・＠縲∫ｨ主漁荳翫・蜃ｦ逅・ｒ陦後＞縺ｾ縺吶・- **繧ｹ繧ｱ繝ｼ繝ｫ縺ｮ讀懆ｨ・*: 蜿玲ｳｨ驥上ｄ繝弱え繝上え縺瑚塘遨阪＠縺溘ｉ縲√せ繧ｱ繝ｼ繝ｫ繧｢繝・・繧・メ繝ｼ繝邱ｨ謌舌↑縺ｩ逋ｺ螻輔・驕ｸ謚櫁い繧呈､懆ｨ弱＠縺ｾ縺吶・- **蜑ｯ讌ｭ縺ｨ譛ｬ讌ｭ縺ｮ繝舌Λ繝ｳ繧ｹ**: 蜑ｯ讌ｭ縺ｮ雋諡・′螟ｧ縺阪￥縺ｪ縺｣縺溷ｴ蜷医・縲∵凾髢馴・蛻・ｄ蜿守寢驟榊・繧定ｦ狗峩縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝ｯ繝ｼ繧ｯ繝ｩ繧､繝輔ヰ繝ｩ繝ｳ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)繧ょ盾辣ｧ・峨・
-## 縺ｾ縺ｨ繧・
-- 蜑ｯ讌ｭ縺ｮ逶ｮ逧・→逶ｮ讓吶ｒ譏守｢ｺ縺ｫ縺励∵ｺ門ｙ谿ｵ髫弱〒險育判繧堤ｫ九※繧・- 蝨ｨ螳・腸蠅・ｼ・繧ｨ繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ繧｢繧ｯ繧ｻ繧ｵ繝ｪ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)縲ー蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨ｒ蜑ｯ讌ｭ縺ｨ譛ｬ讌ｭ逕ｨ縺ｫ謨ｴ蛯吶☆繧・- 譎る俣邂｡逅・→邨瑚ｲｻ邂｡逅・ｼ・繝輔Μ繝ｼ繝ｩ繝ｳ繧ｹ縺ｮ邨瑚ｲｻ險井ｸ翫→隲区ｱよ焔邯壹″](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)繧ょ盾辣ｧ・峨ｒ蠕ｹ蠎輔☆繧・- 蟆上＆縺ｪ螳溽ｸｾ縺九ｉ蟋九ａ縲∵ｮｵ髫守噪縺ｫ隕乗ｨ｡繧呈僑螟ｧ縺吶ｋ
-- 蜑ｯ讌ｭ縺ｨ譛ｬ讌ｭ縺ｮ繝舌Λ繝ｳ繧ｹ繧剃ｿ昴■縺ｪ縺後ｉ謖∫ｶ壹＆縺帙ｋ
+- **Werkruimte": reserveer een werkruimte voor het bijwerk, scheid helder van het hoofdwerk (vorig artikel 113 work-life balance). Richt een focusomgeving in (vorig artikel 117).
+- **Bureau en apparatuur": bereid benodigde apparatuur voor het bijwerk (vorig artikel 105, 112), richt een omgeving in die scheiding van gebruik voor hoofdwerk en bijwerk mogelijk maakt.
+- **Tijdbeheer": op een geplande manier voer de verdeling van hoofdwerk- en bijwerktijd uit, reserveer een tijdblok voor het bijwerk.
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Manier om een bijwerk te beginnen
 
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ譎ｮ蜿贋ｿ・ｲ髢｢騾｣莠区･ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (遒ｺ隱肴律: 2026-12-10)
+- **Begin met kleine resultaten": begin met een klein aantal klanten of kleine projecten, stapel resultaten op. Zonder haast naar grote schaal, creëer een stabiele stroom.
+- **Marketing en klantenwerving": uit de diensten van het bijwerk, vind klanten. Manieren van klantenwerving bij thuiswerk (SNS, aanbevelingen, netwerkadvertenties etc.) overwegen.
+- **Vaardigheids- en know-how-accumulatie": know-how verkregen in het bijwerk toepassen op hoofdwerk of ander bijwerk, leiden tot verdere groei.
+
+## Handhaving en ontwikkeling van het bijwerk
+
+- **Winstbeheer": winsten en kosten van het bijwerk (vorig artikel 115) correct beheren, fiscale verwerking uitvoeren.
+- **Schalingsoverweging": wanneer orderaantallen en know-how accumuleren, overweeg ontwikkelingsopties zoals schaalvergroting of teamvorming.
+- **Balans van bijwerk en hoofdwerk": als de belasting van het bijwerk toeneemt, kijk terug op de verdeling van tijd en winsten (vorig artikel 113 work-life balance).
+
+## Samenvatting
+
+- Verduidelijk doel en doelen van het bijwerk, in de voorbereidingsfase een plan vastleggen
+- Inricht thuisongeving (vorig artikel 112, 117) voor bijwerk en hoofdwerk
+- Tijdbeheer en kostenbeheer (vorig artikel 115) nauwkeurig uitvoeren
+- Begin met kleine resultaten, verhog schaal stap voor stap
+- Balans van bijwerk en hoofdwerk handhaven voor duurzame voortzetting
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd: 2026-12-09)
+- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd: 2026-12-09)

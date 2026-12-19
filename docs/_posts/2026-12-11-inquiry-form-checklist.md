@@ -36,8 +36,6 @@ affiliate_advertiser: "formrun"
 - 集める項目は返信に必要な範囲に収め、送信された情報の保管範囲を決める
 - 返信までの目安が業務に合わない場合は、対応の流れを調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 あわせて読みたい: [メール署名の準備と確認 — 記載項目と表示を送信前に見る](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、[税金の納付手段の確認 — 納付方法ごとの準備を公式情報で見る](/sns-affiliate-loop/2026/12/15/tax-payment-method-check/)
 
 ## 参考資料

@@ -68,8 +68,6 @@ Wi-Fiが遅いと感じたとき、いきなりルーターを買い替えるの
 - 端末の更新、常駐ソフト、省電力設定も速度に影響する
 - ルーターはファームウェア、チャンネル、二重ルーターの順に見て、変更は一つずつ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Why is my Internet connection so slow?」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow) (確認日: 2026-12-15)

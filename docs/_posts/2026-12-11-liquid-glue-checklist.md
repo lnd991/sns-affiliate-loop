@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 貼ったあとは、はみ出しを拭き、紙の波打ちと乾きむらを見る
 - 使い終えたら刷毛を洗い、口とキャップの溝を拭いてから閉める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

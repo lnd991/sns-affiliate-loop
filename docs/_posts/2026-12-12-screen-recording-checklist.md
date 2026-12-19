@@ -66,8 +66,6 @@ OBS公式のクイックスタートでも、本番前に数分のテスト録�
 - 30秒の試し撮りを再生し、ファイル名とバックアップを整えてから編集に入る。
 - 他の人の顔や声は、目的・公開範囲・保存期間を伝えて同意を取る。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Use Snipping Tool to capture screenshots」: [ページ](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b) (確認日: 2026-12-12)

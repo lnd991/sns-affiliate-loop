@@ -1,35 +1,49 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・ず繧ｿ繝ｫ繝・ヨ繝・け繧ｹ 窶・逕ｻ髱｢縺ｨ莨代・譎る俣縺ｮ繝舌Λ繝ｳ繧ｹ"
-description: "逕ｻ髱｢縺ｫ蜷代″蜷医≧譎る俣繧定ｦ狗峩縺励∽ｼ第・縺ｨ髮・ｸｭ縺ｮ繝舌Λ繝ｳ繧ｹ繧貞叙繧九◆繧√・蟾･螟ｫ繧呈紛逅・＠縺ｾ縺吶る夂衍縺ｨ菴懈･ｭ譎る俣縺ｮ蛹ｺ蛻・ｊ譁ｹ繧堤ｴｹ莉九＠縺ｾ縺吶・
+title: "Digitální detox při práci z domova — rovnováha mezi obrazovkou a odpočinkem"
+description: "Přehodnotíme čas strávený u obrazovky, navrhujeme zvyk pro rovnováhu odpočinku a koncentrace. Představíme způsoby oddělení upozornění a pracovního času."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: cs
 permalink: /cs/2026/12/09/iteration-137-home-office-digital-detox/
 ---
 
-[translation pending: cs]
+Při práci z domova a podnikání se čas strávený u obrazovky snadno prodlužuje. Navrhujeme digitální detox a způsob vyvážení odpočinku a koncentrace, abychom uspořádali zdravý vztah k obrazovce.
 
+## Základy digitálního detoxu
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｧ縺ｯ縲∫判髱｢繧定ｦ九ｋ譎る俣縺碁聞縺上↑繧翫′縺｡縺ｧ縺吶ゅョ繧ｸ繧ｿ繝ｫ繝・ヨ繝・け繧ｹ縺ｨ繝舌Λ繝ｳ繧ｹ縺ｮ蜿悶ｊ譁ｹ繧呈署譯医＠縲∫判髱｢縺ｨ縺ｮ蛛･蠎ｷ逧・↑莉倥″蜷医＞譁ｹ繧呈紛縺医∪縺吶・
-## 繝・ず繧ｿ繝ｫ繝・ヨ繝・け繧ｹ縺ｮ蝓ｺ譛ｬ
+- **Sledování času u obrazovky**: zaznamenávejte, jak dlouho denně díváte na obrazovku, a snižujte nevědomé manipulace s mobilním/PC.
+- **Zajištění offline času**: během jídel, před spaním atd. vědomě odkládáte zařízení.
+- **Organizace upozornění**: zbytečná upozornění vypínáte, uspořádáváte prostředí, které koncentraci neruší.
 
-- **逕ｻ髱｢譎る俣縺ｮ謚頑升**: 1譌･縺ｫ縺ｩ縺ｮ縺上ｉ縺・判髱｢繧定ｦ九※縺・ｋ縺九ｒ險倬鹸縺励∫┌諢剰ｭ倥・繧ｹ繝槭・繝ｻPC謫堺ｽ懊ｒ貂帙ｉ縺励∪縺吶・- **繧ｪ繝輔Λ繧､繝ｳ譎る俣縺ｮ遒ｺ菫・*: 鬟滉ｺ倶ｸｭ繧・ｰｱ蟇晏燕縺ｪ縺ｩ縲√ョ繝舌う繧ｹ繧呈焔謾ｾ縺呎凾髢薙ｒ諢剰ｭ倡噪縺ｫ險ｭ縺代∪縺吶・- **騾夂衍縺ｮ謨ｴ逅・*: 荳崎ｦ√↑騾夂衍繧偵が繝輔↓縺励・寔荳ｭ繧貞・繧峨＆縺ｪ縺・腸蠅・ｒ謨ｴ縺医∪縺吶・
-## 逕ｻ髱｢縺ｨ縺ｮ蛛･蠎ｷ逧・↑莉倥″蜷医＞譁ｹ
+## Zdravý vztah k obrazovce
 
-- **20-20-20繝ｫ繝ｼ繝ｫ**: 20蛻・＃縺ｨ縺ｫ20繝輔ぅ繝ｼ繝茨ｼ育ｴ・繝｡繝ｼ繝医Ν・牙・繧・0遘定ｦ九ｋ縺薙→縺ｧ縲∫岼縺ｮ逍ｲ繧後ｒ霆ｽ貂帙＠縺ｾ縺吶・- **繝悶Ν繝ｼ繝ｩ繧､繝亥ｯｾ遲・*: 螟憺俣縺ｯ繝悶Ν繝ｼ繝ｩ繧､繝医き繝・ヨ讖溯・繧・牡貂ｩ蠎ｦ隱ｿ謨ｴ繧呈ｴｻ逕ｨ縺励∫擅逵縺ｸ縺ｮ蠖ｱ髻ｿ繧呈ｸ帙ｉ縺励∪縺吶・- **蟋ｿ蜍｢縺ｨ莨第・**: 髟ｷ譎る俣縺ｮ蠎ｧ菴堺ｽ懈･ｭ繧帝∩縺代∝ｮ壽悄逧・↓遶九■荳翫′繧翫せ繝医Ξ繝・メ繧定｡後＞縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繧ｹ繝医Ξ繧ｹ邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/)繧ょ盾辣ｧ・峨・
-## 繧ｪ繝輔Λ繧､繝ｳ豢ｻ蜍輔・蜈・ｮ・
-- **繧｢繝翫Ο繧ｰ縺ｪ雜｣蜻ｳ**: 隱ｭ譖ｸ縲∵焔譖ｸ縺阪ヮ繝ｼ繝医∵淵豁ｩ縺ｪ縺ｩ縲√ョ繝舌う繧ｹ繧剃ｽｿ繧上↑縺・ｴｻ蜍輔ｒ蜿悶ｊ蜈･繧後∪縺吶・- **蟇ｾ髱｢縺ｮ譎る俣**: 蜿ｯ閭ｽ縺ｧ縺ゅｌ縺ｰ縲√が繝ｳ繝ｩ繧､繝ｳ莉･螟悶・繧ｳ繝溘Η繝九こ繝ｼ繧ｷ繝ｧ繝ｳ繧ょ､ｧ蛻・↓縺励∪縺吶・- **逹｡逵迺ｰ蠅・*: 蟇晏ｮ､縺ｫ繝・ヰ繧､繧ｹ繧呈戟縺｡霎ｼ縺ｾ縺ｪ縺・↑縺ｩ縲∫擅逵縺ｮ雉ｪ繧貞ｮ医ｋ繝ｫ繝ｼ繝ｫ繧定ｨｭ縺代∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 逕ｻ髱｢譎る俣繧定ｨ倬鹸縺励∫┌諢剰ｭ倥・謫堺ｽ懊ｒ貂帙ｉ縺・- 繧ｪ繝輔Λ繧､繝ｳ譎る俣繧堤｢ｺ菫昴＠縲∫岼繧剃ｼ代ａ繧・- 20-20-20繝ｫ繝ｼ繝ｫ縺ｨ蟋ｿ蜍｢縺ｫ豕ｨ諢上☆繧・- 繧｢繝翫Ο繧ｰ縺ｪ雜｣蜻ｳ縺ｨ蟇ｾ髱｢縺ｮ譎る俣繧貞・螳溘＆縺帙ｋ
-- 逹｡逵迺ｰ蠅・ｒ謨ｴ縺医√ョ繧ｸ繧ｿ繝ｫ縺ｨ縺ｮ繝舌Λ繝ｳ繧ｹ繧貞叙繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Pravidlo 20-20-20**: každých 20 minut se podívejte 20 stop (cca 6 metrů) daleko po 20 sekund, abyste uvolnili únavu očí.
+- **Ochrana před modrým světlem**: v noci využíváte funkci oříznutí modrého světla nebo nastavení barevné teploty, abyste snížili vliv na spánek.
+- **Póza a přestávky**: vyhýbejte se dlouhému sedění, pravidelně vstaňte a provádějte střečing ([správa stresu při práci z domova](/cs/2026/12/09/iteration-124-home-office-stress/) také může být užitečné).
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
+## Obhoda offline aktivit
+
+- **Analogové koníčky**: čtení, psaní ručně, procházky atd., činnosti bez zařízení.
+- **Osobní kontakty**: pokud je to možné, ceníte si i komunikaci mimo online.
+- **Prostředí pro spánek**: nevnášíte zařízení do spálny atd., chráníte kvalitu spánku pravidly.
+
+## Shrnutí
+
+- Sledování času u obrazovky, redukce nevědomých operací
+- Zajištění offline času, odpočinek očí
+- Pravidlo 20-20-20 a pozornost k póze
+- Analógová koníčka a osobní kontakty pro naplnění
+- Prostředí pro spánek, rovnováha s digitálními médii
+
+Tento článek obsahuje affiliateskou reklamu.
+
+## Zdroje
+
+- Ministerstvo práce a sociálních věcí „Příručka k managementu pracovní hygieny při práci s informačními zařízeními“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (zkontrolováno: 2026-12-10)
+- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-10)

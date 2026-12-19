@@ -54,8 +54,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 不特定多数への販売などでは簡易インボイスで対応できる
 - 請求を伴う開業・確定申告は、国税庁の手続きページで別に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [インボイス制度について](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-09)

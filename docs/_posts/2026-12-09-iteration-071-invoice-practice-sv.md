@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Faktura och momsfakturasystemet — praktisk checklista för frilansare"
-description: "Sedan 1 oktober 2023 har momsfakturasystemet börjat gälla, och vid användning av ingående momsavdrag är det ett villkor att spara en faktura. Vi ordnar de nödvändiga uppgifterna på en faktura och sparandet."
+title: "Fakturor och faktureringssystem — praktisk checklist för freelancers"
+description: "Från oktober 2023 startade faktureringssystemet för moms, och för att använda avdrag för ingående moms är sparande av fakturor ett villkor. Vi ordnar de obligatoriska uppgifterna på fakturan och sättet att spara."
 category: business
 translation_key: iteration-071-invoice-practice
 date: 2026-12-09 00:00:00 +0900
@@ -13,52 +13,52 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-071-invoice-practice/
 ---
 
-När en frilansare börjar utfärda och ta emot fakturor är det dags att kontrollera efterlevnaden av momsfakturasystemet. Sedan 1 oktober 2023 har momsfakturasystemet börjat gälla.
+När freelancers börjar utfärda och ta emot fakturer, är det dags att verifiera beredskapen för faktureringssystemet. Den 1 oktober 2023 startade faktureringssystemet för mervärdesskatt.
 
-## Varför en faktura behövs
+## Varför en faktura krävs
 
-Om du använder ingående momsavdrag vid försäljning och inköp beräknas momsbeloppet genom att dra av det momsbelopp som betalats vid inköp från det momsbelopp som mottagits vid försäljning. För detta avdrag är det ett villkor att en faktura eller kvitto sparas. Om ingen faktura finns, kommer i princip inget ingående momsavdrag att beviljas. Om den förenklade skatteskalan eller 2%- eller 3%-regeln används kan avdraget ibland beviljas även utan faktura.
+Vid användning av avdrag för ingående moms vid försäljning eller kostnader, beräknar man skattebeloppet genom att dra av mervärdesskatten som betalats vid inköp från mervärdesskatten som mottagits vid försäljning. Detta avdrag är villkorat av att fakturor eller kvitton etc. sparas som fakturor. Utan faktura kan avdrag för ingående moms inte erhållas principielt. Vid förenklat beskattningssystem eller 2%/3%-särskild bestämmelse kan avdraget erhållas även utan faktura.
 
-## Nödvändiga uppgifter på en faktura
+## Obligatoriska uppgifter på fakturan
 
-På en faktura anges följande uppgifter:
+På fakturan anges följande poster.
 
-1. Namn eller företagsnamn på mottagaren av fakturan
-2. Namn eller företagsnamn på säljaren (eget företag) och registreringsnumret för fakturautfärdaren
+1. Namn på den mottagande parten som fakturan utfärdas till
+2. Namn på säljaren (eget företag) och registreringsnumret för fakturautfärdaren
 3. Transaktionsdatum
-4. Transaktionsinnehåll (indikation att det är en vara som omfattas av den nedsatta momssatsen)
-5. Totalt ersättningsbelopp per momssats och momsbelopp
+4. Transaktionsinnehåll (om det gäller ett lägt momssats-artikel)
+5. Total motprestation och mervärdesskattbelopp per momssats
 
-## Förenklad faktura och sparande
+## Förenklad faktura och sparandetanke
 
-Vid försäljning till ett stort antal köpare kan en förenklad faktura utfärdas. Mottagaren behöver inte anges, och om endast momssatsen eller momsbeloppet anges behöver inte momsbeloppet anges. Vid enskilda transaktioner upprättar du en faktura med det exakta momsbeloppet per momssats.
+Vid försäljning till en icke-specifik stor grupp köpare, kan en förenklad faktura utfärdas. Mottagaren kan utelämnas, det räcker att ange momssatsen eller skattebeloppet, och anteckning av mervärdesskattbeloppet etc. är inte nödvändig. Vid enskild transaktion, förbereder man en faktura med exakt mervärdesskatt per momssats.
 
-## Relaterade procedurer för start och deklaration
+## Relaterade procedurer för företagsstart och skattedeklaration
 
-Om en enskild firma genomför transaktioner med faktura kan ytterligare procedurer vara nödvändiga, såsom en anmälan om start av ny verksamhet eller en ansökan om godkännande av blå deklaration i samband med start av verksamhet.
+När man driver företag med fakturor, kan procedurer som anmälan av ny företagsstart eller ansökan om godkännande av blå deklaration behövas separat.
 
-## Kontrollrutin för utfärdande och sparande
+## Verifieringsprocedur vid utfärdande och sparande
 
-Kontrollera i följande ordning före utfärdande och sparande:
+Innan utfärdande och sparande, verifiera i följande ordning.
 
-1. Att det inte finns några brister i mottagarens namn eller företagsnamn och registreringsnummer
-2. Att transaktionsdatum och transaktionsinnehåll överensstämmer med den verkliga transaktionen
-3. Per momssats, total ersättning per momssats och momsbelopp anges separat
-4. Spara en kopia av den utfärdade fakturan och spara även mottagna fakturor
-5. Om avdrag eller undantag kan tillämpas, kontrollera med Skatteverkets information för varje transaktionsform
+1. Om mottagarens namn eller företagsnamn och registreringsnumret inte saknas
+2. Om transaktionsdatumet och transaktionsinnehållet överensstämmer med den verkliga transaktionen
+3. Om per momssats, total motprestation och mervärdesskattbeloppet anges separat
+4. Spara en kopia av den utfärdade fakturan, och spara även de mottagna fakturorna
+5. Om avdrag är möjligt och tillämpning av särskild bestämmelse, verifiera per transaktionstyp i Skatteverkets information
 
-Relaterat: [Vad du ska kontrollera innan du öppnar en webbplats för en extrainkomst](/sv/2026/12/09/iteration-080-home-office-website-checklist/) och [Företagsutgifter för frilansare och fakturaprocedurer](/sv/2026/12/09/iteration-115-home-office-freelance-business/) är också användbara.
+En relaterad artikel är [vad man ska kontrollera innan man öppnar en hemsida för sidolinje](/sns-affiliate-loop/sv/2026/12/09/iteration-080-home-office-website-checklist/) och [kostnader och fakturering för freelancers](/sns-affiliate-loop/sv/2026/12/09/iteration-115-home-office-freelance-business/), som också kan kontrolleras.
 
 ## Sammanfattning
 
-- Om du använder ingående momsavdrag är det ett villkor att spara en faktura (momsfaktura)
-- En faktura har 6 uppgifter: mottagare, säljare, registreringsnummer, transaktionsdatum, innehåll, momssats, momsbelopp
-- Försäljning till ett stort antal köpare kan ske med en förenklad faktura
-- En enskild firma med faktura och momsdeklaration, kontrollera separat på Skatteverkets procedursida
+- För att använda avdrag för ingående moms är sparande av faktura (invoice) ett villkor
+- På fakturan anges 6 poster: mottagare, säljare, registreringsnummer, transaktionsdatum, innehåll, momssats, skattebelopp
+- Vid försäljning till en icke-specifik stor grupp köpare, kan en förenklad faktura användas
+- Företagsstart och skattedeklaration med fakturor, kontrollera separat på Skatteverkets sidor
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Skatteverket „Om momsfakturasystemet": [momsfakturasystemet om momsfakturasystemet](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (kontrollerad: 2026-12-09)
-- Skatteverket „Procedurer för start och avveckling av enskild firma osv": [enskild firma procedurer för start och avveckling](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (kontrollerad: 2026-12-09)
+- Skatteverket "Om faktureringssystemet": [Om faktureringssystemet](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (kontrollerad: 2026-12-09)
+- Skatteverket "Anmälan företagsstart, upphörande m.fl. för egenföretagare": [Anmälan företagsstart](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (kontrollerad: 2026-12-09)

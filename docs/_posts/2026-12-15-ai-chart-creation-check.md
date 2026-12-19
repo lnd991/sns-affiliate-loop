@@ -65,8 +65,6 @@ AIに表からグラフを作らせるときは、作らせる前に元の表の
 
 表の整え方は[AIに表の整備を頼むときの確認](/sns-affiliate-loop/2026/12/15/ai-data-cleaning-check/)、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Docs Editors ヘルプ「Types of charts & graphs in Google Sheets」: [ページ](https://support.google.com/docs/answer/190718) (確認日: 2026-12-15)

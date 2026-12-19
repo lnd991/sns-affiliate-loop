@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Aktualizace a údržba počítače pro home office — pravidelné aktualizace operačního systému a softwaru"
-description: "Při použití pracovního počítače z domova je nutné pravidelně kontrolovat aktualizace operačního systému a softwaru. Podle stavu podpory Microsoftu a politiku aktualizací uspořádáváme postup aktualizace počítače pro home office."
+title: "Aktualizace a údržba PC pro práci z domova — pravidelná aktualizace OS a softwaru"
+description: "Při používání pracovního PC z domova je třeba pravidelně ověřovat aktualizace OS a softwaru. Na základě stavu podpory a aktualizační politiky Microsoftu uspořádáme postup aktualizace PC při práci z domova."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 date: 2026-12-09 00:00:00 +0900
@@ -13,42 +13,42 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-079-home-office-pc-maintenance/
 ---
 
-Při použití pracovního počítače z domova jsou aktualizace operačního systému a softwaru důležitými bezpečnostními opatřeními. Zejména po ukončení podpory Windows 10 je nutný přechod na Windows 11 a kontrola aktualizací. Zde uspořádáváme postup aktualizace počítače pro home office podle stavu podpory Microsoftu a politiku aktualizací.
+Při používání pracovního PC z domova je aktualizace OS a softwaru důležitá jako opatření zabezpečení. Zejména po ukončení podpory Windows 10 je potřeba migrace na Windows 11 a ověření aktualizací. Zde uspořádáme postup aktualizace PC při práci z domova na základě stavu podpory a aktualizační politiky Microsoftu.
 
-## Aktualizace operačního systému a ukončení podpory
+## Aktualizace OS a konec podpory
 
-Společnost Microsoft ukončila podporu Windows 10 k 14. říjnu 2025 a již neposkytuje běžné aktualizace funkcí a bezpečnostních aktualizací. U Windows 11 je nutné splňovat požadavky jako procesor, TPM 2.0, Secure Boot a další. Před aktualizací proveďte kontrolu chodu a zálohu dat.
+Microsoft ukončil podporu Windows 10 14. října 2025 a neposkytuje běžné funkční a bezpečnostní aktualizace. U Windows 11 je třeba splnit požadavky na CPU, TPM 2.0, Secure Boot atd. Před aktualizací ověřte funkčnost po aktualizaci a zálohu dat.
 
 ## Aktualizace softwaru
 
-U pracovního počítače se pravidelně aktualizuje software, jako jsou programy pro úpravu videa, tvorbu dokumentů, měřicí nástroje atd. Po aktualizaci zkontrolujte spuštění a chod hlavních funkcí, a v případě problémů si připravte postup obnovení ze zálohy.
+U pracovního PC pravidelně aktualizujete i software jako editaci videa, tvorbu dokumentů, měřicí nástroje atd. Po aktualizaci ověříte start a funkci hlavních funkcí, při problémech připravíte postup obnovení ze zálohy.
 
-## Údržba a kontrola
+## Údržba a ověření
 
-Kromě aktualizací pravidelně provádějte vytvoření disku pro obnovení, obnovení do továrního nastavení a kontrolu podmínek záruky a vrácení, abyste byli klidní i při dlouhodobém používání. Zejména u počítače používaného pro dlouhodobou práci z domova je důležité provádět aktualizace a údržbu společně.
+Kromě aktualizací pravidelně vytváříte zotavovací disk, inicializaci, ověříte záruku a podmínky vrácení, pro dlouhodobý provoz i bez starostí. Zejména při práci z domova na PC, který se dlouho používá, je důležité provádět aktualizace a údržbu v souvislosti.
 
-## Postup aktualizace
+## Postup realizace aktualizace
 
-Aby byl vliv na práci co nejmenší, proveďte v následujícím pořadí:
+Aby byl vliv na podnikání minimální, postupujte v následujícím pořadí.
 
-1. Před aktualizací si zálohujte potřebná data
-2. Aplikujte aktualizace operačního systému a softwaru, zkontrolujte spuštění a chod hlavních funkcí
-3. V případě problémů si připravte prostředky pro obnovení, jako je disk pro obnovení
-4. Pokud používáte operační systém, jehož podpora brzy končí, nejprve si ověřte požadavky na přechod
+1. Před aktualizací zálohujete potřebná data
+2. Aplikujete aktualizaci OS a softwaru, ověříte start a funkci hlavních funkcí
+3. Pro případ problémů připravíte zotavovací disk atd. jako prostředek obnovení
+4. Pokud používáte OS, jehož podpora se blíží kónci, ověříte požadavky migrace dřív
 
-Související články: [Záloha a obnovení počítače pro home office](/cs/2026/12/09/iteration-081-home-office-backup/) a [Ověření požadavků na počítač pro úpravu videa](/cs/2026/12/09/iteration-074-video-edit-pc/) mohou být užitečné.
+Souvisejícím článkem je [zálohování a obnova PC pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-081-home-office-backup/) a [ověření požadavků PC pro editaci videa](/sns-affiliate-loop/cs/2026/12/09/iteration-074-video-edit-pc/), které lze také zkontrolovat.
 
-Další související články: [Výběr notebooku nebo stolního počítače pro home office — podle účelu](/cs/2026/12/09/iteration-078-home-office-pc-choice/) a [Údržba počítače pro home office — správa prachu, tepla a volného místa](/cs/2026/12/09/iteration-100-home-office-pc-maintenance/) mohou být užitečné.
+Jako související článek lze zkontrolovat i [výběr notebooku a desktopu pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-078-home-office-pc-choice/) a [údržba PC pro práci z domova — prach, teplo, volné kapacity](/sns-affiliate-loop/cs/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Shrnutí
 
-- Pro počítač pro home office: provádějte aktualizace operačního systému a ověřujte přechod po ukončení podpory
-- Po aktualizaci softwaru: proveďte zálohu a kontrolu chodu
-- Pravidelně kontrolujte údržbu (disk pro obnovení, obnovení)
+- U PC pro práci z domova provádíte aktualizaci OS a ověření migrace po kónci podpory
+- Po aktualizaci softwaru provádíte zálohu a ověření funkce
+- Pravidelně ověříte údržbu (zotavovací disk, inicializaci)
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Microsoft „Specifikace a systémové požadavky Windows 11“: [stránka](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (ověřeno: 2026-12-09)
-- Microsoft „Ukončení podpory Windows 10, Windows 8.1 a Windows 7“: [stránka](https://www.microsoft.com/ja-jp/windows/end-of-support) (ověřeno: 2026-12-09)
+- Microsoft „Specifikace a systémové požadavky Windows 11“: [stránka](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (zkontrolováno: 2026-12-09)
+- Microsoft „Konec podpory Windows 10, Windows 8.1, Windows 7“: [stránka](https://www.microsoft.com/ja-jp/windows/end-of-support) (zkontrolováno: 2026-12-09)

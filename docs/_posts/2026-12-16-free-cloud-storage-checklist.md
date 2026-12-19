@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 
 重いデータの一時的な受け渡しは [大容量ファイルの送信・受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/) にまとめています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google ドライブ公式サイト: [ページ](https://www.google.com/drive/) (確認日: 2026-12-16)

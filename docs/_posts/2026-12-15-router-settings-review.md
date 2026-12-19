@@ -77,8 +77,6 @@ SSIDは初期値や「linksys」「buffalo」のような一般的な名前を�
 
 あわせて読みたい: [DNSの設定を見直す — 自宅の名前解決を点検する項目と戻し方](/sns-affiliate-loop/2026/12/15/dns-settings-review/)、[VPNの設定を見直す — 接続先・認証・通信範囲・名前解決を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-settings-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

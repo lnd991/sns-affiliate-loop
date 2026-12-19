@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 送る前に、日時と会場を予定表と照らし合わせる
 - 返信先の連絡手段が使えるか確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

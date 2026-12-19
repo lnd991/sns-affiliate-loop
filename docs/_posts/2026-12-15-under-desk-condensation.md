@@ -73,8 +73,6 @@ affiliate_advertiser: "Amazon"
 - 湿度は60%以下を目安にし、湿度計は足元の高さで読む
 - カビはエタノールで拭き、使った布は袋ごと捨てる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - パナソニック「窓に結露ができる原因は？ 結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)

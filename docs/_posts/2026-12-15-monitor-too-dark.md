@@ -69,8 +69,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [画面の解像度が勝手に変わるとき — 設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/display-resolution-changed/)、[モニター内蔵スピーカーから音が出ないとき — 出力先と接続から確認する](/sns-affiliate-loop/2026/12/15/monitor-speaker-no-sound/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Change display brightness and color in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (確認日: 2026-12-15)

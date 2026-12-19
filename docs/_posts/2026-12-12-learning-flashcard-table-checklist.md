@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 比べる項目は同じ行か列にそろえ、並び順を固定する
 - 空欄は手がかりが残る範囲で作り、作成後は詰まった行だけを見直して量を抑える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -60,8 +60,6 @@ affiliate_advertiser: "楽天市場"
 - 椅子と机を整えてから、画面の高さと照明を直す
 - 数センチずつ変えて1時間試し、症状が続くときは医療機関や産業医へ相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「情報機器作業における労働衛生管理のためのガイドライン」掲載ページ: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (確認日: 2026-12-12)

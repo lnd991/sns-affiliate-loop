@@ -75,8 +75,6 @@ AI議事録は、会議の音声から文字起こしと要約を作り、決定
 
 全体の確認項目は[AI議事録を仕事で使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-meeting-minutes-checklist/)にまとまっています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Speech to text」: [ページ](https://platform.openai.com/docs/guides/speech-to-text) (確認日: 2026-12-15)

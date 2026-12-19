@@ -73,8 +73,6 @@ affiliate_advertiser: "いつでも書店"
 - 買う前に、対応バージョン、視聴期限、演習、費用と支援制度を確認する
 - 学んだ後は要約、再演習、用語の思い出しで定着させる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「教育訓練給付金」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html) (確認日: 2026-12-15)

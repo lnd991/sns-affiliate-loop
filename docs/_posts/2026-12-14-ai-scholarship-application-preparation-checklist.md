@@ -7,13 +7,10 @@ date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50218-ai-scholarship-application-preparation-checklist.svg
 translation_key: ai-scholarship-application-preparation-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 
 奨学金は、種類ごとに条件と期限が違います。AIは書類の整理や下書きに使えますが、要件と金額は必ず募集要項と学校・日本学生支援機構の公式情報で確認し、期限に余裕をもって準備してください。
 
@@ -129,8 +126,6 @@ affiliate_advertiser: "楽天市場"
 - 締め切りに予備日を取る
 - AIには氏名・マイナンバー・所得・成績を入れない
 - 控えを保管し、結果後の手続きも確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

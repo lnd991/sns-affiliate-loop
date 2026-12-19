@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Faktura a systém daňových dokladů — praktický kontrolní seznam pro freelancery"
-description: "Od 1. října 2023 začal platit systém daňových dokladů a pro uplatnění odpočtu daně na vstupu je podmínkou uchovávání daňového dokladu. Uspořádáváme povinné údaje na daňovém dokladu a způsob uchovávání."
+title: "Faktury a fakturační systém — kontrolní seznam pro freelancery"
+description: "Od října 2023 začal fakturační systém pro DPH a pro odečítání daně z příjmu je podmínkou úschova faktur. My uspořádáme povinné údaje na faktuře a způsob úschovy."
 category: business
 translation_key: iteration-071-invoice-practice
 date: 2026-12-09 00:00:00 +0900
@@ -13,52 +13,52 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-071-invoice-practice/
 ---
 
-Když freelancer začne vystavovat a přijímat faktury, je čas zkontrolovat soulad se systémem daňových dokladů. Od 1. října 2023 začal platit systém daňových dokladů.
+Když freelanceři začnou vystavovat a přijímat faktury, je čas ověřit reakci na fakturační systém. Od 1. 10. 2023 začal fakturační systém pro DPH.
 
-## Proč je daňový doklad nutný
+## Proč je faktura nutná
 
-Pokud uplatňujete odpočet daně na vstupu u prodejů a nákladů, výše daně se vypočítá jako rozdíl mezi daní přijatou při prodeji a daní zaplacenou při nákupu. Pro tento odpočet je podmínkou uchovávání daňového dokladu nebo účtenky. Pokud daňový doklad chybí, odpočet daně na vstupu je v zásadě neumožněn. Pokud používáte zjednodušený daňový systém nebo výjimky 2 % a 3 %, může být odpočet umožněn i bez daňového dokladu.
+Při využívání odečítání daně z příjmu z prodeje nebo nákladů se od DPH přijatého při prodeji odečte DPH zaplacený při nákupu a počítá se daň. Toto odečítání má za podmínku, že faktury nebo doklady atd. jsou uloženy jako faktury. Bez faktury nelze odečítat daň z příjmu z principu. V případě zjednodušeného zdanění nebo 2 % / 3 % zvláštního ustanovení lze odečíst i bez faktury.
 
-## Povinné údaje na daňovém dokladu
+## Povinné údaje na faktuře
 
-Na daňovém dokladu musí být uvedeny následující údaje:
+Do faktury se uvádějí následující položky.
 
-1. Název nebo obchodní jméno odběratele, kterému je daňový doklad vystaven
-2. Název nebo obchodní jméno prodávajícího (vlastního podniku) a registrační číslo vystavitele daňového dokladu
-3. Datum transakce
-4. Obsah transakce (označení, že zboží podléhá snížené sazbě daně)
-5. Celková částka úplaty podle jednotlivých sazeb daně a výše daně
+1. Jméno nebo název protistrany, které je faktura vydána
+2. Jméno nebo název prodávajícího (vlastní firmy) a registrační číslo vystavitele faktury
+3. Den transakce
+4. Obsah transakce (zda jde o zboží snížené sazby)
+5. Celková protistranná hodnota a DPH podle jednotlivých sazeb
 
-## Zjednodušený daňový doklad a uchovávání
+## Zjednodušená faktura a myšlenka úschovy
 
-Při prodeji velkému počtu kupujících lze vystavit zjednodušený daňový doklad. Odběratel nemusí být uveden, a pokud je uvedena alespoň jedna sazba daně nebo výše daně, není nutné uvádět výši daně atd. U jednotlivých transakcí připravte doklad s přesnou výší daně pro každou sazbu.
+V prodeji pro neurčité množství kupujících lze vydat zjednodušenou fakturu. Adresát lze vynechat, stačí uvést sazbu nebo daňovou částku, a popis DPH atd. není nutný. U jednotlivých transakcí připravíte fakturu s přesnou DPH podle sazby.
 
-## Související procesy zahájení a daňového přiznání
+## Související procedury při zahájení podnikání a daňovém přiznání
 
-Pokud podnikající fyzická osoba provádí transakce s daňovým dokladem, mohou být nutné další procesy, jako je ohlášení zahájení nové činnosti nebo žádost o schválení modrého daňového přiznání v souvislosti se zahájením podnikatelské činnosti.
+Při podnikání s fakturami může být nutné samostatně provést procedury jako přihlášení zahájení podnikání nebo žádost o schválení modrého přiznání.
 
-## Postup kontroly při vystavování a uchovávání
+## Postup ověření při vystavování a úschově
 
-Před vystavením a před uchováváním zkontrolujte v následujícím pořadí:
+Před vystavováním a úschovou ověříte v následujícím pořadí.
 
-1. Zda nechybí název nebo obchodní jméno odběratele a registrační číslo
-2. Zda datum transakce a obsah transakce odpovídají skutečné transakci
-3. Podle jednotlivých sazeb daně se uvádějí celková částka úplaty a výše daně samostatně
-4. Uchovávejte kopii vystaveného daňového dokladu a související přijaté doklady
-5. Zda lze uplatnit odpočet nebo výjimku, zkontrolujte podle informací Národního daňového úřadu pro každou formu transakce
+1. Zda nechybí jméno nebo název obchodního partnera a registrační číslo
+2. Zda den transakce a obsah transakce odpovídají skutečné transakci
+3. Zda je DPH podle sazby rozděleno na celkovou protistrannou hodnotu a DPH
+4. Uložíte kopii vydané faktury a také uložíte přijaté faktury
+5. Možnost odečítání a aplikace zvláštního ustanovení ověříte podle typu transakce v informacích Finanční správy
 
-Související články: [Co zkontrolovat před zahájením webu pro vedlejší činnost](/cs/2026/12/09/iteration-080-home-office-website-checklist/) a [Podnikatelské výdaje freelancerů a postupy daňových dokladů](/cs/2026/12/09/iteration-115-home-office-freelance-business/) mohou být užitečné.
+Souvisejícím článkem je [před otevřením HP pro siding ověření](/sns-affiliate-loop/cs/2026/12/09/iteration-080-home-office-website-checklist/) a [účetnictví nákladů a fakturace freelancera](/sns-affiliate-loop/cs/2026/12/09/iteration-115-home-office-freelance-business/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- Pro uplatnění odpočtu daně na vstupu je podmínkou uchovávání daňového dokladu
-- Na daňovém dokladu je nutné uvést 6 údajů: odběratel, prodávající, registrační číslo, datum transakce, obsah, sazba daně, výše daně
-- Prodej velkému počtu kupujících může probíhat pomocí zjednodušeného daňového dokladu
-- Podnikající fyzická osoba s daňovým dokladem a daňovým přiznáním, zkontrolujte samostatně na stránce procesů Národního daňového úřadu
+- Pro využívání odečítání DPH je podmínkou úschova faktur (faktury)
+- Do faktury se uvádějí 6 položek: adresát, prodávající, registrační číslo, den transakce, obsah, sazba, daň
+- V prodeji pro neurčité množství lze použít zjednodušenou fakturu
+- Zahájení podnikání a daňové přiznání s fakturami ověříte na stránkách Finanční správy
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Národní daňový úřad „O systému daňových dokladů“: [o systému daňových dokladů](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (ověřeno: 2026-12-09)
-- Národní daňový úřad „Postupy registrace a ukončení podnikající fyzické osoby atd.“: [postupy registrace a ukončení podnikající fyzické osoby](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (ověřeno: 2026-12-09)
+- Finanční správa „O fakturačním systému“: [stránka](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (zkontrolováno: 2026-12-09)
+- Finanční správa „Přihlášení zahájení podnikání, zrušení podnikání atd.“: [stránka](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (zkontrolováno: 2026-12-09)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 複数冊を入れて、中紙がずれていないか見る
 - ずれるときは、冊数を減らすか留め具の位置を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

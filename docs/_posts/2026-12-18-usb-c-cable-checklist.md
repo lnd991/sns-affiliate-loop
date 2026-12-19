@@ -48,8 +48,6 @@ USB-Cは形が同じでも中身が違います。充電・データ・映像の
 
 あわせて読みたい: [UPSの選び方](/sns-affiliate-loop/2026/12/18/ups-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）

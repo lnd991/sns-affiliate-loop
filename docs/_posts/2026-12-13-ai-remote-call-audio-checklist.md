@@ -11,7 +11,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-
 声が聞き取りにくいと、会議の内容が伝わらず時間も失われます。機器と部屋を少し整えるだけで改善することが多いので、まずはテストから始めてください。
 
 ## 1. マイクの位置を確認する
@@ -112,8 +111,6 @@ affiliate_advertiser: "Amazon"
 - 録音や議事録は同意と保存期間を決める
 - AIには機密・個人情報を入れない
 - 会議の後に1つだけ直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

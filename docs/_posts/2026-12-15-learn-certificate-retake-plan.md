@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 
 学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Professional and Technical Credentials and Certifications」: [ページ](https://learn.microsoft.com/en-us/credentials/) (確認日: 2026-12-15)

@@ -55,8 +55,6 @@ AIは渡した範囲の中でしかカードを作れません。要点だけを
 - ノート自体の誤りを疑い、根拠がないカードは削るか未確認として分ける
 - 使った後に重複と難しすぎるカードを直し、ノート更新後はどちらを使うか決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - The Learning Scientists「Retrieval Practice」: [ページ](https://www.learningscientists.org/retrieval-practice) (確認日: 2026-12-14)

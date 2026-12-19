@@ -44,8 +44,6 @@ HDMIは家電に広く、DisplayPortはPCとモニターで見かけます。HDM
 - 帯域はPC・モニター・ケーブルのうち最も低いものに合わせて制限される
 - 購入後は入力切り替え、解像度、ちらつき、ロック爪を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

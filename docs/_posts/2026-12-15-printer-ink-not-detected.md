@@ -63,8 +63,6 @@ affiliate_advertiser: "インク革命.com"
 
 色ずれやかすれが残る場合は[プリンターの色ずれ・かすれの確認](/sns-affiliate-loop/2026/12/15/printer-color-shift/)、周辺機器全体の整理は[周辺機器の整理とUSBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix printer connection and printing problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (確認日: 2026-12-15)

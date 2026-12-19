@@ -65,8 +65,6 @@ Windowsの出力先をモニターにしても、会議アプリや再生アプ�
 
 音の出力先が勝手に切り替わる場合は[音の出力先が勝手に切り替わるときの確認](/sns-affiliate-loop/2026/12/15/audio-output-device-switch/)、モニター導入時の確認は[モニターの購入前チェックリスト](/sns-affiliate-loop/2026/12/11/monitor-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix sound or audio problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (確認日: 2026-12-15)

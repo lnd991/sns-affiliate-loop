@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 使い始めた1週間は、1回の時間、間違えた回数、外したカードの数を毎回振り返る
 - 週の終わりに記録を見比べ、迷いが多ければ混ぜる科目を減らし、苦手な科目から順番を組み直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

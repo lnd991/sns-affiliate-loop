@@ -72,8 +72,6 @@ HomePodを手動更新する場合、Appleは、iPhone、iPad、Macを最新のi
 - 更新中は電源を抜かず、回線を切らない
 - 後は音声、再生、家電操作を試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Home and Nest ヘルプ「デバイスのファームウェア バージョン確認する」: [ページ](https://support.google.com/googlehome/answer/7188572?hl=ja) (確認日: 2026-12-15)

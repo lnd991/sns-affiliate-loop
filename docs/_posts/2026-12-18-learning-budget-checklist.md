@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [フィードバックの受け方](/sns-affiliate-loop/2026/12/18/mentor-feedback-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度適格請求書等の保存方式」: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-18）

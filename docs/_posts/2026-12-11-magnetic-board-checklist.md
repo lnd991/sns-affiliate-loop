@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 取り付けたら、留めた物を置いたままボードが傾いたり落ちたりしないかを確かめる
 - 表面は乾いた布で拭き、物が収まらなければ置き場所と大きさを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 苦手は感覚ではなく、詰まった場面・時間・同じ間違いの記録から見つける
 - 次の学習では苦手一つに練習を絞り、週次で記録を見直して基準を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

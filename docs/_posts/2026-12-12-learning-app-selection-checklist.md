@@ -47,8 +47,6 @@ affiliate_advertiser: "Amazon"
 2. 無料版と有料版の差、復習機能、オフライン利用、広告の有無を入れる前に確認する。
 3. 料金は総額と解約の期限まで把握し、購入後はレシートと学習記録を保存する。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

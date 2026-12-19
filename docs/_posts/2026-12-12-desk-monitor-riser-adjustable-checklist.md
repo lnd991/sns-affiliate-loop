@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 調整幅は最低高と最高高の両方を、耐荷重はモニター以外の物も含めて考える
 - 設置後は各高さでぐらつきと固定の緩みを確かめ、机の傷や滑りも見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

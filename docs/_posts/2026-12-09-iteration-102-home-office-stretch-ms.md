@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝・せ繧ｯ菴懈･ｭ縺ｮ蜷磯俣縺ｮ繧ｹ繝医Ξ繝・メ 窶・閧ｩ繝ｻ鬥悶・閻ｰ繧偵⊇縺舌☆鄙呈・"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ蜷後§蟋ｿ蜍｢縺檎ｶ壹￥縺ｨ縺阪↓縲√ョ繧ｹ繧ｯ縺ｮ縺昴・縺ｧ縺ｧ縺阪ｋ繧ｹ繝医Ξ繝・メ縺ｨ霆ｽ縺・°蜍輔∫ｶ壹￠繧九◆繧√・蟾･螟ｫ繧呈紛逅・＠縺ｾ縺吶・
+title: "Protahan dan Senaman Ergonomik untuk Kerja di Rumah — Penjagaan Badan di Antara Kerja Meja"
+description: "Kami mencadangkan protahan dan senaman ringan yang berkesan untuk pencegahan bahu tegang dan sakit pinggang dalam kerja di rumah. Sebagai artikel dengan pautan afiliat PC WRAP (dx), kami menunjukkan cara mengurangkan beban fizikal daripada kerja panjang."
 category: device
 translation_key: iteration-102-home-office-stretch
 date: 2026-12-09 00:00:00 +0900
@@ -13,32 +13,37 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-102-home-office-stretch/
 ---
 
-[translation pending: ms]
+Kerja meja dalam kerja di rumah, apabila postur yang sama berterusan, boleh menyebabkan bahu tegang, sakit pinggang, leher tegang. Dengan melaksanakan protahan dan senaman ringan di antara kerja, melepaskan ketegangan otot, menggalakkan peredaran darah, dan mengurangkan beban fizikal. Di sini kami mencadangkan kaedah.
 
+## Protahan di Antara Kerja
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ蜷後§蟋ｿ蜍｢縺檎ｶ壹￥縺ｨ縲∬か縲・ｦ悶∬・縺ｫ邱雁ｼｵ縺後◆縺ｾ繧翫ｄ縺吶￥縺ｪ繧翫∪縺吶ゅせ繝医Ξ繝・メ縺ｯ迚ｹ蛻･縺ｪ驕灘・縺後↑縺上※繧ょｧ九ａ繧峨ｌ縺ｾ縺吶′縲∫李縺ｿ縺後≠繧九→縺阪ｄ謖∫羅縺後≠繧九→縺阪・辟｡逅・ｒ縺励↑縺・％縺ｨ縺悟燕謠舌〒縺吶ゅ％縺薙〒縺ｯ縲∽ｽ懈･ｭ縺ｮ蜷磯俣縺ｫ縺ｧ縺阪ｋ蜍輔″繧呈紛逅・＠縺ｾ縺吶・
-## 荳雁濠霄ｫ縺ｮ繧ｹ繝医Ξ繝・メ
+- **Putaran Bahu dan Pelepasan Skapula**: membolehkan bahu ke depan dan ke belakang dengan gerak besar, skapula didekatkan, menggalakkan peredaran darah. Sasarkan kira-kira 10 kali ulangan, hembusan nafas sambil rileks.
+- **Protahan Leher**: mencondongkan leher perlahan ke kiri dan kanan, ke depan dan ke belakang, melepaskan ketegangan otot leher. Dalam julat yang tidak memaksa, pegang beberapa saat.
+- **Protahan Lengan**: satu lengan ditarik ke dada, protahan otot lengan dan sekeliling skapula. Lengan yang lain juga sama, kedua-duanya secara sekata.
+- **Protahan Pinggang**: duduk di tepi kerusi, satu kaki diterajang ke hadapan, tangan yang bertentangan menjejaki hujung jari kaki itu, protahan bahagian bawah badan dan pinggang. Sisi yang lain juga sama.
 
-- **閧ｩ蝗槭＠**: 閧ｩ繧貞燕蠕後↓螟ｧ縺阪￥蝗槭＠縺ｾ縺吶ゅｆ縺｣縺上ｊ蜍輔°縺励∵・繧呈ｭ｢繧√↑縺・ｈ縺・↓縺励∪縺吶・- **閧ｩ逕ｲ鬪ｨ蟇・○**: 閭檎ｭ九ｒ莨ｸ縺ｰ縺励∬か逕ｲ鬪ｨ繧定レ荳ｭ縺ｮ荳ｭ螟ｮ縺ｫ蟇・○縺ｦ謨ｰ遘剃ｿ昴■縺ｾ縺吶・- **鬥悶・蛯ｾ縺・*: 鬥悶ｒ繧・▲縺上ｊ蟾ｦ蜿ｳ縺ｫ蛯ｾ縺代∪縺吶ょｼｷ縺・鴨縺ｧ謚ｼ縺輔∴縺壹∫李縺ｿ縺ｮ縺ｪ縺・ｯ・峇縺ｧ陦後＞縺ｾ縺吶・- **閭ｸ縺ｮ蜑阪〒閻輔ｒ蠑輔￥**: 迚・婿縺ｮ閻輔ｒ閭ｸ縺ｮ蜑阪↓蠑輔″蟇・○縲∝渚蟇ｾ縺ｮ謇九〒謾ｯ縺医∪縺吶ょｷｦ蜿ｳ繧貞・繧梧崛縺医∪縺吶・
-## 荳句濠霄ｫ縺ｨ謇矩ｦ・
-- **縺九°縺ｨ縺ｮ荳翫￡荳九￡**: 遶九▲縺溽憾諷九〒縺九°縺ｨ繧剃ｸ翫￡荳九￡縺励∪縺吶ゆｸ榊ｮ牙ｮ壹↑蝣ｴ蜷医・譛ｺ繧・､・ｭ舌↓霆ｽ縺乗焔繧呈ｷｻ縺医∪縺吶・- **雜ｳ雕上∩**: 縺昴・蝣ｴ縺ｧ1蛻・⊇縺ｩ雜ｳ雕上∩繧偵＠縺ｾ縺吶ょｺｧ繧顔ｶ壹￠縺溷ｾ後・蛻・ｊ譖ｿ縺医↓蜷代＞縺ｦ縺・∪縺吶・- **謇矩ｦ悶・譖ｲ縺剃ｼｸ縺ｰ縺・*: 謇矩ｦ悶ｒ繧・▲縺上ｊ蜿阪ｉ縺帙∵升縺｣縺ｦ髢九￥蜍輔″繧堤ｹｰ繧願ｿ斐＠縺ｾ縺吶・
-## 邯壹￠繧九◆繧√・蟾･螟ｫ
+## Senaman Ringan di Sekeliling Meja
 
-- 1譎る俣縺ｫ荳蠎ｦ縲∫ｫ九■荳翫′繧九ち繧､繝槭・繧定ｨｭ螳壹☆繧・- 讀・ｭ舌・蜻ｨ繧翫↓迚ｩ繧堤ｽｮ縺九★縲∫ｫ九■荳翫′繧九せ繝壹・繧ｹ繧堤ｩｺ縺代※縺翫￥
-- 繧ｱ繝ｼ繝悶Ν繧定ｶｳ蜈・↓騾吶ｏ縺帙★縲√▽縺ｾ縺壹°縺ｪ縺・ｈ縺・↓縺吶ｋ
-- 豺ｱ蜻ｼ蜷ｸ繧貞粋繧上○縲∵・繧貞瑞縺阪↑縺後ｉ蜍輔￥
+- **Senaman Betis**: mengangkat dan menurunkan tumit, menggunakan otot betis, berkesan untuk menggalakkan peredaran darah. Di sisi meja sambil memegangi, kira-kira 15 ulangan.
+- **Berjalan di Tempat": berjalan di tempat, menggalakkan peredaran darah seluruh badan, beban senaman yang sederhana. Di antara kerja kira-kira 1 minit.
+- **Protahan Pergelangan Tangan**: melengkungkan pergelangan tangan, menggenggam fist dan membukanya, melepaskan ketegangan otot pergelangan tangan dan lengan bawah. Mengulangi, mengekalkan kelikasan.
 
-## 豕ｨ諢上＠縺溘＞轤ｹ
+## Penyediaan Persekitaran Meja dan Kebiasaan
 
-- 逞帙∩繧・＠縺ｳ繧後′縺ゅｋ縺ｨ縺阪・縲√せ繝医Ξ繝・メ繧剃ｸｭ豁｢縺吶ｋ
-- 蜿榊虚繧偵▽縺代★縲√ｆ縺｣縺上ｊ蜍輔°縺・- 繧√∪縺・ｄ縺ｵ繧峨▽縺阪ｒ諢溘§縺溘ｉ縲∝ｺｧ縺｣縺ｦ莨代・
-- 逞・憾縺檎ｶ壹￥蝣ｴ蜷医・縲∬・蟾ｱ蛻､譁ｭ縺帙★蛹ｻ逋よｩ滄未縺ｫ逶ｸ隲・☆繧・
-髟ｷ譎る俣縺ｮ蠎ｧ菴阪◎縺ｮ繧ゅ・繧定ｦ狗峩縺吝ｴ蜷医・縲ー繧ｹ繧ｿ繝ｳ繝・ぅ繝ｳ繧ｰ繝・せ繧ｯ繧ｳ繝ｳ繝舌・繧ｿ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)繧Ъ繝・せ繧ｯ鬮倥＆縺ｨ蟋ｿ蜍｢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 閧ｩ繝ｻ鬥悶・閭ｸ繝ｻ謇矩ｦ悶ｒ縲∫李縺ｿ縺ｮ縺ｪ縺・ｯ・峇縺ｧ繧・▲縺上ｊ蜍輔°縺・- 縺九°縺ｨ縺ｮ荳翫￡荳九￡繧・ｶｳ雕上∩縺ｧ縲∝ｺｧ繧顔ｶ壹￠縺溽憾諷九ｒ蛻・ｊ譖ｿ縺医ｋ
-- 1譎る俣縺斐→縺ｮ繧ｿ繧､繝槭・縺ｨ縲∫ｫ九■荳翫′繧後ｋ雜ｳ蜈・・菴呵｣輔ｒ逕ｨ諢上☆繧・- 逞帙∩繧・＠縺ｳ繧後′邯壹￥蝣ｴ蜷医・荳ｭ豁｢縺励※逶ｸ隲・☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Tetapan Alaram": tetapan peringatan setiap jam untuk bangun atau protahan memudahkan kebiasaan. Guna penyebut masa dalam aplikasi atau fungsi peringatan kalendar.
+- **Penentuan Ruang di Sekeliling Meja": kerusi digerakkan sedikit ke hadapan, pastikan ruang minimum untuk protahan. Kabel dan barang di kaki dikemas, supaya protahan boleh dilaksanakan dengan selamat.
+- **Nafas dan Rileksasi": semasa protahan, sedarkan nafas dalam, ambil oksigen dan naikkan kesan rileks. Aplikasi meditasi, muzik rileksasi untuk penyejukan mood.
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+## Ringkasan
+
+- Di antara kerja, putaran bahu, protahan leher, protahan lengan melepaskan ketegangan otot
+- Senaman betis, berjalan di tempat, protahan pergelangan tangan menggalakkan peredaran darah dan aktiviti fizikal sederhana
+- Tetapan alaram dan penentuan ruang di sekeliling meja untuk senang membiasakan
+- Nafas dalam dan rileksasi untuk penyejukan mood dan peningkatan kecekapan kerja
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

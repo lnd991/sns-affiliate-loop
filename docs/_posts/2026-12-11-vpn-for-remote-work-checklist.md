@@ -47,8 +47,6 @@ affiliate_advertiser: "MillenVPN"
 - 接続前に接続先・認証情報・自動接続設定・通信速度への影響を確認する
 - トラブル時は認証情報、切断時の通信、回線の切り替えの順で切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-11)

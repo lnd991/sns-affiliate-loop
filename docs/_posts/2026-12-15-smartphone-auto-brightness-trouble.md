@@ -65,8 +65,6 @@ affiliate_advertiser: "Amazon"
 
 PCの画面の明るさの確認は[モニターの画面が暗いまま戻らないときの確認](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)、周辺機器全体の整理は[在宅ワークの周辺機器](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「iPhoneやiPadが高温または低温になりすぎた場合」: [ページ](https://support.apple.com/ja-jp/118431) (確認日: 2026-12-15)

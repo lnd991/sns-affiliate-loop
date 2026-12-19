@@ -65,8 +65,6 @@ AIへの依頼がかみ合わないとき、言い回しを変えるより先に
 - 指示と資料はタグや見出しで区切り、禁止より希望を書く
 - うまくいった前提は残して再利用する（[プロンプト管理のチェックリスト](/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/)）
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Prompt engineering」: [ページ](https://platform.openai.com/docs/guides/prompt-engineering) (確認日: 2026-12-15)

@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は取り付けた場所が安定しているかを確認する
 - 見えにくい場合やケーブルが引っかかる場合は、置き場所や通し方を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

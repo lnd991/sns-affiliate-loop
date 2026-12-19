@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 始めた後は、あいまいな問いを書き直し、簡単すぎれば難易度を上げ、間違えるなら問いを分ける
 - 記録は使う項目だけに絞り、数日後に同じ問題を出して思い出せるかで確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

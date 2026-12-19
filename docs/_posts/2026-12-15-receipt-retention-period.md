@@ -69,8 +69,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [紙の名刺の保管と管理を確認する — 受け取り直後と定期整理の順で見る](/sns-affiliate-loop/2026/12/15/paper-business-card-management/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「No.2080 白色申告者の記帳・帳簿等保存制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2080.htm) (確認日: 2026-12-15)

@@ -82,8 +82,6 @@ OS上では接続が続いているのに会議中だけ落ちる場合は、ア
 
 あわせて読みたい: [マイクの接続が切れるときの切り分け](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)、[マウスの接続が切れるときの切り分け — 切れ方と接続方式から原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)、[キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Bluetooth keeps disconnecting in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (確認日: 2026-12-15)

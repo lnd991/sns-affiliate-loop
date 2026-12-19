@@ -49,8 +49,6 @@ affiliate_advertiser: "Amazon"
 - 更新や変更の直前に取得し、暗号化した別の場所へ日付つきで保存する
 - 復元後は接続と設定を確かめ、戻らないときは初期化と再設定の手順に備える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

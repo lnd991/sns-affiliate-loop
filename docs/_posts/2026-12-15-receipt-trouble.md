@@ -71,8 +71,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 金額は明細・通帳・注文メールと突き合わせ、二重計上は番号で確認する
 - 電子で受け取った領収書はデータのまま保存し、迷うときは窓口に相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

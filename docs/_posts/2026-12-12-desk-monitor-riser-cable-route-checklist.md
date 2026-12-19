@@ -71,8 +71,6 @@ affiliate_advertiser: "楽天市場"
 - 固定方法は貼る面・熱・外すときの跡を確認し、ネジ穴は保証への影響も見る
 - 耐荷重はモニター・台座・経路・中身の合計で余裕を見て、料金は送料込みの総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

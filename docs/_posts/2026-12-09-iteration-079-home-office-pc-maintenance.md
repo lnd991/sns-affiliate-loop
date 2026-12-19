@@ -44,8 +44,6 @@ MicrosoftはWindows 10のサポートを2025年10月14日に終了し、通常�
 - ソフトウェア更新後はバックアップと動作確認を行う
 - 保守（修復ドライブ・初期化）を定期的に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows 11 の仕様とシステム要件」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日: 2026-12-09)

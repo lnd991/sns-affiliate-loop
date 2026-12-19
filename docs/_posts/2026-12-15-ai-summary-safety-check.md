@@ -70,8 +70,6 @@ AIの要約は、長い資料を読む時間を大きく短くします。ただ
 
 あわせて読みたい: [AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」: [ページ](https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert/) (確認日: 2026-12-15)

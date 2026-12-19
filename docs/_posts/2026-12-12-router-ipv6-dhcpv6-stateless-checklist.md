@@ -70,8 +70,6 @@ DNSサーバーの情報だけなら、RAのRDNSSのほうが対応端末が多�
 - AndroidなどDHCPv6を使わない端末もあるため、RDNSSとの併用と配る値の重複に注意する
 - 変更前の値と戻し手順を控え、Information-request/Replyと端末表示の両方で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8415) (確認日: 2026-12-13)

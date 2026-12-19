@@ -69,8 +69,6 @@ PCのUSBポートやハブからの充電は、コンセントからの充電と
 
 周辺機器の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「iPhoneやiPadが高温または低温になりすぎた場合」: [ページ](https://support.apple.com/ja-jp/118431) (確認日: 2026-12-15)

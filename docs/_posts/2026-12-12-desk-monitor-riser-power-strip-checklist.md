@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - タップはプラグを差した状態で測り、耐荷重は載せる物すべての重さで考える
 - 使用中はタップと充電器の発熱をときどき確認し、通気をふさがない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

@@ -65,8 +65,6 @@ AIが出した例文や訳は、辞書や教科書で裏取りします。とく
 
 学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、文章の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Duolingo「Duolingo」: [ページ](https://www.duolingo.com/help) (確認日: 2026-12-15)

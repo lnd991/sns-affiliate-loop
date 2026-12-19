@@ -69,8 +69,6 @@ AIは数秒でそれらしい学習計画を出してくれますが、渡す情
 - 1回の学習は30〜45分で終わる単位に分ける
 - 振り返りの日時を先に決め、実績を渡して計画を直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - The Learning Scientists「Six Strategies for Effective Learning」: [ページ](https://www.learningscientists.org/downloadable-materials) (確認日: 2026-12-13)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 表に問い、裏に答えを置き、1枚に1つの意味だけを示す絵を選ぶ
 - 使い始めたら、絵が理由の間違いを記録し、つまずくカードは絵の入れ替えや分割で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

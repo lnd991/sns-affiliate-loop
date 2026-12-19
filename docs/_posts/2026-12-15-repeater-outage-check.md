@@ -71,8 +71,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [中継機の置き場所を決める — 親機との距離・高さ・障害物を順に確認](/sns-affiliate-loop/2026/12/15/repeater-placement/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - TP-Link「中継器の初期設定に関して（ウェブブラウザ）」: [ページ](https://www.tp-link.com/jp/support/faq/1577/) (確認日: 2026-12-15)

@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 対応表だけで決めず、自分のスイッチの型番と爪の形を写真で押さえておく
 - 1個で試し、爪の欠けやケースの傷、打鍵の違和感を確かめてから全体に広げる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

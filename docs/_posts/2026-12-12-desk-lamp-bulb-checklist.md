@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 調光式のライトでは、ライトと電球の両方が対応しているかを表示で確かめる
 - 交換後は、点灯・ちらつき・最小の明るさ・色味を確かめ、不具合時は口金と対応品の範囲を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

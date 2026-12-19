@@ -69,8 +69,6 @@ SSMの参加は、レコード内のSとグループGの組で伝わります。
 - 送信元を直しても、データ経路のRPF問題は別に確認する
 - 変更前の値を保存し、一つずつ戻してから再生まで再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

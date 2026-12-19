@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 貼る前に直径を測り、曲面・通気孔・発熱部・画面の表示面を避ける
 - 設置後は引っ張ってずれないかを見て、取り外し跡の落とし方も確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

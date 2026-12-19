@@ -72,8 +72,6 @@ Wi-Fiの暗号化は、WPA3 Personal を第一候補にし、古い端末があ�
 
 あわせて読みたい: [Wi-Fiの接続機器が増えてきたとき — 一覧と利用状況から順に確認する](/sns-affiliate-loop/2026/12/15/wifi-many-devices-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

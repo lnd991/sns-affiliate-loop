@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [児童のいる世帯](/sns-affiliate-loop/2026/12/18/household-with-children-income-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「国民生活基礎調査（2025年調査）」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/20-21kekka.html)（確認日: 2026-12-17）

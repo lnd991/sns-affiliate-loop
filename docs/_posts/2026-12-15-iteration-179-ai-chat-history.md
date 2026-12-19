@@ -76,8 +76,6 @@ ChatGPTの Settings > Data controls では、「Improve the model for everyone�
 - 書き出してから仕分け、消す
 - 削除は復元できない前提で行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Memory in ChatGPT」: [ページ](https://help.openai.com/en/articles/8590148-memory-faq) (確認日: 2026-12-15)

@@ -69,8 +69,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [メッシュWi-Fi機器の設定を見直す — ノードの配置からローミングまで点検する](/sns-affiliate-loop/2026/12/15/mesh-device-settings-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

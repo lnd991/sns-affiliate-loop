@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 - コンポーネントとコンポジットは端子の色と本数が違うため、3本が映像か音声かを書き出してから選ぶ
 - 購入後は入力切替、解像度、端子の色、音声、給電元を順に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -63,8 +63,6 @@ IPv6は近隣探索（NDP）やDHCPv6でもマルチキャストを使うため�
 - クエリアの有無と重複を確認し、NDPやDHCPv6が使うグループを落とさない設定にする
 - 端末の参加グループと主要機能を確認し、変更は一つずつ戻せるよう記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4541: Considerations for IGMP and MLD Snooping Switches」: [ページ](https://datatracker.ietf.org/doc/rfc4541/) (確認日: 2026-12-13)

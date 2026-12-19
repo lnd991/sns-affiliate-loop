@@ -74,8 +74,6 @@ SSIDは、初期値や「linksys」「buffalo」のような一般的な名前�
 
 あわせて読みたい: [Wi-Fiの設定を元に戻せるようにする — 変更前の控えと切り戻しの順序](/sns-affiliate-loop/2026/12/15/wifi-rollback/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

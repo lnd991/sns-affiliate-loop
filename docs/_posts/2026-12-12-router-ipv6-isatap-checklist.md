@@ -79,8 +79,6 @@ netsh interface isatap set state disabled
 - PRLと境界のプロトコル41フィルタを守り、MTUとIPv4への影響を確認する
 - Windowsは既定で無効。有効化・無効化の前に現状値と戻し方を控える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 5214: Intra-Site Automatic Tunnel Addressing Protocol (ISATAP)」: [ページ](https://datatracker.ietf.org/doc/html/rfc5214) (確認日: 2026-12-13)

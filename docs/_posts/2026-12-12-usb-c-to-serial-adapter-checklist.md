@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 規格とピン配置は、つなぐ機器側の表記と配線図で確認し、TXとRXのクロス要否を決める
 - 購入後はアダプター単体の認識、ドライバ、通信設定の順に確かめ、文字化けはボーレートとパリティから見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

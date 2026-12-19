@@ -64,8 +64,6 @@ affiliate_advertiser: "楽天市場"
 
 参考文献の整理は、[仕事のPDF書類を整理する](/sns-affiliate-loop/2026/12/12/pdf-file-organization/) の保存規則や、[文章の推敲と校正の手順](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/) の最終確認と組み合わせると、提出前の見落としを減らせます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Zotero Documentation: [ページ](https://www.zotero.org/support/) (確認日: 2026-12-12)

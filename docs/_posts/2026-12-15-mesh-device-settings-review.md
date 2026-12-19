@@ -66,8 +66,6 @@ Wi-Fi Allianceは、Wi-Fi EasyMeshが複数のアクセスポイントを連携�
 - DHCPを配る機器を1台に絞り、固定割り当てを一覧化する
 - 全ノードを更新し、管理者パスワードと暗号化方式をそろえる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Wi-Fi Alliance「Alternative Topologies」（Wi-Fi EasyMeshの説明）: [ページ](https://www.wi-fi.org/alternative-topologies) (確認日: 2026-12-15)

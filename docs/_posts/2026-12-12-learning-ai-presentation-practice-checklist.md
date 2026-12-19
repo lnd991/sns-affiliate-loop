@@ -73,8 +73,6 @@ AIへの依頼は、聞き手の情報から始めます。「新入社員20人�
 
 あわせて読みたい: [仕事で質問をするときの準備の仕方 — 聞く内容を整理する](/sns-affiliate-loop/2026/12/15/learn-question-asking-method/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Toastmasters International「Public Speaking Tips」: [ページ](https://www.toastmasters.org/resources/public-speaking-tips) (確認日: 2026-12-13)

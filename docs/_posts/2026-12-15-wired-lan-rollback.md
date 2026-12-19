@@ -76,8 +76,6 @@ Microsoftのドキュメントでも、Get-NetAdapterはアダプターの基本
 - メトリックを戻すときはAutomaticMetricの状態も戻す
 - 戻した値と結果を記録し、次の切り分けに使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Get-NetAdapter」: [ページ](https://learn.microsoft.com/en-us/powershell/module/netadapter/get-netadapter) (確認日: 2026-12-15)

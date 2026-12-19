@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重は本体だけでなく、ACアダプターやスピーカーも含めた合計で考える
 - 届いたら脚のぐらつきと滑り止めを確かめ、排気口がふさがらない位置に置く
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

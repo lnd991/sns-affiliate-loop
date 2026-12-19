@@ -80,8 +80,6 @@ Microsoftは、イコライザーやバーチャルサラウンドなどの音�
 
 あわせて読みたい: [デスクトップPCのノイズを減らす — 音の種類を分けて負荷・通気・設置の順に確認する](/sns-affiliate-loop/2026/12/15/desktop-pc-noise-reduction/)、[マイクのノイズを減らす — 環境音・電気ノイズ・設定を順に切り分ける](/sns-affiliate-loop/2026/12/15/microphone-noise-reduction/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix sound or audio problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (確認日: 2026-12-15)

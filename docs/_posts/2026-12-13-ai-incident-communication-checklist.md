@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 障害やクレームの連絡文は、速さと正確さの両方が必要です。AIは下書きや言い換えに使えますが、事実確認と最終判断は人が行ってください。
 
 ## 1. まず人が確認すること
@@ -104,8 +103,6 @@ affiliate_advertiser: "Value AI Writer"
 - 個人情報・推測・未確定の責任を書かない
 - 数字と固有名詞を照合する
 - 承認・公開・訂正・記録まで行う
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

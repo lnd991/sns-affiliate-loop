@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - サイズはケースを付けた状態で測り、充電口とケーブルの向きが合うかを見る
 - 届いたら水平な机でぐらつきと倒れにくさを確かめ、ケーブルの根元が曲がらない位置に調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

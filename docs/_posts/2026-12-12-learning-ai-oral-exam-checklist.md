@@ -53,8 +53,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [過去問を時間配分つきで解くときの確認](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 文部科学省: [ページ](https://www.mext.go.jp/) (確認日: 2026-12-13)

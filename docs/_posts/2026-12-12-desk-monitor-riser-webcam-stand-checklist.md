@@ -63,8 +63,6 @@ USBケーブルは、台の下からPCまで届く長さか、コネクタが無
 - 画角は対角・水平・垂直の区別を確認し、普段の距離のプレビューで余白を見る
 - 台の内寸、ケーブルの長さ、耐荷重の合計、料金の総額を先に突き合わせる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations: Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-14)

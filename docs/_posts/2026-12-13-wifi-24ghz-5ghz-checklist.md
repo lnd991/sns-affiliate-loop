@@ -56,8 +56,6 @@ affiliate_advertiser: "楽天市場"
 
 近くて速度が必要な機器は5GHz、遠い場所とIoTは2.4GHzを基本にします。SSIDの分け方と中継機の位置を確認し、変更後は機器ごとに接続を試します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（サイバーセキュリティ関係）」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-13)

@@ -67,8 +67,6 @@ Windowsのマウス設定は「設定」→「Bluetoothとデバイス」→「�
 - 接続・電池・別PCで切り分け、接続のリセットと設定の初期化を混同しない
 - 初期化後は同じ条件で比べ、直らなければ機器側も見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Change mouse settings」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (確認日: 2026-12-15)

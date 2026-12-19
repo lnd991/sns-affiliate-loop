@@ -78,8 +78,6 @@ affiliate_advertiser: "オフィスコム"
 - 滑り止めを付け、移動は持ち上げる
 - 月1回、めくれ・緩み・水滴を点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - イケア「家具を長持ちさせる小さな一歩」: [ページ](https://www.ikea.com/jp/ja/ideas/tips-for-more-sustainable-living/small-steps-to-give-your-furniture-a-longer-life-pubb27b8820/) (確認日: 2026-12-15)

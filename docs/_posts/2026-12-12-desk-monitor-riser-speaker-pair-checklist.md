@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 2台並べた合計寸法と背面の余裕を測り、下段に置くなら棚の耐荷重も見る
 - 設置後は低音での揺れとモニターの安定を確かめ、問題があれば配置を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

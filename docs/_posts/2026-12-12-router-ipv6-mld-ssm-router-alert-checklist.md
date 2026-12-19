@@ -92,8 +92,6 @@ Router Alertが付いているのに止まる場合は、値が0か、Hop-by-Hop
 - ファイアウォールやスイッチがHop-by-Hopを落とすと、映像が止まることがある
 - 変更前の値を記録し、一度に一つ戻してから再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://www.rfc-editor.org/rfc/rfc3810.txt) (確認日: 2026-12-14)

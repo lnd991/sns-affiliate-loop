@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重は天板と棚板を別々に読み、カメラと配線の分も合計して考える
 - 設置後はプレビューで目線と映り方を確かめ、長時間使用後のカメラの温度とケーブルの引っ張りを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「Document Library (USB Video Class Specification)」: [ページ](https://www.usb.org/documents) (確認日: 2026-12-13)

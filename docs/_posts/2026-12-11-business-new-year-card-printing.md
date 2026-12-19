@@ -44,8 +44,6 @@ affiliate_advertiser: "Rakpo"
 - 文面は相手との関係に合わせて言葉遣いを分け、読みやすいデザインを選ぶ
 - 枚数・料金の内訳・納期・宛名印刷の有無を、申し込み前に公式の案内で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

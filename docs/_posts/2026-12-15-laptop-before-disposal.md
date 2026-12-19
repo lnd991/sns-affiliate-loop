@@ -69,8 +69,6 @@ affiliate_advertiser: "Amazon"
 - 削除やフォーマットだけに頼らず、暗号消去・専用ソフト・物理破壊から状況に合う方法を選ぶ
 - 手放し方に合わせて、最後に確認項目を点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NIST「SP 800-88 Rev. 2 Guidelines for Media Sanitization」: [ページ](https://csrc.nist.gov/pubs/sp/800/88/r2/final) (確認日: 2026-12-15)

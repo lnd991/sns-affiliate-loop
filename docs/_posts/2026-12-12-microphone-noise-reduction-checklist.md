@@ -68,8 +68,6 @@ RØDEは、口元から5〜10cmに置き、そのぶんゲインを下げる方�
 - マイクは口元に近づけ、机の振動から離す。
 - ソフト処理は最後。部屋の吸音は限界を理解して使う。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Shure「Noise Identifier」: [ページ](https://www.shure.com/ja-JP/support/tools/noise-identifier) (確認日: 2026-12-12)

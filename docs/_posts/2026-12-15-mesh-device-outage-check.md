@@ -83,8 +83,6 @@ affiliate_advertiser: "楽天市場"
 - 再起動はモデム→親機→子機の順。設定変更は一つずつ記録する
 - 初期化は最後の手段にし、停止中は行わない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google「Google Nest Wifi Pro、Google Nest Wifi、Google Wifi のネットワークが動作しない」: [ページ](https://support.google.com/googlehome/answer/13151717?hl=ja) (確認日: 2026-12-15)

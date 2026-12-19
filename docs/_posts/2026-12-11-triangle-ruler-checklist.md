@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 線を引いたあと、直角がずれていないか確かめる
 - 平行線が曲がるときは、2枚の当て方を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

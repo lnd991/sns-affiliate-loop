@@ -77,8 +77,6 @@ affiliate_advertiser: "Amazon"
 - 終わりに次回の開始位置を1行で記録する
 - 月に1回、目的と講座の相性を見直し、修了条件も確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「トレーニング - コース、ラーニング パス、モジュール」: [ページ](https://learn.microsoft.com/ja-jp/training/) (確認日: 2026-12-15)

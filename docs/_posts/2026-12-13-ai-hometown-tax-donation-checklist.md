@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50191-ai-hometown-tax-donation-checklist.svg
 translation_key: ai-hometown-tax-donation-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 ふるさと納税は、寄附する自治体を選べる仕組みです。返礼品だけで選ばず、寄附の用途と自分の手続きのしやすさを見て選んでください。控除の限度や条件は所得によって違うため、最終的には国税庁や自治体の公式情報で確認してください。
 
@@ -127,8 +123,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 証明書は自治体ごとに保管する
 - AIには氏名・マイナンバー・証明書画像・所得を入れない
 - 限度と控除の最終判断は公式情報で確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

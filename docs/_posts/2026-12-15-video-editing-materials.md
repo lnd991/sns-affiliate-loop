@@ -77,8 +77,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 公式教材から始め、サンプルは中盤、練習素材は利用条件を確認する
 - 講座は形式・期限・添削・修了条件を読み、1本作って足りない回だけ足す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Blackmagic Design「DaVinci Resolve – Training」: [ページ](https://www.blackmagicdesign.com/products/davinciresolve/training) (確認日: 2026-12-15)

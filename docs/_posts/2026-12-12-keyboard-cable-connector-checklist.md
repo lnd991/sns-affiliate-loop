@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - L字は曲がる向き、ストレートは奥行き、コネクタは樹脂部分のサイズを測って合わせる
 - 柔らかさは置き場所での動きやすさ、料金は送料込みの支払総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Před otevřením webu pro vedlejší činnost — kontrolní seznam pro vytvoření webové stránky"
-description: "Před otevřením nebo objednáním vytvoření webové stránky pro vedlejší činnost nebo samostatnou výdělečnou činnost je nutné zkontrolovat účel, strukturu, zveřejňování a ochranu osobních údajů. Uspořádáváme kontrolní seznam před otevřením na základě materiálů Úřadu pro ochranu spotřebitelů a Úřadu pro ochranu osobních údajů."
+title: "Před otevřením HP pro siding ověření — kontrolní seznam výroby webových stránek"
+description: "Při otevření a výrobě webových stránek pro siding nebo OSVČ je třeba ověřit účel, tým, zobrazení, osobní údaje. Na základě materiálů Úřadu pro ochranu spotřebitele a Úřadu pro ochranu osobních údajů uspořádáme kontrolní seznam před otevřením."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 date: 2026-12-09 00:00:00 +0900
@@ -13,45 +13,43 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-080-home-office-website-checklist/
 ---
 
-Při otevírání webu pro vedlejší činnost nebo samostatnou výdělečnou činnost nejde jen o design; předem je nutné určit: k jakému účelu, pro koho a co sdělovat, aby se omezilo zpětné doladění při vytváření a provozu.
+Při otevření webových stránek pro siding nebo OSVČ nejen design, ale i to, proč, komu a co sdělit, se předem uspořádá, abyste snížili pozdější práce při výrobě a provozu.
 
-## 1. Účel a struktura
+## Účel a struktura
 
-- Účel: nábor zákazníků, představení, prodej, kontakt
-- Cílová skupina: pro koho je určena informace, produkt nebo služba
-- Struktura: přítomnost úvodní stránky, informací o podnikateli, produktů/služeb, kontaktního formuláře, zásad ochrany osobních údajů
+- Účel: zda to bude fungovat pro přilákání zákazníků, představení, prodej, kontakt
+- Cílová skupina: komu jsou určeny informace, produkty, služby
+- Struktura: úvodní stránka, informace o podnikateli, produkty a služby, dotazy, zásady ochrany osobních údajů
 
-## 2. Zveřejňování a transakce
+## Zobrazení a transakce
 
-Pokud prodáváte produkty nebo služby, je nutné zkontrolovat potřebu zveřejnění podle Zákona o speciální komerční transakci v závislosti na formě transakce. Úřad pro ochranu spotřebitelů uvádí, že Zákon o speciální komerční transakci je zaměřen na zlepšení správnosti transakcí u konkrétních forem transakcí, kde snadno vznikají spotřebitelské spory, jako je prodej na dálku, zásilkový prodej, síťový prodej atd.
+Pokud prodáváte produkty nebo služby, ověříte podle formy transakce, zda je nutné projevit podle zákona o konkrétních obchodních transakcích. Úřad pro ochranu spotřebitele uvádí, že zákon o konkrétních obchodních transakcích cíluje na vylepšení správnosti transakcí, zaměřuje se na specifické formy transakcí, jako je prodej z dálky, dálkový prodej, řetězový prodej atd., u kterých snadno vznikají sporové případy se spotřebiteli.
 
-Informace o podnikateli, prodejní podmínky, kontaktní údaje atd. je nutné uvést přesně po ověření faktů a v případě późnějších změn aktualizovat.
+Informace o podnikateli, prodejních podmínkách, kontaktech atd. ověříte skutečnostmi a zapíšete přesně, při změně aktualizujete.
 
-## 3. Osobní údaje
+## Osobní údaje
 
-Pokud shromažďujete osobní údaje prostřednictvím kontaktního formuláře nebo registrace člena, je nutné zkontrolovat, jaké informace se shromažďují, účel jejich použití, způsob uchovávání, kontaktní okno a obsah zásad ochrany osobních údajů. Úřad pro ochranu osobních údajů publikuje zákony, jako je Zákon o ochraně osobních údajů a pokyny.
+Pokud získáváte osobní údaje prostřednictvím dotazovacích formulářů nebo registrace členů atd., ověříte získávané informace, účel využívání, způsob uložení, kontaktní okno, obsah zásad ochrany osobních údajů. Úřad pro ochranu osobních údajů zveřejňuje zákony jako zákon o ochraně osobních údajů, směrnice atd.
 
-## 4. Objednání vytvoření a kontrola
+## Výroba na objednávku a kontrola
 
-Pokud si objednáváte vytvoření webu, je nutné předem zkontrolovat výsledek (počet stránek, počet úprav/doplňků, formát dodání), harmonogram, náklady, rozsah údržby, zodpovědnost za provoz, nastavení domény a serveru a jejich náklady.
+Pokud objednáte výrobu, předem ověříte výstupy (počet stránek, počet dodatků a úprav, formát dodání), rozvrh, náklady, rozsah údržby, provozní zodpovědnost, nastavení a náklady na doménu a server.
 
-## 5. Provoz
+## Provoz
 
-Před zveřejněním zkontrolujte kontaktní údaje, rozbité odkazy, chyby zobrazení, zobrazení na mobilním telefonu; po zveřejnění si určete aktualizaci informací a údržbu. I když si web vytvoříte sami, zkontrolujte uplatnění práv a oprávnění k použití a neopětovně kopírujte texty, obrázky, materiály bez oprávnění.
+Před zveřejněním ověříte kontakty, přerušené odkazy, zobrazení, zobrazení na chytrých telefonech, a po zveřejnění určíte aktualizaci informací a údržbu. I při vlastní výrobě ověříte právní označení a oprávnění k použití a nepřenese texty, obrázky, materiály bez oprávnění.
 
-Související články: [Faktura a systém daňových dokladů pro vedlejší činnost](/cs/2026/12/09/iteration-071-invoice-practice/) a [Vytvoření webu pro vedlejší činnost a stránka pro nábor zákazníků](/cs/2026/12/09/iteration-141-home-office-hp/) mohou být užitečné.
+Souvisejícím článkem je [fakturace a fakturační systém](/sns-affiliate-loop/cs/2026/12/09/iteration-071-invoice-practice/) a [výroba webových stránek a přilákavé stránky pro siding](/sns-affiliate-loop/cs/2026/12/09/iteration-141-home-office-hp/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- Určete předem účel, cílovou skupinu a strukturu
-- Zkontrolujte správnost informací o podnikateli a prodejních podmínek, požadavky na zveřejnění
-- Zkontrolujte shromažďování osobních údajů a zásady ochrany osobních údajů, údržbu, uplatnění práv a oprávnění k použití
+- Účel, cílová skupina, strukturu určete předem
+- Informace o podnikateli a prodejních podmínkách přesnost, požadavky zobrazení ověřte
+- Získávání osobních údajů a zásady ochrany osobních údajů, údržbu, právní označení a oprávnění k použití ověřte
 
-Tento článek obsahuje partnerskou reklamu.
-
-Doporučujeme také přečíst si: [Kontrola před obnovením smlouvy — kontrola podmínek a způsobů kontaktu](/cs/2026-12-15/contract-renewal-check/), [Příprava textu potvrzení platby — co zkontrolovat](/cs/2026-12-15/payment-confirmation-email/)
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Úřad pro ochranu spotřebitelů „Zákon o speciální komerční transakci“: [Zákon o speciální komerční transakci](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (ověřeno: 2026-12-09)
-- Úřad pro ochranu osobních údajů „Zákon o ochraně osobních údajů atd.“: [Zákon o ochraně osobních údajů atd.](https://www.ppc.go.jp/personalinfo/) (ověřeno: 2026-12-09)
+- Úřad pro ochranu spotřebitele „Zákon o konkrétních obchodních transakcích“: [stránka](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (zkontrolováno: 2026-12-09)
+- Úřad pro ochranu osobních údajů „Zákon o ochraně osobních údajů atd.“: [stránka](https://www.ppc.go.jp/personalinfo/) (zkontrolováno: 2026-12-09)

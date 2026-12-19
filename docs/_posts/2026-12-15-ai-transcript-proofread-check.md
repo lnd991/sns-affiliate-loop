@@ -67,8 +67,6 @@ AIに直させる場合も、「意味を変えずに読みやすくして」と
 
 あわせて読みたい: [AIで書いたメール文の口調を直すときの確認 — 相手・事実・約束の順に見る](/sns-affiliate-loop/2026/12/15/ai-email-tone-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - YouTube ヘルプ「Add subtitles & captions」: [ページ](https://support.google.com/youtube/answer/2734796) (確認日: 2026-12-15)

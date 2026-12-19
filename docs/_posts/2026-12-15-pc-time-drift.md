@@ -65,8 +65,6 @@ PCの時計がずれると、会議の予定やファイルの更新時刻、証
 
 PCの日常点検は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、電源まわりの不具合は[PCがスリープから復帰しないとき](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Set time, date, and time zone settings in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/personalization/set-time-date-and-time-zone-settings-in-windows) (確認日: 2026-12-15)
