@@ -51,4 +51,4 @@ RSSは「届く情報を選べる」のが強みです。登録しすぎると�
 ## 参考資料
 
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-18）
-- 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/kenkou/iccard/)（確認日: 2026-12-18）
+- 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/joho_tsusin/telework/)（確認日: 2026-12-18）

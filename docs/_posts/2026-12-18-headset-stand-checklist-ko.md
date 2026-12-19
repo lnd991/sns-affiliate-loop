@@ -54,4 +54,4 @@ affiliate_advertiser: "オフィスコム"
 ## 출처
 
 - 일본 디지털청 "행정 절차의 온라인화에 관한 가이드라인": [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online) (확인일: 2026-12-18)
-- 일본 총무성 "텔레워크 추진": [총무성](https://www.soumu.go.jp/main_sosiki/kenkou/iccard/) (확인일: 2026-12-18)
+- 일본 총무성 "텔레워크 추진": [총무성](https://www.soumu.go.jp/main_sosiki/joho_tsusin/telework/) (확인일: 2026-12-18)

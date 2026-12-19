@@ -51,4 +51,4 @@ affiliate_advertiser: "Amazon"
 ## 参考資料
 
 - 国税庁「インボイス制度適格請求書等の保存方式」: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-18）
-- 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/kenkou/iccard/)（確認日: 2026-12-18）
+- 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/joho_tsusin/telework/)（確認日: 2026-12-18）
