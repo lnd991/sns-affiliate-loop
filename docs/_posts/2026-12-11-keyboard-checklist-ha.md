@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "キーボードの導入前確認 — キーの配列と間隔の確認"
-description: "キーボードを導入する前に、キーの配列、キーの間隔、接続方法、手首の位置、置き場所、料金条件を確認する手順を整理します。"
+title: "Tsarin shiryar da keyboard kafin za a iya ɗauka — saukarin ɗakin da saƙon ɗakin"
+description: "Kada mutum ya tsara keyboard, saukarin ɗakin, saukarin ɗakin, yadda ake tsara, waje, wajen za a yiwa, da sharhi na kuɗi za a iya tabbatar da."
 category: device
 translation_key: keyboard-checklist
 lang: ha
@@ -13,45 +13,30 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
+Idan mutum yi rubutu daɗi, yadda ƙara daɗi ya fi karanti da aiki. Keyboard, saukarin ɗakin da saukarin ɗakin ya fi karanti da aiki. Yadda ake tsara wireless da [ワイヤレスキーボードの導入前確認] da waje da [デスクマットとリストレスト] za a iya tambayoda.
+
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-、。、。[](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)、[](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)。
+## Abubuwan da za a tabbatar kafin saya
 
-## 
+Kafin saya, abubuwan shafuka daga hanyoyin za a tabbatar.
 
-、。
-
-| | |
+| Abubuwa | Hanya za a tabbatar |
 | --- | --- |
-| | |
-| | 、 |
-| | 、 |
-| | |
-| | |
-| | 、 |
+| Saukarin ɗakin | Keyboard daɗi ko ɗakin na ƙasa da a buƙata? |
+| Saukarin ɗakin | Saukarin da ɗakin ya fi waje da a sha? |
+| Yadda ake tsara | Tsarin ɗakin ko tsarin ɗakin da a iya ɗauka? |
+| Waje | Aiki yanda ake yi waje da a sha? |
+| Wajen za a yiwa keyboard | Wajen za a yiwa keyboard da a sha? |
+| Sharhi na kuɗi | Yadda ake nuna kuɗi da motacin kuɗin da ya biya da kyau su sa? |
 
-## 
+## Bayan ajiye
 
-、、。、。、。
+Idan mutum yi aiki, ɗakin da za a iya ɗauka da waje ba ta haƙuri ba ya ce. Idan ba a iya ɗauka ba, saukarin ɗakin da saukarin ɗakin za a iya tabbatar da. Idan waje ya fi waje, waje da za a iya ɗauka za a iya tabbatar da.
 
-、[ — ](/sns-affiliate-loop/2026/12/11/numeric-keypad-checklist/)。
-
-## 
-
-- 、、、、、
-- 、、
-- 、
-
-。
-
-## 
-
-- 「」: [](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (: 2026-12-11)
-- 「」: [](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (: 2026-12-11)
-
-Slug: keyboard-checklist
+Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 ## Manazarta
-- 消費者庁「景品表示法等」: [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)
 
+- Consumer Affairs Agency "Fair Labeling Act": [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
+- Waziri of Labor "Telework Guidelines": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)
