@@ -7,7 +7,10 @@ translation_key: iteration-149-device-headset-mic-not-used
 lang: hi
 permalink: /hi/2026/12/15/iteration-149-device-headset-mic-not-used/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51005.svg
+image: /assets/img/post-51005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 हेडसेट पहने हुए है, फिर भी आवाज़ नहीं पहुँचती, तो कारण उपकरण की ख़राबी ही नहीं हो सकता। दूसरा माइक चुना हुआ है, अनुमति अनुमत नहीं है, म्यूट बचा हुआ है, इनमें से कोई होना अधिक है। भार कम होने के क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

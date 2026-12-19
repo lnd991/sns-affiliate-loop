@@ -7,7 +7,10 @@ translation_key: home-nas-backup-checklist
 lang: sw
 permalink: /sw/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-158.svg
+image: /assets/img/post-158.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 NAS ya nyumbani inazingatiwa kama mahali pa kuhifadhi data ya nakala rudufu kwenye mtandao huo huo. Kabla ya kuanzisha, ikiwa utaamua wigo wa data ya kuhifadhi na mgawanyo wa majukumu na mahali pengine pa kuhifadhi, itakuwa rahisi kuhakikisha njia za kurejesha. Msingi wa nakala rudufu ni makala ya nakala rudufu ya PC na kurejesha katika kazi ya nyumbani; kuhusu kuhifadhi upande wa wingu, rejelea pia makala ya kushiriki faili katika kazi ya nyumbani. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

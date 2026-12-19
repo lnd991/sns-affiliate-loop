@@ -7,7 +7,10 @@ translation_key: headset-one-ear
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-52003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 头戴式耳机只有一边听不到时，容易先怀疑线缆断线，但插头半插或左右平衡的设置也会出现同样症状。蓝牙也有只播放单边声道的故障报告。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。

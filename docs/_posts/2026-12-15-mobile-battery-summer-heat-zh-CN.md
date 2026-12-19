@@ -7,7 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svg
+image: /assets/img/post-56009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 夏天的外出地或窗边，移动电源容易变热。热积聚的话劣化和事故的风险升高，因此按放置场所、充电、使用中、异常征兆的顺序确认。产品的选法在移动电源的导入前确认中有触及。本简体中文版不包含日文版的联盟营销链接。

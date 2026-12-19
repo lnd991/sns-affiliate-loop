@@ -7,7 +7,10 @@ translation_key: paperweight-checklist
 lang: hi
 permalink: /hi/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-304.svg
+image: /assets/img/post-304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 दस्तावेज़ हिलें नहीं, इसके लिए दबाकर रखने के मामले में पेपरवेट अपनाने पर विचार किया जाता है। चुनने से पहले दबाए जाने वाले दस्तावेज़ों का दायरा और रखने की जगह पुष्टि कर लेना ज़रूरी है। दस्तावेज़ बाँधने का तरीका बाइंडर लगाने से पहले की पुष्टि में, और दस्तावेज़ व्यवस्थित करने का तरीका पेपर कटर लगाने से पहले की पुष्टि में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

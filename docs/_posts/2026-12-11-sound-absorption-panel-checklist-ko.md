@@ -7,7 +7,10 @@ translation_key: sound-absorption-panel-checklist
 lang: ko
 permalink: /ko/2026/12/11/sound-absorption-panel-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-258.svg"
+image: "/assets/img/post-258.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 화상 회의의 소리가 방에 울릴 때 흡음 패널의 도입을 검토하는 경우가 있습니다. 고르기 전에 설치할 장소와 크기를 확인해 두는 것이 중요합니다. 소리 전체의 확인은 웹 회의 음성 체크 글에서, 작업 환경의 구분은 재택근무의 집중력 글에서도 참고할 수 있습니다.

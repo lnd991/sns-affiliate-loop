@@ -7,7 +7,10 @@ translation_key: repeater-outage-check
 lang: ne
 permalink: /ne/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svg
+image: /assets/img/post-52223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरभरको Wi-Fi लम्बाउन राखेको रिपिटर गडबड हुँदा, प्यारेन्ट-यन्त्र पनि लाइन पनि शंका गर्न मन लाग्छ। तर रिपिटर «प्यारेन्ट-यन्त्र र यन्त्रको बीच»मा अटाइएको 1-हप मात्रै हो। छुट्याउने काम, रिपिटरमा जोडिएको छ कि, प्यारेन्ट-यन्त्रबाट तरंग प्राप्त भइरहेको छ कि, लाइन-पक्ष हो कि, क्रममा अगाडि बढाए छोटो बाटो हुन्छ।

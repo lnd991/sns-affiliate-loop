@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要剪紙張或膠帶時，可能會考慮導入剪刀。選購之前，先確認要剪裁的物品範圍與放置位置很重要。一次剪裁大量物品的方法可參考裁切機的導入前確認；剪膠帶的方法可參考膠帶台的導入前確認。

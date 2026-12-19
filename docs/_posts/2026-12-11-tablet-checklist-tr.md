@@ -7,7 +7,10 @@ translation_key: tablet-checklist
 lang: tr
 permalink: /tr/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-217.svg
+image: /assets/img/post-217.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Göz atma ve giriş işlemlerini tablette yapmak istediğinizde tablet kullanımı düşünülebilir. Seçmeden önce boyutu ve bağlantı yöntemini kontrol etmek önemlidir. Konulma biçimi için [tablet standı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-stand-checklist/) yazısına, küçük cihazların konulması için akıllı telefon standı hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

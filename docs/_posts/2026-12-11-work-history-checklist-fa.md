@@ -7,7 +7,10 @@ translation_key: work-history-checklist
 lang: fa
 permalink: /fa/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-401.svg
+image: /assets/img/post-401.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 شرح سابقه شغلی سندی است برای بیان کارهای انجام‌شده تاکنون. اینکه دوره‌ها و دستاوردها سازمان‌دهی شده باشند، بر انتقال مطلب به خواننده اثر می‌گذارد. برای سندی که اطلاعات پایه را می‌نویسد، «بررسی پیش از تهیه رزومه» و برای نگهداری مدارک ارائه‌شده، «بررسی پیش از تهیه باکس فایل» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

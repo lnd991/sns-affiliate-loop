@@ -7,7 +7,10 @@ translation_key: voice-recorder-meeting-notes-checklist
 lang: ko
 permalink: /ko/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-157.svg"
+image: "/assets/img/post-157.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 웹 회의 내용을 기록할 때는 메모 요령과 기록을 다루는 방식을 미리 정해두면 나중에 내용을 확인하기 쉬워집니다. 음성 확인 절차는 웹 회의의 음성 점검 글도 참고하세요.

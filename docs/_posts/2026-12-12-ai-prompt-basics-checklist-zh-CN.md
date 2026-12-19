@@ -7,7 +7,10 @@ translation_key: ai-prompt-basics-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1306.svg
+image: /assets/img/post-1306.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 给AI的指示不顺利时，原因往往不在AI的能力，而在"交代的信息不够"。在按下发送按钮之前，从上到下依次确认以下6点，返工就会减少。本简体中文版不包含日文版的联盟营销链接。

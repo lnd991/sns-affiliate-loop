@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/bluetooth-audio-delay/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54009.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 用藍牙耳機看影片時嘴型與聲音錯開，或 Web 會議中覺得對方的反應延遲，都不方便。延遲有來自以無線傳送聲音本身的，也有靠連線與設定可以改善的。先比較情境切分問題，再依輸出裝置、配對、設定的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

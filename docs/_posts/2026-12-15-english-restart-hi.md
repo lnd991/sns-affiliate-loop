@@ -7,7 +7,10 @@ translation_key: english-restart
 lang: hi
 permalink: /hi/2026/12/15/english-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52123.svg
+image: /assets/img/post-52123.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अंग्रेज़ी सीखना रुक जाता है, यह इच्छा कमज़ोर होने से हमेशा नहीं होता। लक्ष्य बहुत बड़ा था, सामग्री मेल नहीं खाती थी, जुटा समय नहीं मिलता था आदि, न चल पाने का कारण व्यक्ति अनुसार अलग होता है। फिर से शुरू करते समय, शुरू से दोहराना नहीं, रुकने का कारण बाँटकर, अब की ज़िंदगी के मेल खाने वाले आकार में दोबारा बनाना नज़दीक का रास्ता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: smartphone-gimbal-checklist
 lang: th
 permalink: /th/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-268.svg
+image: /assets/img/post-268.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อใช้สมาร์ทโฟนถ่ายภาพหรือไลฟ์สตรีม อาจพิจารณาใช้กิมบัลสำหรับสมาร์ทโฟน ก่อนเลือก สิ่งสำคัญคือตรวจสอบขนาดสมาร์ทโฟนที่จะติดตั้งและวิธีเชื่อมต่อไว้ล่วงหน้า สำหรับวิธีถ่ายภาพแบบตรึงไว้ ดู[การตรวจสอบก่อนซื้อขาสามขาสำหรับสมาร์ทโฟน](/sns-affiliate-loop/th/2026/12/11/smartphone-tripod-checklist/) และสภาพแวดล้อมการถ่ายภาพด้วยคอมพิวเตอร์ ดูบทความเว็บแคมในการทำงานที่บ้านด้วย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 以有線方式連接設備時，LAN 線的長度與配線路徑會影響使用便利性。選購前，先確認要連接的設備與擺放位置之間的距離很重要。線路相關的確認可參考在家工作的線路選定與 Wi-Fi，其他線材可參考 USB-C 線的選購前確認。

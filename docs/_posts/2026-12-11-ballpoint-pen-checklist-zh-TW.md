@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在筆記本或文件上書寫時，可能會考慮使用原子筆。選購前，先確認書寫內容的範圍與放置位置很重要。書寫場所的準備可參考筆記本的選購前確認，文具收納可參考筆袋的選購前確認。

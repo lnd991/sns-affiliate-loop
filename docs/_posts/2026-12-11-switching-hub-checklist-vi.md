@@ -7,7 +7,10 @@ translation_key: switching-hub-checklist
 lang: vi
 permalink: /vi/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-246.svg
+image: /assets/img/post-246.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi thiết bị kết nối bằng LAN có dây tăng lên, có trường hợp cân nhắc dùng switching hub. Trước khi chọn, điều quan trọng là xác nhận số thiết bị kết nối và nơi đặt. Về chuẩn bị cáp, hãy tham khảo thêm bài Kiểm tra trước khi dùng cáp LAN; về sắp xếp quanh kết nối, hãy tham khảo thêm bài Kiểm tra trước khi dùng hub USB-C.

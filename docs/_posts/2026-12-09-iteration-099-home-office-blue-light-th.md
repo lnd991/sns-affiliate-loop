@@ -7,7 +7,10 @@ translation_key: iteration-099-home-office-blue-light
 lang: th
 permalink: /th/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-099.svg
+image: /assets/img/post-099.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ในงานที่บ้าน เวลาที่มองหน้าจอยาวขึ้น ทำให้รู้สึกความเหนื่อยล้าและความแห้งของดวงตาได้ง่าย แว่นกันแสงสีน้ำเงินเป็นทางเลือกหนึ่ง แต่ระยะห่างกับหน้าจอและวิธีพักมีผลมากกว่าในบางกรณี ที่นี่สรุปวิธีที่ทำต่อได้ไม่ฝืน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

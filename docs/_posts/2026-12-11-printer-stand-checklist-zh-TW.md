@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 需要確保放置印表機的空間時，有時會考慮導入印表機支架。在挑選之前，先確認要放置的印表機尺寸與放置位置是很重要的。不需要的文件處理可參考碎紙機的導入前確認，文件保存可參考文件盒的導入前確認。

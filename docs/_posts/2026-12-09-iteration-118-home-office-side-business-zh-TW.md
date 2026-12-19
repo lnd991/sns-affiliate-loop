@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 以居家工作或副業獲得收入的人很多，但新開始副業時，準備與環境營造很重要。本文提案在家中開始副業的第一步與開業準備的基本。本繁體中文版不包含日文版的聯盟行銷連結。

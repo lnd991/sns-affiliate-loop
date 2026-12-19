@@ -7,7 +7,10 @@ translation_key: projector-checklist
 lang: ne
 permalink: /ne/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-266.svg
+image: /assets/img/post-266.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 प्रोजेक्टर प्रयोगमा ल्याउने विकल्प सोच्ने अवस्थामा, छान्नुअघि राख्ने ठाउँ र जडान गर्ने तरिका जाँचेर राख्नु जरुरी छ। स्क्रिन वरपरको तयारीका लागि मोबाइल डिस्प्ले प्रयोग गर्नुअघिको जाँच, जडान वरपरको तयारीका लागि एचडीएमआई केबल प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

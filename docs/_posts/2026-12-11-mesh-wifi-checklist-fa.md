@@ -7,7 +7,10 @@ translation_key: mesh-wifi-checklist
 lang: fa
 permalink: /fa/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-251.svg
+image: /assets/img/post-251.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که محیط ارتباطی خانه یا محل کار را بازبینی می‌کنید، ممکن است راه‌اندازی وای‌فای مش را در نظر بگیرید. پیش از انتخاب، مهم است محل قرارگیری و دستگاه‌های متصل‌شونده را بررسی کنید. روش اتصال تجهیزات جانبی را «بررسی پیش از راه‌اندازی سوییچینگ هاب (Switching Hub)» و روش ارتباط در بیرون از خانه را «بررسی پیش از راه‌اندازی روتر وای‌فای همراه (Mobile Wi-Fi Router)» نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

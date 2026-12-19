@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/bookshelf-tip-prevention/
-image: /assets/img/post-54018.svg
+image: /assets/img/post-54018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kệ sách càng cao và nội dung càng nặng thì ảnh hưởng khi đổ càng lớn. Chỉ rung động nhỏ hằng ngày hay cách đặt dồn sách nặng lên tầng trên cũng là khởi đầu của đổ. Xác nhận theo thứ tự: vị trí đặt, cách xếp, cần hay không cố định, kiểm tra sau động đất. Chính việc thi công cố định lấy việc tuân theo cấu trúc tòa nhà và chỉ dẫn nhà sản xuất làm tiền đề.

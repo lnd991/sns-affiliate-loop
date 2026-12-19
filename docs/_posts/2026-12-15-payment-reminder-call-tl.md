@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: tl
 permalink: /tl/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag lampas na ang deadline ng bayad ngunit hindi makumpirma ang bayad, gusto nang tumawag agad, ngunit kapag walang paghahanda, madaling umusad ang usapan habang magkaiba pa ang "dapat bayad na ako". Kapag bago ang tawag, kumpirmahin sa pagkakasunod ng invoice, kalagayan ng bayad, contact, at mga puntong sasabihin, magagawang maikli ang tawag batay sa mga katotohanan.

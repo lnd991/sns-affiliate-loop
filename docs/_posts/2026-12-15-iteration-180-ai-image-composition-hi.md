@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 lang: hi
 permalink: /hi/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI छवि जनरेशन में 'सोची जगह पर मुख्य पात्र नहीं है', 'पृष्ठभूमि में दब जाता है' महसूस हो, तो कारण मॉडल की सीमा ही नहीं हो सकता। आधिकारिक दस्तावेज़ समान रूप से सलाह देते हैं, कंपोज़िशन को माहौल के शब्दों से नहीं, मुख्य पात्र·स्थिति·अनुपात·दृष्टि कोण जैसी ठोस जानकारी में बाँटकर लिखना है। काम या सामग्री बनाने में छवि उपयोग करने वालों के लिए, निर्दिष्ट करने का क्रम व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

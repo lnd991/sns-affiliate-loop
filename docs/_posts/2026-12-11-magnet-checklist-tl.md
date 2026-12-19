@@ -7,7 +7,10 @@ translation_key: magnet-checklist
 lang: tl
 permalink: /tl/2026/12/11/magnet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-321.svg
+image: /assets/img/post-321.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag ginagamit ang magnet sa pagdikit ng papel o maliliit na bagay, mas madaling pumili kung titingnan muna ang parehong bagay na iikakabit at ang ibabaw na didikitan. Mahalagang tingnan kung materyal na dumidikit sa magnet ang bagay na gustong ikabit at kung bakal ang ibabaw na didikitan. Para sa mga kaugnay na pagsusuri, maaari ring tingnan ang pagsusuri bago gumamit ng push pin at ang pagsusuri bago gumamit ng desk whiteboard.

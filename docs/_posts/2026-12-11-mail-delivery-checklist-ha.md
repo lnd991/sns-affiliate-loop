@@ -7,7 +7,10 @@ translation_key: mail-delivery-checklist
 lang: ha
 permalink: /ha/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-168.svg
+image: /assets/img/post-168.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 A lokacin bayar da bayanai a aikin gida ko aikin gefe, za a iya isar wa masu karatu ko abokan ciniki da bayanai ta imel. Kafin amfani da isar da imel, yana da muhimmanci a duba hanyar samun jerin masu karɓa da yadda ake samun yarda, da matakan daina karɓa. Don tsara bayar da bayanai, duba Yadda ake tallata abun ciki, kuma don rubuta hulɗa da abokin ciniki, duba Hulɗa da abokin ciniki a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

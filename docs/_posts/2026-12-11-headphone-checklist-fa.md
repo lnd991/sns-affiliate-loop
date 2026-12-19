@@ -7,7 +7,10 @@ translation_key: headphone-checklist
 lang: fa
 permalink: /fa/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-249.svg
+image: /assets/img/post-249.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که در جلسات وب یا پخش موسیقی صدا می‌شنویم، ممکن است راه‌اندازی هدفون را در نظر بگیریم. پیش از انتخاب، مهم است روش استفاده و دستگاه سازگار را بررسی کنیم. بررسی محل قرارگیری را بررسی پیش از راه‌اندازی پایه هدفون و روش پخش صدا را بررسی پیش از راه‌اندازی بلندگوی کامپیوتر نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

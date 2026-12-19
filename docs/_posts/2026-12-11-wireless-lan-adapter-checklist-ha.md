@@ -7,7 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: ha
 permalink: /ha/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svg
+image: /assets/img/post-396.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa'ad da kake son haɗa kwamfutar tebur ko tsohuwar kwamfutar ɗaukar nauyi zuwa maras waya, na'urar LAN maras waya za ta ba ka damar haɗa wa ba tare da ƙara wayoyi ba. Ko za a iya amfani da na'urar ko a'a ya dogara ne ko ma'aunin da ya dace da wurin sakawa sun dace da na'urarka. Don saitin ɓangaren na'urar sadarwa, duba Abubuwan da za a duba kafin saya na na'urar Wi-Fi mai ɗaukuwa, kuma don tsara wayoyi, duba Abubuwan da za a duba kafin saya na igiyar LAN. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

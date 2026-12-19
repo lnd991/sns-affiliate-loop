@@ -7,7 +7,10 @@ translation_key: desk-drawer-stuck
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/desk-drawer-stuck/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53015.svg
+image: /assets/img/post-53015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 抽屉卡住时，突然用力拉是反效果。很多时候只是里面塞了东西，原因也可能是滑轨的污垢或松动的螺丝。在能打开的范围内先确认内容物，按不勉强的顺序排查原因。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: mobile-data-usage-check
 lang: ko
 permalink: /ko/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svg
+image: /assets/img/post-55011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 스마트폰에서 통신량이 늘었는지는 감각이 아니라 단말의 표시로 확인할 수 있습니다. 다만 단말의 집계와 통신 사업자의 집계는 측정 방법이 다르므로, 양쪽을 비교해 볼 필요가 있습니다. 합계, 기간, 앱별, 사업자 표시 순으로 확인합니다.

@@ -7,7 +7,10 @@ translation_key: qualification-learning-habit
 lang: ne
 permalink: /ne/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-182.svg
+image: /assets/img/post-182.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 योग्यता प्राप्ति लक्ष्य राख्ने अवस्थामा, कुन योग्यता लक्ष्य बनाउने र सिकाइ जारी राख्ने समय कसरी मिलाउने भनेर पहिले निर्धारण गर्नु जरुरी छ। आवेदन दिनुअघि, सिकाइको लक्ष्य र खर्च सर्त, रद्द गर्ने क्रम जाँचेर राख्नुहोस्। प्राविधिक विषयको कक्षाका लागि घरबाट गर्ने प्राविधिक कक्षाको सिकाइसम्बन्धी लेख, सिकाइ योजना बनाउने कुराका लागि घरबाट काम गर्दाको सिकाइ योजनासम्बन्धी लेख पनि सहयोगी हुन्छ।

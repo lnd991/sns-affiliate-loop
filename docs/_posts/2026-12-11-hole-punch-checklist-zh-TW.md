@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 為了將文件裝訂進檔案夾，有時需要打孔。打孔機的孔洞位置與可打張數是否符合文件需求，會影響打孔是否整齊。裝訂工具可參考環狀檔案夾的導入前確認，彙整打孔文件的方法可參考活頁夾的導入前確認。

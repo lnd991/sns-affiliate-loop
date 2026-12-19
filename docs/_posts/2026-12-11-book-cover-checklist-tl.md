@@ -7,7 +7,10 @@ translation_key: book-cover-checklist
 lang: tl
 permalink: /tl/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-416.svg
+image: /assets/img/post-416.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag nais protektahan ang pabalat ng mga librong dala-dala, mas hindi nasisira ang libro kung may book cover. Nagbabago ang kadalian ng pagkabit ayon sa pagkakatugma ng laki ng babalutan na libro at ang sukat ng cover. Para sa paraan ng pagbabasa nang nakatayo ang libro, tingnan din ang [Mga kailangang tingnan bago bumili ng book stand](/sns-affiliate-loop/tl/2026/12/11/book-stand-checklist/), at para sa pagmamarka ng binabasang bahagi, ang mga kailangang tingnan bago bumili ng page marker.

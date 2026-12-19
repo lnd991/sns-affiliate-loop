@@ -7,7 +7,10 @@ translation_key: magnetic-clip-checklist
 lang: tl
 permalink: /tl/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-326.svg
+image: /assets/img/post-326.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang magnet clip ay ginagamit sa pamamagitan ng pag-ipit sa mga dokumento o maliliit na bagay at pagdikit sa ibabaw na bakal. Bago pumili, mas madaling pumili kung titingnan muna ang kapal ng bagay na iikakabit at kung bakal ang ibabaw na didikitan. Para sa paraan ng pagdikit gamit ang magnet lamang, maaari ring tingnan ang [pagsusuri bago gumamit ng magnet](/sns-affiliate-loop/tl/2026/12/11/magnet-checklist/); para sa paraan ng pag-ipit lamang, ang pagsusuri bago gumamit ng binder clip.

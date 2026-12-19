@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在居家工作與副業的居家作業中，與團隊成員及客戶的遠端協作非常重要。本文提案團隊協作的進行方式。本繁體中文版不包含日文版的聯盟行銷連結。

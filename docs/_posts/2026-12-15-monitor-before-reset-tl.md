@@ -7,7 +7,10 @@ translation_key: monitor-before-reset
 lang: tl
 permalink: /tl/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56014.svg
+image: /assets/img/post-56014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag hindi maayos ang takbo ng monitor, maaaring isipin na "magiging maayos kapag i-initialize ang mga setting". Ngunit ang initialization ay hindi operasyon ng pagbabalik, kundi operasyon ng pagpapalit sa halaga ng pagkatapos gawa sa pabrika. Magbabago nang magkasanib ang liwanag, kulay, pagpalit ng input, at pati ang setting para sa gaming. Kapag may sanhi ang sintomas sa iba, tataas lamang ang trabaho ng muling pagtatakda ng setting. Dito, iniaayos ang mga kumpirmahing gustong tapusin bago ang reset.

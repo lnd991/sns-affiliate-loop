@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 邊替換邊使用筆記本，會更容易調整順序或重寫。活頁紙翻頁的手感，會因孔距是否與裝訂夾具相符而不同。筆記本整體的選擇可參考筆記本的選購前確認，書寫用的筆可參考原子筆的選購前確認。

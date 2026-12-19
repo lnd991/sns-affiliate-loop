@@ -7,7 +7,10 @@ translation_key: iteration-067-home-desk-checklist
 lang: sw
 permalink: /sw/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Tofauti na ofisini ya kampuni, mazingira ya meza nyumbani unaweza kuyamuamua mwenyewe. Kinyume chake, hakuna yeyote anayekagua. Mwongozo wa Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Usimamizi wa Afya ya Kazi kwa Kazi ya Taasisi za Habari" unaonyesha mtazamo wa mazingira na mbinu ya kazi ya kompyuta. Kabla ya kubadilisha kiti au meza, angalia mazingira yaliyopo kwa vipengele 6. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -7,7 +7,10 @@ translation_key: virtual-office-address-checklist
 lang: ko
 permalink: /ko/2026/12/11/virtual-office-address-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-166.svg"
+image: "/assets/img/post-166.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 재택근무로 일하다 보면 집 주소를 거래처에 알리는 것을 망설이게 되는 경우가 있습니다. 버추얼 오피스는 주소 표기나 우편물 수령에 사용되지만, 신청하기 전에 이용할 수 있는 범위를 확인해두는 것이 중요합니다. 회의실 이용은 렌탈 오피스와 대여 회의실 이용 전 확인 글을, 고객 대응 기록은 재택근무의 클라이언트 대응 글도 참고하세요.

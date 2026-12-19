@@ -7,7 +7,10 @@ translation_key: iteration-105-home-office-peripherals
 lang: fa
 permalink: /fa/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-105.svg
+image: /assets/img/post-105.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 با افزایش دستگاه‌های جانبی مانند ماوس، صفحه‌کلید، درایو خارجی و دوربین، تعداد کابل‌ها هم بیشتر می‌شود. با استفاده از USB hub می‌توان اتصال‌ها را یکجا جمع کرد، اما انتخاب نادرست می‌تواند مشکلاتی مانند سرعت پایین یا عدم شارژ ایجاد کند. در اینجا مراحل ساماندهی و نکات بررسی hub را مرور می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

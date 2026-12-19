@@ -7,7 +7,10 @@ translation_key: correction-tape-checklist
 lang: ne
 permalink: /ne/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-384.svg
+image: /assets/img/post-384.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 गलत लेखिएको अक्षर मेटाउँदा करेक्सन टेप सुकाउन नपरी मिलाउन मिल्ने विशेषता हो। टेपको चौडाइ मिलाउने दायरासँग मिल्छ कि भन्नेले बाहिर निस्कने फरक पर्छ। इन्कले मिलाउने तरिकाका लागि [करेक्सन फ्लुइड किन्नुअघिको जाँच — लगाउने तरिका र सुकाउने तरिकाको जाँच](/sns-affiliate-loop/ne/2026/12/11/correction-fluid-checklist/), लेख्ने औजारका लागि बलपेन किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

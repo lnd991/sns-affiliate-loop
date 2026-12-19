@@ -7,7 +7,10 @@ translation_key: laptop-battery-swelling
 lang: ne
 permalink: /ne/2026/12/15/laptop-battery-swelling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56019.svg
+image: /assets/img/post-56019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 नोटबुक-PC को तलको-सतह उठ्ने, टच-प्याड-वरपर उठेको जस्तो, ब्याट्रीको फुलेको शङ्का भएको बेला, प्रयोग निरन्तरता दिनुअघि प्रयोग रोक्नु सुरक्षित हुन्छ। बलियो थिच्ने वा जबरजस्ती खोल्ने खतरनाक हुने हुँदा, निर्माताको आधिकारिक जानकारी अनुसार सम्हाल्नुहोस्। यो लेखमा, पहिले लिनुपर्ने चाल क्रमशः सङ्गठित गरिएको छ।

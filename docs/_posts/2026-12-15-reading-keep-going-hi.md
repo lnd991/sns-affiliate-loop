@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: hi
 permalink: /hi/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढ़ना, शुरू करने से जारी रखना कठिन आदत है। व्यस्त सप्ताह में जमाकर न पढ़ सकें, तो उसी रूप में किताब से दूर हो जाते हैं। जारी रखने के लिए ज़रूरी जोश नहीं, व्यस्त दिन में भी निभाए जाने वाला छोटा ढाँचा है। यहाँ, पढ़ने की मात्रा·समय·रिकॉर्ड छोटा रखने की युक्ति व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: electronic-dictionary-checklist
 lang: fa
 permalink: /fa/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-224.svg
+image: /assets/img/post-224.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که برای یادگیری یا کار کلمات را جست‌وجو می‌کنیم، ممکن است راه‌اندازی فرهنگ لغت الکترونیکی را در نظر بگیریم. پیش از انتخاب، مهم است محدوده کلمات جست‌وجو و محل قرارگیری را بررسی کنیم. برای روش پیشبرد یادگیری، عادت یادگیری کار و کار دوم خانگی و برای مرتب کردن محیط قرار دادن، بررسی پیش از راه‌اندازی پایه کتاب را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

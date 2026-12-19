@@ -7,7 +7,10 @@ translation_key: screen-flicker-checklist
 lang: ha
 permalink: /ha/2026/12/13/screen-flicker-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1216.svg
+image: /assets/img/post-1216.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ciwon fuskar allo bai lallai ya zama lalacewar fuskar allo ba. Akwai dalilai da dama, kamar haɗin igiya, saitunan, zagayowar haske, da tasirin software. Za mu ware su ɗaya bayan ɗaya. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

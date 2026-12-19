@@ -7,7 +7,10 @@ translation_key: rental-space-checklist
 lang: ko
 permalink: /ko/2026/12/11/rental-space-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-179.svg"
+image: "/assets/img/post-179.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 작은 모임이나 미팅의 장소로, 렌탈 스페이스를 이용하는 경우가 있습니다. 예약하기 전에 인원이나 이용 시간, 설비를 확인해 두면, 당일의 준비가 진행하기 쉬워집니다. 회의실의 이용은 [렌탈 오피스와 대여 회의실 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/rental-office-meeting-checklist/) 글에서, 주소 관련의 준비는 가상 오피스 이용 전 확인 글도 참고하세요.

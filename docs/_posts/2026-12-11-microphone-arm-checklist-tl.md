@@ -7,7 +7,10 @@ translation_key: microphone-arm-checklist
 lang: tl
 permalink: /tl/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-261.svg
+image: /assets/img/post-261.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag inilalagay ang microphone sa ibabaw ng mesa, maaaring isaalang-alang ang paggamit ng microphone arm. Bago pumili, mahalagang tiyakin ang lugar ng pag-install at ang sinusuportahang microphone. Para sa pagsusuri ng mismong microphone, maaari ring tingnan ang pagsusuri bago gumamit ng PC microphone, at para sa pagsusuri ng kabuuang audio, ang pagsusuri ng audio sa web meeting.

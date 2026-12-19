@@ -7,7 +7,10 @@ translation_key: ai-image-free-tier
 lang: tr
 permalink: /tr/2026/12/15/ai-image-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52192.svg
+image: /assets/img/post-52192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ görsel üretiminde "ücretsiz kullanılabilir" ifadesi dilediğiniz kadar görseli özgürce üretebileceğiniz anlamına gelmez. Ücretsiz planda görsel üretme ve düzenleme kullanılabilir; ancak kullanılabilen model ve sayı üst sınıra sahiptir, koşullar da hesaba ve bölgeye göre değişir. Burada resmî sayfalarda kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma maddelerini ve limite ulaşmadan önce yapılabilecekleri düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

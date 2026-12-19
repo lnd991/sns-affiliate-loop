@@ -7,7 +7,10 @@ translation_key: lan-tester-checklist
 lang: fa
 permalink: /fa/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-257.svg
+image: /assets/img/post-257.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که اتصال کابل LAN را بررسی می‌کنیم، ممکن است راه‌اندازی تستر LAN را در نظر بگیریم. پیش از انتخاب، مهم است محدوده کابل بررسی‌شونده و روش اتصال را بررسی کنیم. برای آماده‌سازی کابل، بررسی پیش از راه‌اندازی کابل LAN و برای مرتب‌سازی مربوط به اتصال، بررسی پیش از راه‌اندازی سوئیچینگ هاب را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

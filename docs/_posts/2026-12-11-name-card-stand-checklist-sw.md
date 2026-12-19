@@ -7,7 +7,10 @@ translation_key: name-card-stand-checklist
 lang: sw
 permalink: /sw/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-342.svg
+image: /assets/img/post-342.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Stendi ya kadi ya jina, kadi ya jina huwekwa ili kuwa imara, hivyo awali uzito na ukubwa wa kadi ya jina kipimwe ili kuchagua kwa urahisi. Upana wa mlango wa kuweka kama una nafasi, pembe ya kusoma kutoka kwenye eneo la kukaa au kusimama kulinganishwa na maelezo. Uthibitisho upande wa kuhifadhi kadi za biashara, [uthibitisho kabla ya kuingiza folda ya kadi ya biashara](/sns-affiliate-loop/sw/2026/12/11/business-card-folder-checklist/), stendi ya kadi, [uthibitisho kabla ya kuingiza stendi ya kadi](/sns-affiliate-loop/sw/2026/12/11/card-stand-checklist/) pia zimepangwa pamoja. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

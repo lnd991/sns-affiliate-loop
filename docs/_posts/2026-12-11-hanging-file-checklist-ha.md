@@ -7,7 +7,10 @@ translation_key: hanging-file-checklist
 lang: ha
 permalink: /ha/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-343.svg
+image: /assets/img/post-343.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Fail na rataye ajiyewa ce da ake rataye takardu a cikin almaroso ta amfani da tab. Kafin ka saya, tabbatar da wurin da tab zai kasance da kuma ko relo na ratayen ya dace da almarosonka, hakan zai hana ka yin canji daga baya. Game da hanyar ajiye takardu a tsaye, duba bayanin da za a duba kafin sayan akwatin fail, kuma game da hanyar raba cikin almaroso, duba bayanin da za a duba kafin sayan rabon almaroso. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

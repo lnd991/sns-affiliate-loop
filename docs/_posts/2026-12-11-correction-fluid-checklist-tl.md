@@ -7,7 +7,10 @@ translation_key: correction-fluid-checklist
 lang: tl
 permalink: /tl/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-385.svg
+image: /assets/img/post-385.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag pinapahiran at binubura ang maling nasulat, angkop din sa makitid na lugar ang correction fluid. Kung maaga nang napagpapasyahan ang paraan ng pagpahid at pagpapatuyo, mas hindi humuhulas ang tinta kapag magsusulat muli sa ibabaw. Para sa paraan ng pag-ayos gamit ang tape, makatutulong ang [mga kailangang tingnan bago gumamit ng correction tape](/sns-affiliate-loop/tl/2026/12/11/correction-tape-checklist/), at para sa kasangkapang pangsulat, ang mga kailangang tingnan bago gumamit ng ballpen.

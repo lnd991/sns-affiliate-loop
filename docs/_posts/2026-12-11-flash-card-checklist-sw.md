@@ -7,7 +7,10 @@ translation_key: flash-card-checklist
 lang: sw
 permalink: /sw/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-274.svg
+image: /assets/img/post-274.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Elimu inaweza kutumia kadi ya kukumbusha. Kabla ya kuchagua, eneo la kukumbusha na njia ya kuhifadhi kuhubiriwe. Njia za kutafuta, [uthibitisho kabla ya kuingiza kamusi ya electroniki](/sns-affiliate-loop/sw/2026/12/11/electronic-dictionary-checklist/), [uthibitisho kabla ya kuingiza bodi ya haita ya meza](/sns-affiliate-loop/sw/2026/12/11/desk-whiteboard-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: th
 permalink: /th/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-188.svg
+image: /assets/img/post-188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 เมื่อใช้สมาร์ทโฟนในการประชุมออนไลน์หรือถ่ายภาพ อาจพิจารณาใช้ขาตั้ง ก่อนวาง สิ่งสำคัญคือตรวจสอบชนิดวิธีวางและการเดินสายชาร์จไว้ล่วงหน้า สำหรับวิธีเลือกกล้อง ดูบทความเว็บแคมในการทำงานที่บ้าน และการตรวจเสียง ดูบทความการตรวจเสียงในการประชุมออนไลน์ด้วย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

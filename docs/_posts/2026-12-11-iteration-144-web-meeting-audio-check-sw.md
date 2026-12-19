@@ -7,7 +7,10 @@ translation_key: iteration-144-web-meeting-audio-check
 lang: sw
 permalink: /sw/2026/12/11/iteration-144-web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-144.svg
+image: /assets/img/post-144.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mkutano mtandaoni wakati "haikusikiki" unapohisi, sababu inaweza kuwa kwenye mazingira ya sauti ya mwenyewe, au upande wa mwenye kando au mtandao. Kabla ya kubadilisha vifaa bila mpangilio, sababu kugawanya nne kwa mpangilio, kisha uthibitishwe, sehemu iliyohitaji urekebisho itaonekana. Hapa, mipangilio ya kugawanya kabla ya mkutano na wakati wa mkutano zimepangwa.

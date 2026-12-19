@@ -7,7 +7,10 @@ translation_key: reading-record
 lang: ko
 permalink: /ko/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svg
+image: /assets/img/post-52115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 독서 기록은 감상을 길게 쓰려고 할수록 이어지지 않습니다. 다 읽은 뒤에 「무엇이 적혀 있었는지」 떠올리지 못해 같은 책을 다시 처음부터 펴는 것이라면, 필요한 것은 상세한 요약이 아니라 미래의 자신을 위한 짧은 단서입니다. 여기서는 1권당 1장의 메모를 무리 없이 남기고, 나중에 쓸 수 있는 형태로 만드는 절차를 정리합니다.

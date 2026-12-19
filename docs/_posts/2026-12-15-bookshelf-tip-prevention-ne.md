@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 lang: ne
 permalink: /ne/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54018.svg
+image: /assets/img/post-54018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किताबको ताक उचाइ हुने र भित्रको सामग्री भारी हुने भएकाले, पल्टिँदाको असर ठूलो हुन्छ। दैनिक जीवनको सानो हल्लाले पनि, र भारी किताब माथिल्लो तहतिर लगाउने राख्ने तरिकाले पनि, पल्टिने सुरुवात हुन्छ। स्थापना-ठाउँ, थाँती मिलाउने तरिका, जडान गर्नुपर्ने-नपर्ने, भूकम्पपछिको जाँचको क्रममा पुष्टि गर्नुहोस्। जडानको काम आफै गर्दा, भवनको संरचना र निर्माताको निर्देशन पालना गर्नु पूर्वसर्त हो।

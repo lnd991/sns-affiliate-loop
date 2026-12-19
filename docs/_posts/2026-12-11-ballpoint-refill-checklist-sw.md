@@ -7,7 +7,10 @@ translation_key: ballpoint-refill-checklist
 lang: sw
 permalink: /sw/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-388.svg
+image: /assets/img/post-388.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Wakati unakwisha kuandika na ink iwe nyeupe, kuna njia ya kubadilisha chini pekee bila kubadilisha chombo. Chini ya kubadilisha, modelo ya chombo na urefu wa chini inalinganishwa, hivyo huchangia kama itaingia vizuri. Uchaguzi wa chombo, [uthibitisho kabla ya kuingiza kalamu ya bobo](/sns-affiliate-loop/sw/2026/12/11/ballpoint-pen-checklist/), ongezeko la ink, [uthibitisho kabla ya kuingiza ink ya kalamu ya zungu](/sns-affiliate-loop/sw/2026/12/11/fountain-pen-ink-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

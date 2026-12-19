@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 想在文件或筆記邊緣加上標記、縮短尋找時間時，索引標籤會是選項之一。購買前，先寫出要在哪些頁面或文件加上標題，以及標籤要貼的位置，會比較容易挑選。整理文件前的確認可參考透明資料夾的導入前確認，裝訂後文件的整理可參考活頁夾的導入前確認。為了減少貼上後又撕下的麻煩，位置建議先在紙上畫一次確認。

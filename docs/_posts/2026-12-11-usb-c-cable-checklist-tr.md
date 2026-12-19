@@ -7,7 +7,10 @@ translation_key: usb-c-cable-checklist
 lang: tr
 permalink: /tr/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-194.svg
+image: /assets/img/post-194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Cihaz bağlama ve şarj işinde USB-C kablosunun uzunluğu ve konektörün yönü kullanım kolaylığını etkiler. Seçmeden önce kullanılacak cihaz ile yerleştirme yeri arasındaki mesafeyi kontrol etmek önemlidir. Bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına, şarj cihazının kontrolü için [USB-C şarj cihazı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-charger-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

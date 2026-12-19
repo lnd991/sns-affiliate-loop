@@ -7,7 +7,10 @@ translation_key: chair-armrest-adjust
 lang: hi
 permalink: /hi/2026/12/15/chair-armrest-adjust/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53014.svg
+image: /assets/img/post-53014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 आर्मरेस्ट बाँह रखने की जगह है, लेकिन बहुत ऊँचा हो तो कंधा उठ जाता है, बहुत नीचा हो तो काम नहीं आता। कुर्सी की सीट की ऊँचाई और डेस्क की ऊँचाई से संबंध में समायोजित करें, और वास्तव में बैठकर बाँह रखने पर बल ढीला होता है या से निर्णय करें। संख्या से मिलाने की तुलना, बैठने की संवेदना से जाँचना व्यावहारिक है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

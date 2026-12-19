@@ -7,7 +7,10 @@ translation_key: iteration-117-home-office-focus
 lang: vi
 permalink: /vi/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-117.svg
+image: /assets/img/post-117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Do chuyển sang làm việc tại nhà, sự kìm giữ sự tập trung bởi môi trường vật lý như khi ở văn phòng không còn. Tuy nhiên, tương ứng với điều đó, việc tự bản thân kiểm soát sự tập trung trở nên quan trọng hơn. Đề xuất xây dựng môi trường và thói quen để nâng sự tập trung, ngăn đa nhiệm.

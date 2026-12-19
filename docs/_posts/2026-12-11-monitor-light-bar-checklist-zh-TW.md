@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 選購安裝在螢幕上方的掛燈時，先確認設置位置與亮度調整是很重要的。安裝前，先確認與螢幕的搭配及電源取得方式。整體照明的配置可參考在家工作的照明，腳部環境可參考腳踏墊的選購前確認。

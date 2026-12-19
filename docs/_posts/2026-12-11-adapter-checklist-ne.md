@@ -7,7 +7,10 @@ translation_key: adapter-checklist
 lang: ne
 permalink: /ne/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-278.svg
+image: /assets/img/post-278.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 पसाल वा सहायक यन्त्र जडान गर्नुपर्ने अवस्थामा रूपान्तरण एडाप्टर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि जडान गर्ने टर्मिनलको प्रकार र मिल्ने यन्त्र जाँचीराख्नु जरुरी छ। जडानसम्बन्धी जाँचका लागि युएसबी-सी हब किन्नुअघिको जाँच, तस्बर जडानका लागि एचडीएमआई केबल किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

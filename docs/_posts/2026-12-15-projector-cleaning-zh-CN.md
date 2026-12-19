@@ -7,7 +7,10 @@ translation_key: projector-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svg
+image: /assets/img/post-52208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 投影仪的镜头或进气口沾上灰尘，影像就会模糊，本体也容易积热。另一方面，镜头很娇贵，擦拭方法不对就会留下伤痕。厂商的指引中，能用什么、要避开什么都按机型示明。在凭想当然清扫之前，先确认说明书的步骤。放置场所与连接的确认汇总在《投影仪引入前确认》中。本简体中文版不包含日文版的联盟营销链接。

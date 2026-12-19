@@ -7,7 +7,10 @@ translation_key: consumption-tax-taxable-status-checklist
 lang: ha
 permalink: /ha/2026/12/13/consumption-tax-taxable-status-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1210.svg
+image: /assets/img/post-1210.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Harajin amfani yana canzawa ba kawai bisa kudaden shiga ba, har ma bisa buƙatar abokin kasuwanci, rajistar rasit, kudaden shigar shekarar da ta wuce, da sauransu. Kowace shekara duba sharuɗɗa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

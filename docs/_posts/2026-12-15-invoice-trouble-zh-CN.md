@@ -7,7 +7,10 @@ translation_key: invoice-trouble
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/invoice-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52145.svg
+image: /assets/img/post-52145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 发票周围的纠纷，原因不一定只有一个。“发票没有收到”“过了支付期限也没有入账”“被告知金额对不上”，症状不同，确认的地方与联络的顺序就变。在慌忙重做或反复催促之前，把症状分开，记录事实。本简体中文版不包含日文版的联盟营销链接。

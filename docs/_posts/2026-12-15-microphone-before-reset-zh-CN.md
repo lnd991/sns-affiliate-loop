@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 麦克风状态不好时，"初始化设置"看起来是手快的解决办法。但初始化不是恢复原样的操作，而是替换为默认值的操作。输入设备、音量、每个应用的许可、声音增强都会变，也有没修好却只失去设置的情况。从Microsoft和Google的官方支持整理初始化之前想完成的确认。本简体中文版不包含日文版的联盟营销链接。

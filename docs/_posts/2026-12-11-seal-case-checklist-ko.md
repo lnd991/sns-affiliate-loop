@@ -7,7 +7,10 @@ translation_key: seal-case-checklist
 lang: ko
 permalink: /ko/2026/12/11/seal-case-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-299.svg"
+image: "/assets/img/post-299.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 인장을 보관할 때 인장 케이스 도입을 검토하는 경우가 있습니다. 선택하기 전에 보관할 인장의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 서류를 모으는 방법은 스테이플러 도입 전 확인 글을, 서류를 철하는 방법은 바인더 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: smartphone-charging-slow
 lang: th
 permalink: /th/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53010.svg
+image: /assets/img/post-53010.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อการชาร์จใช้เวลานานกว่าเดิม อาจเกี่ยวข้องกับการจับคู่สายกับที่ชาร์จ แหล่งจ่ายไฟที่เชื่อมต่อ และอุณหภูมิของตัวเครื่อง ก่อนจะซื้อที่ชาร์จใหม่ ให้เปลี่ยนการจับคู่ที่มีอยู่แล้วเทียบกันดู ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

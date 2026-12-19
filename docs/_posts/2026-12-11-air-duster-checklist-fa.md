@@ -7,7 +7,10 @@ translation_key: air-duster-checklist
 lang: fa
 permalink: /fa/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-359.svg
+image: /assets/img/post-359.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 فاصله کلیدها یا سوراخ‌های تهویه گرد و غبار انباشته، تمیز کردن فقط سخت می‌شود. اسپری هوا، محدوده وزش و جهت نازل را بگذارید، اطراف پراکنده سخت می‌شود. مدیریت کیبورد در تأیید قبل از راه‌اندازی کاور کیبورد، تمیزکاری اطراف میز در تأیید قبل از راه‌اندازی تمیزکننده نمایشگر هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

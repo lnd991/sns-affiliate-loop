@@ -7,7 +7,10 @@ translation_key: iteration-104-home-office-productivity
 lang: th
 permalink: /th/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-104.svg
+image: /assets/img/post-104.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ในงานที่บ้าน เส้นแบ่งระหว่างเริ่มงานกับเลิกงานมักไม่ชัด ถ้ากำหนดวิธีเริ่มและวิธีจบงานไว้ การสลับเข้าสู่สมาธิก็ง่ายขึ้น และลดเวลาที่ทำงานลากยาวได้ ที่นี่สรุปนิสัยที่ทำต่อได้โดยไม่ฝืน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

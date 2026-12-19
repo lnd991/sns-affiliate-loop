@@ -7,7 +7,10 @@ translation_key: monitor-arm-layout
 lang: vi
 permalink: /vi/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52044.svg
+image: /assets/img/post-52044.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Đã gắn tay nâng màn hình nhưng màn hình quá cao, quá gần, hay khi động cánh tay thì dây bị kéo. Trong trường hợp đó, trước khi mua tay nâng mới, hãy xem lại vị trí đặt theo thứ tự. Chuẩn không phải vùng di chuyển của tay nâng, mà là vị trí ngồi của mình và cách nhìn màn hình.

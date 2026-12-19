@@ -7,7 +7,10 @@ translation_key: wifi-repeater-checklist
 lang: tr
 permalink: /tr/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-282.svg
+image: /assets/img/post-282.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Evde veya işyerinde kablosuz iletişim kapsamını gözden geçireceğinizde Wi-Fi tekrarlayıcı kullanmayı düşünebilirsiniz. Seçmeden önce konumu ile bağlanacak cihazları kontrol etmek önemlidir. Ayrıca mesh Wi-Fi kullanmadan önce kontrol ve mobil Wi-Fi yönlendirici kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

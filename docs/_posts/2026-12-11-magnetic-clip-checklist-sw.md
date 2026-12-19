@@ -7,7 +7,10 @@ translation_key: magnetic-clip-checklist
 lang: sw
 permalink: /sw/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-326.svg
+image: /assets/img/post-326.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Klipu ya maginetti, nyaraka au vitu vidogo hukamata na kugawanywa kwenye uso wa chuma. Kabla ya kuchagua, uzito wa vitu vinavyokamwa na kama eneo la kukamba ni chuma kuhubiriwe ili kuchagua kwa urahisi. Maginetti pekee, [uthibitisho kabla ya kuingiza maginetti](/sns-affiliate-loop/sw/2026/12/11/magnet-checklist/), kukamata pekee, [uthibitisho kabla ya kuingiza klipu ya kubeba](/sns-affiliate-loop/sw/2026/12/11/binder-clip-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: tl
 permalink: /tl/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag biglang maliit na ang itsura ng screen o magaspang na ang mga titik, nag-aalala na ito ay sira ang monitor. Sa katotohanan, marami ang mga dahilan tulad ng pagbabago ng setting ng resolution, pagbabago lamang ng scale, o paglipat ng koneksyon o input. Kumpirmahin sa pagkakasunod na madaling maayos.

@@ -7,7 +7,10 @@ translation_key: audio-interface-checklist
 lang: sw
 permalink: /sw/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-430.svg
+image: /assets/img/post-430.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kabla ya kununua kiolesura cha sauti, kwanza andika nini kinachounganishwa. Mike na vini vya sauti vinounganishwa kwenye mstari wa kuingiza, sauti na skimu kwenye mstari wa kutoka, kwa mpangilio wa idadi na umbo ya mstari zinazotoweka uhubiriwe. Msingi wa kuingiza, uthibitisho kabla ya kuingiza mike ya PC, uthibitisho kwa skimu, [uthibitisho kabla ya kuingiza skimu](/sns-affiliate-loop/sw/2026/12/11/earphone-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

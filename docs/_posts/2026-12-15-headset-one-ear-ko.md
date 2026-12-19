@@ -7,7 +7,10 @@ translation_key: headset-one-ear
 lang: ko
 permalink: /ko/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-52003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 헤드폰의 한쪽만 소리가 들리지 않을 때, 케이블의 단선을 먼저 의심하기 쉽지만, 플러그의 반쯤 꽂힘이나 좌우 밸런스의 설정에서도 같은 증상이 됩니다. Bluetooth에서는 한 채널만 재생되는 문제도 보고되어 있습니다. 부담이 적은 순서로 확인합니다.

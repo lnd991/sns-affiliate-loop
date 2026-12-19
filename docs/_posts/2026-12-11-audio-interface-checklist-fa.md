@@ -7,7 +7,10 @@ translation_key: audio-interface-checklist
 lang: fa
 permalink: /fa/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-430.svg
+image: /assets/img/post-430.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 اینترفیس صوتی خرید قبل، اول چه را می‌کنید بنویسید. میکروفون یا ساز به ترمینال ورودی، اسپیکر یا هedst به ترمینال خروجی اتصال، ترمینال تعداد و شکل که کافی را تأیید، انتخاب راحت می‌شود. پایه ورودی در تأیید قبل از راه‌اندازی ميكروفون PC، تأیید گوش در تأیید قبل از راه‌اندازی ایرفون هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

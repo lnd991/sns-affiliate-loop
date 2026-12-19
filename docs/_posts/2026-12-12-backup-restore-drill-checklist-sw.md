@@ -7,7 +7,10 @@ translation_key: backup-restore-drill-checklist
 lang: sw
 permalink: /sw/2026/12/12/backup-restore-drill-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-452.svg
+image: /assets/img/post-452.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kuwa na mpangilio wa beti ni tofauti na kuweza kurudi kwenye data zinazohitajika. Katika mazoezi ya uokoaji, data za sasa haziharibiwi; zinarudishwa mahali pengine, faili kufunguliwa, na maudhui pamoja na ruhusa vinathibitishwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

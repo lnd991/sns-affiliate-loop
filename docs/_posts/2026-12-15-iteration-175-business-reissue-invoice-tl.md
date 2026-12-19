@@ -7,7 +7,10 @@ translation_key: iteration-175-business-reissue-invoice
 lang: tl
 permalink: /tl/2026/12/15/business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51031.svg
+image: /assets/img/post-51031.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag dumating ang pakikipag-ugnayan na "nawala ang invoice noong nakaraang buwan kaya nais muling i-isyu", kapag muling ginawa at ipinadala ang parehong nilalaman nang ganyan lang, maaaring maging pangunahing sanhi ng dobleng pagtatala sa pagtutugma ng bayad o sa proseso ng consumption tax. Ang muling pag-isyu ay gawain ng pagtutugma ng orihinal na invoice at ang kahilingan, at ng pagtatala para hindi dobleng maproseso ang parehong singil. Iniaayos ang pagkakasunod mula sa pagtanggap ng kahilingan hanggang sa pagpapadala.

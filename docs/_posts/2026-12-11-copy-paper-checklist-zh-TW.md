@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 用於印刷或筆記的紙，先決定用途會更容易挑選。影印紙會因使用場合與紙張厚度是否相符，而影響透印與卡紙的容易程度。印刷設備的確認可參考印表機的購買前確認，書寫用紙的選擇可參考筆記本的購買前確認。

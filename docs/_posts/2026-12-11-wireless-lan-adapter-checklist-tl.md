@@ -7,7 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: tl
 permalink: /tl/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svg
+image: /assets/img/post-396.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gusto ikonekta sa wireless ang desktop PC o lumang laptop, kapag may wireless LAN adapter, makakakonekta nang hindi nadadagdagan ang mga kable. Sa adapter, nagbabago kung magagamit ba ito ayon sa tugma ng sinusuportahang standard at ng lugar ng pagkakasaksak sa kagamitan. Para sa setting sa bahagi ng router, makatutulong ang pagsusuri bago gumamit ng mobile Wi-Fi router, at para sa pagsasaayos ng mga kable, ang pagsusuri bago gumamit ng LAN cable.

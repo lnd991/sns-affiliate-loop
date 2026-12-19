@@ -7,7 +7,10 @@ translation_key: iteration-106-home-office-posture
 lang: fa
 permalink: /fa/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-106.svg
+image: /assets/img/post-106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در کار خانگی اگر کتف سنگین یا کمر درد ادامه، причина ترکیب ارتفاع میز و صندلی ممکن است. قبل از خرید ابزار، ارتفاع صندلی، ارتفاع میز، موقعیت نمایشگر، نحوه گذاشتن کف دست را به ترتیب تأیید کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: sw
 permalink: /sw/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-188.svg
+image: /assets/img/post-188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mkutano mtandaoni au uchunguzi kwa simu inapotumika, stendi inaweza kuingizwa. Kabla ya kuweka, aina za njia ya kuweka na mipangilio ya kamba za kuchaji kuhubiriwe. Uchaguzi wa kamera, [kamera mtandaoni ya kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-092-home-office-webcam/), uthibitisho wa sauti, [uthibitisho wa sauti ya mkutano mtandaoni](/sns-affiliate-loop/sw/2026/12/11/iteration-144-web-meeting-audio-check/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

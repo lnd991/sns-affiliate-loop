@@ -7,7 +7,10 @@ translation_key: bookshelf-checklist
 lang: ne
 permalink: /ne/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-283.svg
+image: /assets/img/post-283.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किताब एकैठो पारेर राख्नुपर्ने अवस्थामा किताबको ताक प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि राख्ने किताबको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। किताब उभ्याउने औजारका लागि [बुक एन्ड किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/bookend-checklist/), कागजात उभ्याएर राख्ने भण्डारणका लागि फाइल स्ट्यान्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

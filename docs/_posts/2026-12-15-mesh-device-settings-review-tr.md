@@ -7,7 +7,10 @@ translation_key: mesh-device-settings-review
 lang: tr
 permalink: /tr/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svg
+image: /assets/img/post-52226.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mesh Wi-Fi, birden çok donanımın tek bir ağ gibi çalıştığı bir düzendir. Düğüm sayısını artırdığınızda, taşınma ya da eşya yerlerini değiştirmeyle koyma yerleri değiştiğinde, aygıt yazılımı güncellendiğinde ayarlar fark etmeden «bugünkü eve» uymaz hale gelir. Gözden geçirmenin amacı hepsini sıfırlamak değil bugünkü durumu koruyarak işlemez hale gelen ve riskli ayarları tek tek düzeltmektir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

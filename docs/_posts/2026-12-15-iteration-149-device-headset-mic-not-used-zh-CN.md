@@ -7,7 +7,10 @@ translation_key: iteration-149-device-headset-mic-not-used
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/iteration-149-device-headset-mic-not-used/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51005.svg
+image: /assets/img/post-51005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 明明戴着耳麦，声音却传不过去时，原因未必是设备故障。多数情况是选中了别的麦克风、权限没有被允许、静音还留着其中的一个。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。

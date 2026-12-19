@@ -7,7 +7,10 @@ translation_key: under-desk-storage-checklist
 lang: tl
 permalink: /tl/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-427.svg
+image: /assets/img/post-427.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang ilalim ng desk ay lugar na madalas magtapat ang galaw ng upuan at ng tuhod sa pagbukas-pagsara ng drawer. Bago ilagay ang storage, kapag sinusukat muna ang puwang sa loob ng mga binti ng mesa at kung gaano kalayo lalabas sa harap kapag hinila ang drawer, hindi na malilito sa lugar ng paglalagyan. Para sa pag-aayos sa loob ng drawer, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng drawer organizer, at para sa pagsasama-sama ng mga kable, ang mga kailangang tingnan bago gumamit ng cable tray.

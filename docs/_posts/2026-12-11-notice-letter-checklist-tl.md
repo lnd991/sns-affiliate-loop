@@ -7,7 +7,10 @@ translation_key: notice-letter-checklist
 lang: tl
 permalink: /tl/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-415.svg
+image: /assets/img/post-415.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagpapadala ng abiso sa pagtitipon o proseso, nakasalalay sa kung malinaw ang petsa at oras at ang paroroonan ng sagot ang galaw ng tatanggap. Kapag napasyahan ang pagkakasunud-sunod ng isusulat sa notice letter, kaunti lang ang maiwang kulang. Para sa teksto ng pasasalamat, makatutulong ang mga kailangang tingnan bago sumulat ng thank you letter, at para sa teksto ng pagpapadala, ang mga kailangang tingnan bago sumulat ng cover letter.

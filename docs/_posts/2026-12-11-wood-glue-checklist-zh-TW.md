@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-383.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在接合木板或角材的場合，先決定要黏什麼、在哪裡怎麼塗，作業才不會搖擺不定。塗抹範圍與按壓方式的確認可參考口紅膠的選購前確認，貼合位置暫時固定的方法可參考雙面膠的選購前確認。接著劑從塗抹到固定為止的流程會影響成品，因此也要一併考量乾燥時間與工具保養。

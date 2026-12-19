@@ -7,7 +7,10 @@ translation_key: iteration-088-home-office-input-devices
 lang: fa
 permalink: /fa/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-088.svg
+image: /assets/img/post-088.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 اگر در دورکاری مدت طولانی با ماوس و کیبورد کار کنید، خم شدن مچ و جمع شدن شانه‌ها به فشار تبدیل می‌شود. مهم است که فقط شکل ابزار را نه، بلکه ارتفاع میز و روش قرار دادن آن را هم تنظیم کنید. در این مقاله نکات بررسی هنگام انتخاب را مرور می‌کنیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

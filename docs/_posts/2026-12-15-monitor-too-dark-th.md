@@ -7,7 +7,10 @@ translation_key: monitor-too-dark
 lang: th
 permalink: /th/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svg
+image: /assets/img/post-54002.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อหน้าจอมืดจนอ่านตัวอักษรยากและค้างอยู่อย่างนั้น ไม่จำเป็นต้องเป็นความเสียของตัวจอมอนิเตอร์เสมอไป สาเหตุส่วนใหญ่คือการตั้งค่าความสว่างถูกลดลง มีการเลือกอินพุตอื่นอยู่ หรือการติดต่อของสายเคเบิลและไฟเลี้ยงหลวม ตรวจจากสิ่งที่แก้ง่ายเป็นลำดับ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

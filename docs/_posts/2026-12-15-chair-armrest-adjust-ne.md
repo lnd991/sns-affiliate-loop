@@ -7,7 +7,10 @@ translation_key: chair-armrest-adjust
 lang: ne
 permalink: /ne/2026/12/15/chair-armrest-adjust/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53014.svg
+image: /assets/img/post-53014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 आर्मरेस्ट हात राख्ने ठाउँ हो, तर अग्लो भए काँध उठ्छ, र होचो भए काम लाग्दैन। कुर्सीको बस्ने सतहको उचाइ वा डेस्कको उचाइसँगको सम्बन्धमा मिलाई, वास्तवमा बसेर हात राख्दा बल निस्कन्छ कि भन्ने कुराले निर्णय गर्नुहोस्। अङ्कले मिलाउनुभन्दा, बसेको अनुभूतिबाट पुष्टि गर्ने तरिका व्यावहारिक हुन्छ।

@@ -7,7 +7,10 @@ translation_key: security-camera-checklist
 lang: tl
 permalink: /tl/2026/12/11/security-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-277.svg
+image: /assets/img/post-277.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag isinaalang-alang ang paggamit ng security camera, mahalagang tiyakin muna bago pumili ang lugar ng paglalagay at ang paraan ng koneksyon. Para sa mga webcam sa loob ng bahay, makatutulong ang mga kailangang tingnan bago gumamit ng webcam cover, at para sa mga camerang gagamitin sa trabaho, ang mga webcam para sa work-from-home.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 拔釘器依要拔除的針的粗細與數量，所需的前端形狀與握持方式會不同，因此先寫出想拔除的針，會更容易挑選。數一數留在文件上的針，觀察針是否扎得很深、是否彎曲，再確認能否輕鬆握住握把。拔除針之後的處理可參考[釘書機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stapler-checklist/)，重新裝訂的方法可參考活頁夾的導入前確認。

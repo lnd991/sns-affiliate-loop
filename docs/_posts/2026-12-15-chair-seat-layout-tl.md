@@ -7,7 +7,10 @@ translation_key: chair-seat-layout
 lang: tl
 permalink: /tl/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52042.svg
+image: /assets/img/post-52042.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag nakaupo at nararamdaman ang "pagod nang basta-basta", "paggulong ng baywang", o "pangangalay ng binti", maaaring nasa posisyon ng seat ang dahilan at hindi sa backrest. Dahil ang seat ay saligan ng katawan, ang ilang sentimetro ng pagkakalihis ay nakaaapekto sa buong posture. Dito, iniaayos ang mga punto na masusuri muli sa kasalukuyang upuan sa pagkakasunod ng taas, lalim, tagilid, at kaugnayan sa desk.

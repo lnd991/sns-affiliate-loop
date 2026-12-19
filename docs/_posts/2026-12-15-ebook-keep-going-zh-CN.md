@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52232.svg
+image: /assets/img/post-52232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 电子书买起来简单，但一开始读，就会被“接不上”“文字难看”“别的终端位置不同”之类的小绊子弄停。没有纸书的书签，把应用的设置和记录整理好，就能坚持下去。这里整理重看的顺序。本简体中文版不包含日文版的联盟营销链接。

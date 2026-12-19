@@ -7,7 +7,10 @@ translation_key: clip-case-checklist
 lang: tl
 permalink: /tl/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-301.svg
+image: /assets/img/post-301.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag isasama ang mga clip sa iisang lalagyan, maaaring isaalang-alang ang paggamit ng clip case. Bago pumili, mahalagang tiyakin ang saklaw ng mga clip na isasama at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng pen case at ang mga kailangang tingnan bago gumamit ng desk tray.

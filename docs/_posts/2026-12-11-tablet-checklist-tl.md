@@ -7,7 +7,10 @@ translation_key: tablet-checklist
 lang: tl
 permalink: /tl/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-217.svg
+image: /assets/img/post-217.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag pagbabasa at paglalagay ng teksto ang isasagawa gamit ang tablet, maaaring isaalang-alang ang paggamit nito. Bago pumili, mahalagang tiyakin ang laki at ang paraan ng pagkonekta. Para sa paraan ng paglalagay, makatutulong ang mga kailangang tingnan bago bumili ng tablet stand, at para sa paglalagay ng maliliit na kagamitan, ang mga kailangang tingnan bago bumili ng smartphone stand.

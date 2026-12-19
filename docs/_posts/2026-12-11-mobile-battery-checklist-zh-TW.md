@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在外使用智慧型手機或平板時，可能會考慮選購行動電源。選購前，先確認容量的看法、充電用的端子與攜帶的便利性是很重要的。連接環境的確認可參考 USB-C 集線器的選購前確認，放置方式的調整可參考手機支架的選購前確認。

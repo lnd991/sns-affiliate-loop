@@ -7,7 +7,10 @@ translation_key: reading-review
 lang: tl
 permalink: /tl/2026/12/15/reading-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52135.svg
+image: /assets/img/post-52135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag narinig ang pagbabalik-tanaw sa pagbabasa, madaling maisip ang pagsulat ng mahabang sanaysay ng saloobin. Ngunit sa masulong na araw-araw, mahirap ipagpatuloy ang mahabang tala at ang mismong pagsusulat ang nagiging layunin. Ang mahalaga ay pagbag-o ng nabasang nilalaman sa sariling kaalaman at kilos. Dito, iniaayos ang paraan ng paikling pag-ikot ng apat na "alalahanin · iwan sa isang linya · gamitin · balikan".

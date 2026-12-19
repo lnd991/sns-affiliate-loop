@@ -7,7 +7,10 @@ translation_key: seal-mat-checklist
 lang: tl
 permalink: /tl/2026/12/11/seal-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-364.svg
+image: /assets/img/post-364.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagtatatak sa mga dokumento, madaling dumilim ang bakas ng tatak kapag matigas ang mesa. Sa seal mat, nakasalalay sa kung tugma ang laki ng dokumentong tatatakán at ang kapal ng mat ang kadalian ng pagtatatak. Para sa paraan ng pagtatatak, makatutulong ang [mga kailangang tingnan bago gumamit ng stamp pad](/sns-affiliate-loop/tl/2026/12/11/stamp-pad-checklist/), at para sa pag-iimbak ng mga tatak, ang mga kailangang tingnan bago gumamit ng seal case.

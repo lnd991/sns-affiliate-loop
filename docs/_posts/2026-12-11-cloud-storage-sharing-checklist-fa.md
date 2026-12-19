@@ -7,7 +7,10 @@ translation_key: cloud-storage-sharing-checklist
 lang: fa
 permalink: /fa/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-154.svg
+image: /assets/img/post-154.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که در کار خانگی فایل‌ها را به اشتراک می‌گذاریم، بررسی پیشین محدوده اشتراک و تنظیمات مجوزهای فضای ذخیره‌سازی ابری باعث می‌شود از اشتراک‌های غیرلازم و انتشار نادرست جلوگیری شود. در اینجا، موارد بررسی پیش از استفاده و مراحل بررسی در جریان استفاده را به‌ترتیب ارائه می‌دهیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: meeting-recording-retention-checklist
 lang: ha
 permalink: /ha/2026/12/12/meeting-recording-retention-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-488.svg
+image: /assets/img/post-488.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan ka yi rikodin taro, zai yi amfani don raba wa waɗanda suka rasa taro ko don duba mintuna. A gefe guda, idan ka bar shi ba tare da yanke lokacin da za a ajiye shi da wa zai iya gani ba, rikodin da ba a buƙata za su taru, kuma hatsarorin rabawa za su fi faruwa. Ka yanke manufar ajiyewa da lokacin gogewa tun farko. Dangane da yadda ake mu'amala da bayanan abokan ciniki, ka duba Duba yadda ake mu'amala da bayanan abokan ciniki, kuma dangane da martani idan aka samu ɓallewar sirri, ka duba Martanin farko ga hatsarin tsaro. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

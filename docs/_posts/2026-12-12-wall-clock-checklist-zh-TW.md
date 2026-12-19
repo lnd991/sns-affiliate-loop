@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 掛鐘只要在工作時抬起頭就能看到時刻，適合想寬敞使用桌面的人。但若不先決定安裝的高度與方向，可能因光線反射而難以閱讀。放在手邊查看時刻的工具可參考「桌鐘的導入前確認」，一天時間的安排可參考「在家工作的時間管理」。本繁體中文版不包含日文版的聯盟行銷連結。

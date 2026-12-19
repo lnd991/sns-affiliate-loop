@@ -7,7 +7,10 @@ translation_key: calculator-checklist
 lang: sw
 permalink: /sw/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-214.svg
+image: /assets/img/post-214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kwa kazi ya uthibitisho wa bei, kikiwango kinaweza kutumika. Kabla ya kuchagua, mpangilio wa viungo na jinsi maonyesho yanavyoonekana kuhubiriwe. Uthibitisho wa nyaraka, [fomu ya uliza na mfumo wa Invoisi](/sns-affiliate-loop/sw/2026/12/09/iteration-071-invoice-practice/), upangaji wa meza, [upanga wa meza wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-087-home-office-desk-organization/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

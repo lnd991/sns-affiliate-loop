@@ -7,7 +7,10 @@ translation_key: iteration-088-home-office-input-devices
 lang: th
 permalink: /th/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-088.svg
+image: /assets/img/post-088.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อใช้เมาส์และคีย์บอร์ดเป็นเวลานานในงานที่บ้าน การงอของข้อมือและการยกไหล่เกร็งเป็นภาระ สิ่งสำคัญไม่ใช่แค่รูปทรงของเครื่องมือ แต่ต้องปรับรวมถึงความสูงของโต๊ะและวิธีวางด้วย ที่นี่สรุปประเด็นที่ต้องตรวจสอบตอนเลือก ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

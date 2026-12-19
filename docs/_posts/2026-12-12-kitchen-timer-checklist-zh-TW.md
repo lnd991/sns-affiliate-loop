@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 決定工作或休息的區隔時，放置一個計時工具會讓切換更容易。廚房計時器若先確認可計時的長度與響鈴時的音量，就不會限制使用場所。隨時查看時刻的工具可參考「桌鐘的導入前確認」，區隔的安排方式可參考「在家工作的時間管理」。本繁體中文版不包含日文版的聯盟行銷連結。

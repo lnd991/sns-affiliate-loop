@@ -7,7 +7,10 @@ translation_key: iteration-100-home-office-pc-maintenance
 lang: vi
 permalink: /vi/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-100.svg
+image: /assets/img/post-100.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi dùng PC mỗi ngày khi làm việc tại nhà, bụi tích tụ, xả nhiệt kém đi, dung lượng trống giảm đi. Thay vì xử lý sau khi có lỗi lớn, nếu kiểm tra trạng thái định kỳ có thể giảm gián đoạn công việc. Ở đây, tổng hợp bảo trì có thể làm hằng ngày.

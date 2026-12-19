@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ringi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在公司內推動事情時，常需要向有決策權的人說明內容並取得核准。簽呈是否依決裁者容易判斷的順序撰寫，會影響確認所需的時間。報告的形式可參考報告書的導入前確認；提案的形式可參考提案書的導入前確認。

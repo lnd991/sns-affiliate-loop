@@ -7,7 +7,10 @@ translation_key: ai-minutes-when-to-use
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52183.svg
+image: /assets/img/post-52183.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 用AI做会议记录，从转录到摘要、待办事项的提取，都能在短时间内出草稿。不过，并不是把所有会议都交给AI就好。根据发言的同意、信息的机密程度、对记录要求的精确度，有适合的会议也有不适合的会议。这里整理分用的判断轴和委托范围的划分方法。本简体中文版不包含日文版的联盟营销链接。

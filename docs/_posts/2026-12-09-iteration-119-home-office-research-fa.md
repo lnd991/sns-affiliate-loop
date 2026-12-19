@@ -7,7 +7,10 @@ translation_key: iteration-119-home-office-research
 lang: fa
 permalink: /fa/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-119.svg
+image: /assets/img/post-119.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگام شروع کار در خانه و کار دوم، جمع‌آوری اطلاعات و بررسی بازار کلید موفقیت است. روش‌های تحقیق برای پشتیبانی از کار دومی که در خانه آغاز می‌شود و فرایند تصمیم‌گیری با استفاده از اطلاعات را پیشنهاد می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

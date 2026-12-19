@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: th
 permalink: /th/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 เมื่อตะวันตกดินตอนเย็น ห้องที่กลางวันไม่มีปัญหาก็รู้สึกมืดขึ้นทันที เวลาจะจัดแสงไฟ ถ้าจัดเริ่มจากความสว่างบริเวณมือตามลำดับ แทนที่จะทำทั้งห้องสว่างพร้อมกัน ก็จะไม่ฝืนตัวเอง ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

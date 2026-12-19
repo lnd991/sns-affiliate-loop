@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52213.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 螢幕架看起來是把畫面抬高一段的道具，但幾公分的偏差就會改變脖子的角度與與眼睛的距離。在換新之前，把配置依「坐・放・高度・距離・穩定性」的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

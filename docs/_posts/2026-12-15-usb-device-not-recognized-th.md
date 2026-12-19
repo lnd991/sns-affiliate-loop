@@ -7,7 +7,10 @@ translation_key: usb-device-not-recognized
 lang: th
 permalink: /th/2026/12/15/usb-device-not-recognized/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56024.svg
+image: /assets/img/post-56024.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อเสียบอุปกรณ์ USB แล้วไม่มีการตอบสนอง ไม่จำเป็นต้องเป็นความเสียหายของอุปกรณ์ บ่อยครั้งอาจเป็นเพราะพอร์ต สาย หรือ hub ก่อนอื่นให้ลองแยกสาเหตุที่ภาระน้อย เช่น เชื่อมต่อตรงกับพอร์ตอื่น ถ้าดูสถานะในตัวจัดการอุปกรณ์ ก็จะลดขอบเขตสาเหตุได้ง่ายขึ้น ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

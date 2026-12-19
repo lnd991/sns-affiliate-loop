@@ -7,7 +7,10 @@ translation_key: correction-fluid-checklist
 lang: ne
 permalink: /ne/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-385.svg
+image: /assets/img/post-385.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 गलत लेखिएको अक्षर लगाएर मेटाउने बेला करेक्सन फ्लुइड साँघुरो दायरामा पनि मिल्छ। लगाउने तरिका र सुकाउने तरिका पहिले नै निर्धारण गरेर राख्दा माथिबाट फेरि लेख्दा फैलिन कम हुन्छ। टेपले मिलाउने तरिकाका लागि [करेक्सन टेप किन्नुअघिको जाँच — टेपको चौडाइ र हेड सम्हाल्ने तरिकाको जाँच](/sns-affiliate-loop/ne/2026/12/11/correction-tape-checklist/), लेख्ने औजारका लागि बलपेन किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

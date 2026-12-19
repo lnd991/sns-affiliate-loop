@@ -7,7 +7,10 @@ translation_key: external-hdd-checklist
 lang: fa
 permalink: /fa/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-244.svg
+image: /assets/img/post-244.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که داده‌هایی مانند عکس و اسناد را ذخیره می‌کنیم، ممکن است راه‌اندازی HDD خارجی را در نظر بگیریم. پیش از انتخاب، مهم است محدوده داده‌های ذخیره‌شونده و روش اتصال را بررسی کنیم. برای مقایسه حافظه خارجی، بررسی پیش از راه‌اندازی SSD خارجی و برای نحوه برخورد با داده‌های داخل کامپیوتر، پشتیبان‌گیری کامپیوتر در کار خانگی را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

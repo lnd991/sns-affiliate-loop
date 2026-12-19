@@ -7,7 +7,10 @@ translation_key: router-outage-check
 lang: tl
 permalink: /tl/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52076.svg
+image: /assets/img/post-52076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag biglang hindi na kumokonekta sa internet, nais agad paghihinalaan ang router. Ngunit kung abala ng linya operator, walang magbabago kahit i-restart o palitan ang router. Sa kabaliktaran, kung router ang sanhi, hindi gagaling kahit maghintay ng impormasyon ng abala. Unang hatiin at kumpirmahin ang "panig ng linya ba, o panig ng terminal".

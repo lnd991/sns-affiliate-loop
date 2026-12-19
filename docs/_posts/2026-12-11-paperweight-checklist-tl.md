@@ -7,7 +7,10 @@ translation_key: paperweight-checklist
 lang: tl
 permalink: /tl/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-304.svg
+image: /assets/img/post-304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag pipigilin ang mga dokumento upang hindi gumalaw, maaaring isaalang-alang ang paggamit ng paperweight. Bago pumili, mahalagang tiyakin ang saklaw ng dokumentong pipigilin at ang lugar ng paglalagay. Para sa paraan ng pagtatali ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng binder, at para sa pagsasaayos ng mga dokumento, ang [mga kailangang tingnan bago bumili ng paper cutter](/sns-affiliate-loop/tl/2026/12/11/paper-cutter-checklist/).

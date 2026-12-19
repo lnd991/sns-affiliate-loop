@@ -7,7 +7,10 @@ translation_key: vga-cable-checklist
 lang: hi
 permalink: /hi/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-429.svg
+image: /assets/img/post-429.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 पुराना मॉनिटर या प्रोजेक्टर जोड़ने पर, VGA पोर्ट की ज़रूरत पड़ सकती है। पोर्ट पेंच से टिकाया जा सकता है या नहीं, यह तार के निकल जाने या तस्वीर ग़ायब हो जाने से बचाने में काम आता है। दूसरे पोर्ट का केबल ‘DisplayPort केबल लेने से पहले की पुष्टि’ में, और HDMI ‘HDMI केबल लेने से पहले की पुष्टि’ में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

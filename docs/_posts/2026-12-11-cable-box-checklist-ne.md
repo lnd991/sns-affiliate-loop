@@ -7,7 +7,10 @@ translation_key: cable-box-checklist
 lang: ne
 permalink: /ne/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-287.svg
+image: /assets/img/post-287.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्क वरपरका केबल एकैठो पार्नुपर्ने अवस्थामा केबल बक्स प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि राख्ने केबलको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। केबल थामेर राख्ने तरिकाका लागि केबल होल्डर किन्नुअघिको जाँच, बिजुली लिने तरिकाका लागि पावर ट्याप किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: under-desk-cleaning
 lang: ne
 permalink: /ne/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52051.svg
+image: /assets/img/post-52051.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमुनि, PC को निस्कास-हावा, फल्साको धुलो, विद्युत-ट्याप, कुर्सीको क्यास्टर थुप्रिने ठाउँ हो। देखिन-गाह्रो भएका हुँदा, धुलो कठिन-पिण्ड बनेपछि थाहा पाइने प्रवृत्ति छ। भ्याकुम-क्लिनर मात्रै नगरी, विद्युत-सम्हाल्ने ठाउँका रूपमा क्रम निर्धारण गरे सुरक्षित-रूपमा स्याहार मिलाउन मिल्छ।

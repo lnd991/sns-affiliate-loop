@@ -7,7 +7,10 @@ translation_key: meeting-scheduling-checklist
 lang: tl
 permalink: /tl/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-165.svg
+image: /assets/img/post-165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa work-from-home, maaaring tumagal ang pag-aayos ng iskedyul ng pulong kasama ang mga customer at mga kaugnay na tao. Kapag natukoy ang paraan ng pagmungkahi ng mga kandidatang petsa/oras at ang paraan ng pagsusuri, nababawasan ang bilang ng mga palitan ng mensahe. Para sa pagbuo ng isang araw, maaari ring tingnan ang pamamahala ng oras sa work-from-home, at para sa pagtatala ng pakikipag-ugnayan sa customer, ang pakikipag-ugnayan sa kliyente sa work-from-home.

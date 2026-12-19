@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 家用 NAS 常被考慮作為將備份資料放在同一網路上的儲存地點。導入前先決定要保存的資料範圍，以及與其他儲存地點的分工，會比較容易確保復原手段。備份的基本可參考在家工作的 PC 備份與復原，雲端端的保存可參考在家工作的檔案共享。

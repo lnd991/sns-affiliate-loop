@@ -7,7 +7,10 @@ translation_key: kvm-switch-checklist
 lang: ne
 permalink: /ne/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-248.svg
+image: /assets/img/post-248.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 KVM स्विच प्रयोगमा ल्याउने विकल्प सोच्ने अवस्थामा, छान्नुअघि जोड्ने यन्त्र र स्विच गर्ने तरिका जाँचेर राख्नु जरुरी छ। परिधीय यन्त्र जोड्ने तरिकाका लागि USB-C हब किन्नुअघिको जाँच, स्क्रिनमा जोड्ने तरिकाका लागि HDMI केबल किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 製圖筆是能劃分線條的工具，因此先寫出從細線到粗線需要哪些粗細。許多款式可補充墨水長期使用，先確認種類與補充步驟，即使中途線條變淡也不會慌。劃直線的基礎可參考製圖的基本是尺，劃平行線時一併閱讀平行線用三角板，會更容易決定粗細的選擇。

@@ -7,7 +7,10 @@ translation_key: data-entry-outsourcing-checklist
 lang: tl
 permalink: /tl/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-175.svg
+image: /assets/img/post-175.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag dumami ang gawaing pag-input ng mga dokumento, maaaring isaalang-alang ang pagpapaupa sa labas. Bago mag-order, mahalagang itakda ang saklaw ng gawaing sakop, ang format ng pag-input, at ang paraan ng pagsusuri. Para sa pangkalahatang pagpapatuloy ng outsourcing, makatutulong ang mga hakbang sa pagsusuri kapag ipapaupa ang gawain, at para sa pagsasaayos ng data, ang pamamahala ng data sa work-from-home.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 問候信是將季節用語與對對方的敬意整理成簡短信文寄出的文件。開始書寫前，先決定要寫什麼、何時寄出，文面與時機才能互相配合。文面的構成可參考感謝信的寄送前確認，通知的要素可參考通知信的寄送前確認。

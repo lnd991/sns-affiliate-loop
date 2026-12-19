@@ -7,7 +7,10 @@ translation_key: ai-minutes-when-to-use
 lang: ne
 permalink: /ne/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52183.svg
+image: /assets/img/post-52183.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 बैठकको रेकर्ड-निर्माणमा AI प्रयोग गर्दा, ट्रान्सक्रिप्टदेखि सारांश, ToDo निकासासम्म छोटो समयमा ड्राफ्ट बनाउन मिल्छ। तर, सबै बैठक AI लाई जिम्मा लगाउनु हुँदैन। बोलीको सहमति वा सूचनाको गोपनीयता, रेकर्डमा खोजिने शुद्धताअनुसार, मिल्ने बैठक र नमिल्ने बैठक छुट्टिन्छ। यहाँ, प्रयोग छुट्याउने निर्णय-आधार र, जिम्मा लगाउने दायरा बाँड्ने तरिका सङ्गठित गरिएको छ।

@@ -7,7 +7,10 @@ translation_key: phone-forwarding-checklist
 lang: tl
 permalink: /tl/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-167.svg
+image: /assets/img/post-167.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa work-from-home, kapag nakatuon ang atensyon sa gawain, maaaring mahuli ang pagsagot sa mga tawag sa negosyo. Sa paggamit ng call forwarding, kung itatakda muna ang destinasyon ng pagpapasa, oras ng pagtanggap, at paraan ng pagtatala ng mga mensahe, maiiwasan ang mga tawag na malalampasan. Para sa paraan ng pakikipag-ugnayan sa mga kliyente, makatutulong ang client handling para sa work-from-home, at para sa pagsasaayos ng iskedyul, ang paraan ng pag-iskedyul ng mga pulong.

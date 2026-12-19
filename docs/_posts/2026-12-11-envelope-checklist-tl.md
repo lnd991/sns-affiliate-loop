@@ -7,7 +7,10 @@ translation_key: envelope-checklist
 lang: tl
 permalink: /tl/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-366.svg
+image: /assets/img/post-366.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag pipili ng envelope, hindi na kailangang muling ilagay ang mga dokumento pagkatapos isoli kung tiyakin muna kung maayos na papasok ang mga ito. Itala ang uri at bilang ng mga dokumentong nais ilagay, pasyahan kung ilalagay nang hindi ifoflda o ifoflda, at pagkatapos ay ikumpara sa sukat ng envelope. Para sa paraan ng pagsasama-sama ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng clear file, at para sa paraan ng pag-iimbak ng mga dokumentong nakatayo, ang mga kailangang tingnan bago gumamit ng document case.

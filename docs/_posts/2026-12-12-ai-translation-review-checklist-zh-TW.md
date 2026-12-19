@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯雖然能在短時間內做出資料或電子郵件的草稿，但可能留下語意缺漏、用語不一致、不自然的說法。對於要寄給客戶的文件或要公開的文章，先決定好使用前的確認順序，就能減少遺漏。工具選擇可參考「AI 文章製作工具的選擇方式」，機密資訊的處理可參考「安全使用 AI 聊天的檢查清單」。

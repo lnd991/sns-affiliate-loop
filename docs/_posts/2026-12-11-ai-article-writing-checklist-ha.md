@@ -7,7 +7,10 @@ translation_key: ai-article-writing-checklist
 lang: ha
 permalink: /ha/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-161.svg
+image: /assets/img/post-161.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ko da kana amfani da kayan aikin rubuta labarai na AI don yin farkon rubutu, mutum ne dole ya yi matakan tabbatarwa kafin a buga labarin. Musamman, lambobi da sunaye na musamman, tabbatar da hujjojinsu, kuma sake duba maganar nuni da sharuɗɗa ko ba ta bambanta da ainihin abin da ke ciki ba. Don tsara abubuwan da za a buga, duba yadda ake ci gaba da tallan abubuwan da ke ciki, kuma don tabbatar da labarin da ya ƙunshi talla, duba tabbatarwar nuni, abin da ke ciki, da haɗin gwiwa kafin saka tallan haɗin gwiwa a labari ma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

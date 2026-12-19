@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-090-standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 升降桌面轉換器、現有桌面の上に置いて高さを変える器具。新しいデスクを買わずに座位と立位切換可能ですが、長時間立続けることが目的ではありません。此處整理選擇與使分散の注意事項。

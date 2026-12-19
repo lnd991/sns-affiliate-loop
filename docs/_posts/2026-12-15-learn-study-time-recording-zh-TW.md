@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/learn-study-time-recording/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53033.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 學習時間的記錄，比起準確，更重要的是「能持續」。增加太多細碎的標籤或科目分類，記錄本身會變成負擔而無法持續。只留下開始與結束，整理每週只回顧一次的最小方法。本繁體中文版不包含日文版的聯盟行銷連結。

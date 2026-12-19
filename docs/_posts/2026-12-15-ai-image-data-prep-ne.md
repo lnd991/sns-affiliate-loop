@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 lang: ne
 permalink: /ne/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52187.svg
+image: /assets/img/post-52187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI तस्बिर निर्माण, प्रॉम्प्ट मात्र पठाउने कुरा होइन। भएको तस्बिरको सम्पादन, वा मानिस·मालसामानको सन्दर्भ तस्बिरको संयोजन जस्ता, हातमा भएको सामग्री इनपुट हुने अवस्था बढ्दै गएको छ। सामग्रीको नाम वा ढाँचा असमान भए, कुन तस्बिर के भूमिका हो बुझ्दैन, र फेरि बनाउने काम बढ्छ। पठाउनुअघि डाटा «प्रयोग र निकाल्ने·सामग्रीको भूमिका·ढाँचा र आकार·अधिकार र रेकर्ड» चारमा बाँडेर व्यवस्था गर्ने क्रम सारांशमा राखिएको छ।

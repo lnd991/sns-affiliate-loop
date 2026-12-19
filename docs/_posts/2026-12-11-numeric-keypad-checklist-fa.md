@@ -7,7 +7,10 @@ translation_key: numeric-keypad-checklist
 lang: fa
 permalink: /fa/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-218.svg
+image: /assets/img/post-218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که کار ورود اعداد زیاد است، ممکن است راه‌اندازی صفحه‌کلید عددی را در نظر بگیرید. پیش از انتخاب، مهم است چیدمان کلیدها و روش اتصال را بررسی کنید. بررسی مبالغ را بررسی پیش از راه‌اندازی ماشین‌حساب (Calculator) و انتخاب دستگاه‌های ورودی را ماوس و صفحه‌کلید در دورکاری نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

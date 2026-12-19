@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 lang: ne
 permalink: /ne/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svg
+image: /assets/img/post-52012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 «सर्भर भेटिएन» भनी देखिने हुँदै पनि, Wi-Fi आफै जडान भएको हुन सक्छ। यस बेला शङ्का गर्ने कुरा नाम-समाधानको जिम्मा लिने DNS हो। IP ठेगानाबाट जडान हुन्छ कि हुँदैन भन्नेबाट छुट्याएमा, कारणको स्थान देखिन्छ।

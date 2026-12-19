@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: am
 permalink: /am/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 የውል ሰነድ ዲጂታልነት ማሸጋገር የኤሌክትሮኒክ ውል፣ የወረቀት ውል ስካን፣ የደረሰ መረጃ ማስቀመጫ የተለያዩ ሥራዎች ተቀላቅለዋል። የሚያስፈልጉ ማረጋገጫዎች ስለሚለያዩ፣ በቤት ውስጥ የሚሠራ አሠራር ወይም ተጨማሪ ሥራ ውል ሰነድ ለሚያዩ፣ ከመቀበል ከኋላ የሚደራጅበትን እስከ መደራጀት በቅደም ተከተል እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

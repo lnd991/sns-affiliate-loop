@@ -7,7 +7,10 @@ translation_key: kitchen-timer-checklist
 lang: ne
 permalink: /ne/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-441.svg
+image: /assets/img/post-441.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 काम वा बिदाको खाका तय गर्दा, समय नाप्ने एउटा औजार राखिदिँदा पालट गर्न सजिलो हुन्छ। भान्सा टाइमर, नाप्न मिल्ने समयको लम्बाइ र बज्दा आउने आवाजको ठूलोपन पहिले नै जाँचिदिँदा, प्रयोग गर्ने ठाउँले छनोट गर्नु पर्दैन। सधैँ समय हेर्ने औजार टेबल घडी प्रयोग गर्नुअघिको जाँच, खाका बनाउने तरिका घरबाट काम गर्दाको समय व्यवस्थापनसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

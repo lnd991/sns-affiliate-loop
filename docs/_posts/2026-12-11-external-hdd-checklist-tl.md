@@ -7,7 +7,10 @@ translation_key: external-hdd-checklist
 lang: tl
 permalink: /tl/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-244.svg
+image: /assets/img/post-244.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nag-iimbak ng data tulad ng mga litrato at dokumento, maaaring isaalang-alang ang paggamit ng external HDD. Bago pumili, mahalagang tiyakin ang saklaw ng data na iimbak at ang paraan ng pagkonekta. Para sa paghahambing ng external storage, makatutulong ang mga kailangang tingnan bago bumili ng external SSD, at para sa paghawak sa data sa loob ng computer, ang PC backup para sa work-from-home.

@@ -7,7 +7,10 @@ translation_key: pen-pot-checklist
 lang: ne
 permalink: /ne/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-325.svg
+image: /assets/img/post-325.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 टेबलमाथि लेखन सामग्री उभाएर प्रयोग गर्ने हो भने, पेन पोट प्रयोगमा ल्याउने उम्मेदवार हुन्छ। किन्नुअघि, राख्ने लेखन सामग्रीको दायरा र राख्ने ठाउँ पक्का गरेर राखौँ। त्यही लेखन सामग्री राख्ने काम भए पनि, एकै ठाउँ बोकेर लैजाने हो भने [पेन केस प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pen-case-checklist/), अलिकति मात्र उभाएर राख्ने हो भने [पेन स्ट्यान्ड प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pen-holder-checklist/) जस्ता प्रयोगको उद्देश्य फरक हुन्छ।

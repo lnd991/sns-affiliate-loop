@@ -7,7 +7,10 @@ translation_key: notice-letter-checklist
 lang: sw
 permalink: /sw/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-415.svg
+image: /assets/img/post-415.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Mkutano au mchakato wa taarifa unapokuwa unatolewa, tarehe na anwani ya jibu zinazoelewesha, mwenye kupokea anavyochukua hatua. Barua ya taarifa, mpangilio wa maudhui ya kuandika uliamuliwe awali kupunguza uwepo wa uwepo. Salamu za shukrani, [uthibitisho kabla ya kuandika barua ya shukrani](/sns-affiliate-loop/sw/2026/12/11/thank-you-letter-checklist/), maudhui ya kutuma, [uthibitisho kabla ya kuandika barua ya kutuma](/sns-affiliate-loop/sw/2026/12/11/cover-letter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

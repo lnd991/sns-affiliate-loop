@@ -7,7 +7,10 @@ translation_key: monitor-before-reset
 lang: ne
 permalink: /ne/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56014.svg
+image: /assets/img/post-56014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 मोनिटरको अवस्था नराम्रो हुँदा, «सेटिङ रिसेट गरे मिल्छ» भन्ने सोच आउन सक्छ। तर रिसेट फर्काउने काम होइन, कारखाना-निस्कने-मानले फेर्ने काम हो। उज्यालो, रङ, इनपुट-सार्ने, खेल-लक्षित सेटिङसम्म एकसाथ फेरिन्छ। लक्षणको कारण अर्कै ठाउँमा भए, सेटिङ दोहोर्‍याउने काम मात्रै बढ्छ। यहाँ, रिसेटअघि सक्नुपर्ने जाँच सङ्गठित गरिएको छ।

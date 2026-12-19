@@ -7,7 +7,10 @@ translation_key: logistics-warehouse-checklist
 lang: tl
 permalink: /tl/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-177.svg
+image: /assets/img/post-177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa negosyong nagbebenta ng mga produkto, maaaring maging pasanin ang pag-iimbak at pagpapadala sa bahay. Kapag isinasaalang-alang ang paggamit ng logistics warehouse, mahalagang tiyakin ang mga produktong iimbak, ang daloy ng pasok at labas ng mga produkto, at ang mga kundisyon ng kontrata. Para sa pagbubukas ng tindahan, makatutulong ang mga hakbang sa pagsusuri sa pagbubukas ng online shop, at para sa paghahanda sa paligid ng address, ang pagsusuri bago gumamit ng virtual office.

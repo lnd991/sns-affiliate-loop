@@ -7,7 +7,10 @@ translation_key: printer-stand-checklist
 lang: ne
 permalink: /ne/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-267.svg
+image: /assets/img/post-267.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 प्रिन्टर राख्ने ठाउँ व्यवस्था गर्नुपर्ने अवस्थामा, प्रिन्टर स्ट्यान्ड प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि राख्ने प्रिन्टरको आकार र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। नचाहिने कागजात सम्हाल्ने कुराका लागि कागज थुत्ने यन्त्र (स्रेडर) प्रयोग गर्नुअघिको जाँच, कागजात भण्डारणका लागि डकुमेन्ट केस प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

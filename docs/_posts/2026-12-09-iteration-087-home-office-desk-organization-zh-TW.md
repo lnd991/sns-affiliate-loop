@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家工作時，電腦、螢幕、文具、資料等容易在桌面上散開。工作空間變窄後，尋找文件的時間增加，注意力也容易中斷。本文整理以使用頻率為基準整理桌面的方法。本繁體中文版不包含日文版的聯盟行銷連結。

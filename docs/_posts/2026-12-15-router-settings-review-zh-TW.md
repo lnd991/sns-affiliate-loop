@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/router-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52081.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 路由器常以設置時的設定使用好幾年。搬遷、線路的換約、裝置的更換、訪客用 Wi-Fi 的追加等重疊時，管理介面會混雜「現在仍需要的設定」與「昔日痕跡」。重新檢視不是把設定全部改掉，而是記錄現狀，從優先度高的項目一項一項確認。管理介面的基本可參考「用路由器管理介面確認初始設定的檢查清單」，變更前的保存可參考「路由器設定備份前的檢查清單」，點檢的觀點可參考「開始居家 Wi-Fi 安全點檢前的確認檢查清單」。本繁體中文版不包含日文版的聯盟行銷連結。

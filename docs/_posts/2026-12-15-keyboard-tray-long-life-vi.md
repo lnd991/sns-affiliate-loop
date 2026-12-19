@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/keyboard-tray-long-life/
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khay bàn phím là bộ phận chịu trọng lượng cánh tay, bị kéo ra phía trước nhiều lần, chuyển động lên xuống. Khi trục trặc, phần lớn rơi vào một trong: "cố định bị lỏng", "phần chuyển động trở nên nặng", "bẩn làm trơn trượt kém". Trước khi thay mới, điểm tra theo thứ tự này thì dễ phân biệt thứ có thể sửa bằng điều chỉnh hay thứ nên coi là hết tuổi thọ.

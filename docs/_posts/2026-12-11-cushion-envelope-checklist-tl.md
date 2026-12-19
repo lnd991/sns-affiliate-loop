@@ -7,7 +7,10 @@ translation_key: cushion-envelope-checklist
 lang: tl
 permalink: /tl/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-367.svg
+image: /assets/img/post-367.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagpapadala ng marupok o makakapal na bagay, mapapanatag kung tiyakin muna kung ang envelope ba ay kayang balutan at protektahan ang nilalaman. Sa cushion envelope, nagbabago ang ginhawang paggamit ayon sa kung tugma ang laki ng ilalagay, ang kapal ng padding, at ang paraan ng pagsasarado. Para sa mga envelope sa pangkalahatan, makatutulong ang mga kailangang tingnan bago gumamit ng envelope, at para sa pag-iimbak ng mga dokumento, ang mga kailangang tingnan bago gumamit ng document case.

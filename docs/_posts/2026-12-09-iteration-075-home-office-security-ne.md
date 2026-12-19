@@ -7,7 +7,10 @@ translation_key: iteration-075-home-office-security
 lang: ne
 permalink: /ne/2026/12/09/home-office-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-075.svg
+image: /assets/img/post-075.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा कम्प्युटर, स्मार्टफोन र घरभित्रको Wi-Fi प्रयोग गरेर कामको सूचना प्रशोधन गरिन्छ। कार्यालय भन्दा फरक, यन्त्रको व्यवस्थापन र सञ्चारको सुरक्षा आफैले गर्नुपर्ने हुँदा सूचना सुरक्षा उपाय जाँच्नु महत्त्वपूर्ण हुन्छ।

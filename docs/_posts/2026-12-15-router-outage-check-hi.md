@@ -7,7 +7,10 @@ translation_key: router-outage-check
 lang: hi
 permalink: /hi/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52076.svg
+image: /assets/img/post-52076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 इंटरनेट अचानक जुड़ना बंद हो जाए, तो सबसे पहले राउटर पर शक होने लगता है। पर लाइन ऑपरेटर की ख़राबी हो, तो राउटर फिर चालू करने या बदलने से भी कुछ नहीं बदलता। उलटे राउटर वजह हो, तो ख़राबी की जानकारी का इंतज़ार करने से भी ठीक नहीं होता। पहले "लाइन की तरफ़ है, डिवाइस की तरफ़ है" बाँटकर जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

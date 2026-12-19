@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 管理預定時，可能會考慮選購排程手帳。選購前，先確認要寫的預定與尺寸很重要。日期的確認方式可參考桌曆的選購前確認，書寫紙張的確認可參考筆記本的選購前確認。

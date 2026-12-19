@@ -7,7 +7,10 @@ translation_key: proposal-checklist
 lang: hi
 permalink: /hi/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-407.svg
+image: /assets/img/post-407.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 प्रस्ताव पत्र ऐसा दस्तावेज़ है जो सामने वाले की समस्या को कैसे समझा और कौन-से प्रस्ताव से हल किया जाएगा, यह सीमित काग़ज़ में बताता है। लिखना शुरू करने से पहले क्या रखना है और किस क्रम में रखना है तय कर लें तो दावा और आधार आपस में जुड़ जाते हैं। बिंदुओं के छूटने की जाँच कोटेशन से पहले की पुष्टि में, और लिखे हुए को दोबारा पढ़ना [रिपोर्ट लिखने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/report-checklist/) में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

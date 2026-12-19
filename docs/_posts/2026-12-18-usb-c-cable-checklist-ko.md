@@ -7,7 +7,10 @@ translation_key: usb-c-cable-checklist
 lang: ko
 permalink: /ko/2026/12/18/usb-c-cable-checklist/
 date: "2026-12-18 00:00:00 +0900"
-image: "/assets/img/post-60068.svg"
+image: "/assets/img/post-60068.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 USB-C는 모양이 같아도 내용이 다릅니다. 충전·데이터·영상의 세 가지 역할 중 어느 것에 대응하는지에 따라 고르는 방법이 달라집니다.

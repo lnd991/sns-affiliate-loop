@@ -7,7 +7,10 @@ translation_key: numeric-keypad-checklist
 lang: sw
 permalink: /sw/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-218.svg
+image: /assets/img/post-218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kazi ya kuingiza nambari ikikuwa nyingi, kipimo cha nambari kinaweza kuingizwa. Kabla ya kuchagua, mpangilio wa viungo na njia ya uunganisho kuhubiriwe. Uthibitisho wa bei, [uthibitisho kabla ya kuingiza kikokotoo](/sns-affiliate-loop/sw/2026/12/11/calculator-checklist/), uchaguzi wa vifaa vya uingizo, [uthibitisho kabla ya kuingiza mausi na kiborodishi](/sns-affiliate-loop/sw/2026/12/09/iteration-088-home-office-input-devices/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

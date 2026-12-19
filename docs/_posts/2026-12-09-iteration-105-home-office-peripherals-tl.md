@@ -7,7 +7,10 @@ translation_key: iteration-105-home-office-peripherals
 lang: tl
 permalink: /tl/2026/12/09/home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-105.svg
+image: /assets/img/post-105.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag dumami ang mga peripheral gaya ng mouse, keyboard, external drive, at camera, dumadami rin ang mga cable. Sa paggamit ng USB hub, maaaring pagsamahin ang mga koneksyon, ngunit kapag nagkamali sa pagpili, may mga abala gaya ng hindi paglabas ng bilis o hindi pag-charge. Iniaayos dito ang mga hakbang sa pag-aayos at ang mga puntong susuriin sa hub.

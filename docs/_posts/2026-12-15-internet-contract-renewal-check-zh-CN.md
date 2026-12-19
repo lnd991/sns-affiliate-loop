@@ -7,7 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svg
+image: /assets/img/post-55012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 线路合同什么时候更新、不更新时该在何时之前联络，只靠记忆无法可靠判断。条件因运营商而异，所以不要用别处的信息定金额或期间的基准，用自己的合同书面与我的页面确认。按书面、我的页面、期限的备忘、记录的顺序进行。本简体中文版不包含日文版的联盟营销链接。

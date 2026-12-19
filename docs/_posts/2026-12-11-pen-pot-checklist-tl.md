@@ -7,7 +7,10 @@ translation_key: pen-pot-checklist
 lang: tl
 permalink: /tl/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-325.svg
+image: /assets/img/post-325.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kung gagamitin nang nakatayo ang mga kagamitan sa pagsulat sa ibabaw ng mesa, ang pen pot ang isa sa mga kandidato. Bago bumili, tiyakin muna ang saklaw ng mga kagamitang ilalagay at ang lugar ng paglalagay. Pareho lang na pag-iimbak ng mga kagamitan sa pagsulat, ngunit magkaiba ang gamit: kung bubundahin na dadalhin, [ang mga kailangang tingnan bago bumili ng pen case](/sns-affiliate-loop/tl/2026/12/11/pen-case-checklist/), at kung mababaw na pagtatayo lamang, [ang mga kailangang tingnan bago bumili ng pen holder](/sns-affiliate-loop/tl/2026/12/11/pen-holder-checklist/).

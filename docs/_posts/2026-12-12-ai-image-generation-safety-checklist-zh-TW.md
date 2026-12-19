@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 圖片可以重新生成，但一旦公開，就會留在搜尋結果、社群媒體與交付物中。把「製作前」與「公開前」的確認分開，會比較容易說明來源與使用範圍。

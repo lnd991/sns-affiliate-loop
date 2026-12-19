@@ -7,7 +7,10 @@ translation_key: tax-return-checklist
 lang: tr
 permalink: /tr/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-402.svg
+image: /assets/img/post-402.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Yıllık vergi beyannamesi (kakutei shinkoku) hazırlığında, belgeleri aklınıza geldiğinde toplamakla yetinirseniz eksikler ve tekrarlar kalması kolaylaşır. Önce bir yılın belgelerini eksiksiz toplayıp gelir ve gider kayıtlarıyla karşılaştırdıktan sonra, topluca saklanacak yeri belirlemek işi kolaylaştırır. Makbuzların düzenlenmesi için makbuz dosyası hazırlama öncesi kontrol listesine, faturaların ele alınması için fatura ve invoice uygulaması yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: flashcard-checklist
 lang: ne
 permalink: /ne/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-331.svg
+image: /assets/img/post-331.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घोक्न चाहेको सामग्री साना कार्डमा छुट्याएर राख्दा बोकेर हिँड्न र फेरि हेर्न सजिलो हुन्छ। शब्द कार्ड भने एक पानामा लेख्ने मात्रा र बाँध्ने तरिका निर्धारण भए नभएबाट प्रयोगको सजिलोपन फरक पर्छ। नोटबुकमा सङ्कलन गर्ने तरिकाका लागि नोटबुक किन्नुअघिको जाँच, चिन्ह लगाएर फेरि हेर्ने तरिकाका लागि हाइलाइटर पेन किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

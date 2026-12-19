@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 以紙本書寫整理時，可能會考慮購入筆記本。選購前，先確認書寫內容的範圍與尺寸很重要。以電子設備書寫的方法可參考電子備忘板的選購前確認，整理文件的方法可參考資料夾的選購前確認。

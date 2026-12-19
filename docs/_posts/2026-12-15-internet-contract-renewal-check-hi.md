@@ -7,7 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: hi
 permalink: /hi/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svg
+image: /assets/img/post-55012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 लाइन अनुबंध कब नवीनीकरण होता है, नवीनीकरण न करने की स्थिति में कब तक संपर्क करना चाहिए, यह याद रखने से ही पक्का फ़ैसला नहीं हो सकता। शर्तें सेवादाता अनुसार अलग होती हैं, इसलिए राशि या अवधि का आधार दूसरी जगह की जानकारी से न तय करें, ख़ुद के अनुबंध दस्तावेज़ और माई पेज से जाँचें। दस्तावेज़, माई पेज, सीमा का मेमो, रिकॉर्ड के क्रम में आगे बढ़ें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

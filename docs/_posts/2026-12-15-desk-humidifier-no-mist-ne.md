@@ -7,7 +7,10 @@ translation_key: desk-humidifier-no-mist
 lang: ne
 permalink: /ne/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54012.svg
+image: /assets/img/post-54012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्क ह्युमिडिफायरबाट कुहिरो ननिस्केको बेला, बिग्रेको ठान्नुअघि आधारभूत जाँचबाट सुरु गर्नुहोस्। पानी हालिएको छैन, ट्याङ्की सरेको छ, फिल्टर फोहोर भएको जस्ता सरल कारणबाट रोकिएको अवस्था कम हुँदैन। पावर-वरपर, पानी-वरपर, स्याहार, राख्ने ठाउँको क्रममा, निर्देशिकाको क्रम पालना गरी जाँच्नुहोस्।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 修正文字或線條時，可能會考慮購入橡皮擦。選購前，先確認要修正的內容範圍與放置位置很重要。相關的確認可參考筆記本的選購前確認與螢光筆的選購前確認。

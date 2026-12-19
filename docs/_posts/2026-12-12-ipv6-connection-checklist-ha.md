@@ -7,7 +7,10 @@ translation_key: ipv6-connection-checklist
 lang: ha
 permalink: /ha/2026/12/12/ipv6-connection-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-743.svg
+image: /assets/img/post-743.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ko da an ji "IPv6 mai goyon baya", ba lallai ba ne ana sadarwa da IPv6 da gaske. Duba nuni na na'urar da sakamakon aunin daban-daban. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要把鍵盤放在桌面下方時，可能會考慮導入鍵盤托盤。選購之前，先確認安裝位置與高度是很重要的。輸入裝置的選法可參考在家工作的滑鼠與鍵盤，桌面環境的確認可參考整理在家工作桌面環境的檢查清單。

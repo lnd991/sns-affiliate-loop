@@ -7,7 +7,10 @@ translation_key: glue-stick-checklist
 lang: sw
 permalink: /sw/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-292.svg
+image: /assets/img/post-292.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Karatasi zinapokambwa pamoja, stiki ya gumu inaweza kuingizwa. Kabla ya kuchagua, vitu vinazokamba na eneo la kusakina kuhubiriwe. Njia ya kukamba na kuweka alama, uthibitisho kabla ya kuingiza tepu ya masking, njia ya kukamba kwa memo, uthibitisho kabla ya kuingiza sticky notes pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

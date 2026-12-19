@@ -7,7 +7,10 @@ translation_key: iteration-135-home-office-security-policy
 lang: fa
 permalink: /fa/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-135.svg
+image: /assets/img/post-135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کار در خانه، مدیریت تجهیز، داده، اکانت را خودتان باید بگذارید، صحنه افزایش می‌شود. اینجا، حفاظت اطلاعات، مدیریت دسترسی، حادثه، ترتیب قاعده‌گذاری را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

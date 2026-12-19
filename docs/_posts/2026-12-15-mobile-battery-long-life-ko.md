@@ -7,7 +7,10 @@ translation_key: mobile-battery-long-life
 lang: ko
 permalink: /ko/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svg
+image: /assets/img/post-52013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 모바일 배터리는 스마트폰과 같은 리튬이온 저장전지를 쓴 소모품입니다. 수명은 시간만이 아니라 열·충전·충격·보관 방법에 따라 달라집니다. Apple의 배터리 안내와 일본 경제산업성·NITE(제품평가기술기반기구)의 안전 주의를 실마리로, 오래 쓰기 위한 점검 방법을 정리합니다.

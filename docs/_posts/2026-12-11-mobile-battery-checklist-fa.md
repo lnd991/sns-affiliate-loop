@@ -7,7 +7,10 @@ translation_key: mobile-battery-checklist
 lang: fa
 permalink: /fa/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-191.svg
+image: /assets/img/post-191.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که در بیرون از خانه از تلفن هوشمند یا تبلت استفاده می‌کنید، ممکن است راه‌اندازی پاوربانک را در نظر بگیرید. پیش از انتخاب، مهم است روش خواندن ظرفیت، پورت شارژ مورد استفاده و سهولت حمل‌ونقل را بررسی کنید. بررسی محیط اتصال را «بررسی پیش از راه‌اندازی هاب USB-C (USB-C Hub)» و بازبینی روش قرار دادن را «بررسی پیش از راه‌اندازی پایه تلفن هوشمند (Smartphone Stand)» نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

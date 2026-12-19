@@ -7,7 +7,10 @@ translation_key: smartphone-gimbal-checklist
 lang: ha
 permalink: /ha/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-268.svg
+image: /assets/img/post-268.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana amfani da wayar hannu don ɗaukar hoto ko watsawa, za ka iya yin la'akari da gabatar da gimbal don wayar hannu. Kafin ka zaɓa, yana da muhimmanci ka duba girman wayar hannun da za a ɗaura da hanyar haɗawa. Dangane da hanyar ɗaukar hoto a tsaye, ka duba Abubuwan da za a duba kafin saya na takure don wayar hannu, kuma dangane da yanayin ɗaukar hoto da kwamfuta, ka duba Webcam a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

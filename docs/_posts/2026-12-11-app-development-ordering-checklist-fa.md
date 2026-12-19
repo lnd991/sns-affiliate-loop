@@ -7,7 +7,10 @@ translation_key: app-development-ordering-checklist
 lang: fa
 permalink: /fa/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-176.svg
+image: /assets/img/post-176.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 کار دوم یا کار راهنمایی به عنوان، توسعه اپلیکیشن را به خارج سفارش موارد وجود دارد. سفارش قبل، کارکرد لازم و محیط استفاده، محدوده نگهداری را کنید. پیشروی سفارش کلی در مراحل تأیید سفارش کار Frei، قرارداد سرور در مراحل تأیید قبل از قرارداد سرور اجاره برای HP کار دوم هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

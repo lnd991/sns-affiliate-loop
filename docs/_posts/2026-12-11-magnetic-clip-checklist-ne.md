@@ -7,7 +7,10 @@ translation_key: magnetic-clip-checklist
 lang: ne
 permalink: /ne/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-326.svg
+image: /assets/img/post-326.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 म्याग्नेट क्लिपले कागजात वा साना सामग्री थिचेर धातुको सतहमा टाँसेर प्रयोग गरिन्छ। छान्नुअघि थाम्ने वस्तुको मोटाइ र टाँस्ने सतह धातुको हो कि जाँचेर राख्दा छान्न सजिलो हुन्छ। चुम्बनले मात्र थाम्ने तरिकाका लागि [म्याग्नेट प्रयोग गर्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/magnet-checklist/), थिचेर मात्र राख्ने तरिकाका लागि डबल क्लिप प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

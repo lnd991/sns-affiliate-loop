@@ -7,7 +7,10 @@ translation_key: iteration-070-home-office-expenses
 lang: ne
 permalink: /ne/2026/12/09/home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-070.svg
+image: /assets/img/post-070.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 घरबाट काम गर्दाको खर्च "कामका लागि जरुरी थियो कि थिएन" भन्नेबाट निर्णय हुन्छ। तर घरको खर्चमा जीवनयापन र काम मिसिन्छ। जापानको राष्ट्रिय कर एजेन्सीको सूचनाका आधारमा PC, डेस्क र सञ्चार खर्चको व्यवहार यहाँ सङ्गठित गरिएको छ।

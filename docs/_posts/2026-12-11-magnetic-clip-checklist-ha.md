@@ -7,7 +7,10 @@ translation_key: magnetic-clip-checklist
 lang: ha
 permalink: /ha/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-326.svg
+image: /assets/img/post-326.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ana amfani da maƙallin maganeti ta hanyar matsawa takardu ko ƙananan abubuwa a ciki, a liƙa shi a kan filin ƙarfe. Kafin ka zaɓa, idan ka tabbatar da kaurin abin da za a riƙe da kuma ko filin da za a liƙa ƙarfe ne, zai yi sauƙin zaɓa. Don hanyar riƙewa da maganeti kawai, duba duba maganeti kafin amfani, kuma don hanyar matsa kawai, duba duba madaurin takarda sau biyu kafin amfani. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

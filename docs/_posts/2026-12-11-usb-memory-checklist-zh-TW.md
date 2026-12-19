@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/usb-memory-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 使用 USB 隨身碟傳遞或保存資料時，先確認要連接的端子種類與要保存的資料範圍很重要。保存位置的確認可參考外接 SSD 的選購前確認，備份步驟可參考 PC 備份與復原。

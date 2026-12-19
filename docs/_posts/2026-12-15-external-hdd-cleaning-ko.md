@@ -7,7 +7,10 @@ translation_key: external-hdd-cleaning
 lang: ko
 permalink: /ko/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svg
+image: /assets/img/post-52210.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 외장 HDD는, 백업이나 동영상의 저장 장소로 오래 쓰는 기기입니다. 표면의 먼지를 털고 싶은 것뿐이라도, 전원이 켜진 상태로 닦거나, 알코올로 세게 문지르면, 오히려 손상을 앞당길 수 있습니다. 여기서는, 제조사의 취급 설명서를 따라, 겉면만 안전하게 손질하는 순서를 정리합니다.

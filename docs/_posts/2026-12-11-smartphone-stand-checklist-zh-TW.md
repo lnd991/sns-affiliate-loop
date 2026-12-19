@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 以手機進行視訊會議或拍攝時，可能會考慮導入支架。擺放前，先確認擺放方式的種類與充電線的布置很重要。攝影機的選擇可參考「在家工作的網路攝影機與影像通話環境」，聲音的確認可參考「視訊會議的音訊檢查」。本繁體中文版不包含日文版的聯盟行銷連結。

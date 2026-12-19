@@ -7,7 +7,10 @@ translation_key: wireless-charger-checklist
 lang: ha
 permalink: /ha/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-193.svg
+image: /assets/img/post-193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana son shirya yanayi da za a iya cajan wayar hannu ta hanyar sanya ta kawai, yana da muhimmanci a duba na'urorin da suka dace da wurin sanyawa. Kafin shigarwa, duba na'urorin da za a caje da yadda za a samar da wutar lantarki. Don cajan igiya, duba Duba shigarwar cajan USB-C, kuma don caji yayin fita, duba Duba shigarwar batirin mai ɗaukuwa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

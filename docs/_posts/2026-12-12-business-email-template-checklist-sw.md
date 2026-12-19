@@ -7,7 +7,10 @@ translation_key: business-email-template-checklist
 lang: sw
 permalink: /sw/2026/12/12/business-email-template-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-570.svg
+image: /assets/img/post-570.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Template si tu muundo wa rahisi wa kujaza nafasi tupu na kutuma. Ukiamua mapema sehemu gani zinabadilishwa kila mara na gani zibaki vilivyothibitishwa, unaweza kupunguza makosa kama jina la mpokeaji kimakosa, kusahau kuweka mada, au kusahau kuambatanisha faili. Kwa kuwa maandishi ya barua pepe pia huwa rekodi ya mawasiliano, ni muhimu kuwa kwa umbo la kuweza kusoma upya kabla ya kutuma. Kwa uthibitisho kabla ya kutuma nyaraka, [Uthibitisho wa awali wa uhifadhi wa mkataba](/sns-affiliate-loop/sw/2026/12/11/contract-checklist/), na kwa jinsi ya kuunda muundo wa ankara ya bei, Uthibitisho wa awali wa template ya ankara ya bei pia vitumike kama rejeo. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

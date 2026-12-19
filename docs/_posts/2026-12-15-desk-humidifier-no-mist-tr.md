@@ -7,7 +7,10 @@ translation_key: desk-humidifier-no-mist
 lang: tr
 permalink: /tr/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54012.svg
+image: /assets/img/post-54012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Masaüstü nemlendiriciden buhar çıkmadığında, arızalı olduğunu varsaymadan önce temel kontrolden başlayın. Su konmamış olması, tankın yerinden oynaması, filtrenin kirlenmesi gibi basit nedenlerle çalışmadığı az rastlanmayan bir durum değildir. Güç tarafını, su bölümünü, bakımı, konumu bu sırayla kullanım kılavuzundaki adımlara uygun biçimde kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

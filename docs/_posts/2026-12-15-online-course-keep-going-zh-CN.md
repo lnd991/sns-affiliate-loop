@@ -7,7 +7,10 @@ translation_key: online-course-keep-going
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svg
+image: /assets/img/post-52106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在线讲座，报名时凭着劲头推进，但在工作与家务的间隙看着看着就不打开了。坚持的诀窍不是加干劲，而是把每次切小、在固定的时段推进、用记录把偏差拉回来。按顺序整理坚持的机制。本简体中文版不包含日文版的联盟营销链接。

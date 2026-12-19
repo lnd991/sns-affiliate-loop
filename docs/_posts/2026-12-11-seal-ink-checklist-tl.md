@@ -7,7 +7,10 @@ translation_key: seal-ink-checklist
 lang: tl
 permalink: /tl/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-365.svg
+image: /assets/img/post-365.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag maraming pagkakataong tumatak, humihina ang kulay ng shuniku (pulang seal ink). Sa seal ink, nakasalalay sa kadalian ng pagpuno at sa paraan ng pagsara ng takip ang kung magagamit ito nang matagal. Para sa base kung saan magtatatak, makatutulong ang mga kailangang tingnan bago gumamit ng seal mat, at para sa pag-iimbak ng mga tatak, ang [mga kailangang tingnan bago gumamit ng seal case](/sns-affiliate-loop/tl/2026/12/11/seal-case-checklist/).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/drawer-organizer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要在抽屜裡分隔小物時，可能會考慮導入抽屜收納盒。選購前，先確認要放入的小物範圍與放置位置是很重要的事。放置小物的方法可參考桌上托盤的選購前確認，文具的收納可參考筆袋的選購前確認。

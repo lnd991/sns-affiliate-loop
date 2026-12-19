@@ -7,7 +7,10 @@ translation_key: gadget-pouch-checklist
 lang: sw
 permalink: /sw/2026/12/11/gadget-pouch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-399.svg
+image: /assets/img/post-399.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ukichagua mfuko wa vidude, kagua kwanza kama vidude vinavyowekwa na migawanyo vinalingana, kabla ya kuangalia mwonekano wake. Ikiwa idadi na umbo wa vitu unavyobeba — sikio la masikioni, kebo za kuchaji, adapta za kubadilisha na mengine — vimeamuliwa, kuchagua idadi ya migawanyo na mpangilio wa mifuko kunarahisika. Ikiwa unafunga pamoja kebo, ukaguzi kabla ya kuanza kutumia kipinifu cha kebo, na ikiwa unabeba ya akiba ya kuchaji, ukaguzi kabla ya kuanza kutumia betri ya mkononi pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

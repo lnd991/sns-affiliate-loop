@@ -7,7 +7,10 @@ translation_key: reading-restart
 lang: ne
 permalink: /ne/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52125.svg
+image: /assets/img/post-52125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 «पढाइ पुनःसुरु गर्न चाहन्छु, तर पुरानो पटक बीचमै असफल भएँ» भन्ने-मानिस जति, पहिलो पटक धेरै उत्साही हुँदा उही असफलता दोहोर्‍याउन-सजिलो हुन्छ। पुनःसुरुका लागि चाहिने कुरा पढ्ने-मनोबल झिक्नु होइन, व्यस्त-दिनमा पनि पालना-गर्न-मिल्ने पढ्ने-मात्राको ढाँचा हो। यहाँ, 1 किताब·10 मिनेटबाट फेरि पढी, विषय-वस्तु बाँकी राखी अर्को-दिनसम्म जोड्ने प्रक्रिया सङ्गठित गरिएको छ।

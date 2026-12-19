@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 滑鼠、鍵盤、外接硬碟、攝影機等，周邊設備增加，線材也會增加。使用 USB 集線器可以整合連接，但選錯的話，會產生速度出不來、無法充電等不便。本文整理整理的步驟與集線器的確認要點。本繁體中文版不包含日文版的聯盟行銷連結。

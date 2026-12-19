@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: tr
 permalink: /tr/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Öğrenme notunda önemli olan düzgün kopyalamaktan çok sonradan hatırlanabilir biçimde bırakmaktır. Tahta yazısını ya da materyali olduğu gibi kopyalarsanız okuduklarınız artar ama anlaşılıp anlaşılmadığı belli olmaz. Amacı ve ana noktaları daraltıp kendi sözlerinizle kısa yeniden özetleme alışkanlığı tekrarın verimini yükseltir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

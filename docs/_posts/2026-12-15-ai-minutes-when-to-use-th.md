@@ -7,7 +7,10 @@ translation_key: ai-minutes-when-to-use
 lang: th
 permalink: /th/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52183.svg
+image: /assets/img/post-52183.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 การใช้ AI สร้างบันทึกการประชุม สามารถร่างตั้งแต่การถอดเสียงถึงการสรุปและการดึง ToDo ได้ในเวลาอันสั้น แต่ก็ไม่ใช่ว่าควรมอบการประชุมทั้งหมดให้ AI ด้วยความยินยอมของคำพูด ความลับของข้อมูล และความถูกต้องที่ต้องการจากบันทึก จึงมีทั้งการประชุมที่เหมาะและไม่เหมาะ ที่นี่จะจัดระเบียบแกนการตัดสินการแบ่งใช้ และวิธีแบ่งขอบเขตที่มอบให้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

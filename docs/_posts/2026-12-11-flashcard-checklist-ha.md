@@ -7,7 +7,10 @@ translation_key: flashcard-checklist
 lang: ha
 permalink: /ha/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-331.svg
+image: /assets/img/post-331.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Idan ka raba abin da kake son tunawa zuwa ƙananan katuna, zai zama mai sauƙi ka ɗauke su ka sake duba su. Katunan kalmomi, sauƙin amfani da su na canzawa bisa ko an tabbatar da adadin da za a rubuta a kowane katin da yadda ake ɗaura. Don hanyar tattarawa a littafi, duba tabbatar da littafi kafin saya, kuma don hanyar yi wa alama don sake dubawa, duba [tabbatar da alƙalamin haskai kafin saya](/sns-affiliate-loop/ha/2026/12/11/highlighter-checklist/) ma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

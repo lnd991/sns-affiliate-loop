@@ -7,7 +7,10 @@ translation_key: whiteboard-marker-checklist
 lang: ko
 permalink: /ko/2026/12/11/whiteboard-marker-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-322.svg"
+image: "/assets/img/post-322.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 화이트보드에 쓸 내용이 늘어나면 마커 도입을 검토하게 됩니다. 고르기 전에 무엇을 쓸지와 어떻게 지울지를 확인해두는 것이 중요합니다. 판면의 준비는 책상용 화이트보드 도입 전 확인 글을, 지워지지 않는 글씨의 다루기는 유성 마커 도입 전 확인 글도 참고하세요.

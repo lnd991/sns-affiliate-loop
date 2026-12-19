@@ -7,7 +7,10 @@ translation_key: estimate-mistake
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52165.svg
+image: /assets/img/post-52165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 报价单发出之后，有时会注意到数量的乘算错误、消费税的行位错动、抬头的错误。如果保持同一编号默不作声地重做，就会与对方手上的版本不一致，“当时是按多少钱达成的”事后会成为问题。这里整理从注意到时点开始的更正顺序。本简体中文版不包含日文版的联盟营销链接。

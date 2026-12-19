@@ -7,7 +7,10 @@ translation_key: planner-checklist
 lang: sw
 permalink: /sw/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-286.svg
+image: /assets/img/post-286.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Mihula inapokuwa inaitwa kusimamiwa, daftari ya ratiba inaweza kuingizwa. Kabla ya kuchagua, mihula na ukubwa kuhubiriwe. Njia ya uthibitisho wa tarehe, [uthibitisho kabla ya kuingiza kalenda ya meza](/sns-affiliate-loop/sw/2026/12/11/desk-calendar-checklist/), uthibitisho wa karatasi ya kuandika, [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/hdmi-to-vga-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-804.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想從只有 HDMI 端子的筆記型電腦或桌上型電腦，把影像送到只有 VGA 端子的舊螢幕或投影機時，會使用 HDMI→VGA 轉接器。HDMI 以數位方式傳送影像與音訊，VGA 只以類比方式傳送影像，因此需要的不是單純改變形狀的線材，而是搭載轉換晶片的轉接器。與反方向產品的差異，整理在「VGA→HDMI 轉接器的選購前確認」；螢幕端子的辨別方式，整理在「螢幕連接端子的選擇方式選購前確認」。HDMI 端的線材也可參考「HDMI 線材的選擇方式選購前確認」。

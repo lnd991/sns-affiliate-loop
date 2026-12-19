@@ -7,7 +7,10 @@ translation_key: binder-clip-checklist
 lang: ne
 permalink: /ne/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-307.svg
+image: /assets/img/post-307.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागजात गाँठो पारेर जोड्नुपर्ने अवस्थामा डबल क्लिप प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि जोड्ने कागजातको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। क्लिप राख्ने ठाउँका लागि क्लिप केस किन्नुअघिको जाँच, कागजात टाँस्ने तरिकाका लागि स्टेपलर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

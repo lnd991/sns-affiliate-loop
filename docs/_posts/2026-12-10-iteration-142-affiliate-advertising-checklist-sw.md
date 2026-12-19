@@ -7,7 +7,10 @@ translation_key: iteration-142-affiliate-advertising-checklist
 lang: sw
 permalink: /sw/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
-image: /assets/img/post-142.svg
+image: /assets/img/post-142.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Matangazo ya uhusiano, wasomaji kwa binafsi na kwa mantiki wachague hali muhimu. Makalani matangazo yalipo, kuna matangazo, uthibitisho uliokutekana, msingi wa mapendekezo, masharti yasiyothibitishwa yagawanywe. Hapa bidhaa maalum au huduma haipendekezwi, mpangilio wa kabla ya kutangazwa umepangwa. Makala hii yenyewe inaweza kuwa na matangazo yanayoonyeshwa, kama hivyo matangazo na maamuzi ya makala yagawanywe kusoma. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

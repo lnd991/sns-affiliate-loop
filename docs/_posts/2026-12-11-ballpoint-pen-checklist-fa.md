@@ -7,7 +7,10 @@ translation_key: ballpoint-pen-checklist
 lang: fa
 permalink: /fa/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-295.svg
+image: /assets/img/post-295.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 دفترچه یا سند نوشتن، خودکار راه‌اندازی در نظر بگیرید. انتخاب قبل، محدوده محتوای نوشتن و محل قرارگیری را تأیید کنید. آمادگی محل نوشتن در تأیید قبل از راه‌اندازی دفترچه، نگهداری ابزار نوشتن در تأیید قبل از راه‌اندازی قلم‌دن هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

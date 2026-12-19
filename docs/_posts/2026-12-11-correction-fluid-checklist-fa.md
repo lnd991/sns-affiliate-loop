@@ -7,7 +7,10 @@ translation_key: correction-fluid-checklist
 lang: fa
 permalink: /fa/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-385.svg
+image: /assets/img/post-385.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که حروف اشتباه نوشته‌شده را می‌پوشانیم و پاک می‌کنیم، مایع تصحيح برای محدوده‌های باریک نیز مناسب است. با تصمیم‌گیری پیشین درباره روش مالیدن و خشک کردن، هنگام بازنویسی از بالا به‌سختی جوهر پخش می‌شود. روش اصلاح با نوار را بررسی پیش از راه‌اندازی نوار تصحيح و ابزار نوشتن را بررسی پیش از راه‌اندازی خودکار نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

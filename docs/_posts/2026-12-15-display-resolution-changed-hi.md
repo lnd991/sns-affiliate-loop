@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: hi
 permalink: /hi/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्क्रीन अचानक छोटी दिखने लगे या अक्षर खुरदरे दिखने लगें, तो मॉनिटर ख़राब हो गया है क्या, यही चिंता होने लगती है। वास्तव में, रिज़ॉल्यूशन की सेटिंग बदल गई है, केवल स्केल बदल गया है, कनेक्शन या इनपुट बदल गया है, जैसे कारण अधिक होते हैं। ठीक करने में आसान क्रम से जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

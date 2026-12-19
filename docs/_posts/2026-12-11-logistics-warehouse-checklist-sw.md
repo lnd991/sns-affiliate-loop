@@ -7,7 +7,10 @@ translation_key: logistics-warehouse-checklist
 lang: sw
 permalink: /sw/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-177.svg
+image: /assets/img/post-177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Katika biashara inayouza bidhaa, kutunza na kutuma kutoka nyumbani kunaweza kuwa mzigo. Ukipanga kutumia ghala la usafirishaji, ni muhimu kukagua bidhaa zitakazotunzwa, mtiririko wa kuingiza na kutoa, na masharti ya mkataba mapema. Kwa kufungua duka, rejea hatua za kukagua kufungua duka la mtandaoni, na kwa maandalizi ya anwani, rejea ukaguzi kabla ya kutumia ofisi ya mtandaoni. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

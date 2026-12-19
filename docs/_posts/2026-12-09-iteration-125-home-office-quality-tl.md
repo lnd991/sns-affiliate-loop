@@ -7,7 +7,10 @@ translation_key: iteration-125-home-office-quality
 lang: tl
 permalink: /tl/2026/12/09/home-office-quality/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-125.svg
+image: /assets/img/post-125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa trabaho sa bahay sa work-from-home o side job, mahalaga ang pamamahala ng kalidad. Iniaalok dito ang mga paraan ng pamamahala ng kalidad upang maprotektahan ang resulta ng trabaho.

@@ -7,7 +7,10 @@ translation_key: power-strip-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svg
+image: /assets/img/post-52011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家办公的桌子周围，PC、显示器、充电器等容易集中到一个电源插排上。它是每天通电而发热的部件，使用方式会让劣化加快。按通往危险的顺序整理确认项目。本简体中文版不包含日文版的联盟营销链接。

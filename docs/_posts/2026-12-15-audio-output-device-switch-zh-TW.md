@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54006.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 明明想用耳麥聽，聲音卻從螢幕的喇叭出來，或在會議中切換，這種情況時有所聞。多半不是故障，而是預設的輸出裝置變了，或應用程式端選了別的裝置。依序確認。本繁體中文版不包含日文版的聯盟行銷連結。

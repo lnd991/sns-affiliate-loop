@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要確認室溫與濕度時，有時會考慮導入溫濕度計。選購前，先確認放置場所與顯示判讀方式是很重要的。濕度相關家電可參考桌上加濕器選購前確認，空氣相關家電可參考小型空氣清淨機的選購前確認。

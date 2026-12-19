@@ -7,7 +7,10 @@ translation_key: iteration-080-home-office-website-checklist
 lang: fa
 permalink: /fa/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-080.svg
+image: /assets/img/post-080.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 وقتی برای کار جانبی یا کسب‌وکار شخصی وب‌سایت راه‌اندازی می‌کنید، اگر علاوه بر طراحی، از قبل مشخص کنید که چرا، برای چه کسانی و چه چیزی را منتقل می‌کنید، کارهای اصلاحی پس از ساخت و بهره‌برداری کمتر می‌شود. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

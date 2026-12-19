@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 使用傳真收發文件時，在家工作可以利用網路傳真。開始使用前，先確認號碼的取得方式與接收資料的處理，運用會比較穩定。帳單等文件管理可參考副業的帳單與付款管理。

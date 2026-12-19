@@ -7,7 +7,10 @@ translation_key: iteration-118-home-office-side-business
 lang: tl
 permalink: /tl/2026/12/09/home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-118.svg
+image: /assets/img/post-118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Marami ring kumikita sa work-from-home o side job, ngunit kapag magsisimula ng bagong side job, mahalaga ang paghahanda at pagbuo ng kapaligiran. Iniaalok dito ang unang hakbang para magsimula ng side job sa bahay at ang mga pangunahing kaalaman sa paghahanda sa pagnenegosyo.

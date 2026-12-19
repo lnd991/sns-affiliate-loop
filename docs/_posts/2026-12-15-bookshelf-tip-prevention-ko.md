@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 lang: ko
 permalink: /ko/2026/12/15/bookshelf-tip-prevention/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54018.svg"
+image: "/assets/img/post-54018.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책장은, 키가 크고 내용물이 무거운 만큼, 넘어졌을 때의 영향이 커집니다. 일상의 작은 흔들림이나, 무거운 책을 위칸에 밀어 두는 놓는 방법만으로도, 전도의 계기가 됩니다. 설치 장소, 쌓는 방법, 고정의 필요 여부, 지진 후의 점검의 순으로 확인합니다. 고정의 시공 자체는, 건물의 구조나 제조사의 지시를 지키는 것이 전제입니다.

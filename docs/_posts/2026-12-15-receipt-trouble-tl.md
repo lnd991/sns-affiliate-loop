@@ -7,7 +7,10 @@ translation_key: receipt-trouble
 lang: tl
 permalink: /tl/2026/12/15/receipt-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52147.svg
+image: /assets/img/post-52147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang suliranin ng resibo, kaysa sa pagkatapos lang matanggap, madalas mahahanap sa panahon ng pagsasama-sama ng gastos o bago ang final tax return. Walang pangalan sa address, hindi tugma ang halaga, naitala nang dalawang beses ang parehong resibo, natanggap sa electronic ngunit hindi malaman ang paraan ng pag-iimbak. Magkakaiba ang lugar na kumpirmahin at ang paraan ng pagwawasto depende sa sintomas, kaya unang ihiwalay ang uri bago gumalaw.

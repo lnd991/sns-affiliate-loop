@@ -7,7 +7,10 @@ translation_key: mobile-data-usage-check
 lang: ne
 permalink: /ne/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svg
+image: /assets/img/post-55011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्मार्टफोनमा प्रयोग बढ्यो कि भन्ने कुरा अनुभव नभई, फोनको देखाइबाट पुष्टि मिल्छ। तर फोनको गणना र सञ्चार-सेवा दाताको गणना नाप्ने तरिका फरक हुने हुँदा, दुवै तुलना गर्नुपर्छ। कुल-रकम, अवधि, एप-अनुसार, दाताको देखाइको क्रममा जाँच्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: business-card-ordering-checklist
 lang: tl
 permalink: /tl/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-151.svg
+image: /assets/img/post-151.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa business card para sa trabaho, kinakailangan ang paggawa muli kapag may mali sa nakasulat na impormasyon o may kulang sa data na isusumite. Kung itatakda ang mga bagay na titingnan bago mag-order, mas madaling pamahalaan ang proof at ang deadline ng paghahatid. Ang mga hakbang sa pag-order ng mga nakalimbag na bagay ay tinatalakay din sa [mga hakbang sa pagsusuri ng paglimbag ng New Year card para sa trabaho](/sns-affiliate-loop/tl/2026/12/11/business-new-year-card-printing/).

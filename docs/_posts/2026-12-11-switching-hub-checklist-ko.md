@@ -7,7 +7,10 @@ translation_key: switching-hub-checklist
 lang: ko
 permalink: /ko/2026/12/11/switching-hub-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-246.svg"
+image: "/assets/img/post-246.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 유선 LAN으로 연결하는 기기가 늘었을 때 스위칭 허브의 도입을 검토하는 경우가 있습니다. 고르기 전에 연결할 기기의 수와 두는 장소를 확인해 두는 것이 중요합니다. 케이블 준비는 LAN 케이블 도입 전 확인 글에서, 연결 주변의 정리는 USB-C 허브 도입 전 확인 글에서도 참고할 수 있습니다.

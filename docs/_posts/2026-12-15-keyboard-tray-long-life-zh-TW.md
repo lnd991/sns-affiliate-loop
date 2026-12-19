@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52220.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 鍵盤架是承受手臂的重量、被反覆拉到身前、上下移動的部件。狀況變差時，多半屬於「固定鬆動」「可動部變重」「因污垢變得不順」的其中之一。換新之前依這個順序檢查，比較容易分辨是調整能修好的，還是該當作壽命。本繁體中文版不包含日文版的聯盟行銷連結。

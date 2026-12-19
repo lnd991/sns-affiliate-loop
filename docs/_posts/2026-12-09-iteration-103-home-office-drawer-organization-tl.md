@@ -7,7 +7,10 @@ translation_key: iteration-103-home-office-drawer-organization
 lang: tl
 permalink: /tl/2026/12/09/home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-103.svg
+image: /assets/img/post-103.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang paraan ng paggamit ng drawer ay nakaaapekto sa pagpapanatiling maluwang ang ibabaw ng desk. Kung itatago ang lahat, hindi makikita ang mga kailangan; kabaligtaran, kung labis na dadagdagan ang imbakan, mas mahahaba pa ang oras ng paghahanap. Iniaayos dito ang mga hakbang sa pag-aayos ng drawer at ang mga panuntunan sa pagpapanatili nito.

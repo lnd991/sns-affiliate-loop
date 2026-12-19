@@ -7,7 +7,10 @@ translation_key: wifi-repeater-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-282.svg
+image: /assets/img/post-282.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 当要重新审视家里或职场的无线通信范围时，有时会考虑导入Wi-Fi中继器。选择之前，重要的是先确认放置位置和要连接的设备。同时也请参考《引入 Mesh Wi-Fi 前的确认》和《移动Wi-Fi路由器引入前确认》。本简体中文版不包含日文版的联盟营销链接。

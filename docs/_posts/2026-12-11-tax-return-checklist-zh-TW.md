@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 所得稅申報的準備，如果只是在想到時收集文件，容易留下遺漏與重複。先收集一整年的文件，與收入及經費的記錄核對後，再決定集中保管的地方，會比較順利。收據的整理可參考收據檔案夾的導入前確認，請款單的處理可參考請款單與適格請求書制度。

@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: ne
 permalink: /ne/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 सम्झौता-पत्रको डिजिटलीकरण, इलेक्ट्रोनिक सम्झौता, कागजी सम्झौता-पत्र स्क्यान गर्ने, आएको डाटा भण्डारण गर्ने भन्ने छुट्टाछुट्टै काम मिसिएको हुन्छ। चाहिने पुष्टि फरक हुने भएकाले, घरबाट काम गर्ने वा साइड जबमा सम्झौता-पत्र हाताहाती गर्ने मानिसका लागि, पाएपछिको व्यवस्थापनसम्म क्रमशः सङ्गठित गरिएको छ।

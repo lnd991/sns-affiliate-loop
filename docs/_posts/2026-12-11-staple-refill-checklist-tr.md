@@ -7,7 +7,10 @@ translation_key: staple-refill-checklist
 lang: tr
 permalink: /tr/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-391.svg
+image: /assets/img/post-391.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Zımba teli, gövdeye uygun boyut simgesi ile telin bacak uzunluğu bir arada değilse düzgün çalışmayabilir. Takmadan önce biten tel kutusundan veya gövde üzerindeki yazıdan boyutu kontrol edin ve artan telleri nereye koyacağınızı da belirleyin; bir sonraki takışta kararsız kalmazsınız. Gövde tarafının kontrolü için zımba hazırlama öncesi kontrol listesine, çıkarılan tellerin idaresi için [zımba çıkarıcı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/staple-remover-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

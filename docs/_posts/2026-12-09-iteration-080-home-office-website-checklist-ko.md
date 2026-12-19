@@ -7,7 +7,10 @@ translation_key: iteration-080-home-office-website-checklist
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-080-home-office-website-checklist/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-080.svg"
+image: "/assets/img/post-080.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 부업이나 개인사업으로 홈페이지를 개설하는 경우, 디자인뿐 아니라 무엇을 위해, 누구에게, 무엇을 전달할지를 먼저 정리하면 제작과 운용의 뒤늦은 대응을 줄일 수 있습니다.

@@ -7,7 +7,10 @@ translation_key: hourglass-checklist
 lang: ha
 permalink: /ha/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-442.svg
+image: /assets/img/post-442.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Idan kana yanke shawarar mintuna nawa za ka yi da hankali, idan ka yi amfani da tsawon lokacin da yashi na agogon yashi yake faɗuwa a matsayin jagora, za ka iya ganin sauran lokaci ta yadda yashi yake raguwa maimakon ta lambobi. Agogon yashi ba ya amfani da baturi ko sauti, kuma idan ka juya shi za ka iya maimaita tsayin lokaci iri ɗaya, don haka ajiye guda ɗaya a kan tebur na isar da siginar raba lokaci. Dangane da shirya wurin aiki, duba Sasancin dijital a aikin gida, kuma dangane da haɗa lokacin yini, duba Gudanar da lokaci a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

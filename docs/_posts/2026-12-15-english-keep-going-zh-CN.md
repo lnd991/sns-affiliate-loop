@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英语学习坚持不下去，未必是意志薄弱。1次的量过大、每次都要决定做什么、没记录做到的事，原因多在机制这一侧。这里整理把短时间变成习惯、边用记录调整边坚持的窍门。本简体中文版不包含日文版的联盟营销链接。

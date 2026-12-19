@@ -7,7 +7,10 @@ translation_key: ups-checklist
 lang: tr
 permalink: /tr/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-254.svg
+image: /assets/img/post-254.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Elektrik kesintisinde de cihazları durdurmak istemiyorsanız UPS (kesintisiz güç kaynağı) kullanımı düşünülebilir. Seçmeden önce bağlanacak cihazları ve yerleştirme yerini kontrol etmek önemlidir. Güç tarafındaki genel kontrol için evden çalışmada güç ve priz yazısına, başka bir güç kaynağının konulması için taşınabilir güç kaynağı hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

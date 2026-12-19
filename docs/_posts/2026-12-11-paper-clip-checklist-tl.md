@@ -7,7 +7,10 @@ translation_key: paper-clip-checklist
 lang: tl
 permalink: /tl/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-311.svg
+image: /assets/img/post-311.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag bubundahin ang manipis na mga dokumento, maaaring isaalang-alang ang paggamit ng paper clip. Bago pumili, mahalagang tiyakin ang uri ng hugis at ang bilang ng dokumentong ikakabit. Para sa mas malaking klip, makatutulong ang mga kailangang tingnan bago bumili ng binder clip, at para sa pag-iimbak ng mga klip, ang clip case.

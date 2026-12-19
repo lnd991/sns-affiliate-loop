@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/iteration-180-ai-image-composition/
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Khi tạo ảnh AI mà cảm thấy "vai chính không ở chỗ nghĩ tới" hay "bị chôn trong nền", nguyên nhân không nhất thiết chỉ là giới hạn của mô hình. Điều các tài liệu chính thức khuyên chung là viết bố cục chia thành thông tin cụ thể như vai chính・vị trí・tỷ lệ・góc nhìn, thay vì lời diễn tả không khí. Dành cho người dùng ảnh trong công việc hay làm tài liệu, ở đây sắp xếp thứ tự chỉ định.

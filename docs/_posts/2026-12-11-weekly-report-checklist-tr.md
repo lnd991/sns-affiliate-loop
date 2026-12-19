@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: tr
 permalink: /tr/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-409.svg
+image: /assets/img/post-409.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Bir haftalık işinize geriye dönüp baktığınızda gelecek hafta neye öncelik vereceğiniz görünür hale gelir. Haftalık raporda yazma süresinin uzunluğu, sayıların toplama şeklinin belirlenip belirlenmemiş olmasına göre değişir. Günlük kayıtlar için günlük rapor kullanmadan önce kontrol, derlenen kayıtların paylaşımı için rapor kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

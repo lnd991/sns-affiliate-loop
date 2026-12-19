@@ -7,7 +7,10 @@ translation_key: under-desk-cleaning
 lang: vi
 permalink: /vi/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52051.svg
+image: /assets/img/post-52051.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khu vực dưới bàn là nơi chồng chéo hơi nóng thoát ra của PC, bụi sàn, ổ cắm đa chỗ, bánh xe ghế. Vì khó nhìn thấy nên dễ nhận ra khi bụi đã đóng cục. Không chỉ hút bụi, nếu quyết định sẵn thứ tự như một nơi có xử lý điện thì có thể chăm sóc an toàn.

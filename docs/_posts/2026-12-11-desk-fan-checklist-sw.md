@@ -7,7 +7,10 @@ translation_key: desk-fan-checklist
 lang: sw
 permalink: /sw/2026/12/11/desk-fan-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-211.svg
+image: /assets/img/post-211.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Muda wa joto wakati wa kazi kwenye meza, upepo wa meza unaweza kuingizwa. Kabla ya kuchagua, eneo la kusakina na mwelekeo wa upepo kuhubiriwe. Vifaa vya meza, uthibitisho kabla ya kuingiza chaguzi cha joto hewa, vifaa vya chini ya miguu, uthibitisho kabla ya kuingiza jiko la miguu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

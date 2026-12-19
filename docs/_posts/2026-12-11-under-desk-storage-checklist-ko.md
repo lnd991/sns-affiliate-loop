@@ -7,7 +7,10 @@ translation_key: under-desk-storage-checklist
 lang: ko
 permalink: /ko/2026/12/11/under-desk-storage-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-427.svg"
+image: "/assets/img/post-427.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책상 아래는 의자 좌면이나 무릎의 움직임과 서랍 여닫이가 겹치기 쉬운 장소입니다. 수납을 두기 전에 다리 안쪽에 얼마나 여유가 있는지와 서랍을 뽑을 때 앞쪽으로 얼마나 나오는지를 재 두면 두는 곳에서 헤매지 않습니다. 서랍 안 정리는 서랍 수납 도입 전 확인 글을, 배선 정리는 케이블 트레이 도입 전 확인 글도 참고할 수 있습니다.

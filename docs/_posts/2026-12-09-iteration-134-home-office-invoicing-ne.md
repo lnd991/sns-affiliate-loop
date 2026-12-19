@@ -7,7 +7,10 @@ translation_key: iteration-134-home-office-invoicing
 lang: ne
 permalink: /ne/2026/12/09/home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-134.svg
+image: /assets/img/post-134.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 साइड जबमा कारोबार बढ्दै जाँदा, बिल जारी गर्ने काम र रकम प्राप्ति पुष्टिको जोड्ना पछि सार्ने बानी लाग्न सजिलो हुन्छ। म्याद नाघेपछि मात्र थाहा भएको भुक्तानी नआएको अवस्थाले, नगद प्रवाह मात्र होइन, कारोबारका साझेदारसँगको सम्बन्धमा पनि असर पार्छ। यहाँ, बिल प्रतिगोटा रकम प्राप्ति ट्र्याक गर्ने विधि र, रकम नआएको बेलाको सम्पर्कको प्रवाह सङ्गठित गरिएको छ।

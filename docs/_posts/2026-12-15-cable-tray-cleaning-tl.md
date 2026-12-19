@@ -7,7 +7,10 @@ translation_key: cable-tray-cleaning
 lang: tl
 permalink: /tl/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52048.svg
+image: /assets/img/post-52048.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang cable tray sa ilalim ng desk ay kasangkapan na ginagawang hindi halata ang mga kable at naglilinis sa paa. Ngunit ang takip at mga kanal ay madaling maipon ng alikabok, at kapag ang power strip o plug ay nakalagay sa loob, kapag nagtama ang alikabok at kahalumigmigan, maaaring mauwi sa hindi inaasahang aksidente. Ipinapakita ng NITE (National Institute of Technology and Evaluation) ang tracking phenomenon sa pamamagitan ng reproduction video. Ito ay penomeno kung saan ang dumadaloy na kuryente sa pagitan ng mga talim dahil sa mga fluff ng alikabok at kahalumigmigan sa paligid ng plug ay inuulit ang spark discharge, nagiging carbonized at conductive, at nauwi sa sunog. Ang paglilinis ay hindi lamang pag-aayos ng anyo, kundi oportunidad din upang kumpirmahin ang kaligtasan sa kuryente.

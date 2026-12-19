@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 有時會想把保存用的文件在不開闔的情況下集中起來。裝訂式檔案夾是否不容易傷到文件，取決於裝訂繩的處理與取放方向是否合適。有扣具的款式可參考手提檔案夾導入前確認，細分文件的方法可參考索引標籤的導入前確認。

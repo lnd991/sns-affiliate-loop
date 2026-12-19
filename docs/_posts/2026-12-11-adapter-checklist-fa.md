@@ -7,7 +7,10 @@ translation_key: adapter-checklist
 lang: fa
 permalink: /fa/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-278.svg
+image: /assets/img/post-278.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 PC یا لوازم جانبی را اتصال می‌کنید، راه‌اندازی مبدل را در نظر می‌گیرید. انتخاب قبل، نوع ترمینال اتصال و تجهیزات متناظر را تأیید کنید. تأیید اطراف اتصال در تأیید قبل از راه‌اندازی هاب USB-C، اتصال تصویر در تأیید قبل از راه‌اندازی کابل HDMI هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

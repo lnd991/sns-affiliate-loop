@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/iteration-175-business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51031.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 收到「上個月的請款單不見了，請重新開立」的聯絡時，若照樣用同樣內容重做送出，在入金的核對或消費稅的處理上，可能成為重複入帳的根源。重新開立是核對原始請款單與要求，記錄以免同一筆請款被重複處理的工作。整理從接受要求到寄送為止的順序。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: chair-armrest-adjust
 lang: ko
 permalink: /ko/2026/12/15/chair-armrest-adjust/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-53014.svg"
+image: "/assets/img/post-53014.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 암레스트는 팔을 두는 곳이지만, 너무 높으면 어깨가 움츠러들고, 낮으면 역할을 하지 못합니다. 의자의 좌면의 높이나 책상의 높이와의 관계에서 조정하고, 실제로 앉아 팔을 올렸을 때 힘이 빠지는지로 판단합니다. 수치로 맞추기보다, 앉은 감각으로 확인하는 편이 실용적입니다.

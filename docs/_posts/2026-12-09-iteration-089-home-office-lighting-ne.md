@@ -7,7 +7,10 @@ translation_key: iteration-089-home-office-lighting
 lang: ne
 permalink: /ne/2026/12/09/home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-089.svg
+image: /assets/img/post-089.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा लामो समय स्क्रिन हेर्दा प्रकाशको उज्यालो र दिशाले आँखा थकित हुने तरिका फरक पर्छ। धेरै उज्यालो भए पनि कम भए पनि भार हुने हुँदा कामको प्रकृति र समयअनुसार मिलाउनुहोस्। यहाँ डेस्क प्रकाशको आधारभूत सोच सङ्गठित गरिएको छ।

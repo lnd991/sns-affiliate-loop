@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 副業的交易增加後，請款單的開立與入金確認的對應容易往後拖延。過了期限才發現的未入金，不僅影響資金週轉，也會影響與交易對象的關係。本文整理逐筆追蹤請款單入金的方法，以及未入金時的聯絡流程。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: keyboard-checklist
 lang: sw
 permalink: /sw/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-393.svg
+image: /assets/img/post-393.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kuandika kwa muda mrefu, mpangilio wa viungo unavyolingana na vidole huvumbua uchovu. Kiborodishi, mpangilio na umbali wa viungo kuhubiriwa awali ili kuchagua kwa urahisi. Uchaguzi wa wireless, uthibitisho kabla ya kuingiza kiborodishi bila waya, miguu ya miguu, [chaguzi cha meza na mwezi wa mkono](/sns-affiliate-loop/sw/2026/12/09/iteration-093-home-office-wrist-rest/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

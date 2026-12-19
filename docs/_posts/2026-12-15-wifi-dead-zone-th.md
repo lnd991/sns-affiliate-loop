@@ -7,7 +7,10 @@ translation_key: wifi-dead-zone
 lang: th
 permalink: /th/2026/12/15/wifi-dead-zone/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56038.svg
+image: /assets/img/post-56038.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ถ้าจะใช้เราเตอร์เครื่องเดียวครอบคลุมทั้งบ้าน บางครั้ง Wi-Fi จะอ่อนลงที่มุมห้องหรือปลายทางเดิน ก่อนเปลี่ยนเครื่อง ให้ตรวจตามลำดับจากการทบทวนตำแหน่งติดตั้งและสิ่งกีดขวาง ที่นี่รวบรวมวิธีแยกสาเหตุจากภาระที่น้อยก่อน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

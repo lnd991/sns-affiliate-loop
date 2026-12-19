@@ -7,7 +7,10 @@ translation_key: sticky-notes-checklist
 lang: sw
 permalink: /sw/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-285.svg
+image: /assets/img/post-285.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sticky notes zinapokuwa zinazingizwa, kabla ya kuchagua eneo la kukamba na ukubwa kuhubiriwe. Eneo la kukamba na ukubwa kilingana, idadi inayohitajika na njia ya kuhifadhi pia kuzingatiwa ili matumizi baada ya kuingiza yawe rahisi. Pamoja [uthibitisho kabla ya kuingiza bodi ya haita ya meza](/sns-affiliate-loop/sw/2026/12/11/desk-whiteboard-checklist/), [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 連接舊螢幕或投影機時，可能需要 VGA 端子。端子是否能以螺絲固定，有助於防止線材脫落或畫面消失。其他端子的線材可參考 DisplayPort 線材的選購前確認，HDMI 可參考 HDMI 線材的選購前確認。

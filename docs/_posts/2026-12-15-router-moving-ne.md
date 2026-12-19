@@ -7,7 +7,10 @@ translation_key: router-moving
 lang: ne
 permalink: /ne/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52096.svg
+image: /assets/img/post-52096.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 साराइमा, लाइन र राउटरको सम्हाल पहिले निर्धारण गरे दिन-भरी सजिलो हुन्छ। लाइन «साराइ·नयाँ-दर्ता·रद्द» मा छुट्टिन्छ, र राउटर भाडामा हो कि आफ्नै हो बाट तयारी फेरिन्छ। पुष्टिबाट पुनः-जडानसम्म क्रमैसँग सङ्गठित गरिएको छ।

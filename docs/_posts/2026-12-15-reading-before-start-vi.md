@@ -7,7 +7,10 @@ translation_key: reading-before-start
 lang: vi
 permalink: /vi/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52117.svg
+image: /assets/img/post-52117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nghĩ "đọc sách thôi" mà dừng lại sau vài trang. Nguyên nhân không chỉ ở khí lực, mà nhiều khi ở thiếu chuẩn bị trước khi bắt đầu. Nếu quyết định trước mục đích đọc, thời gian dùng được, nơi đọc, thì khỏi phân vân sau khi mở sách. Ở đây sắp xếp các mục muốn xác nhận trước khi bắt đầu đọc.

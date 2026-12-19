@@ -7,7 +7,10 @@ translation_key: iteration-175-business-reissue-invoice
 lang: hi
 permalink: /hi/2026/12/15/iteration-175-business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51031.svg
+image: /assets/img/post-51031.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 'पिछले महीने का इनवॉइस खो गया है, इसलिए पुनर्जारी करें' संपर्क आने पर, उसी सामग्री से दोबारा बनाकर भेजेंगे, तो भुगतान के मिलान या उपभोग कर की प्रक्रिया में दोहरी प्रविष्टि का आधार बन सकता है। पुनर्जारी, मूल इनवॉइस और अनुरोध मिलाने और, वही इनवॉइस दोहरी प्रक्रिया न हो ऐसा रिकॉर्ड करने का काम है। अनुरोध प्राप्त करने से भेजने तक का क्रम व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: note-before-start
 lang: tl
 permalink: /tl/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52118.svg
+image: /assets/img/post-52118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nagsusulat ka sana ng note ngunit humihinto ang kamay sa unang ilang minuto. Nag-aalangan kung ano ang isusulat, nahihirapan sa pagpili ng kagamitan, at nasulat man ay hindi na binabasa muli. Ang mga pagkakadapa na ito ay naiiwasan hindi sa pagsimula ng pagsusulat kundi sa pagbabawas ng mga kailangang pasyahan bago magsimula. Dito, iniaayos ang mga kailangang kumpirmahin bago magsimula ng note para sa pag-aaral.

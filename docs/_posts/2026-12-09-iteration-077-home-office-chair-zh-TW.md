@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 在宅ワークの椅子を選ぶ前に、体への負担を確認します。長時間座っても快適に過ごすためのチェックリストです。
 

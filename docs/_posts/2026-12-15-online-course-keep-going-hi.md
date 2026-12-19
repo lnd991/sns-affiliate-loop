@@ -7,7 +7,10 @@ translation_key: online-course-keep-going
 lang: hi
 permalink: /hi/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svg
+image: /assets/img/post-52106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ऑनलाइन कोर्स, आवेदन तक जोश से पहुँचे भी, काम और घरेलू काम के बीच देखते-देखते खुलना बंद हो जाता है। जारी रखने की युक्ति जोश जोड़ना नहीं, एक बार को छोटा करना, तय समय पर चलाना, और ज़ुक़-ज़ुक़ाव रिकॉर्ड से वापस लाना है। जारी रखने के ढाँचे को क्रम में व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

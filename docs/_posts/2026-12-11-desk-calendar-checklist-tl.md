@@ -7,7 +7,10 @@ translation_key: desk-calendar-checklist
 lang: tl
 permalink: /tl/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-220.svg
+image: /assets/img/post-220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag titingnan ang petsa sa desk, maaaring isaalang-alang ang paggamit ng desk calendar. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang laki ng pagpapakita. Para sa mga kagamitang nagpapakita ng oras, makatutulong ang [mga kailangang tingnan bago bumili ng desk clock](/sns-affiliate-loop/tl/2026/12/11/desk-clock-checklist/), at para sa pagsasaayos ng paligid ng desk, ang pagsasaayos ng desk para sa work-from-home.

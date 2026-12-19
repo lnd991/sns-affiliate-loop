@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52124.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 資格考試的學習，工作、身體狀況、比想像中不進步的分數疊加在一起，回過神來就停止了。停止之後想「從頭重來」，往往又會在同一範圍卡住。這篇文章依分類理由、確認官方資訊、從短的一步回歸的順序，整理挫折後重新開始學習的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: iteration-151-device-bsod-record
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51007.svg
+image: /assets/img/post-51007.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 蓝屏是Windows判断无法继续安全运行时而停止处理的“Bug检查（停止代码错误）”画面。多数情况重启后就能回到平时的操作，但如果以同一个停止代码反复出现，用于缩小原因范围的记录就有用。这里整理画面出现后想留下的信息，以及其保管处・用法。本简体中文版不包含日文版的联盟营销链接。

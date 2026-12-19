@@ -7,7 +7,10 @@ translation_key: pen-case-checklist
 lang: tl
 permalink: /tl/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-281.svg
+image: /assets/img/post-281.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag isasama ang mga kagamitan sa pagsulat, maaaring isaalang-alang ang paggamit ng pen case. Bago pumili, mahalagang tiyakin ang saklaw ng mga kagamitang ilalagay at ang lugar ng paglalagay. Para sa pag-iimbak nang nakatayo, makatutulong ang [mga kailangang tingnan bago bumili ng pen holder](/sns-affiliate-loop/tl/2026/12/11/pen-holder-checklist/), at para sa lagayan ng maliliit na bagay, ang desk tray.

@@ -7,7 +7,10 @@ translation_key: iteration-151-device-bsod-record
 lang: ne
 permalink: /ne/2026/12/15/device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51007.svg
+image: /assets/img/post-51007.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 निलो-पर्दा, Windows ले सुरक्षित रूपमा चल्न निरन्तरता दिन मिल्दैन भन्ने निर्णय गरेको बेला प्रक्रिया रोक्ने «बग-चेक (स्टप-कोड त्रुटि)» को पर्दा हो। धेरैजसो पुनः-सुरुबाट दैनिक-सञ्चालनमा फर्किन मिल्छ, तर उही स्टप-कोडबाट दोहोरिने भए, कारण साँघुर्याउने रेकर्ड सहयोगी हुन्छ। यहाँ, पर्दा देखिएकै बित्तिकै छोड्न चाहिने सूचना र, त्यसको सुरक्षित-ठाउँ·प्रयोग-तरिका सङ्गठित गरिएको छ।

@@ -7,7 +7,10 @@ translation_key: ebook-record
 lang: ne
 permalink: /ne/2026/12/15/ebook-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52235.svg
+image: /assets/img/post-52235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 इबुकमा, पढ्दै गर्दा हाइलाइट वा मेमो बाँकी राख्न मिल्नु सुविधा हो। तर, त्यो रेकर्ड स्टोर वा एप-भित्रै थुप्रिँदै जाने हो, कागजको किताबजस्तै पुस्तक-ताकमा बाँकी रहने होइन। यन्त्र फेरेको बेला वा किताब मेटेको बेला «त्यो मेमो कहाँ गयो» हुन नपाउन, पढ्दै·पढी सकेपछि·फेरि हेर्दा भन्ने 3 अवस्थामा छुट्याएर सङ्गठित गर्नुहोस्।

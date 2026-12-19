@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52210.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 外接硬碟是作為備份或影片保存位置長期使用的設備。即使只是想擦掉表面的灰塵，邊通電邊擦拭、或用酒精用力搓，反而可能加快損壞。這裡按照製造商的使用說明書，整理只保養外側的安全順序。本繁體中文版不包含日文版的聯盟行銷連結。

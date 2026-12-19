@@ -7,7 +7,10 @@ translation_key: ai-image-generation-safety-checklist
 lang: hi
 permalink: /hi/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1304.svg
+image: /assets/img/post-1304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI चित्र दोबारा बनाए जा सकते हैं, लेकिन प्रकाशित करने पर वे खोज परिणामों, SNS और डिलीवर की गई चीज़ों में रह जाते हैं। बनाने से पहले और प्रकाशित करने से पहले की पुष्टि को अलग करने से, स्रोत और उपयोग की सीमा समझाना आसान हो जाता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/audio-output-device-switch/
-image: /assets/img/post-54006.svg
+image: /assets/img/post-54006.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Có khi định nghe bằng headset thì âm phát từ loa màn hình, hoặc bị chuyển giữa chừng cuộc họp. Đa số không phải hỏng hóc, mà thiết bị xuất mặc định đã đổi, hoặc phía ứng dụng đang chọn thiết bị khác. Xác nhận lần lượt.

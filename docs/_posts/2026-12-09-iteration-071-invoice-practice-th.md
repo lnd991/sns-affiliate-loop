@@ -7,7 +7,10 @@ translation_key: iteration-071-invoice-practice
 lang: th
 permalink: /th/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-071.svg
+image: /assets/img/post-071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 เมื่อฟรีแลนซ์เริ่มออกและรับใบแจ้งหนี้ ถึงเวลาตรวจการรองรับระบบใบกำกับภาษี ระบบใบกำกับภาษีของภาษีบริโภคเริ่มตั้งแต่ 1 ตุลาคม 2023 ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

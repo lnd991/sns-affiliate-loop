@@ -7,7 +7,10 @@ translation_key: ai-chat-when-to-use
 lang: ko
 permalink: /ko/2026/12/15/ai-chat-when-to-use/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52181.svg"
+image: "/assets/img/post-52181.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 채팅은 글 초안부터 아이디어 내기까지 폭넓게 쓸 수 있지만, 무엇이든 물으면 되는 도구는 아닙니다. 최신 사실, 정확한 계산, 개인정보의 다루는 법에 따라 어울리는 상대가 달라집니다. 여기서는 재택근무나 부업에서 작업을 맡기기 전에 AI 채팅·검색·표 계산·사람(자신) 중 어느 쪽에 배분할지 정하는 기준을 정리합니다.

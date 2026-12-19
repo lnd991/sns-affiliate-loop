@@ -7,7 +7,10 @@ translation_key: invoice-mistake
 lang: tr
 permalink: /tr/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52164.svg
+image: /assets/img/post-52164.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Faturayı gönderdikten sonra tutarın basamak hatası ya da adres yazımının hatalı olması fark edilebilir; aynen yeniden düzenleyip göndermek istenir. Ancak karşı tarafın ödeme kontrolü bitmeden yeni fatura gönderilirse ödeme çift olabilir. Japonya Ulusal Vergi Ajansı'nın soru-cevabında da faturanın yazılı maddelerinde hata olduğundaki karşılık, düzeltilmiş sürümün verilmesi ve saklanmasına kadar gösterilir. Burada fark ettiğiniz andan düzeltilmiş sürümün verilmesi bitinceye kadarki sırayı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

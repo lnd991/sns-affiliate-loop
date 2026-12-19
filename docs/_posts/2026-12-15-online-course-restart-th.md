@@ -7,7 +7,10 @@ translation_key: online-course-restart
 lang: th
 permalink: /th/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52121.svg
+image: /assets/img/post-52121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 คอร์สออนไลน์ ถ้าดูระหว่างช่วงว่างของงานและงานบ้าน อาจไม่เปิดดูอีกเลยในไม่กี่สัปดาห์ ทางลัดไม่ใช่การรื้อเริ่มตั้งแต่ต้นด้วยความมุ่งมั่น แต่คือการตรวจว่าหยุดตรงไหน แล้วตัดใหม่ให้มีขนาดที่กลับมาเรียนต่อได้ ที่นี่จะจัดลำดับขั้นตอนตั้งแต่หลังล้มเลิกจนถึงการกลับมา ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

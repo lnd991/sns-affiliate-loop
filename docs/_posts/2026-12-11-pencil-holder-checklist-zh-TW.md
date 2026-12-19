@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 鉛筆延長器是把變短的鉛筆插進去、補足長度來使用的工具。使用前先確認插入的鉛筆粗細與長度是否合適、握持時是否順手，可減少使用過程中的晃動。鉛筆本身的選擇可參考[鉛筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-checklist/)，保護筆芯的工具可參考[鉛筆筆蓋的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-cap-checklist/)。

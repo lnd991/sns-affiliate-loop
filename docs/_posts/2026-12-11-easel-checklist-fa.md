@@ -7,7 +7,10 @@ translation_key: easel-checklist
 lang: fa
 permalink: /fa/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-341.svg
+image: /assets/img/post-341.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که می‌خواهیم مدارک را ایستاده نشان دهیم، وجود پایه نمایش باعث می‌شود نیاز به نگه‌داشتن با دست نباشد. سازگاری اندازه اشیاء قرارگرفته و پهناي محل نصب، نقطه تمایز روش انتخاب است. روش ایستاده خواندن را بررسی پیش از راه‌اندازی پایه کتاب و چیدمان نمایش را بررسی پیش از راه‌اندازی پایه کارت نام نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: router-outage-check
 lang: vi
 permalink: /vi/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52076.svg
+image: /assets/img/post-52076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi Internet bỗng không kết nối được, bạn muốn nghi ngờ router đầu tiên. Tuy nhiên, nếu là lỗi của nhà cung cấp đường truyền thì khởi động lại hay thay router cũng vô ích. Ngược lại, nếu nguyên nhân là router thì chờ thông tin lỗi cũng không hồi phục được. Trước tiên, hãy chia ra xác nhận "lỗi ở đường truyền hay ở thiết bị".

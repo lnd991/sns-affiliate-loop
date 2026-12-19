@@ -7,7 +7,10 @@ translation_key: ai-image-verify-output
 lang: ne
 permalink: /ne/2026/12/15/ai-image-verify-output/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52177.svg
+image: /assets/img/post-52177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI तस्बिर निर्माणबाट बनेका तस्बिरहरू, पहिलो नजरमा सफा देखिए पनि, अक्षर बिग्रिएको वा औंला र वस्तुको सङ्ख्या मिल्दैन जस्ता हुन सक्छन्। सामग्री वा ब्लगमा प्रयोग गर्ने हो भने, «सफा छ कि छैन» भन्दा पनि, «भन्न चाहेको कुरा ठीकसँग देखाइएको छ कि छैन» बाट निर्णय गर्न जरुरी छ। यहाँ, घरबाट काम गर्दा वा साइड जबमा बनाइएका तस्बिर सार्वजनिक गर्नु वा डेलिभरी गर्नुअघि, माथिदेखि क्रमशः जाँच्ने प्रक्रिया सङ्गठित गरिएको छ।

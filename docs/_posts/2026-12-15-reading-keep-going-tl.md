@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: tl
 permalink: /tl/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang pagbabasa ay gawi na mas mahirap ipagpatuloy kaysa simulan. Kapag hindi nabasa nang buo sa masulong na linggo, maaari nang iwanan ang libro. Ang kailangan para ipagpatuloy ay hindi determinasyon, kundi maliit na disenyo na kaya isagawa kahit sa masulong na araw. Dito, iniaayos ang mga tip sa pagpapanatiling maliit ng dami, oras, at tala ng pagbasa.

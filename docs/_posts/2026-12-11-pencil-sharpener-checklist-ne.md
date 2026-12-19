@@ -7,7 +7,10 @@ translation_key: pencil-sharpener-checklist
 lang: ne
 permalink: /ne/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-317.svg
+image: /assets/img/post-317.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पेन्सिल कोर्नु पर्ने अवस्था बारम्बार आइपर्ने हो भने, छनोट गर्नुअघि कुन पेन्सिल कोर्ने र कहाँ राख्ने भनेर पुष्टि गरिराख्दा काम अघि बढाउन सजिलो हुन्छ। पेन्सिलको सिसा र खाँबो सम्हाल्ने तरिकाका लागि पेन्सिल प्रयोग सुरु गर्नुअघिको जाँच, र लेखेको मेटाउने औजारका लागि इरेजर प्रयोग सुरु गर्नुअघिको जाँच पनि सहयोगी हुन्छ। साथै, कोरेको फोहोर झरेर जम्मा हुन सजिलो ठाउँ हो कि होइन, त्यो पनि एकैपटक हेरेर राख्नुहोस्।

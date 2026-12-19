@@ -7,7 +7,10 @@ translation_key: kitchen-timer-checklist
 lang: ko
 permalink: /ko/2026/12/12/kitchen-timer-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-441.svg"
+image: "/assets/img/post-441.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 작업이나 휴식의 구간을 정할 때 시간을 재는 도구를 하나 두어두면 전환이 쉬워집니다. 주방 타이머는 잴 수 있는 시간의 길이와 울릴 때의 소리 크기를 먼저 확인해두면 쓰는 장소를 가리지 않습니다. 시각을 늘 보는 도구는 탁상시계 도입 전 확인 글을, 구간의 조립 방법은 재택근무의 시간 관리 글도 참고하세요.

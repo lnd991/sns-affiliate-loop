@@ -7,7 +7,10 @@ translation_key: electronic-dictionary-checklist
 lang: sw
 permalink: /sw/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-224.svg
+image: /assets/img/post-224.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Elimu au kazi wakati wa kutafuta maneno, kamusi ya electroniki inaweza kuingizwa. Kabla ya kuchagua, maneno yanayotafutwa na eneo la kusakina kuhubiriwe. Mwelekeo wa elimu, [tabia za elimu kwa kazi nyumbani na biashara pamoja](/sns-affiliate-loop/sw/2026/12/09/iteration-114-home-office-learning/), eneo la kusakina, [uthibitisho kabla ya kuingiza stendi ya kitabu](/sns-affiliate-loop/sw/2026/12/11/book-stand-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

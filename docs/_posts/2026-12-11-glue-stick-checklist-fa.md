@@ -7,7 +7,10 @@ translation_key: glue-stick-checklist
 lang: fa
 permalink: /fa/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-292.svg
+image: /assets/img/post-292.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که کاغذها را به یکدیگر می‌چسبانیم، ممکن است راه‌اندازی چسب میله‌ای را در نظر بگیریم. پیش از انتخاب، مهم است محدوده اشیاء چسبانده‌شده و محل قرارگیری را بررسی کنیم. روش چسباندن و علامت‌گذاری را بررسی پیش از راه‌اندازی چسب ماسکینگ و روش یادداشت چسبان را بررسی پیش از راه‌اندازی برچسب چسبان نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

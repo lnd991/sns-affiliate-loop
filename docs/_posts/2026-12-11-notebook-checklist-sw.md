@@ -7,7 +7,10 @@ translation_key: notebook-checklist
 lang: sw
 permalink: /sw/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-279.svg
+image: /assets/img/post-279.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Karatasi inapokuwa inatumika kwa kuandika na kugawanya, daftari inaweza kuingizwa. Kabla ya kuchagua, maudhui ya kuandika na ukubwa kuhubiriwe. Njia ya kuandika kwa vifaa vya electroniki, [uthibitisho kabla ya kuingiza padi ya kumbukumbu ya electroniki](/sns-affiliate-loop/sw/2026/12/11/electronic-memo-pad-checklist/), njia ya kuzungushwa nyaraka, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

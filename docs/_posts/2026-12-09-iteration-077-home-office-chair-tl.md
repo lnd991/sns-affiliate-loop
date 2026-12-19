@@ -7,7 +7,10 @@ translation_key: iteration-077-home-office-chair
 lang: tl
 permalink: /tl/2026/12/09/home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-077.svg
+image: /assets/img/post-077.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag nagtatrabaho sa bahay, may panganib ng pananakit ng likod at hindi maayos na postura kapag nagpapatuloy ang mahabang pagkakaupo. Hindi tulad sa opisina na may tagapamahala ng mga kagamitan na nagbibigay nito, ang gumagamit mismo ang dapat pumili at mag-set up ng upuan. Batay sa gabay ng Ministry of Health, Labour and Welfare ng Japan para sa kalusugang panggawa sa paggamit ng mga kagamitang pang-impormasyon, iniaayos dito ang pagsusuri at pag-set up ng upuan.

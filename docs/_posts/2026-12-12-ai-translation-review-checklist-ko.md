@@ -7,7 +7,10 @@ translation_key: ai-translation-review-checklist
 lang: ko
 permalink: /ko/2026/12/12/ai-translation-review-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-1307.svg"
+image: "/assets/img/post-1307.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역은 자료나 메일의 초안을 짧은 시간에 만들 수 있는 한편, 의미의 빠짐이나 용어의 흔들림, 부자연스러운 표현이 남습니다. 거래처에 보내는 문서나 공개하는 글에서는 쓰기 전의 확인 순서를 정해 두면 놓침이 줄어듭니다. 도구 고르기는 AI 글쓰기 도구 고르는 법 글을, 기밀 정보의 다루는 법은 AI 채팅을 안전하게 사용하는 체크리스트 글도 참고하세요.

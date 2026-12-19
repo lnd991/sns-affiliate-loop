@@ -7,7 +7,10 @@ translation_key: ballpoint-refill-checklist
 lang: ne
 permalink: /ne/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-388.svg
+image: /assets/img/post-388.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 लेख्दै जाँदा स्याही हल्का भएको बेला, बट्टा नफेरी रिफिल मात्र फेर्ने तरिका छ। रिफिल भनेको बट्टाको मोडेल र रिफिलको लम्बाइ मिल्छ कि भन्नेले, राम्ररी अट्छ कि भन्ने फरक पर्छ। बट्टा छान्ने तरिकाका लागि बलपेन लिनुअघिको जाँचसम्बन्धी लेख, स्याही भर्ने कुराका लागि फाउन्टेन पेनको स्याही लिनुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

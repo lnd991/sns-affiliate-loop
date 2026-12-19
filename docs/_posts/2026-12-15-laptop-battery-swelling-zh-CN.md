@@ -7,7 +7,10 @@ translation_key: laptop-battery-swelling
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/laptop-battery-swelling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56019.svg
+image: /assets/img/post-56019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 笔记本电脑底面浮起、触控板周围隆起等，怀疑电池鼓胀时，在继续使用之前先停止使用更安全。用力按压或强行拆解会有危险，因此按照厂商的官方指引应对。本文按顺序整理最初应采取的行动。本简体中文版不包含日文版的联盟营销链接。

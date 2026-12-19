@@ -7,7 +7,10 @@ translation_key: fiber-line-moving
 lang: tr
 permalink: /tr/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svg
+image: /assets/img/post-52097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Taşınmada ilk kararsız kalınan konu, fiber hattı «olduğu gibi taşımak» mı «yeni sözleşme açıp eski hattı iptal etmek» mi gerektiğidir. Hat hem günlük yaşamı hem işi doğrudan etkiler; işlemlerin sırası yanlış kurulursa taşınmadan hemen sonra internetin kullanılamayacağı bir dönem oluşur. Burada, servis alanının kontrolünden açılış işine ve açılış sonrası kontrole kadar sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: external-hdd-checklist
 lang: ne
 permalink: /ne/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-244.svg
+image: /assets/img/post-244.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 तस्बिर वा कागजात जस्ता डाटा भण्डारण गर्ने अवस्थामा एक्सटर्नल HDD प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि भण्डारण गर्ने डाटाको दायरा र जडान गर्ने तरिका जाँचीराख्नु जरुरी छ। बाह्य स्टोरेज तुलना गर्ने कामका लागि एक्सटर्नल SSD किन्नुअघिको जाँच, कम्प्युटरभित्रको डाटा सम्हाल्ने तरिकाका लागि घरबाट काम गर्दाको PC ब्याकअपसम्बन्धी लेख पनि हेर्नुहोस्।

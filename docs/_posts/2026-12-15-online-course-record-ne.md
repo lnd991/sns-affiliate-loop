@@ -7,7 +7,10 @@ translation_key: online-course-record
 lang: ne
 permalink: /ne/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52111.svg
+image: /assets/img/post-52111.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अनलाइन कोर्स, समापन-प्रमाणपत्र इमेलमा, रसिद कार्ड-विवरणमा, नोट अर्को एपमा, भन्ने अवस्था हुन-सजिलो छ। पछि «के सिकेँ» भन्ने कुरा काम वा विवरण-दाखिलाको व्याख्यामा प्रयोग गर्दा, रेकर्ड छरिएका भए खोज्दै समय बित्छ। बाँकी राख्ने कुरा पहिले निर्धारण गरी, कोर्स-अघि·कोर्स-बीच·समापन-पछिको क्रममा मिलाउनुहोस्।

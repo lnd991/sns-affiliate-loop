@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52232.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 電子書籍買起來簡單，但一開始讀，就容易因為「不知道讀到哪裡」「文字難讀」「別的設備上位置不一樣」這類小挫折而中斷。即使沒有紙本書籤，只要整備好應用程式的設定與記錄，就比較容易持續。這裡整理重新檢視的順序。本繁體中文版不包含日文版的聯盟行銷連結。

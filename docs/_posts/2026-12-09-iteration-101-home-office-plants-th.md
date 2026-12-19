@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: th
 permalink: /th/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-101.svg
+image: /assets/img/post-101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 เมื่อมีความเขียวบนโต๊ะ เวลาที่ถอนสายตาจากหน้าจอ การเปลี่ยนอารมณ์ก็ง่ายขึ้น ในทางกลับกัน ถ้าที่วางหรือการจัดการการรดน้ำผิดพลาด ใบอาจเสียหาย หรือดินกับน้ำอาจทำโต๊ะสกปรก ที่นี่สรุปแนวคิดเมื่อวางต้นไม้บนโต๊ะทำงานของงานที่บ้าน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

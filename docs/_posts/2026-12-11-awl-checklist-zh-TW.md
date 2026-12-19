@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在紙上開小孔或壓摺痕時，可以使用錐子。尖端的粗細與握法是否平衡，會影響能否對準目標位置。開孔工具可參考打孔機的選購前確認，切割工具可參考美工刀的選購前確認。

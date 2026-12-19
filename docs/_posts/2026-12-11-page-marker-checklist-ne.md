@@ -7,7 +7,10 @@ translation_key: page-marker-checklist
 lang: ne
 permalink: /ne/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-417.svg
+image: /assets/img/post-417.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पेज मार्कर भनेको किताब वा सामग्रीको निशाना पृष्ठमा पातलो गरी बिच्छ्याएर चिनो राख्ने औजार हो। प्रयोग सुरु गर्नुअघि कुन पृष्ठमा बिच्छ्याउने र प्रयोग नगर्ने बेला कसरी राखी राख्ने भनेर तोकेर राख्दा द्विविधा कम हुन्छ। त्यसरी नै कागजमा चिनो राख्ने औजार बुकमार्क प्रयोग सुरु गर्नुअघिको जाँच र स्टिकी नोट प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेखमा पनि जाँच्न सकिन्छ।

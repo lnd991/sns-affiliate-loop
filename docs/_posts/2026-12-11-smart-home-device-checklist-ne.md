@@ -7,7 +7,10 @@ translation_key: smart-home-device-checklist
 lang: ne
 permalink: /ne/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-160.svg
+image: /assets/img/post-160.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 स्मार्ट होम उपकरण, बत्ती र घरायसी उपकरणको चाल स्वचालित बनाउने माध्यमका रूपमा घरबाट काम गर्ने वातावरणमा पनि जोड्न मिल्छ। जडान गर्नुअघि प्रयोग र सेटिङको सोच तोकी राखे, बेलैमा चल्ने वा चलाउन गाह्रो हुने समस्या रोक्न मिल्छ। बत्ती छान्ने तरिका घरबाट काम गर्दाको बत्तीसम्बन्धी लेख, विद्युत वरपरको व्यवस्था घरबाट काम गर्दाको विद्युत व्यवस्थापनसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

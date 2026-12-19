@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: ne
 permalink: /ne/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 सिकाइ-नोट, सफा प्रतिलिपि गर्नुभन्दा, पछि सम्झन-मिल्ने आकारमा बाँकी राख्नु जरुरी हुन्छ। पाटी वा सामग्री जस्ताको तस्तै सार्दा, पढ्ने मात्रा बढ्छ, बुझियो कि थाहा हुँदैन। उद्देश्य र मुख्य-बुँदा छानी, आफ्नै शब्दमा छोटो सार बनाउने बानीले पुनरावलोकनको दक्षता उकाल्छ।

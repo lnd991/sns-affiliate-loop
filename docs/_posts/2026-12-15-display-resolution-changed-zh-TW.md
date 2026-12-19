@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55001.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 畫面突然看起來變小、文字變得粗糙時，會讓人擔心是不是螢幕故障了。實際上，多數原因是解析度設定被改變、只有縮放比例被改變、連接或輸入被切換等。依容易修復的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

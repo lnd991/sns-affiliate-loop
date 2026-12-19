@@ -7,7 +7,10 @@ translation_key: charging-station-checklist
 lang: ha
 permalink: /ha/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-221.svg
+image: /assets/img/post-221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Lokacin da kake cajar na'urori da yawa tare, za ka iya yin la'akari da kawo tashar caji. Kafin ka zaɓa, yana da muhimmanci ka duba na'urorin da za a caji da wurin ajiyewa. Don cajar kebul, duba duba kafin a kawo cajin USB-C, kuma don cajar ajiyewa kawai, duba duba kafin a kawo cajin ajiyewa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

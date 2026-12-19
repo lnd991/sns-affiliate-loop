@@ -7,7 +7,10 @@ translation_key: cutting-mat-checklist
 lang: fa
 permalink: /fa/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-369.svg
+image: /assets/img/post-369.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که کاغذ را می‌بریم، وجود زیرسازی آرامش‌بخش است تا به میز آسیب نرسد. در تخته برش، سهولت استفاده با سازگاری محل درجه‌بندی و بزرگی کار شما تغییر می‌کند. ابزار برش را بررسی پیش از راه‌اندازی کاتر و ابزار کشیدن خط را بررسی پیش از راه‌اندازی خط‌کش نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 作為副業或事業的說明手段，有時會委外開發應用程式。發包前，整理必要功能、使用環境與維護範圍很重要。委外整體的進行方式可參考「委外工作時的確認步驟」，伺服器契約可參考「副業網站的租用伺服器簽約前確認步驟」。

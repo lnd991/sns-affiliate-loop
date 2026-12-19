@@ -7,7 +7,10 @@ translation_key: colored-pencil-checklist
 lang: ne
 permalink: /ne/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-444.svg
+image: /assets/img/post-444.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोटको लेखाइ छुट्याउन वा चित्रको रङ भर्न रङ्गीन पेन्सिल प्रयोग गर्दा, रङले अर्थ छुट्याएर राख्न सकिने हुँदा पछि फेरि हेर्दा सामग्री पछ्याउन सजिलो हुन्छ। रङको संख्या धेरै भए पनि छान्न दुविधा हुने हुँदा, पहिले प्रयोग गर्ने रङ तोकेर मात्र जुटाउनुहोस्। सिसा मिलाउने औजारका लागि पेन्सिल कोर्ने औजार प्रयोग गर्नुअघिको जाँच, लेखाइ सच्याउने औजारका लागि रबर प्रयोग गर्नुअघिको जाँच पनि सहयोगी हुन्छ।

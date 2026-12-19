@@ -7,7 +7,10 @@ translation_key: hanging-file-checklist
 lang: sw
 permalink: /sw/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-343.svg
+image: /assets/img/post-343.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Faili ya kuungwa, nyaraka zinazogawanywa kwa tabu na kugawanywa kwenye drawa. Kabla ya kununua, nafasi ya tabu na rel ya drawa zinazolingana kuhubiriwe awali ili kuepuka kubadilisha baadaye. Njia ya kuweka nyaraka imara, [uthibitisho kabla ya kuingiza sanduku la faili](/sns-affiliate-loop/sw/2026/12/11/file-box-checklist/), ugawanyiko wa ndani ya drawa, [uthibitisho kabla ya kuingiza utekelezaji wa drawa](/sns-affiliate-loop/sw/2026/12/11/drawer-organizer-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

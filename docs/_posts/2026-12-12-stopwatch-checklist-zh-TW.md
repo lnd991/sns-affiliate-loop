@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 一項任務或一個學習區塊花了多少時間，往往到結束後才清楚。碼錶可以直接從開始計到停止，還能留下每個區間的圈速，之後可回顧預估與實際的差距。若要把計得的時間運用在習慣養成，搭配「在家工作與副業的學習習慣」、「在家工作的時間管理」一起閱讀，會更容易決定記錄的用途。本繁體中文版不包含日文版的聯盟行銷連結。

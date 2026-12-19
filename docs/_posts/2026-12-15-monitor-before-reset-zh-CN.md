@@ -7,7 +7,10 @@ translation_key: monitor-before-reset
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56014.svg
+image: /assets/img/post-56014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 显示器状态不好时，可能会想"初始化设置就能修好"。不过，初始化不是撤销操作，而是替换成出厂值的操作。亮度、颜色、输入切换、游戏向的设置会一起改变。如果症状的原因在别处，就只会增加重新设置的手续。这里整理重置之前想先完成的确认。本简体中文版不包含日文版的联盟营销链接。

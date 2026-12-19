@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 画面突然显得小、文字显得粗糙时，会担心是不是显示器坏了。实际上，分辨率设置变了、只有缩放比例变了、连接或输入切换了之类的理由居多。按容易修复的顺序确认。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: ai-translation-when-to-use
 lang: tr
 permalink: /tr/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52184.svg
+image: /assets/img/post-52184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ çevirisi "bir an önce çeviriveren" araç olarak kullanışlıdır; ancak kullanım amacına göre istenen doğruluk çok değişir. Yabancı yazıyı yalnızca okumaksa bir miktar tuhaflık sorun olmaz. Buna karşılık müşteriye giden e-posta, sözleşme ve yayımlanan duyuru metninde tek bir karışma olduğu gibi kazaya dönüşür. Burada çevirme amacını "okumak, aktarmak, saklamak" üçlüsüne ayırıp yapay zekâya bırakılacak kapsamı ile insanın kontrol edeceği kapsamı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

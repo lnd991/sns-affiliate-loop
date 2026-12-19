@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52012.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 有時會出現「找不到伺服器」的訊息，但 Wi-Fi 本身卻是連著的。這時要懷疑的是負責名稱解析的 DNS。用能否以 IP 位址連線來排查，就能看出原因所在。本繁體中文版不包含日文版的聯盟行銷連結。

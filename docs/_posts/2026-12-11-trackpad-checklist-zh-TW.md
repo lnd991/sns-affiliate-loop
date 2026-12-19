@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/trackpad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-355.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 想以手指移動取代滑鼠操作時，觸控板是選項之一。手指滑動的面積與放置高度是否貼合手部，會影響疲勞程度。滑鼠的挑選方式可參考在家工作的滑鼠與鍵盤，桌面配置可參考鍵盤托盤的選購前確認。

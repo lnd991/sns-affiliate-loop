@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56009.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 夏天的外出地點或窗邊，行動電源容易發熱。熱悶住會提高劣化與事故的風險，依放置場所、充電、使用中、異常的徵兆的順序確認。產品的挑選方式在「行動電源的選購前確認」已提到。本繁體中文版不包含日文版的聯盟行銷連結。

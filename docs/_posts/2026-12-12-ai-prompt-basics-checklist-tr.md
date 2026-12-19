@@ -7,7 +7,10 @@ translation_key: ai-prompt-basics-checklist
 lang: tr
 permalink: /tr/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1306.svg
+image: /assets/img/post-1306.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâya verilen talimatlar işlemediğinde sebep çoğunlukla yapay zekânın gücünden çok verilen bilginin eksikliğidir. Gönder düğmesine basmadan önce aşağıdaki altı maddeyi yukarıdan aşağıya kontrol etmek yeniden denemeleri azaltır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

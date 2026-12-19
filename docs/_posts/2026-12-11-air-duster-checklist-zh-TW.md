@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 鍵盤縫隙或通風口堆積的灰塵，有時光擦拭很難清除。吹塵器先決定吹拂位置與噴嘴方向再使用，較不容易讓灰塵散落到周圍。鍵盤的處理可參考鍵盤保護膜的選購前確認，桌面周邊的清潔可參考螢幕清潔劑的選購前確認。

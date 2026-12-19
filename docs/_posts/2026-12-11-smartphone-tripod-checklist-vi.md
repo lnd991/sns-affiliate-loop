@@ -7,7 +7,10 @@ translation_key: smartphone-tripod-checklist
 lang: vi
 permalink: /vi/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-208.svg
+image: /assets/img/post-208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Vì mục đích quay phim hay ghi hình, có trường hợp cân nhắc dùng chân máy (tripod) cho điện thoại. Trước khi chọn, điều quan trọng là xác nhận cách đặt và điều chỉnh chiều cao. Về cách đặt trên bàn, hãy xem bài [Kiểm tra trước khi dùng giá đỡ điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-stand-checklist/); về môi trường quay, hãy tham khảo thêm bài Webcam khi làm việc tại nhà.

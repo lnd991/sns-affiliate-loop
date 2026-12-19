@@ -7,7 +7,10 @@ translation_key: external-hdd-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svg
+image: /assets/img/post-52210.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 外置HDD是作为备份或视频的保存地长期使用的设备。只是想擦掉表面的灰尘，如果通着电擦、或用酒精用力搓，反而会加快损耗。这里按厂家的使用说明书，整理只对外侧安全保养的顺序。本简体中文版不包含日文版的联盟营销链接。

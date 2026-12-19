@@ -7,7 +7,10 @@ translation_key: iteration-115-home-office-freelance-business
 lang: fa
 permalink: /fa/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-115.svg
+image: /assets/img/post-115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 کار و کار دوم خانگی برای درآمد کسب، فری‌لنس برایان، ثبت هزینه و مراحل فاکتور، کسب‌وکار را حفظ کردن اجرای مهم است. احتساب هزینه مناسب و جریان فاکتور راحت، مسائل مالیاتی و گیج عمل کسب‌وکار را پیشگیری می‌کند. اجرای مدیریت هزینه و مراحل فاکتور کار خانگی را پیشنهاد می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

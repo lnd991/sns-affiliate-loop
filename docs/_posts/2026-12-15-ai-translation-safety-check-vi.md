@@ -7,7 +7,10 @@ translation_key: ai-translation-safety-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-translation-safety-check/
-image: /assets/img/post-52174.svg
+image: /assets/img/post-52174.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Dịch AI dịch nhanh chỉ bằng cách dán văn bản gốc, nhưng nếu dùng mà không xác nhận "đã đưa gì vào", "nhận được gì ra" và "lưu căn cứ gì" thì sẽ dẫn đến rò rỉ thông tin hoặc sự cố do dịch sai. Ở đây, bài viết sắp xếp các xác nhận an toàn theo thứ tự: trước khi dán, sau khi dịch, trước khi chia sẻ.

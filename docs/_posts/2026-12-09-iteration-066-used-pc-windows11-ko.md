@@ -7,7 +7,10 @@ translation_key: iteration-066-used-pc-windows11
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-066-used-pc-windows11/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-066.svg"
+image: "/assets/img/post-066.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 중고 PC는 같은 모델이라도 OS 상태와 지원 상황에 따라 사용할 수 있는 기간이 달라집니다. 가격만으로 결정하기 전에 OS 기한과 Windows 11 요건을 확인합니다.

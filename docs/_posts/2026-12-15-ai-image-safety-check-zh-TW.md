@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52172.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 圖像生成雖然方便，但輸入的素材、指示、完成的圖像、之後的處理，每個環節都有該確認的重點。在遠距工作或副業製作圖像時，把生成前後該確認的事項，分成「輸入、指示、輸出、來歷」四部分整理。本繁體中文版不包含日文版的聯盟行銷連結。

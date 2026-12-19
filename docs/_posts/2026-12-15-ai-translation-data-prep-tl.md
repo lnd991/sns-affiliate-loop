@@ -7,7 +7,10 @@ translation_key: ai-translation-data-prep
 lang: tl
 permalink: /tl/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52189.svg
+image: /assets/img/post-52189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag hindi natural ang resulta ng AI translation, ang dahilan ay madalas hindi lamang sa salin kundi sa orihinal na tekstong ibinigay. Kahit pagsasaayos ng orihinal na teksto nang maikli, pagpapasya ng terminolohiya, at pagpapanatili ng posisyon ng mga simbolo, gagawing madali ang pagkumpirma ng salin. Isinasama ang mga hakbang sa pagsasaayos bago ibigay sa AI translation.

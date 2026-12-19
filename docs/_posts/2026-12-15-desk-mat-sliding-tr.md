@@ -7,7 +7,10 @@ translation_key: desk-mat-sliding
 lang: tr
 permalink: /tr/2026/12/15/desk-mat-sliding/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54015.svg
+image: /assets/img/post-54015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Masa matının kaymasının nedeni yalnızca matın kendisi değildir; çoğu kez üst tablanın yüzeyi, arka yüzün durumu ve matın üstüne konan eşyanın hareket biçimi üst üste biner. Kaymazlık eklemadan önce nerede kaydığını doğrulayın. Üst tabla, arka yüz, konan eşya, ölçü sırayla gözden geçirin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

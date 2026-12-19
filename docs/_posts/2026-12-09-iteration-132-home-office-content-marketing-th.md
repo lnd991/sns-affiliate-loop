@@ -7,7 +7,10 @@ translation_key: iteration-132-home-office-content-marketing
 lang: th
 permalink: /th/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-132.svg
+image: /assets/img/post-132.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 การเผยแพร่สารสนเทศของงานเสริม การจำกัดว่า "จะตอบความทุกข์ใดของใคร" นำไปสู่ความต่อเนื่องมากกว่าปริมาณการเผยแพร่ ถ้าหัวข้อคลุมเครือ จะเหนื่อยกับการหาหัวข้อทุกครั้ง ที่นี่สรุปวิธีหยิบหัวข้อเผยแพร่จากบันทึกงานจริง แล้วลงสู่แผนอัปเดตที่ทำได้โดยไม่ฝืน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

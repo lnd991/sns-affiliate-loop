@@ -7,7 +7,10 @@ translation_key: iteration-109-home-office-communication-tools
 lang: fa
 permalink: /fa/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-109.svg
+image: /assets/img/post-109.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 در کار خانگی، تماس، جلسه، اشتراک فایل، مدیریت پیشرفت را ابزار انجام می‌دهید. ابزارهای راحت زیاد است، اما هدف مبهم راه‌اندازی، تماس در چند مکان پراکنده می‌شود. اینجا موارد تأیید بر اساس هدف را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

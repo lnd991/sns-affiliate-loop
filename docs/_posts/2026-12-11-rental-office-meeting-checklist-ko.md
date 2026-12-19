@@ -7,7 +7,10 @@ translation_key: rental-office-meeting-checklist
 lang: ko
 permalink: /ko/2026/12/11/rental-office-meeting-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-163.svg"
+image: "/assets/img/post-163.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 고객과의 미팅이나 집중 작업의 장소로, 렌탈 오피스나 대여 회의실을 이용하는 경우가 있습니다. 신청하기 전에 용도와 이용 조건을 확인해 두면, 이용 당일의 문제를 막을 수 있습니다. 고객 대응의 진행 방법은 재택근무의 고객 대응 글에서, 기록의 정리는 프리랜서의 경비 계상과 청구 절차 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: learn-study-time-recording
 lang: vi
 permalink: /vi/2026/12/15/learn-study-time-recording/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53033.svg
+image: /assets/img/post-53033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ghi lại thời gian học, "tiếp tục được" quan trọng hơn chính xác. Nếu tăng quá nhiều thẻ phân loại hay phân môn chi tiết, bản thân việc ghi trở thành gánh nặng và không tiếp tục nổi. Ở đây sắp xếp cách tối thiểu: chỉ giữ lại lúc bắt đầu và kết thúc, và xem lại mỗi tuần một lần.

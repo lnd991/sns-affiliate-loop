@@ -7,7 +7,10 @@ translation_key: online-course-keep-going
 lang: tl
 permalink: /tl/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svg
+image: /assets/img/post-52106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa online na kurso, kahit umusad nang may sigla hanggang sa pagrehistro, madaling hindi na mabuksan habang pinapanood sa gitna ng trabaho at gawaing-bahay. Ang tip sa pagpapatuloy ay hindi pagdaragdag ng determinasyon, kundi paggawing maliit ang isang beses, pag-usad sa nakapirming slot, at pagbabalik sa pagkahuli sa pamamagitan ng tala. Iniaayos sa pagkakasunod ang estruktura ng pagpapatuloy.

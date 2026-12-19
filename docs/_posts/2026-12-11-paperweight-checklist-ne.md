@@ -7,7 +7,10 @@ translation_key: paperweight-checklist
 lang: ne
 permalink: /ne/2026/12/11/paperweight-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-304.svg
+image: /assets/img/post-304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागजात नचल्ने गरी थापेर राख्नुपर्ने अवस्थामा, पेपरवेट प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, थाप्ने कागजातको दायरा र राख्ने ठाउँ पुष्टि गरिराख्नु महत्त्वपूर्ण छ। कागजात बाँध्ने तरिकाका लागि बाइन्डर प्रयोग सुरु गर्नुअघिको जाँच, र कागजात मिलाउने तरिकाका लागि कागज काट्ने मेसिनसम्बन्धी लेख पनि सहयोगी हुन्छ।

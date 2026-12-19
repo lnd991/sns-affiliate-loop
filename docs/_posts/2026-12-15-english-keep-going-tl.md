@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: tl
 permalink: /tl/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang hindi pagpapatuloy ng pag-aaral ng Ingles ay hindi laging dahil sa mahinang kalooban. Madalas ang sanhi ay nasa panig ng sistema tulad ng sobrang laki ng dami kada beses, pagpapasya kung ano ang gagawin sa bawat pagkakataon, at hindi pagtatala ng nagawa. Dito, iniaayos ang mga tip para gawing gawi ang maikling oras at ipagpatuloy habang ini-adjust gamit ang tala.

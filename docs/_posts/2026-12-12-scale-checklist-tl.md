@@ -7,7 +7,10 @@ translation_key: scale-checklist
 lang: tl
 permalink: /tl/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-447.svg
+image: /assets/img/post-447.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag unang tinimbang ang bigat ng mga dokumento o paketeng ipapadala, nababawasan ang abala ng paulit-ulit na pagdagdag ng selyo o bayad sa pagpapadala. Ang timbangan ay nagbabago ang kadalian ng paggamit ayon sa pagtutugma ng bigat ng bagay na titimbangin at ang yunit ng pagpapakita, kaya isulat muna ang mga titimbangin bago ito ilagay. Para sa paraan ng pagbuo ng mga dokumento, makatutulong ang pagkumpirma bago gumamit ng sobre, at para sa paraan ng pagpapadala ng marupok na bagay, ang pagkumpirma bago gumamit ng cushion envelope.

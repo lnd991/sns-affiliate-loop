@@ -7,7 +7,10 @@ translation_key: internet-contract-penalty-checklist
 lang: ha
 permalink: /ha/2026/12/13/internet-contract-penalty-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1222.svg
+image: /assets/img/post-1222.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ribar canzawa ko asarar sa ba ta dogara da bambancin kuɗin wata kaɗai ba. Idan kuɗin karya kwangila, sauran kuɗin aiki, kuɗin na'ura, da kuma mayar da kamfen suka haɗu, bambancin na iya kaiwa zuwa dubban yen da yawa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

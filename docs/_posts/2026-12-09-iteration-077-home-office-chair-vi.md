@@ -7,7 +7,10 @@ translation_key: iteration-077-home-office-chair
 lang: vi
 permalink: /vi/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-077.svg
+image: /assets/img/post-077.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi làm việc ở nhà, nếu tư thế ngồi kéo dài, có rủi ro đau lưng và lệch tư thế. Khác với văn phòng, không có người quản lý thiết bị chuẩn bị sẵn, nên cần người dùng tự chọn ghế và thiết lập. Ở đây, dựa trên hướng dẫn về vệ sinh lao động trong công việc với thiết bị thông tin của Bộ Y tế, Lao động và Phúc lợi Nhật Bản, sắp xếp việc xác nhận và thiết lập ghế.

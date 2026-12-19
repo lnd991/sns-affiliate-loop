@@ -7,7 +7,10 @@ translation_key: iteration-104-home-office-productivity
 lang: vi
 permalink: /vi/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-104.svg
+image: /assets/img/post-104.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi làm việc tại nhà, ranh giới giữa bắt đầu và kết thúc giờ làm dễ trở nên mơ hồ. Nếu quyết định sẵn cách bắt đầu và cách kết thúc công việc, việc chuyển đổi sự tập trung trở nên dễ hơn và giảm được thời gian làm việc lan man. Ở đây, tổng hợp các thói quen có thể duy trì không gắng sức.

@@ -7,7 +7,10 @@ translation_key: estimate-mistake
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/estimate-mistake/
-image: /assets/img/post-52165.svg
+image: /assets/img/post-52165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sau khi gửi báo giá, có khi bạn nhận ra sai nhân số lượng, lệch dòng thuế tiêu dùng, hay sai tên người nhận. Nếu âm thầm làm lại với cùng số hiệu, bản ở tay đối phương và bản của bạn sẽ lệch nhau, và sau này "đã đồng ý với giá nào" sẽ thành vấn đề. Ở đây sắp xếp trình tự đính chính tính từ thời điểm nhận ra.

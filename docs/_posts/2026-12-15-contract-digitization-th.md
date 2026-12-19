@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: th
 permalink: /th/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 การทำสัญญาให้เป็นดิจิทัลนั้น มีงานที่แตกต่างกันหลายอย่างปนกันอยู่ ทั้งสัญญาอิเล็กทรอนิกส์ การสแกนสัญญากระดาษ และการเก็บข้อมูลที่ได้รับ เนื่องจากการตรวจสอบที่ต้องการต่างกัน จึงจัดลำดับไปจนถึงการจัดระเบียบหลังได้รับ สำหรับผู้ที่จัดการสัญญาในการทำงานที่บ้านหรืองานพิเศษ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

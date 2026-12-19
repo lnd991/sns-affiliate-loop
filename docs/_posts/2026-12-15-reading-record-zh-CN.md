@@ -7,7 +7,10 @@ translation_key: reading-record
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svg
+image: /assets/img/post-52115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 读书记录越想长篇写感想，越坚持不下去。读完之后想不起“写了什么”，又把同一本书从头翻开的话，需要的不是详细的摘要，而是留给未来自己的短线索。这里整理给每本书不留负担地留1张备忘、并做成之后能用的形式的步骤。本简体中文版不包含日文版的联盟营销链接。

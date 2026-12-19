@@ -7,7 +7,10 @@ translation_key: tracing-paper-checklist
 lang: ne
 permalink: /ne/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-371.svg
+image: /assets/img/post-371.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ट्रेसिङ पेपरमा, तलको चित्र वा अक्षर उतार्ने प्रयोगजन्य आकार फरक पर्छ। प्रयोग सुरु गर्नुअघि उतार्ने दायरा र कागजको आकार नापेर राख्दा बीचमै अपुग भए वा बाहिर निस्किए जस्ता गल्ती घटाउन सकिन्छ। उतार्ने परिमाणको अनुमान नोटबुक किन्नुअघिको जाँच, रेखा तान्ने औजार रुलर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

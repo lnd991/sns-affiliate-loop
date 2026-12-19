@@ -7,7 +7,10 @@ translation_key: iteration-073-home-wifi-security
 lang: vi
 permalink: /vi/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-073.svg
+image: /assets/img/post-073.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi dùng Wi-Fi tại nhà để thực hiện công việc, hãy xác nhận quản lý thiết bị kết nối và thiết lập mã hóa. Do tính chất thay thế cáp của mạng LAN không dây, nội dung truyền thông có nguy cơ bị nghe trộm. Khác với văn phòng doanh nghiệp, không có người phụ trách quản lý thiết bị kiểm tra giúp, nên thực tế là người dùng tự mình xác nhận thiết lập.

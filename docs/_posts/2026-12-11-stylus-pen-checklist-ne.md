@@ -7,7 +7,10 @@ translation_key: stylus-pen-checklist
 lang: ne
 permalink: /ne/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-232.svg
+image: /assets/img/post-232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ट्याब्लेटमा मेमो वा काम गर्ने अवस्थामा, स्टाइलस पेन प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि, प्रयोग गर्न मिल्ने यन्त्रको निर्देशिका र चार्ज गर्ने तरिका जाँची राख्नु जरुरी छ। ट्याब्लेटको तयारी ट्याब्लेट प्रयोग गर्नुअघिको जाँच, राख्ने ठाउँको सजावट बुक स्ट्यान्ड प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

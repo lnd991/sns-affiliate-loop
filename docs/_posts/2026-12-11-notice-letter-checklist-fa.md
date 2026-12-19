@@ -7,7 +7,10 @@ translation_key: notice-letter-checklist
 lang: fa
 permalink: /fa/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-415.svg
+image: /assets/img/post-415.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگام ارسال دعوت یک گردهمایی یا تشریفات، روشن بودن تاریخ و ساعت و نشانی پاسخ، حرکت گیرنده را تغییر می‌دهد. نامه دعوت وقتی مفید است که ترتیب محتوای نوشته‌شده را از پیش تعیین کنید تا موارد جاافتاده کم شود. متن تشکر را «بررسی پیش از راه‌اندازی نامه تشکر (Thank-You Letter)» و متن همراه ارسال را بررسی پیش از راه‌اندازی نامه پوششی (Cover Letter) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52188.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 把會議的語音或資料直接交給 AI 會議記錄，要點可能變得模糊，或補上沒有談過的內容。AI 會議記錄的成品，比起摘要的指示，更受輸入資料左右。本文整理會議前後該備齊的資料，以及傳送前重新檢視的順序。本繁體中文版不包含日文版的聯盟行銷連結。

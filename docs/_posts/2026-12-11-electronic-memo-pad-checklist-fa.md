@@ -7,7 +7,10 @@ translation_key: electronic-memo-pad-checklist
 lang: fa
 permalink: /fa/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-239.svg
+image: /assets/img/post-239.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که راه‌اندازی ممری الکترونیکی را در نظر می‌گیریم، پیش از انتخاب مهم است محل نوشتن و روش پاک کردن را بررسی کنیم. روش نوشتن روی میز را بررسی پیش از راه‌اندازی تخته وایت‌برد میز و کار با صفحه بزرگ را بررسی پیش از راه‌اندازی تبلت نیز ببینید. بررسی هم‌زمان محل قرارگیری و اندازه نیز انتخاب را آسان‌تر می‌کند. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: iteration-135-home-office-security-policy
 lang: vi
 permalink: /vi/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-135.svg
+image: /assets/img/post-135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi làm việc tại nhà, những tình huống tự mình gánh quản lý thiết bị, dữ liệu, tài khoản tăng lên. Ở đây, theo thứ tự bảo vệ thông tin, quản lý truy cập, ứng xử sự cố, tổ chức các quy tắc nên quyết định từ trước.

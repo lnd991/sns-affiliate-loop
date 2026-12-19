@@ -7,7 +7,10 @@ translation_key: ai-image-find-errors
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-image-find-errors/
-image: /assets/img/post-52197.svg
+image: /assets/img/post-52197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ảnh AI dù nhìn qua thì đẹp, nhưng nếu nhìn kỹ thì vẫn còn lỗi như thừa ngón tay, chữ sai, hướng bóng lệch. Tài liệu chính thức cũng cho rằng việc vẽ chữ, tính nhất quán và kiểm soát bố cục vẫn chưa hoàn hảo. Ở đây, chúng tôi sắp xếp thứ tự tìm lỗi và các mục cần kiểm tra trước khi dùng ảnh trong công việc tại nhà hoặc làm tài liệu.

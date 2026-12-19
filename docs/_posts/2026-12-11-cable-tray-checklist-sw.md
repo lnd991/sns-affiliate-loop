@@ -7,7 +7,10 @@ translation_key: cable-tray-checklist
 lang: sw
 permalink: /sw/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-352.svg
+image: /assets/img/post-352.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kamba za chini ya meza zinapounganishwa pamoja, treya kinaweza kuingizwa. Kabla ya kusakina, kamba zinazopitia na njia ya kusakina kuhubiriwe. Uhifadhi wa meza, [uthibitisho kabla ya kuingiza sanduku la kamba](/sns-affiliate-loop/sw/2026/12/11/cable-box-checklist/), kamba za kamba, [uthibitisho kabla ya kuingiza kamba ya kamba](/sns-affiliate-loop/sw/2026/12/11/cable-tie-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

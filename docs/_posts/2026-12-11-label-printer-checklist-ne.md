@@ -7,7 +7,10 @@ translation_key: label-printer-checklist
 lang: ne
 permalink: /ne/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-216.svg
+image: /assets/img/post-216.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 लेबल बनाएर व्यवस्थापन गर्ने अवस्थामा, लेबल प्रिन्टर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि, छाप्ने वस्तु र टेपको प्रकार जाँचेर राख्नु जरुरी छ। डेस्क वरपरको व्यवस्थापनका लागि घरबाट काम गर्दाको डेस्क व्यवस्थापनसम्बन्धी लेख, कागजका सामानको व्यवस्थापनका लागि श्रेडर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

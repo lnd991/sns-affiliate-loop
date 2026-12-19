@@ -7,7 +7,10 @@ translation_key: iteration-081-home-office-backup
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-081-home-office-backup/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-081.svg"
+image: "/assets/img/post-081.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 사용하는 PC의 데이터를 지키기 위해 백업과 시스템 복구의 절차를 정리합니다. Windows 11에는 초기 설정에서 바로 쓸 수 있는 백업 기능이 갖추어져 있습니다. 여기서는 Microsoft의 가이드라인에 근거해 사전의 백업 설정과 시스템 문제 시의 복구 절차를 정리합니다.

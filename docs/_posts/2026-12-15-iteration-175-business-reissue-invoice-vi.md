@@ -7,7 +7,10 @@ translation_key: iteration-175-business-reissue-invoice
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/iteration-175-business-reissue-invoice/
-image: /assets/img/post-51031.svg
+image: /assets/img/post-51031.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Khi có liên hệ "tháng trước mất hóa đơn nên mong phát hành lại", nếu cứ tạo lại cùng nội dung rồi gửi thì có thể trở thành gốc của ghi chép kép trong đối chiếu tiền vào hay xử lý thuế tiêu dùng. Phát hành lại là công việc đối chiếu hóa đơn gốc với yêu cầu và ghi chép để cùng một yêu cầu không bị xử lý hai lần. Ở đây sắp xếp trình tự từ khi nhận yêu cầu đến khi gửi.

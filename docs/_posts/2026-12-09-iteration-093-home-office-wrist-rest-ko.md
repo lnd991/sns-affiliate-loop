@@ -7,7 +7,10 @@ translation_key: iteration-093-home-office-wrist-rest
 lang: ko
 permalink: /ko/2026/12/09/iteration-093-home-office-wrist-rest/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-093.svg"
+image: "/assets/img/post-093.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 장시간 타이핑을 하면 손목이나 전완에 부담이 걸립니다. 데스크 매트와 리스트 레스트는 손목을 받쳐 주거나 책상면의 상처와 미끄러짐을 억제하는 도구입니다. 다만 사용 방법을 잘못하면 부담이 늘어나기도 합니다. 여기서는 선택 방법과 사용 방법을 정리합니다.

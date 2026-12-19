@@ -7,7 +7,10 @@ translation_key: curve-ruler-checklist
 lang: tl
 permalink: /tl/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-437.svg
+image: /assets/img/post-437.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 May mga pagkakataong iginuhit sa kamay ang kurba na hindi maiguhit sa tuwid na linya, tulad ng mapa at grap. Sa curve ruler, nagiging maayos ang pinagdugtungan ng mga linya kapag guhitan ang linya pagkatapos itakda ang posisyon ng pagdidikit. Para sa kasangkapang gumuhit ng tuwid na linya, makatutulong ang mga kailangang tingnan bago gumamit ng ruler, at para sa kasangkapang sumusuri sa anggulo, ang mga kailangang tingnan bago gumamit ng triangle ruler.

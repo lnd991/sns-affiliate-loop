@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在文件或筆記上做記號時，可能會考慮導入螢光筆。選購之前，先確認標記範圍與放置位置是很重要的。相關的確認也可參考筆記本的導入前確認與便利貼的導入前確認。

@@ -7,7 +7,10 @@ translation_key: iteration-070-home-office-expenses
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-070-home-office-expenses/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-070.svg"
+image: "/assets/img/post-070.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 재택근무의 경비는 "업무에 필요했는가"로 판단합니다. 그렇다고는 하나 자택의 비용은 생활과 일이 섞입니다. 일본 국세청의 정보를 바탕으로 PC, 책상, 통신비의 취급을 정리합니다.

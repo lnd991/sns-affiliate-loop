@@ -7,7 +7,10 @@ translation_key: usb-charger-checklist
 lang: ne
 permalink: /ne/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-192.svg
+image: /assets/img/post-192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्मार्टफोन वा ट्याब्लेट चार्ज गर्ने अवस्थामा, USB-C चार्जर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, चार्ज गर्ने यन्त्र, चाहिने केबल र प्लगको स्थान जाँचीराख्नु जरुरी छ। बाहिर जाँदाको चार्जका लागि मोबाइल ब्याट्री किन्नुअघिको जाँच, जडान वातावरणको जाँच USB-C हब किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

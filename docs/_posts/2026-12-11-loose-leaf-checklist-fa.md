@@ -7,7 +7,10 @@ translation_key: loose-leaf-checklist
 lang: fa
 permalink: /fa/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-327.svg
+image: /assets/img/post-327.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که از دفتری با برگه‌های قابل جایگزینی استفاده می‌کنید، جایگزینی ترتیب و بازنویسی آسان‌تر می‌شود. در برگه‌های پانچ‌دار، حالت ورق‌خوردن به هم‌خوردن فاصله سوراخ‌ها با زونکن بستگی دارد. انتخاب کلی دفتر را بررسی پیش از راه‌اندازی دفتر (Notebook) و قلم نوشتن را بررسی پیش از راه‌اندازی خودکار (Ballpoint Pen) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

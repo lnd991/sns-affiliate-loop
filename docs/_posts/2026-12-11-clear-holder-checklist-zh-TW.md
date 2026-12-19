@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 想直接攜帶發放的文件時，有透明文件套就不容易散落。由於會放入多張文件，厚度與有無扣具會影響易用性。若要一張張分開，可參考[透明資料夾導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)；若想不佔空間地攜帶文件，也可參考 文件收納盒導入前確認。

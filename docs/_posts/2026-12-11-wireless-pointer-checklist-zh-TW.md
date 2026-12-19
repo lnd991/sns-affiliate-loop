@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 作業中簡報器連線中斷或充電不足，作業就容易停擺。選購前，先確認連線方式與充電方式很重要。Web 會議周邊的確認可參考 Web 會議的音訊檢查，攝影機設定可參考居家工作的網路攝影機。

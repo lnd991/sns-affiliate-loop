@@ -7,7 +7,10 @@ translation_key: contract-renewal-check
 lang: ne
 permalink: /ne/2026/12/15/contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52022.svg
+image: /assets/img/post-52022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 सम्झौता, नवीकरणको समय नजिकिएपछि मात्र सर्त जाँच्दा, फेर्न चाहे पनि समय नपुग्ने हुन्छ। स्वतः नवीकरण हुने-नहुने, रकम वा कामको दायरा, सम्पर्क तरिका जाँचेर राखे, नवीकरण गर्ने कि पुनर्विचार गर्ने भन्ने निर्णय शान्तसँग गर्न मिल्छ। यहाँ, नवीकरणअघि पुनर्विचार गर्ने बुँदा र, पक्षलाई पुष्टि गर्दा रेकर्ड बाँकी राख्ने तरिका सङ्गठित गरिएको छ।

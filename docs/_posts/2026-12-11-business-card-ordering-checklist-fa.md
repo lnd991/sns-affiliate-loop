@@ -7,7 +7,10 @@ translation_key: business-card-ordering-checklist
 lang: fa
 permalink: /fa/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-151.svg
+image: /assets/img/post-151.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 کارت ویزیت کار، اطلاعات درج اشتباه یا داده ورودی ناکامل، دوباره ساخت لازم می‌شود. سفارش قبل، موارد تأیید را بگذارید، تصحیح و مهلت مدیریت راحت می‌شود. مراحل سفارش چاپ در مراحل تأیید چاپ کارت تبریک سال نو کار هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

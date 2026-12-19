@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: th
 permalink: /th/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 หากส่งเสียงหรือเอกสารการประชุมไปให้ AI บันทึกรายการประชุมตามที่เป็น สาระสำคัญอาจเบลอ หรือมีการเติมเนื้อหาที่ไม่ได้พูดถึง คุณภาพของ AI บันทึกรายการประชุมเปลี่ยนไปมากด้วยข้อมูลนำเข้า มากกว่าคำสั่งการสรุป ที่นี่จะจัดระเบียบข้อมูลที่ควรจัดเตรียมพร้อมก่อนและหลังการประชุม และลำดับที่ควรทบทวนก่อนส่ง ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

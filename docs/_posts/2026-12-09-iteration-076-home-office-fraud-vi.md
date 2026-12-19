@@ -7,7 +7,10 @@ translation_key: iteration-076-home-office-fraud
 lang: vi
 permalink: /vi/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-076.svg
+image: /assets/img/post-076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi làm việc ở nhà, thông tin công việc được xử lý bằng thiết bị và truyền thông trong gia đình. Vì vậy, việc thực hiện biện pháp đối với thủ đoạn lừa đảo qua mạng (phishing) giả dạng email hoặc website là quan trọng. Trên "Trang an ninh mạng cho người dân" do Bộ Nội vụ và Truyền thông Nhật Bản công bố có các biện pháp đối với lừa đảo phishing và tấn công có mục tiêu.

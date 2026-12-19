@@ -7,7 +7,10 @@ translation_key: charging-station-checklist
 lang: sw
 permalink: /sw/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-221.svg
+image: /assets/img/post-221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Vifaa vingi vinapokuwa vinavyopakwa pamoja, kituo cha kupakia kinaweza kuingizwa. Kabla ya kuchagua, vifaa vinavyopakwa na eneo la kusakina kuhubiriwe. Kupitia kamba, uthibitisho kabla ya kuingiza kitongoji cha USB-C, kupakia bila kamba, uthibitisho kabla ya kuingiza kupakia bila kamba pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

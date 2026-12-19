@@ -7,7 +7,10 @@ translation_key: screen-film-checklist
 lang: fa
 permalink: /fa/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-264.svg
+image: /assets/img/post-264.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگام تهیه محافظ صفحه نمایش، پیش از انتخاب ابتدا بررسی دستگاه‌های سازگار و روش چسباندن مهم است. همچنین اگر اندازه، روش جداسازی و محل نگهداری را بررسی کنید، درک مراحل پس از تهیه آسان‌تر می‌شود. برای ارتباط مکانی با لوازم جانبی، «بررسی پیش از تهیه قاب تبلت» و «بررسی پیش از تهیه کاور وب‌کم» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

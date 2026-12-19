@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: ko
 permalink: /ko/2026/12/15/english-keep-going/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52108.svg"
+image: "/assets/img/post-52108.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 영어 학습이 계속되지 않는 것은, 의지가 약해서라고는 할 수 없습니다. 한 번의 양이 너무 크다든가, 무엇을 할지 매번 정하고 있다든가, 한 것을 기록하지 않는다든가, 구조 쪽에 원인이 있는 경우가 많습니다. 여기서는, 짧은 시간을 습관으로 만들고, 기록으로 조정하면서 계속하기 위한 요령을 정리합니다.

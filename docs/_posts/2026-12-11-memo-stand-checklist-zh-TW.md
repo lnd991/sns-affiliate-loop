@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 考慮選購便條座時，先確認可直立的便條範圍與放置位置。相關的確認也可參考便利貼的選購前確認與桌上型白板的選購前確認。

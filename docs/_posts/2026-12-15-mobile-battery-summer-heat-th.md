@@ -7,7 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: th
 permalink: /th/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svg
+image: /assets/img/post-56009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ในที่ที่ไปในหน้าร้อนหรือข้างหน้าต่าง แบตเตอรี่พกพามักร้อน ถ้าความร้อนสะสม ความเสี่ยงการเสื่อมและอุบัติเหตุจะเพิ่มขึ้น จึงตรวจเป็นลำดับ ที่วาง การชาร์จ ระหว่างใช้งาน และสัญญาณผิดปกติ วิธีเลือกผลิตภัณฑ์จัดไว้ในบทความการตรวจก่อนนำแบตเตอรี่พกพามาใช้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

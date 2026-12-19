@@ -7,7 +7,10 @@ translation_key: cover-letter-checklist
 lang: ne
 permalink: /ne/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-412.svg
+image: /assets/img/post-412.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात पठाउँदा पठाउने चिठ्ठी भए के पठाइयो भन्ने एकै हेराइमा बुझिन्छ। ठेगाना र सँगै राख्ने कागजात मिल्छ कि भनेर पहिले जाँच्दा पठाइसकेपछिको बुझ्न नसकिने अवस्था घट्छ। कागजात बेर्ने तरिकाका लागि लिफाफा किन्नुअघिको जाँच, पठाउनुअघिको कागजातको व्यवस्थापनका लागि क्लियर फाइल किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: ballpoint-pen-checklist
 lang: tl
 permalink: /tl/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-295.svg
+image: /assets/img/post-295.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag magsusulat sa notebook o sa mga dokumento, maaaring isaalang-alang ang paggamit ng ballpen. Bago pumili, mahalagang tiyakin ang saklaw ng isusulat at ang lugar ng paglalagyan. Para sa paghahanda ng lugar na susulatan, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa pag-iimbak ng mga panulat, ang mga kailangang tingnan bago bumili ng pen case.

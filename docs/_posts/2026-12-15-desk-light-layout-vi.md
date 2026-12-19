@@ -7,7 +7,10 @@ translation_key: desk-light-layout
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/desk-light-layout/
-image: /assets/img/post-52045.svg
+image: /assets/img/post-52045.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Đèn bàn hay bị quyết định theo "chỗ đặt được". Nhưng cùng một đèn, ở vị trí ánh sáng phản chiếu vào màn hình, vị trí đổ bóng lên tay, độ cao ánh sáng vào mắt, sự dễ làm việc sẽ khác. Ở đây sắp xếp thủ tục xem lại bố trí theo thứ tự: phản chiếu màn hình, bóng ở tay, độ cao và góc, chênh lệch với ánh sáng phòng.

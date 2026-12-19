@@ -7,7 +7,10 @@ translation_key: dns-settings-review
 lang: ko
 permalink: /ko/2026/12/15/dns-settings-review/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52085.svg"
+image: "/assets/img/post-52085.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 회선의 갈아타기, 라우터의 교체, 업무용 단말의 추가. 이런 기회의 전후로, DNS의 설정만 오래된 채 남아 있을 수 있습니다. 다시 보기의 목적은 「빨라지는 설정」을 넣는 것이 아니라, 지금 어디에서 무엇이 지정되어 있는지를 파악하고, 설명할 수 없는 덮어쓰기를 줄이는 것입니다. 변경하기 전에, 되돌릴 수 있는 상태를 만들어 두는 것이 전제가 됩니다.

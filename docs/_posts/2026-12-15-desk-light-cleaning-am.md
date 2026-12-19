@@ -7,7 +7,10 @@ translation_key: desk-light-cleaning
 lang: am
 permalink: /am/2026/12/15/desk-light-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52047.svg
+image: /assets/img/post-52047.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 የዴስክ መብራት በየቀኑ ጎን የሚጠቀሙት መሣሪያ ነው። እሳት ሳይቆም ቢቀመጥ በሽፋኑ ላይ አቧራ ይከማቻል፣ በእጅ የተነካው ክፍል ላይ የእጅ አሻራ ይቀራል። አቧራ ብርሃኑን ያበላሻል፣ በብርሃን ምንጭ አካባቢ ያለውን ሙቀት ብቻ ይይዛል። መብራት መሣሪያ ኤሌክትሪክ የሚጠቀም ነው፤ ስለዚህ በቀላሉ ያሰቡት መሻረፍም ጥንቃቄ ያስፈልገዋል። እዚህ ላይ፣ ደህንነትን ከመረጋገጥ በኋላ በየክፍሉ የማጽዳት እና የምርመራ ሥርዓትን እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

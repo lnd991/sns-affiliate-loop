@@ -7,7 +7,10 @@ translation_key: usb-device-not-recognized
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/usb-device-not-recognized/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56024.svg
+image: /assets/img/post-56024.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 插上USB设备没有反应时，未必是设备故障，端口、线缆、集线器是原因的情况很多。先试换别的端口直接连接等负担小的排查。在设备管理器里看状态，就容易缩小原因的范围。本简体中文版不包含日文版的联盟营销链接。

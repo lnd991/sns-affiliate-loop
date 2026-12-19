@@ -7,7 +7,10 @@ translation_key: under-desk-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52051.svg
+image: /assets/img/post-52051.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌下是PC的排气、地板的灰尘、电源插排、椅子脚轮叠加的地方。正因为不容易看见，灰尘结块后才容易察觉。不只是吸尘，作为涉及电的场所，事先定好顺序就能安全地保养。本简体中文版不包含日文版的联盟营销链接。

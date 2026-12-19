@@ -7,7 +7,10 @@ translation_key: ai-minutes-when-to-use
 lang: ko
 permalink: /ko/2026/12/15/ai-minutes-when-to-use/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52183.svg"
+image: "/assets/img/post-52183.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 회의 기록 만들기에 AI를 쓰면, 받아쓰기부터 요약, ToDo의 추출까지를 짧은 시간에 초안으로 만들 수 있습니다. 다만, 모든 회의를 AI에 맡기면 되는 것은 아닙니다. 발언의 동의나 정보의 기밀성, 기록에 요구하는 정확성에 따라, 어울리는 회의와 그렇지 않은 회의가 있습니다. 여기서는, 용도 구분의 판단 축과 맡길 범위의 나누는 방법을 정리합니다.

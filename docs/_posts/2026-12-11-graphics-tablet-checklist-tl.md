@@ -7,7 +7,10 @@ translation_key: graphics-tablet-checklist
 lang: tl
 permalink: /tl/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-255.svg
+image: /assets/img/post-255.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gagamitin ang tablet para sa pagguhit o paglalagay ng teksto, mahalagang tiyakin muna ang mga katugmang kagamitan at ang paraan ng koneksyon. Bago pumili ayon sa gagamiting kagamitan, makatutulong ding tingnan ang mga kailangang tingnan bago bumili ng tablet at ang mga kailangang tingnan bago bumili ng stylus pen.

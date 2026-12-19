@@ -7,7 +7,10 @@ translation_key: protractor-checklist
 lang: ne
 permalink: /ne/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-378.svg
+image: /assets/img/post-378.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 प्रोट्याक्टरमा नाप्न चाहेको कोणको शिरोबिन्दुमा केन्द्र मिलाई, 0 डिग्रीको स्केल कुन भुजासँग थापिन्छ भन्नेअनुसार पढ्ने तरिका फरक हुन्छ। पहिले नाप्ने कोणको दायरा निर्धारण गरी, अर्धवृत्त हो कि पूर्णवृत्त हो कि, भित्री र बाहिरी कुन स्केल प्रयोग गर्ने भनेर चित्रमै लेखेर राख्दा अल्मलिँदैन। सिधा रेखा तान्ने औजारका लागि रुलर प्रयोग गर्नुअघिको जाँच, खाका खिच्ने कागजका लागि ग्राफ पेपर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: file-box-checklist
 lang: ha
 permalink: /ha/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-320.svg
+image: /assets/img/post-320.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Lokacin da ake adana takardu a tsaye a gefen tebur, za ka iya la'akari da gabatar da akwatin fayil. Kafin ka zaɓa, yana da muhimmanci ka duba iyakar takardun da za a tsaye, da zurfin akwatin. Don yadda za a raba takardu, duba Abubuwan da za a duba kafin gabatar da fayil ɗin fayil mai bayyane, kuma don yadda za a tsaye takardu a karanta su, duba Abubuwan da za a duba kafin gabatar da matsayin fayil. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -7,7 +7,10 @@ translation_key: freelance-work-ordering-checklist
 lang: fa
 permalink: /fa/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-150.svg
+image: /assets/img/post-150.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که تولید وب‌سایت، طراحی، نوشتن، تولید ویدیو و غیره را برون‌سپاری می‌کنیم، اگر پیش از سفارش، نیازمندی‌ها و شرایط را مرتب کنیم، می‌توان از اختلاف درک جلوگیری کرد. در اینجا، موارد بررسی هنگام سفارش و آنچه در متن درخواست نوشته می‌شود را مرتب می‌کنیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

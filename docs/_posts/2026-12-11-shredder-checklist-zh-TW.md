@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在家處理不再需要的文件時，可能會考慮導入碎紙機。選擇前，先確認裁切文件的範圍與放置位置很重要。資訊的處理可參考「居家工作的資訊安全對策」，桌面上的配置可參考「居家工作的桌面整理」。本繁體中文版不包含日文版的聯盟行銷連結。

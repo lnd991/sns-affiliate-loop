@@ -7,7 +7,10 @@ translation_key: ai-image-free-tier
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-image-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52192.svg
+image: /assets/img/post-52192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI图像生成的“可以免费使用”，并不意味着想生成多少张都可以。免费版也能使用图片的生成和编辑，但可用的模型和次数有上限，条件也随账户和地区而变。这里以官方页面可以确认的范围为基础，整理解读免费额度时的确认项目和撞到上限之前能做的工夫。本简体中文版不包含日文版的联盟营销链接。

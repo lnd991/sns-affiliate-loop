@@ -7,7 +7,10 @@ translation_key: label-printer-checklist
 lang: sw
 permalink: /sw/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-216.svg
+image: /assets/img/post-216.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Alama zinapokuwa zinazoundwa kwa ajili ya kugawanya, mwasilishi wa alama unaweza kuingizwa. Kabla ya kuchagua, vitu vinavyochapishwa na aina za tepu kuhubiriwe. Upanga wa meza, [uthibitisho kabla ya kuingiza upanga wa meza](/sns-affiliate-loop/sw/2026/12/09/iteration-087-home-office-desk-organization/), usimamizi wa karatasi, uthibitisho kabla ya kuingiza shinredda pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

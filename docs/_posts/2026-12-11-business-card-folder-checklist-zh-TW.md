@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 從客戶那裡收到的名片，最好整理成之後能找得到。選購名片簿時，除了確認名片是否放得進去、層數是否足夠，先決定補充的順序也會比較不容易猶豫。快速取出名片的方法可參考[名片盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/business-card-case-checklist/)，連同文件一起保管的方法可參考透明文件夾的導入前確認。

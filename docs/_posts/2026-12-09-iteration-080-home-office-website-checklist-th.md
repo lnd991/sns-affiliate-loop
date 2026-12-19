@@ -7,7 +7,10 @@ translation_key: iteration-080-home-office-website-checklist
 lang: th
 permalink: /th/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-080.svg
+image: /assets/img/post-080.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 กรณีเปิดโฮมเพจสำหรับงานเสริมหรือธุรกิจรายบุคคล ถ้าจัดระเบียบก่อนว่า จะบอกอะไรกับใครเพื่ออะไร ไม่ใช่แค่เรื่องดีไซน์ ก็จะลดการตกม้าตะเค้นในการทำและการดำเนินงาน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

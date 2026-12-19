@@ -7,7 +7,10 @@ translation_key: router-reconnects
 lang: ne
 permalink: /ne/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52101.svg
+image: /assets/img/post-52101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Wi-Fi केही-मिनेट-इन्तरालमा काटिएर फेरि जोडिन थाले, वेब-बैठक वा अनलाइन-काम बीचमै रोकिन्छ। राउटरको बत्ती निभेर फेरि जल्न थाले «पुनः-सुरु», बत्ती जलिरहेकै अवस्थामा यन्त्र मात्रै काटिए «पुनः-जडान» हो, शंका-ठाउँ फरक हुन्छ। भार कम भएको क्रमबाट छुट्याउने प्रक्रिया सङ्गठित गरिएको छ।

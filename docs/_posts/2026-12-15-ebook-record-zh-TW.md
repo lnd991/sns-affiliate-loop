@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ebook-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52235.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 電子書籍能在閱讀時留下畫線與筆記，非常方便。但這些記錄只會累積在商店或應用程式裡，不像紙本書那樣留在書架上。為了避免換設備或刪書時發生「那個筆記去哪了」，分成閱讀中、讀完、回顧三個場景整理。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60071.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 掃描器是「減少紙張」的工具。以雙面送紙的速度、以及能將讀取文字變成可搜尋形式的OCR串接來選擇。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: report-checklist
 lang: fa
 permalink: /fa/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-405.svg
+image: /assets/img/post-405.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 وقتی نتیجه بررسی‌ها را کوتاه جمع‌بندی و منتقل می‌کنید، اگر ساختار گزارش مشخص باشد خواننده سردرگم نمی‌شود. اگر ابتدا تصمیم بگیرید نتیجه‌گیری را اول بگذارید یا مستندات را در پایان، نوشتن آسان‌تر می‌شود. برای صورت‌جلسه، «بررسی پیش از تهیه صورت‌جلسه» و برای قالب پیشنهاد، «بررسی پیش از تهیه پیشنهاد» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

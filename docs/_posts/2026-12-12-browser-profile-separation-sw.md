@@ -7,7 +7,10 @@ translation_key: browser-profile-separation
 lang: sw
 permalink: /sw/2026/12/12/browser-profile-separation/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-841.svg
+image: /assets/img/post-841.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ukitumia kivinjari kimoja kwa kazi ya nyumbani na kwa matumizi ya binafsi, hutokea kuingia kwenye akaunti kimakosa na changanyiko la nyongeza na usawazishaji. Ukitenganisha wasifu (profile), unaweza kuhifadhi bookmarks, historia, na manenosiri kwa matumizi yake kila moja. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

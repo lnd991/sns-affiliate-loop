@@ -7,7 +7,10 @@ translation_key: desk-tray-checklist
 lang: tl
 permalink: /tl/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-237.svg
+image: /assets/img/post-237.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag isinasama-sama ang mga maliliit na gamit sa ibabaw ng desk, maaaring isaalang-alang ang paggamit ng desk tray. Bago pumili, mahalagang tiyakin ang saklaw ng mga ilalagay at ang lugar ng paglalagay. Para sa pagkakaayos sa ibabaw ng desk, makatutulong ang pagsasaayos ng desk para sa work-from-home, at para sa pag-iimbak ng mga kagamitan sa pagsusulat, ang mga kailangang tingnan bago gumamit ng pen holder.

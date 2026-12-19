@@ -7,7 +7,10 @@ translation_key: iteration-143-work-start-check
 lang: ne
 permalink: /ne/2026/12/11/work-start-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-143.svg
+image: /assets/img/post-143.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा काम सुरु गर्नुअघिको सानो खराबीले बिहानको काम रोकिदिने अवस्था हुन्छ। बिजुली केबलको जडान राम्रो नहुने, लाइन अस्थिर हुने, खोल्नुपर्ने सामग्री नभेटिने। यी कुरा काम सकेपछि एकैपटक जाँच्दा समय बढी लाग्ने हुनाले, काम सुरु गर्नुअघिको केही मिनेटमा क्रमशः जाँचेर राख्दा कारण छुट्याउन छिटो हुन्छ। यहाँ हरेक दिन 5 मिनेटमा सकिने काम सुरुअघिको जाँच कसरी बनाउने भन्ने क्रम व्यवस्थित गरिएको छ।

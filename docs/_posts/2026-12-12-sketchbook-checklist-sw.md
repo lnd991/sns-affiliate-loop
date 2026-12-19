@@ -7,7 +7,10 @@ translation_key: sketchbook-checklist
 lang: sw
 permalink: /sw/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-445.svg
+image: /assets/img/post-445.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kilichojifunzwa kinapokuwa kimwelewe kwa picha, daftari moja inayoweza kuandikwa bila kukumbuka mpangilio huongeza urahisi wa kugawanya. Bukya ya sketsi, vifaa vya picha na uzito wa karatasi kilingana, hali ya kuandika inabadilika, kwa hivyo kwanza kimeamuliwa. Chombo cha chini ya karatasi, [uthibitisho kabla ya kuingiza chaguzi cha kuandika](/sns-affiliate-loop/sw/2026/12/11/writing-board-checklist/), chombo cha kushikilia karatasi zilizokuwa zimeandikwa, [uthibitisho kabla ya kuingiza klipubodi](/sns-affiliate-loop/sw/2026/12/11/clipboard-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

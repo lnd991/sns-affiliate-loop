@@ -7,7 +7,10 @@ translation_key: domain-registration-checklist
 lang: fa
 permalink: /fa/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-145.svg
+image: /assets/img/post-145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که برای کار دوم یا کسب‌وکار فردی صفحه خانگی داریم، دستیابی به دامنه باید در مرحله زودهنگام تصمیم گرفته شود. حتی اگر خود دستیابی آسان باشد، اگر محدوده انتشار اطلاعات ثبت‌کننده یا مدیریت مهلت تمدید اشتباه مدیریت شود، بعداً مراحل اداری زحمت‌آور می‌شود. در اینجا، مراحل مورد بررسی هنگام ثبت و مدیریت بعد از آن را به‌ترتیب ارائه می‌دهیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: webcam-cover-checklist
 lang: ne
 permalink: /ne/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-229.svg
+image: /assets/img/post-229.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 कल गरिसकेपछि क्यामेरा ढाक्ने अवस्थामा वेबक्याम कभर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि जडान गर्ने तरिका र खोल्ने बन्द गर्ने तरिका जाँचेर राख्नु जरुरी छ। क्यामेरा वरपरको जाँचका लागि घरबाट काम गर्दाको वेबक्यामसम्बन्धी लेख, र सूचना सम्हाल्ने तरिकाका लागि घरबाट काम गर्दाको सूचना सुरक्षा उपायसम्बन्धी लेख पनि सहयोगी हुन्छ।

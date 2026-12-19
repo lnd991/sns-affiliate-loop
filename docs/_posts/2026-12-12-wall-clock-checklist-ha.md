@@ -7,7 +7,10 @@ translation_key: wall-clock-checklist
 lang: ha
 permalink: /ha/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-440.svg
+image: /assets/img/post-440.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Agogon bango ya dace da mutanen da suke son amfani da saman tebur a faɗe, domin za su iya sanin lokaci ta hanyar ɗaga fuska kawai yayin da suke aiki. Sai dai, idan ba ka yanke tsayin ɗorawa da shugaban ba, haske zai iya nunawa ya sa a yi wahalar karantawa. Game da kayan aikin ganin lokaci a hannu, duba abubuwan da za a duba kafin saya don agogon tebur, game da tsara lokacin rana kuma duba sarrafa lokacin aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

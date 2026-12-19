@@ -7,7 +7,10 @@ translation_key: fountain-pen-ink-checklist
 lang: sw
 permalink: /sw/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-389.svg
+image: /assets/img/post-389.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ink ya kalamu ya zungu inapochaguliwa, awali eneo la matumizi na njia ya ongezeko kutoka kwenye chupa kuhubiriwe. Njia ya kuosha mwisho na uhifadhi, pia kulinganishwa. Njia ya chini ya kalamu, [uthibitisho kabla ya kuingiza chini ya kalamu ya bobo](/sns-affiliate-loop/sw/2026/12/11/ballpoint-refill-checklist/), njia ya ongezeko ya ink, uthibitisho kabla ya kuingiza ink ya muhuri pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

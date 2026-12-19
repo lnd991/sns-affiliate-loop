@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/chair-squeak/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52015.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 每次坐下就「嘎吱嘎吱」作響，安靜的會議進行中也很在意。嘎吱聲多半是螺絲鬆動或零件互相摩擦造成的。更換之前，先從鎖緊開始確認。本繁體中文版不包含日文版的聯盟行銷連結。

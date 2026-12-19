@@ -7,7 +7,10 @@ translation_key: english-restart
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/english-restart/
-image: /assets/img/post-52123.svg
+image: /assets/img/post-52123.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Việc học tiếng Anh dừng lại không hẳn là vì ý chí yếu. Lý do không tiếp tục được khác nhau theo người: mục tiêu quá lớn, tài liệu không hợp, không có khối thời gian trọn vẹn v.v. Khi tái khởi động, con đường gần nhất là không làm lại từ đầu mà phân loại lý do dừng và dựng lại ở kích thước phù hợp với cuộc sống hiện tại.

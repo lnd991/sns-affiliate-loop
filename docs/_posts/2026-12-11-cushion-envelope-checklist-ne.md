@@ -7,7 +7,10 @@ translation_key: cushion-envelope-checklist
 lang: ne
 permalink: /ne/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-367.svg
+image: /assets/img/post-367.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 फुट्ने वा मोटाइ भएका सामग्री पठाउँदा भित्री सामग्री बेरेर जोगाउन मिल्ने खाम हो कि भनेर पहिले जाँच्दा भर पर्ने हुन्छ। कुसन खाम राख्ने सामग्रीको आकार, बफर सामग्रीको मोटाइ र सिल गर्ने तरिका मिल्छ कि भन्नेले प्रयोगको सजिलोपन फरक पर्छ। खामका बारेमा सामान्यतया लिफाफा किन्नुअघिको जाँच, कागजात भण्डारण गर्ने तरिकाका लागि [डकुमेन्ट केस किन्नुअघिको जाँच — हाल्ने कागजात र आकारको जाँच](/sns-affiliate-loop/ne/2026/12/11/document-case-checklist/) पनि हेर्नुहोस्।

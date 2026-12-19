@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55011.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 智慧型手機的用量是否增加，可以用裝置的顯示確認，而不是靠感覺。但裝置的統計與電信業者的統計測量方式不同，需要兩邊對照。依合計、期間、各應用程式、業者顯示的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

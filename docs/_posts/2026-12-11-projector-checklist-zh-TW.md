@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 考慮導入投影機時，在挑選之前先確認放置位置與連接方式是很重要的。畫面周圍的準備可參考行動螢幕的導入前確認，連接周圍的準備可參考 HDMI 線材的導入前確認。

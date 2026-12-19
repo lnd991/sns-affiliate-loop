@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52117.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 雖然想「來讀本書」，卻在幾頁就停下。原因不只是幹勁，很多時候在於開始前的準備不足。先決定閱讀的目的、能使用的時間、閱讀場所，打開書之後就不會迷惘。這裡整理開始閱讀前想先確認的項目。本繁體中文版不包含日文版的聯盟行銷連結。

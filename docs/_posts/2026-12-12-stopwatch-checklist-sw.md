@@ -7,7 +7,10 @@ translation_key: stopwatch-checklist
 lang: sw
 permalink: /sw/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-443.svg
+image: /assets/img/post-443.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kazi moja au kipindi cha kujifunza imeendeshwa muda gani, haiwezi kuelewesha hadi imekamilika. Saa ya kusimama basi, kutoka wakati wa kuanzia kwisha, inaweza kupimwa, pamoja na rapi kwa kila kipindi zinazobaki, kwa hivyo tofauti ya kadiri na halisi inaweza kurejea kuelezwa nyuma. Muda uliopimwa unapofanywa tabia, [tabia za kujifunza kwa kazi nyumbani na biashara pamoja](/sns-affiliate-loop/sw/2026/12/09/iteration-114-home-office-learning/) au [usimamizi wa muda wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-108-home-office-scheduling/) na kusomwa pamoja, matumizi ya rekodi yanaweza kuamuliwa kwa urahisi. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

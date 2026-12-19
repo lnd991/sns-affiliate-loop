@@ -7,7 +7,10 @@ translation_key: iteration-175-business-reissue-invoice
 lang: ko
 permalink: /ko/2026/12/15/iteration-175-business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51031.svg
+image: /assets/img/post-51031.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 「지난달의 청구서를 잃어버렸으니 재발행해 달라」는 연락이 왔을 때, 그대로 같은 내용을 다시 만들어 보내면, 입금의 대조나 소비세의 처리에서 이중 계상의 바탕이 되는 일이 있습니다. 재발행은, 원래의 청구서와 의뢰를 대조하고, 같은 청구가 이중으로 처리되지 않게 기록하는 작업입니다. 의뢰를 받은 때부터 송부하기까지의 순서를 정리합니다.

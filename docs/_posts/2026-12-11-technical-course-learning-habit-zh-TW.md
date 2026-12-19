@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在在家工作的空檔透過技術課程或遠距課程學習時，事先確認上課期間與教材的進行方式，就比較不容易中途停擺。這裡整理上課前要確認的項目，以及持續學習時的記錄方法。學習時間的安排可參考在家工作的學習計畫。

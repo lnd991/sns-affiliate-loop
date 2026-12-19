@@ -7,7 +7,10 @@ translation_key: power-tap-checklist
 lang: sw
 permalink: /sw/2026/12/11/power-tap-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-243.svg
+image: /assets/img/post-243.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Meza kwenye tapu ya umeme inapotumiwa, kwanza vifaa vinavyowekwa na eneo la kusakina kuhubiriwe ili kuchagua kwa urahisi. Aina na idadi ya vifaa vinavyowekwa, nafasi ya eneo la kuweka kuzingatiwa ili kuchagua kwa urahisi. Mtazamo wote wa mshipa, [umeme na soketi za kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-083-home-office-power/), umeme mwingine, [uthibitisho kabla ya kuingiza umeme ya mkononi](/sns-affiliate-loop/sw/2026/12/11/portable-power-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

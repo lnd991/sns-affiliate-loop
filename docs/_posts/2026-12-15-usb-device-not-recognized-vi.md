@@ -7,7 +7,10 @@ translation_key: usb-device-not-recognized
 lang: vi
 permalink: /vi/2026/12/15/usb-device-not-recognized/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56024.svg
+image: /assets/img/post-56024.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi cắm thiết bị USB mà không có phản hồi, không nhất thiết là hỏng thiết bị; nhiều trường hợp nguyên nhân là cổng, cáp hay hub. Trước tiên hãy thử phân loại ít gánh nặng như nối trực tiếp vào cổng khác. Xem trạng thái trong Trình quản lý thiết bị thì dễ thu hẹp nguyên nhân hơn.

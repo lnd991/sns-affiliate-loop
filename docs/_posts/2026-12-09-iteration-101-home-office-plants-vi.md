@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: vi
 permalink: /vi/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-101.svg
+image: /assets/img/post-101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Nếu có màu xanh trên bàn, khi rời tầm nhìn khỏi màn hình dễ chuyển đổi cảm xúc. Ngược lại, nếu quản lý vị trí đặt và tưới nước sai, lá bị hư hỏng, đất hoặc nước làm bẩn bàn. Ở đây, tổng hợp tư duy khi đặt cây trên bàn làm việc tại nhà.

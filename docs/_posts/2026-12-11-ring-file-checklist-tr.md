@@ -7,7 +7,10 @@ translation_key: ring-file-checklist
 lang: tr
 permalink: /tr/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-347.svg
+image: /assets/img/post-347.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Belgeleri açık hâlde sık sık incelemek gerekiyorsa, ringle bağlama biçimi uygundur. Ringli dosyada sayfaların kolay çevrilebilmesi, ring çapının ve delme konumlarının belgelere uygunluğuna bağlıdır. Delik açmadan önce belgelerin saklanması için belge dosyası hazırlama öncesi kontrol listesine, bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

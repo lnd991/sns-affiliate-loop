@@ -7,7 +7,10 @@ translation_key: page-marker-checklist
 lang: sw
 permalink: /sw/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-417.svg
+image: /assets/img/post-417.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Alama ya ukurasa ni zana inayowekwa kwa upana kati ya kurasa za kitabu au nyaraka kama alama ya ukurasa unaulenga. Ukiamua kabla ya kuanza kutumia kurasa zipi zitawekwa kati na jinsi itakavyohifadhiwa isipotumika, kuamua kunakuwa rahisi. Zana zinazofanana za kuweka alama kwenye karatasi zinaweza kukaguliwa pia kwenye ukaguzi kabla ya kununua alama ya kitabu na ukaguzi kabla ya kununua karatasi za kubandika. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

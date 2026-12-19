@@ -7,7 +7,10 @@ translation_key: flash-card-checklist
 lang: fa
 permalink: /fa/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-274.svg
+image: /assets/img/post-274.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که راه‌اندازی کارت حفظی را برای یادگیری در نظر می‌گیریم، پیش از انتخاب مهم است محدوده حفظ و روش نگهداری را بررسی کنیم. متناسب با محدوده حفظ، اندازه و روش حمل را نیز هم‌زمان بررسی کنید. برای روش جست‌وجو، بررسی پیش از راه‌اندازی فرهنگ لغت الکترونیکی و بررسی پیش از راه‌اندازی تخته وایت‌برد میز را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

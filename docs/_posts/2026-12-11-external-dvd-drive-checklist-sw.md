@@ -7,7 +7,10 @@ translation_key: external-dvd-drive-checklist
 lang: sw
 permalink: /sw/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-280.svg
+image: /assets/img/post-280.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Draivu ya DVD ya nje inapokuwa inakagua, aina ya diski zinazosomewa na njia ya uunganisho kuhubiriwa awali. Utaiyari wa uunganisho, uthibitisho kabla ya kuingiza usb memory, upangaji wa kusoma, uthibitisho kabla ya kuingiza kijasiri cha SD pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

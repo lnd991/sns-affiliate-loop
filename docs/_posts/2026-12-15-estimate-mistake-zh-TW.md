@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52165.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 送出報價單之後，才發現數量乘錯、消費稅的行次錯位、抬頭名稱有誤的情況時有發生。保持同樣編號默默重做，會與對方手上的版本產生出入，「當初是以多少金額談定的」會在日後成為問題。這裡整理從發現當下開始的訂正順序。本繁體中文版不包含日文版的聯盟行銷連結。

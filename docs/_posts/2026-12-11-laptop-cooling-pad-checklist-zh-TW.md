@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 長時間使用筆電時，可能會考慮購入散熱墊。選購前，先確認筆電排氣口的位置與擺放位置很重要。高度與擺放方式的確認可參考[筆電支架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-stand-checklist/)，放置位置的基礎可參考桌面墊的選購前確認。

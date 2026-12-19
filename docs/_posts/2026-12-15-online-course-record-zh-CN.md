@@ -7,7 +7,10 @@ translation_key: online-course-record
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52111.svg
+image: /assets/img/post-52111.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在线讲座容易变成结业证在邮箱里、收据在账单明细里、笔记在另一个应用里的状态。之后把"学了什么"用于工作或申报的说明时，记录散落各处，光找就要花时间。先定要留下的东西，按听课前・听课时・结业后的顺序整理。本简体中文版不包含日文版的联盟营销链接。

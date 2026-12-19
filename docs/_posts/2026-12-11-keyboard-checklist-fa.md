@@ -7,7 +7,10 @@ translation_key: keyboard-checklist
 lang: fa
 permalink: /fa/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-393.svg
+image: /assets/img/post-393.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که مدت طولانی حرف وارد می‌کنید، سازگاری چیدمان کلیدها با انگشتان، روش خستگی را تغییر می‌دهد. صفحه‌کلید آسان‌تر است که چیدمان و فاصله کلیدها را از قبل تصمیم بگیرید. برای انتخاب بی‌سیم، بررسی پیش از راه‌اندازی صفحه‌کلید بی‌سیم و برای تکیه‌گاه مچ دست، زیردستی و تکیه‌گاه مچ را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

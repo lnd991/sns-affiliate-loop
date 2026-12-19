@@ -7,7 +7,10 @@ translation_key: iteration-083-home-office-power
 lang: fa
 permalink: /fa/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-083.svg
+image: /assets/img/post-083.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در دورکاری، روش انتخاب برق و پریز برای کامپیوتر، نمایشگر، پرینتر و سایر تجهیزات جانبی و نکات سیم‌کشی ایمن را مرور می‌کنیم. اتصال تجهیزی که از ظرفیت پریز خانگی بیشتر است، خطر داغ شدن و آتش‌سوزی دارد. در اینجا دانش پایه ایمنی برق و روش انتخاب تجهیزات سیم‌کشی مناسب دفتر خانگی ارائه می‌شود. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

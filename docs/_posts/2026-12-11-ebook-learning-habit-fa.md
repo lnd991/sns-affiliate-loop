@@ -7,7 +7,10 @@ translation_key: ebook-learning-habit
 lang: fa
 permalink: /fa/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-146.svg
+image: /assets/img/post-146.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 برای یادگیری بین کار خانگی، کتاب الکترونیکی آسان است. اما اگر فقط خواندن تمام شود، به‌سختی در حافظه می‌ماند و فقط زمان می‌گذرد. در اینجا، از روش انتخاب کتاب تا روش گذاشتن یادداشت، روش استفاده‌ای را که یادگیری در کار می‌ماند، به‌ترتیب ارائه می‌دهیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

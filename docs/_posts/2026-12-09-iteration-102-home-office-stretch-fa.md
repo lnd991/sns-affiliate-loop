@@ -7,7 +7,10 @@ translation_key: iteration-102-home-office-stretch
 lang: fa
 permalink: /fa/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-102.svg
+image: /assets/img/post-102.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 وضعیت یکسان در کار خانگی، کتف، گردن، کمر تنش انباشته می‌شود. کشش ابزار خاص لازم نیست، اما درد یا بیماری مزمن، نکنید پیش‌شرط است. اینجا کار در میان حرکات را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

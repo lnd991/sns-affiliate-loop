@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-323.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 寫在板上的字擦掉後若還淡淡殘留，下一次書寫就會變得難以辨識。板擦的順手程度，取決於擦拭面材質與握把形狀是否合適。白板的準備可參考桌上型白板的選購前確認，書寫工具可參考[白板筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/whiteboard-marker-checklist/)。

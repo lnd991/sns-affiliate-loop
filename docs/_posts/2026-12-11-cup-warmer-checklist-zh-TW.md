@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在桌上放置飲料時，可能會考慮購買加熱杯墊。選購前，先確認放置位置與電源取得方式很重要。桌面周圍的設備可參考桌上型加濕器的購買前確認，桌面上的配置可參考在家工作的桌面整理。

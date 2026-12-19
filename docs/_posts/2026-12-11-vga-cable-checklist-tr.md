@@ -7,7 +7,10 @@ translation_key: vga-cable-checklist
 lang: tr
 permalink: /tr/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-429.svg
+image: /assets/img/post-429.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Eski bir monitörü veya projektörü bağlarken VGA konektörü gerekebilir. Konektörün vida ile sabitlenebilmesi, kablonun çıkmasını veya görüntünün kesilmesini önlemeye yardımcı olur. Başka konektörler için DisplayPort kablosu kullanmadan önce kontrol, HDMI için HDMI kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

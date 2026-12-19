@@ -7,7 +7,10 @@ translation_key: mouse-not-detected
 lang: tl
 permalink: /tl/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svg
+image: /assets/img/post-56021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag hindi tumutugon ang mouse, hindi laging ang mismong mouse ang sanhi. Kadalasan ay humihinto ito sa isa sa power supply, USB port, hub, baterya, pairing, o driver. Dito, batay sa impormasyon ng suporta ng Microsoft, iniaayos ang mga hakbang ng pagkumpirmahin mula sa magaan na pagsusuri.

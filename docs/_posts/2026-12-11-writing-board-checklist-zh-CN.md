@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-377.svg
+image: /assets/img/post-377.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 摊开笔记本书写时，下面有硬的面，笔压就容易传导。垫板的书写手感，取决于书写纸张的大小和硬度是否匹配。纸张的选择可参考《购买笔记本前确认》，书写的工具可参考《圆珠笔导入前确认》。本简体中文版不包含日文版的联盟营销链接。

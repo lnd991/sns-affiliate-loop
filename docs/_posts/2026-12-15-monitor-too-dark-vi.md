@@ -7,7 +7,10 @@ translation_key: monitor-too-dark
 lang: vi
 permalink: /vi/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svg
+image: /assets/img/post-54002.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi màn hình tối và chữ khó đọc mà không trở lại, không nhất thiết là hỏng thân màn hình. Nhiều nguyên nhân như cấu hình độ sáng bị giảm, đầu vào khác được chọn, tiếp xúc của cáp hay nguồn kém. Xác nhận theo thứ tự dễ sửa.

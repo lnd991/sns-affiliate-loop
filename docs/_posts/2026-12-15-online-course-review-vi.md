@@ -7,7 +7,10 @@ translation_key: online-course-review
 lang: vi
 permalink: /vi/2026/12/15/online-course-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52131.svg
+image: /assets/img/post-52131.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Khóa học trực tuyến, ngay sau khi xem xong video, vẫn chưa còn lại gì trong tay. Việc nhìn lại không phải ôn tập dài giờ, mà là đủ với lặp lại quy trình ngắn: nhớ lại ngay sau khi xem, dùng qua bài tập, ghi ngắn, xem lại vào ngày khác.

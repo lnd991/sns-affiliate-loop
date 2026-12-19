@@ -7,7 +7,10 @@ translation_key: ai-image-verify-output
 lang: ko
 permalink: /ko/2026/12/15/ai-image-verify-output/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52177.svg"
+image: "/assets/img/post-52177.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지 생성으로 만든 이미지는 언뜻 겉모습이 가지런해도, 문자가 무너져 있거나 손가락이나 물건의 수가 맞지 않을 때가 있습니다. 자료나 블로그에 쓴다면 '깨끗한지'가 아니라 '전하고 싶은 것이 바르게 담겼는지'로 판단할 필요가 있습니다. 여기서는 재택근무나 부업에서 만든 이미지를 공개·납품하기 전에, 위에서부터 차례로 확인하는 절차를 정리합니다.

@@ -7,7 +7,10 @@ translation_key: name-card-stand-checklist
 lang: tl
 permalink: /tl/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-342.svg
+image: /assets/img/post-342.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Dahil ang name card stand ay hugis na itinatayo ang name plate sa pamamagitan ng pagsoksok, mas madaling pumili kung susukatin muna ang kapal at laki ng isusoksok na name plate. Tiyakin, kasabay ng pagsusuri sa gabay, kung may sapat na kaluwagan sa lapad ng butas ng pagsoksok at kung anggulo itong nababasa mula sa kinuupuang posisyon. Para sa pagsusuri sa bahagi ng pag-iimbak ng business card, nakabuod ang mga kailangang tingnan bago gumamit ng business card folder, at para sa entablado ng nakatayong card, ang mga kailangang tingnan bago bumili ng card stand.

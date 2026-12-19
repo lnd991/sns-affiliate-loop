@@ -7,7 +7,10 @@ translation_key: sound-absorption-panel-checklist
 lang: vi
 permalink: /vi/2026/12/11/sound-absorption-panel-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-258.svg
+image: /assets/img/post-258.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi âm thanh họp trực tuyến vang trong phòng, có trường hợp cân nhắc lắp tấm hấp thụ âm. Trước khi chọn, điều quan trọng là xác nhận nơi lắp và kích thước. Về kiểm tra tổng thể âm thanh, hãy tham khảo thêm bài Kiểm tra âm thanh họp trực tuyến; về phân chia môi trường làm việc, hãy tham khảo thêm bài Khả năng tập trung khi làm việc tại nhà.

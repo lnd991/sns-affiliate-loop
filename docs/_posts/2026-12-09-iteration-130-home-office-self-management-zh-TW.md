@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 居家工作、副業中的居家作業，自我管理與持續力左右成果。與辦公室不同，自我管理全部成為自己的責任，因此整備自我管理的機制很重要。

@@ -7,7 +7,10 @@ translation_key: floor-cushion-checklist
 lang: ko
 permalink: /ko/2026/12/12/floor-cushion-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-446.svg"
+image: "/assets/img/post-446.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 오랜 시간 앉아서 하는 작업에서는 앉는 면의 높이가 조금만 달라도 허리와 무릎의 느낌이 달라집니다. 좌석 방석을 한 장 더하면 앉는 면이 높아지므로, 책상과의 높이 조합을 먼저 봐두고 싶은 부분입니다. 발밑을 정리한다면 발받침 도입 전 확인 글을, 손받침은 책상 매트와 손목 받침 글도 함께 참고하세요.

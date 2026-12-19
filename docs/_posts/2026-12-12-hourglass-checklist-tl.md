@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 translation_key: hourglass-checklist
 lang: tl
-permalink: /tl/2026/12/12/hourglass-checklist/
+permalink: /tl/2026/12/12/hourglass-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag pinagpapasyahan kung ilang minuto ang hati ng konsentrasyon, kung gagawing gabay ang haba hanggang sa maubos ang buhangin ng hourglass, makikita ang natitirang oras hindi sa numero kundi sa paraan ng pagliit ng buhangin. Ang hourglass ay hindi gumagamit ng baterya o tunog, at kapag binaliktad ay mauulit ang parehong haba, kaya sa paglalagay lamang ng isa sa ibabaw ng desk ay nagiging senyales na ng paghahati. Para sa paksa ng pagsasaayos ng kapaligiran sa trabaho, makatutulong ang digital detox sa work-from-home, at para sa pagbuo ng oras sa isang araw, ang time management sa work-from-home.

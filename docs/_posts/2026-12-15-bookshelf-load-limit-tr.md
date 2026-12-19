@@ -7,7 +7,10 @@ translation_key: bookshelf-load-limit
 lang: tr
 permalink: /tr/2026/12/15/bookshelf-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52221.svg
+image: /assets/img/post-52221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kitaplık "kaç kitap sığar" ile seçilmeye eğilimlidir; ancak rafın taşıdığı şey kitap sayısı değil ağırlıktır. Yük kapasitesi gözden kaçarken doldurulursa rafın eğilmesi, arka panelin çıkması ve devrilme izler. Koymadan önce kontrol etmek istenecek sırayı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

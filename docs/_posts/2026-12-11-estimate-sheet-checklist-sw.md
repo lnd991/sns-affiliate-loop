@@ -7,7 +7,10 @@ translation_key: estimate-sheet-checklist
 lang: sw
 permalink: /sw/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-403.svg
+image: /assets/img/post-403.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Fomu ya mapato, mgawanyo wa bei kwa kila kipengele na bei, anwani, na mwisho wa uhalali huwasilishwa kwenye ukurasa mmoja. Vipengele vya kuandika vilivyopangwa awali huongeza upungufu wa mgawanyo wa ndani na kukosekana kwa mwisho wa kuandika. Mwisho wa uhalali, siku zinazohesabiwa kutoka siku ya utoaji au tarehe ya mwisho yenyewe, imekubaliwa. Njia ya kuonyesha bei, [fomu ya uliza na mfumo wa Invoisi](/sns-affiliate-loop/sw/2026/12/09/iteration-071-invoice-practice/), upangaji wa nyaraka zilizofika, uthibitisho kabla ya kuingiza faili ya risiti pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

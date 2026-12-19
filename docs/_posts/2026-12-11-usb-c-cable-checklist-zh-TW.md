@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 連接裝置或充電時，USB-C 線材的長度與端子方向會影響使用便利性。選購前先確認要使用的裝置與放置位置之間的距離很重要。連接環境的確認可參考 [USB-C 集線器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)，充電器的確認可參考 [USB-C 充電器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-charger-checklist/)。

@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: tr
 permalink: /tr/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ görsel üretimi kolaydır; buna karşılık girilen malzeme, verilen istem, ortaya çıkan görsel ve sonrasındaki ele alınışın her adımında kontrol edilecek bir nokta vardır. Evden çalışmada veya yan işte görsel üretirken üretimin öncesi ve sonrasında neyin sağlanacağını "giriş, istem, çıktı, köken" olmak üzere dört bölüme ayırıp düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

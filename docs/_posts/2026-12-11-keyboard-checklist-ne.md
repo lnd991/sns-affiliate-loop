@@ -7,7 +7,10 @@ translation_key: keyboard-checklist
 lang: ne
 permalink: /ne/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-393.svg
+image: /assets/img/post-393.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 लामो समय अक्षर टाइप गर्दा किहरूको सजावट औँलालाई मिल्छ कि भन्ने कुराले थकान कस्तो पर्छ भन्ने फरक पर्छ। किबोर्डमा संरचना र किबीचको दूरी पहिले नै निर्धारण गरेर राख्दा छान्न सजिलो हुन्छ। वायरलेस छान्ने तरिका वायरलेस किबोर्ड किन्नुअघिको जाँचसम्बन्धी लेख, नाडीको सहारा डेस्क म्याट र रिस्ट रेस्टसम्बन्धी लेख पनि हेर्नुहोस्।

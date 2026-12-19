@@ -7,7 +7,10 @@ translation_key: foot-warmer-checklist
 lang: ne
 permalink: /ne/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-203.svg
+image: /assets/img/post-203.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 जाडो महिनामा डेस्कमा काम गर्ने अवस्थामा फुट वार्मर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि राख्ने ठाउँ र बिजुली लिने तरिका जाँचीराख्नु जरुरी छ। खुट्टा राख्ने तरिकाका लागि फुटरेस्ट किन्नुअघिको जाँच, डेस्क वरपरका यन्त्रका लागि डेस्क ह्युमिडिफायर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

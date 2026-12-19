@@ -7,7 +7,10 @@ translation_key: iteration-089-home-office-lighting
 lang: th
 permalink: /th/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-089.svg
+image: /assets/img/post-089.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อมองจอภาพเป็นเวลานานในงานที่บ้าน ความเหนื่อยล้าของดวงตาเปลี่ยนไปตามความสว่างและทิศทางของแสงไฟ ทั้งสว่างเกินไปและมืดเกินไปล้วนเป็นภาระ จึงต้องปรับตามเนื้อหางานและช่วงเวลา ที่นี่สรุปแนวคิดพื้นฐานเรื่องไฟโต๊ะทำงาน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

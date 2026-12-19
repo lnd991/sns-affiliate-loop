@@ -7,7 +7,10 @@ translation_key: footrest-checklist
 lang: fa
 permalink: /fa/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-186.svg
+image: /assets/img/post-186.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که مدت طولانی روی میز کار می‌کنیم، برای مرتب کردن محل قرار دادن پا، ممکن است راه‌اندازی زیرپایی را در نظر بگیریم. پیش از گذاشتن، مهم است بررسی ارتفاع صندلی، روش قرار دادن پا و روش تنظیم زاویه را انجام دهیم. برای روش انتخاب صندلی، صندلی کار خانگی و برای بازبینی وضعیت بدن، وضعیت بدن در کار خانگی را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

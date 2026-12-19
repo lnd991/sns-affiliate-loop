@@ -7,7 +7,10 @@ translation_key: invoice-mistake
 lang: tl
 permalink: /tl/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52164.svg
+image: /assets/img/post-52164.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Pagkatapos ipadala ang invoice, kapag napansin ang maling digit ng halaga o mali sa pangalan ng destinasyon, napipilitang muli itong gawin at ipadala sa parehong nilalaman. Gayunpaman, kapag nagpadala ng bagong invoice bago matapos ang pagtutugma ng bayad ng kabila, maaaring dumoble ang bayad. Sa Q&A din ng National Tax Agency ng Japan, ipinapakita ang paraan kapag may mali sa mga nakasulat sa invoice hanggang sa paghahatid at pag-iimbak ng binagong bersyon. Dito, iniaayos ang pagkakasunod mula sa oras na mapansin hanggang sa matapos ang paghahatid ng binagong bersyon.

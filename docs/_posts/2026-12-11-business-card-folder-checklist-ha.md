@@ -7,7 +7,10 @@ translation_key: business-card-folder-checklist
 lang: ha
 permalink: /ha/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-324.svg
+image: /assets/img/post-324.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kana son tsara katunan kasuwancin da ka karɓa daga abokan kasuwanci ta yadda za ka iya samun su daga baya. Lokacin da kake zaɓar folda na katunan kasuwanci, ban da ko katunan za su shiga da ko adadin ya isa, idan ka yanke tsarin ƙara su za ka fi samun sauƙi. Game da yadda ake cire katunan kasuwanci nan take, duba abubuwan da za a duba kafin saya don akwatin katunan kasuwanci, game da ajiye su tare da takardu kuma duba abubuwan da za a duba kafin saya don fayil mai bayyane. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

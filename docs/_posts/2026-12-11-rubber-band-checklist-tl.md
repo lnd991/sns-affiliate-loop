@@ -7,7 +7,10 @@ translation_key: rubber-band-checklist
 lang: tl
 permalink: /tl/2026/12/11/rubber-band-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-310.svg
+image: /assets/img/post-310.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Para maisama-sama ang mga dokumento at maliliit na bagay, maaaring isaalang-alang ang paggamit ng rubber band. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na bibigkisin at ang lugar ng paglalagay. Para sa mga kaugnay na pagtiyak, makatutulong din ang mga kailangang tingnan bago gumamit ng clip case at ng pen case.

@@ -7,7 +7,10 @@ translation_key: whiteboard-eraser-checklist
 lang: tr
 permalink: /tr/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-323.svg
+image: /assets/img/post-323.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Tahtaya yazılan yazının silindikten sonra soluk kalması sonraki yazıyı okumayı zorlaştırır. Silgide kullanım kolaylığı, silme yüzeyinin malzemesi ile sapın şeklinin uyumuna göre değişir. Tahtanın hazırlığı için masaüstü beyaz tahta kullanmadan önce kontrol, yazma aracı için [beyaz tahta kalemi kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/whiteboard-marker-checklist/) yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

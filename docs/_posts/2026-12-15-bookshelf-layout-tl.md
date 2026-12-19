@@ -7,7 +7,10 @@ translation_key: bookshelf-layout
 lang: tl
 permalink: /tl/2026/12/15/bookshelf-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52212.svg
+image: /assets/img/post-52212.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang bookshelf ay hindi lamang muwebles para sa pag-iimbak ng mga libro. Sa silid ng work-from-home, ito ay working table na nagpapapasok at naglalabas ng mga dokumento, at dingding na nakatayo sa likod ng desk. Kapag iniwan lang na nakasiksik, ang kinakailangang libro ay nasa taas na hindi maabot, o ang mabigat na shelf ay nakasiksik sa itaas at madaling matumba. Bago bumili ng dagdag, suriing muli ang nilalaman at lugar ng kasalukuyang bookshelf sa pagkakasunod ng kadalian ng pagkuha, bigat, at daanan.

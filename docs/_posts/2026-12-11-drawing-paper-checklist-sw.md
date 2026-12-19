@@ -7,7 +7,10 @@ translation_key: drawing-paper-checklist
 lang: sw
 permalink: /sw/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-374.svg
+image: /assets/img/post-374.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Karatasi ya mweupe, maudhui ya kuchora na vifaa vya mweupe vinavyotumika zinazobadilisha uzito unahitajika. Kabla ya kuchagua, nini kinachochorwa na vifaa vya mweupe vinavyotumika kuhubiriwa awali. Uzito wa karatasi kinachangia mara nyingi na uondoa kisu na vifaa vya mweupe, kwa hivyo jaribio la kuandika kwa ajili ya kuchagua kiasi cha karatasi kinachohitajika ni salama. Utambulisho wa karatasi au uchapishaji, uthibitisho kabla ya kuingiza karatasi ya tracing, njia ya kuchagua rangi, uthibitisho kabla ya kuingiza kalamu ya fluorensenti pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

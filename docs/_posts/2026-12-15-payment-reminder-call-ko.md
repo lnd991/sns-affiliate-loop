@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: ko
 permalink: /ko/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 입금 기한이 지나도 입금이 확인되지 않을 때 바로 전화를 걸고 싶어지지만, 준비 없이는 「이미 냈을 텐데」라는 어긋남이 남은 채 이야기가 진행되기 쉽습니다. 전화 전에 청구서·입금 상황·연락처·전할 요점의 순으로 확인하면, 사실에 기반한 짧은 전화를 할 수 있습니다.

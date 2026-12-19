@@ -7,7 +7,10 @@ translation_key: under-desk-storage-checklist
 lang: tr
 permalink: /tr/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-427.svg
+image: /assets/img/post-427.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Masa altı, sandalyenin oturma yüzeyi ve diz hareketleriyle çekmecelerin açılıp kapanmasının üst üste geldiği bir yerdir. Depolamayı koymadan önce bacakların iç tarafında ne kadar boşluk olduğunu ve çekmece çekildiğinde ne kadar öne çıktığını ölçerseniz yerleştirme yerinde kararsız kalmazsınız. Çekmecenin iç düzeni için çekmece düzenleyici hazırlama öncesi kontrol listesine, kabloların toplanması için kablo tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: tracing-paper-checklist
 lang: tr
 permalink: /tr/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-371.svg
+image: /assets/img/post-371.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kopya kâğıdında gereken boyut, alttaki şekli veya yazıyı kopyalama amacına göre değişir. Kullanmaya başlamadan önce kopyalanacak kapsamı ve kâğıt boyutunu ölçerseniz yarı yolda yetmemek veya taşmak gibi hataları azaltabilirsiniz. Kopyalanacak miktarın keşfi için defter hazırlama öncesi kontrol listesine, çizgi çekme aracı için cetvel hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

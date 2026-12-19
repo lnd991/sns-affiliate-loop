@@ -7,7 +7,10 @@ translation_key: chair-seat-layout
 lang: ko
 permalink: /ko/2026/12/15/chair-seat-layout/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52042.svg"
+image: "/assets/img/post-52042.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 의자에 앉아 있으면서 '어렴풋이 피곤하다' '허리가 굽는다' '다리가 저리다'고 느낄 때, 원인은 등받이보다 좌면의 위치에 있는 경우가 있습니다. 좌면은 몸의 기반이므로, 몇 센티미터의 어긋남이 자세 전체에 영향을 줍니다. 여기서는, 높이, 깊이, 기울기, 책상과의 관계의 순으로, 지금 있는 의자에서 다시 볼 수 있는 포인트를 정리합니다.

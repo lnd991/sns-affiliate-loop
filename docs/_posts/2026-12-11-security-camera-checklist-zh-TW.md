@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/security-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-277.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 考慮導入監視攝影機時，選購之前先確認安裝位置與連接方式很重要。室內網路攝影機周邊可參考網路攝影機遮蓋的導入前確認；工作用的攝影機可參考在家工作的網路攝影機。

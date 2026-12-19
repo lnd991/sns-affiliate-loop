@@ -7,7 +7,10 @@ translation_key: repeater-settings-review
 lang: vi
 permalink: /vi/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52225.svg
+image: /assets/img/post-52225.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bộ khuếch đại (repeater) thường bị dùng lâu với nguyên trạng cài đặt từ lúc lắp đặt. Khi có thay router chính, chuyển nhà, đổi cài đặt bảo mật hay tăng số thiết bị kết nối, có khi chỉ riêng bộ khuếch đại vẫn ôm cài đặt cũ. Ở đây, sắp xếp thứ tự các mục cần kiểm tra khi xem lại cài đặt bộ khuếch đại. Vì tên mục trên màn hình và thông tin hiển thị khác nhau theo kiểu máy, hãy tiến hành với hướng dẫn sử dụng của từng hãng ở bên cạnh.

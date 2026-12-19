@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 用來封紙箱、暫時固定地上電纜的布膠帶，先決定黏貼面的種類，以及用手撕還是用工具裁切，就能減少重貼的次數。以布為基材的膠帶可以手撕，但切口容易歪斜，因此先決定裁切方向與長度基準再使用。打包前可參考牛皮紙的購買前確認，寄送用的容器可參考信封的購買前確認。

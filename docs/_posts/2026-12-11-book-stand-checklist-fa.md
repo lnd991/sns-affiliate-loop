@@ -7,7 +7,10 @@ translation_key: book-stand-checklist
 lang: fa
 permalink: /fa/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-196.svg
+image: /assets/img/post-196.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کتاب یا سند باز کار، استند کتاب راه‌اندازی در نظر بگیرید. انتخاب قبل، سایز سند قرار و محل قرارگیری میز را تأیید کنید. روش قرار موبایل در تأیید قبل از راه‌اندازی استند موبایل، پیشروی یادlearning در عادت یادlearning کار و کار دوم هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

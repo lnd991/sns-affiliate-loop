@@ -7,7 +7,10 @@ translation_key: safety-pin-checklist
 lang: tl
 permalink: /tl/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-313.svg
+image: /assets/img/post-313.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Para makapagkabit ng mga dokumento at maliliit na bagay, maaaring isaalang-alang ang paggamit ng safety pin. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na ikakabit at ang lugar ng paglalagay. Para sa mga kaugnay na pagtiyak, makatutulong din ang mga kailangang tingnan bago gumamit ng push pin at ng masking tape.

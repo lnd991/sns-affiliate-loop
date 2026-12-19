@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/receipt-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52147.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 收據的問題，比起剛收到時，更多是在彙整經費的時期或確定申告之前被發現。沒有抬頭、金額對不上、同一張收據重複記帳、明明是電子收取卻不知道保存方式。依症狀不同，要確認的地方與修正方式也不同，所以先把種類切分開來再行動。本繁體中文版不包含日文版的聯盟行銷連結。

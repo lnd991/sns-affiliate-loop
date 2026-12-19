@@ -7,7 +7,10 @@ translation_key: iteration-079-home-office-pc-maintenance
 lang: vi
 permalink: /vi/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-079.svg
+image: /assets/img/post-079.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi dùng PC công việc ở nhà, việc cập nhật hệ điều hành và phần mềm là quan trọng như một đối sách bảo mật. Đặc biệt sau khi hỗ trợ Windows 10 kết thúc, cần chuyển sang Windows 11 và xác nhận cập nhật. Ở đây, dựa trên tình trạng hỗ trợ và chính sách cập nhật của Microsoft, sắp xếp các bước cập nhật PC trong làm việc tại nhà.

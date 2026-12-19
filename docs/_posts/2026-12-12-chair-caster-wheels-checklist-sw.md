@@ -7,7 +7,10 @@ translation_key: chair-caster-wheels-checklist
 lang: sw
 permalink: /sw/2026/12/12/chair-caster-wheels-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-610.svg
+image: /assets/img/post-610.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Gurudumu vya kiti vinaposhindwa kusogea vizuri, au kila unaposogeza kiti sakafu inapata alama, unaweza kufikiria kubadilisha gurudumu. Hata hivyo, ukizito au kina cha kuingizwa hakilingani, huwezi kuviweka kwenye kiti hata ufike. Kwanza, toa gurudumu kimoja kilichopo, vipime vipimo, na andika masharti. Kwa kulinda sakafu chini ya kiti, [Uthibitisho wa awali wa zulia la kiti](/sns-affiliate-loop/sw/2026/12/11/chair-mat-checklist/), ukijali alama kwenye uso wa meza, [Uthibitisho wa awali wa zulia la meza](/sns-affiliate-loop/sw/2026/12/11/desk-mat-checklist/), na ukirekebisha starehe ya kukaa, Uthibitisho wa awali wa msaada wa kiuno wa kiti pia vitumike kama rejeo. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

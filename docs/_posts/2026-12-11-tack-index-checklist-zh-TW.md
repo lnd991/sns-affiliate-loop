@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-335.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 翻閱厚重資料時，如果能知道哪一章在哪裡，就能縮短尋找的時間。索引貼是否容易翻閱，取決於黏貼順序與高度是否整齊。分類文件的方法可參考索引標籤的導入前確認，裝訂方法可參考活頁夾的導入前確認。

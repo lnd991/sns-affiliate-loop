@@ -7,7 +7,10 @@ translation_key: repeater-placement
 lang: vi
 permalink: /vi/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svg
+image: /assets/img/post-52256.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bộ khuếch đại (repeater) là thiết bị gửi lại sóng của router chính. Đặt sai vị trí thì không phát huy tác dụng. Dựa trên hướng dẫn của nhà sản xuất, sắp xếp thứ tự các bước quyết định.

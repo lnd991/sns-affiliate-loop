@@ -7,7 +7,10 @@ translation_key: home-nas-backup-checklist
 lang: tl
 permalink: /tl/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-158.svg
+image: /assets/img/post-158.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang home NAS ay isinasaalang-alang bilang lugar ng pag-iimbak kung saan inilalagay ang mga backup data sa parehong network. Kung pagpapasyahan muna bago gamitin ang saklaw ng mga datang iimbakin at ang paghahati ng tungkulin sa ibang mga lugar ng pag-iimbak, mas madaling masiguro ang mga paraan ng pagbawi. Para sa mga batayan ng backup, makatutulong ang PC backup at pagbawi para sa work-from-home, at para sa pag-iimbak sa panig ng cloud, ang pagbabahagi ng file sa work-from-home.

@@ -7,7 +7,10 @@ translation_key: reading-restart
 lang: tl
 permalink: /tl/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52125.svg
+image: /assets/img/post-52125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang mga taong nagsasabing "gusto kong ipagpatuloy ang pagbabasa ngunit nabigo noong nakaraan sa gitna", mas madaling paulit-ulit na madapa sa sobrang pagpupursige sa simula. Ang kailangan sa pagbabalik ay hindi pagkuha ng sigla sa pagbasa, kundi disenyo ng daming kayang ipagpatuloy kahit sa masulong na araw. Dito, iniaayos ang mga hakbang ng muling pagbasa mula sa isang libro at 10 minuto, pag-iwan ng nilalaman, at pag-ugnay sa susunod na araw.

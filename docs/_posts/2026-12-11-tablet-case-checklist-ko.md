@@ -7,7 +7,10 @@ translation_key: tablet-case-checklist
 lang: ko
 permalink: /ko/2026/12/11/tablet-case-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-245.svg"
+image: "/assets/img/post-245.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 태블릿을 케이스에 넣어 보관하는 경우 태블릿 케이스의 도입을 검토하는 경우가 있습니다. 고르기 전에 대응하는 태블릿의 크기와 넣는 방법을 확인해 두는 것이 중요합니다. 태블릿 고르는 방법은 [태블릿 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-checklist/) 글에서, 두는 방법의 확인은 [태블릿 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-stand-checklist/) 글에서도 참고할 수 있습니다.

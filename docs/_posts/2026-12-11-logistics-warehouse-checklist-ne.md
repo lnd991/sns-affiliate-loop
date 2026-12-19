@@ -7,7 +7,10 @@ translation_key: logistics-warehouse-checklist
 lang: ne
 permalink: /ne/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-177.svg
+image: /assets/img/post-177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 मालसामान बेच्ने व्यवसायमा घरमै भण्डारण र पठाउने काम भार पर्न सक्छ। लजिस्टिक्स गोदाम प्रयोग गर्ने विकल्प सोच्दा भण्डारण गर्ने मालसामान, माल भित्र्याउने र निकाल्ने बहाव र सम्झौताका सर्त जाँचेर राख्नु जरुरी छ। अनलाइन पसल खोल्ने जाँच क्रम र ठेगानासम्बन्धी तयारीका लागि भर्चुअल अफिस प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: rental-server-contract-checklist
 lang: ko
 permalink: /ko/2026/12/11/rental-server-contract-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-153.svg"
+image: "/assets/img/post-153.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 부업 홈페이지를 개설할 때는, 도메인의 취득과 함께 설치 장소가 되는 렌탈 서버의 계약 조건을 확인해 둡니다. 홈페이지 자체의 확인 사항은 부업으로 홈페이지를 개설하기 전에 확인할 것 글에, 도메인 취득의 절차는 부업 홈페이지의 도메인 취득 글에 정리되어 있습니다.

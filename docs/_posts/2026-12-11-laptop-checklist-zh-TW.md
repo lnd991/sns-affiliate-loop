@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/laptop-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-395.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 選筆電時，先寫下要用來做什麼、要帶到哪裡，會更容易縮小必要條件。用途會改變螢幕尺寸與端子種類，攜帶頻率也會改變重量與充電方式的優先順序。桌面的配置可參考[筆電支架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-stand-checklist/)，長時間使用時的擺放方式可參考[散熱墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-cooling-pad-checklist/)。

@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 lang: tl
 permalink: /tl/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52187.svg
+image: /assets/img/post-52187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang AI image generation ay hindi isang bagay na ipinapasa lamang ang prompt. Dumadami ang mga sitwasyong ginagawang input ang mga materyal na hawak, tulad ng pag-edit ng umiiral na litrato o pagsasama ng mga reference na imahe ng tao o produkto. Kapag magkakalat ang pangalan at anyo ng mga materyal, hindi malalaman kung aling imahe ang anong tungkulin, at dumadami ang paggawa muli. Tinatipon dito ang mga hakbang sa paghahati at pagsasaayos ng data sa apat — "layunin at output, tungkulin ng materyal, anyo at laki, karapatan at record" — bago ipasa.

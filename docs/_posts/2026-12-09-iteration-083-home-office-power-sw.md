@@ -7,7 +7,10 @@ translation_key: iteration-083-home-office-power
 lang: sw
 permalink: /sw/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-083.svg
+image: /assets/img/post-083.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kwenye kazi nyumbani, tunaweka sawa jinsi ya kuchagua umeme na soketi kwa PC, skrini, chapisho n.k. vifaa vya pamoja, na pointi za mipangilio salama. Kukabiliana na vifaa vingi kwenye soketi ya nyumbani kunapanya hatari ya joto na moto. Hapa tunatoa elimu msingi ya usalama wa umeme na jinsi ya kuchagua vifaa vya mipangilio vinavyofaa kwa ofisini ya nyumbani. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

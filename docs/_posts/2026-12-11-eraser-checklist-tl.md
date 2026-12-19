@@ -7,7 +7,10 @@ translation_key: eraser-checklist
 lang: tl
 permalink: /tl/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-297.svg
+image: /assets/img/post-297.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag iwiwasto ang mga letra o linya, maaaring isaalang-alang ang paggamit ng eraser. Bago pumili, mahalagang tiyakin ang saklaw ng iwawasto at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng notebook at ang mga kailangang tingnan bago gumamit ng highlighter.

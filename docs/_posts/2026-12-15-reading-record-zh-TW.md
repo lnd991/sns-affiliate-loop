@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52115.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 閱讀記錄，越想長篇寫感想越無法持續。讀完後想不起「寫了什麼」，又把同一本書從頭打開的話，需要的不是詳細的摘要，而是給未來自己的短線索。這裡整理一冊一頁的筆記不勉強留下、變成之後能用的形式的手續。本繁體中文版不包含日文版的聯盟行銷連結。

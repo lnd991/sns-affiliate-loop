@@ -7,7 +7,10 @@ translation_key: sandpaper-checklist
 lang: ne
 permalink: /ne/2026/12/11/sandpaper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-382.svg
+image: /assets/img/post-382.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागज वा काठको कुना मिलाउने बेला, घोट्ने सामग्रीको दायरा र कुन ग्रिट नम्बरबाट सुरु गर्ने पहिले नै निर्धारण गरे दोधारमा पर्दैन। ग्रिट नम्बर खस्रोबाट मसिनोतर्फ अघि बढ्ने क्रममा छान्ने, र बीच-बीचमा फोहोर झार्दै दबाउँदा काम जारी राख्न सजिलो हुन्छ। तल ओछ्याउने सामग्रीका लागि कटिङ म्याट किन्नुअघिको जाँच, रेखा कोरेर दायरा निर्धारण गर्ने बेला [रुलर किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/ruler-checklist/) पनि सहयोगी हुन्छ।

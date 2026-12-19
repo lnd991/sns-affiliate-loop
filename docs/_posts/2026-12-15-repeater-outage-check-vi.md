@@ -7,7 +7,10 @@ translation_key: repeater-outage-check
 lang: vi
 permalink: /vi/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svg
+image: /assets/img/post-52223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi bộ khuếch đại được đặt để kéo dài Wi-Fi trong nhà gặp trục trặc, bạn dễ nghi ngờ cả router chính lẫn đường truyền. Tuy nhiên, bộ khuếch đại chỉ là một chặng nằm giữa "router chính và thiết bị". Cách phân loại nhanh nhất là tiến hành theo thứ tự: thiết bị có đang kết nối vào bộ khuếch đại hay không, có nhận được sóng từ router chính hay không, hay lỗi nằm ở phía đường truyền.

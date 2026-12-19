@@ -7,7 +7,10 @@ translation_key: letter-opener-checklist
 lang: ne
 permalink: /ne/2026/12/11/letter-opener-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-293.svg
+image: /assets/img/post-293.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डाकका चिठ्ठीपत्र खोल्ने काम पुनर्विचार गर्ने अवस्थामा, लेटर ओपनर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि, खोल्ने चिठ्ठीपत्र र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। सम्बन्धित जाँचका लागि पेपर कटर किन्नुअघिको जाँच वा श्रेडर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

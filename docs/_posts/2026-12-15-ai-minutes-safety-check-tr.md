@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: tr
 permalink: /tr/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ tutanağı toplantının sesini veya transkripsiyonunu bir arada girip ana fikirleri ve yapılacak işleri kısa sürede hazırlar. Buna karşılık toplantıda müşteri adı, sağlık konuşması, personel değerlendirmesi, yayımlanmamış plan gibi dışarı çıkarılmak istenmeyen bilgiler de bulunur. Burada "vermeden önce", "çıktıktan sonra" ve "paylaşmadan önce" üç aşamasında kontrol noktalarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

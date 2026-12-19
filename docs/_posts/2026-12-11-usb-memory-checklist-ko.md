@@ -7,7 +7,10 @@ translation_key: usb-memory-checklist
 lang: ko
 permalink: /ko/2026/12/11/usb-memory-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-206.svg"
+image: "/assets/img/post-206.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 데이터를 주고받거나 저장할 때 USB 메모리를 쓰는 경우, 연결할 단자의 종류와 저장할 데이터의 범위를 확인해 두는 것이 중요합니다. 보관처의 확인은 외장 SSD 도입 전 확인 글을, 백업 절차는 PC 백업과 복구 글도 참고할 수 있습니다.

@@ -7,7 +7,10 @@ translation_key: exam-restart
 lang: ne
 permalink: /ne/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52124.svg
+image: /assets/img/post-52124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 योग्यता-परीक्षाको पढाइ, काम वा स्वास्थ्य, सोचेभन्दा नबढेको अङ्क थुप्रिए, थाहा पाइन्जेल रोकिएको हुन्छ। रोकिएपछि «सुरुदेखि फेरि गर्ने» सोचे, उही दायरामै फेरि अड्किन सजिलो हुन्छ। यो लेखमा, असफलतापछि पढाइ पुनःसुरु गर्दा, कारण छुट्याउने, आधिकारिक-सूचना पुष्टि गर्ने, छोटो कदमबाट फर्कने, भन्ने क्रममा प्रक्रिया सङ्गठित गरिएको छ।

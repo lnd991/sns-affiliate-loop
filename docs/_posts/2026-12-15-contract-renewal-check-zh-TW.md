@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52022.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 合約若在接近更新時期才確認條件，即使想改變也可能來不及。先確認有無自動更新、金額與工作範圍、聯絡方式，就能冷靜判斷要續約還是重新檢視。這裡整理更新前重新檢視的項目，以及向對方確認時留下紀錄的方式。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-425.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 有孩童或寵物的環境，會想封住未使用的插孔。插座蓋若先確認覆蓋插孔的形狀與開閉是否容易，就更容易挑選。電源周邊的整理可參考電源延長線的選購前確認，配線的整理可參考配線保護蓋的選購前確認。

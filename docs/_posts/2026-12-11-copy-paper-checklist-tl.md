@@ -7,7 +7,10 @@ translation_key: copy-paper-checklist
 lang: tl
 permalink: /tl/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-372.svg
+image: /assets/img/post-372.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang papel na ginagamit sa pag-print at pagmamemo ay mas madaling piliin kung napagpapasyahan na ang gamit. Sa copy paper, nagbabago ang madaling pagkalat ng tinta sa kabilang panig at ang madaling pagbara ayon sa kung tugma ang sitwasyon ng paggamit at ang kapal ng papel. Para sa pagsusuri sa machine na gagamitin sa pag-print, makatutulong ang mga kailangang tingnan bago gumamit ng printer, at para sa pagpili ng papel na susulatan, ang mga kailangang tingnan bago gumamit ng notebook.

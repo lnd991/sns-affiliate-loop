@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要將卡片疊在一起攜帶時，穿在卡片環上整理是可行的方法。購買前，先確認想整理的卡片孔洞大小與環的直徑是否相符。若要收納夾子或小物，可參考[夾子收納盒導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clip-case-checklist/)；若要夾住紙張，則可參考 長尾夾導入前確認，整理方式不同。

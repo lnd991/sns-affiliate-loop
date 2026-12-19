@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在家工作專注於作業時，業務電話的回應可能會被延後。使用轉接電話時，先決定轉接對象、接聽時間與留言記錄方式，可防止電話應對的遺漏。客戶應對的進行方式可參考在家工作的客戶應對，日程調整可參考日程調整的進行方式。

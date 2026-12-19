@@ -7,7 +7,10 @@ translation_key: iteration-088-home-office-input-devices
 lang: tl
 permalink: /tl/2026/12/09/home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-088.svg
+image: /assets/img/post-088.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag matagal gumagamit ng mouse at keyboard sa work-from-home, ang pagyuko ng pulso at ang pag-angat ng balikat ay nagiging sanhi ng bigat. Mahalagang isaayos hindi lamang ang hugis ng kagamitan kundi pati ang taas ng desk at ang paraan ng paglalagay nito. Iniaayos dito ang mga kailangang tingnan kapag pumipili.

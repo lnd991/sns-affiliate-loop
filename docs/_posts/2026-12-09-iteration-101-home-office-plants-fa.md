@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: fa
 permalink: /fa/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-101.svg
+image: /assets/img/post-101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 سبزی روی میز، دیدن از صفحه را دور کرد، تغییر حالت آسان می‌شود. از سوی دیگر، مکان یا مدیریت آبیاری اشتباه، برگ آسیب، خاک یا آب میز را کثیف می‌کند. اینجا راه‌اندازی گیاهان آپارتمانی روی میز کار خانگی را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

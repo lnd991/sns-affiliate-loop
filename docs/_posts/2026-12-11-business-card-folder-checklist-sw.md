@@ -7,7 +7,10 @@ translation_key: business-card-folder-checklist
 lang: sw
 permalink: /sw/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-324.svg
+image: /assets/img/post-324.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kadi ya biashara zilizopokelewa kutoka kwa wateja, zinaweza kuhifadhiwa ili kuepuka kuzigoma baadaye. Folda ya kadi ya biashara, ikiwa kadi zinagusa ukubwa, idadi ya bochi inayotosha, na mwelekeo wa kufungua unaofaa, huweza kukusidia. Upatanisho wa kadi haraka, [uthibitisho kabla ya kuingiza keshi ya kadi ya biashara](/sns-affiliate-loop/sw/2026/12/11/business-card-case-checklist/), uhifadhi wa nyaraka, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

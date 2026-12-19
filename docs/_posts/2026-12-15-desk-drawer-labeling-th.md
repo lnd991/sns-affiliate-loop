@@ -7,7 +7,10 @@ translation_key: desk-drawer-labeling
 lang: th
 permalink: /th/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55008.svg
+image: /assets/img/post-55008.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ถ้าต้องค้นหาของทุกครั้งที่เปิดลิ้นชัก ก็จะอยากติดฉลากขึ้นมา อย่างไรก็ตาม ถ้าแปะฉลากอย่างเดียวทั้งที่ของยังรกอยู่ คำกำกวมอย่าง "ของเล็ก ๆ" หรือ "อื่น ๆ" จะเพิ่มขึ้น และในท้ายที่สุดก็มักจะแยกไม่ออกอีก ลำดับสำคัญคือ เอาของออกมาจัดประเภทก่อนแปะ กำหนดคำของฉลากแล้วจึงแปะ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

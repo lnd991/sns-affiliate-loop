@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 若經常削鉛筆，選購前先確認要削的鉛筆與放置位置，可讓作業更順利。鉛筆筆芯與筆桿的處理可參考[鉛筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-checklist/)，消除寫錯內容的工具可參考橡皮擦的選購前確認。也一併查看放置位置是否容易掉落削屑。

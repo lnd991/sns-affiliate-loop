@@ -7,7 +7,10 @@ translation_key: monitor-stand-layout
 lang: th
 permalink: /th/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52213.svg
+image: /assets/img/post-52213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ฐานจอมอนิเตอร์ดูเหมือนเป็นเครื่องมือยกหน้าจอขึ้นหนึ่งระดับ แต่การเบี่ยงเพียงไม่กี่เซนติเมตรก็เปลี่ยนมุมคอและระยะกับตา ก่อนซื้อใหม่ ให้ทบทวนการวางตามลำดับ "นั่ง วาง ความสูง ระยะ ความมั่นคง" ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

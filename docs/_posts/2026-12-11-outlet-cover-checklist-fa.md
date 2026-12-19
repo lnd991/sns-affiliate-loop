@@ -7,7 +7,10 @@ translation_key: outlet-cover-checklist
 lang: fa
 permalink: /fa/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-425.svg
+image: /assets/img/post-425.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 در محیط‌هایی که کودک یا حیوان خانگی وجود دارد، تمایل پیدا می‌کنید سوکت‌های استفاده‌نشده را بپوشانید. پوشش پریز آسان‌تر انتخاب می‌شود وقتی هم‌خوانی شکل سوکت پوشانده‌شونده و سهولت باز و بسته شدن را از پیش بررسی کنید. مرتب‌سازی اطراف برق را «بررسی پیش از راه‌اندازی سه‌راهی برق (Power Tap)» و مرتب‌سازی سیم‌کشی را بررسی پیش از راه‌اندازی پوشش کابل (Cable Cover) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

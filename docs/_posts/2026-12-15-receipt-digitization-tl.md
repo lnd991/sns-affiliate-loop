@@ -7,7 +7,10 @@ translation_key: receipt-digitization
 lang: tl
 permalink: /tl/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52161.svg
+image: /assets/img/post-52161.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag itatabi ang resibo bilang data, nagiging madali ang paghahanap at paghahanda ng final tax return. Ngunit hindi ito kuwento na "kununan ng larawan at iimbak lamang"; sa papelnadong resibo at resibong natanggap sa electronic, magkahiwalay ang paraan ng pag-iimbak sa ilalim ng Electronic Bookkeeping Act. Para sa mga taong humahawak ng mga dokumento ng gastos sa work-from-home o side job, iniaayos ang daloy mula sa pag-uuri hanggang sa pag-aayos ng file.

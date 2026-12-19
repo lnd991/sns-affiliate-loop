@@ -7,7 +7,10 @@ translation_key: video-production-ordering-checklist
 lang: ne
 permalink: /ne/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-189.svg
+image: /assets/img/post-189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 व्यवसायको जानकारी वा व्याख्यामा भिडियो प्रयोग गर्ने हो भने, निर्माणको काम बाहिरलाई दिने अवस्था आउँछ। काम दिनुअघि, उद्देश्य र चाहिने सामग्री, अवधि र बुझाउने मिति निर्धारण गरेर राख्नु जरुरी छ। आउटसोर्सिङको सामान्य चल्ने क्रम काम बाहिर दिँदाको जाँच क्रमसम्बन्धी लेखमा, प्रचारको योजना कन्टेन्ट मार्केटिङ चलाउने तरिकासम्बन्धी लेखमा पनि हेर्नुहोस्।

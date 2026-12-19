@@ -7,7 +7,10 @@ translation_key: iteration-089-home-office-lighting
 lang: fa
 permalink: /fa/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-089.svg
+image: /assets/img/post-089.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 اگر در دورکاری مدت طولانی به نمایشگر نگاه کنید، بسته به روشنایی و جهت نور، میزان خستگی چشم متفاوت می‌شود. روشنایی بیش از حد و تاریکی بیش از حد هر دو فشارزا هستند، پس متناسب با محتوای کار و ساعات روز تنظیم کنید. در این مقاله اصول پایه نور میز را مرور می‌کنیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

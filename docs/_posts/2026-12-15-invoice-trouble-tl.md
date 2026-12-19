@@ -7,7 +7,10 @@ translation_key: invoice-trouble
 lang: tl
 permalink: /tl/2026/12/15/invoice-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52145.svg
+image: /assets/img/post-52145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang mga problema sa paligid ng invoice ay hindi laging iisa ang dahilan. Nagbabago ang lugar na kumpirmahin at ang pagkakasunod ng pakikipag-ugnayan bawat sintomas tulad ng "hindi dumarating ang invoice", "walang bayad kahit lumipas na ang due date", at "sinabing hindi tugma ang halaga". Bago magmadaling gumawa muli o paulit-ulit na magpaalala, paghiwalayin ang mga sintomas at itala ang mga katotohanan.

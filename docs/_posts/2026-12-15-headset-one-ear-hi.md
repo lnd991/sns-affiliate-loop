@@ -7,7 +7,10 @@ translation_key: headset-one-ear
 lang: hi
 permalink: /hi/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-52003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 हेडफ़ोन के एक तरफ़ से ही आवाज़ सुनाई न दे, तो पहले केबल के टूटने को संदेह में लेना आसान है, पर प्लग का आधा डाला होना या बाएँ-दाएँ बैलेंस की सेटिंग से भी वही लक्षण होता है। Bluetooth में केवल एक चैनल चलने वाली ख़राबी भी रिपोर्ट हुई है। भार कम होने के क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

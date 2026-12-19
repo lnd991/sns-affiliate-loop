@@ -7,7 +7,10 @@ translation_key: charging-station-checklist
 lang: ne
 permalink: /ne/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-221.svg
+image: /assets/img/post-221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 धेरै यन्त्र एकैठो पारेर चार्ज गर्ने अवस्थामा चार्जिङ स्टेसन प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि चार्ज गर्ने यन्त्र र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। केबलबाट चार्ज लिने तरिकाका लागि युएसबी-सी चार्जर किन्नुअघिको जाँच, राखेर चार्ज हुने तरिकाका लागि वायरलेस चार्जर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

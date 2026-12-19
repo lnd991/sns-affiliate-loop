@@ -7,7 +7,10 @@ translation_key: iteration-074-video-edit-pc
 lang: tl
 permalink: /tl/2026/12/09/video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-074.svg
+image: /assets/img/post-074.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang PC na gagamitin sa video editing ay kinakailangang pagpasyahan ang pagbili pagkatapos suriin ang mga kinakailangan sa paggana ng editing software. Iniaayos dito sa pananaw ng pagsusuri sa kalagayan ng supporta ng OS at sa mga kinakailangan ng system ng editing software.

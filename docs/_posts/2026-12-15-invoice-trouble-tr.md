@@ -7,7 +7,10 @@ translation_key: invoice-trouble
 lang: tr
 permalink: /tr/2026/12/15/invoice-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52145.svg
+image: /assets/img/post-52145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Fatura çevresindeki sorunların nedeni tek olmak zorunda değildir. «Fatura ulaşmadı», «ödeme süresi geçtiği hâlde ödeme gelmedi», «tutar uyuşmuyor denildi» belirtisine göre kontrol yeri ile iletişim sırası değişir. Aceleyle yeniden düzenlemeye ya da hatırlatmayı yinelemeye başlamadan önce belirtiyi ayırıp gerçekleri kaydedin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

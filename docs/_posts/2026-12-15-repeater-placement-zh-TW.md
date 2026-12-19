@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52256.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 中繼器（repeater）是把主機的電波重新送出的設備。放置位置錯了就沒有效果。以廠商的說明為基礎，整理決定的順序。本繁體中文版不包含日文版的聯盟行銷連結。

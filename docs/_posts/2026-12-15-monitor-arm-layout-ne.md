@@ -7,7 +7,10 @@ translation_key: monitor-arm-layout
 lang: ne
 permalink: /ne/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52044.svg
+image: /assets/img/post-52044.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 मोनिटर-आर्म जडान गरे पनि, पर्दा अति-अग्लो छ, अति-नजिक छ, आर्म सार्दा केबल तानिन्छ। यस्तो बेला, नयाँ आर्म किन्नुअघि स्थान-मिलाइ क्रमशः फेरि हेर्नुहोस्। मापदण्ड हुने कुरा आर्मको चल्ने-दायरा होइन, आफ्नो बस्ने-ठाउँ र पर्दाको देखाइ हो।

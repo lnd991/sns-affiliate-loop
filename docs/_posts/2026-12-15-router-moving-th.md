@@ -7,7 +7,10 @@ translation_key: router-moving
 lang: th
 permalink: /th/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52096.svg
+image: /assets/img/post-52096.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เวลาย้ายบ้าน ถ้าตัดสินเรื่องสายและเราเตอร์ก่อน วันย้ายจะง่ายขึ้น สายแบ่งเป็น "ย้ายรายใหม่ สมัครใหม่ ยกเลิก" และการเตรียมเราเตอร์ก็ต่างกันตามว่าเป็นแบบเช่าหรือของตนเอง ที่นี่สรุปตามลำดับตั้งแต่การตรวจสอบจนถึงการเชื่อมต่อใหม่ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

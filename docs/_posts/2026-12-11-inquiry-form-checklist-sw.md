@@ -7,7 +7,10 @@ translation_key: inquiry-form-checklist
 lang: sw
 permalink: /sw/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-172.svg
+image: /assets/img/post-172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Fomu ya maulizo inapotengenezwa, vipengele vya uingizo, utunzaji wa taarifa binafsi, majibu baada ya kutumia, vitendo vya kuzuia ujumbe usio na haja, na masharti ya bei zimehubiriwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

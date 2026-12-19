@@ -7,7 +7,10 @@ translation_key: ups-checklist
 lang: ne
 permalink: /ne/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-254.svg
+image: /assets/img/post-254.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 बिजुली गएको बेलामा पनि यन्त्र रोकिनु हुँदैन भन्ने उद्देश्यका लागि, UPS प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, जोड्ने यन्त्र र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। बिजुली आपूर्तिको सामान्य जाँच घरबाट काम गर्दाको बिजुली र प्लगसम्बन्धी लेखमा, अर्को बिजुली स्रोत राख्ने तरिका पोर्टेबल पावर किन्नुअघिको जाँचसम्बन्धी लेखमा पनि हेर्नुहोस्।

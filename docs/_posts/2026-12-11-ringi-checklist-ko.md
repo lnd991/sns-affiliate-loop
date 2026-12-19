@@ -7,7 +7,10 @@ translation_key: ringi-checklist
 lang: ko
 permalink: /ko/2026/12/11/ringi-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-432.svg"
+image: "/assets/img/post-432.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 회사 안에서 일을 진행하려면, 결정하는 사람에게 내용을 전달하고 승인을 받는 장면이 있습니다. 품의서는 결재자가 판단하기 쉬운 순서로 쓰여 있는지에 따라, 확인에 걸리는 시간이 달라집니다. 보고의 형태는 [보고서 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/report-checklist/) 글에서, 제안의 형태는 제안서 도입 전 확인 글도 참고하세요.

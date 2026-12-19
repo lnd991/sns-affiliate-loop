@@ -7,7 +7,10 @@ translation_key: screen-film-checklist
 lang: ko
 permalink: /ko/2026/12/11/screen-film-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-264.svg"
+image: "/assets/img/post-264.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 화면 보호 필름을 도입하는 경우, 선택하기 전에 먼저 대응 기기와 붙이는 방법을 확인해 두는 것이 중요합니다. 아울러 크기와 떼는 방법, 보관 장소도 확인해 두면 도입 후의 절차를 파악하기 쉬워집니다. 주변 기기와의 두는 관계는 태블릿 케이스 도입 전 확인이나 웹캠 커버 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: headset-connection-drops
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/headset-connection-drops/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52009.svg
+image: /assets/img/post-52009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 会议中途声音消失。只有麦克风断开。从睡眠恢复后每次都断。同样是“连接断开”，有线还是蓝牙、音频还是麦克风，看的地方就不同。在换新之前，把断开方式与连接方式当线索缩小原因的手法整理出来。本简体中文版不包含日文版的联盟营销链接。

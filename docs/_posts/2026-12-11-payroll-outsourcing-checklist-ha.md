@@ -7,7 +7,10 @@ translation_key: payroll-outsourcing-checklist
 lang: ha
 permalink: /ha/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-173.svg
+image: /assets/img/post-173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan kana ɗaukar ma'aikata, adadin aikin lissafin albashi na iya ƙaruwa. Idan za ka ba da wani aiki zuwa waje, yana da muhimmanci ka duba iyakar ayyukan da za a ba da waƙila da hanyar raba bayanai a gaba. Don shirya buɗe kasuwanci, duba Matakan miƙa sanarwar buɗe kasuwanci, kuma don tsara kuɗin kashewa, duba Lissafin kuɗin kashewar mai zaman kansa da matakan buƙata na kuɗi. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

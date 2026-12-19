@@ -7,7 +7,10 @@ translation_key: box-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-344.svg
+image: /assets/img/post-344.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात बक्समा एकैठो पारेर ताकमा राख्दा, समतल राख्नुभन्दा ठाउँ कम लाग्छ। बक्स फाइल जोडिएपछिको नाप राख्ने ठाउँसँग मिल्छ कि भन्ने कुराले प्रयोगको सजिलोपन बदलिन्छ। उभ्याएर राख्ने तरिकाका लागि फाइल बक्स किन्नुअघिको जाँच, कागजात बाँध्ने तरिकाका लागि बाइन्डर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

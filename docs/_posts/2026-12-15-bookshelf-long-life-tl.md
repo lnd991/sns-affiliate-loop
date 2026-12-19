@@ -7,7 +7,10 @@ translation_key: bookshelf-long-life
 lang: tl
 permalink: /tl/2026/12/15/bookshelf-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52218.svg
+image: /assets/img/post-52218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang bookshelf ay muwebles na ginagamit nang maraming taon nang hindi inililipat kapag naibaba na. Hindi lamang pagpunas ng alikabok; kapag paminsan-minsang tinitingnan ang hamog, bigat, at pagkakalag, magagamit ito nang matagal nang hindi bumibili ng bago. Iba ang mahihinang bahagi ayon sa materyal: shelf board ng kahoy, metal frame, pinto ng salamin. Iniaayos nang sunod-sunod ang pang-araw-araw na pag-aalaga at pagsusuri ayon sa panahon.

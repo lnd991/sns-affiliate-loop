@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在家工作與副業的居家作業中，發票制度（適格請求書等保存方式）與費用的處理相當重要。以下提出稅務上應確認的事項。

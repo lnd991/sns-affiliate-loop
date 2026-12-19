@@ -7,7 +7,10 @@ translation_key: headset-one-ear
 lang: tr
 permalink: /tr/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-52003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kulaklıkta yalnızca tek tarafın duyulmamasında önce kablonun kopmasından şüphelenilir; ancak fişin yarım takılması ya da sol-sağ dengesinin ayarı da aynı belirtiyi verir. Bluetooth'ta tek kanalın çalınması sorunu da bildirilmiştir. Yükü en az olan sırayla kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54036.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 線上課程不是按了播放鍵就會結束。先掌握全體的單元數與所需時間、結業條件、期限三點，中途就不容易迷路。開始前看全貌、上課中做記錄、最後確認結業條件，依這個順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

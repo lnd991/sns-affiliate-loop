@@ -7,7 +7,10 @@ translation_key: smart-home-device-checklist
 lang: vi
 permalink: /vi/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-160.svg
+image: /assets/img/post-160.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Thiết bị nhà thông minh có thể tích hợp vào môi trường làm việc tại nhà như phương tiện tự động hóa thao tác đèn và thiết bị gia dụng. Nếu quyết định trước cách nghĩ về mục đích sử dụng và cài đặt trước khi lắp, có thể phòng ngừa trục trặc và sự khó dùng. Về cách chọn đèn, hãy tham khảo thêm bài Đèn khi làm việc tại nhà; về sắp xếp quanh nguồn điện, hãy tham khảo thêm bài Quản lý nguồn điện khi làm việc tại nhà.

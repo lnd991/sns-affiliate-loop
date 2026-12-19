@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54002.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 畫面暗著、文字難讀回不來時，不一定是螢幕本體的故障。亮度被調低、選到別的輸入、纜線或電源的接觸不良等原因很多。從容易修的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

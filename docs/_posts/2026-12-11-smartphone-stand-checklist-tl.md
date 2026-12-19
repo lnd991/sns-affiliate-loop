@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: tl
 permalink: /tl/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-188.svg
+image: /assets/img/post-188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag gumagamit ng cellphone sa web meeting o pag-shoot, maaaring isaalang-alang ang paglagay ng stand. Bago ilagay, mahalagang tiyakin ang uri ng paglalagay at ang pag-aayos ng charging cable. Para sa paraan ng pagpili ng camera, tingnan din ang web camera sa work-from-home, at para sa pag-beripika sa tunog, ang pagsusuri ng audio sa web meeting.

@@ -7,7 +7,10 @@ translation_key: foot-warmer-checklist
 lang: ha
 permalink: /ha/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-203.svg
+image: /assets/img/post-203.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Lokacin da yanayi ya yi sanyi, yayin aiki a tebur za ka iya la'akari da gabatar da na'urar ɗumi ƙafa. Kafin ka zaɓa, yana da muhimmanci ka duba wurin ajiyewa da hanyar ɗaukar wuta. Don yadda za a ɗora ƙafafu, duba Abubuwan da za a duba kafin gabatar da matattarar ƙafa, kuma don kayayyakin da ke kewaye da tebur, duba Abubuwan da za a duba kafin gabatar da na'urar ɗamshi ta tebur. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -7,7 +7,10 @@ translation_key: hole-punch-checklist
 lang: sw
 permalink: /sw/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-376.svg
+image: /assets/img/post-376.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nyaraka zinapokuwa zinahitaji kuungwa kwenye faili, vivo vinapatikana. Panchi, eneo la kufunga na idadi ya nyaraka zinazofungwa kinacholingana, huongeza uzuri. Chombo cha kuunganisha, uthibitisho kabla ya kuingiza ringi faili, njia ya kugawanya nyaraka zilozoungwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

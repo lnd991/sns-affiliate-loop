@@ -7,7 +7,10 @@ translation_key: awl-checklist
 lang: fa
 permalink: /fa/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-381.svg
+image: /assets/img/post-381.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کاغذ سوراخ کوچک یا خط کج بگذارید، سوزن استفاده می‌شود. نوک باریکی و تعادل نحوه گرفتن، هدف قرار دادن راحت را تغییر می‌دهد. ابزار سوراخ در تأیید قبل از راه‌اندازی پنچ، ابزار برش در تأیید قبل از راه‌اندازی چاقو برشی هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

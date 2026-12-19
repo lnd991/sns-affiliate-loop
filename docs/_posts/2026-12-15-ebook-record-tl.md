@@ -7,7 +7,10 @@ translation_key: ebook-record
 lang: tl
 permalink: /tl/2026/12/15/ebook-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52235.svg
+image: /assets/img/post-52235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang e-book ay maginhawa dahil maaaring mag-iwan ng highlight o memo habang nagbabasa. Ngunit ang mga talang iyon ay tuloy-tuloy na nag-iipon sa loob ng store o application, at hindi naiiwan sa bookshelf tulad ng mga aklat na papel. Para hindi maging "nasaan ang memo na iyon" kapag nagpalit ng device o binura ang aklat, iniaayos sa tatlong sitwasyon: pagbabasa, pagtatapos, at pagbabalik-tanaw.

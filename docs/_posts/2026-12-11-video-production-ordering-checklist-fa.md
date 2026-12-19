@@ -7,7 +7,10 @@ translation_key: video-production-ordering-checklist
 lang: fa
 permalink: /fa/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-189.svg
+image: /assets/img/post-189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 وقتی از ویدئو برای معرفی یا توضیح کسب‌وکار استفاده می‌کنید، ممکن است تولید را به بیرون سفارش دهید. پیش از سفارش، مهم است هدف، مواد اولیه لازم و مدت و زمان تحویل را مشخص کنید. برای روش کلی برون‌سپاری، «مراحل بررسی هنگام برون‌سپاری کار» و برای برنامه‌ریزی انتشار، «روش پیشبرد بازاریابی محتوایی» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

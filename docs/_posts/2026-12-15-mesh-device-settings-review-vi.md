@@ -7,7 +7,10 @@ translation_key: mesh-device-settings-review
 lang: vi
 permalink: /vi/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svg
+image: /assets/img/post-52226.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mesh Wi-Fi là cơ chế nhiều thiết bị vận hành như một mạng thống nhất. Khi thêm node, khi chỗ đặt thay đổi vì chuyển nhà hay sắp xếp lại nội thất, khi firmware được cập nhật, cấu hình thường vô tình không còn khớp với "ngôi nhà hiện tại". Mục đích của việc xem lại không phải khởi tạo lại tất cả, mà là giữ nguyên hiện trạng và sửa từng cái một các cấu hình không phát huy tác dụng và cấu hình nguy hiểm.

@@ -7,7 +7,10 @@ translation_key: magnet-checklist
 lang: ne
 permalink: /ne/2026/12/11/magnet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-321.svg
+image: /assets/img/post-321.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 म्याग्नेटले कागज वा साना सामग्री थाम्ने बेला थाम्ने वस्तु र टाँस्ने सतह दुवै पहिले जाँचेर राख्दा छान्न सजिलो हुन्छ। थाम्न चाहेको वस्तु चुम्बनसँग टाँसिने प्रकारको हो कि, र टाँस्ने सतह धातुको हो कि हेरेर राख्नु जरुरी छ। सम्बन्धित जाँचका लागि पुश पिन प्रयोग गर्नुअघिको जाँच र डेस्क ह्वाइटबोर्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

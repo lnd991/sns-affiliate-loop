@@ -7,7 +7,10 @@ translation_key: mobile-battery-long-life
 lang: tr
 permalink: /tr/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svg
+image: /assets/img/post-52013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Taşınabilir pil, telefonla aynı lityum iyon bataryayı kullanan bir tüketim ürünüdür. Ömrü yalnızca zamanla değil ısı, şarj, darbe ve saklama biçimiyle de değişir. Apple'ın pil yönergesiyle Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı'nın (METI) ve Ürün Değerlendirme Teknoloji Temel Kuruluşu'nun (NITE) güvenlik uyarısını ipucu alıp uzun kullanmanın gözden geçirme biçimini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

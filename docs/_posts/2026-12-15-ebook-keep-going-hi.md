@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 lang: hi
 permalink: /hi/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52232.svg
+image: /assets/img/post-52232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 इलेक्ट्रॉनिक किताब ख़रीदना आसान है, फिर भी पढ़ना शुरू करते ही 'आगे समझ नहीं आता', 'अक्षर पढ़ने में कठिन', 'दूसरे उपकरण पर जगह अलग' जैसी छोटी ठोकरों से रुकने लगता है। काग़ज़ की बुकमार्क न हो भी, ऐप की सेटिंग और दर्ज किया व्यवस्थित करें तो जारी रखना आसान होता है। यहाँ समीक्षा करने का क्रम व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

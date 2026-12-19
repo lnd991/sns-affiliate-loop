@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/english-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52123.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英語學習停止，未必是因為意志薄弱。目標太大、教材不合、湊不出整段時間等，無法持續的理由因人而異。重新開始時，與其從頭重來，不如分類停止的理由，改造成符合現在生活的大小，才是捷徑。本繁體中文版不包含日文版的聯盟行銷連結。

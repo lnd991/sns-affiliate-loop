@@ -7,7 +7,10 @@ translation_key: desk-drawer-stuck
 lang: ko
 permalink: /ko/2026/12/15/desk-drawer-stuck/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-53015.svg"
+image: "/assets/img/post-53015.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 서랍이 걸릴 때, 갑자기 힘을 주어 당기는 것은 역효과입니다. 안에 물건이 막혀 있을 뿐인 경우도 많고, 레일의 오염이나 느슨해진 나사가 원인인 경우도 있습니다. 열 수 있는 범위에서 먼저 내용물을 확인하고, 무리 없는 순서로 원인을 가려냅니다.

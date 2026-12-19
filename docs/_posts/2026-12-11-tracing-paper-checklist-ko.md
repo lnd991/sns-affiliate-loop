@@ -7,7 +7,10 @@ translation_key: tracing-paper-checklist
 lang: ko
 permalink: /ko/2026/12/11/tracing-paper-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-371.svg"
+image: "/assets/img/post-371.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 트레이싱 페이퍼는 아래의 그림이나 글자를 옮겨 그리는 용도에 따라 필요한 크기가 달라집니다. 쓰기 시작하기 전에 옮겨 그릴 범위와 종이 크기를 재 두면 도중에 부족해지거나 벗어나는 실패를 줄일 수 있습니다. 베낄 분량의 산출은 노트 도입 전 확인 글을, 선을 긋는 도구는 자 도입 전 확인 글도 참고할 수 있습니다.

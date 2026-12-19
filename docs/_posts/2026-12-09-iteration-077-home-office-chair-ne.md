@@ -7,7 +7,10 @@ translation_key: iteration-077-home-office-chair
 lang: ne
 permalink: /ne/2026/12/09/home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-077.svg
+image: /assets/img/post-077.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा लामो समय बसिरहनुपर्ने अवस्था जारी रहँदा कम्मर दुख्ने र मुद्रा बिग्रने जोखिम हुन्छ। कार्यालय जस्तो होइन, उपकरण व्यवस्थापकले तयार गरिदिँदैन, त्यसैले प्रयोगकर्ता आफैले कुर्सी छान्नु र मिलाउनुपर्छ। यहाँ जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालयको "सूचना उपकरणको काममा श्रम स्वास्थ्यका लागि दिशानिर्देश"का आधारमा कुर्सीको जाँच र सेटिङ सङ्गठित गरिएको छ।

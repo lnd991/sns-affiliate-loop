@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 工作環境不是整理一次就結束。椅子的坐感改變、增加螢幕、季節改變衣著等，原本合適的設定會變得不合適。本文整理定期檢查時的確認項目。本繁體中文版不包含日文版的聯盟行銷連結。

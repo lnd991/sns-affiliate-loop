@@ -7,7 +7,10 @@ translation_key: iteration-097-home-office-privacy-filter
 lang: vi
 permalink: /vi/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-097.svg
+image: /assets/img/post-097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi làm việc tại nhà, thông tin khách hàng và nội dung chat hiển thị trên màn hình có thể lọt vào mắt thành viên gia đình hoặc khách đến chơi. Tấm lọc bảo mật là dụng cụ khiến màn hình nhìn thấy từ phía trước nhưng khó nhìn từ góc nghiêng. Tuy nhiên, chỉ riêng tấm lọc không ngăn được rò rỉ thông tin. Ở đây, tổng hợp cách chọn và các biện pháp khác.

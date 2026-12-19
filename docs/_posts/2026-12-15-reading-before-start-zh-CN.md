@@ -7,7 +7,10 @@ translation_key: reading-before-start
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52117.svg
+image: /assets/img/post-52117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 明明想着“要读书了”，却读了几页就停下。原因不只在于干劲，很多情况下在于开始之前的准备不足。先定好阅读的目的、可用的时间和阅读的场所，翻开书之后就不会犹豫。这里整理开始读书之前想要确认的项目。本简体中文版不包含日文版的联盟营销链接。

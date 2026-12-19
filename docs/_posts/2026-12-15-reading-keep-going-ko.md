@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: ko
 permalink: /ko/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 독서는 시작하는 것보다 이어가는 것이 더 어려운 습관입니다. 바쁜 주에 몰아 읽지 못하면 그대로 책에서 멀어져 버립니다. 이어가기 위해 필요한 것은 기력이 아니라, 바쁜 날에도 실행할 수 있는 작은 설계입니다. 여기서는 읽는 양·시간·기록을 작게 유지하는 요령을 정리합니다.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在考慮為電腦操作選購軌跡球時，選購前先確認放置位置與連接方式很重要。相關的無線指標裝置選購前確認與 PC 麥克風選購前確認也請參考。請配合桌面空間與連接環境，依序確認各項目。

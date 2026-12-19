@@ -7,7 +7,10 @@ translation_key: storage-rack-load-limit
 lang: th
 permalink: /th/2026/12/15/storage-rack-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52061.svg
+image: /assets/img/post-52061.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ถ้าเลือกชั้นเก็บของโดยดูจาก "รองรับได้เท่าไร" มากกว่า "มีกี่ชั้น" ความกังวลหลังวางก็จะลดลง จะสายเกินไปถ้ารู้ตัวว่าแอ่นหลังจากวางอุปกรณ์หรือหนังสือแล้ว จึงให้อ่านตัวเลขน้ำหนักบรรทุกก่อนวาง ที่นี่สรุปวิธีอ่านตัวเลขและขั้นตอนตรวจก่อนติดตั้ง ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-translation-find-errors/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52199.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯常回傳文法上自然的句子。但讀起來自然，與正確傳達原文的意思是兩回事。錯誤會以意義反轉、條件漏掉、數字改變等形式悄悄混進來。本文不把譯文從頭到尾平均重讀，而是從容易出錯的地方依序找出並分類。本繁體中文版不包含日文版的聯盟行銷連結。

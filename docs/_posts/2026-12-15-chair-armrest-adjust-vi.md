@@ -7,7 +7,10 @@ translation_key: chair-armrest-adjust
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/chair-armrest-adjust/
-image: /assets/img/post-53014.svg
+image: /assets/img/post-53014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Tay vịn là chỗ đặt tay, nhưng cao quá thì vai nhún, thấp quá thì mất tác dụng. Điều chỉnh theo quan hệ với chiều cao mặt ngồi của ghế và chiều cao bàn, phán đoán bằng khi ngồi thật và đặt tay, lực có được thả không. Thực dụng hơn là xác nhận bằng cảm giác ngồi chứ không phải căn theo số liệu.

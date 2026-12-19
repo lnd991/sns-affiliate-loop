@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: hi
 permalink: /hi/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 सीखने की नोट में, साफ़ नकल करने से यह महत्वपूर्ण है कि बाद में याद किया जा सकने वाले रूप में बचाया जाए। बोर्ड पर लिखा या सामग्री ज्यों की त्यों नकल करने से, पढ़ने की मात्रा बढ़ती है, पर समझा या नहीं पता नहीं चलता। उद्देश्य और मुख्य बिंदु सीमित करके, अपने शब्दों में छोटा फिर से सार बनाने की आदत, फिर देखने की दक्षता बढ़ाती है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

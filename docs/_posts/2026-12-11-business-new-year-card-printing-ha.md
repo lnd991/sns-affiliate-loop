@@ -7,7 +7,10 @@ translation_key: business-new-year-card-printing
 lang: ha
 permalink: /ha/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-147.svg
+image: /assets/img/post-147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Katunan sabuwar shekara na aiki za a shirya su tare a lokacin ƙarshen shekara mai cike da aiki. Idan aka ba da bugu a waje, kuskuren bayanai ko rashin lura da lokacin isarwa zai shafi ra'ayin mai karɓa kai tsaye. A nan, za mu tsara matakan tabbatar da adireshi, rubutu, adadi, da lokacin isarwa kafin ba da aikin a waje. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

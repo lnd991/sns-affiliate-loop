@@ -7,7 +7,10 @@ translation_key: ballpoint-pen-checklist
 lang: ne
 permalink: /ne/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-295.svg
+image: /assets/img/post-295.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोटबुक वा कागजातमा लेख्नुपर्ने अवस्थामा बलपेन प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि लेख्ने विषयवस्तुको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। लेख्ने ठाउँको तयारीका लागि नोटबुक किन्नुअघिको जाँच, लेखन सामग्री राख्ने ठाउँका लागि पेन केस किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

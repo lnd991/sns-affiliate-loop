@@ -7,7 +7,10 @@ translation_key: smartphone-tripod-checklist
 lang: ha
 permalink: /ha/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-208.svg
+image: /assets/img/post-208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Don ɗaukar hoto ko rikodin bidiyo, za ka iya yin la'akari da karɓar tripod na wayar salula. Kafin ka zaɓa, yana da muhimmanci ka tabbatar da yadda za a ajiye shi da daidaita tsayinsa. Don ajiyewa a kan tebur, duba Abubuwan da za a duba kafin saya na mazugin wayar salula, kuma don yanayin ɗaukar hoto, duba Webcam na aikin gida kuma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

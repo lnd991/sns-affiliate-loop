@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/magnetic-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-340.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 磁鐵板若先決定要固定的物品，就更容易縮小所需的面積與安裝方式。在決定要固定在牆上或立在桌旁之前，先確認放置處是否能支撐板子、使用方式是否適合固定物品的重量。用途相近的整理也整理在桌上白板的選購前確認與[磁鐵的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnet-checklist/)。

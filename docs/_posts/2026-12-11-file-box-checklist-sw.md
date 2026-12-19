@@ -7,7 +7,10 @@ translation_key: file-box-checklist
 lang: sw
 permalink: /sw/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-320.svg
+image: /assets/img/post-320.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nyaraka zinapokuwa zimeng'ara kwenye upande wa meza, sanduku la faili kinaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazowekwa imara na uzito wa sanduku kuhubiriwe. Njia ya kugawanya nyaraka, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/), nyaraka zilizoimara, [uthibitisho kabla ya kuingiza stendi ya faili](/sns-affiliate-loop/sw/2026/12/11/file-stand-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/under-monitor-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-426.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 將小物集中收在螢幕下方的空隙，就能更寬廣地使用桌面前方。首先量好想收納的小物高度，以及從螢幕下緣到桌面的高度。高度的考量方式可參考螢幕架的選購前確認，前方整理可參考桌面托盤的選購前確認。

@@ -7,7 +7,10 @@ translation_key: reading-before-start
 lang: tl
 permalink: /tl/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52117.svg
+image: /assets/img/post-52117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ninais basahin ang libro ngunit humihinto sa ilang pahina. Ang sanhi ay hindi lamang sigla; kadalasang nasa kakulangan ng paghahanda bago magsimula. Kapag pasyang muna ang layunin ng pagbasa, magagamit na oras, at lugar ng pagbasa, hindi ka na maliligaw pagkatapos buksan ang libro. Dito, iniaayos ang mga kailangang kumpirmahin bago magsimula ng pagbabasa.

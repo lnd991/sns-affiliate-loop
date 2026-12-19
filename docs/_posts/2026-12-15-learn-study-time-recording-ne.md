@@ -7,7 +7,10 @@ translation_key: learn-study-time-recording
 lang: ne
 permalink: /ne/2026/12/15/learn-study-time-recording/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53033.svg
+image: /assets/img/post-53033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 सिकाइ-समयको रेकर्डमा, ठीक-ठीकपनभन्दा «जारी राख्न-मिल्ने» कुरा पहिले पर्छ। बारीको ट्याग वा विषय-वर्गीकरण धेरै बढाए, रेकर्ड आफै बोझ बनेर जारी रहँदैन। सुरु र अन्त्य मात्रै बाँकी राखी, हप्तामा 1 पटक मात्रै फेरि हेर्ने न्यूनतम-तरिका यहाँ सङ्गठित गरिएको छ।

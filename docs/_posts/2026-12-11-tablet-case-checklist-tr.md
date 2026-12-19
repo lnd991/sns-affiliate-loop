@@ -7,7 +7,10 @@ translation_key: tablet-case-checklist
 lang: tr
 permalink: /tr/2026/12/11/tablet-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-245.svg
+image: /assets/img/post-245.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Tableti kılıf içinde saklamayı düşünüyorsanız tablet kılıfı kullanımı düşünülebilir. Seçmeden önce uyumlu tablet boyutunu ve yerleştirme biçimini kontrol etmek önemlidir. Tablet seçimi için [tablet hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-checklist/) yazısına, konulma biçiminin kontrolü için [tablet standı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-stand-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

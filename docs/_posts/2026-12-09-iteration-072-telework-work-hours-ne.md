@@ -7,7 +7,10 @@ translation_key: iteration-072-telework-work-hours
 lang: ne
 permalink: /ne/2026/12/09/telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-072.svg
+image: /assets/img/post-072.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 टेलिवर्क लागू गर्दा कार्यालय र घरका बीच कामको समय कसरी व्यवस्थापन गर्ने भन्ने विषय आउँछ। जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालयले टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनको प्रवर्द्धनका लागि दिशानिर्देश प्रकाशित गरेको छ।

@@ -7,7 +7,10 @@ translation_key: ai-image-generation-safety-checklist
 lang: sw
 permalink: /sw/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1304.svg
+image: /assets/img/post-1304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Picha za AI zinaweza kuundwa upya, lakini ukizichapisha hubaki kwenye matokeo ya utafutaji, mitandao ya kijamii, na kazi za kukabidhiwa. Ukitenganisha uthibitisho wa kabla ya kuunda na kabla ya kuchapisha, inakuwa rahisi kuelezea chanzo na kiwango cha matumizi. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

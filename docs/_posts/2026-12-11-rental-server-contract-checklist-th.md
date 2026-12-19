@@ -7,7 +7,10 @@ translation_key: rental-server-contract-checklist
 lang: th
 permalink: /th/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-153.svg
+image: /assets/img/post-153.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 เมื่อเปิดหน้าเว็บงานเสริม ให้ตรวจสอบเงื่อนไขสัญญาของเซิร์ฟเวอร์เช่าที่จะเป็นที่ตั้ง พร้อมกับการรับโดเมน สิ่งที่ตรวจสอบของหน้าเว็บเองสรุปไว้ในบทความสิ่งที่ตรวจสอบก่อนเปิดหน้าเว็บด้วยงานเสริม และขั้นตอนการรับโดเมนสรุปไว้ในบทความการรับโดเมนของหน้าเว็บงานเสริม ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

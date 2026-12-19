@@ -7,7 +7,10 @@ translation_key: usb-charger-checklist
 lang: ko
 permalink: /ko/2026/12/11/usb-charger-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-192.svg"
+image: "/assets/img/post-192.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 스마트폰이나 태블릿을 충전할 때 USB-C 충전기 도입을 검토하는 경우가 있습니다. 고르기 전에 충전할 장비와 필요한 케이블, 콘센트 위치를 확인해 두는 것이 중요합니다. 외출용 충전은 모바일 배터리 도입 전 확인 글을, 연결 환경의 확인은 [USB-C 허브 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/usb-c-hub-checklist/) 글도 참고할 수 있습니다.

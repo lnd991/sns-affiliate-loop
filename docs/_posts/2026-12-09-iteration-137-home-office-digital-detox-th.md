@@ -7,7 +7,10 @@ translation_key: iteration-137-home-office-digital-detox
 lang: th
 permalink: /th/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-137.svg
+image: /assets/img/post-137.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ในการทำงานที่บ้านและงานเสริม เวลาที่ใช้มองหน้าจอมักยาวขึ้น เสนอวิธีดีทอกซ์ดิจิทัลและวิธีรักษาสมดุล แล้วจัดระเบียบวิธีอยู่กับหน้าจออย่างมีสุขภาพดี ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

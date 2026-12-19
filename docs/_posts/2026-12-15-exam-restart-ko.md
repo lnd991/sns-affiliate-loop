@@ -7,7 +7,10 @@ translation_key: exam-restart
 lang: ko
 permalink: /ko/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52124.svg
+image: /assets/img/post-52124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 자격시험의 공부는, 일이나 몸 상태, 생각보다 오르지 않는 점수가 겹치면, 정신을 차리면 멈춰 있습니다. 멈춘 뒤에 「처음부터 다시 하자」고 하면, 같은 범위에서 또 막히기 쉽습니다. 이 글에서는, 좌절 후에 공부를 재개할 때, 이유를 가르고, 공식 정보를 확인하고, 짧은 한 걸음부터 되돌아가는 순서로 절차를 정리합니다.

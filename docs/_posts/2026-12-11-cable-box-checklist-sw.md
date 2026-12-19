@@ -7,7 +7,10 @@ translation_key: cable-box-checklist
 lang: sw
 permalink: /sw/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-287.svg
+image: /assets/img/post-287.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kamba za mazingira ya meza zinapounganishwa, sanduku la kamba kinaweza kuingizwa. Kabla ya kuchagua, kamba zinazowekwa na eneo la kusakina kuhubiriwe. Uthibitisho wa kamba, [uthibitisho kabla ya kuingiza mkono wa kamba](/sns-affiliate-loop/sw/2026/12/11/cable-holder-checklist/), njia ya kupata nishati, uthibitisho kabla ya kuingiza tapu ya nishati pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

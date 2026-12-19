@@ -7,7 +7,10 @@ translation_key: iteration-130-home-office-self-management
 lang: sw
 permalink: /sw/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-130.svg
+image: /assets/img/post-130.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Katika kazi ya nyumbani na kazi za ziada zinazofanyika nyumbani, usimamizi wa kibinafsi na uwezo wa kuendelea huamua matokeo. Tofauti na ofisi, usimamizi wa kibinafsi wote ni jukumu lako mwenyewe, kwa hiyo ni muhimu kuandaa mfumo wa usimamizi wa kibinafsi. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/monitor-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-284.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 擦拭螢幕畫面時，可能會考慮選購螢幕清潔組。選購前，先確認要擦拭的畫面範圍與放置位置是很重要的。身邊汙垢的清潔可參考手持吸塵器的選購前確認，保護畫面的方法可參考螢幕保護貼的選購前確認。

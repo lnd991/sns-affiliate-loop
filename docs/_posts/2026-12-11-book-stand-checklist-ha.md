@@ -7,7 +7,10 @@ translation_key: book-stand-checklist
 lang: ha
 permalink: /ha/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-196.svg
+image: /assets/img/post-196.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana aiki da littafi ko takarda a buɗe, za ka iya yin la'akari da gabatar da stand din littafi. Kafin ka zaɓa, yana da muhimmanci ka duba girman kayan da za ka ajiye da wurin da za ka ajiye shi a kan tebur. Don hanyar ajiye abubuwa kusa da allo, duba Abubuwan da za a duba kafin saya na stand din wayar hannu, kuma don ci gaban karatu, duba Al'adun koyo a aikin gida da aikin gefe. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

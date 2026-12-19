@@ -7,7 +7,10 @@ translation_key: iteration-078-home-office-pc-choice
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-078-home-office-pc-choice/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-078.svg"
+image: "/assets/img/post-078.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택에서 일하는 경우 노트북 PC와 데스크톱 PC 중 어느 쪽을 고를지는 작업 내용에 따라 달라집니다. 휴대성을 원하면 노트북 PC, 확장성이나 성능을 원하면 데스크톱 PC가 맞습니다. 여기서는 OS의 요건과 작업 내용에 따른 판단의 포인트를 정리합니다.

@@ -7,7 +7,10 @@ translation_key: pc-speaker-checklist
 lang: ne
 permalink: /ne/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-199.svg
+image: /assets/img/post-199.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 PC को आवाज स्पिकरबाट सुन्ने अवस्थामा, PC स्पिकर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, जोड्ने तरिका र राख्ने ठाउँ पुष्टि गरिराख्नु महत्त्वपूर्ण छ। आवाज पुष्टि गर्ने क्रमका लागि वेब मिटिङको अडियो जाँच, र हेडसेट सम्हाल्ने तरिकाका लागि घरबाट काम गर्ने हेडसेट छनोटसम्बन्धी लेख पनि सहयोगी हुन्छ।

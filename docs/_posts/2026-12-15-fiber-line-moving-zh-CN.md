@@ -7,7 +7,10 @@ translation_key: fiber-line-moving
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svg
+image: /assets/img/post-52097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 搬家时最先犹豫的，是光纤线路“就这样迁移”还是“新签合同并解约旧线路”。线路与生活和工作都直接相连，弄错手续的顺序，搬家后马上就会出现用不了网的时期。这里把从覆盖区域的确认到开通施工、开通后的确认顺次整理。本简体中文版不包含日文版的联盟营销链接。

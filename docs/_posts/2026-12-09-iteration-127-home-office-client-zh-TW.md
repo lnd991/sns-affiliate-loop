@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在家中進行客戶應對時，聯絡與確認的記錄只留在腦中，不易察覺認知的落差。信賴不僅靠禮貌的措辭，更靠「達成合意的事有記錄留存」來維持。本文整理將聯絡、確認、記錄整備成單一流程的方式。

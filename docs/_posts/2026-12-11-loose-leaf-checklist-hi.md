@@ -7,7 +7,10 @@ translation_key: loose-leaf-checklist
 lang: hi
 permalink: /hi/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-327.svg
+image: /assets/img/post-327.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोट बदलते हुए इस्तेमाल करने पर क्रम आपस में बदलना और फिर से लिखना आसान हो जाता है। लूज़ लीफ़ में छिद्रों की दूरी बाइंडर से मेल खाती है या नहीं, इससे पलटने का अहसास बदलता है। नोटबुक चुनने का पूरा तरीका नोटबुक लेने से पहले की पुष्टि में, और लिखने वाला पेन बॉलपॉइंट पेन लेने से पहले की पुष्टि में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

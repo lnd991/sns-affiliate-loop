@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 給 AI 的指令不順利時，原因往往不在 AI 的能力，而是「提供的資訊不足」。在按下送出之前，從上到下依序確認以下 6 點，可以減少重做。

@@ -7,7 +7,10 @@ translation_key: contract-renewal-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52022.svg
+image: /assets/img/post-52022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 合同等到临近续约时才确认条件，有时即使想更改也来不及。预先确认有无自动续约、金额与工作范围、联络方式，就能冷静地判断是续约还是重新审视。这里整理续约前要重新检查的项目，以及向对方确认时留下记录的方法。本简体中文版不包含日文版的联盟营销链接。

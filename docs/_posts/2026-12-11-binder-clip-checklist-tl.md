@@ -7,7 +7,10 @@ translation_key: binder-clip-checklist
 lang: tl
 permalink: /tl/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-307.svg
+image: /assets/img/post-307.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag bubuuin at isasama ang mga dokumento, maaaring isaalang-alang ang paggamit ng double clip. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong isasama at ang lugar ng paglalagyan. Para sa pag-iimbak ng mga clip, makatutulong ang mga kailangang tingnan bago bumili ng clip case, at para sa paraan ng pagsasama ng mga dokumento, ang mga kailangang tingnan bago bumili ng stapler.

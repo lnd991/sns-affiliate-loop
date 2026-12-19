@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 若在桌上直立使用文具，筆插會是選購的候選。購買前，先確認放入的文具範圍與放置位置。同樣是文具收納，若要集中攜帶可參考[筆袋的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-case-checklist/)，只是淺插直立可參考[筆筒的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-holder-checklist/)，用途不同。

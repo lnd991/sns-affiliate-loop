@@ -7,7 +7,10 @@ translation_key: qualification-learning-habit
 lang: tl
 permalink: /tl/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-182.svg
+image: /assets/img/post-182.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kung layunin ang pagkuha ng kwalipikasyon, mahalagang unang pasyarin kung aling kwalipikasyon ang gagawing target at kung paano iaayos ang oras upang ipagpatuloy ang pag-aaral. Bago mag-apply, tiyakin ang pag-aaralan, ang kundisyon ng presyo, at ang proseso ng pagkansela. Para sa mga teknikal na kurso, makatutulong ang pag-aaral ng mga teknikal na kurso sa work-from-home; para sa pagbuo ng plano ng pag-aaral, ang learning plan para sa work-from-home.

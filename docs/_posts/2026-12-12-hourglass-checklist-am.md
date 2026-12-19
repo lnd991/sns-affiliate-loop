@@ -7,7 +7,10 @@ translation_key: hourglass-checklist
 lang: am
 permalink: /am/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-442.svg
+image: /assets/img/post-442.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ማተኮርዎን ክፍለ ጊዜ ስንት ደቂቃ እንደሚሆን ሲወስኑ፣ የአሸዋ ሰዓቱ አሸዋ ሲያልቅ የሚወስደውን ርዝመት መለኪያ ብትያዙ፣ የቀረውን ጊዜ በቁጥር ሳይሆን በአሸዋው የመቀነስ ሁኔታ ማየት ይቻላል። የአሸዋ ሰዓት ባትሪም ድምፅም ሳይጠቀም ይሠራል፤ ስለዚህ ሲገለበጥ ተመሳሳይ ርዝመትን ተደጋግሞ ማስራት ችሎ፣ በጠረጴዛው ላይ አንድ ብቻ ሲቀመጥ የክፍለ ጊዜ ምልክት ይሆናል። የሥራ አካባቢዎን ማስተካከል የሚለውን ውይይት የቤት ውስጥ ሥራ የዲጂታል ታደስ፣ የቀኑን ጊዜ የማቀናጀት ዘዴን የቤት ውስጥ ሥራ የጊዜ አያያዝንም ተጨማሪ መረጃ አድርጉ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

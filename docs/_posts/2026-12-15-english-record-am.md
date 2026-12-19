@@ -7,7 +7,10 @@ translation_key: english-record
 lang: am
 permalink: /am/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 የእንግሊዝኛ ትምህርት መመዝገብ፣ ማቆየቱ ራሱ ዓላማ ከሆነ ብዙም አይቆይም። አስፈላጊው በኋላ ሲመልከቱ «ቀጣዩ ምን ይሁን» የሚቻል መመዝገብ ነው። የሚጽፉትን አይነቶች በመጠበቅ፣ በክህሎት በመከፋፈል፣ በሳምንት አንድ ጊዜ ብቻ በመመልከት ቅርጽ ቢሆን፣ ጫናን ሳይጨምር መቀጠል ይቻላል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

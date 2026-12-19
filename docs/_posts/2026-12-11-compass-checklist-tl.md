@@ -7,7 +7,10 @@ translation_key: compass-checklist
 lang: tl
 permalink: /tl/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-318.svg
+image: /assets/img/post-318.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag bubuu ng bilog, maaaring isaalang-alang ang paggamit ng compass. Bago pumili, mahalagang tiyakin ang laki ng gustong buuin na bilog at kung saan ito gagamitin. Para sa mga kaugnay na pagsusuri, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng ruler at ang mga kailangang tingnan bago gumamit ng mechanical pencil.

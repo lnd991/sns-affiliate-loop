@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 線纜在桌面上散亂時，可能會考慮導入線纜固定器。選購前，先確認要固定的線纜範圍與位置很重要。充電周邊的配置可參考[充電站導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/charging-station-checklist/)，線纜的選擇也可參考 USB-C 線纜導入前確認。

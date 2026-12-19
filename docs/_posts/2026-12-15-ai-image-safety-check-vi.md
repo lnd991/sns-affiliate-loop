@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-image-safety-check/
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Tạo ảnh AI tuy tiện, nhưng ở đâu đó trong tư liệu nhập vào, chỉ thị, ảnh tạo ra và cách xử lý sau đó đều có điểm cần xác nhận. Khi tạo ảnh trong công việc tại nhà và nghề phụ, chúng tôi chia việc xác nhận gì trước và sau khi tạo thành bốn phần "đầu vào, chỉ thị, đầu ra, nguồn gốc" để sắp xếp.

@@ -7,7 +7,10 @@ translation_key: chair-seat-layout
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/chair-seat-layout/
-image: /assets/img/post-52042.svg
+image: /assets/img/post-52042.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi ngồi ghế mà cảm thấy "hình như mỏi", "lưng cong", "chân tê", nguyên nhân có khi nằm ở vị trí mặt ngồi hơn là lưng ghế. Mặt ngồi là nền của cơ thể, vài cm lệch ảnh hưởng toàn bộ tư thế. Ở đây, sắp xếp theo thứ tự chiều cao, độ sâu, độ nghiêng, quan hệ với bàn, những điểm xem lại được trên ghế hiện có.

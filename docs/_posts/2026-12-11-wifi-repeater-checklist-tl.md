@@ -7,7 +7,10 @@ translation_key: wifi-repeater-checklist
 lang: tl
 permalink: /tl/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-282.svg
+image: /assets/img/post-282.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag muling sinusuri ang saklaw ng wireless na komunikasyon sa tahanan o sa lugar ng trabaho, maaaring isaalang-alang ang paggamit ng Wi-Fi repeater. Bago pumili, mahalagang kumpirmahin ang lugar ng paglalagay at ang mga kagamitang ikokonekta. Makatutulong din ang pagsusuri bago gumamit ng mesh Wi-Fi at ng mobile Wi-Fi router.

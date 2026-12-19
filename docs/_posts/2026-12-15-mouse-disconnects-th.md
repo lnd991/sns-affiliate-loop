@@ -7,7 +7,10 @@ translation_key: mouse-disconnects
 lang: th
 permalink: /th/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56026.svg
+image: /assets/img/post-56026.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อเมาส์หยุดเฉย ๆ หรือเคอร์เซอร์กระโดดหนัก ๆ สิ่งที่สงสัยก่อนคือบริเวณการเชื่อมต่อ แบตเตอรี่หมด ระยะทางถึงตัวรับสัญญาณ และการตัดการเชื่อมต่อบลูทูธ เป็นสาเหตุที่พบบ่อย ส่วนความเสียของตัวเมาส์ให้พิจารณาเป็นลำดับสุดท้าย ตรวจจากสิ่งที่ภาระน้อยเป็นลำดับ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

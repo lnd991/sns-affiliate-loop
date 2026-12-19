@@ -7,7 +7,10 @@ translation_key: lan-cable-checklist
 lang: ne
 permalink: /ne/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-205.svg
+image: /assets/img/post-205.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 यन्त्र तारबाट जोड्ने अवस्थामा, LAN केबलको लम्बाइ र केबल बिताउने बाटोले प्रयोगको सजिलोपनमा असर पार्छ। छान्नुअघि, जोड्ने यन्त्र र राख्ने ठाउँबीचको दूरी जाँचेर राख्नु जरुरी छ। लाइन वरपरको जाँचका लागि घरबाट काम गर्दाको लाइन छनोट र Wi-Fiसम्बन्धी लेख, अरू केबलका लागि USB-C केबल किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

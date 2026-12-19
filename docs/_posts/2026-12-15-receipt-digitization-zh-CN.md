@@ -7,7 +7,10 @@ translation_key: receipt-digitization
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52161.svg
+image: /assets/img/post-52161.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 用数据留存收据，查找和确定申告的准备都会轻松。不过这不是“拍下来保存就行”的事，纸质收据和用电子方式收到的收据，在电子账簿保存法上的保存方法分开。面向在宅办公或副业要处理经费单据的人，整理从分类到文件整理的流程。本简体中文版不包含日文版的联盟营销链接。

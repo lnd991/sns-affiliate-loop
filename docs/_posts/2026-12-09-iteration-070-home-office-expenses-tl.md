@@ -7,7 +7,10 @@ translation_key: iteration-070-home-office-expenses
 lang: tl
 permalink: /tl/2026/12/09/home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-070.svg
+image: /assets/img/post-070.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang mga gastusin sa work-from-home ay hinuhusgahan sa "kailangan ba ito sa trabaho". Gayunpaman, sa mga gastusin sa bahay, naghalo ang pamumuhay at trabaho. Batay sa impormasyon ng National Tax Agency ng Japan, iniaayos ang paghawak sa PC, desk, at gastusin sa komunikasyon.

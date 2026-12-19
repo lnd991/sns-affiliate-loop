@@ -7,7 +7,10 @@ translation_key: clip-light-checklist
 lang: sw
 permalink: /sw/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-361.svg
+image: /assets/img/post-361.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kitabu au mkono pekee kinapokuwa kinahitaji kumwagiliwa, mwanga wa klipu unaweza kutumika bila kuchukua nafasi. Uzito wa eneo la kukamba na eneo la kumwagilia kinacholingana, huongeza urahisi. Mwanga wote wa meza, [uthibitisho kabla ya kuingiza mwanga wa meza](/sns-affiliate-loop/sw/2026/12/11/desk-light-checklist/), mwanga wa skrini, uthibitisho kabla ya kuingiza mwanga wa skrini pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

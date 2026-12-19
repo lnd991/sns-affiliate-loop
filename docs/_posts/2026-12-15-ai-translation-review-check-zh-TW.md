@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-translation-review-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52032.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯能快速做出譯稿，但契約書或說明文中，術語的偏移與主語的弄錯會原樣留下。不要只憑流暢判斷，與原文並列，確認意義是否反轉、術語是否一致。分成短句比對，更容易注意到錯誤。本繁體中文版不包含日文版的聯盟行銷連結。

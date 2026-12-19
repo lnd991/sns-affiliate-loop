@@ -7,7 +7,10 @@ translation_key: cloth-tape-checklist
 lang: tl
 permalink: /tl/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-422.svg
+image: /assets/img/post-422.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang cloth tape na ginagamit sa pagsasara ng mga kahon ng karton o sa pansamantalang pagpigil ng mga kable na nakakalat sa sahig ay mas kaunti ang muling pagdikit kung maaga nang napagpapasyahan ang uri ng ibabaw na dudukitan at kung puputulin ito sa pamamagitan ng kamay o ng kasangkapan. Ang tape na tela ang pangunahing materyal ay mapupunit sa pamamagitan ng kamay, ngunit madaling maging tapik ang gilid ng pagputol, kaya't itakda muna ang direksyon ng pagputol at ang gabay sa haba bago ito gamitin. Bago ipakete ang mga padadala, makatutulong ang mga kailangang tingnan bago gumamit ng craft paper, at para sa lalagyan ng ipapadala, ang mga kailangang tingnan bago gumamit ng envelope.

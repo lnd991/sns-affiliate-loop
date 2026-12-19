@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 lang: am
 permalink: /am/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52187.svg
+image: /assets/img/post-52187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI ምስል ምህረት ፕሮምፕት ብቻ የሚላክ አይደለም። ካሉ ፎቶዎች ማስተካከያ፣ ሰውን ወይም ቅርጽ የማጣቀሻ ምስል ማጣመር ወዘተ የእጅዎ የሆነ መረጃ እንደ ግብዓት የሚወጣበት ጊዜ እየጨመረ ነው። የመረጃ ምንጭን ስምና ቅርጸት ያለዓረራን ቢሆን የየትኛው ምስል የየትኛው ሚና ነው መለየት ይከብዳል፣ የመደጋገም ሥራም ይጨምራል። ከመላክዎ በፊት መረጃውን «የአጠቃቀምና ውጤት፣ የመረጃ ምንጭ ሚና፣ ቅርጸትና መጠን፣ መብትና መዝገብ» በሚል አራት ከፍቶ የማደራጀት ሂደት እናቀርባለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

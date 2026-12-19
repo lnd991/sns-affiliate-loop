@@ -7,7 +7,10 @@ translation_key: meeting-scheduling-checklist
 lang: ne
 permalink: /ne/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-165.svg
+image: /assets/img/post-165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 घरबाट काम गर्दा ग्राहक वा सम्बन्धित व्यक्तिसँग बैठकको मिति-समय मिलाउन समय लाग्न सक्छ। सम्भावित मिति-समय प्रस्ताव गर्ने तरिका र जाँच्ने प्रक्रिया निर्धारण गरेर राख्दा आदान-प्रदानको पटक घटाउन सकिन्छ। दिन बिताउने योजनाका लागि घरबाट काम गर्दाको समय व्यवस्थापनसम्बन्धी लेख, र ग्राहक व्यवहारको अभिलेखका लागि घरबाट काम गर्दाको ग्राहक व्यवहारसम्बन्धी लेख पनि सहयोगी हुन्छ।

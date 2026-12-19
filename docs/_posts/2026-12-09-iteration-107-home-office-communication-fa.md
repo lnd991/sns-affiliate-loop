@@ -7,7 +7,10 @@ translation_key: iteration-107-home-office-communication
 lang: fa
 permalink: /fa/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-107.svg
+image: /assets/img/post-107.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 جلسه آنلاین، بیان وجه و نحوه مکث با حضوری متفاوت، صدا شنیدنی سخت، وقت صحبت ناشناس مشکلات پیش می‌آورد. علاوه بر تنظیم تجهیزات و ابزار، تدبیر نحوه جلسه لازم است. اینجا از پیش‌تنظیم تا پیگیری بعد جلسه را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

@@ -7,7 +7,10 @@ translation_key: graph-paper-checklist
 lang: sw
 permalink: /sw/2026-12-11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-373.svg
+image: /assets/img/post-373.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Karatasi ya mweupe, umbali wa macho unachangia vipimo vya mweupe na jedwali, kwa hivyo nini na kiasi gani cha kuandika kimeamuliwa awali huongeza urahisi. Kwanza umbali wa macho upimwe, maudhui ya kuandika kimoja kimoja kinakidhi kipimo cha kipimo, karatasi nyingi hutumika, uchunguzi la uchunguzi huhubiriwa. Ugawanyiko wa mweupe, uthibitisho kabla ya kuingiza daftari, kupima vipimo, uthibitisho kabla ya kuingiza mistari pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

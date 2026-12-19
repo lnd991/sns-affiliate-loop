@@ -7,7 +7,10 @@ translation_key: security-key-checklist
 lang: th
 permalink: /th/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-250.svg
+image: /assets/img/post-250.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อต้องการเพิ่มวิธีตรวจสอบอีกอย่างตอนเข้าสู่ระบบ อาจพิจารณาใช้คีย์ความปลอดภัย ก่อนเลือก สิ่งสำคัญคือตรวจสอบบริการที่รองรับและวิธีเชื่อมต่อไว้ล่วงหน้า สำหรับการปกป้องเครื่อง ดูบทความการตรวจสอบก่อนซื้อกุญแจล็อกสำหรับโน้ตบุ๊ก และการตรวจหน้าจอ ดูบทความการตรวจสอบก่อนซื้อฝาปิดเว็บแคมด้วย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

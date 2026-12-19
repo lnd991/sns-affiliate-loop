@@ -7,7 +7,10 @@ translation_key: pocket-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-350.svg
+image: /assets/img/post-350.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang pocket file ay isang kasangkapan na nagpapahintulot na agad makuha ang kailangang dokumento sa pamamagitan ng paglalagay ng bawat dokumento nang tig-iisa sa bawat poket. Kung bago bumili ay titiyakin kung sapat ang bilang ng mga poket sa bilang ng mga dokumentong gustong ihiwalay, at kung anong orientasyon lalabas ang mga dokumento, hindi na maguguluhan kapag nagsimula nang gamitin. Para sa paraan ng pagsasama-sama at pagtatali ng mga dokumento, makatutulong ang pagsusuri bago gumamit ng clear book, at para sa paraan ng pagdala nang hiwa-hiwalay bawat isa, ang pagsusuri bago gumamit ng clear file.

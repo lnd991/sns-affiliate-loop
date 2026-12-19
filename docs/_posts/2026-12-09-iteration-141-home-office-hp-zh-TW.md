@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在家副業中，網站會成為資訊的發佈據點。以下整理先決定目的與對象、再思考構成，到公開後檢討的流程。

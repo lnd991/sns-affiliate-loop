@@ -7,7 +7,10 @@ translation_key: triangle-ruler-checklist
 lang: ha
 permalink: /ha/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-436.svg
+image: /assets/img/post-436.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Idan kana zana siffa, ko za ka iya zana kusurwar dama ko layi madaidaiciya ya dogara da yadda kake daidaita kayan aiki. Masarautar kusurwa uku, sauƙin amfani ya canza bisa ko za a iya karanta ma'aunin ta, da ko kusurwar ta dace idan an haɗa guda biyu. Don kayan aikin auna madaidaiya, duba Tabbatarwa kafin shigar da masarauta, kuma don kayan aikin auna kusurwa, duba Tabbatarwa kafin shigar da mai auna kusurwa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

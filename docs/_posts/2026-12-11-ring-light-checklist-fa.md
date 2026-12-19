@@ -7,7 +7,10 @@ translation_key: ring-light-checklist
 lang: fa
 permalink: /fa/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-259.svg
+image: /assets/img/post-259.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در آماده‌سازی برای فیلم‌برداری یا پخش زنده، ممکن است تهیه چراغ حلقه‌ای را در نظر بگیرید. پیش از انتخاب، مهم است محل قرارگیری و روش تنظیم روشنایی را بررسی کنید. برای آماده‌سازی دوربین، «وب‌کم برای دورکاری» و برای روش نصب، «بررسی پیش از تهیه سه‌پایه موبایل» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

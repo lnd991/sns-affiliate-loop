@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在家工作時，網路線路出問題會直接導致工作中斷。由於視訊會議與檔案共享是主要用途，選購的重點不是最高速度，而是「不中斷」與「能自行確認設定」。以下整理線路的選法，以及出現症狀時的分辨步驟。

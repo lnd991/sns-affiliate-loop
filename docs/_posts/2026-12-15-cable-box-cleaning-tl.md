@@ -7,7 +7,10 @@ translation_key: cable-box-cleaning
 lang: tl
 permalink: /tl/2026/12/15/cable-box-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52217.svg
+image: /assets/img/post-52217.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang cable box ay nagbubuklod sa mga kable at nagpapaganda ng anyo, ngunit ito rin ay lugar na madaling maipon ang alikabok. Lalo na sa paligid ng power strip at plug, kapag nagtama ang alikabok at kahalumigmigan, maaaring maging sanhi ng pag-apoy. Dito, iniaayos ang mga hakbang mula sa ligtas na paglabas ng nilalaman at paglilinis, hanggang sa pagsusuri at pagbabalik.

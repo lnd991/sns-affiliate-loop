@@ -7,7 +7,10 @@ translation_key: cable-box-cleaning
 lang: ne
 permalink: /ne/2026/12/15/cable-box-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52217.svg
+image: /assets/img/post-52217.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 केबल बक्सले तार-जाली एकैठो पारी देखाइ सुधारिदिन्छ, तर भित्र धुलो जम्न सजिलो ठाउँ पनि हो। विशेष गरी पावर ट्याप वा प्लग वरपर, धुलो र चिस्यान मिल्दा आगो लाग्ने कारण बन्न सक्छ। यहाँ, सुरक्षित रूपमा भित्री सामग्री निकालेर सफा गरी, जाँचेपछि फर्काउनेसम्मको क्रम सङ्गठित गरिएको छ।

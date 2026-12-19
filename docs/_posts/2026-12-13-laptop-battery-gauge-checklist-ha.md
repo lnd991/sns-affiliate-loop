@@ -7,7 +7,10 @@ translation_key: laptop-battery-gauge-checklist
 lang: ha
 permalink: /ha/2026/12/13/laptop-battery-gauge-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1229.svg
+image: /assets/img/post-1229.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Nunin adadin baturin kusan kiyasin ne. Yana canzawa bisa ga yadda ake amfani da shi da zafi, don haka kada ka yanke shawara kan lalacewa bisa ga lamba ɗaya kawai, ka duba yanayin kwanaki da dama. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

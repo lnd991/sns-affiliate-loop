@@ -7,7 +7,10 @@ translation_key: tack-index-checklist
 lang: ne
 permalink: /ne/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-335.svg
+image: /assets/img/post-335.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 बाक्लो सामग्री पल्टाउँदा कुन पाठ कहाँ छ भन्ने थाहा भए खोज्ने समय छोटो हुन्छ। ट्याक इन्डेक्समा, टाँस्ने क्रम र उचाइ मिलेको छ कि भन्नेले पल्टाउने सजिलोपन फरक पर्छ। कागजात छुट्याउने तरिका इनडेक्स ट्याब किन्नुअघिको जाँच, बाँध्ने तरिका बाइन्डर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

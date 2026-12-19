@@ -7,7 +7,10 @@ translation_key: desk-heater-checklist
 lang: sw
 permalink: /sw/2026/12/11/desk-heater-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-387.svg
+image: /assets/img/post-387.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Jiko la meza, kabla ya kuchagua eneo la kusakina na njia ya kupata nishati kimeamuliwa, usakinishaji hukua rahisi. Nafasi ya chini ya miguu na anwani ya prise kupimwa, mipangilio ya joto na matumizi ya taima pia kuhubiriwa. Njia ya kuweka miguu, uthibitisho kabla ya kuingiza kiti cha miguu, njia ya kupata joto chini ya miguu, uthibitisho kabla ya kuingiza jiko la miguu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

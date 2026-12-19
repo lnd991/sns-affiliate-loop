@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: tr
 permalink: /tr/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Toplantının sesini ve belgelerini olduğu gibi yapay zekâ tutanağına verirseniz ana fikir bulanıklaşır veya söylenmeyen içerik eklenir. Yapay zekâ tutanağın kalitesi, özetleme isteminden çok girilen veriyle değişir. Burada toplantının öncesi ve sonrasında eşitlenmesi gereken veriler ile vermeden önce gözden geçirme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

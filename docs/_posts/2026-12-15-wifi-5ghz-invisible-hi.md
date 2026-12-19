@@ -7,7 +7,10 @@ translation_key: wifi-5ghz-invisible
 lang: hi
 permalink: /hi/2026/12/15/wifi-5ghz-invisible/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54022.svg
+image: /assets/img/post-54022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 2.4GHz का SSID दिखता हो भी, 5GHz का SSID ही सूची में न आ सकता है। डिवाइस की तरफ़ 5GHz समर्थित न हो, राउटर की तरफ़ 5GHz का SSID बंद हो, नाम रखने का तरीक़ा अलग करना कठिन हो, जैसी वजहें सोची जा सकती हैं। डिवाइस और राउटर दोनों से क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: drawing-paper-checklist
 lang: tl
 permalink: /tl/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-374.svg
+image: /assets/img/post-374.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa drawing paper, nagbabago ang kailangang kapal ayon sa nilalaman ng pagguhit at sa mga art materials na gagamitin, kaya mas madaling pumili kung mapapasyahan muna kung ano ang iguguhit. Nakaaapekto rin ang kapal ng papel sa pagpapatong ng kulay at sa paggamit ng eraser, kaya ligtas na pasyahan ang kailangang dami pagkatapos magsanay na gumuhit. Para sa paraan ng pagtatagos at pagkopya ng papel, makatutulong ang mga kailangang tingnan bago bumili ng tracing paper, at para sa pagbabahagi ng mga kulay at paglalagay ng marka, ang mga kailangang tingnan bago bumili ng highlighter.

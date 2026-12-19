@@ -7,7 +7,10 @@ translation_key: report-checklist
 lang: ne
 permalink: /ne/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-405.svg
+image: /assets/img/post-405.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 अध्ययनको नतिजा छोटो रूपमा सारेर जनाउनुपर्ने अवस्थामा, प्रतिवेदनको ढाँचा निर्धारित भए पढ्ने मानिस अल्मल्दैन। निष्कर्ष पहिले राख्ने कि आधार पछि राख्ने भनेर पहिले निर्धारण गरेर राख्दा लेख्न सजिलो हुन्छ। बैठकको रेकर्डका लागि बैठक मिनेट लेख्नुअघिको जाँच, प्रस्तावको रूपका लागि [प्रस्ताव पत्र लेख्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/proposal-checklist/) पनि सहयोगी हुन्छ।

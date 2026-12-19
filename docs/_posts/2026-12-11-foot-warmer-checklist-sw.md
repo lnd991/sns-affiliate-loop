@@ -7,7 +7,10 @@ translation_key: foot-warmer-checklist
 lang: sw
 permalink: /sw/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-203.svg
+image: /assets/img/post-203.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Katika majira ya baridi ukiwa unafanya kazi kwenye dawati, kunaweza kuzingatiwa kuanza kutumia kipasha joto cha miguu. Kabla ya kuchagua, ni muhimu kukagua mahali pa kuweka na jinsi ya kupata nishati. Kuhusu jinsi ya kuweka miguu, [ukaguzi kabla ya kuanza kutumia kipumzisho cha miguu](/sns-affiliate-loop/sw/2026/12/11/footrest-checklist/) na kuhusu vifaa vinavyozunguka dawati, ukaguzi kabla ya kuanza kutumia kinyunyiza maji cha dawati pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

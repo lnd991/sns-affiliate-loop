@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 lang: tr
 permalink: /tr/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svg
+image: /assets/img/post-52012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 «Sunucu bulunamıyor» gösterildiği hâlde Wi-Fi'in kendisi bağlı olabilir. Bu durumda kuşkulanılacak olan ad çözümlemesinden sorumlu DNS'tir. IP adresiyle bağlanıp bağlanamadığınızla ayırt ederseniz nedenin yeri görünür hâle gelir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: iteration-109-home-office-communication-tools
 lang: ne
 permalink: /ne/2026/12/09/home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-109.svg
+image: /assets/img/post-109.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा सम्पर्क, बैठक, फाइल साझा, प्रगति व्यवस्थापन उपकरणबाट गरिन्छ। सुविधाजनक उपकरण धेरै छन्, तर उद्देश्य अस्पष्ट रहँदै प्रयोगमा ल्याए सम्पर्क धेरै ठाउँमा फैलिन्छ। यहाँ, उद्देश्यअनुसार जाँच्न चाहिने बुँदाहरू सङ्गठित गरिएका छन्।

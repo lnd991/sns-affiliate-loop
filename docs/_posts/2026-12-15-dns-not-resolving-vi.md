@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/dns-not-resolving/
-image: /assets/img/post-52012.svg
+image: /assets/img/post-52012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Hiện "không tìm thấy máy chủ" dù bản thân Wi-Fi vẫn đang nối. Lúc này thứ cần nghi là DNS đảm nhận phân giải tên miền. Tách bạch bằng việc có nối được bằng địa chỉ IP hay không thì chỗ của nguyên nhân sẽ hiện ra.

@@ -7,7 +7,10 @@ translation_key: vga-cable-checklist
 lang: ha
 permalink: /ha/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-429.svg
+image: /assets/img/post-429.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana haɗa tsohuwar allo ko firinjita, yana iya zama kana buƙatar tashar VGA. Ko za a iya ɗaure tashar da sukuruwa yana taimakawa wajen hana kebul ɗin ya fita ko hoton ya ɓace. Don kebul na wata tashar, duba [Tabbatarwa kafin shigar da kebul na DisplayPort](/sns-affiliate-loop/ha/2026/12/11/displayport-cable-checklist/), kuma don HDMI, duba [Tabbatarwa kafin shigar da kebul na HDMI](/sns-affiliate-loop/ha/2026/12/11/hdmi-cable-checklist/). Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

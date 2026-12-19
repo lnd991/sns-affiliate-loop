@@ -7,7 +7,10 @@ translation_key: contract-digitization
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/contract-digitization/
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Số hóa hợp đồng là hỗn hợp của các công việc riêng biệt: hợp đồng điện tử, quét hợp đồng giấy, lưu dữ liệu nhận được. Vì các mục xác nhận cần thiết khác nhau, bài viết sắp xếp theo thứ tự cho đến khâu tổ chức sau khi nhận, dành cho người xử lý hợp đồng trong công việc tại nhà hay công việc phụ.

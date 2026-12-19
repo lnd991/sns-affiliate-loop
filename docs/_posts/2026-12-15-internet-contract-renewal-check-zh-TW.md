@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55012.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 網路線路契約何時更新、不續約時該在何時前聯絡，只靠記憶無法確實判斷。條件因業者而異，因此不要用別處的資訊決定金額或期間的標準，而是用自己的契約文件與會員頁面確認。依文件、會員頁面、期限的備忘、記錄的順序進行。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/sales-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 營業額報告書的解讀方式，取決於合計哪些數字、以及如何向誰分享。彙總之前先統一對象範圍與期間劃分，之後數字就比較不容易出現出入。每週的數字可參考週報的導入前確認；彙整內容的傳達方式可參考報告書的導入前確認。

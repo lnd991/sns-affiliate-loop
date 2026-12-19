@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-409.svg
+image: /assets/img/post-409.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 回顾一周的工作，就能看清下周应优先做什么。周报撰写时间的长短，取决于数字的收集方法是否已经确定。每天的记录可参考《日报的导入前确认》，汇总记录的共享可参考《出差报告书的导入前确认》。本简体中文版不包含日文版的联盟营销链接。

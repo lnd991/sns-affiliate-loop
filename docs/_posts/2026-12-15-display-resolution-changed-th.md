@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: th
 permalink: /th/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อหน้าจอดูเล็กลงทันที หรือตัวอักษรดูหยาบ ก็จะเป็นกังวลว่ามอนิเตอร์เสียหรือไม่ ในความจริง มีเหตุผลมากมาย เช่น การตั้งค่าความละเอียดเปลี่ยนไป เปลี่ยนเฉพาะอัตราขยาย หรือการเชื่อมต่อหรืออินพุตถูกสลับ ให้ตรวจตามลำดับที่แก้ไขง่าย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

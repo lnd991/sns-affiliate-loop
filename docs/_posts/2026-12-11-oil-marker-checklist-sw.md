@@ -7,7 +7,10 @@ translation_key: oil-marker-checklist
 lang: sw
 permalink: /sw/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-314.svg
+image: /assets/img/post-314.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nyaraka au vifaa vinapohitaji alama, maaka ya mafuta yanaweza kuingizwa. Kabla ya kuchagua, vitu vinavyopatikana alama na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/), [uthibitisho kabla ya kuingiza kalamu ya bobo](/sns-affiliate-loop/sw/2026/12/11/ballpoint-pen-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: scanner-checklist
 lang: vi
 permalink: /vi/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-60071.svg
+image: /assets/img/post-60071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Máy quét là công cụ "giảm giấy". Hãy chọn dựa trên tốc độ nạp hai mặt và tích hợp OCR biến chữ đã quét thành dạng có thể tìm kiếm.

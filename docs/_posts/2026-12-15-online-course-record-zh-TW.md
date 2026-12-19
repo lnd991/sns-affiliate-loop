@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52111.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 線上課程容易變成結業證書在郵件、收據在信用卡帳單、筆記在另一個應用程式的狀態。之後把「學了什麼」用在工作或申報的說明時，記錄分散就光找就要花時間。先決定要留下的東西，依受課前・受課中・結業後的順序整理。本繁體中文版不包含日文版的聯盟行銷連結。

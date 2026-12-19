@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 居家工作時，聯絡、會議、檔案共享、進度管理都透過工具進行。好用的工具很多，但若在目的模糊的狀態下導入，聯絡內容會分散在多個地方。本文整理依目的應確認的要點。本繁體中文版不包含日文版的聯盟行銷連結。

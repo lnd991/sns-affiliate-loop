@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: ne
 permalink: /ne/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-377.svg
+image: /assets/img/post-377.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोट खोलेकै अवस्थामा लेख्दा तल कडा सतह भए लेख्ने दबाब राम्ररी लाग्छ। लेख्दा तल राख्ने बोर्डले लेख्ने कागजको आकार र कडाइ मिल्छ कि भन्नेले लेख्दाको अनुभूति फरक पार्छ। कागज छान्ने तरिकाका लागि नोटबुक प्रयोग गर्नुअघिको जाँच, र लेख्ने औजारका लागि बलपेन प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: keyboard-tray-layout
 lang: tl
 permalink: /tl/2026/12/15/keyboard-tray-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52214.svg
+image: /assets/img/post-52214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag tuwiran ang paglalagay ng keyboard sa top board, maaaring lumabas ang mga hindi pagkakatugma tulad ng pag-angat ng balikat, pagtatagilid ng pulsuhan, at kalayuan ng mouse. Ang keyboard tray ay isa sa mga paraan ng pagsasaayos sa mga oras na ito, ngunit hindi ito malulutas sa pagkabit lamang; kapag hindi tugma ang taas o lapad, lalabas ang ibang pagpilit. Dito, batay sa computer workstation na materyal ng OSHA (US Occupational Safety and Health Administration), iniaayos ang mga hakbang ng pagkumpirma sa pagkakasunod ng taas, anggulo, lapad, hadlang, at paa.

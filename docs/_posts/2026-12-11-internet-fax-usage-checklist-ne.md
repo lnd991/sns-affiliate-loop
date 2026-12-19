@@ -7,7 +7,10 @@ translation_key: internet-fax-usage-checklist
 lang: ne
 permalink: /ne/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-156.svg
+image: /assets/img/post-156.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात पठाउन र ग्रहण गर्न FAX प्रयोग गर्ने अवस्थामा, घरबाट काम गर्दा इन्टरनेट FAX प्रयोग गर्ने तरिका छ। प्रयोग सुरु गर्नुअघि नम्बर प्राप्त गर्ने तरिका र ग्रहण गरेको डेटाको व्यवहार जाँचेर राख्दा सञ्चालन स्थिर हुन्छ। बिल आदि कागजातको व्यवस्थापनका लागि साइड कामको बिल र भुक्तानी व्यवस्थापनसम्बन्धी लेख पनि सहयोगी हुन्छ।

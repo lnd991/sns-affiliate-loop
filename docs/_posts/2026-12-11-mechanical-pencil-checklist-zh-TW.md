@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 書寫小字或圖形時，可能會考慮選購自動鉛筆。選購前，先確認適用的筆芯粗細與按壓時的出芯量是很重要的。一般鉛筆可參考鉛筆的選購前確認，書寫環境的準備可參考筆記本的選購前確認。

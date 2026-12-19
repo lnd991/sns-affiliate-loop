@@ -7,7 +7,10 @@ translation_key: numeric-keypad-checklist
 lang: ne
 permalink: /ne/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-218.svg
+image: /assets/img/post-218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 अंक टाइप गर्ने काम बढी भए नम्बर किप्याड प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि किहरूको स्थान र जडान गर्ने तरिका जाँचेर राख्नु जरुरी छ। रकम जाँच्ने कुरा क्यालकुलेटर प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख, र इनपुट उपकरण छनोट घरबाट काम गर्ने माउस र किबोर्डसम्बन्धी लेख पनि सहयोगी हुन्छ।

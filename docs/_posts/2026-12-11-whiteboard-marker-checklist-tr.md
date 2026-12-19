@@ -7,7 +7,10 @@ translation_key: whiteboard-marker-checklist
 lang: tr
 permalink: /tr/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-322.svg
+image: /assets/img/post-322.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Beyaz tahtaya yazılacak içerik arttığında kalemi kullanmayı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve nasıl sileceğinizi kontrol etmek önemlidir. Tahtanın hazırlığı için masaüstü beyaz tahta kullanmadan önce kontrol, silinmeyen yazıların ele alınması için kalıcı keçeli kalem kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: cable-tray-checklist
 lang: ne
 permalink: /ne/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-352.svg
+image: /assets/img/post-352.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 टेबलमुनिका केबल एकैठो पार्ने हो भने, ट्रे कहाँ कसरी जडान गर्ने पहिले निर्धारण गरेर राख्दा छान्न सजिलो हुन्छ। टेबलटपको तलपट्टि थाम्ने तरिका र घुसार्ने केबलको मोटाइ तथा सङ्ख्या जाँचेर आकार तुलना गर्नुहोस्। टेबल वरपरको भण्डारणका लागि केबल बक्स किन्नुअघिको जाँचसम्बन्धी लेख, केबल गाँठो पार्ने तरिकाका लागि [केबल टाइ किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/cable-tie-checklist/) पनि हेर्नुहोस्।

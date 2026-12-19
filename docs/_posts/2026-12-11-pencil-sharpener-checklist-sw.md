@@ -7,7 +7,10 @@ translation_key: pencil-sharpener-checklist
 lang: sw
 permalink: /sw/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-317.svg
+image: /assets/img/post-317.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Penseli zinapokuwa zinachujwa mara nyingi, kabla ya kuchagua penseli zinazochujwa na eneo la kusakina kuhubiriwe awali kazi inakwenda kwa urahisi. Utekelezaji wa chini au mzingo wa penseli, [uthibitisho kabla ya kuingiza penseli](/sns-affiliate-loop/sw/2026/12/11/pencil-checklist/), chombo cha kufuta makosa ya kuandika, [uthibitisho kabla ya kuingiza kisu cha kufuta](/sns-affiliate-loop/sw/2026/12/11/eraser-checklist/) pia vinaweza kusaidia. Eneo lenye uchuja unayoweza kuanguka pia kulinganishwa pamoja. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

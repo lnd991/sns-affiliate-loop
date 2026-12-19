@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要一次寄送大量通知信等文件時，有時會把寄送作業委託給外部。委託前，先確認寄送物的種類、收件地址資料的處理方式與寄送時期，是很重要的事。以電子郵件寄送通知可參考郵件寄送的利用前確認，商品的保管與寄送可參考物流倉庫的利用前確認。

@@ -7,7 +7,10 @@ translation_key: scale-checklist
 lang: ko
 permalink: /ko/2026/12/12/scale-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-447.svg"
+image: "/assets/img/post-447.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 보낼 서류나 짐의 무게를 먼저 달아두면 우표나 배송비를 여러 번 덧붙여 붙이는 수고가 줄어듭니다. 저울은 잴 물건의 무게와 표시의 단위가 맞는지에 따라 쓰기 편함이 달라지므로, 놓기 전에 무엇을 달지 적어둡니다. 서류를 묶는 방법은 봉투 도입 전 확인 글을, 깨지는 물건을 보내는 방법은 쿠션 봉투 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: air-purifier-checklist
 lang: ha
 permalink: /ha/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-231.svg
+image: /assets/img/post-231.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana yin la'akari da shigar da ƙaramin mai tsarkake iska a kusa da teburu, yana da muhimmanci ka duba wurin sanyawa da hanyar kula da shi kafin ka zaɓa. A matsayin dubawa mai alaƙa, duba Duba shigarwar mai sanyaya iska na tebur da Tsara teburin aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: vi
 permalink: /vi/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sổ học tập quan trọng không phải là chép cho đẹp, mà là giữ lại dưới dạng có thể nhớ lại sau này. Nếu chép nguyên bảng viết và tài liệu, lượng đọc tăng lên nhưng không biết mình đã hiểu hay chưa. Thói quen thu hẹp mục đích và điểm chính, rồi tóm tắt lại ngắn gọn bằng lời của mình giúp nâng cao hiệu quả ôn tập.

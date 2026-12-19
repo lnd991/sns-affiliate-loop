@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/dns-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52085.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 換線路、換路由器、追加工作用的設備。在這些時機前後，只有 DNS 設定殘留舊值的情況時有發生。重新檢視的目的不是導入「會變快的設定」，而是掌握現在在哪裡指定了什麼，減少無法說明的覆蓋。前提是先建立變更前可還原的狀態。本繁體中文版不包含日文版的聯盟行銷連結。

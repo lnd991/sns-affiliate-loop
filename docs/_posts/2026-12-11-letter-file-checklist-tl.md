@@ -7,7 +7,10 @@ translation_key: letter-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-336.svg
+image: /assets/img/post-336.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang letter file ay humahawak ng mga dokumento sa pamamagitan ng matigas na pabalat at lumalapad ang tagiliran, kaya mas madaling pumili kung pagpapasyahan muna ang mga dokumentong ilalagay at saka itutugma ang bilang ng mga divider at ang tigas ng pabalat. Kung titingnan kung hanggang saan hahatiin ang mga dokumento at kung angkop ang kapal sa lapad ng tagiliran, mababawasan ang abala ng pagpapalit pagkatapos. Sa mga kailangang tingnan bago bumili ng file box at ng document case, tinipon din ang mga pagsasaayos para sa katulad na gamit.

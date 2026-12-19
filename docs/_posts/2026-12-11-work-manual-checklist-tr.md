@@ -7,7 +7,10 @@ translation_key: work-manual-checklist
 lang: tr
 permalink: /tr/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-410.svg
+image: /assets/img/post-410.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 İş kılavuzu hazırlanmakla bitmez; kullanan kişinin elinde güncellendiğinde işe yarar. Yazmaya başlamadan önce hangi adımlara kadar alınacağını ve değişiklikleri kimin nasıl yansıtacağını belirlemek sonradan yapılan düzeltmeleri azaltır. Adımların çıkarılması için iş prosedürü hazırlamadan önce kontrol, ilgili kişilerle paylaşım için toplantı tutanağı hazırlamadan önce kontrol yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

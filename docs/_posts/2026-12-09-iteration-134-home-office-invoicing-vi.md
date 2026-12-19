@@ -7,7 +7,10 @@ translation_key: iteration-134-home-office-invoicing
 lang: vi
 permalink: /vi/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-134.svg
+image: /assets/img/post-134.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi giao dịch tăng trong nghề phụ, việc đối chiếu phát hành hóa đơn và xác nhận nhận tiền dễ bị để sau. Tiền chưa về được nhận ra sau khi quá thời hạn ảnh hưởng không chỉ đến dòng vốn mà cả quan hệ với đối tác. Ở đây, tổ chức phương pháp theo dõi nhận tiền theo từng hóa đơn và dòng chảy liên lạc khi chưa nhận được tiền.

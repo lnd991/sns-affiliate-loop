@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52125.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 越是「想重新開始閱讀，但上次中途挫折」的人，越容易一開始就過度努力而重複同樣的失敗。重新開始需要的不是擠出幹勁，而是忙碌的日子也能持續的閱讀量設計。這裡整理從一冊・10 分鐘重新讀起、留下內容接到隔天的手續。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: cellophane-tape-checklist
 lang: sw
 permalink: /sw/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-312.svg
+image: /assets/img/post-312.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Karataza ya karatasi zinapokuwa zilizokamatiwa, au vitu vinavyotakiwa kukamatiwa kwa muda, tepu ya selohani inaweza kuingizwa. Kabla ya kuchagua, upana wa tepu na eneo la kukamba kuhubiriwe. Chombo cha kukata, uthibitisho kabla ya kuingiza kisu cha kukata tepu, njia ya kukamba, [uthibitisho kabla ya kuingiza tepu ya pande zote mbili](/sns-affiliate-loop/sw/2026/12/11/double-sided-tape-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

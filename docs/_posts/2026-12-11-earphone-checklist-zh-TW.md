@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/earphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-420.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在線上會議或觀看影片聽聲音時，耳機是否貼合耳朵會影響長時間使用的舒適度。先確認配戴的容易度與端子形狀，會更容易選擇。掛在頭上的類型可參考頭戴式耳機的選購前確認，把聲音從桌上放出的方法可參考 PC 喇叭的選購前確認。

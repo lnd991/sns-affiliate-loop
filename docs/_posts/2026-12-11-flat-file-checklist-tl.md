@@ -7,7 +7,10 @@ translation_key: flat-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-334.svg
+image: /assets/img/post-334.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kung isasama ang mga dokumento nang nakabundos at may kapal, mas madaling pumili kung titingnan muna ang pandali at ang tigas ng pabalat ng flat file. Ang patag na pandali ay humahawak sa mga dokumento habang nakapatong-patong, kaya't itakda muna ang kapal at saklaw ng mga dokumentong tatalian bago maghanap ng angkop. Ipinapayo din ang mga kailangang tingnan bago bumili ng binder at ng clear book para sa mga kaugnay na pagsusuri.

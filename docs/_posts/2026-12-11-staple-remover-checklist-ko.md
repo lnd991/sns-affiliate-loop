@@ -7,7 +7,10 @@ translation_key: staple-remover-checklist
 lang: ko
 permalink: /ko/2026/12/11/staple-remover-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-379.svg"
+image: "/assets/img/post-379.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 스테이플 리무버는 뽑아낼 바늘의 굵기와 매수에 따라 필요한 끝의 형태와 쥐는 방법이 달라지므로, 먼저 뽑아내고 싶은 바늘을 적어 두면 고르기 쉬워집니다. 서류에 남은 바늘을 세고, 바늘이 깊이 박혀 있는지, 휘어 있는지를 본 다음 손잡이를 무리 없이 쥘 수 있는지 확인합니다. 바늘을 뽑아낸 뒤의 다루는 방법은 [호치키스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/stapler-checklist/) 글에서, 다시 묶는 방법은 바인더 도입 전 확인 글에서도 참고할 수 있습니다.

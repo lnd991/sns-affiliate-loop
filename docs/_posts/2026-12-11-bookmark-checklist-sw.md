@@ -7,7 +7,10 @@ translation_key: bookmark-checklist
 lang: sw
 permalink: /sw/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-303.svg
+image: /assets/img/post-303.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kitabu cha eneo la kusoma kinachogawanyika, alama ya kitabu inaweza kuingizwa. Kabla ya kuchagua, vitabu vinavyokamatiwa na eneo la kuweka kuhubiriwe. Utaiyari ya eneo la kuandika, uthibitisho kabla ya kuingiza daftari, njia ya kusoma kitabu ukiimara, [uthibitisho kabla ya kuingiza stendi ya kitabu](/sns-affiliate-loop/sw/2026/12/11/book-stand-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

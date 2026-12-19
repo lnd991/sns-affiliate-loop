@@ -7,7 +7,10 @@ translation_key: receipt-digitization
 lang: vi
 permalink: /vi/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52161.svg
+image: /assets/img/post-52161.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Giữ biên lai bằng dữ liệu sẽ nhẹ nhàng cả việc tìm và chuẩn bị kê khai quyết toán. Tuy nhiên không phải chuyện "chụp lại rồi lưu là xong", biên lai giấy và biên lai nhận bản điện tử có cách lưu theo Luật lưu trữ sổ sách điện tử khác nhau. Dành cho người xử lý giấy tờ chi phí khi làm việc tại nhà hay làm thêm, sắp xếp dòng chảy từ phân loại đến tổ chức file.

@@ -7,7 +7,10 @@ translation_key: online-english-conversation-habit
 lang: ha
 permalink: /ha/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-152.svg
+image: /assets/img/post-152.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Lokacin da kake ci gaba da darussan Turanci ta yanar gizo a tsakiyar aikin gida, idan ka yanke lokacin darasin da matakan shiri, za ka ci gaba da koyo cikin sauƙi ba tare da rushe tsarin aikinka ba. A nan, za mu tsara abubuwan da za a duba kafin darasi, a lokacin darasi, da bayan darasi. Don yadda za a tsara lokacin koyo, duba tsarin koyo na aikin gida, kuma don al'adar karatu da rubutun bayani, duba hanyoyin ci gaba da koyo da littattafai na lantarki. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

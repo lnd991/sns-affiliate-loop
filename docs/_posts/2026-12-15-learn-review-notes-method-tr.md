@@ -7,7 +7,10 @@ translation_key: learn-review-notes-method
 lang: tr
 permalink: /tr/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52040.svg
+image: /assets/img/post-52040.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Gözden geçirme notunun sürmemesinin nedeni çoğu zaman «uzun yazmaya çalışmak»tır. Kısa bir kalıp belirleyip yalnızca takıldığınız noktayla sonraki adımı bırakırsanız yoğun günlerde de sürdürebilirsiniz. Yazdığınızı haftada bir kez geri bakar, sonraki öğrenmeye yansıtırsınız. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

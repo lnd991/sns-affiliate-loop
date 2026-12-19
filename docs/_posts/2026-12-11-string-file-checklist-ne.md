@@ -7,7 +7,10 @@ translation_key: string-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-349.svg
+image: /assets/img/post-349.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 भण्डारणका लागि राखेका कागजात, खोल्न-चिन्न नपरी एकैठो पारेर राख्न चाहेको अवस्था हुन्छ। डोरीले बाँध्ने फाइलमा, बाँध्ने डोरी सम्हाल्ने तरिका र राख्नु-निकाल्नुको दिशा मिल्छ कि भन्नेले कागजात कम बिग्रने हुन्छ। गाँठो लगाउने औजार भएको प्रकार केस फाइल किन्नुअघिको जाँच, कागजात खुब छुट्याउने तरिका इनडेक्स ट्याब किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

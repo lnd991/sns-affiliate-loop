@@ -7,7 +7,10 @@ translation_key: voice-recorder-meeting-notes-checklist
 lang: ne
 permalink: /ne/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-157.svg
+image: /assets/img/post-157.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 वेब मिटिङको विषयवस्तु रेकर्ड गर्दा, नोट लिने तरिका र रेकर्ड सम्हाल्ने तरिका पहिले नै निर्धारण गरेर राख्दा, पछि विषयवस्तु जाँच्न सजिलो हुन्छ। आवाजको जाँच क्रम वेब मिटिङको अडियो जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

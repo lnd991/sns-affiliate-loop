@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 需要將文件整束彙整時，可能會考慮導入長尾夾。選購之前，先確認要彙整的文件範圍與放置位置是很重要的。夾子的收納可參考夾子收納盒的導入前確認，固定文件的方法可參考釘書機的導入前確認。

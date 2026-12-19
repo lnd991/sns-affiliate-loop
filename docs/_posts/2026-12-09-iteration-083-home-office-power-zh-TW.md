@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在宅工作中使用的PC與週邊機器的電源與插座選擇，關係到安全與作業的連續性。家庭用コンセントの容量を超える機器を接続すると過熱・火災のリスクがあります。ここでは電気安全の基礎知識と、在宅オフィスに適した配線機器の選び方を提示します。

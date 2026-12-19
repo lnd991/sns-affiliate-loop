@@ -7,7 +7,10 @@ translation_key: hdmi-cable-checklist
 lang: sw
 permalink: /sw/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-202.svg
+image: /assets/img/post-202.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Vifaa na skrini zinapounganishwa, umbo la kichwa cha HDMI na urefu wa kamba kinacholingana na eneo la kusakina huongeza urahisi. Kamba za kichwa tofauti, uthibitisho kabla ya kuingiza kamba ya USB-C, mazingira ya uunganisho, uthibitisho kabla ya kuingiza habu ya USB-C pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

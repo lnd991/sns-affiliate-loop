@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: ne
 permalink: /ne/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI तस्बिर निर्माण सजिलो हुँदा पनि, इनपुट गर्ने सामग्री, निर्देशन, बनेको तस्बिर, त्यसपछिको व्यवस्था — कहीँ न कहीँ जाँच्नुपर्ने बुँदा छ। घरबाट काम गर्दा वा साइड जबमा तस्बिर बनाउँदा, निर्माणको अगाडि-पछाडि के जाँच्ने भन्ने कुरा «इनपुट·निर्देशन·आउटपुट·उत्पत्ति» चारमा बाँडेर यहाँ व्यवस्थित गरिएको छ।

@@ -7,7 +7,10 @@ translation_key: mouse-checklist
 lang: tl
 permalink: /tl/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-392.svg
+image: /assets/img/post-392.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang mouse na ginagamit araw-araw ay nakasalalay sa pagiging angkop sa laki ng kamay ang antas ng pagkapagod. Kapag pumipili, mas madaling isipin ang kagamitan pagkatapos bumili kung titingnan din ang tunog ng pag-click at ang paraan ng pagkonekta. Para sa pangkalahatang pag-iisip sa mga input device, makatutulong ang mouse at keyboard para sa work-from-home, at para sa pagsasaayos ng pagkadulas, ang mga kailangang tingnan bago bumili ng mouse pad.

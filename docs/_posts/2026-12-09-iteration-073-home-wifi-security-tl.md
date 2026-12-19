@@ -7,7 +7,10 @@ translation_key: iteration-073-home-wifi-security
 lang: tl
 permalink: /tl/2026/12/09/home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-073.svg
+image: /assets/img/post-073.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gumagawa ng trabaho sa bahay gamit ang Wi-Fi, suriin ang pamamahala ng mga nakakonektang device at ang mga setting ng pag-encrypt. Dahil sa katangiang ginagamit ang wireless LAN sa halip na cable, may panganib na magnaw ang nilalaman ng komunikasyon. Hindi tulad sa opisina ng kompanya na may tagapamahala ng kagamitan na sumusuri, ang gawain ay nagiging pagsusuri ng mga setting ng mismong gumagamit.

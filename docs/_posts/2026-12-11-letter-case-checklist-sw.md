@@ -7,7 +7,10 @@ translation_key: letter-case-checklist
 lang: sw
 permalink: /sw/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-276.svg
+image: /assets/img/post-276.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ukitaka kuweka pamoja barua na bahasha, kunaweza kuzingatiwa kuanza kutumia sanduku la barua. Kabla ya kuchagua, ni muhimu kukagua wigo wa barua zinazowekwa na mahali pa kuweka. Kuhusu kuhifadhi nyaraka zikiwa zimesimama, ukaguzi kabla ya kuanza kutumia kituo cha faili, na kuhusu mahali pa kuweka vidude, ukaguzi kabla ya kuanza kutumia trey ya dawati pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -7,7 +7,10 @@ translation_key: string-file-checklist
 lang: ha
 permalink: /ha/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-349.svg
+image: /assets/img/post-349.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Akwai lokutan da kake son tara takardun adanawa tare ba tare da buɗewa da rufewa ba. Tare da fayil mai ɗaurewa da igiya, sauƙin kare takardu daga lalacewa ya dogara da ko kula da igiyar ɗaurawa da hanyar shigarwa da cirewa sun dace. Don nau'in da ke da mai ɗaurawa, duba Abubuwan da za a duba kafin saya na fayil ɗin akwati, kuma don hanyar raba takardu dalla-dalla, duba Abubuwan da za a duba kafin saya na index. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

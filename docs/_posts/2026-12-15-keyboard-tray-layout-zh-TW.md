@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/keyboard-tray-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52214.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 把鍵盤直接放在桌板上時，可能出現肩膀上抬、手腕後仰、滑鼠太遠的違和感。鍵盤架是這種時候的調整手段之一，但裝上去不代表解決，高度或寬度不合就會出現別的勉強。這裡以 OSHA（美國職業安全衛生署）的電腦工作站資料為基礎，整理依高度、角度、寬度、干擾、腳下空間的順序確認的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

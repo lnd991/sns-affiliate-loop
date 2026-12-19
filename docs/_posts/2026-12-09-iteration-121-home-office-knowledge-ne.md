@@ -7,7 +7,10 @@ translation_key: iteration-121-home-office-knowledge
 lang: ne
 permalink: /ne/2026/12/09/home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-121.svg
+image: /assets/img/post-121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबमा हात पर्ने सूचना र ज्ञान, समयसँगै थुप्रिँदै जाने महत्त्वपूर्ण सम्पत्ति हुन्। व्यवस्थित सूचना व्यवस्थापन र ज्ञान व्यवस्थापनद्वारा, सिकाइ-काम-सिर्जनशीलता बढाउने वातावरण निर्माण गरिन्छ।

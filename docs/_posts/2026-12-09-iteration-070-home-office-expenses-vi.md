@@ -7,7 +7,10 @@ translation_key: iteration-070-home-office-expenses
 lang: vi
 permalink: /vi/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-070.svg
+image: /assets/img/post-070.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Chi phí khi làm việc tại nhà được đánh giá theo tiêu chuẩn "có cần cho công việc không". Dù vậy, chi phí ở nhà thường lẫn giữa sinh hoạt và công việc. Dựa trên thông tin của Cơ quan Thuế quốc gia Nhật Bản, sắp xếp cách xử lý PC, bàn làm việc và phí viễn thông.

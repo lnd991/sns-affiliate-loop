@@ -7,7 +7,10 @@ translation_key: bookend-checklist
 lang: ha
 permalink: /ha/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-235.svg
+image: /assets/img/post-235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana sake tsara littattafai a kan ɗakunan ajiye littattafai ko a tebur, wani lokaci za ka yi la'akari da kawo mai riƙe litattafai. Kafin ka zaɓa, yana da muhimmanci ka duba girman littattafan da za a ajiye da wurin ajiyewa. Duba kuma Dubawa kafin ka kawo mai tsaye litattafai da Dubawa kafin ka kawo mai tsaye fayiloli. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

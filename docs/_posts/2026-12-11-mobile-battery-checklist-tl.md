@@ -7,7 +7,10 @@ translation_key: mobile-battery-checklist
 lang: tl
 permalink: /tl/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-191.svg
+image: /assets/img/post-191.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gagamit ng smartphone o tablet sa labas, maaaring isaalang-alang ang paggamit ng mobile battery. Bago pumili, mahalagang tiyakin ang paraan ng pagbasa ng kapasidad, ang port na gagamitin sa pag-charge, at ang kadalian ng pagdala. Para sa pagsusuri ng kapaligiran ng koneksyon, maaari ring tingnan ang pagsusuri bago gumamit ng USB-C hub, at para sa pagsasaayos ng pagkakalagay, ang pagsusuri bago gumamit ng smartphone stand.

@@ -7,7 +7,10 @@ translation_key: iteration-076-home-office-fraud
 lang: ne
 permalink: /ne/2026/12/09/home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-076.svg
+image: /assets/img/post-076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा घरभित्रका यन्त्र र सञ्चार प्रयोग गरेर कामको सूचना सम्हालिन्छ। यसकारण इमेल र वेबसाइटको रूप धारेको फिसिङ ठगीको जालविरुद्धको उपाय लगाउनु महत्त्वपूर्ण हुन्छ। जापानको आन्तरिक मामिला तथा सञ्चार मन्त्रालयले प्रकाशित गरेको "नागरिकका लागि साइबर सुरक्षा साइट" मा फिसिङ ठगी र लक्षित आक्रमण (टार्गेटेड अट्याक) विरुद्धका उपाय देखाइएका छन्।

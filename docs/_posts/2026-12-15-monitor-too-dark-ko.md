@@ -7,7 +7,10 @@ translation_key: monitor-too-dark
 lang: ko
 permalink: /ko/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svg
+image: /assets/img/post-54002.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 화면이 어두워 글자를 읽기 힘든 채 돌아오지 않을 때, 모니터 본체의 고장이라고는 할 수 없습니다. 밝기의 설정이 내려가 있다, 다른 입력이 선택되어 있다, 케이블이나 전원의 접촉이 나쁘다, 같은 원인이 많습니다. 고치기 쉬운 순서로 확인합니다.

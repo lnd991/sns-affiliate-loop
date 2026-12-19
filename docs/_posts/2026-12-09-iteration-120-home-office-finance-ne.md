@@ -7,7 +7,10 @@ translation_key: iteration-120-home-office-finance
 lang: ne
 permalink: /ne/2026/12/09/home-office-finance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-120.svg
+image: /assets/img/post-120.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबबाट आम्दानी कमाइरहेका अवस्थामा, आम्दानी-खर्च व्यवस्थापन र कोष योजना व्यवसाय जोगाउन महत्त्वपूर्ण हुन्छ। साइड जबको आर्थिक आधार स्थापित गरी, दिगो सञ्चालन लक्षित गर्ने तरिका सुझाव गरिएको छ।

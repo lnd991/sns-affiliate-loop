@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/invoice-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52145.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 請款單周邊的問題，原因不一定只有一個。「請款單沒有送到」「過了付款期限還沒入金」「被說金額對不上」，症狀不同，確認的地方與聯絡的順序也不同。在慌著重做或反覆催收之前，先把症狀分開、記錄事實。本繁體中文版不包含日文版的聯盟行銷連結。

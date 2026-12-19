@@ -7,7 +7,10 @@ translation_key: outlet-cover-checklist
 lang: tl
 permalink: /tl/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-425.svg
+image: /assets/img/post-425.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa kapaligiran na may mga bata o alagang hayop, nais takpan ang mga saksakan na hindi ginagamit. Mas madaling pumili ng outlet cover kung titingnan muna kung angkop ang hugis ng saksakan na tatakipan at ang kadalian ng pagbubukas-pagsasara. Para sa pagsasaayos ng paligid ng suplay ng kuryente, maaari ring tingnan ang pagsusuri bago gumamit ng power tap, at para sa pagsasaayos ng mga kable, ang pagsusuri bago gumamit ng cable cover.

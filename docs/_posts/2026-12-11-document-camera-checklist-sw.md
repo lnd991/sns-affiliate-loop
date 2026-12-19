@@ -7,7 +7,10 @@ translation_key: document-camera-checklist
 lang: sw
 permalink: /sw/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-272.svg
+image: /assets/img/post-272.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Nyaraka au vitu vinapokuwa vinahitaji kuonyeshwa kwenye skrini, kamera ya nyaraka inaweza kuingizwa. Kabla ya kuchagua, eneo la kusakina na njia ya uunganisho kuhubiriwe. Uchaguzi wa vifaa, [uthibitisho kabla ya kuingiza kamera ya mtandao](/sns-affiliate-loop/sw/2026/12/09/iteration-092-home-office-webcam/), utaiyari ya kusoma nyaraka, uthibitisho kabla ya kuingiza skena pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

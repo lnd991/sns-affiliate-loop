@@ -7,7 +7,10 @@ translation_key: wireless-keyboard-checklist
 lang: tl
 permalink: /tl/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-262.svg
+image: /assets/img/post-262.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag ayaw nang hawakan ang cable ng keyboard, maaaring isaalang-alang ang paggamit ng wireless keyboard. Bago pumili, mahalagang kumpirmahin ang paraan ng koneksyon at ang lugar ng paglalagay. Para sa pagsasaayos ng pagkakalagay, makatutulong ang pagsusuri bago gumamit ng keyboard tray, at para sa proteksyon ng keyboard, ang pagsusuri bago gumamit ng keyboard cover.

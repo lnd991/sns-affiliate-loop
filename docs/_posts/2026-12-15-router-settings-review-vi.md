@@ -7,7 +7,10 @@ translation_key: router-settings-review
 lang: vi
 permalink: /vi/2026/12/15/router-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52081.svg
+image: /assets/img/post-52081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Router có khi được dùng nhiều năm với nguyên trạng cài đặt lúc lắp đặt. Khi các việc chuyển nhà, đổi đường truyền, thay thiết bị, thêm Wi-Fi dành cho khách chồng lên nhau, màn hình quản trị sẽ lẫn lộn giữa "cài đặt hiện vẫn cần" và "dư âm của ngày xưa". Việc xem lại không phải là đổi toàn bộ cài đặt, mà là ghi lại hiện trạng và xác nhận từng cái một từ mục có mức ưu tiên cao. Cơ bản về màn hình quản trị hãy tham khảo thêm checklist xác nhận cài đặt ban đầu trên màn hình quản trị router, việc lưu trước khi thay đổi tham khảo checklist trước khi sao lưu cài đặt router, góc nhìn kiểm tra tham khảo checklist xác nhận trước khi bắt đầu kiểm tra bảo mật Wi-Fi tại nhà.

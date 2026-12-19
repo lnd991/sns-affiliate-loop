@@ -7,7 +7,10 @@ translation_key: portable-power-checklist
 lang: ne
 permalink: /ne/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-240.svg
+image: /assets/img/post-240.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 बिजुली गएको बेला वा बाहिर जाँदा यन्त्रहरू चार्ज गर्नुपर्ने अवस्थामा, पोर्टेबल पावर स्टेसन प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि चार्ज गर्ने यन्त्र र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। बिजुली वरपरको व्यवस्थापनका लागि घरबाट काम गर्दाको बिजुली र कन्सेन्टसम्बन्धी लेख, बोक्न मिल्ने विकल्पका लागि मोबाइल ब्याट्री प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

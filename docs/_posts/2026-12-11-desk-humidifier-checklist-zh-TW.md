@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在家工作的桌面周圍，有時會考慮購入桌上加濕器。放置前，先確認擺放位置、加水方式與保養頻率很重要。照明配置可參考在家工作的照明，整體工作環境的規劃可參考在家工作的作業環境綜合設計。

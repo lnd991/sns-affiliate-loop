@@ -7,7 +7,10 @@ translation_key: audiobook-before-start
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/audiobook-before-start/
-image: /assets/img/post-52237.svg
+image: /assets/img/post-52237.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nghĩ "muốn thử sách nói" rồi đăng ký nhưng không có thời gian nghe nên không tiếp nổi. Hoặc âm lượng không hợp nên tai mỏi. Những vấp váp như vậy có thể phòng phần nào bằng xác nhận trước khi bắt đầu. Bài viết sắp xếp 4 điểm muốn quyết định trước khi đăng ký: mục đích, thiết bị, phí, âm thanh, và cách ghi chú sau khi bắt đầu nghe.

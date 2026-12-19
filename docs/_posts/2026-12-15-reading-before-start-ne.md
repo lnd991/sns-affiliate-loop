@@ -7,7 +7,10 @@ translation_key: reading-before-start
 lang: ne
 permalink: /ne/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52117.svg
+image: /assets/img/post-52117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 «किताब पढौँ» भनेर सोचे पनि, केही पृष्ठमै रोकिन्छ। कारण मनोबल मात्रै नभई, सुरु गर्नुअघिको तयारी-कमीमा हुने अवस्था धेरै छ। पढ्ने-उद्देश्य, उपलब्ध-समय, पढ्ने-ठाउँ पहिले निर्धारण गरिए, किताब खोलेपछि अलमल्नु पर्दैन। यहाँ, पढाइ सुरु गर्नुअघि जाँच्नुपर्ने बुँदाहरू सङ्गठित गरिएका छन्।

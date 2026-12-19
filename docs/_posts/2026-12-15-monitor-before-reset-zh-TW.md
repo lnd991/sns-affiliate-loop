@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56014.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 螢幕狀況不佳時，可能會想「初始化設定就會修好」。但初始化不是復原的操作，而是換成出廠值的操作。亮度、顏色、輸入的切換、遊戲用的設定會一次全部改變。症狀的原因在別處時，只會增加重新設定的功夫。這裡整理重設之前想先完成的確認。本繁體中文版不包含日文版的聯盟行銷連結。

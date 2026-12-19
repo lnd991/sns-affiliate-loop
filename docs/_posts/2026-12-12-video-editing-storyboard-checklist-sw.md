@@ -7,7 +7,10 @@ translation_key: video-editing-storyboard-checklist
 lang: sw
 permalink: /sw/2026/12/12/video-editing-storyboard-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-678.svg
+image: /assets/img/post-678.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Uhariri wa video ni kazi inayoweza kutosha wakati vifaa vinapokwenda kwenye mstari wa muda. Kabla ya kuanza uchunguzi au uhariri, conati moja kuiandikwa huwezesha, kipande cha mvuto gani kinachohitajika kwa nini linatafutwe baadaye. Uhariri wa video unapojifunza, [uthibitisho kabla ya kuombaji shule ya uhariri wa video](/sns-affiliate-loop/sw/2026/12/09/iteration-069-video-school-checklist/), mpangilio wa kujifunza, [mpangilio wa kujifunza wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-140-home-office-learning-plan/) pia vinaweza kusaidia. Kuandika kwenye karatasi, [uthibitisho kabla ya kuingiza bukya ya sketsi](/sns-affiliate-loop/sw/2026/12/12/sketchbook-checklist/) kwa uzito wa karatasi kuchagua awali kuandika kwa urahisi. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

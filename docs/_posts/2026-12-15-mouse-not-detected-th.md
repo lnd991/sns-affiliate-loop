@@ -7,7 +7,10 @@ translation_key: mouse-not-detected
 lang: th
 permalink: /th/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svg
+image: /assets/img/post-56021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อเมาส์ไม่ตอบสนอง สาเหตุไม่จำเป็นต้องอยู่ที่ตัวเมาส์เสมอไป มักหยุดค้างที่การจ่ายไฟ พอร์ต USB ฮับ แบตเตอรี่ การจับคู่ หรือไดรเวอร์ตัวใดตัวหนึ่ง ที่นี่จัดลำดับการตรวจจากสิ่งที่ภาระน้อย โดยอ้างอิงข้อมูลสนับสนุนของ Microsoft ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

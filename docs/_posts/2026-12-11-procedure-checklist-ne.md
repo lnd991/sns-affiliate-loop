@@ -7,7 +7,10 @@ translation_key: procedure-checklist
 lang: ne
 permalink: /ne/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-411.svg
+image: /assets/img/post-411.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 उही काम बारम्बार दोहोर्‍याउने हो भने, कार्यविधि पुस्तिकामा राख्दा जिम्मेवारी बदलिए पनि उही नतिजा पुनरुत्पादन गर्न सजिलो हुन्छ। लेख्न सुरु गर्नुअघि, कुन कामसम्म एउटा क्रमका रूपमा लेख्ने हो, कहाँ जाँच्ने अवसर राख्ने हो भनेर निर्धारण गरेर राख्दा, पछि सुधार गर्ने झन्झट घट्छ। दैनिक रेकर्ड व्यवस्थित गर्ने कुराका लागि दैनिक रिपोर्ट लेख्नुअघिको जाँच, जनाउने क्रम बनाउने कुराका लागि [प्रतिवेदन लेख्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/report-checklist/) पनि सहयोगी हुन्छ।

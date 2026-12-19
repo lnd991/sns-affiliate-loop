@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 描繪圖形時，能否筆直畫出直角或平行線，取決於工具的對齊方式。三角板的易用性會因刻度是否易讀、兩片組合時角度是否吻合而不同。測量直線的工具可參考尺的選購前確認，測量角度的工具可參考量角器的選購前確認。

@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: fa
 permalink: /fa/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-409.svg
+image: /assets/img/post-409.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 وقتی کار یک هفته را مرور می‌کنید، مشخص می‌شود هفته بعد چه کاری را در اولویت قرار دهید. در گزارش هفتگی، اینکه نحوه جمع‌آوری اعداد مشخص باشد، مدت زمان نوشتن را تغییر می‌دهد. برای ثبت روزانه، «بررسی پیش از تهیه گزارش روزانه» و برای اشتراک‌گذاری ثبت‌های جمع‌بندی‌شده، «بررسی پیش از تهیه گزارش» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

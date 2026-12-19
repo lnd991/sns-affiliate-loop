@@ -7,7 +7,10 @@ translation_key: fountain-pen-ink-checklist
 lang: tl
 permalink: /tl/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-389.svg
+image: /assets/img/post-389.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag pipili ng tinta para sa fountain pen, mapapanatag kung titingnan muna ang saklaw ng tinta na gagamitin at kung paano ito pupunuin mula sa bote. Itakda din nang sabay ang mga hakbang sa paghugas ng nib at ang paraan ng pag-iimbak. Para sa konsepto ng refill, makatutulong ang mga kailangang tingnan bago bumili ng ballpoint refill, at para sa paraan ng pagpuno ng tinta, ang mga kailangang tingnan bago bumili ng seal ink.

@@ -7,7 +7,10 @@ translation_key: iteration-067-home-desk-checklist
 lang: ne
 permalink: /ne/2026/12/09/home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कम्पनीको कार्यालय भन्दा फरक, घरको डेस्क वातावरण आफैले मिलाउन सकिन्छ। तर जाँचिदिने मान्छे कोही हुँदैन। जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालयको "सूचना उपकरणको काममा श्रम स्वास्थ्य व्यवस्थापनका लागि दिशानिर्देश" ले कम्प्युटर कामको वातावरण र काम गर्ने तरिका मिलाउने सोच देखाउँछ। कुर्सी वा डेस्क फेर्नुअघि, भएको वातावरणलाई 6 बुँदाबाट जाँच्नुहोस्।

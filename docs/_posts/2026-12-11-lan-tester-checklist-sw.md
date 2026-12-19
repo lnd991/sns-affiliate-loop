@@ -7,7 +7,10 @@ translation_key: lan-tester-checklist
 lang: sw
 permalink: /sw/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-257.svg
+image: /assets/img/post-257.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ukikagua muunganisho wa kebo ya LAN, kunaweza kuzingatiwa kuanza kutumia kipima cha LAN. Kabla ya kuchagua, ni muhimu kukagua wigo wa kebo za kukagua na njia ya kuunganisha. Kuhusu maandalizi ya kebo, [ukaguzi kabla ya kuanza kutumia kebo ya LAN](/sns-affiliate-loop/sw/2026/12/11/lan-cable-checklist/) na kuhusu kupanga eneo la muunganisho, ukaguzi kabla ya kuanza kutumia hubi ya kubadilisha pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

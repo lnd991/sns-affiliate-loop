@@ -7,7 +7,10 @@ translation_key: external-ssd-checklist
 lang: sw
 permalink: /sw/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-197.svg
+image: /assets/img/post-197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Data za kazi zinapokuwa zinahitaji mahali pa kuhifadhi, SSD ya nje inaweza kuingizwa. Kabla ya kuchagua, kichwa cha uunganisho na data zinazohifadhiwa kuhubiriwe. Hatua za beti, [beti na uokoaji wa PC](/sns-affiliate-loop/sw/2026/12/09/iteration-081-home-office-backup/), mahali pa kuhifadhi mtandao, [uthibitisho kabla ya kuingiza NAS ya nyumbani](/sns-affiliate-loop/sw/2026/12/11/home-nas-backup-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

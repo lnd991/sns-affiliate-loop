@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 lang: tr
 permalink: /tr/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54006.svg
+image: /assets/img/post-54006.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kulaklıkla dinlediğinizi sanırken monitörün hoparlöründen ses geldiği veya toplantı sırasında çıkışın değiştiği olabilir. Çoğu durumda arıza değil, varsayılan çıkış cihazının değişmiş olması ya da uygulama tarafında başka bir cihazın seçilmiş olması söz konusudur. Sırayla kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

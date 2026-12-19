@@ -7,7 +7,10 @@ translation_key: projector-cleaning
 lang: ko
 permalink: /ko/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svg
+image: /assets/img/post-52208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 프로젝터는 렌즈나 흡기구에 먼지가 붙으면 영상이 흐려지거나 본체에 열이 갇히기 쉬워집니다. 한편 렌즈는 섬세해서, 닦는 방법을 잘못하면 상처가 납니다. 제조사의 안내에서도 쓸 것과 피할 것이 기종마다 제시되어 있습니다. 착각으로 청소하기 전에 설명서의 절차를 확인해 두세요. 둘 곳이나 연결의 확인은 프로젝터의 도입 전 확인 글에 정리했습니다.

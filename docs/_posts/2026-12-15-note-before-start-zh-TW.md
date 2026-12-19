@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52118.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 想要記筆記，卻在最初幾分鐘就卡住。煩惱該寫什麼、為工具選擇猶豫、寫了卻一次也沒有重讀。這些卡關，與其說要靠開始寫之後的努力，不如靠事先減少要決定的事項就能避免。這裡整理開始學習用筆記前想先確認的項目。本繁體中文版不包含日文版的聯盟行銷連結。

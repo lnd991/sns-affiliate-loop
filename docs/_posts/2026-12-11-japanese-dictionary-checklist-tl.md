@@ -7,7 +7,10 @@ translation_key: japanese-dictionary-checklist
 lang: tl
 permalink: /tl/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-431.svg
+image: /assets/img/post-431.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag nakasalubong ang kanji na hindi mabasa o salitang malabo ang kahulugan, maisasagawa ang paghahanap sa Japanese dictionary habang dinadadaliran ng daliri ang pahina. Kung isusulat muna ang mga salitang nais hanapin at pagpapasyahan kung alin sa ayos ng gojūon (limampung tunog) o sa radikal ng kanji ang gagamiting paghahanapan, hindi na malilito sa pagpili. Para sa katulad na gamit sa sariling mesa, makatutulong ang mga kailangang tingnan bago bumili ng electronic dictionary, at para sa paglagay ng mga gabay sa paghahanap ng mga salita, ang mga kailangang tingnan bago bumili ng index tab.

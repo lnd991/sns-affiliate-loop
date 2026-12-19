@@ -7,7 +7,10 @@ translation_key: iteration-079-home-office-pc-maintenance
 lang: tl
 permalink: /tl/2026/12/09/home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-079.svg
+image: /assets/img/post-079.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gumagamit ng PC para sa trabaho sa bahay, mahalaga ang pag-update ng OS at software bilang kontra-hakbang sa seguridad. Lalo na pagkatapos ng pagtatapos ng supporta sa Windows 10, kinakailangan ang paglipat sa Windows 11 at ang pagkumpirma ng update. Batay sa kalagayan ng supporta at patakarang pag-update ng Microsoft, iniaayos dito ang mga hakbang sa pag-update ng PC sa work-from-home.

@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: tl
 permalink: /tl/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag hindi maayos ang takbo ng mikropono, tila mabilis na solusyon ang "i-initialize ang mga setting". Ngunit ang initialization ay hindi operasyon ng pagbabalik, kundi operasyon ng pagpapalit sa default na halaga. Magbabago ang input device, volume, pahintulot bawat app, at pati ang sound enhancement, at maaari ring mawala lamang ang setting nang hindi gumagaling. Iniaayos mula sa opisyal na support ng Microsoft at Google ang mga kumpirmahing gustong tapusin bago ang initialization.

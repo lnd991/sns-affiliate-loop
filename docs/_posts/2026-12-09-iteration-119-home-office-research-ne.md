@@ -7,7 +7,10 @@ translation_key: iteration-119-home-office-research
 lang: ne
 permalink: /ne/2026/12/09/home-office-research/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-119.svg
+image: /assets/img/post-119.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घरबाट काम गर्दा वा साइड जब सुरु गर्दा, सूचना सङ्कलन र बजार अनुसन्धान सफलताको कुञ्जी हुन्छ। घरबाट सुरु गर्ने साइड जबलाई सहयोगी बनाउने अनुसन्धान तरिका र, सूचना उपयोग गरेर निर्णय गर्ने प्रक्रिया सुझाव गरिएको छ।

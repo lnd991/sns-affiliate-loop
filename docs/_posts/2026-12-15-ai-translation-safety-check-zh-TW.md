@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52174.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯只要貼上原文就能快速翻譯，但若不確認「輸入了什麼」「產出了什麼」「以什麼為依據留存」就使用，可能導致資訊外洩或誤譯造成的事故。本文按貼上前、翻譯後、共享前的順序，整理安全上的確認。本繁體中文版不包含日文版的聯盟行銷連結。

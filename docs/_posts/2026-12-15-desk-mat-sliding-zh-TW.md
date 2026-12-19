@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/desk-mat-sliding/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54015.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌墊滑動的原因，很多時候不只是墊子本身，而是桌板表面、背面狀態、墊上物品移動方式的疊加。加防滑之前，先確認在哪裡滑。依桌板、背面、放置物、尺寸的順序重新檢視。本繁體中文版不包含日文版的聯盟行銷連結。

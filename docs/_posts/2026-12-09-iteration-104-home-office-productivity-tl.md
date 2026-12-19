@@ -7,7 +7,10 @@ translation_key: iteration-104-home-office-productivity
 lang: tl
 permalink: /tl/2026/12/09/home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-104.svg
+image: /assets/img/post-104.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa work-from-home, madaling mawalan ng malinaw na paghahati ang simula at katapusan ng oras ng trabaho. Kapag napagpasyahan ang paraan ng pagsisimula at pagtatapos ng gawain, madaling magpalit ng konsentrasyon at nababawasan ang oras ng tuloy-tuloy na pagtatrabaho nang walang direksyon. Iniaayos dito ang mga gawing kayang ipagpatuloy nang walang pilit.

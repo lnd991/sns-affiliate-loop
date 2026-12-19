@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 對於以居家工作、副業獲得收入的自由工作者而言，經費認列與請款程序是守護事業的重要實務。適切的經費認列與順暢的請款流程，可防止稅務上的問題與事業營運上的混亂。本文提案居家工作中經費管理與請款程序的實務。本繁體中文版不包含日文版的聯盟行銷連結。

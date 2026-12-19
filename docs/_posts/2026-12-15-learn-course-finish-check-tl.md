@@ -7,7 +7,10 @@ translation_key: learn-course-finish-check
 lang: tl
 permalink: /tl/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54036.svg
+image: /assets/img/post-54036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang online na kurso ay hindi natatapos sa pagpindot lamang ng play button. Kapag unang hinawakan ang 3 punto — ang kabuuang bilang ng mga unit at oras na kailangan, kundisyon ng pagtatapos, at deadline — hindi madaling maligaw sa gitna. Kumpirmahin sa pagkakasunod ng pagtingin muna ng kabuuang larawan bago magsimula, pagtatala habang nag-aaral, at pagkumpirma ng kundisyon ng pagtatapos sa dulo.

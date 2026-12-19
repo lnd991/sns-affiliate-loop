@@ -7,7 +7,10 @@ translation_key: learn-course-finish-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54036.svg
+image: /assets/img/post-54036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在线课程不是按了播放键就会结束的。事先把握整体的单元数与所需时间、结业条件、期限这三点，中途就不容易迷失。按开始前看整体、听课时记录、最后确认结业条件的顺序进行确认。本简体中文版不包含日文版的联盟营销链接。

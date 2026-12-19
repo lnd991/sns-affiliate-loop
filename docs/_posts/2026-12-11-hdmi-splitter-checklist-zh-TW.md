@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想增加輸出畫面的裝置時，可能會考慮使用 HDMI 分配器。選購前，先確認要連接的裝置與輸出端數量很重要。線材的準備可參考[HDMI 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)，裝置的切換方式可參考 KVM 切換器的選購前確認。

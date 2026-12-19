@@ -7,7 +7,10 @@ translation_key: repeater-outage-check
 lang: tl
 permalink: /tl/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svg
+image: /assets/img/post-52223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag naging hindi maganda ang kondisyon ng repeater na inilagay para palawigin ang Wi-Fi sa buong bahay, naiisip na paghihinalaan ang parent unit at ang linya. Ngunit ang repeater ay isang hop lamang na naipit sa "pagitan ng parent unit at terminal". Ang paghihiwalay ng dahilan ay lumalapit kapag isinulong sa pagkakasunod ng kung nakakonekta ba sa repeater, natatanggap ba ang signal mula sa parent unit, o sa panig ng linya.

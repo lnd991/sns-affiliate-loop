@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54006.svg
+image: /assets/img/post-54006.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 明明想用耳麦听，声音却从显示器的扬声器里出来，或者开会中途被切换——这种情况时有发生。多数情况下并不是故障，而是默认输出设备变了，或者应用程序一侧选择了别的设备。按顺序确认。本简体中文版不包含日文版的联盟营销链接。

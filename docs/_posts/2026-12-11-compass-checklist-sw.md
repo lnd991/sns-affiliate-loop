@@ -7,7 +7,10 @@ translation_key: compass-checklist
 lang: sw
 permalink: /sw/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-318.svg
+image: /assets/img/post-318.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Mduara unapokuwa unachorwa, kampasi inaweza kuingizwa. Kabla ya kuchagua, mduara wa kuchora na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza mistari, uthibitisho kabla ya kuingiza kalamu ya sharubu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

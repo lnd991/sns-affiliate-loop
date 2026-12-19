@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 報價單是用一張文件傳達各品項明細與金額、收件對象以及有效期限的書類。先決定書寫項目，可以減少明細遺漏與忘記填寫期限的情況。有效期限要先決定是以發行日起算的天數書寫，還是直接寫期限日期。金額的表達方式可參考請款單與發票制度，收到文件的整理可參考收據文件夾的選購前確認。

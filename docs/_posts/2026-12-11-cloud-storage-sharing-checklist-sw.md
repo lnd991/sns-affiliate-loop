@@ -7,7 +7,10 @@ translation_key: cloud-storage-sharing-checklist
 lang: sw
 permalink: /sw/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-154.svg
+image: /assets/img/post-154.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kazi nyumbani faili zinaposhirikiwa, ushirikiano wa cloidi stoeji, eneo la ushirikiano na uruhusu huhubiriwa ili kuepuka ushirikiano usio na haja au uchapishaji mbaya. Hapa, vipengele vya uthibitisho kabla ya matumizi na hatua za utendaji zimeandikwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

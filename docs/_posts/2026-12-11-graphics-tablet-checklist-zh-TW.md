@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在繪圖或文字輸入作業中使用繪圖板時，先確認對應的裝置與連接方式很重要。在依使用裝置選購前，也請一併確認平板電腦的選購前確認與觸控筆的選購前確認。

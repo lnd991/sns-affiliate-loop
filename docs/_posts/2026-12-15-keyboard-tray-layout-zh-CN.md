@@ -7,7 +7,10 @@ translation_key: keyboard-tray-layout
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/keyboard-tray-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52214.svg
+image: /assets/img/post-52214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 直接把键盘放在桌面上时，可能出现肩膀抬高、手腕后仰、鼠标太远之类的不适感。键盘托盘是应对这些情况的调整手段之一，但并不是装上就能解决，高度或宽度不合适反而会出现别的勉强之处。这里以OSHA（美国职业安全卫生署）的计算机工作站资料为基础，整理按高度、角度、宽度、干涉、脚下的顺序确认的步骤。本简体中文版不包含日文版的联盟营销链接。

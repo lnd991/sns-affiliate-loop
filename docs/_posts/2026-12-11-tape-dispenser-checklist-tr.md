@@ -7,7 +7,10 @@ translation_key: tape-dispenser-checklist
 lang: tr
 permalink: /tr/2026/12/11/tape-dispenser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-289.svg
+image: /assets/img/post-289.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Bantı günlük olarak kullanıyorsanız bant kesici kullanımı düşünülebilir. Seçmeden önce kullanılacak bantın kapsamını ve yerleştirme yerini kontrol etmek önemlidir. Belgeleri toplama aracı için binder hazırlama öncesi kontrol listesine, not yapıştırma aracı için yapışkanlı not hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

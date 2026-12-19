@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 當資料輸入的工作增加時，可能會考慮委託外部處理。委託之前，先確定目標作業的範圍、輸入格式與確認方式很重要。一般委外的進行方式可參考將工作委外時的確認步驟，資料整理可參考在家工作的資料管理。

@@ -7,7 +7,10 @@ translation_key: sd-card-reader-checklist
 lang: th
 permalink: /th/2026/12/11/sd-card-reader-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-241.svg
+image: /assets/img/post-241.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อนำรูปภาพหรือข้อมูลใน SD การ์ดเข้าสู่อุปกรณ์ อาจพิจารณาใช้ตัวอ่าน SD การ์ด ก่อนเลือก สิ่งสำคัญคือตรวจสอบชนิดการ์ดที่จะอ่านและวิธีเชื่อมต่อไว้ล่วงหน้า สำหรับการเตรียมปลายทางจัดเก็บ ดูบทความการตรวจสอบก่อนซื้อ SSD ต่อพ่วง และการตรวจอุปกรณ์ที่จะเชื่อมต่อ ดูบทความการตรวจสอบก่อนซื้อแท็บเล็ตด้วย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

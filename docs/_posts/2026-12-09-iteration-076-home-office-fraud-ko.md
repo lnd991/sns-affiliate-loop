@@ -7,7 +7,10 @@ translation_key: iteration-076-home-office-fraud
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-076-home-office-fraud/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-076.svg"
+image: "/assets/img/post-076.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택에서 일하는 경우 가정 내의 단말과 통신으로 업무용의 정보를 다룹니다. 이 때문에 메일이나 웹사이트를 가장한 피싱 사기의 수법에 대한 대책을 강구하는 것이 중요합니다. 일본 총무성이 공표하는 「국민을 위한 사이버보안 사이트」에는 피싱 사기나 표적형 공격에 대한 대책이 제시되어 있습니다.

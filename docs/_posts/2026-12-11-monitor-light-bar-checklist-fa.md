@@ -7,7 +7,10 @@ translation_key: monitor-light-bar-checklist
 lang: fa
 permalink: /fa/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-187.svg
+image: /assets/img/post-187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که نوار نورانی بالای مانیتور نصب می‌کنید، مهم است موقعیت نصب و تنظیم روشنایی را بررسی کنید. پیش از نصب، ترکیب با مانیتور و روش تأمین برق را بررسی می‌کنید. چیدمان کلی نور را نورپردازی دورکاری و محیط زیر پا را بررسی پیش از راه‌اندازی زیرپایی (Footrest) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

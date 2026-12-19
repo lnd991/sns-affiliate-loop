@@ -7,7 +7,10 @@ translation_key: iteration-149-device-headset-mic-not-used
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/iteration-149-device-headset-mic-not-used/
-image: /assets/img/post-51005.svg
+image: /assets/img/post-51005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Dù đã đeo tai nghe nhưng giọng nói không đến được, nguyên nhân không nhất thiết là hỏng thiết bị. Thường rơi vào một trong các trường hợp: đang chọn micro khác, quyền chưa được phép, tắt tiếng còn sót lại. Hãy kiểm tra theo thứ tự ít gánh nặng hơn.

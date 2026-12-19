@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 移动电源的更换，比起使用年数，用本体的状态和充电的变化判断。日本经济产业省呼吁，蓄电池因强冲击或高温损伤时有时会导致发热・起火，充电中或使用中感到异常的热时，马上关机中止充电。这里从马上该更换的征兆开始依次确认。本简体中文版不包含日文版的联盟营销链接。

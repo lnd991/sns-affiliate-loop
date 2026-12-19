@@ -7,7 +7,10 @@ translation_key: iteration-099-home-office-blue-light
 lang: ko
 permalink: /ko/2026/12/09/iteration-099-home-office-blue-light/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-099.svg"
+image: "/assets/img/post-099.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서는 화면을 보는 시간이 길어져 눈의 피로나 건조함을 느끼기 쉽습니다. 블루라이트 컷 안경은 선택지의 하나지만, 화면과의 거리나 휴식을 취하는 방식 쪽이 영향이 큰 경우도 있습니다. 여기서는 무리 없이 계속할 수 있는 방법을 정리합니다.

@@ -7,7 +7,10 @@ translation_key: note-before-start
 lang: ko
 permalink: /ko/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52118.svg
+image: /assets/img/post-52118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 노트를 잡으려다 처음 몇 분에 손이 멈춥니다. 무엇을 써야 할지 망설여진다, 도구 고르기로 고민한다, 써 놓고도 한 번도 다시 보지 않는다. 이런 걸림은 쓰기 시작한 뒤가 아니라 시작하기 전의 결정을 줄여 둠으로써 막을 수 있습니다. 여기서는 학습을 위한 노트를 시작하기 전에 확인해 두고 싶은 항목을 정리합니다.

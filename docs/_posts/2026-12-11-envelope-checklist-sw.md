@@ -7,7 +7,10 @@ translation_key: envelope-checklist
 lang: sw
 permalink: /sw/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-366.svg
+image: /assets/img/post-366.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Barua pepe zinapochaguliwa, kuamua kama nyaraka zinazotumwa zinaweza kuingia vizuri kabla ya kufunga kunapunguza uingiziajiri baada ya kufunga. Aina na idadi ya nyaraka zinazotumwa zimeandikwa, zisizokunuliwa au zilizokunuliwa imekubaliwa kabla ya kulinganisha vipimo vya barua pepe. Njia ya kugawanya nyaraka, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/), uhifadhi wa nyaraka zilizoimara, [uthibitisho kabla ya kuingiza keshi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/document-case-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

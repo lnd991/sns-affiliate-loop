@@ -7,7 +7,10 @@ translation_key: tape-dispenser-checklist
 lang: ne
 permalink: /ne/2026/12/11/tape-dispenser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-289.svg
+image: /assets/img/post-289.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 टेप दैनिक प्रयोग हुने अवस्थामा टेप कटर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि प्रयोग गर्ने टेपको दायरा र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। कागजात एकैठो पार्ने औजार बाइन्डर किन्नुअघिको जाँच, मेमो टाँस्ने औजार [स्टिकी नोट किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/sticky-notes-checklist/) पनि सहयोगी हुन्छ।

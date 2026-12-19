@@ -7,7 +7,10 @@ translation_key: string-file-checklist
 lang: ko
 permalink: /ko/2026/12/11/string-file-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-349.svg"
+image: "/assets/img/post-349.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 보관용 서류를 여닫지 않고 모아 두고 싶은 때가 있습니다. 끈 묶음식 파일은 묶는 끈의 다루는 방법과 꺼내 넣는 방향이 맞는지에 따라 서류를 덜 상하게 할 수 있을지가 달라집니다. 고정구가 있는 형식은 케이스 파일 도입 전 확인 글에서, 서류를 세밀하게 나누는 방법은 인덱스 도입 전 확인 글에서도 참고할 수 있습니다.

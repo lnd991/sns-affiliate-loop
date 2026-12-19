@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52042.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 坐在椅子上覺得「不知為何容易疲勞」「腰會弓起來」「腳會發麻」時，原因有時不在靠背而在椅座的位置。椅座是身體的基礎，幾公分的偏移會影響整個姿勢。這裡依高度、深度、傾斜、與桌子的關係的順序，整理用現有椅子就能重新檢視的重點。本繁體中文版不包含日文版的聯盟行銷連結。

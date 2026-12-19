@@ -7,7 +7,10 @@ translation_key: trackball-checklist
 lang: ko
 permalink: /ko/2026/12/11/trackball-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-263.svg"
+image: "/assets/img/post-263.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 PC 조작에 트랙볼 도입을 검토하는 경우, 고르기 전에 두는 곳과 연결 방법을 확인해 두는 것이 중요합니다. 관련해서 무선 포인터 도입 전 확인 글과 PC 마이크 도입 전 확인 글도 참고할 수 있습니다. 책상 위 공간과 연결 환경에 맞춰 확인 항목을 순서대로 살핍니다.

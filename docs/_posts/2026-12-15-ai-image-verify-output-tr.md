@@ -7,7 +7,10 @@ translation_key: ai-image-verify-output
 lang: tr
 permalink: /tr/2026/12/15/ai-image-verify-output/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52177.svg
+image: /assets/img/post-52177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ görsel üretimiyle yapılan görseller ilk bakışta düzgün görünse de yazılar bozulmuş, parmak veya nesne sayısı tutmayabilir. Belge veya blogda kullanacaksanız karar "temiz mi" değil "aktarılacak şey doğru görünüyor mu" üzerinden verilmelidir. Burada evden çalışmada veya yan işte üretilen görselleri yayımlama ve teslim öncesinde yukarıdan aşağıya sağlama adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

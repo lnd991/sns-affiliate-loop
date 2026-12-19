@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-392.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 每天使用的滑鼠，是否適合手的大小，會改變疲勞的程度。選購時，若能一併確認點擊聲與連接方式，購買後的使用感受也更容易想像。輸入設備整體的考量可參考在家工作的滑鼠與鍵盤，調整滑動的方法可參考[滑鼠墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mouse-pad-checklist/)。

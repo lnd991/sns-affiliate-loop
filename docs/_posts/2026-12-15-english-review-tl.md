@@ -7,7 +7,10 @@ translation_key: english-review
 lang: tl
 permalink: /tl/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52133.svg
+image: /assets/img/post-52133.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang pagsusuri muli ng pag-aaral ng Ingles ay hindi ang layunin na punuin nang maganda ang note. Ito ay para itala ang nagawa, makilala ang dahilan ng hindi pagkakagawa, at pasyahin ang isang bagay na susubukan sa susunod na linggo. Dito, iniaayos ang mga hakbang ng pagsusuri muli na kayang ipagpatuloy sa maikling oras, sa pagkakasunod ng tala, pag-uuri, susunod na kilos, at pagkumpirma ng kasalukuyang posisyon isang beses sa buwan.

@@ -7,7 +7,10 @@ translation_key: displayport-cable-checklist
 lang: tl
 permalink: /tl/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-428.svg
+image: /assets/img/post-428.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nag-uugnay ng monitor at PC, nakasalalay sa pagkatugma ng hugis ng terminal kung magpapakita ang larawan. Sa DisplayPort cable, magiging panatag kung tiyakin muna kung angkop sa lugar ng pag-install ang hugis ng terminal at ang haba ng cable. Para sa cable ng ibang uri ng terminal, makatutulong ang mga kailangang tingnan bago gumamit ng HDMI cable, at para sa lumang monitor, ang mga kailangang tingnan bago gumamit ng VGA cable.

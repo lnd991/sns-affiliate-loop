@@ -7,7 +7,10 @@ translation_key: iteration-117-home-office-focus
 lang: tl
 permalink: /tl/2026/12/09/home-office-focus/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-117.svg
+image: /assets/img/post-117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa paglipat sa work-from-home, nawala ang pagpigil sa focus na dulot ng pisikal na kapaligiran na gaya noong nasa opisyo pa. Ngunit kapalit nito, mas nagiging mahalaga ang sariling kontrol sa focus. Iniaalok dito ang pagbuo ng kapaligiran at mga gawi upang mapataas ang focus at maiwasan ang multitasking.

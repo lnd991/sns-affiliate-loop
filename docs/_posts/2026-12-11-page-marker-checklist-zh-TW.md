@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 頁面標記是薄薄夾在書本或資料目標頁面做記號的工具。開始使用前，先決定要夾在哪些頁面、不用時如何保存，就比較不容易迷惘。同樣用來為紙張做記號的工具，也可在書籤的選購前確認與便利貼的選購前確認中確認。

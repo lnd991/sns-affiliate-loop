@@ -7,7 +7,10 @@ translation_key: ai-translation-safety-check
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52174.svg
+image: /assets/img/post-52174.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवाद, मूल पाठ टाँस्ने बित्तिकै छिटो अनुवाद गर्छ, तर «के हालियो» «के निस्कियो» «केबाट आधार राखियो» पुष्टि नगरी प्रयोग गर्दा, सूचना-चुहावट वा गलत अनुवादबाट हुने दुर्घटनासम्म जोडिन्छ। यहाँ, टाँस्नुअघि·अनुवादपछि·साझा गर्नुअघि क्रममा, सुरक्षाका लागि जाँच सङ्गठित गरिएको छ।

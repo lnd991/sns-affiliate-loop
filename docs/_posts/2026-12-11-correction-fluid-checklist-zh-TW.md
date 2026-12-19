@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 塗掉寫錯的字時，修正液也適合細小範圍。先決定塗抹方式與乾燥方式，重新書寫時就較不易暈開。以膠帶修正的方法可參考[修正帶的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/correction-tape-checklist/)，書寫工具可參考原子筆的購買前確認。

@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 合同的数字化混杂着电子合同、纸质合同的扫描、收到的数据的保存这些各自不同的作业。必要的确认不同，这里面向在居家办公和副业中处理合同的人，整理到接收之后的整理为止。本简体中文版不包含日文版的联盟营销链接。

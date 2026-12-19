@@ -7,7 +7,10 @@ translation_key: iteration-086-home-office-monitor-arm
 lang: th
 permalink: /th/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-086.svg
+image: /assets/img/post-086.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 การทำงานเป็นเวลานานในงานที่บ้านทำให้เกิดภาระทางสายตาและท่าทางที่ผิดไปจากธรรมชาติได้ง่าย จนเป็นสาเหตุทำให้ประสิทธิภาพการทำงานลดลง การติดตั้งแขนจับจอภาพและการตั้งค่าเออร์โกโนมิกส์รอบโต๊ะ ช่วยปรับความสูงของสายตาให้เหมาะสมและลดภาระของไหล่และคอ ที่นี่สรุปประเด็นการจัดสภาพแวดล้อมเพื่อเพิ่มประสิทธิภาพการทำงาน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

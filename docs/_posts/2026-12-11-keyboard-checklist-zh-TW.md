@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 若要長時間輸入文字，按鍵排列是否合手會改變疲勞程度。鍵盤先決定排列與按鍵間距，會比較容易挑選。無線鍵盤的選法可參考無線鍵盤的導入前確認，手腕的支撐可參考桌面墊與腕托。

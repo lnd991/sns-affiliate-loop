@@ -7,7 +7,10 @@ translation_key: monitor-stand-layout
 lang: vi
 permalink: /vi/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52213.svg
+image: /assets/img/post-52213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Đế màn hình trông như công cụ nâng màn hình thêm một bậc, nhưng chỉ vài cm lệch cũng thay đổi góc cổ và khoảng cách với mắt. Trước khi thay mới, xác nhận vị trí đặt theo thứ tự "ngồi, đặt, chiều cao, khoảng cách, độ ổn định".

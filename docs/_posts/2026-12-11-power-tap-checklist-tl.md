@@ -7,7 +7,10 @@ translation_key: power-tap-checklist
 lang: tl
 permalink: /tl/2026/12/11/power-tap-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-243.svg
+image: /assets/img/post-243.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag gagamit ng power strip sa paligid ng desk, mahalagang tiyakin muna ang mga kagamitang isasaksak at ang lugar ng paglalagay bago pumili. Mas madaling pumili kung iniaayos muna ang uri at bilang ng mga kagamitang isasaksak at ang espasyo sa lugar na paglalagyan. Para sa kabuuang pag-iisip sa mga kable, makatutulong ang power at mga saksakan para sa work-from-home, at para sa iba pang bahagi ng power, ang mga kailangang tingnan bago bumili ng portable power supply.

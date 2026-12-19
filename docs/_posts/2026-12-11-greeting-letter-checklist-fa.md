@@ -7,7 +7,10 @@ translation_key: greeting-letter-checklist
 lang: fa
 permalink: /fa/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-413.svg
+image: /assets/img/post-413.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 نامه احوال‌پرسی سندی است که عبارات فصلی و احترام به طرف مقابل را در متنی کوتاه یکجا کرده و ارسال می‌کند. پیش از شروع نوشتن، اگر تصمیم بگیرید چه می‌نویسید و کِی ارسال می‌کنید، متن و زمان با یکدیگر هماهنگ می‌شوند. چیدمان متن را بررسی پیش از راه‌اندازی نامه تشکر و عناصر راهنما را بررسی پیش از راه‌اندازی نامه اطلاع‌رسانی نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

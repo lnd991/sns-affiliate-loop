@@ -7,7 +7,10 @@ translation_key: desk-drawer-labeling
 lang: hi
 permalink: /hi/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55008.svg
+image: /assets/img/post-55008.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 दराज़ खोलने के हर बार सामग्री खोज रहे हों, तो लेबल लगाना चाहने लगते हैं। लेकिन, सामग्री उलझी रहने पर केवल लेबल लगाने से, 'छोटी चीज़ें', 'अन्य' जैसे अस्पष्ट शब्द बढ़कर, अंत में समझ नहीं आने लगता। लगाने से पहले सामग्री निकालकर वर्गीकरण करें, और लेबल के शब्द तय करने के बाद लगाने का क्रम महत्वपूर्ण है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

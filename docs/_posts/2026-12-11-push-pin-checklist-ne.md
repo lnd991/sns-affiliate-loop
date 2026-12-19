@@ -7,7 +7,10 @@ translation_key: push-pin-checklist
 lang: ne
 permalink: /ne/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-309.svg
+image: /assets/img/post-309.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागज वा कार्ड पिन गर्नुपर्ने अवस्थामा, पुस पिन प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि पिन गर्ने सामग्री र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। सम्बन्धित जाँचका लागि डेस्कको ह्वाइटबोर्ड प्रयोग गर्नुअघिको जाँच वा स्टिकी नोट प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

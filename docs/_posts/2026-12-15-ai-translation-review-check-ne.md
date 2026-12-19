@@ -7,7 +7,10 @@ translation_key: ai-translation-review-check
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-review-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52032.svg
+image: /assets/img/post-52032.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवाद, तल्लो-अनुवाद (नीचो याकू) छिटो बनाउन मिल्छ, तर सम्झौता-कागज वा सूचना-पाठमा, शब्दावलीको फरक वा कर्ताको गलत जोडाइ जस्ताको तस्तै बाँकी रहन्छ। सहजताबाट मात्र निर्णय नगरी, मूल पाठसँग नजिकै राखी, अर्थ उल्टिएको छैन कि, शब्दावली एकरूप छ कि जाँच्नुहोस्। छोटो वाक्यमा बाँडेर तुलना गर्दा, गल्ती भेट्न सजिलो हुन्छ।

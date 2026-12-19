@@ -7,7 +7,10 @@ translation_key: iteration-144-web-meeting-audio-check
 lang: ne
 permalink: /ne/2026/12/11/web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-144.svg
+image: /assets/img/post-144.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 वेब बैठकमा "सुन्न गाह्रो" भन्ने महसुस हुँदा कारण आफ्नै आवाज वातावरणमा हुन सक्छ, वा सामुको पक्ष वा लाइनमा हुन सक्छ। यन्त्र अन्धाधुन्ध फेर्नुअघि कारणलाई 4 मा बाँडेर क्रमशः जाँच्दा मिलाउनुपर्ने ठाउँ देखिन्छ। यहाँ बैठकअघि र बैठकै बेला गर्न मिल्ने कारण छुट्याउने क्रम व्यवस्थित गरिएको छ।

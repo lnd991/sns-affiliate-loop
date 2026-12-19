@@ -7,7 +7,10 @@ translation_key: wireless-charger-checklist
 lang: tl
 permalink: /tl/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-193.svg
+image: /assets/img/post-193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag naghahanda ng kapaligiran kung saan sapat nang ilapat ang smartphone upang mag-charge, mahalaga ang pagkumpirma sa mga katugmang kagamitan at sa lugar ng paglalagay. Bago ito gamitin, kumpirmahin muna ang mga kagamitang tsachargehan at ang paraan ng pagkuha ng kuryente. Para sa charging gamit ang cable, makatutulong ang pagsusuri bago gumamit ng USB-C charger, at para sa charging habang nasa labas, ang pagsusuri bago gumamit ng power bank.

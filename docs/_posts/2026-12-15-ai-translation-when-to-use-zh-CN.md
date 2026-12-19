@@ -7,7 +7,10 @@ translation_key: ai-translation-when-to-use
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52184.svg
+image: /assets/img/post-52184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI翻译作为“先翻出来再说”的工具很方便，但用途不同，要求的准确性差别很大。如果只是读海外的文章，一定程度的不自然并不构成问题。另一方面，在发给客户的邮件、合同书、公开的说明文中，一个错位就会直接成为事故。这里把翻译目的分为“阅读、传达、留存”3类，整理交给AI的范围和由人确认的范围。本简体中文版不包含日文版的联盟营销链接。

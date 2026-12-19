@@ -7,7 +7,10 @@ translation_key: book-light-checklist
 lang: fa
 permalink: /fa/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-227.svg
+image: /assets/img/post-227.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 چراغ خواندن راه‌اندازی در نظر بگیرید، انتخاب قبل، محل نصب و تنظیم روشنی را تأیید کنید. محل قرار کتاب با هم‌خوانی، تأیید قبل از راه‌اندازی استند کتاب هم کنید. تفکر نورپردازی کل میز در نورپردازی میز کار خانگی هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

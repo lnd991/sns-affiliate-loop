@@ -7,7 +7,10 @@ translation_key: whiteboard-marker-checklist
 lang: tl
 permalink: /tl/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-322.svg
+image: /assets/img/post-322.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag dumami ang isusulat sa whiteboard, maaaring isaalang-alang ang paggamit ng marker. Bago pumili, mahalagang kumpirmahin kung ano ang isusulat at kung paano ito buburahin. Para sa paghahanda ng ibabaw ng board, makatutulong ang pagsusuri bago gumamit ng desk whiteboard, at para sa paghawak sa mga isinulat na hindi natatanggal, ang pagsusuri bago gumamit ng oil-based marker.

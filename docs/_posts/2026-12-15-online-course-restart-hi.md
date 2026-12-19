@@ -7,7 +7,10 @@ translation_key: online-course-restart
 lang: hi
 permalink: /hi/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52121.svg
+image: /assets/img/post-52121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ऑनलाइन कोर्स, काम और घरेलू काम के बीच देख रहे हों, तो कुछ सप्ताह में खुलना बंद हो सकता है। जोश से पहले से दोबारा नहीं, कहाँ रुका पता करें, और पुनरारंभ हो सकने वाली मात्रा में फिर काटें — यही शॉर्टकट है। रुकावट के बाद पुनरारंभ तक की प्रक्रिया व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

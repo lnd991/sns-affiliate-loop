@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 想整理桌面工作區時，可能會考慮購入桌墊。鋪設前，先確認桌面大小、桌墊尺寸與厚度很重要。桌面周圍的整理可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，重新檢視擺放方式可參考筆記型電腦支架的選購前確認。

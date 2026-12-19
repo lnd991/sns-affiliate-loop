@@ -7,7 +7,10 @@ translation_key: tack-index-checklist
 lang: tr
 permalink: /tr/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-335.svg
+image: /assets/img/post-335.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kalın belgeleri çevirirken hangi bölümün nerede olduğu bilinirse arama süresi kısalır. Yapışkanlı indeks sekmelerinde, ekleme sırası ile yüksekliğin düzenli olması çevirme kolaylığını değiştirir. Belgeleri ayırma yöntemi için indeks hazırlama öncesi kontrol listesine, bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: wireless-pointer-checklist
 lang: ne
 permalink: /ne/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-236.svg
+image: /assets/img/post-236.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 काम गरिरहेका बेला पोइन्टरको जडान टुट्दा वा चार्ज सकिँदा काम रोकिन सजिलो हुन्छ। छान्नुअघि जडान गर्ने तरिका र चार्ज लिने तरिका जाँचेर राख्नु जरुरी छ। वेब मिटिङ वरपरको जाँचका लागि वेब मिटिङको आवाज जाँचसम्बन्धी लेख, क्यामेराको सेटिङका लागि घरबाट काम गर्दाको वेबक्यामसम्बन्धी लेख पनि सहयोगी हुन्छ।

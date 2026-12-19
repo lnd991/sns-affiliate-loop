@@ -7,7 +7,10 @@ translation_key: triangle-ruler-checklist
 lang: ko
 permalink: /ko/2026/12/11/triangle-ruler-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-436.svg"
+image: "/assets/img/post-436.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 도형을 그릴 때 직각이나 평행선을 곧게 그을 수 있는지는 도구를 대는 방법으로 결정됩니다. 삼각자는 눈금을 읽을 수 있는지와 2개를 조합했을 때 각도가 맞는지에 따라 쓰기 편함이 달라집니다. 곧게 재는 도구는 자 도입 전 확인 글을, 각도를 재는 도구는 각도기 도입 전 확인 글도 참고할 수 있습니다.

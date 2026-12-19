@@ -7,7 +7,10 @@ translation_key: data-entry-outsourcing-checklist
 lang: sw
 permalink: /sw/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-175.svg
+image: /assets/img/post-175.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kazi za uingizo wa nyaraka zinapoongeza, kuagiza nje kunaweza kuzingatiwa. Kabla ya kuagiza, eneo la kazi, muundo wa uingizo, njia ya uthibitisho zimehubiriwa. Mwelekeo wote wa uagizi, hatua za uthibitisho wakati wa kuagiza kazi, usimamizi wa data, [usimamizi wa data wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-126-home-office-data/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

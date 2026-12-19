@@ -7,7 +7,10 @@ translation_key: desk-light-layout
 lang: am
 permalink: /am/2026/12/15/desk-light-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52045.svg
+image: /assets/img/post-52045.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 የዴስክ መብራት «የሚቀመጥበት ቦታ» ላይ በሚወሰን ነው። ነገር ግን አንድ መብራት ቢሆንም፣ በስክሪን ብርሃን የመንገዳቸት ቦታ፣ በእጅ ጥላ የሚያወርድ ቦታ፣ በዓይን ውስጥ ብርሃን የሚገባ ከፍታ ላይ፣ የሥራ ቀላልነት ይለወጣል። እዚህ ላይ፣ በስክሪን የመንገዳቸት፣ በእጅ ጥላ፣ ከፍታ እና አንግል፣ የክፍል ብርሃን እና ልዩነት በቅደም ተከተል፣ የማቆሚያ እንደገና መመልከት ሥርዓትን እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

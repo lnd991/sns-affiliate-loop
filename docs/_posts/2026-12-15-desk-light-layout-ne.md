@@ -7,7 +7,10 @@ translation_key: desk-light-layout
 lang: ne
 permalink: /ne/2026/12/15/desk-light-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52045.svg
+image: /assets/img/post-52045.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्क लाइट "राख्न मिल्ने ठाउँ"बाटै निर्धारण गर्ने बानी हुन्छ। तर उही लाइट पनि, स्क्रिनमा उज्यालो झल्किने स्थान, हातमुनि छाया पार्ने स्थान, आँखामा उज्यालो पस्ने उचाइमा, काम गर्ने सजिलोपन फरक हुन्छ। यहाँ, स्क्रिनमा झल्किने, हातमुनिको छाया, उचाइ र कोण, कोठाको उज्यालोसँगको फरकको क्रममा, स्थान पुनर्विचार गर्ने क्रम सङ्गठित गरिएको छ।

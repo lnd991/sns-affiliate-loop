@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52076.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 網路突然連不上時，最先想懷疑路由器。但若是線路業者的故障，重新啟動或更換路由器都不會改變。相反，若原因是路由器，等故障資訊也不會復原。先把「線路側還是裝置側」分開確認。本繁體中文版不包含日文版的聯盟行銷連結。

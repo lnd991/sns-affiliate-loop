@@ -7,7 +7,10 @@ translation_key: floor-cushion-checklist
 lang: ha
 permalink: /ha/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-446.svg
+image: /assets/img/post-446.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 A aikin zama mai tsayi, tsayin wurin zama idan ya bambanta kaɗan, ji a ƙugu da gwiwa ya canza. Idan ka ƙara matsin bene guda, wurin zama ya yi tsayi, don haka ana son ka duba haɗin tsayin da tebur farko. Idan za ka daidaita ƙasa, duba abubuwan da za a duba kafin ɗaukar ƙafar hutawa a matsayin rubutu kawai, kuma tallafin hannu, duba matsin tebur da hutuwar wando a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

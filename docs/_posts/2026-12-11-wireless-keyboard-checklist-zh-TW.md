@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 不想整理鍵盤線材時，可能會考慮無線鍵盤。選購前，先確認連線方式與擺放位置很重要。擺放方式的調整可參考鍵盤托盤的選購前確認，鍵盤的保護可參考鍵盤保護膜的選購前確認。

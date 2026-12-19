@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: th
 permalink: /th/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI บันทึกรายการประชุมป้อนเสียงหรือการถอดเสียงของการประชุมพร้อมกัน แล้วสร้างสาระสำคัญและ ToDo ได้ในเวลาอันสั้น ในขณะเดียวกัน การประชุมก็มีข้อมูลที่ไม่ต้องการให้ภายนอกรู้ด้วย เช่น ชื่อลูกค้า เรื่องสุขภาพ การประเมินบุคลากร แผนที่ยังไม่เผยแพร่ ที่นี่จะจัดระเบียบจุดที่ตรวจในสามขั้น "ก่อนส่ง" "หลังได้ผล" "ก่อนแชร์" ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

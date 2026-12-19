@@ -7,7 +7,10 @@ translation_key: online-shop-setup-checklist
 lang: sw
 permalink: /sw/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-169.svg
+image: /assets/img/post-169.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Biashara pamoja kwa ajili ya kuuza bidhaa, ufunguzi wa duka mtandaoni unahitaji usajili wa bidhaa pekee, malipo, usafirishaji, na utaiyari wa majibu ya maulizo. Kabla ya kufungua, vipengele vya uthibitisho vilivyopangwa kuzuia matatizo baada ya kuanzisha mauzo. Upata wa dominio, [mipangilio ya upata wa dominio ya tovuti ya biashara pamoja](/sns-affiliate-loop/sw/2026/12/11/domain-registration-checklist/), mkataba wa seva, [mipangilio ya uthibitisho kabla ya mkataba wa seva ya kubebea ya biashara pamoja](/sns-affiliate-loop/sw/2026/12/11/rental-server-contract-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

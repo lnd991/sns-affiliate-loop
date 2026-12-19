@@ -7,7 +7,10 @@ translation_key: ai-minutes-when-to-use
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-minutes-when-to-use/
-image: /assets/img/post-52183.svg
+image: /assets/img/post-52183.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nếu dùng AI cho việc tạo bản ghi cuộc họp, có thể soạn thảo trong thời gian ngắn từ ghi chép đến tóm tắt, trích xuất việc phải làm (ToDo). Tuy nhiên, không phải cứ giao mọi cuộc họp cho AI là được. Tùy sự đồng thuận phát ngôn, tính mật của thông tin, độ chính xác yêu cầu cho bản ghi mà có cuộc họp phù hợp và cuộc họp không. Ở đây, chúng tôi sắp xếp trục đánh giá phân biệt cách dùng và cách chia phạm vi giao việc.

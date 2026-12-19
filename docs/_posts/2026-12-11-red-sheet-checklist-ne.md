@@ -7,7 +7,10 @@ translation_key: red-sheet-checklist
 lang: ne
 permalink: /ne/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-370.svg
+image: /assets/img/post-370.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अध्ययन सामग्रीमा, सम्झन चाहेको शब्दांश रातो अक्षरमा लेखी, रातो सिट थापेर लुकाउने गर्न सकिन्छ। प्रयोगमा ल्याउनुअघि, कुन दायरा लुकाउन चाहनुहुन्छ र सिटको आकार आफ्नो अध्ययन सामग्रीसँग मिल्छ कि पुष्टि गरेर राख्दा छान्न सजिलो हुन्छ। अक्षर लुकाउने संरचनाका लागि शब्द कार्ड प्रयोग गर्नुअघिको जाँच, रङ प्रयोग गरेर निशान लगाउने तरिकाका लागि हाइलाइटर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

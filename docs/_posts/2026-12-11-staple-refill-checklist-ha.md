@@ -7,7 +7,10 @@ translation_key: staple-refill-checklist
 lang: ha
 permalink: /ha/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-391.svg
+image: /assets/img/post-391.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Agogon stapler ba zai shiga da kyau ba idan alamar girman da ta dace da jikin na'urar da tsawon ƙafar agogo ba su yi daidai ba. Kafin sake cikawa, idan ka tabbatar da girman ta hanyar akwatin agogon da ya ƙare ko alamar da ke a jikin na'urar, kuma ka tantance wurin da za a ajiye ragowar agogo, ba za ka sha wahala ba a lokacin sake cikawa na gaba. Don tabbaci a gefen jikin na'urar, duba Abubuwan da za a duba kafin saya na stapler, kuma don kula da agogon da aka cire, duba Abubuwan da za a duba kafin saya na na'urar cire agogo. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

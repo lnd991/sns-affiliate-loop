@@ -7,7 +7,10 @@ translation_key: project-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-346.svg
+image: /assets/img/post-346.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag dumadami ang mga dokumento bawat proyekto, madaling hindi malaman kung nasaan ang bawat isa. Sa project file, nakasalalay sa kung tugma ang bilang ng mga divider at ang paraan ng pagdala ang kaginhawaan ng pagsasaayos. Para sa pagsasama-samang pagdala ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng case file, at para sa pag-iimbak nang hiwa-hiwalay, ang mga kailangang tingnan bago gumamit ng clear book.

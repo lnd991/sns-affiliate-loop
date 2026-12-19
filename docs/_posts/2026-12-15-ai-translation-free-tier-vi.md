@@ -7,7 +7,10 @@ translation_key: ai-translation-free-tier
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-translation-free-tier/
-image: /assets/img/post-52194.svg
+image: /assets/img/post-52194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Cụm từ "được dùng miễn phí" của dịch AI mang nội dung hoàn toàn khác nhau tùy dịch vụ. Công cụ dịch dùng từ màn hình bị giới hạn bằng số ký tự mỗi tháng và tính năng, còn API bị giới hạn bằng phần miễn phí mỗi tháng hoặc giới hạn mỗi giờ. Chỉ so sánh bằng con số sẽ bỏ sót khác biệt về tính năng và giới hạn. Ở đây, dựa trên phạm vi có thể xác nhận ở các trang chính thức của từng hãng, bài viết sắp xếp cách đọc giới hạn miễn phí và thủ tục xác nhận có đủ dùng hay không.

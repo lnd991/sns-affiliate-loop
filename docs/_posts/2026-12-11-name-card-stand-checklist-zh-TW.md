@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 名牌座是將名牌插入後立起的型式，事先量好插入名牌的厚度與大小，會更容易挑選。將插入口的寬度是否留有餘裕、從坐姿位置是否能閱讀的角度，與說明相互對照確認。名片收納方面的確認可參考名片夾的選購前確認，立起卡片的底座則整理在卡片座的選購前確認中。

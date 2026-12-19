@@ -7,7 +7,10 @@ translation_key: binder-clip-checklist
 lang: fa
 permalink: /fa/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-307.svg
+image: /assets/img/post-307.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 سند جمع بگذارید، کلپس دوطرفه راه‌اندازی در نظر بگیرید. انتخاب قبل، محدوده سند جمع و محل قرارگیری را تأیید کنید. ذخیره کلپس در تأیید قبل از راه‌اندازی کیس کلپس، نحوه بستن سند در تأیید قبل از راه‌اندازی میخکوب هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

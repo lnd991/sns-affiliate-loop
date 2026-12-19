@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: am
 permalink: /am/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 በምሽት የፀሐይ ሲወድቅ፣ በቀን ግን ችግር የሌለበት ክፍል ድንገት ጨለማ ይሰማል። መብራትን ሲያስተካክሉ፣ ክፍሉን አንድ ላይ ከማብራት ይልቅ እጅ ደረጃ ብርሃን ከዚያ በኋላ በማደራጀት ያለ ጥረት ይሆናል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

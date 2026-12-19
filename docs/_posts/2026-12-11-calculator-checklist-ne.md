@@ -7,7 +7,10 @@ translation_key: calculator-checklist
 lang: ne
 permalink: /ne/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-214.svg
+image: /assets/img/post-214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 रकम जाँच्ने काममा क्याल्कुलेटर प्रयोग गरिन्छ। छनोट गर्नुअघि किको स्थान मिलान र डिस्प्ले देखिने अवस्था जाँचीराख्नु जरुरी छ। कागजात वरपरको जाँचका लागि बिल र इन्भ्वाइस प्रणालीसम्बन्धी लेख, डेस्कमा राख्ने मिलानका लागि घरबाट काम गर्दाको डेस्क व्यवस्थापनसम्बन्धी लेख पनि हेर्नुहोस्।

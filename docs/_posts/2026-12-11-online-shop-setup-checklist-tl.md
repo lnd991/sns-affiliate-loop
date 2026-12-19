@@ -7,7 +7,10 @@ translation_key: online-shop-setup-checklist
 lang: tl
 permalink: /tl/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-169.svg
+image: /assets/img/post-169.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagbebenta ng mga produkto bilang side job, ang pagbubukas ng online shop ay nangangailangan hindi lamang ng pagrehistro ng produkto kundi pati ng paghahanda sa pagbabayad, paghahatid, at pagtugon sa mga katanungan. Kung iniaayos ang mga bagay na titingnan bago magbukas, maiiwasan ang mga problema pagkatapos magsimula ang pagbebenta. Para sa pagkuha ng domain, makatutulong ang mga hakbang sa pagkuha ng domain para sa side job website, at para sa kontrata ng server, ang mga bagay na titingnan bago mag-contract ng rental server para sa side job website.

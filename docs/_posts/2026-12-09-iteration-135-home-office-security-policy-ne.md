@@ -7,7 +7,10 @@ translation_key: iteration-135-home-office-security-policy
 lang: ne
 permalink: /ne/2026/12/09/home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-135.svg
+image: /assets/img/post-135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरमै काम गर्दा, यन्त्र, डेटा र खाताको व्यवस्थापन आफैले बोक्नुपर्ने अवस्था बढ्छ। यहाँ, सूचनाको सुरक्षा, पहुँच व्यवस्थापन, घटनाको प्रतिक्रियाको क्रममा, पहिले नै तोक्न चाहेका नियमहरू सङ्गठित गरिएका छन्।

@@ -7,7 +7,10 @@ translation_key: under-desk-cleaning
 lang: tl
 permalink: /tl/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52051.svg
+image: /assets/img/post-52051.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang ilalim ng desk ay lugar na nagsasanib ang exhaust ng PC, alikabok ng sahig, power tap, at caster ng upuan. Dahil mahirap makita, madalas napapansin pagkatapos tumigas ang alikabok. Hindi lamang pag-vacuum; kapag napasyahan ang pagkakasunod bilang lugar na humahawak ng kuryente, ligtas magagawa ang pag-aalaga.

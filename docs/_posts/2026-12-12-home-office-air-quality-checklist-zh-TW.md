@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/home-office-air-quality-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-543.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 長時間待在家裡，空氣停滯、乾燥、灰塵都會一點一點影響工作的專注力。購買空氣品質的工具之前，先決定「是要換氣、要調整濕度，還是要減少灰塵」，就能減少多餘的購物。想降低濕度時可參考「除濕機的選購前確認」，在意乾燥時可參考「桌上型加濕器的選購前確認」，灰塵對策可參考「小型空氣清淨機的選購前確認」。

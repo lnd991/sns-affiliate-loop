@@ -7,7 +7,10 @@ translation_key: footrest-checklist
 lang: sw
 permalink: /sw/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-186.svg
+image: /assets/img/post-186.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ukifanya kazi kwa muda mrefu kwenye dawati, kunaweza kuzingatiwa kuanza kutumia kipumzisho cha miguu ili kupanga mahali pa kuweka miguu. Kabla ya kuweka, ni muhimu kukagua urefu wa kiti, jinsi ya kuweka miguu, na njia ya kurekebisha pembe. Kuhusu jinsi ya kuchagua kiti, makala ya kiti cha kazi nyumbani, na kuhusu kukagua tena mkao wa mwili, makala ya mkao wa kazi nyumbani pia zinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -7,7 +7,10 @@ translation_key: bookmark-checklist
 lang: tl
 permalink: /tl/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-303.svg
+image: /assets/img/post-303.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag nais malaman ang bahagi ng librong binabasa, maaaring isaalang-alang ang paggamit ng bookmark. Bago pumili, mahalagang tiyakin ang saklaw ng mga librong ipipin at ang lugar ng paglalagyan. Para sa paghahanda ng lugar na susulatan, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa paraan ng pagbabasa nang nakatayo ang libro, ang [Mga kailangang tingnan bago bumili ng book stand](/sns-affiliate-loop/tl/2026/12/11/book-stand-checklist/).

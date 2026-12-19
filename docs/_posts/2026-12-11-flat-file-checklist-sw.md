@@ -7,7 +7,10 @@ translation_key: flat-file-checklist
 lang: sw
 permalink: /sw/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-334.svg
+image: /assets/img/post-334.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ukitaka kuhifadhi nyaraka kama mkusanyiko mwenye unene, kuangalia kwanza kifungio na ugumu wa jalada vya faili tambarare kunarahisisha kuchagua. Kifungio tambarare kinashika nyaraka zikiwa zimekarishwa pamoja, kwa hivyo amua unene na wigo wa nyaraka za kufunga kwanza, kisha tafute inayofaa. Ukaguzi unaohusiana umeandikwa pia kwenye ukaguzi kabla ya kuanza kutumia bayinda na ukaguzi kabla ya kuanza kutumia kitabu cha wazi. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

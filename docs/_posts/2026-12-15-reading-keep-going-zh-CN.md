@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 读书是比开始更难坚持的习惯。忙碌的一周攒不到整块时间读，就会就此离开书本。坚持所需要的不是干劲，而是忙碌的日子也能执行的小设计。这里整理把阅读量・时间・记录保持得小一些的窍门。本简体中文版不包含日文版的联盟营销链接。

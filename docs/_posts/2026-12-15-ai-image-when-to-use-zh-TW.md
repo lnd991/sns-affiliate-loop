@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-image-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52182.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 圖像生成是能在短時間內準備好部落格封面圖或資料插圖的便利工具。但並非任何圖像都可以交給 AI。說明步驟的圖、設備的外觀、畫面的操作說明，即使只有一點錯誤也會讓讀者困惑。本文整理在家工作或副業準備圖像時，從圖像應傳達的資訊種類，判斷該選 AI 圖像生成、圖解、照片、螢幕截圖中的哪一種。本繁體中文版不包含日文版的聯盟行銷連結。

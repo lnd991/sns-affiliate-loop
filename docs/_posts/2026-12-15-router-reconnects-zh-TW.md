@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52101.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Wi-Fi 每隔幾分鐘斷線又重新連上時，線上會議或線上作業會在中途停止。路由器的燈號熄滅再亮是「重新啟動」，燈號亮著只有裝置斷線是「重新連接」，懷疑的地方不同。整理從負擔少的順序切分的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

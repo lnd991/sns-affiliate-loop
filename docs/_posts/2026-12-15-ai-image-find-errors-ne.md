@@ -7,7 +7,10 @@ translation_key: ai-image-find-errors
 lang: ne
 permalink: /ne/2026/12/15/ai-image-find-errors/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52197.svg
+image: /assets/img/post-52197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI तस्बिर, पहिलो नजरमा सफा देखिए पनि, राम्रोसँग हेर्दा औंला बढी छ, अक्षर फरक छ, छायाको दिशा मिल्दैन जस्ता गल्ती बाँकी रहेका हुन्छन्। आधिकारिक दस्तावेजमा पनि, अक्षर रेन्डर गर्ने वा एकरूपता, कम्पोजिसनको नियन्त्रण अझै पूर्ण नभएको भनी बताइएको छ। यहाँ, घरबाट काम गर्दा वा सामग्री बनाउँदा तस्बिर प्रयोग गर्नुअघि, गल्ती खोज्ने क्रम र जाँच बुँदा व्यवस्थित गरिएको छ।

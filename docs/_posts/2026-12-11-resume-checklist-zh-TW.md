@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/resume-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-400.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 準備應徵文件時，若履歷表漏填項目，往往在提交後才會發現。事先決定好要填寫的項目與照片的處理方式，可以減少重寫。需要詳細填寫工作經歷的文件，可參考職務經歷書的導入前確認；應徵文件的保存，可參考透明資料夾的導入前確認。

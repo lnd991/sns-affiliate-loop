@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56023.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 學習筆記重要的不是抄得漂亮，而是留下之後想得起來的形式。照抄板書或資料，閱讀量增加卻不知道是否理解。篩選目的與要點、用自己的話簡短重新整理的習慣，能提升複習的效率。本繁體中文版不包含日文版的聯盟行銷連結。

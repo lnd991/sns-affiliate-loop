@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在家工作或副業的內容發布中，有時會以電子郵件向讀者或客戶寄送通知。使用電子郵件寄送前，先確認收件名單的取得途徑與取得同意的方式、停止寄送的程序，是很重要的事。內容發布的企劃可參考內容行銷的進行方式，客戶應對的紀錄可參考在家工作的客戶應對。

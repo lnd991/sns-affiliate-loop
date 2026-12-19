@@ -7,7 +7,10 @@ translation_key: usb-charger-checklist
 lang: ha
 permalink: /ha/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-192.svg
+image: /assets/img/post-192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana cajan wayar hannu ko allo, za ka iya yin la'akari da shigar da cajan USB-C. Kafin ka zaɓa, yana da muhimmanci ka duba na'urorin da za a caje da igiyoyin da ake buƙata, matsayin soket. Don caji yayin fita, duba Duba shigarwar batirin mai ɗaukuwa, kuma don duba yanayin haɗi, duba Duba shigarwar cibiyar USB-C. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

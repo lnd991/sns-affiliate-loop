@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 要在持續在家工作或副業的同時學會新技能，既需要確保時間，也需要能持續下去的方法。不少人雖然訂了學習目標，卻因忙碌而讓計畫崩盤。以下整理能無負擔持續的學習計畫訂法，以及記錄後檢討的方法。

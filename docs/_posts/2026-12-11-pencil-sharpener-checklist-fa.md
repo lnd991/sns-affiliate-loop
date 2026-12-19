@@ -7,7 +7,10 @@ translation_key: pencil-sharpener-checklist
 lang: fa
 permalink: /fa/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-317.svg
+image: /assets/img/post-317.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 اگر فرصت تراشیدن مداد زیاد است، پیش از انتخاب، بررسی مدادهای تراشیده‌شونده و محل قرارگیری کار را پیش می‌برد. نحوه برخورد با مغزی و بدنه مداد را بررسی پیش از راه‌اندازی مداد (Pencil) و ابزار پاک کردن اشتباهات نوشتاری را بررسی پیش از راه‌اندازی پاک‌کن (Eraser) نیز ببینید. همچنین بررسی کنید که محل، مناسب جمع شدن براده‌ها باشد. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

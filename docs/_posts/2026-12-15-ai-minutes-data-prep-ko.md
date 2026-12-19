@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: ko
 permalink: /ko/2026/12/15/ai-minutes-data-prep/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52188.svg"
+image: "/assets/img/post-52188.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 회의의 음성이나 자료를 그대로 AI 회의록에 넘기면, 요점이 흐려지거나 말하지 않은 내용이 보충되기도 합니다. AI 회의록의 결과는 요약의 지시보다 입력 데이터에 따라 크게 달라집니다. 여기서는 회의의 전후로 갖춰 둘 데이터와, 넘기기 전에 다시 보는 순서를 정리합니다.

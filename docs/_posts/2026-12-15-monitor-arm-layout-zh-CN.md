@@ -7,7 +7,10 @@ translation_key: monitor-arm-layout
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52044.svg
+image: /assets/img/post-52044.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 装上了显示器支架臂，却觉得画面太高、太近，或者一动支架臂线缆就被拉扯。这种时候，在购买新的支架臂之前，先按顺序重新审视摆放。基准不是支架臂的可动范围，而是自己的坐姿位置和画面的观感。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: stopwatch-checklist
 lang: am
 permalink: /am/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-443.svg
+image: /assets/img/post-443.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 አንድ ተግባር ወይም የትምህርት ክፍል ምን ያህል ጊዜ እንዳወሰደ፣ ሥራው እስኪያልቅ ድረስ መለየት ይከብዳል። የሰዓት ማቆሚያ ከሆነ፣ ከመጀመሪያው ነጥብ እስከ ማቆም በቀጥታ መለካት ብቻ ሳይሆን የክፍል ጊዜ ላፖችንም ማስቀመጥ ስለሚቻል፣ በኋላ የግምትና የውጤት ልዩነትን መመልከት ይቻላል። የለካዎትን ጊዜ ለልማት ሥራ ሲጠቀሙ የቤት ውስጥ ሥራና ተጨማሪ ሥራ የትምህርት ልማትን ወይም የቤት ውስጥ ሥራ የጊዜ አያያዝን ከማንበብዎ ጋር፣ የመዝገቡን የአጠቃቀም ቦታ ማወስን ይቀላል ይሆናል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

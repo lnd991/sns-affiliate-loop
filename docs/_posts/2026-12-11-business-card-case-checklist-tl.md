@@ -7,7 +7,10 @@ translation_key: business-card-case-checklist
 lang: tl
 permalink: /tl/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-252.svg
+image: /assets/img/post-252.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Bago pumili ng business card case, mahalagang tiyakin muna ang mga business card na ilalagay at ang lugar ng pag-iimbak. Para sa pag-order ng mga business card, makatutulong ang mga hakbang sa pag-order ng mga business card para sa trabaho, at para sa pag-iimbak ng mga dokumento, ang mga kailangang tingnan bago bumili ng document case.

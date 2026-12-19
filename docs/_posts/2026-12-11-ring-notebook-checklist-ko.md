@@ -7,7 +7,10 @@ translation_key: ring-notebook-checklist
 lang: ko
 permalink: /ko/2026/12/11/ring-notebook-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-332.svg"
+image: "/assets/img/post-332.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 페이지를 평평하게 펼쳐서 쓰고 싶을 때, 링 노트가 쓰기 편해집니다. 링의 위치와 종이의 크기가 맞는지에 따라 쓰는 느낌이 달라집니다. 노트의 고르는 방법은 노트 도입 전 확인 글에서, 교체할 수 있는 노트는 루즈리프 도입 전 확인 글도 참고하세요.

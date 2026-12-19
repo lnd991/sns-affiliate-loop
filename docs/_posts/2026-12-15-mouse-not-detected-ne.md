@@ -7,7 +7,10 @@ translation_key: mouse-not-detected
 lang: ne
 permalink: /ne/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svg
+image: /assets/img/post-56021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 माउसले प्रतिक्रिया नदिँदा, कारण माउस-मूल-शरीर नै हुनुपर्ने हुँदैन। विद्युत-आपूर्ति, USB-पोर्ट, हब, ब्याट्री, पेयरिङ, ड्राइभर—कुनै एकमा रोकिएको हुने अवस्था धेरै हुन्छ। यहाँ, Microsoft-सहयोग-सूचनाका आधारमा, भार कम पर्ने क्रमबाट जाँच्ने प्रक्रिया सङ्गठित गरिएको छ।

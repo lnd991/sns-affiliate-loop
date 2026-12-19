@@ -7,7 +7,10 @@ translation_key: thank-you-letter-checklist
 lang: tr
 permalink: /tr/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-414.svg
+image: /assets/img/post-414.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Teşekkür mektubu, size ne yapıldığını somut biçimde hatırlayıp o olaya duyulan teşekkürü geciktirmeden iletmek için yazılan bir yazıdır. Yazmaya başlamadan önce teşekkür konusu olayı, alıcı adının yazılışını ve gönderme zamanını yazarsanız metin ile gönderme hazırlığı birbirine uyar. Selam yazısının kurulması için hitap mektubu yazmadan önce kontrol listesine, eklenen belgelerin ele alınması için kapak yazısı kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: smartphone-tripod-checklist
 lang: th
 permalink: /th/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-208.svg
+image: /assets/img/post-208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 บางครั้งอาจพิจารณาใช้ขาสามขาสำหรับสมาร์ทโฟนเพื่อการถ่ายภาพหรือบันทึกวิดีโอ ก่อนเลือก สิ่งสำคัญคือตรวจสอบวิธีวางและการปรับความสูงไว้ล่วงหน้า สำหรับการวางบนโต๊ะ ดู[การตรวจสอบก่อนซื้อขาตั้งสมาร์ทโฟน](/sns-affiliate-loop/th/2026/12/11/smartphone-stand-checklist/) และสภาพแวดล้อมการถ่ายภาพ ดูบทความเว็บแคมในการทำงานที่บ้านด้วย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

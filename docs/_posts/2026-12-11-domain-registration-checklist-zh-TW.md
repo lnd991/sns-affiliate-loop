@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在副業或個人事業中擁有網站時，網域取得必須在早期階段決定。取得本身雖然簡單，但若弄錯註冊者資訊的公開範圍或更新期限的管理，之後辦理手續會很費事。以下整理註冊時與之後管理時要確認的步驟。

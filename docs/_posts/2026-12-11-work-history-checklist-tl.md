@@ -7,7 +7,10 @@ translation_key: work-history-checklist
 lang: tl
 permalink: /tl/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-401.svg
+image: /assets/img/post-401.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang work history document ay dokumento para ihatid ang mga trabahong pinagdaanan. Nagbabago kung mauunawaan ito ng mambabasa ayon sa naisasaayos ba ang mga panahon at mga nagawa. Para sa dokumentong naglalaman ng pangunahing impormasyon, makatutulong ang pagsusuri bago gumawa ng resume, at para sa pag-iimbak ng mga dokumentong isusumite, ang pagsusuri bago gumamit ng file box.

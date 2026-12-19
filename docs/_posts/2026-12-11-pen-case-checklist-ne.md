@@ -7,7 +7,10 @@ translation_key: pen-case-checklist
 lang: ne
 permalink: /ne/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-281.svg
+image: /assets/img/post-281.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 लेखन सामग्री एकै ठाउँमा राख्ने अवस्थामा, पेन केस प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, राख्ने लेखन सामग्रीको दायरा र राख्ने ठाउँ पुष्टि गरिराख्नु महत्त्वपूर्ण छ। उभाएर राख्ने तरिकाका लागि [पेन स्ट्यान्ड प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pen-holder-checklist/), र साना सामग्री राख्ने ठाउँका लागि डेस्क ट्रे प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

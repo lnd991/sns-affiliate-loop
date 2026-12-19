@@ -7,7 +7,10 @@ translation_key: router-moving
 lang: vi
 permalink: /vi/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52096.svg
+image: /assets/img/post-52096.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi chuyển nhà, nếu quyết định trước cách xử lý đường truyền và router thì ngày dọn sẽ nhẹ nhàng hơn. Đường truyền chia thành "chuyển dịch・mới・hủy hợp đồng", còn cách chuẩn bị router thay đổi tùy thuê hay tự mua. Sắp xếp theo thứ tự từ khâu xác nhận đến kết nối lại.

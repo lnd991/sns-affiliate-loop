@@ -7,7 +7,10 @@ translation_key: desk-light-layout
 lang: ko
 permalink: /ko/2026/12/15/desk-light-layout/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52045.svg"
+image: "/assets/img/post-52045.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책상 등은 「놓을 수 있는 장소」로 정해 버리기 쉽습니다. 하지만 같은 등이라도, 화면에 빛이 비치는 위치, 손끝에 그림자를 드리우는 위치, 눈에 빛이 들어오는 높이에서는 작업의 용이함이 달라집니다. 여기서는 화면의 비침, 손끝의 그림자, 높이와 각도, 방의 불빛과의 차이의 순으로, 배치를 다시 보는 절차를 정리합니다.

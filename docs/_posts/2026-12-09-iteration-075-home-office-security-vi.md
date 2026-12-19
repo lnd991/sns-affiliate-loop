@@ -7,7 +7,10 @@ translation_key: iteration-075-home-office-security
 lang: vi
 permalink: /vi/2026/12/09/iteration-075-home-office-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-075.svg
+image: /assets/img/post-075.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi làm việc ở nhà, việc xử lý thông tin công việc được thực hiện bằng máy tính, điện thoại thông minh và Wi-Fi trong gia đình. Khác với văn phòng, cần tự mình quản lý thiết bị và bảo vệ truyền thông, nên việc xác nhận biện pháp an ninh thông tin là quan trọng.

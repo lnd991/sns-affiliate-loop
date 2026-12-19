@@ -7,7 +7,10 @@ translation_key: iteration-077-home-office-chair
 lang: fa
 permalink: /fa/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-077.svg
+image: /assets/img/post-077.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 وقتی در خانه کار می‌کنید، نشستن طولانی‌مدت خطر کمردرد و به‌هم‌ریختگی وضعیت بدن را به همراه دارد. برخلاف دفتر، کسی برای آماده کردن تجهیزات وجود ندارد، پس خود کاربر باید صندلی را انتخاب و تنظیم کند. در این مقاله بر اساس راهنمای بهداشت حرفه‌ای در کار با تجهیزات رایانه‌ای وزارت بهداشت، کار و رفاه اجتماعی ژاپن، بازرسی و تنظیم صندلی را مرور می‌کنیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

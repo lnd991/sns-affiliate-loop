@@ -7,7 +7,10 @@ translation_key: ai-image-generation-safety-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1304.svg
+image: /assets/img/post-1304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI图片可以重做，但一经公开，就会留在搜索结果、社交媒体和交付物中。把制作前的确认和公开前的确认分开，就更容易说明出处和使用范围。本简体中文版不包含日文版的联盟营销链接。

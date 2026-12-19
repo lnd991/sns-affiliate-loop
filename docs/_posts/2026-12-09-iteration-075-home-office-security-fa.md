@@ -7,7 +7,10 @@ translation_key: iteration-075-home-office-security
 lang: fa
 permalink: /fa/2026/12/09/iteration-075-home-office-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-075.svg
+image: /assets/img/post-075.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در کار در خانه، کامپیوتر، تلفن هوشمند، وای‌فای خانه برای پردازش اطلاعات کار استفاده می‌شود. برخلاف دفتر، مدیریت تجهیزات و حفاظت ارتباط را خودتان باید انجام دهید، بنابراین اقدامات امنیتی اطلاعات را تأیید کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

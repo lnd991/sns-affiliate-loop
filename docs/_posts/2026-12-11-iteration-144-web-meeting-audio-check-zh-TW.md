@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在視訊會議中感覺「聽不清楚」時，原因可能出在自己的音訊環境，也可能出在對方或線路。在盲目更換設備之前，先把原因分成 4 類並依序確認，就能看出該修的地方。以下整理會議前與會議中可做的分辨步驟。

@@ -7,7 +7,10 @@ translation_key: cable-box-checklist
 lang: fa
 permalink: /fa/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-287.svg
+image: /assets/img/post-287.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 اطراف میز کابل جمع، باکس کابل راه‌اندازی در نظر بگیرید. انتخاب قبل، محدوده کابل در و محل قرارگیری را تأیید کنید. روش ثابت کابل در تأیید قبل از راه‌اندازی هlder کابل، نحوه برق در تأیید قبل از راه‌اندازی تپ برق هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

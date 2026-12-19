@@ -7,7 +7,10 @@ translation_key: screen-film-checklist
 lang: ne
 permalink: /ne/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-264.svg
+image: /assets/img/post-264.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्क्रिन सुरक्षा फिल्म लगाउने अवस्थामा, छान्नुअघि पहिले मिल्ने यन्त्र र टाँस्ने तरिका जाँची राख्नु जरुरी छ। सँगै आकार, निकाल्ने तरिका र राख्ने ठाउँ पनि जाँची राखे, लगाएपछिको क्रम बुझ्न सजिलो हुन्छ। वरपरका उपकरणसँगको राख्ने सम्बन्ध ट्याब्लेट केसको जडानअघि जाँच, वेबक्याम कभरको जडानअघि जाँचसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

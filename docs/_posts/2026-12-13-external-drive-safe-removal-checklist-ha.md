@@ -7,7 +7,10 @@ translation_key: external-drive-safe-removal-checklist
 lang: ha
 permalink: /ha/2026/12/13/external-drive-safe-removal-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1238.svg
+image: /assets/img/post-1238.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ɗat ɗin waje, idan aka cire shi yayin rubutawa, bayanai na iya ɓacewa. Kada ka yanke hukunci da fitila ko gunkin kaɗai, yi amfani da aikin cirewa na tsarin aiki. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

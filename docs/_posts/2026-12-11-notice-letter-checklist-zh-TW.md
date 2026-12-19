@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 寄送聚會或手續的通知時，日期時間與回覆對象是否淺顯易懂，會改變收件人的行動。通知函若先決定書寫內容的順序，遺漏就會減少。感謝信可參考感謝函的選購前確認，寄送信函可參考附函的選購前確認。

@@ -7,7 +7,10 @@ translation_key: iteration-104-home-office-productivity
 lang: ne
 permalink: /ne/2026/12/09/home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-104.svg
+image: /assets/img/post-104.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा काम सुरु र सकिने बीचको नाडी अस्पष्ट हुँदै जान सजिलो हुन्छ। काम सुरु गर्ने र टुङ्ग्याउने तरिका पहिले नै तोकेर राख्दा ध्यान सार्न सजिलो हुन्छ, र गान्तव्यरूपमा लामो समय तानिन्छ भन्ने समय घटाउन सकिन्छ। यहाँ, बिना बाध्यता जारी राख्न मिल्ने बानीहरू सङ्गठित गरिएका छन्।

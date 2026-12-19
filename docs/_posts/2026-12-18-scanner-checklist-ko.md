@@ -7,7 +7,10 @@ translation_key: scanner-checklist
 lang: ko
 permalink: /ko/2026/12/18/scanner-checklist/
 date: "2026-12-18 00:00:00 +0900"
-image: "/assets/img/post-60071.svg"
+image: "/assets/img/post-60071.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 스캐너는 "종이를 줄이는" 도구입니다. 양면 급지의 속도와, 읽어 들인 문자를 검색할 수 있는 형태로 만드는 OCR 연동으로 선택합니다.

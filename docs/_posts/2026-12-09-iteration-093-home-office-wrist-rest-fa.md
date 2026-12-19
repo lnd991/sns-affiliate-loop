@@ -7,7 +7,10 @@ translation_key: iteration-093-home-office-wrist-rest
 lang: fa
 permalink: /fa/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-093.svg
+image: /assets/img/post-093.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 اگر در دورکاری مدت طولانی تایپ کنید، به مچ و ساعد فشار می‌آید. زیرمیزی و زیرمچ ابزارهایی هستند که به مچ تکیه می‌دهند و از خط و لیز خوردن سطح میز جلوگیری می‌کنند. اما استفاده نادرست ممکن است فشار را بیشتر کند. در این مقاله روش انتخاب و استفاده را مرور می‌کنیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

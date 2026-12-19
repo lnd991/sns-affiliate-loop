@@ -7,7 +7,10 @@ translation_key: cloth-tape-checklist
 lang: sw
 permalink: /sw/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-422.svg
+image: /assets/img/post-422.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sanduku za karatasi zinapokuwa zimefungwa, au kamba za chini ya meza zinapokuwa zinazotakiwa kukamatiwa kwa muda, tepu ya gumu inaweza kutumika. Kabla ya kukamba, eneo la kukamba na njia ya kukata kuhubiriwe awali ili kupunguza kukamba tena. Tepu yenye msingi wa nguo inaweza kugawanywa kwa mkono, lakini mwisho wa kukata unaweza kuwa mweupe, kwa hivyo mwelekeo na urefu wa kukata huhubiriwa awali. Kabla ya kugawanya mizigo, uthibitisho kabla ya kuingiza karatasi ya kraft, chombo cha kutumia, uthibitisho kabla ya kuingiza chombo cha kupakia pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

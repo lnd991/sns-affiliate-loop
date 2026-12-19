@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: tr
 permalink: /tr/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-377.svg
+image: /assets/img/post-377.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Defteri açık tutarken yazarken altında sert bir yüzey olduğunda kalem basıncı daha iyi aktarılır. Yazı altlığı, yazılacak kâğıdın boyutu ve sertliğiyle uyumuna göre yazma hissini değiştirir. Kâğıt seçimi için defter kullanmadan önce kontrol, yazı gereçleri için tükenmez kalem kullanmadan önce kontrol yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

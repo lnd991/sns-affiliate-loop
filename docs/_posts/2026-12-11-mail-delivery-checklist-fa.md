@@ -7,7 +7,10 @@ translation_key: mail-delivery-checklist
 lang: fa
 permalink: /fa/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-168.svg
+image: /assets/img/post-168.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 در انتشار برای خوانندگان یا مشتریان در دورکاری یا کار جانبی، ممکن است راهنماها را با ایمیل برسانید. پیش از استفاده از سرویس ارسال ایمیل، مهم است مسیر دریافت فهرست گیرندگان، نحوه گرفتن رضایت و مراحل لغو اشتراک را بررسی کنید. برنامه‌ریزی انتشار را روش پیشبرد بازاریابی محتوا و ثبت پاسخ به مشتری را پاسخ به مشتری در دورکاری نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

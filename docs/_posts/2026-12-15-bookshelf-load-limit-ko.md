@@ -7,7 +7,10 @@ translation_key: bookshelf-load-limit
 lang: ko
 permalink: /ko/2026/12/15/bookshelf-load-limit/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52221.svg"
+image: "/assets/img/post-52221.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책장은 '몇 권 들어가는가'로 고르기 쉽지만, 선반판이 받쳐 주는 것은 권수가 아니라 무게입니다. 내하중을 놓친 채 채워 넣으면, 선반판의 처짐이나 뒤판의 빠짐, 전도로 이어집니다. 올리기 전에 확인하고 싶은 순서를 정리합니다.

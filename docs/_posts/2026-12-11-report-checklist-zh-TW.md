@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 將調查結果簡短彙整傳達時，若報告書的結構已定，讀者就不會迷惘。先決定結論放前面，還是依據放後面，就會更容易撰寫。會議記錄可參考會議紀錄的導入前確認，提案的形式可參考[提案書導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/proposal-checklist/)。

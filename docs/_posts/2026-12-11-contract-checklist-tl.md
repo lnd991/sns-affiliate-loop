@@ -7,7 +7,10 @@ translation_key: contract-checklist
 lang: tl
 permalink: /tl/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-406.svg
+image: /assets/img/post-406.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang kontrata ay dokumentong ginagamit upang mapatunayan sa hinaharap ang nilagdaang nilalaman, kaya't bago ito itago, tiyakin ang "saan pumirma" at "paano ito itatago". Balikan ang lugar ng pirma at ang petsa, at tiyakin kung nasa kamay ang sariling kopya na hiwalay sa kopyang ibinigay sa kabilang partido. Bago piliin ang kahon o lugar ng pag-iimbak, makatutulong ang mga kailangang tingnan bago gumamit ng file box at ang mga kailangang tingnan bago gumamit ng document case para sa paraan ng pagpatayo at pagsisimpn ng mga dokumento.

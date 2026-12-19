@@ -7,7 +7,10 @@ translation_key: drawing-template-checklist
 lang: sw
 permalink: /sw/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-438.svg
+image: /assets/img/post-438.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Tenpuleti ni chombo cha mduara, pembetatu, mstatili n.k., vivo vya vivo kwenye nyundo, ufundo ukiendeshwa kwenye mabali, mwelekeo unaofuata mwelekeo. Mweupe wa kuchora uandikwe awali, upenyo wa kalamu kupitia vivo, vivo havikubwa sana ili mstari usivuti, karatasi juu huhubiriwa awali. Vifaa vya mstari na pembe, uthibitisho kabla ya kuingiza mistari ya pembetatu, uthibitisho kabla ya kuingiza kipimo cha pembe pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

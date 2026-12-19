@@ -7,7 +7,10 @@ translation_key: sd-card-reader-checklist
 lang: vi
 permalink: /vi/2026/12/11/sd-card-reader-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-241.svg
+image: /assets/img/post-241.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi đưa ảnh hoặc dữ liệu trong thẻ SD vào thiết bị, có trường hợp cân nhắc dùng đầu đọc thẻ SD. Trước khi chọn, điều quan trọng là xác nhận loại thẻ cần đọc và cách kết nối. Về chuẩn bị nơi lưu trữ, hãy tham khảo thêm bài Kiểm tra trước khi dùng SSD ngoài; về xác nhận thiết bị kết nối, hãy tham khảo thêm bài Kiểm tra trước khi dùng máy tính bảng.

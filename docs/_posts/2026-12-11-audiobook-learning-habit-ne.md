@@ -7,7 +7,10 @@ translation_key: audiobook-learning-habit
 lang: ne
 permalink: /ne/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-159.svg
+image: /assets/img/post-159.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अडियोबुक भनेको हिँड्ने-डुल्ने समय वा कामको बीचमा किताबको सामग्री सुन्ने तरिका हो। सुन्नेमात्रैमा नटुङ्गिने गरी सुन्ने समय र मेमो लेख्ने तरिका तय गरेर राख्दा, सामग्रीलाई काममा उपयोग गर्न सजिलो हुन्छ। कागज वा इबुकको पढ्ने बानीका लागि इबुकबाट सिकाइ जारी राख्ने तरिकासम्बन्धी लेख, सिकाइ योजनाका लागि घरबाट काम गर्दाको सिकाइ योजनासम्बन्धी लेख पनि सहयोगी हुन्छ।

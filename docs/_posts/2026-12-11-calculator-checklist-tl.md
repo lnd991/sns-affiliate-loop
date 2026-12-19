@@ -7,7 +7,10 @@ translation_key: calculator-checklist
 lang: tl
 permalink: /tl/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-214.svg
+image: /assets/img/post-214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa mga gawaing pagsusuri ng halaga ng pera, minsan ginagamit ang calculator. Bago pumili, mahalagang tiyakin ang ayos ng mga boto at ang pagkakakita ng display. Para sa pagsusuri sa mga dokumento, makatutulong ang invoice at ang sistema ng invoice, at para sa pagkakaayos sa ibabaw ng desk, ang pag-aayos ng desk para sa work-from-home.

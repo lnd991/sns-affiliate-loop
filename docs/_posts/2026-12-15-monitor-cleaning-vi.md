@@ -7,7 +7,10 @@ translation_key: monitor-cleaning
 lang: vi
 permalink: /vi/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56003.svg
+image: /assets/img/post-56003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi bụi hay vân tay trên màn hình nổi bật, sẽ muốn lau nhanh bằng khăn giấy. Nhưng bề mặt panel LCD mỏng manh, nếu sai vải hay dung dịch sẽ dẫn đến trầy xước hay đổi màu. Ở đây, dựa theo hướng dẫn hỗ trợ chính thức của EIZO và Dell, sắp xếp trình tự để không làm hỏng.

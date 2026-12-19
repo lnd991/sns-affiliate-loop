@@ -7,7 +7,10 @@ translation_key: ebook-before-start
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ebook-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52236.svg
+image: /assets/img/post-52236.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 电子书装上应用买下书就能马上读。但不事先决定好，就会出现别的终端读不了、费用无意中继续、备忘找不到之类的困扰。这里整理开始阅读之前和申请之前想确认的项目。本简体中文版不包含日文版的联盟营销链接。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要立起卡片展示時，可能會考慮導入卡片展示架。選購前，先確認要立起的卡片範圍與放置位置很重要。相關的確認也可參考 書架導入前確認 與 文件架導入前確認。

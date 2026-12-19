@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌面上的物品增加時，會想加上層架、往上收納。桌上層架會因放置物品的重量與安裝方式是否合適，而改變桌子的使用便利性。桌上的收納可參考筆筒的選購前確認，畫面的高度可參考螢幕架的選購前確認。

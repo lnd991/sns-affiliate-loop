@@ -7,7 +7,10 @@ translation_key: footrest-checklist
 lang: tl
 permalink: /tl/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-186.svg
+image: /assets/img/post-186.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag mahabang oras nagtatrabaho sa lamesa, maaaring isaalang-alang ang paggamit ng footrest para maayos ang paglalagay ng mga paa. Bago ito ilagay, mahalagang tiyakin ang taas ng upuan, ang paglalagay ng mga paa, at ang paraan ng pag-ayos ng anggulo. Para sa pagpili ng upuan, makatutulong ang mga upuan para sa work-from-home, at para sa pagsasaayos ng posisyon, ang mga artikulo tungkol sa posisyon sa work-from-home.

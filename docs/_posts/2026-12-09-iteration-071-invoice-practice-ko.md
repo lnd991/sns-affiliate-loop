@@ -7,7 +7,10 @@ translation_key: iteration-071-invoice-practice
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-071-invoice-practice/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-071.svg"
+image: "/assets/img/post-071.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 프리랜서가 청구서를 발행·수령하게 되면 인보이스 제도에 대한 대응을 확인할 시기입니다. 2023년 10월 1일부터 소비세의 인보이스 제도가 시작되었습니다.

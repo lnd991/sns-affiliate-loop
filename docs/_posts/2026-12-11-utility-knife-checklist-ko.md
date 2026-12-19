@@ -7,7 +7,10 @@ translation_key: utility-knife-checklist
 lang: ko
 permalink: /ko/2026/12/11/utility-knife-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-368.svg"
+image: "/assets/img/post-368.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 종이를 곧게 자르고 싶을 때 커터 나이프는 날 내는 방법에 따라 쓰기 편함이 달라집니다. 자를 물건과 날의 길이가 맞는지를 먼저 정해 두면 무리한 힘이 걸리기 어렵습니다. 곧게 자를 때의 받침은 커팅 매트 도입 전 확인 글을, 선을 긋는 도구는 자 도입 전 확인 글도 참고할 수 있습니다.

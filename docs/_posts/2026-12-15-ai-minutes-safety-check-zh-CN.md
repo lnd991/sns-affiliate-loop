@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI会议记录把会议的语音或转录集中输入，在短时间内做出要点和待办事项。另一方面，会议中包含客户名、健康的话题、人事的评价、未公开的计划等不想外传的信息。这里按“交付前”“生成后”“共享前”三个阶段整理确认的要点。本简体中文版不包含日文版的联盟营销链接。

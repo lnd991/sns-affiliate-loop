@@ -7,7 +7,10 @@ translation_key: clear-book-checklist
 lang: ha
 permalink: /ha/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-333.svg
+image: /assets/img/post-333.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Littafin fayil mai bayyananne yana da aljihuna da yawa a ɗaurawa cikin littafi ɗaya, don haka za a iya raba takardu a ciki, kuma yana da sauƙin amfani lokacin da takardun da za a ɗauka suka yi yawa. Kafin saya, idan ka tabbatar da cewa iyakar takardun da za a saka da adadin aljihuna sun dace, ba za ka buƙaci ka canja su daga baya ba. Don hanyar raba takardu ɗaya bayan ɗaya, duba duba fayil mai bayyananne kafin amfani, kuma don hanyar ajiye takardu a tsaye, duba duba akwatin fayil kafin amfani. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

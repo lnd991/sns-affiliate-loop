@@ -7,7 +7,10 @@ translation_key: book-light-checklist
 lang: ne
 permalink: /ne/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-227.svg
+image: /assets/img/post-227.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 पढ्ने बत्ती प्रयोग गर्ने विकल्प सोच्ने हो भने, छनोट गर्नुअघि जडान गर्ने ठाउँ र उज्यालो मिलाउने तरिका जाँचीराख्नु जरुरी छ। किताब राख्ने स्थानअनुसार [बुक स्ट्यान्ड किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/book-stand-checklist/) पनि हेर्नुहोस्। डेस्क समग्रको बत्तीको विचारका लागि घरबाट काम गर्दाको डेस्क बत्तीसम्बन्धी लेख पनि हेर्नुहोस्।

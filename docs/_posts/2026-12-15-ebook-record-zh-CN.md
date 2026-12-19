@@ -7,7 +7,10 @@ translation_key: ebook-record
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ebook-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52235.svg
+image: /assets/img/post-52235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 电子书边读边留高亮和备忘很方便。但那些记录只会积在商店和应用里，不会像纸书那样留在书架上。为了不在换终端或删书时出现“那个备忘去哪了”，把阅读・读完・回看3个场景分开整理。本简体中文版不包含日文版的联盟营销链接。

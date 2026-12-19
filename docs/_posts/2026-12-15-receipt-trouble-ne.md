@@ -7,7 +7,10 @@ translation_key: receipt-trouble
 lang: ne
 permalink: /ne/2026/12/15/receipt-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52147.svg
+image: /assets/img/post-52147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 रसिदको समस्या, प्राप्त-भएकै बेला भन्दा, खर्च-सङ्गठनको बेला वा आयकर-विवरण-पेसअघि भेटिने प्रायः छ। प्रापक-नाम छैन, रकम मिल्दैन, उही रसिद दोहोरो प्रविष्टि गरियो, इलेक्ट्रोनिकबाट प्राप्त भए पनि सुरक्षित-राख्ने-तरिका थाहा छैन। लक्षण-अनुसार जाँच्ने-ठाउँ पनि मिलाइ-तरिका पनि फरक हुने हुँदा, पहिले प्रकार छुट्याएर अगाडि बढ्नुहोस्।

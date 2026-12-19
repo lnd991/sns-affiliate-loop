@@ -7,7 +7,10 @@ translation_key: payroll-outsourcing-checklist
 lang: ne
 permalink: /ne/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-173.svg
+image: /assets/img/post-173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कर्मचारी राख्ने अवस्थामा, तलब गणनाको कामको मात्रा बढ्न सक्छ। बाहिरी निकायलाई जिम्मा लगाउने हो भने, कामको दायरा र सूचना साटासाटको तरिका पहिले पुष्टि गरिराख्नु महत्त्वपूर्ण छ। व्यवसाय सुरु गर्ने तयारीका लागि व्यवसाय खोल्ने सूचना बुझाउने क्रम, र खर्च वरपरको हिसाबकिताबका लागि फ्रिलान्सरको खर्च दर्ता र बिल प्रक्रियासम्बन्धी लेख पनि सहयोगी हुन्छ।

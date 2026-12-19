@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在宅工作同じ姿勢持續、肩、首、腰に緊張たまりやすくなります。ストレッチは特別な道具がなくても始められますが、痛みがあるときや持病があるときは無理をしないことが前提です。此處整理作業間隙可進行的動作。

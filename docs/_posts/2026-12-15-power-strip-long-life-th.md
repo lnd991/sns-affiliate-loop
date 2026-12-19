@@ -7,7 +7,10 @@ translation_key: power-strip-long-life
 lang: th
 permalink: /th/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svg
+image: /assets/img/post-52011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 รอบโต๊ะทำงานที่บ้าน พีซี จอภาพ เครื่องชาร์จ ฯลฯ มักรวมกันอยู่ที่ปลั๊กไฟแบบหลายช่องจุดเดียว เป็นชิ้นส่วนที่มีไฟเข้าทุกวันและเกิดความร้อน อายุการใช้งานจึงสึกเร็วขึ้นแล้วแต่วิธีใช้ ที่นี่จะจัดรายการตรวจสอบตามลำดับที่นำไปสู่ความเสี่ยงอันตราย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

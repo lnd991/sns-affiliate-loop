@@ -7,7 +7,10 @@ translation_key: iteration-103-home-office-drawer-organization
 lang: fa
 permalink: /fa/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-103.svg
+image: /assets/img/post-103.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 برای اینکه روی میز کار فضای باز و گسترده‌ای داشته باشیم، نحوه استفاده از کشوها تأثیرگذار است. اگر همه چیز را داخل کشوها انبار کنیم، وسایل لازم پیدا نمی‌شوند و در مقابل، اگر فضای نگهداری را بیش از حد افزایش دهیم، زمان جست‌وجو طولانی‌تر می‌شود. در اینجا مراحل مرتب‌سازی کشوها و قواعد حفظ آن را مرور می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: hi
 permalink: /hi/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-377.svg
+image: /assets/img/post-377.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोटबुक खोलकर लिखते समय, नीचे कठोर सतह हो तो लेखन दबाव अच्छी तरह पहुँचता है। लिखने वाला बोर्ड, लिखने वाले काग़ज़ के आकार और कठोरता मेल खाता है या नहीं, इससे लिखने का अनुभव बदल जाता है। काग़ज़ चुनने का तरीका 'नोटबुक की शुरुआत से पहले की पुष्टि' में, और लिखने के औज़ार 'बॉलपॉइंट पेन की शुरुआत से पहले की पुष्टि' में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

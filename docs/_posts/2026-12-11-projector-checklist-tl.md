@@ -7,7 +7,10 @@ translation_key: projector-checklist
 lang: tl
 permalink: /tl/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-266.svg
+image: /assets/img/post-266.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag isinaalang-alang ang paggamit ng projector, mahalagang tiyakin muna ang lugar ng paglalagay at ang paraan ng pagkonekta bago pumili. Para sa paghahanda sa paligid ng screen, makatutulong ang mga kailangang tingnan bago gumamit ng portable monitor, at para sa paghahanda sa mga kagamitang ikokonekta, ang mga kailangang tingnan bago gumamit ng HDMI cable.

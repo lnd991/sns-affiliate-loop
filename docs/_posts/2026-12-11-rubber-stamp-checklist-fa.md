@@ -7,7 +7,10 @@ translation_key: rubber-stamp-checklist
 lang: fa
 permalink: /fa/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-380.svg
+image: /assets/img/post-380.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 وقتی مهر یکسانی را بارها روی اسناد می‌زنید، داشتن مهر لاستیکی کار را کمتر می‌کند. اینکه گرفتن دسته و شارژ جوهر آسان باشد، راحتی مهر زدن را تغییر می‌دهد. برای زیرکار مهر زدن، «بررسی پیش از تهیه پد مهرزنی» و برای کار با جوهر، «بررسی پیش از تهیه جوهر مهر» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

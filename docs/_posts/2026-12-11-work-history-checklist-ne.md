@@ -7,7 +7,10 @@ translation_key: work-history-checklist
 lang: ne
 permalink: /ne/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-401.svg
+image: /assets/img/post-401.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कार्य अनुभव विवरण भनेको अहिलेसम्मको काम बताउने कागजात हो। अवधि र उपलब्धि व्यवस्थित छ कि भन्नेले पढ्ने व्यक्तिसम्म पुग्छ कि पुग्दैन भन्ने फरक पर्छ। आधारभूत जानकारी लेख्ने कागजातका लागि रियुमे तयार गर्नुअघिको जाँच, र बुझाउने कागजात भण्डारणका लागि फाइल बक्स प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

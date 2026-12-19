@@ -7,7 +7,10 @@ translation_key: rubber-stamp-checklist
 lang: ko
 permalink: /ko/2026/12/11/rubber-stamp-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-380.svg"
+image: "/assets/img/post-380.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 서류에 같은 도장을 반복해서 찍을 때, 고무 도장이 있으면 수고가 줄어듭니다. 받침의 쥐는 방법과 잉크의 보충이 쉬운지에 따라, 찍기의 쉬움이 달라집니다. 날인의 받침은 인장 매트 도입 전 확인 글에서, 잉크의 다루는 방법은 도장 잉크 도입 전 확인 글도 참고하세요.

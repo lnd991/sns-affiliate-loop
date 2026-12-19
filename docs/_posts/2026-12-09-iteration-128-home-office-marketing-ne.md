@@ -7,7 +7,10 @@ translation_key: iteration-128-home-office-marketing
 lang: ne
 permalink: /ne/2026/12/09/home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-128.svg
+image: /assets/img/post-128.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबमा घरमै हुने काममा गरिने मार्केटिङ र ग्राहक आकर्षण, साइड जबको वृद्धिका लागि अपरिहार्य हुन्छ। घरबाट सुरु गरेको साइड जब फैलाउने विधि सुझाव गरिएको छ।

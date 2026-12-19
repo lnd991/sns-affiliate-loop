@@ -7,7 +7,10 @@ translation_key: iteration-131-home-office-collaboration
 lang: fa
 permalink: /fa/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-131.svg
+image: /assets/img/post-131.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کار و کار دوم کار در خانه، اعضای تیم یا مشتری و همکاری ریموت مهم است. روش همکاری تیم را پیشنهاد می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

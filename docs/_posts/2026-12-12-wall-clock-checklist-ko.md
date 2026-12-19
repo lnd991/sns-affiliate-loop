@@ -7,7 +7,10 @@ translation_key: wall-clock-checklist
 lang: ko
 permalink: /ko/2026/12/12/wall-clock-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-440.svg"
+image: "/assets/img/post-440.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 벽시계는 작업하면서 고개만 들어도 시각을 알 수 있으므로 책상 위를 넓게 쓰고 싶은 사람에게 어울립니다. 다만 설치하는 높이나 방향을 정해두지 않으면 빛이 반사되어 읽기 어려워질 수 있습니다. 손에서 시각을 보는 도구는 탁상시계 도입 전 확인 글을, 하루의 시간 조립은 재택근무의 시간 관리 글도 참고하세요.

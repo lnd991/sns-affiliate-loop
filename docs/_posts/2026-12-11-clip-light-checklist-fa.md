@@ -7,7 +7,10 @@ translation_key: clip-light-checklist
 lang: fa
 permalink: /fa/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-361.svg
+image: /assets/img/post-361.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که بخواهیم فقط کتاب یا محل کار دست را روشن کنیم، چراغ گیره‌ای بدون اشغال محل قرار دادن استفاده می‌شود. پیش از بررسی کافی‌بودن ضخامت محل نصب و سازگاری محدوده تابش نور، استفاده آسان‌تر می‌شود. نورپردازی کل میز را بررسی پیش از راه‌اندازی چراغ میز و نورپردازی اطراف صفحه را بررسی پیش از راه‌اندازی بار نور نمایشگر نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

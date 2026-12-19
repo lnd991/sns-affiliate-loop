@@ -7,7 +7,10 @@ translation_key: iteration-127-home-office-client
 lang: vi
 permalink: /vi/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-127.svg
+image: /assets/img/post-127.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi đối ứng khách hàng tại nhà, ghi chép liên lạc và xác nhận chỉ còn lại trong đầu, khó nhận ra sự lệch nhau trong nhận thức. Lòng tin được giữ không chỉ bằng cách dùng lời nói lịch sự mà còn bằng "điều đã thỏa thuận được lưu lại trong ghi chép". Ở đây, tổ chức phương pháp chỉnh liên lạc, xác nhận, ghi chép thành một dòng chảy.

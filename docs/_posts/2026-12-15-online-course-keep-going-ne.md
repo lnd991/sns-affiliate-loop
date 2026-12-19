@@ -7,7 +7,10 @@ translation_key: online-course-keep-going
 lang: ne
 permalink: /ne/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svg
+image: /assets/img/post-52106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अनलाइन कोर्स, आवेदनसम्म उत्साहले अगाडि बढे पनि, काम र घरायसी कामको बीचमा हेर्दै गर्दा नखोलिने अवस्था आउन-सजिलो हुन्छ। जारी राख्ने बुँदा उत्साह थप्नु होइन, 1 पटक सानो बनाउने, तोकिएको खण्डमा अगाडि बढाउने, डराइ रेकर्डबाट फर्काउने हो। जारी राख्नका लागिको ढाँचा क्रमशः सङ्गठित गरिएको छ।

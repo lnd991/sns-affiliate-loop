@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 考慮導入閱讀燈時，選購之前先確認安裝位置與亮度調整是很重要的。配合放置書本的位置，也可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。整體桌面照明的規劃，可參考居家工作的桌面照明。

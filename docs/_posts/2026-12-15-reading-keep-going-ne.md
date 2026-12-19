@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: ne
 permalink: /ne/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढाइ, सुरु गर्नुभन्दा जारी राख्नु गाह्रो हुने बानी हो। व्यस्त हप्तामा एकैठो पढ्न-नसकिए, त्यहीँ किताबबाट टाढिन्छ। जारी राख्न चाहिने कुरा मनोबल होइन, व्यस्त दिनमा पनि पालना-गर्न-मिल्ने सानो ढाँचा हो। यहाँ, पढ्ने मात्रा·समय·रेकर्ड सानै राख्ने बुँदाहरू सङ्गठित गरिएका छन्।

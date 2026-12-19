@@ -7,7 +7,10 @@ translation_key: iteration-067-home-desk-checklist
 lang: vi
 permalink: /vi/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khác với văn phòng công ty, môi trường bàn làm việc ở nhà do bạn tự quyết định. Ngược lại, không ai kiểm tra giúp bạn. "Hướng dẫn về quản lý vệ sinh lao động trong công việc với thiết bị thông tin" của Bộ Y tế, Lao động và Phúc lợi Nhật Bản chỉ ra cách nghĩ để sắp xếp môi trường và phương pháp làm việc khi dùng máy tính. Trước khi thay ghế hay bàn mới, hãy kiểm tra môi trường hiện có theo 6 mục.

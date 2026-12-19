@@ -7,7 +7,10 @@ translation_key: technical-course-learning-habit
 lang: tl
 permalink: /tl/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-155.svg
+image: /assets/img/post-155.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag nag-aaral ng technical course o correspondence course sa pagitan ng mga gawain sa work-from-home, hindi madaling huminto sa gitna kung titiyakin muna ang panahon ng pag-aaral at ang paraan ng pagsulong sa mga materyales. Iniaayos dito ang mga bagay na titingnan bago mag-aral at ang paraan ng pagtatala habang pinagpapatuloy ito. Para sa pagbuo ng oras ng pag-aaral, makatutulong din ang learning plan para sa work-from-home.

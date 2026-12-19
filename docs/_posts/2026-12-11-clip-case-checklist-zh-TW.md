@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要集中放置夾子時，可能會考慮導入夾子收納盒。選購前，先確認要放入的夾子範圍與放置位置很重要。相關的確認也可參考 筆袋導入前確認 與 桌面托盤導入前確認。

@@ -7,7 +7,10 @@ translation_key: laptop-battery-swelling
 lang: tr
 permalink: /tr/2026/12/15/laptop-battery-swelling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56019.svg
+image: /assets/img/post-56019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Dizüstü bilgisayarın tabanı kalkıyor, dokunmatik yüzeyin çevresi kabarıyor gibi pilin şişmesinden şüphelendiğinizde, kullanmayı sürdürmekten önce kullanmayı bırakmak güvenlidir. Sıkı bastırmak ya da zorla sökmek tehlikeli olduğundan üreticinin resmi bilgisine uygun karşılık verin. Bu yazıda ilk alınacak hareketleri sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: tack-index-checklist
 lang: ko
 permalink: /ko/2026/12/11/tack-index-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-335.svg"
+image: "/assets/img/post-335.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 두꺼운 자료를 넘길 때 어느 장이 어디에 있는지 알면 찾는 시간이 짧아집니다. 탭 인덱스는 붙이는 순서와 높이가 맞춰져 있는지에 따라 넘기기 편함이 달라집니다. 서류를 나누는 방법은 인덱스 도입 전 확인 글에서, 묶는 방법은 바인더 도입 전 확인 글에서도 참고할 수 있습니다.

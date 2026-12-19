@@ -7,7 +7,10 @@ translation_key: iteration-151-device-bsod-record
 lang: tl
 permalink: /tl/2026/12/15/device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51007.svg
+image: /assets/img/post-51007.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang blue screen ay ang screen ng "bug check (stop code error)" na humihinto sa proseso kapag nahusgahan ng Windows na hindi na ligtas na ipagpapatuloy ang paggana. Karamihan ay bumabalik sa karaniwang operasyon sa pamamagitan ng pag-restart, ngunit kapag paulit-ulit sa parehong stop code, nakatutulong ang tala para paliitin ang dahilan. Dito, iniaayos ang impormasyong nais iwan mula sandali pagkatapos lumabas ang screen, at ang lugar ng pag-iimbak at paraan ng paggamit nito.

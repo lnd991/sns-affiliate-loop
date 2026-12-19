@@ -7,7 +7,10 @@ translation_key: iteration-115-home-office-freelance-business
 lang: ne
 permalink: /ne/2026/12/09/home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-115.svg
+image: /assets/img/post-115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 घरबाट काम गर्दा र साइड जबबाट आम्दानी कमाइरहेका फ्रिल्यान्सका लागि खर्च दर्ता र बिल जारी गर्ने कार्यविधि व्यवसाय जोगाउने महत्त्वपूर्ण अभ्यास हो। उपयुक्त खर्च दर्ता र सहज बिल प्रवाहले करसम्बन्धी समस्या र व्यवसाय सञ्चालनका अव्यवस्था रोक्छ। घरबाट काम गर्दाको खर्च व्यवस्थापन र बिल जारी गर्ने कार्यविधि सुझाव गरिएको छ।

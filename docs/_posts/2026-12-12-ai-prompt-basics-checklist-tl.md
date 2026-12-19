@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
 translation_key: ai-prompt-basics-checklist
 lang: tl
-permalink: /tl/2026/12/12/ai-prompt-basics-checklist/
+permalink: /tl/2026/12/12/ai-prompt-basics-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag hindi maayos ang mga instruksyon sa AI, madalas ang sanhi ay hindi ang kakayahan ng AI kundi ang "kulang na impormasyong naipasa". Kung titingnan ang sumusunod na anim na bagay mula itaas pababa bago pindutin ang send, mababawasan ang mga ulit.

@@ -7,7 +7,10 @@ translation_key: tax-return-checklist
 lang: tl
 permalink: /tl/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-402.svg
+image: /assets/img/post-402.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa paghahanda para sa final tax return, kung pangangalapin lamang ang mga dokumento kapag naisip, madaling may maiwang kulang o dobleng tala. Mas madaling ituloy kung unang kukumpletuhin ang mga dokumento sa loob ng isang taon, itutugma sa tala ng kita at mga gastusin, at saka papasyahan ang lugar ng sama-samang pag-iimbak. Para sa pagsasaayos ng mga resibo, makatutulong ang mga kailangang tingnan bago gumamit ng receipt file, at para sa paghawak sa mga invoice, ang invoice at invoice system.

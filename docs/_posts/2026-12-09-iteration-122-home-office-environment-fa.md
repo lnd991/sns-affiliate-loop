@@ -7,7 +7,10 @@ translation_key: iteration-122-home-office-environment
 lang: fa
 permalink: /fa/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-122.svg
+image: /assets/img/post-122.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کار و کار دوم خانگی، یک مکان برای هم‌وجود تمرکز و خلاقیت، اهمیت طراحی محیط را نشان می‌دهد. محیط کار کار خانگی را کامل طراحی کنید، بهره‌وری و خلاقیت را بالا ببرید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

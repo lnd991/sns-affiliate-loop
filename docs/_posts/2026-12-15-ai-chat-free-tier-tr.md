@@ -7,7 +7,10 @@ translation_key: ai-chat-free-tier
 lang: tr
 permalink: /tr/2026/12/15/ai-chat-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52191.svg
+image: /assets/img/post-52191.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ sohbetinde "ücretsiz kullanılabilir" ifadesi her özelliğin sınırsız kullanılacağı anlamına gelmez. Temel sohbet genişçe kullanılabilirken görsel üretme, ses, dosya ekleme ve araştırma özellikleri gibi kısımlarda kullanım sayısı üst sınırı olabilir. Burada üç ana hizmetin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotanın okunuşu ile limite ulaşıldığında yapılacakları özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

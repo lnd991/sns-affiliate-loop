@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在寒冷季節於書桌前工作時，可能會考慮使用足暖器。選購前，先確認擺放位置與電源取得方式很重要。腳的擺放方式可參考[腳踏墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/footrest-checklist/)，書桌周邊的設備也可參考桌上加濕器的選購前確認。

@@ -7,7 +7,10 @@ translation_key: repeater-placement
 lang: hi
 permalink: /hi/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svg
+image: /assets/img/post-52256.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 रिपीटर, मुख्य राउटर की रेडियो तरंगें दोबारा भेजने वाला उपकरण है। रखने की जगह ग़लत हो, तो असर नहीं निकलता। निर्माता के मार्गदर्शन के आधार पर, तय करने का क्रम व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

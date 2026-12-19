@@ -7,7 +7,10 @@ translation_key: seal-case-checklist
 lang: ne
 permalink: /ne/2026/12/11/seal-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-299.svg
+image: /assets/img/post-299.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 छाप भण्डारण गर्ने अवस्थामा छाप केस प्रयोग गर्ने विकल्प सोचिन्छ। छनोट गर्नुअघि भण्डारण गर्ने छापको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। कागजात गाँठो पार्ने तरिकाका लागि स्टेपलर किन्नुअघिको जाँच, कागजात कोर्ने तरिकाका लागि बाइन्डर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: online-course-restart
 lang: ne
 permalink: /ne/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52121.svg
+image: /assets/img/post-52121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अनलाइन कोर्स, काम र घरायसी कामको बीचमा हेरिरहँदा, केही हप्तामै नखोलिने अवस्था आउन सक्छ। उत्साहले सुरुदेखि फेरि सुरु गर्नु होइन, कहाँ रोकियो पक्का गरी, पुनःसुरु-मिल्ने आकारमा फेरि काट्नु छोटो बाटो हो। असफलतापछि पुनःसुरुसम्मको प्रक्रिया सङ्गठित गरिएको छ।

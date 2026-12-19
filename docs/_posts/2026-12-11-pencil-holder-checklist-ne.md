@@ -7,7 +7,10 @@ translation_key: pencil-holder-checklist
 lang: ne
 permalink: /ne/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-418.svg
+image: /assets/img/post-418.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पेन्सिल होल्डर छोटो भएको पेन्सिल घुसाएर, लम्बाइ पूरा गर्दै प्रयोग गर्ने औजार हो। प्रयोग गर्नुअघि, घुसाउने पेन्सिलको मोटाइ र लम्बाइ मिल्छ कि, र समात्दा हातमा राम्ररी बस्छ कि भनेर पक्का गरे राख्दा, प्रयोगका बीचमा लरबर हुने अवस्था घटाउन सकिन्छ। पेन्सिल आफै छनोट गर्ने तरिकाका लागि [पेन्सिल प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pencil-checklist/), मिन जोगाउने औजारका लागि [पेन्सिल क्याप प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pencil-cap-checklist/) पनि सहयोगी हुन्छ।

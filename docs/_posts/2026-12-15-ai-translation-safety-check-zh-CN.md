@@ -7,7 +7,10 @@ translation_key: ai-translation-safety-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52174.svg
+image: /assets/img/post-52174.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI翻译只需粘贴原文就能快速译出，但如果不确认“输入了什么”“得出了什么译文”“以什么为依据留存”，就可能造成信息泄露或误译引起的事故。这里按粘贴之前、翻译之后、共享之前的顺序，整理为了安全的确认事项。本简体中文版不包含日文版的联盟营销链接。

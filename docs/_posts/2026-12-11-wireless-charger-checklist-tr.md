@@ -7,7 +7,10 @@ translation_key: wireless-charger-checklist
 lang: tr
 permalink: /tr/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-193.svg
+image: /assets/img/post-193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Akıllı telefonu sadece koyarak şarj edebilen bir ortam kurarken uyumlu cihazların ve konumun kontrolü önemlidir. Kullanmaya başlamadan önce şarj edilecek cihazı ve güç kaynağının nasıl alınacağını kontrol edin. Kablo ile şarj için USB-C şarj cihazı kullanmadan önce kontrol, dışarı çıkarken şarj için taşınabilir batarya kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

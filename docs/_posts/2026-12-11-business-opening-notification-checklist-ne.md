@@ -7,7 +7,10 @@ translation_key: business-opening-notification-checklist
 lang: ne
 permalink: /ne/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-171.svg
+image: /assets/img/post-171.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 व्यक्तिगत व्यवसायीका रूपमा काम सुरु गर्ने अवस्थामा, व्यवसाय सुरुसँगै आउने सूचनाको तयारी चाहिन्छ। पेस गर्नुअघि लेख्नुपर्ने बुँदा, पेस गर्ने ठाउँ, प्रतिको भण्डारण गर्ने तरिका जाँचेर राख्दा प्रक्रिया अगाडि बढाउन सजिलो हुन्छ। घरबाट साइड जब सुरु गर्ने तरिकासम्बन्धी लेख, र बिल-वास्ताको व्यवस्थाका लागि फ्रिलान्सरको खर्च दर्ता र बिल प्रक्रियासम्बन्धी लेख पनि सहयोगी हुन्छ।

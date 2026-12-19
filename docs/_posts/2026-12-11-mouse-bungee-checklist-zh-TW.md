@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mouse-bungee-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-356.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 滑鼠纜線在桌面上卡住時，每次移動都會感到阻力。滑鼠固線器是一種用夾具將纜線懸空固定，放在滑鼠附近，讓纜線能跟著滑鼠移動的工具。購買前先量好要固定的纜線粗細與固線器的放置位置，會比較容易挑選。纜線的整理方式可參考束線帶的選購前確認，滑鼠移動的表面可參考滑鼠墊的選購前確認。

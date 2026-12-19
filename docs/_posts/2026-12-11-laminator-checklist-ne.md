@@ -7,7 +7,10 @@ translation_key: laminator-checklist
 lang: ne
 permalink: /ne/2026/12/11/laminator-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-265.svg
+image: /assets/img/post-265.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात फिल्मले ढाक्ने अवस्थामा, लेमिनेटर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि, लेमिनेट गर्ने कागजातको दायरा र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। कागजात भण्डारणका लागि डकुमेन्ट केस किन्नुअघिको जाँच, कामका लागि प्रयोग हुने बिजनेस कार्ड तयार गर्ने कुराका लागि बिजनेस कार्ड अर्डर गर्ने क्रमसम्बन्धी लेख पनि हेर्नुहोस्।

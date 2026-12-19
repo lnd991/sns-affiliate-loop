@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 lang: ko
 permalink: /ko/2026/12/15/audio-output-device-switch/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54006.svg"
+image: "/assets/img/post-54006.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 헤드셋으로 듣고 있으리라 생각했는데 모니터의 스피커에서 소리가 나거나, 회의 중에 바뀌는 일이 있습니다. 대부분의 경우는 고장이 아니라, 기본 출력 장치가 바뀌었거나 앱 쪽에서 다른 기기가 선택되어 있는 경우입니다. 순서대로 확인합니다.

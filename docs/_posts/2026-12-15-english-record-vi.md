@@ -7,7 +7,10 @@ translation_key: english-record
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/english-record/
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Bản ghi học tiếng Anh, nếu việc ghi lại tự nó trở thành mục đích thì không bền. Điều quan trọng là bản ghi mà khi xem lại sau này có thể quyết định được "lần sau làm gì". Thu hẹp mục viết, chia theo kỹ năng, chỉ nhìn lại mỗi tuần một lần thì tiếp tục được mà không tăng gánh nặng.

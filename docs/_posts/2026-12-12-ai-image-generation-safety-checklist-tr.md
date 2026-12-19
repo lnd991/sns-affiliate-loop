@@ -7,7 +7,10 @@ translation_key: ai-image-generation-safety-checklist
 lang: tr
 permalink: /tr/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1304.svg
+image: /assets/img/post-1304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ görselleri yeniden üretilebilir; ama yayımlandığında arama sonuçlarında, sosyal medyada ve teslim edilen işlerde kalır. Üretmeden önce ile yayımlamadan önceki kontrolleri ayırmak kaynağı ve kullanım kapsamını açıklamayı kolaylaştırır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

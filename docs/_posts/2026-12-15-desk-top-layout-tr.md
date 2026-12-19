@@ -7,7 +7,10 @@ translation_key: desk-top-layout
 lang: tr
 permalink: /tr/2026/12/15/desk-top-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52041.svg
+image: /assets/img/post-52041.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Üst tablanın üstü «konabilir mi» bakışıyla kararlaştırılır. Ama aynı araç bile konumuna göre bakış açısını, kolun uzanışını, tablanın boş kalanını değiştirir ve çalışmadaki duruşa da etki eder. Burada monitör, klavye ve fare, derinlik, üst tablanın kenarı ve yüksekliği, kablolar sırasıyla üst tablanın düzenini gözden geçirme adımlarını düzenliyoruz. Uzaklık ve açının ölçüsü ABD İş Güvenliği ve Sağlığı İdaresi'nin (OSHA) bilgisayar iş istasyonu belgelerinden alınmıştır. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın uzaktan çalışma kılavuzunda da evdeki çalışma ortamını kontrol etme listesi vardır, onunla birlikte karşılaştırın. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家工作時肩膀痠痛或腰痛持續時，原因可能在桌子與椅子高度的組合。在更換工具之前，依序確認椅子高度、桌面高度、螢幕位置與手腕的放置方式。本繁體中文版不包含日文版的聯盟行銷連結。

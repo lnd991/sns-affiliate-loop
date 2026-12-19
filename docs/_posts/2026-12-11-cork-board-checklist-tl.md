@@ -7,7 +7,10 @@ translation_key: cork-board-checklist
 lang: tl
 permalink: /tl/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-339.svg
+image: /assets/img/post-339.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag nakadikit sa dingding ang mga memo at iskedyul, mas madalas itong mapansin. Sa cork board, nagbabago ang ginhawang paggamit ayon sa kung tugma ang bigat ng ididikit at ang uri ng push pin. Para sa pagpili ng push pin, makatutulong ang mga kailangang tingnan bago gumamit ng push pin, at para sa mga paraan sa pagdikit ng memo, ang mga kailangang tingnan bago gumamit ng sticky notes.

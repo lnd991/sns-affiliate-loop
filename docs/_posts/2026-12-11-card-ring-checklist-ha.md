@@ -7,7 +7,10 @@ translation_key: card-ring-checklist
 lang: ha
 permalink: /ha/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-328.svg
+image: /assets/img/post-328.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Lokacin ɗaukar katuna a haɗe, hanyar haɗa su ta hanyar shigar da su a zoben katunan na iya zama zaɓi. Kafin saya, tabbatar da girman ramin katunan da kake son haɗawa da kuma ko diamitan zoben ya dace. Idan kana son adana kulluna ko ƙananan abubuwa, Abubuwan da za a duba kafin saya na akwatun kulluna, idan kuma kana son haɗa ɗumbin takarda, Abubuwan da za a duba kafin saya na kullin haɗin kai biyu na binder, hanyar haɗawa ta bambanta. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -7,7 +7,10 @@ translation_key: correction-tape-checklist
 lang: fa
 permalink: /fa/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-384.svg
+image: /assets/img/post-384.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که حروف اشتباه نوشته‌شده را پاک می‌کنیم، ویژگی نوار تصحيح این است که بدون خشک شدن اصلاح می‌کند. سازگاری عرض نوار و محدوده اصلاح، بیرون‌زدگی را کم یا زیاد می‌کند. روش اصلاح با جوهر را بررسی پیش از راه‌اندازی مایع تصحيح و ابزار نوشتن را بررسی پیش از راه‌اندازی خودکار نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

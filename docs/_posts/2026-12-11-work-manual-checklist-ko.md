@@ -7,7 +7,10 @@ translation_key: work-manual-checklist
 lang: ko
 permalink: /ko/2026/12/11/work-manual-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-410.svg"
+image: "/assets/img/post-410.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 업무 매뉴얼은 만들어서 끝이 아니라, 사용하는 사람의 손에서 업데이트되어야 비로소 도움이 됩니다. 쓰기 시작하기 전에 어느 절차까지 실을지, 변경 사항을 누가 어떻게 반영할지 정해 두면 나중에 고치는 일이 줄어듭니다. 절차를 빠짐없이 꺼내는 방법은 절차서 도입 전 확인 글을, 관계자와 공유하는 방법은 회의록 도입 전 확인 글도 참고하세요.

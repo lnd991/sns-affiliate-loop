@@ -7,7 +7,10 @@ translation_key: security-key-checklist
 lang: ne
 permalink: /ne/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-250.svg
+image: /assets/img/post-250.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 लगइनको बेला अर्को पुष्टि तरिका थप्ने अवस्थामा, सुरक्षा कि लगाउने विकल्प सोच्न सकिन्छ। छान्नुअघि, मिल्ने सेवा र जडान गर्ने तरिका जाँची राख्नु जरुरी छ। यन्त्रको सुरक्षा ल्यापटपको लकको जडानअघि जाँच, स्क्रिनको जाँच वेबक्याम कभरको जडानअघि जाँचसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

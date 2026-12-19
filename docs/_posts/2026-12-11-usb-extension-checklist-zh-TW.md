@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/usb-extension-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-397.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 PC 主機放在桌子深處時，每次插 USB 裝置都得伸手。USB 延長線的易用性，會因端子形狀與長度是否合適而不同。要插入的裝置挑選方式可參考 USB 集線器的挑選方式，資料保存位置可參考 [USB 隨身碟的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-memory-checklist/)。

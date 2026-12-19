@@ -7,7 +7,10 @@ translation_key: iteration-082-home-office-line-switch
 lang: ko
 permalink: /ko/2026/12/09/iteration-082-home-office-line-switch/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-082.svg"
+image: "/assets/img/post-082.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 통신 품질을 유지·향상시키기 위해 광회선을 전환할 때의 사무 절차와 확인해야 할 포인트를 정리합니다. 현재 프로바이더에서 새 프로바이더로의 전환은 절차를 잘못하면 일시적으로 회선을 사용할 수 없게 되므로 사전 준비가 중요합니다.

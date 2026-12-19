@@ -7,7 +7,10 @@ translation_key: smartwatch-checklist
 lang: ko
 permalink: /ko/2026/12/11/smartwatch-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-421.svg"
+image: "/assets/img/post-421.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 손목으로 시간과 알림을 확인할 수 있으면 작업 중에 화면을 전환하는 횟수가 줄어듭니다. 스마트워치는 화면의 크기와 충전 방법이 생활에 맞는지에 따라 계속 쓰기 편함이 달라집니다. 책상 위의 시계는 탁상 시계 도입 전 확인 글을, 작업 환경의 재검토는 재택근무의 자세 글도 참고하세요.

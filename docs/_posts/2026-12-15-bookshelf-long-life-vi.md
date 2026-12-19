@@ -7,7 +7,10 @@ translation_key: bookshelf-long-life
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/bookshelf-long-life/
-image: /assets/img/post-52218.svg
+image: /assets/img/post-52218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kệ sách là đồ gia dụng dùng nguyên trạng nhiều năm sau khi đặt một lần. Không chỉ lau bụi, nếu thỉnh thoảng xem ẩm, độ nặng, lỏng thì dùng lâu không cần thay. Vách tầng gỗ, khung kim loại, cửa kính v.v., điểm yếu khác nhau theo chất liệu. Sắp xếp lần lượt chăm sóc hằng ngày và kiểm tra theo mùa.

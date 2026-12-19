@@ -7,7 +7,10 @@ translation_key: iteration-122-home-office-environment
 lang: ne
 permalink: /ne/2026/12/09/home-office-environment/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-122.svg
+image: /assets/img/post-122.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबमा, एउटै ठाउँमा एकाग्रता र सिर्जना दुवै जुटाउने कुराले वातावरण डिजाइनको महत्त्व देखाउँछ। घरमै हुने कामको वातावरण समग्र रूपमा डिजाइन गर्दा, उत्पादकत्व र सिर्जनशीलता बढाउन सकिन्छ।

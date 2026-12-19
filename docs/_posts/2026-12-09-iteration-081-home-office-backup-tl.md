@@ -7,7 +7,10 @@ translation_key: iteration-081-home-office-backup
 lang: tl
 permalink: /tl/2026/12/09/home-office-backup/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-081.svg
+image: /assets/img/post-081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Upang protektahan ang data ng PC na ginagamit sa work-from-home, iniaayos dito ang mga hakbang sa backup at system recovery. Ang Windows 11 ay mayroong mga tampok ng backup na magagamit agad sa paunang pag-set up. Batay sa mga gabay ng Microsoft, iniaayos dito ang paunang pag-set up ng backup at ang mga hakbang ng pag-recover sa oras ng problema sa system.

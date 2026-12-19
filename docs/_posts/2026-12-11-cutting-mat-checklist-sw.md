@@ -7,7 +7,10 @@ translation_key: cutting-mat-checklist
 lang: sw
 permalink: /sw/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-369.svg
+image: /assets/img/post-369.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Karatasi zinapokata, chini ya meza isivunjike, chini ya kusakinisha kunaweza kusaidia. Chapeo cha kukata, nafasi ya kipimo na ukubwa wa kazi kinacholingana, huongeza urahisi. Vifaa vya kukata, uthibitisho kabla ya kuingiza kisu cha umeme, mistari ya kuweka, uthibitisho kabla ya kuingiza mistari pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

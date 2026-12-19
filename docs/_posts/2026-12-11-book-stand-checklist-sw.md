@@ -7,7 +7,10 @@ translation_key: book-stand-checklist
 lang: sw
 permalink: /sw/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-196.svg
+image: /assets/img/post-196.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Vitabu au nyaraka zinazofunguliwa kwenye kazi, stendi ya kitabu inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazowekwa na eneo la kuweka kwenye meza kuhubiriwe. Njia ya kuweka kwenye mazingira ya skrini, uthibitisho kabla ya kuingiza stendi ya simu, tabia za kujifunza, [tabia za kujifunza kwa kazi nyumbani na biashara pamoja](/sns-affiliate-loop/sw/2026/12/09/iteration-114-home-office-learning/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

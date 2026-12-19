@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 需要在文件上反覆蓋同一個印章時，有橡皮章可以省下不少功夫。握柄是否好握、墨水是否容易補充，會影響蓋章的順手程度。蓋章的底座可參考[押印墊的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-mat-checklist/)；墨水的處理可參考[印泥的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-ink-checklist/)。

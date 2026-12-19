@@ -7,7 +7,10 @@ translation_key: business-new-year-card-printing
 lang: ne
 permalink: /ne/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-147.svg
+image: /assets/img/post-147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कामको नयाँ वर्षको कार्ड भनेको सालको अन्त्यको व्यस्त समयमा एकैपटक तयार गर्नुपर्ने काम हो। छापाइ बाहिर लगाउँदा डेटाको गल्ती वा डेलिभरी अवधि छुट्ने कुरा, पठाउने ठाउँमा दिइने छाप त्यसै असर पार्छ। यहाँ बाहिर लगाउनुअघि ठेगाना, सन्देश, प्रतिसङ्ख्या, डेलिभरी जाँच्ने क्रम सङ्गठित गरिएको छ।

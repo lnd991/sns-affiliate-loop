@@ -7,7 +7,10 @@ translation_key: smart-home-device-checklist
 lang: ko
 permalink: /ko/2026/12/11/smart-home-device-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-160.svg"
+image: "/assets/img/post-160.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 스마트홈 기기는 조명과 가전의 조작을 자동화하는 수단으로 재택근무 환경에도 넣을 수 있습니다. 도입 전에 용도와 설정의 생각 방식을 정해 두면 오작동과 불편함을 막을 수 있습니다. 조명 고르는 방법은 재택근무의 조명 글을, 전원 주변의 정리는 재택근무의 전원 관리 글도 참고하세요.

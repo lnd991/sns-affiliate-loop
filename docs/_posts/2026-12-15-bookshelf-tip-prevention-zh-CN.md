@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54018.svg
+image: /assets/img/post-54018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 书架又高、内容又重，倒下时的影响也大。日常的小晃动、把重的书偏放上层的放法，也会成为倾倒的契机。按设置场所、堆放方式、固定的必要与否、地震后的检查的顺序确认。固定施工本身，以遵守建筑物的结构和厂商的指示为前提。本简体中文版不包含日文版的联盟营销链接。

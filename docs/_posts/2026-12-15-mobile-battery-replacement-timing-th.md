@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: th
 permalink: /th/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 การเปลี่ยนแบตเตอรี่พกพา ตัดสินจากสภาพตัวเครื่องและการเปลี่ยนของการชาร์จ ไม่ใช่อายุการใช้งาน METI เรียกร้องว่าถ้าแบตเตอรี่สะสมเสียหายจากแรงกระแทกแรงหรือความร้อนสูง อาจนำไปสู่การเกิดความร้อนหรือการติดไฟ จึงให้ปิดไฟทันทีและหยุดชาร์จถ้ารู้สึกความร้อนผิดปกติระหว่างชาร์จหรือระหว่างใช้งาน ที่นี่จะตรวจจากสัญญาณที่ควรเปลี่ยนทันทีเป็นลำดับ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

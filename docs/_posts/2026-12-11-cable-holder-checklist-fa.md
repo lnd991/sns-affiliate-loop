@@ -7,7 +7,10 @@ translation_key: cable-holder-checklist
 lang: fa
 permalink: /fa/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-242.svg
+image: /assets/img/post-242.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 روی میز کابل پراکنده، هlder کابل راه‌اندازی در نظر بگیرید. انتخاب قبل، محدوده کابل ثابت و محل ثابت را تأیید کنید. چیدمان شارژ در تأیید قبل از راه‌اندازی استند شارژ، انتخاب کابل در تأیید قبل از راه‌اندازی کابل USB-C هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

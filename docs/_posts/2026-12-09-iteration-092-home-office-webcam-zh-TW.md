@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-092-home-office-webcam/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在宅工作的影像通話，顔の映り方與聲音的清楚度會左右業務印象。網路攝影機の選擇と、音質と光環境の整理，提讓對方好印象的影像通話環境。

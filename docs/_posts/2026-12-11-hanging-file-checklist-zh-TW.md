@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 吊式檔案夾是以標籤分隔文件、吊掛在抽屜中的收納用品。購買前，先確認標籤的位置，以及現有抽屜的滑軌是否合用，之後就不必再更換。直立放置文件的方法可參考文件收納盒的選購前確認，抽屜內部分類的方法可參考抽屜收納分隔盒的選購前確認。

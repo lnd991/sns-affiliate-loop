@@ -7,7 +7,10 @@ translation_key: iteration-117-home-office-focus
 lang: ne
 permalink: /ne/2026/12/09/home-office-focus/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-117.svg
+image: /assets/img/post-117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्ने वातावरणमा सर्दा, अफिसमा हुँदाको जस्तो भौतिक वातावरणले दिने एकाग्रताको बन्धन हरायो। तर सोकै कारण, आफैले एकाग्रता नियन्त्रण गर्ने कुरा अझ महत्त्वपूर्ण भयो। एकाग्रता बढाउन र मल्टिटास्किङ रोक्न वातावरण निर्माण र बानी सुझाव गरिएको छ।

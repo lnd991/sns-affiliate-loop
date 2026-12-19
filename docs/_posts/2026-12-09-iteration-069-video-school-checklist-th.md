@@ -7,7 +7,10 @@ translation_key: iteration-069-video-school-checklist
 lang: th
 permalink: /th/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-069.svg
+image: /assets/img/post-069.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 วิธีเรียนตัดต่อวิดีโอมีหลายแบบ เช่น เรียนเอง หนังสือ คอร์สออนไลน์ หรือสถาบันสอน คอร์สเรียนมักกลายเป็นปัญหาที่การยกเลิกหรือคืนเงินหลังสมัคร จึงควรกำหนดรายการที่ต้องตรวจไว้ก่อนกดปุ่มสมัคร ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

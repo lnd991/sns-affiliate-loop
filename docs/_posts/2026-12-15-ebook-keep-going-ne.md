@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 lang: ne
 permalink: /ne/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52232.svg
+image: /assets/img/post-52232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 इबुक किन्न सजिलो भए पनि, पढ्न सुरु गरेपछि «अगाडि कहाँ पुगियो बुझिँदैन», «अक्षर हेर्न गाह्रो», «अर्को यन्त्रमा स्थान फरक», जस्ता साना ठोक्किले रोकिन सजिलो हुन्छ। कागजको पुस्तक-चिन्ह नभए पनि, एपको सेटिङ र रेकर्ड मिलाए जारी राख्न सजिलो हुन्छ। यहाँ पुनर्विचार गर्ने क्रम सङ्गठित गरिएको छ।

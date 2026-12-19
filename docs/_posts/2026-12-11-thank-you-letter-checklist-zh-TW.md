@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-414.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 感謝信是為了具體回想對方為自己做了什麼，並及時傳達對該事的感謝而寫的書面。開始書寫前，先寫出成為感謝對象的事項、收件人的寫法與寄出時機，文面與寄送的準備就能互相配合。問候文的構築可參考問候信的寄送前確認，隨附文件的處理可參考附函的購買前確認。

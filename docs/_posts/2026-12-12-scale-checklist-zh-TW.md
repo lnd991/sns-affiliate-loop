@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 先量好要寄送的文件或包裹的重量，可減少反覆加貼郵票或補運費的功夫。秤好不好用，取決於測量物重量與顯示單位是否相符，因此在放置前先寫出要量什麼。文件的整理方式可參考「信封的導入前確認」，寄送易碎品的方法可參考「緩衝信封的導入前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

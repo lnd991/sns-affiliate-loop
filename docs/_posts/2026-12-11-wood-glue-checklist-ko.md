@@ -7,7 +7,10 @@ translation_key: wood-glue-checklist
 lang: ko
 permalink: /ko/2026/12/11/wood-glue-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-383.svg"
+image: "/assets/img/post-383.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 나무판이나 각재를 맞대어 붙이는 경우 무엇을 붙일지와 어디에 어떻게 바를지를 먼저 정해두면 작업이 흐트러지지 않습니다. 바를 범위와 누르는 방법의 확인은 글루스틱 도입 전 확인 글을, 붙일 위치를 임시 고정하는 방법은 양면테이프 도입 전 확인 글도 참고하세요. 본드는 바른 뒤 고정하기까지의 준비에 따라 마무리가 달라지므로 건조 시간과 도구의 손질까지 살펴둡니다.

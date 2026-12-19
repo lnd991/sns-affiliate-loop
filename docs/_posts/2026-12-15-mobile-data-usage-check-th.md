@@ -7,7 +7,10 @@ translation_key: mobile-data-usage-check
 lang: th
 permalink: /th/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svg
+image: /assets/img/post-55011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ปริมาณการใช้ข้อมูลของสมาร์ตโฟนเพิ่มขึ้นหรือไม่ ตรวจได้จากการแสดงผลบนเครื่อง ไม่ใช่ด้วยความรู้สึก แต่เนื่องจากการนับของเครื่องกับการนับของผู้ให้บริการวัดต่างกัน จึงต้องเทียบทั้งสองดู ตรวจเป็นลำดับ ยอดรวม ช่วงเวลา แยกตามแอป และการแสดงผลของผู้ให้บริการ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

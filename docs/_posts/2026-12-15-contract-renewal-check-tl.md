@@ -7,7 +7,10 @@ translation_key: contract-renewal-check
 lang: tl
 permalink: /tl/2026/12/15/contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52022.svg
+image: /assets/img/post-52022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa mga kontrata, kapag saka pa kinumpirma ang mga kundisyon nang lumalapit na ang panahon ng pag-renew, maaaring hindi umabot kahit gustong baguhin. Kapag kinumpirma ang presensya o kawalan ng awtomatikong pag-renew, halaga at saklaw ng gawain, at paraan ng pakikipag-ugnayan, magpapasya nang kalmado kung ire-renew o susuriin muli. Dito, iniaayos ang mga aytem na susuriin bago mag-renew at ang paraan ng pag-iiwan ng tala kapag kumukumpirma sa kapareho.

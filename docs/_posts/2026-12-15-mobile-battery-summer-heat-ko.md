@@ -7,7 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: ko
 permalink: /ko/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svg
+image: /assets/img/post-56009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 여름의 외출지나 창가에서는 모바일 배터리가 뜨거워지기 쉽습니다. 열이 갇히면 열화와 사고의 위험이 올라가므로, 두는 곳, 충전, 사용 중, 이상 신호의 순서로 확인합니다. 제품의 고르기는 모바일 배터리 도입 전 확인 글에서 다룹니다.

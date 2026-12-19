@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/gadget-pouch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-399.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 選擇數位配件收納包時，比起外觀，先確認要收納的小物與隔層是否合適。耳機、充電線、轉接頭等隨身物品的數量與形狀一旦確定，就比較容易縮小隔層數量與口袋配置的範圍。若要整理線材，可參考束線帶的選購前確認；若要攜帶充電備用品，可參考行動電源的選購前確認。

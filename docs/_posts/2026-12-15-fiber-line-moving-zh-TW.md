@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52097.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 搬遷時最先猶豫的，是光纖線路要「直接移轉」還是「新簽約並解約舊線路」。線路直接關係到生活與工作兩方面，手續順序一錯，就會在搬遷後立刻出現網路不能用的期間。這裡從確認提供區域到開通施工、開通後的確認，依序整理。本繁體中文版不包含日文版的聯盟行銷連結。

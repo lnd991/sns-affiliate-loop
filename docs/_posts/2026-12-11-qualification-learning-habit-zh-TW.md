@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 以取得證照為目標時，先決定要以哪張證照為對象、如何安排持續學習的時間是很重要的。報名前，先確認學習對象、價格條件與解約步驟。技術類課程可參考在宅的技術課程學習，學習計畫的編排可參考在宅工作的學習計畫。

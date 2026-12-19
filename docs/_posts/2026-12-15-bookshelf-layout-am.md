@@ -7,7 +7,10 @@ translation_key: bookshelf-layout
 lang: am
 permalink: /am/2026/12/15/bookshelf-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52212.svg
+image: /assets/img/post-52212.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 መጽሐፍ መደርደሪያ መጽሐፍን ለማቆየት ብቻ የሚያገለግል ነገር አይደለም። በቤት ውስጥ ሥራ ክፍል ውስጥ ሰነድን ማውጣትና ማስገባት የሚያገለግል ሠንጠረዥ ነው፣ ከዴስክ በስተኋላ የሚቆም ግድግዳም ነው። በምንም መልኩ እንደተጠናቀቀ እንደተረፈ ከሆነ፣ አስፈላጊው መጽሐፍ እድሜ እንዳይደረስ ይኖራል፣ ከባድ ወረድ በላይ ተንሳፍፎ ሊወድቅ ይችላል። ከመጨመር በፊት፣ አሁን ያለውን የመጽሐፍ መደርደሪያ ይዘትና ቦታን የመድረስ ቀላልነት፣ ክብደት፣ መንገድ በቅደም ተከተል ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

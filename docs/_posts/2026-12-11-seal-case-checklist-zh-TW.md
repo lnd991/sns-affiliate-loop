@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/seal-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-299.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要保管印章時，可能會考慮導入印章盒。選購之前，先確認要保管的印章範圍與放置位置很重要。整理文件的方法可參考釘書機的導入前確認；裝訂文件的方法可參考活頁夾的導入前確認。

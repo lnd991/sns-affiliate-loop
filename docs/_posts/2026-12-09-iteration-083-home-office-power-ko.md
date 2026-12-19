@@ -7,7 +7,10 @@ translation_key: iteration-083-home-office-power
 lang: ko
 permalink: /ko/2026/12/09/iteration-083-home-office-power/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-083.svg"
+image: "/assets/img/post-083.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 사용하는 PC와 모니터, 프린터 등 주변기기의 전원과 콘센트 선택 방법, 안전한 배선의 포인트를 정리합니다. 가정용 콘센트의 용량을 초과하는 기기를 연결하면 과열·화재의 리스크가 있습니다. 여기서는 전기 안전의 기초 지식과 재택 오피스에 적합한 배선 기기의 선택 방법을 제시합니다.

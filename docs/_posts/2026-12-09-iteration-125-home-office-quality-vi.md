@@ -7,7 +7,10 @@ translation_key: iteration-125-home-office-quality
 lang: vi
 permalink: /vi/2026/12/09/iteration-125-home-office-quality/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-125.svg
+image: /assets/img/post-125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Công việc tại nhà trong làm việc tại nhà và nghề phụ, quản lý chất lượng là quan trọng. Đề xuất phương pháp quản lý chất lượng để bảo vệ kết quả công việc.

@@ -7,7 +7,10 @@ translation_key: document-camera-checklist
 lang: ne
 permalink: /ne/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-272.svg
+image: /assets/img/post-272.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 कागजात वा वस्तु स्क्रिनमा देखाउने अवस्थामा डकुमेन्ट क्यामेरा प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि राख्ने ठाउँ र जोड्ने तरिका जाँचेर राख्नु जरुरी छ। जोड्ने यन्त्र छान्ने तरिकाका लागि घरबाट काम गर्दाको वेबक्यामेरासम्बन्धी लेख, कागजात स्क्यान गर्ने तयारीका लागि स्क्यानर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

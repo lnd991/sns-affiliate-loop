@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在決定專注的分段要幾分鐘時，以沙漏的沙落完所需時間為基準，就能用沙的減少方式而不是數字來掌握剩餘時間。沙漏不用電池也不發出聲音，翻轉就能重複同樣的長度，所以只要在桌上放一個，就能成為分段的信號。整理工作環境的話題可參考「在家工作的數位排毒」，一天的行程安排可參考「在家工作的時間管理」。

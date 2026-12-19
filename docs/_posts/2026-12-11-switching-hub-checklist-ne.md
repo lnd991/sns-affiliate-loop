@@ -7,7 +7,10 @@ translation_key: switching-hub-checklist
 lang: ne
 permalink: /ne/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-246.svg
+image: /assets/img/post-246.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 वायर्ड LAN मा जडान गर्ने यन्त्र बढेको अवस्थामा, स्विचिङ हब जडान गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि, जडान गर्ने यन्त्रको सङ्ख्या र राख्ने ठाउँ जाँची राख्नु जरुरी छ। केबलको तयारी LAN केबल जडान गर्नुअघिको जाँच, जडान वरपरको व्यवस्था USB-C हब जडान गर्नुअघिको जाँचसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

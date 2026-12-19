@@ -7,7 +7,10 @@ translation_key: audio-interface-checklist
 lang: tl
 permalink: /tl/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-430.svg
+image: /assets/img/post-430.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bago bumili ng audio interface, isulat muna kung ano ang ikakabit. Sa palagay na ang mikropono at instrumento ay sa input terminal, at ang speaker at headphone ay sa output terminal ikakabit, mas madaling pumili kung titingnan muna kung sapat ang bilang at hugis ng mga terminal. Para sa pangunahing kaalaman sa input, makatutulong ang mga kailangang tingnan bago bumili ng PC microphone, at para sa pagsusuri sa tabi ng tainga, ang mga kailangang tingnan bago bumili ng earphone.

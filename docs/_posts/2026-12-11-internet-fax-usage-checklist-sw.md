@@ -7,7 +7,10 @@ translation_key: internet-fax-usage-checklist
 lang: sw
 permalink: /sw/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-156.svg
+image: /assets/img/post-156.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nyaraka zinazotumwa na kupokea kwa faks, kazi nyumbani faks mtandaoni unaweza kutumika. Kabla ya kuanza matumizi, njia ya upata nambari na utekelezaji wa data ya upokeaji kuhubiriwe, utendaji unaostahimili. Usimamizi wa nyaraka kama vile bilia, [usimamizi wa bilia na malipo ya biashara pamoja](/sns-affiliate-loop/sw/2026/12/09/iteration-134-home-office-invoicing/) pia unaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

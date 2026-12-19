@@ -7,7 +7,10 @@ translation_key: kvm-switch-checklist
 lang: sw
 permalink: /sw/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-248.svg
+image: /assets/img/post-248.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ukipanga kuanza kutumia swichi ya KVM, ni muhimu kabla ya kuchagua kukagua vifaa vinavyounganishwa na njia ya kugeuza. Kuhusu jinsi ya kuunganisha vifaa pembeni, ukaguzi kabla ya kuanza kutumia hubi ya USB-C, na kuhusu kuunganisha na skrini, ukaguzi kabla ya kuanza kutumia kebo ya HDMI pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

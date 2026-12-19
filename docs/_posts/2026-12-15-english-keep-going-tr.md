@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: tr
 permalink: /tr/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 İngilizce öğrenmenin sürmemesi her zaman iradenin zayıflığından değildir. Bir seferlik miktarın çok büyük olması, her seferinde ne yapılacağını karar vermeniz, yapılanların kaydedilmemesi gibi düzenin tarafında neden çoğunluktadır. Burada kısa süreyi alışkanlığa çevirip kayıtla ayarlayarak sürdürmenin inceliğini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

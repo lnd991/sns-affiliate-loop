@@ -7,7 +7,10 @@ translation_key: mouse-disconnects
 lang: ko
 permalink: /ko/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56026.svg
+image: /assets/img/post-56026.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 마우스가 갑자기 멈추거나 커서가 크게 튈 때, 먼저 의심할 것은 연결 주변입니다. 배터리의 소모, 수신기까지의 거리, Bluetooth의 끊김이 흔한 원인이고, 마우스 본체의 고장은 마지막에 생각합니다. 부담이 적은 순서로 확인합니다.

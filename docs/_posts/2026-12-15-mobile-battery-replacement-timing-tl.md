@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: tl
 permalink: /tl/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang pagpapalit ng mobile battery ay hinuhusga sa kalagayan ng katawan at pagbabago ng charging kaysa sa bilang ng taon ng paggamit. Nagpapaalala ang Ministry of Economy, Trade and Industry na kapag nasira ang storage battery dahil sa malakas na impact o mataas na temperatura, maaaring humantong sa init o apoy, at kapag nadama ang abnormal na init habang nagcha-charge o gumagamit, agad na patayin ang kuryente at ihinto ang charging. Dito, kumpirmahin sa pagkakasunod mula sa mga senyales na dapat agad palitan.

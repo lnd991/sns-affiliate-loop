@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在家工作時，與客戶或相關人士協調會議行程可能很花時間。先決定候補時段的提出方式與確認程序，就能減少往來的次數。一天的安排可參考在家工作的時間管理，客戶應對的紀錄可參考在家工作的客戶應對。

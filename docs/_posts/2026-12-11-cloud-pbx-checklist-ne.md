@@ -7,7 +7,10 @@ translation_key: cloud-pbx-checklist
 lang: ne
 permalink: /ne/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-190.svg
+image: /assets/img/post-190.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कामको टेलिफोन नम्बर, ठाउँले बाँध्न नपर्ने गरी प्रयोग गर्न मिल्ने व्यवस्थाका रूपमा क्लाउड PBX प्रयोग हुन्छ। लिनुअघि प्रयोग गर्ने नम्बर, भित्री नम्बरको दायरा, कल आउने-जाने प्रवाह जाँचेर राख्नु जरुरी छ। टेलिफोन उठाउने तरिकाका लागि फर्वार्डिङ टेलिफोन प्रयोग गर्ने क्रमसम्बन्धी लेख, ग्राहक व्यवहारको अभिलेखका लागि घरबाट काम गर्दाको ग्राहक व्यवहारसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: ai-chat-when-to-use
 lang: tr
 permalink: /tr/2026/12/15/ai-chat-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52181.svg
+image: /assets/img/post-52181.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ sohbeti metin taslağından fikir üretime kadar genişçe kullanılır; ama her şeyin sorulacağı araç değildir. Güncel olgular, doğru hesaplama, kişisel bilginin ele alınışına göre uygun muhatap değişir. Burada evden çalışmada veya yan işte işi devretmeden önce yapay zekâ sohbeti, arama, tablo hesaplama ve insan (kendi kendiniz) arasında nasıl ayıracağınıza karar vermek için ölçütleri özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

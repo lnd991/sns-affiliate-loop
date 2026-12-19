@@ -7,7 +7,10 @@ translation_key: router-reconnects
 lang: vi
 permalink: /vi/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52101.svg
+image: /assets/img/post-52101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Nếu Wi-Fi cứ vài phút lại ngắt rồi kết nối lại, họp trực tuyến hay công việc trực tuyến sẽ dừng giữa chừng. Nếu đèn báo router tắt rồi sáng lại là "khởi động lại"; nếu đèn vẫn sáng mà chỉ thiết bị bị ngắt là "kết nối lại" — nơi nghi ngờ khác nhau. Sắp xếp thủ tục phân loại theo thứ tự ít gánh nặng trước.

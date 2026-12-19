@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52208.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 投影機的鏡頭或進氣口附著灰塵時，影像會模糊，本體的熱也容易悶住。另一方面，鏡頭很纖細，擦拭方式錯了會刮傷。製造商的說明中，使用的東西與避開的東西也依機種標示。靠想像打掃之前，先確認說明書的步驟吧。放置位置與連接的確認整理在「投影機導入前確認 — 放置位置與連接方式的檢查」。

@@ -7,7 +7,10 @@ translation_key: wood-glue-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-383.svg
+image: /assets/img/post-383.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在拼接木板或方木时，先确定要粘什么、在哪里如何涂抹，工作就不会跑偏。涂抹范围和按压方式的确认可参考《购买固体胶前确认》，临时固定粘合位置的方法可参考《双面胶购买前确认》。木工胶从涂抹到固定的流程决定成品效果，因此连同干燥时间和工具的保养一起确认。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: seal-ink-checklist
 lang: ko
 permalink: /ko/2026/12/11/seal-ink-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-365.svg"
+image: "/assets/img/post-365.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 인장을 찍는 기회가 많으면 인주가 연해집니다. 인주는 보충의 편의성과 뚜껑의 닫힘에 따라 오래 쓸 수 있는지가 달라집니다. 인장을 찍는 받침은 [날인 매트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/seal-mat-checklist/) 글을, 인장의 보관은 [인장 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/seal-case-checklist/) 글도 참고하세요.

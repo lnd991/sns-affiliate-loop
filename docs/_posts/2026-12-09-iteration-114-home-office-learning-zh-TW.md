@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在居家工作與副業中持續學習新技能，是成長的泉源。但若没有持續學習的習慣，多半會以短期的學習告終。本文提案設計持續性的學習習慣、有效推進自我啟發的方法。本繁體中文版不包含日文版的聯盟行銷連結。

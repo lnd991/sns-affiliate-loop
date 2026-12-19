@@ -7,7 +7,10 @@ translation_key: stamp-pad-checklist
 lang: tl
 permalink: /tl/2026/12/11/stamp-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-302.svg
+image: /assets/img/post-302.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag tumatak, maaaring isaalang-alang ang paggamit ng stamp pad. Bago pumili, mahalagang tiyakin ang saklaw ng mga tatatakán at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong din ang [mga kailangang tingnan bago gumamit ng stapler](/sns-affiliate-loop/tl/2026/12/11/stapler-checklist/) at ang mga kailangang tingnan bago gumamit ng binder.

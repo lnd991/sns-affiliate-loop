@@ -7,7 +7,10 @@ translation_key: hdmi-splitter-checklist
 lang: tl
 permalink: /tl/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-260.svg
+image: /assets/img/post-260.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag daragdagan ang mga kagamitang maglalabas sa screen, maaaring isaalang-alang ang paggamit ng HDMI splitter. Bago pumili, mahalagang tiyakin muna ang kagamitang ikokonekta at ang bilang ng mga destinasyon ng output. Para sa paghahanda ng mga cable, makatutulong ang [mga kailangang tingnan bago bumili ng HDMI cable](/sns-affiliate-loop/tl/2026/12/11/hdmi-cable-checklist/), at para sa paraan ng paglipat ng mga kagamitan, ang mga kailangang tingnan bago bumili ng KVM switch.

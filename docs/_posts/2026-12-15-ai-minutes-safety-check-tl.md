@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: tl
 permalink: /tl/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang AI Minutes ay nag-input nang pinagsama ang audio at transcript ng pulong at gumagawa ng mga punto at ToDo sa maikling panahon. Sa kabilang banda, ang pulong ay naglalaman din ng mga impormasyong ayaw ilabas tulad ng pangalan ng customer, usapan sa kalusugan, evaluasyon ng HR, at hindi pa inilalathalang plano. Dito, iniaayos ang mga puntong kinukumpirma sa tatlong yugto na "bago ibigay", "pagkatapos lumabas", at "bago ibahagi".

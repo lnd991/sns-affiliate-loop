@@ -7,7 +7,10 @@ translation_key: iteration-070-home-office-expenses
 lang: sw
 permalink: /sw/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-070.svg
+image: /assets/img/post-070.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Gharama za kazi nyumbani huhesabiwa kulingana na "kama zilivyohitajika kwa kazi." Hata hivyo, gharama za nyumbani zimechanganya maisha na kazi. Kulingana na habari ya Mamlaka ya Kodi ya Japani, tunaweza kugawanya matumizi ya PC, meza, na gharama za mawasiliano.

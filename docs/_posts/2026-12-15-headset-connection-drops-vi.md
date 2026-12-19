@@ -7,7 +7,10 @@ translation_key: headset-connection-drops
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/headset-connection-drops/
-image: /assets/img/post-52009.svg
+image: /assets/img/post-52009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Giữa cuộc họp tiếng mất. Chỉ mic bị đứt. Quay lại từ sleep thì cứ mỗi lần bị đứt. Cùng "kết nối bị đứt" nhưng chỗ xem đổi theo có dây hay Bluetooth, tiếng hay mic. Trước khi thay mới, sắp xếp trình tự thu hẹp nguyên nhân lấy cách đứt và kiểu kết nối làm manh mối.

@@ -7,7 +7,10 @@ translation_key: bookshelf-load-limit
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/bookshelf-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52221.svg
+image: /assets/img/post-52221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 选择书架时容易按“能装几本”，但层板支撑的不是册数而是重量。漏看承重就塞满，会导致层板挠曲、背板脱落或倾倒。这里整理放置之前想确认的顺序。本简体中文版不包含日文版的联盟营销链接。

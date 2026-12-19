@@ -7,7 +7,10 @@ translation_key: ai-image-find-errors
 lang: tr
 permalink: /tr/2026/12/15/ai-image-find-errors/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52197.svg
+image: /assets/img/post-52197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ görselleri ilk bakışta temiz görünse de iyi bakıldığında fazla parmak, farklı yazı veya yönü tutmayan gölge gibi hatalar kalır. Resmî belgeler de yazı çiziminin, tutarlılığın ve kompozisyon denetiminin henüz eksiksiz olmadığını belirtir. Burada, evden çalışmada veya belge hazırlığında görselleri kullanmadan önce hataları bulma sırasını ve kontrol maddelerini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

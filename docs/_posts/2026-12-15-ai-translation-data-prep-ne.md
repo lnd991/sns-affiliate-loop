@@ -7,7 +7,10 @@ translation_key: ai-translation-data-prep
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52189.svg
+image: /assets/img/post-52189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवादको नतिजा अप्राकृतिक हुँदा, कारण अनुवाद-पाठतिर मात्र नभई, दिएको मूल पाठमा पनि हुने गर्छ। मूल पाठ छोटो बनाई व्यवस्था गर्दा, शब्दावली निर्धारण गर्दा, चिह्नको स्थान जोगाउँदा मात्र पनि, अनुवाद-पाठको जाँच सजिलो हुन्छ। AI अनुवादमा दिनुअघिको व्यवस्था-प्रक्रिया यहाँ सङ्गठित गरिएको छ।

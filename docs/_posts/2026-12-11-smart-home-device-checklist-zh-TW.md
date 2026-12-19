@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 智慧家庭裝置可作為自動化照明或家電操作的手段，納入居家工作環境。導入前先決定用途與設定的思考方式，可避免誤動作或難以使用的情況。照明的選擇可參考「在家工作的桌上照明」，電源相關的整理可參考「在家工作的電源與插座」。本繁體中文版不包含日文版的聯盟行銷連結。

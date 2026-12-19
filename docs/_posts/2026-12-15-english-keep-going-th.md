@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: th
 permalink: /th/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 การเรียนภาษาอังกฤษที่ต่อเนื่องไม่ได้ ไม่ได้เกิดจากความมุ่งมั่นน้อยเสมอไป สาเหตุมักอยู่ที่ฝั่งโครงสร้าง เช่น ปริมาณต่อครั้งมากเกินไป ต้องตัดสินใจทุกครั้งว่าจะทำอะไร หรือไม่ได้บันทึกสิ่งที่ทำได้สำเร็จ ที่นี่สรุปเคล็ดลับที่ทำให้เวลาสั้นกลายเป็นนิสัย และทำต่อได้โดยปรับแต่งด้วยบันทึก ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

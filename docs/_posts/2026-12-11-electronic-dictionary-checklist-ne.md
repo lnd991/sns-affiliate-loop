@@ -7,7 +7,10 @@ translation_key: electronic-dictionary-checklist
 lang: ne
 permalink: /ne/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-224.svg
+image: /assets/img/post-224.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 सिकाइ वा काममा शब्द खोज्नुपर्ने अवस्थामा विद्युतीय शब्दकोश प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि खोज्ने शब्दको दायरा र राख्ने ठाउँ जाँच्नु जरुरी छ। सिकाइ अघि बढाउने तरिकाका लागि घरबाट काम गर्दा र साइड-जबको सिकाइ-बानीसम्बन्धी लेख, र राख्ने वातावरण मिलाउने तरिकाका लागि बुक स्ट्यान्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

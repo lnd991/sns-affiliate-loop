@@ -7,7 +7,10 @@ translation_key: contract-renewal-check
 lang: tr
 permalink: /tr/2026/12/15/contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52022.svg
+image: /assets/img/post-52022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sözleşmede yenileme zamanı yaklaştıktan sonra koşullara bakılırsa değiştirmek istense bile yetişmeyebilir. Otomatik yenilemenin olup olmadığını, tutarı ve iş kapsamını, iletişim yöntemini önceden kontrol ederseniz yenilemek mi yeniden düzenlemek mi olduğunu sakin biçimde kararlaştırabilirsiniz. Burada yenileme öncesi gözden geçirilecek maddeleri ve karşı tarafa sorarken kaydı bırakma yöntemini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

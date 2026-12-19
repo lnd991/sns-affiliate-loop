@@ -7,7 +7,10 @@ translation_key: desk-humidifier-no-mist
 lang: th
 permalink: /th/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54012.svg
+image: /assets/img/post-54012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 เมื่อเครื่องเพิ่มความชื้นบนโต๊ะไม่พ่นหมอก ให้เริ่มจากการตรวจพื้นฐานก่อนสรุปว่าเสีย มีกรณีหยุดเพราะสาเหตุง่าย ๆ ไม่น้อย เช่น ไม่ได้ใส่น้ำ ถังน้ำเลื่อน หรือไฟล์เตอร์สกปรก ให้ตรวจตามลำดับ รอบไฟฟ้า ส่วนน้ำ การดูแล และตำแหน่งวาง ตามขั้นตอนในคู่มือ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

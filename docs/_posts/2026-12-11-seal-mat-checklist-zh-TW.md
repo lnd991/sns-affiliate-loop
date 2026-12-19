@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/seal-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-364.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在文件上蓋章時，若桌面太硬，印跡容易模糊。押印墊好不好蓋，取決於要蓋章的文件大小與墊子厚度是否合適。蓋章的方法可參考印台的導入前確認；印章的保管可參考[印章盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-case-checklist/)。

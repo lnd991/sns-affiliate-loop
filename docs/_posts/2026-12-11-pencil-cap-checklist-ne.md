@@ -7,7 +7,10 @@ translation_key: pencil-cap-checklist
 lang: ne
 permalink: /ne/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-390.svg
+image: /assets/img/post-390.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घसेको पेन्सिल पेन बक्समा राख्दा, मिन भाँचिन सक्छ वा फोहोर हुन सक्छ। पेन्सिल क्याप पेन्सिलको मोटाइसँग मिल्छ कि भन्नेमा अडिने अवस्था फरक पर्छ। पेन्सिल छनोट गर्ने तरिकाका लागि [पेन्सिल प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pencil-checklist/), घस्ने औजारका लागि [पेन्सिल शार्पनर प्रयोग सुरु गर्नुअघि जाँच](/sns-affiliate-loop/ne/2026/12/11/pencil-sharpener-checklist/) पनि सहयोगी हुन्छ।

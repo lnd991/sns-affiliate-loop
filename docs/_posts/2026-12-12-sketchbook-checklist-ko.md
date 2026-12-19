@@ -7,7 +7,10 @@ translation_key: sketchbook-checklist
 lang: ko
 permalink: /ko/2026/12/12/sketchbook-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-445.svg"
+image: "/assets/img/post-445.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 배운 것을 그림으로 정리할 때 순서를 신경 쓰지 않고 한 권에 써 모을 수 있는 노트가 있으면 정리가 편해집니다. 스케치북은 쓰는 미술 재료와 종이의 두께가 맞는지에 따라 쓰는 느낌이 달라지므로 먼저 정해둡니다. 종이 아래에 깔 도구는 [종이받침 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/writing-board-checklist/) 글을, 쓰다 만 종이를 붙잡을 도구는 클립보드 도입 전 확인 글도 참고하세요.

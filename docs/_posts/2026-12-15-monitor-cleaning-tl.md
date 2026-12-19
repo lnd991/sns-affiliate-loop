@@ -7,7 +7,10 @@ translation_key: monitor-cleaning
 lang: tl
 permalink: /tl/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56003.svg
+image: /assets/img/post-56003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag kapansin-pansin ang alikabok at marka ng daliri sa screen ng monitor, nais punasin agad ng tissue. Ngunit sensitibo ang ibabaw ng LCD panel, at kapag nagkamali ng kainan o likido, mauwi sa gasgas o pagbabago ng kulay. Dito, batay sa opisyal na support na gabay ng EIZO at Dell, iniaayos ang mga hakbang para hindi masira.

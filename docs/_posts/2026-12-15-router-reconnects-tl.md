@@ -7,7 +7,10 @@ translation_key: router-reconnects
 lang: tl
 permalink: /tl/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52101.svg
+image: /assets/img/post-52101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag pumipihit at kumokonekta muli ang Wi-Fi bawat ilang minuto, humihinto sa gitna ang Web meeting at online na trabaho. Kung namamatay at muling kumikinang ang lamp ng router, "restart"; kung nakailaw pa rin ang lamp at ang terminal lamang ang pumipihit, "muling koneksyon" — magkaiba ang pinaghihinalaang lugar. Iniaayos ang mga hakbang ng paghihiwalay ng dahilan mula sa magaan na pasan.

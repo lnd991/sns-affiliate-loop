@@ -7,7 +7,10 @@ translation_key: dns-settings-review
 lang: am
 permalink: /am/2026/12/15/dns-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52085.svg
+image: /assets/img/post-52085.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 የመስመር መተዋወቅ፣ ራውተር መግዛት፣ የሥራ መሣሪያ መጨመር። በእነዚህ እድሎች በፊትና በኋላ፣ የDNS ማዋቀሪያ ብቻ የድሮ ሆኖ ሊቀር ይችላል። የእንደገና መመርመር ዓላማ «ፈጣን የሆነ ማዋቀሪያ» ማስገባት ሳይሆን፣ አሁን የት ምን እንደተመለከተ መውረድና ማብራራት የማይቻል ላይ መጻፍን መቀነስ ነው። ከመቀየሩ በፊት የመመለስ ሁኔታ ማዘጋጀት ቅድመ ሁኔታ ይሆናል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

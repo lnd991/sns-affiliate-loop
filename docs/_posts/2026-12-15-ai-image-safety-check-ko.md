@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: ko
 permalink: /ko/2026/12/15/ai-image-safety-check/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52172.svg"
+image: "/assets/img/post-52172.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지 생성은 간편한 한편, 입력하는 소재, 지시, 완성된 이미지, 그다음의 다룸 어디에나 확인할 점이 있습니다. 재택근무나 부업에서 이미지를 만들 때, 생성의 전후로 무엇을 확인할지를 '입력·지시·출력·출처'의 넷으로 나눠 정리합니다.

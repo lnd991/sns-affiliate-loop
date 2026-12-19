@@ -7,7 +7,10 @@ translation_key: case-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-337.svg
+image: /assets/img/post-337.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात बोकेर हिँड्ने बेला, भित्रको सामग्री नछरिने गरी बन्द गर्न मिल्ने चीज छान्न चाहिने अवस्था हुन्छ। केस फाइलमा हुकको प्रकार र भित्री विभाजक छ कि छैन भन्नेले प्रयोगको सजिलोपन निर्धारण गर्छ। पातलो कागजात एकैठो पार्ने तरिकाका लागि [क्लियर होल्डर किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/clear-holder-checklist/), धेरै भण्डारण गर्ने तरिकाका लागि कागजात केस किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

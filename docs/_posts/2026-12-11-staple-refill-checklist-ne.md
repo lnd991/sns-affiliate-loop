@@ -7,7 +7,10 @@ translation_key: staple-refill-checklist
 lang: ne
 permalink: /ne/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-391.svg
+image: /assets/img/post-391.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 स्टेपलरको सिउर, मूल यन्त्रसँग मिल्ने आकार-सङ्केत र सिउरको खुट्टाको लम्बाइ जुरिएको छैन भने राम्ररी अटाउँदैन। भर्नुअघि खाली भएको सिउरको बक्स वा मूल यन्त्रमा लेखिएको लेखनबाट आकार पुष्टि गरी, बाँकी सिउर कहाँ राख्ने भनेरसमेत तय गरेर राख्दा अर्को पटक भर्ने बेला अलमलिनु पर्दैन। मूल यन्त्रतर्फको जाँच [स्टेपलर किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/stapler-checklist/), झिकेका सिउरको व्यवस्थापन [स्टेपल रिमुभर किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/staple-remover-checklist/) पनि सहयोगी हुन्छ।

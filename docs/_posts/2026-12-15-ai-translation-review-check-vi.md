@@ -7,7 +7,10 @@ translation_key: ai-translation-review-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-translation-review-check/
-image: /assets/img/post-52032.svg
+image: /assets/img/post-52032.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Dịch AI tạo bản nháp dịch nhanh, nhưng trong hợp đồng hay văn bản hướng dẫn, sự lệch thuật ngữ và nhầm chủ ngữ vẫn còn nguyên. Đừng đánh giá chỉ bằng sự trôi chảy, hãy đặt cạnh văn bản gốc để xác nhận nghĩa có bị đảo hay không, thuật ngữ có đồng nhất hay không. Chia thành câu ngắn để so sánh sẽ dễ nhận ra lỗi hơn.

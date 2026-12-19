@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/bookshelf-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52212.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 書櫃不只是收書的家具。在家工作的房間裡，它是取出放入資料的工作台，也是站在書桌後方的牆。就這樣隨意塞滿，需要的書會放在拿不到的高度，重的一層偏向上方而容易傾倒。買新書架之前，把現有書櫃的內容與擺放位置，依取用方便、重量、通道的順序重新檢視。本繁體中文版不包含日文版的聯盟行銷連結。

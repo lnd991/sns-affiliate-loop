@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 信件檔案夾是以較硬的封面夾住文件、書背會增加厚度的形式，因此先決定要放入的文件，再配合隔板數量與封面硬度，會更容易挑選。先看清楚文件要分到什麼程度、厚度是否收得進書背寬度，可減少之後替換的麻煩。用途相近的收納也整理在檔案收納盒的選購前確認與文件盒的選購前確認。

@@ -7,7 +7,10 @@ translation_key: iteration-077-home-office-chair
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-077-home-office-chair/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-077.svg"
+image: "/assets/img/post-077.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 재택에서 일하는 경우 장시간의 좌위가 계속되면 요통이나 자세의 무너짐의 리스크가 있습니다. 사무실과 달리 설비 관리자가 준비하지 않으므로 이용자 자신이 의자를 고르고 설정할 필요가 있습니다. 여기서는 일본 후생노동성의 정보기기 작업에 있어서의 노동위생을 위한 가이드라인에 근거해 의자의 확인과 설정을 정리합니다.

@@ -7,7 +7,10 @@ translation_key: headset-one-ear
 lang: am
 permalink: /am/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-52003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ሄድፎኑ በአንድ ጎን ብቻ ድምፅ ሳይሰማ ሲቀር፣ መጀመሪያ የገመዱ መቆራረጥ ይጠረጋል፤ ነገር ግን ፕላጉ ግማሽ ብቻ የመግባት ወይም የግራ ቀኝ ሚዛን ማዋቀሪያም ተመሳሳይ ምልክት ያስከትላል። በብሉቱዝ አንድ ቻናል ብቻ የመተላለፍ ችግርም ተነግሯል። ከብዛት ትንሽ የሆነውን በቅደም ተከተል እናረጋግጣለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

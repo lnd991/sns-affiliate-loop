@@ -7,7 +7,10 @@ translation_key: iteration-081-home-office-backup
 lang: vi
 permalink: /vi/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-081.svg
+image: /assets/img/post-081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Để bảo vệ dữ liệu của PC dùng khi làm việc tại nhà, sắp xếp các bước sao lưu và khôi phục hệ thống. Windows 11 có sẵn chức năng sao lưu dùng được ngay sau thiết lập ban đầu. Ở đây, dựa trên hướng dẫn của Microsoft, sắp xếp thiết lập sao lưu trước và trình tự khôi phục khi hệ thống có sự cố.

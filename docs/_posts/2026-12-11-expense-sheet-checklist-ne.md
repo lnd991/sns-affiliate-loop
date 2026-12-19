@@ -7,7 +7,10 @@ translation_key: expense-sheet-checklist
 lang: ne
 permalink: /ne/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-433.svg
+image: /assets/img/post-433.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 आफ्नो खल्तीबाट तिरेको खर्च फिर्ता माग्दा, रकमको आधार पूरा छ कि छैन त्यसैले फर्काइने पटकको सङ्ख्या फरक पर्छ। खर्च परिशोधन पत्र भने रिसिट टाँस्ने तरिका र कुल रकमको जाँच पहिले नै निर्धारण गरेर राख्दा लेख्न सजिलो हुन्छ। रिसिट राख्ने तरिकाका लागि रिसिट फाइल किन्नुअघिको जाँच, कामको भ्रमणको अभिलेखका लागि कामको भ्रमण प्रतिवेदन बनाउनुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

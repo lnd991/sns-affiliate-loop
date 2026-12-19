@@ -7,7 +7,10 @@ translation_key: ai-image-find-errors
 lang: tl
 permalink: /tl/2026/12/15/ai-image-find-errors/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52197.svg
+image: /assets/img/post-52197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang mga AI image, kahit maganda sa unang tingin, ay nag-iiwan ng mga mali kapag tinitingnan nang mabuti, tulad ng sobrang daliri, maling teksto, at hindi tugmang direksyon ng anino. Nagsasaad din ang opisyal na dokumentasyon na ang pagguhit ng teksto, pagkakapare-pareho, at pagkontrol ng komposisyon ay hindi pa ganap. Dito, iniaayos ang pagkakasunod ng pagtukoy ng mga mali at ang mga aytem na susuriin bago gamitin ang mga imahe sa work-from-home o sa paggawa ng dokumento.

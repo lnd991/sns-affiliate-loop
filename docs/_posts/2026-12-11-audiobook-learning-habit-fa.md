@@ -7,7 +7,10 @@ translation_key: audiobook-learning-habit
 lang: fa
 permalink: /fa/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-159.svg
+image: /assets/img/post-159.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 کتاب صوتی، وقت جابجایی یا میان کار، محتوای کتاب را گوش دادن روش است. فقط گوش دادن تمام نکنید، وقت گوش دادن و روش یادداشت را بگذارید، محتوای کار را استفاده راحت می‌شود. عادت خواندن کتاب کاغذی یا الکترونیکی در تدبیر یادlearning با کتاب الکترونیکی، برنامه یادlearning در برنامه یادlearning کار خانگی هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在一天結束時留下簡短的記錄，可以讓隔天早上的安排更容易決定。日報只要能先決定在什麼時間點寫什麼、要將什麼留到隔天，就比較容易持續下去。以週為單位整理的方法可參考週報的導入前確認，會議記錄可參考議事紀錄的導入前確認。

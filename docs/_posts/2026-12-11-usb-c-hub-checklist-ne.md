@@ -7,7 +7,10 @@ translation_key: usb-c-hub-checklist
 lang: ne
 permalink: /ne/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-184.svg
+image: /assets/img/post-184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ल्यापटपको पोर्ट कम हुँदा युएसबी-सी हबबाट जडान गर्ने ठाउँ बढाउने विचार गरिन्छ। प्रयोग गर्नुअघि जडान गर्ने यन्त्र, चाहिने पोर्ट र बिजुली लिने तरिका जाँचीराख्नु जरुरी छ। राख्ने तरिकाको पुनर्विचार ल्यापटप स्ट्यान्ड किन्नुअघिको जाँचसम्बन्धी लेख, सहायक यन्त्र समग्रको जाँच घरबाट काम गर्दाका सहायक यन्त्रसम्बन्धी लेख पनि हेर्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: mobile-battery-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svg
+image: /assets/img/post-52013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 移动电源是与手机相同的锂离子蓄电池做成的消耗品。寿命不只取决于时间，还因热・充电・冲击・保管的方式而变。以Apple的电池指引和日本经济产业省・NITE（产品评价技术基盘机构）的安全注意为线索，整理长久使用的重新审视方法。本简体中文版不包含日文版的联盟营销链接。

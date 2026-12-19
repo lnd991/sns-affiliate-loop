@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 保存照片或文件等資料時，可能會考慮購入外接 HDD。選購前，先確認要保存的資料範圍與連接方式很重要。外接儲存的比較可參考[外接 SSD 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/external-ssd-checklist/)，電腦內資料的處理可參考居家工作的 PC 備份。

@@ -7,7 +7,10 @@ translation_key: utility-knife-checklist
 lang: hi
 permalink: /hi/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-368.svg
+image: /assets/img/post-368.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 काग़ज़ सीधा काटना चाहें, तो कटर नाइफ में ब्लेड निकालने के तरीक़े से इस्तेमाल की सूरत बदल जाती है। काटने वाली चीज़ और ब्लेड की लंबाई मुताबिक़ है या नहीं, पहले तय कर लें, तो ज़बरदस्ती ज़ोर लगना कम होता है। सीधे काटने के लिए नीचे रखने वाला आधार ‘कटिंग मैट लेने से पहले की पुष्टि’ में, और रेखा खींचने वाला सामान ‘स्केल लेने से पहले की पुष्टि’ में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: wifi-repeater-checklist
 lang: ha
 permalink: /ha/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-282.svg
+image: /assets/img/post-282.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana sake duba iyakar sadarwar mara waya a gida ko a wurin aiki, za ka iya yin la'akari da shigar da na'urar maimaita Wi-Fi. Kafin ka zaɓa, yana da muhimmanci ka duba wurin sanyawa da na'urorin da za a haɗa. Don ƙarin bayani, duba Duba shigarwar Wi-Fi na mesh da Duba shigarwar na'urar Wi-Fi mai ɗaukuwa kuma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

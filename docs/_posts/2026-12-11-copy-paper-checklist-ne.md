@@ -7,7 +7,10 @@ translation_key: copy-paper-checklist
 lang: ne
 permalink: /ne/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-372.svg
+image: /assets/img/post-372.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 छापाइ वा मेमोमा प्रयोग गर्ने कागज प्रयोगको उद्देश्य निर्धारित हुँदा छान्न सजिलो हुन्छ। कपी कागज प्रयोग गर्ने अवस्था र कागजको मोटाइ मिल्छ कि भन्नेले छापा पछाडितिर देखिने र जाम हुने सम्भावना फरक पर्छ। छापाइ गर्ने यन्त्रको जाँचका लागि प्रिन्टर किन्नुअघिको जाँच, लेख्ने कागज छान्ने तरिकाका लागि नोटबुक किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

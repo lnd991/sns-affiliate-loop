@@ -7,7 +7,10 @@ translation_key: drafting-pen-checklist
 lang: tl
 permalink: /tl/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-439.svg
+image: /assets/img/post-439.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang drafting pen ay kasangkapan para sa pagguhit ng magkakaibang linya, kaya isulat muna kung anong kapal, mula sa manipis hanggang sa makapal, ang kinakailangan. Dahil marami ang nagpupuno ng tinta upang mahabang panahong gamitin, hindi na mag-aalala kapag humina ang linya sa gitna kung tinitiyak ang uri at ang mga hakbang sa pagpuno. Para sa basehan ng pagguhit ng deretsang linya, makatutulong ang mga kailangang tingnan bago bumili ng ruler, at kapag gaguhit ng parallel na linya, ang mga kailangang tingnan bago bumili ng triangle ruler; mas madaling pasyahan ang pagpili ng kapal.

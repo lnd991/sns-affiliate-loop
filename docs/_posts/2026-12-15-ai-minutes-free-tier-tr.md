@@ -7,7 +7,10 @@ translation_key: ai-minutes-free-tier
 lang: tr
 permalink: /tr/2026/12/15/ai-minutes-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52193.svg
+image: /assets/img/post-52193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ tutanak araçlarında "ücretsiz kullanılabilir" ifadesi toplantıyı sınırsız saat transkripsiyonla geçirme anlamına gelmez. Ücretsiz kota çoğu kez "ayda kaç dakika", "tek seferde kaç dakika", "yapay zekâ özeti kaç kez" olarak ayrı belirlenir; özellikler arasında yalnızca ücretli planda olanlar da bulunur. Burada her hizmetin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma sırasını ve limite ulaşmadan önce yapılabilecekleri düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

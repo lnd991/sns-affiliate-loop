@@ -7,7 +7,10 @@ translation_key: whiteboard-eraser-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-323.svg
+image: /assets/img/post-323.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 白板上的文字擦过后如果还淡淡残留，下一次书写就会难以看清。白板擦的使用手感，取决于擦拭面的材质和握柄的形状是否匹配。白板的准备可参考《桌面白板引入前确认》，书写的工具可参考[白板笔导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/whiteboard-marker-checklist/)。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: repeater-outage-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svg
+image: /assets/img/post-52223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 为延伸家中的Wi-Fi而放置的中继器不调时，会想把主路由和线路也怀疑上。但中继器只是夹在“主路由与终端之间”的1跳。排查按是否连着中继器、能否从主路由收到电波、是否线路侧的顺序推进是捷径。本简体中文版不包含日文版的联盟营销链接。

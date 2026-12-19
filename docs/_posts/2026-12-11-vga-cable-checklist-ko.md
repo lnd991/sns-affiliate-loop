@@ -7,7 +7,10 @@ translation_key: vga-cable-checklist
 lang: ko
 permalink: /ko/2026/12/11/vga-cable-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-429.svg"
+image: "/assets/img/post-429.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 오래된 모니터나 프로젝터를 연결할 때 VGA 단자가 필요해지는 경우가 있습니다. 단자가 나사로 고정될 수 있는지는 선이 빠지거나 화면이 나오지 않는 것을 막는 데 도움이 됩니다. 다른 단자의 케이블은 DisplayPort 케이블 도입 전 확인 글을, HDMI는 HDMI 케이블 도입 전 확인 글도 참고할 수 있습니다.

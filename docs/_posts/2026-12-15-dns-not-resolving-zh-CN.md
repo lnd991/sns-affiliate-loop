@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svg
+image: /assets/img/post-52012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 显示“找不到服务器”，Wi-Fi本身却连接着的情况时有发生。这时该怀疑的是负责名称解析的DNS。用能否以IP地址连接来排查，原因的位置就能看清。本简体中文版不包含日文版的联盟营销链接。

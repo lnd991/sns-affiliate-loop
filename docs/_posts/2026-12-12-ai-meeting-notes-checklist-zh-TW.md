@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 把會議的錄音或逐字稿交給 AI，就能在短時間內做出紀錄草稿。另一方面，若未取得同意就錄音，或把逐字稿的錯誤直接分享出去，之後可能得花時間訂正，甚至造成資訊外洩。請把 AI 定位為「製作草稿的角色」，由人來確認以下 6 點。

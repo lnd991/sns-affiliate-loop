@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: tr
 permalink: /tr/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mikrofon bozulduğunda «ayarları sıfırlamak» hızlı bir çözüm gibi görünür. Ancak sıfırlama geri alma işlemi değil varsayılan değerle değiştirme işlemidir. Giriş aygıtı, ses düzeyi, uygulama başına izinler, sesin iyileştirilmesine kadar değişir ve düzelmeden yalnızca ayarları kaybetmeniz de olur. Sıfırlamadan önce tamamlanacak kontrolü Microsoft ile Google'ın resmî desteğinden düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: tl
 permalink: /tl/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kahit sabihing "hindi nakikilala ang mikropono", magkakaiba ang titingnan depende sa hindi lumalabas kahit sa listahan, lumalabas sa listahan ngunit hindi gumagalaw ang meter, o hindi lang magamit sa partikular na app. Bago palitan, kapag inihiwalay ang dahilan sa pagkakasunod ng koneksyon, pahintulot ng Windows, app, at driver, mahahanap ang bahaging maiaayos. Iniaayos ayon sa opisyal na support ng Microsoft at Google.

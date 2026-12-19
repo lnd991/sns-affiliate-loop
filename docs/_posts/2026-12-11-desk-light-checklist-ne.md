@@ -7,7 +7,10 @@ translation_key: desk-light-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-353.svg
+image: /assets/img/post-353.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्क लाइटले काम गर्ने हातमुनि र सामग्री कति सम्म उज्यालो पार्छ भन्ने कुराले राख्ने ठाउँ र छनोट फरक पर्छ। पहिले उज्यालो पार्न चाहेको दायरा टेबलमै जाँचेर लाइट राख्ने ठाउँमा पर्याप्त खाली ठाउँ छ कि हेर्नुहोस्। एउटै डेस्क उज्यालो भए पनि स्क्रिन वरपरका लागि मोनिटर लाइट बार किन्नुअघिको जाँच, हातमुनि पढ्नका लागि बुक लाइट किन्नुअघिको जाँच भनेर प्रयोग छुट्टिन्छ।

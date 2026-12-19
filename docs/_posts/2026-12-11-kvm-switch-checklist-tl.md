@@ -7,7 +7,10 @@ translation_key: kvm-switch-checklist
 lang: tl
 permalink: /tl/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-248.svg
+image: /assets/img/post-248.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag isasaalang-alang ang paggamit ng KVM switch, mahalagang tiyakin ang mga kagamitang ikokonekta at ang paraan ng pag-switch bago pumili. Para sa pagkonekta ng mga peripheral, makatutulong ang mga kailangang tingnan bago bumili ng USB-C hub, at para sa pagkonekta sa screen, ang mga kailangang tingnan bago bumili ng HDMI cable.

@@ -7,7 +7,10 @@ translation_key: english-record
 lang: hi
 permalink: /hi/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अंग्रेज़ी की पढ़ाई का दर्ज किया, छोड़ना ख़ुद लक्ष्य बन जाएगा, तो लंबा नहीं चलता। ज़रूरी बात, बाद में वापस देखते समय 'अगली बार क्या करना है' तय कर सकने वाला दर्ज किया है। लिखने वाली वस्तुएँ सीमित करें, कौशल अनुसार बाँटें, हफ़्ते में एक बार ही समीक्षा करने वाला रूप बनाएँ, तो बोझ बढ़ाए बिना जारी रख सकते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

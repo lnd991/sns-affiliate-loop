@@ -7,7 +7,10 @@ translation_key: rubber-stamp-checklist
 lang: hi
 permalink: /hi/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-380.svg
+image: /assets/img/post-380.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 दस्तावेज़ों पर एक ही छाप बार-बार लगाने के समय रबर स्टैम्प होने से मेहनत कम हो जाती है। हैंडल पकड़ने का तरीका और स्याही भरना आसान है या नहीं, इससे छाप लगाने में आसानी बदल जाती है। छाप लगाने का आधार [सील मैट लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/seal-mat-checklist/), और स्याही का इस्तेमाल [सील इंक लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/seal-ink-checklist/) में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

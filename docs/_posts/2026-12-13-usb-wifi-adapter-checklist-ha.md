@@ -7,7 +7,10 @@ translation_key: usb-wifi-adapter-checklist
 lang: ha
 permalink: /ha/2026/12/13/usb-wifi-adapter-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1217.svg
+image: /assets/img/post-1217.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Na'urar Wi-Fi ta USB tana da sauƙi, amma idan ma'auni da saurin USB ba su dace ba, ko da layin yana da sauri, saurin da za ka ji ba zai ƙaru ba. Kafin ka saya, duba sharuɗɗan bangaren kwamfuta. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

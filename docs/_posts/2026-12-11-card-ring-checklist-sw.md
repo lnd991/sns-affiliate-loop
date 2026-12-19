@@ -7,7 +7,10 @@ translation_key: card-ring-checklist
 lang: sw
 permalink: /sw/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-328.svg
+image: /assets/img/post-328.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kadi zinapokuwa zimepangwa pamoja kwa ajili ya kuzibeba, ringi ya kadi inaweza kupitishwa. Kabla ya kununua, kadi zinazounganishwa na kipenyo kuhubiriwe. Chombo cha kukamata na vifaa vidogo, [uthibitisho kabla ya kuingiza keshi ya klipu](/sns-affiliate-loop/sw/2026/12/11/clip-case-checklist/), kamba za pamoja, [uthibitisho kabla ya kuingiza klipu ya pamoja](/sns-affiliate-loop/sw/2026/12/11/binder-clip-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

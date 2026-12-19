@@ -7,7 +7,10 @@ translation_key: power-strip-long-life
 lang: ko
 permalink: /ko/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svg
+image: /assets/img/post-52011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무의 책상 주변에서는 PC, 모니터, 충전기 등이 한 곳의 전원 탭에 모이기 쉽습니다. 매일 통전해 열을 갖는 부품이므로, 사용 방식에 따라 열화가 빨라집니다. 위험으로 이어지는 순서대로 확인 항목을 정리합니다.

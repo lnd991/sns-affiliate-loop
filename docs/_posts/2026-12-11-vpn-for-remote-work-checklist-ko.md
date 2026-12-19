@@ -7,7 +7,10 @@ translation_key: vpn-for-remote-work-checklist
 lang: ko
 permalink: /ko/2026/12/11/vpn-for-remote-work-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-149.svg"
+image: "/assets/img/post-149.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 집 이외의 장소에서 일하거나 공용 Wi-Fi를 이용하는 경우에는 통신 경로 확인이 중요해집니다. VPN은 단말과 접속 대상 사이에 암호화된 통신로를 만드는 구조로, 이용할 때의 확인 절차를 미리 정해두면 현장에서 당황하지 않을 수 있습니다. 여기에서는 연결 전에 확인할 항목과 문제 발생 시 분리 점검 방법을 정리합니다.

@@ -7,7 +7,10 @@ translation_key: headset-not-detected
 lang: tl
 permalink: /tl/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svg
+image: /assets/img/post-52004.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kahit sabihing "hindi nakikilala ang headset", nagbabago ang lugar ng dahilan depende kung wired USB, USB-C, 3.5mm, o Bluetooth. Kapag hihiwalayin ang dahilan bawat paraan ng koneksyon bago bumili ng bagong device, makikita ang mga bahaging maaaring ayusin. Dito, iniaayos ang pagkakasunod ng pagkumpirma na nakasentro sa Windows.

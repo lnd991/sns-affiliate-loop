@@ -7,7 +7,10 @@ translation_key: card-ring-checklist
 lang: ne
 permalink: /ne/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-328.svg
+image: /assets/img/post-328.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कार्ड गाँठो पारेर बोक्ने बेला कार्ड रिङमा घुसारेर एकैठो पार्ने तरिका विकल्प हुन्छ। किन्नुअघि एकैठो पार्न चाहेको कार्डको प्वालको आकार र रिङको व्यास मिल्छ कि जाँचीराख्नुहोस्। क्लिप र साना सामग्री राख्नका लागि [क्लिप केस किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/clip-case-checklist/) भने कागजको गाँठो थिचेर राख्नका लागि डबल क्लिप किन्नुअघिको जाँच, र एकैठो पार्ने तरिका फरक हुन्छ।

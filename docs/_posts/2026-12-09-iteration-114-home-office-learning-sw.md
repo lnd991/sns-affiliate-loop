@@ -7,7 +7,10 @@ translation_key: iteration-114-home-office-learning
 lang: sw
 permalink: /sw/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-114.svg
+image: /assets/img/post-114.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kazi nyumbani na biashara pamoja, ustadi mpya kujifunza ni chanzo cha ukuaji. Hata hivyo, bila tabia za elimu endelevu, elimu hukwisha kwa muda mfupi. Mpangilio wa tabia za elimu endelevu, ukuaji binafsi ufanikiwe. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

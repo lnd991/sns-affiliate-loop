@@ -7,7 +7,10 @@ translation_key: iteration-091-home-office-chair
 lang: fa
 permalink: /fa/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-091.svg
+image: /assets/img/post-091.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 کار طولانی و نشسته در دورکاری، علت کمردرد، سفتی شانه و گردش نامناسب خون است. با انتخاب صندلی مناسب و تمرین شیوه نشستن ارگونومیک، می‌توانید فشار بدن را کم و بهره‌وری را بالا ببرید. در این مقاله ابزارها و روش‌ها را مرور می‌کنیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

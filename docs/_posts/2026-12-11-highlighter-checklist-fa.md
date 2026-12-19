@@ -7,7 +7,10 @@ translation_key: highlighter-checklist
 lang: fa
 permalink: /fa/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-294.svg
+image: /assets/img/post-294.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که به اسناد یا دفترچه علامت می‌گذاریم، ممکن است راه‌اندازی ماژیک هایلایت را در نظر بگیریم. پیش از انتخاب، مهم است محدوده علامت‌گذاری و محل قرارگیری را بررسی کنیم. بررسی‌های مرتبط را بررسی پیش از راه‌اندازی دفترچه و بررسی پیش از راه‌اندازی برچسب چسبان نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

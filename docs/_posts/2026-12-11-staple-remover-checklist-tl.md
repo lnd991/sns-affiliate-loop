@@ -7,7 +7,10 @@ translation_key: staple-remover-checklist
 lang: tl
 permalink: /tl/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-379.svg
+image: /assets/img/post-379.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa staple remover, nagbabago ang kinakailangang hugis ng dulo at paraan ng pagkakahawak ayon sa kapal at bilang ng mga aalisang staple, kung kaya't mas madaling pumili kung isusulat muna ang mga staple na nais alisin. Bilangin ang mga staple na naiwan sa mga dokumento, tingnan kung malalim ba ang pagkakadikit ng mga ito o baluktot, at saka tiyakin kung kaya itong hawakan nang hindi napipilitan. Para sa paghawak sa mga staple pagkatapos alisin, makatutulong ang [mga kailangang tingnan bago gumamit ng stapler](/sns-affiliate-loop/tl/2026/12/11/stapler-checklist/), at para sa paraan ng muling pagtatali, ang mga kailangang tingnan bago gumamit ng binder.

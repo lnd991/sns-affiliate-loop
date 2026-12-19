@@ -7,7 +7,10 @@ translation_key: desk-humidifier-no-mist
 lang: ko
 permalink: /ko/2026/12/15/desk-humidifier-no-mist/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54012.svg"
+image: "/assets/img/post-54012.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책상 위 가습기에서 안개가 나오지 않을 때, 고장이라고 단정하기 전에 기본 확인부터 시작합니다. 물이 들어 있지 않다든가, 탱크가 어긋나 있다든가, 필터가 더러워져 있다는 단순한 원인으로 멈추어 있는 경우가 적지 않습니다. 전원, 물 관련, 손질, 놓는 장소의 순으로, 설명서의 절차에 따라 확인합니다.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/bookshelf-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52218.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 書櫃是放置後會一用好幾年的家具。不只是擦掉灰塵，偶爾檢視濕氣、重量與鬆動，就能不必換新而長久使用。木製層板、金屬框架、玻璃門等，因材質不同，脆弱之處也不同。以下依日常保養與季節點檢的順序整理。本繁體中文版不包含日文版的聯盟行銷連結。

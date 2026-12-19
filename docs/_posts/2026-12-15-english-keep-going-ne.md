@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: ne
 permalink: /ne/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अङ्ग्रेजी सिकाइ जारी राखिँदैन हुनु इच्छा-शक्ति कमजोर भएर मात्र होइन। एक पटकको मात्रा धेरै ठूलो हुने, के गर्ने हरेक पटक निर्धारण गर्नुपर्ने, गरेको कुरा रेकर्ड नहुने, जस्ता ढाँचा-पक्षमा कारण हुने धेरै हुन्छ। यहाँ, छोटो समय बानी बनाई, रेकर्डबाट मिलाउँदै जारी राख्ने उपाय सङ्गठित गरिएको छ।

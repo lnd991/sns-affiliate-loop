@@ -7,7 +7,10 @@ translation_key: iteration-100-home-office-pc-maintenance
 lang: ko
 permalink: /ko/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-100.svg"
+image: "/assets/img/post-100.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 PC를 매일 사용하다 보면 먼지가 쌓이고 배기가 나빠지고 여유 용량이 줄어듭니다. 큰 문제가 생긴 뒤 대처하는 것이 아니라 정기적으로 상태를 확인해 두면 작업의 중단을 줄일 수 있습니다. 여기서는 일상적으로 할 수 있는 유지 관리를 정리합니다.

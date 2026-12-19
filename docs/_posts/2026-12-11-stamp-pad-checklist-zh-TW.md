@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/stamp-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 蓋印時，有時會考慮導入印台。選購前，先確認使用印章的範圍與放置場所是很重要的。相關的確認也可參考[釘書機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stapler-checklist/)與活頁夾的導入前確認。

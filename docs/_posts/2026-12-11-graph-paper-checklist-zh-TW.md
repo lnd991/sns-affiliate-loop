@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 方格紙的刻度間距本身就是圖表尺寸的基準，因此先決定要寫什麼、以多高的精度書寫，之後就能減少重寫的工夫。先測量格線間距，並用草稿確認書寫內容是否能在一個格子內完成、需要用到幾格，再來選購會比較安心。方格紙的用途區分可參考筆記本的選購前確認，尺寸的讀取可參考直尺的選購前確認。

@@ -7,7 +7,10 @@ translation_key: minutes-checklist
 lang: sw
 permalink: /sw/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-404.svg
+image: /assets/img/post-404.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Mkutano ulipokwisha, ukirekili kwa maneno yaliyoamuliwa, ukaguzi baadaye kunakuwa rahisi. Muhtasari wa mkutano una faida kulingana na kama maazimio na kazi zijazo zinaeleweka ndani yake. Kwa maandalizi ya mkutano, rejea ukaguzi kabla ya kununua daftari, na kwa kupanga rekodi zilizoandikwa, rejea ukaguzi kabla ya kununua vichupo vya faharasa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

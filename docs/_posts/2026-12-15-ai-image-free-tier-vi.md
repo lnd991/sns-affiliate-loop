@@ -7,7 +7,10 @@ translation_key: ai-image-free-tier
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-image-free-tier/
-image: /assets/img/post-52192.svg
+image: /assets/img/post-52192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 "Dùng miễn phí" của tạo ảnh AI không có nghĩa là tạo bao nhiêu ảnh cũng được. Gói miễn phí vẫn dùng được tạo và chỉnh sửa ảnh, nhưng mô hình dùng được hay số lần có giới hạn, và điều kiện cũng thay đổi theo tài khoản hay khu vực. Ở đây, dựa trên phạm vi có thể xác nhận ở trang chính thức, chúng tôi sắp xếp các mục cần kiểm tra khi đọc giới hạn miễn phí và những điều có thể làm trước khi chạm giới hạn.

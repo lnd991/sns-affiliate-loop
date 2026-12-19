@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: hi
 permalink: /hi/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 बैठक की आवाज़ या सामग्री को ज्यों का त्यों AI कार्यवृत्त को देने पर, मुख्य बिंदु धुँधले हो जाते हैं या बोले न गए विषय भर दिए जाते हैं। AI कार्यवृत्त का नतीजा, सारांश के निर्देश से ज़्यादा इनपुट डेटा से बड़े रूप में बदलता है। यहाँ, बैठक के पहले और बाद एकत्र रखने योग्य डेटा और देने से पहले फिर से देखने का क्रम व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

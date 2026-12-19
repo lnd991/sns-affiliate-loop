@@ -7,7 +7,10 @@ translation_key: ai-image-when-to-use
 lang: ko
 permalink: /ko/2026/12/15/ai-image-when-to-use/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52182.svg"
+image: "/assets/img/post-52182.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지 생성은 블로그의 아이캐치나 자료의 삽화를 짧은 시간에 준비할 수 있는 편리한 도구입니다. 다만 어떤 이미지든 AI에 맡겨도 되는 것은 아닙니다. 절차를 설명하는 도해, 기기의 외관, 화면의 조작 설명은 조금의 틀림으로도 독자를 헤매게 합니다. 여기서는 재택근무나 부업에서 이미지를 준비할 때, AI 이미지 생성·도해·사진·화면 캡처 중 무엇을 고를지를 이미지가 전해야 할 정보의 종류부터 정리합니다.

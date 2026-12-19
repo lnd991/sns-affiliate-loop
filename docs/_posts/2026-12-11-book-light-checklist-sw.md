@@ -7,7 +7,10 @@ translation_key: book-light-checklist
 lang: sw
 permalink: /sw/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-227.svg
+image: /assets/img/post-227.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Wakati unapokagua mwanga wa kusoma, eneo la kusakina na mipangilio ya mwanga kuhubiriwa kabla ya kuchagua. Eneo la kuweka kitabu kilingana, [uthibitisho kabla ya kuingiza stendi ya kitabu](/sns-affiliate-loop/sw/2026/12/11/book-stand-checklist/) pia kinaweza kusaidia. Mtazamo wote wa mwanga wa meza, [mwanga wa meza wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-089-home-office-lighting/) pia kinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

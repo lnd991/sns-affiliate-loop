@@ -7,7 +7,10 @@ translation_key: bookshelf-long-life
 lang: ko
 permalink: /ko/2026/12/15/bookshelf-long-life/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52218.svg"
+image: "/assets/img/post-52218.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책장은, 한 번 놓으면 몇 년이든 그대로 쓰는 가구입니다. 먼지를 닦는 것만이 아니라, 습기·무게·흔들림을 가끔 보면, 사지 않고 오래 쓸 수 있습니다. 나무의 선반판, 금속의 프레임, 유리문 등, 재질에 따라 약한 곳이 다릅니다. 매일의 손질과 계절별의 점검을, 순서대로 정리합니다.

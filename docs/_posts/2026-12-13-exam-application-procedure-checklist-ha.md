@@ -7,7 +7,10 @@ translation_key: exam-application-procedure-checklist
 lang: ha
 permalink: /ha/2026/12/13/exam-application-procedure-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1233.svg
+image: /assets/img/post-1233.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ana rufe rajista kafin ranar jaraba. Jarabawun da suka shahara suna cika kapasiti ko wurin jaraba da wuri, don haka, tabbatar da kwanan wata da farko ka yi lissafin baya. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

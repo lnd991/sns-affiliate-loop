@@ -7,7 +7,10 @@ translation_key: reading-record
 lang: hi
 permalink: /hi/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svg
+image: /assets/img/post-52115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढ़ने का रिकॉर्ड, प्रभाव लंबा लिखने जाएँ, उतना नहीं चलता। पढ़ना ख़त्म करने के बाद "क्या लिखा था" याद न आए, और उसी किताब फिर पहले से खोलते रहें, तो ज़रूरी बात विस्तृत सार नहीं, भविष्य के अपने लिए छोटी सूँघी राह है। यहाँ, 1 किताब पर 1 पन्ने का नोट बिना ज़बरदस्ती बचाकर, बाद में उपयोग होने वाला रूप बनाने की प्रक्रिया व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: external-hdd-cleaning
 lang: tl
 permalink: /tl/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svg
+image: /assets/img/post-52210.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang external HDD ay device na ginagamit nang matagal bilang lugar ng pag-iimbak ng backup at mga video. Kahit nais lang tanggalin ang alikabok sa ibabaw, kapag pinunasan habang may kuryente o malakas na kinaskas sa alcohol, maaaring pabilisin ang pagkasira. Dito, kasunod ng manual ng manufacturer, iniaayos ang pagkakasunod ng ligtas na pag-aalaga sa labas lamang.

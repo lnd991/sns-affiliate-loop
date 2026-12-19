@@ -7,7 +7,10 @@ translation_key: iteration-071-invoice-practice
 lang: tl
 permalink: /tl/2026/12/09/invoice-practice/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-071.svg
+image: /assets/img/post-071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagsimula nang mag-issue at tumanggap ng mga invoice ang freelancer, panahon na para suriin ang pagtugon sa invoice system. Nagsimula noong Oktubre 1, 2023 ang invoice system ng consumption tax.

@@ -7,7 +7,10 @@ translation_key: shredder-checklist
 lang: ko
 permalink: /ko/2026/12/11/shredder-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-200.svg"
+image: "/assets/img/post-200.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 더 이상 필요 없는 서류를 집에서 다룰 때 파쇄기 도입을 검토하는 경우가 있습니다. 선택하기 전에 파쇄할 서류의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 정보의 다룸은 재택근무의 정보보안 대책 글을, 책상 위의 배치는 재택근무의 책상 정리 글도 참고하세요.

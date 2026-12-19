@@ -7,7 +7,10 @@ translation_key: ai-minutes-free-tier
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-minutes-free-tier/
-image: /assets/img/post-52193.svg
+image: /assets/img/post-52193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 "Dùng miễn phí" của công cụ biên bản họp AI không có nghĩa là ghi chép cuộc họp bao nhiêu giờ cũng được. Giới hạn miễn phí thường được quyết định riêng như "một tháng bao nhiêu phút", "một lần bao nhiêu phút", "tóm tắt AI bao nhiêu lần", và tùy tính năng có thể chỉ có ở gói trả phí. Ở đây, dựa trên phạm vi có thể xác nhận ở trang chính thức từng dịch vụ, chúng tôi sắp xếp thứ tự đọc giới hạn miễn phí và những việc có thể làm trước khi chạm giới hạn.

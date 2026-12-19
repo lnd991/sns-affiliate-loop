@@ -7,7 +7,10 @@ translation_key: rubber-stamp-checklist
 lang: ne
 permalink: /ne/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-380.svg
+image: /assets/img/post-380.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजातमा एउटै छाप बारम्बार हान्नुपर्ने बेला रबर स्टाम्प भए काम घट्छ। ब्लक समात्ने तरिका र इनक भर्न सजिलो छ कि भन्नेले छाप हान्न सजिलो हुन्छ कि भन्ने फरक पर्छ। छाप हान्ने आधारका लागि [छाप म्याट किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/seal-mat-checklist/), इनक सम्हाल्ने तरिकाका लागि [छाप इनक किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/seal-ink-checklist/) पनि सहयोगी हुन्छ।

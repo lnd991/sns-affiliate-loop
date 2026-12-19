@@ -7,7 +7,10 @@ translation_key: app-development-ordering-checklist
 lang: ne
 permalink: /ne/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-176.svg
+image: /assets/img/post-176.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 साइड जब वा व्यवसायको परिचयको माध्यमका रूपमा, अ्यापको विकास बाहिरलाई जिम्मा लगाउने अवस्था आउँछ। अर्डर दिनुअघि आवश्यक सुविधा, प्रयोग वातावरण र मर्मतको दायरा व्यवस्थित गरेर राख्नु जरुरी छ। काम बाहिर लगाउने समग्र तरिकाका लागि काम बाहिर लगाउँदाको जाँच क्रमसम्बन्धी लेख, सर्भरको सम्झौताका लागि साइड जबको HP रेन्टल सर्भर सम्झौताअघिको जाँच क्रमसम्बन्धी लेख पनि सहयोगी हुन्छ।

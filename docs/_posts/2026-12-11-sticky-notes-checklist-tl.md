@@ -7,7 +7,10 @@ translation_key: sticky-notes-checklist
 lang: tl
 permalink: /tl/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-285.svg
+image: /assets/img/post-285.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag isinaalang-alang ang paggamit ng sticky notes, mahalagang tiyakin muna bago pumili ang lugar ng pagdidikit at ang laki. Kapag isinaalang-alang din ang kailangang bilang ng mga pahina at ang paraan ng pag-iimbak ayon sa lugar ng pagdidikit at laki, mas madali itong gamitin pagkatapos. Makatutulong din ang mga kailangang tingnan bago gumamit ng whiteboard para sa desk at ang mga kailangang tingnan bago gumamit ng notebook.

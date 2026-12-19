@@ -7,7 +7,10 @@ translation_key: webcam-light-checklist
 lang: ha
 permalink: /ha/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-362.svg
+image: /assets/img/post-362.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kafin ka zaɓi fitilar webcam, idan ka rubuta har ina kake son haskaka, da kuma yadda za a ɗora ta a kamera ko a kan mai sa ido, za ka ci gaba wajen duba abubuwa. Matsayin fuska yana canzawa bisa ga yadda kake zama, saboda haka kada ka tsaya a kan tunani kaɗai, ka duba ko kana iya gwadawa yayin da ka zauna da gaske. Don duba abubuwan da ke kewayen ɗorawa, duba abubuwan da za a duba kafin sayen murfin webcam, kuma don hasken da ke kewayen allo, duba abubuwan da za a duba kafin sayen fitilar mai sa ido ma za ka iya duba. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

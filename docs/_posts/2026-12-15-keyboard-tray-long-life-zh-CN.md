@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 键盘托盘是一边承受手臂的重量，一边被无数次拉到身前、上下移动的部件。状态变差时，多半符合"固定松动""可动部变重""因污垢变得不顺畅"中的某一种。在更换之前按这个顺序点检，就容易分辨是调整能修好的，还是应该视为寿命已到的。本简体中文版不包含日文版的联盟营销链接。

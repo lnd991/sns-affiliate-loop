@@ -7,7 +7,10 @@ translation_key: online-exam-environment-checklist
 lang: ha
 permalink: /ha/2026/12/13/online-exam-environment-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1223.svg
+image: /assets/img/post-1223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Jarrabawar kan layi na iya makale a "muhallin da za a iya yin jarrabawar" kafin ilimi. Karanta jagorar jarrabawar, kuma gwada kayan aiki da ɗakin kafin ranar da ta gabata. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

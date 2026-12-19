@@ -7,7 +7,10 @@ translation_key: ai-translation-safety-check
 lang: hi
 permalink: /hi/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52174.svg
+image: /assets/img/post-52174.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवाद, मूल लेख चिपकाने भर से तेज़ अनुवाद कर सकता है, फिर भी 'क्या डाला', 'क्या निकला', 'किस आधार पर रखते हैं' जाँचे बिना उपयोग करने से, सूचना रिसाव या गलत अनुवाद के कारण दुर्घटना से जुड़ता है। यहाँ, चिपकाने से पहले, अनुवाद करने के बाद, साझा करने से पहले के क्रम में, सुरक्षा के लिए की जाँच व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

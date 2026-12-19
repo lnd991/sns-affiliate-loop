@@ -7,7 +7,10 @@ translation_key: monitor-too-dark
 lang: ne
 permalink: /ne/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svg
+image: /assets/img/post-54002.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 पर्दा अँध्यारो हुँदा अक्षर पढ्न कठिन कै फर्किँदैन, मोनिटर मूल-शरीरको खराबी मात्रै होइन हुन सक्छ। उज्यालोको सेटिङ घटेको, अर्को इनपुट छानिएको, केबल वा पावरको जडान कमजोर, जस्ता कारण धेरै हुन्छन्। मिलाउन सजिलो क्रमबाट जाँच्नुहोस्।

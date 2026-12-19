@@ -7,7 +7,10 @@ translation_key: drafting-pen-checklist
 lang: sw
 permalink: /sw/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-439.svg
+image: /assets/img/post-439.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kalamu ya mstari ni chombo cha mstari mmoja kugawanya, kwa hivyo mfinyo mdogo hadi mkubwa ipi inahitajika inandikwa awali. Ink inaongezwe kwa muda mrefu nyingi, kwa hivyo aina na hatua za ongezeko kuhubiriwa awali, mstari ukipoteza au kunyunyiza hauwezi kuhatarisha. Msingi wa mstari mweupe, msingi wa mstari ni mistari, mistari ya sambamba, mistari ya sambamba ni mistari ya pembetatu pia yanaweza kusomwa pamoja, uchaguzi wa uzito unarahisishwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

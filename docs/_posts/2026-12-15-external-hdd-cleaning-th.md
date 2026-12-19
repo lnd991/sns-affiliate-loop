@@ -7,7 +7,10 @@ translation_key: external-hdd-cleaning
 lang: th
 permalink: /th/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svg
+image: /assets/img/post-52210.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ฮาร์ดดิสก์ภายนอก เป็นอุปกรณ์ที่ใช้นานเป็นที่เก็บสำรองข้อมูลหรือวิดีโอ แค่อยากเอาฝุ่นบนพื้นผิวออก ถ้าเช็ดขณะจ่ายไฟ หรือถูแรงด้วยแอลกอฮอล์ บางครั้งกลับทำให้เสื่อมสภาพเร็วขึ้น ที่นี่จัดระเบียบลำดับการดูแลด้านนอกอย่างปลอดภัยตามคู่มือการใช้งานของผู้ผลิต ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

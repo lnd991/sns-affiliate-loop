@@ -7,7 +7,10 @@ translation_key: document-camera-checklist
 lang: fa
 permalink: /fa/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-272.svg
+image: /assets/img/post-272.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که اسناد یا اشیاء را روی صفحه نشان می‌دهیم، ممکن است راه‌اندازی دوربین مستند را در نظر بگیریم. پیش از انتخاب، مهم است محل قرارگیری و روش اتصال را بررسی کنیم. روش انتخاب دستگاه متصل‌شونده را وب‌کم کار خانگی و آماده‌سازی برای خواندن اسناد را بررسی پیش از راه‌اندازی اسکنر نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: iteration-114-home-office-learning
 lang: th
 permalink: /th/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-114.svg
+image: /assets/img/post-114.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 การเรียนรู้ทักษะใหม่อย่างต่อเนื่องจากงานที่บ้านและงานเสริม เป็นแหล่งที่มาของการเติบโต อย่างไรก็ตาม หากไม่มีนิสัยการเรียนรู้ที่ต่อเนื่อง การเรียนรู้มักจบลงในระยะสั้น ที่นี่เสนอวิธีออกแบบนิสัยการเรียนรู้อย่างต่อเนื่อง และวิธีก้าวหน้าในการพัฒนาตนเองอย่างมีประสิทธิภาพ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

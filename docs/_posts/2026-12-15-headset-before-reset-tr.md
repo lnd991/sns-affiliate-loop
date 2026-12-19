@@ -7,7 +7,10 @@ translation_key: headset-before-reset
 lang: tr
 permalink: /tr/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svg
+image: /assets/img/post-52017.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Headset bağlanmıyor, tek taraftan ses çıkmıyor, toplantıda mikrofon tanınmıyor. Böyle anlarda ilk denenecek şey sıfırlama gibi görünür. Ancak sıfırladığınızda eşleştirme kaydı ile sese göre yapılmış ayarlar silinir ve yeniden kurma işi gerekir. Neden şarjın bitmişliği veya PC ayarıysa sıfırlama belirtiyi değiştirmez. Resmi bilgiler temelinde sıfırlamadan önce kontrol sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

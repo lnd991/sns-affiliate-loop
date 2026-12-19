@@ -7,7 +7,10 @@ translation_key: triangle-ruler-checklist
 lang: ne
 permalink: /ne/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-436.svg
+image: /assets/img/post-436.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 चित्र कोर्दा, समकोण वा समानान्तर रेखा सीधा तान्न मिल्छ कि भन्ने कुरा औजार राख्ने तरिकाले निर्धारण गर्छ। त्रिकोणी स्केलमा, स्केल पढ्न मिल्छ कि र दुई वटा जोड्दा कोण मिल्छ कि भन्नेले प्रयोगको सजिलोपन फरक पार्छ। सीधा नाप्ने औजारका लागि रुलर किन्नुअघिको जाँच, कोण नाप्ने औजारका लागि प्रोट्याक्टर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

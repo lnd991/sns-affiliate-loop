@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-309.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 固定紙張或卡片時，有時會考慮導入圖釘。挑選前，先確認要固定的物品與放置位置是很重要的。相關確認也可參考桌上型白板的導入前確認與便利貼的導入前確認。

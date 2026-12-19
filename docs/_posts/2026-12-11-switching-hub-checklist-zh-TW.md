@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 以有線 LAN 連接的裝置增加時，可能會考慮導入交換器。選擇前，先確認連接裝置的數量與放置位置很重要。線材的準備可參考「LAN 線的導入前確認」，連接周邊的整理可參考「USB-C 集線器的導入前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

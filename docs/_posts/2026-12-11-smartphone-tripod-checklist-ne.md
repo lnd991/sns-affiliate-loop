@@ -7,7 +7,10 @@ translation_key: smartphone-tripod-checklist
 lang: ne
 permalink: /ne/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-208.svg
+image: /assets/img/post-208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 खिच्तो वा भिडियो खिच्नका लागि, स्मार्टफोनको त्रिपोड राख्ने विकल्प सोच्ने अवस्था हुन्छ। छान्नुअघि, राख्ने तरिका र उचाइको मिलान जाँची राख्नु जरुरी छ। टेबलमाथि राख्ने तरिका [स्मार्टफोन स्ट्यान्ड राख्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/smartphone-stand-checklist/), खिच्ने वातावरण घरबाट काम गर्दाको वेबक्यामसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

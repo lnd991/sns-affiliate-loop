@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 書桌下方是椅子座面、膝蓋動作與抽屜開關容易重疊的地方。放置收納前，先量好桌腳內側還剩多少空間，以及抽屜拉出時會向前伸出多少，就不會在放置位置上猶豫。抽屜內的整理可參考抽屜收納的選購前確認，配線整理可參考線材槽的選購前確認。

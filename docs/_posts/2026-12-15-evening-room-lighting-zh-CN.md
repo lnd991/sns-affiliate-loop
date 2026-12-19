@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 傍晚太阳落山后，白天没有问题的房间会突然显得暗。安排照明时，比起一次把整个房间弄亮，先从手边的亮度顺次整理，就不会勉强。本简体中文版不包含日文版的联盟营销链接。

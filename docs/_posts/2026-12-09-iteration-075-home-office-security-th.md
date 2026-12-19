@@ -7,7 +7,10 @@ translation_key: iteration-075-home-office-security
 lang: th
 permalink: /th/2026/12/09/iteration-075-home-office-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-075.svg
+image: /assets/img/post-075.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อทำงานที่บ้าน จะใช้คอมพิวเตอร์ สมาร์ตโฟน และ Wi-Fi ในบ้าน ประมวลผลสารสนเทศสำหรับงาน แตกต่างจากออฟฟิศ ต้องจัดการเครื่องปลายทางและป้องกันการสื่อสารด้วยตนเอง จึงสำคัญที่จะตรวจมาตรการความปลอดภัยทางสารสนเทศ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

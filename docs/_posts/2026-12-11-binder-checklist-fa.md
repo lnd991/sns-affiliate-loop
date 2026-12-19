@@ -7,7 +7,10 @@ translation_key: binder-checklist
 lang: fa
 permalink: /fa/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-270.svg
+image: /assets/img/post-270.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 سند بایند ذخیره، بایندر راه‌اندازی در نظر بگیرید. انتخاب قبل، محدوده سند بایند و سایز را تأیید کنید. ذخیره سند در تأیید قبل از راه‌اندازی کیس سند، ذخیره بایستا سند در تأیید قبل از راه‌اندازی استند فایل هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

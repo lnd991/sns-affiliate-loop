@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: ha
 permalink: /ha/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-188.svg
+image: /assets/img/post-188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana amfani da wayar hannu don taron yanar gizo ko ɗaukar hoto, za ka iya la'akari da gabatar da naurar tsayawa. Kafin ka ajiye ta, yana da muhimmanci ka duba nau'in ajiyewa da yadda ake amfani da kebul na caji. Don zaɓin kyamara, duba zaɓin kyamarar yanar gizon aikin gida, kuma don tabbatar da sauti, duba binciken sautin taron yanar gizo ma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

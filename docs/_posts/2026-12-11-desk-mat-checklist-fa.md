@@ -7,7 +7,10 @@ translation_key: desk-mat-checklist
 lang: fa
 permalink: /fa/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-185.svg
+image: /assets/img/post-185.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که سطح کار میز را مرتب می‌کنیم، ممکن است راه‌اندازی زیرانداز میز را در نظر بگیریم. پیش از گذاشتن، مهم است بررسی پهنای میز و اندازه و ضخامت زیرانداز را انجام دهیم. مرتب‌سازی اطراف میز را بررسی پیش از راه‌اندازی دستگاه رطوبت‌ساز میز و بازبینی روش قرار دادن را بررسی پیش از راه‌اندازی پایه لپ‌تاپ نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

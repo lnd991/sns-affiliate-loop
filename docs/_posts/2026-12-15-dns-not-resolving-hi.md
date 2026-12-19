@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 lang: hi
 permalink: /hi/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svg
+image: /assets/img/post-52012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 'सर्वर नहीं मिला' दिखते हुए भी, Wi-Fi ख़ुद जुड़ा होता है — ऐसा हो सकता है। इस समय संदेह में लेने वाली चीज़, नाम हल करने का काम करने वाला DNS है। IP पते से जुड़ता है या नहीं देखकर समस्या अलग करें, तो कारण की जगह दिखने लगती है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

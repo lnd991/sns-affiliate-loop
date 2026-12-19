@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/storage-rack-load-limit/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52061.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 收納層架用「有幾層」之外、用「能支撐多少」來選擇，放下之後的不安就會減少。等放上設備或書籍才發現彎曲就太遲了，放上之前先讀耐重的標示吧。這裡整理標示的讀法與設置前的確認步驟。本繁體中文版不包含日文版的聯盟行銷連結。

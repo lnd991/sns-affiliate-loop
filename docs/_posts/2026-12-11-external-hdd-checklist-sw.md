@@ -7,7 +7,10 @@ translation_key: external-hdd-checklist
 lang: sw
 permalink: /sw/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-244.svg
+image: /assets/img/post-244.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Picha au nyaraka n.k. zinapokuwa zinahitaji kuhifadhiwa, HDD ya nje inaweza kuingizwa. Kabla ya kuchagua, data zinazohifadhiwa na njia ya uunganisho kuhubiriwe. Ulinganisho wa stoeji ya nje, [uthibitisho kabla ya kuingiza SSD ya nje](/sns-affiliate-loop/sw/2026/12/11/external-ssd-checklist/), data za ndani ya PC, [beti na uokoaji wa PC wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-081-home-office-backup/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

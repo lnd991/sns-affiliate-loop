@@ -7,7 +7,10 @@ translation_key: iteration-079-home-office-pc-maintenance
 lang: th
 permalink: /th/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-079.svg
+image: /assets/img/post-079.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อใช้พีซีงานที่บ้าน การอัปเดต OS และซอฟต์แวร์เป็นมาตรการความปลอดภัยที่สำคัญ โดยเฉพาะหลังการสิ้นสุดการสนับสนุน Windows 10 จำเป็นต้องย้ายไป Windows 11 และตรวจการอัปเดต ที่นี่อาศัยสถานะการสนับสนุนและนโยบายการอัปเดตของ Microsoft สรุปขั้นตอนอัปเดตพีซีในงานที่บ้าน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

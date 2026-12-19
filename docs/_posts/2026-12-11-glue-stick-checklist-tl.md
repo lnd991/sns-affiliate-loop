@@ -7,7 +7,10 @@ translation_key: glue-stick-checklist
 lang: tl
 permalink: /tl/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-292.svg
+image: /assets/img/post-292.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag nagdudikit ng mga papel, maaaring isaalang-alang ang paggamit ng glue stick. Bago pumili, mahalagang tiyakin ang saklaw ng ididikit at ang lugar ng paglalagyan. Para sa paraan ng pagdidikit at paglalagay ng marka, makatutulong ang mga kailangang tingnan bago bumili ng masking tape, at para sa mga memo na didikitin, ang mga kailangang tingnan bago bumili ng sticky notes.

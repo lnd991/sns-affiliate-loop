@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在宅工作時，顯示器上顯示的客戶資訊或聊天內容可能被家庭成員或訪客看見。監視畫面遮蔽膜は正面からは見えて、斜視時は見にくくする工具です。但膜だけで情報漏洩を防げるわけではありません。此處整理選擇方法與他の対策。

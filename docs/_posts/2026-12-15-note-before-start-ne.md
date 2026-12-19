@@ -7,7 +7,10 @@ translation_key: note-before-start
 lang: ne
 permalink: /ne/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52118.svg
+image: /assets/img/post-52118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोट लिन खोज्दा पहिलो केही मिनेटमै हात रोकिन्छ। के लेख्ने अन्योल हुने, औजार-छनोटमा अलमल्ने, लेखियो तर एक पटक पनि फेरि नपढिने। यस्ता अड्किने कुरा, लेख्न सुरु गरेपछि होइन, सुरु गर्नुअघिका निर्णय घटाएर राख्दा रोकिन्छ। यहाँ, सिकाइको नोट सुरु गर्नुअघि जाँच्नुपर्ने बुँदाहरू सङ्गठित गरिएका छन्।

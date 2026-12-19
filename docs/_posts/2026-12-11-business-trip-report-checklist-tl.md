@@ -7,7 +7,10 @@ translation_key: business-trip-report-checklist
 lang: tl
 permalink: /tl/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-434.svg
+image: /assets/img/post-434.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Pagkatapos bumalik mula sa business trip, ipares ang itineraryo at ang mga gastos sa kamay upang maipaliwanag ang mga pinuntahan, mga petsa, at mga halagang ginastos. Mas madaling tiyakin ng mambabasa ang report kung ang rekord ng paglalakbay at rekord ng gastusin ay masusubaybayan sa parehong pagkakasunod. Para sa pagsasama-sama ng mga gastusin sa paglalakbay, makatutulong ang mga kailangang tingnan bago gumamit ng expense sheet, at para sa pagsasaayos ng mga resibo, ang mga kailangang tingnan bago gumamit ng receipt file.

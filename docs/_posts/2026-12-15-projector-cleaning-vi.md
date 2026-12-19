@@ -7,7 +7,10 @@ translation_key: projector-cleaning
 lang: vi
 permalink: /vi/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svg
+image: /assets/img/post-52208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Máy chiếu nếu bám bụi ở ống kính hay cửa hút gió thì hình bị mờ, thân máy dễ tích nhiệt. Ngược lại ống kính lại tinh nhạy, lau sai cách sẽ xước. Hướng dẫn của nhà sản xuất cũng chỉ rõ từng model những gì dùng và tránh. Trước khi lau theo cảm tính, hãy xác nhận quy trình trong sách hướng dẫn. Xác nhận nơi đặt và kết nối được tổng hợp trong bài Xác nhận trước khi lắp đặt máy chiếu.

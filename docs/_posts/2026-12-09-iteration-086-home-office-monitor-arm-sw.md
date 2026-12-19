@@ -7,7 +7,10 @@ translation_key: iteration-086-home-office-monitor-arm
 lang: sw
 permalink: /sw/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-086.svg
+image: /assets/img/post-086.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kazi ya muda mrefu nyumbani inaleta mzigo wa kuona na mabaguzi ya nafasi ambayo inapunguza ufanisi wa kazi. Kuingiza korona ya skrini na mipangilio ya ergonometria ya mazingira ya meza kunapanga kifaa cha macho, na kupunguza mzigo wa kifua na bega. Hapa tunaweka sawa pointi za mipangilio ya kuongeza ufanisi. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

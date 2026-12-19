@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 lang: tr
 permalink: /tr/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Klavye tepsisi kolun ağırlığını alırken bir yandan sürekli kendine çekilir, yukarı aşağı hareket eden parçadır. Bozulduğu zaman çoğunlukla «sabitlenme gevşiyor», «hareketli kısım ağırlaşıyor», «kirden kaymıyor» olandan birine girer. Değiştirmeden önce bu sırayla kontrol ederseniz ayarla düzelebilen mi, ömür sayılması gereken mi ayırt etmek kolaylaşır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: handheld-cleaner-checklist
 lang: ne
 permalink: /ne/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-223.svg
+image: /assets/img/post-223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमुनि झरेका साना फोहोरहरू सफा गर्नुपर्ने अवस्थामा ह्यान्डहेल्ड क्लिनर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि चुस्ने दायरा र राख्ने ठाउँ जाँच्नु जरुरी छ। डेस्कमुनिको व्यवस्थापनका लागि घरबाट काम गर्दाको डेस्क व्यवस्थापनसम्बन्धी लेख, र कागजातको व्यवस्थापनका लागि स्रेडर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

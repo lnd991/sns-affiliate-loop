@@ -7,7 +7,10 @@ translation_key: desk-fan-checklist
 lang: fa
 permalink: /fa/2026/12/11/desk-fan-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-211.svg
+image: /assets/img/post-211.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که در فصل گرم روی میز کار می‌کنیم، ممکن است راه‌اندازی پنکه رومیزی را در نظر بگیریم. پیش از انتخاب، مهم است بررسی محل قرارگیری و جهت باد را انجام دهیم. دستگاه‌های اطراف میز را بررسی پیش از راه‌اندازی دستگاه رطوبت‌ساز میز و دستگاه‌های زیر پا را بررسی پیش از راه‌اندازی گرم‌کننده پا نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

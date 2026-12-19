@@ -7,7 +7,10 @@ translation_key: desk-fan-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-fan-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-211.svg
+image: /assets/img/post-211.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 तातो मौसममा डेस्कमा काम गर्नुपर्ने अवस्थामा टेबल पंखा प्रयोग गर्ने विकल्प सोच्न सकिन्छ। किन्नुअघि राख्ने ठाउँ र हावाको दिशा जाँच्नु जरुरी छ। डेस्क वरपरका उपकरणका लागि [डेस्क ह्युमिडिफायर किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/desk-humidifier-checklist/), र खुट्टा मुनिका उपकरणका लागि फुट वार्मर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

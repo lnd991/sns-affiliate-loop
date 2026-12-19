@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要下單傳單等印刷品時，可能會使用網路印刷。下單前，先決定原稿資料的準備與成品確認方法很重要。賀年卡的印刷可參考商用賀年卡印刷的確認步驟，名片的下單可參考商用名片的下單步驟。

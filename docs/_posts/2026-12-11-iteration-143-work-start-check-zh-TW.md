@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在家工作時，開工前的小故障有時會讓整個上午的工作停擺。電源線接觸不良、線路不穩、該開的資料找不到。這些問題若等到下班後再一起查，很花時間；在開工前幾分鐘依序確認，能更快分辨問題。以下整理每天 5 分鐘就能完成的開工前檢查方式。

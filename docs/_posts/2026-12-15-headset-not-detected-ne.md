@@ -7,7 +7,10 @@ translation_key: headset-not-detected
 lang: ne
 permalink: /ne/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svg
+image: /assets/img/post-52004.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 «हेडसेट चिनिँदैन» भनिए पनि, केबल-जडानको USB, USB-C, 3.5mm, Bluetooth मा कारणको ठाउँ फेरिन्छ। नयाँ यन्त्र किन्नुअघि जडान-तरिका अनुसार छुट्याउँदा, सच्याउन मिल्ने ठाउँ देखिन्छ। यहाँ, Windows केन्द्रित जाँच्ने क्रम सङ्गठित गरिएको छ।

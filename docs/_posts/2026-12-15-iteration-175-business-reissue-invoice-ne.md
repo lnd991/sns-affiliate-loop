@@ -7,7 +7,10 @@ translation_key: iteration-175-business-reissue-invoice
 lang: ne
 permalink: /ne/2026/12/15/business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51031.svg
+image: /assets/img/post-51031.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 «अघिल्लो महिनाको इन्भ्वाइस हरायो, पुनः-जारी गरिदिनुहोस्» भन्ने सम्पर्क आयो, उही विषय-वस्तुबाटै फेरि बनाई पठाउँदा, भुक्तानीको मिलान वा खपत-करको प्रक्रियामा दोहोरो-दर्ताको आधार हुन सक्छ। पुनः-जारी, पुरानो इन्भ्वाइस र अनुरोध मिलाई, उही बिल दोहोरो प्रक्रिया नहुने रेकर्ड गर्ने काम हो। अनुरोध स्वीकारेदेखि पठाइसम्मको क्रम सङ्गठित गरिएको छ।

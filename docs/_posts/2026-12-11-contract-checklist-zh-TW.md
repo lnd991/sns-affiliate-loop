@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 合約書是日後確認簽約內容的文件，因此在收起來之前，先確認「簽了什麼」與「如何保留」。檢視簽名欄與日期，並確認手邊是否有與對方那份不同的自己的副本。在決定保管的箱子或位置前，可參考文件收納箱的購買前確認與文件收納盒的購買前確認，了解文件的立放與收納方式。

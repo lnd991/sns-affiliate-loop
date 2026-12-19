@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: ne
 permalink: /ne/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 «माइक चिनिँदैन» भनिए पनि, सूचीमा पनि देखिँदैन, सूचीमा देखिन्छ तर मिटर चल्दैन, खास एपमा मात्रै चल्दैन — अवस्था फरक हुँदा हेर्ने ठाउँ पनि फरक हुन्छ। फेर्नुअघि, जडान, Windows को अनुमति, एप, ड्राइभरको क्रममा छुट्याउँदा मिलाउन मिल्ने ठाउँ भेटिन्छ। Microsoft र Google को आधिकारिक सहयोग-सामग्रीअनुसार सङ्गठित गरिएको छ।

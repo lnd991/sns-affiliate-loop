@@ -7,7 +7,10 @@ translation_key: triangle-ruler-checklist
 lang: tl
 permalink: /tl/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-436.svg
+image: /assets/img/post-436.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa pagguhit ng mga hugis, ang pagkatuwid ng pagguhit ng right angle at parallel lines ay nakasalalay sa paraan ng paglapat ng kagamitan. Sa triangle ruler, nababago ang kadalian ng paggamit ayon sa pagiging malinaw ng scale at sa pagkatugma ng anggulo kapag pinagsama ang dalawang piraso. Para sa kagamitang sumusukat nang tuwid, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng ruler, at para sa pagsukat ng anggulo, ang mga kailangang tingnan bago gumamit ng protractor.

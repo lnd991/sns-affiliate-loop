@@ -7,7 +7,10 @@ translation_key: ipv4-over-ipv6-method-checklist
 lang: ha
 permalink: /ha/2026/12/13/ipv4-over-ipv6-method-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1231.svg
+image: /assets/img/post-1231.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Hanyar haɗawa da IPv6 guda ɗaya ce ba. Bisa ga hanyar, shafukan IPv4 za su yi aiki ko a'a, saitunan za su zama na atomatik ko na hannu, kuma na'urorin da za a iya amfani da su suna canzawa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

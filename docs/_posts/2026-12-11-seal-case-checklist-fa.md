@@ -7,7 +7,10 @@ translation_key: seal-case-checklist
 lang: fa
 permalink: /fa/2026/12/11/seal-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-299.svg
+image: /assets/img/post-299.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگام نگهداری مهر، ممکن است تهیه جعبه مهر را در نظر بگیرید. پیش از انتخاب، مهم است محدوده مهرهای نگهداری‌شده و محل قرارگیری را بررسی کنید. برای جمع کردن اسناد، «بررسی پیش از تهیه منگنه» و برای صحافی اسناد، «بررسی پیش از تهیه زونکن» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

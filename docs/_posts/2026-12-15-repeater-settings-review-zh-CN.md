@@ -7,7 +7,10 @@ translation_key: repeater-settings-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52225.svg
+image: /assets/img/post-52225.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 中继器（repeater）往往按放置时的设置长期使用。主路由的更换、搬家、安全设置的变更、连接终端的增加一发生，就常常只有中继器拖着旧的设置。这里整理重新审视中继器的设置时确认的顺序。画面的项目名和显示的信息因机型而异，请把各公司的手册放在手边推进。本简体中文版不包含日文版的联盟营销链接。

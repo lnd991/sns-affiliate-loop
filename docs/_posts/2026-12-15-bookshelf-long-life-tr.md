@@ -7,7 +7,10 @@ translation_key: bookshelf-long-life
 lang: tr
 permalink: /tr/2026/12/15/bookshelf-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52218.svg
+image: /assets/img/post-52218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kitaplık bir kez yerine konduğunda yıllarca olduğu gibi kullanılan bir mobilyadır. Yalnızca toz silmekle yetinmeyip nemini, ağırlığını ve gevşemesini arada kontrol ederseniz yenilemeden uzun süre kullanılır. Ahşap raf, metal çerçeve, cam kapak gibi malzemeye göre zayıf yönler değişir. Günlük bakımı ve mevsim başı kontrolünü sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: iteration-121-home-office-knowledge
 lang: th
 permalink: /th/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-121.svg
+image: /assets/img/post-121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 สารสนเทศและความรู้ที่จัดการในการทำงานทางไกลและงานเสริม เป็นสินทรัพย์สำคัญที่สะสมตามเวลา สร้างสภาพแวดล้อมที่เพิ่มการเรียนรู้ งาน และความคิดสร้างสรรค์ ด้วยการจัดการสารสนเทศและความรู้อย่างเป็นระบบ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

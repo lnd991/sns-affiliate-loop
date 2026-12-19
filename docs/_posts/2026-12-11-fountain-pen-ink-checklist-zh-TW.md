@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 選擇鋼筆墨水時，先確認要使用的墨水範圍，以及如何從瓶身補充，會比較安心。清洗筆尖的步驟與保存方式也一併決定。替換筆芯的觀念可參考原子筆替換筆芯的選購前確認，墨水補充方式可參考印泥的選購前確認。

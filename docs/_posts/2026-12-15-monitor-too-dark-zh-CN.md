@@ -7,7 +7,10 @@ translation_key: monitor-too-dark
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svg
+image: /assets/img/post-54002.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 画面暗得文字难读且回不来时，不一定是显示器本体的故障。亮度设置被调低、选了别的输入、线缆或电源接触不良等原因居多。按容易修复的顺序确认。本简体中文版不包含日文版的联盟营销链接。

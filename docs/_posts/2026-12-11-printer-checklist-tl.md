@@ -7,7 +7,10 @@ translation_key: printer-checklist
 lang: tl
 permalink: /tl/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-273.svg
+image: /assets/img/post-273.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagpi-print ng mga dokumento, maaaring isaalang-alang ang paggamit ng printer. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang paraan ng koneksyon. Para sa paghahanda ng lugar ng paglalagay, makatutulong ang [mga kailangang tingnan bago gumamit ng printer stand](/sns-affiliate-loop/tl/2026/12/11/printer-stand-checklist/), at para sa mga gawain sa papel, ang pagsusuri bago gumamit ng laminator.

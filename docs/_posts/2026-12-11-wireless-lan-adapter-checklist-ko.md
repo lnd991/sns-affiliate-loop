@@ -7,7 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: ko
 permalink: /ko/2026/12/11/wireless-lan-adapter-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-396.svg"
+image: "/assets/img/post-396.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 데스크톱 PC나 오래된 노트북 PC를 무선으로 연결하고 싶을 때 무선 LAN 어댑터가 있으면 배선을 늘리지 않고 연결할 수 있습니다. 어댑터는 대응 규격과 꽂을 장소가 기기에 맞는지에 따라 사용 가능 여부가 달라집니다. 라우터 쪽의 설정은 모바일 Wi-Fi 라우터 도입 전 확인 글을, 배선의 정리는 LAN 케이블 도입 전 확인 글도 참고하세요.

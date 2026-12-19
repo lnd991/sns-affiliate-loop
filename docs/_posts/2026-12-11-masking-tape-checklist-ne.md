@@ -7,7 +7,10 @@ translation_key: masking-tape-checklist
 lang: ne
 permalink: /ne/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-290.svg
+image: /assets/img/post-290.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 मेमो वा कागजात अस्थायी रूपमा थाम्ने अवस्थामा मास्किङ टेप प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि टाँस्ने ठाउँ र आकार जाँचेर राख्नु जरुरी छ। सम्बन्धित जाँचका लागि स्टिकी नोट प्रयोग गर्नुअघिको जाँच वा नोटबुक प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

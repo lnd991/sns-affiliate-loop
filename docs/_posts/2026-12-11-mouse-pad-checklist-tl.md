@@ -7,7 +7,10 @@ translation_key: mouse-pad-checklist
 lang: tl
 permalink: /tl/2026/12/11/mouse-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-351.svg
+image: /assets/img/post-351.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag hindi matatag ang galaw ng mouse, nalilihis ang layo sa maliliit na operasyon. Nakasalalay sa mouse pad ang ginhawa ng paggamit sa kung angkop sa mesa ang materyal ng ibabaw at ang panlaban sa duldas ng likod. Para sa ayos ng ibabaw ng mesa, makatutulong ang mga kailangang tingnan bago gumamit ng desk mat, at para sa pagpili ng mga input device, ang mouse at keyboard para sa work-from-home.

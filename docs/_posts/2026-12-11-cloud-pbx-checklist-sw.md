@@ -7,7 +7,10 @@ translation_key: cloud-pbx-checklist
 lang: sw
 permalink: /sw/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-190.svg
+image: /assets/img/post-190.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nambari za simu za kazi zinazoweza kutumika mahali popote, mfumo wa PBX ya cloidi unaweza kutumika. Kabla ya kuingiza, namba zinazotumika na eneo la extensions, mtiririko wa kupokea na kutuma kuhubiriwe. Njia ya kupokea simu, hatua za matumizi ya simu ya uhamisho, rekodi za uwasilishaji kwa wateja, [uwasilishaji kwa wateja wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-127-home-office-client/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: iteration-135-home-office-security-policy
 lang: tl
 permalink: /tl/2026/12/09/home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-135.svg
+image: /assets/img/post-135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag nagtatrabaho sa bahay, dumadami ang pagkakataong ikaw mismo ang humahawak ng pamamahala ng device, data, at account. Dito iniaayos ang mga panuntunang dapat itakda nang maaga, sa pagkakasunod ng proteksyon ng impormasyon, pamamahala ng access, at pagtugon sa insidente.

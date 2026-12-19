@@ -7,7 +7,10 @@ translation_key: thermo-hygrometer-checklist
 lang: tl
 permalink: /tl/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-269.svg
+image: /assets/img/post-269.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag sinusuri ang temperatura at humidity sa silid, maaaring isaalang-alang ang paggamit ng thermo-hygrometer. Bago pumili, mahalagang tiyakin ang lugar ng paglalagyan at ang paraan ng pagbasa ng display. Para sa mga kagamitang may kaugnayan sa humidity, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng desk humidifier, at para sa mga kagamitang may kaugnayan sa hangin, ang mga kailangang tingnan bago gumamit ng maliit na air purifier.

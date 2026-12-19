@@ -7,7 +7,10 @@ translation_key: card-ring-checklist
 lang: tl
 permalink: /tl/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-328.svg
+image: /assets/img/post-328.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag bubuklurin at dadalhin ang mga card, isa sa mga opsyon ay ang pagbuklod sa pamamagitan ng pag-ipit sa card ring. Bago bumili, tiyakin muna kung tugma ang laki ng butas ng mga card na bubuklurin sa diametro ng ring. Magkaiba ang paraan ng pagbubuklod: para sa mga clip at maliliit na bagay, makatutulong ang [mga kailangang tingnan bago gumamit ng clip case](/sns-affiliate-loop/tl/2026/12/11/clip-case-checklist/), samantalang para sa pagpipit ng mga papel, ang mga kailangang tingnan bago gumamit ng binder clip.

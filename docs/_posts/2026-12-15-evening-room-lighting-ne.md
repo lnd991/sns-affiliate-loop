@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: ne
 permalink: /ne/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 साँझ घाम झरेपछि, दिनमा समस्या नभएको कोठा अचानक अँध्यारो अनुभूति हुन्छ। बत्तीको उपाय सोच्दा, कोठा समग्र एकैपटक उज्यालो बनाउनुभन्दा, हातमुनिको उज्यालोबाट क्रमशः मिलाए जबरजस्ती हुँदैन।

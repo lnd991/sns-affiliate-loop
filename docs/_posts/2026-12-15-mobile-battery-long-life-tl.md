@@ -7,7 +7,10 @@ translation_key: mobile-battery-long-life
 lang: tl
 permalink: /tl/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svg
+image: /assets/img/post-52013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang mobile battery ay consumable na gumagamit ng lithium-ion storage battery na kapareho ng smartphone. Hindi lamang oras ang nagpapabago sa haba ng buhay, kundi pati ang init, charge, impact, at paraan ng imbakan. Gamit ang gabay sa battery ng Apple at ang paalala sa kaligtasan ng Ministry of Economy, Trade and Industry at NITE (National Institute of Technology and Evaluation), iniaayos ang paraan ng pagsusuri muli para sa mahabang paggamit.

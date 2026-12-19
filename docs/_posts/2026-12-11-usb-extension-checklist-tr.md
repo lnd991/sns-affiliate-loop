@@ -7,7 +7,10 @@ translation_key: usb-extension-checklist
 lang: tr
 permalink: /tr/2026/12/11/usb-extension-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-397.svg
+image: /assets/img/post-397.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bilgisayar gövdesi masanın arkasındaysa USB cihazını her takışınızda elinizi uzatmanız gerekir. USB uzatma kablosunda kullanım kolaylığı, konektörün biçimi ve uzunluğunun uymasına göre değişir. Takılacak cihazların seçimi için evden çalışmada çevre birimleri yazısına, verinin saklanacağı yer için [USB bellek hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-memory-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

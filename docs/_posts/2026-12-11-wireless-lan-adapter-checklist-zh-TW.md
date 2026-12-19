@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想讓桌上型電腦或較舊的筆記型電腦連上無線網路時，有無線網路卡就能不增加佈線地連線。網路卡能否使用，取決於支援規格與插入位置是否與裝置相符。路由器端的設定可參考行動 Wi-Fi 路由器的選購前確認，線材整理可參考網路線的選購前確認。

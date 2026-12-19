@@ -7,7 +7,10 @@ translation_key: iteration-072-telework-work-hours
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-072-telework-work-hours/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-072.svg"
+image: "/assets/img/post-072.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 텔레워크를 도입하면 사무실과 자택 사이에서 근로시간을 어떻게 관리할지가 과제가 됩니다. 일본 후생노동성은 「텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인」을 공표하고 있습니다.

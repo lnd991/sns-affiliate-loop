@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌上檯燈會因要照亮手邊與資料到什麼程度，而改變擺放位置與選擇方式。先在桌面上確認想照亮的範圍，並查看放置燈具本體的位置是否有足夠空間。同樣是桌面照明，螢幕周圍可參考螢幕燈條的選購前確認，手邊閱讀可參考閱讀燈的選購前確認，用途各有不同。

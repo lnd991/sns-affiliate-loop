@@ -7,7 +7,10 @@ translation_key: ringi-checklist
 lang: ne
 permalink: /ne/2026/12/11/ringi-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-432.svg
+image: /assets/img/post-432.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कम्पनीभित्र काम अघि बढाउन, निर्णय गर्ने व्यक्तिलाई विषयवस्तु बताएर स्वीकृति लिनुपर्ने अवस्था हुन्छ। रिङ्गीशोमा स्वीकृति दिने व्यक्तिले निर्णय गर्न सजिलो हुने क्रममा लेखिएको छ कि भन्नेले जाँचमा लाग्ने समय फरक पर्छ। प्रतिवेदनको रूपका लागि प्रतिवेदन लेख्नुअघिको जाँच, प्रस्तावको रूपका लागि प्रस्ताव लेख्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

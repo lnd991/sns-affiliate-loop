@@ -7,7 +7,10 @@ translation_key: desk-light-cleaning
 lang: ko
 permalink: /ko/2026/12/15/desk-light-cleaning/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52047.svg"
+image: "/assets/img/post-52047.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책상 등은 매일 곁에서 쓰는 도구입니다. 켜 둔 채로 있으면 커버 위에 먼지가 쌓이고, 손으로 만진 암에는 지문이 남습니다. 먼지는 빛을 탁하게 하고, 광원 주변의 열을 그대로 받고 있게도 합니다. 조명 기구는 전기를 쓰는 물건이므로, 무심하게 닦기만 해도 주의가 필요합니다. 여기서는 안전을 확인한 다음 부위별로 청소와 점검을 진행하는 절차를 정리합니다.

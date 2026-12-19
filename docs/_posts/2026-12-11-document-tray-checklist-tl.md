@@ -7,7 +7,10 @@ translation_key: document-tray-checklist
 lang: tl
 permalink: /tl/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-338.svg
+image: /assets/img/post-338.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang document tray ay maaaring hatiin ang mga dokumento bawat antas, kaya mas madaling pasyahan ang bilang ng mga antas kung isusulat muna ang uri at dami ng mga dokumentong ilalagay. Pagkatapos pasyahan kung ano ang ilalagay sa bawat antas, piliin ito batay sa lalim at sa presensya ng non-slip. Para sa mga kandidato ng lugar ng pag-iimbak, makatutulong ang [mga kailangang tingnan bago bumili ng drawer organizer](/sns-affiliate-loop/tl/2026/12/11/drawer-organizer-checklist/), at para sa paglalagay sa ibabaw ng desk, ang mga kailangang tingnan bago bumili ng desk tray.

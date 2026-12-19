@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 虽说"麦克风不被识别"，连一览里都不出现、出一览但电平表不动、只有特定应用不能用，看的地方就不同。在更换之前按连接、Windows的许可、应用、驱动程序的顺序切分，就能找到能修的地方。按照Microsoft和Google的官方支持整理。本简体中文版不包含日文版的联盟营销链接。

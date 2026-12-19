@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家工作時，上下班的界線容易變得模糊。若事先決定工作的開始與結束方式，就容易切換專注狀態，減少拖拖拉拉的時間。本文整理能無壓力持續的習慣。本繁體中文版不包含日文版的聯盟行銷連結。

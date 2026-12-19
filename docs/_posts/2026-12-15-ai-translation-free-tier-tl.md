@@ -7,7 +7,10 @@ translation_key: ai-translation-free-tier
 lang: tl
 permalink: /tl/2026/12/15/ai-translation-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52194.svg
+image: /assets/img/post-52194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang salitang "libreng magagamit" ng AI translation ay lubos na magkaiba ang nilalaman ayon sa serbisyo. Ang mga translation tool na ginagamit mula sa screen ay pinaghihiwalay ng buwanang bilang ng karakter at tampok, at ang API ay ng buwanang libreng bahagi o limitasyon kada oras. Sa paghahambing ng mga numero lamang, nakakaligtaan ang pagkakaiba ng tampok at limitasyon. Dito, mula sa saklaw na nakumpirma sa mga opisyal na pahina ng bawat kumpanya, iniaayos ang paraan ng pagbasa ng libreng tier at ang mga hakbang sa pagkumpirma kung sapat.

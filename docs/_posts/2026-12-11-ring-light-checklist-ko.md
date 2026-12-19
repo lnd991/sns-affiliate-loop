@@ -7,7 +7,10 @@ translation_key: ring-light-checklist
 lang: ko
 permalink: /ko/2026/12/11/ring-light-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-259.svg"
+image: "/assets/img/post-259.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 촬영이나 방송의 준비로 링 라이트의 도입을 검토하는 일이 있습니다. 고르기 전에, 두는 장소와 밝기의 조절 방법을 확인해 두는 것이 중요합니다. 카메라의 준비는 재택근무의 웹캠 글에서, 고정 방법은 스마트폰용 삼각대 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: iteration-088-home-office-input-devices
 lang: ko
 permalink: /ko/2026/12/09/iteration-088-home-office-input-devices/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-088.svg"
+image: "/assets/img/post-088.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서 장시간 마우스와 키보드를 쓰면 손목의 꺾임과 어깨의 움츠러듦이 부담이 됩니다. 도구의 형태뿐 아니라 책상의 높이와 놓는 방식까지 포함해 조정하는 것이 중요합니다. 여기서는 고를 때의 확인점을 정리합니다.

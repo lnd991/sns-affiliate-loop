@@ -7,7 +7,10 @@ translation_key: trackpad-checklist
 lang: tr
 permalink: /tr/2026/12/11/trackpad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-355.svg
+image: /assets/img/post-355.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Fare yerine parmak hareketiyle kullanmak istediğinizde trackpad aday olur. Parmağın kaydığı alan ve konulma yüksekliğinin ele uygunluğu yorgunluğun şeklini değiştirir. Fare seçimi için evden çalışmada fare ve klavye yazısına, masa dizilimi için klavye tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 包裝禮物或文件時，有牛皮紙就能輕鬆包裝。先決定包裝物的尺寸與紙張厚度是否相合，就不容易起皺。包裝用信封可參考信封的導入前確認，包裝後的保管可參考文件收納盒的導入前確認。

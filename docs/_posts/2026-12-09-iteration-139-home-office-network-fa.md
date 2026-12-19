@@ -7,7 +7,10 @@ translation_key: iteration-139-home-office-network
 lang: fa
 permalink: /fa/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-139.svg
+image: /assets/img/post-139.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 کار در خانه، خرابی خط، مستقیماً توقف کار می‌شود. جلسه ویدیویی یا اشتراک فایل محور، بیشترین سرعت «قطع نشود» و «تنظیمات خودتان تأیید» محور انتخاب می‌شود. اینجا نحوه انتخاب خط و، علائم بروز موقع، مراحل تفکیک را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

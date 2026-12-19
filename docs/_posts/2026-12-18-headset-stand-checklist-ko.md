@@ -7,7 +7,10 @@ translation_key: headset-stand-checklist
 lang: ko
 permalink: /ko/2026/12/18/headset-stand-checklist/
 date: "2026-12-18 00:00:00 +0900"
-image: "/assets/img/post-60098.svg"
+image: "/assets/img/post-60098.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 헤드셋을 책상에 그대로 두고 있으면 케이블과 밴드가 상합니다. 스탠드로 취급과 수명을 모두 개선할 수 있습니다.

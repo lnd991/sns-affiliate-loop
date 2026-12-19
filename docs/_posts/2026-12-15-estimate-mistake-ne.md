@@ -7,7 +7,10 @@ translation_key: estimate-mistake
 lang: ne
 permalink: /ne/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52165.svg
+image: /assets/img/post-52165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कोटेसन पत्र पठाएपछि, मात्राको गुणाको गल्ती वा उपभोग करको ताल-हेरफेर, ठेगानाको गल्ती थाहा पाइन्छ। उही नम्बरकै अवस्थामा लुकाएर बनाउँदा, सामुपक्षको हातमा भएको संस्करणसँग बेमेल हुन्छ, र «कति रकममा सहमति भयो» भन्ने कुरा पछि समस्या हुन्छ। थाहा पाएको बिन्दुदेखिको सच्याइको क्रम सङ्गठित गर्नुहोस्।

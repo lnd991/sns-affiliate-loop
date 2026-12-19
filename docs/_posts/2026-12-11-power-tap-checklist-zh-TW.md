@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/power-tap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在桌面周圍使用電源延長線時，先確認要插電的設備與放置位置，再進行挑選是很重要的。先整理要插電的設備種類與數量、放置地點的空間餘裕，就能更容易挑選。整體配線的規劃可參考在宅工作的電源與插座，其他電源相關內容也可參考行動電源的導入前確認。

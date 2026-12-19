@@ -7,7 +7,10 @@ translation_key: learn-course-finish-check
 lang: ne
 permalink: /ne/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54036.svg
+image: /assets/img/post-54036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अनलाइन कोर्स, भिडियो-बटन थिचेमात्रै सकिँदैन। जम्मा एकाइ-सङ्ख्या र लाग्ने समय, समाप्ति-सर्त, अन्तिम-मिति 3 बुँदा पहिले बुझी राख्दा, बीचमा अलमल्न सजिलो हुँदैन। सुरु गर्नुअघि समग्र-तस्बिर हेर्ने, कोर्स चलाउँदा रेकर्ड गर्ने, अन्त्यमा समाप्ति-सर्त पक्का गर्ने क्रममा जाँच्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: ai-translation-find-errors
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-find-errors/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52199.svg"
+image: "/assets/img/post-52199.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역은 문법적으로 자연스러운 문장을 돌려주는 경우가 많습니다. 하지만 자연스럽게 읽히는 것과, 원문의 의미를 바르게 전하는 것은 별개입니다. 오류는 의미가 반전하거나, 조건이 빠지거나, 숫자가 바뀌는 형태로 조용히 섞여 들어옵니다. 여기서는 번역문을 처음부터 끝까지 고르게 다시 읽는 대신, 오류가 나오기 쉬운 곳부터 순서대로 찾아 분류하는 절차를 정리합니다.

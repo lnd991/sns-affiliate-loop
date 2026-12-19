@@ -7,7 +7,10 @@ translation_key: hanging-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-343.svg
+image: /assets/img/post-343.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 झुन्ड्याउने फाइल भनेको कागजातलाई ट्याबले बाँडेर ड्रअरमा झुन्ड्याउने भण्डारण हो। किन्नुअघि ट्याब कहाँ लाग्छ र आफ्नो ड्रअरमा रेल मिल्छ कि भनेर जाँचेर राख्दा पछि फेर्नु पर्दैन। कागजात उभ्याएर राख्ने तरिकाका लागि फाइल बक्स प्रयोग गर्नुअघिको जाँच, र ड्रअरभित्र बाँड्ने तरिकाका लागि ड्रअर आर्गेनाइजर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

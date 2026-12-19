@@ -7,7 +7,10 @@ translation_key: handheld-cleaner-checklist
 lang: sw
 permalink: /sw/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-223.svg
+image: /assets/img/post-223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ili kuondoa taka ndogo zinazoanguka kwenye eneo la dawati, kunaweza kuzingatiwa kuanza kutumia kifagio cha mkononi. Kabla ya kuchagua, ni muhimu kukagua eneo la kufyata na mahali pa kuweka. Kuhusu kupanga eneo la dawati, makala ya kupanga dawati katika kazi nyumbani, na kuhusu kusimamia karatasi, ukaguzi kabla ya kuanza kutumia kichakata karatasi pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

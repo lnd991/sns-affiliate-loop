@@ -7,7 +7,10 @@ translation_key: iteration-097-home-office-privacy-filter
 lang: fa
 permalink: /fa/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-097.svg
+image: /assets/img/post-097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در کار خانگی، اطلاعات مشتری یا محتوای چت نمایش داده شده، ممکن است به چشم خانواده یا بازدیدکننده برسد. فیلتر حریم خصوصی، از پیش رو دیده می‌شود، از ناپدید می‌کند. اما فقط فیلتر نشت اطلاعات را پیشگیری نمی‌کند. اینجا نحوه انتخاب و تدابیر دیگر را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

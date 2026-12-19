@@ -7,7 +7,10 @@ translation_key: technical-course-learning-habit
 lang: ne
 permalink: /ne/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-155.svg
+image: /assets/img/post-155.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घरबाट काम गर्ने बीचबीचमा प्राविधिक कोर्स वा डिस्ट्यान्स कोर्स सिक्ने बेला, कोर्सको अवधि र शिक्षण-सामग्री अघि बढाउने तरिका पहिले नै जाँचेर राख्दा बीचमै रोकिन गाह्रो हुन्छ। यहाँ कोर्स सुरु गर्नुअघि जाँच्नुपर्ने बुँदा र निरन्तर चलाउँदाको अभिलेख राख्ने तरिका मिलाइएको छ। सिकाइको समय बाँड्ने तरिका घरबाट काम गर्दाको सिकाइ योजनासम्बन्धी लेख पनि सहयोगी हुन्छ।

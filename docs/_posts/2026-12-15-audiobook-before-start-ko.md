@@ -7,7 +7,10 @@ translation_key: audiobook-before-start
 lang: ko
 permalink: /ko/2026/12/15/audiobook-before-start/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52237.svg"
+image: "/assets/img/post-52237.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 '오디오북을 시도해 보고 싶다'고 생각해 등록했지만, 들을 시간이 없어 계속되지 않는다. 혹은 음량이 맞지 않아 귀가 지쳐 버린다. 이런 걸림돌은, 시작하기 전의 확인으로 어느 정도 막을 수 있습니다. 신청하기 전에 정하고 싶은 목적·기기·요금·소리의 4가지와, 듣기 시작한 뒤의 메모 남기는 방법을 정리합니다.

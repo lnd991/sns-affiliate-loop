@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: vi
 permalink: /vi/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi micro hoạt động không ổn, "khởi tạo cấu hình" trông như giải pháp nhanh. Nhưng khởi tạo không phải thao tác đưa về trạng thái trước, mà là thao tác thay bằng giá trị mặc định. Từ thiết bị vào, âm lượng, quyền theo từng ứng dụng, cho đến khuếch đại âm thanh đều thay đổi, và có khi chỉ mất cấu hình mà không hết lỗi. Ở đây sắp xếp các việc nên hoàn tất trước khi khởi tạo, dựa trên hỗ trợ chính thức của Microsoft và Google.

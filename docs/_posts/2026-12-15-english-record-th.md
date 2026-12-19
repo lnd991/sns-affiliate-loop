@@ -7,7 +7,10 @@ translation_key: english-record
 lang: th
 permalink: /th/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 บันทึกการเรียนภาษาอังกฤษ ถ้าการเก็บไว้กลายเป็นจุดประสงค์ในตัวเอง ก็จะทำต่อได้ไม่นาน สิ่งสำคัญคือบันทึกที่พอย้อนดูภายหลังแล้วตัดสินได้ว่า "ครั้งต่อไปจะทำอะไร" ถ้าจำกัดรายการที่เขียน แยกตามทักษะ และทบทวนเพียงสัปดาห์ละครั้ง ก็จะต่อเนื่องได้โดยไม่เพิ่มภาระ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

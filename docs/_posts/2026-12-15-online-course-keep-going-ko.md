@@ -7,7 +7,10 @@ translation_key: online-course-keep-going
 lang: ko
 permalink: /ko/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svg
+image: /assets/img/post-52106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 온라인 강좌는 신청할 때까지는 의욕으로 진행해도, 일이나 집안일의 사이에 보다가 열지 않게 되기 쉽습니다. 이어가는 요령은 기를 더하는 것이 아니라, 한 번을 작게 하고 정해진 시간에 진행하고 어긋남을 기록으로 되돌리는 것입니다. 이어가기 위한 조립을 순서대로 정리합니다.

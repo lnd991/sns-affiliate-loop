@@ -7,7 +7,10 @@ translation_key: japanese-dictionary-checklist
 lang: sw
 permalink: /sw/2026-12-11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-431.svg
+image: /assets/img/post-431.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Herufi zisizosomwe au maana yasiyo wazi zinapokutana, kamusi ya Kijapani inakusaidia kutafuta kidole kipita karatasi. Maneno yanayotafutwa yandikwe awali, mpangilio ya herufi na kichwa cha kanji ipi itatumika kuhubiriwa awali ili kuchagua kurahisika. Mkono kwa matumizi sawa, [uthibitisho kabla ya kuingiza kamusi ya electroniki](/sns-affiliate-loop/sw/2026/12/11/electronic-dictionary-checklist/), alama za kutafuta, [uthibitisho kabla ya kuingiza tabu ya endeksi](/sns-affiliate-loop/sw/2026/12/11/index-tab-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: mobile-wifi-router-checklist
 lang: tl
 permalink: /tl/2026/12/11/mobile-wifi-router-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-247.svg
+image: /assets/img/post-247.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag kailangan ng koneksyon sa internet sa labas o habang naglalakbay, maaaring isaalang-alang ang paggamit ng mobile Wi-Fi router. Bago pumili, mahalagang tiyakin ang nilalaman ng kontrata at ang lugar ng paggamit. Para sa pag-charge ng kasangkapang dinadala, makatutulong ang mga kailangang tingnan bago gumamit ng mobile battery, at para sa pagsusuri ng kasangkapang may screen, ang mga kailangang tingnan bago gumamit ng tablet.

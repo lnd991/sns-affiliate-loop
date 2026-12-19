@@ -7,7 +7,10 @@ translation_key: desk-calendar-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-220.svg
+image: /assets/img/post-220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमै मिति हेर्नुपर्ने अवस्थामा टेबल क्यालेन्डर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। किन्नुअघि राख्ने ठाउँ र प्रदर्शनीको आकार जाँच्नु जरुरी छ। समय हेर्ने उपकरणका लागि [टेबल घडी किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/desk-clock-checklist/), र घरबाट काम गर्दा डेस्क वरपर सफा-सुग्घर राख्नेसम्बन्धी लेख पनि सहयोगी हुन्छ।

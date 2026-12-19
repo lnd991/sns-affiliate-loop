@@ -7,7 +7,10 @@ translation_key: monitor-riser-checklist
 lang: fa
 permalink: /fa/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-213.svg
+image: /assets/img/post-213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که ارتفاع قرار دادن مانیتور را تنظیم می‌کنید، ممکن است راه‌اندازی پایه مانیتور را در نظر بگیرید. پیش از انتخاب، مهم است ارتفاع و محل قرارگیری را بررسی کنید. چیدمان اطراف صفحه را بازوی مانیتور و ارگونومی اطراف میز در دورکاری و روش قرار دادن رایانه همراه را بررسی پیش از راه‌اندازی پایه لپ‌تاپ (Laptop Stand) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.
