@@ -1,37 +1,55 @@
 ---
 layout: post
-title: "オンラインショップ設定チェックリスト — 設定の確認"
-description: "オンラインショップを設定する際の確認事項を整理します。商品登録、決済設定をチェックします。"
-category: desk
+title: "ネットショップ開設の確認手順 — 商品販売を始める前の確認項目"
+description: "ネットショップを開設する前に、販売する商品、決済と配送の方法、料金条件、店舗の表示、個人情報の扱いを確認する手順を整理します。"
+category: business
 translation_key: online-shop-setup-checklist
 lang: ha
-permalink: /ha/2026-12-11-online-shop-setup-checklist/
+permalink: /ha/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-383.svg
+image: /assets/img/post-169.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
+affiliate_advertiser: "おちゃのこネット"
 ---
+
+Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
+
+、、、、。、。[HP](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)、[HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)。
+
+## 
+
+、。
+
+| | |
+| --- | --- |
+| | 、 |
+| | 、、、 |
+| | 、 |
+| | 、、 |
+| | 、 |
+| | 、 |
+
+## 
+
+、。、。、。
+
+## 
+
+- 、、、、、
+- 、
+- 
 
 。
 
 ## 
 
-| | |
-| --- | --- |
-| | |
-| | |
-| | |
+- 「」: [](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (: 2026-12-11)
+- 「」: [](https://www.ppc.go.jp/personalinfo/) (: 2026-12-11)
 
-## 
-
-1. 
-2. 
-3. 
-
-## 
-
-- 
-- 
+Slug: online-shop-setup-checklist
 
 ## Manazarta
+- 消費者庁「景品表示法等」: [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
+- 個人情報保護委員会「個人情報保護法等」: [Shafi](https://www.ppc.go.jp/personalinfo/) (ranar tabbatarwa: 2026-12-11)
 
-- 「」: [](https://www.mhlw.go.jp/stf/law/rousai/index.html) (ranar tabbatarwa: 2026-12-11)
-- 「」: [](https://www.caa.go.jp/policies/policy/item-labeling/) (ranar tabbatarwa: 2026-12-11)
