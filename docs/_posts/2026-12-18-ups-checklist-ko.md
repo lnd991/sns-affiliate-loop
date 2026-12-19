@@ -54,4 +54,4 @@ UPS는 「정전 시에 저장하고 안전하게 끄는」 시간을 사는 도
 ## 출처
 
 - 독립행정법인 IPA "정보보안 10대 위협": [IPA](https://www.ipa.go.jp/) (확인일: 2026-12-18)
-- 일본 경제산업성 "사이버보안 경영 가이드라인": [METI](https://www.meti.go.jp/policy/netsecurity/downloadfiles/guideline_v2.0.pdf) (확인일: 2026-12-18)
+- 일본 경제산업성 "사이버보안 경영 가이드라인": [METI](https://www.meti.go.jp/policy/netsecurity/mng_guide.html) (확인일: 2026-12-18)
