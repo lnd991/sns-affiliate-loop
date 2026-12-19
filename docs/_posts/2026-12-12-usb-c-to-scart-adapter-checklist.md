@@ -53,5 +53,5 @@ SCARTはヨーロッパの家電で使われてきた21ピンの端子で、日�
 ## 参考資料
 
 - CENELEC「EN 50049-1: Peritelevision connectors (SCART) - Part 1: Dimensions and pin assignments」: [ページ](https://www.cenelec.eu/dyn/www/f?p=104:7:0::::FSP_ORG_ID:1256783) (確認日: 2026-12-13)
-- USB Implementers Forum「USB Type-C Cable and Connector Specification, DisplayPort Alternate Mode」: [ページ](https://www.usb.org/document-library/usb-type-c-cable-and-connector-specification) (確認日: 2026-12-13)
+- USB Implementers Forum「USB Type-C Cable and Connector Specification, DisplayPort Alternate Mode」: [ページ](https://www.usb.org/documents) (確認日: 2026-12-13)
 - ITU-R「BT.470: Conventional television systems (NTSC/PAL)」: [ページ](https://www.itu.int/rec/R-REC-BT.470) (確認日: 2026-12-13)

@@ -51,4 +51,4 @@ Wi-Fiのパスワードを渡すと、その機器は仕事のネットワーク
 ## 参考資料
 
 - 独立行政法人IPA「情報セキュリティ10大脅威」: [IPA](https://www.ipa.go.jp/)（確認日: 2026-12-18）
-- 総務省「電波の有効利用」: [総務省](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_ijoho/index.html)（確認日: 2026-12-18）
+- 総務省「電波の有効利用」: [総務省](https://www.tele.soumu.go.jp/)（確認日: 2026-12-18）

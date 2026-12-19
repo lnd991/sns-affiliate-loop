@@ -38,5 +38,5 @@ affiliate_advertiser: "Catchy"
 
 ## 參考資料
 
-- マイクロソフト「Windows Update のガイド」: [ページ](https://support.microsoft.com/ja-jp/windows/windows-update-faq-0945cf0b-3710-690b-b135-7a39138fc238) (確認日期: 2026-12-09)
-- ウィンドウズ セキュリティ「デバイスの健康状態」: [ページ](https://support.microsoft.com/ja-jp/windows/device-health-fa6163cc-6b6b-4319-aa2f-9312df7c2d4a) (確認日期: 2026-12-09)
+- マイクロソフト「Windows Update のガイド」: [ページ](https://support.microsoft.com/ja-jp/windows/deployment/updates-lifecycle/windows-update-faq) (確認日期: 2026-12-09)
+- ウィンドウズ セキュリティ「デバイスの健康状態」: [ページ](https://support.microsoft.com/ja-jp/windows/) (確認日期: 2026-12-09)

@@ -37,5 +37,5 @@ affiliate_advertiser: "オフィスコム"
 
 ## Manazarta
 
-- 「vironment」: [](https://www.mhlw.go.jp/stf/law/rousai/index.html) (ranar tabbatarwa: 2026-12-11)
+- 「vironment」: [](https://www.mhlw.go.jp/) (ranar tabbatarwa: 2026-12-11)
 - 「」: [](https://www.caa.go.jp/policies/policy/item-labeling/) (ranar tabbatarwa: 2026-12-11)

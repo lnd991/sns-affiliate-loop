@@ -38,5 +38,5 @@ affiliate_advertiser: "弥生シリーズ"
 
 ## 參考資料
 
-- 厚生労働省「長時間労働は健康リスクを高めます」: [ページ](https://www.mhlw.go.jp/stf/shingi/roudou/koureirei/kaiken/2024/20240331-1.html) (確認日期: 2026-12-09)
-- 厚生労働省「労働時間関係届出様式集」: [ページ](https://www.mhlw.go.jp/stf/shingi/roudou/koureirei/) (確認日期: 2026-12-09)
+- 厚生労働省「長時間労働は健康リスクを高めます」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/) (確認日期: 2026-12-09)
+- 厚生労働省「労働時間関係届出様式集」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/) (確認日期: 2026-12-09)
