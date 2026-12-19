@@ -52,4 +52,4 @@ Artikel ini mengandungi iklan afiliasi.
 ## Rujukan
 
 - Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)

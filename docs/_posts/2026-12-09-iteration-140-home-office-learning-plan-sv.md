@@ -58,4 +58,4 @@ Denna artikel innehåller affiliate-annonser.
 ## Källor
 
 - Arbetsmiljöverket "Sidolinje och gemensamt arbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (kontrollerad: 2026-12-10)
-- Arbetsmiljöverket "Förespråkande spridning av telework och relaterade insatser": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/telework.html) (kontrollerad: 2026-12-10)
+- Arbetsmiljöverket "Förespråkande spridning av telework och relaterade insatser": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrollerad: 2026-12-10)

@@ -44,5 +44,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/telework.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (disemak: 2026-12-10)

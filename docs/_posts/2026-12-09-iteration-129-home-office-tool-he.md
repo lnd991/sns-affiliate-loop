@@ -45,4 +45,4 @@ permalink: /he/2026/12/09/iteration-129-home-office-tool/
 ## מקורות
 
 - IPA „מדריך אמצעי אבטחת מידע לעסקים קטנים ובינוניים”: [עמוד](https://www.ipa.go.jp/security/guide/sme/about.html) (נבדק: 2026-12-10)
-- משרד הבריאות, העבודה והרווחה „מדריך לקידום יישום נאות של עבודה מרחוק”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (נבדק: 2026-12-10)
+- משרד הבריאות, העבודה והרווחה „מדריך לקידום יישום נאות של עבודה מרחוק”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (נבדק: 2026-12-10)

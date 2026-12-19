@@ -62,5 +62,5 @@ permalink: /he/2026/12/09/iteration-085-home-office-cable-management/
 
 ## מקורות
 
-- משרד הבריאות, העבודה והרווחה "הנחיות לקידום יישום נאות של עבודה מרחוק": [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (נבדק: 2026-12-09)
+- משרד הבריאות, העבודה והרווחה "הנחיות לקידום יישום נאות של עבודה מרחוק": [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (נבדק: 2026-12-09)
 - משרד הבריאות, העבודה והרווחה "מדריך לאמצעי היגיינה תעסוקתית בעבודה עם ציוד מידע": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (נבדק: 2026-12-09)

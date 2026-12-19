@@ -58,4 +58,4 @@ Dit artikel bevat affiliate-advertenties.
 ## Bronnen
 
 - IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)

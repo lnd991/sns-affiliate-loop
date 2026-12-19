@@ -58,4 +58,4 @@ Artikel ini mengandungi iklan afiliat.
 ## Rujukan
 
 - IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
