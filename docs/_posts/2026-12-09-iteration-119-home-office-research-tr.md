@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 ---
 
-Evden çalışmaya veya yan işe başlarken bilgi toplama ve pazar araştırması başarının anahtarıdır. Bu makale, evden yan iş başlatmayı destekleyen araştırma yöntemlerini ve bilgiyi kullanarak karar verme sürecini önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışmaya veya yan işe başlarken bilgi toplama ve pazar araştırması başarının anahtarıdır. Bu makale, evden yan iş başlatmayı destekleyen araştırma yöntemlerini ve bilgiyi kullanarak karar verme sürecini önerir. 
 
 ## Bilgi toplamanın temelleri
 

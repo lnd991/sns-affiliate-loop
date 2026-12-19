@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Web toplantıları sırasında sesiniz odada yankılanıyorsa ses yutucu panel kurmayı düşünebilirsiniz. Seçmeden önce, nereye kuracağınızı ve boyutunu kontrol etmek önemlidir. Sesin genel kontrolü için web toplantısı ses kontrolü yazısına, çalışma ortamınızı ayırmak için de evden çalışırken odaklanma yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

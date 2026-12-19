@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Khi chuyển nhà, nếu quyết định trước cách xử lý đường truyền và router thì ngày dọn sẽ nhẹ nhàng hơn. Đường truyền chia thành "chuyển dịch・mới・hủy hợp đồng", còn cách chuẩn bị router thay đổi tùy thuê hay tự mua. Sắp xếp theo thứ tự từ khâu xác nhận đến kết nối lại.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Chuyển nhà tiến hành theo thứ tự: xác nhận vùng phục vụ, chọn thủ tục, sắp ngày thi công, ghi lại cài đặt, kết nối lại sau thông tuyến">
 <defs><marker id="arr-router-moving" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -95,4 +93,4 @@ Sau thi công, đi dây lại từ trạng thái tắt nguồn của thiết b�
 
 - NTT Đông Nhật Bản, "Thủ tục chuyển nhà Flets Hikari": [trang](https://flets.com/support/flets-hikari/iten/) (đã kiểm tra: 2026-12-15)
 - NTT Đông Nhật Bản, "Trang thủ tục đơn giản": [trang](https://flets.com/navigation/tetsuzuki/) (đã kiểm tra: 2026-12-15)
-- NTT Tây Nhật Bản, "Thủ t
+- NTT Tây Nhật Bản, "Thủ tục chuyển nhà Flets Hikari": [trang](https://flets-w.com/user/move/) (đã kiểm tra: 2026-12-15)

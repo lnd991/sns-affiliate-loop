@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 «Sinyal yok», «No Signal», «HDMI kablosunu kontrol edin»... Monitörde bu ifade görünse de monitörün kendisi bozuk olmayabilir. Güç, giriş seçimi, kablo, PC tarafındaki ayarlardan birinde görüntü sinyali ulaşmıyor olabilir. Burada, üreticilerin destek bilgilerine dayanarak kontrol sırasını özetliyoruz.
 
 <figure class="article-figure">

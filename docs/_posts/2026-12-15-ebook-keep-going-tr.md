@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-E-kitabı alması kolaydır; ama okumaya başlayınca «nereye geldiğim belirsiz», «harfler zor görülüyor», «başka cihazda konum farklı» gibi küçük takılmalarla durma eğilimi taşır. Kâğıt yer imi olmasa da uygulamanın ayarı ile kaydı düzenlenirse sürdürmesi kolaylaşır. Burada gözden geçirme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+E-kitabı alması kolaydır; ama okumaya başlayınca «nereye geldiğim belirsiz», «harfler zor görülüyor», «başka cihazda konum farklı» gibi küçük takılmalarla durma eğilimi taşır. Kâğıt yer imi olmasa da uygulamanın ayarı ile kaydı düzenlenirse sürdürmesi kolaylaşır. Burada gözden geçirme sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="E-kitabı sürdürmek için cihazı daraltmak, görüntüyü düzenlemek, eşitlemeyi kontrol etmek, 1 satır bırakmak sırayla gözden geçirilir">

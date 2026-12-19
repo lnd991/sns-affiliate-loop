@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
 affiliate_advertiser: "XServerドライブ"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken dosya paylaşırken bulut depolamanın paylaşım kapsamını ve izin ayarlarını kontrol etmek, gereksiz paylaşımı ve yanlışlıkla ifşa edilen içeriği önlemeye yardımcı olur. Burada kullanmadan önce kontrol edilecek maddeleri ve kullanım sırasındaki gözden geçirme adımlarını açıklıyoruz.
 
 ## Kullanmadan önce kontrol edilecek maddeler

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeler proje bazında biriktikçe neyin nerede olduğunu bilmek zorlaşır. Proje dosyasında düzenli kalmanın kolaylığı, bölüm sayısının ve taşıma yönteminin işinize uygun olup olmadığına bağlıdır. Belgeleri bir arada taşımak için [Dosya kılıfı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/case-file-checklist/); ayırarak saklamak için [Şeffaf dosya kitabı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) yazısına da göz atmaya değer.
 
 ## Satın almadan önce: neleri kontrol etmeli

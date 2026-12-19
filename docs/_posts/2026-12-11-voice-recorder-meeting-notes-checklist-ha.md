@@ -44,4 +44,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Hukumar Kare Bayanan Sirri ta Japan: [Shafi](https://www.ppc.go.jp/) (ranar tabbatarwa: 2026-12-11)
-- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Inganta Gabatarwar Telework Dama": [Shafi](https://www.mhlw.go.jp/
+- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Inganta Gabatarwar Telework Dama": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)

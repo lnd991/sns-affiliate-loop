@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책장은, 한 번 놓으면 몇 년이든 그대로 쓰는 가구입니다. 먼지를 닦는 것만이 아니라, 습기·무게·흔들림을 가끔 보면, 사지 않고 오래 쓸 수 있습니다. 나무의 선반판, 금속의 프레임, 유리문 등, 재질에 따라 약한 곳이 다릅니다. 매일의 손질과 계절별의 점검을, 순서대로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책장의 손질은, 재질을 보고, 닦고, 말리고, 점검하는 순으로 이어간다">
 <defs><marker id="arr-bookshelf-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

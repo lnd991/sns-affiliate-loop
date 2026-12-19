@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Sayfaları düz açarak yazmak istediğinizde ringli defter kullanımı kolaylaşır. Ringin konumu ile kâğıdın boyutunun uyumu, yazım konforunu değiştirir. Defter seçimi için defter hazırlama öncesi kontrol listesine, yaprakları değiştirilebilen defter için loose-leaf defter hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Sayfaları düz açarak yazmak istediğinizde ringli defter kullanımı kolaylaşır. Ringin konumu ile kâğıdın boyutunun uyumu, yazım konforunu değiştirir. Defter seçimi için defter hazırlama öncesi kontrol listesine, yaprakları değiştirilebilen defter için loose-leaf defter hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

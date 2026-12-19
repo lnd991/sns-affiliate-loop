@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi micro hoạt động không ổn, "khởi tạo cấu hình" trông như giải pháp nhanh. Nhưng khởi tạo không phải thao tác đưa về trạng thái trước, mà là thao tác thay bằng giá trị mặc định. Từ thiết bị vào, âm lượng, quyền theo từng ứng dụng, cho đến khuếch đại âm thanh đều thay đổi, và có khi chỉ mất cấu hình mà không hết lỗi. Ở đây sắp xếp các việc nên hoàn tất trước khi khởi tạo, dựa trên hỗ trợ chính thức của Microsoft và Google.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khởi tạo micro thực hiện sau khi ghi chú triệu chứng, ghi lại cấu hình, tách nguyên nhân, và cuối cùng khôi phục cấu hình">
 <defs><marker id="arr-microphone-before-reset" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -85,4 +83,4 @@ Các bài đọc kèm: Những điều cần xác nhận trước khi khởi t�
 - Microsoft Support, "Fix microphone problems": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Windows camera, microphone, and privacy": [trang](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (đã kiểm tra: 2026-12-15)
-- Google Chrome Help, "Use your camera and micro
+- Google Chrome Help, "Use your camera and microphone in Chrome": [trang](https://support.google.com/chrome/answer/2693767) (đã kiểm tra: 2026-12-15)

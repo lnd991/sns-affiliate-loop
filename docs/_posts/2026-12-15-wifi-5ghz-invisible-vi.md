@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Có khi SSID 2.4GHz thì thấy được nhưng chỉ riêng SSID 5GHz không xuất hiện trong danh sách. Có thể nghĩ đến các lý do: thiết bị không hỗ trợ 5GHz, SSID 5GHz bị tắt ở phía router, cách đặt tên khó phân biệt. Hãy xác nhận lần lượt từ cả thiết bị và router.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi không thấy SSID 5GHz, xác nhận theo thứ tự: khả năng hỗ trợ của thiết bị, hiển thị SSID, cài đặt vô tuyến router, khoảng cách và khởi động lại">
 <defs><marker id="arr54022" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Việc xem lại toàn bộ cài đặt hãy tham khảo thêm xem lại cài đ
 
 - Microsoft Support, "Fix Wi-Fi connection issues in Windows": [trang](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (đã kiểm tra: 2026-12-15)
 - Apple Support, "Recommended settings for Wi-Fi routers and access points": [trang](https://support.apple.com/en-us/102766) (đã kiểm tra: 2026-12-15)
-- Buffalo, "
+- Buffalo, "Câu hỏi thường gặp": [trang](https://www.buffalo.jp/support/faq/) (đã kiểm tra: 2026-12-15)

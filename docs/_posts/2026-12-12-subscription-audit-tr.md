@@ -13,8 +13,6 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Video yayın, bulut depolama, muhasebe yazılımı, alan adı, uygulama içi satın alımlar. Aylık sabit giderler, ekstreye bakmadıkça artmaya devam eder. Envanter «hatırlamakla» değil «ekstreden yazıya dökmekle» başlar.
 
 ### Ekstreden tüm sürekli ödemeleri yazın

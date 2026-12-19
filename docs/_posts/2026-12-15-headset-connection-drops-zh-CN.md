@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-会议中途声音消失。只有麦克风断开。从睡眠恢复后每次都断。同样是“连接断开”，有线还是蓝牙、音频还是麦克风，看的地方就不同。在换新之前，把断开方式与连接方式当线索缩小原因的手法整理出来。本简体中文版不包含日文版的联盟营销链接。
+会议中途声音消失。只有麦克风断开。从睡眠恢复后每次都断。同样是“连接断开”，有线还是蓝牙、音频还是麦克风，看的地方就不同。在换新之前，把断开方式与连接方式当线索缩小原因的手法整理出来。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="记下断开方式，确认连接方式，再按省电与驱动程序、干扰与距离、用其他设备确认的顺序排查">
@@ -89,4 +89,4 @@ OS上连接还持续、只有会议中掉线的话，怀疑应用一侧。在会
 
 - Microsoft 支持“Bluetooth keeps disconnecting in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.micr
+- Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (确认日期: 2026-12-15)

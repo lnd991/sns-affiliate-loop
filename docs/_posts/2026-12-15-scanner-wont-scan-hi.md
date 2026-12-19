@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-स्कैनर से पढ़ना शुरू न हो, तो वजह स्कैनर के उपकरण ही नहीं हो सकती। बिजली न चालू हो, पीसी में उपकरण जोड़ा न गया हो, पढ़ने वाला ऐप चुना न गया हो, इनमें से कोई होना बहुधा होता है। बोझ कम क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+स्कैनर से पढ़ना शुरू न हो, तो वजह स्कैनर के उपकरण ही नहीं हो सकती। बिजली न चालू हो, पीसी में उपकरण जोड़ा न गया हो, पढ़ने वाला ऐप चुना न गया हो, इनमें से कोई होना बहुधा होता है। बोझ कम क्रम में जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="स्कैनर पढ़ना शुरू न करे, तो बिजली और कनेक्शन, स्कैनर जोड़ना, ऐप का चुनाव, असल दस्तावेज़ और ढक्कन के क्रम में जाँचें">
@@ -78,4 +78,4 @@ Windows के "Windows Fax and Scan" या निर्माता के ऐ
 
 - Microsoft सपोर्ट "Install and use a scanner in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft सपोर्ट "Fix printer connection and printing problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft सपोर्ट "Fix printer not found and printer not recognized errors in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/fi
+- Microsoft सपोर्ट "Fix printer not found and printer not recognized errors in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-not-found-and-printer-not-recognized-errors-in-windows) (जाँच तिथि: 2026-12-15)

@@ -73,4 +73,4 @@ Basahin din: pagkumpirmahin kapag pumipihit ang device sa pamamagitan ng USB hub
 ## Mga Sanggunian
 
 - Microsoft Support "Fix USB-C problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Error codes in Device Manager in Windows": [Pahina](https://support.microsof
+- Microsoft Support "Error codes in Device Manager in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (Sinuri noong: 2026-12-15)

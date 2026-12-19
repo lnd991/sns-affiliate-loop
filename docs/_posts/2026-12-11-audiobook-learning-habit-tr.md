@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
 affiliate_advertiser: "Audible"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sesli kitap, yolculuk sırasında veya görevler arasında bir kitabın içeriğini dinleme yöntemidir. Hiçbir şey aklınızda kalmadan yalnızca dinlemeyi bitirmemek için ne zaman dinleyeceğinizi ve nasıl not alacağınızı önceden belirlemek, içeriği işinize uygulamanızı kolaylaştırır. Kâğıt ve elektronik kitap okuma alışkanlıkları için e-kitaplarla öğrenmeye devam etme ipuçlarına, çalışma planı için evden çalışma öğrenim planına bakabilirsiniz.
 
 ## Dinlemeden önceki kontrol maddeleri

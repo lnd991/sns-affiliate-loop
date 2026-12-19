@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-当要重新审视家里或职场的无线通信范围时，有时会考虑导入Wi-Fi中继器。选择之前，重要的是先确认放置位置和要连接的设备。同时也请参考《引入 Mesh Wi-Fi 前的确认》和《移动Wi-Fi路由器引入前确认》。本简体中文版不包含日文版的联盟营销链接。
+当要重新审视家里或职场的无线通信范围时，有时会考虑导入Wi-Fi中继器。选择之前，重要的是先确认放置位置和要连接的设备。同时也请参考《引入 Mesh Wi-Fi 前的确认》和《移动Wi-Fi路由器引入前确认》。
 
 ## 导入前的确认项目
 
@@ -42,4 +42,4 @@ affiliate_advertiser: "Comu"
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)
-- 日本厚生劳动省“推进远程办公适当导入与实施的指南”: [页面](https://www.mhlw.go.j
+- 日本厚生劳动省“推进远程办公适当导入与实施的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

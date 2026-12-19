@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 화면이 갑자기 작게 보이거나, 글자가 거칠게 보이면, 모니터의 고장이 아닌가 걱정됩니다. 실제로는 해상도의 설정이 바뀌었다든가, 확대율만 바뀌었다든가, 연결이나 입력이 전환되었다는 이유가 많습니다. 고치기 쉬운 순서로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="화면의 해상도가 바뀌었을 때는 해상도의 설정, 확대율, 연결과 입력, 드라이버의 순으로 확인한다">
 <defs><marker id="arr55001" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -74,4 +72,4 @@ Windows Update나 그래픽스 드라이버의 업데이트의 직후부터 바�
 
 - Microsoft 지원 「Change your screen resolution and layout in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Troubleshoot external monitor connections in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Automatically get recommended and updated hardware drivers」: [페이지](https://support.microsoft.com/en-us/win
+- Microsoft 지원 「Automatically get recommended and updated hardware drivers」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (확인일: 2026-12-15)

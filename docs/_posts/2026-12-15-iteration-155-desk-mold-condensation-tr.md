@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E5%89%A4&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kış sabahı pencere kenarındaki masanın yalnızca üst tablası ıslak olur. Bu yoğuşma, havadaki su buharının soğuk yüzeye değip su damlasına dönüşmesidir. Bırakılırsa küf ve akarlara zemin hazırlar. Panasonic'in açıklamasına göre küf ve akarlar %60'ı aşan nem ortamında etkin biçimde ürer. Masa çevresinde pencere, monitör, kablolar, nemlendirici gibi nemin birikmesine uygun pek çok şey toplanır. Burada önce nedeni doğrulayıp sonra müdahale etme sırasını düzenliyoruz.
 
 <figure class="article-figure">

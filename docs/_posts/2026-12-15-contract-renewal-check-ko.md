@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 계약은, 갱신의 시기가 가까워진 다음에 조건을 확인하면, 바꾸고 싶어도 시간이 안 맞는 일이 있습니다. 자동 갱신의 유무, 금액이나 업무 범위, 연락 방법을 확인해 두면, 갱신할지 다시 볼지를 차분하게 판단할 수 있습니다. 여기서는, 갱신 전에 다시 볼 항목과, 상대에게 확인할 때의 기록의 남기는 방법을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="계약 갱신 전에는 계약서의 다시 읽기, 조건 변경의 확인, 상대에의 확인, 저장의 순으로 진행한다">
 <defs><marker id="arr52022" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

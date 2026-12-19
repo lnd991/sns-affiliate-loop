@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-«Headset algılanmıyor» dense de kablolu USB, USB-C, 3.5mm ve Bluetooth'ta nedenin yeri değişir. Yeni cihaz satın almadan önce bağlantı yöntemine göre ayırt ederseniz düzeltilebilir kısım görünür hâle gelir. Burada Windows'u merkez alarak kontrol sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+«Headset algılanmıyor» dense de kablolu USB, USB-C, 3.5mm ve Bluetooth'ta nedenin yeri değişir. Yeni cihaz satın almadan önce bağlantı yöntemine göre ayırt ederseniz düzeltilebilir kısım görünür hâle gelir. Burada Windows'u merkez alarak kontrol sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Headset algılanmadığında bağlantı ve port, cihaz algılaması, uygulama ve izin, başka PC'de kontrol sırayla görülür">
@@ -76,4 +76,4 @@ Headset seçimi için evden çalışma için headset seçimi, USB bağlantının
 - Microsoft Destek «Fix missing or undetected audio output device in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix microphone problems»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix Bluetooth problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Fix USB-C problems in Windows»: [sayfa](https://sup
+- Microsoft Destek «Fix USB-C problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (kontrol edildi: 2026-12-15)

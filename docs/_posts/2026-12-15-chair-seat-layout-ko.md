@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 의자에 앉아 있으면서 '어렴풋이 피곤하다' '허리가 굽는다' '다리가 저리다'고 느낄 때, 원인은 등받이보다 좌면의 위치에 있는 경우가 있습니다. 좌면은 몸의 기반이므로, 몇 센티미터의 어긋남이 자세 전체에 영향을 줍니다. 여기서는, 높이, 깊이, 기울기, 책상과의 관계의 순으로, 지금 있는 의자에서 다시 볼 수 있는 포인트를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="좌면은 높이, 깊이, 기울기와 앞가장자리, 책상과 발판의 순으로 확인한다">
 <defs><marker id="arr52042" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

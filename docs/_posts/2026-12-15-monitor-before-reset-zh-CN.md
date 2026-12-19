@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-显示器状态不好时，可能会想"初始化设置就能修好"。不过，初始化不是撤销操作，而是替换成出厂值的操作。亮度、颜色、输入切换、游戏向的设置会一起改变。如果症状的原因在别处，就只会增加重新设置的手续。这里整理重置之前想先完成的确认。本简体中文版不包含日文版的联盟营销链接。
+显示器状态不好时，可能会想"初始化设置就能修好"。不过，初始化不是撤销操作，而是替换成出厂值的操作。亮度、颜色、输入切换、游戏向的设置会一起改变。如果症状的原因在别处，就只会增加重新设置的手续。这里整理重置之前想先完成的确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="初始化之前，做症状的备忘、设置的记录、切分，初始化之后把设置还原">
@@ -82,4 +82,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft"Change your screen resolution and layout in Windows": [页面](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (确认日期: 2026-12-15)
 - BenQ"画面不显示？": [页面](https://www.benq.com/ja-jp/support/faq/0117012r.html) (确认日期: 2026-12-15)
-- BenQ"什么是烧屏？请告知避免或解�
+- BenQ"什么是烧屏？请告知避免或解决的方法。": [页面](https://www.benq.com/ja-jp/support/faq/0122011.html) (确认日期: 2026-12-15)

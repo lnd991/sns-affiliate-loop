@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Çok fazla sayısal veri girişi yapıyorsanız sayısal tuş takımı eklemeyi düşünebilirsiniz. Seçmeden önce tuş yerleşimini ve bağlantı yöntemini kontrol etmek önemlidir. Fiyatı kontrol etmek için [hesap makinesi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/calculator-checklist/) sayfasına, giriş cihazı seçimi için de evden çalışma fare ve klavye yazısına göz atabilirsiniz.
+ Çok fazla sayısal veri girişi yapıyorsanız sayısal tuş takımı eklemeyi düşünebilirsiniz. Seçmeden önce tuş yerleşimini ve bağlantı yöntemini kontrol etmek önemlidir. Fiyatı kontrol etmek için [hesap makinesi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/calculator-checklist/) sayfasına, giriş cihazı seçimi için de evden çalışma fare ve klavye yazısına göz atabilirsiniz.
 
 ## Satın almadan önce: nelere bakmalı
 

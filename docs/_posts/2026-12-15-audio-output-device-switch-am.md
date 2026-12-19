@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-በጆሮ ማዳመጫ ማዳመጥ በሚመስል ጊዜ ድምጹ ከሞኒተሩ ስፒከር ሊወጣ ይችላል፣ በስብሰባ ወቅትም ሊቀየር ይችላል። በአብዛኛው አጋጣሚ ብልሽት አይደለም፣ የነባሩ ወደ ውጭ መሣሪያ ተቀይሯል ወይም አፕሊኬሽኑ ሌላ መሣሪያ መርጧል። በቅደም ተከተል እናረጋግጣለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+በጆሮ ማዳመጫ ማዳመጥ በሚመስል ጊዜ ድምጹ ከሞኒተሩ ስፒከር ሊወጣ ይችላል፣ በስብሰባ ወቅትም ሊቀየር ይችላል። በአብዛኛው አጋጣሚ ብልሽት አይደለም፣ የነባሩ ወደ ውጭ መሣሪያ ተቀይሯል ወይም አፕሊኬሽኑ ሌላ መሣሪያ መርጧል። በቅደም ተከተል እናረጋግጣለን። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="የድምጽ ወደ ውጭ ቦታ በራሱ ሲቀየር የነባር ወደ ውጭ መሣሪያ፣ የአፕሊኬሽን የስፒከር ቅንብር፣ የግንኙነት ጊዜ፣ የBluetooth እንደገና ግንኙነት በቅደም ተከተል ማረጋገጥ ነው">
@@ -71,4 +71,4 @@ Bluetooth ጆሮ ማዳመጫ ውስጥ የኃይል መክፈት·መዝጋት 
 ## ምንጮች
 
 - Microsoft ድጋፍ «Fix sound or audio problems in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
-- Microsoft ድጋፍ «Fix missing or undetected audio output device in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/audi
+- Microsoft ድጋፍ «Fix missing or undetected audio output device in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)

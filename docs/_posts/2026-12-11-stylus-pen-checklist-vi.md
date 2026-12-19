@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi ghi chú hay làm việc trên máy tính bảng, có trường hợp cân nhắc dùng bút cảm ứng (stylus pen). Trước khi chọn, điều quan trọng là xác nhận hướng dẫn thiết bị tương thích và cách sạc. Về chuẩn bị máy tính bảng, hãy tham khảo thêm bài Kiểm tra trước khi dùng máy tính bảng; về sắp xếp nơi đặt, hãy tham khảo thêm bài Kiểm tra trước khi dùng giá đỡ sách.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi dùng
 
 Trước khi dùng, hãy kiểm tra các mục sau.
@@ -44,4 +42,4 @@ Sau khi dùng, hãy xác nhận có dùng được trên thiết bị sử dụn
 ## Tài liệu tham khảo
 
 - Cơ quan Người tiêu dùng Nhật Bản, "Luật về quà tặng không hợp lý và biểu thị gây nhầm lẫn": [trang](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (đã kiểm tra: 2026-12-11)
-- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp
+- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (đã kiểm tra: 2026-12-11)

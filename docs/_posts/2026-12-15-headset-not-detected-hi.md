@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-'हेडसेट पहचाना नहीं जाता' कहने पर भी, वायर वाले USB, USB-C, 3.5mm, Bluetooth में कारण की जगह बदलती है। नया उपकरण ख़रीदने से पहले कनेक्शन विधि के अनुसार छाँटेंगे, तो ठीक कर सकने वाली जगह दिख आती है। यहाँ, Windows को केंद्र बनाकर जाँचने का क्रम व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+'हेडसेट पहचाना नहीं जाता' कहने पर भी, वायर वाले USB, USB-C, 3.5mm, Bluetooth में कारण की जगह बदलती है। नया उपकरण ख़रीदने से पहले कनेक्शन विधि के अनुसार छाँटेंगे, तो ठीक कर सकने वाली जगह दिख आती है। यहाँ, Windows को केंद्र बनाकर जाँचने का क्रम व्यवस्थित करता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="हेडसेट पहचाना न जाए तो जुड़ाव और पोर्ट, उपकरण पहचान, ऐप और अनुमति, दूसरे PC से जाँच के क्रम में देखें">
@@ -76,4 +76,4 @@ Bluetooth हेडसेट में, बिजली चालू है, च
 - Microsoft समर्थन "Fix missing or undetected audio output device in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix microphone problems": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix USB-C problems in Windows": [पृष्ठ](https://support.micros
+- Microsoft समर्थन "Fix USB-C problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (जाँच तिथि: 2026-12-15)

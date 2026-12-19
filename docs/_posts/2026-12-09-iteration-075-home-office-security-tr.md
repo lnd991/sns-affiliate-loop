@@ -12,8 +12,6 @@ affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
 affiliate_advertiser: "楽天市場"
 ---
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken iş bilgilerini bilgisayar, akıllı telefon ve evdeki Wi-Fi ile işlersiniz. Ofisten farklı olarak cihaz yönetimini ve iletişimin korunmasını kendiniz yapmanız gerekir; bu yüzden bilgi güvenliği önlemlerini kontrol etmek önemlidir.
 
 ## Genel kullanıcılar için asgari önlemler

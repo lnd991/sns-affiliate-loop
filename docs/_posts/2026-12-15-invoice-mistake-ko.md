@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 청구서를 보낸 뒤에, 금액의 자릿수 오류나 수취인의 오류를 알아차리면, 자꾸 같은 내용으로 다시 만들어 보내고 싶어집니다. 하지만, 상대의 입금 대조가 끝나기 전에 새 청구서를 보내면, 지불이 이중이 되는 일이 있습니다. 일본 국세청의 Q&A에서도, 청구서의 기재 사항에 오류가 있었던 경우의 대응은, 수정판의 교부와 보존까지 포함하여 나와 있습니다. 여기서는, 알아챈 때부터 수정판을 내기 끝내기까지의 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="청구서의 실수는, 알아차리기, 특정, 연락, 수정판의 교부, 보존의 순서로 대응한다">
 <defs><marker id="arr-invoice-mistake" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

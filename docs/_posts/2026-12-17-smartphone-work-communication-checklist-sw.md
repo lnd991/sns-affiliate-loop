@@ -62,4 +62,4 @@ Mipangilio ya usalama, [oroda ya uthibitisho wa usalama wa simu kwa kazi nyumban
 ## Vyanzo
 
 - Wizara ya Mawasiliano "Mwongozo wa Habari Mawasiliano": [Wizara ya Mawasiliano](https://www.soumu.go.jp/johotsusintokei/whitepaper/) (tarehe ya uangalizi: 2026-12-17)
-- Shirika binafsi wa Taalamu wa Taarifa "Njia salama ya ushirikiano wa fai
+- Shirika binafsi wa Taalamu wa Taarifa "Njia salama ya ushirikiano wa faili": [IPA](https://www.ipa.go.jp/security/awareness/vendor/guide.html) (tarehe ya uangalizi: 2026-12-17)

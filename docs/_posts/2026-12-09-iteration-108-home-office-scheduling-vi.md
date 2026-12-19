@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi làm việc tại nhà, không có mốc đi làm hay tan tầm, nên cách dùng thời gian được giao phó cho bản thân. Nhồi nhét quá nhiều kế hoạch hay ngược lại không quyết định gì thì sự tập trung cũng không kéo dài được. Ở đây, tổng hợp cách sắp xếp một ngày và cách giảm các yếu tố cản trở tập trung.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Quyết định thứ tự ưu tiên
 

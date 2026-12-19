@@ -46,4 +46,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Hukumar Kare Masu Amfani ta Japan "Manufar Lakabin Tabbachi da Dokokin da ke da Alaƙa": [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
-- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Gabatarwa da Aiwatar da Aikin Nesa Yadda Ya Dace": [Shafi](https://www.mhlw.go.jp/
+- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Gabatarwa da Aiwatar da Aikin Nesa Yadda Ya Dace": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)

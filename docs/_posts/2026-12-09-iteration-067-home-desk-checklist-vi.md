@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khác với văn phòng công ty, môi trường bàn làm việc ở nhà do bạn tự quyết định. Ngược lại, không ai kiểm tra giúp bạn. "Hướng dẫn về quản lý vệ sinh lao động trong công việc với thiết bị thông tin" của Bộ Y tế, Lao động và Phúc lợi Nhật Bản chỉ ra cách nghĩ để sắp xếp môi trường và phương pháp làm việc khi dùng máy tính. Trước khi thay ghế hay bàn mới, hãy kiểm tra môi trường hiện có theo 6 mục.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## 1. Diện tích và chiều cao của bàn
 
 Bàn hoặc bàn làm việc cần bảo đảm diện tích đủ để đặt thiết bị và tài liệu. Chiều cao phù hợp với người làm việc, phần dưới bàn rộng đủ để chân cử động. Trường hợp làm việc lâu bằng máy tính bảng hoặc điện thoại thông minh, hướng dẫn cũng nêu việc sử dụng bàn phím ngoài, v.v.

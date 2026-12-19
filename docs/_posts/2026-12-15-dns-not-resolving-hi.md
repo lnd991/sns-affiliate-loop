@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-'सर्वर नहीं मिला' दिखते हुए भी, Wi-Fi ख़ुद जुड़ा होता है — ऐसा हो सकता है। इस समय संदेह में लेने वाली चीज़, नाम हल करने का काम करने वाला DNS है। IP पते से जुड़ता है या नहीं देखकर समस्या अलग करें, तो कारण की जगह दिखने लगती है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+'सर्वर नहीं मिला' दिखते हुए भी, Wi-Fi ख़ुद जुड़ा होता है — ऐसा हो सकता है। इस समय संदेह में लेने वाली चीज़, नाम हल करने का काम करने वाला DNS है। IP पते से जुड़ता है या नहीं देखकर समस्या अलग करें, तो कारण की जगह दिखने लगती है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="नाम हल न होने पर IP कनेक्शन, कैश, DNS सेटिंग, राउटर के क्रम में जाँचें">
@@ -74,4 +74,4 @@ IP पता प्राप्ति स्वतः सेटिंग हो,
 
 - Microsoft Learn "ipconfig": [पृष्ठ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (जाँच तिथि: 2026-12-15)
 - Microsoft Learn "nslookup": [पृष्ठ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (जाँच तिथि: 2026-12-15)
-- Google for Developers "Troubleshooting | Public DNS": [पृष्ठ](https
+- Google for Developers "Troubleshooting | Public DNS": [पृष्ठ](https://developers.google.com/speed/public-dns/docs/troubleshooting) (जाँच तिथि: 2026-12-15)

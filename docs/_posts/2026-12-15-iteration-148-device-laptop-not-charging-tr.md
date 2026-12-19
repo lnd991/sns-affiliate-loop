@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=AC%E3%82%A2%E3%83%80%E3%83%97%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 «Güce bağlı, şarj olmuyor» yazıyor, lamba yanmıyor, doluluk artmıyor. Dizüstü PC'nin şarj sorunu her zaman bataryanın ömrü değildir. Güç ve adaptör, kablo ve bağlantı noktası, sıcaklık, işletim sistemi ayarları olarak ayırıp kontrol ederseniz yenisi almadan önce nedeni daraltabilirsiniz. Çalıştığınız verileri önce kaydedin.
 
 <figure class="article-figure">

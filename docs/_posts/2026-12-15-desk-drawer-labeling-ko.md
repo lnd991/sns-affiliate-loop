@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 서랍을 열 때마다 내용물을 찾고 있다면, 라벨을 붙이고 싶어집니다. 다만, 내용물이 어지러운 채 라벨만 붙이면, '소품' '기타' 같은 애매한 말이 늘어나, 결국 알 수 없게 되기 쉽습니다. 붙이기 전에 내용물을 꺼내 분류하고, 라벨의 문구를 정한 다음에 붙이는 순서가 중요합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="라벨 붙이기는 내용물을 꺼내 분류하기, 문구를 정하기, 붙이는 위치, 내용물의 놓는 방법의 순으로 확인한다">
 <defs><marker id="arr55008" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

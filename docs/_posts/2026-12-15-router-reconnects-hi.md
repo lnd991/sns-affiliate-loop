@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Wi-Fi हर कुछ मिनट में कटकर फिर जुड़ने लगे, तो वेब मीटिंग या ऑनलाइन काम बीच में रुक जाता है। राउटर का लैंप बुझकर फिर जले, तो "फिर चालू होना"; लैंप जलता रहे और सिर्फ़ डिवाइस कटे, तो "फिर जुड़ना" — शक करने वाली जगह अलग होती है। बोझ कम क्रम में अलग-करने की प्रक्रिया व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+Wi-Fi हर कुछ मिनट में कटकर फिर जुड़ने लगे, तो वेब मीटिंग या ऑनलाइन काम बीच में रुक जाता है। राउटर का लैंप बुझकर फिर जले, तो "फिर चालू होना"; लैंप जलता रहे और सिर्फ़ डिवाइस कटे, तो "फिर जुड़ना" — शक करने वाली जगह अलग होती है। बोझ कम क्रम में अलग-करने की प्रक्रिया व्यवस्थित करते हैं। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Wi-Fi का फिर जुड़ना बार-बार हो, तो डिवाइस की सेटिंग, तरंगें और दख़ल, IP पता, राउटर के उपकरण के क्रम में जाँचें">
@@ -80,4 +80,4 @@ Windows का लैपटॉप पीसी आदि में, बिजल
 - Microsoft सपोर्ट "Fix Wi-Fi connection issues in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच तिथि: 2026-12-15)
 - Apple Support "Recommended settings for Wi-Fi routers and access points": [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच तिथि: 2026-12-15)
 - जापान के आंतरिक मामले और संचार मंत्रालय "वायरलेस LAN (Wi-Fi) का सुरक्षित इस्तेमाल (सुरक्षा पक्का करना) के बारे में": [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच तिथि: 2026-12-15)
-- IETF RFC 2131 "Dynamic Host Configuration Proto
+- IETF RFC 2131 "Dynamic Host Configuration Protocol": [पृष्ठ](https://www.rfc-editor.org/rfc/rfc2131) (जाँच तिथि: 2026-12-15)

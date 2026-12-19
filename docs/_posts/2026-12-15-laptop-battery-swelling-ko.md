@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 노트북 바닥이 뜨고, 터치패드 주위가 부풀어 오르는 등 배터리 부풀음이 의심될 때는, 계속 쓰기 전에 사용을 멈추는 것이 안전합니다. 세게 누르거나 무리하게 분해하면 위험하므로, 제조사의 공식 안내에 따라 대응합니다. 이 글에서는 처음 취해야 할 행동을 순서대로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="배터리가 부풀었을 때는 사용을 멈추고, 누르지 않고, 분리하지 않고, 제조사에 연락하고, 지시에 따르는 순으로 대처한다">
 <defs><marker id="arr52009" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -74,4 +72,4 @@ PC 주변의 손질은 재택근무 PC 유지관리 글, 중고 PC의 보는 법
 
 - Microsoft 지원 「Caring for your Surface battery」: [페이지](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (확인일: 2026-12-15)
 - Microsoft 지원 「Product safety guidelines」: [페이지](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (확인일: 2026-12-15)
-- Microsoft 지원 「Caring for your battery in Windows」: [페이지](https://support.microso
+- Microsoft 지원 「Caring for your battery in Windows」: [페이지](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (확인일: 2026-12-15)

@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
 affiliate_advertiser: "一括.jp"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Ürün satıyorsanız bunları evden depolamak ve göndermek bir yük haline gelebilir. Bir lojistik deposu kullanmayı düşünüyorsanız depolayacağınız ürünleri, giriş ve çıkış akışını ve sözleşme koşullarını önceden kontrol etmeniz önemlidir. Mağaza kurulumu için çevrimiçi mağaza kurulum prosedürlerine, adresle ilgili hazırlıklar için de sanal ofis kullanım öncesi kontrole göz atabilirsiniz.
 
 ## Kullanmadan önce: kontrol edilecekler

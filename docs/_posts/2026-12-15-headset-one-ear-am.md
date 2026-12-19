@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-ሄድፎኑ በአንድ ጎን ብቻ ድምፅ ሳይሰማ ሲቀር፣ መጀመሪያ የገመዱ መቆራረጥ ይጠረጋል፤ ነገር ግን ፕላጉ ግማሽ ብቻ የመግባት ወይም የግራ ቀኝ ሚዛን ማዋቀሪያም ተመሳሳይ ምልክት ያስከትላል። በብሉቱዝ አንድ ቻናል ብቻ የመተላለፍ ችግርም ተነግሯል። ከብዛት ትንሽ የሆነውን በቅደም ተከተል እናረጋግጣለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ሄድፎኑ በአንድ ጎን ብቻ ድምፅ ሳይሰማ ሲቀር፣ መጀመሪያ የገመዱ መቆራረጥ ይጠረጋል፤ ነገር ግን ፕላጉ ግማሽ ብቻ የመግባት ወይም የግራ ቀኝ ሚዛን ማዋቀሪያም ተመሳሳይ ምልክት ያስከትላል። በብሉቱዝ አንድ ቻናል ብቻ የመተላለፍ ችግርም ተነግሯል። ከብዛት ትንሽ የሆነውን በቅደም ተከተል እናረጋግጣለን። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="በአንድ ጆሮ ብቻ ሲሰማ መግቢያና ግራ ቀኝ፣ የሚዛን ማዋቀሪያ፣ የብሉቱዝ እንደገና መገናኘት፣ በሌላ መሣሪያ ማረጋገጥ በቅደም ተከተል መመልከት ነው">
@@ -71,4 +71,4 @@ affiliate_advertiser: "Catchy"
 ## ምንጮች
 
 - Microsoft ድጋፍ «Fix sound or audio problems in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
-- Microsoft ድጋፍ «Fix Bluetooth audio only playing in one channel»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware
+- Microsoft ድጋፍ «Fix Bluetooth audio only playing in one channel»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (የተረጋገጠበት ቀን: 2026-12-15)

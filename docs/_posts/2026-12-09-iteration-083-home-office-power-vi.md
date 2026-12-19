@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 Tổng hợp cách chọn nguồn điện và ổ cắm, cùng các điểm để đi dây an toàn cho PC, màn hình, máy in và các thiết bị ngoại vi dùng khi làm việc tại nhà. Nếu kết nối thiết bị vượt quá dung lượng của ổ cắm gia đình, có nguy cơ quá nhiệt và cháy. Ở đây, trình bày kiến thức cơ bản về an toàn điện và cách chọn thiết bị đi dây phù hợp với văn phòng tại nhà.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Kiến thức cơ bản về ổ cắm và tính tải
 

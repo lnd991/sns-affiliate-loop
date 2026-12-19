@@ -78,4 +78,4 @@ Basahin din: pagkumpirmahin kapag madilim ang scan at hindi mabasa — pagwawast
 
 - Microsoft Support "Install and use a scanner in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix printer connection and printing problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix printer not found and printer not recognized errors in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardwa
+- Microsoft Support "Fix printer not found and printer not recognized errors in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-not-found-and-printer-not-recognized-errors-in-windows) (Sinuri noong: 2026-12-15)

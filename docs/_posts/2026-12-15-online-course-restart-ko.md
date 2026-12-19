@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 온라인 강좌는 일이나 집안일의 사이에 보다가 몇 주 만에 열지 않게 될 수 있습니다. 기로 처음부터 다시 하는 것이 아니라, 어디서 멈췄는지를 확인하고 재시작할 수 있는 크기로 다시 나누는 것이 지름길입니다. 좌절 후 재시작까지의 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="재시작은 멈춘 위치의 기록, 범위의 축소, 고정 시간, 10분의 재시작, 한 줄의 기록의 순으로 진행한다">
 <defs><marker id="arr-online-course-restart" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

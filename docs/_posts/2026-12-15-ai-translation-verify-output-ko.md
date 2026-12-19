@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역의 번역문은, 자연스러워 보여도 의미가 반전해 있거나 숫자가 하나 빠져 있을 때가 있습니다. 반대로 조금 허술한 말투라도, 읽는 사람이 이해하고 바르게 행동할 수 있다면 충분합니다. 그래서 '그럴듯한지'가 아니라, 용도별 합격 기준을 먼저 정하고, 틀림을 분류해 세고, 매번 같은 절차로 비교할 수 있는 형태로 만듭니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 번역의 검증은 합격 기준을 정하고, 틀림을 분류하고, 샘플을 확인하고, 기록해서 비교하는 순으로 진행한다">
 <defs><marker id="arr-ai-translation-verify-output" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

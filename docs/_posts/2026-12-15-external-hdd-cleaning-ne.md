@@ -77,4 +77,4 @@ affiliate_advertiser: "Catchy"
 ## सन्दर्भहरू
 
 - आइ-ओ-डाटा मेसिन (IODATA) "HDD-UT सिरिज निर्देशिका": [पृष्ठ](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (जाँच मिति: 2026-12-15)
-- बफालो (Buffalo) "बिग्रने जोखिम घटाई डाटा जोगाउने, एक्सटर्नल हार्डडिस्क सम्हाल्ने सही तरिका": [पृष्ठ]
+- बफालो (Buffalo) "बिग्रने जोखिम घटाई डाटा जोगाउने, एक्सटर्नल हार्डडिस्क सम्हाल्ने सही तरिका": [पृष्ठ](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (जाँच मिति: 2026-12-15)

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. LAN kablolarının doğru bağlanıp bağlanmadığını kontrol ederken LAN testeri edinmeyi düşünebilirsiniz. Seçmeden önce test edeceğiniz kablo kapsamını ve testereyi nasıl bağlayacağınızı kontrol etmek önemlidir. Kabloları hazırlamak için LAN kablosu seçmeden önce kontrol, bağlantıları düzenlemek için switch hub seçmeden önce kontrol yazılarına da göz atabilirsiniz.
+ LAN kablolarının doğru bağlanıp bağlanmadığını kontrol ederken LAN testeri edinmeyi düşünebilirsiniz. Seçmeden önce test edeceğiniz kablo kapsamını ve testereyi nasıl bağlayacağınızı kontrol etmek önemlidir. Kabloları hazırlamak için LAN kablosu seçmeden önce kontrol, bağlantıları düzenlemek için switch hub seçmeden önce kontrol yazılarına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 

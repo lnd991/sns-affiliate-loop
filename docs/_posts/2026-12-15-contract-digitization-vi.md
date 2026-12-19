@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Số hóa hợp đồng là hỗn hợp của các công việc riêng biệt: hợp đồng điện tử, quét hợp đồng giấy, lưu dữ liệu nhận được. Vì các mục xác nhận cần thiết khác nhau, bài viết sắp xếp theo thứ tự cho đến khâu tổ chức sau khi nhận, dành cho người xử lý hợp đồng trong công việc tại nhà hay công việc phụ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Hợp đồng khi nhận được thì phân biệt giấy hay điện tử, xác nhận yêu cầu lưu trữ rồi mới tổ chức và sao lưu">
 <defs><marker id="arrcontractdigitization" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

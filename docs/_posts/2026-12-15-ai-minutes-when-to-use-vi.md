@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Nếu dùng AI cho việc tạo bản ghi cuộc họp, có thể soạn thảo trong thời gian ngắn từ ghi chép đến tóm tắt, trích xuất việc phải làm (ToDo). Tuy nhiên, không phải cứ giao mọi cuộc họp cho AI là được. Tùy sự đồng thuận phát ngôn, tính mật của thông tin, độ chính xác yêu cầu cho bản ghi mà có cuộc họp phù hợp và cuộc họp không. Ở đây, chúng tôi sắp xếp trục đánh giá phân biệt cách dùng và cách chia phạm vi giao việc.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Biên bản họp AI xác nhận mục đích cuộc họp, loại bản ghi, tính mật của thông tin rồi quyết định phạm vi giao việc">
 <defs><marker id="arr-ai-minutes-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

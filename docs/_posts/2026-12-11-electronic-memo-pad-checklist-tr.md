@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Elektronik not tahtası kullanmayı düşünüyorsanız, bir tane seçmeden önce nereye yazacağınızı ve nasıl sileceğinizi kontrol etmek önemlidir. Masanızda yazı yazmak için masa beyaz tahtası satın almadan önce kontrol yazısına, büyük ekranda çalışmak için tablet satın almadan önce kontrol yazısına da bakabilirsiniz. Yerleşimi ve boyutu birlikte kontrol etmek seçimi kolaylaştırır.
 
 ## Satın almadan önceki kontrol maddeleri

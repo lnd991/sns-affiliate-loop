@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 회선 계약이 언제 갱신되는지, 갱신하지 않는 경우 언제까지 연락해야 하는지는, 기억하고 있는 것만으로는 확실하게 판단할 수 없습니다. 조건은 사업자마다 다르므로, 금액이나 기간의 기준을 다른 곳의 정보로 정하지 말고, 자신의 계약 서면과 마이페이지로 확인합니다. 서면, 마이페이지, 기한의 메모, 기록의 순서로 진행합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="갱신 시기는 계약 서면, 마이페이지, 연락 기한, 기록의 순서로 확인한다">
 <defs><marker id="arr55012" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -75,4 +73,4 @@ affiliate_advertiser: "Comu"
 ## 출처
 
 - 일본 총무성 「전기통신 소비자 정보 코너｜소비자 보호 룰」: [페이지](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (확인일: 2026-12-15)
-- 일본 총무성 「인터넷 접속 서비스의 품질의 측정 등에 관한 일」: [페이지](https://www.s
+- 일본 총무성 「인터넷 접속 서비스의 품질의 측정 등에 관한 일」: [페이지](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (확인일: 2026-12-15)

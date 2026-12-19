@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-明明戴着耳麦，声音却传不过去时，原因未必是设备故障。多数情况是选中了别的麦克风、权限没有被允许、静音还留着其中的一个。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+明明戴着耳麦，声音却传不过去时，原因未必是设备故障。多数情况是选中了别的麦克风、权限没有被允许、静音还留着其中的一个。按负担小的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="麦克风不被使用时按输入设备、OS的许可、应用的许可、静音与连接的顺序确认">
@@ -77,4 +77,4 @@ Chrome在“设置”→“隐私和安全性”→“网站设置”→“麦�
 - Google Meet 帮助“Fix audio issues in Google Meet”: [页面](https://support.google.com/meet/answer/10620276) (确认日期: 2026-12-15)
 - Google Chrome 帮助“Use your camera and microphone in Chrome”: [页面](https://support.google.com/chrome/answer/2693767) (确认日期: 2026-12-15)
 - Microsoft 支持“Windows camera, microphone, and privacy”: [页面](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/window
+- Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (确认日期: 2026-12-15)

@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-085-home-office-cable-management/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-085.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 재택근무에서는 PC, 모니터, 프린터, 스피커 등의 케이블이 늘어나 책상 위와 발밑이 어수선해지기 쉽습니다. 엉킨 케이블은 보기에 나쁠 뿐 아니라 먼지가 쌓이기 쉽고 걸려 넘어지는 원인이 되기도 합니다. 여기서는 무리 없는 범위에서 케이블을 정리하는 사고방식을 정리합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 먼저 우선순위를 정한다
 

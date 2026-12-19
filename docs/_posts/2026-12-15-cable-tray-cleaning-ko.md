@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책상 아래의 케이블 트레이는, 배선을 잘 보이지 않게 해 발밑을 깔끔하게 하는 도구입니다. 다만, 뚜껑이나 홈에는 먼지가 쌓이기 쉽고, 멀티탭이나 플러그를 그 안에 두고 있다면, 먼지와 습기가 겹쳤을 때 뜻밖의 사고로 이어질 수 있습니다. NITE(제품평가기술기반기구)는, 트래킹 현상을 재현 영상으로 보여 줍니다. 플러그 주변의 보풀이나 습기로 핀의 사이에 전류가 흐르고, 방전을 반복해 탄화·도전화되어, 발화하는 현상입니다. 청소는 보기 좋게 하는 것만이 아니라, 전기의 안전을 확인하는 기회이기도 합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="케이블 트레이의 청소는 전원을 끄고, 케이블을 빼고, 먼지 제거, 걸레질, 점검의 순으로 한다">
 <defs><marker id="ctcArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

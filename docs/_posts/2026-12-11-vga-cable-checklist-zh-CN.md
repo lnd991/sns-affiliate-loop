@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-连接旧显示器或投影仪时，有时需要VGA端子。端子能否用螺丝固定，有助于防止线缆脱落或画面不再显示。其他端子的线缆可参考《购买 DisplayPort 线缆前确认》，HDMI可参考《HDMI线缆安装前确认》。本简体中文版不包含日文版的联盟营销链接。
+连接旧显示器或投影仪时，有时需要VGA端子。端子能否用螺丝固定，有助于防止线缆脱落或画面不再显示。其他端子的线缆可参考《购买 DisplayPort 线缆前确认》，HDMI可参考《HDMI线缆安装前确认》。
 
 ## 导入前的确认项目
 
@@ -44,4 +44,4 @@ affiliate_advertiser: "Catchy"
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)
-- 日本厚生劳动省“推进远程办公适当导入与实施的指南”: [页面](https://www.mhlw.go
+- 日本厚生劳动省“推进远程办公适当导入与实施的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

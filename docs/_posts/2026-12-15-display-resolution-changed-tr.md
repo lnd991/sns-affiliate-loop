@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Ekran bir anda küçük görünmeye ya da harfler kaba görünmeye başlarsa monitörün bozulduğundan korkulur. Gerçekte çözünürlük ayarının değişmesi, yalnızca büyütme oranının değişmesi, bağlantı veya girişin değişmesi gibi nedenler çoğunluktadır. Kolay düzeltilebilir sırada kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Ekran bir anda küçük görünmeye ya da harfler kaba görünmeye başlarsa monitörün bozulduğundan korkulur. Gerçekte çözünürlük ayarının değişmesi, yalnızca büyütme oranının değişmesi, bağlantı veya girişin değişmesi gibi nedenler çoğunluktadır. Kolay düzeltilebilir sırada kontrol edin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ekranın çözünürlüğü değiştiğinde çözünürlük ayarı, büyütme oranı, bağlantı ve giriş, sürücü sırayla kontrol edilir">
@@ -72,4 +72,4 @@ Monitör seçiminin bütünsel görünümü monitörün alma öncesi kontrol lis
 
 - Microsoft Destek «Change your screen resolution and layout in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Troubleshoot external monitor connections in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Automatically get recommended and updated hardware drivers»: [sayfa](https://support.microsoft.com/en-us/windows/
+- Microsoft Destek «Automatically get recommended and updated hardware drivers»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (kontrol edildi: 2026-12-15)

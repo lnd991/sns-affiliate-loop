@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Web kamerası ışığı seçmeden önce nereye kadar aydınlatmak istediğinizi ve ışığı kameraya ya da monitöre nasıl takacağınızı yazıya dökmeniz kontrolü ilerletir. Yüzün konumu oturma şekline göre değiştiği için sabit bir varsayımla değil, gerçekten oturmuş halde deneyip deneyemeyeceğinize bakın. Takma çevresinin kontrolü için [web kamerası kapağı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/webcam-cover-checklist/), ekran çevresinin aydınlatması için monitör ışık çubuğu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Web kamerası ışığı seçmeden önce nereye kadar aydınlatmak istediğinizi ve ışığı kameraya ya da monitöre nasıl takacağınızı yazıya dökmeniz kontrolü ilerletir. Yüzün konumu oturma şekline göre değiştiği için sabit bir varsayımla değil, gerçekten oturmuş halde deneyip deneyemeyeceğinize bakın. Takma çevresinin kontrolü için [web kamerası kapağı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/webcam-cover-checklist/), ekran çevresinin aydınlatması için monitör ışık çubuğu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Taktıktan sonra gerçekten oturup yüzün parlak göründüğünü ve elin göl
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

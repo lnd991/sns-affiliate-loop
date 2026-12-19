@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Kalın belgeleri çevirirken hangi bölümün nerede olduğu bilinirse arama süresi kısalır. Yapışkanlı indeks sekmelerinde, ekleme sırası ile yüksekliğin düzenli olması çevirme kolaylığını değiştirir. Belgeleri ayırma yöntemi için indeks hazırlama öncesi kontrol listesine, bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kalın belgeleri çevirirken hangi bölümün nerede olduğu bilinirse arama süresi kısalır. Yapışkanlı indeks sekmelerinde, ekleme sırası ile yüksekliğin düzenli olması çevirme kolaylığını değiştirir. Belgeleri ayırma yöntemi için indeks hazırlama öncesi kontrol listesine, bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

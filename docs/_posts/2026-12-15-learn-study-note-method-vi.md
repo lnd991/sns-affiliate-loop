@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Sổ học tập quan trọng không phải là chép cho đẹp, mà là giữ lại dưới dạng có thể nhớ lại sau này. Nếu chép nguyên bảng viết và tài liệu, lượng đọc tăng lên nhưng không biết mình đã hiểu hay chưa. Thói quen thu hẹp mục đích và điểm chính, rồi tóm tắt lại ngắn gọn bằng lời của mình giúp nâng cao hiệu quả ôn tập.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sổ học tập tiến theo thứ tự: viết mục đích, thu hẹp điểm chính, tóm tắt bằng lời của mình, đánh dấu chỗ để đọc lại sau">
 <defs><marker id="arr52037" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -44,4 +44,4 @@ affiliate_advertiser: "Comu"
 ## सन्दर्भहरू
 
 - जापानको उपभोक्ता संस्था "उत्पादन प्रदर्शनसम्बन्धी नियम": [पृष्ठ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (जाँच मिति: 2026-12-11)
-- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisaku
+- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच मिति: 2026-12-11)

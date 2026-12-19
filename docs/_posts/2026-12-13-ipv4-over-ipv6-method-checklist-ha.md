@@ -60,4 +60,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Ma'aikatar Harkokin Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-13)
-- NTT Gabas ta 
+- NTT Gabas ta Japan "Flets Hikari NEXT": [Shafi](https://flets.com/flets-hikari/next/) (ranar tabbatarwa: 2026-12-13)

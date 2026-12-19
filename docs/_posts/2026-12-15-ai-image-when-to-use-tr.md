@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görsel üretimi blog kapağını veya belge illüstrasyonunu kısa sürede hazırlatan kullanışlı bir araçtır. Ancak her görsel yapay zekâya bırakılmaz. Adım anlatan şema, cihaz görünümü ve ekran işlem açıklaması ufak bir hatada bile okuru şaşırtır. Burada evden çalışmada veya yan işte görsel hazırlarken yapay zekâ görsel üretimi, şema, fotoğraf ve ekran görüntüsünden hangisinin seçileceğini görselin aktarması gereken bilginin türünden düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görsel üretimi blog kapağını veya belge illüstrasyonunu kısa sürede hazırlatan kullanışlı bir araçtır. Ancak her görsel yapay zekâya bırakılmaz. Adım anlatan şema, cihaz görünümü ve ekran işlem açıklaması ufak bir hatada bile okuru şaşırtır. Burada evden çalışmada veya yan işte görsel hazırlarken yapay zekâ görsel üretimi, şema, fotoğraf ve ekran görüntüsünden hangisinin seçileceğini görselin aktarması gereken bilginin türünden düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Görsel hazırlığı, amacı yazmak, doğruluğa göre ayırmak, yöntemi seçmek ve yayımlamadan önce kontrol etmek sırasıyla ilerler">

@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi làm việc tại nhà mà đau vai hoặc đau lưng kéo dài, nguyên nhân đôi khi nằm ở tổ hợp chiều cao bàn và ghế. Trước khi mua lại dụng cụ, hãy kiểm tra lần lượt chiều cao ghế, chiều cao bàn, vị trí màn hình và cách đặt cổ tay.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Điều chỉnh từ ghế trước
 

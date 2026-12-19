@@ -71,4 +71,4 @@ Ang pagpili ng headset ay tingnan ang pagpili ng headset sa work-from-home, ang 
 ## Mga Sanggunian
 
 - Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix missing or undetected audio output device in Windows": [Pahina](https://support.microsoft.com/en-us/wi
+- Microsoft Support "Fix missing or undetected audio output device in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (Sinuri noong: 2026-12-15)

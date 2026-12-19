@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Odaklanma aralığını kaç dakika yapacağınıza karar verirken kum saatinde kumun bitme süresini ölçü almak, kalan süreyi rakamla değil kumun azalışıyla görmenizi sağlar. Kum saati pilsiz ve sessiz çalışır, ters çevirince aynı süreyi yineler; masada bir tane durduğu sürece bölüm işareti olur. Çalışma ortamını düzenleme için evden çalışmada dijital detoks, günün zaman kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Odaklanma aralığını kaç dakika yapacağınıza karar verirken kum saatinde kumun bitme süresini ölçü almak, kalan süreyi rakamla değil kumun azalışıyla görmenizi sağlar. Kum saati pilsiz ve sessiz çalışır, ters çevirince aynı süreyi yineler; masada bir tane durduğu sürece bölüm işareti olur. Çalışma ortamını düzenleme için evden çalışmada dijital detoks, günün zaman kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

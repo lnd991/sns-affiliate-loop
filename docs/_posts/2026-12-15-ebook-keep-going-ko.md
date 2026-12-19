@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 전자책은 사는 것은 간단해도, 읽기 시작하면 「이어지는 부분을 모르겠다」「글자가 보기 어렵다」「다른 기기에서는 위치가 다르다」 같은 작은 걸림돌로 멈추기 쉽습니다. 종이의 책갈피가 없어도, 앱의 설정과 기록을 정리하면 계속하기 쉬워집니다. 여기서는 다시 볼 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="전자책을 계속 읽으려면, 기기를 좁히는, 표시를 정리하는, 동기화를 확인하는, 1줄 남기는 순으로 다시 본다">
 <defs><marker id="arr-ebook-keep-going" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

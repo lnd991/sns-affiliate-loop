@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kitapta nerede kaldığınızı takip etmek istediğinizde sayfa işaretçisi kullanmayı düşünebilirsiniz. Seçmeden önce işaretleyeceğiniz kitapların kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Yazacak bir yer hazırlamak için defter satın almadan önce kontrol yazısına, kitabı dik tutarak okumak için [Kitap standı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

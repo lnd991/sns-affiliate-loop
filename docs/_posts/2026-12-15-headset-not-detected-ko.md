@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 「헤드셋이 인식되지 않는다」고 해도, 유선의 USB, USB-C, 3.5mm, Bluetooth에서는 원인의 장소가 달라집니다. 새 기기를 사기 전에 연결 방식별로 가리면, 고칠 수 있는 곳이 보입니다. 여기서는, Windows를 중심으로 확인하는 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="헤드셋이 인식되지 않을 때는 연결과 포트, 디바이스 인식, 앱과 권한, 다른 PC에서의 확인의 순서로 본다">
 <defs><marker id="arrHeadsetNotDetected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -78,4 +76,4 @@ Bluetooth의 헤드셋은, 전원이 들어오고, 충전되고, PC 가까이 �
 - Microsoft 지원 「Fix missing or undetected audio output device in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix microphone problems」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix USB-C problems in Windows」: [페이지](https:
+- Microsoft 지원 「Fix USB-C problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (확인일: 2026-12-15)

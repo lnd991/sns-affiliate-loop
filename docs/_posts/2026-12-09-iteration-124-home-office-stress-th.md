@@ -7,7 +7,8 @@ translation_key: iteration-124-home-office-stress
 lang: th
 permalink: /th/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-124.svgaffiliate: true
+image: /assets/img/post-124.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 

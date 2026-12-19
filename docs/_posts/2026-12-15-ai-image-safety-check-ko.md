@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 이미지 생성은 간편한 한편, 입력하는 소재, 지시, 완성된 이미지, 그다음의 다룸 어디에나 확인할 점이 있습니다. 재택근무나 부업에서 이미지를 만들 때, 생성의 전후로 무엇을 확인할지를 '입력·지시·출력·출처'의 넷으로 나눠 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 이미지 생성의 안전 확인은 입력, 지시, 출력, 출처의 순으로 한다">
 <defs><marker id="arr-ai-image-safety-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

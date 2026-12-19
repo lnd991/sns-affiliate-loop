@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Kitaplık "kaç kitap sığar" ile seçilmeye eğilimlidir; ancak rafın taşıdığı şey kitap sayısı değil ağırlıktır. Yük kapasitesi gözden kaçarken doldurulursa rafın eğilmesi, arka panelin çıkması ve devrilme izler. Koymadan önce kontrol etmek istenecek sırayı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kitaplık "kaç kitap sığar" ile seçilmeye eğilimlidir; ancak rafın taşıdığı şey kitap sayısı değil ağırlıktır. Yük kapasitesi gözden kaçarken doldurulursa rafın eğilmesi, arka panelin çıkması ve devrilme izler. Koymadan önce kontrol etmek istenecek sırayı düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kitaplığın yük kapasitesi model ile özellik, toplam ve raf başına, kitabın ağırlığı, yığılma ve eğilme sırasıyla kontrol edilir">

@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Nếu Wi-Fi cứ vài phút lại ngắt rồi kết nối lại, họp trực tuyến hay công việc trực tuyến sẽ dừng giữa chừng. Nếu đèn báo router tắt rồi sáng lại là "khởi động lại"; nếu đèn vẫn sáng mà chỉ thiết bị bị ngắt là "kết nối lại" — nơi nghi ngờ khác nhau. Sắp xếp thủ tục phân loại theo thứ tự ít gánh nặng trước.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi Wi-Fi liên tục kết nối lại, xác nhận theo thứ tự: cài đặt thiết bị, sóng và nhiễu, địa chỉ IP, thân router">
 <defs><marker id="arrRouterReconnects" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -82,4 +80,4 @@ Cài đặt chung của Wi-Fi tại nhà hãy tham khảo thêm cài đặt bả
 - Microsoft Support, "Fix Wi-Fi connection issues in Windows": [trang](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (đã kiểm tra: 2026-12-15)
 - Apple Support, "Recommended settings for Wi-Fi routers and access points": [trang](https://support.apple.com/en-us/102766) (đã kiểm tra: 2026-12-15)
 - Bộ Nội vụ và Truyền thông Nhật Bản, "Về việc sử dụng an toàn mạng LAN không dây (Wi-Fi) (bảo đảm an ninh)": [trang](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (đã kiểm tra: 2026-12-15)
-- IETF RFC 2131, "Dynamic Host
+- IETF RFC 2131, "Dynamic Host Configuration Protocol": [trang](https://www.rfc-editor.org/rfc/rfc2131) (đã kiểm tra: 2026-12-15)

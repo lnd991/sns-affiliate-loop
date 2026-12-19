@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 "Dùng miễn phí" của công cụ biên bản họp AI không có nghĩa là ghi chép cuộc họp bao nhiêu giờ cũng được. Giới hạn miễn phí thường được quyết định riêng như "một tháng bao nhiêu phút", "một lần bao nhiêu phút", "tóm tắt AI bao nhiêu lần", và tùy tính năng có thể chỉ có ở gói trả phí. Ở đây, dựa trên phạm vi có thể xác nhận ở trang chính thức từng dịch vụ, chúng tôi sắp xếp thứ tự đọc giới hạn miễn phí và những việc có thể làm trước khi chạm giới hạn.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Giới hạn miễn phí được xác nhận theo thứ tự: số phút mỗi tháng, giới hạn mỗi lần, số lần và tính năng, điều kiện và gia hạn tự động">
 <defs><marker id="arr-ai-minutes-free-tier" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

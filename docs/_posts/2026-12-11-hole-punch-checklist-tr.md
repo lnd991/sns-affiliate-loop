@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri dosyalamak için delik açmanız gereken durumlar olabilir. Delgeçte deliklerin temiz açılıp açılmaması, delik konumu ve tek seferde açılacak sayfa sayısının belgelerinize uygun olmasına bağlıdır. Bağlama araçları için halka dosya seçmeden önce kontrol sayfasına, delikli belgeleri bir araya getirmek için [klasör seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfasına da göz atabilirsiniz.
+ Belgeleri dosyalamak için delik açmanız gereken durumlar olabilir. Delgeçte deliklerin temiz açılıp açılmaması, delik konumu ve tek seferde açılacak sayfa sayısının belgelerinize uygun olmasına bağlıdır. Bağlama araçları için halka dosya seçmeden önce kontrol sayfasına, delikli belgeleri bir araya getirmek için [klasör seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfasına da göz atabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 

@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역은 빠르게 하역문을 만들 수 있지만, 계약서나 안내문에서는 용어의 어긋남이나 주어의 바꿔 씀이 그대로 남습니다. 유창함만으로 판단하지 말고, 원문과 나란히 놓고 의미가 반전하지 않았는지, 용어가 맞춰져 있는지를 확인합니다. 짧은 문장으로 나눠 비교하면 틀림을 알아차리기 쉬워집니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="번역 확인은 원문을 나누고, 용어를 맞추고, 수치를 확인하고, 소리 내어 확인하는 순으로 진행한다">
 <defs><marker id="arr52032" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

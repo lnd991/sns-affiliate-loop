@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-虽说"麦克风不被识别"，连一览里都不出现、出一览但电平表不动、只有特定应用不能用，看的地方就不同。在更换之前按连接、Windows的许可、应用、驱动程序的顺序切分，就能找到能修的地方。按照Microsoft和Google的官方支持整理。本简体中文版不包含日文版的联盟营销链接。
+虽说"麦克风不被识别"，连一览里都不出现、出一览但电平表不动、只有特定应用不能用，看的地方就不同。在更换之前按连接、Windows的许可、应用、驱动程序的顺序切分，就能找到能修的地方。按照Microsoft和Google的官方支持整理。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="麦克风不被识别时按连接与输入处、Windows的许可、应用与浏览器、驱动程序与另PC的顺序确认">
@@ -85,4 +85,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft 支持"Fix microphone problems": [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (确认日期: 2026-12-15)
 - Microsoft 支持"Windows camera, microphone, and privacy": [页面](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (确认日期: 2026-12-15)
 - Microsoft 支持"Fix sound or audio problems in Windows": [页面](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (确认日期: 2026-12-15)
-- Google Chrome 帮助"Use your camera and mic
+- Google Chrome 帮助"Use your camera and microphone in Chrome": [页面](https://support.google.com/chrome/answer/2693767) (确认日期: 2026-12-15)

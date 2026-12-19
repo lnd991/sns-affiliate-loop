@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-087-home-office-desk-organization/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-087.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 재택근무에서는 PC, 모니터, 문구, 자료 등이 책상 위에 펼쳐지기 쉽습니다. 작업 공간이 좁아지면 서류를 찾는 시간이 늘어나고 집중도 끊기기 쉽습니다. 여기서는 사용 빈도를 기준으로 책상 위를 정리하는 방법을 정리합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 현황을 파악한다
 

@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Cụm từ "được dùng miễn phí" của AI chat không có nghĩa là mọi tính năng đều dùng không giới hạn. Trong khi chat cơ bản dùng được rộng rãi thì tạo ảnh, âm thanh, đính kèm tệp, tính năng tra cứu, v.v. có thể bị đặt giới hạn số lần. Ở đây, dựa trên phạm vi có thể xác nhận ở trang chính thức của 3 dịch vụ chính, chúng tôi sắp xếp cách đọc giới hạn miễn phí và cách xử lý khi chạm giới hạn.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Giới hạn miễn phí được xác nhận theo thứ tự: việc làm được, giới hạn số lần, cách xử lý dữ liệu, quyết định nâng lên gói trả phí">
 <defs><marker id="arrfree52191" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

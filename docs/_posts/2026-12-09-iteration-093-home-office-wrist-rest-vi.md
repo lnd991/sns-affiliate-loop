@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi gõ phím lâu khi làm việc tại nhà, cổ tay và cẳng tay chịu gánh nặng. Lót bàn làm việc và đế cổ tay là dụng cụ đỡ cổ tay, hạn chế trầy xước và trượt của mặt bàn. Tuy nhiên, nếu dùng sai cách có thể làm tăng gánh nặng. Ở đây, tổng hợp cách chọn và cách dùng.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Cách chọn lót bàn làm việc
 

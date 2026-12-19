@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Posta ve zarfları tek yerde bir arada tutmak istediğinizde posta dosya kutusu kullanmayı düşünebilirsiniz. Seçmeden önce koyacağınız postanın kapsamını ve kutunun konulacağı yeri kontrol etmek önemlidir. Belgeleri dik tutan bir saklama için [dosya standı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/), küçük eşyalar için bir yer arıyorsanız da [masa tepsisi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) yazılarına göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

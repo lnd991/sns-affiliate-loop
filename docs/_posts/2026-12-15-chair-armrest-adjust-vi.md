@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Tay vịn là chỗ đặt tay, nhưng cao quá thì vai nhún, thấp quá thì mất tác dụng. Điều chỉnh theo quan hệ với chiều cao mặt ngồi của ghế và chiều cao bàn, phán đoán bằng khi ngồi thật và đặt tay, lực có được thả không. Thực dụng hơn là xác nhận bằng cảm giác ngồi chứ không phải căn theo số liệu.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Tay vịn điều chỉnh theo thứ tự: chiều cao, bề rộng, trước sau, liên động với mặt ngồi">
 <defs><marker id="arr53014" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

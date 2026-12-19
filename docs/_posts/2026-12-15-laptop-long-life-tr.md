@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Dizüstü bilgisayarın ömrü, bulunduğu yer ile şarj biçimi, ayarlar ve bakımın birikimiyle değişir. Isıyı dışarı atmaktan başlayıp şarj, ayarlar ve bakım sırasıyla gözden geçirdiğinizde, yükün nereye bindiğini anlamak kolaylaşır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Dizüstü bilgisayarın ömrü, bulunduğu yer ile şarj biçimi, ayarlar ve bakımın birikimiyle değişir. Isıyı dışarı atmaktan başlayıp şarj, ayarlar ve bakım sırasıyla gözden geçirdiğinizde, yükün nereye bindiğini anlamak kolaylaşır. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Dizüstü bilgisayarı uzun süre kullanmak için ısı, şarj, ayarlar ve bakım sırayla gözden geçirilir">
@@ -72,4 +72,4 @@ Birlikte okunabilecekler: [Taşınabilir pili uzun süre kullanmak — ısı, ş
 - Apple «Pilin çalışma süresini ve ömrünü en üst düzeye çıkarma»: [sayfa](https://www.apple.com/jp/batteries/maximizing-performance/) (kontrol edildi: 2026-12-15)
 - Microsoft Learn «Powercfg komut satırı seçenekleri»: [sayfa](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (kontrol edildi: 2026-12-15)
 - Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) «Lityum iyon batarya takılı ürünlük kazalara dikkat edin!»: [sayfa](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (kontrol edildi: 2026-12-15)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sa
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (kontrol edildi: 2026-12-15)

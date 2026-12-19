@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-夏天的外出地或窗边，移动电源容易变热。热积聚的话劣化和事故的风险升高，因此按放置场所、充电、使用中、异常征兆的顺序确认。产品的选法在移动电源的导入前确认中有触及。本简体中文版不包含日文版的联盟营销链接。
+夏天的外出地或窗边，移动电源容易变热。热积聚的话劣化和事故的风险升高，因此按放置场所、充电、使用中、异常征兆的顺序确认。产品的选法在移动电源的导入前确认中有触及。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="移动电源夏天的热对策按放置场所、充电、使用中、异常征兆的顺序确认">
@@ -82,4 +82,4 @@ affiliate_advertiser: "Catchy"
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
 - 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'": [页面](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (确认日期: 2026-12-15)
 - Apple"iPhone或iPad变得过热或过冷时": [页面](https://support.apple.com/ja-jp/118431) (确认日期: 2026-12-15)
-- 日本消费者厅"锂离子电池相关信息": [�
+- 日本消费者厅"锂离子电池相关信息": [页面](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (确认日期: 2026-12-15)

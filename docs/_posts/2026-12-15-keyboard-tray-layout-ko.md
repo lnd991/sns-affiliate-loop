@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 키보드를 책상 상판에 바로 놓고 쓰면 어깨가 올라가고, 손목이 젖혀지고, 마우스가 멀다는 위화감이 생길 수 있습니다. 키보드 트레이는 이런 때의 조정 수단 중 하나지만, 설치한다고 해결되는 것은 아니며 높이나 폭이 맞지 않으면 다른 무리가 생깁니다. 여기서는 OSHA(미국 산업안전보건청)의 컴퓨터 워크스테이션 자료를 바탕으로, 높이, 각도, 폭, 간섭, 다리 공간 순으로 확인하는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="키보드 트레이의 확인은 높이, 각도, 폭, 다리 공간 순으로 진행한다">
 <defs><marker id="arrkeyboardtraylayout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

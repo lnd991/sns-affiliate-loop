@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Güneş battığında, gündüz sorun olmayan oda bir anda karanlık hissettirir. Aydınlatmayı düzenlerken odanın tümünü bir anda aydınlatacak şekilde değil, el altındaki ışıktan başlayarak sırayla düzeltmek daha dengeli bir sonuç verir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Güneş battığında, gündüz sorun olmayan oda bir anda karanlık hissettirir. Aydınlatmayı düzenlerken odanın tümünü bir anda aydınlatacak şekilde değil, el altındaki ışıktan başlayarak sırayla düzeltmek daha dengeli bir sonuç verir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Akşam odasının aydınlatması el altındaki ışık, odanın tüm ışığı, ekran parlaklığı, aydınlatmanın konumu sırasıyla düzenlenir">

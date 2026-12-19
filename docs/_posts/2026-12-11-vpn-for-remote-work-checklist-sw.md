@@ -53,4 +53,4 @@ Ulinzi wote wa mtandao, [usalama wa mtandao wa kazi nyumbani](/sns-affiliate-loo
 ## Vyanzo
 
 - Wizara ya Mawasiliano "Matumizi salama ya LAN yasiyo na waya (Wi-Fi) (uhakikisho wa usalama)": [Ukurasa](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shiguto/guideline.html) (tarehe ya uangalizi: 2026-12-11)

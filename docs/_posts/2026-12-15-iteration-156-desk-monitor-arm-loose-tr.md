@@ -13,8 +13,6 @@ affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Monitör kolu, ekranı her hareket ettirdiğinizde konumu biraz değişir. «Bir bakıyorum ekran aşağı bakıyor», «dokununca eklem sallanıyor» gibi belirtiler çoğunlukla yük ile ayar dengesinden ya da sabitleme noktalarının gevşemesinden kaynaklanır. Burada eğilme ile sallanmayı ayırıp nedeni daraltarak ayar ve sabitlemeyi sırayla gözden geçirme adımlarını düzenliyoruz.
 
 <figure class="article-figure">

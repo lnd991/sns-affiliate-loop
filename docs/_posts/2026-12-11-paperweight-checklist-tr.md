@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgelerin hareket etmemesi için üzerlerine bastırmak isteyebilirsiniz. Kâğıt ağırlığı almayı düşünüyorsanız seçmeden önce tutacağı belge aralığını ve nereye koyacağınızı kontrol etmek önemlidir. Belgeleri bağlama yöntemleri için [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/), belgeleri düzenlemek için [Kâğıt kesme makinesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) sayfalarına bakabilirsiniz.
 
 ## Satın almadan önce kontrol edilecekler

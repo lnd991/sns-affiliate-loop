@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 İş seyahatinden döndükten sonra, nereye, hangi tarihlerde ve ne kadar harcayarak gittiğinizi açıklayabilmek için rotanızı elinizdeki giderlerle birlikte sıralayın. Seyahat kaydı ile harcama kaydı aynı sırayla takip edilebildiğinde rapor, okuyucunun kontrol etmesi için daha kolay olur. Seyahat maliyetlerini toplamak için Gider Tablosu Kullanmadan Önce Kontrol, fişleri düzenlemek için Fiş Dosyası Kullanmadan Önce Kontrol yazılarına da bakabilirsiniz.
 
 ## Yazmadan önce kontrol edilecekler

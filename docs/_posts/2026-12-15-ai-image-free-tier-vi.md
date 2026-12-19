@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 "Dùng miễn phí" của tạo ảnh AI không có nghĩa là tạo bao nhiêu ảnh cũng được. Gói miễn phí vẫn dùng được tạo và chỉnh sửa ảnh, nhưng mô hình dùng được hay số lần có giới hạn, và điều kiện cũng thay đổi theo tài khoản hay khu vực. Ở đây, dựa trên phạm vi có thể xác nhận ở trang chính thức, chúng tôi sắp xếp các mục cần kiểm tra khi đọc giới hạn miễn phí và những điều có thể làm trước khi chạm giới hạn.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Giới hạn miễn phí được xác nhận theo thứ tự: tính năng, số lần, điều kiện, quyết định nâng lên gói trả phí">
 <defs><marker id="arr-ai-image-free-tier" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

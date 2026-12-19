@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Beyaz tahtaya yazılacak içerik arttığında kalemi kullanmayı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve nasıl sileceğinizi kontrol etmek önemlidir. Tahtanın hazırlığı için masaüstü beyaz tahta kullanmadan önce kontrol, silinmeyen yazıların ele alınması için kalıcı keçeli kalem kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Beyaz tahtaya yazılacak içerik arttığında kalemi kullanmayı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve nasıl sileceğinizi kontrol etmek önemlidir. Tahtanın hazırlığı için masaüstü beyaz tahta kullanmadan önce kontrol, silinmeyen yazıların ele alınması için kalıcı keçeli kalem kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

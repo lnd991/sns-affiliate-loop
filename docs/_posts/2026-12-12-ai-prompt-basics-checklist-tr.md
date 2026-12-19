@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâya verilen talimatlar işlemediğinde sebep çoğunlukla yapay zekânın gücünden çok verilen bilginin eksikliğidir. Gönder düğmesine basmadan önce aşağıdaki altı maddeyi yukarıdan aşağıya kontrol etmek yeniden denemeleri azaltır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâya verilen talimatlar işlemediğinde sebep çoğunlukla yapay zekânın gücünden çok verilen bilginin eksikliğidir. Gönder düğmesine basmadan önce aşağıdaki altı maddeyi yukarıdan aşağıya kontrol etmek yeniden denemeleri azaltır. 
 
 ## 1. Amacı tek cümleyle yazın
 

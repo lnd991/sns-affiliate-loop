@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Üst tablanın üstü «konabilir mi» bakışıyla kararlaştırılır. Ama aynı araç bile konumuna göre bakış açısını, kolun uzanışını, tablanın boş kalanını değiştirir ve çalışmadaki duruşa da etki eder. Burada monitör, klavye ve fare, derinlik, üst tablanın kenarı ve yüksekliği, kablolar sırasıyla üst tablanın düzenini gözden geçirme adımlarını düzenliyoruz. Uzaklık ve açının ölçüsü ABD İş Güvenliği ve Sağlığı İdaresi'nin (OSHA) bilgisayar iş istasyonu belgelerinden alınmıştır. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın uzaktan çalışma kılavuzunda da evdeki çalışma ortamını kontrol etme listesi vardır, onunla birlikte karşılaştırın. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Üst tablanın üstü «konabilir mi» bakışıyla kararlaştırılır. Ama aynı araç bile konumuna göre bakış açısını, kolun uzanışını, tablanın boş kalanını değiştirir ve çalışmadaki duruşa da etki eder. Burada monitör, klavye ve fare, derinlik, üst tablanın kenarı ve yüksekliği, kablolar sırasıyla üst tablanın düzenini gözden geçirme adımlarını düzenliyoruz. Uzaklık ve açının ölçüsü ABD İş Güvenliği ve Sağlığı İdaresi'nin (OSHA) bilgisayar iş istasyonu belgelerinden alınmıştır. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın uzaktan çalışma kılavuzunda da evdeki çalışma ortamını kontrol etme listesi vardır, onunla birlikte karşılaştırın. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Üst tablanın düzeni monitör, giriş araçları, derinlik, kenar ve kablolar sırayla gözden geçirilir">

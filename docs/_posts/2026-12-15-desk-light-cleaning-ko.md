@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책상 등은 매일 곁에서 쓰는 도구입니다. 켜 둔 채로 있으면 커버 위에 먼지가 쌓이고, 손으로 만진 암에는 지문이 남습니다. 먼지는 빛을 탁하게 하고, 광원 주변의 열을 그대로 받고 있게도 합니다. 조명 기구는 전기를 쓰는 물건이므로, 무심하게 닦기만 해도 주의가 필요합니다. 여기서는 안전을 확인한 다음 부위별로 청소와 점검을 진행하는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책상 등의 손질은 전원을 끄고, 식힌 다음에, 먼지 제거, 닦기 청소, 점등 확인의 순으로 행한다">
 <defs><marker id="dlcArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

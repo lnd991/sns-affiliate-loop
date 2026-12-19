@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Yan iş dahil evden çalışırken, kendi kendini yönetme ve devam etme gücü sonuçları belirler. Ofisten farklı olarak, kendi kendini yönetmenin tamamı kendi sorumluluğunuzdadır; bu nedenle kendi kendini yönetme sistemlerini devreye almak önemlidir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Yan iş dahil evden çalışırken, kendi kendini yönetme ve devam etme gücü sonuçları belirler. Ofisten farklı olarak, kendi kendini yönetmenin tamamı kendi sorumluluğunuzdadır; bu nedenle kendi kendini yönetme sistemlerini devreye almak önemlidir. 
 
 ## Kendini yönetmenin temel ilkeleri
 

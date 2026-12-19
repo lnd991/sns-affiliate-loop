@@ -7,9 +7,10 @@ translation_key: mouse-disconnects
 lang: th
 permalink: /th/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56026.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56026.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 

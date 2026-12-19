@@ -12,8 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 ---
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büyüme kaynağıdır. Ancak öğrenmeye devam etme alışkanlığı olmadan öğrenme çoğu zaman kısa süreli bir çabayla son bulur. Bu makale, sürekli bir öğrenme alışkanlığının nasıl tasarlanacağı ve kişisel gelişimin nasıl etkili şekilde sürdürüleceği önerilerini sunar. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
 ## Öğrenme hedefleri ve yol haritası

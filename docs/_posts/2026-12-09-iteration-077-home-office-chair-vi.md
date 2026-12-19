@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi làm việc ở nhà, nếu tư thế ngồi kéo dài, có rủi ro đau lưng và lệch tư thế. Khác với văn phòng, không có người quản lý thiết bị chuẩn bị sẵn, nên cần người dùng tự chọn ghế và thiết lập. Ở đây, dựa trên hướng dẫn về vệ sinh lao động trong công việc với thiết bị thông tin của Bộ Y tế, Lao động và Phúc lợi Nhật Bản, sắp xếp việc xác nhận và thiết lập ghế.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về ghế
 
 Trong công việc lâu, quan trọng là làm cho tư thế dễ được giữ nhờ điều chỉnh ghế. Mặt ngồi thiết lập ở độ cao toàn bộ lòng bàn chân tiếp xúc sàn; chọn ghế điều chỉnh được sẽ dễ khớp. Tựa lưng bảo đảm độ cao và góc đỡ đường cong lưng. Cũng xác nhận chất liệu mặt ngồi và tình trạng đệm cùng với cách mỏi khi ngồi lâu.

@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi tai nghe không nghe được một bên, dễ nghi đứt cáp trước, nhưng cắm phích nửa vời hay cài đặt cân bằng trái phải cũng cho cùng triệu chứng. Với Bluetooth cũng có báo cáo lỗi chỉ phát một kênh. Xác nhận theo thứ tự ít tốn công.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi chỉ nghe được một bên, xem theo thứ tự: cắm và trái phải, cài đặt cân bằng, kết nối lại Bluetooth, xác nhận thiết bị khác">
 <defs><marker id="arr52003" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -73,4 +71,4 @@ Cách chọn tai nghe, hãy tham khảo bài [chọn headset cho làm việc t�
 ## Tài liệu tham khảo
 
 - Microsoft Support "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support "Fix Bluetooth audio only playing in one channel": [trang](https://support.microsoft.com/en-us/
+- Microsoft Support "Fix Bluetooth audio only playing in one channel": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (đã kiểm tra: 2026-12-15)

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Dışarıdayken akıllı telefon veya tablet kullanıyorsanız taşınabilir batarya edinmeyi düşünebilirsiniz. Seçmeden önce kapasitenin nasıl okunacağını, şarjda kullanılan bağlantıyı ve taşımanın ne kadar kolay olduğunu kontrol etmek önemlidir. Bağlantı düzeninizi kontrol etmek için USB-C hub satın almadan önce kontrol listesine, yerleşimi gözden geçirmek için [Akıllı telefon standı satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli

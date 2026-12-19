@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri veya küçük eşyaları tutturmak için çengelli iğne düşünebilirsiniz. Seçmeden önce, neyi tutturacağınızın kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için [Raptiye almadan önce: neyi tutturacağınız ve nereye koyacağınız](/sns-affiliate-loop/tr/2026/12/11/push-pin-checklist/) ve [Maskeleme bandı almadan önce: nereye yapıştıracağınız ve boyut kontrolü](/sns-affiliate-loop/tr/2026/12/11/masking-tape-checklist/) yazılarına bakın.
 
 ## Kullanmaya başlamadan önceki kontroller

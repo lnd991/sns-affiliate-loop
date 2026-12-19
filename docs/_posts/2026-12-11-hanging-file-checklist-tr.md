@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Askılı dosya, belgeleri sekmelerle ayırıp çekmecenin içine asarak saklayan bir depolama yöntemidir. Satın almadan önce sekmelerin nerede durduğunu ve rayların mevcut çekmecenize uyup uymadığını kontrol ederseniz sonradan değiştirmek zorunda kalmazsınız. Belgeleri dik tutma yöntemi için [dosya kutusu satın alma rehberi](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/); çekmecenin içini bölmek için [çekmece düzenleyici satın alma rehberi](/sns-affiliate-loop/tr/2026/12/11/drawer-organizer-checklist/) de yardımcı olur.
 
 ## Kullanmadan önceki kontrol maddeleri

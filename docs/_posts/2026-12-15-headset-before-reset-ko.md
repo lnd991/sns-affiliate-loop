@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 헤드셋이 연결되지 않는다, 한쪽에서 소리가 나지 않는다, 회의에서 마이크가 인식되지 않는다. 그럴 때 처음 시도하고 싶어지는 것이 초기화입니다. 다만 초기화하면, 페어링의 기록이나 소리에 맞춘 설정이 사라지고, 다시 하는 수고가 듭니다. 원인이 충전 부족이나 PC의 설정이라면, 초기화해도 증상은 변하지 않습니다. 공식 정보를 바탕으로, 초기화 전에 확인하는 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="헤드셋의 초기화는 증상의 메모, 다른 기기에서의 확인, PC와 앱의 설정 확인을 거친 다음에 행한다">
 <defs><marker id="arr-headset-before-reset" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -79,4 +77,4 @@ Apple의 AirPods 안내에서도, 연결되지 않을 때는 OS의 갱신, 충�
 - Apple 「AirPods 또는 AirPods Pro에 연결할 수 없는 경우」: [페이지](https://support.apple.com/ja-jp/118576) (확인일: 2026-12-15)
 - Apple 「AirPods 및 AirPods Pro를 리셋하는 방법」: [페이지](https://support.apple.com/ja-jp/118531) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Pair a Bluetooth device in Windows」: [페이지](https://support.microsoft.com/en-us
+- Microsoft 지원 「Pair a Bluetooth device in Windows」: [페이지](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (확인일: 2026-12-15)

@@ -77,4 +77,4 @@ Pagkatapos mag-reset, mag-pair muli malapit sa device habang naka-charge. Dahil 
 - Apple "Kapag hindi makakonekta ang AirPods o AirPods Pro": [Pahina](https://support.apple.com/ja-jp/118576) (Sinuri noong: 2026-12-15)
 - Apple "Paraan ng pag-reset ng AirPods o AirPods Pro": [Pahina](https://support.apple.com/ja-jp/118531) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Pair a Bluetooth device in Windows": [Pahina](https://support.microsoft.com/en-us/wi
+- Microsoft Support "Pair a Bluetooth device in Windows": [Pahina](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (Sinuri noong: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-E-kitapta uygulamayı kurup kitabı aldıktan hemen sonra okunur. Ancak başlamadan önce belirlemezseniz başka cihazda okunamama, istemsizce ücretin sürmesi, notun bulunamaması gibi güçlükler çıkar. Burada okumaya başlamadan önce ve başvurudan önce kontrol edilecek maddeleri düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+E-kitapta uygulamayı kurup kitabı aldıktan hemen sonra okunur. Ancak başlamadan önce belirlemezseniz başka cihazda okunamama, istemsizce ücretin sürmesi, notun bulunamaması gibi güçlükler çıkar. Burada okumaya başlamadan önce ve başvurudan önce kontrol edilecek maddeleri düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="E-kitaba başlamadan önce amaç, cihaz, hesap, ücret koşulları sırayla kontrol edilir">

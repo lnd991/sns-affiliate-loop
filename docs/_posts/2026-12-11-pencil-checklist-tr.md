@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Taslak veya not yazarken kurşun kalem düşünülebilir. Seçmeden önce ne yazacağınızın kapsamını ve kalemi nerede saklayacağınızı kontrol etmek önemlidir. Yazma yeri hazırlığı için defter satın almadan önce, işaretleme araçları için fosforlu kalem satın almadan önce sayfalarına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Taslak veya not yazarken kurşun kalem düşünülebilir. Seçmeden önce ne yazacağınızın kapsamını ve kalemi nerede saklayacağınızı kontrol etmek önemlidir. Yazma yeri hazırlığı için defter satın almadan önce, işaretleme araçları için fosforlu kalem satın almadan önce sayfalarına göz atabilirsiniz. 
 
 ## Satın almadan önce kontrol edilecekler
 

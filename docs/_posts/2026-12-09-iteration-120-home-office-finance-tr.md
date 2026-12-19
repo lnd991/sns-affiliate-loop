@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
 affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Evden çalışarak veya yan iş yaparak gelir elde ediyorsanız, gelir-gider yönetimi ve bütçe planlaması işletmenizi korumak için önemlidir. Bu makale, yan işiniz için ekonomik bir temel kurmanın ve sürdürülebilir yönetimi hedeflemenin yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışarak veya yan iş yaparak gelir elde ediyorsanız, gelir-gider yönetimi ve bütçe planlaması işletmenizi korumak için önemlidir. Bu makale, yan işiniz için ekonomik bir temel kurmanın ve sürdürülebilir yönetimi hedeflemenin yollarını önerir. 
 
 ## Gelir-gider yönetiminin temelleri
 

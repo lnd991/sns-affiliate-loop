@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Bluetooth kulaklıkta videodaki ağız hareketiyle sesin kayması veya web toplantısında karşı tarafın tepkisinin gecikmeli gelmesi rahatsız edicidir. Gecikmenin bir kısmı sesi kablosuz taşımaktan kendiliğinden kaynaklanır, bir kısmı bağlantı ve ayarla düzelebilir. Önce durumları karşılaştırıp ayırın; ardından çıkış cihazı, eşleştirme ve ayar sırasıyla kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bluetooth kulaklıkta videodaki ağız hareketiyle sesin kayması veya web toplantısında karşı tarafın tepkisinin gecikmeli gelmesi rahatsız edicidir. Gecikmenin bir kısmı sesi kablosuz taşımaktan kendiliğinden kaynaklanır, bir kısmı bağlantı ve ayarla düzelebilir. Önce durumları karşılaştırıp ayırın; ardından çıkış cihazı, eşleştirme ve ayar sırasıyla kontrol edin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bluetooth kulaklıkta ses geciktiğinde durumların karşılaştırılmasını, çıkış cihazını, eşleştirmenin düzeltilmesini ve ayar ile güncellemeyi bu sırayla kontrol edin">
@@ -70,4 +70,4 @@ Sesin içine gürültü karışıyorsa hoparlörün gürültü ve vınlama sesi 
 
 - Microsoft Destek «Windows'ta Bluetooth sorunlarını düzeltme»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Windows'ta ses sorunlarını düzeltme»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Google Meet yardımı «Google Meet'te ses sorunla
+- Google Meet yardımı «Google Meet'te ses sorunlarını düzeltme»: [sayfa](https://support.google.com/meet/answer/10620276) (kontrol edildi: 2026-12-15)

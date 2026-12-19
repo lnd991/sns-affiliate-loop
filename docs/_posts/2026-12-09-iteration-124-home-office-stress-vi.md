@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Công việc tại nhà trong làm việc tại nhà và nghề phụ có thể có các yếu tố căng thẳng khác so với văn phòng. Từ làm việc trước màn hình lâu, cảm giác cô đơn, cảm giác trách nhiệm quá mức, yếu tố môi trường v.v., cần có quản lý và nâng cao sức khỏe tổng thể để phòng căng thẳng và rối loạn tinh thần, thể chất.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nhận biết và quản lý căng thẳng
 
 - **Xác định căng thẳng**: Nhận biết và ghi chép các yếu tố căng thẳng từ công việc. Xác định nguồn căng thẳng như khối lượng công việc, thời hạn, môi trường, quan hệ con người v.v.

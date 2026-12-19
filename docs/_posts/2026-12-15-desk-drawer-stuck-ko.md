@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 서랍이 걸릴 때, 갑자기 힘을 주어 당기는 것은 역효과입니다. 안에 물건이 막혀 있을 뿐인 경우도 많고, 레일의 오염이나 느슨해진 나사가 원인인 경우도 있습니다. 열 수 있는 범위에서 먼저 내용물을 확인하고, 무리 없는 순서로 원인을 가려냅니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책상 서랍은 내용물, 레일, 나사, 본체의 기울기 순으로 확인한다">
 <defs><marker id="arr53015" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

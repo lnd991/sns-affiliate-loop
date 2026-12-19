@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi màn hình hoạt động không ổn, có khi nghĩ rằng "khởi tạo cấu hình là hết". Tuy nhiên khởi tạo không phải thao tác đưa về trạng thái trước, mà là thao tác thay bằng giá trị xuất xưởng. Độ sáng, màu, chuyển đầu vào, cho đến cấu hình dành cho gaming đều thay đổi cùng một lúc. Nếu nguyên nhân triệu chứng ở chỗ khác, chỉ tốn công làm lại cấu hình. Ở đây sắp xếp các việc nên hoàn tất trước khi reset.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Trước khi khởi tạo, ghi chú triệu chứng, ghi lại cấu hình, tách nguyên nhân, và sau khởi tạo khôi phục cấu hình">
 <defs><marker id="arr-monitor-before-reset" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -84,4 +82,4 @@ Các bài đọc kèm: Những điều cần xác nhận trước khi khởi t�
 
 - Microsoft, "Change your screen resolution and layout in Windows": [trang](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (đã kiểm tra: 2026-12-15)
 - BenQ, "Màn hình không hiển thị?": [trang](https://www.benq.com/ja-jp/support/faq/0117012r.html) (đã kiểm tra: 2026-12-15)
-- BenQ, "Burn-in là gì? Xin cho biết cách tránh hay kh
+- BenQ, "Burn-in là gì? Xin cho biết cách tránh hay khắc phục.": [trang](https://www.benq.com/ja-jp/support/faq/0122011.html) (đã kiểm tra: 2026-12-15)

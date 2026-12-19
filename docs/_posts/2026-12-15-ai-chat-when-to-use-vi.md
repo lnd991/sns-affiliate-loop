@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI chat dùng được rộng rãi từ soạn thảo văn bản đến đưa ra ý tưởng, nhưng không phải là công cụ cứ hỏi gì cũng được. Việc nào phù hợp sẽ thay đổi tùy theo sự thật mới nhất, tính toán chính xác và cách xử lý thông tin cá nhân. Ở đây, chúng tôi sắp xếp tiêu chí quyết định nên giao cho AI chat, công cụ tìm kiếm, bảng tính hay con người (chính bạn) nào trước khi nhờ làm việc trong công việc tại nhà và nghề phụ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Công việc được phân giao: văn bản giao cho AI chat, sự thật giao cho công cụ tìm kiếm và tài liệu gốc, tính toán giao cho bảng tính, phán đoán và thông tin cá nhân giao cho con người">
 <defs><marker id="arrow-ai-chat-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

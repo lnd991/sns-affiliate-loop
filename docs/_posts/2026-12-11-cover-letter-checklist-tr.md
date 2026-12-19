@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belge gönderdiğinizde gönderim mektubu, ne gönderdiğinizi bir bakışta netleştirir. Önce alıcı ile eklerin uyuştuğunu onaylamak, gönderdikten sonra karışıklığı azaltır. Belgelerin nasıl sarılacağı için zarf satın almadan önceki kontrol; göndermeden önce belgeleri düzenlemek için [şeffaf dosya satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısına da bakın.
 
 ## Yazmadan önce kontrol edilecekler

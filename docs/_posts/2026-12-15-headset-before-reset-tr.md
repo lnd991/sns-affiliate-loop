@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Headset bağlanmıyor, tek taraftan ses çıkmıyor, toplantıda mikrofon tanınmıyor. Böyle anlarda ilk denenecek şey sıfırlama gibi görünür. Ancak sıfırladığınızda eşleştirme kaydı ile sese göre yapılmış ayarlar silinir ve yeniden kurma işi gerekir. Neden şarjın bitmişliği veya PC ayarıysa sıfırlama belirtiyi değiştirmez. Resmi bilgiler temelinde sıfırlamadan önce kontrol sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Headset bağlanmıyor, tek taraftan ses çıkmıyor, toplantıda mikrofon tanınmıyor. Böyle anlarda ilk denenecek şey sıfırlama gibi görünür. Ancak sıfırladığınızda eşleştirme kaydı ile sese göre yapılmış ayarlar silinir ve yeniden kurma işi gerekir. Neden şarjın bitmişliği veya PC ayarıysa sıfırlama belirtiyi değiştirmez. Resmi bilgiler temelinde sıfırlamadan önce kontrol sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Headset'in sıfırlanması belirtinin not edilmesi, başka cihazda kontrol, PC ve uygulama ayarlarının kontrolünden sonra yapılır">
@@ -77,4 +77,4 @@ Sıfırlamadan sonra şarjlı durumda uca yakın yeniden eşleştirin. Kayıt si
 - Apple «AirPods veya AirPods Pro bağlanamıyorsa»: [sayfa](https://support.apple.com/ja-jp/118576) (kontrol edildi: 2026-12-15)
 - Apple «AirPods ve AirPods Pro'nun sıfırlanma yöntemi»: [sayfa](https://support.apple.com/ja-jp/118531) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix Bluetooth problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Pair a Bluetooth device in Windows»: [sayfa](https://support.microsoft.com/en-us/wind
+- Microsoft Destek «Pair a Bluetooth device in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (kontrol edildi: 2026-12-15)

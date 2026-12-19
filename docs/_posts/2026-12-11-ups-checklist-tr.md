@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Elektrik kesintisinde de cihazları durdurmak istemiyorsanız UPS (kesintisiz güç kaynağı) kullanımı düşünülebilir. Seçmeden önce bağlanacak cihazları ve yerleştirme yerini kontrol etmek önemlidir. Güç tarafındaki genel kontrol için evden çalışmada güç ve priz yazısına, başka bir güç kaynağının konulması için taşınabilir güç kaynağı hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Elektrik kesintisinde de cihazları durdurmak istemiyorsanız UPS (kesintisiz güç kaynağı) kullanımı düşünülebilir. Seçmeden önce bağlanacak cihazları ve yerleştirme yerini kontrol etmek önemlidir. Güç tarafındaki genel kontrol için evden çalışmada güç ve priz yazısına, başka bir güç kaynağının konulması için taşınabilir güç kaynağı hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Aldıktan sonra cihazları bağlayın; gücün ulaştığını ve yerleştirme y
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

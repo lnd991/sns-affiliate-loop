@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Masa altı, sandalyenin oturma yüzeyi ve diz hareketleriyle çekmecelerin açılıp kapanmasının üst üste geldiği bir yerdir. Depolamayı koymadan önce bacakların iç tarafında ne kadar boşluk olduğunu ve çekmece çekildiğinde ne kadar öne çıktığını ölçerseniz yerleştirme yerinde kararsız kalmazsınız. Çekmecenin iç düzeni için çekmece düzenleyici hazırlama öncesi kontrol listesine, kabloların toplanması için kablo tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masa altı, sandalyenin oturma yüzeyi ve diz hareketleriyle çekmecelerin açılıp kapanmasının üst üste geldiği bir yerdir. Depolamayı koymadan önce bacakların iç tarafında ne kadar boşluk olduğunu ve çekmece çekildiğinde ne kadar öne çıktığını ölçerseniz yerleştirme yerinde kararsız kalmazsınız. Çekmecenin iç düzeni için çekmece düzenleyici hazırlama öncesi kontrol listesine, kabloların toplanması için kablo tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

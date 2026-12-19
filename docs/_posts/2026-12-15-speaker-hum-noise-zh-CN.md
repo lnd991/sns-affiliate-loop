@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-明明没有播放音乐却能听到“嗡”的声音，或者只在调大音量时声音发毛，这时未必是音箱本体故障，也可能是线缆的走向或连接方式造成的。先观察声音出现的方式，再按顺序确认。本简体中文版不包含日文版的联盟营销链接。
+明明没有播放音乐却能听到“嗡”的声音，或者只在调大音量时声音发毛，这时未必是音箱本体故障，也可能是线缆的走向或连接方式造成的。先观察声音出现的方式，再按顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="音箱的噪音・嗡声按与音量的关系、线缆、电源周围、设置的顺序确认">
@@ -78,4 +78,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持“Automatically get recommended and updated hardware drivers”: [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.mic
+- Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)

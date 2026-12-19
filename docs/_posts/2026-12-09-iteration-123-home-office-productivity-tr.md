@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek istiyorsanız işin kendisini tasarlamak önemlidir. Bu makale, evden çalışırken verimliliği ve kaliteyi artırmanın yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek istiyorsanız işin kendisini tasarlamak önemlidir. Bu makale, evden çalışırken verimliliği ve kaliteyi artırmanın yollarını önerir. 
 
 ## İş tasarımının temelleri
 

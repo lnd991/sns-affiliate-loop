@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Do việc làm việc tại nhà bám rễ, ranh giới giữa công việc và đời tư dễ trở nên mơ hồ. Không chỉ cố định bàn làm việc thành nơi làm việc, mà bằng cách chỉnh lại cách ở bên gia đình và cách dùng thời gian, xây dựng môi trường vừa giữ được sự tập trung trong công việc vừa giữ quan hệ với gia đình tốt đẹp.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Ranh giới giữa công việc và đời tư
 
 - **Tách vật lý bàn làm việc**: Nếu có thể, tách bàn làm việc và không gian nghỉ ngơi. Đặt dụng cụ làm việc vào chỗ cất phải đóng mở v.v., cho phép chuyển đổi tâm lý.

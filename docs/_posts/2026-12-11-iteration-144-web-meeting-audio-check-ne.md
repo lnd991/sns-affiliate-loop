@@ -72,4 +72,4 @@ affiliate_advertiser: "Catchy"
 ## सन्दर्भहरू
 
 - जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच मिति: 2026-12-11)
-- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्क प्रसार प्रवर्द्धनसम्बन्धी कार्यक्रम": [पृष्ठ](https://www.mhlw.go.jp/stf/seis
+- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्क प्रसार प्रवर्द्धनसम्बन्धी कार्यक्रम": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (जाँच मिति: 2026-12-11)

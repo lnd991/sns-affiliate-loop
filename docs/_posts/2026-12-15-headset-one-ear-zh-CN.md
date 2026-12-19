@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-头戴式耳机只有一边听不到时，容易先怀疑线缆断线，但插头半插或左右平衡的设置也会出现同样症状。蓝牙也有只播放单边声道的故障报告。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+头戴式耳机只有一边听不到时，容易先怀疑线缆断线，但插头半插或左右平衡的设置也会出现同样症状。蓝牙也有只播放单边声道的故障报告。按负担小的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="只有一边听得到时按插入与左右、平衡设置、蓝牙重连、其他设备确认的顺序查看">
@@ -71,4 +71,4 @@ affiliate_advertiser: "Catchy"
 ## 参考资料
 
 - Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix Bluetooth audio only playing in one channel”: [页面](https://support.microsoft.com/en-
+- Microsoft 支持“Fix Bluetooth audio only playing in one channel”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (确认日期: 2026-12-15)

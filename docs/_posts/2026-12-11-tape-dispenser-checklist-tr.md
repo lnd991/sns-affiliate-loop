@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Bantı günlük olarak kullanıyorsanız bant kesici kullanımı düşünülebilir. Seçmeden önce kullanılacak bantın kapsamını ve yerleştirme yerini kontrol etmek önemlidir. Belgeleri toplama aracı için binder hazırlama öncesi kontrol listesine, not yapıştırma aracı için yapışkanlı not hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bantı günlük olarak kullanıyorsanız bant kesici kullanımı düşünülebilir. Seçmeden önce kullanılacak bantın kapsamını ve yerleştirme yerini kontrol etmek önemlidir. Belgeleri toplama aracı için binder hazırlama öncesi kontrol listesine, not yapıştırma aracı için yapışkanlı not hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

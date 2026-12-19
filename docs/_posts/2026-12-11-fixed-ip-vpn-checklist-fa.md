@@ -42,4 +42,4 @@ affiliate_advertiser: "Comu"
 ## منابع
 
 - وزارت بهداشت، کار و رفاه اجتماعی «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاریخ بررسی: 2026-12-11)
-- کمیسیون حفاظت از اطلاعات شخصی «قانون حفاظت از اطلاعات شخ
+- کمیسیون حفاظت از اطلاعات شخصی «قانون حفاظت از اطلاعات شخصی و غیره»: [صفحه](https://www.ppc.go.jp/personalinfo/) (تاریخ بررسی: 2026-12-11)

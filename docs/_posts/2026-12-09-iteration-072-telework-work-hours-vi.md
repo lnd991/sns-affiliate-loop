@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Khi áp dụng làm việc từ xa, vấn đề đặt ra là quản lý giờ làm việc giữa văn phòng và nhà như thế nào. Bộ Y tế, Lao động và Phúc lợi Nhật Bản công bố "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp".
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 Làm việc quá giờ làm tăng rủi ro tổn hại sức khỏe, nên khi áp dụng làm việc từ xa, việc xác nhận bao gồm cả quản lý giờ làm việc là quan trọng.
 
 ## Nắm bắt giờ làm việc như thế nào

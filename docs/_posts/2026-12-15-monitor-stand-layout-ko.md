@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 모니터 받침대는 화면을 한 단계 올리는 도구로 보이지만 몇 센티미터의 어긋남으로 목의 각도와 눈과의 거리가 바뀝니다. 바꾸기 전에 배치를 「앉기·두기·높이·거리·안정성」의 순으로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="모니터 받침대의 배치는 앉는 위치, 받침대를 두는 곳, 화면의 높이, 거리, 안정성 순으로 확인한다">
 <defs><marker id="arr-monitor-stand-layout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

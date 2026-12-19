@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 학습 노트는 예쁘게 베끼는 것보다 나중에 떠올릴 수 있는 형태로 남기는 것이 중요합니다. 판서나 자료를 그대로 베끼면 읽는 양은 늘어도 이해했는지는 알 수 없습니다. 목적과 요점을 좁히고 자기 말로 짧게 다시 정리하는 습관이 복습의 효율을 올립니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="학습 노트는 목적을 쓰고, 요점을 좁히고, 자기 말로 정리하고, 나중에 다시 볼 표시를 하는 순으로 진행한다">
 <defs><marker id="arr52037" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

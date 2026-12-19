@@ -13,8 +13,6 @@ affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Telefonla çekilen fotoğraflar, PC'de hazırlanan belgeler, dışarıda alınan PDF'ler... Cihazlar arasında her geçişte «nasıl aktaracağım» diye düşünürüz. Yöntemler üç ana gruba ayrılır: kabloyla bağlamak, bulut üzerinden geçirmek ve yakındaki cihaza kablosuz göndermek. Seçim; dosya miktarına, karşı tarafın cihazına ve içeriğin gizliliğine göre değişir.
 
 <figure class="article-figure">

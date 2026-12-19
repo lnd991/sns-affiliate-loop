@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Nếu có màu xanh trên bàn, khi rời tầm nhìn khỏi màn hình dễ chuyển đổi cảm xúc. Ngược lại, nếu quản lý vị trí đặt và tưới nước sai, lá bị hư hỏng, đất hoặc nước làm bẩn bàn. Ở đây, tổng hợp tư duy khi đặt cây trên bàn làm việc tại nhà.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Điều cần xác nhận trước khi đặt
 
 - **Lượng ánh sáng**: Khoảng cách từ cửa sổ và phương hướng làm thay đổi cường độ ánh sáng chiếu vào. Ở nơi nắng trực tiếp chiếu lâu, có cây dễ bị cháy lá.

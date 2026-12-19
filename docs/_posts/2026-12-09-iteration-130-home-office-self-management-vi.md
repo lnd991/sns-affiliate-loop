@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong công việc tại nhà của làm việc tại nhà và nghề phụ, tự quản lý và sức duy trì chi phối kết quả. Khác với văn phòng, tự quản lý đều là trách nhiệm của bản thân, nên việc chỉnh cơ chế tự quản lý bản thân là quan trọng.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của tự quản lý bản thân
 
 - **Trách nhiệm và kỷ luật bản thân**: Mang trách nhiệm tự quản lý thời gian và công việc của mình, rèn luyện kỷ luật bản thân.

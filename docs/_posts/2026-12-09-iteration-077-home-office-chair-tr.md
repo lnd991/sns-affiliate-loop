@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 ---
 
-Evden çalışırken uzun süre oturmak, sırt ağrısı ve duruş bozukluğu riski taşır. Ofisten farklı olarak ekipman yöneticisi bulunmadığından, sandalyenizi kendiniz seçip ayarlamanız gerekir. Burada, Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Rehberi'ne dayanarak sandalyenin kontrolü ve ayarlanması açıklanır. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken uzun süre oturmak, sırt ağrısı ve duruş bozukluğu riski taşır. Ofisten farklı olarak ekipman yöneticisi bulunmadığından, sandalyenizi kendiniz seçip ayarlamanız gerekir. Burada, Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Rehberi'ne dayanarak sandalyenin kontrolü ve ayarlanması açıklanır. 
 
 ## Sandalyenin temelleri
 

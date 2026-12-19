@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 Do việc làm việc tại nhà bám rễ, môi trường mạng tại nhà trở thành nền tảng của công việc. Bằng biện pháp bảo mật phù hợp và tận dụng VPN, xây dựng môi trường bảo vệ dữ liệu công việc và truy cập từ xa an toàn.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Biện pháp bảo mật mạng tại nhà
 

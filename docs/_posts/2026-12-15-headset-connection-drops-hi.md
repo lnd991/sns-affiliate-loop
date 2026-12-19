@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-बैठक के बीच में आवाज़ गायब हो जाती है। केवल माइक कट जाता है। स्लीप से वापस लाने पर हर बार कटा हुआ होता है। एक ही 'कनेक्शन टूटना' भी, वायर है या Bluetooth, आवाज़ है या माइक, इसके अनुसार देखने की जगह बदलती है। बदलने से पहले, टूटने के तरीके और कनेक्शन विधि को सुराग बनाकर कारण सीमित करने की प्रक्रिया व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+बैठक के बीच में आवाज़ गायब हो जाती है। केवल माइक कट जाता है। स्लीप से वापस लाने पर हर बार कटा हुआ होता है। एक ही 'कनेक्शन टूटना' भी, वायर है या Bluetooth, आवाज़ है या माइक, इसके अनुसार देखने की जगह बदलती है। बदलने से पहले, टूटने के तरीके और कनेक्शन विधि को सुराग बनाकर कारण सीमित करने की प्रक्रिया व्यवस्थित करता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="टूटने का तरीका रिकॉर्ड करें, कनेक्शन विधि जाँचें, पावर सेविंग और ड्राइवर, हस्तक्षेप और दूरी, दूसरे उपकरण से जाँच के क्रम में छाँटें">
@@ -89,4 +89,4 @@ OS पर कनेक्शन जारी रहते हुए भी क�
 
 - Microsoft समर्थन "Bluetooth keeps disconnecting in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-
+- Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच तिथि: 2026-12-15)

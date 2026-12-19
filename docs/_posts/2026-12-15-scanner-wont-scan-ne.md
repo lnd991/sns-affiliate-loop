@@ -78,4 +78,4 @@ PC-वरपरको स्याहार घरबाट काम गर्�
 
 - Microsoft समर्थन «Install and use a scanner in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft समर्थन «Fix printer connection and printing problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft समर्थन «Fix printer not found and printer not recognized errors in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/fi
+- Microsoft समर्थन «Fix printer not found and printer not recognized errors in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-not-found-and-printer-not-recognized-errors-in-windows) (जाँच मिति: 2026-12-15)

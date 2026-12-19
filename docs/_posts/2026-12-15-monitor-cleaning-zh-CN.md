@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-显示器画面上灰尘或指纹显眼时，会想用纸巾快速擦掉。但液晶面板的表面很娇贵，布或液用错，就可能招致划伤或变色。这里以 EIZO 和 Dell 的官方支持指引为基础，整理不会弄坏的步骤。本简体中文版不包含日文版的联盟营销链接。
+显示器画面上灰尘或指纹显眼时，会想用纸巾快速擦掉。但液晶面板的表面很娇贵，布或液用错，就可能招致划伤或变色。这里以 EIZO 和 Dell 的官方支持指引为基础，整理不会弄坏的步骤。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="显示器清洁按关电源、把液蘸到布上、单方向擦拭、晾干后开电源的顺序进行">
@@ -83,4 +83,4 @@ EIZO 介绍，难除的污渍用少量水润湿后轻轻擦去。市售清洁剂
 - EIZO"显示器该如何清洁？": [页面](https://www.eizo.co.jp/support/db/faq/1780) (确认日期: 2026-12-15)
 - EIZO"关于产品的清洁与消毒（COVID-19 相关）": [页面](https://www.eizo.co.jp/support/db/faq/1856) (确认日期: 2026-12-15)
 - Dell"Damage to Monitor Through Incorrect Cleaning Methods": [页面](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (确认日期: 2026-12-15)
-- Dell"Guidance for Keeping Your Dell Technologies Equipment Clean": [页面](https://www.dell.com/support/kbdo
+- Dell"Guidance for Keeping Your Dell Technologies Equipment Clean": [页面](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (确认日期: 2026-12-15)

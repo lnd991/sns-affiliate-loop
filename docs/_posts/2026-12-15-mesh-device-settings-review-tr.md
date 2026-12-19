@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Mesh Wi-Fi, birden çok donanımın tek bir ağ gibi çalıştığı bir düzendir. Düğüm sayısını artırdığınızda, taşınma ya da eşya yerlerini değiştirmeyle koyma yerleri değiştiğinde, aygıt yazılımı güncellendiğinde ayarlar fark etmeden «bugünkü eve» uymaz hale gelir. Gözden geçirmenin amacı hepsini sıfırlamak değil bugünkü durumu koruyarak işlemez hale gelen ve riskli ayarları tek tek düzeltmektir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Mesh Wi-Fi, birden çok donanımın tek bir ağ gibi çalıştığı bir düzendir. Düğüm sayısını artırdığınızda, taşınma ya da eşya yerlerini değiştirmeyle koyma yerleri değiştiğinde, aygıt yazılımı güncellendiğinde ayarlar fark etmeden «bugünkü eve» uymaz hale gelir. Gözden geçirmenin amacı hepsini sıfırlamak değil bugünkü durumu koruyarak işlemez hale gelen ve riskli ayarları tek tek düzeltmektir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Mesh Wi-Fi ayarlarının gözden geçirilmesi kayıt, yerleşim ve bağlantı, SSID ve bant, dolaşım, güncelleme ve koruma sırasıyla ilerler">
@@ -74,4 +74,4 @@ Son olarak bütün düğümlerin aygıt yazılımını aynı daldan güncelleyin
 - Wi-Fi Alliance «Alternative Topologies» (Wi-Fi EasyMesh açıklaması): [sayfa](https://www.wi-fi.org/alternative-topologies) (kontrol edildi: 2026-12-15)
 - IETF RFC 1918 «Address Allocation for Private Internets»: [belge](https://www.rfc-editor.org/rfc/rfc1918.html) (kontrol edildi: 2026-12-15)
 - IETF RFC 2131 «Dynamic Host Configuration Protocol»: [belge](https://www.rfc-editor.org/rfc/rfc2131.html) (kontrol edildi: 2026-12-15)
-- IETF RFC 8375 «Special-Use D
+- IETF RFC 8375 «Special-Use Domain 'home.arpa.'»: [belge](https://www.rfc-editor.org/rfc/rfc8375.html) (kontrol edildi: 2026-12-15)

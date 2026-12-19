@@ -13,8 +13,6 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Tek bir monitöre birden fazla cihaz bağlayıp görüntülenecek cihazı değiştirmek istediğinizde HDMI matris, giriş ve çıkışları birleştirerek atama yapabilir. Anahtar birden fazla girişi tek bir çıkışta toplarken, matrisin çıkışı da birden fazla olduğundan monitör ve projektöre aynı anda görüntü aktarılabilir. Yalnızca uç sayısına göre seçim yapılırsa HDCP nedeniyle ekranın kararması, sesin alınamaması, gücün yetersiz gelmesi gibi uyumsuzluklar ortaya çıkar. Monitör tarafının ucunu satın almadan önce monitör bağlantı ucunun seçimi yazısında, kabloyu [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/), girişlerin toplanmasını [satın almadan önce HDMI anahtarı seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-switch-selection-checklist/) yazısında inceleyebilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri

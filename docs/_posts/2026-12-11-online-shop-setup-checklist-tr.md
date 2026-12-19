@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
 affiliate_advertiser: "おちゃのこネット"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yan iş olarak ürün satıyorsanız online mağaza açmak yalnızca ürün kaydını değil, ödeme, teslimat ve müşteri iletişimine yanıt verme hazırlığını da gerektirir. Açmadan önce kontrol edilecek maddeleri düzenlemek, satış başladıktan sonra sorun yaşanmasını önlemeye yardımcı olur. Alan adı edinmek için yan iş web sitesi alan adı kayıt prosedürüne, sunucu sözleşmesi için yan iş web sitesi kiralık sunucu sözleşmesi ön kontrol prosedürüne de bakabilirsiniz.
 
 ## Açmadan önce: kontrol edilecekler

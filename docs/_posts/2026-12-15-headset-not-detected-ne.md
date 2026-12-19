@@ -76,4 +76,4 @@ Bluetooth हेडसेट, बिजुली बलेको, चार्�
 - Microsoft सहयोग «Fix missing or undetected audio output device in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Fix microphone problems»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Fix USB-C problems in Windows»: [पृष्ठ](https://support.micros
+- Microsoft सहयोग «Fix USB-C problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (जाँच मिति: 2026-12-15)

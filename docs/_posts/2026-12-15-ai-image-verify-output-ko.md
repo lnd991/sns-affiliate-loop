@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 이미지 생성으로 만든 이미지는 언뜻 겉모습이 가지런해도, 문자가 무너져 있거나 손가락이나 물건의 수가 맞지 않을 때가 있습니다. 자료나 블로그에 쓴다면 '깨끗한지'가 아니라 '전하고 싶은 것이 바르게 담겼는지'로 판단할 필요가 있습니다. 여기서는 재택근무나 부업에서 만든 이미지를 공개·납품하기 전에, 위에서부터 차례로 확인하는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 이미지의 검증은 용도와 기준, 문자와 숫자, 형태와 물리, 지시와의 대조, 출처와 기록의 순으로 한다">
 <defs><marker id="arr-ai-image-verify-output" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

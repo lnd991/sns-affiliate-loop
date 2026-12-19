@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yanlış yazılmış bir karakteri üzerine boyayarak silmek istediğinizde düzeltme sıvısı dar alanlarda da işe yarar. Nasıl sürüleceğine ve kurutulacağına önceden karar vermek, üzerine yazdığınızda dağılma olasılığını azaltır. Bantla düzeltme için [düzeltme bandı satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/correction-tape-checklist/); yazı araçları için [tükenmez kalem satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) yazılarına bakın.
 
 ## Satın almadan önce: kontrol edilecekler

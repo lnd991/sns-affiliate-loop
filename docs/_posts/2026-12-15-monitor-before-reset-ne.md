@@ -82,4 +82,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft «Change your screen resolution and layout in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (जाँच मिति: 2026-12-15)
 - BenQ «पर्दा देखिँदैन, के गर्नुहोस्?»: [पृष्ठ](https://www.benq.com/ja-jp/support/faq/0117012r.html) (जाँच मिति: 2026-12-15)
-- BenQ «पोलेको (बर्न-इन) भनेको के हो? यसलाई जोगाउने वा मेटाउने तरिका के हो?»: [प�
+- BenQ «पोलेको (बर्न-इन) भनेको के हो? यसलाई जोगाउने वा मेटाउने तरिका के हो?»: [पृष्ठ](https://www.benq.com/ja-jp/support/faq/0122011.html) (जाँच मिति: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Mặt dưới laptop bị hở, quanh touchpad phồng lên v.v., khi nghi pin bị phồng, an toàn hơn là dừng sử dụng trước khi tiếp tục dùng. Ấn mạnh hay tháo rời ép buộc đều nguy hiểm, nên đối ứng theo hướng dẫn chính thức của nhà sản xuất. Bài này tóm tắt theo thứ tự các hành động nên làm đầu tiên.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi pin phồng, đối ứng theo thứ tự: dừng sử dụng, không ấn, không tháo, liên hệ nhà sản xuất, theo chỉ dẫn">
 <defs><marker id="arr52009" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -74,4 +72,4 @@ Bảo dưỡng quanh PC tham khảo bài bảo trì PC làm việc tại nhà; c
 
 - Hỗ trợ Microsoft, "Caring for your Surface battery": [trang](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (đã kiểm tra: 2026-12-15)
 - Hỗ trợ Microsoft, "Product safety guidelines": [trang](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (đã kiểm tra: 2026-12-15)
-- Hỗ trợ Microsoft, "Caring for your battery in Windows": [trang](https://support.microsoft.com
+- Hỗ trợ Microsoft, "Caring for your battery in Windows": [trang](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (đã kiểm tra: 2026-12-15)

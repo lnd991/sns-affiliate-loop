@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 모니터의 상태가 좋지 않을 때 「설정을 초기화하면 고쳐진다」고 생각할 수 있습니다. 하지만 초기화는 되돌리는 조작이 아니라 공장 출하 시의 값으로 바꿔 놓는 조작입니다. 밝기, 색, 입력 전환, 게이밍용 설정까지 한꺼번에 바뀝니다. 증상의 원인이 다른 곳에 있으면 설정을 다시 하는 수고만 늘어납니다. 여기서는 리셋 전에 끝내 두고 싶은 확인을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="초기화 전에 증상 메모, 설정 기록, 가려내기를 하고, 초기화 후에 설정을 되돌린다">
 <defs><marker id="arr-monitor-before-reset" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -84,4 +82,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft 「Change your screen resolution and layout in Windows」: [페이지](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (확인일: 2026-12-15)
 - BenQ 「화면이 표시되지 않습니다」: [페이지](https://www.benq.com/ja-jp/support/faq/0117012r.html) (확인일: 2026-12-15)
-- BenQ 「번인이란 무엇입니까? 그것을 회피하거나 해소하는 방법을 알�
+- BenQ 「번인이란 무엇입니까? 그것을 회피하거나 해소하는 방법을 알려주세요.」: [페이지](https://www.benq.com/ja-jp/support/faq/0122011.html) (확인일: 2026-12-15)

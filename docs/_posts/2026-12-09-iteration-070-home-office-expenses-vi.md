@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Chi phí khi làm việc tại nhà được đánh giá theo tiêu chuẩn "có cần cho công việc không". Dù vậy, chi phí ở nhà thường lẫn giữa sinh hoạt và công việc. Dựa trên thông tin của Cơ quan Thuế quốc gia Nhật Bản, sắp xếp cách xử lý PC, bàn làm việc và phí viễn thông.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## 1. Cơ bản về chi phí cần thiết
 
 Khi tính số tiền của thu nhập doanh nghiệp, v.v., phần có thể tính vào chi phí cần thiết là giá vốn hàng bán tương ứng với tổng thu nhập và các chi phí trực tiếp khác, cùng với chi phí bán hàng, chi phí quản lý chung và các chi phí kinh doanh khác phát sinh trong năm (Cơ quan Thuế quốc gia No.2210). Về số tiền, đối tượng là những khoản có nghĩa vụ được xác định trong năm đó.

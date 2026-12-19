@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Masa başında uzun süre çalışırken ayaklarınızı koyabileceğiniz bir yer sağlamak için ayak desteği eklemeyi düşünebilirsiniz. Yerleştirmeden önce sandalye yüksekliğinizi, ayaklarınızı nasıl konumlandırdığınızı ve açının nasıl ayarlandığını kontrol edin. Sandalye seçimi için evden çalışma sandalyesi yazısına, duruşunuzu gözden geçirmek için evden çalışma duruşu yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

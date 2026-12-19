@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ sohbeti metin taslağından fikir üretime kadar genişçe kullanılır; ama her şeyin sorulacağı araç değildir. Güncel olgular, doğru hesaplama, kişisel bilginin ele alınışına göre uygun muhatap değişir. Burada evden çalışmada veya yan işte işi devretmeden önce yapay zekâ sohbeti, arama, tablo hesaplama ve insan (kendi kendiniz) arasında nasıl ayıracağınıza karar vermek için ölçütleri özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ sohbeti metin taslağından fikir üretime kadar genişçe kullanılır; ama her şeyin sorulacağı araç değildir. Güncel olgular, doğru hesaplama, kişisel bilginin ele alınışına göre uygun muhatap değişir. Burada evden çalışmada veya yan işte işi devretmeden önce yapay zekâ sohbeti, arama, tablo hesaplama ve insan (kendi kendiniz) arasında nasıl ayıracağınıza karar vermek için ölçütleri özetliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="İşler, metinde yapay zekâ sohbetine, olguda arama ve birinci el kaynaklara, hesaplamada tablolara, karar ve kişisel bilgide insana aktarılır">

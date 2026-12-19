@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역은 '일단 번역하는' 도구로는 편리하지만, 용도에 따라 요구되는 정확함은 크게 다릅니다. 해외 기사를 읽기만 한다면 어느 정도의 부자연스러움은 문제가 되지 않습니다. 반면 고객에게 보내는 메일, 계약서, 공개하는 안내문에서는 한 번의 잘못된 교환이 그대로 사고가 됩니다. 여기서는 번역하는 목적을 '읽기·전달·보존'의 3가지로 나누고, AI에 맡기는 범위와 사람이 확인하는 범위를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="번역은 목적을 보고, 기밀을 나누고, 번역문을 확인하고, 공개 전에 사람에게 넘기는 순으로 판단한다">
 <defs><marker id="arrow-ai-translation-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

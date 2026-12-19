@@ -75,4 +75,5 @@ Basahin din: pagsusuri muli ng setting ng mga kagamitan ng mesh Wi-Fi — pagsus
 ## Mga Sanggunian
 
 - Ministry of Internal Affairs and Communications ng Japan "Tungkol sa Ligtas na Paggamit ng Wireless LAN (Wi-Fi) (Pagtiyak ng Seguridad)": [Pahina](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (Sinuri noong: 2026-12-15)
-- NEC Platforms "Aterm series Wi-Fi (wireless LAN) repeater function impormasyon ng pagkumpirmahin ng koneksyon": [Pahina](https://www.aterm.jp/support/connect/relay/index.html) (Sinuri noong: 2026-12-15
+- NEC Platforms "Aterm series Wi-Fi (wireless LAN) repeater function impormasyon ng pagkumpirmahin ng koneksyon": [Pahina](https://www.aterm.jp/support/connect/relay/index.html) (Sinuri noong: 2026-12-15)
+- Buffalo "Suporta sa customer": [Pahina](https://www.buffalo.jp/support/) (Sinuri noong: 2026-12-15)

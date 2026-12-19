@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
 affiliate_advertiser: "EMEAO!"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Personel çalıştırmaya başladığınızda bordro işi artabilir. Bu işi dışarıya verirseniz, kapsanan iş kapsamını ve bilgilerin nasıl paylaşılacağını önceden teyit etmek önemlidir. İş açma hazırlıkları için [İş açılış bildirimi sunum prosedürü](/sns-affiliate-loop/tr/2026/12/11/business-opening-notification-checklist/), giderlerin düzenlenmesi için serbest çalışan gider kaydı ve faturalandırma prosedürüne bakabilirsiniz.
 
 ## Sipariş öncesi: kontrol edilecek maddeler

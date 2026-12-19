@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 노트북의 수명은 두는 곳, 충전 방법, 설정, 손질의 쌓임에 따라 달라집니다. 열을 빼내는 것에서 시작해 충전, 설정, 손질 순으로 다시 보면 어디에 무리가 걸리는지 알기 쉬워집니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="노트북을 오래 쓰려면 열, 충전, 설정, 손질 순으로 다시 본다">
 <defs><marker id="arr-laptop-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -74,4 +72,4 @@ Windows에서 `powercfg /batteryreport`를 실행하면 배터리 사용 보고�
 - Apple 「배터리의 구동 시간과 내용 연수를 최대한 늘리기」: [페이지](https://www.apple.com/jp/batteries/maximizing-performance/) (확인일: 2026-12-15)
 - Microsoft Learn 「Powercfg 명령줄 옵션」: [페이지](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (확인일: 2026-12-15)
 - 일본 경제산업성 「리튬이온 저장전지 탑재 제품의 사고를 조심합시다!」: [페이지](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (확인일: 2026-12-15)
-- 일본 소비자청 「리튬이온 전지 관련 정보」: [�
+- 일본 소비자청 「리튬이온 전지 관련 정보」: [페이지](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (확인일: 2026-12-15)

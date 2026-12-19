@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kareli kâğıtta kare aralığı, çizim ve tabloların ölçü referansı olur; bu yüzden neyi çizeceğinizi ve ne kadar hassas olması gerektiğini önceden kararlaştırmak sonradan yeniden yazma işini azaltır. Önce kare aralığını ölçün; yazacağınız şeyin bir kareye sığıp sığmadığını ve kaç kare kullanacağınızı taslakta kontrol ettikten sonra seçin. Kareli kâğıdın kullanım şeklini seçmek için defter satın almadan önce kontrol listesine, ölçüleri okumak için cetvel satın almadan önce kontrol listesine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

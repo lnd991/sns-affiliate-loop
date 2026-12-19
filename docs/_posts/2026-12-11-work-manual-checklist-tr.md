@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-İş kılavuzu hazırlanmakla bitmez; kullanan kişinin elinde güncellendiğinde işe yarar. Yazmaya başlamadan önce hangi adımlara kadar alınacağını ve değişiklikleri kimin nasıl yansıtacağını belirlemek sonradan yapılan düzeltmeleri azaltır. Adımların çıkarılması için iş prosedürü hazırlamadan önce kontrol, ilgili kişilerle paylaşım için toplantı tutanağı hazırlamadan önce kontrol yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İş kılavuzu hazırlanmakla bitmez; kullanan kişinin elinde güncellendiğinde işe yarar. Yazmaya başlamadan önce hangi adımlara kadar alınacağını ve değişiklikleri kimin nasıl yansıtacağını belirlemek sonradan yapılan düzeltmeleri azaltır. Adımların çıkarılması için iş prosedürü hazırlamadan önce kontrol, ilgili kişilerle paylaşım için toplantı tutanağı hazırlamadan önce kontrol yazılarına da bakabilirsiniz. 
 
 ## Hazırlamadan önce kontrol edilecek maddeler
 

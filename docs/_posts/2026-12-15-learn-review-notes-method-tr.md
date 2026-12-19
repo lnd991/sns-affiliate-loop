@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Gözden geçirme notunun sürmemesinin nedeni çoğu zaman «uzun yazmaya çalışmak»tır. Kısa bir kalıp belirleyip yalnızca takıldığınız noktayla sonraki adımı bırakırsanız yoğun günlerde de sürdürebilirsiniz. Yazdığınızı haftada bir kez geri bakar, sonraki öğrenmeye yansıtırsınız. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Gözden geçirme notunun sürmemesinin nedeni çoğu zaman «uzun yazmaya çalışmak»tır. Kısa bir kalıp belirleyip yalnızca takıldığınız noktayla sonraki adımı bırakırsanız yoğun günlerde de sürdürebilirsiniz. Yazdığınızı haftada bir kez geri bakar, sonraki öğrenmeye yansıtırsınız. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Gözden geçirme notu kısa yazma, takılmayı bırakma, sonraki adımı yazma ve haftada bir geri bakma sırasıyla ilerler">

@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Định ghi sổ mà tay dừng ngay vài phút đầu. Phân vân viết gì, phiền chọn công cụ, viết rồi mà chưa từng đọc lại. Những vấp váp như vậy phòng được không phải sau khi bắt đầu viết, mà bằng giảm các quyết định trước khi bắt đầu. Ở đây sắp xếp các mục muốn xác nhận trước khi bắt đầu sổ phục vụ học tập.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Trước khi bắt đầu sổ xác nhận theo thứ tự: mục đích, phạm vi, công cụ, đọc lại">
 <defs><marker id="arr-note-before-start" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

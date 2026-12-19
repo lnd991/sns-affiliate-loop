@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 마우스가 갑자기 멈추거나 커서가 크게 튈 때, 먼저 의심할 것은 연결 주변입니다. 배터리의 소모, 수신기까지의 거리, Bluetooth의 끊김이 흔한 원인이고, 마우스 본체의 고장은 마지막에 생각합니다. 부담이 적은 순서로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="마우스가 끊길 때는 연결과 배터리, 마우스 설정, 간섭과 거리, 다른 PC에서의 확인의 순으로 본다">
 <defs><marker id="arr52002" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft 지원 「Mouse and keyboard problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Change mouse settings」: [페이지](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (확인일: 2026-12-15)
-- Microsoft 지원 「Bluetooth keeps disconnecting in Windows」: [페이지](https://support.microso
+- Microsoft 지원 「Bluetooth keeps disconnecting in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (확인일: 2026-12-15)

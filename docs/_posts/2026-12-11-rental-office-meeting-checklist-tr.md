@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
 affiliate_advertiser: "Regus"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bir müşteriyle görüşmek veya işe odaklanmak için kiralık ofis ya da toplantı odası kullanabilirsiniz. Başvurmadan önce amacı ve kullanım koşullarını kontrol etmek, gün içinde sorun yaşanmasını önlemeye yardımcı olur. Müşteriyle yazışma sürecini ilerletmek için «Evden çalışmada müşteriyle iletişim», kayıtları düzenlemek için «Serbest çalışan gider muhasebesi ve fatura düzenleme prosedürleri» yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce: kontrol edilecekler

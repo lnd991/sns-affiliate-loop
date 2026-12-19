@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Klavye tepsisi kolun ağırlığını alırken bir yandan sürekli kendine çekilir, yukarı aşağı hareket eden parçadır. Bozulduğu zaman çoğunlukla «sabitlenme gevşiyor», «hareketli kısım ağırlaşıyor», «kirden kaymıyor» olandan birine girer. Değiştirmeden önce bu sırayla kontrol ederseniz ayarla düzelebilen mi, ömür sayılması gereken mi ayırt etmek kolaylaşır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Klavye tepsisi kolun ağırlığını alırken bir yandan sürekli kendine çekilir, yukarı aşağı hareket eden parçadır. Bozulduğu zaman çoğunlukla «sabitlenme gevşiyor», «hareketli kısım ağırlaşıyor», «kirden kaymıyor» olandan birine girer. Değiştirmeden önce bu sırayla kontrol ederseniz ayarla düzelebilen mi, ömür sayılması gereken mi ayırt etmek kolaylaşır. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Klavye tepsisinin kontrolü sabitleme, hareketli kısım, temizlik, üzerine konanlar sırayla yapılır">

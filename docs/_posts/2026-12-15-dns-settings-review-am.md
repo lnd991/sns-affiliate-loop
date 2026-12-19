@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-የመስመር መተዋወቅ፣ ራውተር መግዛት፣ የሥራ መሣሪያ መጨመር። በእነዚህ እድሎች በፊትና በኋላ፣ የDNS ማዋቀሪያ ብቻ የድሮ ሆኖ ሊቀር ይችላል። የእንደገና መመርመር ዓላማ «ፈጣን የሆነ ማዋቀሪያ» ማስገባት ሳይሆን፣ አሁን የት ምን እንደተመለከተ መውረድና ማብራራት የማይቻል ላይ መጻፍን መቀነስ ነው። ከመቀየሩ በፊት የመመለስ ሁኔታ ማዘጋጀት ቅድመ ሁኔታ ይሆናል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+የመስመር መተዋወቅ፣ ራውተር መግዛት፣ የሥራ መሣሪያ መጨመር። በእነዚህ እድሎች በፊትና በኋላ፣ የDNS ማዋቀሪያ ብቻ የድሮ ሆኖ ሊቀር ይችላል። የእንደገና መመርመር ዓላማ «ፈጣን የሆነ ማዋቀሪያ» ማስገባት ሳይሆን፣ አሁን የት ምን እንደተመለከተ መውረድና ማብራራት የማይቻል ላይ መጻፍን መቀነስ ነው። ከመቀየሩ በፊት የመመለስ ሁኔታ ማዘጋጀት ቅድመ ሁኔታ ይሆናል። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="የDNS ማዋቀሪያ እንደገና መመርመር መመዝገብ፣ የአሁኑን ሁኔታ ማረጋገጥ፣ ቅድሚያ አይነቶች፣ አንድ አንድ መቀየር፣ ማረጋገጥና መመዝገብ በቅደም ተከተል ይቀጥላል">
@@ -86,4 +86,4 @@ DNS ጥያቄውን የሚተካውን ሪዞልቨርና የዶሜይኑን መ
 - Google for Developers «Get Started | Public DNS»: [ገጽ](https://developers.google.com/speed/public-dns/docs/using) (የተረጋገጠበት ቀን: 2026-12-15)
 - Cloudflare Docs «Set up | 1.1.1.1»: [ገጽ](https://developers.cloudflare.com/1.1.1.1/setup/) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft Learn «ipconfig»: [ገጽ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (የተረጋገጠበት ቀን: 2026-12-15)
-- RFC 1034 «Domain Names - Concepts and Facilities
+- RFC 1034 «Domain Names - Concepts and Facilities»: [ገጽ](https://www.rfc-editor.org/rfc/rfc1034.html) (የተረጋገጠበት ቀን: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Bluetooth 이어폰에서 영상의 입모양과 소리가 어긋나거나, 웹 회의에서 상대의 반응이 늦게 느껴지면 불편합니다. 지연에는 무선으로 소리를 보내는 것 자체에 의한 것과, 연결이나 설정으로 개선할 수 있는 것이 있습니다. 먼저 상황을 비교해 가르고, 출력 장치, 페어링, 설정의 순으로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bluetooth 이어폰에서 소리가 늦을 때는 상황의 비교, 출력 장치, 페어링 다시 하기, 설정과 업데이트의 순으로 확인한다">
 <defs><marker id="arr54009" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -72,4 +70,4 @@ Windows에서는 「설정」→「시스템」→「소리」→「출력」에
 
 - Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (확인일: 2026-12-15)
-- Google Meet 도움말 「Fix audio issue
+- Google Meet 도움말 「Fix audio issues in Google Meet」: [페이지](https://support.google.com/meet/answer/10620276) (확인일: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong công việc tại nhà và nghề phụ, việc duy trì động lực và tiếp diễn quyết định kết quả. Khác với văn phòng, mọi việc tự quản đều là trách nhiệm của chính mình, vì vậy việc xây dựng cơ chế duy trì động lực là quan trọng.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản để duy trì động lực
 
 - **Tích lũy trải nghiệm thành công nhỏ**: Tích lũy những trải nghiệm thành công nhỏ và nhận cảm giác đạt được.

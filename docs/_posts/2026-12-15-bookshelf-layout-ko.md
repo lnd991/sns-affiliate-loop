@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책장은 책을 수납하기 위한 가구만이 아닙니다. 재택근무의 방에서는 자료를 꺼내고 넣는 작업대이자, 책상 뒤에 서 있는 벽이기도 합니다. 어렴풋이 채워 넣은 채로 두면, 필요한 책이 닿지 않는 높이에 있거나, 무거운 칸이 위로 쏠려 넘어지기 쉬워지기도 합니다. 더 사기 전에, 지금 있는 책장의 내용과 놓는 장소를, 꺼내기 쉬움, 무게, 통로의 순으로 다시 봅니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책장의 배치는 측정하고, 전부 꺼내고, 빈도로 나누고, 되돌려 고정하는 순으로 다시 본다">
 <defs><marker id="arrBookshelfLayout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

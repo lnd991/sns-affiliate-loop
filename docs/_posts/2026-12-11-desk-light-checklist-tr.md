@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Masa lambasında, ellerinizi ve malzemelerinizi ne kadar uzağa kadar aydınlattığı, nereye yerleştireceğinizi ve nasıl seçeceğinizi değiştirir. Önce masada aydınlatmak istediğiniz alanı kontrol edin ve lambanın kendisinin duracağı yerde yeterli boşluk olup olmadığına bakın. Masa aydınlatmaları arasında bile ekranın çevresi [Monitör ışık çubuğu satın almadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/monitor-light-bar-checklist/) yazısında, el ile okuma ise [Kitap ışığı satın almadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/book-light-checklist/) yazısında ele alınır; kullanım amaçları farklıdır.
+ Masa lambasında, ellerinizi ve malzemelerinizi ne kadar uzağa kadar aydınlattığı, nereye yerleştireceğinizi ve nasıl seçeceğinizi değiştirir. Önce masada aydınlatmak istediğiniz alanı kontrol edin ve lambanın kendisinin duracağı yerde yeterli boşluk olup olmadığına bakın. Masa aydınlatmaları arasında bile ekranın çevresi [Monitör ışık çubuğu satın almadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/monitor-light-bar-checklist/) yazısında, el ile okuma ise [Kitap ışığı satın almadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/book-light-checklist/) yazısında ele alınır; kullanım amaçları farklıdır.
 
 ## Satın almadan önce: kontrol edilecekler
 

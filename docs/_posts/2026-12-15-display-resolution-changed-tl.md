@@ -72,4 +72,4 @@ Para sa pangkalahatang larawan ng pagpili ng monitor, kapaki-pakinabang ang chec
 
 - Microsoft Support "Change your screen resolution and layout in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Troubleshoot external monitor connections in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Automatically get recommended and updated hardware drivers": [Pahina](https://support.microsoft.com/en-us/window
+- Microsoft Support "Automatically get recommended and updated hardware drivers": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (Sinuri noong: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 채팅의 "무료로 쓸 수 있다"는 말은 모든 기능을 무제한으로 쓸 수 있다는 뜻이 아닙니다. 기본 채팅은 널리 쓸 수 있는 한편, 이미지 생성·음성·파일 첨부·조사 기능 등에는 횟수의 상한이 있는 경우가 있습니다. 여기서는 주요 3개 서비스의 공식 페이지에서 확인할 수 있는 범위를 바탕으로, 무료 한도의 읽는 법과 상한에 걸렸을 때의 대처를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="무료 한도는 할 수 있는 일, 횟수의 상한, 데이터의 취급, 유료로의 판단 순으로 확인한다">
 <defs><marker id="arrfree52191" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

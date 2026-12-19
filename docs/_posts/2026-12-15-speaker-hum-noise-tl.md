@@ -78,4 +78,4 @@ Basahin din: kapag natatagalan ang tunog sa Bluetooth earphone — pagkumpirmahi
 
 - Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Automatically get recommended and updated hardware drivers": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.mic
+- Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)

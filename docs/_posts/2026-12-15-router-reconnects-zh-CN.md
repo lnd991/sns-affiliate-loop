@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Wi-Fi每隔几分钟断开又连上，Web会议和网络作业就会中途停下。路由器的指示灯灭了再亮是“重启”，指示灯亮着只有终端断开是“重连”，可疑的地方不同。整理负担小的排查顺序。本简体中文版不包含日文版的联盟营销链接。
+Wi-Fi每隔几分钟断开又连上，Web会议和网络作业就会中途停下。路由器的指示灯灭了再亮是“重启”，指示灯亮着只有终端断开是“重连”，可疑的地方不同。整理负担小的排查顺序。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Wi-Fi频繁重连时，按终端的设置、电波与干扰、IP地址、路由器本体的顺序确认">
@@ -80,4 +80,4 @@ Windows的笔记本PC等，为了省电，Wi-Fi适配器会在一定时间断开
 - Microsoft 支持“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (确认日期: 2026-12-15)
 - Apple Support“Recommended settings for Wi-Fi routers and access points”: [页面](https://support.apple.com/en-us/102766) (确认日期: 2026-12-15)
 - 总务省“关于无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-15)
-- IETF RFC 2131“Dynamic Host
+- IETF RFC 2131“Dynamic Host Configuration Protocol”: [页面](https://www.rfc-editor.org/rfc/rfc2131) (确认日期: 2026-12-15)

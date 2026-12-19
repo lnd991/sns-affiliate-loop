@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Rắc rối quanh hóa đơn không nhất thiết nguyên nhân chỉ là một. Tùy triệu chứng "hóa đơn chưa đến", "qua hạn thanh toán mà không có tiền vào", "bị nói số tiền không khớp", chỗ xác nhận và thứ tự liên hệ đổi khác. Trước khi vội làm lại hay đòi liên tục, hãy chia triệu chứng và ghi lại sự thật.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Rắc rối hóa đơn đối ứng theo thứ tự: sắp xếp triệu chứng, xác nhận bản ghi, liên hệ với đối phương, tham vấn・thủ tục">
 <defs><marker id="arr-invoice-trouble" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

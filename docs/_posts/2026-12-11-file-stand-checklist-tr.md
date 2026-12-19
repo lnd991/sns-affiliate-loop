@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Çalışırken masanızda belgeleri dik düzenlerken dosya standı almayı düşünebilirsiniz. Birini seçmeden önce, saklayacağınız belgelerin boyutunu ve nereye yerleştireceğinizi kontrol etmek önemlidir. Masanızın çevresini düzenlemek için evden çalışma masa düzeni yazısına, dik okuma cihazları için [kitap standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) de bakabilirsiniz.
+ Çalışırken masanızda belgeleri dik düzenlerken dosya standı almayı düşünebilirsiniz. Birini seçmeden önce, saklayacağınız belgelerin boyutunu ve nereye yerleştireceğinizi kontrol etmek önemlidir. Masanızın çevresini düzenlemek için evden çalışma masa düzeni yazısına, dik okuma cihazları için [kitap standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce kontrol maddeleri
 

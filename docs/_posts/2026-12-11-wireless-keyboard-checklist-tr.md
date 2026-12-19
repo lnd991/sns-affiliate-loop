@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Klavye kablosunu taşımak istemiyorsanız kablosuz klavye kullanmayı düşünebilirsiniz. Seçmeden önce bağlantı yöntemi ile konumu kontrol etmek önemlidir. Yerleşimin ayarı için klavye tepsisi kullanmadan önce kontrol, klavyenin korunması için klavye kapağı kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Klavye kablosunu taşımak istemiyorsanız kablosuz klavye kullanmayı düşünebilirsiniz. Seçmeden önce bağlantı yöntemi ile konumu kontrol etmek önemlidir. Yerleşimin ayarı için klavye tepsisi kullanmadan önce kontrol, klavyenin korunması için klavye kapağı kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Kullanmaya başladıktan sonra cihaza bağlanıp yazılabildiğini ve konulan ye
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

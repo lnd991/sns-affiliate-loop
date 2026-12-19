@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-097-home-office-privacy-filter/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-097.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 재택근무에서는 화면에 표시되는 고객 정보나 채팅 내용이 가족이나 방문자의 눈에 들어올 수 있습니다. 프라이버시 필터는 화면을 정면에서는 보이지만 비스듬한 방향에서는 보기 어렵게 만드는 도구입니다. 다만 필터만으로 정보 유출을 막을 수 있는 것은 아닙니다. 여기서는 선택 방법과 다른 대책을 정리합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 필터의 선택 방법
 

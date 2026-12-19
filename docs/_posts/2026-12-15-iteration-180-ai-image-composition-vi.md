@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Khi tạo ảnh AI mà cảm thấy "vai chính không ở chỗ nghĩ tới" hay "bị chôn trong nền", nguyên nhân không nhất thiết chỉ là giới hạn của mô hình. Điều các tài liệu chính thức khuyên chung là viết bố cục chia thành thông tin cụ thể như vai chính・vị trí・tỷ lệ・góc nhìn, thay vì lời diễn tả không khí. Dành cho người dùng ảnh trong công việc hay làm tài liệu, ở đây sắp xếp thứ tự chỉ định.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Chỉ định bố cục tiến theo thứ tự: mục đích và tỷ lệ, vai chính và vị trí, góc nhìn và ánh sáng, sửa đổi">
 <defs><marker id="arr180" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

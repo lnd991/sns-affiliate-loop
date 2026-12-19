@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yazı araçlarını bir arada tutmak istediğinizde kalem çantası düşünebilirsiniz. Seçmeden önce içine koyacağınız yazı araçları aralığını ve nereye koyacağınızı kontrol etmek önemlidir. Dik saklama için [Kalem tutucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pen-holder-checklist/), küçük eşyaların saklanması için [Masa tepsisi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) sayfalarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

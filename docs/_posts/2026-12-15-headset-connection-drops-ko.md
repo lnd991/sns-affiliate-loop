@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 회의 도중에 소리가 사라진다. 마이크만 끊긴다. 절전 모드에서 돌아오면 매번 끊겨 있다. 같은 「연결이 끊긴다」라도, 유선인지 Bluetooth인지, 소리인지 마이크인지에 따라 볼 장소가 달라집니다. 교체하기 전에, 끊기는 방식과 연결 방식을 단서로 원인을 좁히는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="끊기는 방식을 기록하고, 연결 방식을 확인하고, 저전력과 드라이버, 간섭과 거리, 다른 기기에서의 확인의 순서로 가린다">
 <defs><marker id="arr-headset-connection-drops" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -91,4 +89,4 @@ OS상에서는 연결이 계속되는데 회의 중에만 떨어지는 경우는
 
 - Microsoft 지원 「Bluetooth keeps disconnecting in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.m
+- Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (확인일: 2026-12-15)

@@ -13,9 +13,7 @@ affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Uzaktan çalışmada akıllı telefon e-posta kontrolü, iki faktörlü kimlik doğrulama, sohbet ve fatura onayının giriş kapısıdır. Kaybolduğunda veya gizlice bakıldığında zor durumda kalmamak için her maddeyi tek tek kontrol edin. Aşağıdaki liste Japonya İçişleri ve İletişim Bakanlığı (MIC) ile IPA'nın (Bilgi İşlem Teşvik Ajansı) yayımladığı kaynaklara dayanır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Uzaktan çalışmada akıllı telefon e-posta kontrolü, iki faktörlü kimlik doğrulama, sohbet ve fatura onayının giriş kapısıdır. Kaybolduğunda veya gizlice bakıldığında zor durumda kalmamak için her maddeyi tek tek kontrol edin. Aşağıdaki liste Japonya İçişleri ve İletişim Bakanlığı (MIC) ile IPA'nın (Bilgi İşlem Teşvik Ajansı) yayımladığı kaynaklara dayanır. 
 
 ## 1. Ekran kilidi
 

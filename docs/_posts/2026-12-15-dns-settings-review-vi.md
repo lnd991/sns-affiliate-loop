@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Chuyển đường truyền, thay router, thêm thiết bị đầu cuối dùng cho công việc. Trước và sau những dịp đó, có khi chỉ cài đặt DNS còn sót lại cũ. Mục đích xem lại không phải là đưa vào "cài đặt nhanh hơn", mà là nắm được bây giờ ở đâu đang chỉ định cái gì, giảm sự ghi đè không giải thích được. Điều kiện tiên quyết là tạo trạng thái có thể quay về trước khi đổi.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Xem lại cài đặt DNS tiến hành theo thứ tự: ghi lại, xác nhận hiện trạng, mục ưu tiên, đổi từng cái một, xác nhận và ghi lại">
 <defs><marker id="arr-dns-settings-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -88,4 +86,4 @@ DNS chia vai trò thành resolver thay mặt hỏi và máy chủ có thông tin
 - Google for Developers, "Get Started | Public DNS": [trang](https://developers.google.com/speed/public-dns/docs/using) (đã kiểm tra: 2026-12-15)
 - Cloudflare Docs, "Set up | 1.1.1.1": [trang](https://developers.cloudflare.com/1.1.1.1/setup/) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "ipconfig": [trang](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (đã kiểm tra: 2026-12-15)
-- RFC 1034, "Domain Names - Conce
+- RFC 1034, "Domain Names - Concepts and Facilities": [trang](https://www.rfc-editor.org/rfc/rfc1034.html) (đã kiểm tra: 2026-12-15)

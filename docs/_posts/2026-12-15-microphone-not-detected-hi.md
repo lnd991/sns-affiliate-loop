@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-'माइक पहचाना नहीं जाता' कहने पर भी, सूची में तक नहीं दिखता, सूची में दिखता है पर मीटर नहीं हिलता, विशिष्ट ऐप में ही उपयोग नहीं, इनमें देखने की जगह बदलती है। बदलने से पहले, जुड़ाव, Windows की अनुमति, ऐप, ड्राइवर क्रम में अलग करेंगे, तो ठीक कर सकने वाली जगह मिलती है। Microsoft और Google की आधिकारिक समर्थन के अनुसार व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+'माइक पहचाना नहीं जाता' कहने पर भी, सूची में तक नहीं दिखता, सूची में दिखता है पर मीटर नहीं हिलता, विशिष्ट ऐप में ही उपयोग नहीं, इनमें देखने की जगह बदलती है। बदलने से पहले, जुड़ाव, Windows की अनुमति, ऐप, ड्राइवर क्रम में अलग करेंगे, तो ठीक कर सकने वाली जगह मिलती है। Microsoft और Google की आधिकारिक समर्थन के अनुसार व्यवस्थित करता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="माइक पहचाना न जाए तो जुड़ाव और इनपुट उपकरण, Windows की अनुमति, ऐप और ब्राउज़र, ड्राइवर और दूसरे PC के क्रम में पुष्टि करें">
@@ -85,4 +85,4 @@ Windows की तरफ़ से अनुमत होते हुए भी
 - Microsoft समर्थन "Fix microphone problems": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Windows camera, microphone, and privacy": [पृष्ठ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (जाँच तिथि: 2026-12-15)
-- Google Chrome समर्थन "Use your camera and microphone in Chrome": [�
+- Google Chrome समर्थन "Use your camera and microphone in Chrome": [पृष्ठ](https://support.google.com/chrome/answer/2693767) (जाँच तिथि: 2026-12-15)

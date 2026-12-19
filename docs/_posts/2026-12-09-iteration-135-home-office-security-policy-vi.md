@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi làm việc tại nhà, những tình huống tự mình gánh quản lý thiết bị, dữ liệu, tài khoản tăng lên. Ở đây, theo thứ tự bảo vệ thông tin, quản lý truy cập, ứng xử sự cố, tổ chức các quy tắc nên quyết định từ trước.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của chính sách an ninh
 
 - **Bảo vệ thông tin**: Thiết lập mức bảo vệ theo tầm quan trọng của thông tin xử lý.

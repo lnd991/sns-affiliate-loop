@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 이미지 생성은 블로그의 아이캐치나 자료의 삽화를 짧은 시간에 준비할 수 있는 편리한 도구입니다. 다만 어떤 이미지든 AI에 맡겨도 되는 것은 아닙니다. 절차를 설명하는 도해, 기기의 외관, 화면의 조작 설명은 조금의 틀림으로도 독자를 헤매게 합니다. 여기서는 재택근무나 부업에서 이미지를 준비할 때, AI 이미지 생성·도해·사진·화면 캡처 중 무엇을 고를지를 이미지가 전해야 할 정보의 종류부터 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="이미지 만들기는 용도를 적어 내고, 정확성으로 나누고, 수단을 고르고, 공개 전에 확인하는 순으로 진행한다">
 <defs><marker id="arrow-ai-image-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -70,4 +70,4 @@ Mara kwa mara kabla ya mkutano, vipengele vitatu pekee vihubiriwe. Maika haipo k
 ## Vyanzo
 
 - Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shiguto/guideline.html) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mradi wa Kueneza Uenezi wa Telewaza": [Ukurasa](https://www.mhlw.go.jp/s
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mradi wa Kueneza Uenezi wa Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shiguto/telework.html) (tarehe ya uangalizi: 2026-12-11)

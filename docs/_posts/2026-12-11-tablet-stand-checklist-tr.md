@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Tableti koyup çalışmak veya izlemek istediğinizde tablet standı kullanımı düşünülebilir. Seçmeden önce tabletin boyutunu ve yerleştirme yerini kontrol etmek önemlidir. Küçük cihazların konulması için akıllı telefon standı hazırlama öncesi kontrol listesine, belgelerin konulması için kitap standı hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Tableti koyup çalışmak veya izlemek istediğinizde tablet standı kullanımı düşünülebilir. Seçmeden önce tabletin boyutunu ve yerleştirme yerini kontrol etmek önemlidir. Küçük cihazların konulması için akıllı telefon standı hazırlama öncesi kontrol listesine, belgelerin konulması için kitap standı hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

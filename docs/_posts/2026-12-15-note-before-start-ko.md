@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 노트를 잡으려다 처음 몇 분에 손이 멈춥니다. 무엇을 써야 할지 망설여진다, 도구 고르기로 고민한다, 써 놓고도 한 번도 다시 보지 않는다. 이런 걸림은 쓰기 시작한 뒤가 아니라 시작하기 전의 결정을 줄여 둠으로써 막을 수 있습니다. 여기서는 학습을 위한 노트를 시작하기 전에 확인해 두고 싶은 항목을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="노트를 시작하기 전에는 목적, 범위, 도구, 다시 보기의 순으로 확인한다">
 <defs><marker id="arr-note-before-start" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

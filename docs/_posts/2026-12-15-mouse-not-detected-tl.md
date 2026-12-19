@@ -88,4 +88,4 @@ Kaugnay na pagbabasa: kapag hindi nakikilala ang mikropono — pagkumpirmahin sa
 - Microsoft Support "Mouse and keyboard problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Change mouse settings": [Pahina](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Error codes in Device Manager in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.mic
+- Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)

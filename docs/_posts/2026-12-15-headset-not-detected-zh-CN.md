@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-虽说是“耳麦不被识别”，有线USB、USB-C、3.5mm、蓝牙的原因所在处不同。在买新设备之前按连接方式排查，能修的地方就会显现。这里以Windows为中心整理确认的顺序。本简体中文版不包含日文版的联盟营销链接。
+虽说是“耳麦不被识别”，有线USB、USB-C、3.5mm、蓝牙的原因所在处不同。在买新设备之前按连接方式排查，能修的地方就会显现。这里以Windows为中心整理确认的顺序。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="耳麦不被识别时按连接与端口、设备识别、应用与权限、用别的PC确认的顺序查看">
@@ -76,4 +76,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft 支持“Fix missing or undetected audio output device in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix microphone problems”: [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix USB-C problems in Windows”: [页面](https://s
+- Microsoft 支持“Fix USB-C problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (确认日期: 2026-12-15)

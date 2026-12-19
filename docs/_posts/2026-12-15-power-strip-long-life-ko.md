@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 재택근무의 책상 주변에서는 PC, 모니터, 충전기 등이 한 곳의 전원 탭에 모이기 쉽습니다. 매일 통전해 열을 갖는 부품이므로, 사용 방식에 따라 열화가 빨라집니다. 위험으로 이어지는 순서대로 확인 항목을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="전원 탭은 정격의 확인, 먼지 대책, 코드의 보호, 이상 시의 교체의 순으로 다시 본다">
 <defs><marker id="arr52011" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -86,4 +84,4 @@ PC나 모니터는 비교적 소비 전력이 작고, 드라이어, 전기 주�
 
 - 일본 NITE 「주의 환기 영상(재현 실험 영상 등)·포스터 01 가전 제품」: [페이지](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (확인일: 2026-12-15)
 - 일본 NITE 「전원 코드 「7. 지진으로 넘어진 록커에 의한 전원 코드의 쇼트」」: [페이지](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (확인일: 2026-12-15)
-- 일본 경제산업성 �
+- 일본 경제산업성 「제품 안전 가이드」: [페이지](https://www.meti.go.jp/product_safety/) (확인일: 2026-12-15)

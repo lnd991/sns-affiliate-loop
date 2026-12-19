@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Khi có thu nhập qua làm việc tại nhà hoặc nghề phụ, quản lý thu chi và kế hoạch vốn là quan trọng để bảo vệ sự nghiệp. Đề xuất phương pháp thiết lập nền tảng kinh tế của nghề phụ, hướng tới kinh doanh bền vững.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về quản lý thu chi
 
 - **Nắm doanh thu**: Nắm định kỳ doanh thu của nghề phụ, nắm khuôn mẫu của doanh số và doanh thu. Nắm không chỉ doanh số mà cả thu chi (thu nhập - chi tiêu).

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Görüşmeyi bitirdikten sonra kamerayı örtecekseniz web kamerası kapağı kullanmayı düşünebilirsiniz. Seçmeden önce takma şekli ile açma-kapama yöntemini kontrol etmek önemlidir. Kamera çevresinin kontrolü için evden çalışmada web kamerası, bilgilerin ele alınışı için evden çalışmada bilgi güvenliği önlemleri yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Görüşmeyi bitirdikten sonra kamerayı örtecekseniz web kamerası kapağı kullanmayı düşünebilirsiniz. Seçmeden önce takma şekli ile açma-kapama yöntemini kontrol etmek önemlidir. Kamera çevresinin kontrolü için evden çalışmada web kamerası, bilgilerin ele alınışı için evden çalışmada bilgi güvenliği önlemleri yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Taktıktan sonra ekranda görüntünün geldiğini ve kapağın açılıp kapat�
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

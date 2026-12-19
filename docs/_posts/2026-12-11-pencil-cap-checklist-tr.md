@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ucu açılmış bir kurşun kalemi kalem kutusuna koyduğunuzda uç kırılabilir veya kirlenebilir. Kalem kapağının yerinde durması, kalemin kalınlığına uygun olup olmamasına bağlıdır. Kalem seçimi için [kurşun kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-checklist/) sayfasına, uç açma aracı için de [kalem açacağı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-sharpener-checklist/) sayfasına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Ucu açılmış bir kurşun kalemi kalem kutusuna koyduğunuzda uç kırılabilir veya kirlenebilir. Kalem kapağının yerinde durması, kalemin kalınlığına uygun olup olmamasına bağlıdır. Kalem seçimi için [kurşun kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-checklist/) sayfasına, uç açma aracı için de [kalem açacağı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-sharpener-checklist/) sayfasına göz atabilirsiniz. 
 
 ## Satın almadan önce kontrol edilecekler
 

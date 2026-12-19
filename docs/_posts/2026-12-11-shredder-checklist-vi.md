@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi xử lý tài liệu không còn cần thiết tại nhà, có trường hợp cân nhắc dùng máy hủy tài liệu. Trước khi chọn, điều quan trọng là xác nhận phạm vi tài liệu cần hủy và nơi đặt. Về cách xử lý thông tin, hãy tham khảo thêm bài Đối sách an ninh thông tin khi làm việc tại nhà; về cách sắp xếp trên bàn, hãy tham khảo thêm bài Sắp xếp bàn làm việc khi làm việc tại nhà.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi dùng
 
 Trước khi dùng, hãy kiểm tra các mục sau.

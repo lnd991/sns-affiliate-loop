@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-手机的数据流量是否变多了，不用靠感觉，通过手机上的显示就能确认。不过，手机的统计与运营商的统计测量方式不同，需要两边对照查看。按合计、期间、按应用、运营商显示的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+手机的数据流量是否变多了，不用靠感觉，通过手机上的显示就能确认。不过，手机的统计与运营商的统计测量方式不同，需要两边对照查看。按合计、期间、按应用、运营商显示的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="数据流量按手机的合计、期间、按应用的明细、运营商显示的顺序确认">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Comu"
 
 - Google Pixel 帮助"Reduce & manage mobile data usage": [页面](https://support.google.com/pixelphone/answer/2819524?hl=en) (确认日期: 2026-12-15)
 - Apple 支持"View or change cellular data settings on iPhone": [页面](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (确认日期: 2026-12-15)
-- Google Pixel 帮助"Use less mobile data with Data 
+- Google Pixel 帮助"Use less mobile data with Data Saver": [页面](https://support.google.com/pixelphone/answer/7055392?hl=en) (确认日期: 2026-12-15)

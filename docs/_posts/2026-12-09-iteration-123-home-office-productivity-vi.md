@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong làm việc tại nhà và nghề phụ, để kết hợp năng suất và chất lượng, thiết kế bản thân công việc là quan trọng. Đề xuất phương pháp nâng cao năng suất và chất lượng của công việc tại nhà.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về thiết kế công việc
 
 - **Thiết lập mục tiêu rõ ràng**: Làm rõ mục tiêu của từng công việc, làm rõ định nghĩa kết quả. Mục tiêu mơ hồ dẫn đến suy giảm năng suất và chất lượng.

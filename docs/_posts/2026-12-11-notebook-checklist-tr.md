@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Kâğıt üzerinde yazıp düzenlemek istediğinizde defter almayı düşünebilirsiniz. Seçmeden önce yazacaklarınızın kapsamını ve boyutunu kontrol etmek faydalı olur. Elektronik cihazda yazmak için [elektronik not defteri satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/electronic-memo-pad-checklist/) sayfasına, belgeleri ciltlemek için [klasör satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfasına göz atabilirsiniz.
+ Kâğıt üzerinde yazıp düzenlemek istediğinizde defter almayı düşünebilirsiniz. Seçmeden önce yazacaklarınızın kapsamını ve boyutunu kontrol etmek faydalı olur. Elektronik cihazda yazmak için [elektronik not defteri satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/electronic-memo-pad-checklist/) sayfasına, belgeleri ciltlemek için [klasör satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfasına göz atabilirsiniz.
 
 ## Satın almadan önce: nelere bakmalı
 

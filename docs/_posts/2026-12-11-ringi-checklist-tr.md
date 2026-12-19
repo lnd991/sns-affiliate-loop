@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Şirket içinde işleri ilerletmek için, karar verecek kişiye konuyu iletip onay alınması gereken durumlar vardır. Ringi onay belgesinde, onay yetkilisinin karar vermesini kolaylaştıran bir sırayla yazılıp yazılmadığı, onay sürecinin ne kadar süreceğini değiştirir. Rapor biçimi için rapor hazırlama öncesi kontrol listesine, teklif biçimi için teklif hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Şirket içinde işleri ilerletmek için, karar verecek kişiye konuyu iletip onay alınması gereken durumlar vardır. Ringi onay belgesinde, onay yetkilisinin karar vermesini kolaylaştıran bir sırayla yazılıp yazılmadığı, onay sürecinin ne kadar süreceğini değiştirir. Rapor biçimi için rapor hazırlama öncesi kontrol listesine, teklif biçimi için teklif hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Yazmadan önce kontrol edilecekler
 

@@ -72,4 +72,4 @@ PC-वरपरको स्याहार घरबाट काम गर्�
 
 - Microsoft सहयोग «Caring for your Surface battery»: [पृष्ठ](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Product safety guidelines»: [पृष्ठ](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Caring for your battery in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/win
+- Microsoft सहयोग «Caring for your battery in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (जाँच मिति: 2026-12-15)

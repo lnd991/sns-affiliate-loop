@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ tutanak araçlarında "ücretsiz kullanılabilir" ifadesi toplantıyı sınırsız saat transkripsiyonla geçirme anlamına gelmez. Ücretsiz kota çoğu kez "ayda kaç dakika", "tek seferde kaç dakika", "yapay zekâ özeti kaç kez" olarak ayrı belirlenir; özellikler arasında yalnızca ücretli planda olanlar da bulunur. Burada her hizmetin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma sırasını ve limite ulaşmadan önce yapılabilecekleri düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ tutanak araçlarında "ücretsiz kullanılabilir" ifadesi toplantıyı sınırsız saat transkripsiyonla geçirme anlamına gelmez. Ücretsiz kota çoğu kez "ayda kaç dakika", "tek seferde kaç dakika", "yapay zekâ özeti kaç kez" olarak ayrı belirlenir; özellikler arasında yalnızca ücretli planda olanlar da bulunur. Burada her hizmetin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma sırasını ve limite ulaşmadan önce yapılabilecekleri düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ücretsiz kota, ayın dakikası, tek seferlik üst sınır, sayı ile özellik, koşul ve otomatik yenileme sırasıyla kontrol edilir">

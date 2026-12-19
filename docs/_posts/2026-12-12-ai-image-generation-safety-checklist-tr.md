@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görselleri yeniden üretilebilir; ama yayımlandığında arama sonuçlarında, sosyal medyada ve teslim edilen işlerde kalır. Üretmeden önce ile yayımlamadan önceki kontrolleri ayırmak kaynağı ve kullanım kapsamını açıklamayı kolaylaştırır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görselleri yeniden üretilebilir; ama yayımlandığında arama sonuçlarında, sosyal medyada ve teslim edilen işlerde kalır. Üretmeden önce ile yayımlamadan önceki kontrolleri ayırmak kaynağı ve kullanım kapsamını açıklamayı kolaylaştırır. 
 
 ## 1. Önce kullanım amacını belirleyin
 

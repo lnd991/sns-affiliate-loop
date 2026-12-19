@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-हेडसेट से सुन रहा समझते थे, मॉनिटर के स्पीकर से आवाज़ निकलती है, या बैठक के बीच बदल जाता है, ऐसा होता है। अधिकांश स्थिति में खराबी नहीं, डिफ़ॉल्ट आउटपुट डिवाइस बदल गया है या, ऐप पक्ष में अलग उपकरण चुना गया है। क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+हेडसेट से सुन रहा समझते थे, मॉनिटर के स्पीकर से आवाज़ निकलती है, या बैठक के बीच बदल जाता है, ऐसा होता है। अधिकांश स्थिति में खराबी नहीं, डिफ़ॉल्ट आउटपुट डिवाइस बदल गया है या, ऐप पक्ष में अलग उपकरण चुना गया है। क्रम में जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="आवाज़ का आउटपुट जगह अपने-आप बदलने पर, डिफ़ॉल्ट आउटपुट डिवाइस, ऐप की स्पीकर सेटिंग, कनेक्ट का समय, Bluetooth पुनः कनेक्ट के क्रम में जाँचें">
@@ -71,4 +71,4 @@ Bluetooth हेडसेट में, बिजली बंद-चालू �
 ## संदर्भ
 
 - Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix missing or undetected audio output device in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardwar
+- Microsoft समर्थन "Fix missing or undetected audio output device in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (जाँच तिथि: 2026-12-15)

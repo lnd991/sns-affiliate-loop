@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-USB उपकरण लगाने पर भी कोई प्रतिक्रिया न हो, तो उपकरण की ख़राबी ही नहीं, पोर्ट, केबल या हब वजह होना बहुधा होता है। पहले दूसरे पोर्ट से सीधे जोड़ना जैसे, बोझ कम अलग-करने से आज़माएँ। डिवाइस मैनेजर से हालत देखेंगे, तो वजह छोटी करना आसान होता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+USB उपकरण लगाने पर भी कोई प्रतिक्रिया न हो, तो उपकरण की ख़राबी ही नहीं, पोर्ट, केबल या हब वजह होना बहुधा होता है। पहले दूसरे पोर्ट से सीधे जोड़ना जैसे, बोझ कम अलग-करने से आज़माएँ। डिवाइस मैनेजर से हालत देखेंगे, तो वजह छोटी करना आसान होता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="USB उपकरण पहचाना न जाए, तो दूसरे पोर्ट और सीधा जोड़ना, केबल बदलना, डिवाइस जाँच, दूसरे पीसी जाँच के क्रम में देखें">
@@ -73,4 +73,4 @@ USB हब इस्तेमाल हो, तो हब हटाकर, प�
 ## संदर्भ
 
 - Microsoft सपोर्ट "Fix USB-C problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft सपोर्ट "Error codes in Device Manager in Windows": [पृष्ठ](https://support.microsoft.com/en-us/w
+- Microsoft सपोर्ट "Error codes in Device Manager in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (जाँच तिथि: 2026-12-15)

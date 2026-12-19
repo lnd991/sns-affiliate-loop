@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Máy chiếu nếu bám bụi ở ống kính hay cửa hút gió thì hình bị mờ, thân máy dễ tích nhiệt. Ngược lại ống kính lại tinh nhạy, lau sai cách sẽ xước. Hướng dẫn của nhà sản xuất cũng chỉ rõ từng model những gì dùng và tránh. Trước khi lau theo cảm tính, hãy xác nhận quy trình trong sách hướng dẫn. Xác nhận nơi đặt và kết nối được tổng hợp trong bài Xác nhận trước khi lắp đặt máy chiếu.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Vệ sinh máy chiếu tắt nguồn để nguội, rồi làm theo thứ tự ống kính, bộ lọc, vỏ ngoài">
 <defs><marker id="arrProjectorCleaning" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -75,4 +73,4 @@ Vỏ ngoài lau nhẹ bằng khăn mềm. Khi bẩn nặng, thấm vào khăn ch
 - BenQ, "Xin cho biết cách vệ sinh ống kính máy chiếu": [trang](https://www.benq.jp/faq/detail.php?id=535) (đã kiểm tra: 2026-12-15)
 - Epson, "[Máy chiếu] Nên vệ sinh bộ lọc gió như thế nào": [trang](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (đã kiểm tra: 2026-12-15)
 - Sony, "Bảo dưỡng ống kính, vỏ ngoài (VPL-PHZ60/PHZ50)": [trang](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (đã kiểm tra: 2026-12-15)
-- Sony, "Về bảo dưỡng bề mặt máy, bề mặt ống kính máy chiếu (HDR-PJ800)": [trang](
+- Sony, "Về bảo dưỡng bề mặt máy, bề mặt ống kính máy chiếu (HDR-PJ800)": [trang](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (đã kiểm tra: 2026-12-15)

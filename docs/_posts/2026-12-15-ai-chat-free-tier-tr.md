@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ sohbetinde "ücretsiz kullanılabilir" ifadesi her özelliğin sınırsız kullanılacağı anlamına gelmez. Temel sohbet genişçe kullanılabilirken görsel üretme, ses, dosya ekleme ve araştırma özellikleri gibi kısımlarda kullanım sayısı üst sınırı olabilir. Burada üç ana hizmetin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotanın okunuşu ile limite ulaşıldığında yapılacakları özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ sohbetinde "ücretsiz kullanılabilir" ifadesi her özelliğin sınırsız kullanılacağı anlamına gelmez. Temel sohbet genişçe kullanılabilirken görsel üretme, ses, dosya ekleme ve araştırma özellikleri gibi kısımlarda kullanım sayısı üst sınırı olabilir. Burada üç ana hizmetin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotanın okunuşu ile limite ulaşıldığında yapılacakları özetliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ücretsiz kota, yapılabilenler, kullanım sayısı sınırı, verilerin ele alınışı ve ücretliye karar sırasıyla kontrol edilir">

@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 독서 기록은 감상을 길게 쓰려고 할수록 이어지지 않습니다. 다 읽은 뒤에 「무엇이 적혀 있었는지」 떠올리지 못해 같은 책을 다시 처음부터 펴는 것이라면, 필요한 것은 상세한 요약이 아니라 미래의 자신을 위한 짧은 단서입니다. 여기서는 1권당 1장의 메모를 무리 없이 남기고, 나중에 쓸 수 있는 형태로 만드는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="독서 기록은, 목적을 정하기, 읽으면서 표시하기, 다 읽은 뒤 3줄 쓰기, 주에 한 번 되돌아보기 순으로 진행한다">
 <defs><marker id="arr-reading-record" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

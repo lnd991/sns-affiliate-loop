@@ -72,4 +72,4 @@ Para sa pag-aalaga sa paligid ng PC, ang PC maintenance para sa work-from-home, 
 
 - Microsoft Support "Caring for your Surface battery": [Pahina](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Product safety guidelines": [Pahina](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Caring for your battery in Windows": [Pahina](https://support.microsoft.
+- Microsoft Support "Caring for your battery in Windows": [Pahina](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (Sinuri noong: 2026-12-15)

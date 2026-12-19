@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Bản dịch của dịch AI dù trông tự nhiên vẫn có thể nghĩa bị đảo ngược hay thiếu một con số. Ngược lại, dù cách diễn đạt hơi bình dân nhưng người đọc hiểu và hành động đúng là đủ. Vì vậy thay vì hỏi "có vẻ tốt không", hãy quyết định trước tiêu chuẩn đạt theo từng mục đích, phân loại và đếm lỗi, tạo hình thức có thể so sánh bằng cùng thủ tục mỗi lần.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Xác nhận dịch AI tiến hành theo thứ tự: quyết định tiêu chuẩn đạt, phân loại lỗi, kiểm tra mẫu, ghi chép và so sánh">
 <defs><marker id="arr-ai-translation-verify-output" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

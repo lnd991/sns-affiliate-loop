@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Dizüstü bilgisayarın tabanı kalkıyor, dokunmatik yüzeyin çevresi kabarıyor gibi pilin şişmesinden şüphelendiğinizde, kullanmayı sürdürmekten önce kullanmayı bırakmak güvenlidir. Sıkı bastırmak ya da zorla sökmek tehlikeli olduğundan üreticinin resmi bilgisine uygun karşılık verin. Bu yazıda ilk alınacak hareketleri sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Dizüstü bilgisayarın tabanı kalkıyor, dokunmatik yüzeyin çevresi kabarıyor gibi pilin şişmesinden şüphelendiğinizde, kullanmayı sürdürmekten önce kullanmayı bırakmak güvenlidir. Sıkı bastırmak ya da zorla sökmek tehlikeli olduğundan üreticinin resmi bilgisine uygun karşılık verin. Bu yazıda ilk alınacak hareketleri sırayla düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Pil şiştiğinde kullanmayı bırakma, basmama, çıkarmama, üreticiyle iletişim, yöne uyulması sırayla karşılık verilir">
@@ -72,4 +72,4 @@ PC çevresinin bakımı evden çalışma PC bakımı yazısına, ikinci el PC'ni
 
 - Microsoft Destek «Caring for your Surface battery»: [sayfa](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Product safety guidelines»: [sayfa](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Caring for your battery in Windows»: [sayfa](https://support.microsoft.co
+- Microsoft Destek «Caring for your battery in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (kontrol edildi: 2026-12-15)

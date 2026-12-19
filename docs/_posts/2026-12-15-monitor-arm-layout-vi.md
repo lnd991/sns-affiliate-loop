@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Đã gắn tay nâng màn hình nhưng màn hình quá cao, quá gần, hay khi động cánh tay thì dây bị kéo. Trong trường hợp đó, trước khi mua tay nâng mới, hãy xem lại vị trí đặt theo thứ tự. Chuẩn không phải vùng di chuyển của tay nâng, mà là vị trí ngồi của mình và cách nhìn màn hình.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 160" width="100%" role="img" aria-label="Vị trí tay nâng màn hình xác nhận theo thứ tự: vị trí ngồi, chiều cao, khoảng cách, vùng di chuyển, cố định">
 <defs><marker id="arr-monitor-arm-layout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

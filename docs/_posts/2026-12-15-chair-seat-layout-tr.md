@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Sandalyede otururken "kendiliğinden yoruluyorum", "belim yuvarlağıyor", "bacaklarım uyuşuyor" hissediliyorsa neden destekliğe değil oturağın konumunda olabilir. Oturak gövdenin temeli olduğundan birkaç santimlik kayma bütün duruşu etkiler. Burada yükseklik, derinlik, eğim ve masayla ilişki sırasıyla eldeki sandalyede gözden geçirilebilecek noktaları düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Sandalyede otururken "kendiliğinden yoruluyorum", "belim yuvarlağıyor", "bacaklarım uyuşuyor" hissediliyorsa neden destekliğe değil oturağın konumunda olabilir. Oturak gövdenin temeli olduğundan birkaç santimlik kayma bütün duruşu etkiler. Burada yükseklik, derinlik, eğim ve masayla ilişki sırasıyla eldeki sandalyede gözden geçirilebilecek noktaları düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Oturak yükseklik, derinlik, eğim ve ön kenar, masa ve ayak desteği sırasıyla kontrol edilir">

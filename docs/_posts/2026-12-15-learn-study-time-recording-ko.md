@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 학습 시간의 기록은 정확함보다 「이어질 수 있는 것」이 먼저입니다. 잘게 나눈 태그나 과목 분류를 늘리면 기록 자체가 부담이 되어 이어지지 않습니다. 시작과 종료만 남기고 주에 한 번만 다시 보는 최소 방법을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="학습 기록은 시작을 기록, 종료를 기록, 과목을 붙이기, 주 단위로 다시 보기 순으로 진행한다">
 <defs><marker id="arr53033" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

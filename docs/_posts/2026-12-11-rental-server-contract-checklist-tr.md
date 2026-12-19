@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
 affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yan iş web sitesi açarken, alan adı alımıyla birlikte sitenin barındırılacağı kiralık sunucunun sözleşme koşullarını da kontrol edin. Sitenin kendisine dair kontrol noktaları için «Yan iş web sitesi açmadan önce kontrol edilecekler», alan adı alma adımları için «Yan iş web sitesi için alan adı alma» yazılarına bakın.
 
 ## Kaydolmadan önce: kontrol edilecekler

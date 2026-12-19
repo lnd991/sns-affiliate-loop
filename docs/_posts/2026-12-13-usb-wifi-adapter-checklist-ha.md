@@ -59,4 +59,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Ma'aikatar Cikin Gida da Sadarwa ta Japan "Amfani da WLAN (Wi-Fi) lafiya (dangane da tsaron yanar gizo)": [Shafi](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (ranar tabbatarwa: 2026-12-13)
-- Ma'aikatar Cikin Gida da Sadarwa ta Japan 
+- Ma'aikatar Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-13)

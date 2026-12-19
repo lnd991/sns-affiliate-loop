@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
 affiliate_advertiser: "EMEAO!"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yan işinizi veya işletmenizi ilerletmek için uygulama geliştirmeyi dışarıya yaptırabilirsiniz. Sipariş vermeden önce gerekli özellikleri, kullanım ortamını ve bakım kapsamını önceden düzenlemek önemlidir. Genel dış kaynak kullanımının işleyişi için dışarıya iş verme kontrol listesine, sunucu sözleşmeleri için yan iş web sitesi kiralık sunucu sözleşmesi öncesi kontrol listesine de bakabilirsiniz.
 
 ## Sipariş vermeden önceki kontrol maddeleri

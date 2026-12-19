@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-ሄድሴቱ ሲገናኝ ሲወጣ፣ በአንድ ጎን ከድምፅ ሲወጣ፣ በስብሰባ ጊዜ ማይክሮፎኑ ሲታወቅ ሲወጣ። በዚህ ጊዜ መጀመሪያ የሚሞክሩት መውደቅ ነው። ነገር ግን መውደቅ ሲያደርጉ፣ የማገናኘት መመዝገብና ድምፁን የሚዛመድ ማዋቀሪያ ይጠፋል፣ እንደገና የመሥራት ጥረት ይኖራል። መንስኤው የብርሃን መጥፋት ወይም የፒሲው ማዋቀሪያ ከሆነ፣ መውደቅ ብትያድርጉም ምልክቱ አይቀየርም። በኦፊሴል መረጃ መሠረት፣ የመውደቅ ቅደም ተከተልን እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ሄድሴቱ ሲገናኝ ሲወጣ፣ በአንድ ጎን ከድምፅ ሲወጣ፣ በስብሰባ ጊዜ ማይክሮፎኑ ሲታወቅ ሲወጣ። በዚህ ጊዜ መጀመሪያ የሚሞክሩት መውደቅ ነው። ነገር ግን መውደቅ ሲያደርጉ፣ የማገናኘት መመዝገብና ድምፁን የሚዛመድ ማዋቀሪያ ይጠፋል፣ እንደገና የመሥራት ጥረት ይኖራል። መንስኤው የብርሃን መጥፋት ወይም የፒሲው ማዋቀሪያ ከሆነ፣ መውደቅ ብትያድርጉም ምልክቱ አይቀየርም። በኦፊሴል መረጃ መሠረት፣ የመውደቅ ቅደም ተከተልን እናደራጃለን። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="የሄድሴት መውደቅ የምልክት ማስታወሻ፣ በሌላ መሣሪያ ላይ ማረጋገጥ፣ የፒሲና የመተግበሪያ ማዋቀሪያ ማረጋገጥ ከዚያ በኋላ ይደረጋል">
@@ -77,4 +77,4 @@ Apple የኤርፖድ (AirPods) መመሪያ ውስጥም፣ ማገናኘት ሲ
 - Apple «የኤርፖድ (AirPods) ወይም የኤርፖድ ፕሮ (AirPods Pro) ማገናኘት ሲወጣ»: [ገጽ](https://support.apple.com/ja-jp/118576) (የተረጋገጠበት ቀን: 2026-12-15)
 - Apple «የኤርፖድ (AirPods) ወይም የኤርፖድ ፕሮ (AirPods Pro) የማደስ መንገድ»: [ገጽ](https://support.apple.com/ja-jp/118531) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft ድጋፍ «Fix Bluetooth problems in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
-- Microsoft ድጋፍ «Pair a Bluetooth device in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/pair-a-blueto
+- Microsoft ድጋፍ «Pair a Bluetooth device in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (የተረጋገጠበት ቀን: 2026-12-15)

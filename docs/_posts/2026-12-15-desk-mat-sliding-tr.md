@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Masa matının kaymasının nedeni yalnızca matın kendisi değildir; çoğu kez üst tablanın yüzeyi, arka yüzün durumu ve matın üstüne konan eşyanın hareket biçimi üst üste biner. Kaymazlık eklemadan önce nerede kaydığını doğrulayın. Üst tabla, arka yüz, konan eşya, ölçü sırayla gözden geçirin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masa matının kaymasının nedeni yalnızca matın kendisi değildir; çoğu kez üst tablanın yüzeyi, arka yüzün durumu ve matın üstüne konan eşyanın hareket biçimi üst üste biner. Kaymazlık eklemadan önce nerede kaydığını doğrulayın. Üst tabla, arka yüz, konan eşya, ölçü sırayla gözden geçirin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Masa matı kaydığında üst tabla, arka yüz, konan eşya, ölçü sırayla kontrol edilir">

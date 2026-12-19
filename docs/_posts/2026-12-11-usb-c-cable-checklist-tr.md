@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Cihaz bağlama ve şarj işinde USB-C kablosunun uzunluğu ve konektörün yönü kullanım kolaylığını etkiler. Seçmeden önce kullanılacak cihaz ile yerleştirme yeri arasındaki mesafeyi kontrol etmek önemlidir. Bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına, şarj cihazının kontrolü için [USB-C şarj cihazı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-charger-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Cihaz bağlama ve şarj işinde USB-C kablosunun uzunluğu ve konektörün yönü kullanım kolaylığını etkiler. Seçmeden önce kullanılacak cihaz ile yerleştirme yeri arasındaki mesafeyi kontrol etmek önemlidir. Bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına, şarj cihazının kontrolü için [USB-C şarj cihazı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-charger-checklist/) yazısına da bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Aldıktan sonra bağlanan cihazın çalıştığını ve kablo uzunluğunun yete
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

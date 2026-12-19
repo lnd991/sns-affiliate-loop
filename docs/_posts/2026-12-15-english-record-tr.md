@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-İngilizcenin öğrenme kaydında yazmak kendi başına amaca dönüşerse uzun sürmez. Önemli olan sonradan geri baktığınızda «sırada ne yapacağım» kararını verebileceğiniz kayıttır. Yazılacak maddeyi daraltıp beceriye ayırırsanız ve haftada yalnızca bir kez gözden geçirme biçimine alırsanız yükü artırmadan sürdürebilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İngilizcenin öğrenme kaydında yazmak kendi başına amaca dönüşerse uzun sürmez. Önemli olan sonradan geri baktığınızda «sırada ne yapacağım» kararını verebileceğiniz kayıttır. Yazılacak maddeyi daraltıp beceriye ayırırsanız ve haftada yalnızca bir kez gözden geçirme biçimine alırsanız yükü artırmadan sürdürebilirsiniz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="İngilizce öğrenmenin kaydı 1 satırla bırakmak, beceriye ayırmak, materyal ve alanı yazmak, haftada bir görmek, hedefi güncellemek sırayla döndürülür">

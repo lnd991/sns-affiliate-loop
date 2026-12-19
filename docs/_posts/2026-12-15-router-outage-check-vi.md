@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Khi Internet bỗng không kết nối được, bạn muốn nghi ngờ router đầu tiên. Tuy nhiên, nếu là lỗi của nhà cung cấp đường truyền thì khởi động lại hay thay router cũng vô ích. Ngược lại, nếu nguyên nhân là router thì chờ thông tin lỗi cũng không hồi phục được. Trước tiên, hãy chia ra xác nhận "lỗi ở đường truyền hay ở thiết bị".
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi kiểm tra lỗi router, tiến hành theo thứ tự: ghi lại hiện tượng, đèn báo và màn hình quản trị, thông tin lỗi phía đường truyền, so sánh khi kết nối trực tiếp, khởi động lại và tư vấn">
 <defs><marker id="arr-router-outage-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -83,4 +81,4 @@ Nếu không có lỗi phía đường truyền, kết nối trực tiếp cũng
 
 - NTT Đông Nhật Bản, "Về sự cố, lỗi, thiên tai": [trang](https://www.ntt-east.co.jp/info/trouble.html) (đã kiểm tra: 2026-12-15)
 - TP-Link, "Về tốc độ của router": [trang](https://www.tp-link.com/jp/support/faq/690/) (đã kiểm tra: 2026-12-15)
-- RFC 2131, "Dynamic Host
+- RFC 2131, "Dynamic Host Configuration Protocol": [trang](https://www.rfc-editor.org/rfc/rfc2131) (đã kiểm tra: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Harici HDD, yedekleme ve videoların saklanma yeri olarak uzun süre kullanılan bir cihazdır. Yalnızca yüzeydeki tozu almak isteseniz bile, gücü açıkken silmek ya da alkolle kuvvetli ovalamak, yıpranmayı hızlandırabilir. Burada, üreticinin kullanım kılavuzuna uygun biçimde yalnızca dış tarafı güvenle bakım etmenin sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Harici HDD, yedekleme ve videoların saklanma yeri olarak uzun süre kullanılan bir cihazdır. Yalnızca yüzeydeki tozu almak isteseniz bile, gücü açıkken silmek ya da alkolle kuvvetli ovalamak, yıpranmayı hızlandırabilir. Burada, üreticinin kullanım kılavuzuna uygun biçimde yalnızca dış tarafı güvenle bakım etmenin sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Harici HDD'nin bakımı gücü kapatma, konektörü çıkarma, kuru silme, kurutup geri bağlama sırasıyla yapılır">
@@ -77,4 +77,4 @@ Birlikte okunabilecekler: Fare temizliğinde bozmadan yapmanın yolu — silmede
 ## Kaynaklar
 
 - I-O Data Device (IODATA) «HDD-UT serisi kullanım kılavuzu»: [sayfa](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (kontrol edildi: 2026-12-15)
-- Buffalo «Arıza riskini azaltıp veriyi koruyan, harici sabit diskin doğru kullanımı
+- Buffalo «Arıza riskini azaltıp veriyi koruyan, harici sabit diskin doğru kullanımı»: [sayfa](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (kontrol edildi: 2026-12-15)

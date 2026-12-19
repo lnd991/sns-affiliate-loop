@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong công việc tại nhà của làm việc tại nhà và nghề phụ, bằng việc áp dụng công cụ dành cho làm việc từ xa, có thể nâng cao năng suất và hiệu quả. Đề xuất cách áp dụng công cụ dành cho làm việc từ xa.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của công cụ dành cho làm việc từ xa
 
 - **Lựa chọn dựa trên mục đích**: Chọn công cụ phù hợp theo tác vụ hoặc mục đích. Không cần dùng công cụ mới nhất cho mọi tác vụ.

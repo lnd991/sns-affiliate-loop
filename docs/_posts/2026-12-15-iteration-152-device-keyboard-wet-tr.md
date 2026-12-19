@@ -13,8 +13,6 @@ affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Masada içecek dökülüp klavyeye geldiğinde önce bezle silmek gelir içimizden. Oysa ilk yapılması gereken, silmekten çok elektriği kesmektir. Apple, sıvı algılandığında sistemin hemen kapatılması ve tüm güç kaynaklarından ayrılması gerektiğini bildirir. Burada döküldüğü andan tekrar kullanıma kadar olan adımları düzenliyoruz.
 
 <figure class="article-figure">

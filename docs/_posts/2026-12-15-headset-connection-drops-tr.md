@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Toplantının ortasında ses kesiliyor. Yalnızca mikrofon kopuyor. Uykudan her dönüşte kopmuş bulunuyor. Aynı «bağlantının kopması» bile kablolu mu Bluetooth mu, ses mi mikrofon mu olduğuna göre bakılan yer değişir. Değiştirmeden önce kopma biçimi ile bağlantı yöntemini ipucu alarak nedeni daraltma adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Toplantının ortasında ses kesiliyor. Yalnızca mikrofon kopuyor. Uykudan her dönüşte kopmuş bulunuyor. Aynı «bağlantının kopması» bile kablolu mu Bluetooth mu, ses mi mikrofon mu olduğuna göre bakılan yer değişir. Değiştirmeden önce kopma biçimi ile bağlantı yöntemini ipucu alarak nedeni daraltma adımlarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kopma biçimi kaydedilir, bağlantı yöntemi kontrol edilir, düşük güç modu ve sürücü, girişim ve mesafe, başka cihazda kontrol sırayla ayırt edilir">
@@ -89,4 +89,4 @@ Birlikte okunabilecekler: Mikrofonun bağlantısı koptuğunda ayırt etme sıra
 
 - Microsoft Destek «Bluetooth keeps disconnecting in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix Bluetooth problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.micros
+- Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (kontrol edildi: 2026-12-15)

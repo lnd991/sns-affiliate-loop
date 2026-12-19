@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-075-home-office-security/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-075.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 재택에서 일하는 경우 PC와 스마트폰, 가정 내의 Wi-Fi로 업무용의 정보 처리를 합니다. 사무실과 달리 단말의 관리와 통신의 보호를 자신이 해야 하므로 정보 보안 대책을 확인하는 것이 중요합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 일반 이용자를 위한 최소한의 대책
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evde veya işte ağ düzeninizi gözden geçirirken mesh Wi-Fi kurulumunu düşünebilirsiniz. Seçmeden önce kurulum yerini ve bağlayacağınız cihazları kontrol etmek önemlidir. Çevre birimlerinin nasıl bağlanacağı için anahtar hub satın alma öncesi kontrol listesine, ev veya ofis dışındaki bağlantı için de taşınabilir Wi-Fi yönlendirici satın alma öncesi kontrol listesine bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli

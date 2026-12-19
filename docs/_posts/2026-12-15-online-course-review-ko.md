@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 온라인 강좌는 영상을 다 본 시점에서는 아직 손에 아무것도 남지 않습니다. 되돌아보기는 긴 복습이 아니라, 본 직후에 떠올리고, 연습으로 쓰고, 짧게 기록하고, 나중에 다시 보는, 짧은 절차의 반복이면 충분합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="강좌의 되돌아보기는 떠올리기, 쓰기, 3줄로 기록, 1주일 뒤에 다시 보기의 순으로 돌린다">
 <defs><marker id="arr-online-course-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

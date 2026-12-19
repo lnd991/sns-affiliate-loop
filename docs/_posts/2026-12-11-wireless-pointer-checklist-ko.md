@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 작업 중에 포인터의 연결이 끊기거나 충전이 부족해지면 작업이 멈추기 쉽습니다. 고르기 전에 연결 방법과 충전 확보 방법을 확인해두는 것이 중요합니다. 웹 회의 관련의 확인은 웹 회의의 음성 점검 글도, 카메라 설정은 재택근무의 웹캠 글도 참고하세요.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 ## 도입 전 확인 항목
 
 도입하기 전에 다음 항목을 확인합니다.
@@ -46,4 +44,4 @@ affiliate_advertiser: "Catchy"
 ## 출처
 
 - 일본 소비자청 "경품표시법 등": [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

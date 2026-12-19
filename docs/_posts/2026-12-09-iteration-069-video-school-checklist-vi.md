@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Cách học biên tập video rất đa dạng: tự học, sách, khóa học trực tuyến, học viện, v.v. Khóa học dễ phát sinh tranh chấp về hủy hợp đồng và hoàn tiền sau khi đăng ký, nên hãy định trước các mục cần xác nhận trước khi nhấn nút đăng ký.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## 1. Các hiển thị luật quy định
 
 Trong quảng cáo bán hàng qua thư (bán hàng trực tuyến), việc hiển thị các nội dung như giá cả của dịch vụ, thời điểm và phương thức thanh toán, thời điểm cung cấp dịch vụ, các vấn đề liên quan đến rút lại hoặc chấm dứt đăng ký là nghĩa vụ bắt buộc (Điều 11 Luật Giao dịch thương mại đặc định). Cũng ở màn hình xác nhận cuối của thủ tục đăng ký, phải hiển thị các nội dung trên cùng với phân lượng, và không được hiển thị gây nhầm lẫn (Điều 12-6 của luật này).

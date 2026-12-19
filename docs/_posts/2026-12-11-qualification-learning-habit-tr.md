@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
 affiliate_advertiser: "オンスク.JP"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bir sınava hazırlanmayı hedefliyorsanız, hangi sınavı hedefleyeceğinize ve çalışmaya nasıl zaman ayıracağınıza önceden karar vermek önemlidir. Kayıt olmadan önce öğrenme konusunu, fiyat koşullarını ve iptal prosedürünü kontrol edin. Teknik kurslar için evde teknik ders öğrenimi, çalışma planı düzenlemek için evden çalışma öğrenim planı yazılarına da bakabilirsiniz.
 
 ## Başlamadan önce: kontrol maddeleri

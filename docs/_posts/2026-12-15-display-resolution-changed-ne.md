@@ -72,4 +72,4 @@ Windows Update वा ग्राफिक्स-ड्राइभरको �
 
 - Microsoft समर्थन "Change your screen resolution and layout in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft समर्थन "Troubleshoot external monitor connections in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft समर्थन "Automatically get recommended and updated hardware drivers": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/dr
+- Microsoft समर्थन "Automatically get recommended and updated hardware drivers": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (जाँच मिति: 2026-12-15)

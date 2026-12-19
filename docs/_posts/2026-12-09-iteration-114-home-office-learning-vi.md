@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Tiếp tục học kỹ năng mới qua làm việc tại nhà hoặc nghề phụ là nguồn gốc của sự phát triển. Tuy nhiên, nếu không có thói quen duy trì việc học, phần nhiều kết thúc bằng việc học ngắn hạn. Đề xuất cách thiết kế thói quen học tập liên tục và cách thúc đẩy tự phát triển bản thân hiệu quả.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục tiêu và lộ trình học tập
 
 - **Đặt mục tiêu rõ ràng**: Đặt cụ thể kỹ năng học và mục tiêu đạt được (ví dụ: năng lực dùng cho dự án cụ thể). Không phải ý muốn học mơ hồ, mà hướng về mục đích rõ ràng.

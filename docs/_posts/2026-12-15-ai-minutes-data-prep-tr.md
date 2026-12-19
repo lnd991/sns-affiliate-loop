@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Toplantının sesini ve belgelerini olduğu gibi yapay zekâ tutanağına verirseniz ana fikir bulanıklaşır veya söylenmeyen içerik eklenir. Yapay zekâ tutanağın kalitesi, özetleme isteminden çok girilen veriyle değişir. Burada toplantının öncesi ve sonrasında eşitlenmesi gereken veriler ile vermeden önce gözden geçirme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Toplantının sesini ve belgelerini olduğu gibi yapay zekâ tutanağına verirseniz ana fikir bulanıklaşır veya söylenmeyen içerik eklenir. Yapay zekâ tutanağın kalitesi, özetleme isteminden çok girilen veriyle değişir. Burada toplantının öncesi ve sonrasında eşitlenmesi gereken veriler ile vermeden önce gözden geçirme sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ tutanağına verilecek veriler, amaç ve gündem, ses ve taslak, belge ve katılımcı, saklanacak bilgi ve bölümleme sırasıyla düzenlenir">

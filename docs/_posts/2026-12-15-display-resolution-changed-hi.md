@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-स्क्रीन अचानक छोटी दिखने लगे या अक्षर खुरदरे दिखने लगें, तो मॉनिटर ख़राब हो गया है क्या, यही चिंता होने लगती है। वास्तव में, रिज़ॉल्यूशन की सेटिंग बदल गई है, केवल स्केल बदल गया है, कनेक्शन या इनपुट बदल गया है, जैसे कारण अधिक होते हैं। ठीक करने में आसान क्रम से जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+स्क्रीन अचानक छोटी दिखने लगे या अक्षर खुरदरे दिखने लगें, तो मॉनिटर ख़राब हो गया है क्या, यही चिंता होने लगती है। वास्तव में, रिज़ॉल्यूशन की सेटिंग बदल गई है, केवल स्केल बदल गया है, कनेक्शन या इनपुट बदल गया है, जैसे कारण अधिक होते हैं। ठीक करने में आसान क्रम से जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="स्क्रीन का रिज़ॉल्यूशन बदल गया हो तो रिज़ॉल्यूशन की सेटिंग, स्केल, कनेक्शन और इनपुट, ड्राइवर के क्रम में जाँचें">
@@ -72,4 +72,4 @@ Windows Update या ग्राफ़िक्स ड्राइवर क�
 
 - Microsoft समर्थन "Change your screen resolution and layout in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Troubleshoot external monitor connections in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Automatically get recommended and updated hardware drivers": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/dr
+- Microsoft समर्थन "Automatically get recommended and updated hardware drivers": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (जाँच तिथि: 2026-12-15)

@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-073-home-wifi-security/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-073.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 자택에서 Wi-Fi를 이용해 업무를 하는 경우 접속 단말의 관리와 암호화 설정을 확인합니다. 무선 LAN은 케이블 대신 쓰는 성질상 통신 내용이 가로채어질 위험이 있습니다. 기업의 사무실과 달리 설비 관리의 담당자가 점검해 주지 않으므로 이용자 자신이 설정을 확인하는 실무가 됩니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 자택 Wi-Fi 이용자를 위한 대책
 

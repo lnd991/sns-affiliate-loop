@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 이사에서 처음으로 헤매는 것이, 광회선을 「그대로 이전할지」, 「새로 계약하고 옛 회선을 해지할지」입니다. 회선은 생활과 일 양쪽에 직결되므로, 절차의 순서를 잘못하면, 이사 직후에 네트를 쓸 수 없는 기간이 생깁니다. 여기서는, 제공 지역의 확인부터 개통 공사, 개통 후의 확인까지를 순서대로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="광회선의 이사는 지역 확인, 절차의 선택, 공사일의 조정, 개통 공사, 연결 확인의 순서로 진행한다">
 <defs><marker id="arr-fiber-line-moving" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -82,4 +80,4 @@ NTT 동일본의 흐름은, 서류의 송부, 개통 공사, 기기 설정의 3�
 ## 출처
 
 - NTT 동일본 「프레츠 광 이사 절차」: [페이지](https://flets.com/support/flets-hikari/iten/) (확인일: 2026-12-15)
-- NTT 서일본 �
+- NTT 서일본 「프레츠 광 이사의 절차」: [페이지](https://flets-w.com/user/move/) (확인일: 2026-12-15)

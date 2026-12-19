@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
 affiliate_advertiser: "EMEAO!"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belge veri girişi işi arttığında, bu işi bir dış sağlayıcıya vermeyi düşünebilirsiniz. Sipariş vermeden önce iş kapsamını, giriş biçimini ve doğrulama yöntemini belirlemek önemlidir. Genel olarak dış kaynak kullanımına nasıl ilerleneceği için işi dışarıya verirken kontrol adımlarına, verileri düzenlemek için ise evden çalışmada veri yönetimine bakabilirsiniz.
+ Belge veri girişi işi arttığında, bu işi bir dış sağlayıcıya vermeyi düşünebilirsiniz. Sipariş vermeden önce iş kapsamını, giriş biçimini ve doğrulama yöntemini belirlemek önemlidir. Genel olarak dış kaynak kullanımına nasıl ilerleneceği için işi dışarıya verirken kontrol adımlarına, verileri düzenlemek için ise evden çalışmada veri yönetimine bakabilirsiniz.
 
 ## Sipariş vermeden önce: kontrol edilecekler
 

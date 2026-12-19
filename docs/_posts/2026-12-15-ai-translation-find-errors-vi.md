@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Dịch AI thường trả lại văn bản tiếng Nhật nghe có vẻ tự nhiên về mặt ngữ pháp. Tuy nhiên, đọc tự nhiên và truyền đúng nghĩa của văn bản gốc là chuyện khác. Lỗi lặng lẽ chen vào dưới dạng nghĩa bị đảo, điều kiện bị thiếu, con số bị thay đổi. Ở đây, thay vì đọc lại bản dịch đồng đều từ đầu đến cuối, chúng tôi sắp xếp thủ tục tìm và phân loại theo thứ tự từ chỗ dễ sinh lỗi.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Lỗi của dịch AI được tìm theo thứ tự: đọc trước chỗ nguy hiểm, đặt cạnh văn bản gốc, chia theo loại, xác nhận bằng cách dịch khác">
 <defs><marker id="arrfinderrors" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

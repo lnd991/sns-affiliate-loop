@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Sözleşmede yenileme zamanı yaklaştıktan sonra koşullara bakılırsa değiştirmek istense bile yetişmeyebilir. Otomatik yenilemenin olup olmadığını, tutarı ve iş kapsamını, iletişim yöntemini önceden kontrol ederseniz yenilemek mi yeniden düzenlemek mi olduğunu sakin biçimde kararlaştırabilirsiniz. Burada yenileme öncesi gözden geçirilecek maddeleri ve karşı tarafa sorarken kaydı bırakma yöntemini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Sözleşmede yenileme zamanı yaklaştıktan sonra koşullara bakılırsa değiştirmek istense bile yetişmeyebilir. Otomatik yenilemenin olup olmadığını, tutarı ve iş kapsamını, iletişim yöntemini önceden kontrol ederseniz yenilemek mi yeniden düzenlemek mi olduğunu sakin biçimde kararlaştırabilirsiniz. Burada yenileme öncesi gözden geçirilecek maddeleri ve karşı tarafa sorarken kaydı bırakma yöntemini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sözleşme yenilemesinden önce sözleşmeyi yeniden okuyun, koşul değişimini kontrol edin, karşı tarafa sorun, yenileme içeriğini saklayın">

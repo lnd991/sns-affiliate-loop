@@ -99,4 +99,4 @@ Microsoft को विश्लेषणमा, रोकिने-त्रु
 
 - Microsoft सहयोग «Troubleshooting Windows unexpected restarts and stop code errors»: [पृष्ठ](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (जाँच मिति: 2026-12-15)
 - Microsoft Learn «Stop code error or bug check troubleshooting - Windows Client»: [पृष्ठ](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (जाँच मिति: 2026-12-15)
-- Microsoft Learn «Bug Check Code Reference - Windows drivers»: [पृष्ठ](https://learn.microsoft.com/e
+- Microsoft Learn «Bug Check Code Reference - Windows drivers»: [पृष्ठ](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (जाँच मिति: 2026-12-15)

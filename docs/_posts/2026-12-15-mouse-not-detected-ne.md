@@ -88,4 +88,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft सहयोग «Mouse and keyboard problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Change mouse settings»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Error codes in Device Manager in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en
+- Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच मिति: 2026-12-15)

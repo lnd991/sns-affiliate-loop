@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Khóa học trực tuyến, dù tiến hăng đến chỗ đăng ký, khi xem trong khe giữa công việc và việc nhà thì dễ không mở nữa. Mẹo tiếp không phải thêm khí thế, mà là thu nhỏ mỗi lần, tiến bằng khung cố định, dựng lại độ lệch bằng bản ghi. Sắp xếp cách lắp ghép để tiếp theo thứ tự.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Cơ chế tiếp tục xoay theo thứ tự: khung cố định, thu nhỏ mỗi lần, bản ghi, chỉnh cuối tuần, xem lại mỗi tháng một lần">
 <defs><marker id="arr-online-course-keep-going" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

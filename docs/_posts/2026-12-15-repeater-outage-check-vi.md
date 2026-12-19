@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Khi bộ khuếch đại được đặt để kéo dài Wi-Fi trong nhà gặp trục trặc, bạn dễ nghi ngờ cả router chính lẫn đường truyền. Tuy nhiên, bộ khuếch đại chỉ là một chặng nằm giữa "router chính và thiết bị". Cách phân loại nhanh nhất là tiến hành theo thứ tự: thiết bị có đang kết nối vào bộ khuếch đại hay không, có nhận được sóng từ router chính hay không, hay lỗi nằm ở phía đường truyền.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi kiểm tra lỗi bộ khuếch đại, tiến hành theo thứ tự: xác nhận điểm kết nối, ghi lại hiện tượng, vị trí đặt, cài đặt và router chính, đường truyền và tư vấn">
 <defs><marker id="arr-repeater-outage-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -81,4 +79,4 @@ Trên màn hình quản trị của bộ khuếch đại, xác nhận trạng th
 - TP-Link, "Về cài đặt ban đầu của thiết bị lặp (trình duyệt web)": [trang](https://www.tp-link.com/jp/support/faq/1577/) (đã kiểm tra: 2026-12-15)
 - TP-Link, "Về thủ tục cài đặt ban đầu của thiết bị lặp LAN không dây": [trang](https://www.tp-link.com/jp/support/faq/1699/) (đã kiểm tra: 2026-12-15)
 - NTT Đông Nhật Bản, "Về sự cố, lỗi, thiên tai": [trang](https://www.ntt-east.co.jp/info/trouble.html) (đã kiểm tra: 2026-12-15)
-- RFC 2131, "Dynamic Host
+- RFC 2131, "Dynamic Host Configuration Protocol": [trang](https://www.rfc-editor.org/rfc/rfc2131) (đã kiểm tra: 2026-12-15)

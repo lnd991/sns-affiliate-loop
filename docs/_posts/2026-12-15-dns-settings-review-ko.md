@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 회선의 갈아타기, 라우터의 교체, 업무용 단말의 추가. 이런 기회의 전후로, DNS의 설정만 오래된 채 남아 있을 수 있습니다. 다시 보기의 목적은 「빨라지는 설정」을 넣는 것이 아니라, 지금 어디에서 무엇이 지정되어 있는지를 파악하고, 설명할 수 없는 덮어쓰기를 줄이는 것입니다. 변경하기 전에, 되돌릴 수 있는 상태를 만들어 두는 것이 전제가 됩니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="DNS 설정 다시 보기는 기록, 현상 확인, 우선 항목, 하나씩 변경, 확인과 기록의 순으로 진행한다">
 <defs><marker id="arr-dns-settings-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -88,4 +86,4 @@ DNS는, 문의를 대행하는 리졸버와, 도메인의 정보를 가진 권�
 - Google for Developers 「Get Started | Public DNS」: [페이지](https://developers.google.com/speed/public-dns/docs/using) (확인일: 2026-12-15)
 - Cloudflare Docs 「Set up | 1.1.1.1」: [페이지](https://developers.cloudflare.com/1.1.1.1/setup/) (확인일: 2026-12-15)
 - Microsoft Learn 「ipconfig」: [페이지](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (확인일: 2026-12-15)
-- RFC 1034 「Domain Names - Conce
+- RFC 1034 「Domain Names - Concepts and Facilities」: [페이지](https://www.rfc-editor.org/rfc/rfc1034.html) (확인일: 2026-12-15)

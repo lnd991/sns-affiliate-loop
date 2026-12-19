@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi dùng điện thoại trong họp trực tuyến hay quay phim, có trường hợp cân nhắc dùng giá đỡ. Trước khi đặt, điều quan trọng là xác nhận loại kiểu đặt và cách đi dây cáp sạc. Về cách chọn camera, hãy tham khảo thêm bài Webcam khi làm việc tại nhà; về kiểm tra âm thanh, hãy tham khảo thêm bài Kiểm tra âm thanh họp trực tuyến.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi dùng
 
 Trước khi dùng, hãy kiểm tra các mục sau.

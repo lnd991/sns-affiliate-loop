@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Dù nói "headset không được nhận ra", chỗ của nguyên nhân đổi theo USB có dây, USB-C, 3.5mm, Bluetooth. Phân loại theo kiểu kết nối trước khi mua thiết bị mới thì thấy được chỗ sửa được. Ở đây sắp xếp thứ tự xác nhận lấy Windows làm trung tâm.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi headset không được nhận ra, xem theo thứ tự: kết nối và cổng, nhận diện thiết bị, ứng dụng và quyền, xác nhận trên PC khác">
 <defs><marker id="arrHeadsetNotDetected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -78,4 +76,4 @@ Cách chọn headset, hãy tham khảo bài [chọn headset cho làm việc tạ
 - Microsoft Support "Fix missing or undetected audio output device in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support "Fix microphone problems": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (đã kiểm tra: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support "Fix USB-C problems in Windows": [trang](https://supp
+- Microsoft Support "Fix USB-C problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (đã kiểm tra: 2026-12-15)

@@ -44,4 +44,4 @@ Makala inayohusiana kama vile, uthibitisho kabla ya matumizi ya VPN kwa kazi mba
 ## Vyanzo
 
 - Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (tarehe ya uangalizi: 2026-12-11)
-- Kamati ya Ulinzi wa Taarifa Binafsi "Sheria ya Ulinzi wa
+- Kamati ya Ulinzi wa Taarifa Binafsi "Sheria ya Ulinzi wa Taarifa Binafsi n.k.": [Ukurasa](https://www.ppc.go.jp/personalinfo/) (tarehe ya uangalizi: 2026-12-11)

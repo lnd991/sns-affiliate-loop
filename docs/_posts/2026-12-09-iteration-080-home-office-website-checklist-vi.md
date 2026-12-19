@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Trường hợp mở trang web cho công việc phụ hoặc kinh doanh cá nhân, nếu sắp xếp trước vì mục đích gì, đến ai, truyền đạt điều gì — không chỉ design — thì có thể giảm việc chậm chân trong sản xuất và vận hành.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục đích và cấu trúc
 
 - Mục đích: phát huy cho thu hút khách, giới thiệu, bán hàng hay liên lạc

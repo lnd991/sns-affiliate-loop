@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Đối với freelancer thu nhập qua làm việc tại nhà hoặc nghề phụ, ghi nhận chi phí và thủ tục xuất hóa đơn là công việc thực tế quan trọng bảo vệ sự nghiệp. Ghi nhận chi phí phù hợp và luồng xuất hóa đơn suôn sẻ ngăn vấn đề về thuế và rối loạn trong vận hành sự nghiệp. Đề xuất công việc thực tế quản lý chi phí và thủ tục xuất hóa đơn khi làm việc tại nhà.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về ghi nhận chi phí
 
 - **Nắm bắt chi phí**: Nắm bắt các khoản chi liên quan đến sự nghiệp như bàn làm việc, ghế, PC, thiết bị ngoại vi, màn hình, đèn, sách, phần mềm dùng khi làm việc tại nhà. Quan điểm xác nhận trước khi mua rằng "có dùng làm chi phí được không" (xem thêm bài [Phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/) và [Sắp xếp thiết bị ngoại vi và cách chọn hub USB](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/)) là quan trọng.

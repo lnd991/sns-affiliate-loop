@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 모니터 화면에 먼지나 지문이 눈에 띄면 티슈로 살짝 닦고 싶어집니다. 하지만 액정 패널의 표면은 섬세해서 천이나 액체를 잘못 쓰면 상처나 변색으로 이어집니다. 여기서는 EIZO와 Dell의 공식 지원 안내를 바탕으로 망가뜨리지 않기 위한 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="모니터 청소는 전원을 끄고, 천에 액체를 묻히고, 한 방향으로 닦고, 말린 뒤 전원을 켜는 순서로 한다">
 <defs><marker id="monitor-cleaning-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -85,4 +83,4 @@ EIZO는 잘 닦이지 않는 얼룩은 소량의 물로 적셔 부드럽게 닦�
 - EIZO 「모니터의 청소는 어떻게 해야 합니까?」: [페이지](https://www.eizo.co.jp/support/db/faq/1780) (확인일: 2026-12-15)
 - EIZO 「제품의 클리닝·소독에 대하여(COVID-19 관련)」: [페이지](https://www.eizo.co.jp/support/db/faq/1856) (확인일: 2026-12-15)
 - Dell 「Damage to Monitor Through Incorrect Cleaning Methods」: [페이지](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (확인일: 2026-12-15)
-- Dell 「Guidance for Keeping Your Dell Technologies Equipment Clean」: [페이지](https://www.dell.com/support/k
+- Dell 「Guidance for Keeping Your Dell Technologies Equipment Clean」: [페이지](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (확인일: 2026-12-15)

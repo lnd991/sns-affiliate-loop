@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 마우스가 반응하지 않을 때, 원인은 마우스 본체라고는 할 수 없습니다. 전원 공급, USB 포트, 허브, 배터리, 페어링, 드라이버의 어딘가에서 멈춰 있는 경우가 많습니다. 여기서는 Microsoft의 지원 정보를 바탕으로, 부담이 적은 순서로 확인하는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="마우스가 인식되지 않을 때는 연결과 전원, 페어링, 드라이버, 다른 PC에서의 확인의 순으로 본다">
 <defs><marker id="arr-mouse-not-detected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -90,4 +88,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft 지원 「Mouse and keyboard problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Change mouse settings」: [페이지](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (확인일: 2026-12-15)
 - Microsoft 지원 「Error codes in Device Manager in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.
+- Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)

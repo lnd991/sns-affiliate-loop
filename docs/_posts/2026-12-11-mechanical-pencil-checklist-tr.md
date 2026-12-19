@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 İnce yazı veya şekiller çizerken versatil kalem düşünebilirsiniz. Seçmeden önce desteklenen uç kalınlığını ve bir basışta ucun ne kadar ilerlediğini kontrol etmek önemlidir. Normal kalemler için [Kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pencil-checklist/) yazısına; yazma yeri hazırlamak için Defter satın almadan önce yazısına bakın.
 
 ## Satın almadan önce: neleri kontrol etmeli

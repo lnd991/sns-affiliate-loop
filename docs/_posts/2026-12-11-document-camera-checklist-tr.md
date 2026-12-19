@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri veya nesneleri ekranda göstermek isterseniz belge kamerası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve nasıl bağlayacağınızı kontrol etmek önemlidir. Bağlanacak cihaz seçimi için evden çalışma web kamerası rehberine, belge okumaya hazırlık için de [Tarayıcı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/) yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Belgeleri veya nesneleri ekranda göstermek isterseniz belge kamerası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve nasıl bağlayacağınızı kontrol etmek önemlidir. Bağlanacak cihaz seçimi için evden çalışma web kamerası rehberine, belge okumaya hazırlık için de [Tarayıcı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/) yazısına göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecekler
 

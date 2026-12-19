@@ -44,4 +44,4 @@ Zikifika, zijaribiwe kwa takriban dakika 30 katika kazi za skrini za jioni, na t
 ## Vyanzo
 
 - Shirika la Uhifadhi wa Wateja la Japani "Sheria ya Maonyesho ya Bidhaa n.k.": [Ukurasa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (tarehe ya uangalizi: 2026-12-12)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/st
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (tarehe ya uangalizi: 2026-12-12)

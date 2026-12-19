@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Dịch AI tiện lợi như công cụ "dịch tạm", nhưng độ chính xác yêu cầu khác nhau lớn theo mục đích. Nếu chỉ đọc bài viết nước ngoài, chút thiếu tự nhiên không thành vấn đề. Ngược lại, với email gửi khách hàng, hợp đồng, văn bản hướng dẫn công bố, một nhầm lẫn là sự cố ngay. Ở đây, chia mục đích dịch thành 3 loại "đọc, truyền đạt, lưu lại", sắp xếp phạm vi giao cho AI và phạm vi người xác nhận.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Dịch phán đoán theo thứ tự: xem mục đích, phân tách thông tin mật, xác nhận bản dịch, giao cho người trước khi công bố">
 <defs><marker id="arrow-ai-translation-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

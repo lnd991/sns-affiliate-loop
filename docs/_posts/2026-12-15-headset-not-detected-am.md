@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-«ሄድሴቱ ሳይታወቅ ሲቀር» ሲባል ቢባልም፣ በገመድ የሚገናኙት USB፣ USB-C፣ 3.5mm፣ ብሉቱዝ መካከል የመንስኤው ቦታ ይለያያል። አዲስ መሣሪያ ከመግዛትዎ በፊት በግንኙነት ዘዴ መሠረት ሲለዩ፣ የሚስተካከሉበት ቦታዎች ይታያሉ። እዚህ ላይ፣ በWindows ዙሪያ የመመልከት ቅደም ተከተልን እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+«ሄድሴቱ ሳይታወቅ ሲቀር» ሲባል ቢባልም፣ በገመድ የሚገናኙት USB፣ USB-C፣ 3.5mm፣ ብሉቱዝ መካከል የመንስኤው ቦታ ይለያያል። አዲስ መሣሪያ ከመግዛትዎ በፊት በግንኙነት ዘዴ መሠረት ሲለዩ፣ የሚስተካከሉበት ቦታዎች ይታያሉ። እዚህ ላይ፣ በWindows ዙሪያ የመመልከት ቅደም ተከተልን እናደራጃለን። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="ሄድሴቱ ሳይታወቅ ሲቀር ግንኙነትና ፖርት፣ የመሣሪያ ተቀባይነት፣ መተግበሪያና ፈቃድ፣ በሌላ ፒሲ ላይ ማረጋገጥ በቅደም ተከተል መመልከት ነው">
@@ -76,4 +76,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft ድጋፍ «Fix missing or undetected audio output device in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft ድጋፍ «Fix microphone problems»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft ድጋፍ «Fix Bluetooth problems in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
-- Microsoft ድጋፍ «Fix USB-C problems in Windows»: [ገጽ](https://support.microsoft.co
+- Microsoft ድጋፍ «Fix USB-C problems in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)

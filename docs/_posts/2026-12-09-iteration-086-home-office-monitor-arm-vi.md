@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Làm việc trong thời gian dài khi làm việc tại nhà dễ gây tải thị giác và lệch tư thế, làm giảm hiệu suất công việc. Bằng việc đưa vào cánh tay màn hình và thiết lập công thái học (ergonomics) quanh bàn, có thể tối ưu chiều cao tầm nhìn và giảm gánh nặng vai, cổ. Ở đây, tổng hợp các điểm thiết lập để nâng cao hiệu suất công việc.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Cách chọn cánh tay màn hình
 

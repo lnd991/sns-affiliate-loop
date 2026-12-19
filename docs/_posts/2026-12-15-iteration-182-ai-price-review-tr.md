@@ -13,9 +13,7 @@ affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Evden çalışma veya yan işteki ev işinde, AI aracı fiyatı değiştiğinde, finansal影響 değerlendirilmesi gereklidir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Evden çalışma veya yan işteki ev işinde, AI aracı fiyatı değiştiğinde, finansal影響 değerlendirilmesi gereklidir. 
 
 ## Fiyat deÄŸiÅŸikliÄŸi bildirimini denetleyin
 

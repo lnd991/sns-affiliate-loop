@@ -64,4 +64,4 @@ Nenosiri pekee kwa kila huduma, uthibitisho wa vipengele vingi unapatokana, mwel
 
 - Shirika binafsi wa Taalamu wa Taarifa "Ukali wa ukurasa wa hatua za uzuiaji wa uingiaji haramu": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/account_security.html) (tarehe ya uangalizi: 2026-12-12)
 - CISA "Tumia Nenosiri Imara": [Ukurasa](https://www.cisa.gov/secure-our-world/use-strong-passwords) (tarehe ya uangalizi: 2026-12-12)
-- CISA "Ulinda Dunia Y
+- CISA "Ulinda Dunia Yetu na MFA": [Ukurasa](https://www.cisa.gov/secure-our-world/turn-mfa) (tarehe ya uangalizi: 2026-12-12)

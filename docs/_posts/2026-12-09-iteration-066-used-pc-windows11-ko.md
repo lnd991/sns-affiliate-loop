@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-066-used-pc-windows11/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-066.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 중고 PC는 같은 모델이라도 OS 상태와 지원 상황에 따라 사용할 수 있는 기간이 달라집니다. 가격만으로 결정하기 전에 OS 기한과 Windows 11 요건을 확인합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 먼저 지원 기한을 본다
 

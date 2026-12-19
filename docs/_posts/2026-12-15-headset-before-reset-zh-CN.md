@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-耳麦连不上、只有一边出声、会议里麦克风不被识别。这种时候最先想试的是初始化。但初始化会消掉配对的记录和按音色调好的设置，重做起来费工夫。如果原因是没电或PC的设置，初始化也不会改变症状。基于官方信息，整理初始化之前确认的顺序。本简体中文版不包含日文版的联盟营销链接。
+耳麦连不上、只有一边出声、会议里麦克风不被识别。这种时候最先想试的是初始化。但初始化会消掉配对的记录和按音色调好的设置，重做起来费工夫。如果原因是没电或PC的设置，初始化也不会改变症状。基于官方信息，整理初始化之前确认的顺序。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="耳麦的初始化在经过症状的备忘、用其他设备确认、PC与应用的设置确认之后进行">
@@ -77,4 +77,4 @@ Apple的AirPods说明里，连不上时先做OS的更新、充电、蓝牙开启
 - Apple“无法连接AirPods或AirPods Pro时”: [页面](https://support.apple.com/ja-jp/118576) (确认日期: 2026-12-15)
 - Apple“重置AirPods或AirPods Pro的方法”: [页面](https://support.apple.com/ja-jp/118531) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Pair a Bluetooth device in Windows”: [页面](https://support.microsoft.com/en-us/wi
+- Microsoft 支持“Pair a Bluetooth device in Windows”: [页面](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (确认日期: 2026-12-15)

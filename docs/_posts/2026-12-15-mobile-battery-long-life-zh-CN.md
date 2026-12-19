@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-移动电源是与手机相同的锂离子蓄电池做成的消耗品。寿命不只取决于时间，还因热・充电・冲击・保管的方式而变。以Apple的电池指引和日本经济产业省・NITE（产品评价技术基盘机构）的安全注意为线索，整理长久使用的重新审视方法。本简体中文版不包含日文版的联盟营销链接。
+移动电源是与手机相同的锂离子蓄电池做成的消耗品。寿命不只取决于时间，还因热・充电・冲击・保管的方式而变。以Apple的电池指引和日本经济产业省・NITE（产品评价技术基盘机构）的安全注意为线索，整理长久使用的重新审视方法。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="让移动电源耐用的确认按热、充电、保管、异常征兆的顺序进行">
@@ -76,4 +76,4 @@ Apple说明，锂离子电池的化学性经年劣化不只与时间有关，还
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
 - Apple"最大限度地延长电池的驱动时间和使用年限": [页面](https://www.apple.com/jp/batteries/maximizing-performance/) (确认日期: 2026-12-15)
 - Apple"iPhone的电池与性能": [页面](https://support.apple.com/ja-jp/101575) (确认日期: 2026-12-15)
-- 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'
+- 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'": [页面](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (确认日期: 2026-12-15)

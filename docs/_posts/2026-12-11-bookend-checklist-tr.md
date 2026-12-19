@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kitaplığınızda veya masanızda kitapları yeniden düzenlediğinizde kitap desteği kullanmayı düşünebilirsiniz. Bir takım seçmeden önce kitapların boyutunu ve nerede duracaklarını kontrol edin.
 
 ## Satın almadan önce: kontrol edilecekler

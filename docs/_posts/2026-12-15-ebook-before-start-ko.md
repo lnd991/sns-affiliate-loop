@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 전자책은, 앱을 넣고 책을 사면 바로 읽을 수 있습니다. 하지만 시작하기 전에 정해 두지 않으면, 다른 기기에서 읽을 수 없다든가, 의도치 않게 요금이 계속된다든가, 메모를 찾을 수 없다든가 하는 곤란한 일이 생깁니다. 여기서는, 읽기 시작하기 전과 신청 전에 확인하고 싶은 항목을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="전자책을 시작하기 전에는, 목적, 기기, 계정, 요금 조건의 순으로 확인한다">
 <defs><marker id="arr-ebook-before-start" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

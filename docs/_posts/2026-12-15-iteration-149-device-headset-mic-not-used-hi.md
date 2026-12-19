@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-हेडसेट पहने हुए है, फिर भी आवाज़ नहीं पहुँचती, तो कारण उपकरण की ख़राबी ही नहीं हो सकता। दूसरा माइक चुना हुआ है, अनुमति अनुमत नहीं है, म्यूट बचा हुआ है, इनमें से कोई होना अधिक है। भार कम होने के क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+हेडसेट पहने हुए है, फिर भी आवाज़ नहीं पहुँचती, तो कारण उपकरण की ख़राबी ही नहीं हो सकता। दूसरा माइक चुना हुआ है, अनुमति अनुमत नहीं है, म्यूट बचा हुआ है, इनमें से कोई होना अधिक है। भार कम होने के क्रम में जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="माइक उपयोग न हो तो इनपुट उपकरण, OS की अनुमति, ऐप की अनुमति, म्यूट और जुड़ाव के क्रम में जाँचें">
@@ -77,4 +77,4 @@ Chrome में 'सेटिंग्स' → 'प्राइवेसी औ
 - Google Meet सहायता "Fix audio issues in Google Meet": [पृष्ठ](https://support.google.com/meet/answer/10620276) (जाँच तिथि: 2026-12-15)
 - Google Chrome सहायता "Use your camera and microphone in Chrome": [पृष्ठ](https://support.google.com/chrome/answer/2693767) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Windows camera, microphone, and privacy": [पृष्ठ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/fix-sound-o
+- Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (जाँच तिथि: 2026-12-15)

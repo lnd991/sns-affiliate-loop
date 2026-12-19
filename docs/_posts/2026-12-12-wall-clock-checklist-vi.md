@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Đồng hồ treo tường chỉ cần ngẩng đầu lên là biết giờ ngay cả khi đang làm việc, nên phù hợp với người muốn dùng mặt bàn rộng rãi. Tuy nhiên, nếu không quyết định trước chiều cao và hướng lắp thì ánh sáng phản chiếu có thể khiến đồng hồ khó đọc. Về công cụ xem giờ ngay tại chỗ, hãy tham khảo thêm bài Kiểm tra trước khi dùng đồng hồ để bàn; về cách sắp xếp thời gian trong ngày, hãy tham khảo thêm bài Quản lý thời gian khi làm việc tại nhà.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Các mục cần kiểm tra trước khi dùng
 
 Trước khi lắp, hãy kiểm tra các mục sau.

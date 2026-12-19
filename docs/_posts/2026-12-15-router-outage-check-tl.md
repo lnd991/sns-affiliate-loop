@@ -81,4 +81,4 @@ Basahin din: pagkumpirma kung sira ang wired LAN — paghihiwalay ng cable, port
 
 - NTT East "Tungkol sa sira, abala, at kalamidad": [Pahina](https://www.ntt-east.co.jp/info/trouble.html) (Sinuri noong: 2026-12-15)
 - TP-Link "Tungkol sa bilis ng router": [Pahina](https://www.tp-link.com/jp/support/faq/690/) (Sinuri noong: 2026-12-15)
-- RFC 2131 "Dynamic Ho
+- RFC 2131 "Dynamic Host Configuration Protocol": [Pahina](https://www.rfc-editor.org/rfc/rfc2131) (Sinuri noong: 2026-12-15)

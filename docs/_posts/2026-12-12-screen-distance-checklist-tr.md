@@ -13,8 +13,6 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Ev masası, ofis gibi birinin düzenini denetlemez. Ekran çok yakın veya çok yüksek olsa bile fark edilmesi zordur; sonradan boyun-omuz tutulması veya göz yorgunluğu olarak ortaya çıkar. Burada mesafe, yükseklik ve açı sırasıyla ölçme ve düzeltme adımlarını derledik. Bu genel bir çalışma ortamı bilgisidir, tanı veya tedavinin yerine geçmez.
 
 ## 1. Mesafeyi «kol uzunluğu»ndan ölçün

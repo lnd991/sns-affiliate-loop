@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Sertifika sınavı çalışması, iş, sağlık durumu ve beklediğinizden yavaş ilerleyen puan üst üste bindiğinde, fark ettiğinizde durmuş oluyor. Durduktan sonra «baştan başlayayım» derseniz, aynı kapsam içinde yine tıkanırsınız. Bu yazıda, tökezlemeden sonra çalışmayı yeniden başlatırken nedeni ayırma, resmi bilgiyi doğrulama, kısa bir adımla dönme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Sertifika sınavı çalışması, iş, sağlık durumu ve beklediğinizden yavaş ilerleyen puan üst üste bindiğinde, fark ettiğinizde durmuş oluyor. Durduktan sonra «baştan başlayayım» derseniz, aynı kapsam içinde yine tıkanırsınız. Bu yazıda, tökezlemeden sonra çalışmayı yeniden başlatırken nedeni ayırma, resmi bilgiyi doğrulama, kısa bir adımla dönme sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yeniden başlama, durma nedeninin düzenlenmesi, resmi bilgi, 10 dakikalık yeniden başlama, sabit blok, kayıt sırasıyla ilerler">

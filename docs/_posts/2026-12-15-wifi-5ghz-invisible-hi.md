@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-2.4GHz का SSID दिखता हो भी, 5GHz का SSID ही सूची में न आ सकता है। डिवाइस की तरफ़ 5GHz समर्थित न हो, राउटर की तरफ़ 5GHz का SSID बंद हो, नाम रखने का तरीक़ा अलग करना कठिन हो, जैसी वजहें सोची जा सकती हैं। डिवाइस और राउटर दोनों से क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+2.4GHz का SSID दिखता हो भी, 5GHz का SSID ही सूची में न आ सकता है। डिवाइस की तरफ़ 5GHz समर्थित न हो, राउटर की तरफ़ 5GHz का SSID बंद हो, नाम रखने का तरीक़ा अलग करना कठिन हो, जैसी वजहें सोची जा सकती हैं। डिवाइस और राउटर दोनों से क्रम में जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="5GHz का SSID न दिखे, तो डिवाइस का समर्थन, SSID की दिखावट, राउटर की वायरलेस सेटिंग, दूरी और फिर चालू करने के क्रम में जाँचें">
@@ -74,4 +74,4 @@ SSID नाम या पासवर्ड बदले हों, तो ज�
 
 - Microsoft सपोर्ट "Fix Wi-Fi connection issues in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच तिथि: 2026-12-15)
 - Apple Support "Recommended settings for Wi-Fi routers and access points": [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच तिथि: 2026-12-15)
-- बफ़ालो "अक्सर पूछे जाने वाले सव
+- बफ़ालो "अक्सर पूछे जाने वाले सवाल": [पृष्ठ](https://www.buffalo.jp/support/faq/) (जाँच तिथि: 2026-12-15)

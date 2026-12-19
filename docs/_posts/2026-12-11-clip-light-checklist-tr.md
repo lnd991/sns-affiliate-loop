@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sadece bir kitabı veya elinizdeki alanı aydınlatmak istediğinizde klipsli lamba yer kaplamaz. Önce takacağınız yerin kalınlığı ile aydınlatacağı alanın uygun olup olmadığını kontrol ederseniz kullanım daha kolay olur. Masanın tamamını aydınlatmak için Masa lambası almadan önce kontrol yazısına, ekran çevresini aydınlatmak için [monitör ışık çubuğu almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/monitor-light-bar-checklist/) yazısına bakabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

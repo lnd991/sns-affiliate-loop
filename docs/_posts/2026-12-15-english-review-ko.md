@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 영어 학습의 되돌아보기는, 노트를 예쁘게 채우는 것이 목적이 아닙니다. 한 것을 기록하고, 못한 이유를 가려내고, 다음 1주일에 시도할 것을 1개 정하기 위한 것입니다. 여기서는, 짧은 시간으로 계속할 수 있는 되돌아보기의 절차를, 기록, 분류, 다음 한 수, 월 1회의 현위치 확인의 순으로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="영어 학습의 되돌아보기는, 1줄의 기록, 이유의 분류, 다음 한 수, 월 1회의 현위치 확인의 순으로 돌린다">
 <defs><marker id="arr-english-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

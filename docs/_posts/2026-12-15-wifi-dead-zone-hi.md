@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-एक राउटर से पूरे घर को सँभालेंगे, तो कमरे के कोने या गलियारे के आगे Wi-Fi कमज़ोर हो सकता है। बदलने से पहले, रखने की जगह और अवरोधों की फिर-देखना से क्रम में जाँचें। वजह अलग-करने का तरीक़ा, बोझ कम क्रम में एक साथ रखा है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+एक राउटर से पूरे घर को सँभालेंगे, तो कमरे के कोने या गलियारे के आगे Wi-Fi कमज़ोर हो सकता है। बदलने से पहले, रखने की जगह और अवरोधों की फिर-देखना से क्रम में जाँचें। वजह अलग-करने का तरीक़ा, बोझ कम क्रम में एक साथ रखा है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Wi-Fi पहुँच न जाने वाली जगह, रखने की जगह, अवरोध, फ़्रीक़्वेंसी बैंड, रिपीट या मेश बनाने के क्रम में जाँचें">
@@ -68,4 +68,4 @@ affiliate_advertiser: "Comu"
 
 - Microsoft सपोर्ट "Fix Wi-Fi connection issues in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच तिथि: 2026-12-15)
 - Apple Support "Recommended settings for Wi-Fi routers and access points": [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच तिथि: 2026-12-15)
-- बफ़ालो "अक्सर पूछे जाने वाले सव
+- बफ़ालो "अक्सर पूछे जाने वाले सवाल": [पृष्ठ](https://www.buffalo.jp/support/faq/) (जाँच तिथि: 2026-12-15)

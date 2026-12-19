@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 전자책은, 읽으면서 하이라이트나 메모를 남길 수 있는 것이 편리합니다. 하지만 그 기록은 스토어나 앱 안에 쌓이기만 하고, 종이책처럼 책장에 남는 것은 아닙니다. 기기를 바꿨을 때나 책을 삭제했을 때 「그 메모는 어디로」가 되지 않도록, 읽는·다 읽는·되돌아보는 3가지 장면으로 나눠 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="전자책의 기록은, 표를 붙이는, 동기화를 확인하는, 내보내는, 적어 두는 순으로 남긴다">
 <defs><marker id="arr-ebook-record" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

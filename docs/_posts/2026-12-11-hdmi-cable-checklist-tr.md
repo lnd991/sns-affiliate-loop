@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Cihazı ekrana bağlarken HDMI kablosunun konnektör türü ve uzunluğu kullanım kolaylığını etkiler. Birini seçmeden önce bağlayacağınız cihaz ile yerleştirileceği yer arasındaki mesafeyi kontrol etmek önemlidir. Diğer kablolar için USB-C kablosu satın almadan önce kontrol listesi, bağlantı düzeniniz için USB-C hub satın almadan önce kontrol listesi yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

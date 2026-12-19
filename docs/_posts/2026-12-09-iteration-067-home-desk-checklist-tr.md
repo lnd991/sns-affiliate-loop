@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 ---
 
-Şirket ofisinden farklı olarak, evinizdeki masa düzeninize kendiniz karar verebilirsiniz. Öte yandan, bunu sizin için denetleyen kimse yoktur. Sağlık, Çalışma ve Refah Bakanlığı'nın «Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi», bilgisayarla çalışma ortamının ve çalışma yöntemlerinin nasıl düzenleneceğini ortaya koyar. Sandalye veya masayı değiştirmeden önce, mevcut düzeninizi altı alanda kontrol edin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Şirket ofisinden farklı olarak, evinizdeki masa düzeninize kendiniz karar verebilirsiniz. Öte yandan, bunu sizin için denetleyen kimse yoktur. Sağlık, Çalışma ve Refah Bakanlığı'nın «Bilgi İşlem Cihazlarıyla Çalışmada Mesleki Sağlık Yönetimi Rehberi», bilgisayarla çalışma ortamının ve çalışma yöntemlerinin nasıl düzenleneceğini ortaya koyar. Sandalye veya masayı değiştirmeden önce, mevcut düzeninizi altı alanda kontrol edin. 
 
 ## 1. Masanın boyutu ve yüksekliği
 

@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi chuột không phản ứng, nguyên nhân không nhất thiết là bản thân chuột. Nhiều khi đang dừng ở đâu đó: cấp nguồn, cổng USB, hub, pin, pairing, driver. Ở đây, dựa trên thông tin hỗ trợ của Microsoft, sắp xếp trình tự xác nhận theo thứ tự ít tải.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi chuột không được nhận diện, xem theo thứ tự: kết nối và nguồn, pairing, driver, xác nhận ở máy khác">
 <defs><marker id="arr-mouse-not-detected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -90,4 +88,4 @@ Các bài đọc kèm: Trình tự xác nhận khi micro không được nhận 
 - Microsoft Support, "Mouse and keyboard problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Change mouse settings": [trang](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Error codes in Device Manager in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support, "Fix Bluetooth problems in Windows": [trang](https://support.micros
+- Microsoft Support, "Fix Bluetooth problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)

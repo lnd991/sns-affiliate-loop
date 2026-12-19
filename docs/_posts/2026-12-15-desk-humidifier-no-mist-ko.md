@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책상 위 가습기에서 안개가 나오지 않을 때, 고장이라고 단정하기 전에 기본 확인부터 시작합니다. 물이 들어 있지 않다든가, 탱크가 어긋나 있다든가, 필터가 더러워져 있다는 단순한 원인으로 멈추어 있는 경우가 적지 않습니다. 전원, 물 관련, 손질, 놓는 장소의 순으로, 설명서의 절차에 따라 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책상 위 가습기에서 안개가 나오지 않을 때는 전원, 물 관련, 손질, 놓는 장소의 순으로 확인한다">
 <defs><marker id="arr54012" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

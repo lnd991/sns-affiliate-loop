@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi màn hình tối và chữ khó đọc mà không trở lại, không nhất thiết là hỏng thân màn hình. Nhiều nguyên nhân như cấu hình độ sáng bị giảm, đầu vào khác được chọn, tiếp xúc của cáp hay nguồn kém. Xác nhận theo thứ tự dễ sửa.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi màn hình vẫn tối không trở lại, xác nhận theo thứ tự: cấu hình độ sáng, menu phía màn hình, chuyển đầu vào và kết nối, nguồn">
 <defs><marker id="arr54002" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -77,4 +75,4 @@ Các bài đọc kèm: Khi độ phân giải màn hình tự thay đổi — x�
 ## Tài liệu tham khảo
 
 - Microsoft Support, "Change display brightness and color in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support, "Troubleshooting blank screens in Windows": [trang](https://support.microsoft.com/en-us/
+- Microsoft Support, "Troubleshooting blank screens in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (đã kiểm tra: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Sözleşmenin dijitalleştirilmesi, elektronik sözleşme, kâğıt sözleşmenin taranması ve gelen verinin saklanması gibi ayrı işlerin birbirine karıştığı bir alandır. Gerekli kontroller farklı olduğundan evden çalışma ve yan işte sözleşme ele alanlar için alındıktan sonraki düzenlemeye kadar sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Sözleşmenin dijitalleştirilmesi, elektronik sözleşme, kâğıt sözleşmenin taranması ve gelen verinin saklanması gibi ayrı işlerin birbirine karıştığı bir alandır. Gerekli kontroller farklı olduğundan evden çalışma ve yan işte sözleşme ele alanlar için alındıktan sonraki düzenlemeye kadar sırayla düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sözleşme alındığında kâğıt mı elektronik mi ayrıştırın, saklama koşullarını kontrol edip sonra düzenleme ve yedekleme yapın">

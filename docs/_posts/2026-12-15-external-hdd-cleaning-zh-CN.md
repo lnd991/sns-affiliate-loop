@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-外置HDD是作为备份或视频的保存地长期使用的设备。只是想擦掉表面的灰尘，如果通着电擦、或用酒精用力搓，反而会加快损耗。这里按厂家的使用说明书，整理只对外侧安全保养的顺序。本简体中文版不包含日文版的联盟营销链接。
+外置HDD是作为备份或视频的保存地长期使用的设备。只是想擦掉表面的灰尘，如果通着电擦、或用酒精用力搓，反而会加快损耗。这里按厂家的使用说明书，整理只对外侧安全保养的顺序。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="外置HDD的保养按关电源、拔下端子、干擦、晾干再接回的顺序进行">
@@ -77,4 +77,4 @@ Buffalo建议避开阳光直射的地方和热容易积聚的地方。也避开�
 ## 参考资料
 
 - I-O DATA（日本I-O数据设备）“HDD-UT系列 使用说明书”: [页面](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (确认日期: 2026-12-15)
-- Buffalo“降低故障风险、守护数据的正确外置硬盘使用方法
+- Buffalo“降低故障风险、守护数据的正确外置硬盘使用方法”: [页面](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (确认日期: 2026-12-15)

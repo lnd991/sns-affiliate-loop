@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong công việc tại nhà của làm việc tại nhà và nghề phụ, dữ liệu công việc dễ tăng lên. Bằng quản lý dữ liệu có hệ thống, có thể giữ hiệu quả và chất lượng công việc.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của quản lý dữ liệu
 
 - **Phân loại dữ liệu**: Phân loại chủng loại và mục đích sử dụng dữ liệu như dữ liệu công việc, dữ liệu học tập, dữ liệu sáng tác v.v.

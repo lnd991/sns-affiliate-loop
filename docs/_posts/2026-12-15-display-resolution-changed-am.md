@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-ስክሪኑ ድንገት ትንሽ ሆኖ ሲታይ ወይም ፊደላቱ ሲገረሙ ሲታዩ፣ ሞኒተሩ የተበላሸ መሆኑን ያስባሉ። በእውነቱ ግን፣ የሬዞሉሽኑ ማዋቀሪያ የተቀየረበት፣ ማሳያ ማሳደጉ ብቻ የተቀየረበት፣ ግንኙነቱ ወይም ግቤቱ የተቀየወበት የመሳሰሉ ምክንያቶች አብዛኞቹ ናቸው። በቀላሉ ከሚስተካከሉት ቅደም ተከተል እንመረምራለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ስክሪኑ ድንገት ትንሽ ሆኖ ሲታይ ወይም ፊደላቱ ሲገረሙ ሲታዩ፣ ሞኒተሩ የተበላሸ መሆኑን ያስባሉ። በእውነቱ ግን፣ የሬዞሉሽኑ ማዋቀሪያ የተቀየረበት፣ ማሳያ ማሳደጉ ብቻ የተቀየረበት፣ ግንኙነቱ ወይም ግቤቱ የተቀየወበት የመሳሰሉ ምክንያቶች አብዛኞቹ ናቸው። በቀላሉ ከሚስተካከሉት ቅደም ተከተል እንመረምራለን። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="የስክሪኑ ሬዞሉሽን ሲቀየር ሬዞሉሽኑን፣ ማሳያ ማሳደጉን፣ ግንኙነትና ግቤትን፣ ድራይቨሩን በቅደም ተከተል ማረጋገጥ">
@@ -72,4 +72,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft ድጋፍ «Change your screen resolution and layout in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft ድጋፍ «Troubleshoot external monitor connections in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
-- Microsoft ድጋፍ «Automatically get recommended and updated hardware drivers»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/drivers/
+- Microsoft ድጋፍ «Automatically get recommended and updated hardware drivers»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (የተረጋገጠበት ቀን: 2026-12-15)

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yazın hem sıcaklık yüzünden konsantre olmak zorlaşır hem de PC daha kolay ısınır. İnsanın sıcaktan korunma önlemleriyle PC'nin ısınma önlemlerinin kontrol edilecek yerleri farklı olduğu için oda sıcaklığını ölçmek, klima ve güneş ışığını düzenlemek, PC'nin havalandırmasını sağlamak ve yükü azaltmak sırasıyla ele alıyoruz.
 
 <figure class="article-figure">

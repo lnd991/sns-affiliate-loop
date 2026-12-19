@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 웹 회의 내용을 기록할 때는 메모 요령과 기록을 다루는 방식을 미리 정해두면 나중에 내용을 확인하기 쉬워집니다. 음성 확인 절차는 웹 회의의 음성 점검 글도 참고하세요.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 ## 이용 전 확인 항목
 
 사용하기 전에 다음 항목을 확인합니다.
@@ -44,4 +42,4 @@ affiliate_advertiser: "Catchy"
 ## 출처
 
 - 일본 개인정보보호위원회: [페이지](https://www.ppc.go.jp/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

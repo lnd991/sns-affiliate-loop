@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Dizüstü bilgisayarın girişleri azsa USB-C hub ile bağlanacak yerleri artırmayı düşünürsünüz. Kullanmaya başlamadan önce bağlanacak cihazları, gereken konektörleri ve güç kaynağının alınma biçimini kontrol etmek önemlidir. Konulma biçiminin gözden geçirilmesi için dizüstü bilgisayar standı hazırlama öncesi kontrol listesine, çevre birimlerinin bütün kontrolü için evden çalışmada çevre birimleri yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Dizüstü bilgisayarın girişleri azsa USB-C hub ile bağlanacak yerleri artırmayı düşünürsünüz. Kullanmaya başlamadan önce bağlanacak cihazları, gereken konektörleri ve güç kaynağının alınma biçimini kontrol etmek önemlidir. Konulma biçiminin gözden geçirilmesi için dizüstü bilgisayar standı hazırlama öncesi kontrol listesine, çevre birimlerinin bütün kontrolü için evden çalışmada çevre birimleri yazısına da bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Aldıktan sonra bağlanan cihazların tümünün çalıştığını kontrol edin
 ## Kaynaklar
 
 - Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
-- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: 
+- Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

@@ -89,4 +89,4 @@ Basahin din: paghihiwalay ng dahilan kapag napuputol ang koneksyon ng mikropono;
 
 - Microsoft Support "Bluetooth keeps disconnecting in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.micr
+- Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (Sinuri noong: 2026-12-15)

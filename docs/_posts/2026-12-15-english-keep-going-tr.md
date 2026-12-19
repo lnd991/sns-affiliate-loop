@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-İngilizce öğrenmenin sürmemesi her zaman iradenin zayıflığından değildir. Bir seferlik miktarın çok büyük olması, her seferinde ne yapılacağını karar vermeniz, yapılanların kaydedilmemesi gibi düzenin tarafında neden çoğunluktadır. Burada kısa süreyi alışkanlığa çevirip kayıtla ayarlayarak sürdürmenin inceliğini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İngilizce öğrenmenin sürmemesi her zaman iradenin zayıflığından değildir. Bir seferlik miktarın çok büyük olması, her seferinde ne yapılacağını karar vermeniz, yapılanların kaydedilmemesi gibi düzenin tarafında neden çoğunluktadır. Burada kısa süreyi alışkanlığa çevirip kayıtla ayarlayarak sürdürmenin inceliğini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="İngilizce öğrenmeyi sürdüren düzen küçük başlamak, sabit kutu, 4 beceriyi döndürmek, kayıt, haftada bir ayarlama sırayla döndürülür">

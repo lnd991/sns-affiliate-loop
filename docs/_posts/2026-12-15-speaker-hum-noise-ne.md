@@ -78,4 +78,4 @@ Windows को «सेटिङ» → «सिस्टम» → «साउन
 
 - Microsoft समर्थन «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft समर्थन «Automatically get recommended and updated hardware drivers»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (जाँच मिति: 2026-12-15)
-- Microsoft समर्थन «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en
+- Microsoft समर्थन «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच मिति: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirisi çoğu kez grameri doğal bir metin döndürür. Ancak doğal okunmak ile özgün metnin anlamını doğru aktarmak ayrı şeylerdir. Hata, anlamın ters dönmesi, koşulun eksilmesi, rakamın değişmesi gibi biçimlerde sessizce karışır. Burada çeviriyi baştan sona eşit hızıyla okumak yerine hata çıkması olası yerlerden başlayarak bulup sınıflandırma adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirisi çoğu kez grameri doğal bir metin döndürür. Ancak doğal okunmak ile özgün metnin anlamını doğru aktarmak ayrı şeylerdir. Hata, anlamın ters dönmesi, koşulun eksilmesi, rakamın değişmesi gibi biçimlerde sessizce karışır. Burada çeviriyi baştan sona eşit hızıyla okumak yerine hata çıkması olası yerlerden başlayarak bulup sınıflandırma adımlarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ çevirisinin hataları, riskli bölümleri önce okuyup özgün metinle yan yana koyarak türe ayırıp başka çeviriyle sağlamak sırasıyla bulunur">

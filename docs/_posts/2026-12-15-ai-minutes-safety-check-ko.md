@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 회의록은 회의의 음성이나 받아쓰기를 한꺼번에 입력해, 요점이나 ToDo를 짧은 시간에 만듭니다. 한편 회의에는 고객 이름, 건강 이야기, 인사 평가, 미공개의 계획 등 밖으로 꺼내고 싶지 않은 정보도 포함됩니다. 여기서는 '넘기기 전' '나온 뒤' '공유하기 전'의 세 단계로 확인할 포인트를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 회의록은 동의와 범위, 넘기는 정보, 출력의 대조, 공유와 보존의 순으로 확인한다">
 <defs><marker id="arr-ai-minutes-safety-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

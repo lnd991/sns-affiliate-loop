@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-路由器往往按放置时的设置一用几年。搬家、线路的换运营商、终端的更换、来客用Wi-Fi的追加一重叠，管理画面里就混着“现在还需要设置”和“旧日的残留”。重看不是把设置全部改掉，而是记录现状，从优先度高的项目1个1个确认。管理画面的基本可参考《路由器管理画面初始设置确认清单》，变更前的保存可参考《路由器设置备份前确认清单》，点检的观点也可参考《自家Wi-Fi安全点检开始前的确认清单》。本简体中文版不包含日文版的联盟营销链接。
+路由器往往按放置时的设置一用几年。搬家、线路的换运营商、终端的更换、来客用Wi-Fi的追加一重叠，管理画面里就混着“现在还需要设置”和“旧日的残留”。重看不是把设置全部改掉，而是记录现状，从优先度高的项目1个1个确认。管理画面的基本可参考《路由器管理画面初始设置确认清单》，变更前的保存可参考《路由器设置备份前确认清单》，点检的观点也可参考《自家Wi-Fi安全点检开始前的确认清单》。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="路由器的设置重看，按记录、优先项目、Wi-Fi、整体设置、记录更新的顺序推进">
@@ -84,4 +84,4 @@ SSID避开初始值和“linksys”“buffalo”之类的通用名，用自己�
 
 - 总务省“关于无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-15)
 - Apple Support“Recommended settings for Wi-Fi routers and access points”: [页面](https://support.apple.com/en-us/102766) (确认日期: 2026-12-15)
-- Microsoft Support“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/window
+- Microsoft Support“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (确认日期: 2026-12-15)

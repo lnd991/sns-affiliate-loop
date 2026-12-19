@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi làm việc ở nhà, việc chọn laptop hay desktop sẽ khác nhau tùy nội dung công việc. Nếu cần tính di động thì laptop, nếu cần tính mở rộng và hiệu năng thì desktop phù hợp. Ở đây sắp xếp các điểm phán đoán theo yêu cầu của hệ điều hành và nội dung công việc.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Yêu cầu của hệ điều hành
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belge tepsisi belgeleri kat kat ayırarak saklamanıza olanak tanır; saklayacağınız belgelerin türlerini ve miktarını önceden yazmak kat sayısını belirlemeyi kolaylaştırır. Her kata ne koyacağınıza karar verdikten sonra, derinliği ve kaydırmaz yüzey olup olmadığını karşılaştırarak seçin. Saklama yeri seçenekleri için çekmece düzenleyicisi satın almadan önce kontrol edilecekler yazısına; masaya koyacaksanız [masa tepsisi kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) yazısına da göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Belge tepsisi belgeleri kat kat ayırarak saklamanıza olanak tanır; saklayacağınız belgelerin türlerini ve miktarını önceden yazmak kat sayısını belirlemeyi kolaylaştırır. Her kata ne koyacağınıza karar verdikten sonra, derinliği ve kaydırmaz yüzey olup olmadığını karşılaştırarak seçin. Saklama yeri seçenekleri için çekmece düzenleyicisi satın almadan önce kontrol edilecekler yazısına; masaya koyacaksanız [masa tepsisi kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) yazısına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecekler
 

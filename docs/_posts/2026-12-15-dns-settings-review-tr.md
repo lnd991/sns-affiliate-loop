@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Hat değişimi, yönlendiricinin yenilenmesi, iş için kullanılan cihazın eklenmesi. Bu tür fırsatların öncesinde ve sonrasında yalnızca DNS ayarı eski hâlinde kalabilir. Gözden geçirmenin amacı «hızlandıran ayar» girmek değil, şimdi nerede neyin belirtildiğini kavramak ve açıklanamayan üzerine yazmayı azaltmaktır. Değiştirmeden önce geri döndürülebilir durumun hazırlanmış olması ön koşuldur. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Hat değişimi, yönlendiricinin yenilenmesi, iş için kullanılan cihazın eklenmesi. Bu tür fırsatların öncesinde ve sonrasında yalnızca DNS ayarı eski hâlinde kalabilir. Gözden geçirmenin amacı «hızlandıran ayar» girmek değil, şimdi nerede neyin belirtildiğini kavramak ve açıklanamayan üzerine yazmayı azaltmaktır. Değiştirmeden önce geri döndürülebilir durumun hazırlanmış olması ön koşuldur. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="DNS ayarının gözden geçirilmesi kayıt, durum kontrolü, öncelikli maddeler, tek tek değiştirme, kontrol ve kayıt sırayla ilerler">
@@ -86,4 +86,4 @@ Değiştirdikten sonra `ipconfig /flushdns` ile DNS'in önbelleğini silip taray
 - Google for Developers «Get Started | Public DNS»: [sayfa](https://developers.google.com/speed/public-dns/docs/using) (kontrol edildi: 2026-12-15)
 - Cloudflare Docs «Set up | 1.1.1.1»: [sayfa](https://developers.cloudflare.com/1.1.1.1/setup/) (kontrol edildi: 2026-12-15)
 - Microsoft Learn «ipconfig»: [sayfa](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (kontrol edildi: 2026-12-15)
-- RFC 1034 «Domain Names - Conce
+- RFC 1034 «Domain Names - Concepts and Facilities»: [sayfa](https://www.rfc-editor.org/rfc/rfc1034.html) (kontrol edildi: 2026-12-15)

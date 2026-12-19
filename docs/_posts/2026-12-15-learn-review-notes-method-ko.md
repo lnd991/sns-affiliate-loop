@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 회고 노트가 이어지지 않는 원인은 대개 「길게 쓰려는」 것입니다. 짧은 형식을 정해 막힌 점과 다음 한 걸음만 남기면 바쁜 날에도 이어갈 수 있습니다. 쓴 내용은 주에 한 번 다시 보고 다음 학습에 반영합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="회고 노트는 짧게 쓰고, 막힌 점을 남기고, 다음 한 걸음을 쓰고, 주 1회 다시 보는 순으로 진행한다">
 <defs><marker id="arr52040" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

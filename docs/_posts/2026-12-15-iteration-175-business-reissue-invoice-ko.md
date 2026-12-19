@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 「지난달의 청구서를 잃어버렸으니 재발행해 달라」는 연락이 왔을 때, 그대로 같은 내용을 다시 만들어 보내면, 입금의 대조나 소비세의 처리에서 이중 계상의 바탕이 되는 일이 있습니다. 재발행은, 원래의 청구서와 의뢰를 대조하고, 같은 청구가 이중으로 처리되지 않게 기록하는 작업입니다. 의뢰를 받은 때부터 송부하기까지의 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="청구서의 재발행은, 의뢰의 확인, 사본과의 대조, 번호의 판단, 표기와 기록, 송부와 보존의 순서로 진행한다">
 <defs><marker id="arr175" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

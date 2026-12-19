@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Hợp đồng tuyến gia hạn khi nào, nếu không gia hạn thì phải liên hệ trước khi nào, chỉ nhớ trong đầu không phán đoán chắc chắn được. Vì điều kiện khác nhau theo nhà cung cấp, đừng quyết mốc số tiền hay thời hạn theo thông tin nơi khác, mà xác nhận bằng hồ sơ hợp đồng và My Page của chính mình. Tiến theo thứ tự: hồ sơ, My Page, ghi nhớ thời hạn, bản ghi.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Thời hạn gia hạn xác nhận theo thứ tự: hồ sơ hợp đồng, My Page, thời hạn liên hệ, ghi chép và xem lại">
 <defs><marker id="arr55012" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -75,4 +73,4 @@ Cơ bản chọn tuyến, hãy tham khảo bài [tuyến Internet ở nhà]; xem
 ## Tài liệu tham khảo
 
 - Bộ Tổng vụ Nhật Bản "Góc thông tin người tiêu dùng viễn thông｜Quy tắc bảo vệ người tiêu dùng": [trang](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (đã kiểm tra: 2026-12-15)
-- Bộ Tổng vụ Nhật Bản "Về đo lường chất lượng v.v. của dịch vụ kết nối Internet": [trang](https://www.soumu.g
+- Bộ Tổng vụ Nhật Bản "Về đo lường chất lượng v.v. của dịch vụ kết nối Internet": [trang](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (đã kiểm tra: 2026-12-15)

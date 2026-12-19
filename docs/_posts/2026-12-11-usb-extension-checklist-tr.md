@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Bilgisayar gövdesi masanın arkasındaysa USB cihazını her takışınızda elinizi uzatmanız gerekir. USB uzatma kablosunda kullanım kolaylığı, konektörün biçimi ve uzunluğunun uymasına göre değişir. Takılacak cihazların seçimi için evden çalışmada çevre birimleri yazısına, verinin saklanacağı yer için [USB bellek hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-memory-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bilgisayar gövdesi masanın arkasındaysa USB cihazını her takışınızda elinizi uzatmanız gerekir. USB uzatma kablosunda kullanım kolaylığı, konektörün biçimi ve uzunluğunun uymasına göre değişir. Takılacak cihazların seçimi için evden çalışmada çevre birimleri yazısına, verinin saklanacağı yer için [USB bellek hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-memory-checklist/) yazısına da bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Bağladıktan sonra cihazın tanındığını ve takıp çıkarmanın zor olmad�
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

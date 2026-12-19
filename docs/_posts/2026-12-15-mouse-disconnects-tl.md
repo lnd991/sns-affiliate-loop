@@ -67,4 +67,4 @@ Bilang kaugnay na artikulo, ang pagkumpirma kapag gumagalaw mag-isa ang mouse cu
 
 - Microsoft Support "Mouse and keyboard problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Change mouse settings": [Pahina](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Bluetooth keeps disconnecting in Windows": [Pahina](https://support.microsoft.
+- Microsoft Support "Bluetooth keeps disconnecting in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (Sinuri noong: 2026-12-15)

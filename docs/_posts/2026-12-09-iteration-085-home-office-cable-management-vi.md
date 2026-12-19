@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 Khi làm việc tại nhà, dây cáp của PC, màn hình, máy in, loa v.v. tăng lên khiến mặt bàn và chân bàn dễ bừa bộn. Dây rối không chỉ làm mất mỹ quan mà còn dễ bám bụi và gây vấp ngã. Ở đây, tổng hợp tư duy sắp xếp dây cáp trong phạm vi hợp lý.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Trước tiên, xác định thứ tự ưu tiên
 

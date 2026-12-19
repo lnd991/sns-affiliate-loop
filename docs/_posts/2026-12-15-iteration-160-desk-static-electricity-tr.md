@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kışın sandalyeden kalkarken veya kapı koluna dokunurken statik elektriği daha sık hissedersiniz. Statik elektrik çoğu zaman yalnızca «çıt» sesiyle rahatsız eden bir şey sanılır, oysa PC ve çevre birimlerinin elektronik parçaları için arıza nedeni olabilecek bir olaydır. EOS/ESD Association, elektrostatik boşalmanın (ESD) bir parçayı olay anında bozabildiği gibi fark edilmeden gizli bir hasar bırakıp ileride erken arızaya da yol açabildiğini açıklar. Burada yükü azaltma yöntemlerini ve cihazlara dokunmadan önce yapılacakları düzenliyoruz.
 
 <figure class="article-figure">

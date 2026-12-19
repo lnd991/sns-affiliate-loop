@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sayfa işaretleyici, kitap veya belgenin hedef sayfasına ince bir şekilde sıkıştırarak işaretleme yapmak için kullanılan bir araçtır. Kullanmaya başlamadan önce hangi sayfalara sıkıştıracağınızı ve kullanmadığınızda nasıl saklayacağınızı belirlemek, kararsızlığı azaltır. Kâğıdı benzer şekilde işaretleyen araçlar Kitap ayracı satın almadan önce ve Yapışkan not satın almadan önce sayfalarında ele alınmaktadır.
 
 ## Satın almadan önce: kontrol edilecekler

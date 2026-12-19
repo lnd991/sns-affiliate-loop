@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri veya aletleri işaretlemek için yağlı kalem almayı düşünebilirsiniz. Seçmeden önce işaretleyeceğiniz şeylerin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. İlgili kontroller için [fosforlu kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) ve [tükenmez kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) sayfalarına göz atabilirsiniz.
+ Belgeleri veya aletleri işaretlemek için yağlı kalem almayı düşünebilirsiniz. Seçmeden önce işaretleyeceğiniz şeylerin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. İlgili kontroller için [fosforlu kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) ve [tükenmez kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) sayfalarına göz atabilirsiniz.
 
 ## Satın almadan önce: nelere bakmalı
 

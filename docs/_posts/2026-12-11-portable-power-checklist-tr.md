@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Elektrik kesintisinde veya dışarıdayken cihaz şarj etmeniz gerektiğinde taşınabilir güç istasyonu edinmeyi düşünebilirsiniz. Seçmeden önce şarj edeceğiniz cihazları ve cihazı nereye yerleştireceğinizi kontrol etmek önemlidir. Çalışma alanınızdaki elektrik düzenini kurmak için evden çalışmada elektrik ve prizler, taşınabilir bir seçenek için de mobil pil satın almadan önce kontrol sayfalarına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Elektrik kesintisinde veya dışarıdayken cihaz şarj etmeniz gerektiğinde taşınabilir güç istasyonu edinmeyi düşünebilirsiniz. Seçmeden önce şarj edeceğiniz cihazları ve cihazı nereye yerleştireceğinizi kontrol etmek önemlidir. Çalışma alanınızdaki elektrik düzenini kurmak için evden çalışmada elektrik ve prizler, taşınabilir bir seçenek için de mobil pil satın almadan önce kontrol sayfalarına göz atabilirsiniz. 
 
 ## Satın almadan önce kontrol edilecekler
 

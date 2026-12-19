@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yazıcıyı koymak için alan gerekiyorsa yazıcı standı düşünebilirsiniz. Seçmeden önce üzerine koyacağınız yazıcının boyutunu ve nereye konacağını kontrol etmek önemlidir. İstenmeyen belgelerin işlenmesi için [Kağıt öğütücü satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/); belgelerin saklanması için [Belge kutusu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli

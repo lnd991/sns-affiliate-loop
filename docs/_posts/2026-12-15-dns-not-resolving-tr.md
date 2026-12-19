@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-«Sunucu bulunamıyor» gösterildiği hâlde Wi-Fi'in kendisi bağlı olabilir. Bu durumda kuşkulanılacak olan ad çözümlemesinden sorumlu DNS'tir. IP adresiyle bağlanıp bağlanamadığınızla ayırt ederseniz nedenin yeri görünür hâle gelir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+«Sunucu bulunamıyor» gösterildiği hâlde Wi-Fi'in kendisi bağlı olabilir. Bu durumda kuşkulanılacak olan ad çözümlemesinden sorumlu DNS'tir. IP adresiyle bağlanıp bağlanamadığınızla ayırt ederseniz nedenin yeri görünür hâle gelir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ad çözümlemesi yapılamadığında IP ile bağlantı kontrolü, önbellek, DNS ayarı, yönlendirici sırayla kontrol edilir">
@@ -74,4 +74,4 @@ Birlikte okunabilecekler: VPN'e bağlanılamadığında kontrol — hat, giriş 
 
 - Microsoft Learn «ipconfig»: [sayfa](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (kontrol edildi: 2026-12-15)
 - Microsoft Learn «nslookup»: [sayfa](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (kontrol edildi: 2026-12-15)
-- Google for Developers «Troubleshooting | Public DNS»: [s
+- Google for Developers «Troubleshooting | Public DNS»: [sayfa](https://developers.google.com/speed/public-dns/docs/troubleshooting) (kontrol edildi: 2026-12-15)

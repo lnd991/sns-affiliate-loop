@@ -12,8 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Online toplantılarda yüz ifadeleri ve duraklamalar yüz yüze toplantılardan farklıdır; sesin zor duyulması ve ne zaman konuşulacağının bilinmemesi gibi sorunlar ortaya çıkar. Ekipman ve araçların kurulmasına ek olarak toplantının nasıl yürütüleceğine dair fikirler gerekir. Burada toplantı öncesi hazırlıktan toplantı sonrası takibe kadar düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
 ## Toplantı öncesi hazırlık

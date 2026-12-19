@@ -71,4 +71,4 @@ Para sa pagpili ng headphone, ang pagpili ng headset para sa work-from-home, at 
 ## Mga Sanggunian
 
 - Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix Bluetooth audio only playing in one channel": [Pahina](https://support.microsoft.com/en-
+- Microsoft Support "Fix Bluetooth audio only playing in one channel": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (Sinuri noong: 2026-12-15)

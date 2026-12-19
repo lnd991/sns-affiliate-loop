@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 이미지 생성에서 「생각한 장소에 주인공이 없다」, 「배경에 묻힌다」고 느꼈을 때, 원인은 모델의 한계만이라고 할 수 없습니다. 공식 문서가 공통으로 권하는 것은, 구도를 분위기의 말이 아니라, 주인공·배치·비율·시점 같은 구체적인 정보로 나누어 적는 것입니다. 일이나 자료 만들기에서 이미지를 쓰는 사람을 향해, 지정하는 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="구도의 지정은 용도와 비율, 주인공과 배치, 시점과 빛, 수정의 순서로 진행한다">
 <defs><marker id="arr180" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

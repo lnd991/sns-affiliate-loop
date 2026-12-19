@@ -84,4 +84,4 @@ SSID पूर्व-अवस्थाको मान वा «linksys» «buf
 
 - जापानको आन्तरिक मामिला तथा सञ्चार मन्त्रालय «वायरलेस LAN (Wi-Fi) को सुरक्षित प्रयोग (सुरक्षा सुनिश्चित) बारे»: [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच मिति: 2026-12-15)
 - Apple Support «Recommended settings for Wi-Fi routers and access points»: [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच मिति: 2026-12-15)
-- Microsoft Support «Fix Wi-Fi connection issues in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/
+- Microsoft Support «Fix Wi-Fi connection issues in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच मिति: 2026-12-15)

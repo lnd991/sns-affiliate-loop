@@ -75,4 +75,4 @@ affiliate_advertiser: "Catchy"
 ## सन्दर्भहरू
 
 - Microsoft सहयोग «Change display brightness and color in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Troubleshooting blank screens in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/ha
+- Microsoft सहयोग «Troubleshooting blank screens in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (जाँच मिति: 2026-12-15)

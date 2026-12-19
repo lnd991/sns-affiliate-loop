@@ -86,4 +86,4 @@ DNS ले, सोधपुछको बदला लिने रिजोल�
 - Google for Developers "Get Started | Public DNS": [पृष्ठ](https://developers.google.com/speed/public-dns/docs/using) (जाँच मिति: 2026-12-15)
 - Cloudflare Docs "Set up | 1.1.1.1": [पृष्ठ](https://developers.cloudflare.com/1.1.1.1/setup/) (जाँच मिति: 2026-12-15)
 - Microsoft Learn "ipconfig": [पृष्ठ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (जाँच मिति: 2026-12-15)
-- RFC 1034 "Domain Names - Concepts and Facilities":
+- RFC 1034 "Domain Names - Concepts and Facilities": [पृष्ठ](https://www.rfc-editor.org/rfc/rfc1034.html) (जाँच मिति: 2026-12-15)

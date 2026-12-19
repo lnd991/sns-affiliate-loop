@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirisi belge ve e-postaların taslağını kısa sürede hazırlar; ama anlam eksikleri, terim tutarsızlıkları ve doğal olmayan ifadeler bırakır. İş ortaklarına gönderilecek veya yayımlanacak metinlerde kullanım öncesi kontrol sırasını belirlemek gözden kaçanları azaltır. Araç seçimi için yapay zekâ yazım aracı seçme kontrol listesi, gizli bilginin ele alınışı için yapay zekâ sohbetini güvenli kullanma kontrol listesi yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirisi belge ve e-postaların taslağını kısa sürede hazırlar; ama anlam eksikleri, terim tutarsızlıkları ve doğal olmayan ifadeler bırakır. İş ortaklarına gönderilecek veya yayımlanacak metinlerde kullanım öncesi kontrol sırasını belirlemek gözden kaçanları azaltır. Araç seçimi için yapay zekâ yazım aracı seçme kontrol listesi, gizli bilginin ele alınışı için yapay zekâ sohbetini güvenli kullanma kontrol listesi yazılarına da bakabilirsiniz. 
 
 ## 1. Amacı ve okuyucuyu belirleyin
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-AI görsel üretiminde «ana özne istediğim yerde yok», «arka planda gömülüyor» hissettiğinizde neden yalnızca modelin sınırı olmak zorunda değildir. Resmi belgelerin ortak önerisi, kompozisyonu his diliyle değil ana özne · yerleşim · oran · bakış açısı gibi somut bilgiye ayırarak yazmaktır. İş ve belge hazırlamada görsel kullananlar için belirtme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+AI görsel üretiminde «ana özne istediğim yerde yok», «arka planda gömülüyor» hissettiğinizde neden yalnızca modelin sınırı olmak zorunda değildir. Resmi belgelerin ortak önerisi, kompozisyonu his diliyle değil ana özne · yerleşim · oran · bakış açısı gibi somut bilgiye ayırarak yazmaktır. İş ve belge hazırlamada görsel kullananlar için belirtme sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kompozisyonun belirtilmesi kullanım ile oran, ana özne ile yerleşim, bakış açısı ile ışık, düzeltme sırayla ilerler">

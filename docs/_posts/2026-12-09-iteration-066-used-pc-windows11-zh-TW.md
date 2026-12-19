@@ -9,8 +9,9 @@ permalink: /zh-tw/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 sponsor_unit: dxaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 中古PCは同じ型番でも、OSの状態やサポート状況で使える期間が変わります。価格だけで決める前に、OSの期限とWindows 11の要件を確認します。

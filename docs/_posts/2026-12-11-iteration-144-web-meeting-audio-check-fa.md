@@ -72,4 +72,4 @@ affiliate_advertiser: "Catchy"
 ## منابع
 
 - وزارت بهداشت، کار و رفاه اجتماعی «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاریخ بررسی: 2026-12-11)
-- وزارت بهداشت، کار و رفاه اجتماعی «پروژه‌های مرتبط با ترویج دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/
+- وزارت بهداشت، کار و رفاه اجتماعی «پروژه‌های مرتبط با ترویج دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (تاریخ بررسی: 2026-12-11)

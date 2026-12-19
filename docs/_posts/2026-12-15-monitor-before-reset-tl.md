@@ -82,4 +82,4 @@ Bilang kaugnay na artikulo, ang mga kailangang kumpirmahin bago i-initialize ang
 
 - Microsoft "Change your screen resolution and layout in Windows": [Pahina](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (Sinuri noong: 2026-12-15)
 - BenQ "Hindi po lumalabas ang screen?": [Pahina](https://www.benq.com/ja-jp/support/faq/0117012r.html) (Sinuri noong: 2026-12-15)
-- BenQ "Ano ang burn-in? Pakipaliwanag kung paano ito maiiwasa
+- BenQ "Ano ang burn-in? Pakipaliwanag kung paano ito maiiwasan o maresolba.": [Pahina](https://www.benq.com/ja-jp/support/faq/0122011.html) (Sinuri noong: 2026-12-15)

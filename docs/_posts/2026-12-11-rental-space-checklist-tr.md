@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
 affiliate_advertiser: "インスタベース"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Küçük bir buluşma veya toplantı için mekân olarak kiralık alan kullanabilirsiniz. Rezervasyondan önce katılımcı sayısını, kullanılabilir süreyi ve olanakları kontrol etmek, güne hazırlanmayı kolaylaştırır. Toplantı odası kullanımı için «Kiralık ofis ve toplantı odasını kullanmadan önce kontrol listesi», adresle ilgili hazırlıklar için «Sanal ofisi kullanmadan önce kontrol listesi» yazılarına da bakabilirsiniz.
 
 ## Rezervasyondan önce: kontrol edilecekler

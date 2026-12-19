@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi đối ứng khách hàng tại nhà, ghi chép liên lạc và xác nhận chỉ còn lại trong đầu, khó nhận ra sự lệch nhau trong nhận thức. Lòng tin được giữ không chỉ bằng cách dùng lời nói lịch sự mà còn bằng "điều đã thỏa thuận được lưu lại trong ghi chép". Ở đây, tổ chức phương pháp chỉnh liên lạc, xác nhận, ghi chép thành một dòng chảy.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của đối ứng khách hàng
 
 - **Giao tiếp rõ ràng**: Làm rõ giao tiếp với khách hàng, chia sẻ giá trị kỳ vọng.

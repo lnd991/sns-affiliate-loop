@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kablolu LAN ile bağlanan cihaz sayısı arttığında switch hub edinmeyi düşünebilirsiniz. Seçim yapmadan önce, bağlanacak cihaz sayısını ve nereye yerleştirileceğini kontrol etmek önemlidir. Kablo hazırlığı için [satın almadan önce LAN kablosu](/sns-affiliate-loop/tr/2026/12/11/lan-cable-checklist/), bağlantıların düzenlenmesi için satın almadan önce USB-C hub yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

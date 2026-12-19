@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
 affiliate_advertiser: "KANBEI SIGN"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden müşterilerle çalışırken sözleşmeleri göndermek ve karşılıklı değiştirmek zahmetli olabilir. Elektronik sözleşme kullanırken, karşı tarafla üzerinde anlaşılan içeriği, kimlik doğrulama yöntemini ve sözleşme sonrasında belgelerin nasıl saklanacağını sonuçlandırmadan önce teyit etmek de önemlidir. Müşteri yazışmalarını ele alma yöntemi için evden çalışmada müşteri iletişimine, faturalandırmayı düzenleme için serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

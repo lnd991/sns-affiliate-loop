@@ -13,8 +13,6 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Oyun ekranını kaydetmek, kamera görüntüsünü almak veya yayın malzemesi hazırlamak gibi işlerde kullanılan HDMI yakalama kartı, aynı «HDMI girişi» olan ürünlerde bile alınabilen görüntü aralığı ve gecikmenin büyüklüğü açısından farklıdır. Yalnızca çözünürlüğe bakarak seçim yapılırsa yüksek kare hızının kullanılamaması, görüntünün çıkmaması veya sesin gelmemesi gibi uyumsuzluklar ortaya çıkar. Kablo tarafını [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında, USB ucu düzenini satın almadan önce USB hub seçimi yazısında, alınan görüntüyü toplantıda kullanacaksanız satın almadan önce web kamerası seçimi yazısında inceleyebilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri

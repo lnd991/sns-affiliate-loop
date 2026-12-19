@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Öğrenme notunda önemli olan düzgün kopyalamaktan çok sonradan hatırlanabilir biçimde bırakmaktır. Tahta yazısını ya da materyali olduğu gibi kopyalarsanız okuduklarınız artar ama anlaşılıp anlaşılmadığı belli olmaz. Amacı ve ana noktaları daraltıp kendi sözlerinizle kısa yeniden özetleme alışkanlığı tekrarın verimini yükseltir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Öğrenme notunda önemli olan düzgün kopyalamaktan çok sonradan hatırlanabilir biçimde bırakmaktır. Tahta yazısını ya da materyali olduğu gibi kopyalarsanız okuduklarınız artar ama anlaşılıp anlaşılmadığı belli olmaz. Amacı ve ana noktaları daraltıp kendi sözlerinizle kısa yeniden özetleme alışkanlığı tekrarın verimini yükseltir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Öğrenme notu amacı yazma, ana noktaları daraltma, kendi sözleriyle özetleme ve sonradan bakma işareti koyma sırasıyla ilerler">

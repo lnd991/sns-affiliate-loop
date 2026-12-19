@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kağıdın kenarlarını sabitlerken veya bir şeyi geçici olarak yerine yapıştırırken şeffaf bant kullanmayı düşünebilirsiniz. Seçmeden önce bant genişliğini ve yapıştıracağınız yüzeyin kapsamını kontrol etmek önemlidir. Kesme aleti için bant kesici almadan önce kontrol yazısı da yardımcı olur; yapıştırma yöntemi için çift taraflı bant almadan önce kontrol yazısına da göz atabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

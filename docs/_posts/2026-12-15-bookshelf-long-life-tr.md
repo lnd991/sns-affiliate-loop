@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Kitaplık bir kez yerine konduğunda yıllarca olduğu gibi kullanılan bir mobilyadır. Yalnızca toz silmekle yetinmeyip nemini, ağırlığını ve gevşemesini arada kontrol ederseniz yenilemeden uzun süre kullanılır. Ahşap raf, metal çerçeve, cam kapak gibi malzemeye göre zayıf yönler değişir. Günlük bakımı ve mevsim başı kontrolünü sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kitaplık bir kez yerine konduğunda yıllarca olduğu gibi kullanılan bir mobilyadır. Yalnızca toz silmekle yetinmeyip nemini, ağırlığını ve gevşemesini arada kontrol ederseniz yenilemeden uzun süre kullanılır. Ahşap raf, metal çerçeve, cam kapak gibi malzemeye göre zayıf yönler değişir. Günlük bakımı ve mevsim başı kontrolünü sırayla düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kitaplığın bakımı malzemeye bakma, silme, kurutma ve kontrol etme sırasıyla sürdürülür">

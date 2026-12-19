@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri bir araya getirirken zımbalayıcı kullanmayı düşünebilirsiniz. Seçim yapmadan önce, zımbalanacak belgelerin kapsamını ve zımbalayıcıyı nerede saklayacağınızı kontrol etmek önemlidir. Belgeleri ciltleme yöntemi için [satın almadan önce dosya klasörü kontrolü](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazısına, belgeleri kesme yöntemi için [satın almadan önce kâğıt kesme makinesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

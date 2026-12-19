@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 견적서를 보낸 뒤에 수량의 곱셈 실수나 소비세 행의 어긋남, 수취인의 오류를 알아차리는 일이 있습니다. 같은 번호 그대로 말없이 다시 만들면, 상대가 가지고 있는 판과 어긋나서 「얼마로 합의했는가」가 나중에 문제가 됩니다. 알아챈 시점부터의 정정 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="견적서의 정정은, 오류의 특정, 영향의 판단, 정정의 연락, 정정판과 기록의 순서로 진행한다">
 <defs><marker id="arr-estimate-mistake" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

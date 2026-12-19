@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi ngăn kéo bị kẹt, mạnh tay kéo ngay là phản tác dụng. Nhiều trường hợp chỉ là đồ bên trong bị chẹn, cũng có khi do ray bẩn hay ốc lỏng. Trong phạm vi mở được, xác nhận đồ trước, rồi tách nguyên nhân theo thứ tự không gượng ép.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ngăn kéo bàn làm việc được kiểm tra theo thứ tự: đồ bên trong, ray, ốc vít, độ nghiêng thân bàn">
 <defs><marker id="arr53015" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

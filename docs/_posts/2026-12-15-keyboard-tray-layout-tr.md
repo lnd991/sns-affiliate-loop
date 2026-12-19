@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Klavyeyi doğrudan tablaya koyduğunuzda omuz yükselir, bilek geri bükülür, fare uzak kalır gibi garip his oluşabilir. Klavye tepsisi böyle anlarda ayar yöntemlerinden biridir ama takmak sorunu çözmez; yükseklik ya da genişlik uymazsa başka bir zorlanma çıkar. Burada OSHA'nın (ABD İş Güvenliği ve Sağlığı İdaresi) bilgisayar iş istasyonu belgesine dayanarak yükseklik, açı, genişlik, çarpışma, ayak altı sırayla kontrol adımını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Klavyeyi doğrudan tablaya koyduğunuzda omuz yükselir, bilek geri bükülür, fare uzak kalır gibi garip his oluşabilir. Klavye tepsisi böyle anlarda ayar yöntemlerinden biridir ama takmak sorunu çözmez; yükseklik ya da genişlik uymazsa başka bir zorlanma çıkar. Burada OSHA'nın (ABD İş Güvenliği ve Sağlığı İdaresi) bilgisayar iş istasyonu belgesine dayanarak yükseklik, açı, genişlik, çarpışma, ayak altı sırayla kontrol adımını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Klavye tepsisinin kontrolü yükseklik, açı, genişlik, ayak altı sırayla yapılır">

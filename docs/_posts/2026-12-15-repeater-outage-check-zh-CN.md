@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-为延伸家中的Wi-Fi而放置的中继器不调时，会想把主路由和线路也怀疑上。但中继器只是夹在“主路由与终端之间”的1跳。排查按是否连着中继器、能否从主路由收到电波、是否线路侧的顺序推进是捷径。本简体中文版不包含日文版的联盟营销链接。
+为延伸家中的Wi-Fi而放置的中继器不调时，会想把主路由和线路也怀疑上。但中继器只是夹在“主路由与终端之间”的1跳。排查按是否连着中继器、能否从主路由收到电波、是否线路侧的顺序推进是捷径。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="确认中继器的故障时，按连接对象的确认、症状的记录、放置场所、设置与主路由、线路与咨询的顺序推进">
@@ -79,4 +79,4 @@ affiliate_advertiser: "Comu"
 - TP-Link“关于中继器的初始设置（网页浏览器）”: [页面](https://www.tp-link.com/jp/support/faq/1577/) (确认日期: 2026-12-15)
 - TP-Link“关于无线LAN中继器的初始设置步骤”: [页面](https://www.tp-link.com/jp/support/faq/1699/) (确认日期: 2026-12-15)
 - NTT东日本“关于故障・障碍・灾害”: [页面](https://www.ntt-east.co.jp/info/trouble.html) (确认日期: 2026-12-15)
-- RFC 2131“Dynamic Host
+- RFC 2131“Dynamic Host Configuration Protocol”: [页面](https://www.rfc-editor.org/rfc/rfc2131) (确认日期: 2026-12-15)

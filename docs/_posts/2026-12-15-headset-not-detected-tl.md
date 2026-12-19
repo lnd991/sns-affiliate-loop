@@ -76,4 +76,4 @@ Para sa pagpili ng headset, ang pagpili ng headset para sa work-from-home; para 
 - Microsoft Support "Fix missing or undetected audio output device in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix microphone problems": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix USB-C problems in Windows": [Pahina](https://s
+- Microsoft Support "Fix USB-C problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (Sinuri noong: 2026-12-15)

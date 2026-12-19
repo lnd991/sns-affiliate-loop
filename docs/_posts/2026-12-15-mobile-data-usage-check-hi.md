@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-स्मार्टफ़ोन में संचार मात्रा बढ़ी या नहीं, भावना नहीं, टर्मिनल के प्रदर्शन से पक्का किया जा सकता है। पर टर्मिनल का संकलन और संचार सेवा देने वाले का संकलन मापने का तरीका अलग होता है, इसलिए दोनों तुलना करने की ज़रूरत है। कुल, अवधि, ऐप अनुसार, सेवा देने वाले का प्रदर्शन के क्रम में पुष्टि करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+स्मार्टफ़ोन में संचार मात्रा बढ़ी या नहीं, भावना नहीं, टर्मिनल के प्रदर्शन से पक्का किया जा सकता है। पर टर्मिनल का संकलन और संचार सेवा देने वाले का संकलन मापने का तरीका अलग होता है, इसलिए दोनों तुलना करने की ज़रूरत है। कुल, अवधि, ऐप अनुसार, सेवा देने वाले का प्रदर्शन के क्रम में पुष्टि करते हैं। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="डेटा संचार मात्रा टर्मिनल का कुल, अवधि, ऐप अनुसार बँटवारा, सेवा देने वाले का प्रदर्शन के क्रम में पुष्टि करें">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Comu"
 
 - Google Pixel समर्थन "Reduce & manage mobile data usage": [पृष्ठ](https://support.google.com/pixelphone/answer/2819524?hl=en) (जाँच तिथि: 2026-12-15)
 - Apple समर्थन "View or change cellular data settings on iPhone": [पृष्ठ](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (जाँच तिथि: 2026-12-15)
-- Google Pixel समर्थन "Use less mobile data with Data Saver": [पृष्�
+- Google Pixel समर्थन "Use less mobile data with Data Saver": [पृष्ठ](https://support.google.com/pixelphone/answer/7055392?hl=en) (जाँच तिथि: 2026-12-15)

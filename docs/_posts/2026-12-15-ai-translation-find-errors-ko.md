@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역은 문법적으로 자연스러운 문장을 돌려주는 경우가 많습니다. 하지만 자연스럽게 읽히는 것과, 원문의 의미를 바르게 전하는 것은 별개입니다. 오류는 의미가 반전하거나, 조건이 빠지거나, 숫자가 바뀌는 형태로 조용히 섞여 들어옵니다. 여기서는 번역문을 처음부터 끝까지 고르게 다시 읽는 대신, 오류가 나오기 쉬운 곳부터 순서대로 찾아 분류하는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 번역의 오류는 위험한 부분을 먼저 읽고, 원문과 나란히 놓고, 종류로 나누고, 다른 번역으로 확인하는 순서로 찾는다">
 <defs><marker id="arrfinderrors" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

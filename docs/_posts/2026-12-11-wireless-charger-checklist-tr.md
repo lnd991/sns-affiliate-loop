@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Akıllı telefonu sadece koyarak şarj edebilen bir ortam kurarken uyumlu cihazların ve konumun kontrolü önemlidir. Kullanmaya başlamadan önce şarj edilecek cihazı ve güç kaynağının nasıl alınacağını kontrol edin. Kablo ile şarj için USB-C şarj cihazı kullanmadan önce kontrol, dışarı çıkarken şarj için taşınabilir batarya kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Akıllı telefonu sadece koyarak şarj edebilen bir ortam kurarken uyumlu cihazların ve konumun kontrolü önemlidir. Kullanmaya başlamadan önce şarj edilecek cihazı ve güç kaynağının nasıl alınacağını kontrol edin. Kablo ile şarj için USB-C şarj cihazı kullanmadan önce kontrol, dışarı çıkarken şarj için taşınabilir batarya kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Kullanmaya başladıktan sonra koyduğunuz halde şarjın başlayıp başlamadı
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

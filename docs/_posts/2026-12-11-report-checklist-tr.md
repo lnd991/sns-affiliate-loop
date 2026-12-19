@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Araştırma sonuçlarını kısaca özetlerken, oturmuş bir rapor yapısı okuyucunun kaybolmasını önler. Sonucun başa mı yoksa kanıtın sonraya mı konacağına baştan karar vermek yazmayı kolaylaştırır. Toplantı tutanakları için [tutanak kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/minutes-checklist/); teklifin şekli için [teklif yazmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/proposal-checklist/) yazısı da faydalı olur.
 
 ## Yazmadan önce kontrol edilecekler

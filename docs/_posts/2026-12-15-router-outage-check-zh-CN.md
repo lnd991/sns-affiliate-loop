@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-互联网突然连不上，最先想怀疑路由器。但若是线路运营商的故障，重启也好更换也好路由器都不会有变化。相反若路由器是原因，等故障信息也不会恢复。先分开“线路侧还是终端侧”确认。本简体中文版不包含日文版的联盟营销链接。
+互联网突然连不上，最先想怀疑路由器。但若是线路运营商的故障，重启也好更换也好路由器都不会有变化。相反若路由器是原因，等故障信息也不会恢复。先分开“线路侧还是终端侧”确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="确认路由器的故障时，按症状的记录、指示灯与管理画面、线路侧的故障信息、直连的比较、重启与咨询的顺序推进">
@@ -81,4 +81,4 @@ NTT东日本在官方网站公开通信服务的故障・障碍・灾害相关�
 
 - NTT东日本“关于故障・障碍・灾害”: [页面](https://www.ntt-east.co.jp/info/trouble.html) (确认日期: 2026-12-15)
 - TP-Link“关于路由器的速度”: [页面](https://www.tp-link.com/jp/support/faq/690/) (确认日期: 2026-12-15)
-- RFC 2131“Dynamic Host
+- RFC 2131“Dynamic Host Configuration Protocol”: [页面](https://www.rfc-editor.org/rfc/rfc2131) (确认日期: 2026-12-15)

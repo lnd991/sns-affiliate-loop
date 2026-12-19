@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-"Sesli kitabı denemek istiyorum" diye kayıt olduktan sonra dinleme zamanı bulunamadığı için devam edilemediği veya ses düzeyi uymadığı için kulağın yorulduğu olur. Bu tür takılmalar başlamadan önceki kontrollerle bir ölçüde önlenebilir. Kayıt olmadan önce belirlemek isteyeceğiniz amaç, cihaz, ücret ve ses olmak üzere dört noktayı ile dinlemeye başladıktan sonra notları bırakma yöntemini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+"Sesli kitabı denemek istiyorum" diye kayıt olduktan sonra dinleme zamanı bulunamadığı için devam edilemediği veya ses düzeyi uymadığı için kulağın yorulduğu olur. Bu tür takılmalar başlamadan önceki kontrollerle bir ölçüde önlenebilir. Kayıt olmadan önce belirlemek isteyeceğiniz amaç, cihaz, ücret ve ses olmak üzere dört noktayı ile dinlemeye başladıktan sonra notları bırakma yöntemini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sesli kitapta başlamadan önce amaç, cihaz, ücret ve sesi bu sırayla kontrol edin">

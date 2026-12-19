@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Tuổi thọ laptop thay đổi theo nơi đặt, cách sạc, cài đặt, tích lũy bảo dưỡng. Bắt đầu từ xả nhiệt, xem lại theo thứ tự sạc, cài đặt, bảo dưỡng thì dễ hiểu gánh nặng đang đè ở đâu.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Để laptop bền lâu, xem lại theo thứ tự nhiệt, sạc, cài đặt, bảo dưỡng">
 <defs><marker id="arr-laptop-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -74,4 +72,4 @@ Bụi tích ở cửa hút hay cửa thoát khí thì nhiệt bị giữ lại. 
 - Apple, "Kéo dài tối đa thời gian hoạt động và tuổi thọ pin": [trang](https://www.apple.com/jp/batteries/maximizing-performance/) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "Tùy chọn dòng lệnh Powercfg": [trang](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (đã kiểm tra: 2026-12-15)
 - Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hãy cẩn thận với sự cố sản phẩm tích hợp pin lithium-ion!": [trang](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (đã kiểm tra: 2026-12-15)
-- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan pin lithium-ion": [tra
+- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan pin lithium-ion": [trang](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (đã kiểm tra: 2026-12-15)

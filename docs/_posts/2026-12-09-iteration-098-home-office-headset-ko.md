@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-098-home-office-headset/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-098.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 재택근무의 온라인 회의에서는 목소리가 잘 들리는지에 따라 전해지는 방식이 달라집니다. 에어컨 소리, 교통 소음, 가족의 말소리 등 자택이라는 환경 특유의 배경음도 피하고 싶은 부분입니다. 여기서는 헤드셋의 선택 방법과 회의 전의 확인 사항을 정리합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 헤드셋의 선택 방법
 

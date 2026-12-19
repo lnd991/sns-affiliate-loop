@@ -7,7 +7,8 @@ translation_key: online-course-keep-going
 lang: th
 permalink: /th/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svgaffiliate: true
+image: /assets/img/post-52106.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

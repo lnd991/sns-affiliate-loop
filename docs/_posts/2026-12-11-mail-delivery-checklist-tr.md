@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
 affiliate_advertiser: "める配くん"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Uzaktan çalışma veya yan iş için yayın yaparken okuyuculara veya müşterilere duyuruları e-posta ile iletebilirsiniz. E-posta gönderimini kullanmadan önce alıcı listenizi nasıl elde ettiğinizi ve onayı nasıl aldığınızı, abonelikten çıkma prosedürünü kontrol etmek önemlidir. Yayın planlamanız için İçerik pazarlaması nasıl yürütülür, müşteri yazışmalarını kaydetmek için de Uzaktan çalışmada müşteri iletişimi yazılarına göz atabilirsiniz.
 
 ## Kullanmaya başlamadan önce kontrol edilecekler

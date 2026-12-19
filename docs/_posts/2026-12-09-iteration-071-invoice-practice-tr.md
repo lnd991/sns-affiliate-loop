@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
 
-Serbest çalışanlar fatura düzenlemeye ve almaya başladığında, nitelikli fatura sisteminin nasıl ele alınacağını teyit etme zamanı gelir. Japonya'da tüketim vergisi fatura sistemi 1 Ekim 2023'te başladı. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Serbest çalışanlar fatura düzenlemeye ve almaya başladığında, nitelikli fatura sisteminin nasıl ele alınacağını teyit etme zamanı gelir. Japonya'da tüketim vergisi fatura sistemi 1 Ekim 2023'te başladı. 
 
 ## Fatura neden gerekli olur?
 

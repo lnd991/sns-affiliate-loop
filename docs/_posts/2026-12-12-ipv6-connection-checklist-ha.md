@@ -59,4 +59,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - NTT Gabashin Japan "Flets Hikari NEXT": [Shafi](https://flets.com/flets-hikari/next/) (ranar tabbatarwa: 2026-12-12)
-- NTT Gabashin Japan "Aunin Gudun Intane
+- NTT Gabashin Japan "Aunin Gudun Intanet": [Shafi](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (ranar tabbatarwa: 2026-12-12)

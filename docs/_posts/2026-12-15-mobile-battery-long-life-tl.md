@@ -76,4 +76,4 @@ Bilang kaugnay na artikulo, ang paraan ng paggamit na nagpapatagal sa tablet sta
 - Ministry of Economy, Trade and Industry ng Japan "Mag-ingat sa Aksidente ng mga Produktong May Lithium-Ion Storage Battery!": [Pahina](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (Sinuri noong: 2026-12-15)
 - Apple "Pagpapatagal nang pinakamataas sa oras ng paggana at haba ng buhay ng battery": [Pahina](https://www.apple.com/jp/batteries/maximizing-performance/) (Sinuri noong: 2026-12-15)
 - Apple "Battery at performance ng iPhone": [Pahina](https://support.apple.com/ja-jp/101575) (Sinuri noong: 2026-12-15)
-- NITE "Pag-iingat sa 'summer fatigue (summer na battery)'
+- NITE "Pag-iingat sa 'summer fatigue (summer na battery)'": [Pahina](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (Sinuri noong: 2026-12-15)

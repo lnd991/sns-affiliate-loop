@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-माइक की स्थिति ख़राब होने पर, 'सेटिंग शुरुआती स्थिति में लाना' जल्दी वाला उपाय दिखता है। पर शुरुआती स्थिति में लाना वापस लाने वाला संचालन नहीं, डिफ़ॉल्ट मान में बदलने वाला संचालन है। इनपुट उपकरण, आवाज़ की मात्रा, ऐप प्रति अनुमति, आवाज़ का सुदृढ़ीकरण तक बदलता है, और ठीक न होते हुए सेटिंग ही खो जाना भी होता है। शुरुआती स्थिति में लाने से पहले पूरा करना चाहता पुष्टि, Microsoft और Google की आधिकारिक समर्थन से व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+माइक की स्थिति ख़राब होने पर, 'सेटिंग शुरुआती स्थिति में लाना' जल्दी वाला उपाय दिखता है। पर शुरुआती स्थिति में लाना वापस लाने वाला संचालन नहीं, डिफ़ॉल्ट मान में बदलने वाला संचालन है। इनपुट उपकरण, आवाज़ की मात्रा, ऐप प्रति अनुमति, आवाज़ का सुदृढ़ीकरण तक बदलता है, और ठीक न होते हुए सेटिंग ही खो जाना भी होता है। शुरुआती स्थिति में लाने से पहले पूरा करना चाहता पुष्टि, Microsoft और Google की आधिकारिक समर्थन से व्यवस्थित करता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="माइक की शुरुआती स्थिति लक्षण की मेमो, सेटिंग का रिकॉर्ड, अलग-करना से होकर के बाद करें, अंत में सेटिंग वापस लाएँ">
@@ -83,4 +83,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft समर्थन "Fix microphone problems": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Windows camera, microphone, and privacy": [पृष्ठ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (जाँच तिथि: 2026-12-15)
-- Google Chrome समर्थन "Use your camera and microphone in Chrome": [�
+- Google Chrome समर्थन "Use your camera and microphone in Chrome": [पृष्ठ](https://support.google.com/chrome/answer/2693767) (जाँच तिथि: 2026-12-15)

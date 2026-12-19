@@ -74,4 +74,4 @@ Panghuli, i-update ang firmware ng lahat ng node sa parehong linya, at palitan a
 - Wi-Fi Alliance "Alternative Topologies" (paglalarawan ng Wi-Fi EasyMesh): [Pahina](https://www.wi-fi.org/alternative-topologies) (Sinuri noong: 2026-12-15)
 - IETF RFC 1918 "Address Allocation for Private Internets": [Pahina](https://www.rfc-editor.org/rfc/rfc1918.html) (Sinuri noong: 2026-12-15)
 - IETF RFC 2131 "Dynamic Host Configuration Protocol": [Pahina](https://www.rfc-editor.org/rfc/rfc2131.html) (Sinuri noong: 2026-12-15)
-- IETF RFC 8375 "Special-Use
+- IETF RFC 8375 "Special-Use Domain 'home.arpa.'": [Pahina](https://www.rfc-editor.org/rfc/rfc8375.html) (Sinuri noong: 2026-12-15)

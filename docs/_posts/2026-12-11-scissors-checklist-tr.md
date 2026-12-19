@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kâğıt veya bant keserken makas almayı düşünebilirsiniz. Bir makas seçmeden önce, neyi keseceğinizin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. Toplu kesim için [Kâğıt kesici almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/); bant kesimi için «Bant dağıtıcısı almadan önce kontrol» yazısı da yardımcı olur.
 
 ## Satın almadan önce: kontrol edilecekler

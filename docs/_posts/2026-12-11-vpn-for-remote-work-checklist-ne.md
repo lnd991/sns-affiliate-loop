@@ -53,4 +53,4 @@ affiliate_advertiser: "Comu"
 ## सन्दर्भहरू
 
 - जापानको आन्तरिक मामिला तथा सञ्चार मन्त्रालय "वायरलेस LAN (Wi-Fi) को सुरक्षित प्रयोग (सुरक्षा सुनिश्चित) बारे": [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच मिति: 2026-12-11)
-- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisaku
+- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच मिति: 2026-12-11)

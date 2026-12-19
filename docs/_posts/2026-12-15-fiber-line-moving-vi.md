@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Điều đầu phân vân khi chuyển nhà là tuyến cáp quang "chuyển dịch nguyên trạng hay ký mới rồi hủy tuyến cũ". Vì tuyến gắn trực tiếp cả cuộc sống lẫn công việc, nếu sai thứ tự thủ tục sẽ có khoảng thời gian ngay sau chuyển nhà không dùng được mạng. Ở đây sắp xếp theo thứ tự từ xác nhận vùng cung cấp đến thi công thông tuyến, xác nhận sau khi thông tuyến.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Chuyển nhà tuyến cáp quang tiến theo thứ tự: xác nhận vùng, chọn thủ tục, điều chỉnh lịch, thi công thông tuyến, xác nhận kết nối">
 <defs><marker id="arr-fiber-line-moving" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -82,4 +80,4 @@ Trình tự của NTT East gồm 3 bước: gửi hồ sơ, thi công thông tuy
 ## Tài liệu tham khảo
 
 - NTT East "Thủ tục chuyển nhà Flet's Hikari": [trang](https://flets.com/support/flets-hikari/iten/) (đã kiểm tra: 2026-12-15)
-- NTT West "Thủ t�
+- NTT West "Thủ tục chuyển nhà Flet's Hikari": [trang](https://flets-w.com/user/move/) (đã kiểm tra: 2026-12-15)

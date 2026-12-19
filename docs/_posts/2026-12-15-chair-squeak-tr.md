@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Her oturuşta "gıcırt gıcırt" ses gelirse sessiz toplantının ortasında bile göze batar. Gıcırtı seslerinin çoğu vidaların gevşemesinden veya parçaların birbirine sürtünmesinden kaynaklanır. Değiştirmeden önce sıkma işleminden başlayarak kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Her oturuşta "gıcırt gıcırt" ses gelirse sessiz toplantının ortasında bile göze batar. Gıcırtı seslerinin çoğu vidaların gevşemesinden veya parçaların birbirine sürtünmesinden kaynaklanır. Değiştirmeden önce sıkma işleminden başlayarak kontrol edin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sandalyenin gıcırtı sesi vidaların gevşemesi, ayak ve zemin teması, tekerlekler ve parçaların sürtünmesi sırasıyla kontrol edilir">

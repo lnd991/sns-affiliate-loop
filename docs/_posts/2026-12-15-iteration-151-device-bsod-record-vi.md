@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Màn hình xanh là màn hình "bug check (lỗi mã dừng)" mà Windows dừng xử lý khi quyết định không thể tiếp tục hoạt động an toàn. Phần lớn có thể quay lại thao tác thường bằng khởi động lại, nhưng nếu lặp lại cùng một mã dừng thì bản ghi để thu hẹp nguyên nhân có ích. Ở đây tóm tắt thông tin muốn lưu ngay sau khi màn hình xuất hiện, cùng nơi lưu trữ và cách dùng của nó.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi màn hình xanh xuất hiện, chụp màn hình, ghi lại mã dừng, lưu dump và log rồi tiến tới tìm kiếm hay tham vấn">
 <defs><marker id="arr151" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -101,4 +99,4 @@ Nếu cách tắt nguồn hay cách khởi động lại bất thường, hãy �
 
 - Hỗ trợ Microsoft, "Troubleshooting Windows unexpected restarts and stop code errors": [trang](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "Stop code error or bug check troubleshooting - Windows Client": [trang](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (đã kiểm tra: 2026-12-15)
-- Microsoft Learn, "Bug Check Code Reference - Windows drivers": [trang](https://learn.micro
+- Microsoft Learn, "Bug Check Code Reference - Windows drivers": [trang](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (đã kiểm tra: 2026-12-15)

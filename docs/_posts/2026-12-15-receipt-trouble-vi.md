@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Sự cố về biên lai thường không được phát hiện ngay khi nhận, mà hay được tìm thấy vào lúc tổng hợp chi phí hay trước kỳ kê khai quyết toán. Không có tên người nhận, số tiền không khớp, đã ghi hai lần cùng một biên lai, nhận bản điện tử nhưng không biết cách lưu trữ. Tùy hiện tượng mà nơi cần xác nhận và cách sửa cũng khác nhau, nên trước hết phân loại rồi mới hành động.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Sự cố về biên lai được xử lý theo thứ tự: phân loại hiện tượng, đối chiếu ghi chép, xác nhận với bên phát hành, lưu trữ và tham vấn">
 <defs><marker id="arr-receipt-trouble" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

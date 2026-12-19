@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Oda sıcaklığını ve nemi kontrol etmek istediğinizde termo-higrometre (sıcaklık-nem ölçer) kullanımı düşünülebilir. Seçmeden önce yerleştirme yerini ve göstergenin okunmasını kontrol etmek önemlidir. Nemle ilgili ev aletleri için masa üstü nemlendirici hazırlama öncesi kontrol listesine, hava ile ilgili ev aletleri için küçük hava temizleyici hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Oda sıcaklığını ve nemi kontrol etmek istediğinizde termo-higrometre (sıcaklık-nem ölçer) kullanımı düşünülebilir. Seçmeden önce yerleştirme yerini ve göstergenin okunmasını kontrol etmek önemlidir. Nemle ilgili ev aletleri için masa üstü nemlendirici hazırlama öncesi kontrol listesine, hava ile ilgili ev aletleri için küçük hava temizleyici hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

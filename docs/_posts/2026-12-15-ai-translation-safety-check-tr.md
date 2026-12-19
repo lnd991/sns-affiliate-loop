@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirisi özgün metni yapıştırmakla hızla çevirir; ancak "neyin girildiğini", "neyin çıktığını", "neyi kanıt olarak bıraktığınızı" kontrol etmeden kullanırsanız bilgi sızmasına veya yanlış çeviriden doğan kazaya bağlanır. Burada yapıştırmadan önce, çeviriden sonra ve paylaşmadan önce sırasıyla güvenlik kontrollerini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirisi özgün metni yapıştırmakla hızla çevirir; ancak "neyin girildiğini", "neyin çıktığını", "neyi kanıt olarak bıraktığınızı" kontrol etmeden kullanırsanız bilgi sızmasına veya yanlış çeviriden doğan kazaya bağlanır. Burada yapıştırmadan önce, çeviriden sonra ve paylaşmadan önce sırasıyla güvenlik kontrollerini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ çevirisinin güvenlik kontrolü, girişi ayırmak, yapıştırma yerini kontrol etmek, çıktıyı karşılaştırmak, kanıt bırakmak sırasıyla ilerler">

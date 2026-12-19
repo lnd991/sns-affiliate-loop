@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri açıp kapatmadan saklamak için bir arada tutmak istediğiniz durumlar olabilir. İplikli dosyada belgelerin zarar görmeden tutulup tutulmaması, ipliğin kullanımı ile belgelerin giriş çıkış yönünün uygun olup olmamasına bağlıdır. Bağlayıcılı formlar için [satın almadan önce dosya kılıfı](/sns-affiliate-loop/tr/2026/12/11/case-file-checklist/), belgeleri daha ince gruplara ayırma yöntemleri için [satın almadan önce indeks sekmeleri](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) yazılarına bakabilirsiniz.
 
 ## Başlamadan önceki kontroller

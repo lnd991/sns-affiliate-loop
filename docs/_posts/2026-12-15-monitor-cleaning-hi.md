@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-मॉनिटर की स्क्रीन में धूल या उँगली के निशान उभरेंगे, तो टिशू से झट पोंछना आता है। पर लिक्विड क्रिस्टल पैनल की सतह कोमल है, और कपड़ा या द्रव ग़लत होगा, तो ख़रोंच या रंग बदलने से जुड़ता है। यहाँ, EIZO और Dell के आधिकारिक समर्थन मार्गदर्शन के आधार पर, न तोड़ने वाली प्रक्रिया व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+मॉनिटर की स्क्रीन में धूल या उँगली के निशान उभरेंगे, तो टिशू से झट पोंछना आता है। पर लिक्विड क्रिस्टल पैनल की सतह कोमल है, और कपड़ा या द्रव ग़लत होगा, तो ख़रोंच या रंग बदलने से जुड़ता है। यहाँ, EIZO और Dell के आधिकारिक समर्थन मार्गदर्शन के आधार पर, न तोड़ने वाली प्रक्रिया व्यवस्थित करते हैं। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="मॉनिटर सफ़ाई बिजली बंद करें, कपड़े में द्रव लें, एक दिशा में पोंछें, सुखाकर बिजली चालू करें क्रम में करें">
@@ -83,4 +83,4 @@ EIZO, निकालना कठिन गंदगी थोड़े पा�
 - EIZO "मॉनिटर की सफ़ाई कैसे करें?": [पृष्ठ](https://www.eizo.co.jp/support/db/faq/1780) (जाँच तिथि: 2026-12-15)
 - EIZO "उत्पाद की सफ़ाई·कीटाणुशोधन के बारे में (COVID-19 संबंधित)": [पृष्ठ](https://www.eizo.co.jp/support/db/faq/1856) (जाँच तिथि: 2026-12-15)
 - Dell "Damage to Monitor Through Incorrect Cleaning Methods": [पृष्ठ](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (जाँच तिथि: 2026-12-15)
-- Dell "Guidance for Keeping Your Dell Technologies Equipment Clean": [पृष्ठ](https://www.dell.com/support/kbdoc/en-us/00013
+- Dell "Guidance for Keeping Your Dell Technologies Equipment Clean": [पृष्ठ](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (जाँच तिथि: 2026-12-15)

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Ekrana çıkış yapan cihazları artırmak istiyorsanız HDMI dağıtıcı kullanmayı düşünebilirsiniz. Birini seçmeden önce bağlayacağınız cihazları ve çıkış sayısını önceden kontrol etmek önemlidir. Kablo hazırlığı için HDMI kablosu kullanmaya başlamadan önce kontrol listesine, cihaz geçiş yöntemi için KVM anahtarı satın almadan önce kontrol listesine de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

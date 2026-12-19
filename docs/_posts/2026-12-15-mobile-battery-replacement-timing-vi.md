@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Thay pin dự phòng phán đoán bằng trạng thái thân máy và thay đổi của sạc, hơn là số năm dùng. Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản kêu gọi rằng nếu pin tích điện bị hư hại do va đập mạnh hay nhiệt độ cao thì có khi dẫn đến sinh nhiệt, bốc cháy, nên nếu cảm nhận nhiệt bất thường trong khi sạc hay sử dụng thì tắt nguồn ngay và dừng sạc. Ở đây xác nhận theo thứ tự từ dấu hiệu nên thay ngay.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Pin dự phòng xác nhận theo thứ tự: dấu hiệu an toàn, thay đổi dung lượng, quy cách và thu hồi, pin thân điện thoại">
 <defs><marker id="arr-mobile-battery-replacement-timing" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Các bài đọc kèm: Xác định thời điểm thay ổ cắm điện — x�
 - Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hãy chú ý sự cố của sản phẩm lắp pin tích điện lithium-ion!": [trang](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (đã kiểm tra: 2026-12-15)
 - Tổ chức cơ sở đánh giá kỹ thuật sản phẩm độc lập (NITE), "Hãy cẩn thận 'mệt mỏi mùa hè (pin mùa hè)'": [trang](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (đã kiểm tra: 2026-12-15)
 - Apple, "Pin và hiệu năng của iPhone": [trang](https://support.apple.com/ja-jp/101575) (đã kiểm tra: 2026-12-15)
-- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan đến pin lithium-ion": [tra
+- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan đến pin lithium-ion": [trang](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (đã kiểm tra: 2026-12-15)

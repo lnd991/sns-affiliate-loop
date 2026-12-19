@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-E-kitapta okurken vurgu ve not bırakabilmek kolaydır. Ancak bu kayıt mağazada ve uygulamada birikir; kâğıt kitaptaki gibi kitaplıkta kalmaz. Cihazı yenilerken veya kitabı silerken «o not nereye gitmişti» duruma gelmemek için okurken, bitirirken, geri bakarken olmak 3 duruma ayırıp düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+E-kitapta okurken vurgu ve not bırakabilmek kolaydır. Ancak bu kayıt mağazada ve uygulamada birikir; kâğıt kitaptaki gibi kitaplıkta kalmaz. Cihazı yenilerken veya kitabı silerken «o not nereye gitmişti» duruma gelmemek için okurken, bitirirken, geri bakarken olmak 3 duruma ayırıp düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="E-kitabın kaydı işaret koymak, eşitlemeyi kontrol etmek, dışa aktarmak, not etmek sırayla bırakılır">

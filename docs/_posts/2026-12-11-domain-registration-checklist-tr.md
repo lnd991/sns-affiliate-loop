@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
 affiliate_advertiser: "お名前.com"
 ---
 
-Yan iş veya bireysel işletme için bir web siteniz olduğunda, alan adına erken bir aşamada karar vermeniz gerekir. Edinmek kendi başına basittir, ancak yayımlanan kayıt bilgilerinin kapsamını veya yenileme süresini yanlış yönetmek sonraki işlerde ek yüke neden olabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilecek adımları düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Yan iş veya bireysel işletme için bir web siteniz olduğunda, alan adına erken bir aşamada karar vermeniz gerekir. Edinmek kendi başına basittir, ancak yayımlanan kayıt bilgilerinin kapsamını veya yenileme süresini yanlış yönetmek sonraki işlerde ek yüke neden olabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilecek adımları düzenliyoruz. 
 
 ## Alan adı seçimi
 

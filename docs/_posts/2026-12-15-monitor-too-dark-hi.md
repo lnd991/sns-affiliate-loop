@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-स्क्रीन अंधेरी होकर अक्षर पढ़ना कठिन छूटें नहीं समय, मॉनिटर मुख्य भाग की ख़राबी नहीं हो सकता। चमक की सेटिंग नीची है, दूसरा इनपुट चुना हुआ है, केबल या बिजली का संपर्क ख़राब है, जैसा कारण बहुत हैं। ठीक करना आसान क्रम में पुष्टि करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+स्क्रीन अंधेरी होकर अक्षर पढ़ना कठिन छूटें नहीं समय, मॉनिटर मुख्य भाग की ख़राबी नहीं हो सकता। चमक की सेटिंग नीची है, दूसरा इनपुट चुना हुआ है, केबल या बिजली का संपर्क ख़राब है, जैसा कारण बहुत हैं। ठीक करना आसान क्रम में पुष्टि करते हैं। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="मॉनिटर अंधेरी छूटें नहीं समय चमक सेटिंग, मॉनिटर की तरफ़ का मेनू, इनपुट बदलना और जुड़ाव, बिजली के क्रम में पुष्टि करें">
@@ -75,4 +75,4 @@ affiliate_advertiser: "Catchy"
 ## संदर्भ
 
 - Microsoft समर्थन "Change display brightness and color in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Troubleshooting blank screens in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/ha
+- Microsoft समर्थन "Troubleshooting blank screens in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (जाँच तिथि: 2026-12-15)

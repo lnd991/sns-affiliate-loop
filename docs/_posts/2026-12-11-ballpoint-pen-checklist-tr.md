@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Defterlere veya belgelere yazarken tükenmez kalem edinmeyi düşünebilirsiniz. Bir tane seçmeden önce ne yazacağınızın kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Yazı alanı hazırlamak için defter satın almadan önceki kontrole; yazı araçlarını saklamak için kalem kutusu satın almadan önceki kontrole bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

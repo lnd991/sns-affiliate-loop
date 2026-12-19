@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Hiện "không tìm thấy máy chủ" dù bản thân Wi-Fi vẫn đang nối. Lúc này thứ cần nghi là DNS đảm nhận phân giải tên miền. Tách bạch bằng việc có nối được bằng địa chỉ IP hay không thì chỗ của nguyên nhân sẽ hiện ra.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi không phân giải được tên miền, kiểm tra theo thứ tự: nối bằng IP, bộ nhớ đệm, cài đặt DNS, phía router">
 <defs><marker id="arr52012" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Xác nhận bản thân đường truyền có thể tham khảo thêm bài các
 
 - Microsoft Learn, "ipconfig": [trang](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "nslookup": [trang](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (đã kiểm tra: 2026-12-15)
-- Google for Developers, "Troubleshooting | Public DNS": [tr
+- Google for Developers, "Troubleshooting | Public DNS": [trang](https://developers.google.com/speed/public-dns/docs/troubleshooting) (đã kiểm tra: 2026-12-15)

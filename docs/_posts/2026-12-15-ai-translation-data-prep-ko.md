@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역의 결과가 부자연스러울 때, 원인은 번역문 쪽만이 아니라 넘긴 원문에 있는 경우가 적지 않습니다. 원문을 짧게 정리하고, 용어를 정하고, 기호의 위치를 지키는 것만으로도 번역문의 확인은 편해집니다. AI 번역에 넘기기 전의 정리 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 번역에 넘기는 데이터는 목적, 원문, 용어, 기호의 순서로 갖춘다">
 <defs><marker id="arrow-ai-translation-data-prep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

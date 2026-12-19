@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Aynı işi defalarca tekrarlıyorsanız, bunu bir iş talimatı olarak yazmak, sorumlu kişi değişse bile aynı sonucu yeniden üretmeyi kolaylaştırır. Yazmaya başlamadan önce işin ne kadarını tek bir talimat olarak kapsayacağınıza ve kontrol noktalarını nereye koyacağınıza karar vermek, sonradan düzeltme çabasını azaltır. Günlük kayıtları düzenlemek için [Günlük rapor satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/daily-report-checklist/); ilettiğiniz şeyi yapılandırmak için [Rapor satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) yazısına da bakabilirsiniz.
 
 ## Yazmadan önce: neleri kontrol etmeli

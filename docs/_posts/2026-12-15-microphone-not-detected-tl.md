@@ -85,4 +85,4 @@ Kung hindi pa rin, subukan ang parehong mikropono sa ibang PC. Kapag nakilala sa
 - Microsoft Support "Fix microphone problems": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Windows camera, microphone, and privacy": [Pahina](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (Sinuri noong: 2026-12-15)
-- Google Chrome Help "Use your camera and mic
+- Google Chrome Help "Use your camera and microphone in Chrome": [Pahina](https://support.google.com/chrome/answer/2693767) (Sinuri noong: 2026-12-15)

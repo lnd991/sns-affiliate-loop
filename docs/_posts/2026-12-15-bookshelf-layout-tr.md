@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Kitaplık yalnızca kitap kaldıran bir mobilya değildir. Evden çalışılan odada belgeleri alıp koyduğunuz bir çalışma yüzeyi ve masanın arkasında duran bir duvardır. Olduğu gibi doldurulup bırakılırsa gerekli kitap erişilemeyen yükseklikte kalır veya ağırlıklı raf üste yığılıp devrilme eğilimi kazanır. Yeni bir kitaplık almadan önce eldeki kitaplığın içeriğini ve yerini alınabilirlik, ağırlık ve geçit sırasıyla gözden geçirin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kitaplık yalnızca kitap kaldıran bir mobilya değildir. Evden çalışılan odada belgeleri alıp koyduğunuz bir çalışma yüzeyi ve masanın arkasında duran bir duvardır. Olduğu gibi doldurulup bırakılırsa gerekli kitap erişilemeyen yükseklikte kalır veya ağırlıklı raf üste yığılıp devrilme eğilimi kazanır. Yeni bir kitaplık almadan önce eldeki kitaplığın içeriğini ve yerini alınabilirlik, ağırlık ve geçit sırasıyla gözden geçirin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kitaplığın yerleşimi ölçme, hepsini indirme, sıklığa göre ayırma ve yerleştirip sabitleme sırasıyla gözden geçirilir">

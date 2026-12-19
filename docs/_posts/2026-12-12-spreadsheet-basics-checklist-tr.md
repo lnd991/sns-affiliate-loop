@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken proje bazlı tarih, çalışma süresi, tahsil tutarı ve ödeme durumu dağınık hale gelebilir. Elektronik tablo yazılımıyla bunları tek bir tabloda toplayıp, toplam ve özetlemeyi otomatik çıkarabilirsiniz. Burada, Excel veya Google E-Tablolar gibi elektronik tablo yazılımıyla, zorlanmadan devam edilebilecek yönetim tablosu oluşturmanın temelleri düzenlenmiştir.
 
 ### 1. Önce sütunlar belirlenir

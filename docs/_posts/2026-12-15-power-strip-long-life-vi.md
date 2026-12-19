@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Quanh bàn làm việc tại nhà, PC, màn hình, bộ sạc, v.v. dễ dồn về một ổ cắm. Vì là bộ phận cấp điện mỗi ngày và sinh nhiệt, cách dùng quyết định tốc độ xuống cấp. Sắp xếp các mục kiểm tra theo thứ tự dẫn đến nguy hiểm.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ổ cắm xem lại theo thứ tự: xác nhận định mức, chống bụi, bảo vệ dây, thay khi bất thường">
 <defs><marker id="arr52011" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -86,4 +84,4 @@ Cách chọn và tư duy toàn bộ ổ tường tham khảo bài Nguồn điệ
 
 - NITE, "Video cảnh báo (hình ảnh tái hiện thực nghiệm, v.v.), Poster 01 Thiết bị điện gia dụng": [trang](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (đã kiểm tra: 2026-12-15)
 - NITE, "Dây điện nguồn "7. Chập dây điện do tủ quần áo ngã khi động đất"": [trang](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (đã kiểm tra: 2026-12-15)
-- Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hướng d�
+- Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hướng dẫn an toàn sản phẩm": [trang](https://www.meti.go.jp/product_safety/) (đã kiểm tra: 2026-12-15)

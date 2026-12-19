@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Khi mở trang chủ nghề phụ, cùng với việc đăng ký tên miền, hãy xác nhận trước điều kiện hợp đồng của máy chủ thuê làm nơi cài đặt. Những mục cần kiểm tra về bản thân trang chủ được tổng hợp trong bài Các việc cần kiểm tra trước khi mở trang chủ bằng nghề phụ, còn các bước đăng ký tên miền được tổng hợp trong bài Đăng ký tên miền cho trang chủ nghề phụ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi ký hợp đồng
 
 Trước khi đăng ký, hãy xác nhận các mục sau qua hướng dẫn của nhà cung cấp.

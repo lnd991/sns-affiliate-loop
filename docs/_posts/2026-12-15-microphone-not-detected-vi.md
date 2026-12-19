@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Dù nói "micro không được nhận diện", nơi cần xem sẽ khác nhau giữa: không xuất hiện ngay cả trong danh sách, có trong danh sách nhưng đồng hồ không chạy, hay chỉ không dùng được ở một ứng dụng nhất định. Trước khi thay mới, nếu tách nguyên nhân theo thứ tự kết nối, quyền của Windows, ứng dụng, driver, sẽ tìm được chỗ sửa được. Ở đây sắp xếp theo hỗ trợ chính thức của Microsoft và Google.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi micro không được nhận diện, xác nhận theo thứ tự: kết nối và thiết bị vào, quyền của Windows, ứng dụng và trình duyệt, driver và máy khác">
 <defs><marker id="arr-microphone-not-detected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -87,4 +85,4 @@ Vẫn không được thì thử micro đó ở máy khác. Nếu nhận diện 
 - Microsoft Support, "Fix microphone problems": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Windows camera, microphone, and privacy": [trang](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (đã kiểm tra: 2026-12-15)
-- Google Chrome Help, "Use your camera and micro
+- Google Chrome Help, "Use your camera and microphone in Chrome": [trang](https://support.google.com/chrome/answer/2693767) (đã kiểm tra: 2026-12-15)

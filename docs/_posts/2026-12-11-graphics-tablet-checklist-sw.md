@@ -42,4 +42,4 @@ Ukianza kutumia, kagua ikiwa inatumika kama kifaa kinacholingana. Uunganisho usi
 ## Vyanzo
 
 - Shirika la Uhifadhi wa Wateja la Japani "Sera ya Lebo ya Uhakika na Kanuni Zinazohusiana": [Ukurasa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Kukuza Telekazi Sahihi": [Ukurasa](https://www.mhlw.go.jp/stf
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Kukuza Telekazi Sahihi": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (tarehe ya uangalizi: 2026-12-11)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-«Mikrofon tanınmıyor» derken listede hiç görünmemek, listede görünüp gösterge hareket etmemek, yalnızca belirli uygulamada kullanılamamak durumlarında bakılacak yer değişir. Yenileme kararından önce bağlantıyı, Windows iznini, uygulamayı ve sürücüyü sırayla ayırt ederseniz düzeltilebilir yeri bulursunuz. Microsoft ile Google'ın resmî desteğine uygun düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+«Mikrofon tanınmıyor» derken listede hiç görünmemek, listede görünüp gösterge hareket etmemek, yalnızca belirli uygulamada kullanılamamak durumlarında bakılacak yer değişir. Yenileme kararından önce bağlantıyı, Windows iznini, uygulamayı ve sürücüyü sırayla ayırt ederseniz düzeltilebilir yeri bulursunuz. Microsoft ile Google'ın resmî desteğine uygun düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Mikrofon tanınmadığında bağlantı ve giriş yeri, Windows izni, uygulama ve tarayıcı, sürücü ve başka PC sırasıyla kontrol edilir">
@@ -85,4 +85,4 @@ Hâlâ olmuyorsa aynı mikrofonu başka bir PC'de deneyin. Başka PC'de tanını
 - Microsoft Destek «Fix microphone problems»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Windows camera, microphone, and privacy»: [sayfa](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (kontrol edildi: 2026-12-15)
-- Google Chrome Yardımı «Use your camera and micro
+- Google Chrome Yardımı «Use your camera and microphone in Chrome»: [sayfa](https://support.google.com/chrome/answer/2693767) (kontrol edildi: 2026-12-15)

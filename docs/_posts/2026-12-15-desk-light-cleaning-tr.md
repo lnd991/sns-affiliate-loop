@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Masa lambası her gün yanınızda kullandığınız bir araçtır. Yanık bırakırsanız kapağın üstünde toz birikir, elin değdiği kolda parmak izi kalır. Toz ışığı bulandırır ve ışık kaynağının çevresindeki ısının üzerine kalmasına da yol açabilir. Aydınlatma aracı elektrik kullandığından gelişigüzel silmek bile dikkat ister. Burada güvenliği doğruladıktan sonra bölüm bölüm temizlik ve denetimi ilerletme adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masa lambası her gün yanınızda kullandığınız bir araçtır. Yanık bırakırsanız kapağın üstünde toz birikir, elin değdiği kolda parmak izi kalır. Toz ışığı bulandırır ve ışık kaynağının çevresindeki ısının üzerine kalmasına da yol açabilir. Aydınlatma aracı elektrik kullandığından gelişigüzel silmek bile dikkat ister. Burada güvenliği doğruladıktan sonra bölüm bölüm temizlik ve denetimi ilerletme adımlarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Masa lambasının bakımı gücü kapatıp soğuttuktan sonra toz alma, silme temizliği, yanma kontrolü sırasıyla yapılır">

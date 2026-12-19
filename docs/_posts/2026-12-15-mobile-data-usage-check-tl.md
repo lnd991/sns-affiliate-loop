@@ -74,4 +74,4 @@ Bilang kaugnay na artikulo, ang pagkumpirma ng panahon ng pag-renew ng kontrata 
 
 - Google Pixel Help "Reduce & manage mobile data usage": [Pahina](https://support.google.com/pixelphone/answer/2819524?hl=en) (Sinuri noong: 2026-12-15)
 - Apple Support "View or change cellular data settings on iPhone": [Pahina](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (Sinuri noong: 2026-12-15)
-- Google Pixel Help "Use less mobile data with Data 
+- Google Pixel Help "Use less mobile data with Data Saver": [Pahina](https://support.google.com/pixelphone/answer/7055392?hl=en) (Sinuri noong: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Dù đã đeo tai nghe nhưng giọng nói không đến được, nguyên nhân không nhất thiết là hỏng thiết bị. Thường rơi vào một trong các trường hợp: đang chọn micro khác, quyền chưa được phép, tắt tiếng còn sót lại. Hãy kiểm tra theo thứ tự ít gánh nặng hơn.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi micro không được dùng, kiểm tra theo thứ tự: thiết bị đầu vào, quyền của OS, quyền của ứng dụng, tắt tiếng và kết nối">
 <defs><marker id="arr149" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -79,4 +77,4 @@ Về cách chọn tai nghe, hãy tham khảo bài chọn tai nghe cho làm việ
 - Trợ giúp Google Meet, "Fix audio issues in Google Meet": [trang](https://support.google.com/meet/answer/10620276) (đã kiểm tra: 2026-12-15)
 - Trợ giúp Google Chrome, "Use your camera and microphone in Chrome": [trang](https://support.google.com/chrome/answer/2693767) (đã kiểm tra: 2026-12-15)
 - Hỗ trợ Microsoft, "Windows camera, microphone, and privacy": [trang](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (đã kiểm tra: 2026-12-15)
-- Hỗ trợ Microsoft, "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/f
+- Hỗ trợ Microsoft, "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (đã kiểm tra: 2026-12-15)

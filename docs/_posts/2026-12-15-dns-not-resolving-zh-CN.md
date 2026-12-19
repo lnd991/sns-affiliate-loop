@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-显示“找不到服务器”，Wi-Fi本身却连接着的情况时有发生。这时该怀疑的是负责名称解析的DNS。用能否以IP地址连接来排查，原因的位置就能看清。本简体中文版不包含日文版的联盟营销链接。
+显示“找不到服务器”，Wi-Fi本身却连接着的情况时有发生。这时该怀疑的是负责名称解析的DNS。用能否以IP地址连接来排查，原因的位置就能看清。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="无法名称解析时按IP连接确认、缓存、DNS设置、路由器的顺序确认">
@@ -74,4 +74,4 @@ IP地址为自动获取时，DNS服务器通常也由路由器下发。PC侧手�
 
 - Microsoft Learn“ipconfig”: [页面](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (确认日期: 2026-12-15)
 - Microsoft Learn“nslookup”: [页面](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (确认日期: 2026-12-15)
-- Google for Developers“Troubleshooting | Public DNS”: [
+- Google for Developers“Troubleshooting | Public DNS”: [页面](https://developers.google.com/speed/public-dns/docs/troubleshooting) (确认日期: 2026-12-15)
