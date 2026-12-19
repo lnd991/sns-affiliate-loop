@@ -7,9 +7,10 @@ translation_key: external-hdd-cleaning
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/external-hdd-cleaning/
-image: /assets/img/post-52210.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52210.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -78,4 +79,4 @@ Tiếng kêu kít kít, cót cót có thể không phải bụi mà là dấu hi
 ## Tài liệu tham khảo
 
 - I-O Data Device "Hướng dẫn sử dụng dòng HDD-UT": [trang](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (đã kiểm tra: 2026-12-15)
-- Buffalo "Cách dùng HDD ngoài đúng để giảm nguy cơ hỏng hóc, bảo vệ dữ liệu": [trang](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (đã kiểm tra: 2026-12-15)
+- Buffalo "Cách dùng HDD ngoài đúng để giảm nguy cơ hỏng hóc, bảo vệ dữ liệu

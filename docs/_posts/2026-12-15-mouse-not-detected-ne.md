@@ -7,9 +7,10 @@ translation_key: mouse-not-detected
 lang: ne
 permalink: /ne/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56021.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -87,4 +88,4 @@ affiliate_advertiser: "即モバ"
 - Microsoft सहयोग «Mouse and keyboard problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Change mouse settings»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Error codes in Device Manager in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच मिति: 2026-12-15)
+- Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en

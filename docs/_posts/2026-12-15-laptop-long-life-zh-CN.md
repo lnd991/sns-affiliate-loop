@@ -7,9 +7,10 @@ translation_key: laptop-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -71,4 +72,4 @@ affiliate_advertiser: "即モバ"
 - Apple"最大限度地延长电池的驱动时间和使用年限": [页面](https://www.apple.com/jp/batteries/maximizing-performance/) (确认日期: 2026-12-15)
 - Microsoft Learn"Powercfg 的命令行选项": [页面](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (确认日期: 2026-12-15)
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
-- 日本消费者厅"锂离子电池相关信息": [页面](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (确认日期: 2026-12-15)
+- 日本消费者厅"锂离子电池相关信息": [�

@@ -7,7 +7,8 @@ translation_key: ai-minutes-safety-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-minutes-safety-check/
-image: /assets/img/post-52173.svgaffiliate: true
+image: /assets/img/post-52173.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

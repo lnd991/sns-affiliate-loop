@@ -7,9 +7,10 @@ translation_key: router-reconnects
 lang: vi
 permalink: /vi/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52101.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52101.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -81,4 +82,4 @@ Cài đặt chung của Wi-Fi tại nhà hãy tham khảo thêm cài đặt bả
 - Microsoft Support, "Fix Wi-Fi connection issues in Windows": [trang](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (đã kiểm tra: 2026-12-15)
 - Apple Support, "Recommended settings for Wi-Fi routers and access points": [trang](https://support.apple.com/en-us/102766) (đã kiểm tra: 2026-12-15)
 - Bộ Nội vụ và Truyền thông Nhật Bản, "Về việc sử dụng an toàn mạng LAN không dây (Wi-Fi) (bảo đảm an ninh)": [trang](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (đã kiểm tra: 2026-12-15)
-- IETF RFC 2131, "Dynamic Host Configuration Protocol": [trang](https://www.rfc-editor.org/rfc/rfc2131) (đã kiểm tra: 2026-12-15)
+- IETF RFC 2131, "Dynamic Host

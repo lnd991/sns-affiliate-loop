@@ -7,9 +7,10 @@ translation_key: switching-hub-checklist
 lang: vi
 permalink: /vi/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-246.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-246.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -45,4 +46,4 @@ Là các bài liên quan, bạn có thể cùng xác nhận thêm bài Kiểm tr
 ## Tài liệu tham khảo
 
 - Cơ quan Người tiêu dùng Nhật Bản, "Luật về quà tặng không hợp lý và biểu thị gây nhầm lẫn": [trang](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (đã kiểm tra: 2026-12-11)
-- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (đã kiểm tra: 2026-12-11)
+- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/s

@@ -7,7 +7,8 @@ translation_key: invoice-mistake
 lang: am
 permalink: /am/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52164.svgaffiliate: true
+image: /assets/img/post-52164.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 

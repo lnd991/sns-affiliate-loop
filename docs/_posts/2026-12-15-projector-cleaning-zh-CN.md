@@ -7,9 +7,10 @@ translation_key: projector-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52208.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -72,4 +73,4 @@ affiliate_advertiser: "即モバ"
 - BenQ"请告知投影仪镜头的清洁方法。": [页面](https://www.benq.jp/faq/detail.php?id=535) (确认日期: 2026-12-15)
 - 爱普生"【投影仪】空气过滤器该如何清洁": [页面](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (确认日期: 2026-12-15)
 - 索尼"镜头、外装的保养（VPL-PHZ60/PHZ50）": [页面](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (确认日期: 2026-12-15)
-- 索尼"关于本机表面、投影仪镜头表面的保养（HDR-PJ800）": [页面](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (确认日期: 2026-12-15)
+- 索尼"关于本机表面、投影仪镜头表面的保养（HDR-PJ800）": [页�

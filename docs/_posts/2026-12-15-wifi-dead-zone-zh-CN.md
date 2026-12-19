@@ -7,9 +7,10 @@ translation_key: wifi-dead-zone
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/wifi-dead-zone/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56038.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56038.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -67,4 +68,4 @@ affiliate_advertiser: "即モバ"
 
 - Microsoft 支持“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (确认日期: 2026-12-15)
 - Apple 支持“Recommended settings for Wi-Fi routers and access points”: [页面](https://support.apple.com/en-us/102766) (确认日期: 2026-12-15)
-- 巴法络（BUFFALO）“常见问题”: [页面](https://www.buffalo.jp/support/faq/) (确认日期: 2026-12-15)
+- 巴法络�

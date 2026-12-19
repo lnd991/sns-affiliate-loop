@@ -7,9 +7,10 @@ translation_key: ipv6-connection-checklist
 lang: ha
 permalink: /ha/2026/12/12/ipv6-connection-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-743.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-743.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -58,4 +59,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - NTT Gabashin Japan "Flets Hikari NEXT": [Shafi](https://flets.com/flets-hikari/next/) (ranar tabbatarwa: 2026-12-12)
-- NTT Gabashin Japan "Aunin Gudun Intanet": [Shafi](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (ranar tabbatarwa: 2026-12-12)
+- NTT Gabashin Japan "Aunin Gudun Intane

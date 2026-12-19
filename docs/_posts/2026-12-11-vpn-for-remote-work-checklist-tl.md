@@ -7,9 +7,10 @@ translation_key: vpn-for-remote-work-checklist
 lang: tl
 permalink: /tl/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-149.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-149.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -52,4 +53,4 @@ Para sa kabuuang mga hakbang sa network, makatutulong ang seguridad ng network s
 ## Mga Sanggunian
 
 - Ministry of Internal Affairs and Communications ng Japan "Tungkol sa Ligtas na Paggamit ng Wireless LAN (Wi-Fi) (Pagtiyak ng Seguridad)": [Pahina](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (Sinuri noong: 2026-12-11)
-- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)
+- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.j

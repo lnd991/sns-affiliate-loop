@@ -7,9 +7,10 @@ translation_key: repeater-outage-check
 lang: vi
 permalink: /vi/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52223.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -80,4 +81,4 @@ Trên màn hình quản trị của bộ khuếch đại, xác nhận trạng th
 - TP-Link, "Về cài đặt ban đầu của thiết bị lặp (trình duyệt web)": [trang](https://www.tp-link.com/jp/support/faq/1577/) (đã kiểm tra: 2026-12-15)
 - TP-Link, "Về thủ tục cài đặt ban đầu của thiết bị lặp LAN không dây": [trang](https://www.tp-link.com/jp/support/faq/1699/) (đã kiểm tra: 2026-12-15)
 - NTT Đông Nhật Bản, "Về sự cố, lỗi, thiên tai": [trang](https://www.ntt-east.co.jp/info/trouble.html) (đã kiểm tra: 2026-12-15)
-- RFC 2131, "Dynamic Host Configuration Protocol": [trang](https://www.rfc-editor.org/rfc/rfc2131) (đã kiểm tra: 2026-12-15)
+- RFC 2131, "Dynamic Host

@@ -7,9 +7,10 @@ translation_key: mouse-not-detected
 lang: vi
 permalink: /vi/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56021.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -89,4 +90,4 @@ Các bài đọc kèm: Trình tự xác nhận khi micro không được nhận 
 - Microsoft Support, "Mouse and keyboard problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Change mouse settings": [trang](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Error codes in Device Manager in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support, "Fix Bluetooth problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)
+- Microsoft Support, "Fix Bluetooth problems in Windows": [trang](https://support.micros

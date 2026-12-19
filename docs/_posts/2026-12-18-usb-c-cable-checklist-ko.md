@@ -7,9 +7,10 @@ translation_key: usb-c-cable-checklist
 lang: ko
 permalink: /ko/2026/12/18/usb-c-cable-checklist/
 date: "2026-12-18 00:00:00 +0900"
-image: "/assets/img/post-60068.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-60068.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -55,4 +56,4 @@ USB-C는 모양이 같아도 내용이 다릅니다. 충전·데이터·영상�
 ## 출처
 
 - 일본 디지털청 "행정 절차의 온라인화에 관한 가이드라인": [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline) (확인일: 2026-12-18)
-- 독립행정법인 IPA "정보보안 10대 위협": [IPA](https://www.ipa.go.jp/) (확인일: 2026-12-18)
+- 

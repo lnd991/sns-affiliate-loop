@@ -7,9 +7,10 @@ translation_key: headset-before-reset
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/headset-before-reset/
-image: /assets/img/post-52017.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52017.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -78,4 +79,4 @@ Sau khởi tạo, ghép nối lại gần thiết bị đầu cuối trong trạ
 - Apple "Khi không kết nối được AirPods hay AirPods Pro": [trang](https://support.apple.com/ja-jp/118576) (đã kiểm tra: 2026-12-15)
 - Apple "Cách reset AirPods hay AirPods Pro": [trang](https://support.apple.com/ja-jp/118531) (đã kiểm tra: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support "Pair a Bluetooth device in Windows": [trang](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (đã kiểm tra: 2026-12-15)
+- Microsoft Support "Pair a Bluetooth device in Windows": [trang](https://support.microsoft.com/en-us/windo

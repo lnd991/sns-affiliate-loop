@@ -7,9 +7,10 @@ translation_key: repeater-outage-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52223.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -78,4 +79,4 @@ affiliate_advertiser: "即モバ"
 - TP-Link“关于中继器的初始设置（网页浏览器）”: [页面](https://www.tp-link.com/jp/support/faq/1577/) (确认日期: 2026-12-15)
 - TP-Link“关于无线LAN中继器的初始设置步骤”: [页面](https://www.tp-link.com/jp/support/faq/1699/) (确认日期: 2026-12-15)
 - NTT东日本“关于故障・障碍・灾害”: [页面](https://www.ntt-east.co.jp/info/trouble.html) (确认日期: 2026-12-15)
-- RFC 2131“Dynamic Host Configuration Protocol”: [页面](https://www.rfc-editor.org/rfc/rfc2131) (确认日期: 2026-12-15)
+- RFC 2131“Dynamic Host

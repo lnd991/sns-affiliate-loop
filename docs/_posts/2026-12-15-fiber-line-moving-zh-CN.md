@@ -7,9 +7,10 @@ translation_key: fiber-line-moving
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -79,4 +80,4 @@ NTT东日本的流程是文件寄送、开通施工、设备设置3个阶段。�
 ## 参考资料
 
 - NTT东日本“Flet's光的搬家手续”: [页面](https://flets.com/support/flets-hikari/iten/) (确认日期: 2026-12-15)
-- NTT西日本“Flet's光 搬家的手续”: [页面](https://flets-w.com/user/move/) (确认日期: 2026-12-15)
+- NTT西日

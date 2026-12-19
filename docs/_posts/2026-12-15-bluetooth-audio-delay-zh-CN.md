@@ -7,9 +7,10 @@ translation_key: bluetooth-audio-delay
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/bluetooth-audio-delay/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54009.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-54009.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -69,4 +70,4 @@ affiliate_advertiser: "即モバ"
 
 - Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (确认日期: 2026-12-15)
-- Google Meet 帮助“Fix audio issues in Google Meet”: [页面](https://support.google.com/meet/answer/10620276) (确认日期: 2026-12-15)
+- Google Meet 帮助“Fix audio issue

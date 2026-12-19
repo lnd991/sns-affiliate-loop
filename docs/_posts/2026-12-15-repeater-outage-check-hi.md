@@ -7,9 +7,10 @@ translation_key: repeater-outage-check
 lang: hi
 permalink: /hi/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52223.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -78,4 +79,4 @@ affiliate_advertiser: "即モバ"
 - TP-Link "रिपीटर की शुरुआती सेटिंग के बारे में (वेब ब्राउज़र)": [पृष्ठ](https://www.tp-link.com/jp/support/faq/1577/) (जाँच तिथि: 2026-12-15)
 - TP-Link "वायरलेस LAN रिपीटर की शुरुआती सेटिंग की प्रक्रिया के बारे में": [पृष्ठ](https://www.tp-link.com/jp/support/faq/1699/) (जाँच तिथि: 2026-12-15)
 - NTT पूर्व जापान "ख़राबी·रुकावट·आपदा के बारे में": [पृष्ठ](https://www.ntt-east.co.jp/info/trouble.html) (जाँच तिथि: 2026-12-15)
-- RFC 2131 "Dynamic Host Configuration Protocol": [पृष्ठ](https://www.rfc-editor.org/rfc/rfc2131) (जाँच तिथि: 2026-12-15)
+- RFC 2131 "Dynamic Host Configuration Proto

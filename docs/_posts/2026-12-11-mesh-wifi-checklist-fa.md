@@ -7,9 +7,10 @@ translation_key: mesh-wifi-checklist
 lang: fa
 permalink: /fa/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-251.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -43,4 +44,4 @@ affiliate_advertiser: "即モバ"
 ## منابع
 
 - آژانس امور مصرف‌کننده ژاپنی «قانون برچسب‌گذاری عادلانه و غیره»: [صفحه](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (تاریخ بررسی: 2026-12-11)
-- وزارت بهداشت، کار و رفاه اجتماعی «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاریخ بررسی: 2026-12-11)
+- وزارت بهداشت، کار و رفاه اجتماعی «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/sei

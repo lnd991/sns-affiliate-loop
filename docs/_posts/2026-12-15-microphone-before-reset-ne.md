@@ -7,9 +7,10 @@ translation_key: microphone-before-reset
 lang: ne
 permalink: /ne/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52018.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -82,4 +83,4 @@ affiliate_advertiser: "即モバ"
 - Microsoft सहयोग «Fix microphone problems»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Windows camera, microphone, and privacy»: [पृष्ठ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (जाँच मिति: 2026-12-15)
-- Google Chrome सहयोग «Use your camera and microphone in Chrome»: [पृष्ठ](https://support.google.com/chrome/answer/2693767) (जाँच मिति: 2026-12-15)
+- Google Chrome सहयोग «Use your camera and microphone in Chrome»: [�

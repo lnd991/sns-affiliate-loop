@@ -7,9 +7,10 @@ translation_key: microphone-arm-checklist
 lang: fa
 permalink: /fa/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-261.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-261.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -41,4 +42,4 @@ affiliate_advertiser: "即モバ"
 ## منابع
 
 - آژانس امور مصرف‌کننده ژاپنی «قانون برچسب‌گذاری عادلانه و غیره»: [صفحه](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (تاریخ بررسی: 2026-12-11)
-- وزارت بهداشت، کار و رفاه اجتماعی «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاریخ بررسی: 2026-12-11)
+- وزارت بهداشت، کار و رفاه اجتماعی «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/s

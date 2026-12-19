@@ -7,9 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: hi
 permalink: /hi/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-396.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -41,4 +42,4 @@ affiliate_advertiser: "即モバ"
 ## संदर्भ
 
 - जापान उपभोक्ता मामलों की एजेंसी “उचित लेबलिंग अधिनियम और संबंधित नियम”: [पृष्ठ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (जाँच तिथि: 2026-12-11)
-- जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय “उपयुक्त टेलीवर्क की शुरुआत और कार्यान्वयन को बढ़ावा देने के लिए दिशानिर्देश”: [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच तिथि: 2026-12-11)
+- जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय “उपयुक्त टेलीवर्क की शुरुआत और कार्यान्वयन को बढ़ावा देने के लिए दिशानिर्देश”: [पृष्ठ](https://www.mhlw.go.jp/stf/seisaku

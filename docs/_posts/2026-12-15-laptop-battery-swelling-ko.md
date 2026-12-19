@@ -7,9 +7,10 @@ translation_key: laptop-battery-swelling
 lang: ko
 permalink: /ko/2026/12/15/laptop-battery-swelling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56019.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56019.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ PC 주변의 손질은 재택근무 PC 유지관리 글, 중고 PC의 보는 법
 
 - Microsoft 지원 「Caring for your Surface battery」: [페이지](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (확인일: 2026-12-15)
 - Microsoft 지원 「Product safety guidelines」: [페이지](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (확인일: 2026-12-15)
-- Microsoft 지원 「Caring for your battery in Windows」: [페이지](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (확인일: 2026-12-15)
+- Microsoft 지원 「Caring for your battery in Windows」: [페이지](https://support.microso

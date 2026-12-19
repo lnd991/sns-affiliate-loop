@@ -7,7 +7,8 @@ translation_key: iteration-113-home-office-work-life-balance
 lang: sw
 permalink: /sw/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-113.svgaffiliate: true
+image: /assets/img/post-113.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 

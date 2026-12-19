@@ -7,9 +7,10 @@ translation_key: dns-settings-review
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/dns-settings-review/
-image: /assets/img/post-52085.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52085.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -87,4 +88,4 @@ DNS chia vai trò thành resolver thay mặt hỏi và máy chủ có thông tin
 - Google for Developers, "Get Started | Public DNS": [trang](https://developers.google.com/speed/public-dns/docs/using) (đã kiểm tra: 2026-12-15)
 - Cloudflare Docs, "Set up | 1.1.1.1": [trang](https://developers.cloudflare.com/1.1.1.1/setup/) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "ipconfig": [trang](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (đã kiểm tra: 2026-12-15)
-- RFC 1034, "Domain Names - Concepts and Facilities": [trang](https://www.rfc-editor.org/rfc/rfc1034.html) (đã kiểm tra: 2026-12-15)
+- RFC 1034, "Domain Names - Conce

@@ -7,9 +7,10 @@ translation_key: repeater-settings-review
 lang: vi
 permalink: /vi/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52225.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52225.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -77,4 +78,4 @@ Các lưu ý như cập nhật xong thì cài đặt bị khởi tạo lại, m�
 
 - Bộ Nội vụ và Truyền thông Nhật Bản, "Về việc sử dụng an toàn mạng LAN không dây (Wi-Fi) (bảo đảm an ninh)": [trang](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (đã kiểm tra: 2026-12-15)
 - NEC Platforms, "Thông tin xác nhận kết nối chức năng lặp Wi-Fi (LAN không dây) dòng Aterm": [trang](https://www.aterm.jp/support/connect/relay/index.html) (đã kiểm tra: 2026-12-15)
-- Buffalo, "Hỗ trợ khách hàng": [trang](https://www.buffalo.jp/support/) (đã kiểm tra: 2026-12-15)
+- Buf

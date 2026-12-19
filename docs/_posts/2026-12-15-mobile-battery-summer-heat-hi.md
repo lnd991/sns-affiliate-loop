@@ -7,9 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: hi
 permalink: /hi/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56009.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -81,4 +82,4 @@ affiliate_advertiser: "即モバ"
 - जापान अर्थ, व्यापार और उद्योग मंत्रालय "लिथियम-आयन भंडारण बैटरी शामिल उत्पाद की दुर्घटना से सावधान रहें!": [पृष्ठ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (जाँच तिथि: 2026-12-15)
 - NITE "गर्मी की थकान (गर्मी की बैटरी) से सावधान": [पृष्ठ](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (जाँच तिथि: 2026-12-15)
 - Apple "iPhone या iPad बहुत उच्च या निम्न तापमान हो गए की स्थिति": [पृष्ठ](https://support.apple.com/ja-jp/118431) (जाँच तिथि: 2026-12-15)
-- जापान उपभोक्ता मामलों की एजेंसी "लिथियम-आयन बैटरी संबंधित जानकारी": [पृष्ठ](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (जाँच तिथि: 2026-12-15)
+- जापान उपभोक्ता मामलों की एजेंसी "लिथियम-आयन बैटरी संबंधित जानकारी": [पृष्ठ](https:

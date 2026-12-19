@@ -7,9 +7,10 @@ translation_key: smartphone-security-settings-checklist
 lang: sw
 permalink: /sw/2026/12/12/smartphone-security-settings-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-474.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-474.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -67,4 +68,4 @@ Mpangilio wa mawasiliano ya kazi, [mpangilio wa ulinzi wa mawasiliano ya kazi kw
 - Wizara ya Mawasiliano "Matumizi salama ya LAN yasiyo na waya (Wi-Fi) (uhakikisho wa usalama)": [Ukurasa](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (tarehe ya uangalizi: 2026-12-12)
 - Shirika binafsi wa Taalamu wa Taarifa "Hatua za usalama wa taarifa kwenye maisha ya kila siku": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/everyday.html) (tarehe ya uangalizi: 2026-12-12)
 - Shirika binafsi wa Taalamu wa Taarifa "Uhakiki wa usalama wakati wa kazi mtandaoni": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/telework.html) (tarehe ya uangalizi: 2026-12-12)
-- Shirika binafsi wa Taalamu wa Taarifa "Ukali wa ukurasa wa hatua za uzuiaji wa uingiaji haramu": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/account_security.html) (tarehe ya uangalizi: 2026-12-12)
+- Shirika binafsi wa Taalamu wa Taarifa "Ukali wa ukurasa wa hatua za uzuiaji wa uingiaji haramu": [Ukuras

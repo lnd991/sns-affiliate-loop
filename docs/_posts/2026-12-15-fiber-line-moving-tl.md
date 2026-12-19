@@ -7,9 +7,10 @@ translation_key: fiber-line-moving
 lang: tl
 permalink: /tl/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -79,4 +80,4 @@ Ang daloy ng NTT East ay 3 hakbang: pagpapadala ng mga dokumento, construction w
 ## Mga Sanggunian
 
 - NTT East "Mga Pamamaraan ng Paglipat ng FLET'S Hikari": [Pahina](https://flets.com/support/flets-hikari/iten/) (Sinuri noong: 2026-12-15)
-- NTT West "Mga Pamamaraan ng Paglipat ng FLET'S Hikari": [Pahina](https://flets-w.com/user/move/) (Sinuri noong: 2026-12-15)
+- NTT West "Mga Pamama

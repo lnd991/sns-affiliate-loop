@@ -7,9 +7,10 @@ translation_key: vpn-for-remote-work-checklist
 lang: tr
 permalink: /tr/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-149.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-149.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -52,4 +53,4 @@ Ağın bütününde alınan önlemler için evden çalışmada ağ güvenliği, 
 ## Kaynaklar
 
 - Japonya İçişleri ve Haberleşme Bakanlığı «Kablosuz LAN'ın (Wi-Fi) güvenli kullanımı (güvenliğin sağlanması)»: [sayfa](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/

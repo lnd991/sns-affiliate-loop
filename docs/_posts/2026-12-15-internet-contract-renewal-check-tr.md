@@ -7,9 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: tr
 permalink: /tr/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -72,4 +73,4 @@ Birlikte okunabilecekler: Akıllı telefonun veri trafiğini kontrol ettiğinizd
 ## Kaynaklar
 
 - Japonya İçişleri ve Haberleşme Bakanlığı (Ministry of Internal Affairs and Communications) «Telekomünikasyon tüketici bilgisi köşesi · Tüketiciyi koruma kuralı»: [sayfa](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (kontrol edildi: 2026-12-15)
-- Japonya İçişleri ve Haberleşme Bakanlığı (Ministry of Internal Affairs and Communications) «İnternet bağlantı hizmetinin kalitesinin ölçümüyle ilgili hususlar»: [sayfa](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (kontrol edildi: 2026-12-15)
+- Japonya İçişleri ve Haberleşme Bakanlığı (Ministry of Internal Affairs and Communications) «İnternet bağlantı hizmetinin kalitesinin ölçümüyle ilgili hususlar»: [sayfa](https://www.soumu.

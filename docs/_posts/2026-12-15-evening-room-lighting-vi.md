@@ -7,7 +7,8 @@ translation_key: evening-room-lighting
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/evening-room-lighting/
-image: /assets/img/post-52019.svgaffiliate: true
+image: /assets/img/post-52019.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 

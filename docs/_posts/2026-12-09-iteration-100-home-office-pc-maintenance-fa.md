@@ -7,9 +7,8 @@ translation_key: iteration-100-home-office-pc-maintenance
 lang: fa
 permalink: /fa/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-100.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-100.svg
+affiliate: true
 
 ---
 

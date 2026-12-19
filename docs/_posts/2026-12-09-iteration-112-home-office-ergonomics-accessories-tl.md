@@ -7,9 +7,8 @@ translation_key: iteration-112-home-office-ergonomics-accessories
 lang: tl
 permalink: /tl/2026/12/09/home-office-ergonomics-accessories/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-112.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-112.svg
+affiliate: true
 
 ---
 

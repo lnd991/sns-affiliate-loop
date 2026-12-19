@@ -7,9 +7,10 @@ translation_key: smartphone-work-communication-checklist
 lang: sw
 permalink: /sw/2026/12/17/smartphone-work-communication-checklist/
 date: 2026-12-17 00:00:00 +0900
-image: /assets/img/post-2157.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-2157.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -61,4 +62,4 @@ Mipangilio ya usalama, [oroda ya uthibitisho wa usalama wa simu kwa kazi nyumban
 ## Vyanzo
 
 - Wizara ya Mawasiliano "Mwongozo wa Habari Mawasiliano": [Wizara ya Mawasiliano](https://www.soumu.go.jp/johotsusintokei/whitepaper/) (tarehe ya uangalizi: 2026-12-17)
-- Shirika binafsi wa Taalamu wa Taarifa "Njia salama ya ushirikiano wa faili": [IPA](https://www.ipa.go.jp/security/awareness/vendor/guide.html) (tarehe ya uangalizi: 2026-12-17)
+- Shirika binafsi wa Taalamu wa Taarifa "Njia salama ya ushirikiano wa fai

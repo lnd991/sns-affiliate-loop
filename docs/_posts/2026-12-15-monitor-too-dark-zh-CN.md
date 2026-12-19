@@ -7,9 +7,10 @@ translation_key: monitor-too-dark
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-54002.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -74,4 +75,4 @@ affiliate_advertiser: "即モバ"
 ## 参考资料
 
 - Microsoft 支持"Change display brightness and color in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持"Troubleshooting blank screens in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (确认日期: 2026-12-15)
+- Microsoft 支持"Troubleshooting blank screens in Windows": [页面](https://support.microsoft.com/en-

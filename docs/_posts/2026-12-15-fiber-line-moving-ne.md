@@ -7,9 +7,10 @@ translation_key: fiber-line-moving
 lang: ne
 permalink: /ne/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -79,4 +80,4 @@ NTT पूर्वी जापानको क्रम कागजात-प
 ## सन्दर्भहरू
 
 - NTT पूर्वी जापान «फ्रेट्स फाइबरको साराइ-प्रक्रिया»: [पृष्ठ](https://flets.com/support/flets-hikari/iten/) (जाँच मिति: 2026-12-15)
-- NTT पश्चिमी जापान «फ्रेट्स फाइबर साराइको प्रक्रिया»: [पृष्ठ](https://flets-w.com/user/move/) (जाँच मिति: 2026-12-15)
+- NTT पश्चिमी जापान «फ्रेट्स फाइबर साराइको प्रक्�

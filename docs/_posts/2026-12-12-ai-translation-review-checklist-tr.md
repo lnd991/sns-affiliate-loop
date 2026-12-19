@@ -7,7 +7,8 @@ translation_key: ai-translation-review-checklist
 lang: tr
 permalink: /tr/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1307.svgaffiliate: true
+image: /assets/img/post-1307.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

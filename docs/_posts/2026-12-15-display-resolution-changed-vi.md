@@ -7,9 +7,10 @@ translation_key: display-resolution-changed
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/display-resolution-changed/
-image: /assets/img/post-55001.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55001.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ Bức tranh toàn cảnh chọn màn hình có thể tham khảo thêm bài danh
 
 - Hỗ trợ Microsoft, "Change your screen resolution and layout in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (đã kiểm tra: 2026-12-15)
 - Hỗ trợ Microsoft, "Troubleshoot external monitor connections in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (đã kiểm tra: 2026-12-15)
-- Hỗ trợ Microsoft, "Automatically get recommended and updated hardware drivers": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (đã kiểm tra: 2026-12-15)
+- Hỗ trợ Microsoft, "Automatically get recommended and updated hardware drivers": [trang](https://support.microsoft.com/en-us/windows/h

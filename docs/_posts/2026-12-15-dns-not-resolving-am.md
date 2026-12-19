@@ -7,9 +7,10 @@ translation_key: dns-not-resolving
 lang: am
 permalink: /am/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -73,4 +74,4 @@ IP አድራሻ ማግኘት በራስ-ሰር ማዋቀሪያ ከሆነ፣ የDN
 
 - Microsoft Learn «ipconfig»: [ገጽ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft Learn «nslookup»: [ገጽ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (የተረጋገጠበት ቀን: 2026-12-15)
-- Google for Developers «Troubleshooting | Public DNS»: [ገጽ](https://developers.google.com/speed/public-dns/docs/troubleshooting) (የተረጋገጠበት ቀን: 2026-12-15)
+- Google for Developers «Troubleshooting | Public DNS»: [ገጽ](https://dev

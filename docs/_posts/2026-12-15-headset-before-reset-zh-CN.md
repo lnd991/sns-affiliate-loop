@@ -7,9 +7,10 @@ translation_key: headset-before-reset
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52017.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -76,4 +77,4 @@ Apple的AirPods说明里，连不上时先做OS的更新、充电、蓝牙开启
 - Apple“无法连接AirPods或AirPods Pro时”: [页面](https://support.apple.com/ja-jp/118576) (确认日期: 2026-12-15)
 - Apple“重置AirPods或AirPods Pro的方法”: [页面](https://support.apple.com/ja-jp/118531) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Pair a Bluetooth device in Windows”: [页面](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (确认日期: 2026-12-15)
+- Microsoft 支持“Pair a Bluetooth device in Windows”: [页面](https://support.microsoft.com/en-us/wi

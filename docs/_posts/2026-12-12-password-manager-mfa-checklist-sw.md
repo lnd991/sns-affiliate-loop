@@ -7,9 +7,10 @@ translation_key: password-manager-mfa-checklist
 lang: sw
 permalink: /sw/2026/12/12/password-manager-mfa-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-448.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-448.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -63,4 +64,4 @@ Nenosiri pekee kwa kila huduma, uthibitisho wa vipengele vingi unapatokana, mwel
 
 - Shirika binafsi wa Taalamu wa Taarifa "Ukali wa ukurasa wa hatua za uzuiaji wa uingiaji haramu": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/account_security.html) (tarehe ya uangalizi: 2026-12-12)
 - CISA "Tumia Nenosiri Imara": [Ukurasa](https://www.cisa.gov/secure-our-world/use-strong-passwords) (tarehe ya uangalizi: 2026-12-12)
-- CISA "Ulinda Dunia Yetu na MFA": [Ukurasa](https://www.cisa.gov/secure-our-world/turn-mfa) (tarehe ya uangalizi: 2026-12-12)
+- CISA "Ulinda Dunia Y

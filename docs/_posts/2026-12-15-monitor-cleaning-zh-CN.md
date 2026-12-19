@@ -7,9 +7,10 @@ translation_key: monitor-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56003.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56003.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -82,4 +83,4 @@ EIZO 介绍，难除的污渍用少量水润湿后轻轻擦去。市售清洁剂
 - EIZO"显示器该如何清洁？": [页面](https://www.eizo.co.jp/support/db/faq/1780) (确认日期: 2026-12-15)
 - EIZO"关于产品的清洁与消毒（COVID-19 相关）": [页面](https://www.eizo.co.jp/support/db/faq/1856) (确认日期: 2026-12-15)
 - Dell"Damage to Monitor Through Incorrect Cleaning Methods": [页面](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (确认日期: 2026-12-15)
-- Dell"Guidance for Keeping Your Dell Technologies Equipment Clean": [页面](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (确认日期: 2026-12-15)
+- Dell"Guidance for Keeping Your Dell Technologies Equipment Clean": [页面](https://www.dell.com/support/kbdo

@@ -7,9 +7,10 @@ translation_key: vpn-for-remote-work-checklist
 lang: ko
 permalink: /ko/2026/12/11/vpn-for-remote-work-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-149.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-149.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -54,4 +55,4 @@ affiliate_advertiser: "即モバ"
 ## 출처
 
 - 일본 총무성 "무선 LAN(Wi-Fi)의 안전한 이용(보안 확보)에 대하여": [페이지](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.g

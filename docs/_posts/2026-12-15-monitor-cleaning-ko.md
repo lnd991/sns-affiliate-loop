@@ -7,9 +7,10 @@ translation_key: monitor-cleaning
 lang: ko
 permalink: /ko/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56003.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56003.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -84,4 +85,4 @@ EIZO는 잘 닦이지 않는 얼룩은 소량의 물로 적셔 부드럽게 닦�
 - EIZO 「모니터의 청소는 어떻게 해야 합니까?」: [페이지](https://www.eizo.co.jp/support/db/faq/1780) (확인일: 2026-12-15)
 - EIZO 「제품의 클리닝·소독에 대하여(COVID-19 관련)」: [페이지](https://www.eizo.co.jp/support/db/faq/1856) (확인일: 2026-12-15)
 - Dell 「Damage to Monitor Through Incorrect Cleaning Methods」: [페이지](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (확인일: 2026-12-15)
-- Dell 「Guidance for Keeping Your Dell Technologies Equipment Clean」: [페이지](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (확인일: 2026-12-15)
+- Dell 「Guidance for Keeping Your Dell Technologies Equipment Clean」: [페이지](https://www.dell.com/support/k

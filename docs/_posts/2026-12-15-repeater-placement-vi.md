@@ -7,9 +7,10 @@ translation_key: repeater-placement
 lang: vi
 permalink: /vi/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -70,4 +71,4 @@ Nếu phạm vi không mở rộng được, hãy xem lại cả sự kết hợ
 
 - TP-Link, "Cách tìm vị trí đặt phù hợp nhất cho thiết bị lặp": [trang](https://www.tp-link.com/jp/support/faq/3103/) (đã kiểm tra: 2026-12-15)
 - TP-Link, "Khi đặt thiết bị lặp nhưng không mở rộng phạm vi như mong muốn": [trang](https://www.tp-link.com/jp/support/faq/3052/) (đã kiểm tra: 2026-12-15)
-- Buffalo, "Cách sóng Wi-Fi lan truyền": [trang](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (đã kiểm tra: 2026-12-15)
+- Buffalo, "Cách sóng Wi-Fi lan truyền":

@@ -7,9 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: vi
 permalink: /vi/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56001.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -75,4 +76,4 @@ Các bài đọc kèm: Xác định thời điểm thay ổ cắm điện — x�
 - Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hãy chú ý sự cố của sản phẩm lắp pin tích điện lithium-ion!": [trang](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (đã kiểm tra: 2026-12-15)
 - Tổ chức cơ sở đánh giá kỹ thuật sản phẩm độc lập (NITE), "Hãy cẩn thận 'mệt mỏi mùa hè (pin mùa hè)'": [trang](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (đã kiểm tra: 2026-12-15)
 - Apple, "Pin và hiệu năng của iPhone": [trang](https://support.apple.com/ja-jp/101575) (đã kiểm tra: 2026-12-15)
-- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan đến pin lithium-ion": [trang](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (đã kiểm tra: 2026-12-15)
+- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan đến pin lithium-ion": [tra

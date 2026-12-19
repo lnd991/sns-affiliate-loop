@@ -7,7 +7,8 @@ translation_key: reading-record
 lang: hi
 permalink: /hi/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svgaffiliate: true
+image: /assets/img/post-52115.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

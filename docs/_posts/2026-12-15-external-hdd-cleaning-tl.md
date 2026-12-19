@@ -7,9 +7,10 @@ translation_key: external-hdd-cleaning
 lang: tl
 permalink: /tl/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52210.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -76,4 +77,4 @@ Basahin din: mga tip na hindi masira sa paglilinis ng mouse — mga alisinn bago
 ## Mga Sanggunian
 
 - I-O DATA "Manual ng HDD-UT Series": [Pahina](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (Sinuri noong: 2026-12-15)
-- Buffalo "Tamang paghawak ng external hard disk na bumabawas ang panganib ng sira at pinoprotektahan ang data": [Pahina](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (Sinuri noong: 2026-12-15)
+- Buffalo "Tamang paghawak ng external hard disk na bumabawas ang panganib ng sira at pinoprotektahan ang da

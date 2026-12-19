@@ -7,9 +7,10 @@ translation_key: laptop-checklist
 lang: sw
 permalink: /sw/2026/12/11/laptop-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-395.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-395.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -41,4 +42,4 @@ Iliyopokelewa, kwanza uzito wa mwili kipimwe, kulingana na uzito wa kila siku wa
 ## Vyanzo
 
 - Shirika la Uhifadhi wa Wateja la Japani "Sheria ya Maonyesho ya Bidhaa n.k.": [Ukurasa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shiguto/guideline.html) (tarehe ya uangalizi: 2026-12-11)
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/st

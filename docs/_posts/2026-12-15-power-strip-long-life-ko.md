@@ -7,9 +7,10 @@ translation_key: power-strip-long-life
 lang: ko
 permalink: /ko/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -85,4 +86,4 @@ PC나 모니터는 비교적 소비 전력이 작고, 드라이어, 전기 주�
 
 - 일본 NITE 「주의 환기 영상(재현 실험 영상 등)·포스터 01 가전 제품」: [페이지](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (확인일: 2026-12-15)
 - 일본 NITE 「전원 코드 「7. 지진으로 넘어진 록커에 의한 전원 코드의 쇼트」」: [페이지](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (확인일: 2026-12-15)
-- 일본 경제산업성 「제품 안전 가이드」: [페이지](https://www.meti.go.jp/product_safety/) (확인일: 2026-12-15)
+- 일본 경제산업성 �

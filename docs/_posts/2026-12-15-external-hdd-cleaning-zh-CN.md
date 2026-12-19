@@ -7,9 +7,10 @@ translation_key: external-hdd-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52210.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -76,4 +77,4 @@ Buffalo建议避开阳光直射的地方和热容易积聚的地方。也避开�
 ## 参考资料
 
 - I-O DATA（日本I-O数据设备）“HDD-UT系列 使用说明书”: [页面](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (确认日期: 2026-12-15)
-- Buffalo“降低故障风险、守护数据的正确外置硬盘使用方法”: [页面](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (确认日期: 2026-12-15)
+- Buffalo“降低故障风险、守护数据的正确外置硬盘使用方法

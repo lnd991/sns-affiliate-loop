@@ -7,9 +7,10 @@ translation_key: smartphone-charging-slow
 lang: tl
 permalink: /tl/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53010.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-53010.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -74,4 +75,4 @@ Ang pagsusuri muli ng peripheral ay sumangguni din sa pagpili ng peripheral para
 ## Mga Sanggunian
 
 - Apple "Kapag masyadong mainit o masyadong malamig ang iPhone o iPad": [Pahina](https://support.apple.com/ja-jp/118431) (Sinuri noong: 2026-12-15)
-- Apple "Battery at performance ng iPhone": [Pahina](https://support.apple.com/ja-jp/101575) (Sinuri noong: 2026-12-15)
+- Apple "Batte

@@ -7,9 +7,10 @@ translation_key: scanner-checklist
 lang: ne
 permalink: /ne/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-60071.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-60071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -53,4 +54,4 @@ OCR र कागजात स्क्यान गर्ने एप कस�
 ## सन्दर्भहरू
 
 - जापानको डिजिटल एजेन्सी "प्रशासनिक कार्यविधि अनलाइन बनाउने सम्बन्धी दिशानिर्देश": [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline) (जाँच मिति: 2026-12-18)
-- जापानको स्वतन्त्र प्रशासनिक संस्था IPA "सूचना सुरक्षाका 10 ठूला खतरा": [IPA](https://www.ipa.go.jp/) (जाँच मिति: 2026-12-18)
+- जापानको स्वतन्त्र प्रशासनिक संस्था IPA "सूचना सुरक्षा�

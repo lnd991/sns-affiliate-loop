@@ -7,9 +7,10 @@ translation_key: iteration-144-web-meeting-audio-check
 lang: ne
 permalink: /ne/2026/12/11/web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-144.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-144.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -71,4 +72,4 @@ affiliate_advertiser: "即モバ"
 ## सन्दर्भहरू
 
 - जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच मिति: 2026-12-11)
-- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्क प्रसार प्रवर्द्धनसम्बन्धी कार्यक्रम": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (जाँच मिति: 2026-12-11)
+- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्क प्रसार प्रवर्द्धनसम्बन्धी कार्यक्रम": [पृष्ठ](https://www.mhlw.go.jp/stf/seis

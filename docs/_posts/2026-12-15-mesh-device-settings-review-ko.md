@@ -7,9 +7,10 @@ translation_key: mesh-device-settings-review
 lang: ko
 permalink: /ko/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52226.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -75,4 +76,4 @@ Wi-Fi Alliance는 Wi-Fi EasyMesh가 여러 액세스 포인트를 연동해 하�
 - Wi-Fi Alliance 「Alternative Topologies」(Wi-Fi EasyMesh 설명): [페이지](https://www.wi-fi.org/alternative-topologies) (확인일: 2026-12-15)
 - IETF RFC 1918 「Address Allocation for Private Internets」: [문서](https://www.rfc-editor.org/rfc/rfc1918.html) (확인일: 2026-12-15)
 - IETF RFC 2131 「Dynamic Host Configuration Protocol」: [문서](https://www.rfc-editor.org/rfc/rfc2131.html) (확인일: 2026-12-15)
-- IETF RFC 8375 「Special-Use Domain 'home.arpa.'」: [문서](https://www.rfc-editor.org/rfc/rfc8375.html) (확인일: 2026-12-15)
+- IETF RFC 8375 「Special-Us

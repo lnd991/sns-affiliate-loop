@@ -7,9 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: tl
 permalink: /tl/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -72,4 +73,4 @@ Basahin din: pagkumpirma ng data usage ng smartphone — pagtingin mula sa displ
 ## Mga Sanggunian
 
 - Ministry of Internal Affairs and Communications ng Japan "Telecommunications Consumer Information Corner | Consumer Protection Rules": [Pahina](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (Sinuri noong: 2026-12-15)
-- Ministry of Internal Affairs and Communications ng Japan "Tungkol sa Pagsukat ng Kalidad ng Internet Connection Service": [Pahina](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (Sinuri noong: 2026-12-15)
+- Ministry of Internal Affairs and Communications ng Japan "Tungkol sa Pagsukat ng Kalidad ng Internet Connection Service": [Pahina](https://www.soum

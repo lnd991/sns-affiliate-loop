@@ -7,9 +7,10 @@ translation_key: headset-before-reset
 lang: ne
 permalink: /ne/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52017.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -76,4 +77,4 @@ Apple को AirPods जानकारीमा पनि, जडान नह�
 - Apple «AirPods वा AirPods Pro जडान नहुने अवस्था»: [पृष्ठ](https://support.apple.com/ja-jp/118576) (जाँच मिति: 2026-12-15)
 - Apple «AirPods वा AirPods Pro रिसेट गर्ने तरिका»: [पृष्ठ](https://support.apple.com/ja-jp/118531) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Pair a Bluetooth device in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242) (जाँच मिति: 2026-12-15)
+- Microsoft सहयोग «Pair a Bluetooth device in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/pair-a-

@@ -7,9 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: tl
 permalink: /tl/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56001.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ Bilang kaugnay na artikulo, ang pagtukoy ng panahon ng pagpapalit ng power strip
 - Ministry of Economy, Trade and Industry ng Japan "Mag-ingat sa Aksidente ng mga Produktong May Lithium-Ion Storage Battery!": [Pahina](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (Sinuri noong: 2026-12-15)
 - NITE "Pag-iingat sa 'summer fatigue (summer na battery)'": [Pahina](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (Sinuri noong: 2026-12-15)
 - Apple "Battery at performance ng iPhone": [Pahina](https://support.apple.com/ja-jp/101575) (Sinuri noong: 2026-12-15)
-- Consumer Affairs Agency ng Japan "Kaugnay na impormasyon ng lithium-ion battery": [Pahina](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (Sinuri noong: 2026-12-15)
+- Consumer Affairs Agency ng Japan "Kaugnay na impormasyon ng lithium-ion battery": [P

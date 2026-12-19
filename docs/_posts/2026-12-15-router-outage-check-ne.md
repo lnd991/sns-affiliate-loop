@@ -7,9 +7,10 @@ translation_key: router-outage-check
 lang: ne
 permalink: /ne/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52076.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52076.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -80,4 +81,4 @@ NTT पूर्वी जापान, सञ्चार-सेवाको �
 
 - NTT पूर्वी जापान «खराबी·अवरोध·प्रकोप सम्बन्धमा»: [पृष्ठ](https://www.ntt-east.co.jp/info/trouble.html) (जाँच मिति: 2026-12-15)
 - TP-Link «राउटरको गति सम्बन्धमा»: [पृष्ठ](https://www.tp-link.com/jp/support/faq/690/) (जाँच मिति: 2026-12-15)
-- RFC 2131 «Dynamic Host Configuration Protocol»: [पृष्ठ](https://www.rfc-editor.org/rfc/rfc2131) (जाँच मिति: 2026-12-15)
+- RFC 2131 «Dynamic Host Configuration Protoc

@@ -7,9 +7,10 @@ translation_key: backup-restore-drill-checklist
 lang: sw
 permalink: /sw/2026/12/12/backup-restore-drill-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-452.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-452.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -65,4 +66,4 @@ Zaidi ya kuwepo kwa beti, acha uwezo wa kurudisha data zinazohitajika, kwa hatua
 ## Vyanzo
 
 - Shirika la Kuhamasisha Teknolojia ya Taarifa la Japani (IPA) "Tahadhari za Usalama wa Taarifa katika Maisha ya Kila Siku" — Beti ya Mara kwa Marada na Sheria ya 321: [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/everyday.html) (tarehe ya uangalizi: 2026-12-12)
-- Kituo cha Uratibu cha JPCERT "FAQ ya Kusoma Ikishambuliwa na Shambulio la Ransomware la Uingizaji" — Uokoaji wa Madhara: [Ukurasa](https://www.jpcert.or.jp/magazine/security/ransom-faq.html) (tarehe ya uangalizi: 2026-12-12)
+- Kituo cha Uratibu cha JPCERT "FAQ ya Kusoma Ikishambuliwa na Shambulio la Ransomware la Uingizaji" — Uokoaji wa Madhar

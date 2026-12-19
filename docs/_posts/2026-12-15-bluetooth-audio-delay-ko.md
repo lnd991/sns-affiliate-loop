@@ -7,9 +7,10 @@ translation_key: bluetooth-audio-delay
 lang: ko
 permalink: /ko/2026/12/15/bluetooth-audio-delay/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54009.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-54009.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -71,4 +72,4 @@ Windows에서는 「설정」→「시스템」→「소리」→「출력」에
 
 - Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (확인일: 2026-12-15)
-- Google Meet 도움말 「Fix audio issues in Google Meet」: [페이지](https://support.google.com/meet/answer/10620276) (확인일: 2026-12-15)
+- Google Meet 도움말 「Fix audio issue

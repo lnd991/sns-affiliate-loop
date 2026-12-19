@@ -7,9 +7,10 @@ translation_key: mesh-device-settings-review
 lang: tr
 permalink: /tr/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52226.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -73,4 +74,4 @@ Son olarak bütün düğümlerin aygıt yazılımını aynı daldan güncelleyin
 - Wi-Fi Alliance «Alternative Topologies» (Wi-Fi EasyMesh açıklaması): [sayfa](https://www.wi-fi.org/alternative-topologies) (kontrol edildi: 2026-12-15)
 - IETF RFC 1918 «Address Allocation for Private Internets»: [belge](https://www.rfc-editor.org/rfc/rfc1918.html) (kontrol edildi: 2026-12-15)
 - IETF RFC 2131 «Dynamic Host Configuration Protocol»: [belge](https://www.rfc-editor.org/rfc/rfc2131.html) (kontrol edildi: 2026-12-15)
-- IETF RFC 8375 «Special-Use Domain 'home.arpa.'»: [belge](https://www.rfc-editor.org/rfc/rfc8375.html) (kontrol edildi: 2026-12-15)
+- IETF RFC 8375 «Special-Use D

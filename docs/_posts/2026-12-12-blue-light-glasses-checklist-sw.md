@@ -7,9 +7,10 @@ translation_key: blue-light-glasses-checklist
 lang: sw
 permalink: /sw/2026/12/12/blue-light-glasses-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-479.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-479.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -43,4 +44,4 @@ Zikifika, zijaribiwe kwa takriban dakika 30 katika kazi za skrini za jioni, na t
 ## Vyanzo
 
 - Shirika la Uhifadhi wa Wateja la Japani "Sheria ya Maonyesho ya Bidhaa n.k.": [Ukurasa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (tarehe ya uangalizi: 2026-12-12)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (tarehe ya uangalizi: 2026-12-12)
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/st

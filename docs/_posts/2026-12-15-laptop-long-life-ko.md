@@ -7,9 +7,10 @@ translation_key: laptop-long-life
 lang: ko
 permalink: /ko/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ Windows에서 `powercfg /batteryreport`를 실행하면 배터리 사용 보고�
 - Apple 「배터리의 구동 시간과 내용 연수를 최대한 늘리기」: [페이지](https://www.apple.com/jp/batteries/maximizing-performance/) (확인일: 2026-12-15)
 - Microsoft Learn 「Powercfg 명령줄 옵션」: [페이지](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (확인일: 2026-12-15)
 - 일본 경제산업성 「리튬이온 저장전지 탑재 제품의 사고를 조심합시다!」: [페이지](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (확인일: 2026-12-15)
-- 일본 소비자청 「리튬이온 전지 관련 정보」: [페이지](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (확인일: 2026-12-15)
+- 일본 소비자청 「리튬이온 전지 관련 정보」: [�

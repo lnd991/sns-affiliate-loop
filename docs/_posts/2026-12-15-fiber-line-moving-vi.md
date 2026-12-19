@@ -7,9 +7,10 @@ translation_key: fiber-line-moving
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/fiber-line-moving/
-image: /assets/img/post-52097.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -81,4 +82,4 @@ Trình tự của NTT East gồm 3 bước: gửi hồ sơ, thi công thông tuy
 ## Tài liệu tham khảo
 
 - NTT East "Thủ tục chuyển nhà Flet's Hikari": [trang](https://flets.com/support/flets-hikari/iten/) (đã kiểm tra: 2026-12-15)
-- NTT West "Thủ tục chuyển nhà Flet's Hikari": [trang](https://flets-w.com/user/move/) (đã kiểm tra: 2026-12-15)
+- NTT West "Thủ t�

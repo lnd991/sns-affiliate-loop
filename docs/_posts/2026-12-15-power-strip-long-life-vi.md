@@ -7,9 +7,10 @@ translation_key: power-strip-long-life
 lang: vi
 permalink: /vi/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -85,4 +86,4 @@ Cách chọn và tư duy toàn bộ ổ tường tham khảo bài Nguồn điệ
 
 - NITE, "Video cảnh báo (hình ảnh tái hiện thực nghiệm, v.v.), Poster 01 Thiết bị điện gia dụng": [trang](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (đã kiểm tra: 2026-12-15)
 - NITE, "Dây điện nguồn "7. Chập dây điện do tủ quần áo ngã khi động đất"": [trang](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (đã kiểm tra: 2026-12-15)
-- Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hướng dẫn an toàn sản phẩm": [trang](https://www.meti.go.jp/product_safety/) (đã kiểm tra: 2026-12-15)
+- Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hướng d�

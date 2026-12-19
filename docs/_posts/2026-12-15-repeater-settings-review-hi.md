@@ -7,9 +7,10 @@ translation_key: repeater-settings-review
 lang: hi
 permalink: /hi/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52225.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52225.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -75,4 +76,4 @@ affiliate_advertiser: "即モバ"
 
 - जापान के आंतरिक मामले और संचार मंत्रालय "वायरलेस LAN (Wi-Fi) का सुरक्षित इस्तेमाल (सुरक्षा पक्का करना) के बारे में": [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच तिथि: 2026-12-15)
 - NEC Platforms "Aterm सीरीज़ Wi-Fi (वायरलेस LAN) रिपीट सुविधा कनेक्शन जाँच जानकारी": [पृष्ठ](https://www.aterm.jp/support/connect/relay/index.html) (जाँच तिथि: 2026-12-15)
-- बफ़ालो "ग्राहक सहायता": [पृष्ठ](https://www.buffalo.jp/support/) (जाँच तिथि: 2026-12-15)
+- बफ़ालो "ग्राहक सह�

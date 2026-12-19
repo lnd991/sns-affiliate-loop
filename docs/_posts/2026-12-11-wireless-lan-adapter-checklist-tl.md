@@ -7,9 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: tl
 permalink: /tl/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-396.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -41,4 +42,4 @@ Pagkatapos isaksak, tiyaking nakikita ba ang konektahan at nakakakonekta ba nang
 ## Mga Sanggunian
 
 - Consumer Affairs Agency ng Japan "Mga Tungkol sa Patakaran sa Paggalang ng mga Produkto": [Pahina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (Sinuri noong: 2026-12-11)
-- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)
+- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.j
