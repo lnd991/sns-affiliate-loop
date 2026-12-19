@@ -39,4 +39,4 @@ affiliate_advertiser: "Catchy"
 ## 參考資料
 
 - 経済産業省「情報セキュリティ基準の解説（個人向け）」: [ページ](https://www.meti.go.jp/policy/security/standard/) (確認日期: 2026-12-09)
-- ウェブブラウザのセキュリティ設定ガイド: [ページ](https://www.nss lab.com/) (確認日期: 2026-12-09)
+- ウェブブラウザのセキュリティ設定ガイド: [ページ](https://support.microsoft.com/ja-jp/windows/) (確認日期: 2026-12-09)

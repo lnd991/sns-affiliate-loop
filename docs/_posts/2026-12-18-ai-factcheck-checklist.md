@@ -51,4 +51,4 @@ AIの出力には「もっともらしい誤り」が混ざります。数値・
 ## 参考資料
 
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-18）
-- 経済産業省「サイバーセキュリティ経営ガイドライン」: [METI](https://www.meti.go.jp/policy/netsecurity/downloadfiles/guideline_v2.0.pdf)（確認日: 2026-12-18）
+- 経済産業省「サイバーセキュリティ経営ガイドライン」: [METI](https://www.meti.go.jp/policy/netsecurity/mng_guide.html)（確認日: 2026-12-18）

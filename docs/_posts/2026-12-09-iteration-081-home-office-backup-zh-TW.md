@@ -39,4 +39,4 @@ affiliate_advertiser: "Catchy"
 ## 參考資料
 
 - ウィンドウズ 「バックアップと復元」: [ページ](https://support.microsoft.com/ja-jp/windows/) (確認日期: 2026-12-09)
-- クラウドストレージの比較と選び方: [ページ](https://www.cloudstorage.example.com/comparison) (確認日期: 2026-12-09)
+- クラウドストレージの比較と選び方: [ページ](https://support.google.com/drive/answer/2424368?hl=ja) (確認日期: 2026-12-09)
