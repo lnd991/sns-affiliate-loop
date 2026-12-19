@@ -54,5 +54,5 @@ affiliate_advertiser: "Catchy"
 
 ## 參考資料
 
-- 日本數位廳「行政程序線上化指引」: [頁面](https://www.digital.go.jp/policies/online-procedure-guideline) (確認日期: 2026-12-18)
+- 日本數位廳「行政程序線上化指引」: [頁面](https://www.digital.go.jp/policies/administrative_procedures_online) (確認日期: 2026-12-18)
 - 日本獨立行政法人資訊處理推進機構（IPA）「資訊安全10大威脅」: [頁面](https://www.ipa.go.jp/) (確認日期: 2026-12-18)

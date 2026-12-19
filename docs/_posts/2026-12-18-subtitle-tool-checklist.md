@@ -50,5 +50,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）
+- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-18）
 - 文化庁「著作物が自由に使える場合」: [文化庁](https://www.bunka.go.jp/seisaku/chosakuken/)（確認日: 2026-12-18）

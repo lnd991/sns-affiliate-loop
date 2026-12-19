@@ -60,5 +60,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-17）
+- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-17）
 - 経済産業省「サイバーセキュリティ経営ガイドライン」: [METI](https://www.meti.go.jp/policy/netsecurity/downloadfiles/guideline_v2.0.pdf)（確認日: 2026-12-17）

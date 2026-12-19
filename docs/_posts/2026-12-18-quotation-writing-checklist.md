@@ -51,4 +51,4 @@ affiliate_advertiser: "Amazon"
 ## 参考資料
 
 - 国税庁「インボイス制度適格請求書等の保存方式」: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-18）
-- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）
+- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-18）

@@ -53,5 +53,5 @@ OCR·문서 스캔 앱 고르는 방법, 무료 클라우드 스토리지 고르
 
 ## 출처
 
-- 일본 디지털청 "행정 절차의 온라인화에 관한 가이드라인": [페이지](https://www.digital.go.jp/policies/online-procedure-guideline) (확인일: 2026-12-18)
+- 일본 디지털청 "행정 절차의 온라인화에 관한 가이드라인": [페이지](https://www.digital.go.jp/policies/administrative_procedures_online) (확인일: 2026-12-18)
 - 독립행정법인 IPA "정보보안 10대 위협": [페이지](https://www.ipa.go.jp/) (확인일: 2026-12-18)
