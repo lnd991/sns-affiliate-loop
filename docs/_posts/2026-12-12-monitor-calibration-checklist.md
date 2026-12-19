@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - モニター本体とOSの設定が二重に掛かっていないかを切り分けてから、一項目ずつ変える
 - 調整後は時間帯を変えて見直し、変えた設定をメモして戻せるようにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -52,8 +52,6 @@ AIに作らせる前に、次の項目を決めておきます。
 - 正解・誤答・根拠を元の資料と照合し、未確認は外す
 - 正答率と選ばれた誤答を見て、問いと選択肢を直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Haladyna, T. M., Downing, S. M., & Rodriguez, M. C. (2002)「A Review of Multiple-Choice Item-Writing Guidelines for Classroom Assessment」: [ページ](https://doi.org/10.1207/S15324818AME1503_5) (確認日: 2026-12-13)

@@ -79,8 +79,6 @@ Bluetoothの場合は、設定の「Bluetoothとデバイス」で一度デバ�
 - Bluetoothは一度削除して再ペアリングし、レシーバーは10秒ほど抜き差しする
 - 直らないときはメーカーのサポートに相談し、保証条件を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/windows/mouse-and-keyboard-problems-in-windows-94b4ca7b-4f2f-077e-4eb4-f7b4ecdf4f61) (確認日: 2026-12-15)

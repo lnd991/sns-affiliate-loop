@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 寸法はパネル本体に加えて、クランプの余白と天板の厚みも測る
 - 設置後はぐらつき、見やすさ、風通しを試し、固定のゆるみも定期的に見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

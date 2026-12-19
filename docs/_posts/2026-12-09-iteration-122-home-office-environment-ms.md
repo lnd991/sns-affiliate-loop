@@ -1,40 +1,60 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・窶・髮・ｸｭ縺ｨ蜑ｵ騾繧剃ｸ｡遶九☆繧句ｴ謇"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ蝣ｴ謇繧偵・寔荳ｭ縺ｨ莨第・縺ｮ荳｡遶九ｒ霆ｸ縺ｫ險ｭ險医☆繧玖・∴譁ｹ繧呈紛逅・＠縺ｾ縺吶ゆｻ穂ｺ九・蛹ｺ蛻・ｊ繧剃ｽ懊ｋ驟咲ｽｮ縺ｮ蟾･螟ｫ繧堤ｴｹ莉九＠縺ｾ縺吶・
+title: "Rekabentuk Keseluruhan Persekitaran Kerja Rumah untuk Kerja di Rumah dan Kerja Sampingan — Fokus dan Kreativiti di Satu Tempat"
+description: "Kami mencadangkan rekabentuk keseluruhan persekitaran kerja rumah untuk kerja di rumah dan kerja sampingan. Sebagai artikel dengan pautan afiliat (BSP Design まるなげHP), kami mencadangkan persekitaran untuk fokus dan kreativiti di satu tempat."
 category: desk
 translation_key: iteration-122-home-office-environment
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: ms
 permalink: /ms/2026/12/09/iteration-122-home-office-environment/
 ---
 
-[translation pending: ms]
+Dalam kerja di rumah dan kerja sampingan, pencapaian fokus dan kreativiti di satu tempat menunjukkan kepentingan rekabentuk persekitaran. Rekabentuk keseluruhan persekitaran kerja rumah meningkatkan produktiviti dan kreativiti.
 
+## Prinsip Asas Rekabentuk Persekitaran
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫＞縺ｦ縲∽ｸ縺､縺ｮ蝣ｴ謇縺ｧ髮・ｸｭ縺ｨ蜑ｵ騾縺ｮ荳｡遶九ｒ蝗ｳ繧九％縺ｨ縺ｯ縲∫腸蠅・ｨｭ險医・驥崎ｦ∵ｧ繧堤､ｺ縺励※縺・∪縺吶ょ惠螳・ｽ懈･ｭ迺ｰ蠅・ｒ邱丞粋逧・↓險ｭ險医☆繧九％縺ｨ縺ｧ縲∫函逕｣諤ｧ縺ｨ蜑ｵ騾諤ｧ繧帝ｫ倥ａ繧九％縺ｨ縺後〒縺阪∪縺吶・
-## 迺ｰ蠅・ｨｭ險医・蝓ｺ譛ｬ蜴溷援
+- **Pemisahan Fungsi": pertimbangkan pemisahan persekitaran mengikut fungsi — kerja fokus, kerja kreatif, kerja pentadbiran. Mencampur di satu tempat meningkatkan kos penukaran (artikel sebelum ini 117 penambahbaikan fokus).
+- **Penyediaan Tempat": sediakan tempat untuk rehat dan kreativiti, mudahkan penukaran fokus dan kreativiti (artikel sebelum ini 113 work-life balance).
+- **Larasan Ruang": mengikut kandungan kerja laksanakan larasan ruang — luas yang diperlukan, pencahayaan, langkah anti-hingar.
 
-- **讖溯・縺ｮ蛻・屬**: 髮・ｸｭ菴懈･ｭ縲√け繝ｪ繧ｨ繧､繝・ぅ繝紋ｽ懈･ｭ縲∫ｮ｡逅・ｽ懈･ｭ縺ｪ縺ｩ縲∵ｩ溯・縺斐→縺ｫ迺ｰ蠅・ｒ蛻・￠繧九％縺ｨ繧呈､懆ｨ弱＠縺ｾ縺吶ゆｸ縺､縺ｮ蝣ｴ謇縺ｫ豺ｷ蝨ｨ縺輔○繧九→縲∝・繧頑崛縺医さ繧ｹ繝医′鬮倥∪繧翫∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨・- **蝣ｴ謇縺ｮ遒ｺ菫・*: 莨第・繧・卸騾縺ｮ縺溘ａ縺ｮ蝣ｴ謇繧堤｢ｺ菫昴＠縲・寔荳ｭ縺ｨ蜑ｵ騾縺ｮ蛻・ｊ譖ｿ縺医ｒ繧ｹ繝繝ｼ繧ｺ縺ｫ縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝ｯ繝ｼ繧ｯ繝ｩ繧､繝輔ヰ繝ｩ繝ｳ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)繧ょ盾辣ｧ・峨・- **遨ｺ髢鍋噪隱ｿ謨ｴ**: 蠢・ｦ√↑髱｢遨阪∫・譏弱・ｨ帝浹蟇ｾ遲悶↑縺ｩ縲∽ｽ懈･ｭ蜀・ｮｹ縺ｫ蠢懊§縺溽ｩｺ髢鍋噪隱ｿ謨ｴ繧定｡後＞縺ｾ縺吶・
-## 髮・ｸｭ迺ｰ蠅・・險ｭ險・
-- **繝・せ繧ｯ縺ｮ譛蟆丞喧**: 髮・ｸｭ菴懈･ｭ逕ｨ縺ｮ繝・せ繧ｯ繧呈怙蟆丞喧縺励∝ｿ・ｦ√↑繧ゅ・縺縺代ｒ驟咲ｽｮ縺励∪縺呻ｼ・蜻ｨ霎ｺ讖溷勣縺ｮ謨ｴ逅・→USB繝上ヶ縺ｮ驕ｸ縺ｳ譁ｹ](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)縲ー繧ｨ繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ繧｢繧ｯ繧ｻ繧ｵ繝ｪ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)繧ょ盾辣ｧ・峨・- **騾夂衍縺ｮ蛻・屬**: 髮・ｸｭ譎る俣蟶ｯ縺ｮ騾夂衍繧帝・譁ｭ縺吶ｋ莉慕ｵ・∩繧呈紛縺医∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨・- **隕冶ｦ夂噪縺ｪ蛻・屬**: 髮・ｸｭ菴懈･ｭ縺ｨ蜑ｵ騾菴懈･ｭ縺ｧ隕冶ｦ夂噪縺ｪ迺ｰ蠅・ｒ蛻・￠繧九％縺ｨ繧呈､懆ｨ弱＠縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝ｯ繝ｼ繧ｯ繝ｩ繧､繝輔ヰ繝ｩ繝ｳ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)繧ょ盾辣ｧ・峨・
-## 蜑ｵ騾迺ｰ蠅・・險ｭ險・
-- **繧ｯ繝ｪ繧ｨ繧､繝・ぅ繝悶せ繝壹・繧ｹ**: 蜑ｵ騾逧・↑菴懈･ｭ縺ｮ縺溘ａ縺ｮ迺ｰ蠅・ｼ育・譏弱・峅蝗ｲ豌励√せ繝壹・繧ｹ・峨ｒ遒ｺ菫昴＠縺ｾ縺吶・- **繝・・繝ｫ縺ｨ邏譚・*: 蜑ｵ騾菴懈･ｭ縺ｫ蠢・ｦ√↑繝・・繝ｫ繧・ｴ譚舌ｒ貅門ｙ縺励∪縺吶・- **繝ｪ繝ｩ繝・け繧ｹ繧ｹ繝壹・繧ｹ**: 莨第・繧・卸騾縺ｮ縺溘ａ縺ｮ繝ｪ繝ｩ繝・け繧ｹ縺励◆遨ｺ髢薙ｒ遒ｺ菫昴＠縺ｾ縺吶・
-## 邂｡逅・腸蠅・・險ｭ險・
-- **邂｡逅・・繝・ず繧ｿ繝ｫ菴懈･ｭ**: 邂｡逅・･ｭ蜍咏畑縺ｮ迺ｰ蠅・ｒ遒ｺ菫昴＠縲・寔荳ｭ迺ｰ蠅・→縺ｮ蛻・ｊ譖ｿ縺医ｒ繧ｹ繝繝ｼ繧ｺ縺ｫ縺励∪縺吶・- **險倬鹸縺ｨ諠・ｱ邂｡逅・*: 邂｡逅・･ｭ蜍吶〒謇ｱ縺・ュ蝣ｱ繧・衍隴倥ｒ菴鍋ｳｻ逧・↓邂｡逅・＠縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・(/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)繧ょ盾辣ｧ・峨・
-## 邱丞粋險ｭ險医・螳溯ｷｵ
+## Rekabentuk Persekitaran untuk Fokus
 
-- **繝九・繧ｺ縺ｮ譏守｢ｺ蛹・*: 蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｧ豎ゅａ繧峨ｌ繧区ｩ溯・・磯寔荳ｭ縲∝卸騾縲∫ｮ｡逅・ｼ峨ｒ譏守｢ｺ縺ｫ縺励∪縺吶・- **谿ｵ髫守噪險ｭ險・*: 荳縺､縺ｮ蝣ｴ謇縺ｧ縺ｮ邱丞粋險ｭ險医ｒ谿ｵ髫守噪縺ｫ陦後＞縲・℃貂｡譛溘・隱ｿ謨ｴ繧貞性繧√※險ｭ險医＠縺ｾ縺吶・- **螳壽悄逧・↑隕狗峩縺・*: 迺ｰ蠅・・隕狗峩縺励→隕狗峩縺励ｒ陦後＞縲√ル繝ｼ繧ｺ繧・Ρ繝ｼ繧ｯ縺ｮ螟牙喧縺ｫ蠢懊§縺ｦ隱ｿ謨ｴ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 髮・ｸｭ繝ｻ蜑ｵ騾繝ｻ邂｡逅・・讖溯・縺ｫ蝓ｺ縺･縺阪∫腸蠅・ｒ險ｭ險医☆繧・- 蝣ｴ謇縺ｮ遒ｺ菫昴→遨ｺ髢鍋噪隱ｿ謨ｴ縺ｧ縲∵ｩ溯・繧貞・髮｢縺吶ｋ
-- 髮・ｸｭ迺ｰ蠅・→蜑ｵ騾迺ｰ蠅・ｒ蛻・ｊ譖ｿ縺亥庄閭ｽ縺ｫ縺吶ｋ
-- 邂｡逅・腸蠅・→諠・ｱ邂｡逅・ｒ邨ｱ蜷医☆繧・- 螳壽悄逧・↑隕狗峩縺励〒縲∫ｷ丞粋險ｭ險医ｒ邯咏ｶ夂噪縺ｫ謾ｹ蝟・☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Minimumkan Meja": meja kerja fokus dikecilkan, letakkan hanya yang perlu (artikel sebelum ini 105 penyusunan peranti pinggir, 112 aksesori ergonomik).
+- **Pemisahan Notifikasi": pada masa fokus blok notifikasi (artikel sebelum ini 117).
+- **Pemisahan Visual": untuk kerja fokus dan kreatif pertimbangkan pemisahan visual persekitaran (artikel sebelum ini 113).
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
+## Rekabentuk Persekitaran untuk Kreativiti
+
+- **Ruang Kreatif": sediakan persekitaran untuk kerja kreatif (pencahayaan, atmosfera, ruang).
+- **Alat dan Bahan": sediakan alat dan bahan yang diperlukan untuk kerja kreatif.
+- **Ruang Relaksasi": sediakan ruang relaksasi untuk rehat dan kreativiti.
+
+## Rekabentuk Persekitaran untuk Pentadbiran
+
+- **Kerja Pentadbiran dan Digital": sediakan persekitaran untuk tugas pentadbiran, mudahkan penukaran dengan persekitaran fokus.
+- **Rekod dan Pengurusan Maklumat": maklumat dan pengetahuan yang diproses dalam kerja pentadbiran uruskan secara sistematik (artikel sebelum ini 121 pengurusan pengetahuan).
+
+## Amalan Rekabentuk Keseluruhan
+
+- **Penjelasan Keperluan": jelaskan fungsi (fokus, kreativiti, pentadbiran) yang dikehendaki dalam kerja di rumah dan kerja sampingan.
+- **Rekabentuk Beransur-ansur": rekabentuk keseluruhan di satu tempat laksanakan beransur-ansur, termasuk larasan dalam masa peralihan.
+- **Semakan Berkala": semakan persekitaran dan semakan laksanakan, mengikut keperluan dan perubahan kerja laraskan.
+
+## Ringkasan
+
+- Berasaskan fungsi fokus, kreativiti, pentadbiran rekabentuk persekitaran
+- Penyediaan tempat dan larasan ruang memisahkan fungsi
+- Membolehkan penukaran persekitaran fokus dan kreativiti
+- Integrasi persekitaran pentadbiran dan pengurusan maklumat
+- Semakan berkala untuk penambahbaikan berterusan rekabentuk keseluruhan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

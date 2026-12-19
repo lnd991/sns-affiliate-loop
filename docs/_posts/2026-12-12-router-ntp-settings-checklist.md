@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 自動同期、タイムゾーン、参照先を一つずつ確かめ、変更前の値を控えてから変える
 - 変更後は時計の表示、新しいログ、再起動後の保持を確認し、問題があれば控えた値に戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

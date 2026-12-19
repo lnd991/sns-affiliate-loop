@@ -7,13 +7,10 @@ date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50216-ai-product-recall-check-checklist.svg
 translation_key: ai-product-recall-check-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E9%9B%BB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 リコールは、事故が起きてからだけでなく、知らないうちに発表されていることがあります。型番と製造番号を控えておき、公式の情報を定期的に見ると見つけやすくなります。危険を感じたら使用をやめ、メーカーや販売店の案内に従ってください。
 
@@ -127,8 +124,6 @@ affiliate_advertiser: "Amazon"
 - 危険があれば使用をやめ、連絡する
 - AIにはシリアル番号・レシート画像・氏名を入れない
 - 連絡の記録を残し、半年ごとに確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 型番は刻印とサイズ・ピン数で照合し、はんだ付けの要否と道具を確定する
 - 保証と総額を確認し、道具代を含めて高い場合は新品や修理サービスと比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

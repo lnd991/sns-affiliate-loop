@@ -72,8 +72,6 @@ RFC 4605では、上流は1つ、下流は複数が基本です。向きを逆�
 - 上流1つ・下流複数が基本で、向き、MLDバージョン、クエリアの重複を先に確認する
 - 端末の参加グループと主要機能を一つずつ試し、設定値を記録して戻せるようにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4605: IGMP/MLD-Based Multicast Forwarding (IGMP/MLD Proxying)」: [ページ](https://datatracker.ietf.org/doc/rfc4605/) (確認日: 2026-12-13)

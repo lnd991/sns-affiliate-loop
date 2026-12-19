@@ -66,8 +66,6 @@ affiliate_advertiser: "Amazon"
 - 急に暗くなる・切れるときは温度保護を疑い、休ませてから再投入する
 - 異臭・煙・破裂音があれば使用をやめてメーカーに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - シャープ/NEC プロジェクター「故障かな？と思ったら」: [ページ](https://sharp-displays.jp.sharp/jp/support/projector/check/q_a.html) (確認日: 2026-12-15)

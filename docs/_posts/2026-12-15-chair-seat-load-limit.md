@@ -84,8 +84,6 @@ affiliate_advertiser: "オフィスコム"
 
 あわせて読みたい: [チェアマットの耐荷重の確認 — 表示の数字を椅子と体重に照らし合わせる](/sns-affiliate-loop/2026/12/15/chair-mat-load-limit/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - サンワサプライ「オフィスチェア メッシュ（150-SNCM001）」: [ページ](https://direct.sanwa.co.jp/ItemPage/150-SNCM001) (確認日: 2026-12-15)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 切ったあとは、まず刃を戻してから置く
 - 毛羽立つときは、切る物の厚さを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

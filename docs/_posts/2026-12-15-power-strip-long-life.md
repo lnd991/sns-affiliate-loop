@@ -77,8 +77,6 @@ PCやモニターは比較的消費電力が小さく、ドライヤー、電気
 
 選び方とコンセント全体の考え方は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、周辺機器のノイズ対策は[スピーカーのノイズ・ハム音](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NITE「注意喚起動画（再現実験映像等）・ポスター 01家電製品」: [ページ](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (確認日: 2026-12-15)

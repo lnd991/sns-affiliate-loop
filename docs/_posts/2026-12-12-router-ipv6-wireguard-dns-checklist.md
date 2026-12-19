@@ -44,8 +44,6 @@ DNSの指定は、WireGuardの設定ファイルのDNS欄に書く方法と、�
 - 接続後は、端末のDNSの値、`nslookup` のサーバー表示、内部名の解決、漏えいテストを順に確かめる
 - IPv6のDNSが優先されていないかを見て、切り戻しでは元の値に戻してからキャッシュを消す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

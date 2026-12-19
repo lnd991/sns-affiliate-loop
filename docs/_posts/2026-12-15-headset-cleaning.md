@@ -78,8 +78,6 @@ Appleは、AirPodsが水分に触れたら、充電ケースに入れるなど�
 
 手元の道具をまとめて手入れするなら、[キーボードの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)や[リストレストの掃除と手入れ](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)も参考にしてください。ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)にまとめています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Logicool「Logicool デバイスのクリーニング」: [ページ](https://support.logi.com/hc/ja/articles/360023416333) (確認日: 2026-12-15)

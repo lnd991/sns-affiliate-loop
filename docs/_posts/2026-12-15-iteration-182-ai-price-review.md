@@ -85,8 +85,6 @@ AIツールの料金改定の通知が届いたとき、そのまま更新する
 - 利用実績と重複を並べ、継続・変更・乗り換え・解約の4択で決める
 - 請求日の直前ではなく、期限に余裕を持って手続きし、結果を記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI Help Center「Canceling your ChatGPT subscription」: [ページ](https://help.openai.com/en/articles/7232927-how-can-i-cancel-my-subscription) (確認日: 2026-12-15)

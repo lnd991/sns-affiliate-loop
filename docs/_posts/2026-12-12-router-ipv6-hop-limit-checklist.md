@@ -46,8 +46,6 @@ traceroute（Windowsは`tracert -6`、Linuxは`traceroute -6`、macOSは`tracero
 - tracerouteは値を増やしながら経路を描く。`*`は応答なしの意味で、それだけで経路断とは判断しない
 - 初期値で足りないことは少ない。変更は根拠があるときだけ一か所ずつ行い、元の値と戻し方を記録して、LAN・インターネット・tracerouteで確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

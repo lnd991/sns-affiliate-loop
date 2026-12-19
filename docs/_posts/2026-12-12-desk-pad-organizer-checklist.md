@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - 置く物を先に決め、毎日使う物だけを残す前提で大きさと区画を選ぶ
 - 購入後は、沈み込み、傾き、動き、パッドへの跡を見て配置を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

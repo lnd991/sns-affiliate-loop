@@ -77,8 +77,6 @@ RFC 4604の3.1節では、SSM対応ルーターはSSM宛先に対する `MODE_IS
 - 切り替えはINCLUDE(S)へ行い、送信元なしの参加や別アプリが残っていないか確認する
 - 戻すときはアプリを止めてから設定を戻し、レポートを再取得して確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4604: Using IGMPv3 and MLDv2 for Source-Specific Multicast」: [ページ](https://datatracker.ietf.org/doc/rfc4604/) (確認日: 2026-12-13)

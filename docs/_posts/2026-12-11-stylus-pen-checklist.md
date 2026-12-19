@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は、使う機器で使えるかと充電の状態を確認する
 - 使えない場合や充電できない場合は、案内と充電の取り方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

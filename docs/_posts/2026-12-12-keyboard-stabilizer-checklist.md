@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 購入後は、ワイヤーの曲がりとハウジングの状態を見てから、向きとねじに注意して取り付ける
 - ガタつきは少しずつ見直し、潤滑は少量から始めて押し心地で調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

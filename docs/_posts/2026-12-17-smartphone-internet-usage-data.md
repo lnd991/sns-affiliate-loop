@@ -48,7 +48,5 @@ affiliate_advertiser: "【楽ピク】"
 
 世帯・企業の利用全体は [通信利用の土台データ](/sns-affiliate-loop/2026/12/16/internet-usage-telework-foundation/)、通信費の物価は [デジタルコストの物価データ](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/) も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 - 総務省「通信利用動向調査」: [総務省](https://www.soumu.go.jp/johotsusintokei/statistics/statistics05.html)（確認日: 2026-12-17）

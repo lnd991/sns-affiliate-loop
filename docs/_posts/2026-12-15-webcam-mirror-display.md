@@ -65,8 +65,6 @@ Web会議で自分の姿が左右反転して見えると、相手側にも反�
 
 あわせて読みたい: [Webカメラの映像が固まるとき — 接続とアプリの順に確認する](/sns-affiliate-loop/2026/12/15/webcam-image-freezes/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Meet ヘルプ「Connect your video & audio」: [ページ](https://support.google.com/meet/answer/10409699) (確認日: 2026-12-15)

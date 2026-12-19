@@ -36,8 +36,6 @@ affiliate_advertiser: "インターリンク専用VPN"
 - 接続できる相手は業務上必要な範囲に収め、認証情報の保管場所を決める
 - 回線や機器の変更時は、接続方式も合わせて確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

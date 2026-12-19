@@ -79,8 +79,6 @@ AIに作らせた答えを鵜呑みにしない姿勢は、[AI学習アシスタ
 - 表裏・穴埋め・定義カードとの重複を作らない
 - 逆向きだけ間違えるカードは、ヒント追加・片方向化・削除で処理する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013)「Improving Students' Learning With Effective Learning Techniques」Psychological Science in the Public Interest, 14(1), 4–58: [ページ](https://doi.org/10.1177/1529100612453266) (確認日: 2026-12-13)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使い始めたら、別端末での同期、通信を切った状態、書き出したファイルを実際に試す
 - 無料版で足りる機能を確かめてから、有料版の料金と解約条件を見比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

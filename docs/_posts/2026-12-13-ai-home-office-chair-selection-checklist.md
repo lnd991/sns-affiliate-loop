@@ -10,11 +10,7 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4Z7HV6+5XOI+5YRHE"
 affiliate_advertiser: "LiberNovo"
 
-
-
-
 ---
-
 
 椅子は毎日何時間も使う物なので、見た目より体に合うかが大切です。AIは候補の整理や質問の作成に使えますが、体格に合うかは実際に座って確かめ、痛みが続くときは医師や専門家に相談してください。
 
@@ -130,8 +126,6 @@ affiliate_advertiser: "LiberNovo"
 - 店で長めに座り、返品条件を確認する
 - AIには氏名・病名・体重を入れすぎない
 - 1か月後に調子を見直し、痛みが続くなら医師に相談する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

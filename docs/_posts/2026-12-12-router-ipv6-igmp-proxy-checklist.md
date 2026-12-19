@@ -74,8 +74,6 @@ IPv6で映像配信や端末検出のマルチキャストを扱うとき、ル�
 - 変更前に止まると困る機能を書き出し、変更後は参加グループと主要機能を一つずつ試す
 - ループやICMPv6遮断も疑い、設定値を記録して一度に一つずつ戻せるようにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4605: IGMP/MLD-Based Multicast Forwarding (IGMP/MLD Proxying)」: [ページ](https://datatracker.ietf.org/doc/rfc4605/) (確認日: 2026-12-13)

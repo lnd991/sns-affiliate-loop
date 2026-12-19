@@ -80,8 +80,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 
 あわせて読みたい: [資格試験の勉強を続けるコツ — 忙しい週でも細く長く続ける仕組み](/sns-affiliate-loop/2026/12/15/exam-keep-going/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Blackmagic Design「DaVinci Resolve – Training」: [ページ](https://www.blackmagicdesign.com/products/davinciresolve/training) (確認日: 2026-12-15)

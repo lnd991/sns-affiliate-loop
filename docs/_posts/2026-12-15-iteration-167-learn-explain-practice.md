@@ -86,8 +86,6 @@ affiliate_advertiser: "楽天市場"
 - 一人のときは録音か書く方法で続け、結果を一行で記録する
 - 説明の効果は条件によって変わるため、繰り返しと記録で自分の苦手を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [論文](https://doi.org/10.1177/1529100612453266) (確認日: 2026-12-15)

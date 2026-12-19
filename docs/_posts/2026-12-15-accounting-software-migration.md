@@ -73,8 +73,6 @@ e-Tax は、会計ソフトから申告書を作成・送信する使い方が�
 
 関連記事: [確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、[領収書のデジタル化](/sns-affiliate-loop/2026/12/15/receipt-digitization/)、[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「No.2070 青色申告制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm) (確認日: 2026-12-15)

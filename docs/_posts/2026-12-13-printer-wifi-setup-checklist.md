@@ -57,8 +57,6 @@ affiliate_advertiser: "Amazon"
 
 プリンターのSSID → ルーター → PCの登録 → ドライバーの順で確認します。IPアドレスの固定と、パスワード変更時の再設定を習慣にします。
 
-この記事にはアフィリエイト広告を含みます。
-
 あわせて読みたい: [プリンターのWi-Fi接続が切れたとき — 同ネットワークと再接続から確認する](/sns-affiliate-loop/2026/12/15/printer-wifi-disconnect-check/)
 
 ## 参考資料

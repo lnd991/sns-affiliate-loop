@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 書類は折らずに入るサイズを優先する
 - 使うときは留め具と防水を確かめ、中身のラベルと持ち歩く量を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

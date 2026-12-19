@@ -66,8 +66,6 @@ AIの語呂は、元の資料にない設定や数字を混ぜることがあり
 - 1枚に一つの問いと一つの語呂だけを載せ、補足は分ける
 - 使った後に詰まった語呂だけを作り直し、候補を増やし続けない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - SuperMemo「Effective learning: Twenty rules of formulating knowledge」: [ページ](https://www.supermemo.com/en/blog/twenty-rules-of-formulating-knowledge) (確認日: 2026-12-13)

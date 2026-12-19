@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 遮音値は高ければよいとは限らず、危険の音に気づけるかを考える
 - 使うときは密閉を確かめ、痛みや違和感があれば休む
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

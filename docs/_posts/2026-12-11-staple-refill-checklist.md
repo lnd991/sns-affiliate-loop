@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 補充後は、試し紙をとめて、針がまっすぐ出て紙の裏で折れているかを見る
 - 針が斜めになるときは、入れる向きとサイズ記号を確かめ、余った針は箱に戻して保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

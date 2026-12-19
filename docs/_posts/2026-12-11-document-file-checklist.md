@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 書類を入れたあとは、1枚抜いて隣の書類が一緒に出てこないか確かめる
 - 出しにくいときは、留め具の押さえ位置をずらすか、入れる枚数を減らす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

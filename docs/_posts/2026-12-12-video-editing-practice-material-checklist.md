@@ -42,8 +42,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 入手後は、再生できるかを確かめ、入手先と条件をメモに残す
 - 使い回すときは、変換や公開の前に元の条件をもう一度読む
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

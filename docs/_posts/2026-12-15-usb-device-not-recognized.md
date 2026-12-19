@@ -67,8 +67,6 @@ PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliat
 
 あわせて読みたい: [USBハブ経由で機器が切れるときの確認 — ハブを外して直接つなぐ切り分け](/sns-affiliate-loop/2026/12/15/usb-hub-device-drop/)、[スマホの充電が遅いときの確認 — ケーブル・充電器と温度から順に分ける](/sns-affiliate-loop/2026/12/15/smartphone-charging-slow/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix USB-C problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (確認日: 2026-12-15)

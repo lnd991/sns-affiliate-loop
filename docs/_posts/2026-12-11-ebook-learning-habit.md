@@ -49,8 +49,6 @@ affiliate_advertiser: "いつでも書店"
 - メモは「要点・仕事への当てはめ方・次に確認すること」の3項目で残す
 - サブスクリプションは無料期間・自動更新・解約条件を申し込み前に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

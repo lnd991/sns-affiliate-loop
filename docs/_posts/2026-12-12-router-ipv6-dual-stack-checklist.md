@@ -49,8 +49,6 @@ Happy Eyeballsは、IPv6の接続を待ち続けず、一定時間でIPv4の接�
 - Happy Eyeballsは失敗を隠すことがあるため、遅さの原因はプロトコルを指定して切り分ける
 - 変更前の値と戻し手順を控え、A/AAAAの名前解決、経路、テストページ、アプリごとの通信を順に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - RFC 6724「Default Address Selection for Internet Protocol Version 6 (IPv6)」: [ページ](https://www.rfc-editor.org/rfc/rfc6724) (確認日: 2026-12-13)

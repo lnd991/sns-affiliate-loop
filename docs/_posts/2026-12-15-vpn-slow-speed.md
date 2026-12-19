@@ -65,8 +65,6 @@ MTU（一度に送れるパケットの最大サイズ）が合わないと、�
 - 差がなければ回線・Wi-Fi・端末を疑う
 - 変更前の値を記録し、一度に一つだけ変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - WireGuard「WireGuard: fast, modern, secure VPN tunnel」: [ページ](https://www.wireguard.com/) (確認日: 2026-12-15)

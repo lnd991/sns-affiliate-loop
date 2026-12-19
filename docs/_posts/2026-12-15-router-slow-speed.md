@@ -72,8 +72,6 @@ TP-Linkは、2.4GHzなら1・6・11チャンネルでチャンネル幅を20MHz�
 
 あわせて読みたい: [自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - TP-Link「ルーターの速度に関して」: [ページ](https://www.tp-link.com/jp/support/faq/690/) (確認日: 2026-12-15)

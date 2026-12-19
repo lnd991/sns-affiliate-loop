@@ -65,8 +65,6 @@ Windowsでは「設定」→「Bluetoothとデバイス」→「マウス」で�
 
 ポインターの動きの不安定さは[マウスポインターがdriftするとき](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、認識しない場合は[マウスが認識されないとき](/sns-affiliate-loop/2026/12/15/mouse-not-detected/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Change mouse settings」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (確認日: 2026-12-15)

@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - ThunderboltとUSB4は同じUSB-C端子なので、ロゴと表記、PC側の対応を確認する
 - 購入後は充電、画面、USB機器を1つずつ確認し、ケーブルとポートを変えて切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Intel「Thunderbolt Technology」: [ページ](https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html) (確認日: 2026-12-13)

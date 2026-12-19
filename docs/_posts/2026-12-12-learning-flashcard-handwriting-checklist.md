@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 - 1枚に1問、答えは短く、文字の大きさと位置をそろえて後から読めるようにする
 - 作成後は表だけで答えられるか試し、重複と読みにくさを直し、次に見直す日を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

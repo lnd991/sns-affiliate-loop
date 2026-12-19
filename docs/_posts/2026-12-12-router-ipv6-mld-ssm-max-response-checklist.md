@@ -76,8 +76,6 @@ MLDv1と違い、MLDv2には他の端末のレポートを見て自分の応答�
 - MLDv2にホスト抑制はなく、統合されるのは1台の中の保留応答だけ
 - 変更前の値を記録し、一つずつ戻して参加と再生を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

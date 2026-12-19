@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - 毎週集計し、見積もりと実質時給の見直しに使う
 - 個人情報は書かず、クラウドと手元の両方に保存する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

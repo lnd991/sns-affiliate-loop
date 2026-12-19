@@ -74,8 +74,6 @@ AI翻訳は、1文が長く、主語が省略され、指示語が多いほど�
 
 AIに渡す前の一般的なデータ整理は[AIチャットに渡すデータの整理](/sns-affiliate-loop/2026/12/15/ai-chat-data-prep/)、訳文の確認は[AI翻訳文の確認手順](/sns-affiliate-loop/2026/12/15/ai-translation-review-check/)を参照してください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」: [ページ](https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert) (確認日: 2026-12-15)

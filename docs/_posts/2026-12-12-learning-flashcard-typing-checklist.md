@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - ヒントは少しずつ出し、間違えたら正解を見せて打ち直してから復習に戻す
 - タイピングの負担を見積もり、見直しの日を決めて正解・誤字・重複を直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

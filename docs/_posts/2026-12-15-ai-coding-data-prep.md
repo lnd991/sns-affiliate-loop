@@ -76,8 +76,6 @@ AIコーディングでは、指示文のうまさよりも、渡すデータの
 - エラーは省略せず、再現手順と期待値・実際の値を添える
 - 返答は差分・テスト・実行結果で確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - GitHub Docs「Best practices for using GitHub Copilot」: [ページ](https://docs.github.com/en/copilot/using-github-copilot/best-practices-for-using-github-copilot) (確認日: 2026-12-15)

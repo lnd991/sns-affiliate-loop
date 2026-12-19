@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 対応機種と厚みは型番で照らし、滑りの傾向はマウスパッドとの組み合わせで考える
 - はがすときは底面を傷つけないよう優しく扱い、貼った後はセンサーの反応を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

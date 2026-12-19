@@ -74,8 +74,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [スマートフォンが夏に熱くなるときの対策 — 置き場所・充電・負荷を分けて整える](/sns-affiliate-loop/2026/12/15/smartphone-summer-heat/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: [ページ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (確認日: 2026-12-15)

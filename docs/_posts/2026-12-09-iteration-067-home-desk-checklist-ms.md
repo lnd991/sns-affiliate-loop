@@ -1,62 +1,62 @@
 ---
 layout: post
-title: "Menata Meja Kerja untuk Kerja Jarak Jauh — Senarai Semak 6 Item Mengikut Garis Panduan Kementerian Kesihatan"
-description: "Semak 6 item — meja, kerusi, skrin, penerangan, cuti, dan pemeliharaan — mengikut garis panduan Kementerian Kesihatan mengenai pengurusan kesihatan occupational pada kerja dengan peralatan maklumat."
+title: "Senarai Semak Penyediaan Persekitaran Meja Kerja di Rumah — 6 Item Mengikut Garis Panduan Kementerian Kesihatan, Buruh dan Kesejahteraan"
+description: "Kami menyemak 6 item: meja, kerusi, paparan, pencahayaan, rehat, pembersihan mengikut Garis Panduan Kementerian Kesihatan, Buruh dan Kesejahteraan untuk kerja dengan peranti maklumat."
 category: desk
 translation_key: iteration-067-home-desk-checklist
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "오피스Ком"
+affiliate_advertiser: "オフィスコム"
 lang: ms
 permalink: /ms/2026/12/09/iteration-067-home-desk-checklist/
 ---
 
-Berbeza dari pejabat syarikat, persekitaran meja kerja di rumah anda sendiri yang menentukan. Di sebaliknya, tidak ada yang memeriksa. Garis panduan Kementerian Kesihatan tentang „Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat" menunjukkan pendekatan kepada peralatan dan cara kerja dengan komputer. Sebelum membeli kerusi atau meja, semak persekitaran sedia ada dengan 6 item.
+Berbeza dengan pejabat syarikat, persekitaran meja kerja di rumah ditentukan sendiri. Sebaliknya, tiada siapa yang menyemaknya. Garis Panduan Kementerian Kesihatan, Buruh dan Kesejahteraan "Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat" menunjukkan pemikiran untuk menata persekitaran dan kaedah kerja dengan komputer. Sebelum menukar kerusi atau meja, semak persekitaran sedia ada dengan 6 item.
 
-## 1. Saiz dan Ketinggian Meja
+## 1. Keluasan dan Ketinggian Meja
 
-Meja atau stesen kerja harus mempunyai ruang untuk peralatan dan dokumen. Ketinggian harus selaras dengan pekerja; di bawah meja harus ada ruang untuk gerakan kaki. Untuk kerja jangka masa panjang dengan tablet atau telefon pintar, penggunaan papan kekal luar disarankan dalam garis panduan.
+Meja atau pelantar kerja memastikan ruang untuk peranti dan dokumen. Ketinggian disesuaikan dengan pekerja, di bawah meja cipta ruang untuk gerakan kaki. Apabila bekerja lama dengan tablet atau telefon pintar, garis panduan juga menyebut penggunaan papan kekunci luaran dan lain-lain.
 
 ## 2. Kerusi
 
-Kerusi harus stabil dan mudah digerakkan. Ketinggian permukaan duduk dan penunggang yang boleh disesuaikan memudahkan penyesuaian mengikut badan dan jenis kerja. Duduklah dalam dengan dalam, seluruh telapak kaki menyentuh lantai. Jangan mengekalkan satu postur terlalu lama, bangunlah sesekali.
+Pilih kerusi yang stabil untuk duduk dan mudah digerakkan. Ketinggian tempat duduk dan penyandar belakang yang boleh dilaras memudahkan penyesuaian mengikut bentuk badan dan kandungan kerja. Apabila duduk, duduklah jauh ke dalam kerusi, seluruh tapak kaki sentuh lantai. Jangan teruskan postur yang sama lama, bangun sekali sekala.
 
-## 3. Skrin
+## 3. Paparan
 
-Skrin diletakkan sekurang-kurangnya 40 cm dari mata, tepi atas skrin setanding dengan mata. Sesuaikan kedudukan, sudut dan kecerahan. Untuk kerja yang melihat dokumen bergantian, letakkan dokumen pada kedudukan yang tidak menasakan penat mata. Memilih peralatan yang boleh menyesuaikan kecerahan dan kontras juga salah satu cara.
+Letakkan paparan 40 cm dan ke atas dari mata, hujung atas skrin pada ketinggian mata. Kedudukan, sudut, kecerahan dilaraskan, pada kerja selang-seli dengan dokumen letakkan dokumen pada kedudukan yang tidak meletihkan mata. Pemilihan peranti yang membenarkan penyesuaian kecerahan dan kontras adalah juga satu pilihan.
 
-## 4. Penerangan
+## 4. Pencahayaan
 
-Persekitaran dalaman harus mempunyai penerangan yang kontrasnya tidak tajam. Penerangan indirect berkesan mencegah kilat. Penerangan di atas meja adalah sekitar 300 lux sebagai panduan. Pada masa matahari menyinari, gunakan tirai di tingkap.
+Dalam bilik tetapkan pencahayaan tanpa kontras nyata antara terang dan gelap. Pencahayaan tidak langsung berkesan untuk mencegah silau. Pencahayaan atas meja adalah anggaran 300 lukس dan ke atas. Pada masa matahari menyinari, gunakan tirai di tetingkap.
 
-## 5. Masa Kerja dan Cuti
+## 5. Masa Kerja dan Rehat
 
-Masa kerja sehari tidak terlalu panjang. 1 jam sebagai satu kompak; di antara kompak ambil cuti kerja 10–15 minit. Di dalam kompak juga ambil 1–2 cuti singkat. Menggunakan timer memudahkan pelaksanaan.
+Jangan biarkan masa kerja harian terlalu panjang. Satu kitaran dalam 1 jam, di antara kitaran 10–15 minit rehat. Dalam kitaran 1–2 rehat singkat. Penggunaan penyebut masa memudahkan pelaksanaan.
 
-## 6. Semakan dan Pembersihan
+## 6. Pemeriksaan dan Pembersihan
 
-Sebelum kerja bermula, semak permukaan kerja, kecerahan skrin, peralatan, kerusi dan meja. Tempat kerja dan peralatan maklumat dibersihkan harian dan berkala. Debu dan kotoran membawa kepada kerosakan peralatan dan risiko kesihatan; tetapkan masa untuk pembersihan basah.
+Sebelum mula kerja semak permukaan kerja, kecerahan paparan, peranti, kerusi, meja. Tempat kerja dan peranti maklumat dibersihkan harian dan berkala. Debu dan kotoran membawa kepada rosak peranti dan risiko kesihatan, oleh itu tetapkan masa lap.
 
-## Pemeriksaan Kesihatan Bergantung kepada Cara Kerja
+## Cara Kerja yang Tertakluk Pemeriksaan Kesihatan
 
-Garis panduan menghendaki, jika kerja menggunakan skrin dan papan kekal selamanya lebih 4 jam sehari, majikan harus menjalankan pemeriksaan kesihatan pekerja yang bekerja dengan peralatan maklumat. Jika ini berkaitan anda, semak dengan majikan atau kontrakan. Jika sakit mata atau bahu berterusan, jangan membuat keputusan sendiri, bersediar kepada pusat kesihatan.
+Garis panduan menyatakan bahawa pada kerja yang sentiasa menggunakan paparan dan papan kekunci 4 jam atau lebih sehari, pemeriksaan kesihatan kerja dengan peranti maklumat oleh majikan dikehendaki. Jika berkenaan pada anda, semak pada majikan atau pihak kontrak. Jika sakit mata atau bahu berterusan, jangan menghakim sendiri, rujuk institusi perubatan.
 
-Terkait: [Kerusi untuk kerja jarak jauh](/ms/2026/12/09/iteration-077-home-office-chair/) dan [Fokus untuk kerja jarak jauh](/ms/2026/12/09/iteration-117-home-office-focus/) juga boleh dirujuk.
+Artikel berkaitan ialah [kerusi untuk kerja di rumah](/ms/2026/12/09/iteration-077-home-office-chair/) dan [tumpuan untuk kerja di rumah](/ms/2026/12/09/iteration-117-home-office-focus/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Meja: semak saiz, ketinggian dan ruang kaki
-- Kerusi: sesuaikan permukaan duduk dan penunggang, seluruh telapak kaki di lantai
-- Skrin: sekurang-kurangnya 40 cm, tepi atas setanding mata
-- Penerangan: sekitar 300 lux, kurangkan perbezaan cahaya gelap
-- Had 1 jam, cuti 10–15 minit
-- Semakan sebelum kerja dan pembersihan berkala
+- Meja semak keluasan, ketinggian, ruang kaki.
+- Kerusi laras tempat duduk dan penyandar, seluruh tapak kaki ke lantai.
+- Paparan 40 cm dan ke atas, hujung atas pada ketinggian mata.
+- Pencahayaan 300 lukس anggaran, kurangkan kontras terang/gelap.
+- Bahagikan kepada 1 jam, masukkan 10–15 minit rehat.
+- Biasakan semakan harian sebelum kerja dan pembersihan berkala.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
-- Kementerian Kesihatan «Senarai Litbull dan Bahan Keselamatan Pekerjaan»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Senarai Letak Bebarung Keselamatan dan Kesihatan Pekerjaan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (disemak: 2026-12-09)

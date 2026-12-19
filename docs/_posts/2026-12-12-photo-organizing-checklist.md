@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 重複は撮影日時とファイルサイズで比べ、フォルダは日付順で迷わない名前にする
 - 削除はごみ箱から始め、復元期限を確認し、料金と自動更新の条件を公式の案内で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

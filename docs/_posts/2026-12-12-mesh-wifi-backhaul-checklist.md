@@ -62,8 +62,6 @@ affiliate_advertiser: "楽天市場"
 - 対応機種、配線経路、速度への影響、設定、費用を購入前に書き出す
 - 設置後は同じ条件で測り、変更は一度に一つだけ行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

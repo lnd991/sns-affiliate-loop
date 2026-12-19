@@ -67,8 +67,6 @@ PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliat
 
 あわせて読みたい: [デスクトップPCを夏に使うときの熱対策 — 置き場所・吸排気・ファン・負荷を順に確認する](/sns-affiliate-loop/2026/12/15/desktop-pc-summer-heat/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fan behavior and fan noise in a Surface device」: [ページ](https://support.microsoft.com/en-us/surface/performance/fan-behavior-and-fan-noise-in-a-surface-device) (確認日: 2026-12-15)

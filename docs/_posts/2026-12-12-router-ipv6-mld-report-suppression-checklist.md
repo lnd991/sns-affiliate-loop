@@ -71,8 +71,6 @@ MLDv2の端末がMLDv1の端末と同じリンクにいる場合、v1のレポ�
 - スヌーピングや端末単位の追跡と相性が悪く、必要なら設定で無効にする
 - 変更前の値を記録し、一つずつ戻して受信を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 2710: Multicast Listener Discovery (MLD) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc2710/) (確認日: 2026-12-13)

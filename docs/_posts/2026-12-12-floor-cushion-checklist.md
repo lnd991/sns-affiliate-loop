@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 座ってしばらくたったときの沈み込みと、ずれやすさを確かめる
 - 汗をかいた日は乾かしてから、湿気の少ない場所に戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

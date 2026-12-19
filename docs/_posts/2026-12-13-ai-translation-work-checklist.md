@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 AI翻訳は、発注の仕方と納品物の確認で品質が変わります。言語的な仕上がりの確認は[AI翻訳を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/ai-translation-review-checklist/)にまとめ、この記事では発注・納品・機密情報の管理に絞ります。
 
 ## 1. 発注前に決める
@@ -91,8 +90,6 @@ AI翻訳は、発注の仕方と納品物の確認で品質が変わります。
 - 発注文に用語集・文体・書式・対象範囲を書く
 - 納品物はファイルの欠落・数字・版を確認する
 - 言語面の確認は既存記事の手順と専門家の確認に任せる
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

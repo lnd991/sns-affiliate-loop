@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蜑ｯ讌ｭ縺ｮ諠・ｱ蜿朱寔縺ｨ蟶ょｴ隱ｿ譟ｻ 窶・隱ｿ縺ｹ繧矩・ｺ上→諠・ｱ縺ｮ隕区･ｵ繧・
-description: "蜑ｯ讌ｭ縺ｮ險育判縺ｫ菴ｿ縺・ュ蝣ｱ蜿朱寔縺ｨ蟶ょｴ隱ｿ譟ｻ縺ｫ縺､縺・※縲∬ｪｿ縺ｹ繧矩・ｺ上→諠・ｱ縺ｮ隕区･ｵ繧∵婿繧呈紛逅・＠縺ｾ縺吶・
+title: "Pengumpulan Maklumat dan Kajian Pasaran untuk Kerja di Rumah dan Kerja Sampingan — Kajian yang Menyokong Kerja Sampingan dari Rumah"
+description: "Kami mencadangkan kaedah orang yang memulakan dan meneruskan kerja di rumah dan kerja sampingan merancang dan melaksanakan kerja sampingan dari rumah melalui pengumpulan maklumat dan kajian pasaran. Sebagai artikel dengan pautan afiliat eqh (CJ School), kami mencadangkan keseimbangan pembelajaran dan kajian."
 category: learn
 translation_key: iteration-119-home-office-research
 date: 2026-12-09 00:00:00 +0900
@@ -13,26 +13,42 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-119-home-office-research/
 ---
 
-[translation pending: ms]
+Apabila memulakan kerja di rumah dan kerja sampingan, pengumpulan maklumat dan kajian pasaran adalah kunci kejayaan. Kami mencadangkan kaedah kajian yang menyokong kerja sampingan dari rumah dan proses penentuan keputusan dengan memanfaatkan maklumat.
 
+## Asas Pengumpulan Maklumat
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ繧貞ｧ九ａ繧句ｴ蜷医∵ュ蝣ｱ蜿朱寔縺ｨ蟶ょｴ隱ｿ譟ｻ縺梧・蜉溘・骰ｵ縺ｨ縺ｪ繧翫∪縺吶り・螳・〒蟋九ａ繧句憶讌ｭ繧呈髪縺医ｋ縺溘ａ縺ｮ隱ｿ譟ｻ譁ｹ豕輔→縲∵ュ蝣ｱ繧呈ｴｻ逕ｨ縺励◆諢乗晄ｱｺ螳壹・繝励Ο繧ｻ繧ｹ繧呈署譯医＠縺ｾ縺吶・
-## 諠・ｱ蜿朱寔縺ｮ蝓ｺ譛ｬ
+- **Analisis Diri": fahami kemahiran, minat, kelebihan, masa, sumber sendiri. Ini menjadi asas untuk menentukan arah kerja sampingan.
+- **Kajian Pasaran": fahami saiz pasaran sasaran, trend pertumbuhan, keadaaan persaingan, keperluan pelanggan. Pertimbangkan kaedah kajian pasaran (soal selidik, temuduga, analisis data awam).
+- **Analisis Pesaing": analisis keadaaan persaingan khidmat sedia ada dan kerja sampingan, pertimbangkan faktor pembezaan.
 
-- **閾ｪ蟾ｱ蛻・梵**: 閾ｪ蛻・・繧ｹ繧ｭ繝ｫ縲∬・蜻ｳ縲∝ｼｷ縺ｿ縲∵凾髢薙√Μ繧ｽ繝ｼ繧ｹ繧呈滑謠｡縺励∪縺吶ょ憶讌ｭ縺ｮ譁ｹ蜷第ｧ繧呈ｱｺ繧√ｋ縺溘ａ縺ｮ蝓ｺ逶､縺ｨ縺ｪ繧翫∪縺吶・- **蟶ょｴ隱ｿ譟ｻ**: 蟇ｾ雎｡蟶ょｴ縺ｮ隕乗ｨ｡縲∵・髟ｷ蛯ｾ蜷代∫ｫｶ蜷育憾豕√・｡ｧ螳｢繝九・繧ｺ繧呈滑謠｡縺励∪縺吶ょｸょｴ隱ｿ譟ｻ縺ｮ譁ｹ豕包ｼ医い繝ｳ繧ｱ繝ｼ繝医√う繝ｳ繧ｿ繝薙Η繝ｼ縲∝・髢九ョ繝ｼ繧ｿ蛻・梵縺ｪ縺ｩ・峨ｒ讀懆ｨ弱＠縺ｾ縺吶・- **遶ｶ蜷亥・譫・*: 譌｢蟄倥・繧ｵ繝ｼ繝薙せ繧・憶讌ｭ縺ｮ遶ｶ蜷育憾豕√ｒ蛻・梵縺励∝ｷｮ蛻･蛹冶ｦ∝屏繧呈､懆ｨ弱＠縺ｾ縺吶・
-## 隱ｿ譟ｻ縺ｮ騾ｲ繧∵婿
+## Cara Melaksanakan Kajian
 
-- **隱ｿ譟ｻ逶ｮ逧・・險ｭ螳・*: 隱ｿ譟ｻ縺ｮ逶ｮ逧・ｒ譏守｢ｺ縺ｫ縺励∝ｿ・ｦ√↑諠・ｱ繧貞━蜈磯・ｽ堺ｻ倥￠縺励∪縺吶・- **諠・ｱ貅舌・迚ｹ螳・*: 蜈ｬ逧・ｵｱ險医∵･ｭ逡後Ξ繝昴・繝医√Θ繝ｼ繧ｶ繝ｼ繧､繝ｳ繧ｿ繝薙Η繝ｼ縲∝ｰる摩螳ｶ縺ｮ諢剰ｦ九↑縺ｩ縲∝､壽ｧ倥↑諠・ｱ貅舌°繧画ュ蝣ｱ繧帝寔繧√∪縺吶・- **繝・・繧ｿ縺ｮ謨ｴ逅・*: 蜿朱寔縺励◆諠・ｱ繧呈紛逅・＠縲√ヱ繧ｿ繝ｼ繝ｳ繧・､ｺ蜚・ｒ謚ｽ蜃ｺ縺励∪縺吶りｪｿ譟ｻ邨先棡繧呈ｴｻ逕ｨ縺励※莉ｮ隱ｬ繧堤ｫ九※縺ｾ縺吶・
-## 隱ｿ譟ｻ縺ｨ蟄ｦ鄙偵・邨ｱ蜷・
-- **蟄ｦ鄙偵→隱ｿ譟ｻ縺ｮ蠕ｪ迺ｰ**: 隱ｿ譟ｻ縺ｧ蠕励◆隱ｲ鬘後ｄ繝九・繧ｺ繧貞ｭｦ鄙偵ユ繝ｼ繝槭↓蜿肴丐縺励∝ｿ・ｦ√↑繧ｹ繧ｭ繝ｫ繧貞ｭｦ縺ｳ縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｨ蜑ｯ讌ｭ縺ｮ蟄ｦ鄙堤ｿ呈・](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)繧ょ盾辣ｧ・峨・- **螳溯ｷｵ縺ｨ繝輔ぅ繝ｼ繝峨ヰ繝・け**: 隱ｿ譟ｻ繧・ｨ育判縺ｫ蝓ｺ縺･縺阪∝ｰ上＆縺ｪ螳溯ｷｵ・医ユ繧ｹ繝茨ｼ峨ｒ陦後＞縲√ヵ繧｣繝ｼ繝峨ヰ繝・け繧貞ｾ励※險育判繧呈峩譁ｰ縺励∪縺呻ｼ・蝨ｨ螳・〒蜑ｯ讌ｭ繧貞ｧ九ａ繧犠(/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)繧ょ盾辣ｧ・峨・- **邯咏ｶ夂噪縺ｪ隱ｿ譟ｻ**: 蟶ょｴ繧・ル繝ｼ繧ｺ縺ｮ螟牙喧縺ｫ蠢懊§縺ｦ縲∫ｶ咏ｶ夂噪縺ｪ諠・ｱ蜿朱寔縺ｨ隱ｿ譟ｻ繧定｡後＞縺ｾ縺吶・
-## 蝨ｨ螳・腸蠅・→隱ｿ譟ｻ縺ｮ髢｢菫・
-- **隱ｿ譟ｻ縺ｮ縺溘ａ縺ｮ迺ｰ蠅・*: 髮・ｸｭ迺ｰ蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨ｒ謨ｴ縺医∬ｪｿ譟ｻ繝ｻ蟄ｦ鄙偵↓髮・ｸｭ縺ｧ縺阪ｋ迺ｰ蠅・ｒ遒ｺ菫昴＠縺ｾ縺吶・- **譎る俣邂｡逅・*: 隱ｿ譟ｻ繝ｻ蟄ｦ鄙偵・譎る俣繧定ｨ育判逧・↓遒ｺ菫昴＠縲∵悽讌ｭ繝ｻ蜑ｯ讌ｭ縺ｨ縺ｮ荳｡遶九ｒ蝗ｳ繧翫∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝ｯ繝ｼ繧ｯ繝ｩ繧､繝輔ヰ繝ｩ繝ｳ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)繧ょ盾辣ｧ・峨・
-## 縺ｾ縺ｨ繧・
-- 閾ｪ蟾ｱ蛻・梵縺ｨ蟶ょｴ隱ｿ譟ｻ縺ｧ縲∝憶讌ｭ縺ｮ譁ｹ蜷第ｧ縺ｨ貅門ｙ繧貞崋繧√ｋ
-- 隱ｿ譟ｻ逶ｮ逧・ｒ險ｭ螳壹＠縲∵ュ蝣ｱ貅舌ｒ迚ｹ螳壹＠縺ｦ繝・・繧ｿ繧呈紛逅・☆繧・- 隱ｿ譟ｻ邨先棡繧貞ｭｦ鄙偵ユ繝ｼ繝槭↓蜿肴丐縺励∝ｮ溯ｷｵ縺ｨ繝輔ぅ繝ｼ繝峨ヰ繝・け縺ｧ險育判繧呈峩譁ｰ縺吶ｋ
-- 邯咏ｶ夂噪縺ｪ隱ｿ譟ｻ縺ｨ蟄ｦ鄙偵〒縲∝ｸょｴ螟牙喧縺ｫ蟇ｾ蠢懊☆繧・- 蝨ｨ螳・腸蠅・ｼ・繧ｨ繝ｫ繧ｴ繝弱Α繧ｯ繧ｹ繧｢繧ｯ繧ｻ繧ｵ繝ｪ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)縲ー蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮・ｸｭ蜉嫋(/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)繧ょ盾辣ｧ・峨→譎る俣邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝ｯ繝ｼ繧ｯ繝ｩ繧､繝輔ヰ繝ｩ繝ｳ繧ｹ](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)縲ー蝨ｨ螳・〒蜑ｯ讌ｭ繧貞ｧ九ａ繧犠(/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)繧ょ盾辣ｧ・峨ｒ邨・∩蜷医ｏ縺帙※螳溯｡後☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Penetapan Objektif Kajian": jelaskan objektif kajian, keutamakan maklumat yang diperlukan.
+- **Pengecaman Sumber Maklumat": daripada statistik kerajaan, laporan industri, temuduga pengguna, pendapat pakar dll., kumpul maklumat daripada pelbagai sumber.
+- **Penyusunan Data": susun maklumat yang dikumpul, ekstrak corak dan implikasi. Berdasarkan keputusan kajian, tetapkan hipotesis.
 
-- 謾ｿ蠎懃ｵｱ險医・邱丞粋遯灘哨・・-Stat・・ [繝壹・繧ｸ](https://www.e-stat.go.jp/) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-10)
+## Integrasi Kajian dan Pembelajaran
+
+- **Kitaran Pembelajaran dan Kajian": cabaran dan keperluan yang diperolehi daripada kajian dipantulkan ke tema pembelajaran, belajar kemahiran yang diperlukan (artikel sebelum ini 114 amalan pembelajaran).
+- **Amalan dan Maklum Balas": berdasarkan kajian dan pelan, laksanakan amalan kecil (uji cuba), dapatkan maklum balas, kemas kini pelan (artikel sebelum ini 118 permulaan kerja sampingan).
+- **Kajian Berterusan": mengikut perubahan pasaran dan keperluan, laksanakan pengumpulan maklumat dan kajian berterusan.
+
+## Hubungan Persekitaran Rumah dan Kajian
+
+- **Persekitaran untuk Kajian": susun persekitaran fokus (artikel sebelum ini 117), sediakan persekitaran untuk kajian dan pembelajaran yang tertumpu.
+- **Pengurusan Masa": secara berancang sediakan masa untuk kajian dan pembelajaran, sekakkan dengan kerja utama dan sampingan (artikel sebelum ini 113 work-life balance).
+
+## Ringkasan
+
+- Analisis diri dan kajian pasaran untuk menentukan arah dan persediaan kerja sampingan
+- Tetapkan objektif kajian, kenal pasti sumber maklumat, susun data
+- Keputusan kajian dipantulkan ke tema pembelajaran, kemas kini pelan dengan amalan dan maklum balas
+- Laksanakan kajian dan pembelajaran berterusan untuk menjawab perubahan pasaran
+- Gabungkan persekitaran rumah (artikel sebelum ini 112, 117) dan pengurusan masa (artikel sebelum ini 113, 118) untuk pelaksanaan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

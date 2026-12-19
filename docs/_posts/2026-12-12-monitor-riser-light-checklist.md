@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 寸法は天板の厚みとモニター下端からの高さを測り、配線は電源位置とコードの太さを先に見る
 - 設置後は画面への映り込み、コードの引っかかり、固定具のずれ、スイッチの位置を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

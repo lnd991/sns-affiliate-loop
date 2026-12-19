@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 3.3Vの相手に5Vを入れない。自己給電の機器ではVCCをつながない
 - 購入後はポート認識、ループバック、電圧測定の順に確かめてから接続する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

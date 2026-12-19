@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 - 例外は一つに絞るか、例外ごとにカードを分ける
 - 一つの例を使い回さず、使った後の誤りをもとに見直し、復習できる量に抑える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

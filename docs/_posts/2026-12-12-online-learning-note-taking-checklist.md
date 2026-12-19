@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 学習のたびに要点を3つ以内へ絞り、次に見直す日付を書き込む
 - 復習の日は説明できるか確かめ、保存先の同期と検索、料金の範囲も定期的に見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

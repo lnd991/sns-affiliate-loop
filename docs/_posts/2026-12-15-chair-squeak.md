@@ -67,8 +67,6 @@ affiliate_advertiser: "オフィスコム"
 
 あわせて読みたい: [卓上加湿器から霧が出ないときの確認 — 電源・水まわり・フィルターの順に見る](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/), [引き出しの中身にラベルを付けるときの確認 — 中身の分類と貼る位置から見る](/sns-affiliate-loop/2026/12/15/desk-drawer-labeling/)、[観葉植物を植え替えるときの確認 — 根詰まり・時期・鉢と土から見る](/sns-affiliate-loop/2026/12/15/plant-repotting-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IKEA「組み立てのコツ」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)

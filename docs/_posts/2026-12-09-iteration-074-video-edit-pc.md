@@ -44,8 +44,6 @@ affiliate_advertiser: "PC WRAP"
 - Windows 10はサポート終了済みのため、動画編集用途ではWindows 11を確認する
 - 最小要件は下限であり、用途に応じてスペックを増やす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows 11 の仕様とシステム要件」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日: 2026-12-09)

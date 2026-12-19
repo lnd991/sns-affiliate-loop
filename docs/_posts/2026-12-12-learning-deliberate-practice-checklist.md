@@ -56,8 +56,6 @@ affiliate_advertiser: "楽天市場"
 - 結果はすぐ確かめ、直す点を一つに絞って間を空けて反復する
 - 集中時間と記録を決めておき、週次で難易度とフィードバックを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

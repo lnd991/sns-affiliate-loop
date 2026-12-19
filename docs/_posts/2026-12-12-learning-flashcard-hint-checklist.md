@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - ヒントには答えの語や言い換え、語幹を入れず、押したときだけ見える位置に置く
 - ヒントを使ったカードは正解扱いにせず、後で解き直してヒント自体も見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

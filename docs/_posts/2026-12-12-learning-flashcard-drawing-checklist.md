@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - 文字だけで足りる内容は絵を描かず、混同するものだけに絵を足す
 - 作成後は表示画面で見やすさを確かめ、絵が答えになっていないかと作る量を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

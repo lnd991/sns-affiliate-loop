@@ -63,8 +63,6 @@ Wi-Fiランプが消えているときは、無線機能が意図せず切れて
 
 回線そのものの選び方は[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワーク全体の確認は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - バッファロー「よくあるご質問」: [ページ](https://www.buffalo.jp/support/faq/) (確認日: 2026-12-15)

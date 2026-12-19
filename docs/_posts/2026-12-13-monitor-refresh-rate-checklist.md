@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 モニター・ケーブル・ポート・解像度の4点が揃って初めて設定が反映されます。変更後は実際の反映と、発熱・安定性を確認します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows のヘルプとラーニング」: [ページ](https://support.microsoft.com/ja-jp/windows) (確認日: 2026-12-13)

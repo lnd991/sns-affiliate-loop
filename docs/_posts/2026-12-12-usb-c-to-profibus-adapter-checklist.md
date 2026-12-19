@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - DPとPAの物理層、A/Bの表示、終端の二重掛けは、バス全体の構成を書いてから決める
 - 購入後はドライバを先に入れ、低い通信速度から、配線・終端・設定の順に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 配列、電卓機能、バッテリー、打鍵感は毎日の入力に影響するため、充電方法と返品条件まで確認する
 - 料金は総額で判断し、購入後は再接続と全キーの入力を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

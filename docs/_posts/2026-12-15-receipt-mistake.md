@@ -68,8 +68,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 簡易インボイスの例外を知り、再発行できないときは他の証拠と照合する
 - 帳簿は元の記録を消さず、訂正の理由を残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

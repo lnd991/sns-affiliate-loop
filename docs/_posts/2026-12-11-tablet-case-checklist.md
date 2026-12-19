@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後はタブレットを入れて、開け閉めできるかと、取り外せるか確認する
 - 入らない場合は、対応する大きさを確認し直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

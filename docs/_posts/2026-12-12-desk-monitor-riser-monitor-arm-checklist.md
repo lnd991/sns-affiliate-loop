@@ -61,8 +61,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重は台に載せる物とモニターで分け、二重に支える使い方は避ける
 - 配線の余裕と画面のいちばん低い位置を確かめ、クランプの緩みも見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - VESA「Mounting Standard」: [ページ](https://vesa.org/mounting-standard/) (確認日: 2026-12-13)

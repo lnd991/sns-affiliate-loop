@@ -57,8 +57,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [ルーターの再起動が頻発するときの確認 — 電源と設置環境から見る](/sns-affiliate-loop/2026/12/15/router-reboot-frequent/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

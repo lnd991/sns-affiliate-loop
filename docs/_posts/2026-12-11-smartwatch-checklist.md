@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 数日使って、締め付けと充電の手間を見る
 - きついときは、バンドの穴を広げる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

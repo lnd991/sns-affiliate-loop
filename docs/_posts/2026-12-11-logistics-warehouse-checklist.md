@@ -38,8 +38,6 @@ affiliate_advertiser: "一括.jp"
 - 保管する商品の種類や数量が変わる場合は、利用前に条件を確認する
 - 配送先情報は業務上必要な範囲で扱い、不要になった情報の扱いを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

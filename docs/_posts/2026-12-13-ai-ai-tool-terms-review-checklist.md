@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50170-ai-ai-tool-terms-review-checklist.svg
 translation_key: ai-ai-tool-terms-review-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%9B%8D%E5%85%89%E3%83%9A%E3%83%B3%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 
 AIツールは便利ですが、入力した文章や画像がどう扱われるかはサービスごとに違います。短い規約でも、仕事のデータを入れる前に確認し、分からない点は公式の窓口に問い合わせてください。
 
@@ -125,8 +121,6 @@ AIツールは便利ですが、入力した文章や画像がどう扱われる
 - 変更の通知を見落とさない
 - AIには規約の全文・アカウント情報・氏名を入れない
 - 分からない点は公式の窓口に聞く
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

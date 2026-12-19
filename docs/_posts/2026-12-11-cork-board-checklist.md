@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は数日置いて、留めた物が落ちてこないか見る
 - 落ちるときは、画鋲を深めに刺すか、貼る場所を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

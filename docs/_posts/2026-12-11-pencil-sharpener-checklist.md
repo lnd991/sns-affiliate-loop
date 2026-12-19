@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は実際に削ってみて、どこまで削れるかと、削りくずが散らばっていないかを確認する
 - 刃の扱いや削りくずの捨て方が合わない場合は、置き場所と削り方を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

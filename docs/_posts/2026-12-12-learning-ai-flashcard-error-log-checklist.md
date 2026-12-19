@@ -52,8 +52,6 @@ AIが作ったカードは、答えを教材や公式ページと照らしてか
 - 苦手ばかりにせず、できている範囲も混ぜる
 - 数日後に解き直し、再発件数で効果を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

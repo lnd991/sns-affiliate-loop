@@ -44,8 +44,6 @@ PMTUDは、途中のルーターが「これ以上は通せない」と判断す
 - 大きい通信だけ止まるときは、ICMPv6のPacket Too Bigが遮断されていないかを疑い、pingのサイズとtracepathで確かめる
 - 変更は一度に一か所、元の値と戻し方を記録し、戻したあとは小さい通信と大きい通信の両方で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

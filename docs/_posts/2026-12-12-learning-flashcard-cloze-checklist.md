@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 空所は1枚に1〜2か所。答えが1つに決まるか声に出して確かめる
 - 意味は通常カード、使い方は穴埋め。使った後も見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [黒字の休廃業](/sns-affiliate-loop/2026/12/18/closure-with-profit-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「新規学卒就職者の離職状況」: [厚生労働省](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137940.html)（確認日: 2026-12-17）

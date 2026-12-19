@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重はモニターと書類を合わせて考え、表示が天板か台全体かを見分ける
 - 出し入れの向き、仕切りの調整、画面の高さ、総額までをまとめて判断する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

@@ -72,8 +72,6 @@ WindowsのノートPCなどでは、省電力のためにWi-Fiアダプターが
 
 あわせて読みたい: [夜だけWi-Fiが遅く感じるとき — 同じ条件で確認する順序](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix Wi-Fi connection issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (確認日: 2026-12-15)

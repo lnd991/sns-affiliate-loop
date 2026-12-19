@@ -11,7 +11,6 @@ affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54
 affiliate_advertiser: "楽天市場"
 ---
 
-
 AIエージェントは、調べる、下書きする、ファイルを操作するなど、複数の手順をまとめて実行できます。便利な反面、誤った操作や情報の扱いに注意が必要です。任せる前に範囲と権限を決めてください。
 
 ## 1. 任せる作業を選ぶ
@@ -99,8 +98,6 @@ AIエージェントは、調べる、下書きする、ファイルを操作す
 - 出力を確認し、定期的に権限を見直す
 
 あわせて読みたい: [AIの回答が長すぎるときの頼み方](/sns-affiliate-loop/2026/12/15/iteration-177-ai-answer-too-long/)、[AIに任せる仕事と任せない仕事の分け方](/sns-affiliate-loop/2026/12/15/iteration-185-ai-good-bad-tasks/)、[AIに任せてはいけない仕事の判断 — 任せる範囲を決める基準](/sns-affiliate-loop/2026/12/15/iteration-181-ai-not-delegate/)
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

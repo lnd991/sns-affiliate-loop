@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使ってみて、紙がずれないかと、筆圧が伝わるか見る
 - ずれるときは、滑り止めの面を拭いてから置き直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

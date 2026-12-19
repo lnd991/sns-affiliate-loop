@@ -47,8 +47,6 @@ affiliate_advertiser: "楽天市場"
 
 収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) を、食料など費目別の物価データは [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) を参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「家計調査報告 2026年9月分」: [統計局](https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html)（確認日: 2026-12-16）

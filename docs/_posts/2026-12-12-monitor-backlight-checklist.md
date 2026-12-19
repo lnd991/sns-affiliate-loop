@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 明るさは画面より十分暗く、色温度は時間帯に合わせて調整する
 - 設置後は、画面への反射、光のむら、ちらつき、熱、配線の張りを確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

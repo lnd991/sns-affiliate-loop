@@ -63,8 +63,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [発注書を送る前の確認 — 内容・期日・金額を書面でそろえる](/sns-affiliate-loop/2026/12/15/purchase-order-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - e-Gov法令検索「民法（明治二十九年法律第八十九号）」: [ページ](https://laws.e-gov.go.jp/law/411AC0000000089) (確認日: 2026-12-15)

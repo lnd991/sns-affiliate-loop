@@ -86,8 +86,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [領収書の控えの残し方 — 原本と分けて照合できる形にする](/sns-affiliate-loop/2026/12/15/receipt-record-copy/)、[請求書の控えの残し方 — 紙とデータの保存、入金照合までの整理](/sns-affiliate-loop/2026/12/15/invoice-record-copy/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「No.2080 白色申告者の記帳・帳簿等保存制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2080.htm) (確認日: 2026-12-15)

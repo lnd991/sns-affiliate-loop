@@ -46,8 +46,6 @@ WireGuardはUDPのVPNで、パケットを暗号化して包むため、トン�
 - 小さいpingが通り大きい通信だけ止まるならMTUを疑い、分割禁止のpingと `tracepath` で境目を探す
 - MSSクランプはTCPだけに効く。変更は一度に一か所、元の値と戻し方を記録し、戻した後は両方の通信で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - WireGuard「WireGuard - Fast, Modern, Secure VPN Tunnel」: [ページ](https://www.wireguard.com/) (確認日: 2026-12-12)

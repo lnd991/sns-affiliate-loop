@@ -82,8 +82,6 @@ X はUSBメモリのドライブ文字です。/P は全セクターを0で埋�
 
 あわせて読みたい: [外付けSSDを手放す前のデータ整理 — 移す・確かめる・消すの順に進める](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/), [ノートPCを手放す前のデータ整理 — 退避・サインアウト・消去の順に進める](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NIST「SP 800-88 Rev. 2 Guidelines for Media Sanitization」: [ページ](https://csrc.nist.gov/pubs/sp/800/88/r2/final) (確認日: 2026-12-15)

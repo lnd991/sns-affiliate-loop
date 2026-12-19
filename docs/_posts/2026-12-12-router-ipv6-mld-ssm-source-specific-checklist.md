@@ -73,8 +73,6 @@ MLDメッセージ自身のIPv6送信元アドレス（通常はリンクロー�
 - Sフラグはルーター側のタイマー制御で、ホストの送信元リストとは別
 - 変更前の値を記録し、一つずつ戻してから再生を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

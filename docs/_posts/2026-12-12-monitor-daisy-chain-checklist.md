@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 最後の1台以外に出力端子が必要で、帯域を共有するため設定値が下がることがある
 - 購入後はMST設定を有効にし、1本ずつ切り分けて表示と設定値を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

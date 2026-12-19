@@ -67,8 +67,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

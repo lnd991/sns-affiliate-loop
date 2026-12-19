@@ -7,13 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50206-ai-smartphone-app-permissions-checklist.svg
 translation_key: ai-smartphone-app-permissions-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 アプリは便利な分、必要以上に情報を使える設定になっていることがあります。ときどき権限を確認すると、不安を減らせます。AIは項目の意味の説明に使えますが、設定の変更はスマホの画面で自分の手で行ってください。
 
@@ -124,8 +121,6 @@ affiliate_advertiser: "Amazon"
 - 家族の端末は説明しながら一緒に確認する
 - AIには氏名・アカウント・スクリーンショットを入れない
 - 3か月ごとに見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -68,8 +68,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重はモニター・台座・ガイド・中身の合計で余裕を見る
 - 料金は送料と付属品まで含めた総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

@@ -81,8 +81,6 @@ Windowsでは「設定」→「システム」→「サウンド」で入力デ�
 - マイクの位置、イヤーパッドの密着、既定デバイス、入力レベル、拡張機能の順に確認する
 - 残る分は部屋の音を減らし、最後に機器の交換を検討する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Fix sound or audio problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (確認日: 2026-12-15)

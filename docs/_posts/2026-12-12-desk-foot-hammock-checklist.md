@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 椅子の脚やキャスター、膝の動きと干渉しないか、座った姿勢で確かめる
 - 素材の手入れと、本体・送料を含めた総額を比べてから決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

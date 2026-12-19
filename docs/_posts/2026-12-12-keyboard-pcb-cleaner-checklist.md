@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 液体は最後の手段とし、電源と電池を外して、布や綿棒に取って少量ずつ使う
 - 購入後は目立たない部分で試し、完全に乾くまで通電せず、異常があれば使用をやめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

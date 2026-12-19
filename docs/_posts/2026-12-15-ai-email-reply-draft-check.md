@@ -61,8 +61,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [AIで日程調整の下書きを作るときの確認 — 条件と送信前チェック](/sns-affiliate-loop/2026/12/15/ai-schedule-coordination/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Workspace Help「Generative AI in Google Workspace Privacy Hub」: [ページ](https://support.google.com/a/answer/15706919) (確認日: 2026-12-15)

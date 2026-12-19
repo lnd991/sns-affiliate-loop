@@ -84,8 +84,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 素材はコピーして整理し、操作は1回に1つ、固定枠で再開して終わりに記録する
 - 講座を使うなら、期限と修了条件を先に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Blackmagic Design「DaVinci Resolve」製品ページ: [ページ](https://www.blackmagicdesign.com/products/davinciresolve) (確認日: 2026-12-15)

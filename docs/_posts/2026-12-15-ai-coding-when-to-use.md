@@ -83,8 +83,6 @@ OpenAIのCodexのプロンプティングの案内も、ゴール、文脈、出
 - 補完・チャット・エージェントは、任せたい粒度で選ぶ
 - 目的・現状・制約・確認方法を依頼文に入れ、差分とテスト結果で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - GitHub「Best practices for using GitHub Copilot」: [ページ](https://docs.github.com/en/copilot/get-started/best-practices) (確認日: 2026-12-15)

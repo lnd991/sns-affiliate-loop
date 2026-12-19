@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 
 映像の暗さが気になる場合は[Webカメラの映像が暗いときの確認](/sns-affiliate-loop/2026/12/15/webcam-dark-image/)、自分が映る向きの確認は[Webカメラの映像が鏡のように見えるときの確認](/sns-affiliate-loop/2026/12/15/webcam-mirror-display/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Windows camera, microphone, and privacy」: [ページ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (確認日: 2026-12-15)

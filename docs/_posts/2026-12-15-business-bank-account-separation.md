@@ -65,8 +65,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [振込依頼をする前の確認 — 宛先・口座・金額を元書類と照合する](/sns-affiliate-loop/2026/12/15/bank-transfer-check/)、[打ち合わせ後のフォロー連絡を送る前の確認 — 決まったことと宿題を分ける](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「個人で事業を行っている方の記帳・帳簿等の保存について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/index.htm) (確認日: 2026-12-15)

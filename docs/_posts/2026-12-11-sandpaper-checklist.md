@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 削ったあとは、手触りの向きと削り粉の残りを見る
 - 筋が残るときは一つ前の番手に戻し、ごみが詰まったら払ってから続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

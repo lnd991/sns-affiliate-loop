@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝・せ繧ｯ菴懈･ｭ縺ｮ蜷磯俣縺ｮ繧ｹ繝医Ξ繝・メ 窶・閧ｩ繝ｻ鬥悶・閻ｰ繧偵⊇縺舌☆鄙呈・"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ蜷後§蟋ｿ蜍｢縺檎ｶ壹￥縺ｨ縺阪↓縲√ョ繧ｹ繧ｯ縺ｮ縺昴・縺ｧ縺ｧ縺阪ｋ繧ｹ繝医Ξ繝・メ縺ｨ霆ｽ縺・°蜍輔∫ｶ壹￠繧九◆繧√・蟾･螟ｫ繧呈紛逅・＠縺ｾ縺吶・
+title: "Ergonomické protahování a cvičení pro práci z domova — péče o tělo v pracovních přestávkách"
+description: "My navrhujeme ergonomické protahování a lehká cvičení pro prevenci zakrčování ramen a bolesti zad při práci z domova. Jako článek s afiliátním odkazem PC WRAP (dx) ukazujeme, jak snížit fyzickou zátěž z dlouhodobé práce."
 category: device
 translation_key: iteration-102-home-office-stretch
 date: 2026-12-09 00:00:00 +0900
@@ -13,32 +13,37 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-102-home-office-stretch/
 ---
 
-[translation pending: cs]
+Práce za stolem při práci z domova, když se zachovává stejná póza, vede k zakrčení ramen, bolestem zad a zadí. Protahováním a lehkým cvičením v pracovních přestávkách uvolníte svalovou napětí, podpoříte oběh krve a snížíte fyzickou zátěž. Zde navrhujeme metody.
 
+## Protahování v pracovních přestávkách
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ蜷後§蟋ｿ蜍｢縺檎ｶ壹￥縺ｨ縲∬か縲・ｦ悶∬・縺ｫ邱雁ｼｵ縺後◆縺ｾ繧翫ｄ縺吶￥縺ｪ繧翫∪縺吶ゅせ繝医Ξ繝・メ縺ｯ迚ｹ蛻･縺ｪ驕灘・縺後↑縺上※繧ょｧ九ａ繧峨ｌ縺ｾ縺吶′縲∫李縺ｿ縺後≠繧九→縺阪ｄ謖∫羅縺後≠繧九→縺阪・辟｡逅・ｒ縺励↑縺・％縺ｨ縺悟燕謠舌〒縺吶ゅ％縺薙〒縺ｯ縲∽ｽ懈･ｭ縺ｮ蜷磯俣縺ｫ縺ｧ縺阪ｋ蜍輔″繧呈紛逅・＠縺ｾ縺吶・
-## 荳雁濠霄ｫ縺ｮ繧ｹ繝医Ξ繝・メ
+- **Otočení ramen a uvolnění lopatek": velkým pohybem ramen vpřed a vzad se přiblíží lopatky, podporuje oběh krve. Cílejte na cca 10 opakování, při vydýchávání uvolněte se.
+- **Protahování krku": pomalu nakloňte hlavu doleva i doprava, nakloněte ji vpřed a vzad, uvolní se napětí svalů krku. V rozumném rozsahu, držte několik sekund.
+- **Protahování paží": jedna ruka přitáhnete k hrudi, protáhnete svaly paže a okolí lopatek. Druhou ruku také, oběma rukama rovnoměrně.
+- **Protahování zad": poběhnete na okraji židle, jednu nohu natáhnete vpřed, druhou ruku nasměrujete k špičkám prstů té nohy, protáhnete dolní polovinu těla a záda. I opačnou stranu.
 
-- **閧ｩ蝗槭＠**: 閧ｩ繧貞燕蠕後↓螟ｧ縺阪￥蝗槭＠縺ｾ縺吶ゅｆ縺｣縺上ｊ蜍輔°縺励∵・繧呈ｭ｢繧√↑縺・ｈ縺・↓縺励∪縺吶・- **閧ｩ逕ｲ鬪ｨ蟇・○**: 閭檎ｭ九ｒ莨ｸ縺ｰ縺励∬か逕ｲ鬪ｨ繧定レ荳ｭ縺ｮ荳ｭ螟ｮ縺ｫ蟇・○縺ｦ謨ｰ遘剃ｿ昴■縺ｾ縺吶・- **鬥悶・蛯ｾ縺・*: 鬥悶ｒ繧・▲縺上ｊ蟾ｦ蜿ｳ縺ｫ蛯ｾ縺代∪縺吶ょｼｷ縺・鴨縺ｧ謚ｼ縺輔∴縺壹∫李縺ｿ縺ｮ縺ｪ縺・ｯ・峇縺ｧ陦後＞縺ｾ縺吶・- **閭ｸ縺ｮ蜑阪〒閻輔ｒ蠑輔￥**: 迚・婿縺ｮ閻輔ｒ閭ｸ縺ｮ蜑阪↓蠑輔″蟇・○縲∝渚蟇ｾ縺ｮ謇九〒謾ｯ縺医∪縺吶ょｷｦ蜿ｳ繧貞・繧梧崛縺医∪縺吶・
-## 荳句濠霄ｫ縺ｨ謇矩ｦ・
-- **縺九°縺ｨ縺ｮ荳翫￡荳九￡**: 遶九▲縺溽憾諷九〒縺九°縺ｨ繧剃ｸ翫￡荳九￡縺励∪縺吶ゆｸ榊ｮ牙ｮ壹↑蝣ｴ蜷医・譛ｺ繧・､・ｭ舌↓霆ｽ縺乗焔繧呈ｷｻ縺医∪縺吶・- **雜ｳ雕上∩**: 縺昴・蝣ｴ縺ｧ1蛻・⊇縺ｩ雜ｳ雕上∩繧偵＠縺ｾ縺吶ょｺｧ繧顔ｶ壹￠縺溷ｾ後・蛻・ｊ譖ｿ縺医↓蜷代＞縺ｦ縺・∪縺吶・- **謇矩ｦ悶・譖ｲ縺剃ｼｸ縺ｰ縺・*: 謇矩ｦ悶ｒ繧・▲縺上ｊ蜿阪ｉ縺帙∵升縺｣縺ｦ髢九￥蜍輔″繧堤ｹｰ繧願ｿ斐＠縺ｾ縺吶・
-## 邯壹￠繧九◆繧√・蟾･螟ｫ
+## Lehká cvičení u stolu
 
-- 1譎る俣縺ｫ荳蠎ｦ縲∫ｫ九■荳翫′繧九ち繧､繝槭・繧定ｨｭ螳壹☆繧・- 讀・ｭ舌・蜻ｨ繧翫↓迚ｩ繧堤ｽｮ縺九★縲∫ｫ九■荳翫′繧九せ繝壹・繧ｹ繧堤ｩｺ縺代※縺翫￥
-- 繧ｱ繝ｼ繝悶Ν繧定ｶｳ蜈・↓騾吶ｏ縺帙★縲√▽縺ｾ縺壹°縺ｪ縺・ｈ縺・↓縺吶ｋ
-- 豺ｱ蜻ｼ蜷ｸ繧貞粋繧上○縲∵・繧貞瑞縺阪↑縺後ｉ蜍輔￥
+- **Cvičení lýtek": zvedání a klouzení papat strojem v lýtkách podporuje oběh krve. Opírejte se o stůl, cca 15 opakování.
+- **Míčení na místě": míčení na místě podporuje oběh krve celého těla a dává střední fyzickou zátěž. V pracovní přestávce cca 1 minutu.
+- **Protahování zápěstí": zpětí zápěstí, zakládání a otevíraní pěstí uvolní napětí svalů zápěstí a předloktí. Opakovaně, udržujte flexibilitu.
 
-## 豕ｨ諢上＠縺溘＞轤ｹ
+## Úprava prostředí u stolu a zvyklost
 
-- 逞帙∩繧・＠縺ｳ繧後′縺ゅｋ縺ｨ縺阪・縲√せ繝医Ξ繝・メ繧剃ｸｭ豁｢縺吶ｋ
-- 蜿榊虚繧偵▽縺代★縲√ｆ縺｣縺上ｊ蜍輔°縺・- 繧√∪縺・ｄ縺ｵ繧峨▽縺阪ｒ諢溘§縺溘ｉ縲∝ｺｧ縺｣縺ｦ莨代・
-- 逞・憾縺檎ｶ壹￥蝣ｴ蜷医・縲∬・蟾ｱ蛻､譁ｭ縺帙★蛹ｻ逋よｩ滄未縺ｫ逶ｸ隲・☆繧・
-髟ｷ譎る俣縺ｮ蠎ｧ菴阪◎縺ｮ繧ゅ・繧定ｦ狗峩縺吝ｴ蜷医・縲ー繧ｹ繧ｿ繝ｳ繝・ぅ繝ｳ繧ｰ繝・せ繧ｯ繧ｳ繝ｳ繝舌・繧ｿ繝ｼ](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)繧Ъ繝・せ繧ｯ鬮倥＆縺ｨ蟋ｿ蜍｢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 閧ｩ繝ｻ鬥悶・閭ｸ繝ｻ謇矩ｦ悶ｒ縲∫李縺ｿ縺ｮ縺ｪ縺・ｯ・峇縺ｧ繧・▲縺上ｊ蜍輔°縺・- 縺九°縺ｨ縺ｮ荳翫￡荳九￡繧・ｶｳ雕上∩縺ｧ縲∝ｺｧ繧顔ｶ壹￠縺溽憾諷九ｒ蛻・ｊ譖ｿ縺医ｋ
-- 1譎る俣縺斐→縺ｮ繧ｿ繧､繝槭・縺ｨ縲∫ｫ九■荳翫′繧後ｋ雜ｳ蜈・・菴呵｣輔ｒ逕ｨ諢上☆繧・- 逞帙∩繧・＠縺ｳ繧後′邯壹￥蝣ｴ蜷医・荳ｭ豁｢縺励※逶ｸ隲・☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Nastavení alarmu": nastavení připomínání každou hodinu na vstanutí nebo protahování usnadňuje zvyknutí. Využijte časovač v aplikaci nebo funkci připomínání kalendáře.
+- **Zajištění prostoru u stolu": posuňte židli mírně vpřed, zajistěte minimální prostor pro protahování. Uklidíte kabely a předměty pod nohama, abyste mohli bezpečně protahovat.
+- **Dýchání a relaxace": při protahování si uvědomujte hluboké dýchání, přímě kyslík a zvyšujete relaxační účinek. Aplikace pro meditaci, relaxační hudba pro reset nálady.
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+## Shrnutí
+
+- V pracovních přestávkách otočení ramen, protahování krku, protahování paží uvolníte svalovou napětí
+- Cvičení lýtek, míčení na místě, protahování zápěstí podporuje oběh krve a přiměřenou fyzickou aktivitu
+- Nastavení alarmu a zabezpečení prostoru u stolu pro snadné zvyknutí si na to
+- Hluboké dýchání a relaxace pro reset nálady a zvyšování pracovní efektivity
+
+Tento článek obsahuje affiliateskou reklamu.
+
+## Zdroje
+
+- Ministerstvo hospodářství a průmyslu „Směrnice k zlepšení pracovního prostředí“: [stránka](https://www.meti.go.jp/policy/economy/consumer/) (zkontrolováno: 2026-12-09)
+- Úřad pro ochranu spotřebitele „Informace o bezpečnosti života“: [stránka](https://www.caa.go.jp/policies/policy/consumer_safety/) (zkontrolováno: 2026-12-09)

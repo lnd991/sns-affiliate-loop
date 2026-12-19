@@ -58,8 +58,6 @@ affiliate_advertiser: "Amazon"
 - 休憩中は画面を切り替えず、遠くを見る・体を動かす時間にする
 - 記録を見て、延びやすい休憩と戻りやすい合図を1つずつ調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

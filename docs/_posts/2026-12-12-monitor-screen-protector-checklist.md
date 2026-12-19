@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら付属品と枚数を確認し、ほこりを落としてから端から中央へ貼る
 - 気泡や端の浮きが残るときは、無理にこすらず、再貼り付けの手順と返品条件を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

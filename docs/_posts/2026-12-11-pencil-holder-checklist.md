@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 差し込んで書いて、ぐらつかないかと、長さが合っているかを見る
 - 握りにくいときは、差し込む深さか鉛筆の太さを変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

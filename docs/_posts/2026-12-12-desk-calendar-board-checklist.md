@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 置く場所の幅と高さを測り、モニターや窓の光を遮らない位置を決める
 - 購入後1週間は、予定の収まり、見やすさ、消し跡を見て配置や道具を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

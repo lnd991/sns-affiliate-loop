@@ -75,8 +75,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [見積書のデジタル化 — 作る・送る・残すを分けて整える](/sns-affiliate-loop/2026/12/15/estimate-digitization/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

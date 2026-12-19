@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 答えを急がず、根拠を自分にも相手にも尋ね、詰まったら定義・教材・例に戻る
 - 問い・答え・根拠・未解決の点を記録し、同じ問いで止まるなら問いを小さく分けて続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

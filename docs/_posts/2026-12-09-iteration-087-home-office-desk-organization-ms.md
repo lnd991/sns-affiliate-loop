@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Pengurusan Meja Kerja Jarak Jauh — Penyimpanan dan Penatakarjoan di Atas Meja"
-description: "Untuk kerja jarak jauh, kami susun cara menyimpan PC, peralatan pejabat dan bahan berdasarkan kerap penggunaan."
+title: "Penyusunan Meja untuk Kerja di Rumah — Penyimpanan dan Susun Atur untuk Menjaga Meja"
+description: "Kami menyusun cara mengatur PC, alat tulis, dokumen yang berserak di meja semasa kerja di rumah, mengikut kekerapan gunaan."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 date: 2026-12-09 00:00:00 +0900
@@ -13,55 +13,55 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-087-home-office-desk-organization/
 ---
 
-Untuk kerja jarak jauh, PC, monit, peralatan pejabat, bahan dan lain-lain cenderung meluas di atas meja kerja. Jika ruang kerja sempit, masa untuk mencari dokumen akan bertambah, dan fokus juga mudah terganggu. Di sini kami susun cara mengurus meja kerja berdasarkan kerap penggunaan.
+Dalam kerja di rumah, PC, monitor, alat tulis, dokumen dll. mudah berserak di atas meja. Apabila ruang kerja menyempit, masa mencari dokumen bertambah dan fokus mudah terputus. Di sini kami menyusun kaedah menyusun meja mengikut kekerapan gunaan.
 
-## Tangkap Keadaan Semasa
+## Memahami Keadaan Semasa
 
-Pertama, semak semua barang yang berada di atas meja kerja. Bahagikan kepada barang yang tidak perlu dipindah (PC, monit) dan barang yang boleh dipindah (peralatan pejabat, bahan, barang kecil). Kemudian bahagikan kepada 3 kategori berikut:
+Pertama, semak semua yang ada di atas meja. Bahagikan kepada yang tidak bergerak (PC, monitor) dan yang boleh digerakkan (alat tulis, dokumen, barang-barang kecil). Selepas itu, bahagikan kepada tiga kategori.
 
-- **Digunakan setiap hari**: Papan ketik, tetikus, pen yang kerap digunakan, buku catatan
-- **Digunakan sesekali**: Penimpa, kabel tambahan, bahan untuk kerja tertentu
-- **Sekirang digunakan**: Bahan lama, peralatan pejabat yang tidak digunakan, peranti yang tidak ada rancangan penyelenggaraan
+- **Digunakan Setiap Hari": papan kekunci, tetikus, pen yang kerap diguna, buku nota
+- **Digunakan Kadang-kala": printer, kabel tambahan, dokumen untuk kerja khusus
+- **Hampir Tidak Digunakan": dokumen lama, alat tulis tidak diguna, peranti yang tidak dirancang untuk dibaiki
 
-Di atas meja kerja, simpan hanya perkara yang diperlukan untuk kerja semasa. Jika kerja berubah, tukarkan barang yang digunakan.
+## Menentukan Tempat Letak Mengikut Kekerapan Gunaan
 
-## Tentukan Tempat Penyimpanan berdasarkan Kerap Penggunaan
+- **Digunakan Setiap Hari": letakkan dalam jangkauan tangan. Walau bagaimanapun, jangan halang ruang di hadapan papan kekunci.
+- **Digunakan Kadang-kala": simpan dalam laci, di bahagian dalam meja, pada rak.
+- **Hampir Tidak Digunakan": pindahkan ke tempat simpanan lain, supaya boleh dikeluarkan apabila diperlukan.
 
-- **Digunakan setiap hari**: Letakkan dalam capaian tangan. Namun, jangan menutupi papan ketik di hadapan.
-- **Digunakan sesekali**: Simpan di laci kerja atau belakang meja kerja, rak.
-- **Sekirang digunakan**: Pindahkan ke tempat penyimpanan lain, boleh diambil apabila diperlukan.
+Atas meja hanya biarkan apa yang diperlukan untuk kerja semasa. Apabila kerja bertukar, tukarkan apa yang digunakan.
 
-## Pilih Alat Penyimpanan berdasarkan Saiz
+## Alat Penyimpanan Dipilih Mengikut Saiz
 
-- **Tangga, keranjang**: Sesiap untuk mengumpulkan peralatan pejabat dan barang kecil.
-- **Kotak fail**: Menyimpan dokmen dengan tegak, dapat menggunakan dalaman secara berkesan.
-- **Tungkat pen**: Mengumpulkan pen dan penggaris, supaya tidak melayang-ke sisi.
-- **Kotak bahagian kecil**: Mengurutkan barang kecil seperti klip dan kabel.
-- **Label**: Tempelkan supaya kandungan boleh diketahui, boleh mengurangkan masa mencari.
+- **Tray/Basket": sesuai untuk mengumpulkan alat tulis dan barang-barang kecil.
+- **File Box": dokumen disusun berdiri, manfaatkan kedalaman.
+- **Pen Stand": pen, pembaris dikumpulkan, elakkan berguling ke sisi.
+- **Small Divider Case": clip, kabel dll. barang-barang kecil dibahagikan.
+- **Label": letakkan label supaya kandungan difahami, mengurangkan masa cari.
 
-Jangan membeli alat penyimpanan terlebih dahulu, ukur saiz barang yang akan disimpan terlebih dahulu baru pilih, supaya tidak menambah barang yang berlebihan. Pengurusan laci kerja dibincangkan dalam artikel [Pengurusan Laci Kerja untuk Kerja Jarak Jauh](/ms/2026/12/09/iteration-103-home-office-drawer-organization/), pengurusan peranti dibincangkan dalam artikel [Peranti Kerja Jarak Jauh](/ms/2026/12/09/iteration-105-home-office-peripherals/).
+Beli alat penyimpanan selepas mengukur saiz barang yang hendak disimpan, supaya tidak menambah barang-barang tidak perlu. Penyusunan laci dibincangkan dalam [artikel pengurusan laci](/sns-affiliate-loop/ms/2026/12/09/iteration-103-home-office-drawer-organization/), penyusunan peranti pinggir dalam [artikel peranti pinggir](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/).
 
-## Menjaga Pengurusan
+## Mengekalkan Penyusunan
 
-- Selepas kerja selesai, kembalikan peralatan pejabat dan bahan yang digunakan ke tempat asal.
-- Semakin sekali seminggu, semak barang yang masih berada di atas meja kerja.
-- Sebelum membeli barang baru, tentukan tempat penyimpanan.
-- Bahagikan dokumen kepada «Belum diproses», «Dalam proses», «Disimpan».
+- Selepas kerja tamat, kembalikan alat tulis dan dokumen ke tempat asal.
+- Seminggu sekali, semak apa yang tertinggal di atas meja.
+- Sebelum membeli barang baru, tentukan tempat simpanan.
+- Dokumen dibahagikan kepada "belum diproses", "sedang diproses", "simpanan".
 
-Jangan cuba untuk menyusun sempurna, prioritaskan keadaan yang mudah untuk memulakan kerja.
+Tidak mengejar penyusunan sempurna, utamakan keadaan yang mudah untuk memulakan kerja.
 
-Berkaitan: [Kerusi Kerja Jarak Jauh dan Ergonomi — Kesan Duduk dan Perhatian kepada Badan](/ms/2026/12/09/iteration-091-home-office-chair/) juga boleh dirujuk.
+Artikel berkaitan ialah [kerusi dan ergonomi untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-091-home-office-chair/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Bahagikan barang di atas meja kerja kepada digunakan setiap hari, digunakan sesekali, digunakan jarang
-- Letakkan mengikut kerap penggunaan: capaian tangan, laci kerja, tempat penyimpanan lain
-- Pilih alat penyimpanan selepas ukur saiz barang yang akan disimpan
-- Tetukan tempat kembali selepas kerja selesai, semak sekali seminggu
+- Barang di atas meja dibahagikan kepada harian/kadang-kala/hampir tidak diguna
+- Mengikut kekerapan gunaan, letakkan di tangan/laci/lokasi simpanan lain
+- Alat penyimpanan dipilih mengikut saiz barang yang disimpan
+- Tetapkan tempat kembali selepas kerja tamat, semak seminggu sekali
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-09)

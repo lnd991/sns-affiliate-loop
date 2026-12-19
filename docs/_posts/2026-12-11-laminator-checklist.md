@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は書類をラミネートして、手順が進むかと、置き場所に入るか確認する
 - 手順が分かりにくい場合は、使い方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

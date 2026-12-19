@@ -72,8 +72,6 @@ affiliate_advertiser: "楽天市場"
 - 熱い物や直射日光を避け、材質に合った手入れをする
 - 月1回、天板・金具・接地面・合計重量を点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - サンワサプライ「モニター台」: [ページ](https://www.sanwa.co.jp/product/desk_rack/deskrack/deskrack.html) (確認日: 2026-12-15)

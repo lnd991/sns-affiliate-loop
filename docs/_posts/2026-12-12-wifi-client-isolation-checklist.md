@@ -52,8 +52,6 @@ affiliate_advertiser: "Amazon"
 - 設定後は、遮断したい通信が届かないことと、使いたい連携が止まっていないことを実際に試す。
 - 戻せるように設定を控え、変更は一つずつ、機器の前で行う。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

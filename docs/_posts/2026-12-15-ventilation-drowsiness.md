@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 
 部屋全体の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢と休憩の関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「情報機器作業における労働衛生管理のためのガイドライン」: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (確認日: 2026-12-15)

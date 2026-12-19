@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 届いたら空の状態で置き、小物を入れて開閉し、ずれや当たりがないかを見る
 - 使い始めたら定期的に取り出して埃を払い、滑り止めの劣化も見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 耐荷重はモニター本体だけでなく、上に置く小物の重さも足して考える
 - 届いたら、空の状態とモニターを載せた状態の両方でぐらつきと滑り止めを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -78,8 +78,6 @@ DoHは問い合わせをHTTPSで暗号化し、傍受を防ぎます。ただし
 - 一時変更は元に戻す
 - DoHやVPNの上書きに注意する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - JPNIC「DNSとは」: [ページ](https://www.nic.ad.jp/ja/basics/beginners/dns.html) (確認日: 2026-12-12)

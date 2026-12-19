@@ -70,8 +70,6 @@ affiliate_advertiser: "オフィスコム"
 
 天板の上に置くものを減らしたい場合は、[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)もあわせて参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool: Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-15)

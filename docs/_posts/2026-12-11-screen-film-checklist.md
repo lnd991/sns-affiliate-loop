@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は、対象機器の画面に貼れるか確認する
 - 貼り直しが必要な場合は、貼り方の手順を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

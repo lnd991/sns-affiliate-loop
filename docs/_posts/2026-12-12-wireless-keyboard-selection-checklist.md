@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - バッテリー、配列、打鍵感は毎日の入力に影響するため、充電方法と返品条件まで確認する
 - 遅延と料金は用途と総額で判断し、購入後は再接続と全キーの入力を見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

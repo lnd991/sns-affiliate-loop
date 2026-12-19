@@ -65,8 +65,6 @@ SSIDの一覧で似た名前が並んでいるときは、店頭の案内、ス�
 
 自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)、外出先からの接続は[VPNにつながらないとき](/sns-affiliate-loop/2026/12/15/vpn-connection-fails/)、在宅環境全体は[在宅ワークのネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

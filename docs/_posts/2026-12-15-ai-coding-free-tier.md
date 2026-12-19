@@ -67,8 +67,6 @@ Google Cloud の Gemini Code Assist のように、1日あたりのリクエス�
 - 無料枠でも、学習利用の設定と入力する情報は自分で確認する
 - 有料に上げるかは、止まる頻度と必要な機能で判断する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - GitHub「Plans for GitHub Copilot」: [ページ](https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot) (確認日: 2026-12-15)

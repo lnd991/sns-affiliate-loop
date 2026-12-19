@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [所得の分布](/sns-affiliate-loop/2026/12/18/income-distribution-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国土交通省「令和7年度テレワーク人口実態調査」: [国土交通省](https://www.mlit.go.jp/toshi/kankyo/telework_index.html)（確認日: 2026-12-17）

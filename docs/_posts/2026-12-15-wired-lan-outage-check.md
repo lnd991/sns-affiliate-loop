@@ -89,8 +89,6 @@ affiliate_advertiser: "Amazon"
 - Wi-FiやONU直結と比較し、ルーター側か回線側かを絞る
 - 障害情報を確認し、だめなら型番と経緯を添えて相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NTT東日本「故障・障害・災害について」: [ページ](https://www.ntt-east.co.jp/info/trouble.html) (確認日: 2026-12-15)

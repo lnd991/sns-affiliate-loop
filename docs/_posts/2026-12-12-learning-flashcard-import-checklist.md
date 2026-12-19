@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 文字化けや列のずれは先頭の数行で見つけ、答えの中の区切り文字は引用符などで区別する
 - 取り込んだ後は枚数と重複を見直し、少量の学習で試してから、控えから戻せるかも確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

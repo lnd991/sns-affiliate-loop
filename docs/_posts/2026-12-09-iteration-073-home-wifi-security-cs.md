@@ -1,61 +1,61 @@
 ---
 layout: post
-title: "Nastavení bezpečnosti domácí Wi-Fi — 5 ochranných bodů"
-description: "Při použití domácí Wi-Fi může být obsah komunikace odposlouchán, proto kontrolujeme opatření šifrování a správy. Uspořádáváme opatření z pokynů Ministerstva vnitra pro uživatele domácí Wi-Fi."
+title: "Nastavení zabezpečení domácího Wi-Fi — 5 bodů opatření"
+description: "I u domácího Wi-Fi lze komunikaci odposlechnout, proto ověříme nastavení šifrování a správy. Uspořádáme opatření podle směrnic Ministerstva vnitra a komunikací pro uživatele domácího Wi-Fi."
 category: network
 translation_key: iteration-073-home-wifi-security
+date: 2026-12-09 00:00:00 +0900
+image: /assets/img/post-073.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
-date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-073.svg
 lang: cs
 permalink: /cs/2026/12/09/iteration-073-home-wifi-security/
 ---
 
-Při práci přes domácí Wi-Fi kontrolujeme správu připojených zařízení a nastavení šifrování. Bezdrátová síť nahrazující kabel nese nebezpečí odposlechu obsahu komunikace. Na rozdíl od kanceláře společnosti zde není odpovědná osoba pro správu zařízení, proto uživatel musí nastavení zkontrolovat sám.
+Při využívání Wi-Fi v domě pro práci ověříte správu připojených terminálů a nastavení šifrování. Bezdrátová LAN nahrazuje kabely, proto existuje riziko odposlechu komunikace. Na rozdíl od firemní kanceláře, kde zařízení kontroluje odpovědná osoba, se stává povinností uživatele ověřit nastavení.
 
-## Opatření pro uživatele domácí Wi-Fi
+## Opatření pro uživatele domácího Wi-Fi
 
-Pokyny Ministerstva vnitra pro uživatele domácí Wi-Fi uvádějí následující opatření:
+Ministerstvo vnitra a komunikací uvádí v směrnicích pro uživatele domácího Wi-Fi tato opatření.
 
-1. Vyberte způsob zabezpečení WPA2 nebo WPA3. WEP nepoužívejte, protože byly objeveny metody jeho prolomení během krátké doby, a nelze jej považovat za bezpečný.
-2. Heslo volte takové, které je obtížné uhodnout pro třetí osobu.
-3. Používejte Wi-Fi router, který je stále v době podpory.
-4. Aktualizujte firmware na nejnovější verzi.
-5. Pravidelně kontrolujte nastavení Wi-Fi routeru.
+1. Způsob zabezpečení zvolte WPA2 nebo WPA3. U WEP byla nalezena metoda pro prolomení v krátkém čase, není bezpečné, nepoužívejte.
+2. Heslo nastavte tak, aby bylo těžko odhadnoutelné pro třetí osobu.
+3. Používejte Wi-Fi router v rámci doby podpory.
+4. Firmware aktualizujte na nejnovější verzi.
+5. Pravidelně ověřujte nastavení Wi-Fi routeru.
 
-## Kontrola při použití více zařízení
+## Ověření při provozu více terminálů
 
-Pokud používáte Wi-Fi na více zařízeních, jako je chytrý telefon, tablet nebo notebook, zkontrolujte soulad nastavení Wi-Fi a šifrování na každém zařízení.
+Pokud využíváte Wi-Fi více terminály, jako chytrý telefon, tablet, notebook, ověříte soulad nastavení Wi-Fi a šifrování u každého terminálu.
 
-## Použití veřejné Wi-Fi
+## Při využívání veřejného Wi-Fi
 
-Při použití veřejné Wi-Fi je důležité zkontrolovat přístupový bod, používat zabezpečenou komunikaci HTTPS na správné adrese a vypnout funkci sdílení souborů. Pokud pracujete mimo domov, použití VPN může komunikaci zašifrovat.
+U veřejného Wi-Fi je důležité ověřit přístupový bod, používat HTTPS komunikaci se správnou URL, zrušit funkci sdílení souborů. Při práci mimo domov lze využít VPN, které komunikaci šifruje.
 
-## Postup kontroly nastavení
+## Postup ověření nastavení
 
-V nabídce nastavení routeru zkontrolujte v následujícím pořadí:
+Na obrazovce nastavení routeru ověříte v následujícím pořadí.
 
-1. Zkontrolujte, zda je způsob zabezpečení WPA2 nebo WPA3 (WEP nepoužívejte)
-2. Zkontrolujte, zda heslo není snadno uhodnutelné
-3. Zkontrolujte, zda router je stále v době podpory
-4. Zkontrolujte, zda je firmware nejnovější, a v případě potřeby aktualizujte
-5. Po změně nastavení zkontrolujte, zda připojená zařízení komunikují
+1. Ověřte, zda je způsob zabezpečení WPA2 nebo WPA3 (WEP nepoužívejte)
+2. Ověřte, zda je heslo těžko odhadnoutelné
+3. Ověřte, zda je router v rámci doby podpory
+4. Ověřte, zda je firmware nejnovější, v případě potřeby aktualizujte
+5. Po změně nastavení ověřte, zda se připojené terminály mohou komunikovat
 
-Při použití veřejné Wi-Fi dávejte přednost kontrole přístupového bodu a komunikace HTTPS a také zkontrolujte vypnutí funkce sdílení souborů.
+Při využívání veřejného Wi-Fi prioritu dáváte ověření přístupového bodu a HTTPS komunikace, zkontrolujte také zrušení funkce sdílení souborů.
 
-Související články: [Bezpečnostní opatření pro home office](/cs/2026/12/09/iteration-075-home-office-security/) a [Opatření proti podvodům pro home office](/cs/2026/12/09/iteration-076-home-office-fraud/) mohou být užitečné.
+Souvisejícím článkem je [bezpečnost informací při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-075-home-office-security/) a [ochrana proti phishingu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-076-home-office-fraud/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- V domácí Wi-Fi nastavte šifrování pomocí WPA2 nebo WPA3
-- Spravujte nastavení hesla a aktualizace firmwaru
-- Při veřejné Wi-Fi zkontrolujte HTTPS a sdílení souborů
-- Při použití více zařízení zkontrolujte soulad nastavení
+- Domácí Wi-Fi nastavte šifrování WPA2 nebo WPA3
+- Spravujte nastavení hesla a aktualizaci firmware
+- U veřejného Wi-Fi ověřte HTTPS a funkci sdílení souborů
+- Při provozu více terminálů ověříte konzistenci nastavení
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Ministerstvo vnitra „O bezpečném používání bezdrátové sítě (Wi-Fi) (zajištění bezpečnosti)“: [o bezpečném používání bezdrátové sítě (Wi-Fi) (zajištění bezpečnosti)](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (ověřeno: 2026-12-09)
+- Ministerstvo vnitra a komunikací „O bezpečném využívání bezdrátové LAN (Wi-Fi) (zajištění zabezpečení)“: [stránka](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (zkontrolováno: 2026-12-09)

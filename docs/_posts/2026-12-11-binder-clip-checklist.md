@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は書類をはさみ、まとめやすいかと、置き場所に入るか確認する
 - まとめづらい場合は、まとめる書類の範囲を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

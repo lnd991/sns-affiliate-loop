@@ -85,8 +85,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [見積書の間違いに気づいたとき — 送信後に訂正を伝える手順](/sns-affiliate-loop/2026/12/15/estimate-mistake/)、[請求書のトラブル対応 — 未入金・宛先違い・二重請求を切り分ける手順](/sns-affiliate-loop/2026/12/15/invoice-trouble/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度に関するＱ＆Ａ 問32 交付した適格請求書に誤りがあった場合の対応」: [PDF](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/32.pdf) (確認日: 2026-12-15)

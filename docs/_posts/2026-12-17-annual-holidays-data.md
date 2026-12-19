@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 
 休日の質に関わる健康データは [自覚症状とこころの状態のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/)、働き方の実態は [年間有給休暇の取得率データ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「令和7年就労条件総合調査の結果」（報道発表）: [厚生労働省](https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/houdou.pdf)（確認日: 2026-12-17）

@@ -64,8 +64,6 @@ affiliate_advertiser: "楽天市場"
 - ケーブルはコネクタ込みの太さで開口部を通せるかを見て、プラグの根元を曲げない
 - 耐荷重は載せる物の合計で考え、台のサイズはモニターの台座とキーボードを含めて判断する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

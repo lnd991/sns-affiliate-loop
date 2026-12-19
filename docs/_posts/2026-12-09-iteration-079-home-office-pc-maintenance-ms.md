@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Kemaskini dan Penyelenggaraan Komputer untuk Kerja Jarak Jauh — Kemaskini Berkala OS dan Perisian"
-description: "Untuk menggunakan komputer kerja di rumah, perlu memeriksa secara berkala kemaskini OS dan perisian. Berdasarkan keadaan sokongan Microsoft dan polisi kemaskini, kami susun prosedur kemaskini komputer untuk kerja jarak jauh."
+title: "Kemas Kini dan Penyelenggaraan PC untuk Kerja di Rumah — Kemas Kini Berkala OS dan Perisian"
+description: "Apabila menggunakan PC perniagaan dari rumah, perlu mengesahkan kemas kini OS dan perisian secara berkala. Berasaskan status sokongan dan dasar kemas kini Microsoft, kami menyusun prosedur kemas kini PC dalam kerja di rumah."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 date: 2026-12-09 00:00:00 +0900
@@ -13,42 +13,42 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-079-home-office-pc-maintenance/
 ---
 
-Untuk menggunakan komputer kerja di rumah, kemaskini OS dan perisian adalah langkah keselamatan yang penting. Sesudah tamat sokongan Windows 10, pemindahan ke Windows 11 dan pemeriksaan kemaskini diperlukan. Di sini kami susun prosedur kemaskini komputer untuk kerja jarak jauh berdasarkan keadaan sokongan Microsoft dan polisi kemaskini.
+Apabila menggunakan PC perniagaan dari rumah, kemas kini OS dan perisian adalah penting sebagai langkah keselamatan. Terutama selepas tamat sokongan Windows 10, perpindahan ke Windows 11 dan pengesahan kemas kini diperlukan. Di sini kami menyusun prosedur kemas kini PC dalam kerja di rumah berasaskan status sokongan dan dasar kemas kini Microsoft.
 
-## Kemaskini OS dan Tamat Sokongan
+## Kemas Kini OS dan Tamat Sokongan
 
-Microsoft telah tamat sokongan Windows 10 pada 14 Oktober 2025, dan tidak lagi menyediakan kemaskini fungsi biasa dan kemaskini keselamatan. Windows 11 memerlukan memenuhi keperluan seperti CPU, TPM 2.0, Secure Boot dan lain-lain. Sebelum kemaskini, lakukan pemeriksaan operasi dan cipta salinan sandaran data.
+Microsoft tamatkan sokongan Windows 10 pada 14 Oktober 2025 dan tidak menyediakan kemas kini fungsi biasa dan kemas kini keselamatan. Di Windows 11, perlu memenuhi keperluan CPU, TPM 2.0, Secure Boot dan lain-lain. Sebelum kemas kini, semak operasi selepas kemas kini dan sandaran data.
 
-## Kemaskini Perisian
+## Kemas Kini Perisian
 
-Untuk komputer kerja, perisian seperti pengeditan video, pembuatan dokumen, alat ukuran dan lain-lain perlu dikemaskini secara berkala. Selepas kemaskini, lakukan pemeriksaan operasi dan fungsi utama, jika terdapat masalah, sediakan prosedur pemulihan daripada salinan sandaran.
+Dalam PC perniagaan, perisian seperti pengeditan video, penulisan dokumen, alat ukur dan lain-lain dikemas kini secara berkala. Selepas kemas kini, semak pelancaran dan fungsi utama, jika ada masalah sediakan prosedur pemulihan daripada sandaran.
 
-## Penyelenggaraan dan Pemeriksaan
+## Penyelenggaraan dan Pengesahan
 
-Selepas kemaskini, lakukan secara berkala cipta drive pulih, set semula, dan semak syarat jaminan serta pengembalian, untuk aman walaupun penggunaan jangka panjang. Khususnya untuk komputer yang digunakan untuk kerja lama di rumah, kemaskini dan penyelenggaraan perlu dilakukan bersama-sama.
+Selain kemas kini, cipta pemacu pemulihan, inisialisasi, semak waranti dan syarat pengembalian secara berkala, untuk operasi panjang tanpa risiko. Terutama PC yang digunakan kerja lama dari rumah, kemas kini dan penyelenggaraan dilaksanakan sebagai satu set.
 
-## Langkah Melakukan Kemaskini
+## Prosedur Melaksanakan Kemas Kini
 
-Untuk mengurangkan kesan kepada kerja, lakukan dalam susunan berikut:
+Bagi meminimakan kesan kepada perniagaan, laksanakan mengikut tertib berikut.
 
-1. Sebelum kemaskini, cipta salinan sandaran data yang diperlukan
-2. Terapkan kemaskini OS dan perisian, semak operasi dan fungsi utama
-3. Jika terdapat masalah, sediakan alat pemulihan seperti drive pulih
-4. Jika menggunakan OS yang tamat sokongan hampir, semak keperluan tempat pemindahan sebelum ini
+1. Sebelum kemas kini, sandarkan data yang diperlukan
+2. Laksanakan kemas kini OS dan perisian, semak pelancaran dan fungsi utama
+3. Sediakan pemacu pemulihan dll. sebagai cara pemulihan bagi kes masalah
+4. Jika menggunakan OS yang hampir tamat sokongan, semak keperluan perpindahan terlebih dahulu
 
-Berkaitan: [Backup dan Pemulihan Komputer untuk Kerja Jarak Jauh](/ms/2026/12/09/iteration-081-home-office-backup/) dan [Semak Keperluan Komputer untuk Pengeditan Video](/ms/2026/12/09/iteration-074-video-edit-pc/) juga boleh dirujuk.
+Artikel berkaitan ialah [sandaran dan pemulihan PC untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-081-home-office-backup/) dan [pengesahan keperluan PC untuk pengeditan video](/sns-affiliate-loop/ms/2026/12/09/iteration-074-video-edit-pc/) yang juga boleh disemak.
 
-Artikel berkaitan: [Memilih Laptop atau Komputer Meja untuk Kerja Jarak Jauh — Berdasarkan Penggunaan](/ms/2026/12/09/iteration-078-home-office-pc-choice/) dan [Penyelenggaraan Komputer untuk Kerja Jarak Jauh — Pengurusan Debu, Haba, Ruang Storan Kosong](/ms/2026/12/09/iteration-100-home-office-pc-maintenance/) juga boleh dirujuk.
+Artikel berkaitan ialah [pemilihan notebook dan desktop untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-078-home-office-pc-choice/) dan [penyelenggaraan PC untuk kerja di rumah — debu, haba, ruang kosong](/sns-affiliate-loop/ms/2026/12/09/iteration-100-home-office-pc-maintenance/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Untuk komputer kerja jarak jauh, lakukan kemaskini OS dan semak pemindahan selepas tamat sokongan
-- Selepas kemaskini perisian, lakukan sandaran data dan pemeriksaan operasi
-- Secara berkala semak penyelenggaraan (drive pulih, set semula)
+- PC untuk kerja di rumah, laksanakan kemas kini OS dan pengesahan perpindahan selepas tamat sokongan
+- Selepas kemas kini perisian, laksanakan sandaran dan pengesahan operasi
+- Penyelenggaraan (pemacu pemulihan, inisialisasi) disemak secara berkala
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Microsoft «Spesifikasi dan Sistem Keperluan Windows 11»: [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (semak pada: 2026-12-09)
-- Microsoft «Tamat Sokongan Windows 10, Windows 8.1, dan Windows 7»: [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (semak pada: 2026-12-09)
+- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (disemak: 2026-12-09)
+- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (disemak: 2026-12-09)

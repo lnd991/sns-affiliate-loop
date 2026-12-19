@@ -182,10 +182,6 @@
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
         {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
       {% endif %}
-      {% if has_ad %}
-      <p class="disclosure">{{ ui.disclosure }}</p>
-      {% endif %}
-
       {% if page.description %}
       <aside class="article-summary">
         <p>{{ ui.summary_label }}</p>

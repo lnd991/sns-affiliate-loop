@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50172-ai-cloud-sharing-settings-checklist.svg
 translation_key: ai-cloud-sharing-settings-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNAS%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 
 共有は便利ですが、一度リンクを広げると止めにくくなります。誰に何を見せたいかを先に決め、共有した後も定期的に確認してください。
 
@@ -121,8 +117,6 @@ affiliate_advertiser: "楽天市場"
 - 担当者や家族の変化があったら見直す
 - AIには共有リンク・ファイルの中身・メールアドレスを入れない
 - 1か月ごとに共有中のリンクを確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

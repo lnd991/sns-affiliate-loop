@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 事業計画は、補助金の申請、融資、創業の準備、自分の整理に使います。AIは構成の抜けを指摘したり文章を整えたりできますが、売上の見込みや資金の数字は自分で根拠を確かめてください。
 
 ## 1. 目的と読み手を決める
@@ -107,8 +106,6 @@ affiliate_advertiser: "Value AI Writer"
 - 売上・費用・資金繰りの根拠を自分で確認する
 - リスクとやめる基準も書く
 - 数字を検算してから、読み手に合わせて説明する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -42,8 +42,6 @@ Webページの表示や名前解決も確認し、ルーターのログでICMPv
 - 特にND（133〜136）と Packet Too Big（2）は止めない。外からのEcho Requestなどは必要最小限にする
 - 変更前後に設定を記録し、アドレス・ゲートウェイ・小さい通信・大きい通信を試して、問題があれば元に戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

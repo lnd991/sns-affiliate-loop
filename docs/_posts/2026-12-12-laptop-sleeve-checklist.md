@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 内寸と外寸を区別し、PCの寸法に余裕を足して合うかを確かめる
 - 購入後はファスナーや角の圧を確認し、重い物の下に置かない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

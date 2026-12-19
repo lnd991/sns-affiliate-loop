@@ -71,8 +71,6 @@ affiliate_advertiser: "Amazon"
 - ファンと温度表示を見て、負荷やBIOS/UEFIの設定を戻す
 - 異臭や焦げ、繰り返す電源断は使用をやめ、メーカー製PCならメーカーのサポートに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Intel「Overheating Symptoms and Troubleshooting for Intel® Boxed Processors」: [ページ](https://www.intel.com/content/www/us/en/support/articles/000005791/processors.html) (確認日: 2026-12-15)

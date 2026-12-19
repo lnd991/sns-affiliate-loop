@@ -7,13 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50209-ai-work-pc-slowness-troubleshooting-checklist.svg
 translation_key: ai-work-pc-slowness-troubleshooting-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
-
 
 重い原因は、ハードの古さだけでなく、空き容量や同時に動くソフトのこともあります。1つずつ変えて結果を記録すると、何が効いたか分かります。おかしい動きが続くときは、セキュリティの窓口や専門家に相談してください。
 
@@ -128,8 +125,6 @@ affiliate_advertiser: "PC WRAP"
 - 熱・電源・ウイルスの順に確かめる
 - AIにはファイルの中身・氏名・パスワード・スクリーンショットを入れない
 - 1つずつ変えて結果を記録し、おかしければ相談する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

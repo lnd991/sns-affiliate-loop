@@ -1,54 +1,54 @@
 ---
 layout: post
-title: "Správa pracovní doby při home office a prevence přepracování"
-description: "Při home office je přímý dohled obtížný, proto je nutné sledovat a spravovat pracovní dobu. Podle pokynů Ministerstva práce a sociálních věcí pro home office uspořádáváme kontrolní body pro prevenci přepracování."
+title: "Správa pracovního času telework a prevence nadměrné práce"
+description: "Protože při teleworku je obtížné přímé dohledání, je nutné zaznamenávat a spravovat pracovní čas. Na základě směrnic MPSV pro telework uspořádáme kontrolní body pro prevenci nadměrné práce."
 category: business
 translation_key: iteration-072-telework-work-hours
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2582%25A5%25E3%2582%25A5%25E3%2582%25A5%25E3%2582%25A4%25E3%2583%259E%25E3%2583%2584%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 lang: cs
 permalink: /cs/2026/12/09/iteration-072-telework-work-hours/
 ---
 
-Při zavádění home office se stává výzvou správa pracovní doby mezi kanceláří a domovem. Ministerstvo práce a sociálních věcí vydalo pokyny pro podporu správného zavedení a provádění home office.
+Při zavedení teleworku se stává úkolem, jak spravovat pracovní čas mezi kanceláří a domovem. Ministerstvo práce a sociálních věcí zveřejnilo Směrnice k řádnému zavedení a realizaci teleworku.
 
-Přepracování zvyšuje riziko poškození zdraví, proto je důležité při zavádění home office kontrolovat i správu pracovní doby.
+Nadměrná práce zvyšuje riziko zdravotních vad, proto při zavedení teleworku je důležité ověřit i správu pracovního času.
 
-## Jak sledovat pracovní dobu
+## Jak zaznamenat pracovní čas
 
-Při home office nemůže zaměstnavatel vždy vidět, co zaměstnanec dělá, proto je nutná kreativita pro sledování pracovní doby. Pokyny uvádějí metodu kontroly začátku a konce pracovní doby na základě objektivních záznamů, například záznamu použití počítače. Pokud zůstanou záznamy prostřednictvím počítačové techniky nebo satelitních kanceláří, lze pracovní dobu určit na základě těchto záznamů.
+Při teleworku může pracodavatel nemít přímý přehled, proto je nutný úskok při zaznamenávání pracovního času. Směrnice uvádí metodu ověření času zahájení a ukončení práce na základě objektivních záznamů, jako je záznam času používání PC. Pokud zůvají záznamy z informačních a komunikačních zařízení nebo satelitních kanceláří, lze na jejich základě zaznamenat pracovní čas.
 
-Na druhou stranu, i když se používá počítačová technika, pokud záznamy neodrážejí začátek a konec pracovní doby, lze zvážit stanovení pracovní doby na základě sebepřiznání zaměstnance.
+Na druhou stranu, i když se používají informační a komunikační zařízení, pokud záznamy neodrážejí čas zahájení a ukončení, lze uvažovat metodu zaznamenávání na základě sebepřiznání zaměstnance.
 
-## Metody řízení a prevence přepracování
+## Způsob správy a prevence nadměrné práce
 
-Je vhodné stanovit předem jasné metody řízení pracovní doby při home office. Pro zaměstnance, u nichž existuje riziko přepracování, nebo pro zaměstnance, kteří pracují o víkendech nebo v noční době mimo stanovenou pracovní dobu, lze zvážit metody jako upozornění ze strany zaměstnavatele nebo upozornění v systému správy personálu.
+Při teleworku je žádoucí, aby způsob správy pracovního času byl předem jasný. U zaměstnanců, u kterých se může vyskytnout nadměrná práce, nebo u kterých vznikla práce o svátcích a v noci mimo stanovený čas, lze zvážit metody jako upozornění pracodavatelem nebo varovné zobrazení v systému řízení práce.
 
-Přestávka mezi směnami je jedním z prostředků k potlačení přepracování a je účinná také při home office. Dále lze předem stanovit časové rozpětí a počet hodin přesčasové práce.
+Mezerou mezi směnami se myslí jedno z prostředků pro potlačení nadměrné práce, platné i pro telework. Dále existují případy, kdy se předem nastavuje časové pásmo a počet nadčasů.
 
-## Postup stanovení metod記録u
+## Postup stanovení způsobu zaznamenávání
 
-Před zavedením, pokud budete postupovat v následujícím pořadí, bude provoz méně náchylný k narušení:
+Před zavedením, když se určí v následujícím pořadí, provoz bude stabilnější.
 
-1. Zkontrolujte, zda existují prostředky, které zanechávají objektivní záznamy (např. záznam použití počítače)
-2. Pokud z záznamů nelze určit začátek a konec pracovní doby, stanovte metodu sebepřiznání a frekvenci kontroly
-3. Stanovte metodu upozornění pro případ, že práce o víkendech, noční práce nebo práce mimo stanovenou pracovní dobu pokračuje
-4. Společně vytvořte mechanismus k prevenci přepracování, jako je přestávka mezi směnami a horní limit přesčasové práce
+1. Ověřte, zda existuje prostředek, který zanechává objektivní záznamy (záznam času používání PC atd.)
+2. Pokud záznamy neukáží čas zahájení a ukončení, určete metodu sebepřiznání a frekvenci ověření
+3. Stanovte způsob upozornění, když pokračuje práce o svátcích, v noci a nadčasů
+4. Uspořádejte mechanismy pro prevenci nadměrné práce, jako mezera mezi směnami a horní hranice nadčasů
 
-Související články: [Náklady na home office](/cs/2026/12/09/iteration-070-home-office-expenses/) a [Co zkontrolovat před zahájením webu pro vedlejší činnost](/cs/2026/12/09/iteration-080-home-office-website-checklist/) mohou být užitečné.
+Souvisejícím článkem je [náklady při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-070-home-office-expenses/) a [před otevřením HP pro siding ověření](/sns-affiliate-loop/cs/2026/12/09/iteration-080-home-office-website-checklist/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- Při home office se pracovní doba sleduje prostřednictvím objektivních záznamů a sebepřiznání zaměstnance
-- Stanovte metody řízení předem a připravte mechanismus pro upozornění na přepracování
-- Předcházejte přepracování prostřednictvím přestávky mezi směnami a předem stanoveného limitu přesčasové práce
-- Vliv přepracování na zdraví je předmětem správy zdraví zaměstnavatelem a upozornění
+- Při teleworku se pracovní čas zaznamenává objektivními záznamy a sebepřiznáním zaměstnance
+- Způsob správy určíte předem, připravíte mechanismy pro varování před nadměrnou prací
+- Prevence nadměrné práce mezery mezi směnami a přednastavením nadčasů
+- Zdravotní dopady nadměrné práce jsou předmětem zdravotní správy a upozornění pracodavatele
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Ministerstvo práce a sociálních věcí „Pokyny pro správné zavedení a provádění home office“: [pokyny pro správné zavedení a provádění home office](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ověřeno: 2026-12-09)
+- Ministerstvo práce a sociálních věcí „Směrnice k řádnému zavedení a realizaci teleworku“: [Směrnice k řádnému zavedení a realizaci teleworku](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-09)

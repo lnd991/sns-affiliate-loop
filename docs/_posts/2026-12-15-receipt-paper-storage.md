@@ -58,8 +58,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [領収書を税理士に相談する前に整理しておきたいこと](/sns-affiliate-loop/2026/12/15/receipt-before-tax-advisor/)、[領収書の年次見直し — 一年分を集め、帳簿と照合し、残すものを決める](/sns-affiliate-loop/2026/12/15/receipt-annual-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁 タックスアンサー「No.2080 白色申告者の記帳・帳簿等保存制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2080.htm) (確認日: 2026-12-15)

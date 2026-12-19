@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 高さは深く座ったときの腰のくびれに合わせ、ベルトは弱めから締める
 - 使って違和感が続くなら高さや厚みを見直し、痛みが続くなら専門家に相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

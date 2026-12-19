@@ -63,8 +63,6 @@ RFC 4291では、ユニキャストは「1つのインターフェース」、�
 - 自宅では公開DNSやCDNの形で恩恵を受ける
 - 家庭内で同じアドレスを手動で共有させず、確認はping・経路・DNS問い合わせの順に行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4291: IP Version 6 Addressing Architecture」: [ページ](https://datatracker.ietf.org/doc/rfc4291/) (確認日: 2026-12-13)

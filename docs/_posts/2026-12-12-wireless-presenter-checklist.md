@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 届いたらPCと接続し、全ボタンを試してから本番に臨む
 - 電池の予備と、会場の端子・設定との相性を事前に確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -78,8 +78,6 @@ AIに渡す前に、会議の目的と、残したいものを一行で決めま
 
 あわせて読みたい: [AI翻訳に渡すデータの整理 — 原文・用語・記号を整える手順](/sns-affiliate-loop/2026/12/15/ai-translation-data-prep/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Meet ヘルプ「Use Transcripts with Google Meet」: [ページ](https://support.google.com/meet/answer/12849897) (確認日: 2026-12-15)

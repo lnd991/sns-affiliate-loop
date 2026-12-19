@@ -61,8 +61,6 @@ affiliate_advertiser: "Amazon"
 - 風の吸気口・排気口をふさがず、台の下に熱がこもらないすき間を確保する
 - 料金は送料と別売り部品を含めた総額で比べ、設置後にぐらつきと風当たりを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

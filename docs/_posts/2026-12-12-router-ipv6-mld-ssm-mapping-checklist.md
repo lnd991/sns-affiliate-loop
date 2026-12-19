@@ -81,8 +81,6 @@ SSMのアプリは通常、対象Sだけを入れたINCLUDEで参加します。
 - MLDv2レポートは種別と送信元リストで状態を表し、空のINCLUDEとEXCLUDEは意味が逆
 - 確認はGの範囲とスコープ、Sの一致、RPF、ルーターの（S,G）エントリの順に行い、変更は記録して一つずつ戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4607: Source-Specific Multicast for IP」: [ページ](https://datatracker.ietf.org/doc/rfc4607/) (確認日: 2026-12-13)

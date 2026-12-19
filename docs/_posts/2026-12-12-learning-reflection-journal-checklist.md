@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 始めたら1週間分を読み返し、同じつまずきは次への行動をより具体的に書き直す
 - 保存先は1つに決め、週に一度の読み返す日を決めて記録を次の行動に変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

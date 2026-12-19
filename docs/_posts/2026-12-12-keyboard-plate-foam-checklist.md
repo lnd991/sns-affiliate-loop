@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - サイズは配列名だけでなく、プレート周辺の内寸を実測して照らし合わせる
 - 組み付け後はケースの閉まりとキーの引っかかりを確かめ、合わなければ切る前に返品条件を見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

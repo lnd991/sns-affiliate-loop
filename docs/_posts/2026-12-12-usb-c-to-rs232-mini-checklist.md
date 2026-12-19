@@ -69,8 +69,6 @@ macOSではIntel版とApple Silicon版、WindowsでもOSのバージョンで対
 - チップの型番から公式ドライバの対応表を確認し、OSの版とCPUの種類まで照合する
 - 料金は付属品、送料、保証、返品条件を含めた総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Wikipedia「Mini-DIN connector」: [ページ](https://en.wikipedia.org/wiki/Mini-DIN_connector) (確認日: 2026-12-13)

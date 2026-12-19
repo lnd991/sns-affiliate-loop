@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - コネクタの端は穴を通らないことがあるため、ケーブルの端を測っておく
 - 取り付け後は、ケーブルの抜き差しと締め付けの緩みを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

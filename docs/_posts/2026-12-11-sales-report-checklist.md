@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 共有する前に、合計を元の記録と突き合わせ、期間と丸めがそろっているか確かめる
 - 数字を直したときは、どこが変わったかを添えて渡す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -58,8 +58,6 @@ DADを無効化（`dad_transmits=0` など）して「つながった」よう�
 - Duplicate表示は、実際の重複とマルチキャスト経路の両方を疑う
 - 変更は一つずつ、前の値を記録して行い、DADの無効化で終わらせず原因を直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Internet Engineering Task Force「RFC 4862: IPv6 Stateless Address Autoconfiguration」: [ページ](https://www.rfc-editor.org/rfc/rfc4862) (確認日: 2026-12-13)

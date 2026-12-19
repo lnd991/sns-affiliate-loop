@@ -56,8 +56,6 @@ Wi-Fi設定では、SSID（ネットワーク名）とパスワードを自分�
 
 あわせて読みたい: [ルーターの管理パスワードを変える — 初期値から変更する手順と確認項目](/sns-affiliate-loop/2026/12/15/iteration-163-network-router-password/), [ルーターの速度が出ないときに確認すること](/sns-affiliate-loop/2026/12/15/router-slow-speed/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

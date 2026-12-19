@@ -71,8 +71,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [加湿器の水タンクのぬめり対策の確認 — 水の交換と説明書どおりの手入れから見る](/sns-affiliate-loop/2026/12/15/humidifier-tank-slime-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Panasonic「窓に結露ができる原因は？結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)

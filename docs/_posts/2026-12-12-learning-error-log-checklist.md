@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 - 原因は一つに絞り、同じ種類の間違いが減ったかを前回と比べる
 - 見返す日を決め、負担が増えたら項目を減らして続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

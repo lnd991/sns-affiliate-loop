@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 個人情報と表現を見直し、声の内容が実際の実績と対応しているかを確かめる
 - 掲載後は表示を確認し、期限や取り下げの依頼に備えて連絡先と記録を残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

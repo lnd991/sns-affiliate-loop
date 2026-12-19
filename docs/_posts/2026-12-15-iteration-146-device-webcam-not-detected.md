@@ -67,8 +67,6 @@ Microsoftは、Windows Updateで推奨ドライバーを自動入手できると
 
 あわせて読みたい: [USB機器が認識しないとき — ポートとケーブルから順に切り分ける](/sns-affiliate-loop/2026/12/15/usb-device-not-recognized/)、[キーボード入力が遅れる・勝手に繰り返すとき — 接続から順に切り分ける](/sns-affiliate-loop/2026/12/15/keyboard-input-lag/)、[スマホテザリングが不安定なとき — 電波と再接続から順に切り分ける](/sns-affiliate-loop/2026/12/15/smartphone-tethering-unstable/), [Webカメラの映像が暗いときの確認 — 照明と逆光の位置から直す](/sns-affiliate-loop/2026/12/15/webcam-dark-image/)、[タッチパッドが反応しないときの確認 — 有効・無効の設定とドライバーから直す](/sns-affiliate-loop/2026/12/15/touchpad-not-responding/)、[PCがスリープから復帰しないときの確認 — 電源状態と外付け機器から順に見る](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「カメラのアプリ権限」: [ページ](https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows) (確認日: 2026-12-15)

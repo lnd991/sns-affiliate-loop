@@ -66,8 +66,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [電源タップの買い替え時期の見極め — 劣化のサインを状態と使い方から確認する](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/)、[タブレットスタンドの買い替え時期の見極め](/sns-affiliate-loop/2026/12/15/tablet-stand-replacement-timing/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: [ページ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (確認日: 2026-12-15)

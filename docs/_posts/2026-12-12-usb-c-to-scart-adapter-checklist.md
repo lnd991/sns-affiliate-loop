@@ -50,8 +50,6 @@ SCARTはヨーロッパの家電で使われてきた21ピンの端子で、日�
 - SCARTは向きと信号の種類が製品ごとに違うため、USB-C側が映像出力に対応しているかとアダプターの向きを先に確かめる
 - 購入後は、入力の切り替え、解像度、音声、給電元を変えての安定性の順に試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - CENELEC「EN 50049-1: Peritelevision connectors (SCART) - Part 1: Dimensions and pin assignments」: [ページ](https://www.cenelec.eu/dyn/www/f?p=104:7:0::::FSP_ORG_ID:1256783) (確認日: 2026-12-13)

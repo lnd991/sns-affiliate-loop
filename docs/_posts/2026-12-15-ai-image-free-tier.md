@@ -73,8 +73,6 @@ GoogleのGeminiでは、無料プランにも「画像の生成と編集」が�
 
 あわせて読みたい: [AI翻訳の無料枠を把握する — 文字数・機能・データの扱いで比べる](/sns-affiliate-loop/2026/12/15/ai-translation-free-tier/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「ChatGPT Pricing」: [ページ](https://openai.com/chatgpt/pricing/) (確認日: 2026-12-15)

@@ -63,8 +63,6 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 支払いスケジュールと資金計画を統合する
 - 未回収の監視と早期対応で回収サイクルを安定させる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - e-Gov法令検索「消費税法」: [ページ](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (確認日: 2026-12-10)

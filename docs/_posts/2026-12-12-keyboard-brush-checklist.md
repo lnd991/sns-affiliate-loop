@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 電源を切り、毛先を押し込まず、短い動きで払い、払ったほこりは吸い取る
 - 洗ったブラシは完全に乾かし、毛先が広がったら無理に使わず案内を見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

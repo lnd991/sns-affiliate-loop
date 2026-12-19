@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - RS-232CかTTLか、DTEかDCEかを確認し、ストレートとクロスのどちらが必要かを決める
 - 通信設定はスキャナーとアプリで同じ値に揃え、購入後はアダプター単体のループバックから試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - USB Implementers Forum「USB Type-C® Cable and Connector Specification」: [ページ](https://www.usb.org/usb-type-cr-cable-and-connector-specification) (確認日: 2026-12-13)

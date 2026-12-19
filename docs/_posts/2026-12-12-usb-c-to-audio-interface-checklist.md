@@ -45,8 +45,6 @@ affiliate_advertiser: "Amazon"
 - 入力数は同時に録る機器の数、サンプリングレートは用途に必要な値で判断し、OSとソフトの設定を合わせる
 - 給電方法、USB-C端子のデータ対応、ケーブルの付属を確かめ、届いたらゲイン・ファントム電源・モニター・録音の欠けを順に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「USB Audio 2.0 Drivers」: [ページ](https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/usb-2-0-audio-drivers) (確認日: 2026-12-13)

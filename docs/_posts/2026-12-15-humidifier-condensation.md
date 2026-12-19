@@ -73,8 +73,6 @@ affiliate_advertiser: "Amazon"
 - カビはエタノールで拭き、使った布は袋ごと捨てる
 - タンクの水の入れ替えと清掃を習慣にし、換気を止めない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 米国環境保護庁（EPA）「A Brief Guide to Mold, Moisture and Your Home」: [ページ](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) (確認日: 2026-12-15)

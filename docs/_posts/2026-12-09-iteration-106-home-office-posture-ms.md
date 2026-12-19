@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝・せ繧ｯ縺ｮ鬮倥＆縺ｨ蠎ｧ繧句ｧｿ蜍｢ 窶・閧ｩ繝ｻ閻ｰ繝ｻ謇矩ｦ悶・雋諡・ｒ貂帙ｉ縺呵ｪｿ謨ｴ"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・せ繧ｯ縺ｧ縲∵､・ｭ舌・鬮倥＆繝ｻ繝・せ繧ｯ縺ｮ鬮倥＆繝ｻ繝｢繝九ち繝ｼ縺ｮ菴咲ｽｮ繝ｻ謇矩ｦ悶・鄂ｮ縺肴婿繧定ｪｿ謨ｴ縺吶ｋ謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶・
+title: "Optimasi Ketinggian Meja dan Postur untuk Kerja di Rumah — Persekitaran Kerja Ergonomik"
+description: "Kami mencadangkan cara mengoptimasi ketinggian meja dan postur untuk kerja di rumah, untuk mencegah bahu tegang dan sakit pinggang serta meningkatkan kecekapan kerja. Sebagai artikel dengan pautan afiliat PC WRAP (dx), kami menunjukkan tetapan yang mengurangkan beban fizikal."
 category: device
 translation_key: iteration-106-home-office-posture
 date: 2026-12-09 00:00:00 +0900
@@ -13,35 +13,43 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-106-home-office-posture/
 ---
 
-[translation pending: ms]
+Kerja meja dalam kerja di rumah, sekiranya ketinggian meja dan postur tidak sepadan, boleh menyebabkan bahu tegang, sakit pinggang, leher tegang. Dengan menyesuaikan ketinggian meja dan postur yang betul, boleh mengurangkan beban fizikal dan meningkatkan kecekapan kerja. Di sini kami mencadangkan tetapan yang mengurangkan beban fizikal.
 
+## Optimasi Ketinggian Meja
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ閧ｩ縺薙ｊ繧・・逞帙′邯壹￥縺ｨ縺阪∝次蝗縺梧惻縺ｨ讀・ｭ舌・鬮倥＆縺ｮ邨・∩蜷医ｏ縺帙↓縺ゅｋ縺薙→縺後≠繧翫∪縺吶る％蜈ｷ繧定ｲｷ縺・崛縺医ｋ蜑阪↓縲∵､・ｭ舌・鬮倥＆縲√ョ繧ｹ繧ｯ縺ｮ鬮倥＆縲√Δ繝九ち繝ｼ縺ｮ菴咲ｽｮ縲∵焔鬥悶・鄂ｮ縺肴婿繧帝・↓遒ｺ隱阪＠縺ｾ縺吶・
-## 讀・ｭ舌°繧芽ｪｿ謨ｴ縺吶ｋ
+- **Ketinggian Siku**: dalam duduk, apabila siku kira-kira 90 darjah, itulah ketinggian meja yang ideal. Jika meja lebih rendah dari siku, bahu terangkat, jika terlalu tinggi, lengan tergantung. Meja yang boleh dilaras atau bolak kaki meja then ketinggian boleh dilaraskan dengan halus.
+- **Kedudukan Monitor": hujung atas monitor dilaraskan pada ketinggian pandangan atau sedikit lebih rendah. Kombinasi ketinggian meja dan ketinggian monitor mengekalkan postur di mana leher tidak condong ke hadapan. Lengan monitor (artikel sebelum ini 086) then melarang larasan ketinggian yang lebih fleksibel.
+- **Letak Kaki": apabila tapak kaki menyentuh lantai, lutut kira-kira 90 darjah, menggalakkan peredaran darah. Apabila kaki tidak sampai ke lantai, gunakan penyelepung kaki (footrest) then lutut tidak turun di bawah ketinggiannya.
 
-1. **讀・ｭ舌・鬮倥＆**: 雜ｳ陬上′蠎翫↓縺､縺阪∬・縺後⊇縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺ｫ縺励∪縺吶・2. **閭後ｂ縺溘ｌ**: 閻ｰ縺瑚ｻｽ縺乗髪縺医ｉ繧後ｋ繧医≧縺ｫ蜷医ｏ縺帙∪縺吶よｷｱ縺丞ｯ・ｊ縺九°繧翫☆縺弱ｋ縺ｨ縲・ｦ悶□縺代′蜑阪↓蜃ｺ繧・☆縺上↑繧翫∪縺吶・3. **繧｢繝ｼ繝繝ｬ繧ｹ繝・*: 閧倥′菴灘・縺ｫ霑代＞迥ｶ諷九〒霆ｽ縺丈ｹ励ｋ鬮倥＆縺ｫ縺励∪縺吶るｫ倥☆縺弱ｋ縺ｨ閧ｩ縺後☆縺上∩縺ｾ縺吶・
-讀・ｭ舌ｒ蜈医↓豎ｺ繧√ｋ縺ｮ縺ｯ縲√ョ繧ｹ繧ｯ縺ｮ鬮倥＆繧呈ｸｬ繧句渕貅悶↓縺ｪ繧九◆繧√〒縺吶・
-## 繝・せ繧ｯ縺ｮ鬮倥＆
+## Cara Duduk dan Postur yang Betul
 
-讀・ｭ舌↓蠎ｧ縺｣縺溘→縺阪∬ｘ縺後⊇縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺檎岼螳峨〒縺吶ゅョ繧ｹ繧ｯ縺碁ｫ倥☆縺弱ｋ縺ｨ閻輔′豬ｮ縺阪∽ｽ弱☆縺弱ｋ縺ｨ閧ｩ縺後☆縺上∩縺ｾ縺吶るｫ倥＆繧貞､峨∴繧峨ｌ縺ｪ縺・ｴ蜷医・縲∵､・ｭ舌・鬮倥＆繧・ヵ繝・ヨ繝ｬ繧ｹ繝医〒隱ｿ謨ｴ縺励∪縺吶・
-- 雜ｳ縺悟ｺ翫↓縺､縺九↑縺・ｴ蜷医・縲∬ｶｳ鄂ｮ縺榊床繧剃ｽｿ縺・- 螟ｩ譚ｿ縺碁ｫ倥☆縺弱ｋ蝣ｴ蜷医・縲∵､・ｭ舌ｒ荳翫￡縺ｦ繝輔ャ繝医Ξ繧ｹ繝医〒雜ｳ繧呈髪縺医ｋ
-- 菴弱☆縺弱ｋ蝣ｴ蜷医・縲∝､ｩ譚ｿ縺ｮ荳九↓隱ｿ謨ｴ逕ｨ縺ｮ閼壹ｒ蜈･繧後ｋ譁ｹ豕輔ｂ縺ゅｋ縺後√＄繧峨▽縺阪↓豕ｨ諢上☆繧・
-## 繝｢繝九ち繝ｼ縺ｮ菴咲ｽｮ
+- **Panjangkan Belakang": tidak bersandar pada penyandar, duduk tegak dengan belakang yang lurus. Bantal pinggang atau gulungan then menyokong kelengkungan semulajadi pinggang.
+- **Rileks Bahu": bahu dilepaskan supaya tidak terangkat, dan siku diletakkan rapat ke badan. Penyelepung lengan pada ketinggian siku then mengurangkan beban bahu.
+- **Kedudukan Pergelangan Tangan": apabila menaip papan kekunci, pergelangan tangan diletakkan dengan ringan, tidak ditekan. Penyelepung pergelangan tangan (palm rest) pada ketinggian yang sesuai then membahagikan tekanan pada pergelangan tangan.
+- **Jarak dari Monitor": jarak mata ke monitor dicadangkan 1.5-2 kali saiz diagonal monitor (kira-kira 50-80 cm). Dengan ini, keletihan visual dikurangkan, jarak yang betul dijaga.
 
-- 逶ｮ縺九ｉ逕ｻ髱｢縺ｾ縺ｧ縲∬ｦ九ｄ縺吶＞霍晞屬繧貞叙繧九ょ字逕溷感蜒咲怐縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縺ｧ縺ｯ40cm莉･荳翫′逶ｮ螳峨→縺輔ｌ縺ｦ縺・∪縺吶・- 逕ｻ髱｢縺ｮ荳顔ｫｯ縺瑚ｦ也ｷ壹・鬮倥＆縲√∪縺溘・繧・ｄ荳九↓縺ｪ繧九ｈ縺・↓縺吶ｋ縲・- 逕ｻ髱｢縺ｯ豁｣髱｢縺ｫ鄂ｮ縺阪・聞譎る俣譁懊ａ縺九ｉ隕九↑縺・ｈ縺・↓縺吶ｋ縲・- 繝｢繝九ち繝ｼ繧｢繝ｼ繝繧剃ｽｿ縺・→縲・ｫ倥＆縺ｨ霍晞屬繧定ｪｿ謨ｴ縺励ｄ縺吶￥縺ｪ繧翫∪縺吶・繝｢繝九ち繝ｼ繧｢繝ｼ繝縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 謇矩ｦ悶→閧ｩ
+## Penyesuaian Halus Persekitaran Kerja
 
-- 繧ｭ繝ｼ繝懊・繝峨・菴薙・豁｣髱｢縺ｫ鄂ｮ縺・- 謇矩ｦ悶・豬ｮ縺九○縺壹∬ｻｽ縺上ョ繧ｹ繧ｯ縺九Μ繧ｹ繝医Ξ繧ｹ繝医↓荵励○繧・- 繝ｪ繧ｹ繝医Ξ繧ｹ繝医↓謇矩ｦ悶ｒ蠑ｷ縺乗款縺励▽縺代↑縺・- 繝槭え繧ｹ縺ｯ繧ｭ繝ｼ繝懊・繝峨・縺吶＄讓ｪ縺ｫ鄂ｮ縺阪∬か繧帝幕縺・◆縺ｾ縺ｾ謫堺ｽ懊☆繧・
-繝ｪ繧ｹ繝医Ξ繧ｹ繝医・驕ｸ縺ｳ譁ｹ縺ｯ[繝ｪ繧ｹ繝医Ξ繧ｹ繝医・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)縲∝・蜉帶ｩ溷勣縺ｯ[繝槭え繧ｹ縺ｨ繧ｭ繝ｼ繝懊・繝峨・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)縺ｧ謇ｱ縺｣縺ｦ縺・∪縺吶・
-## 蟋ｿ蜍｢繧貞､峨∴繧狗ｿ呈・
+- **Ketinggian Penyelepung Lengan": laraskan ketinggian penyelepung lengan supaya bahu kekal rileks. Terlalu tinggi bahu terangkat, terlalu rendah lengan tergantung.
+- **Condong Kerusi": sudut condong kerusi 100°–110° mengurangkan beban tulang belakang. Apabila kerja lama, condong yang sederhana membahagikan tekanan pada pinggang bawah.
+- **Tukar Postur Berkala": setiap jam bangun atau protahan (artikel sebelum ini 102) then menggalakkan peredaran darah dan melepaskan ketegangan otot. Alaram atau penyebut masa memudahkan kebiasaan.
 
-縺ｩ繧薙↑縺ｫ隱ｿ謨ｴ縺励※繧ゅ∝酔縺伜ｧｿ蜍｢繧堤ｶ壹￠繧後・雋諡・・縺溘∪繧翫∪縺吶・譎る俣縺ｫ荳蠎ｦ縺ｯ遶九■荳翫′繧翫∬か縺ｨ鬥悶ｒ蜍輔°縺励∪縺吶ゅせ繝医Ξ繝・メ縺ｮ蜀・ｮｹ縺ｯ[繧ｹ繝医Ξ繝・メ縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 讀・ｭ舌・鬮倥＆縺ｨ閭後ｂ縺溘ｌ繧貞・縺ｫ隱ｿ謨ｴ縺吶ｋ
-- 閧倥′縺ｻ縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺ｫ繝・せ繧ｯ繧貞粋繧上○繧・- 逕ｻ髱｢縺ｯ40cm莉･荳企屬縺励∽ｸ顔ｫｯ繧定ｦ也ｷ壹・鬮倥＆縺ｫ蜷医ｏ縺帙ｋ
-- 謇矩ｦ悶ｒ豬ｮ縺九○縺壹・譎る俣縺斐→縺ｫ蟋ｿ蜍｢繧貞､峨∴繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kombinasi dengan Langkah Ergonomik Lain
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+- **Kombinasi dengan Lengan Monitor": larasan ketinggian meja dan lengan monitor (086) then mengoptimumkan ketinggian pandangan dan lagi mengurangkan beban leher.
+- **Penggunaan Mat Meja dan Penyelepung Pergelangan Tangan": mat meja (103) dan penyelepung pergelangan tangan (103) then meningkatkan sokongan pergelangan tangan dan penyelepung, mengurangkan beban semasa menaip.
+- **Aktiviti Fizikal Berkala": bangun setiap jam (102) then menggalakkan peredaran darah dan reset otot, ditambah protahan untuk mengekalkan kelikasan.
+
+## Ringkasan
+
+- Laraskan ketinggian meja pada tahap siku (kira-kira 90 darjah), optimalkan kedudukan monitor dan penyelepung kaki
+- Panjangkan belakang, rileks bahu, perhatikan kedudukan pergelangan tangan, ekalkan postur yang betul
+- Gabungkan lengan monitor, mat meja, penyelepung pergelangan tangan dan item ergonomik lain untuk persekitaran kerja menyeluruh
+- Tukar postur berkala dan senaman untuk meminimumkan beban fizikal dan mengekalkan kecekapan kerja
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

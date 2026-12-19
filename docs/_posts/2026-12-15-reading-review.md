@@ -71,8 +71,6 @@ The Learning Scientists が紹介する間隔練習（spaced practice）のよ�
 
 あわせて読みたい: [オンライン講座の振り返り方 — 思い出す・使う・見返すを短く回す](/sns-affiliate-loop/2026/12/15/online-course-review/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - The Learning Scientists「Retrieval Practice」: [ページ](https://www.learningscientists.org/retrieval-practice) (確認日: 2026-12-15)

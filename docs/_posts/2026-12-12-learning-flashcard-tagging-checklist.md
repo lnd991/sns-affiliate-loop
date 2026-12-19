@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 1枚あたり2〜3個を目安にし、付ける前に検索で代用できないかを考える
 - 使い始めたら絞り込みを実際に試し、月に一度タグを整理し、変更前にはバックアップを取る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

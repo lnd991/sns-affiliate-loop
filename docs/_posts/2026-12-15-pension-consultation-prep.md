@@ -63,8 +63,6 @@ affiliate_advertiser: "Amazon"
 
 開業後の手続きの流れは[開業届チェックリスト](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)、申告前の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 日本年金機構「全国の相談・手続き窓口」: [ページ](https://www.nenkin.go.jp/section/soudan/index.html) (確認日: 2026-12-15)

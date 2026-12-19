@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - チャンネルは合計で数え、端子とピン配置、終端抵抗の扱いを照明機器側の説明書で確かめる
 - 購入後はドライバを先に入れ、1台から順に、アドレス・配線・終端を切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ESTA（Entertainment Services and Technology Association）: [ページ](https://tsp.esta.org/) (確認日: 2026-12-12)

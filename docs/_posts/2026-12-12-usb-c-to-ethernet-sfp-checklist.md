@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 速度はアダプター単体ではなく、USB端子、SFPモジュール、光ケーブル、接続先ポートの組み合わせで決まる
 - 購入後はリンク速度、速度測定の前後比較、給電中の安定性、連続使用時の発熱を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

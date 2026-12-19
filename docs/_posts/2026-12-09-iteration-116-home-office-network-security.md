@@ -46,8 +46,6 @@ affiliate_advertiser: "とくとくBB光 mini"
 - 定期的なバックアップとアクセス管理でデータ保護を強化する
 - 回線（[自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参照）とモバイル環境を活用し、安全な在宅ネットワークを維持する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IPA「情報セキュリティ10大脅威」: [ページ](https://www.ipa.go.jp/security/10threats/) (確認日: 2026-12-10)

@@ -67,8 +67,6 @@ AI翻訳は原文を貼るだけで速く訳せますが、「何を入れたか
 
 チャットツール全体の注意点は[在宅ワークでAIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」: [ページ](https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert) (確認日: 2026-12-15)

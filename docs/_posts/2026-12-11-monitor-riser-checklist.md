@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後はモニターを載せて、画面の高さと安定性を確認する
 - ぐらつく場合は、置き場所を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

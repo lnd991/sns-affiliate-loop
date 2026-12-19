@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 間違えたらすぐ正解を見せ、正しく打ち直してから復習に戻す
 - 発音記号も添え、見直しの日と1回の枚数を続けられる範囲に決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

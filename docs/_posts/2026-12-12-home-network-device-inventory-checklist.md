@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 型番は設置場所と一緒に控え、同じ型があっても区別できるようにする
 - 更新後はつながりを確かめ、一覧の保存場所と次回の確認時期を共有する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

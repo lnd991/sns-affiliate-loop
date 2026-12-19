@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Uppdateringar och underhåll av datorn vid hemarbete — regelbundna uppdateringar av operativsystem och mjukvara"
-description: "Vid hemarbete behöver du regelbundet kontrollera uppdateringar av operativsystem och mjukvara. Enligt Microsofts supportläge och uppdateringspolicy ordnar vi uppdateringsproceduren för datorn vid hemarbete."
+title: "Uppdatering och underhåll av dator för hemarbete — periodisk uppdatering av OS och programvara"
+description: "Vid användning av en arbetsdator för hemarbete måste man regelbundet kontrollera uppdateringar av operativsystemet och programvaran. Baserat på supportstatus och uppdateringspolicy för Microsoft ordnar vi uppdateringsproceduren för dator vid hemarbete."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 date: 2026-12-09 00:00:00 +0900
@@ -13,42 +13,42 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-079-home-office-pc-maintenance/
 ---
 
-Vid hemarbete är uppdateringar av operativsystem och mjukvara viktiga som säkerhetsåtgärd. Särskilt efter att supporten för Windows 10 har avslutats är uppgradering till Windows 11 och kontroll av uppdateringar nödvändig. Vi ordnar uppdateringsproceduren för datorn vid hemarbete enligt Microsofts supportläge och uppdateringspolicy.
+Vid användning av en arbetsdator för hemarbete är uppdateringar av operativsystemet och programvaran viktiga som säkerhetsåtgärd. Särskilt efter att supporten för Windows 10 upphört, krävs migrering till Windows 11 och kontroll av uppdateringar. Här ordnar vi uppdateringsproceduren för dator vid hemarbete baserat på supportstatus och uppdateringspolicy för Microsoft.
 
-## Uppdateringar av operativsystemet och supportavslut
+## Uppdatering av operativsystemet och supportens slut
 
-Microsoft har avslutat supporten för Windows 10 den 14 oktober 2025 och tillhandahåller inte längre vanliga funktionsuppdateringar eller säkerhetsuppdateringar. För Windows 11 måste du uppfylla krav som processor, TPM 2.0, Secure Boot med mera. Utför före uppdateringen först en driftskontroll och säkerhetskopiera data.
+Microsoft har avslutat supporten för Windows 10 den 14 oktober 2025 och levererar inte längre vanliga funktionsuppdateringar och säkerhetsuppdateringar. För Windows 11 måste kraven på CPU, TPM 2.0, Secure Boot, etc. uppfyllas. Innan uppdatering verifierar man funktionen efter uppdatering och säkerhetskopiering av data.
 
-## Mjukvaruuppdateringar
+## Programvaruuppdateringar
 
-För en arbetsdator utförs regelbundet uppdateringar av mjukvara som videoredigeringsprogram, dokumentprogram, mätningsverktyg med mera. Kontrollera efter uppdateringen driften och de viktigaste funktionerna, och om det uppstår problem, förbered en återställningsprocedure från en säkerhetskopia.
+På en arbetsdator uppdaterar man också regelbundet programvara som videoredigering, dokumentskapande, mätningsverktyg, etc. Efter uppdatering verifierar man start och funktionen av huvudfunktionerna, och vid problem förbereder man en återställningsprocedur från säkerhetskopia.
 
 ## Underhåll och kontroll
 
-Förutom uppdateringar, utför regelbundet skapande av återställningsenhet, återställning och kontroll av garanti- och returvillkor, för att vara trygg även vid långvarig användning. Särskilt för en dator som används för långtidsarbete hemma är det viktigt att utföra uppdateringar och underhåll tillsammans.
+Utöver uppdateringar skapar man regelbundet en återställningsenhet, initierar, kontrollerar garanti och returvillkor, för långvarig drift utan oro. Särskilt för en dator som man arbetar långa timmar på hemma, är det viktigt att utföra uppdateringar och underhåll som en uppsättning.
 
-## Steg för att utföra uppdateringar
+## Procedur för genomförande av uppdateringar
 
-För att minimera påverkan på arbetet, utför i följande ordning:
+För att minimera inverkan på verksamheten, genomför man i följande ordning.
 
-1. Innan uppdateringen, säkerhetskopiera nödvändiga data
-2. Tillämpa uppdateringar av operativsystem och mjukvara, kontrollera drift och viktigaste funktioner
-3. Om problem uppstår, förbered återställningsmedel som en återställningsenhet
-4. Om du använder ett operativsystem där supporten snart avslutas, kontrollera först kraven för övergången
+1. Innan uppdatering, säkerhetskopiera nödvändig data
+2. Tillämpa uppdatering av operativsystemet och programvaran, verifiera start och funktionen av huvudfunktionerna
+3. För fallet att problem uppstår, förbered återställningsenhet etc. som återställningsmedel
+4. Om man använder ett operativsystem vars support närmar sig sitt slut, verifierar man migrationskraven i förväg
 
-Relaterat: [Säkerhetskopiering och återställning av datorn vid hemarbete](/sv/2026/12/09/iteration-081-home-office-backup/) och [Krav för en dator för videoredigering](/sv/2026/12/09/iteration-074-video-edit-pc/) är också användbara.
+En relaterad artikel är [säkerhetskopiering och återställning av dator för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-081-home-office-backup/) och [verifiering av datorkrav för videoredigering](/sns-affiliate-loop/sv/2026/12/09/iteration-074-video-edit-pc/), som också kan kontrolleras.
 
-Relaterade artiklar: [Val mellan bärbar dator och stationär dator vid hemarbete — beroende på användningsområde](/sv/2026/12/09/iteration-078-home-office-pc-choice/) och [Underhåll av datorn vid hemarbete — hantering av damm, värme och ledigt lagringsutrymme](/sv/2026/12/09/iteration-100-home-office-pc-maintenance/) är också användbara.
+Som relaterade artiklar kan man också kontrollera [val mellan bärbar dator och stationär dator för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-078-home-office-pc-choice/) och [underhåll av dator för hemarbete — damm, värme, ledigt utrymme](/sns-affiliate-loop/sv/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Sammanfattning
 
-- För datorn vid hemarbete: utför uppdateringar av operativsystemet och kontrollera övergången efter supportavslut
-- Efter mjukvaruuppdateringar: utför säkerhetskopiering och driftskontroll
-- Utför regelbundet underhåll (återställningsenhet, återställning)
+- Dator för hemarbete utför man uppdatering av operativsystemet och kontroll av migrering efter supportens slut
+- Efter programvaruuppdatering utför man säkerhetskopiering och funktionskontroll
+- Underhåll (återställningsenhet, initiering) kontrolleras regelbundet
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Microsoft „Windows 11 – specifikationer och systemkrav": [sida](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrollerad: 2026-12-09)
-- Microsoft „Slut på support för Windows 10, Windows 8.1 och Windows 7": [sida](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrollerad: 2026-12-09)
+- Microsoft "Specifikationer och systemkrav för Windows 11": [sida](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrollerad: 2026-12-09)
+- Microsoft "Supportens slut för Windows 10, Windows 8.1, Windows 7": [sida](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrollerad: 2026-12-09)

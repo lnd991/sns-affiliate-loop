@@ -63,8 +63,6 @@ affiliate_advertiser: "楽天市場"
 
 回線全体の見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、ネットワーク環境の確認は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix Ethernet connection problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows) (確認日: 2026-12-15)

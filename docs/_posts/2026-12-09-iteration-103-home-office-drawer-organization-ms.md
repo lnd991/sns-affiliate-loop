@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝・せ繧ｯ縺ｮ蠑輔″蜃ｺ縺玲紛逅・窶・菴ｿ逕ｨ鬆ｻ蠎ｦ縺ｧ豎ｺ繧√ｋ蜿守ｴ阪・繝ｫ繝ｼ繝ｫ"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・せ繧ｯ蠑輔″蜃ｺ縺励ｒ縲∽ｽｿ逕ｨ鬆ｻ蠎ｦ縺ｨ菴懈･ｭ縺ｮ豬√ｌ縺ｫ蜷医ｏ縺帙※謨ｴ逅・☆繧区焔鬆・→縲∫ｶｭ謖√☆繧九◆繧√・繝ｫ繝ｼ繝ｫ繧呈紛逅・＠縺ｾ縺吶・
+title: "Penyusunan Meja dan Pengurusan Laci untuk Kerja di Rumah — Optimasi Ruang dan Kecekapan"
+description: "Kami mencadangkan kaedah untuk mengatur barang-barang yang berserak di meja semasa kerja di rumah dan meningkatkan daya guna laci. Sebagai artikel dengan pautan afiliat PC WRAP (dx), kami menunjukkan cara mengoptimumkan ruang dan meningkatkan kecekapan kerja."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 date: 2026-12-09 00:00:00 +0900
@@ -13,33 +13,49 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-103-home-office-drawer-organization/
 ---
 
-[translation pending: ms]
+Dalam kerja di rumah, PC, monitor, alat tulis, barang-barang pelbagai mengembara di atas meja. Apabila ruang kerja menyempit, kecekapan kerja menurun dan mood pun tidak naik. Kami mencadangkan penggunaan laci dan kaedah penyusunan untuk mengekalkan meja yang bersih.
 
+## Prosedur Penyusunan Laci
 
-繝・せ繧ｯ縺ｮ荳翫ｒ蠎・￥菫昴▽縺ｫ縺ｯ縲∝ｼ輔″蜃ｺ縺励・菴ｿ縺・婿縺悟ｽｱ髻ｿ縺励∪縺吶ゆｽ輔〒繧ゅ＠縺ｾ縺・ｾｼ繧縺ｨ蠢・ｦ√↑繧ゅ・縺瑚ｦ九▽縺九ｉ縺壹・・↓蜿守ｴ阪ｒ蠅励ｄ縺励☆縺弱ｋ縺ｨ縲√°縺医▲縺ｦ謗｢縺呎凾髢薙′髟ｷ縺上↑繧翫∪縺吶ゅ％縺薙〒縺ｯ縲∝ｼ輔″蜃ｺ縺励ｒ謨ｴ逅・☆繧区焔鬆・→縲∫ｶｭ謖√☆繧九◆繧√・繝ｫ繝ｼ繝ｫ繧呈紛逅・＠縺ｾ縺吶・
-## 謨ｴ逅・・謇矩・
-1. **蜈ｨ驛ｨ蜃ｺ縺・*: 蠑輔″蜃ｺ縺励・荳ｭ霄ｫ繧偵☆縺ｹ縺ｦ蜿悶ｊ蜃ｺ縺励∽ｽ輔′蜈･縺｣縺ｦ縺・ｋ縺狗｢ｺ隱阪＠縺ｾ縺吶・2. **蛻・￠繧・*: 縲梧ｯ取律菴ｿ縺・阪後→縺阪←縺堺ｽｿ縺・阪後⊇縺ｨ繧薙←菴ｿ繧上↑縺・阪梧昏縺ｦ繧九阪↓蛻・￠縺ｾ縺吶・3. **謌ｻ縺吝ｴ謇繧呈ｱｺ繧√ｋ**: 菴ｿ逕ｨ鬆ｻ蠎ｦ縺ｮ鬮倥＞繧ゅ・繧呈焔蜑阪∽ｽ弱＞繧ゅ・繧貞･･縺ｫ鄂ｮ縺阪∪縺吶・4. **繝ｩ繝吶Ν繧剃ｻ倥￠繧・*: 荳ｭ霄ｫ縺悟・縺九ｋ繧医≧縺ｫ繝ｩ繝吶Ν繧定ｲｼ繧翫∪縺吶・
-## 蠑輔″蜃ｺ縺励＃縺ｨ縺ｮ蠖ｹ蜑ｲ
+- **Keluarkan Semua Kandungan": keluarkan semua kandungan laci, fahami apa yang ada di dalamnya. Alat tulis tidak diguna, dokumen lama, barang rosak dibuang atau dipindahkan ke tempat simpanan.
+- **Klasifikasi dan Pemisahan": barang yang dikeluarkan dibahagikan kepada "sering diguna", "jarang diguna", "tidak perlu". Masing-masing ditetapkan posisi di dalam laci.
+- **Penggunaan Alat Penyimpanan": tray pembahagi, kotak kecil, pemegang fail dll. then mengoptimumkan ruang laci. Item kedai RM5 (Daiso/Seria) boleh memulakan dengan kos yang rendah.
 
-- **荳頑ｮｵ繝ｻ謇句燕**: 繝壹Φ縲∽ｻ倡ｮ九√け繝ｪ繝・・縺ｪ縺ｩ縲∵ｯ取律菴ｿ縺・枚蜈ｷ
-- **荳ｭ谿ｵ**: 騾ｲ陦御ｸｭ縺ｮ譖ｸ鬘槭√ヮ繝ｼ繝医∝・髮ｻ繧ｱ繝ｼ繝悶Ν
-- **荳区ｮｵ繝ｻ螂･**: 菫晉ｮ｡譖ｸ鬘槭∽ｺ亥ｙ縺ｮ豸郁怜刀縲√◆縺ｾ縺ｫ菴ｿ縺・％蜈ｷ
+## Penempatan Item yang Sering Digunakan
 
-蠑輔″蜃ｺ縺励・謨ｰ縺悟ｰ代↑縺・ｴ蜷医・縲・縺､縺ｮ蠑輔″蜃ｺ縺励ｒ莉募・繧翫〒蛻・￠縺ｾ縺吶ゆｻ募・繧翫′縺ｪ縺・∪縺ｾ隧ｰ繧∬ｾｼ繧縺ｨ縲・幕縺鷹哩繧√・縺溘・縺ｫ荳ｭ縺ｧ豺ｷ縺悶ｊ縺ｾ縺吶・
-## 蜿守ｴ埼％蜈ｷ縺ｮ菴ｿ縺・・縺・
-- **莉募・繧翫ヨ繝ｬ繧､**: 蟆上＆縺ｪ譁・・繧・い繧ｯ繧ｻ繧ｵ繝ｪ繝ｼ縺ｮ蛻・｡槭↓蜷代＞縺ｦ縺・∪縺・- **繝輔ぃ繧､繝ｫ繧ｹ繧ｿ繝ｳ繝・*: 譖ｸ鬘槭ｒ遶九※縺ｦ菫晉ｮ｡縺励∝･･陦後″繧呈怏蜉ｹ縺ｫ菴ｿ縺医∪縺・- **蟆丞・縺代こ繝ｼ繧ｹ**: 繧ｯ繝ｪ繝・・繧・こ繝ｼ繝悶Ν縺ｪ縺ｩ縺ｮ邏ｰ縺九＞繧ゅ・繧貞・縺代∪縺・- **繝ｩ繝吶Ν繧ｷ繝ｼ繝ｫ**: 荳ｭ霄ｫ繧呈嶌縺阪∵爾縺呎凾髢薙ｒ貂帙ｉ縺励∪縺・
-蜿守ｴ埼％蜈ｷ縺ｯ縲√＠縺ｾ縺・ｂ縺ｮ縺ｮ繧ｵ繧､繧ｺ繧呈ｸｬ縺｣縺ｦ縺九ｉ雋ｷ縺・∪縺吶ょｼ輔″蜃ｺ縺励・蜀・ｯｸ繧堤｢ｺ隱阪○縺壹↓雋ｷ縺・→縲∝・繧峨↑縺・％縺ｨ縺後≠繧翫∪縺吶・
-## 邯ｭ謖√☆繧九◆繧√・繝ｫ繝ｼ繝ｫ
+- **Atas Meja dalam Jangkauan Tangan": PC, monitor, papan kekunci, tetikus, alat tulis yang kerap diguna. Item-item ini diletakkan dalam jangkauan tangan.
+- **Bahagian Hadapan Laci": klip kertas, pen, buku nota then diletakkan pada kedudukan yang mudah dicapai.
+- **Kedalaman Laci": item yang jarang diguna — surat jaminkan, manual, dokumen lama then dibahagikan ke bahagian dalam.
 
-- 菴懈･ｭ縺檎ｵゅｏ縺｣縺溘ｉ縲∽ｽｿ縺｣縺滓枚蜈ｷ繧貞・縺ｮ蝣ｴ謇縺ｫ謌ｻ縺・- 蠑輔″蜃ｺ縺励・荳翫↓迚ｩ繧堤ｽｮ縺九↑縺・- 3縺区怦縺ｫ荳蠎ｦ縲∽ｸｭ霄ｫ繧定ｦ狗峩縺励※荳崎ｦ√↑繧ゅ・繧貞・蛻・☆繧・- 譁ｰ縺励＞繧ゅ・繧定ｲｷ縺・燕縺ｫ縲√＠縺ｾ縺・ｴ謇繧呈ｱｺ繧√ｋ
+## Penyimpanan Item yang Jarang Digunakan
 
-繝・せ繧ｯ蜈ｨ菴薙・謨ｴ逅・・[繝・せ繧ｯ謨ｴ逅・・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)縲∵嶌鬘槭・謇ｱ縺・・[譖ｸ鬘樒ｮ｡逅・・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 蜈ｨ驛ｨ蜃ｺ縺励※縲∽ｽｿ逕ｨ鬆ｻ蠎ｦ縺ｧ4縺､縺ｫ蛻・￠繧・- 謇句燕縺ｫ縺ｯ豈取律菴ｿ縺・ｂ縺ｮ縲∝･･縺ｫ縺ｯ菫晉ｮ｡縺吶ｋ繧ゅ・繧堤ｽｮ縺・- 莉募・繧翫→繝ｩ繝吶Ν縺ｧ縲∵綾縺吝ｴ謇繧呈・遒ｺ縺ｫ縺吶ｋ
-- 3縺区怦縺斐→縺ｫ隕狗峩縺励∫黄繧貞｢励ｄ縺吝燕縺ｫ鄂ｮ縺榊ｴ謇繧呈ｱｺ繧√ｋ
+- **Kedalaman Meja atau Bahagian Bawah": printer, speaker, kabel tambahan, dokumen then disimpan di kedalaman meja atau laci bahagian bawah.
+- **Pindahan ke Tempat Simpanan": item yang sangat jarang diguna then dipindahkan ke kotak simpanan di bilik lain, supaya boleh dikeluarkan apabila perlu. Label dilekatkan.
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Teknik Penggunaan Laci yang Berkesan
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+- **Penggunaan Tray Pembahagi": alat tulis kecil dan aksesori dibahagikan dengan tray pembahagi, mencegah kekacauan. Item kedai RM5 (Daiso/Seria) mudah dilaksanakan.
+- **Penggunaan Pemegang Fail": dokumen projek yang sedang dijalankan disimpan berdiri dengan pemegang fail, kandungan nampak sekilas. Label dilekatkan supaya lebih jelas.
+- **Penyimpanan Menegak": dokumen dan fail disimpan berdiri, mengoptimumkan kedalaman laci. Fail tebal then memudahkan flip halaman.
+- **Pelabelan": letak label supaya kandungan nampak sekilas dan mudah dikeluarkan. Tulis nama fail atau kandungan secara ringkas.
+
+## Optimasi Ruang dan Kecekapan
+
+- **Minimumkan Meja": atas meja hanya biarkan item yang kerap diguna, yang lain dipindahkan ke laci atau simpanan bawah. Meja bersih meningkatkan kecekapan kerja dan mood.
+- **Pengenalan Penyimpanan Menegak": dokumen dan fail disimpan berdiri, mengoptimumkan kedalaman meja. Inbox, outbox for visualisasi aliran kerja.
+- **Semakan Berkala": 3 bulan atau 6 bulan sekali, semak kandungan laci, buang item tidak perlu. Musim perpindahan atau permulaan projek baharu then berkesan.
+- **Kerjasama dengan Penyimpanan Lain": rak, almari dll. dengan laci then dibahagikan peranan, tetapkan peraturan di mana item mana disimpan. Oleh itu kelajuan penyusunan meningkat.
+
+## Ringkasan
+
+- Kandungan laci dikeluarkan semua, diklasifikasikan, dipisahkan, hanya item perlu disimpan
+- Tray pembahagi, pemegang fail, pelabelan untuk penggunaan ruang laci yang berkesan
+- Item sering diguna diletakkan atas meja, jarang diguna ke laci dan simpanan bawah, meja diminimumkan
+- Semakan berkala dan kerjasama dengan simpanan lain untuk penyusunan menyeluruh
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)

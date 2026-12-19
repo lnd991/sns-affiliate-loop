@@ -58,8 +58,6 @@ AIが作ったカードは、もっともらしい文でも正解とは限りま
 - 並びは毎回変え、単元ごとに固めない
 - AIの正解は教材と照合し、迷った理由を分けて記録して組み合わせを更新する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

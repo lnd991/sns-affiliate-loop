@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 速度の公表値は理論値で、実際の速さはドライブとUSB・SATAの組み合わせで決まる
 - 購入後は認識と容量を確かめ、大事なデータを先にコピーしてから書き込み、箱とレシートを保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

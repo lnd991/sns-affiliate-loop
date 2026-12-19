@@ -67,8 +67,6 @@ Microsoftの「Install and use a scanner in Windows」では、Windowsへのス�
 
 PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Install and use a scanner in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (確認日: 2026-12-15)

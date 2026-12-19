@@ -56,8 +56,6 @@ affiliate_advertiser: "Amazon"
 
 署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Gmail ヘルプ「不在時に自動返信を送信する」: [ページ](https://support.google.com/mail/answer/25922?hl=ja) (確認日: 2026-12-15)

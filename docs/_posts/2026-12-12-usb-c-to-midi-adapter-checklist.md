@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 - 端子形状はDIN 5ピンかTRSかを確認し、TRSはType A/Bの区別とケーブルの向きを決める
 - 購入後はアダプター単体の認識、ノートオン・オフ、ペダル、遅延設定の順に確かめてから本番で使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

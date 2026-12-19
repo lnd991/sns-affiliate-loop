@@ -68,8 +68,6 @@ affiliate_advertiser: "Amazon"
 - 指示と資料をタグや見出しで分け、長い資料は先に置く
 - 出典と未確認の点を残し、回答は元資料と照合する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」: [ページ](https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert/) (確認日: 2026-12-15)

@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 2.5Gbpsはアダプター単体ではなく、USB端子、ケーブル、接続先ポートの3点がそろって初めて成立する
 - 購入後はリンク速度、速度測定の前後比較、給電中の充電状態、連続使用時の発熱を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

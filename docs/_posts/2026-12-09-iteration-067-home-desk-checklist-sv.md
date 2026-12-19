@@ -1,62 +1,62 @@
 ---
 layout: post
-title: "Inred hemmakontoret — checklista med 6 punkter enligt Arbetsmiljöverkets riktlinjer"
-description: "Kontrollera 6 punkter — skrivbord, stol, skärm, belysning, pauser och städning — enligt Arbetsmiljöverkets riktlinjer för bildskärmsarbete."
+title: "Kontrollista för inrättning av hemarbetsplats — 6 punkter enligt Arbetsmiljöverkets riktlinjer"
+description: "Vi granskar 6 punkter: bord, stol, skärm, belysning, pauser, städning enligt Arbetsmiljöverkets riktlinjer för arbete med informationsutrustning."
 category: desk
 translation_key: iteration-067-home-desk-checklist
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "ОфісКом"
+affiliate_advertiser: "オフィスコム"
 lang: sv
 permalink: /sv/2026/12/09/iteration-067-home-desk-checklist/
 ---
 
-Till skillnad från kontoret bestämmer du själv hur ditt hemmakontor ska vara inrett. Å andra sidan kontrollerar ingen det åt dig. Arbetsmiljöverkets riktlinjer för „Arbete med bildskärmsutrustning” visar hur du inreder miljön och arbetssättet vid datorarbete. Innan du köper en stol eller ett skrivbord, kontrollera din nuvarande miljö utifrån 6 punkter.
+Till skillnad från ett företagskontor bestäms hemarbetsplatsen av en själv. Å andra sidan granskar ingen den. Arbetsmiljöverkets "Riktlinjer för arbetsmiljöledning vid arbete med informationsutrustning" visar tanken kring hur man ordnar miljön och arbetssättet med en dator. Innan man byter stol eller bord, granska den nuvarande miljön på 6 punkter.
 
-## 1. Skrivbordets storlek och höjd
+## 1. Bords bredd och höjd
 
-Skrivbordet eller arbetsytan måste ha utrustning och dokument. Höjden ska passa den som arbetar; under skrivbordet måste det finnas utrymme för benen. Vid långvarigt arbete med surfplatta eller smartphone rekommenderas i riktlinjerna att använda ett externt tangentbord.
+Bordet eller arbetsytan säkerställer utrymme för utrustning och dokument. Höjden anpassas efter arbetaren, under bordet skapar man utrymme för benrörelse. Vid långvarigt arbete med surfplatta eller smartphone nämner riktlinjerna också användning av externt tangentbord.
 
-## 2. Stolen
+## 2. Stol
 
-Välj en stol som är stabil och lätt att flytta på. Justerbar sitthöjd och ryggstöd gör det lättare att anpassa efter kroppsbyggnad och arbetsuppgift. Sitt djupt i stolen och se till att hela fotsulorna når golvet. Håll inte samma ställning för länge, res dig ibland.
+Välj en stol som man kan sitta stabilt på och som är lätt att flytta. Inställbar sithöjd och ryggstöd gör anpassning till kroppsbyggnad och arbetsinnehåll enklare. Vid sittning, sitt djupt i stolen, så att hela fotbottenna rör golvet. Fortsätt inte i samma hållning länge, res dig av och till.
 
 ## 3. Skärm
 
-Placera skärmen minst 40 cm från ögonen, med övre kanten på ögonhöjd. Justera position, vinkel och ljusstyrka. Vid arbete där du växlar mellan dokument, placera dessa på en position där ögonen inte blir lika trötta. Att välja en utrustning med justerbar ljusstyrka och kontrast är också ett alternativ.
+Placera skärmen 40 cm eller mer från ögonen, skärmens övre kant på ögonhöjd. Justera position, vinkel, ljusstyrka, vid arbete som växlar med dokument placerar man dokumenten på en plats där ögonen inte tröttnar. Val av utrustning som tillåter justering av ljusstyrka och kontrast är också ett alternativ.
 
 ## 4. Belysning
 
-Rummet ska ha belysning utan kraftiga kontraster. Indirekt belysning är effektiv mot bländning. Belysningen på skrivbordet bör vara ungefär 300 lux som riktmärke. Vid solsken, använd persienner vid fönstren.
+I rummet ställ in belysning utan skarpa kontraster mellan ljus och mörker. Indirekt belysning är effektiv för att förebygga glans. Belysningen på bordet är ca 300 lux eller mer. Under de timmar solen skiner in, använd rullgardiner vid fönstret.
 
-## 5. Arbetstid och pauser
+## 5. Arbets-tid och pauser
 
-Arbetsdagen får inte bli för lång. En cykel på max 1 timme; mellan cyklerna tar du 10–15 minuters arbetsavbrott. Ta även 1–2 korta pauser under en cykel. En timer gör det lättare att genomföra detta.
+Låt inte daglig arbets-tid bli för lång. En cykel inom 1 timme, mellan cykler 10–15 minuters paus. Under cykeln 1–2 korta pauser. Användning av en timer underlättar genomförandet.
 
 ## 6. Kontroll och städning
 
-Innan du börjar, kontrollera arbetsytan, skärmens ljusstyrka, utrustning, stol och skrivbord. Arbetsplatsen och bildskärmsutrustningen städas dagligen och regelbundet. Damm och smuts leder till utrustningsfel och hälsorisker; bestäm en tidpunkt för fuktig städning.
+Innan arbetsstart granska arbetsytan, skärmens ljusstyrka, utrustning, stol, bord. Arbetsplats och informationsutrustning städas dagligen och periodiskt. Damm och smuts leder till utrustningsfel och hälsorisker, därför bestäm tidpunkter för avtorkning.
 
-## Hälsokontroll beroende på arbetsform
+## Arbetssätt som omfattas av förebyggande hälsokontroll
 
-Riktlinjerna föreskriver att om du arbetar med skärm och tangentbord mer än 4 timmar om dagen ska arbetsgivaren erbjuda en hälsokontroll för personal som arbetar med bildskärmsutrustning. Om detta gäller dig, kontakta din arbetsgivare eller uppdragsgivare. Om ögon- eller axelsmärta kvarstår, bedöm inte själv utan sök vård.
+Riktlinjerna anger att vid arbete som ständigt använder skärm och tangentbord 4 timmar eller mer per dag, krävs en förebyggande hälsokontroll för arbete med informationsutrustning av arbetsgivaren. Om detta gäller dig, granska hos arbetsgivaren eller kontraktspart. Om ögon- eller axelvård kvarstår, döma inte själv, rådför dig med en medicinsk institution.
 
-Relaterat: [Stol för hemmakontoret](/sv/2026/12/09/iteration-077-home-office-chair/) och [Koncentration vid hemmakontoret](/sv/2026/12/09/iteration-117-home-office-focus/) är också användbara.
+En relaterad artikel är [stol för hemarbete](/sv/2026/12/09/iteration-077-home-office-chair/) och [fokus för hemarbete](/sv/2026/12/09/iteration-117-home-office-focus/), som också kan granskas.
 
 ## Sammanfattning
 
-- Skrivbord: kontrollera storlek, höjd och benutrymme
-- Stol: justera sitthöjd och ryggstöd, hela fotsulorna i golvet
-- Skärm: minst 40 cm, övre kanten på ögonhöjd
-- Belysning: ungefär 300 lux, minska kontrast mellan ljus och mörker
-- Gräns 1 timme, paus 10–15 minuter
-- Kontroll före arbete och regelbunden städning
+- Bord granska bredd, höjd, benutrymme.
+- Stoll justera sithöjd och ryggstöd, hela fotbotten på golvet.
+- Skärm 40 cm eller mer, övre kant på ögonhöjd.
+- Belysning 300 lux som riktlinje, minska kontrast ljus/mörker.
+- Dela upp i 1 timme, lägg till 10–15 minuters paus.
+- Vana daglig kontroll före arbete och periodisk städning.
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Arbetsmiljöverket „Riktlinjer för arbete med bildskärmsutrustning”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrollerad: 2026-12-09)
-- Arbetsmiljöverket „Lista över säkerhetsbroschyrer m.m.”: [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (kontrollerad: 2026-12-09)
+- Arbetsmiljöverket "Riktlinjer för arbetsmiljöledning vid arbete med informationsutrustning": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrollerad: 2026-12-09)
+- Arbetsmiljöverket "Översikt över folders för arbetsmiljö och säkerhet": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (kontrollerad: 2026-12-09)

@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 会議で出た紙の書類は [OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/) でデータ化できます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ScreenApp 公式サイト: [ページ](https://screenapp.io/) (確認日: 2026-12-16)

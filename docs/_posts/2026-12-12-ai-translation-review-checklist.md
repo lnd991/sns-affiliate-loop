@@ -95,8 +95,6 @@ ISO 17100:2015は翻訳サービスの品質要件を定めた規格で、機械
 - 逆翻訳は意味のずれの確認に使い、文体の判断には使わない
 - 文化的な言い回しは、現地の読者にどう伝わるかまで見る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ISO「ISO 17100:2015 Translation services — Requirements for translation services」: [ページ](https://www.iso.org/standard/59149.html) (確認日: 2026-12-13)

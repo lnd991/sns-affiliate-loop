@@ -53,8 +53,6 @@ AIの文章をそのままカードにすると、読んで分かったつもり
 - 答えは元資料と照らし、数字・名前・手順を一つずつ確かめる
 - 自分の言葉に直し、出典と確認日を残して、使った後も見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

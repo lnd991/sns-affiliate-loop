@@ -71,8 +71,6 @@ Number of Sources（N）は1レコードに入る送信元の数です。同じ�
 - 複数送信元はソケット間でまとめられ、MTUを超えると複数の報告に分割される
 - 報告・実データ・端末・ルーターの（S,G）を突き合わせ、戻すときはアプリを止めてから設定を戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

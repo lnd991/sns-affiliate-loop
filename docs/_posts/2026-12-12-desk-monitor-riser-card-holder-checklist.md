@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - 名刺は縦横と束の厚みを測り、台の下のすき間と指の余裕を足して比べる
 - 排気口をふさがない配置を考え、購入後はぐらつき、出し入れ、熱のこもりを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

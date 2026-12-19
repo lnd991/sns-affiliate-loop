@@ -97,8 +97,6 @@ affiliate_advertiser: "Amazon"
 - [スマホ中心のインターネット利用データ](/sns-affiliate-loop/2026/12/17/smartphone-internet-usage-data/) ? 通信は個人持ちに
 - [単独世帯は総世帯の35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/) ? 一人で働く世帯
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「労働力調査（基本集計）2026年10月分」: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html)（確認日: 2026-12-16）

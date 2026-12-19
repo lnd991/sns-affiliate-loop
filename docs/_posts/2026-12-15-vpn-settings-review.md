@@ -80,8 +80,6 @@ Windowsでは「設定 > ネットワークとインターネット > VPN」で�
 - 接続先、認証、通信の範囲、名前解決の4点を中心に点検する
 - 速度設定は一度に一つだけ変え、変更前の値と結果を記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Connect to a VPN in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-vpn-in-windows) (確認日: 2026-12-15)

@@ -56,8 +56,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 請求書側の確認は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、領収書側は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、押印まわりの扱いは[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 公正取引委員会「フリーランス法がわかる特設サイト」: [ページ](https://www.jftc.go.jp/freelancelaw_2026/) (確認日: 2026-12-15)

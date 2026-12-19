@@ -51,8 +51,6 @@ affiliate_advertiser: "PC WRAP"
 - 通知・デスク・家族への共有で、割り込みを減らす
 - 1週間記録し、予定と実績の差から組み方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-09)

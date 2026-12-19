@@ -55,8 +55,6 @@ AIの画面を閉じて、「なぜ間違えたか」「次にどう気をつけ
 - 同じミスを原因ごとに分類し、練習と判断基準をセットにする
 - AIを閉じて自分の言葉で説明し直し、数日後に解き直して再発を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Anthropic「Prompting best practices」: [ページ](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) (確認日: 2026-12-13)

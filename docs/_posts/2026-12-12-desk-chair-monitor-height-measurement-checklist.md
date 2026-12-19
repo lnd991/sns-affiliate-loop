@@ -54,8 +54,6 @@ affiliate_advertiser: "Amazon"
 
 座面、ひじ、モニター上端、視距離、足元の5点を測り、椅子 → 足元 → モニターの順で調整します。数値は目安として使い、最後は自分の感覚と短時間の試し作業で決めます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

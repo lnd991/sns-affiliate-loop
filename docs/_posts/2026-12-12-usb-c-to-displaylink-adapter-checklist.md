@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - DisplayLinkは専用ドライバーで画面を増やす方式、DisplayPort Alt ModeはPCのグラフィックを使う方式で、得意な用途が違う
 - 購入後はドライバーを入れ、画面を1台ずつ接続して解像度・遅延・給電を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Synaptics「DisplayLink Graphics」: [ページ](https://www.synaptics.com/products/displaylink-graphics) (確認日: 2026-12-13)

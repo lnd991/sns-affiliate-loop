@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら机に載せて底面の接し方を見てから、ケーブルを入れて軽く引いて確かめる
 - 重いと感じたら、細いケーブルや少ない本数の場所に分けて使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

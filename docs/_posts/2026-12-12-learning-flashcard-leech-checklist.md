@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 間違い回数と短い間隔で戻るカードから見分け、1週間単位で判断する
 - 書き直し・分解・一時停止を目的で分け、変更前後を記録に残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

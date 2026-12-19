@@ -55,8 +55,6 @@ Windowsは管理者権限で `netsh interface ipv6 show neighbors` を実行し�
 - 古い項目は残り時間だけでなく、状態（STALE・FAILEDなど）、MACアドレス、接続の実態で見分ける
 - クリアは設定を変えず、再問い合わせの分だけ一時的な遅れが出る。個別に消し、pingや再接続で再登録させ、改善しなければ別の原因を調べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

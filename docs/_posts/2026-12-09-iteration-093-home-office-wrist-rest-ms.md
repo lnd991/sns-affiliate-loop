@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Mat Meja dan Sokongan Pergelangan Tangan — Cara Memilih Peranti Penyokong Pergelangan Tangan"
-description: "Cara memilih mat meja dan sokongan pergelangan tangan, supaya pergelangan tangan tidak mudah lesu semasa menaip lama untuk kerja jarak jauh."
+title: "Mat Meja dan Penyelepung Pergelangan Tangan — Pemilihan Alat untuk Menyokong Pergelangan Tangan"
+description: "Kami menyusun pemilihan mat meja dan penyelepung pergelangan tangan, supaya tidak memberatkan pergelangan tangan semasa menaip lama dalam kerja di rumah."
 category: device
 translation_key: iteration-093-home-office-wrist-rest
 date: 2026-12-09 00:00:00 +0900
@@ -13,45 +13,52 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-093-home-office-wrist-rest/
 ---
 
-Untuk kerja jarak jauh yang menaip lama, pergelangan tangan dan lengan bawah boleh menjadi beban. Mat meja dan sokongan pergelangan tangan ialah peranti untuk menyokong pergelangan tangan, serta mengelakkan cidera dan gelinciran permukaan meja. Namun, cara penggunaan yang salah boleh meningkatkan beban. Di sini kami susun cara memilih dan menggunakan.
+Apabila menaip untuk masa panjang dalam kerja di rumah, beban dikenakan ke atas pergelangan tangan dan lengan bawah. Mat meja (desk mat) dan penyelepung pergelangan tangan (wrist rest) adalah alat yang menyokong pergelangan tangan, dan mencegah cacat dan kelicangan permukaan meja. Walau bagaimanapun, penggunaan yang silap boleh menambah beban. Di sini kami menyusun pemilihan dan cara gunaan.
 
-## Cara Memilih Mat Meja
+## Pemilihan Mat Meja
 
-- **Saiz**: Semak sama ada ada ruang yang cukup untuk memaparkan papan ketik dan tetikus.
-- **Ketebalan**: Terlalu tebal membuat tetikus tidak stabil, terlalu nipis kekurangan bantal. Kira-kira 2–5mm sebagai panduan, pilih mengikut kegunaan sebenar.
-- **Bahan**: Getah lebih sulit tergelincar, kain lebih lembut pada sentuhan.
-- **Penghalang gelinciran di bawah**: Semak sama ada tidak bergerak di atas meja.
-- **Kemudahan pembersihan**: Pilih bahan yang mudah untuk difos dan dibersihkan.
+- **Saiz": semak sama ada papan kekunci dan tetikus muat dengan selesa.
+- **Ketebalan": terlalu tebal tetikus jadi tidak stabil, terlalu nipis kekurangan penyelepung. Sasarkan 2-5 mm, pilih mengikut kegunaan sebenar.
+- **Bahan": jenis getah sukar licin, jenis kain lebih lembut sentuhan.
+- **Penghalang Licin di Belakang": semak sama ada tidak bergerak pada meja.
+- **Kemudahan Pembersihan": pilih bahan yang mudah dilap bersih.
 
-## Cara Memilih Sokongan Pergelangan Tangan
+## Pemilihan Penyelepung Pergelangan Tangan
 
-- **Ketinggian**: Pilih ketinggian di mana pergelangan tangan boleh diletakkan secara semulajadi di hadapan papan ketik.
-- **Ketegangan**: Terlalu lembut membuat pergelangan tangan tenggelam, terlalu keras menunjukkan tekanan.
-- **Bahan**: Gel atau foam urethan adalah bahan yang mudah untuk menentukan tekanan.
-- **Pencucian kenduri**: Jika kenduri boleh dilepas dan dicuci, lebih mudah untuk menjaga kebersihan.
-- **Posisi**: Letakkan tanpa segera papan ketik, jangan menekan pergelangan tangan terlalu kuat.
+- **Ketinggian": pilih ketinggian di mana pergelangan tangan secara semulajadi diletakkan di hadapan papan kekunci.
+- **Kekerasan": terlalu lembut pergelangan tangan tenggelam, terlalu keras tekanan terasa. Gel atau busa uretan membahagikan tekanan.
+- **Bahan": gel dan busa uretan membahagikan tekanan dengan baik.
+- **Penghubahan Kulit": boleh ditanggalkan dan dibasuh, mudah dijaga kebersihannya.
+- **Kedudukan": letakkan tepat di hadapan papan kekunci, sokong pergelangan tangan, jangan tekan dengan kuat.
 
-Jika mat meja dan sokongan pergelangan tangan dilapiskan satu sama lain, ketinggian mungkin menjadi terlalu tinggi. Sebelum menggabungkan, semak sudut pergelangan tangan.
+## Cara Melaraskan Ketinggian
 
-## Perhatian
+- Duduk pada kerusi, laraskan meja pada ketinggian di mana siku kira-kira 90 darjah.
+- Papan kekunci diletakkan di hadapan badan.
+- Penyelepung pergelangan tangan diletakkan pada kedudukan di mana pergelangan tangan disokong secukupnya, tidak ditekan.
+- Apabila menaip, hanya letakkan pergelangan tangan ringan di penyelepung, jangan tekan.
 
-- Jika sakit atau mati rasa pergelangan tangan berterusan, hentikan penggunaan dan bersediar kepada pusat kesihatan.
-- Jangan bergantung terlalu pada sokongan pergelangan tangan, gerakkan pergelangan tangan semasa cuti.
-- Jika tetikus terlalu licin di atas mat meja, gunakan tumpukan tetikus bersama.
-- Secara berkala cuci kenduri dan usap debu.
+Apabila mat meja dan penyelepung pergelangan tangan dilapisi, ketinggian boleh terlalu tinggi. Sebelum menggabungkan, semak sudut pergelangan tangan.
 
-Berkaitan: [Pemilihan tetikus dan papan ketik](/ms/2026/12/09/iteration-088-home-office-input-devices/) dan [Ketinggian meja dan postur](/ms/2026/12/09/iteration-106-home-office-posture/) juga boleh dirujuk.
+## Perkara Perlu Diperhatikan
+
+- Jika sakit atau kesemutan berterusan, hentikan gunaan dan rujuk doktor.
+- Jangan bergantung sepenuhnya pada penyelepung pergelangan tangan, gerakkan pergelangan tangan semasa rehat.
+- Jika tetikus terlalu licin di atas mat meja, gunakan tetikus pad (mouse pad) bersama.
+- Secara berkala basuh kulit, lap debu.
+
+Artikel berkaitan ialah [pemilihan tetikus dan papan kekunci](/sns-affiliate-loop/ms/2026/12/09/iteration-088-home-office-input-devices/) dan [ketinggian meja dan postur](/sns-affiliate-loop/ms/2026/12/09/iteration-106-home-office-posture/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Mat meja: pilih berdasarkan saiz, ketebalan, penangkal gelinciran dan kemudahan pembersihan
-- Sokongan pergelangan tangan: semak ketinggian dan ketegangan, jangan menekan pergelangan tangan terlalu kuat
-- Atur ketinggian sehingga luruh bagi sudut 90 derajat, simpan pergelangan tangan dalam sudut semulajadi
-- Jika sakit atau mati rasa berterusan, hentikan penggunaan dan bersediar kepada pakar
+- Mat meja pilih mengikut saiz, ketebalan, penyelepung licin, kebolehan pembersihan
+- Penyelepung pergelangan tangan semak ketinggian dan kekerasan, jangan tekan dengan kuat
+- Siku 90 darjah, kekalkan sudut semulajadi pergelangan tangan
+- Jika sakit atau kesemutan berterusan, hentikan gunaan dan rujuk doktor
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-09)

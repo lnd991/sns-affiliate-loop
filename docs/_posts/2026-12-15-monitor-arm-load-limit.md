@@ -75,8 +75,6 @@ affiliate_advertiser: "Amazon"
 
 取り付けた後の点検項目は[モニターアームを長持ちさせる](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)にまとめています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - サンワサプライ「CR-LAC1407BK モニターアーム（ガススプリング式・支柱タイプ・ブラック）」: [製品ページ](https://www.sanwa.co.jp/product/syohin?code=CR-LAC1407BK) (確認日: 2026-12-15)

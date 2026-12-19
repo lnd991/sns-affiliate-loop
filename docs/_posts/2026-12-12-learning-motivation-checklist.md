@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 目的は「できるようになる」形で書き、1回で終わる小さな課題を一つ用意する
 - 記録を見返して上がった回と下がった回を比べ、原因を一つに絞って次の行動を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -66,8 +66,6 @@ AIが表の形で数字を出してくると、見た目が整っているぶん
 - 円と千円、%とポイント、日付の桁と順序を照合する
 - 並べ替えやフィルタなど別の手順でもう一度出し、差を説明できてから使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NIST「AI Risk Management Framework」: [ページ](https://www.nist.gov/itl/ai-risk-management-framework) (確認日: 2026-12-15)

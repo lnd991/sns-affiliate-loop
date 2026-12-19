@@ -67,8 +67,6 @@ IPv6を無効に戻して安定するかも試せますが、戻す前に設定�
 
 アドレスの競合は[IPアドレスの競合](/sns-affiliate-loop/2026/12/15/ip-address-conflict/)、有線側の確認は[LANケーブルのリンク状態](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/)、再接続の繰り返しは[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix Wi-Fi connection issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (確認日: 2026-12-15)

@@ -55,8 +55,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重は台上のモニターと台下の物を分けて考え、机の耐荷重も確認する
 - 設置後は、マウスを動かしたときの当たり、ずれ、ぐらつき、熱を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

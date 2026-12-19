@@ -65,8 +65,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 周辺機器全体の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、カーソルの不安定さは[マウスポインターがdriftするとき](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Touch gestures for Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/touch-gestures-for-windows) (確認日: 2026-12-15)

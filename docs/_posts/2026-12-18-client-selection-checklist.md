@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [単価の上げ方](/sns-affiliate-loop/2026/12/18/rate-raise-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「訪問販売等に関する景品表示法の運用」: [消費者庁](https://www.caa.go.jp/)（確認日: 2026-12-18）

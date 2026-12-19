@@ -63,8 +63,6 @@ affiliate_advertiser: "楽天市場"
 
 紙の整理は[領収書の保管方法](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)、経費記録は[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、メール整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「電子帳簿保存法の概要」: [ページ](https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/02.htm) (確認日: 2026-12-15)

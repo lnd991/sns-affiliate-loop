@@ -36,8 +36,6 @@ affiliate_advertiser: "一括.jp"
 - 内容の変更は、依頼前に範囲と料金条件を確認する
 - 公開後は案内文の表記とリンク先が合っているか確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

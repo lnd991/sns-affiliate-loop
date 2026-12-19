@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 電圧レベルの不一致は機器の破損につながるため、入出力電圧とレベル変換の要否を先に決める
 - 届いたら、認識確認、電圧測定、低いクロックでの通信確認の順に試し、配線の取り違えを疑う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

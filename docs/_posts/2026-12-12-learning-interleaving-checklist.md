@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使い始めたら、まず題材名を声に出し、正答率が下がったら混ぜる数を減らして戻す
 - 週の終わりに記録を見比べ、迷いが多かった題材を中心に次の組み合わせを決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

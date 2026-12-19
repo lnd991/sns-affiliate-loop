@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝｢繝九ち繝励Λ繧､繝舌す繝ｼ繝輔ぅ繝ｫ繧ｿ繝ｼ 窶・逕ｻ髱｢縺ｮ縺槭″隕九ｒ髦ｲ縺宣∈縺ｳ譁ｹ"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ逕ｻ髱｢縺ｮ縺ｮ縺槭″隕九′豌励↓縺ｪ繧九→縺阪↓縲√Δ繝九ち繝励Λ繧､繝舌す繝ｼ繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ驕ｸ縺ｳ譁ｹ縺ｨ逕ｻ髱｢繝ｭ繝・け縺ｪ縺ｩ莉悶・蟇ｾ遲悶ｒ謨ｴ逅・＠縺ｾ縺吶・
+title: "Monitorprivacyfilter — zo kies je er een die meekijken op je scherm voorkomt"
+description: "Als je je bij thuiswerk zorgen maakt over meekijken op je scherm, ordenen we hoe je een monitorprivacyfilter kiest en andere maatregelen zoals schermvergrendeling."
 category: device
 translation_key: iteration-097-home-office-privacy-filter
 date: 2026-12-09 00:00:00 +0900
@@ -13,32 +13,45 @@ lang: nl
 permalink: /nl/2026/12/09/iteration-097-home-office-privacy-filter/
 ---
 
-[translation pending: nl]
+Bij thuiswerk kunnen klantinformatie en chatberichten op je scherm in het zicht komen van gezinsleden of bezoekers. Een privacyfilter is een hulpmiddel dat het scherm van voren zichtbaar maakt, maar van opzij moeilijk te zien. Met alleen een filter voorkom je echter geen datalek. Hier ordenen we de keuze en andere maatregelen.
 
+## Zo kies je een filter
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ縺ｯ縲∫判髱｢縺ｫ陦ｨ遉ｺ縺輔ｌ繧矩｡ｧ螳｢諠・ｱ繧・メ繝｣繝・ヨ蜀・ｮｹ縺後∝ｮｶ譌上ｄ險ｪ蝠剰・・逶ｮ縺ｫ蜈･繧句庄閭ｽ諤ｧ縺後≠繧翫∪縺吶ゅ・繝ｩ繧､繝舌す繝ｼ繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｯ縲∫判髱｢縺ｮ豁｣髱｢縺九ｉ縺ｯ隕九∴縺ｦ繧よ万繧√°繧峨・隕九∴縺ｫ縺上￥縺吶ｋ驕灘・縺ｧ縺吶ゅ◆縺縺励√ヵ繧｣繝ｫ繧ｿ繝ｼ縺縺代〒諠・ｱ貍上∴縺・′髦ｲ縺偵ｋ繧上￠縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲ゅ％縺薙〒縺ｯ縲・∈縺ｳ譁ｹ縺ｨ莉悶・蟇ｾ遲悶ｒ謨ｴ逅・＠縺ｾ縺吶・
-## 繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ驕ｸ縺ｳ譁ｹ
+- **Schermgrootte**: Kies een product dat past bij de grootte van je monitor. Voor laptops zijn er maten van 13 tot 15 inch, voor externe monitoren van 21 tot 27 inch. Controleer eerst het modelnummer.
+- **Richting van bescherming tegen meekijken**: Er zijn typen die alleen links en rechts blokkeren en typen die boven, onder, links en rechts blokkeren. Als gezinsleden langs je lopen, is bescherming links en rechts voldoende. Als je je ook zorgen maakt over blikken van achteren, overweeg dan een vierzijdige bescherming.
+- **Bevestigingswijze**: Er zijn magnetische, clip- en plaktypen. Als je het filter vaak verwijdert en aanbrengt, passen magnetisch of clip; voor vast gebruik past plakken. Bij plakken kan kleefrest achterblijven.
+- **Invloed op helderheid**: Met een filter kan het scherm donkerder lijken. Als de doorlaatbaarheid te laag is, wordt tekst moeilijk leesbaar, dus bekijk de balans met je werk.
+- **Blauwlichtfilter**: Of dit aanwezig is en het filtratiepercentage verschillen per product. Beoordeel niet alleen op cijfers, maar controleer of de kleurverandering je werk hindert.
 
-- **逕ｻ髱｢繧ｵ繧､繧ｺ**: 菴ｿ逕ｨ縺励※縺・ｋ繝｢繝九ち繝ｼ縺ｮ繧ｵ繧､繧ｺ縺ｫ蟇ｾ蠢懊＠縺溯｣ｽ蜩√ｒ驕ｸ縺ｳ縺ｾ縺吶ゅヮ繝ｼ繝・C縺ｯ13縲・5蝙九∝､紋ｻ倥￠繝｢繝九ち繝ｼ縺ｯ21縲・7蝙九↑縺ｩ縲√し繧､繧ｺ縺斐→縺ｫ螻暮幕縺輔ｌ縺ｦ縺・∪縺吶ょ梛逡ｪ繧堤｢ｺ隱阪＠縺ｦ縺九ｉ驕ｸ縺ｳ縺ｾ縺吶・- **縺ｮ縺槭″隕九ｒ髦ｲ縺先婿蜷・*: 蟾ｦ蜿ｳ縺縺代ｒ髦ｲ縺舌ち繧､繝励→縲∽ｸ贋ｸ句ｷｦ蜿ｳ繧帝亟縺舌ち繧､繝励′縺ゅｊ縺ｾ縺吶ょｮｶ譌上′讓ｪ繧帝壹ｋ蜍慕ｷ壹′縺ゅｋ縺ｪ繧峨∝ｷｦ蜿ｳ蟇ｾ蠢懊〒繧りｶｳ繧翫∪縺吶りレ蠕後°繧峨・隕也ｷ壹ｂ豌励↓縺ｪ繧句ｴ蜷医・4譁ｹ蜷大ｯｾ蠢懊ｒ讀懆ｨ弱＠縺ｾ縺吶・- **蜿悶ｊ莉倥￠譁ｹ**: 繝槭げ繝阪ャ繝亥ｼ上√け繝ｪ繝・・蠑上∬ｲｼ繧贋ｻ倥￠蠑上′縺ゅｊ縺ｾ縺吶るｻ郢√↓逹閼ｱ縺吶ｋ縺ｪ繧峨・繧ｰ繝阪ャ繝亥ｼ上ｄ繧ｯ繝ｪ繝・・蠑上∝崋螳壹＠縺ｦ菴ｿ縺・↑繧芽ｲｼ繧贋ｻ倥￠蠑上′蜷代＞縺ｦ縺・∪縺吶りｲｼ繧贋ｻ倥￠蠑上・邊倡捩霍｡縺梧ｮ九ｋ縺薙→縺後≠繧翫∪縺吶・- **譏弱ｋ縺輔∈縺ｮ蠖ｱ髻ｿ**: 繝輔ぅ繝ｫ繧ｿ繝ｼ繧剃ｻ倥￠繧九→逕ｻ髱｢縺梧囓縺剰ｦ九∴繧九％縺ｨ縺後≠繧翫∪縺吶る城℃邇・′菴弱☆縺弱ｋ縺ｨ譁・ｭ励′隱ｭ縺ｿ縺ｫ縺上￥縺ｪ繧九◆繧√∽ｽ懈･ｭ蜀・ｮｹ縺ｨ縺ｮ繝舌Λ繝ｳ繧ｹ繧堤｢ｺ隱阪＠縺ｾ縺吶・- **繝悶Ν繝ｼ繝ｩ繧､繝医き繝・ヨ**: 陦ｨ遉ｺ縺ｮ譛臥┌縺ｨ繧ｫ繝・ヨ邇・・陬ｽ蜩√↓繧医▲縺ｦ逡ｰ縺ｪ繧翫∪縺吶よ焚蛟､縺縺代〒蛻､譁ｭ縺帙★縲∬牡蜻ｳ縺ｮ螟牙喧縺御ｽ懈･ｭ縺ｫ謾ｯ髫懊↑縺・°遒ｺ隱阪＠縺ｾ縺吶・
-## 逕ｻ髱｢繧ｻ繧ｭ繝･繝ｪ繝・ぅ縺ｮ莉悶・蟇ｾ遲・
-繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｯ縲・屬繧後◆蟶ｭ縺九ｉ縺ｮ隕也ｷ壹↓縺ｯ蜉ｹ譫懊′縺ゅｊ縺ｾ縺吶′縲∬レ蠕後°繧臥峩謗･逕ｻ髱｢繧呈聴蠖ｱ縺輔ｌ繧句ｴ蜷医↓縺ｯ髯千阜縺後≠繧翫∪縺吶よｬ｡縺ｮ蟇ｾ遲悶→邨・∩蜷医ｏ縺帙∪縺吶・
-- 髮｢蟶ｭ譎ゅ・逕ｻ髱｢繝ｭ繝・け繧堤ｿ呈・縺ｫ縺吶ｋ
-- OS縺ｮ繝ｭ繧ｰ繧､繝ｳ繝代せ繝ｯ繝ｼ繝峨ｒ隕九ｉ繧後↓縺上＞繧ゅ・縺ｫ縺吶ｋ
-- 讖溷ｯ・ュ蝣ｱ繧定｡ｨ遉ｺ縺励◆縺ｾ縺ｾ縲・Κ螻九ｒ髮｢繧後↑縺・- 繧ｪ繝ｳ繝ｩ繧､繝ｳ莨夊ｭｰ縺ｧ縺ｯ縲∝・譛峨☆繧狗判髱｢縺ｨ繧ｦ繧｣繝ｳ繝峨え繧堤｢ｺ隱阪☆繧・- 螳ｶ譌上→蜷悟ｱ・＠縺ｦ縺・ｋ蝣ｴ蜷医・縲∽ｽ懈･ｭ蝣ｴ謇縺ｨ逕ｻ髱｢縺ｮ蜷代″繧呈ｱｺ繧√ｋ
+## Andere maatregelen voor schermbeveiliging
 
-## 謇句・繧後→豕ｨ諢冗せ
+Een filter werkt tegen blikken vanaf een verwijderde zitplaats, maar heeft grenzen als iemand van achteren rechtstreeks je scherm fotografeert. Combineer het met de volgende maatregelen.
 
-- 縺ｻ縺薙ｊ繧・欠邏九・隕冶ｪ肴ｧ繧剃ｸ九￡繧九◆繧√∵沐繧峨°縺・ｸ・〒螳壽悄逧・↓諡ｭ縺・- 繧｢繝ｫ繧ｳ繝ｼ繝ｫ邉ｻ繧ｯ繝ｪ繝ｼ繝翫・縺ｯ螟芽牡縺ｮ蜴溷屏縺ｫ縺ｪ繧九％縺ｨ縺後≠繧九◆繧√∬｣ｽ蜩√・謖・ｮ壹↓蠕薙≧
-- 逕ｻ髱｢縺ｮ譏弱ｋ縺輔ｒ荳翫￡縺吶℃繧九→縲√・縺槭″隕九＆繧後ｄ縺吶￥縺ｪ繧・- 繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ蜴壹∩縺ｧ繝弱・繝・C縺碁哩縺倥↓縺上￥縺ｪ繧句ｴ蜷医′縺ゅｋ
+- Maak van schermvergrendeling een gewoonte als je weggaat
+- Maak het inlogwachtwoord van het besturingssysteem moeilijk te zien
+- Laat vertrouwelijke informatie niet openstaan als je de kamer verlaat
+- Controleer bij online vergaderingen welk scherm en venster je deelt
+- Als je met gezinsleden samenwoont, bepaal dan je werkplek en de richting van je scherm
 
-逕ｻ髱｢縺ｮ驟咲ｽｮ繧・・譏弱↓縺､縺・※縺ｯ[繝・せ繧ｯ辣ｧ譏弱・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)縲√ロ繝・ヨ繝ｯ繝ｼ繧ｯ髱｢縺ｮ蟇ｾ遲悶・[Wi-Fi繧ｻ繧ｭ繝･繝ｪ繝・ぅ縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 繝｢繝九ち繝ｼ縺ｮ繧ｵ繧､繧ｺ縺ｨ縺ｮ縺槭″隕九ｒ髦ｲ縺弱◆縺・婿蜷代〒驕ｸ縺ｶ
-- 逹閼ｱ鬆ｻ蠎ｦ縺ｫ蜷医ｏ縺帙※蜿悶ｊ莉倥￠譁ｹ蠑上ｒ驕ｸ縺ｶ
-- 譏弱ｋ縺輔→濶ｲ蜻ｳ縺ｮ螟牙喧繧堤｢ｺ隱阪＠縺ｦ縺九ｉ菴ｿ縺・- 逕ｻ髱｢繝ｭ繝・け繧・・譛臥ｯ・峇縺ｮ遒ｺ隱阪↑縺ｩ縲∽ｻ悶・蟇ｾ遲悶→邨・∩蜷医ｏ縺帙ｋ
+## Onderhoud en aandachtspunten
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- Stof en vingerafdrukken verlagen de leesbaarheid, veeg het filter regelmatig af met een zachte doek
+- Alcoholhoudende reinigers kunnen verkleuring veroorzaken, volg de aanwijzingen van het product
+- Als je de helderheid van het scherm te hoog zet, wordt meekijken gemakkelijker
+- Door de dikte van het filter kan een laptop soms moeilijk sluiten
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+Raadpleeg voor de plaatsing van het scherm en de verlichting ook [het artikel over bureauverlichting](/sns-affiliate-loop/nl/2026/12/09/iteration-089-home-office-lighting/) en voor netwerkmaatregelen [het artikel over Wi-Fi-beveiliging](/sns-affiliate-loop/nl/2026/12/09/iteration-073-home-wifi-security/).
+
+## Samenvatting
+
+- Kies op basis van de monitoromvang en de richting waartegen je wilt beschermen
+- Kies de bevestigingswijze naar gelang de frequentie van verwijderen en aanbrengen
+- Controleer de helderheid en kleurverandering vóór gebruik
+- Combineer met andere maatregelen, zoals schermvergrendeling en het controleren van het deelbereik
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijn voor arbeidshygiënisch beheer bij werken met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-09)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijn voor passende invoering en uitvoering van telewerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-09)

@@ -85,8 +85,6 @@ AI音楽生成は数秒でそれらしい曲が返るぶん、間違いが「不
 
 あわせて読みたい: [動画編集のBGM選びの確認項目](/sns-affiliate-loop/2026/12/12/video-editing-music-selection-checklist/)、[AI画像生成の出力を検証する](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)、[AIチャットの出力を検証する](/sns-affiliate-loop/2026/12/15/ai-chat-verify-output/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Cloud「Lyria music generation」: [ページ](https://cloud.google.com/vertex-ai/generative-ai/docs/music/generate-music) (確認日: 2026-12-15)

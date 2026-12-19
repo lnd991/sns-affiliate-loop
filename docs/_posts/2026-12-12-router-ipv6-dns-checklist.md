@@ -53,8 +53,6 @@ IPv6用DNSの役割は、IPv4のDNSと基本的に同じで、www.example.comの
 - WAN側とLAN側、端末側の上書きを分けて現在値を記録し、設定場所を決めてから変える
 - 変更前の値と戻し手順を控え、設定後は名前解決と速度を端末・接続方法ごとに確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

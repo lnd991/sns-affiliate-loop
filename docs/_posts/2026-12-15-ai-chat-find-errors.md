@@ -73,8 +73,6 @@ NISTのAIリスク管理フレームワーク（AI RMF）も、AIの信頼性を
 
 あわせて読みたい: [AIコーディングの間違いを見つける — 動くコードの誤りを差分とテストで洗い出す](/sns-affiliate-loop/2026/12/15/ai-coding-find-errors/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Terms of Use」: [ページ](https://openai.com/policies/terms-of-use/) (確認日: 2026-12-15)

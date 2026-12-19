@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 補充したら試し書きをして、かすれやにじみ、色を見本と比べる
 - 書き味が重いときは、洗って乾かしてから補充し直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

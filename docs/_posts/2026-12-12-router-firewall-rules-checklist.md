@@ -60,8 +60,6 @@ affiliate_advertiser: "Amazon"
 - 目的を説明できない許可は消し、必要なポートと宛先の機器だけに絞る
 - 転送と許可は別の設定だと意識し、変更後は通信とログを確認して、戻せるようにしておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

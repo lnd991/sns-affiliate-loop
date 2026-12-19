@@ -66,8 +66,6 @@ affiliate_advertiser: "楽天市場"
 - 親機・子機の両方の対応と、設定項目を購入前に確認する
 - 設置後は6GHz・5GHz・有線を同じ条件で測って比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 重さと通気は余裕を見て、アダプタを詰め込みすぎない
 - 取り付けた後は、たるみ、ぐらつき、出し入れ、トレー内の温度を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

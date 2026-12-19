@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [テレワークの男女差](/sns-affiliate-loop/2026/12/18/telework-gender-gap-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「雇用均等基本調査（令和7年度）」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/71.html)（確認日: 2026-12-17）

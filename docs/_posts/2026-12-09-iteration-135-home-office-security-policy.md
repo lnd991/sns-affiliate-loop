@@ -48,8 +48,6 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 法令遵守と規定の整備でコンプライアンスを確保する
 - 専門家と連携し、安全な運用を実現する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IPA「中小企業の情報セキュリティ対策ガイドライン」: [ページ](https://www.ipa.go.jp/security/guide/sme/about.html) (確認日: 2026-12-10)

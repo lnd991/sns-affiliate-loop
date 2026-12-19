@@ -44,8 +44,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 体裁とタイミングは試作で確認し、1行の文字数と表示時間を調整する
 - 表記ゆれを検索で統一し、書き出し後に全編を再生して確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

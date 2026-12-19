@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 - 粘着は貼る面と外すときの跡を確認し、熱がこもる場所を避ける
 - 料金は台とアンカーをセットにし、送料と付属品も含めて比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

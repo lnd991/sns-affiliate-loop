@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蜍慕判邱ｨ髮・せ繧ｯ繝ｼ繝ｫ繧堤筏縺苓ｾｼ繧蜑阪↓遒ｺ隱阪☆繧・鬆・岼 窶・陦ｨ遉ｺ繝ｻ霑泌刀繝ｻ隗｣邏・・霑ｽ蜉雋ｻ逕ｨ"
-description: "蜍慕判邱ｨ髮・せ繧ｯ繝ｼ繝ｫ縺ｮ逕ｳ霎ｼ縺ｿ蜑阪↓縲∵ｳ募ｾ九〒豎ゅａ繧峨ｌ繧玖｡ｨ遉ｺ縲∬ｿ泌刀繝ｻ隗｣邏・擅莉ｶ縲∵蕗譚舌→繧ｵ繝昴・繝医・遽・峇縲∬ｿｽ蜉雋ｻ逕ｨ縲∝ｮ溽ｸｾ陦ｨ遉ｺ縺ｮ隕区婿繧堤｢ｺ隱阪＠縺ｾ縺吶・
+title: "5 Item Semak Sebelum Memohon Kursus Pengeditan Video — Paparan Diperlukan, Pulangan, Pembatalan, Kos Tambahan"
+description: "Sebelum memohon kursus pengeditan video, kami menyemak paparan yang diperlukan undang-undang, syarat pulangan dan pembatalan, skop bahan dan sokongan, kos tambahan, dan cara paparan keputusan."
 category: learn
 translation_key: iteration-069-video-school-checklist
 date: 2026-12-09 00:00:00 +0900
@@ -13,42 +13,51 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-069-video-school-checklist/
 ---
 
-[translation pending: ms]
+Cara belajar pengeditan video pelbagai: belajar sendiri, buku, kursus dalam talian, sekolah, dll. Kursus mudah menjadi punca pertikaian selepas permohonan berhubung pembatalan dan pulangan wang, maka sebelum menekan butang permohonan, tentukan item yang hendak disemak.
 
+## 1. Paparan Yang Diperlukan Undang-Undang
 
-蜍慕判邱ｨ髮・ｒ蟄ｦ縺ｶ譁ｹ豕輔・縲∫峡蟄ｦ縲∵嶌邀阪√が繝ｳ繝ｩ繧､繝ｳ隰帛ｺｧ縲√せ繧ｯ繝ｼ繝ｫ縺ｪ縺ｩ縺輔∪縺悶∪縺ｧ縺吶りｬ帛ｺｧ縺ｯ逕ｳ霎ｼ縺ｿ蠕後・隗｣邏・ｄ霑秘≡縺ｧ繝医Λ繝悶Ν縺ｫ縺ｪ繧翫ｄ縺吶＞縺溘ａ縲∫筏霎ｼ繝懊ち繝ｳ繧呈款縺吝燕縺ｫ遒ｺ隱阪☆繧矩・岼繧呈ｱｺ繧√※縺翫″縺ｾ縺吶・
-## 1. 豕募ｾ九〒豎ゅａ繧峨ｌ縺ｦ縺・ｋ陦ｨ遉ｺ
+Dalam iklan jualan jauh, paparan balasan, masa dan cara bayaran, masa pemberian perkhidmatan, perkara berhubung tarik balik permohonan atau pembatalan kontrak, dll. adalah wajib (Akta Transaksi Komersial Tertentu Seksyen 11). Pada skrin pengesahan akhir prosedur permohonan juga, kandungan dan perkara ini dipaparkan, paparan yang menyesatkan dengan sengaja tidak dibenarkan (sama Akta Seksyen 12 Perenggan 6).
 
-騾壻ｿ｡雋ｩ螢ｲ縺ｮ蠎・相縺ｧ縺ｯ縲∝ｽｹ蜍吶・蟇ｾ萓｡縲∵髪謇輔・譎よ悄縺ｨ譁ｹ豕輔∝ｽｹ蜍吶・謠蝉ｾ帶凾譛溘∫筏霎ｼ縺ｿ縺ｮ謦､蝗槭ｄ隗｣髯､縺ｫ髢｢縺吶ｋ莠矩・↑縺ｩ繧定｡ｨ遉ｺ縺吶ｋ縺薙→縺檎ｾｩ蜍吶▼縺代ｉ繧後※縺・∪縺呻ｼ育音螳壼膚蜿門ｼ墓ｳ慕ｬｬ11譚｡・峨ら筏霎ｼ縺ｿ謇狗ｶ壹・譛邨ら｢ｺ隱咲判髱｢縺ｧ繧ゅ∝・驥上→縺薙ｌ繧峨・莠矩・ｒ陦ｨ遉ｺ縺励∬ｪ､隱阪＆縺帙ｋ陦ｨ遉ｺ繧偵＠縺ｦ縺ｯ縺ｪ繧翫∪縺帙ｓ・亥酔豕慕ｬｬ12譚｡縺ｮ6・峨・
-縺ｾ縺壹∬ｬ帛ｺｧ縺ｮ繝壹・繧ｸ縺ｫ莠区･ｭ閠・錐繧・｣邨｡蜈医∽ｾ｡譬ｼ縲∵髪謇墓擅莉ｶ縲∵署萓帶凾譛溘∬ｧ｣邏・擅莉ｶ縺梧嶌縺九ｌ縺ｦ縺・ｋ縺狗｢ｺ隱阪＠縺ｾ縺吶りｦ九▽縺九ｉ縺ｪ縺・ｴ蜷医・縲∫筏縺苓ｾｼ繧蜑阪↓蝠上＞蜷医ｏ縺帙※蝗樒ｭ斐ｒ菫晏ｭ倥＠縺ｾ縺吶・
-## 2. 霑泌刀繝ｻ隗｣邏・・譚｡莉ｶ
+Pertama semak sama ada di halaman kursus dinyatakan nama pengusaha, hubungi, harga, syarat bayaran, masa pemberian, syarat pembatalan. Jika tidak dijumpai, tanyakan sebelum memohon dan simpan jawapan.
 
-霑泌刀迚ｹ邏・ｒ蠎・相縺ｫ陦ｨ遉ｺ縺吶ｋ蝣ｴ蜷医・縲∬ｿ泌刀縺ｮ蜿ｯ蜷ｦ縲∬ｿ泌刀縺ｮ譚｡莉ｶ縲∬ｿ泌刀縺ｫ菫ゅｋ騾∵侭雋諡・ｒ縲∵ｶ郁ｲｻ閠・′螳ｹ譏薙↓隱崎ｭ倥〒縺阪ｋ繧医≧縺ｫ陦ｨ遉ｺ縺吶ｋ蠢・ｦ√′縺ゅｊ縺ｾ縺呻ｼ域ｶ郁ｲｻ閠・ｺ√・繧ｬ繧､繝峨Λ繧､繝ｳ・峨ょｽｹ蜍吶・隰帛ｺｧ縺ｧ縺ｯ縲∬ｿ泌刀縺ｧ縺ｯ縺ｪ縺剰ｧ｣邏・擅莉ｶ縺悟撫鬘後↓縺ｪ繧翫∪縺吶る比ｸｭ隗｣邏・・蜿ｯ蜷ｦ縲・＆邏・≡縲∬ｿ秘≡縺ｮ遽・峇縲∬ｧ｣邏・・騾｣邨｡譁ｹ豕輔ｒ螂醍ｴ・燕縺ｫ遒ｺ隱阪＠縺ｾ縺吶・
-## 3. 謨呎攝縺ｨ繧ｵ繝昴・繝医・遽・峇
+## 2. Syarat Pulangan dan Pembatalan
 
-蜍慕判縺ｮ譛ｬ謨ｰ縲∬ｦ冶・譛滄剞縲∬ｳｪ蝠丞ｯｾ蠢懊・蝗樊焚縺ｨ譛滄俣縲∵ｷｻ蜑翫・譛臥┌繧堤｢ｺ隱阪＠縺ｾ縺吶りｪｬ譏弱ｒ蜿｣鬆ｭ縺縺代〒蜿励￠縺壹∫筏霎ｼ繝壹・繧ｸ繧・･醍ｴ・嶌縺ｫ谿九▲縺ｦ縺・ｋ縺九ｒ隕九∪縺吶ゅし繝昴・繝医′譛滄俣髯仙ｮ壹↑繧峨∝ｭｦ鄙偵・騾ｲ繧∵婿繧ょ粋繧上○縺ｦ險育判縺励∪縺吶・
-## 4. 陦ｨ遉ｺ萓｡譬ｼ莉･螟悶・雋ｻ逕ｨ
+Apabila kontrak pulangan khusus dipaparkan dalam iklan, wajib dipaparkan sama ada pulangan boleh dibuat, syarat pulangan, siapa menanggung kos penghantaran semasa pulangan, supaya pengguna mudah mengenal pasti (garis panduan Agensi Pengguna). Bagi kursus perkhidmatan, perkara yang jadi masalah adalah syarat pembatalan, bukan pulangan. Sebelum mengikati kontrak, semak sama ada pembatalan awal boleh dibuat, denda, skop pulangan wang, cara memberitahu pembatalan.
 
-蜈･莨夐≡縲∵蕗譚占ｲｻ縲∬ｪ榊ｮ夊ｩｦ鬨薙・蜿鈴ｨ捺侭縲∝ｿ・ｦ√↑讖滓攝繧・た繝輔ヨ縺ｮ雋ｻ逕ｨ繧堤｢ｺ隱阪＠縺ｾ縺吶ょ・蜑ｲ謇輔＞縺ｮ蝣ｴ蜷医・縲∫ｷ城｡阪→謇区焚譁吶ｒ陦ｨ遉ｺ萓｡譬ｼ縺ｨ蛻･縺ｫ遒ｺ隱阪＠縺ｾ縺吶よ怦鬘榊宛縺ｮ隰帛ｺｧ縺ｯ縲∵怙菴主茜逕ｨ譛滄俣縺ｨ譖ｴ譁ｰ譚｡莉ｶ繧ら｢ｺ隱阪＠縺ｾ縺吶・
-## 5. 螳溽ｸｾ繝ｻ謌先棡縺ｮ陦ｨ遉ｺ
+## 3. Skop Bahan dan Sokongan
 
-縲檎ｨｼ縺偵ｋ縲阪悟ｿ・★譯井ｻｶ縺悟叙繧後ｋ縲阪→縺・▲縺溯｡ｨ迴ｾ縺ｯ縲∵ｹ諡繧堤｢ｺ隱阪〒縺阪ｋ縺九ｒ隕九∪縺吶ら音螳壼膚蜿門ｼ墓ｳ輔・縲∝膚蜩√・諤ｧ閭ｽ繧・ｽｹ蜍吶・蜀・ｮｹ縺ｫ縺､縺・※縲∝ｮ滄圀繧医ｊ闡励＠縺丞━濶ｯ縺ｾ縺溘・譛牙茜縺縺ｨ隱､隱阪＆縺帙ｋ蠎・相繧堤ｦ∵ｭ｢縺励※縺・∪縺呻ｼ亥酔豕慕ｬｬ12譚｡・峨ょ女隰幄・・菴懷刀繧・ｮ溽ｸｾ縺ｯ縲∵悽莠ｺ縺ｮ險ｱ隲ｾ縺ｨ遒ｺ隱肴婿豕輔′縺ゅｋ縺九ｒ隕九∪縺吶・
-## 逕ｳ霎ｼ蜑阪・繝√ぉ繝・け繝ｪ繧ｹ繝・
-- 莠区･ｭ閠・錐繝ｻ騾｣邨｡蜈医・萓｡譬ｼ繝ｻ謾ｯ謇墓擅莉ｶ縺後・繝ｼ繧ｸ縺ｫ縺ゅｋ
-- 謠蝉ｾ帶凾譛溘→蟄ｦ鄙呈悄髢薙′譖ｸ縺九ｌ縺ｦ縺・ｋ
-- 隗｣邏・擅莉ｶ縺ｨ霑秘≡縺ｮ遽・峇縺梧嶌縺九ｌ縺ｦ縺・ｋ
-- 謨呎攝縺ｮ驥上∬ｦ冶・譛滄剞縲√し繝昴・繝域悄髢薙′譖ｸ縺九ｌ縺ｦ縺・ｋ
-- 蜈･莨夐≡繧・ｩｦ鬨捺侭縺ｪ縺ｩ霑ｽ蜉雋ｻ逕ｨ縺梧嶌縺九ｌ縺ｦ縺・ｋ
-- 謌先棡陦ｨ迴ｾ縺ｮ譬ｹ諡繧堤｢ｺ隱阪〒縺阪ｋ
+Semak bilangan video, tarikh tamat tontonan, bilangan dan tempoh jawapan soalan, sama ada pembetulan termasuk. Jangan terima penjelasan hanya lisan, semak sama ada tertulis di halaman permohonan atau kontrak. Jika sokongan terhad masa, rancang juga cara kemajuan pembelajaran.
 
-髢｢騾｣縺励※縲ー蜑ｯ讌ｭ縺ｮ諠・ｱ蜿朱寔縺ｨ蟶ょｴ隱ｿ譟ｻ](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)繧Ъ蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ邂｡逅・→遏･隴倡ｮ｡逅・(/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-隰帛ｺｧ驕ｸ縺ｳ縺ｯ縲∝・螳ｹ縺ｮ螂ｽ縺ｿ縺縺代〒縺ｪ縺上∝･醍ｴ・擅莉ｶ縺ｮ遒ｺ隱阪′蜊雁・謇矩俣縺ｧ縺吶り｡ｨ遉ｺ縺瑚ｦ九▽縺九ｉ縺ｪ縺・・岼縺ｯ縲∫筏縺苓ｾｼ繧蜑阪↓雉ｪ蝠上＠縲∝屓遲斐ｒ繝｡繝ｼ繝ｫ縺ｪ縺ｩ縺ｧ谿九＠縺ｾ縺吶ょ峅縺｣縺溘→縺阪・縲∝嵜豌醍函豢ｻ繧ｻ繝ｳ繧ｿ繝ｼ繧・慍蝓溘・豸郁ｲｻ逕滓ｴｻ繧ｻ繝ｳ繧ｿ繝ｼ縺ｫ逶ｸ隲・〒縺阪∪縺吶・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## 4. Kos Luar Harga Dipaparkan
 
-- 豸郁ｲｻ閠・ｺ√檎音螳壼膚蜿門ｼ墓ｳ輔・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (遒ｺ隱肴律: 2026-12-09)
-- 豸郁ｲｻ閠・ｺ√碁壻ｿ｡雋ｩ螢ｲ縺ｫ縺翫￠繧玖ｿ泌刀迚ｹ邏・・陦ｨ遉ｺ縺ｫ縺､縺・※縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 豸郁ｲｻ閠・ｺ√碁壻ｿ｡雋ｩ螢ｲ縺ｮ逕ｳ霎ｼ縺ｿ谿ｵ髫弱↓縺翫￠繧玖｡ｨ遉ｺ縺ｫ縺､縺・※縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蝗ｽ豌醍函豢ｻ繧ｻ繝ｳ繧ｿ繝ｼ: [繝壹・繧ｸ](https://www.kokusen.go.jp/) (遒ｺ隱肴律: 2026-12-09)
-- e-Gov豕穂ｻ､讀懃ｴ｢縲檎音螳壼膚蜿門ｼ輔↓髢｢縺吶ｋ豕募ｾ九・ [繝壹・繧ｸ](https://elaws.e-gov.go.jp/document?lawid=351AC0000000057) (遒ｺ隱肴律: 2026-12-09)
+Semak yuran penyertaan, kos bahan, yuran peperiksaan pengesahan, kos peralatan dan perisian yang diperlukan. Apabila bayaran ansuran, semak jumlah keseluruhan dan caj berasingan dari harga dipaparkan. Bagi kursus yuran bulanan, semak juga tempoh minimum penggunaan dan syarat pelanjutan.
+
+## 5. Paparan Keputusan dan Kejayaan
+
+Ungkapan seperti "boleh dapat pendapatan", "pasti mendapat projek" dll. semak sama ada boleh mengesahkan asas. Akta Transaksi Komersial Tertentu melarang iklan yang menyesatkan seolah-olah prestasi produk atau kandungan perkhidmatan jauh lebih baik atau berfaedah dari sebenarnya (sama Akta Seksyen 12). Karya dan keputusan peserta semak sama ada ada keizinan peserta dan cara pengesahan.
+
+## Senarai Semak Sebelum Permohonan
+
+- Nama pengusaha, hubungi, harga, syarat bayaran ada di halaman
+- Masa pemberian dan tempoh pembelajaran tertulis
+- Syarat pembatalan dan skop pulangan wang tertulis
+- Kuantiti bahan, tarikh tamat tontonan, tempoh sokongan tertulis
+- Yuran penyertaan, yuran peperiksaan dll. kos tambahan tertulis
+- Asas paparan keputusan boleh disemak
+
+Artikel berkaitan ialah [pengumpulan maklumat dan kajian pasaran untuk sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-119-home-office-research/) dan [pengurusan maklumat dan pengetahuan untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-121-home-office-knowledge/) yang juga boleh disemak.
+
+## Ringkasan
+
+Pemilihan kursus bukan hanya keutamaan kandungan, pengesahan syarat kontrak adalah separuh usaha. Item yang paparan tidak dijumpai, tanyakan sebelum memohon dan simpan jawapan e-mel dll. Apabila masalah, boleh merujuk ke pusat kehidupan pengguna kebangsaan atau pusat pengguna tempatan.
+
+Artikel ini mengandungi iklan afiliasi.
+
+## Rujukan
+
+- Agensi Pengguna "Akta Transaksi Komersial Tertentu": [halaman](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (semak pada: 2026-12-09)
+- Agensi Pengguna "Garis Panduan Paparan Syarat Pulangan Khas dalam Jualan Jauh": [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_230421_7.pdf) (semak pada: 2026-12-09)
+- Agensi Pengguna "Garis Panduan Paparan pada Peringkat Permohonan Jualan Jauh": [PDF](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/assets/consumer_transaction_cms101_2401119_03.pdf) (semak pada: 2026-12-09)
+- Pusat Kehidupan Pengguna Kebangsaan: [halaman](https://www.kokusen.go.jp/) (semak pada: 2026-12-09)
+- e-Gov Carian Undang-Undang "Akta Transaksi Komersial Tertentu": [halaman](https://elaws.e-gov.go.jp/document?lawid=351AC0000000057) (semak pada: 2026-12-09)

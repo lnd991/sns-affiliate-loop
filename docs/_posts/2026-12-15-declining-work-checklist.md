@@ -63,8 +63,6 @@ affiliate_advertiser: "Amazon"
 
 関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - e-Gov 法令データ提供システム「法令検索」: [ページ](https://elaws.e-gov.go.jp/document?lawid=129AC0000000089) (確認日: 2026-12-15)

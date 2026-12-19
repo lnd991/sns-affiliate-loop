@@ -74,8 +74,6 @@ BIOS/UEFIには、ファンカーブや静音寄りのプリセットがある�
 - 置き場所を離し、振動と共鳴をひとつずつ試して減らす
 - 機械的な異音は設定で消さず、バックアップとサポート相談を優先する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fan behavior and fan noise in a Surface device」（Surface向けの案内）: [ページ](https://support.microsoft.com/en-us/surface/performance/fan-behavior-and-fan-noise-in-a-surface-device) (確認日: 2026-12-15)

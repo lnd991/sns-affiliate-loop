@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は機器をひとつずつ接続し、認識と充電を順に確認する
 - 使う機器が変わった場合は、必要な端子と電源の容量を見直してから買い替える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

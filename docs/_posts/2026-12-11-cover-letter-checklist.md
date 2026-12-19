@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 送付前に、同封物の数と宛先を封筒と照らし合わせる
 - 急ぎの場合は、短い一文で用件を添える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

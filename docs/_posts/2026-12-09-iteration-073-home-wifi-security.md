@@ -52,8 +52,6 @@ image: /assets/img/post-073.svg
 - 公衆Wi-FiではHTTPSとファイル共有の確認を行う
 - 複数端末を運用する場合は設定の一貫性を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-09)

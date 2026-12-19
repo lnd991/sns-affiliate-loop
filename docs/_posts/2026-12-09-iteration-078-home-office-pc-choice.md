@@ -45,8 +45,6 @@ affiliate_advertiser: "PC WRAP"
 - OSのサポート終了と動作要件を確認し、購入前に要件を満たすか確認する
 - デスクトップPCは性能・拡張性、ノートPCは持ち運びやすさを軸に選ぶ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows 11 の仕様とシステム要件」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日: 2026-12-09)

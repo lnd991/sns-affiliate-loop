@@ -67,8 +67,6 @@ Windows Updateの直後は、裏で適用や最適化が続くことがあるた
 
 日常の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、再起動まわりの不具合は[PCがスリープから復帰しないとき](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Configure Startup applications in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows) (確認日: 2026-12-15)

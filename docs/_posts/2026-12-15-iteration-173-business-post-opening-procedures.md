@@ -71,8 +71,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 健康保険・地方税・インボイスは必要な場合だけ。期限は自治体の案内で確認する
 - 事業用口座と帳簿は開業日から分けて整える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「A1-5 個人事業の開業届出・廃業届出等手続」: [ページ](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (確認日: 2026-12-15)

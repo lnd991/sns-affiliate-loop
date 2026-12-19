@@ -90,8 +90,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [資格試験の振り返り方 — 成績と手応えを次の学習に変える手順](/sns-affiliate-loop/2026/12/15/exam-review/)、[英語学習の記録の残し方 — 5項目を1行で書き、週に一度見直す](/sns-affiliate-loop/2026/12/15/english-record/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

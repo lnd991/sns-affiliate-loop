@@ -57,8 +57,6 @@ affiliate_advertiser: "楽天市場"
 
 作業位置の温度を測り、手元・足元・隙間風を部分的に防ぎます。暖房は安全と換気をセットにし、飲み物はキーボードから離して置きます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

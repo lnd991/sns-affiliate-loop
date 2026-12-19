@@ -47,8 +47,6 @@ DNSの指定は、WireGuardの設定ファイルのDNS欄に書く方法と、OS
 - 接続後は、リゾルバ一覧、`nslookup` の応答元、AとAAAA、内部名、漏えいテストを順に見る
 - IPv6のDNSが残る場合は、優先順位か漏えいを疑い、切り戻しでは元の値に戻してからキャッシュを消す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

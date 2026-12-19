@@ -38,8 +38,6 @@ affiliate_advertiser: "オフィスコム"
 - 学習後は、立ち上がった・姿勢を変えた・スマホを見た原因を一つ選んで直す
 - 一度に全部を変えず、一つずつ調整して自分に合う環境を残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

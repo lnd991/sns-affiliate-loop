@@ -51,8 +51,6 @@ AIには「左の項目と右の答えを組にして、表で出して」と頼
 - 紛らわしい候補は正解が1つに決まる範囲で入れ、右の列の重複を除く
 - 数字・人名・否定表現を元の資料と照合し、迷った組を記録して見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

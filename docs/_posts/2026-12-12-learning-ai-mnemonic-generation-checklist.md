@@ -51,8 +51,6 @@ AIの語呂をそのまま使うと、読んで分かったつもりになり、
 - 語呂から元の内容を戻し、順番・数字・名前を照合する
 - 自分の言葉に直し、日を空けて思い出せるか見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

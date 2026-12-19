@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 変更前に、同じ条件でpingや速度を測り、切れた時刻と症状を記録する
 - 設定は一度に一つ変え、戻し方を用意してから、数値と体感の両方で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - USB-Cの端子は、映像入力と給電の両方に対応するかを仕様で見る
 - 購入後は、収納寸法、表示設定、PCからの給電で明るさが保てるかを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

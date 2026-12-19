@@ -65,8 +65,6 @@ ACアダプター付きのハブでは、アダプターが正しく接続され
 
 周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix USB-C problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (確認日: 2026-12-15)

@@ -59,8 +59,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [資格試験の再受験準備の確認 — 成績と要項から見直す](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 日本語能力試験 JLPT「日本語能力試験 JLPT」: [ページ](https://www.jlpt.jp/) (確認日: 2026-12-15)

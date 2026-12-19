@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は置いた場所から言葉を調べる操作がしやすいかと、文字が読み取れるか確認する
 - 調べにくい場合は置く位置を調整し、充電の取り方が使いにくい場合は場所を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

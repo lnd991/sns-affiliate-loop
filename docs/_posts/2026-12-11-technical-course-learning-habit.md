@@ -36,8 +36,6 @@ affiliate_advertiser: "JTEX"
 - 学習した日と内容を記録し、残りの範囲が分かる状態を保つ
 - 忙しい週は短い時間でも記録を続けることを優先する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワーク関連情報」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (確認日: 2026-12-11)

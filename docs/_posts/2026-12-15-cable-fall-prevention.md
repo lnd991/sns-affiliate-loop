@@ -65,8 +65,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 デスク周りの環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、回線まわりの配線は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IKEA「組み立てのコツ」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)

@@ -61,8 +61,6 @@ affiliate_advertiser: "楽天市場"
 
 複数台でカバーする考え方は[メッシュWi-Fiのチェックリスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、家全体の回線環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix Wi-Fi connection issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (確認日: 2026-12-15)

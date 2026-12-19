@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - USB-Cは映像に対応しない端子があり、Micro HDMI側の入出力も確かめる
 - 購入後は映像、音声、充電、設定値を確かめ、映らないときは接続を変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

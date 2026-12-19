@@ -54,8 +54,6 @@ MSSクランプはTCPのSYNにあるMSSを書き換え、TCPのセグメント�
 - 分割禁止のpingで境目を測り、データ量に40＋8バイトを足してMTUと比べる
 - MSSクランプはTCPだけに効く。変更は一度に一か所、元の値と戻し方を記録し、戻した後は両方の通信で確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8200: Internet Protocol, Version 6 (IPv6) Specification」: [ページ](https://www.rfc-editor.org/rfc/rfc8200.txt) (確認日: 2026-12-13)

@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 導入後はケーブルの長さと差し込み位置を確かめてから、表示と解像度の設定を見る
 - 台の高さと角度は、座ったときの目の高さに合わせて調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -74,8 +74,6 @@ Sフラグ（Suppress Router-Side Processing）はクエリ単位の1ビット�
 - Sフラグはルーター側のタイマー制御で、送信元リストを書き換えるものではない
 - 確認はレポートと実データのSを突き合わせ、戻すときはアプリの参加先を先に直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

@@ -61,8 +61,6 @@ affiliate_advertiser: "Amazon"
 
 経費として記録する書類の整理は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の考え方は[在宅ワークの経費の整理](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 個人情報保護委員会「法令･ガイドライン等」: [ページ](https://www.ppc.go.jp/personalinfo/legal/) (確認日: 2026-12-15)

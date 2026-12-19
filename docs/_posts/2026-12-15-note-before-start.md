@@ -76,8 +76,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [オーディオブックを始める前の確認 — 目的・端末・料金・音量を先に決める](/sns-affiliate-loop/2026/12/15/audiobook-before-start/)、[電子書籍を始める前の確認 — 端末・アカウント・料金条件を先に決める](/sns-affiliate-loop/2026/12/15/ebook-before-start/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Cornell University Learning Strategies Center「The Cornell Note Taking System」: [ページ](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/) (確認日: 2026-12-15)

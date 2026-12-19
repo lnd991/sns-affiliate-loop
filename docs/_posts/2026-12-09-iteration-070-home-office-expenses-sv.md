@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Kostnader vid hemarbete — PC, skrivbord och kommunikation hur mycket kan bokföras som utgift"
-description: "Kostnader för hemarbete för PC, skrivbord och kommunikation ordnar vi utifrån fyra punkter: nödvändiga utgifter, privata-zakelijke fördelning, små tillgångar och momsfakturan."
+title: "Kostnader för hemarbete — PC, bord, kommunikationskostnader: vad kan räknas in"
+description: "Vi ordnar den bokföringsmässiga hanteringen av PC, bord, kommunikationskostnader vid hemarbete ur 4 punkter: nödvändiga kostnader, hushållsfördelning, små tillgångar, faktureringssystem."
 category: business
 translation_key: iteration-070-home-office-expenses
 date: 2026-12-09 00:00:00 +0900
@@ -13,48 +13,48 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-070-home-office-expenses/
 ---
 
-Kostnaderna vid hemarbete bedöms utifrån om de var nödvändiga för arbetet. Samtidigt blandas hemmets kostnader med privatliv och arbete. Utifrån Skatteverkets information ordnar vi hanteringen av kostnader för PC, skrivbord och kommunikation.
+Kostnader för hemarbete bedöms utifrån "om de var nödvändiga för företaget". Ändå blandar hemkostnader liv och arbete. Baserat på information från Skatteverket ordnar vi hanteringen av PC, bord, kommunikationskostnader.
 
-## 1. Grunderna för nödvändiga utgifter
+## 1. Bas för nödvändiga kostnader
 
-Vid beräkning av inkomst från näringsverksamhet kan som nödvändiga utgifter räknas: såld varors kostnad som motsvarar den totala intäkten och andra direkt uppkomna kostnader, samt försäljningskostnader, allmänna administrationskostnader och andra affärsutgifter under året (Skatteverket Nr.2210). Beloppet avser skulder som fastställts under året.
+Vid beräkning av beloppet för företagsinkomst, kan i de nödvändiga kostnaderna räknas in försäljningskostnaden som motsvarar totala intäkterna och andra direkt nödvändiga kostnader, samt försäljningskostnader, allmänna administrationskostnader och andra företagskostnader som uppkommit under det året (Skatteverket Nr. 2210). Beloppet blir målet där skulden fastställts under det året.
 
-## 2. Privata kostnader fördelas
+## 2. Hushållsrelaterade kostnader fördelas
 
-Hyra, elspar, vatten, kommunikation med mera som rör både privatliv och arbete är privata kostnader. Endast den del som tydligt kan särskiljas utifrån transaktionsregister och som var direkt nödvändig för utförandet av arbetet, kan räknas som nödvändig utgift (Nr.2210). För kommunikation, spara grunden för fördelningen som användningstid eller linjens användning; för hyra, ytan på det särskilda utrymmet.
+Hyra, vatten- och elkostnader, kommunikationskostnader, etc., som rör både liv och företag, är hushållsrelaterade kostnader. I de nödvändiga kostnaderna ingår endast den del som på basis av transaktionsregister etc. tydligt kan skiljas ut som direkt nödvändig för företaget (Nr. 2210). Vid kommunikationskostnader användningstid och linjens syfte, vid hyra den dedikerade ytans area, etc., spara fördelningsgrunden.
 
-## 3. Tillgångar under 100 000 yen
+## 3. Artikel under 100.000 yen
 
-Tillgångar med en användningstid på mindre än 1 år, eller med ett anskaffningsvärde under 100 000 yen, kan hela anskaffningsbeloppet räknas som nödvändig utgift under det år tillgången anskaffades (Nr.2100). Små tillbehör kring skrivbordet eller billig kringutrustning kan ibland omfattas av denna hantering.
+Vad som har en användbarhetstid under 1 år, eller ett anskaffningspris under 100.000 yen, kan det fulla anskaffningsbeloppet räknas in i de nödvändiga kostnaderna för det år då det tagits i bruk för företaget (Nr. 2100). Små artiklar runt bordet och billig periferutrustning kan komma i fråga för denna hantering.
 
-## 4. PC, skrivbord över 100 000 yen
+## 4. PC, bord över 100.000 yen
 
-Avskrivningstillgångar mellan 100 000 och 200 000 yen kan, under vissa villkor, en tredjedel av det totala anskaffningsvärdet räknas som nödvändig utgift under 3 år (Nr.2100). Dessutom, för vissa deklaranter med blå deklaration som uppfyller vissa villkor, kan för avskrivningstillgångar mellan 100 000 och 400 000 yen som anskaffats mellan 1 april 2006 och 31 mars 2029, anskaffningsvärdet räknas som nödvändig utgift för året upp till 3 000 000 yen (Nr.2100). Om förvärvet skett före 31 mars 2026 är målintervallet 100 000 till 300 000 yen.
+Avskrivningstillgång 100.000 yen eller mer, under 200.000 yen, under vissa villkor kan en tredjedel av summan av anskaffningspriset räknas in i de nödvändiga kostnaderna under 3 år (Nr. 2100). Dessutom, för blå deklaranter som uppfyller vissa villkor, finns ett särskilt bestämmelse för avskrivningstillgång 100.000 yen eller mer, under 400.000 yen, anskaffad från 1 april 2006 till 31 mars 2029, där anskaffningspriset upp till en årlig tak gräns på 3 miljoner yen kan räknas in i de nödvändiga kostnaderna för det året (Nr. 2100). För tillgång anskaffad före 31 mars 2026 är målet 100.000 yen eller mer, under 300.000 yen.
 
-Om PC, skrivbord, stol omfattas av denna hantering beror på anskaffningsvärde, anskaffningstidpunkt och deklarationsmetod. Vid osäkerhet, kontakta skattemyndigheten eller en skatterådgivare.
+Om PC, bord, stol faller under vilken hantering, förändras beroende på anskaffningspris, anskaffningstidpunkt, deklarationsmetod. I fall av tvivel, kontrollera hos skattekontoret eller skatterådgivare.
 
-## 5. Momsfakturasystemet
+## 5. Faktureringssystem
 
-Momsfakturasystemet började den 1 oktober 2023. För att få dra av ingående moms krävs i princip att momsfakturan sparas (Skatteverket). Det finns även fall där sparande inte krävs, såsom vid användning av förenklad skatteskala eller 2%- eller 3%-regeln. Till den 30 september 2031 gäller en övergångsregel som gör det möjligt att dra av en viss andel utan momsfaktura.
+Faktureringssystemet startade den 1 oktober 2023. För att få avdrag för ingående moms är principielt sparande av fakturor nödvändigt (Skatteverket). Det finns fall där sparande inte är nödvändigt, t.ex. vid förenklat beskattningssystem eller 20%/30% särskilt bestämmelse. Till 30 september 2031 finns en övergångsbestämmelse där en viss andel kan dras av även utan faktura.
 
-## 6. Sätt att spara uppgifter
+## 6. Sätt att spara poster
 
-Spara kvitton, fakturor, inköpsdatum, ändamål och grunden för fördelningen som en uppsättning. Även billiga inköp kontant ska registreras så att de kan förklaras som affärsutgifter. Vänta inte till årliga deklarationen för att samla och ordna, utan registrera i inköpsmånaden.
+Kvitton, fakturor, köpdatum, syfte, fördelningsgrund sparas som en uppsättning. Även kontant köpt små tillgångar sparas så att man kan förklara att de är för företaget. Ordna inte allt på en gång före skattedeklarationen, spara i köpmånaden.
 
-Relaterat: [Faktura och momsfakturasystemet](/sv/2026/12/09/iteration-071-invoice-practice/) och [Arbetstidshantering vid hemarbete och förebyggande av övertid](/sv/2026/12/09/iteration-072-telework-work-hours/) är också användbara.
+En relaterad artikel är [fakturor och faktureringssystem](/sns-affiliate-loop/sv/2026/12/09/iteration-071-invoice-practice/) och [telework arbetstidskontroll och förebyggande av överarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-072-telework-work-hours/), som också kan kontrolleras.
 
 ## Sammanfattning
 
-- Nödvändiga utgifter är affärsutgifter. Bokför under året då skulden fastställdes
-- Privata kostnader, endast den arbetsrelaterade delen fördelas
-- Under 100 000 yen kan i vissa fall räknas som fullständig utgift
-- Över 100 000 yen kan omfattas av avskrivning eller undantag
-- Kontrollera sparande av momsfakturor och övergångsåtgärder
+- Nödvändiga kostnader är företagskostnader. Räknas in det år skulden fastställs.
+- Hushållsrelaterade kostnader, endast den för företaget nödvändiga delen fördelas.
+- Under 100.000 yen kan hela beloppet räknas in i nödvändiga kostnader i vissa fall.
+- Över 100.000 yen kan vara mål för avskrivning och särskilt bestämmelse.
+- Kontrollera sparande av fakturor och övergångsbestämmelser.
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Skatteverket „Nr.2210 Kunskap om nödvändiga utgifter": [sida](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (kontrollerad: 2026-12-09)
-- Skatteverket „Nr.2100 Sammanfattning av avskrivningar": [sida](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm) (kontrollerad: 2026-12-09)
-- Skatteverket „Om momsfakturasystemet": [sida](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (kontrollerad: 2026-12-09)
+- Skatteverket "Nr. 2210 Kunskap om nödvändiga kostnader": [sida](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm) (kontrollerad: 2026-12-09)
+- Skatteverket "Nr. 2100 Översikt av avskrivning": [sida](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm) (kontrollerad: 2026-12-09)
+- Skatteverket "Om faktureringssystemet": [sida](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (kontrollerad: 2026-12-09)

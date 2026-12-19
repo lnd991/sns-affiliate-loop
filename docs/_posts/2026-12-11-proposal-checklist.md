@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 送る前に、宛先と対象期間、主張と根拠の対応、費用の数字の一致を見直す
 - 結論を先に置き、読む順に沿って章を並べ直してから送る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

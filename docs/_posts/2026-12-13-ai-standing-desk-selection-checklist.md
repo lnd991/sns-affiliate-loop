@@ -7,13 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50207-ai-standing-desk-selection-checklist.svg
 translation_key: ai-standing-desk-selection-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 ---
-
 
 昇降デスクは、立つ時間を少しずつ増やしたい人に向いています。AIは候補の整理に使えますが、体格に合う高さは自分で測り、腰や脚に痛みがあるときは医師や専門家に相談してください。
 
@@ -129,8 +126,6 @@ affiliate_advertiser: "オフィスコム"
 - 挟み込みなどの安全機能を確認する
 - AIには氏名・病名・間取りの詳細を入れすぎない
 - 座ると立つを切り替え、1か月後に調子を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

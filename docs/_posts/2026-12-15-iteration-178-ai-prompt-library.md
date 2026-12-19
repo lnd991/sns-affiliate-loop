@@ -90,8 +90,6 @@ OpenAIは、本番のアプリではモデルを特定のスナップショッ�
 - モデルが変わったら、保存した型を新しい条件で試し直す
 - 個人情報は入れず、ダミーで試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Prompt engineering」: [ページ](https://platform.openai.com/docs/guides/prompt-engineering) (確認日: 2026-12-15)

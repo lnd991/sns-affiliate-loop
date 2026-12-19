@@ -75,8 +75,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [契約書のデジタル化 — 電子契約・スキャン保存・電子取引の保存を分けて整理](/sns-affiliate-loop/2026/12/15/contract-digitization/)、[源泉徴収のデジタル化 — 年末調整・法定調書・源泉徴収票の電子提出を整理](/sns-affiliate-loop/2026/12/15/withholding-digitization/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「電子帳簿保存法関係」: [ページ](https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/index.htm) (確認日: 2026-12-15)

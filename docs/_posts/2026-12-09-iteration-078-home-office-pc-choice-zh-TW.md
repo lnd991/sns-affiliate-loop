@@ -39,8 +39,6 @@ Windows 11の最小要件を満たしているか確認します。CPU・TPM・�
 
 在宅ワーク用PCの選択は、現在の用途と将来の可能性を考慮して決めます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 參考資料
 
 - マイクロソフト「Windows 11 の仕様とシステム要件」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日期: 2026-12-09)

@@ -45,8 +45,6 @@ image: /assets/img/post-072.svg
 - 勤務間インターバルや時間外の事前設定で長時間労働を防ぐ
 - 長時間労働による健康影響は、事業者の健康管理と注意喚起の対象となる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [テレワークの適切な導入及び実施の推進のためのガイドライン](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-09)

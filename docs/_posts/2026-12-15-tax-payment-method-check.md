@@ -63,8 +63,6 @@ e-Taxホームページでは、電子申告や電子納税の入口が案内さ
 
 申告の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、課税区分の確認は[消費税の課税区分チェックリスト](/sns-affiliate-loop/2026/12/13/consumption-tax-taxable-status-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「納税に関する総合案内」: [ページ](https://www.nta.go.jp/taxes/nozei/annai/index.htm) (確認日: 2026-12-15)

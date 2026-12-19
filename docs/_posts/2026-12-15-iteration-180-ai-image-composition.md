@@ -84,8 +84,6 @@ OpenAIのガイドは、モデルの限界として、レイアウトに敏感�
 - アスペクト比を先に決め、入る範囲と矛盾しない構図にする
 - 直すときは一度に一つの変更にし、残したい要素を明示する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Image prompting」: [ページ](https://developers.openai.com/api/docs/guides/image-prompting) (確認日: 2026-12-15)

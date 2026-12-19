@@ -66,8 +66,6 @@ ICMPv6を止めると、名前解決以前に通信が成立しません。最�
 - ポリシーとSAを両方確認し、ICMPv6（NDP・Packet Too Big・Echo）を止めない
 - 変更前に設定と現地操作の手段を残し、戻した後は同じコマンドで状態を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - RFC 8200「Internet Protocol, Version 6 (IPv6) Specification」: [ページ](https://www.rfc-editor.org/rfc/rfc8200) (確認日: 2026-12-13)

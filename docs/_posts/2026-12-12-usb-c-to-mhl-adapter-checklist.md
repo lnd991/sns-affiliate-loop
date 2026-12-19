@@ -50,8 +50,6 @@ MHLはMobile High-Definition Linkの略で、スマートフォンやタブレ�
 - 「USB-C→HDMI」の表記だけではMHL対応とは限らず、MHLとDisplayPort Alt Modeのアダプターは互換性がない
 - 購入後は映像・充電・音声を別々に確かめ、映らないときは給電、入力、ケーブル、端子の順に切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - MHL Consortium「What is MHL?」: [ページ](https://www.mhlconsortium.org/consumer.aspx) (確認日: 2026-12-13)

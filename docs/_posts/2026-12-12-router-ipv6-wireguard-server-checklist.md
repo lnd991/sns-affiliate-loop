@@ -48,8 +48,6 @@ affiliate_advertiser: "MillenVPN専用サーバー"
 - 鍵は端末ごとに分け、権限を絞って暗号化した場所に保管し、配布先を最小限にする
 - 変更前に設定を控え、止める手順・許可の削除・鍵の失効まで決めてから作業する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

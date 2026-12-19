@@ -68,8 +68,6 @@ AIチャットの「無料で使える」という言葉は、すべての機能
 
 あわせて読みたい: [AIコーディングの無料枠を把握する — 何ができて、何が足りないか](/sns-affiliate-loop/2026/12/15/ai-coding-free-tier/)、[AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)、[AI議事録の無料枠を把握する — 分数・回数・条件を分けて読む](/sns-affiliate-loop/2026/12/15/ai-minutes-free-tier/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「ChatGPT Pricing」: [ページ](https://openai.com/chatgpt/pricing/) (確認日: 2026-12-15)

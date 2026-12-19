@@ -49,8 +49,6 @@ sponsor_unit: eqh
 
 講座選びは、内容の好みだけでなく、契約条件の確認が半分手間です。表示が見つからない項目は、申し込む前に質問し、回答をメールなどで残します。困ったときは、国民生活センターや地域の消費生活センターに相談できます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 參考資料
 
 - 消費者庁「特定商取引法」: [ページ](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (確認日期: 2026-12-09)

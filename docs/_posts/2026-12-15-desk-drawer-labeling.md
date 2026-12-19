@@ -65,8 +65,6 @@ affiliate_advertiser: "オフィスコム"
 
 引き出しが動きにくいときは[引き出しが引っかかるときの確認](/sns-affiliate-loop/2026/12/15/desk-drawer-stuck/)、引き出し全体の整理は[在宅ワークの引き出し整理](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IKEA「家具を長持ちさせる小さな一歩」: [ページ](https://www.ikea.com/jp/ja/ideas/tips-for-more-sustainable-living/small-steps-to-give-your-furniture-a-longer-life-pubb27b8820/) (確認日: 2026-12-15)

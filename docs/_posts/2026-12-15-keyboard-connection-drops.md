@@ -81,8 +81,6 @@ Bluetoothの場合は、Microsoftのサポートで、近くのUSB 3.0ポート�
 - 無線は電池・レシーバー・電波干渉を確認する
 - ドライバーを更新し、再現条件をメモしてサポートに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

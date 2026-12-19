@@ -75,8 +75,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [モニターの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/monitor-before-reset/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix microphone problems」: [ページ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (確認日: 2026-12-15)

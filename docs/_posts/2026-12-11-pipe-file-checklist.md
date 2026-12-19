@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - パイプを閉じたあとは、金具が最後までかみ合っているか確かめる
 - 穴が外れそうなときは、穴の位置か綴じる量を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

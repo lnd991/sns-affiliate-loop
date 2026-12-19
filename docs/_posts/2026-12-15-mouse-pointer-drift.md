@@ -69,8 +69,6 @@ Windowsの「設定」→「Bluetoothとデバイス」→「マウス」でポ�
 
 あわせて読みたい: [スマホの画面が勝手に暗くなるとき — 自動調整と温度から確認する](/sns-affiliate-loop/2026/12/15/smartphone-auto-brightness-trouble/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50193-ai-late-payment-followup-checklist.svg
 translation_key: ai-late-payment-followup-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 入金遅れは、感情より記録と段取りで対応します。AIは催促文の下書きや時系列の整理に使えますが、契約上の請求や法的な判断は、契約書と専門家の確認が必要です。
 
@@ -121,8 +117,6 @@ affiliate_advertiser: "弥生シリーズ"
 - AIには顧客名・口座番号・契約書全文を入れない
 - 法的な判断は専門家と公式の窓口に確認する
 - 続けるかどうかは記録を見て決める
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

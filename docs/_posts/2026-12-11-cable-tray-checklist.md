@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 取り付けたあとは、トレーが天板に沿って安定しているかを見る
 - ほこりがたまる前に、トレーを外して中を拭き、通すケーブルを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

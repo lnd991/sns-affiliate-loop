@@ -57,7 +57,5 @@ affiliate_advertiser: "楽天市場"
 
 ## 参考資料
 
-この記事にはアフィリエイト広告を含みます。
-
 - 総務省「労働力調査」2026年（令和8年）基本集計: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html)（確認日: 2026-12-17）
 - 総務省「労働力調査」年報: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/nen/index.html)（確認日: 2026-12-17）

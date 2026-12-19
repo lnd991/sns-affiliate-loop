@@ -75,8 +75,6 @@ ESD Associationは、静電気敏感な部品を、低帯電で導電性・静�
 - 機器を触る前は金属に触れて逃がし、端子には直接触れない
 - 部品は帯電防止袋に入れ、静電気を帯びにくい面で作業する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - EOS/ESD Association, Inc.「ESD Overview」: [ページ](https://www.esda.org/esd-overview/) (確認日: 2026-12-15)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 練習中は画面を見て、速さより正確さを優先し、誤りの多いキーを復習する
 - 痛みが出たら中止して環境を見直し、記録を1週間ごとに見返して続け方を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

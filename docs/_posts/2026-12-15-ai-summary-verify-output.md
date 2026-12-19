@@ -82,8 +82,6 @@ AIは、原文にないつなぎの説明や結論を足すことがあります
 - 落ちた重要事項は原文の見出しと表から逆方向に照合する
 - 自動スコアは絞り込みに使い、最終判断は人が行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Cloud「Check grounding」: [ページ](https://cloud.google.com/generative-ai-app-builder/docs/check-grounding) (確認日: 2026-12-15)

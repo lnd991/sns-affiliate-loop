@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 
 学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の推敲は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 文部科学省「学習指導要領「生きる力」」: [ページ](https://www.mext.go.jp/a_menu/shotou/new-cs/) (確認日: 2026-12-15)

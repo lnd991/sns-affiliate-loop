@@ -66,8 +66,6 @@ AIが作ったひな形はそのまま使わず、数枚の見本で試します
 - 出力の形（表やCSV）を固定すると、取り込み時の手直しが減る
 - 数枚の見本と数週間の使用で見直し、変える前の版を残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - American Psychological Association「APA Dictionary of Psychology: Testing Effect」: [ページ](https://dictionary.apa.org/testing-effect) (確認日: 2026-12-13)

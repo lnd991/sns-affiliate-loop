@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 充電中は熱を逃がし、満充電や残量ゼロのままの長時間放置を避ける
 - 膨らみや異常な発熱があるときは使うのをやめ、メーカーか販売店に相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

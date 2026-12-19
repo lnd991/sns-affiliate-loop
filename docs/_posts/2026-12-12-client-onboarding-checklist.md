@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 指示を出す人と請求を確認する人を分けて記録する
 - 打ち合わせ後は議事録を送り、契約と請求の宛名・金額を読み返す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

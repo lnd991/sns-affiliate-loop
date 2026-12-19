@@ -1,58 +1,74 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蜈牙屓邱壻ｹ励ｊ謠帙∴縺ｨ莠句漁謇狗ｶ壹″ 窶・莠区･ｭ閠・､画峩縺ｮ繝√ぉ繝・け繝ｪ繧ｹ繝・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ騾壻ｿ｡蜩∬ｳｪ繧堤ｶｭ謖√・蜷台ｸ翫＆縺帙ｋ縺溘ａ縲∝・蝗樒ｷ壹・荵励ｊ謠帙∴譎ゅ・莠句漁謇狗ｶ壹″縺ｨ遒ｺ隱阪☆縺ｹ縺阪・繧､繝ｳ繝医ｒ謨ｴ逅・＠縺ｾ縺吶らｷ丞漁逵√・莠区･ｭ閠・・蠑上し繧､繝医・諠・ｱ縺ｫ蝓ｺ縺･縺阪∵焔鬆・→豕ｨ諢冗せ繧偵∪縺ｨ繧√∪縺吶・
+title: "Přepnutí optického připojení pro práci z domova a úřední procedury — kontrolní seznam změny poskytovatele"
+description: "Abychom udrželi a zlepšili kvalitu komunikace při práci z domova, uspořádáme úřední procedury a body kontroly při přepnutí optického připojení. Na základě informací Ministerstva vnitra a komunikací a oficiálních stránek poskytovatelů shrneme postup a body pozornosti."
 category: network
 translation_key: iteration-082-home-office-line-switch
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "縺ｨ縺上→縺州B蜈・mini"
+affiliate_advertiser: "とくとくBB光 mini"
 lang: cs
 permalink: /cs/2026/12/09/iteration-082-home-office-line-switch/
 ---
 
-[translation pending: cs]
+Abychom udrželi a zlepšili kvalitu komunikace při práci z domova, uspořádáme úřední procedury a body kontroly při přepnutí optického připojení. Přechod od současného poskytovatele k novému, když se udělá chyba v proceduře, může vést k dočasné nedostupnosti linky, proto je důležitá předchozí příprava.
 
+## Průběh přepnutí
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ縺ｮ騾壻ｿ｡蜩∬ｳｪ繧堤ｶｭ謖√・蜷台ｸ翫＆縺帙ｋ縺溘ａ縲∝・蝗樒ｷ壹・荵励ｊ謠帙∴繧定｡後≧髫帙・莠句漁謇狗ｶ壹″縺ｨ遒ｺ隱阪☆縺ｹ縺阪・繧､繝ｳ繝医ｒ謨ｴ逅・＠縺ｾ縺吶ら樟蝨ｨ縺ｮ繝励Ο繝舌う繝縺九ｉ譁ｰ縺励＞繝励Ο繝舌う繝縺ｸ縺ｮ荵励ｊ謠帙∴縺ｯ縲∵焔邯壹″繧帝俣驕輔∴繧九→荳譎ら噪縺ｫ蝗樒ｷ壹′菴ｿ縺医↑縺上↑繧九◆繧√∽ｺ句燕縺ｮ貅門ｙ縺碁㍾隕√〒縺吶・
-## 荵励ｊ謠帙∴縺ｮ豬√ｌ
+- Časování a procedura zrušení současného poskytovatele
+- Přihlášení k novému poskytovateli včas, aby se nepřekrývalo
+- Upravení data a času instalace a data a času zastavení předchozí linky
+- Potřebné úřední procedury a doba do instalace
+- Test funkčnosti po dokončení přepnutí (měření rychlosti připojení, ping test, ověření přístupu k hlavním stránkám)
 
-- 迴ｾ蝨ｨ縺ｮ繝励Ο繝舌う繝隗｣邏・・繧ｿ繧､繝溘Φ繧ｰ縺ｨ謇狗ｶ壹″
-- 譁ｰ縺励＞繝励Ο繝舌う繝翫∈縺ｮ逕ｳ縺苓ｾｼ縺ｿ譎よ悄縺ｨ驥阪↑繧峨↑縺・ｈ縺・↓縺吶ｋ
-- 髢矩壽律譎ゅ・隱ｿ謨ｴ縺ｨ蜑榊屓蝗樒ｷ壹・蛛懈ｭ｢譌･譎・- 蠢・ｦ√↑莠句漁謇狗ｶ壹″縺ｨ髢矩壹∪縺ｧ縺ｮ譛滄俣
-- 荵励ｊ謠帙∴螳御ｺ・ｾ後・蜍穂ｽ懃｢ｺ隱阪ユ繧ｹ繝茨ｼ域磁邯夐溷ｺｦ貂ｬ螳壹・ping 繝・せ繝医∽ｸｻ隕√し繧､繝医∈縺ｮ繧｢繧ｯ繧ｻ繧ｹ遒ｺ隱搾ｼ・
-## 莠区･ｭ閠・､画峩縺ｫ縺ゅ◆縺｣縺ｦ縺ｮ遒ｺ隱堺ｺ矩・
-- **蟾･莠九・譛臥┌**: 莠区･ｭ閠・､画峩縺ｪ繧牙ｷ･莠倶ｸ崎ｦ√∵眠隕丞･醍ｴ・↑繧牙ｷ･莠九′蠢・ｦ・- **蝗樒ｷ壼ｷ･莠九・遶倶ｼ壹＞**: 蝨ｨ螳・共蜍吶・繧ｹ繧ｱ繧ｸ繝･繝ｼ繝ｫ縺ｨ蜷医ｏ縺帙ｋ
-- **險ｭ螳壹・蠑輔″邯吶℃**: 繝ｫ繝ｼ繧ｿ繝ｼ縺ｮ險ｭ螳壹仝i-Fi蜷阪→繝代せ繝ｯ繝ｼ繝峨・蠑輔″邯吶℃
-- **IP繧｢繝峨Ξ繧ｹ縺ｨ蝗ｺ螳唔P**: 繝薙ず繝阪せ蛻ｩ逕ｨ縺ｧ蝗ｺ螳唔P縺悟ｿ・ｦ√°遒ｺ隱・- **繝｡繝ｼ繝ｫ繧｢繝峨Ξ繧ｹ縺ｮ蠑輔″邯吶℃**: 繝励Ο繝舌う繝繝｡繝ｼ繝ｫ縺ｮ邯咏ｶ壼茜逕ｨ蜿ｯ蜷ｦ
-- **IP繧｢繝峨Ξ繧ｹ縺ｮ螟画峩蠖ｱ髻ｿ**: 遉ｾ蜀・す繧ｹ繝・Β繧ХPN謗･邯壹↓蝗ｺ螳唔P縺悟ｿ・ｦ√↑蝣ｴ蜷医・莠句燕遒ｺ隱阪→險ｭ螳壼､画峩
+## Body kontroly při změně poskytovatele
 
-## 豕ｨ諢冗せ縺ｨ繝医Λ繝悶Ν蝗樣∩
+- **Průběh instalace**: při změně poskytovatele instalace není nutná, u nové smlouvy je instalace nutná
+- **Přítomnost při instalaci linky**: přizpůsobíte rozvrhu práce z domova
+- **Převzetí nastavení**: nastavení routeru, název a heslo Wi-Fi
+- **IP adresa a fixní IP**: ověříte, zda pro obchodní využití je nutná fixní IP
+- **Převzetí e-mailové adresy**: zda lze pokračovat v využívání poskytovatelova e-mailu
+- **Vliv změny IP adresy**: když pro VPN nebo interní systémy je nutná fixní IP, předem ověříte a změníte nastavení
 
-- 荵励ｊ謠帙∴蜑阪↓蠢・★迴ｾ蝨ｨ縺ｮ螂醍ｴ・悄髢薙→隗｣邏・＆邏・≡繧堤｢ｺ隱・- 譁ｰ縺励＞繝励Ο繝舌う繝縺ｮ髢矩壻ｺ亥ｮ壽律繧帝・ｮ励＠縲∵･ｭ蜍吶↓謾ｯ髫懊′蜃ｺ縺ｪ縺・せ繧ｱ繧ｸ繝･繝ｼ繝ｫ繧堤ｫ九※繧・- 荵励ｊ謠帙∴菴懈･ｭ縺ｯ蟷ｳ譌･縺ｮ譌･荳ｭ縺ｧ縺ｯ縺ｪ縺上∬・螳・↓縺・ｋ譎る俣蟶ｯ縺ｫ陦後≧
-- 荵励ｊ謠帙∴螳御ｺ・ｾ後・譌･縺九￠縺ｦ騾壻ｿ｡騾溷ｺｦ縺ｨ謗･邯壼ｮ牙ｮ壽ｧ繧堤｢ｺ隱・- 螂醍ｴ・・螳ｹ遒ｺ隱肴ｼ上ｌ縺ｫ繧医ｋ隗｣邏・≡隲区ｱゅｄ縲！P險ｭ螳壹・荳榊ｙ縺ｫ繧医ｋ讌ｭ蜍吝●豁｢繧帝亟縺舌◆繧√∽ｻ･荳九・繝√ぉ繝・け繝ｪ繧ｹ繝医ｒ蛻ｩ逕ｨ縺吶ｋ
+## Body pozornosti a prevence potíží
 
-## 螂醍ｴ・・螳ｹ遒ｺ隱阪メ繧ｧ繝・け繝ｪ繧ｹ繝・
-| 鬆・岼 | 遒ｺ隱榊・螳ｹ | 蛯呵・|
+- Před přepnutím ověříte vždy aktuální smluvní období a řešitelskou pokutu za zrušení
+- od data instalace nového poskytovatele počítejte zpětně a naplánujte rozvrh, který nezasáhne podnikání
+- Práci s přepnutím proveďte v pracovním dni ve dne, ne v čas, kdy jste doma
+- Po dokončení přepnutí ověříte den komunikaci rychlostí a stabilitou připojení
+- Abyste předešli vyžádání pokuty za zrušení z důvodu přehlédnutí obsahu smlouvy nebo nedostatku nastavení IP, využijte následující kontrolní seznam
+
+## Kontrolní seznam ověření obsahu smlouvy
+
+| Položka | Obsah kontroly | Poznámka |
 |------|----------|------|
-| 隗｣邏・ｺ亥相譛滄俣 | 菴墓律蜑阪∪縺ｧ縺ｫ騾｣邨｡縺悟ｿ・ｦ√° | 30譌･蜑阪↑縺ｩ |
-| 隗｣邏・＆邏・≡ | 隗｣邏・凾縺ｫ縺・￥繧峨°縺九ｋ縺・| 螂醍ｴ・ｺ莠・凾縺ｯ0蜀・|
-| 譁ｰ繝励Ο繝舌う繝縺ｮ髢矩壽律 | 縺・▽縺九ｉ蝗樒ｷ壹′菴ｿ縺医ｋ縺・| 郢∝ｿ呎悄縺ｯ驕・ｻｶ縺ｮ蜿ｯ閭ｽ諤ｧ |
-| 蝗ｺ螳唔P縺ｮ譛臥┌ | 蠢・ｦ√↑繧芽ｿｽ蜉譁咎≡縺ｨ險ｭ螳壽婿豕・| 繝薙ず繝阪せ繝励Λ繝ｳ縺ｪ縺ｩ |
-| 繝励Ο繝舌う繝繝｡繝ｼ繝ｫ縺ｮ邯咏ｶ・| 邯咏ｶ壼茜逕ｨ縺ｧ縺阪ｋ縺九∵焔邯壹″縺悟ｿ・ｦ√° | 繝｡繝ｼ繝ｫ繧｢繝峨Ξ繧ｹ縺ｮ蠑輔″邯吶℃ |
-| 繝ｫ繝ｼ繧ｿ繝ｼ縺ｮ險ｭ螳壼ｼ輔″邯吶℃ | 迴ｾ蝨ｨ縺ｮ險ｭ螳壹ｒ菫晏ｭ倥＠縲∵眠繝ｫ繝ｼ繧ｿ繝ｼ縺ｸ縺ｮ蜈･蜉帶ｼ上ｌ縺後↑縺・° | 險ｭ螳壹ヵ繧｡繧､繝ｫ縺ｮ繝舌ャ繧ｯ繧｢繝・・謗ｨ螂ｨ |
+| Období předem oznámení zrušení | Kolik dní předem je nutné oznámit | např. 30 dní předem |
+| Pokuta za zrušení | Kolik to stojí při zrušení | při vypršení smlouvy 0 Kč |
+| Den instalace nového poskytovatele | Kdy se linka stane použitelné | v období velké zátěže může dojít k zpoždění |
+| Přítomnost fixní IP | když je nutná, dodatečné poplatky a způsob nastavení | obchodní plán atd. |
+| Pokračování poskytovatelova e-mailu | zda lze využívat dál, zda je nutná procedura | převzetí e-mailové adresy |
+| Převzetí nastavení routeru | uložíte současné nastavení, ověříte, zda není výpadek při zadávání do nového routeru | doporučuje se záloha konfiguračního souboru |
 
-## 繧医￥縺ゅｋ繝医Λ繝悶Ν縺ｨ蟇ｾ蜃ｦ豕・
-- **髢矩壽律縺ｾ縺ｧ縺ｫ蝗樒ｷ壹′縺､縺ｪ縺後ｉ縺ｪ縺・*: 譁ｰ繝励Ο繝舌う繝縺ｮ謇狗ｶ壹″荳榊ｙ繧・ｷ･莠矩≦蟒ｶ縺悟次蝗縲る幕騾壻ｺ亥ｮ壽律縺九ｉ騾・ｮ励＠縺ｦ菴呵｣輔ｒ謖√▲縺溘せ繧ｱ繧ｸ繝･繝ｼ繝ｫ繧堤ｵ・∩縲∽ｸ・′荳縺ｫ蛯吶∴縺ｦ蜑榊屓蝗樒ｷ壹・荳譎ょ●豁｢縺ｯ謗ｧ縺医ｋ縲・- **險ｭ螳壹・蠑輔″邯吶℃蠢倥ｌ**: 繝ｫ繝ｼ繧ｿ繝ｼ縺ｮ險ｭ螳夲ｼ・i-Fi蜷阪・繝代せ繝ｯ繝ｼ繝会ｼ峨ｒ譁ｰ繝励Ο繝舌う繝縺ｫ蠑輔″邯吶￡縺壹∝・譛溯ｨｭ螳壹°繧峨ｄ繧顔峩縺咏ｾｽ逶ｮ縺ｫ縺ｪ繧九ゆｺ句燕縺ｫ迴ｾ蝨ｨ縺ｮ繝ｫ繝ｼ繧ｿ繝ｼ險ｭ螳壹ｒ逕ｻ髱｢ capture 縺ｾ縺溘・繝｡繝｢縺ｧ謗ｧ縺医※縺翫￥縲・- **IP繧｢繝峨Ξ繧ｹ螟画峩縺ｫ繧医ｋ謗･邯壻ｸ榊・蜷・*: 蝗ｺ螳唔P繧貞茜逕ｨ縺励※縺・◆蝣ｴ蜷医〃PN繧・､ｾ蜀・す繧ｹ繝・Β縺梧磁邯壹〒縺阪↑縺上↑繧九・P螟画峩縺ｮ騾｣邨｡貍上ｌ繧・ｨｭ螳壻ｸ榊ｙ縺悟次蝗縲ゆｺ区･ｭ閠・､画峩縺ｮ謇狗ｶ壹″螳御ｺ・ｾ後↓縲∝ｿ・★謗･邯壹ユ繧ｹ繝医ｒ陦後≧縲・
-髢｢騾｣縺励※縲ー蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ髮ｻ貅舌→繧ｳ繝ｳ繧ｻ繝ｳ繝・(/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)繧Ъ蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ諠・ｱ繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲望(/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー蝗樒ｷ壻ｹ励ｊ謠帙∴縺ｮ驕慕ｴ・≡繝ｻ隗｣邏・≡繝√ぉ繝・け繝ｪ繧ｹ繝・(/sns-affiliate-loop/2026/12/13/internet-contract-penalty-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 荵励ｊ謠帙∴蜑阪↓縺ｯ螂醍ｴ・・螳ｹ縺ｨ隗｣邏・焔邯壹″繧呈枚譖ｸ縺ｧ遒ｺ隱・- 髢矩壽律縺ｾ縺ｧ縺ｮ繧ｹ繧ｱ繧ｸ繝･繝ｼ繝ｫ繧帝・ｮ励＠縲∵･ｭ蜍呎髪髫懊ｒ蝗樣∩
-- 繝阪ャ繝医Ρ繝ｼ繧ｯ險ｭ螳壹・蠑輔″邯吶℃縺ｨ譖ｸ鬘槭・菫晉ｮ｡繧貞ｿ倥ｌ縺ｪ縺・- 螂醍ｴ・・螳ｹ遒ｺ隱阪メ繧ｧ繝・け繝ｪ繧ｹ繝医ｒ蛻ｩ逕ｨ縺励√ヨ繝ｩ繝悶Ν繧呈悴辟ｶ縺ｫ髦ｲ縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Časté potíže a způsoby řešení
 
-- 邱丞漁逵√梧ｶ郁ｲｻ閠・・縺溘ａ縺ｮ蜈牙屓邱壻ｹ励ｊ謠帙∴繧ｬ繧､繝峨・ [繧ｬ繧､繝云(https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (遒ｺ隱肴律: 2026-12-09)
-- 繝輔Ξ繝・ヤ蜈牙・蠑上し繧､繝茨ｼ・TT譚ｱ譌･譛ｬ・・ [繝壹・繧ｸ](https://flets.com/) (遒ｺ隱肴律: 2026-12-11)
+- **Do dne instalace se linka nepřipojí**: příčinou je nedostatek procedur nového poskytovatele nebo zpoždění instalace. Od data instalace počítejte zpětně s dostatečnou rezervou a pro případ, že by předchozí linka byla dočasně zastavena, se tomuto vyhněte.
+- **Zapomenutí převzetí nastavení**: nastavení routeru (název Wi-Fi, heslo) se nepodařilo převzít u nového poskytovatele, musíte nastavit od počátku. Předem si uložíte obrazovku nebo poznámky k nastavení současného routeru.
+- **Problémy s připojením kvůli změně IP adresy**: když byla využívána fixní IP, VPN a interní systémy nejdou připojit. Příčinou je neoznámení změny IP nebo nedostatek nastavení. Po dokončení procedury změny poskytovatele proveďte vždy test připojení.
+
+Souvisejícím článkem je [zdroj a zásuvky pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-083-home-office-power/) a [bezpečnost informací při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-075-home-office-security/), které lze také zkontrolovat.
+
+## Shrnutí
+
+- Před přepnutím ověříte obsah smlouvy a proceduru zrušení písemně
+- Od data instalace počítejte zpětně, zabraňte zásahu do podnikání
+- Převzetí nastavení sítě a uchování dokumentů nezapomeňte
+- Využijte kontrolní seznam ověření obsahu smlouvy, předejděte potížím
+
+Tento článek obsahuje affiliateskou reklamu.
+
+## Zdroje
+
+- Ministerstvo vnitra a komunikací „Průvodce přepnutím optického připojení pro spotřebitele“: [průvodce](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (zkontrolováno: 2026-12-09)
+- Oficiální stránky Flet's Hikari (NTT East Japan): [stránka](https://flets.com/) (zkontrolováno: 2026-12-11)

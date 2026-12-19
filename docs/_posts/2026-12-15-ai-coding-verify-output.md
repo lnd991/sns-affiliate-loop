@@ -70,8 +70,6 @@ AIは、実在しないパッケージ名を、実在するものと同じ調子
 - 実行は隔離した場所で行い、テストは失敗することまで確認する
 - 依存パッケージの存在と出所を公式レジストリで確かめ、戻し方を残す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OWASP「LLM05:2025 Improper Output Handling」: [ページ](https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/) (確認日: 2026-12-15)

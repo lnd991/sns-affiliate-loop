@@ -77,8 +77,6 @@ Macの場合も同じ考え方です。Appleは、販売終了から5年超7年�
 - 修理費は残りのサポート期間とあわせて比較する
 - 購入前にバックアップと周辺機器の互換性を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Windows 10 Home and Pro - Microsoft Lifecycle」: [ページ](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro) (確認日: 2026-12-15)

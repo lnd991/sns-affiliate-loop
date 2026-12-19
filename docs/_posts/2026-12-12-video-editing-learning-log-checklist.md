@@ -48,8 +48,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 失敗は症状と試したことを書き、同じ文言で検索できるように残す
 - 保存先の同期とバックアップを確認し、記録の形式は1つに保つ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

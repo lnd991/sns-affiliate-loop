@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 厚型は重心が上がるため、脚の間口と天面・底面の滑り止めも見る
 - 購入後は、ぐらつき、板の反り、滑り止めのずれ、ネジの緩みを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

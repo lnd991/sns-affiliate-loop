@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 購入後は1台ずつつなぎ、認識・充電・画面出力を順に確認する
 - 発熱や給電不足が気になるときは、通気口と電源アダプターの使い方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

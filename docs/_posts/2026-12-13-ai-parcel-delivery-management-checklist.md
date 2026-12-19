@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50197-ai-parcel-delivery-management-checklist.svg
 translation_key: ai-parcel-delivery-management-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%85%E9%85%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 
 在宅ワーク中は、会議中にインターホンが鳴る、家族の荷物が混ざる、といったことが起きます。荷物の予定を1か所にまとめ、置き配や宅配ボックスを安全に使うと受け取りやすくなります。
 
@@ -125,8 +121,6 @@ affiliate_advertiser: "楽天市場"
 - 置き配の場所と鍵の管理を家族で決める
 - AIには追跡番号・氏名・住所・注文番号を入れない
 - 1か月後に再配達と置き配の安全を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -46,8 +46,6 @@ affiliate_advertiser: "楽天市場"
 - AllowedIPsは重ねず、ハブ＆スポークでは各ピアのアドレスを`/32`・`/128`で書く
 - 設定はピア単位に分け、1台ずつ追加し、控えと戻し方を用意する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

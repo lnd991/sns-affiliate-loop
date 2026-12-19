@@ -49,8 +49,6 @@ Windowsでは「BitLocker」または「デバイスの暗号化」、Macでは�
 - 暗号化で防げない漏えい経路を洗い出した
 - 処分・売却はバックアップと初期化の手順まで行った
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「BitLocker の概要」: [ページ](https://support.microsoft.com/ja-jp/windows/security/encryption/bitlocker-overview) (確認日: 2026-12-12)

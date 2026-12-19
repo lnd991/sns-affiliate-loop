@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら、パスワード変更と2段階認証、更新、昼夜の映像、保存期間、通知を実際に試す。
 - 撮影範囲と共有先を決め、契約内容と解約方法を保管する。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

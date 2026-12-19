@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 組は1対1で左右をそろえ、紛らわしい候補は正解が1つに決まる範囲で入れる
 - 時間制限は正確さの後、間違えた組は理由を説明して扱いを決め、記録して見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

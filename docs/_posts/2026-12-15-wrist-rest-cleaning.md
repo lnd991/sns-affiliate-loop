@@ -70,8 +70,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [フットレストの掃除と手入れ — 素材別の拭き方と滑り・緩みの点検](/sns-affiliate-loop/2026/12/15/footrest-cleaning/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Kensington「Cleaning Protocol for Kensington Products that Meet MIL-STD-810H Method 504.3 Contamination by Fluids」: [PDF](https://az31609c.azureedge.net/literature/c632ae6b-93d0-469c-bcfc-853a2a53e1c9.pdf) (確認日: 2026-12-15)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 設置後は、バス電源とデバイス認識を確かめてから、1台ずつ点灯・調光を試す
 - 反応しないときは、配線のゆるみ、アドレスの重複、台数上限を順に見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

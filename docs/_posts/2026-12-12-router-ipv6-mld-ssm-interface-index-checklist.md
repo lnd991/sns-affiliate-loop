@@ -79,8 +79,6 @@ Windowsの番号は端末ごとに違い、VPN（Tailscale、WireGuard、OpenVPN
 - 指定を誤ると、ping・参加・キャプチャのすべてが別インターフェースを指し得る
 - 確認は「名前・アドレス・参加・キャプチャ」を同じインターフェースでそろえる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4007: IPv6 Scoped Address Architecture」: [ページ](https://datatracker.ietf.org/doc/rfc4007/) (確認日: 2026-12-14)

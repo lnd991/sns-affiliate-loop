@@ -7,13 +7,10 @@ date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50213-ai-library-research-checklist.svg
 translation_key: ai-library-research-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
 affiliate_advertiser: "いつでも書店"
 ---
-
 
 AIは調べ物の入口になりますが、根拠となる本や資料の確認には図書館が役立ちます。まず調べたいことを1文にし、資料の書誌情報を残してください。
 
@@ -130,8 +127,6 @@ AIは調べ物の入口になりますが、根拠となる本や資料の確認
 - 書名・年・ページ・検索日を記録する
 - AIには氏名・住所・資料の全文を入れない
 - 返却期限と次の質問を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

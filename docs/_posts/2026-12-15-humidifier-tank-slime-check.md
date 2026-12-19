@@ -65,8 +65,6 @@ affiliate_advertiser: "楽天市場"
 
 霧の出方が弱いときは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)、冬の湿度と結露は[観葉植物の冬の対策](/sns-affiliate-loop/2026/12/15/plant-winter/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Panasonic「加湿機(加湿器)サポート」: [ページ](https://panasonic.jp/kashitsu/support.html) (確認日: 2026-12-15)

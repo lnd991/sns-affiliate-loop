@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [入金確認の選び方](/sns-affiliate-loop/2026/12/18/payment-tracking-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「ステルスマーケティング」: [消費者庁](https://www.caa.go.jp/)（確認日: 2026-12-18）

@@ -61,8 +61,6 @@ affiliate_advertiser: "Amazon"
 - 並べ替えの前は表全体を選び、日付入りで複製して残す
 - 請求・申告・共同編集は専用ソフトも検討する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「SUM 関数」: [ページ](https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89) (確認日: 2026-12-12)

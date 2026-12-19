@@ -61,8 +61,6 @@ AIの要約は、長い会議メモや報告書を短くまとめるのに便利
 
 あわせて読みたい: [AIで語学学習を補助してもらうときの確認 — 添削と発音](/sns-affiliate-loop/2026/12/15/ai-language-learning-support/)、[AIに表データの整理を頼むときの確認 — 元データと検算](/sns-affiliate-loop/2026/12/15/ai-data-cleaning-check/)、[AIとの会話を共有する前の確認 — 公開範囲と内容](/sns-affiliate-loop/2026/12/15/ai-chat-sharing-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Terms of Use」: [ページ](https://openai.com/policies/terms-of-use/) (確認日: 2026-12-15)

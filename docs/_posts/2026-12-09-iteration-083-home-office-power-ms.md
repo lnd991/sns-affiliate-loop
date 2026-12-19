@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Keselamatan Elektrik dan Soket untuk Kerja Jarak Jauh — Pemilihan Penyambungan dan Peralatan untuk Menyelaraskan Kerja Secara Selamat"
-description: "Pemilihan soket dan keselamatan elektrik untuk PC, monit, penimpa dan peranti sekeliling yang digunakan untuk kerja jarak jauh, dan titik keselamatan penyambungan. Berdasarkan panduan keselamatan elektrik dan praktis penyambungan sebenar, kami menyediakan senarai semak untuk mencegah risiko kebakaran dan masalah peranti."
+title: "Kuasa dan Presa untuk Kerja di Rumah — Pemilihan 배선 dan Peralatan untuk Keselamatan Kerja"
+description: "Kami menyusun pemilihan kuasa dan presa untuk PC, monitor, peranti pinggir yang digunakan untuk kerja di rumah, perkara 배선 yang selamat. Berasaskan garis panduan keselamatan elektrik dan amalan 배선 praktikal, kami mempersembahkan senarai semak untuk mencegah risiko kebakaran dan gangguan peralatan."
 category: network
 translation_key: iteration-083-home-office-power
 date: 2026-12-09 00:00:00 +0900
@@ -13,43 +13,43 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-083-home-office-power/
 ---
 
-Pemilihan soket dan keselamatan elektrik untuk PC, monit, penimpa dan peranti sekeliling yang digunakan untuk kerja jarak jauh, dan titik keselamatan penyambungan. Jika menghubungkan peranti yang melebihi kapasiti soket rumah, terdapat risiko panas berlebihan dan kebakaran. Di sini kami menyediakan pengetahuan asas keselamatan elektrik dan cara memilih peranti penyambungan yang sesuai untuk pejabat rumah.
+Apabila kerja di rumah, PC, monitor, printer dan peranti pinggir lain digunakan. Pemilihan kuasa dan presa serta 배선 yang selamat adalah penting. Melampaui kapasiti presa rumah membawa risiko pemanasan dan kebakaran. Di sini kami menyusun pengetahuan asas keselamatan elektrik dan pemilihan peralatan 배선 yang sesuai untuk pejabat rumah.
 
-## Asas Sokit dan Kiraan Beban
+## Pengetahuan Asas Presa dan Kiraan Beban
 
-- **Had litar 15A/20A**: Sokit rumah biasa mempunyai had 15A (kira-kira 1,800W) atau 20A (kira-kira 2,400W). Jika menghubungkan PC, monit, penimpa, pelbagai peranti, anda mungkin tidak sadar telah mencapai had.
-- **Tambahan soket dan pembahagian**: Jika beban litar tinggi, pertimbangkan untuk menambah litar baru (dengan pemutus litar). Pembaikan DIY boleh melanggar Undang-Undang Elektrik, oleh itu disarankan untuk mengkhawatirkan ahli elektrik.
-- **Pemacu luncur dan perlindungan beban berlebihan**: Pilih soket tap dengan fungsi pemacu luncur, yang akan memutus pemutus litar apabila beban berlebihan. Soket tap murah mungkin tidak mempunyai fungsi perlindungan beban berlebihan.
+- **Had Litar 15A/20A**: presa biasa di rumah Jepun adalah 15A (kira-kira 1,800 W) atau 20A (kira-kira 2,400 W). Apabila menyambung PC, monitor, printer, speaker dll., anda boleh sampai ke had tanpa sedar.
+- **Penambahan dan Percabangan Presa**: apabila beban litar tinggi, pertimbangkan penambahan litar baharu (dengan pemutus). Penambahan sendiri berisiko melanggar undang-undang elektrik, cadangkan dapatkan juruelektrik.
+- **Pelindung Lonjakan dan Perlindungan Lebih Beban**: guna tali presa dengan fungsi pelindung lonjakan, jenis di mana pemutus litar terlepas pada arus lebihan. Tali presa murah mungkin tidak mempunyai perlindungan lebih beban.
 
-## Titik Keselamatan Penyambungan
+## Perkara 배선 yang Selamat
 
-- **Arah soket penutup**: Semak arah kutub soket (positif dan negatif) betul dan tidak longgar.
-- **Kabel merentasi dan bergelung**: Jika kabel bergelung di lantai atau perabot, boleh menyebabkan panas. Pastikan kabel dengan klip pengurus kabel atau tangga kabel.
-- **Urutan peranti**: Peranti beban tinggi (pemanas atau penimpa besar) perlu disambung terus ke sokit, dan peranti kecil disambung ke soket tap. Penyambungan soket tap bergantian (penggabungan soket tap) dilarang kerana risiko kebakaran tinggi.
+- **Arah Pלג Tunggal Jauh**: arah kutub presa (positif, negatif) tetapkan dengan betul, semak sama ada tidak longgar.
+- **Pelitupan dan Kelengkungan Kabel**: kabel yang terkelit di lantai atau perabot menjadi punca pemanasan. Tekatkan dengan klip kabel atau trek kabel.
+- **Tertib Peralatan**: peralatan kuasa besar (penghaba, pencetak besar) sambung terus ke presa, peralatan kecil ke tali presa. Tali presa berantai (penyambungan multi-tap) menambah risiko kebakaran, dilarang.
 
-## Pemilihan Peranti untuk Pejabat Rumah
+## Peralatan yang Sesuai untuk Pejabat Rumah
 
-- **Soket tap dengan pemacu luncur**: Pilih soket tap dengan fungsi pemutus litar apabila beban berlebihan, dan semak secara berkala.
-- **Kapasiti kabel penyejuk**: Gunakan dalam julis had yang dinyatakan pada kabel (contoh: 15A/1800W).
-- **Kehadiran pemutus litar sisa arus (RCD/ELCB)**: Semak sama ada pemutus litar sisa arus dipasang pada sokit di dekat air atau di bawah meja. Berkesan untuk mencegah kecederaan elektrik.
+- **Tali Presa dengan Pelindung Lonjakan**: pilih tali presa dengan fungsi pemutus lebih beban, semak secara berkala.
+- **Tanda Kapasiti Kabel Panjang**: guna dalam julat yang tidak melebihi nilai yang dinyatakan (contoh: 15A/1800W).
+- **Kewujudan Pemutus Litar Tanah (GFCI/ELCB)**: semak sama ada ELCB dipasang pada presa di kawasan air dan di bawah meja. Berkesan untuk mencegah kegagalan arus.
 
-## Langkah Penanganan Masalah
+## Tindak Balas Apabila Gangguan
 
-- **Pemutus litar terpitos**: Cabut semua peranti daripada sokit, reset sekali, lalu sambungkan peranti satu persatu sambil semak beban.
-- **Bau atau lenyakan dari sokit**: Segera cabut peranti daripada sokit dan hubungi ahli elektrik untuk semak. Membaiki sendiri adalah berbahaya.
+- **Apabila Pemutus Litar Terlepas**: semua peralatan punca dicabut dari presa, set semula sekali, kemudian sambungkan peralatan satu demi satu sambil semak beban.
+- **Bau atau Ubah Bentuk Presa**: segera cabut peralatan dari presa dan minta juruelektrik semak. Baiki sendiri berbahaya.
 
-Berkaitan: [Pertukaran fibre rumah dan urusan pentadbiran untuk kerja jarak jauh](/ms/2026/12/09/iteration-082-home-office-line-switch/) dan [Langkah keselamatan maklumat untuk kerja jarak jauh](/ms/2026/12/09/iteration-075-home-office-security/) juga boleh dirujuk.
+Artikel berkaitan ialah [tukar talian optik kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-082-home-office-line-switch/) dan [penyusunan kabel kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-085-home-office-cable-management/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Fahami had kapasiti soket (15A/20A — kira-kira 1,800W/2,400W) dan semak beban keseluruhan peranti
-- Gunakan soket tap dengan pemacu luncur dan perlindungan beban berlebihan, elakkan penggabungan soket tap
-- Gunakan kabel penyejuk dalam julis had dan elakkan kabel bergelus dan merentasi
-- Jika terdapat anomali (bau, lenyakan, pemutus litar terpitos), segera hubungi pakar
+- Faham had atas kapasiti presa (15A/20A, kira-kira 1,800 W/2,400 W), semak jumlah beban peralatan.
+- Guna tali presa dengan pelindung lonjakan dan perlindungan lebih beban, elakkan tali presa berantai.
+- Patuhi rating kabel panjang, cegah pelitupan dan kelengkungan kabel.
+- Apabila anomali (bau, ubah bentuk, pemutus litar terlepas) segera rujuk pakar.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliasi.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (semak pada: 2026-12-10)

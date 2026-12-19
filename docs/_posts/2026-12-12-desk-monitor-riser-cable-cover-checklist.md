@@ -67,8 +67,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重は台の表示が何を指すか読み分け、通気を確保する
 - 外寸と画面の高さを測り、送料込みの総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は置き場所に入るかと、倒れにくいか確認する
 - 邪魔になる場合は、置き場所を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

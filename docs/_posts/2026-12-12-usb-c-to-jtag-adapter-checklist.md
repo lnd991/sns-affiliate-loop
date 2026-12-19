@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 電圧レベルの不一致は機器の破損につながるため、VREFの対応範囲とレベル変換の要否を先に決める
 - 届いたら、認識確認、電圧測定、低いクロックでのスキャンチェーン検出の順に試し、信号線の取り違えを疑う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

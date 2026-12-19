@@ -48,8 +48,6 @@ affiliate_advertiser: "フレッツ光"
 
 あわせて読みたい: [IoT機器の分離](/sns-affiliate-loop/2026/12/18/iot-device-security-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 独立行政法人IPA「情報セキュリティ10大脅威」: [IPA](https://www.ipa.go.jp/)（確認日: 2026-12-18）

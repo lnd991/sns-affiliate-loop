@@ -48,8 +48,6 @@ Mフラグ（Managed）はアドレスをDHCPv6で取る印、Oフラグ（Other
 - 設定場所はLAN側のRA・DHCPv6が中心。WAN側やパススルー、プレフィックス委任との連動も見る。
 - 変更前の値と戻し手順を控え、端末をWi-Fiと有線で分けて確認する。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4861: Neighbor Discovery for IP version 6 (IPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc4861) (確認日: 2026-12-12)

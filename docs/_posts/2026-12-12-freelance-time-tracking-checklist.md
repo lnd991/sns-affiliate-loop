@@ -44,8 +44,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 案件ごとに同じルールで分け、見積りと実績を同じ表で比べる
 - 週次で見直し、記録漏れ・バックアップ・顧客情報の扱いを決めて続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

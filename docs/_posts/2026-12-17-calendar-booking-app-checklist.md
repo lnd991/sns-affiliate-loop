@@ -46,12 +46,8 @@ Calendly は、無料プランで案内されている日程調整サービス�
 
 あわせて読みたい: [定型的な作業を自動化するツールの選び方](/sns-affiliate-loop/2026/12/17/work-automation-tools-checklist/)
 
-
 ## 参考資料
-
 
 - 総務省「情報通信白書」: [総務省](https://www.soumu.go.jp/johotsusintokei/whitepaper/)（確認日: 2026-12-17）
 - 独立行政法人情報処理推進機構「セキュリティ」: [IPA](https://www.ipa.go.jp/security/)（確認日: 2026-12-17）
-この記事にはアフィリエイト広告を含みます。
 
-この記事にはアフィリエイト広告を含みます。

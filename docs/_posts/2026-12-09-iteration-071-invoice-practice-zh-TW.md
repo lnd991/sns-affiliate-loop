@@ -44,8 +44,6 @@ sponsor_unit: easyfactor300
 - 経過措置は令和5年9月末まで
 - インボイス制度開始後は、インボイスの保存が原則必要
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 參考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日期: 2026-12-09)

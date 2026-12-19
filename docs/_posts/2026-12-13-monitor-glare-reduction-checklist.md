@@ -52,8 +52,6 @@ affiliate_advertiser: "楽天市場"
 
 画面を消して光源を特定し、窓・照明・デスクライト・壁の順に配置を変えます。明るさを上げるのは最後にし、映り込みが残る場合はフィルムやフードを検討します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

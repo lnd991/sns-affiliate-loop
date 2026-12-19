@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 取り付け後は正面の見やすさと斜めからの見え方を確認し、暗ければ明るさを調整する
 - 貼り付けタイプは気泡や端の浮き、取り外し跡も確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

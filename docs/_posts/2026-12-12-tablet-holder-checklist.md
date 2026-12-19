@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - ケース込みの大きさと重さで、耐荷重と対応範囲を確かめる
 - 使用後は、高い位置と手前の位置でのぐらつき、角度を変えたときの緩み、ケーブルの引っ張りを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 対応する画面は、商品表示と本体の取扱説明書の両方で確かめる
 - 使い始めは目立たない端で試し、開封後はふたを閉じて期間内に使い切る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

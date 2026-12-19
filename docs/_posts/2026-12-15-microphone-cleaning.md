@@ -71,8 +71,6 @@ Shureは、製品を液体でびしょびしょにしないこと、透明なプ
 
 ヘッドセットのイヤーパッドやメッシュの手入れは[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)に、掃除のあと音が聞き取りにくいときは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)にまとめています。マイクの置き場所を見直すなら[マイクアームの導入前確認](/sns-affiliate-loop/2026/12/11/microphone-arm-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Shure「How Should I Clean My Microphone?」: [ページ](https://www.shure.com/en-US/support/mic-cleaning) (確認日: 2026-12-15)

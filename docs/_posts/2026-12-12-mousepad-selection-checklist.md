@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら、ずれ・はみ出し・縁の引っかかりを実際にマウスを動かして確かめる
 - 滑りが合わないときは、まずマウスの設定を調整し、手入れは素材に合った方法で乾かしてから行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

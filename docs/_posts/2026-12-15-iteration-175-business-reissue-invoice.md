@@ -91,8 +91,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 請求書とインボイス制度の基本は[請求書とインボイス制度の記事](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

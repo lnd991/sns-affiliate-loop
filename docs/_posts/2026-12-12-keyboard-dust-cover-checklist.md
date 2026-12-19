@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 届いたら載せて、端の浮きやキーの押し込みを確かめ、合わないときは返品条件を見る
 - 洗ったあとは完全に乾かし、ノートパソコンは閉じる前に外す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

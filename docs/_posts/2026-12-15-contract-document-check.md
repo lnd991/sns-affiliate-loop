@@ -74,8 +74,6 @@ affiliate_advertiser: "楽天市場"
 
 押印前の最終確認は[契約書の押印前に確認すること](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、AIで読むときの注意点は[AIで契約書を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-contract-review-work-checklist/)、保管の手順は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 公正取引委員会「フリーランス法がわかる特設サイト」: [ページ](https://www.jftc.go.jp/freelancelaw_2026/index.html) (確認日: 2026-12-15)

@@ -63,8 +63,6 @@ Windowsでは「設定」→「システム」→「サウンド」→「出力�
 
 ノイズが混ざる場合は[スピーカーのノイズ・ハム音が気になるとき](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、会議全体の聞き取り方は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix Bluetooth problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (確認日: 2026-12-15)

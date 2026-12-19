@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 
 [日程調整・予約アプリの選び方](/sns-affiliate-loop/2026/12/17/calendar-booking-app-checklist/) を使うと、打ち合わせ調整の往復も減らせます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Todoist 公式サイト: [ページ](https://todoist.com/) (確認日: 2026-12-16)

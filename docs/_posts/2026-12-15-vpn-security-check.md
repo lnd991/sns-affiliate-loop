@@ -65,8 +65,6 @@ CISAは、VPNは24時間動き続けるため更新が後回しになりがち�
 - DNS・IPv6・分割トンネリング・キルスイッチの挙動を確認する
 - VPNアプリ、OS、ルーターを更新し、更新後に接続を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - CISA「Enterprise VPN Security」: [ページ](https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-073a) (確認日: 2026-12-15)

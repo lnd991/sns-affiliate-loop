@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50201-ai-remote-work-power-outage-preparation-checklist.svg
 translation_key: ai-remote-work-power-outage-preparation-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%E9%9B%BB%E6%BA%90%2F"
 affiliate_advertiser: "楽天市場"
 ---
-
 
 停電は短いことも長いこともあります。仕事を続ける備えと、安全を優先する備えを分けて考え、必要な数値を推測で決めないようにしてください。
 
@@ -129,8 +125,6 @@ affiliate_advertiser: "楽天市場"
 - 通信・医療・冷蔵の心配を分けて考える
 - AIには氏名・病名・医療機器・契約情報を入れない
 - 半年ごとにバッテリーと連絡先を点検する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

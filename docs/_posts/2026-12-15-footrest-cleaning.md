@@ -75,8 +75,6 @@ affiliate_advertiser: "Amazon"
 - 拭いたあとは陰干しで完全に乾かし、半乾きで戻さない
 - 滑り止めの汚れ、ゴムの劣化、ネジの緩みを定期的に点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA「Computer Workstations eTool - Chairs」: [ページ](https://www.osha.gov/etools/computer-workstations/components/chairs) (確認日: 2026-12-15)

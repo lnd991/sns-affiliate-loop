@@ -50,8 +50,6 @@ affiliate_advertiser: "EMEAO!"
 - 納品物は、受け取る前に検収の基準と確認する人を決めておく
 - 見積書・契約書・メール・請求・入金の記録を案件ごとに一か所へまとめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

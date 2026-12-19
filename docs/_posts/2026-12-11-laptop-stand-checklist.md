@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は画面の位置とキーボードの使いやすさを確認する
 - 角度が合わない場合は、置き方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

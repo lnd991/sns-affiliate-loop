@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50180-ai-freelance-consumption-tax-registration-checklist.svg
 translation_key: ai-freelance-consumption-tax-registration-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 消費税は、売上や取引先との関係で扱いが変わります。基準や制度は改正されることがあるため、AIの説明は参考にとどめ、最終的には国税庁の案内や税務署、税理士に確認してください。
 
@@ -132,8 +128,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 申告と納付の期限をカレンダーに入れる
 - AIには氏名・マイナンバー・取引先名・請求書画像を入れない
 - 税額と申告の最終判断は税務署や税理士に確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

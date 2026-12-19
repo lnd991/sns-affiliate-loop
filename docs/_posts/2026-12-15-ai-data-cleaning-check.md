@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [AI文字起こしの原稿を直すときの確認](/sns-affiliate-loop/2026/12/15/ai-transcript-proofread-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI Help Center「Uploading files, audio, and videos to ChatGPT」: [ページ](https://help.openai.com/en/articles/8555545-sharing-and-publishing-chatgpt-conversations) (確認日: 2026-12-15)

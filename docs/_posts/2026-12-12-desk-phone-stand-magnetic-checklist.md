@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 磁力はケースを付けた状態で見て、カード類を近づけない注意も守る
 - 届いたら傾けても落ちないか、ケーブルの根元、発熱、底面のほこりを確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

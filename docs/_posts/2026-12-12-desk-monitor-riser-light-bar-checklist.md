@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 寸法はクランプとケーブルを含めて測り、耐荷重は合計重量と表示の意味を読み取る
 - 台の下は熱がこもりやすいので、通気口をふさがず、使用後に温度を手で確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

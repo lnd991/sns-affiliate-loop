@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Bezpečnostní opatření pro home office — minimální opatření, která je třeba znát"
-description: "Při home office se používají zařízení a komunikace v domácnosti pro zpracování podnikatelských informací, proto je nutné zkontrolovat bezpečnostní opatření. Uspořádáváme minimální opatření z kyberbezpečnostního webu Ministerstva vnitra pro občany."
+title: "Opatření informační bezpečnosti pro práci z domova — minimální opatření, která si osvojit"
+description: "Při práci z domova používáte domácí terminály a komunikaci pro obchodní zpracování informací, proto je třeba ověřit opatření informační bezpečnosti. My uspořádáme minimální opatření, která uvádí webové stránky Ministerstva vnitra a komunikací pro kybernetickou bezpečnost občanů."
 category: network
 translation_key: iteration-075-home-office-security
 date: 2026-12-09 00:00:00 +0900
@@ -13,53 +13,53 @@ lang: cs
 permalink: /cs/2026/12/09/iteration-075-home-office-security/
 ---
 
-Při home office se používají počítač, chytrý telefon a domácí Wi-Fi pro zpracování podnikatelských informací. Na rozdíl od kanceláře musíte spravovat zařízení a chránit komunikaci sami, proto je kontrola bezpečnostních opatření důležitá.
+Při práci z domova provádíte obchodní zpracování informací pomocí počítače, chytrého telefonu, domácího Wi-Fi. Na rozdíl od kanceláře je nutné spravovat terminály a chránit komunikaci sami, proto je důležité ověřit opatření informační bezpečnosti.
 
-## Minimální opatření pro uživatele
+## Minimální opatření pro obecné uživatele
 
-Kyberbezpečnostní web Ministerstva vnitra pro občany uvádí následující minimální opatření:
+Na webových stránkách Ministerstva vnitra a komunikací „Webové stránky kybernetické bezpečnosti pro občany“ jsou pro obecné uživatele uvedena tato opatření.
 
-1. Nepoužívejte snadno uhodnutelné heslo
-2. Neotvírejte neznámé odkazy (URL)
-3. Nepoužívejte software, pro který skončila podpora
-4. Používejte bezpečnostní software
-5. Nepoužívejte zastaralé Wi-Fi zařízení
-6. Nezveřejňujte neopatrně osobně identifikovatelné informace (PII)
-7. Nechávejte nepoužívaná zařízení bez dozoru
+1. Nepoužívejte snadno odhadnutelná hesla.
+2. Neotevírejte odkazy (URL), o kterých nemáte povědomí.
+3. Nepoužívejte software s ukončenou podporou.
+4. Využívejte bezpečnostní software.
+5. Nepoužívejte stará Wi-Fi zařízení.
+6. Neveřejně prosazujete informace pro identifikaci osoby (PII).
+7. Neponecháváte nepoužívaná zařízení bez pozornosti.
 
-## Opatření k ochraně informací a dat
+## Opatření pro ochranu informací a dat
 
-Dále jsou jako opatření k ochraně informací a dat uvedeny: nastavení a správa bezpečného hesla, ochrana proti nesprávnému odeslání e-mailu, ochrana a zálohování dat, opatření při vynášení dat a bezpečná likvidace dat.
+Dále jako opatření pro ochranu informací a dat jsou uvedeny nastavení a správa bezpečných hesel, opatření proti omylnému odeslání e-mailu, ochrana a zálohování dat, opatření při výnosu dat, bezpečné zničení dat.
 
-## Základy pro zařízení pro home office
+## Základy jako telework terminál
 
-Zařízení pro home office musí mít aktualizace softwaru a ochranu proti malwaru. Zařízení obsahující podnikatelské informace vyžadují stejnou nebo vyšší úroveň ochrany než soukromé použití.
+U terminálů pro práci z domova se vyžaduje aktualizace softwaru a opatření proti malwaru. Terminály obsahující obchodní informace potřebují ochranu stejně jako nebo více než pro osobní využití.
 
-## Postup kontroly opatření
+## Pořadí kontroly opatření
 
-Kontrolujte opatření v následujícím pořadí 5 oblastí, aby nedocházelo k vynechání. V každé oblasti si společně určete „co zkontrolovat“ a „jak reagovat v případě selhání“.
+Opatření kontrolujete v pořadí následujících 5 oblastí, aby se nepřesáhly. V každé oblasti si předem určíte „co ověřit“ a „reakci při anomálii“.
 
-| Oblast | Co zkontrolovat | Jak reagovat v případě selhání |
+| Oblast | Co ověřit | Reakce při anomálii |
 | --- | --- | --- |
-| Heslo | Používáte snadno uhodnutelné heslo | Změňte a přestaňte heslo používat opakovaně |
-| Odkaz·E-mail | Otevřeli jste neznámý odkaz | Neotvírejte, smažte, zkontrolujte přes oficiální okno |
-| Software | Používáte software, pro který skončila podpora | Aktualizujte, pokud nelze aktualizovat, použití ukončete |
-| Zařízení | Zanecháváte bez dozoru zastaralé Wi-Fi zařízení nebo nepoužívaná zařízení | Vyměňte, nepoužívaná zařízení obnovte do továrního nastavení a vyřaďte |
-| Zveřejněné informace | Zveřejňujete neopatrně osobně identifikovatelné informace | Zkontrolujte rozsah zveřejnění, smažte nepotřebné informace |
+| Hesla | Nepoužíváte snadno odhadnutelná hesla | Změnit, přestat používat znovu |
+| Odkazy, e-maily | Neotevírali jste odkazy, o kterých nemáte povědomí | Neotevírat, smazat, ověřit u oficiálního okna |
+| Software | Nepoužíváte software s ukončenou podporou | Aktualizovat, když nelze aktualizovat, přestat používat |
+| Zařízení | Neponecháváte stará Wi-Fi zařízení nebo nepoužívaná zařízení | Vyměnit, nepotřebná zařízení inicializovat a zlikvidovat |
+| Veřejné informace | Neveřejně prosazujete informace pro identifikaci osoby | Zobrazit rozsah, zbytečné informace smazat |
 
-Také zkontrolujte přítomnost bezpečnostního softwaru, a pokud není nainstalován, zvažte jeho instalaci. Kontrola by neměla proběhnout jednorázově, ale zvykněte si kontrolovat znovu při změně zařízení nebo softwaru.
+Přítomnost bezpečnostního softwaru také ověříte, v případě nepřítomnosti zvažte zavedení. Kontrolu neukončujte jednou, ale zvykněte si ji znovu ověřovat při změně zařízení nebo softwaru.
 
-Související články: [Opatření proti podvodům pro home office](/cs/2026/12/09/iteration-076-home-office-fraud/) a [Nastavení bezpečnosti domácí Wi-Fi](/cs/2026/12/09/iteration-073-home-wifi-security/) mohou být užitečné.
+Souvisejícím článkem je [ochrana proti phishingu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-076-home-office-fraud/) a [nastavení zabezpečení domácího Wi-Fi](/sns-affiliate-loop/cs/2026/12/09/iteration-073-home-wifi-security/), které lze také zkontrolovat.
 
 ## Shrnutí
 
-- Při home office se používají zařízení a komunikace v domácnosti pro práci, proto je kontrola bezpečnostních opatření povinná
-- Proveďte minimálně správu hesel, odkazů, softwaru bez podpory, bezpečnostního softwaru, zastaralého zařízení a zveřejňování informací
-- Přidejte opatření proti nesprávnému odeslání e-mailu, ochraně dat, zálohování a mazání
-- Pro zařízení pro home office proveďte aktualizace softwaru a ochranu proti malwaru
+- Při práci z domova používáte domácí terminály a komunikaci pro podnikání, proto je ověření opatření informační bezpečnosti povinné
+- Hesla, odkazy, software s ukončenou podporou, bezpečnostní software, stará zařízení, správa zveřejňovaných informací provádíte minimálně
+- Opatření proti omylnému odeslání e-mailu, ochrana dat, zálohování, zničení také zavedete
+- U telework terminálů provádíte aktualizaci softwaru a opatření proti malwaru
 
-Tento článek obsahuje partnerskou reklamu.
+Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Ministerstvo vnitra „Kyberbezpečnostní web pro občany“: [kyberbezpečnostní web pro občany](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (ověřeno: 2026-12-09)
+- Ministerstvo vnitra a komunikací „Webové stránky kybernetické bezpečnosti pro občany“: [stránka](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (zkontrolováno: 2026-12-09)

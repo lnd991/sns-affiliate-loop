@@ -38,8 +38,6 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 在宅環境と時間管理と統合する
 - リモート協働の仕組みで、チームの成果を高める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-10)

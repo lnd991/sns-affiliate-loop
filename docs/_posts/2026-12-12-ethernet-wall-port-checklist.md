@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 接続後は、リンクのランプと速度を確認し、遅いときはケーブル・口・ルーターの順に切り分ける
 - 賃貸では勝手に工事せず、契約書と管理会社の窓口で可否と費用負担を確認してから依頼する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

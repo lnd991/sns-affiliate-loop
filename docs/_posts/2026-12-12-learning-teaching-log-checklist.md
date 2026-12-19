@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [学習の記録を残す方法 — 記入する項目と週次の見返し方](/sns-affiliate-loop/2026/12/15/iteration-168-learn-record-app/)、[人に説明する練習で理解を深める](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

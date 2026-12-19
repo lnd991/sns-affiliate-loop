@@ -60,8 +60,6 @@ PDのリースにも、RAと同様に preferred lifetime と valid lifetime が�
 - 固定したいなら、事業者の提供有無を確認し、DUID・要求長を変えず、DNSやULAで名前と内部アドレスを安定させる。
 - 変更前の値を控え、前後で比較し、端末を再接続してから戻す。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8415) (確認日: 2026-12-13)

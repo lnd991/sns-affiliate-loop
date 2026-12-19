@@ -65,8 +65,6 @@ affiliate_advertiser: "Amazon"
 
 学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「Training - Courses, Learning Paths, Modules」: [ページ](https://learn.microsoft.com/en-us/training/) (確認日: 2026-12-15)

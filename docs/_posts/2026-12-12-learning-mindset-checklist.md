@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [学習の振り返りノートを続ける方法 — 短く書く・次の一歩を残す](/sns-affiliate-loop/2026/12/15/learn-review-notes-method/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

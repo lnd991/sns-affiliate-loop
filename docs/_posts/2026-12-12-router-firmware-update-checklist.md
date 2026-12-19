@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 更新中は電源とケーブルを抜かず、中断できる時間に作業する
 - 更新後はバージョンと各端末の接続を確かめ、設定が消えていればバックアップから復元する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

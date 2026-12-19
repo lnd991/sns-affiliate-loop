@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 使うときは電源を切って電源アダプターを外し、ファンが勢いよく回らないように短時間ずつ使う
 - 使用後に動作音や熱の変化を見て、異音や異常があればサポートに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

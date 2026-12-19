@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後はノートPCを入れてファスナーが閉まるか、ポケットの使い勝手、肩に掛けたときの重さの偏りを見る
 - 雨の日に使う予定があるなら、防水の表示の範囲を説明書きで確認しておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

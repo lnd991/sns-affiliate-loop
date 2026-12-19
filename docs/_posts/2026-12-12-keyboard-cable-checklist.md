@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 取り回しの経路と、引っ張られそうな場所を先に決めておく
 - 接続後は、認識、入力の抜け、充電、発熱、動かしたときの突っ張りを確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

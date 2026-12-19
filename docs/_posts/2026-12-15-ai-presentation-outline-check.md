@@ -59,8 +59,6 @@ affiliate_advertiser: "楽天市場"
 
 見出しの作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、整えた後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Support「Get help with Copilot」: [ページ](https://support.microsoft.com/en-us/microsoft-copilot/) (確認日: 2026-12-15)

@@ -36,8 +36,6 @@ affiliate_advertiser: "楽天市場"
 - 設置後は、座った高さと立った高さの両方で肘の角度と足裏の接地を確かめる
 - 立つ時間は記録し、疲れに合わせて調整しながら週単位で見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

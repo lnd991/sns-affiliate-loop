@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - フィルムは消耗品なので、月の使用枚数から費用の目安を出す
 - 購入後は不要な紙で試し、気泡・反り・詰まりを確認してから本番の書類に使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

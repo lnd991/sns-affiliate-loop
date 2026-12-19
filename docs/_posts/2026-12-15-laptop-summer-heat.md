@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [プロジェクターを夏に使うときの熱対策 — 置き場所・通気・室温・手入れの順に整える](/sns-affiliate-loop/2026/12/15/projector-summer-heat/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「バッテリーの駆動時間と耐用年数を最大限に延ばす」: [ページ](https://www.apple.com/jp/batteries/maximizing-performance/) (確認日: 2026-12-15)

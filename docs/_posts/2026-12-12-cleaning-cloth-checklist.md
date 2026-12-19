@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 布は用途ごとに分け、液は画面に直接かけず、少量を布に付けて端から拭く
 - 拭いた後は筋や傷、縁の液だまりを確認し、布は洗うか交換する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

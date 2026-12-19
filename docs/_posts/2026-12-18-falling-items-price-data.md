@@ -52,8 +52,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [平均年齢44.4歳](/sns-affiliate-loop/2026/12/18/worker-average-age-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省統計局「消費者物価指数（2026年10月分・2025年基準）」: [統計局](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html)（確認日: 2026-12-17）

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Pengurusan Kabel untuk Kerja Jarak Jauh — Tips Menjaga Meja dan Kaki Selamat"
-description: "Untuk kerja jarak jauh, kabel PC, monit, penimpa dan lain-lain cenderung bertambah, menjadikan meja dan kaki berantakan. Kami susun cara mengurus kabel untuk mencegah rusuk dan debu."
+title: "Penyusunan Kabel untuk Kerja di Rumah — Tips Menjaga Meja dan Lantai Selamat"
+description: "Kami menyusun cara mengatur kabel PC, monitor, peranti pinggir yang bertambah semasa kerja di rumah, sambil mencegah pelitupan dan debu."
 category: network
 translation_key: iteration-085-home-office-cable-management
 date: 2026-12-09 00:00:00 +0900
@@ -13,54 +13,54 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-085-home-office-cable-management/
 ---
 
-Untuk kerja jarak jauh, kabel PC, monit, penimpa, pelbagai peranti bertambah, menjadikan meja dan kaki berantakan. Kabel yang rusuk tidak hanya merosotkan penampilan, tetapi juga mudah menumpuk debu dan boleh menyebabkan kaki tersandung. Di sini kami susun cara mengurus kabel tanpa berlebihan.
+Dalam kerja di rumah, kabel PC, monitor, printer, speaker dll. bertambah, meja dan lantai mudah berkacau. Kabel yang terkelit tidak hanya merosakkan penampilan, tetapi juga memudahkan penumpukan debu dan menyebabkan tersandung. Di sini kami menyusun pemikiran mengatur kabel dalam julat yang munasabah.
 
-## Tetapkan Ưu tiên Dahulu
+## Pertama Tetapkan Keutamaan
 
-- **Kabel kuasa**: Kabel kuasa PC, monit, penimpa dan lain-lain ketebal dan panjang, oleh itu tetapkan laluan terlebih dahulu.
-- **Kabel data**: Kabel USB dan LAN sering dipasang dan dikeluarkan, oleh itu semak panjang yang cukup dan laluan.
-- **Kabel video dan audio**: Kabel monit dan pelbagai peranti hendaklah tidak dikenakan kekerasan pada terminal.
+- **Kabel Kuasa**: kabel kuasa PC, monitor, printer dll. tebal dan panjang, maka pertama tentukan laluan.
+- **Kabel Data": kabel USB dan LAN kerap dicabut dan dimasukkan, semak panjang yang mencukupi dan cara urusan.
+- **Kabel Imej dan Suara": kabel monitor dan speaker diatur supaya tidak ada daya berlebihan pada terminal.
 
-Jika cuba sembunyikan semua sekali, malah menjadikan wayar lebih kompleks. Mulakan daripada peranti yang kerap digunakan, tetapkan panjang dan kedudukan pemasangan yang diperlukan.
+Mencuba menyembunyikan semua sekaligus malah boleh mengkomplikasikan 배선. Mengikut peranti yang kerap digunakan, tentukan panjang yang diperlukan dan kedudukan pengekatan.
 
-## Asas Pemetaan dan Laluan
+## Asas Pengekatan dan Laluan
 
-- **Pasang tayar kabel di bawah meja**: Jangan bagi kabel merentasi lantai secara terus, kumpulkan di bahagian belakang meja.
-- **Pemasangan dengan klip**: Pasang sepanjang tepi meja atau dinding, supaya kabel tidak tergantung.
-- **Gunakan pita ikat secara longgar**: Jika ikat terlalu ketat, boleh merosakkan kabel. Pita ikat jenis face fastener yang boleh digunakan semula juga selesa.
-- **Pasang label**: Tandakan mana-mana peranti yang kabel tersebut menyambungkan («PC», «Monit», «Penimpa» dan lain-lain).
+- **Pasang Tray Kabel di Bawah Meja**: jangan biarkan merata di lantai, kumpulkan di bahagian belakang meja.
+- **Pengekatan dengan Klip": tepikan ke tepi meja atau dinding, supaya kabel tidak tergantung.
+- **Gunakan Tali Ikat Longgar": terlalu mengencangkan boleh rosakkan kabel. Tali ikat jenis velcro (face fastener) yang boleh guna semula juga berguna.
+- **Letak Label": "PC", "monitor", "printer" dll., supaya boleh diketahui kabel peranti mana.
 
-Kabel kuasa dan kabel data hendaklah diwayarkan seluas mungkin terasing. Jika harus bertemu, jangan ikat, beri ruang yang cukup.
+Kabel kuasa dan kabel data diatur berpisah secukupnya. Apabila terpaksa bersilang, jangan diikat, biarkan kelonggaran.
 
-## Menggunakan Alat Kedai 100 Yen dengan Bijak
+## Penggunaan Alat Kedai RM5 (Daiso/Seria)
 
-- **Tayar kabel**: Sesiap untuk mengumpulkan wayar di bawah meja.
-- **Klip kabel**: Sesiap untuk pemasangan sepanjang tepi meja.
-- **Pita ikat jenis face fastener**: Sesiap untuk kabel yang sering dilepas dan dipasang semula.
-- **Tabung celup**: Digunakan apabila ingin mengumpulkan dan melindungi beberapa kabel.
-- **Kotak wayar**: Menutup soket kuasa dan saiz, menahan debu.
+- **Tray Kabel**: sesuai untuk mengumpulkan 배선 di bawah meja.
+- **Klip Kabel**: sesuai untuk pengekatan di tepi meja.
+- **Tali Ikat Velcro (Face Fastener)**: sesuai untuk kabel yang kerap dicabut dan dimasukkan.
+- **Tiub Berlubang (Sleeve)**: apabila mahu melindungi dan mengumpulkan beberapa kabel sekaligus.
+- **Kotak Wayar (Wire Box)**: menutup talian presa dan plus, menekan debu.
 
-Buat pembelian selepas menetapkan kedudukan pemasangan, untuk mengurangkan saiz yang salah atau alat yang berlebihan.
+Tetapkan kedudukan pemasangan sebelum membeli, supaya mengurangkan ketidakselarasan saiz dan alat lebihan.
 
 ## Keselamatan dan Penyelenggaraan
 
-- Jangan melebihi kapasiti nilai soket kuasa
-- Jangan sisipkan kabel di bawah perabot atau diinjak pintu
-- Jangan menutup saluran ventilasi peranti yang panas
-- Usap debu secara berkala dan semak sama ada ada rosak pada kulit atau panas berlebihan
+- Jangan gunakan tali presa melebihi kapasiti ditakrifkan.
+- Jangan kekang kabel di bawah perabot, atau tapak pintu.
+- Jangan tutup lubang pengeluaran haba peranti yang panas.
+- Secara berkala lap debu, semak sama ada tiada kerosakan pelitup atau pemanasan.
 
-Jika anda merasakan apa-apa anomali pada wayar, jangan pecahkan sendiri, pertimbangkan untuk menukar peranti atau soket kuasa. Berkaitan: [Pengurusan peranti sekeliling](/ms/2026/12/09/iteration-105-home-office-peripherals/) dan [Semak kuasa dan soket](/ms/2026/12/09/iteration-083-home-office-power/) juga boleh dirujuk.
+Apabila merasai anomali pada 배선, jangan bongkar sendiri, pertimbangkan pertukaran peranti atau tali presa. Artikel berkaitan ialah [penyusunan peranti pinggir](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/) dan [pengesahan kuasa dan presa](/sns-affiliate-loop/ms/2026/12/09/iteration-083-home-office-power/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Tetapkan laluan yang diperlukan dalam urutan kuasa, data, video dan audio
-- Pasang dengan tayar dan klip, gunakan pita ikat secara longgar
-- Pasang label supaya tahu kabel mana-mana peranti
-- Secara berkala semak kapasiti nilai, saluran ventilasi, dan rosak pada kulit
+- Mengikut tertib kuasa, data, imej/suara, tentukan laluan yang diperlukan.
+- Tray dan klip untuk pengekatan, tali ikat longgar.
+- Letak label, supaya diketahui kabel peranti mana.
+- Secara berkala semak kapasiti ditakrifkan, pengeluaran haba, kerosakan pelitup.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-09)
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)

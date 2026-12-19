@@ -68,8 +68,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重は台に載るものと巻き取り器の重さを合わせて判断し、発熱時は使わない
 - 料金は金具・送料・税込みの総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 米国労働安全衛生庁（OSHA）「Computer Workstations eTool: Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-13)

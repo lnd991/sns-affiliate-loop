@@ -72,8 +72,6 @@ AI画像は一見きれいに見えても、よく見ると指が多い、文字
 
 あわせて読みたい: [AI画像生成を仕事で使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-image-generation-work-checklist/)、[AI画像生成の使い分け](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)、[AI画像生成で構図を指定するコツ](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/), [AI画像生成の出力を検証する — 用途・文字・形・指示・来歴の順に確かめる](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)、[AI翻訳の間違いを見つける — 反転・抜け・数字を優先して原文と照合する](/sns-affiliate-loop/2026/12/15/ai-translation-find-errors/)、[AIチャットの間違いを見つける — もっともらしい回答を疑う確認手順](/sns-affiliate-loop/2026/12/15/ai-chat-find-errors/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OpenAI「Image generation」: [ページ](https://platform.openai.com/docs/guides/image-generation) (確認日: 2026-12-15)

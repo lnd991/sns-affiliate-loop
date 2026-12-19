@@ -75,8 +75,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [モニター台の配置を見直す — 高さ・距離・安定性を順に確かめる](/sns-affiliate-loop/2026/12/15/monitor-stand-layout/)、[キーボードトレーの配置を見直す — 高さ・角度・幅・足元の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-tray-layout/)、[本棚の配置を見直す — 取りやすさ・重さ・通路の順に整える](/sns-affiliate-loop/2026/12/15/bookshelf-layout/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

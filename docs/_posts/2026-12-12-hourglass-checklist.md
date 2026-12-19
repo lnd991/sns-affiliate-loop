@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使い始めたら、砂が落ちきるまでの時間を一度計って区切りと合っているか確かめる
 - 砂が止まるときは平らな場所に置き直し、ひっくり返す向きを決めておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

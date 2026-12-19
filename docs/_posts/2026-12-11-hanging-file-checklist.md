@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は、タブをめくって隣と重ならないか、引き出しの開け閉めで外れないかを見る
 - タブが隠れるときは、書類を分け直すか、並べる順番を入れ替える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

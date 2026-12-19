@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 接いだ後は、はみ出しを拭き、硬化が進んだかを指で確かめる
 - 乾きが足りないときは押さえを戻し、容器の口は固まる前に拭いておく
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

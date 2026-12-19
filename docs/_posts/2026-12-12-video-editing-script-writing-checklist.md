@@ -44,8 +44,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 話し言葉とテロップの役割を分け、数字や固有名詞は画面に任せる
 - 書いた後は声に出して時間を測り、版を残して保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

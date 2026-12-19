@@ -77,8 +77,6 @@ Linuxでは `net.ipv6.conf.<インターフェース>.force_mld_version` で強�
 - Wiresharkの報告タイプ（131・132・143）と端末の参加グループで実際の動作を確認する
 - 変更前の値を記録し、一つずつ戻して主要機能を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 2710: Multicast Listener Discovery (MLD) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc2710/) (確認日: 2026-12-13)

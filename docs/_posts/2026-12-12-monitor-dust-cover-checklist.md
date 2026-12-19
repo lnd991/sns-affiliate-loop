@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 電源を切った直後は本体を冷まし、通電中は掛けない
 - 使った後は結露、ほこり、ケーブルの引っ張りとずれを確かめ、洗ったら完全に乾かす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

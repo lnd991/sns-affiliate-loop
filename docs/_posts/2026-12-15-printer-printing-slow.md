@@ -65,8 +65,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 色ずれや画質の確認は[プリンターの色がずれる・色味が合わないときの確認](/sns-affiliate-loop/2026/12/15/printer-color-shift/)、周辺機器全体の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Troubleshoot slow printing issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/printer/troubleshoot-slow-printing-issues-in-windows) (確認日: 2026-12-15)

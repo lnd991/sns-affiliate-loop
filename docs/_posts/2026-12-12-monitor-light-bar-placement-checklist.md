@@ -48,8 +48,6 @@ affiliate_advertiser: "楽天市場"
 - 光は画面ではなく手元に向け、目に直接入らない角度にする
 - 取り付け後は、ちらつき、画面への回り込み、カメラの見え方、クランプの緩みを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -63,8 +63,6 @@ affiliate_advertiser: "オフィスコム"
 
 あわせて読みたい: [本棚の耐荷重の確認 — 本の重さを段ごとに見積もる手順](/sns-affiliate-loop/2026/12/15/bookshelf-load-limit/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - OSHA "Computer Workstations eTool: Workstation Components - Desks": [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)

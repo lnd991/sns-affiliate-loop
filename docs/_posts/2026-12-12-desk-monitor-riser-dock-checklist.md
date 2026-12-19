@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重と給電能力は、モニターやPC本体だけでなく、載せる物と周辺機器を足して考える
 - 届いたら、ぐらつき、通気口、映像出力、充電、USB機器の認識を一つずつ確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

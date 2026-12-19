@@ -56,8 +56,6 @@ affiliate_advertiser: "Amazon"
 - WAN と Wi-Fi、機器ごとの内訳を分け、条件をそろえて比べる
 - 記録は必要な分だけ残し、機器名や履歴の扱いを家族で決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -71,8 +71,6 @@ PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliat
 
 あわせて読みたい: [スキャンが暗くて読み取れないときの確認 — 設定と原稿の置き方から直す](/sns-affiliate-loop/2026/12/15/scanner-contrast-dark/), [プリンターの印刷が遅いとき — キュー・接続・設定の順に確認する](/sns-affiliate-loop/2026/12/15/printer-printing-slow/)、[モニターの画面が暗いまま戻らないとき — 明るさ設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Install and use a scanner in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (確認日: 2026-12-15)

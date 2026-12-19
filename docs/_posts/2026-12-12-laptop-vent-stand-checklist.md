@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 設置後は、排気口をふさいでいないか、ぐらつき、ケーブルを確かめる
 - 冷却効果を過信せず、同じ条件で比べ、熱さが続くときはほこりや負荷、充電、室温も見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

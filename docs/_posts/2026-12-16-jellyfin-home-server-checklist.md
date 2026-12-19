@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 サーバーやサービスのログイン情報は [無料パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) で整理できます。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Jellyfin 公式サイト: [ページ](https://jellyfin.org/) (確認日: 2026-12-16)

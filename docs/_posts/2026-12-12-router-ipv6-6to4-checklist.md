@@ -53,8 +53,6 @@ affiliate_advertiser: "楽天市場"
 - ネイティブIPv6への通信はリレー任せで、anycastリレーはRFC 7526で廃止されている
 - 代替を先に検討し、使った場合は変更前の値と戻し方を控える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - RFC 3056「Connection of IPv6 Domains via IPv4 Clouds」: [ページ](https://www.rfc-editor.org/rfc/rfc3056) (確認日: 2026-12-13)

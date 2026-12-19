@@ -40,8 +40,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重はモニター以外の小物も含め、サイズは台の下に置く物まで測る
 - 届いたら脚のぐらつきと滑り止めを確かめ、載せたあとに台が動かないか見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

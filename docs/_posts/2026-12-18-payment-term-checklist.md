@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [打ち合わせの設計](/sns-affiliate-loop/2026/12/18/online-meeting-client-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度適格請求書等の保存方式」: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-18）

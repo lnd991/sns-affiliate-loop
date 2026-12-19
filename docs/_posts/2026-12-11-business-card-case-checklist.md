@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は名刺が収まって保管場所に入ることを確認する
 - 開け閉めや取り出しにくい場合は、入れる順番と置き方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

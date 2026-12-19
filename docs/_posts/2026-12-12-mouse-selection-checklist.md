@@ -50,8 +50,6 @@ affiliate_advertiser: "楽天市場"
 - 接続方式とボタン数は、PCの端子とOSの対応、仕事で実際に使う操作から選ぶ
 - バッテリーと料金は、充電の手間、付属品、保証、設定ソフトの費用まで含めて確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

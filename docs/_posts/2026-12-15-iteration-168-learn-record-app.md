@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 - つまずきは症状と試したことを残し、同じ文言で検索できるようにする
 - 続かないときは欄を減らし、1行から再開する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「人材開発」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/index.html) (確認日: 2026-12-15)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - テンキーとサイズは、数字を打つ頻度と机上の広さの両方で判断する
 - 買い替え後は、OSの配列設定、記号の入力、変換キーを実際に打って確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

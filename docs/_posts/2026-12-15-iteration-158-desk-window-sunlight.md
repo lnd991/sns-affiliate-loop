@@ -95,8 +95,6 @@ iPhoneやiPadについても、充電は0〜35℃の環境で行い、直射日�
 - 直射を避け、排気口をふさがず、熱が下がってから充電する
 - 遮光と配置を変えても続く場合は、機器の異常も疑いサポートに相談する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「Maximizing Battery Life and Lifespan」: [ページ](https://www.apple.com/batteries/maximizing-performance/) (確認日: 2026-12-15)

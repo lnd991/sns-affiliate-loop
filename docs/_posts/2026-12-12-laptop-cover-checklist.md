@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 厚みを足した状態で、スリーブやバッグに収まるかの余裕を確かめる
 - 購入後は干渉の有無と発熱を見ながら取り付け、無理な圧をかけない
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

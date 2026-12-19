@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [60代の賃金](/sns-affiliate-loop/2026/12/18/wage-at-sixties-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 中小企業庁「2026年版中小企業白書 第1部 第1章 第7節」: [中小企業庁](https://www.chusho.meti.go.jp/pamflet/hakusyo/2026/chusho/b1_1_7.html)（確認日: 2026-12-17）

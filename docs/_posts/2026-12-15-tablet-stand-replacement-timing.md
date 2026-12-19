@@ -63,8 +63,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 あわせて読みたい: [プロジェクターの買い替え時期の見極め — 光源の種類と症状から判断する](/sns-affiliate-loop/2026/12/15/projector-replacement-timing/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「iPhoneやiPadが高温または低温になりすぎた場合」: [ページ](https://support.apple.com/ja-jp/118431) (確認日: 2026-12-15)

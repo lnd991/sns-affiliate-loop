@@ -71,8 +71,6 @@ RPは、全ルーターで同じアドレスとグループ範囲を指してい
 - SMはRPの統一と到達性が要、SSMはMLDv2とグループ範囲の確認が要
 - 設定後は隣接・RP対応・マルチキャスト経路・実機能の順に確認し、記録した値に戻せるようにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 7761: Protocol Independent Multicast - Sparse Mode (PIM-SM)」: [ページ](https://datatracker.ietf.org/doc/rfc7761/) (確認日: 2026-12-13)

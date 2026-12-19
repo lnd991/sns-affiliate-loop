@@ -44,8 +44,6 @@ affiliate_advertiser: "Amazon"
 - 根拠は一つか二つに絞り、伝える時期は契約更新などの区切りに合わせて余裕を持つ
 - 文面は結論から短く書き、既存取引先には一件ずつ配慮し、合意内容と適用開始日を記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

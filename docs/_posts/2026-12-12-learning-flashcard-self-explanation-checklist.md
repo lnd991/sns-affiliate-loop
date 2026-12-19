@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 問いは「なぜ」の形にし、資料を閉じて自分の言葉で書く
 - 書けない部分に印を付け、資料に戻って直し、数日後に見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Chi, M. T. H. et al. (1989)「Self-Explanations: How Students Study and Use Examples in Learning to Solve Problems」: [ページ](https://pubmed.ncbi.nlm.nih.gov/15777122/) (確認日: 2026-12-13)

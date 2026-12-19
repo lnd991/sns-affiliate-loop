@@ -58,8 +58,6 @@ affiliate_advertiser: "楽天市場"
 
 税率ごとに小計を出し、端数処理のルールを1つに決め、明細と合計を一致させます。源泉徴収・振込手数料は契約時に確認し、請求書に明記します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-13)

@@ -40,8 +40,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 旧版を残したまま版番号と日付を付け、変更点は旧版との差分で示す
 - 期限は発行日から数え直し、再送後に最新版と差額を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

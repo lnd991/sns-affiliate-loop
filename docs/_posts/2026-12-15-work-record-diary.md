@@ -63,8 +63,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[在宅ワークの経費整理を確認](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「個人で事業を行っている方の記帳・帳簿等の保存について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/index.htm) (確認日: 2026-12-15)

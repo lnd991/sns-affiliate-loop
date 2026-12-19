@@ -48,8 +48,6 @@ affiliate_advertiser: "フレッツ光"
 
 あわせて読みたい: [ドッキングステーション](/sns-affiliate-loop/2026/12/18/docking-station-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「電波の有効利用」: [総務省](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_ijoho/index.html)（確認日: 2026-12-18）

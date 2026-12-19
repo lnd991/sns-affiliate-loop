@@ -80,8 +80,6 @@ VPNはインターネット回線の上に作る接続です。最初に、Wi-Fi
 - 公式の障害情報を確認し、会社のVPNは管理者の案内に従う
 - エラー文と試した手順を記録し、設定の変更は一度に一つにする
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Fix Wi-Fi connection issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (確認日: 2026-12-15)

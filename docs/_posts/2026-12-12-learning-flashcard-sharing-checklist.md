@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 他人の資料からの転載がないかを見直し、引用には出典を残す
 - 渡す前と後にバックアップを取り、相手の環境で表示と復習を一度試す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

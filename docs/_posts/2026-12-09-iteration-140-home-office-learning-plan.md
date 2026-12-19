@@ -51,8 +51,6 @@ affiliate_advertiser: "CJ School"
 - 学習環境を整え、記録と振り返りを習慣化する
 - 継続的な学習で、在宅ワーク・副業の価値を高める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

@@ -36,8 +36,6 @@ affiliate_advertiser: "文賢"
 - 事実関係の確認と文章の確認を分けて行い、修正後に通読する
 - 顧客向けの文章は、相手に伝わる順序になっているか最後に確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

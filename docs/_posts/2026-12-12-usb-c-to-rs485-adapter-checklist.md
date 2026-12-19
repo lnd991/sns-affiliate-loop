@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 終端抵抗とA/Bは、バス全体と接続機器側の表示を見て決め、二重終端や逆配線を避ける
 - 購入後はドライバを先に入れ、低い通信速度から順に、配線・終端・設定を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

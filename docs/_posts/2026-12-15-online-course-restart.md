@@ -85,8 +85,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [資格試験の挫折からの再開 — 勉強が止まったあと、小さく始め直す手順](/sns-affiliate-loop/2026/12/15/exam-restart/)、[動画編集の挫折からの再開 — 1分の完成品から流れを取り戻す手順](/sns-affiliate-loop/2026/12/15/video-editing-restart/)、[オンライン講座を最後まで終える確認](/sns-affiliate-loop/2026/12/15/learn-course-finish-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - マナビDX（経済産業省・IPA）: [ページ](https://manabi-dx.ipa.go.jp/) (確認日: 2026-12-15)

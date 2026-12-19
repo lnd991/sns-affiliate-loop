@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は1段ずつ書類を入れ、上の段を引き出しても下の段が動かないか確かめる
 - 段の深さが足りないときは置く書類を移し、滑るときは段の底面と置き方を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -35,8 +35,6 @@ affiliate_advertiser: "Audible"
 - 聴いた後はメモを見直し、仕事に使える項目を1つ決める
 - 正確な確認が必要な内容は元の書籍で該当箇所を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワーク関連情報」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (確認日: 2026-12-11)

@@ -1,64 +1,64 @@
 ---
 layout: post
-title: "Sebelum Memohon Fibre Optik Rumah — Semak 4 Perkataan — Kawedaran, Jumlah Kos, Pemasangan, Dan Kelajuan Sebenar"
-description: "Sebelum memohon internet rumah untuk kerja jarak jauh, semak kawedaran, kos dengan penyedia, pemasangan, dan kelajuan sebenar."
+title: "4 Perkara Semak Sebelum Memohon Talian Optik Rumah — Kawasan, Jumlah Kos, Pemasangan, Kelajuan Sebenar"
+description: "Sebelum memilih talian optik untuk kerja di rumah, kami menyusun semakan kawasan, kos termasuk penyedia, pemasangan, dan prasyarat paparan kelajuan."
 category: network
 translation_key: iteration-068-home-internet-line
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "иくとкуBB光 mini"
+affiliate_advertiser: "とくとくBB光 mini"
 lang: ms
 permalink: /ms/2026/12/09/iteration-068-home-internet-line/
 ---
 
-Untuk kerja jarak jauh, jika sambungan putus, kerja akan berhenti. Buat keputusan hanya berdasarkan bayaran bulanan di laman perbanding mungkin menyebabkan tarikh buka atau kelajuan yang tidak dijangkakan. Sebelum memohon, semak 4 perkataan ini.
+Dalam kerja di rumah, talian terputus bermaksud kerja terhenti. Jika memutuskan hanya melihat bayaran bulanan di laman web perbandingan, hari pembukaan dan kelajuan sebenar boleh melencun dari jangkaan. Sebelum memohon, semak 4 perkara ini.
 
-## 1. Kawedaran Dan Syarat Bangunan
+## 1. Kawasan dan Syarat Bangunan
 
-Di laman mohon NTT東日本, pastikan sama ada perkhidmatan tersedia di alamat anda sebelum lanjutkan dengan pemohonan. Rumah teres dan bangunan kesesaran mempunyai pelan yang berbeza. Jika menyewa, semak sama ada pemasangan dibenarkan dan syarat kehadiran dengan pengurusan atau pemilik rumah.
+Di halaman permohonan NTT East Japan, semak sama ada alamat anda berada dalam kawasan yang dilindungi, baru lalu meneruskan ke permohonan. Untuk rumah teres dan perumahan berserat, pelan berbeza. Untuk sewaan, semak kepada pengurus atau pemilik sama ada pemasangan boleh dilaksanakan dan syarat kehadiran.
 
-## 2. Jumlah Kos Dengan Penyedia
+## 2. Jumlah Kos Termasuk Penyedia
 
-Untuk menggunakan internet melalui Flet's Hikari, anda memerlukan kontrak terpisah dengan penyedia, dan bayaran bulanan perkhidmatan penyedia dikenakan. Tambahkan bayaran penyedia kepada bayaran bulanan fibra optik dan bandingkan jumlah kos termasuk kos awal. Semak tempoh dan syarat diskaun kampanye.
+Untuk menggunakan Flet's Hikari sebagai sambungan internet, kontrak berasingan dengan penyedia diperlukan dan caj bulanan perkhidmatan penyedia dikenakan. Tambah caj penyedia ke bayaran bulanan talian optik dan bandingkan jumlah kos termasuk kos awal. Bagi diskaun kempen, semak tempoh dan syarat.
 
-## 3. Pemasangan Dan Jadual
+## 3. Pemasangan dan Jadual
 
-Selepas mohon, terdapat pemasangan. Tarikh pemasangan mungkin tidak berjanji sesuai keinginan, oleh itu hitung balik daripada tarikh memulakan kerja dengan masokan lebih. Untuk pemindahan, pastikan tarikh penamatan fibra lama dan tarikh pembukaan fibra baru tidak saling bertindihan.
+Selepas permohonan, pemasangan dilaksanakan. Hari pemasangan tidak tentu ditentukan mengikut kehendak, maka dari hari anda mahu mula kerja, kira ke belakang dengan ruang yang mencukupi. Apabila berpindah, pastikan hari pembatalan talian sedia ada dan hari pemasangan talian baharu tidak tumpang tindih.
 
-## 4. «Kelajuan Maksimum» Bukan Nilai Sebenar
+## 4. "Kelajuan Maksima" Bukan Nilai Sebenar
 
-«Kelajuan maksimum 1 Gbps» ialah nilai maksimum standard teknikal, bukan nilai kelajuan sebenar. Kelajuan bergantung kepada prestasi peranti, perisikan keselamatan yang berjalan, kesesaran rangkaian dan lain-lain.
+"Maksima 1 Gbps" talian optik adalah nilai maksimum dalam spesifikasi teknikal, tidak menunjukkan kelajuan komunikasi sebenar. Kelajuan berubah mengikut prestasi terminal, perisian keselamatan yang sentiasa aktif, kekangan talian dan lain-lain.
 
-Sila semak peralatan juga. Jika port LAN komputer tidak menyokong 1000BASE-T atau kabel LAN bawah kategori 5e, kelajuan melebihi 100 Mbps tidak akan tersedia. Sambungan berwayar lebih pantas dan stabil daripada Wi-Fi, oleh itu untuk meja, pertimbangkan sambungan berwayar.
+Peranti yang digunakan juga disemak. Jika port LAN komputer tidak menyokong 1000BASE-T dan kabel LAN bukan kategori 5e atau lebih tinggi, kelajuan melebihi 100 Mbps tidak keluar. LAN berwayar lebih laju dan stabil berbanding Wi-Fi, maka meja kerja pertimbangkan sambungan berwayar.
 
-## Surutan Pertukaran
+## Tertib Penukaran
 
-Jangan memutuskan sambungan semasa sehingga sambungan baharu dipasang dan diperiksa. Jika memindahkan alamat emel atau nombor telefon kerja, semak syarat dan tempoh pemindahan dahulu. Untuk persediaan gangguan rangkaian, fibra mudah alih sebagai cadangan boleh mencegah kerja terhenti.
+Sehinggalah pemasangan talian baharu dan semakan sambungan selesai, talian sedia ada tidak dibatalkan. Jika alamat e-mel atau nombor telefon kerja dipindahmilik, semak syarat dan tempoh pemindahmilik terlebih dahulu. Sebagai persediaan untuk gangguan talian, sediakan talian mudah alih sebagai sandaran, supaya kerja tidak terhenti.
 
-## Memo Semak Sebelum Mohon
+## Nota Semak Sebelum Permohonan
 
-- Sama ada alamat anda dalam kawedaran
-- Rumah teres atau bangunan kesesaran
-- Bulanan kos dengan penyedia dan kos awal
-- Tarikh pemasangan dan keperluan kehadiran
-- Syarat penamatan sambungan semasa
-- Standard LAN komputer yang anda gunakan
+- Sama ada alamat berada dalam kawasan
+- Sama ada rumah teres atau perumahan berserat
+- Bayaran bulanan termasuk penyedia dan kos awal
+- Hari pemasangan dan keperluan kehadiran
+- Syarat pembatalan talian sedia ada
+- Spesifikasi LAN PC yang digunakan
 
-Terkait: [Pertukaran fibra rumah dan urusan pentadbiran untuk kerja jarak jauh](/ms/2026/12/09/iteration-082-home-office-line-switch/) dan [Langkah keselamatan maklumat untuk kerja jarak jauh](/ms/2026/12/09/iteration-075-home-office-security/) juga boleh dirujuk.
+Artikel berkaitan ialah [penukaran talian optik kerja di rumah dan prosedur pentadbiran](/ms/2026/12/09/iteration-082-home-office-line-switch/) dan [dasar keselamatan maklumat kerja di rumah](/ms/2026/12/09/iteration-075-home-office-security/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Semak dahulu kawedaran dan syarat bangunan
-- Bandingkan tidak hanya bayaran bulanan internet, jangan lupa kos penyedia dan kos awal
-- Hitung jadual pemasangan balik dari tarikh memulakan kerja
-- Fahami «kelajuan maksimum» bukan kelajuan sebenar
+- Semak kawasan dan syarat bangunan terlebih dahulu.
+- Bukan saja bayaran bulanan talian, tambah caj penyedia dan kos awal.
+- Kira ke belakang dari hari pemasangan.
+- Faham bahawa "kelajuan maxima" bukan nilai sebenar.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- NTT東日本 «Mohon baharu Flet's Hikari»: [halaman](https://flets.com/flets-hikari/application/) (semak pada: 2026-12-09)
-- NTT東日本 «Flet's Hikari (rumah teres)»: [halaman](https://flets.com/flets-hikari/next/) (semak pada: 2026-12-09)
-- NTT東日本 «Tunjuk penambahbaikan kelajuan komunikasi»: [halaman](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (semak pada: 2026-12-09)
+- NTT East Japan "Permohonan Baharu Flet's Hikari": [halaman](https://flets.com/flets-hikari/application/) (disemak: 2026-12-09)
+- NTT East Japan "Flet's Hikari Next (untuk rumah teres)": [halaman](https://flets.com/flets-hikari/next/) (disemak: 2026-12-09)
+- NTT East Japan "Punca Peningkatan Kelajuan Komunikasi": [halaman](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (disemak: 2026-12-09)

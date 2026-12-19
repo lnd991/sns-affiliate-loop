@@ -69,8 +69,6 @@ ONUは光ファイバーを受ける事業者のレンタル機器で、その�
 - リモートサポートと不要なオプションを把握し、利用時は同意を確認する
 - 引っ越し・解約時は機器返却とアカウントの整理まで行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ITU-T「G.984.1: Gigabit-capable passive optical networks (GPON): General characteristics」: [ページ](https://www.itu.int/rec/T-REC-G.984.1/en) (確認日: 2026-12-15)

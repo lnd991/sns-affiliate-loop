@@ -101,8 +101,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [観葉植物の冬の対策 — 寒さ・水やり・乾燥を順に整える](/sns-affiliate-loop/2026/12/15/plant-winter/)、[エアコンの夏の対策 — 我慢せずに効率よく涼むための確認手順](/sns-affiliate-loop/2026/12/15/air-conditioner-summer/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ハイポネックス Plantia「植物の育て方｜プランター・鉢植えの暑さ対策と弱った株の回復術」: [ページ](https://www.hyponex.co.jp/plantia/27791/) (確認日: 2026-12-15)

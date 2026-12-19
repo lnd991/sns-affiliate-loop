@@ -67,8 +67,6 @@ WindowsのAlt+Tabは開いているウィンドウの切り替えで、MacのCom
 2. 5行だけの早見表を作り、使えたら消していく。
 3. 公式の一覧とメニュー表示で確認し、カスタマイズは後回しにする。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Keyboard shortcuts in Windows」: [ページ](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) (確認日: 2026-12-12)

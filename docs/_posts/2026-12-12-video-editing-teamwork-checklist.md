@@ -48,8 +48,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 受け渡しの場所・形式・命名・ソフトのバージョンを開始前に統一する
 - 連絡の窓口と最終確認の順番を決め、完成後にルールを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

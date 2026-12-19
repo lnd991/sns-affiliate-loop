@@ -7,13 +7,10 @@ date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50219-ai-sole-proprietor-business-succession-checklist.svg
 translation_key: ai-sole-proprietor-business-succession-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 個人事業の承継は、事業を続けるか、廃業するかで準備が変わります。家族や従業員に引き継ぐ場合も、契約・借金・許認可を一つずつ確認する必要があるため、早めに専門家へ相談してください。
 
@@ -134,8 +131,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 書類と連絡先の場所を家族に伝える
 - AIには顧客名・借入金・口座・マイナンバー・契約書全文を入れない
 - 年1回、承継の準備を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

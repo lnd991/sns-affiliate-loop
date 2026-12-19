@@ -40,8 +40,6 @@ IPv6ではNATによる住所変換が減り、PCやスマートフォンなど�
 - 変更後は、LANからの通常通信、GuestからLANへの遮断、外からの到達を順に確かめる
 - つながらないときはログで原因を切り分け、一時的な許可を閉じてから、控えた値に戻して再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 4890: Recommendations for Filtering ICMPv6 Messages in Firewalls」: [ページ](https://www.rfc-editor.org/rfc/rfc4890.txt) (確認日: 2026-12-13)

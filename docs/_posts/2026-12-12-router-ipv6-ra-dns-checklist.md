@@ -49,8 +49,6 @@ DHCPv6との併用では、RAのMフラグ（アドレスをDHCPv6で取る）�
 - 端末が受け取れるかはOSと機器次第。DHCPv6と併用するときは、どちらが配るDNSを使うか決める
 - 変更前の値と戻し手順を控え、端末ごとに実際に使われているDNSを確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8106: IPv6 Router Advertisement Options for DNS Configuration」: [ページ](https://datatracker.ietf.org/doc/html/rfc8106) (確認日: 2026-12-13)

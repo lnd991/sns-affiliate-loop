@@ -82,8 +82,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [領収書の間違いに気づいたときの直し方 — 書き直さず、発行者に訂正を頼む](/sns-affiliate-loop/2026/12/15/receipt-mistake/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 公正取引委員会「フリーランスの取引適正化に向けた公正取引委員会の取組」: [ページ](https://www.jftc.go.jp/fllaw_limited.html) (確認日: 2026-12-15)

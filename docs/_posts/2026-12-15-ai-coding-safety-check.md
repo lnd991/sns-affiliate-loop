@@ -73,8 +73,6 @@ OWASPのLLMアプリケーション向けTop 10も、AIの出力を検証せず�
 - テストと隔離環境で確かめ、コマンドと結果を記録する
 - 小さくコミットし、戻し方を用意してから反映する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - GitHub「Best practices for using GitHub Copilot」: [ページ](https://docs.github.com/en/copilot/using-github-copilot/best-practices-for-using-github-copilot) (確認日: 2026-12-15)

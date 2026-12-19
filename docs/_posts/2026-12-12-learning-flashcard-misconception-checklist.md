@@ -53,8 +53,6 @@ affiliate_advertiser: "Amazon"
 - 誤解が成り立たない具体例を一つ用意し、当てはまる場面と並べて確かめる
 - 作った直後に見直し、正しい説明を十分に書き、復習できる量に抑える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

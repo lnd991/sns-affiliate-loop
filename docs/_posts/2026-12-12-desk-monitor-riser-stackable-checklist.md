@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 耐荷重はモニター以外の物も含め、サイズは机の奥行きとキーボードの空間まで測る
 - 設置後は段のずれとぐらつきを確かめ、滑り止めと留め具を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

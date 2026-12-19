@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - 作って終わりにせず、日を空けて何も見ずに思い出せるか確かめる
 - 忘れた語呂は繰り返すより、イメージを具体的にして作り直し、記録をもとに間隔を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -93,8 +93,6 @@ affiliate_advertiser: "Amazon"
 - 週に一度は同じ直しだけを見て、条件を1つ変える
 - 月に一度はCEFRや英検Can-doリストの「できること」で現在地を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

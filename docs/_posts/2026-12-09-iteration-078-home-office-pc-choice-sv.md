@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Bärbar dator eller stationär dator för hemarbete — val beroende på användningsområde"
-description: "Vid långvarigt hemarbete måste du välja mellan bärbar dator eller stationär dator beroende på arbetsuppgifterna. Vi ordnar utvärderingspunkterna utifrån operativsystemets krav och arbetsuppgifterna."
+title: "Bärbar dator och stationär dator för hemarbete — val efter ändamål"
+description: "Vid långvarigt hemarbete måste man välja mellan bärbar dator och stationär dator. Vi ordnar bedömningspunkterna enligt operativsystemets krav och arbetsinnehållet."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 date: 2026-12-09 00:00:00 +0900
@@ -13,43 +13,43 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-078-home-office-pc-choice/
 ---
 
-Vid hemarbete beror valet mellan bärbar dator och stationär dator på arbetsuppgifterna. Om du söker rörlighet är en bärbar dator lämpligare; om du söker utökningsbarhet eller prestanda är en stationär dator bättre. Vi ordnar utvärderingspunkterna utifrån operativsystemets krav och arbetsuppgifterna.
+Vid hemarbete under lång tid måste man avgöra om man väljer bärbar dator eller stationär dator. Om man söker rörlighet räcker en bärbar dator; om man söker utbyggbarhet och prestanda är en stationär dator mer lämplig. Här ordnar vi bedömningspunkterna enligt operativsystemets krav och arbetsinnehållet.
 
-## Krav på operativsystemet
+## Operativsystemets krav
 
-Även för en företagsdator måste du kontrollera supportstatus och systemkrav för operativsystemet. Microsoft har avslutat supporten för Windows 10 den 14 oktober 2025, och Windows 11 är grundläggande. För Windows 11 måste du uppfylla krav som processor, TPM 2.0, Secure Boot med mera.
+Även för en affärsdator måste man verifiera supportstatus för operativsystemet och driftskraven. Microsoft har avslutat supporten för Windows 10 den 14 oktober 2025, och Windows 11 är basen. För Windows 11 måste kraven på CPU, TPM 2.0, Secure Boot, etc. uppfyllas.
 
-## Tankegång per användningsområde
+## Bedömning efter ändamål
 
-- För dokumentskapande, lätt arbete inom företaget, eller arbete under resa är en bärbar dator ofta tillräcklig
-- För videoredigering, att hantera flera program samtidigt, eller om du söker utökningsbarhet, överväg en stationär dator
+- För dokumentskapande, lätt kontorsarbete, arbete på vägen räcker ofta en bärbar dator.
+- För videoredigering, samtidig användning av flera program, när man söker utbyggbarhet, överväger man en stationär dator.
 
-## Kontrollsteg
+## Verifieringsprocedur
 
-1. Bestäm om du behöver en bärbar dator eller stationär dator beroende på arbetsuppgifterna
-2. Kontrollera supportavslutet för operativsystemet och systemkraven
-3. Kontrollera garanti- och returvillkor tillsammans före köp
+1. Enligt arbetsinnehållet avgör man mellan bärbar dator och stationär dator
+2. Verifierar supportens slut för operativsystemet och driftskraven
+3. Verifierar garanti och returvillkor tillsammans med köpet
 
-## Val baserat på användningsområde
+## Val härlett från ändamålet
 
-Skriv ner dina arbetsuppgifter innan du väljer en modell:
+Innan man väljer modell, skriver man upp arbetsinnehållet.
 
-1. Om du arbetar under resa eller på annan plats, överväg en bärbar dator som bas
-2. Om du hanterar flera program samtidigt eller om utökningsbarhet är viktigt, överväg en stationär dator
-3. I båda fallen, kontrollera att supportstatusen och systemkraven för operativsystemet är uppfyllda
-4. Kontrollera garanti- och returvillkor innan du fattar köpbeslut
+1. Om man arbetar på resor eller utanför kontoret, överväger man bärbar dator som bas
+2. Om man använder flera program samtidigt, söker utbyggbarhet, överväger man stationär dator
+3. I båda fallen verifierar man om supportstatus för operativsystemet och driftskraven är uppfyllda
+4. Efter verifiering av garanti och returvillkor bestämmer man köpet
 
-Relaterat: [Uppdateringar och underhåll av datorn vid hemarbete](/sv/2026/12/09/iteration-079-home-office-pc-maintenance/) och [Mus och tangentbord vid hemarbete](/sv/2026/12/09/iteration-088-home-office-input-devices/) är också användbara.
+En relaterad artikel är [uppdatering och underhåll av dator för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-079-home-office-pc-maintenance/) och [inmatningsenheter för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-088-home-office-input-devices/), som också kan verifieras.
 
 ## Sammanfattning
 
-- Val av dator för hemarbete: bestäm mellan bärbar dator och stationär dator baserat på rörlighet eller utökningsbarhet
-- Kontrollera supportavslutet för operativsystemet och systemkraven, och kontrollera före köp att kraven är uppfyllda
-- Stationär dator är prestanda och utökningsbarhet, bärbar dator är bärbarhet
+- Datorval för hemarbete: enligt rörlighet eller utbyggbarhet väljer man mellan bärbar dator och stationär dator
+- Verifierar supportens slut för operativsystemet och driftskraven, före köpet verifierar man att kraven är uppfyllda
+- Stationär dator: prestanda och utbyggbarhet, bärbar dator: rörlighet som valets axel
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Microsoft „Windows 11 – specifikationer och systemkrav": [sida](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrollerad: 2026-12-09)
-- Microsoft „Slut på support för Windows 10, Windows 8.1 och Windows 7": [sida](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrollerad: 2026-12-09)
+- Microsoft "Specifikationer och systemkrav för Windows 11": [sida](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (kontrollerad: 2026-12-09)
+- Microsoft "Supportens slut för Windows 10, Windows 8.1, Windows 7": [sida](https://www.microsoft.com/ja-jp/windows/end-of-support) (kontrollerad: 2026-12-09)

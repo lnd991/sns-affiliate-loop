@@ -64,8 +64,6 @@ Windowsでは、`powercfg /batteryreport` を実行するとバッテリー使�
 
 あわせて読みたい: [モバイルバッテリーを長持ちさせる使い方 — 熱・充電・保管・衝撃を見直す](/sns-affiliate-loop/2026/12/15/mobile-battery-long-life/)、[プロジェクターを長持ちさせる使い方 — 熱・ほこり・設置環境を整える](/sns-affiliate-loop/2026/12/15/projector-long-life/)、[電源タップを長持ちさせる使い方 — 発熱・ホコリ・コードの負担を減らす点検の習慣](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple「バッテリーの駆動時間と耐用年数を最大限に延ばす」: [ページ](https://www.apple.com/jp/batteries/maximizing-performance/) (確認日: 2026-12-15)

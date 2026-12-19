@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Voordat u een website opent voor een bijbaan — checklist voor websiteontwikkeling"
-description: "Bij het openen of opdracht geven van websiteontwikkeling voor een bijbaan of eenmanszaak, moeten doel, opbouw, informatieverstrekking en bescherming van persoonsgegevens worden gecontroleerd. We ordnen de checklist vóór opening op basis van materiaal van de Consumentenautoriteit en de Autoriteit Persoonsgegevens."
+title: "Wat te controleren voordat u een website voor bijverdienste opent — controlelijst voor websiteproductie"
+description: "Bij het openen of opdracht geven voor websiteproductie voor bijverdienste of eenpersoonszaak, moet men doel, team, weergave, persoonlijke gegevens verifiëren. Op basis van publicaties van het Consumentenagentschap en de Autoriteit Persoonsgegevens ordenen we de controlelijst voor de opening."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 date: 2026-12-09 00:00:00 +0900
@@ -13,45 +13,43 @@ lang: nl
 permalink: /nl/2026/12/09/iteration-080-home-office-website-checklist/
 ---
 
-Bij het openen van een website voor een bijbaan of eenmanszaak is het niet alleen om het ontwerp, maar u moet van tevoren bepalen: voor welk doel, voor wie en wat wilt u overbrengen, om het terugwerken na ontwikkeling en exploitatie te verminderen.
+Bij het openen van een website voor bijverdienste of eenpersoonszaak gaat het niet alleen om het design, maar ook waarom, voor wie, wat men wil overbrengen — als men dit van tevoren ordent, kan men herhaalwerk in productie en exploitatie verminderen.
 
-## 1. Doel en opbouw
+## Doel en structuur
 
-- Doel: klantenwerving, introductie, verkoop of contact
-- Doelgroep: voor wie is de informatie, het product of de dienst bedoeld
-- Opbouw: aanwezigheid van homepagina, ondernemersinformatie, producten/diensten, contactformulier, privacyverklaring
+- Doel: klantenwerving, introductie, verkoop, contact — voor welke van deze is het effectief
+- Doelgroep: voor wie is de informatie, het product, de dienst
+- Structuur: hoofdpagina, bedrijfsinformatie, producten en diensten, contactformulier, privacybeleid
 
-## 2. Informatieverstrekking en transacties
+## Weergave en transacties
 
-Als u producten of diensten verkoopt, moet u controleren of informatieverstrekking op basis van de Speciale Wet op de Commerciële Transacties nodig is, afhankelijk van de vorm van de transactie. De Consumentenautoriteit stelt dat de Speciale Wet op de Commerciële Transacties is gericht op het verbeteren van de juistheid van transacties voor bepaalde transactievormen waarin consumentenproblemen gemakkelijk ontstaan, zoals huis-aan-huisverkoop, verkoop op afstand, kettingverkoop enz.
+Bij het verkopen van producten of diensten controleert men volgens de transactievorm of weergave op basis van de Wet op de specifieke handelstransacties vereist is. Het Consumentenagentschap stelt dat de Wet op de specifieke handelstransacties de transactievoering ten goede komt, en zich richt op specifieke transactievormen als voordeurverkoop, afstandsverkoop, ketenverkoop, waarbij gemakkelijk consumentenproblemen ontstaan, als doel.
 
-Ondernemersinformatie, verkoopvoorwaarden, contactgegevens enz. moeten nauwkeurig worden vermeld na feitencontrole, en worden bijgewerkt als er later wijzigingen zijn.
+Bedrijfsinformatie, verkoopvoorwaarden, contactgegevens etc. controleert men op feiten en noteert men nauwkeurig, en werkt men bij bij wijziging.
 
-## 3. Persoonsgegevens
+## Persoonsgegevens
 
-Als u persoonsgegevens verzamelt via een contactformulier of lidmaatschapsregistratie, moet u controleren welke informatie wordt verzameld, het gebruik doeleinde, de bewaarmethode, het contactloket en de inhoud van het privacybeleid. De Autoriteit Persoonsgegevens publiceert wetten zoals de Wet bescherming persoonsgegevens en richtlijnen.
+Bij het verkrijgen van persoonsgegevens via contactformulieren of lidregistratie etc., controleert men de te verkrijgen informatie, het gebruiksdoel, de opslagmethode, het contactpunt, de inhoud van het privacybeleid. De Autoriteit Persoonsgegevens publiceert wetten als de Wet bescherming persoonsgegevens, richtlijnen etc.
 
-## 4. Opdracht geven en controleren
+## Opdracht tot productie en controle
 
-Als u websiteontwikkeling outsourct, controleer dan van tevoren het resultaat (aantal pagina's, aantal toevoegingen/wijzigingen, opleverformaat), schema, kosten, onderhoudsscope, exploitatieverantwoordelijkheid, domein- en serverinstellingen en -kosten.
+Bij het opdracht geven voor productie controleert men van tevoren de opleveringen (aantal pagina's, aantal toevoegingen en correcties, opleverformaat), planning, kosten, onderhoudsbereik, exploitatieverantwoordelijkheid, instellingen en kosten van domein en server.
 
-## 5. Exploitatie
+## Exploitatie
 
-Controleer vóór publicatie de contactgegevens, dode links, weergavefouten, weergave op smartphone, en na publicatie stel de informatie-updates en het onderhoud vast. Ook als u zelf ontwikkelt, controleer de rechtenweergave en gebruiksrechten, en kopieer geen teksten, afbeeldingen, materiaal zonder toestemming.
+Voor publicatie controleert men contactgegevens, gebroken links, weergavebreuk, smartphone-weergave, en na publicatie stelt men informatie-update en onderhoud vast. Ook bij zelfproductie controleert men rechtentekening en gebruiksrechten, en kopieert men geen teksten, afbeeldingen, materialen zonder machtiging.
 
-Gerelateerd: [Factuur en btw-factuursysteem voor een bijbaan](/nl/2026/12/09/iteration-071-invoice-practice/) en [Websiteontwikkeling voor een bijbaan en klantenwervingspagina](/nl/2026/12/09/iteration-141-home-office-hp/) zijn ook nuttig.
+Een verwant artikel is [facturen en facturatiesysteem](/sns-affiliate-loop/nl/2026/12/09/iteration-071-invoice-practice/) en [websiteproductie en aantrekkelijke pagina's voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-141-home-office-hp/), die u ook kunt controleren.
 
 ## Samenvatting
 
-- Bepaal van tevoren doel, doelgroep en opbouw
-- Controleer de nauwkeurigheid van ondernemersinformatie en verkoopvoorwaarden, informatieverplichte vermeldingen
-- Controleer verzameling persoonsgegevens en privacybeleid, onderhoud, rechtenweergave en gebruiksrechten
+- Doel, doelgroep, structuur van tevoren bepalen
+- Bedrijfsinformatie en verkoopvoorwaarden nauwkeurigheid, weergavevereisten controleren
+- Verkrijging van persoonsgegevens en privacybeleid, onderhoud, rechtentekening en gebruiksrechten controleren
 
 Dit artikel bevat affiliate-advertenties.
 
-Ook lezen: [Controle vóór contractverlenging — controle van voorwaarden en contactmethode](/nl/2026-12-15/contract-renewal-check/), [Voorbereiden van de bevestigingstekst voor betalingsontvangst — wat te controleren](/nl/2026-12-15/payment-confirmation-email/)
-
 ## Bronnen
 
-- Consumentenautoriteit „Speciale Wet op de Commerciële Transacties": [Speciale Wet op de Commerciële Transacties](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (gecontroleerd op: 2026-12-09)
-- Autoriteit Persoonsgegevens „Wet bescherming persoonsgegevens enz.": [Wet bescherming persoonsgegevens enz.](https://www.ppc.go.jp/personalinfo/) (gecontroleerd op: 2026-12-09)
+- Consumentenagentschap "Wet op de specifieke handelstransacties": [pagina](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (gecontroleerd: 2026-12-09)
+- Autoriteit Persoonsgegevens "Wet bescherming persoonsgegevens etc.": [pagina](https://www.ppc.go.jp/personalinfo/) (gecontroleerd: 2026-12-09)

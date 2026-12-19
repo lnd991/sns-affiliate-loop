@@ -50,8 +50,6 @@ affiliate_advertiser: "Amazon"
 - 問いに前のステップを含め、保存・確認・元に戻すなど抜けやすい手順を先に洗い出す
 - 白紙と並べ替えで全体を見直し、通しで再現できてから枚数を増やす
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

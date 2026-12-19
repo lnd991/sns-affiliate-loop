@@ -71,8 +71,6 @@ AIコーディングツールが書いたコードは、エラーなく動くこ
 - 追加された依存は出所とライセンスを確認し、コマンドは実行前に読む
 - 見つけた誤りは再現条件つきで記録し、戻せる状態で直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - GitHub「Best practices for using GitHub Copilot」: [ページ](https://docs.github.com/en/copilot/using-github-copilot/best-practices-for-using-github-copilot) (確認日: 2026-12-15)

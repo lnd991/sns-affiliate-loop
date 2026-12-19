@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50204-ai-remote-work-sleep-routine-checklist.svg
 translation_key: ai-remote-work-sleep-routine-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9E%95&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワークは通勤がなくなる分、仕事と休みの境目が曖昧になりがちです。AIは記録の整理に使えますが、睡眠の悩みが続くときは自己判断せず、医師に相談してください。
 
@@ -121,8 +117,6 @@ affiliate_advertiser: "Amazon"
 - 朝は光を浴び、夜は照明を落とす
 - AIには氏名・病名・健康数値を入れない
 - 2週間記録し、1つだけ変え、続くなら医師に相談する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

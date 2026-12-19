@@ -42,8 +42,6 @@ affiliate_advertiser: "クリエイターズジャパン"
 
 あわせて読みたい: [本と動画講座の使い分け — 目的と内容から選ぶ判断軸](/sns-affiliate-loop/2026/12/15/iteration-164-learn-book-vs-video/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

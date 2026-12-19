@@ -61,8 +61,6 @@ Windows 11が動いても、動画編集や大量のタブ操作では余裕が�
 - 中古PCは型番・OS・保証・返品条件をセットで確認する
 - 最小要件は「動く下限」。用途に合う余裕を別に考える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft「Windows 11 の仕様とシステム要件」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日: 2026-12-09)

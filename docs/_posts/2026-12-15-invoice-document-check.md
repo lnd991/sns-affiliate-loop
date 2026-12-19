@@ -71,8 +71,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [契約書の書類チェック — ページ・数字・明示事項を突き合わせる](/sns-affiliate-loop/2026/12/15/contract-document-check/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

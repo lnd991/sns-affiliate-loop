@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 
 関連する記事として、[開業届の準備チェック](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「国民健康保険の加入・脱退について」: [ページ](https://www.mhlw.go.jp/stf/newpage_21539.html) (確認日: 2026-12-15)

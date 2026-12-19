@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 - 書き終えたら読み返して「?」を付け、日付とテーマを添えた写真を撮ってから消す
 - 写真を見ながら書き直す復習を続け、1回15〜20分を目安に同じ場所と時刻で行う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

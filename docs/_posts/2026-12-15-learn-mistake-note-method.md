@@ -63,8 +63,6 @@ affiliate_advertiser: "Amazon"
 
 学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、分からないときの質問の仕方は[質問するときの確認](/sns-affiliate-loop/2026/12/15/learn-question-asking-method/)、再受験の計画は[資格試験の再挑戦の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 文部科学省「学習指導要領「生きる力」」: [ページ](https://www.mext.go.jp/a_menu/shotou/new-cs/) (確認日: 2026-12-15)

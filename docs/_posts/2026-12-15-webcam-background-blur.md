@@ -63,8 +63,6 @@ Microsoft Teamsでは、会議の参加前または会議中に背景とフィ�
 
 音声側の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、姿勢と環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Change your background in Microsoft Teams meetings」: [ページ](https://support.microsoft.com/en-us/teams/meetings/change-your-background-in-microsoft-teams-meetings) (確認日: 2026-12-15)

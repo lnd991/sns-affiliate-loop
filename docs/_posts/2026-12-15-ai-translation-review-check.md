@@ -59,8 +59,6 @@ AI翻訳は速く下訳を作れますが、契約書や案内文では、用語
 
 下書きの段階は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、整えた後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Translate Help「Translate documents & websites」: [ページ](https://support.google.com/translate/answer/2534559) (確認日: 2026-12-15)

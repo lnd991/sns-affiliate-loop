@@ -64,8 +64,6 @@ affiliate_advertiser: "Amazon"
 
 [スマホで始められる副業の種類と選び方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/) に、入口として始めやすい種類を整理しています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「一般職業紹介状況 令和8年10月分」: [厚生労働省](https://www.mhlw.go.jp/stf/newpage_77601.html)（確認日: 2026-12-16）

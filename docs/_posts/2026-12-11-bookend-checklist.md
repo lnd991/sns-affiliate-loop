@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は本を置いたときに傾きがないか確認する
 - 傾く場合は、置く本の並べ方と設置の位置を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

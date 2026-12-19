@@ -38,8 +38,6 @@ affiliate_advertiser: "楽天市場"
 - 設置後は充電表示、端末の位置、ケース、通気を順に確かめる
 - 熱がこもる、途中で止まる場合は、置き場所と置き方を一つずつ変えて切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

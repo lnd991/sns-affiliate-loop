@@ -59,8 +59,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [単語ノートを付け直すときの確認 — 意味・例文・出典の順にそろえる](/sns-affiliate-loop/2026/12/15/learn-vocabulary-notebook-method/)、[学習メモを写真に撮って残すときの確認 — 読める・探せる・見返せる形にする](/sns-affiliate-loop/2026/12/15/learn-note-photo-organizing/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 文部科学省「平成29・30・31年改訂学習指導要領の趣旨・内容を分かりやすく紹介」: [ページ](https://www.mext.go.jp/a_menu/shotou/new-cs/1383986.htm) (確認日: 2026-12-15)

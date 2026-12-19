@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は引いた線が目盛りに沿っているか、消した跡でマス目が崩れていないかを見る
 - 使わない分は折らずに、湿気を避けて平らに保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

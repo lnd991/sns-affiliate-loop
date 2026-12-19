@@ -63,8 +63,6 @@ affiliate_advertiser: "Amazon"
 - 主催者だけがキャンセルを送れる場合があるため、ツール側の扱いを確認する
 - 送信後は自分のカレンダーで削除結果を確認し、表示の反映も見守る
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Cancel a meeting」: [ページ](https://support.microsoft.com/en-us/outlook/cancel-a-meeting) (確認日: 2026-12-15)

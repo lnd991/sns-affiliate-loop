@@ -67,8 +67,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [会計ソフトを乗り換える前に確認すること](/sns-affiliate-loop/2026/12/15/accounting-software-migration/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 中小企業庁「取引適正化、価格交渉・価格転嫁、官公需対策」: [ページ](https://www.chusho.meti.go.jp/keiei/torihiki/index.html) (確認日: 2026-12-15)

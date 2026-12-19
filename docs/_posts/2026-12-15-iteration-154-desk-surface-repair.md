@@ -81,8 +81,6 @@ affiliate_advertiser: "オフィスコム"
 - はげ・欠けは悪化を止め、保証書と型番を揃えて相談する
 - ぐらつきや広がるはがれは、使用を控えてメーカーへ
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IKEA「家具を長持ちさせる小さな一歩」: [ページ](https://www.ikea.com/jp/ja/ideas/tips-for-more-sustainable-living/small-steps-to-give-your-furniture-a-longer-life-pubb27b8820/) (確認日: 2026-12-15)

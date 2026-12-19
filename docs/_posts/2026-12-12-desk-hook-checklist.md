@@ -50,8 +50,6 @@ affiliate_advertiser: "楽天市場"
 - 取り付け後はフックのぐらつき、天板の跡、掛けた物の当たりを確かめる
 - 合わない場合は、挟む位置や掛け方を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

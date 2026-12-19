@@ -60,8 +60,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 あわせて読みたい: [請求書を年1回見直す](/sns-affiliate-loop/2026/12/15/invoice-annual-review/)、[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、[見積書の作り方チェックリスト](/sns-affiliate-loop/2026/12/13/freelance-estimate-sheet-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

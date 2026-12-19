@@ -92,8 +92,6 @@ Microsoft の分析では、停止エラーの原因はサードパーティ製�
 - 自動再起動を止め、`MEMORY.DMP` や `Minidump` のダンプを残す
 - イベントログと記録メモをそろえてから、ドライバー・ハードウェア・空き容量の順に切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Troubleshooting Windows unexpected restarts and stop code errors」: [ページ](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (確認日: 2026-12-15)

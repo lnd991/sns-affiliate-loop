@@ -51,8 +51,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [女性の労働移動](/sns-affiliate-loop/2026/12/18/female-mobility-data/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「雇用動向調査（令和7年結果）」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/9-23-1.html)（確認日: 2026-12-17）

@@ -66,8 +66,6 @@ DHCPv6ではDNSサーバー（オプション23）と検索ドメイン（オプ
 - M/OフラグはRA側、モードと配布内容はサーバー側。リース時間はRAの有効期間と比較する。
 - 予約はDUID単位で動的プールの外に置き、DNSはDHCPv6とRDNSS/DNSSLで値をそろえる。変更前の値と戻し手順を控える。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 8415: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)」: [ページ](https://datatracker.ietf.org/doc/html/rfc8415) (確認日: 2026-12-13)

@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は外した針が書類に残っていないか、飛んだ針が落ちていないかを見る
 - 握りにくいときは、持ち方と先端の形を見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

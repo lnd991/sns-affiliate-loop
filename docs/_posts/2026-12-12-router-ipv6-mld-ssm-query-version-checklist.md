@@ -80,8 +80,6 @@ Linuxでは `net.ipv6.conf.<インターフェース>.force_mld_version` で一�
 - SSMの（S,G）はMLDv2のレコードでしか表現できない
 - 131／132／143とレコード種別をキャプチャで確認し、変更は一つずつ戻す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 2710: Multicast Listener Discovery (MLD) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc2710/) (確認日: 2026-12-13)

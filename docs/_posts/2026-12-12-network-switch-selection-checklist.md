@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - ポートには予備を加え、速度は上流と接続機器の対応を揃えて確認する
 - 届いたら1台ずつつなぎ、速度と給電を確かめてから構成図に記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

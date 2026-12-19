@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 手持ちの機器の型番と端子を書き出し、商品説明の対応表と突き合わせる
 - 届いたらデバイス一覧への表示と各ボタン・軸の反応を確かめ、遅れは接続先を変えて切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

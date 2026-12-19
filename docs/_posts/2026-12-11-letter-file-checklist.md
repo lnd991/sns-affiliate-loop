@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 書類を入れたら、仕切りを動かしても束が崩れないか、背が立つかを確かめる
 - 仕切りが足りないときは分け方を粗くし、背の幅に余裕があるか見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

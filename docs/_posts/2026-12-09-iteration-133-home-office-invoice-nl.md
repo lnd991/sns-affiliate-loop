@@ -1,42 +1,56 @@
 ---
 layout: post
-title: "蜑ｯ讌ｭ縺ｮ繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｨ邨瑚ｲｻ 窶・遞主漁荳翫・遒ｺ隱堺ｺ矩・
-description: "蜑ｯ讌ｭ縺ｮ繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｨ邨瑚ｲｻ蜃ｦ逅・↓縺､縺・※縲∫｢ｺ隱阪＠縺ｦ縺翫″縺溘＞螳溷漁荳翫・繝昴う繝ｳ繝医ｒ謨ｴ逅・＠縺ｾ縺吶・
+title: "Factuursysteem en kosten voor zij-in komsten — Controlepunten voor belastingdoeleinden"
+description: "Factuursysteem en verwerking van kosten voor zij-in komsten, met de praktische punten die moeten worden gecontroleerd."
 category: desk
 translation_key: iteration-133-home-office-invoice
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "蠑･逕溘す繝ｪ繝ｼ繧ｺ"
+affiliate_advertiser: "弥生シリーズ"
 lang: nl
 permalink: /nl/2026/12/09/iteration-133-home-office-invoice/
 ---
 
-[translation pending: nl]
+Bij thuiswerk en zij-in komsten is het factuursysteem en de verwerking van kosten belangrijk. Wij presenteren de controlepunten voor belastingdoeleinden.
 
+## Basis van het factuursysteem
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｧ縺ｯ縲√う繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｨ邨瑚ｲｻ縺ｮ蜿悶ｊ謇ｱ縺・′驥崎ｦ√〒縺吶らｨ主漁荳翫・遒ｺ隱堺ｺ矩・ｒ謠先｡医＠縺ｾ縺吶・
-## 繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｮ蝓ｺ譛ｬ
+- **Overzicht van het factuursysteem**: Controleer de registratie van de entiteit die geldige facturen uitgeeft en de uitgifte van geldige facturen.
+- **Relatie met kosten": Begrijp de relatie tussen kosten en het factuursysteem, reageer passend.
+- **Beslissing van de ondernemer": Als zelfstandige ondernemer, controleer uw positie en bepaal de noodzaak van registratie.
 
-- **繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｮ讎りｦ・*: 驕ｩ譬ｼ隲区ｱよ嶌逋ｺ陦御ｺ区･ｭ閠・・逋ｻ骭ｲ縺ｨ縲・←譬ｼ隲区ｱよ嶌縺ｮ逋ｺ陦後↓縺､縺・※遒ｺ隱阪＠縺ｾ縺吶・- **邨瑚ｲｻ縺ｨ縺ｮ髢｢菫・*: 邨瑚ｲｻ縺ｨ繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｮ髢｢菫ゅｒ逅・ｧ｣縺励・←蛻・↓蟇ｾ蠢懊＠縺ｾ縺吶・- **莠区･ｭ閠・・蛻､譁ｭ**: 蛟倶ｺｺ莠区･ｭ荳ｻ縺ｨ縺励※縺ｮ遶句ｴ繧堤｢ｺ隱阪＠縲∫匳骭ｲ縺ｮ隕∝凄繧貞愛譁ｭ縺励∪縺吶・
-## 邨瑚ｲｻ縺ｮ蜿悶ｊ謇ｱ縺・
-- **邨瑚ｲｻ縺ｮ險倬鹸**: 邨瑚ｲｻ繧呈ｭ｣遒ｺ縺ｫ險倬鹸縺励∫ｨ主漁荳翫・蜃ｦ逅・ｒ陦後＞縺ｾ縺呻ｼ・繝輔Μ繝ｼ繝ｩ繝ｳ繧ｹ縺ｮ邨瑚ｲｻ險井ｸ翫→隲区ｱよ焔邯壹″](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)繧ょ盾辣ｧ・峨・- **雉・≡險育判縺ｨ邨瑚ｲｻ**: 雉・≡險育判・・蜑ｯ讌ｭ縺ｮ蜿取髪邂｡逅・→雉・≡險育判](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)繧ょ盾辣ｧ・峨→邨瑚ｲｻ繧堤ｵｱ蜷医＠縲∬ｳ・≡郢ｰ繧翫ｒ邂｡逅・＠縺ｾ縺吶・
-## 蝨ｨ螳・ｽ懈･ｭ縺ｨ繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ
+## Verwerking van kosten
 
-- **蝨ｨ螳・ｽ懈･ｭ縺ｧ縺ｮ邨瑚ｲｻ**: 蝨ｨ螳・ｽ懈･ｭ縺ｧ逋ｺ逕溘☆繧狗ｵ瑚ｲｻ繧帝←蛻・↓險倬鹸縺励∫｢ｺ隱阪＠縺ｾ縺吶・- **遞主漁蟆る摩螳ｶ縺ｨ縺ｮ騾｣謳ｺ**: 遞守炊螢ｫ縺ｪ縺ｩ縺ｮ蟆る摩螳ｶ縺ｨ騾｣謳ｺ縺励√う繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｸ縺ｮ蟇ｾ蠢懊ｒ遒ｺ隱阪＠縺ｾ縺吶・
-## 蟇ｾ蠢懊・騾ｲ繧∵婿
+- **Registratie van kosten": Registreer kosten nauwkeurig en voer belastingverwerking uit ([facturatie voor freelancers thuiswerk](/nl/2026/12/09/iteration-115-home-office-freelance-business/) kan ook nuttig zijn).
+- **Financiële planning en kosten": Integreer financiële planning ([financiële planning voor zij-in komsten](/nl/2026/12/09/iteration-120-home-office-finance/) kan ook nuttig zijn) en kosten om kasstroom te beheren.
 
-蛻ｶ蠎ｦ縺ｸ縺ｮ蟇ｾ蠢懊・縲∝叙蠑募・縺ｮ隕∽ｻｶ縺ｨ閾ｪ蛻・・遶句ｴ繧貞・縺代※遒ｺ隱阪＠縺ｾ縺吶・
-1. 荳ｻ縺ｪ蜿門ｼ募・縺碁←譬ｼ隲区ｱよ嶌縺ｮ莠､莉倥ｒ豎ゅａ縺ｦ縺・ｋ縺九ｒ遒ｺ隱阪☆繧・2. 逋ｻ骭ｲ縺ｮ隕∝凄縺ｯ縲∝叙繧頑桶縺・叙蠑輔・蜀・ｮｹ縺ｨ隕乗ｨ｡縺ｫ蜷医ｏ縺帙※蛻､譁ｭ縺吶ｋ
-3. 逋ｻ骭ｲ縺吶ｋ蝣ｴ蜷医・縲∬ｫ区ｱよ嶌縺ｸ縺ｮ逋ｻ骭ｲ逡ｪ蜿ｷ縺ｮ險倩ｼ峨↑縺ｩ逋ｺ陦悟・縺ｮ蟇ｾ蠢懊ｒ謨ｴ縺医ｋ
-4. 蜿励￠蜿悶ｋ隲区ｱよ嶌縺ｫ縺､縺・※繧ゅ∽ｿ晏ｭ倥☆縺ｹ縺肴嶌鬘槭・遽・峇繧堤｢ｺ隱阪☆繧・5. 蛻､譁ｭ縺ｫ霑ｷ縺・ｴ蜷医・縲∫ｨ守炊螢ｫ縺ｪ縺ｩ縺ｮ蟆る摩螳ｶ縺ｫ遒ｺ隱阪＠縺ｦ縺九ｉ豎ｺ繧√ｋ
+## Thuiswerk en factuursysteem
 
-## 縺ｾ縺ｨ繧・
-- 繧､繝ｳ繝懊う繧ｹ蛻ｶ蠎ｦ縺ｮ讎りｦ√ｒ遒ｺ隱阪＠縲・←蛻・↓蟇ｾ蠢懊☆繧・- 邨瑚ｲｻ繧呈ｭ｣遒ｺ縺ｫ險倬鹸縺励∫ｨ主漁荳翫・蜃ｦ逅・ｒ陦後≧
-- 雉・≡險育判縺ｨ邨瑚ｲｻ繧堤ｵｱ蜷医☆繧・- 遞主漁蟆る摩螳ｶ縺ｨ騾｣謳ｺ縺励∝ｯｾ蠢懊ｒ遒ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Kosten bij thuiswerk": Registreer en controleer kosten die ontstaan bij thuiswerk nauwkeurig.
+- **Samenwerking met belastingdeskundigen": Werk samen met accountants en andere deskundigen om naleving van het factuursysteem te controleren.
 
-- e-Gov豕穂ｻ､讀懃ｴ｢縲梧ｶ郁ｲｻ遞取ｳ輔・ [繝壹・繧ｸ](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-10)
+## Manier van reactie uitvoering
+
+Bij het reageren op het systeem, controleer de eisen van de klant en uw eigen positie apart.
+
+1. Controleer of de belangrijkste klanten de uitgifte van geldige facturen vragen.
+2. De noodzaak van registratie wordt bepaald volgens de inhoud en schaal van transacties.
+3. Als u zich registreert, regelt u de opname van het registratienummer in facturen en andere acties van de uitgevende partij.
+4. Controleer het bereik van documenten die bewaard moeten worden bij ontvangen facturen.
+5. Bij twijfel, raadpleeg een belastingadviseur of andere deskundige voordat u besluit.
+
+## Samenvatting
+
+- Controleer overzicht van factuursysteem en reageer passend.
+- Registreer kosten nauwkeurig en voer belastingverwerking uit.
+- Integreer financiële planning en kosten.
+- Samenwerken met belastingdeskundigen en controleer naleving.
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- e-Gov wetten zoeken "Omzetbelastingwet": [pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd: 2026-12-10)

@@ -86,8 +86,6 @@ affiliate_advertiser: "楽天市場"
 
 夏の手入れとの違いは[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)でも整理しています。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - ハイポネックス Plantia「寒さに強い観葉植物18選｜冬越しの管理ポイントも紹介」: [ページ](https://www.hyponex.co.jp/plantia/plantia-9552/) (確認日: 2026-12-15)

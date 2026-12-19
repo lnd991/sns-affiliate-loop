@@ -67,8 +67,6 @@ affiliate_advertiser: "楽天市場"
 - クランプの対応厚みとVESAプレートのネジを確認する
 - ケーブルの張りを緩め、画面の高さ・角度・距離を合わせる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Ergotron「Desk Monitor Arm With Heavy Duty Tilt ユーザーガイド（888-45-418-W-00 rev. G）」: [PDF](https://media.ergotron.com/reserved/resources/888-45-418-w-orig.pdf) (確認日: 2026-12-15)

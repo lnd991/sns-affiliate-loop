@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Pegang Monit dan Ergonomi Meja Kerja Jarak Jauh — Meningkatkan Kenyamanan Visual dan Kecekapan Kerja"
-description: "Pemilihan pegang monit dan susunan ergonomi meja kerja untuk kerja jarak jauh, untuk mengoptimalkan ketinggian pandangan dan mengurangkan beban bahu dan leher."
+title: "Lengan Monitor untuk Kerja di Rumah dan Ergonomi Meja — Meningkatkan Kenyamanan Visual dan Kecekapan Kerja"
+description: "Kami menyusun pemilihan lengan monitor dan penyesuaian ketinggian dan jarak skrin untuk mengurangkan beban leher dan bahu semasa kerja di rumah."
 category: device
 translation_key: iteration-086-home-office-monitor-arm
 date: 2026-12-09 00:00:00 +0900
@@ -13,37 +13,37 @@ lang: ms
 permalink: /ms/2026/12/09/iteration-086-home-office-monitor-arm/
 ---
 
-Kerja lama di rumah untuk kerja jarak jauh cenderung membebani secara visual dan mengganggu postur, menyebabkan penurunan kecekapan kerja. Pengenalan pegang monit dan susunan ergonomi meja kerja membolehkan mengoptimalkan ketinggian pandangan dan mengurangkan beban bahu dan leher. Di sini kami susun titik penilaian untuk meningkatkan kecekapan kerja.
+Kerja lama di rumah cenderung menimbulkan beban visual dan ketidakstabilan postur, yang menurunkan kecekapan kerja. Dengan pemasangan lengan monitor dan tetapan ergonomi meja, boleh mengoptimumkan ketinggian pandangan dan mengurangkan beban bahu dan leher. Di sini kami menyusun mata tetapan untuk meningkatkan kecekapan kerja.
 
-## Cara Memilih Pegang Monit
+## Pemilihan Lengan Monitor
 
-- **Lingkungan Gerakan**: Semak sama ada terdapat lingkungan gerakan yang membolehkan monit bergerak bebas dalam lingkungan lengan. Semakin luaskan julat penyesuaian atas-bawah dan kiri-kanan, semakin banyak peluang penyesuaian halus mengikut postur anda.
-- **Tanggung Jawab Beban**: Pilih pegang yang mempunyai nilai beban yang sepadan dengan saiz dan bobot monit. Untuk monit besar kelas 27 inci, diperlukan mekanisma penyesuaian daya spring yang kuat.
-- **Cara Pemasangan**: Fahami perbezaan antara clamp dan gas spring, pilih cara pemasangan yang sepadan dengan ketebalan dan bentuk meja. Clamp boleh menangani ketebalan meja sekitar 2-8 cm, manakala gas spring membolehkan penyesuaian sudut yang lebih halus.
+- **Jarak Gerak**: semak sama ada ada jarak gerak di mana monitor boleh digerakkan secara bebas dalam jangkauan lengan. Semakin luas julat tetapan ke atas/ke bawah, ke kiri/ke kanan, semakin halus penalaan halus mengikut postur sendiri.
+- **Kebolehan Muatan**: pilih lengan dengan keupayaan muatan yang sepadan dengan saiz dan jisim monitor. Bagi monitor besar 27 inci dan ke atas, mekanisma penalaan kuasa spring yang kuat diperlukan.
+- **Kaedah Pemasangan": fahami perbezaan antara jenis clamp dan gas spring dan pilih kaedah pemasangan yang sepadan dengan ketebalan dan bentuk meja. Jenis clamp sesuai untuk ketebalan meja kira-kira 2-8 cm, gas spring membenarkan penalaan sudut yang lebih licin.
 
-## Tetapan Ergonomi di Sekitar Meja Kerja
+## Ergonomi Meja
 
-- **Ketinggian Monit**: Tepi atas monit hendaklah ditetapkan pada ketinggian pandangan atau sedikit lebih rendah. Penggunaan pegang monit membolehkan pandangan lebih mudah dihalalkan ke bawah, mengurangkan beban leher.
-- **Jarak dari Mata ke Monit**: Jarak dari mata ke monit disarankan sekitar 1,5–2 kali saiz diagonal monit (kira-kira 50-80 cm). Ini boleh mengurangkan penat visual.
-- **Posisi Papan Ketik dan Tetikus**: Papan ketik hendaklah diletakkan pada ketinggian di mana luruh bagi sudut 90 derajat, dan tetikus diletakkan pada posisi intuitif di samping papan ketik. Penggunaan penampung pergelangan tangan yang bantal boleh mengurangkan beban pergelangan tangan supaya pergelangan tangan tidak terangkat.
-- **Ketinggian Meja**: Ketinggian meja untuk bekerja duduk atau berdiri hendaklah ditetapkan pada ketinggian luruh. Jika ada meja yang boleh disesuaikan (meja berdiri), postur duduk dan berdiri boleh digunakan bergantian.
+- **Ketinggian Monitor**: hujung atas monitor ditetapkan pada ketinggian pandangan atau sedikit lebih rendah. Penggunaan lengan monitor memudahkan mengekalkan pandangan ke bawah dan mengurangkan beban leher.
+- **Jarak Dari Mata ke Monitor": jarak dari mata ke monitor dicadangkan 1.5-2 kali saiz diagonal monitor (kira-kira 50-80 cm). Dengan ini, keletihan visual boleh dikurangkan.
+- **Kedudukan Papan Kekunci dan Tetikus": papan kekunci diletakkan pada ketinggian di mana siku kira-kira 90 darjah, tetikus diletakkan pada kedudukan intuitif di sisi papan kekunci. Penggunaan penyelepung peregang (wrist rest) dengan penebal menghalang pergelangan tangan tergantung di udara dan mengurangkan beban pergelangan tangan.
+- **Ketinggian Meja": ketinggian meja semasa duduk dan berdiri ditetapkan pada ketinggian siku. Jika ada meja boleh dilaras (standing desk), boleh menggabungkan duduk dan berdiri.
 
-## Perhubungan dengan Pengurusan Kabel
+## Kerjasama dengan Pengurusan Kabel
 
-- Semasa memasang pegang monit, kabel menjadi lebih mudah meruncing, oleh itu selaraskan kabel dengan tayar kabel atau klip. Penggabungan dengan kaedah yang dibincangkan dalam artikel [Pengurusan Kabel untuk Kerja Jarak Jauh](/ms/2026/12/09/iteration-085-home-office-cable-management/) membolehkan memelihara persekitaran meja kerja yang kemas.
+- Apabila memasang lengan monitor, kabel menjadi mudah tergelincir, maka kabel digekatkan dengan tray kabel atau klip. Dalam kombinasi dengan kaedah dari [artikel penyusunan kabel](/sns-affiliate-loop/ms/2026/12/09/iteration-085-home-office-cable-management/), persekitaran meja yang kemas boleh dikekalkan.
 
-Berkaitan: [Kerusi Kerja Jarak Jauh dan Ergonomi — Kesan Duduk dan Perhatian kepada Badan](/ms/2026/12/09/iteration-091-home-office-chair/) juga boleh dirujuk.
+Artikel berkaitan ialah [kerusi dan ergonomi untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-091-home-office-chair/) yang juga boleh disemak.
 
 ## Ringkasan
 
-- Pegang monit mengoptimalkan ketinggian pandangan dan mengurangkan beban leher
-- Semak semula ketinggian dan susunan sekitar meja kerja daripada sudut ergonomi
-- Gabungkan dengan pengurusan kabel, memelihara persekitaran kerja yang kemas
-- Pilih peralatan dengan julat penyesuaian yang sepadan dengan badan anda
+- Lengan monitor mengoptimumkan ketinggian pandangan dan mengurangkan beban leher.
+- Semak semula ketinggian dan susun atur meja dari sudut ergonomi.
+- Dalam kombinasi dengan pengurusan kabel, calkkan persekitaran kerja yang kemas.
+- Pilih peranti dengan julat gerak yang sepadan dengan badan anda.
 
-Artik ini mengandungi iklan afiliasi.
+Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan «Garis Panduan Pengurusan Kesihatan Pekerjaan pada Pekerjaan dengan Peralatan Maklumat»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
-- Kementerian Kesihatan «Garis Panduan Pelaksanaan yang Sesuai Kerja Jarak Jauh»: [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-10)

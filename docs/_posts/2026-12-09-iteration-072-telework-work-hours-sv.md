@@ -1,54 +1,54 @@
 ---
 layout: post
-title: "Arbetstidshantering vid hemarbete och förebyggande av övertid"
-description: "Vid hemarbete är direkt uppsikt svår, därför behövs uppföljning och hantering av arbetstid. Enligt Arbetsmiljöverkets riktlinjer för hemarbete ordnar vi kontrollpunkter för att förebygga övertid."
+title: "Hantering av arbetstid vid telework och förebyggande av överarbete"
+description: "Eftersom direkt tillsyn är svår vid telework krävs registrering och hantering av arbetstid. Baserat på Arbetsmiljöverkets riktlinjer för telework ordnar vi kontrollpunkter för förebyggande av överarbete."
 category: business
 translation_key: iteration-072-telework-work-hours
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2582%25A5%25E3%2582%25A5%25E3%2582%25A5%25E3%2582%25A4%25E3%2583%259E%25E3%2583%2585%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 lang: sv
 permalink: /sv/2026/12/09/iteration-072-telework-work-hours/
 ---
 
-När hemarbete införs blir hanteringen av arbetstid mellan kontoret och hemmet en utmaning. Arbetsmiljöverket har publicerat riktlinjer för att främja korrekt införande och genomförande av hemarbete.
+Vid införande av telework blir hantering av arbetstid mellan kontor och hem en utmaning. Arbetsmiljöverket har publicerat "Riktlinjer för förslagande införande och genomförande av telework".
 
-Övertid ökar risken för hälsoskador, därför är det viktigt att även kontrollera arbetstidshantering vid införande av hemarbete.
+Överarbete ökar risken för hälsoskador, därför är det vid införande av telework viktigt att verifiera även hanteringen av arbetstid.
 
-## Hur arbetstiden ska uppföljas
+## Hur man fångar upp arbetstid
 
-Vid hemarbete kan arbetsgivaren inte alltid se vad den anställde gör, därför behövs kreativitet för att följa upp arbetstiden. Riktlinjerna anger en metod för att kontrollera start- och sluttider på arbetsdagen baserat på objektiva uppgifter, som registrering av datoranvändning. Om uppgifter finns kvar via bildskärmsutrustning eller satellitkontor kan arbetstiden fastställas utifrån dem.
+Vid telework kan arbetsgivaren svåra utöva direkt tillsyn, därför krävs uppfinningsrikedom vid registrering av arbetstid. Riktlinjerna nämner metoden för att verifiera arbetets start- och sluttid på basis av objektiva poster, såsom registrering av PC-användningstid. Om poster från informations- och kommunikationsutrustning eller satellitkontor finns kvar, kan arbetstid fångas upp på den basen.
 
-Å andra sidan, även vid användning av bildskärmsutrustning, om uppgifterna inte visar start- och sluttider, kan man överväga att fastställa arbetstiden genom den anställdes egenrapportering.
+Å andra sidan, även om informations- och kommunikationsutrustning används, om posterna inte återspeglar arbetets start- och sluttid, kan en metod för registrering baserad på arbetarens självdeklaration övervägas.
 
-## Hanteringsmetoder och förebyggande av övertid
+## Hanteringsmetod och förebyggande av överarbete
 
-Det är önskvärt att i förväg tydligt fastställa hanteringsmetoder för arbetstid vid hemarbete. För anställda som har risk för övertid, eller som har arbetat på helger eller nattarbete utanför ordinarie arbetstid, kan metoder övervägas som varning från arbetsgivaren eller varningsvisning i ett personalsystem.
+Vid telework är det önskvärt att metoden för arbetstidshantering är tydlig från början. För arbetare som riskerar att få överarbete, eller hos vilka arbete på helgdag och natt utanför fastställda timmar uppstått, kan metoder såsom varning från arbetsgivaren eller varningsvisning i arbetsledningssystemet övervägas.
 
-Mellanliggande vila mellan arbetspass är ett av sätten att motverka övertid och är också effektivt vid hemarbete. Därtill kan man i förväg ställa in tidpunkter och antal timmar för övertid.
+Mellanrum mellan skift anses vara ett av medlen för att dämpa överarbete, giltigt även för telework. Dessutom finns fall där överarbetets tidszon och antal gånger förutbestäms.
 
-## Rutin för att fastställa uppföljningsmetoder
+## Procedur för fastställande av registreringsmetod
 
-Innan införande, om ni följer följande ordning, blir driften mindre störningsbenägen:
+Före införande, när man fastställer i följande ordning, blir driften mer stabil.
 
-1. Kontrollera om det finns medel som lämnar objektiva uppgifter (såsom registrering av datoranvändning)
-2. Om start- och sluttider inte kan fastställas från uppgifterna, bestäm metoden för egenrapportering och kontrollfrekvens
-3. Bestäm varningsmetoden för det fall arbete sker på helger, nattarbete eller arbete utanför ordinarie arbetstid fortsätter
-4. Skapa tillsammans en mekanism för att motverka övertid, såsom mellanliggande vila mellan arbetspass och en övertidsgräns
+1. Verifiera om det finns ett medel som lämnar objektiva poster (registrering av PC-användningstid, etc.)
+2. Om posterna inte kan fånga upp arbetets start- och sluttid, bestäm självdeklarationsmetoden och verifieringsfrekvensen
+3. Fastställ varningsmetoden för fallet att helgarbete, nattarbete och överarbete fortsätter
+4. Ordna också mechanismer för förebyggande av överarbete, såsom mellanrum mellan skift och övre gräns för överarbete
 
-Relaterat: [Kostnader vid hemarbete](/sv/2026/12/09/iteration-070-home-office-expenses/) och [Vad du ska kontrollera innan du öppnar en webbplats för en extrainkomst](/sv/2026/12/09/iteration-080-home-office-website-checklist/) är också användbara.
+En relaterad artikel är [kostnader för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-070-home-office-expenses/) och [vad man ska kontrollera innan man öppnar en hemsida för sidolinje](/sns-affiliate-loop/sv/2026/12/09/iteration-080-home-office-website-checklist/), som också kan kontrolleras.
 
 ## Sammanfattning
 
-- Vid hemarbete följs arbetstiden upp via objektiva uppgifter och den anställdes egenrapportering
-- Fastställ hanteringsmetoder i förväg och skaffa en mekanism för att varna om övertid
-- Motverka övertid via mellanliggande vila mellan arbetspass och en förinställd övertidsgräns
-- Hälsopåverkan av övertid är föremål för arbetsgivarens hälsovård och varning
+- Vid telework fångas arbetstid upp genom objektiva poster och arbetarens självdeklaration
+- Hanteringsmetoden fastställs i förväg, förbereder mechanismer för varning vid överarbete
+- Mellanrum mellan skift och förutbestämmelse av överarbete för att förebygga överarbete
+- Hälsoeffekter av överarbete är ämne för hälsohantering och varning från arbetsgivaren
 
 Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Arbetsmiljöverket „Riktlinjer för korrekt införande och genomförande av hemarbete": [riktlinjer för korrekt införande och genomförande av hemarbete](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-09)
+- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [Riktlinjer för förslagande införande och genomförande av telework](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (kontrollerad: 2026-12-09)

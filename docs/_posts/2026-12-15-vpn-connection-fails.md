@@ -63,8 +63,6 @@ VPNにつながらないとき、会社側の接続先が止まっている場�
 
 自宅回線の見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、ネットワーク環境は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Connect to a VPN in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-vpn-in-windows) (確認日: 2026-12-15)

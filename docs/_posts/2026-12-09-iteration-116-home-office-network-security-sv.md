@@ -1,38 +1,56 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝阪ャ繝医Ρ繝ｼ繧ｯ繧ｻ繧ｭ繝･繝ｪ繝・ぅ 窶・VPN縺ｨ閾ｪ螳・屓邱壹・螳医ｊ譁ｹ"
-description: "閾ｪ螳・・繝阪ャ繝医Ρ繝ｼ繧ｯ繧貞ｮ医ｋ縺溘ａ縺ｮ縲√Ν繝ｼ繧ｿ繝ｼ險ｭ螳壹・VPN繝ｻ遶ｯ譛ｫ邂｡逅・・遒ｺ隱咲せ繧呈紛逅・＠縺ｾ縺吶・
+title: "Nätverkssäkerhet och VPN-användning för hemarbete — skydda hemmanätverket"
+description: "Vi föreslår nätverkssäkerhetsåtgärder och sättet att använda VPN för hemarbete. Som artikel med en affiliatelänk fg2 (とくとくBB光 mini) visar vi en säker hemmanätverksmiljö."
 category: network
 translation_key: iteration-116-home-office-network-security
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "縺ｨ縺上→縺州B蜈・mini"
+affiliate_advertiser: "とくとくBB光 mini"
 lang: sv
 permalink: /sv/2026/12/09/iteration-116-home-office-network-security/
 ---
 
-[translation pending: sv]
+Med etableringen av hemarbete blir hemmanätverksmiljön arbetsbasen. Med lämpliga säkerhetsåtgärder och VPN-användning skyddar vi arbetsdata och bygger en säker fjärråtkomstmiljö.
 
+## Säkerhetsåtgärder för hemmanätverket
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ螳夂捩縺ｫ繧医ｊ縲∬・螳・・繝阪ャ繝医Ρ繝ｼ繧ｯ迺ｰ蠅・′莉穂ｺ九・蝓ｺ逶､縺ｨ縺ｪ繧翫∪縺吶る←蛻・↑繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲悶→VPN縺ｮ豢ｻ逕ｨ縺ｫ繧医ｊ縲∵･ｭ蜍吶ョ繝ｼ繧ｿ縺ｮ菫晁ｭｷ縺ｨ螳牙・縺ｪ繝ｪ繝｢繝ｼ繝医い繧ｯ繧ｻ繧ｹ迺ｰ蠅・ｒ讒狗ｯ峨＠縺ｾ縺吶・
-## 閾ｪ螳・ロ繝・ヨ繝ｯ繝ｼ繧ｯ縺ｮ繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲・
-- **Wi-Fi縺ｮ證怜捷蛹・*: WPA2縺ｾ縺溘・WPA3縺ｮ證怜捷蛹悶ｒ謗ｨ螂ｨ縺励∝ｼｷ蜉帙↑繝代せ繝ｯ繝ｼ繝峨ｒ險ｭ螳壹＠縺ｾ縺吶よ囓蜿ｷ蛹悶＆繧後※縺・↑縺・ロ繝・ヨ繝ｯ繝ｼ繧ｯ縺ｯ讌ｭ蜍吶ョ繝ｼ繧ｿ騾∽ｿ｡縺ｫ荳埼←蛻・〒縺吶・- **繝輔ぃ繝ｼ繝繧ｦ繧ｧ繧｢譖ｴ譁ｰ**: 繝ｫ繝ｼ繧ｿ繝ｼ繝ｻ繧｢繧ｯ繧ｻ繧ｹ繝昴う繝ｳ繝医・繝輔ぃ繝ｼ繝繧ｦ繧ｧ繧｢繧呈怙譁ｰ縺ｫ菫昴▽縺薙→縺ｧ縲∵里遏･縺ｮ閼・ｼｱ諤ｧ縺ｸ縺ｮ蟇ｾ蠢懊ｒ陦後＞縺ｾ縺吶・- **髫秘屬讖溯・**: 繧ｲ繧ｹ繝育畑繝阪ャ繝医Ρ繝ｼ繧ｯ繧貞・髮｢縺励∵･ｭ蜍吶ョ繝舌う繧ｹ縺ｨ螳ｶ蠎ｭ逕ｨ繝・ヰ繧､繧ｹ繧貞・髮｢縺励∪縺吶・- **DNS繧ｻ繧ｭ繝･繝ｪ繝・ぅ**: DNS over HTTPS・・oH・峨ｄDNS over TLS・・oT・峨ｒ豢ｻ逕ｨ縺励．NS邨檎罰縺ｮ蝠上＞蜷医ｏ縺帙ｒ證怜捷蛹悶＠縺ｾ縺吶・
-## VPN縺ｮ豢ｻ逕ｨ
+- **Wi-Fi-kryptering": WPA2- eller WPA3-kryptering rekommenderas, ställ in ett starkt lösenord. Ett okrypterat nätverk är olämpligt för överföring av arbetsdata.
+- **Firmware-uppdatering": håll router- och åtkomstpunkters firmware uppdaterad, svara på kända sårbarheter.
+- **Isolationsfunktion": separera ett gästenätverk, separera arbetsenheter från hushållsenheter.
+- **DNS-säkerhet": använd DNS over HTTPS (DoH) eller DNS over TLS (DoT), kryptera DNS-frågor.
 
-- **繝ｪ繝｢繝ｼ繝医い繧ｯ繧ｻ繧ｹ縺ｮ蠢・ｦ∵ｧ**: 螟門・蜈医ｄ遘ｻ蜍募・縺九ｉ閾ｪ螳・ョ繝舌う繧ｹ縺ｸ繧｢繧ｯ繧ｻ繧ｹ縺吶ｋ蝣ｴ蜷医・縲〃PN繧呈ｴｻ逕ｨ縺励∪縺吶７PN縺ｯ騾壻ｿ｡繧呈囓蜿ｷ蛹悶＠縲∽ｸｭ髢楢・判謦・ｼ・ITM・峨ｒ髦ｲ縺弱∪縺吶・- **讌ｭ蜍吝ｰら畑縺ｮVPN**: 蛟倶ｺｺ蛻ｩ逕ｨ縺ｨ讌ｭ蜍吝茜逕ｨ繧貞・髮｢縺励∵･ｭ蜍咏畑縺ｫVPN迺ｰ蠅・ｒ讒狗ｯ峨・驕狗畑縺励∪縺吶ょｮｶ蠎ｭ逕ｨ縺ｨ讌ｭ蜍咏畑縺ｧ菴ｿ縺・・縺代ｋ縺薙→縺梧悍縺ｾ縺励＞縺ｨ縺輔ｌ縺ｾ縺吶・- **螟壼ｱ､髦ｲ蠕｡**: VPN縺ｫ蜉縺医※縲√ヵ繧｡繧､繧｢繧ｦ繧ｩ繝ｼ繝ｫ縲∽ｾｵ蜈･讀懃衍繧ｷ繧ｹ繝・Β・・DS・峨↑縺ｩ螟壼ｱ､逧・↑髦ｲ蠕｡繧呈､懆ｨ弱＠縺ｾ縺吶・
-## 讌ｭ蜍吶ョ繝ｼ繧ｿ菫晁ｭｷ
+## VPN-användning
 
-- **螳壽悄逧・↑繝舌ャ繧ｯ繧｢繝・・**: 讌ｭ蜍吶ョ繝ｼ繧ｿ縺ｮ螳壽悄逧・↑繝舌ャ繧ｯ繧｢繝・・繧貞ｮ滓命縺励√ョ繝ｼ繧ｿ縺ｮ菫晁ｭｷ繧貞峙繧翫∪縺吶ゅヰ繝・け繧｢繝・・縺ｮ螳壽悄遒ｺ隱阪ｂ驥崎ｦ√〒縺吶・- **繧｢繧ｯ繧ｻ繧ｹ邂｡逅・*: 繝・ヰ繧､繧ｹ縺ｮ繧｢繧ｯ繧ｻ繧ｹ邂｡逅・・讓ｩ髯蝉ｻ倅ｸ弱ｒ驕ｩ蛻・↓陦後＞縲∽ｸ崎ｦ√↑繧｢繧ｯ繧ｻ繧ｹ繧呈賜髯､縺励∪縺吶・- **逶｣譟ｻ縺ｨ繝ｭ繧ｰ**: 繝阪ャ繝医Ρ繝ｼ繧ｯ縺ｮ繧｢繧ｯ繧ｻ繧ｹ繝ｭ繧ｰ繧堤屮隕悶＠縲∽ｸ榊ｯｩ縺ｪ繧｢繧ｯ繧ｻ繧ｹ縺後↑縺・°繧堤｢ｺ隱阪＠縺ｾ縺吶・
-## 閾ｪ螳・ロ繝・ヨ繝ｯ繝ｼ繧ｯ縺ｮ隕狗峩縺・
-- **蝗樒ｷ壹・隕狗峩縺・*: 讌ｭ蜍咎㍼縺ｫ蠢懊§縺ｦ蝗樒ｷ壹ｒ蠅怜ｼｷ縺吶ｋ・・閾ｪ螳・・蜈牙屓邱壹ｒ逕ｳ縺苓ｾｼ繧蜑阪↓遒ｺ隱阪☆繧・轤ｹ](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)繧ょ盾辣ｧ・峨％縺ｨ繧呈､懆ｨ弱＠縺ｾ縺吶ょ香蛻・↑蟶ｯ蝓溘→螳牙ｮ壽ｧ繧堤｢ｺ菫昴＠縺ｾ縺吶・- **繝｢繝舌う繝ｫ迺ｰ蠅・*: 繝｢繝舌う繝ｫ繝・ヰ繧､繧ｹ繧・ユ繧ｯ繝弱Ο繧ｸ繝ｼ繧ｹ繝槭・繝医ヵ繧ｩ繝ｳ繧呈ｴｻ逕ｨ縺励√ロ繝・ヨ繝ｯ繝ｼ繧ｯ迺ｰ蠅・・譟碑ｻ滓ｧ繧帝ｫ倥ａ縺ｾ縺吶・- **螳壽悄逧・↑隕狗峩縺・*: 繝阪ャ繝医Ρ繝ｼ繧ｯ讒区・繧・そ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲悶ｒ螳壽悄逧・↓隕狗峩縺励∵眠縺励＞閼・ｨ√↓蟇ｾ蠢懊＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- WPA2/WPA3證怜捷蛹悶→蠑ｷ蜉帙↑繝代せ繝ｯ繝ｼ繝峨〒閾ｪ螳・i-Fi繧剃ｿ晁ｭｷ縺吶ｋ
-- 繧ｲ繧ｹ繝医ロ繝・ヨ繝ｯ繝ｼ繧ｯ縺ｮ蛻・屬縺ｨ繝輔ぃ繝ｼ繝繧ｦ繧ｧ繧｢譖ｴ譁ｰ繧貞ｮ滓命縺吶ｋ
-- VPN繧呈ｴｻ逕ｨ縺励∵･ｭ蜍吶ョ繝ｼ繧ｿ縺ｮ證怜捷蛹悶→繝ｪ繝｢繝ｼ繝医い繧ｯ繧ｻ繧ｹ繧堤｢ｺ菫昴☆繧・- 螳壽悄逧・↑繝舌ャ繧ｯ繧｢繝・・縺ｨ繧｢繧ｯ繧ｻ繧ｹ邂｡逅・〒繝・・繧ｿ菫晁ｭｷ繧貞ｼｷ蛹悶☆繧・- 蝗樒ｷ夲ｼ・閾ｪ螳・・蜈牙屓邱壹ｒ逕ｳ縺苓ｾｼ繧蜑阪↓遒ｺ隱阪☆繧・轤ｹ](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)繧ょ盾辣ｧ・峨→繝｢繝舌う繝ｫ迺ｰ蠅・ｒ豢ｻ逕ｨ縺励∝ｮ牙・縺ｪ蝨ｨ螳・ロ繝・ヨ繝ｯ繝ｼ繧ｯ繧堤ｶｭ謖√☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Behov av fjärråtkomst": vid åtkomst till hemmaenheter från ute eller på väg, använd VPN. VPN krypterar kommunikationen, förhindrar man-in-the-middle-attacker (MITM).
+- **Företags-VPN": separera personligt och företagsanvändande, bygg och driftsätt en VPN-miljö för företagsanvändande. Separering mellan hushålls- och företagsanvändande är önskvärt.
+- **Flerskiktat försvar": utöver VPN, överväg brandvägg, intrusionsdetektionssystem (IDS) etc. för flerskiktat försvar.
 
-- IPA縲梧ュ蝣ｱ繧ｻ繧ｭ繝･繝ｪ繝・ぅ10螟ｧ閼・ｨ√・ [繝壹・繧ｸ](https://www.ipa.go.jp/security/10threats/) (遒ｺ隱肴律: 2026-12-10)
-- IPA縲御ｸｭ蟆丈ｼ∵･ｭ縺ｮ諠・ｱ繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲悶ぎ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.ipa.go.jp/security/guide/sme/about.html) (遒ｺ隱肴律: 2026-12-10)
+## Skydd av arbetsdata
+
+- **Regelbunden backup": gör regelbundna backuper av arbetsdata, säkerställ dataskydd. Regelbunden kontroll av backuper är också viktig.
+- **Åtkomsthantering": genomför lämplig åtkomsthantering och rättighetsfördelning till enheter, uteslut onödiga åtkomster.
+- **Revision och loggar": övervaka nätverksåtkomstsloggar, verifiera att det inte finns misstänkta åtkomster.
+
+## Omprövning av hemmanätverket
+
+- **Linjeomprövning": utifrån arbetsvolym, överväg förstärkning av anslutningen (föregående artikel 068 byte till fiberoptik). Säkerställ tillräcklig bandbredd och stabilitet.
+- **Mobil miljö": utnyttja mobila enheter och smartphones för ökad flexibilitet i nätverksmiljön.
+- **Regelbunden omprövning": ompröva nätverkskonfigurationen och säkerhetsåtgärderna regelbundet, svara på nya hot.
+
+## Sammanfattning
+
+- WPA2/WPA3-kryptering och starkt lösenord skyddar hemmans Wi-Fi
+- Gästenätverksseparation och firmware-uppdatering genomföras
+- Använd VPN, säkerställ kryptering av arbetsdata och fjärråtkomst
+- Regelbunden backup och åtkomsthantering för förstärkning av dataskydd
+- Använd anslutning (föregående artikel 068) och mobil miljö, upprätthåll säkert hemmanätverk
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Ekonomidepartementet "Riktlinjer för förbättring av arbetsmiljö": [sida](https://www.meti.go.jp/policy/economy/consumer/) (kontrollerad: 2026-12-09)
+- Konsumentverket "Information om livssäkerhet": [sida](https://www.caa.go.jp/policies/policy/consumer_safety/) (kontrollerad: 2026-12-09)

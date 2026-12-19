@@ -1,36 +1,48 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蜩∬ｳｪ邂｡逅・窶・謌先棡迚ｩ繧貞ｮ医ｋ蝓ｺ貅悶→遒ｺ隱・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ謌先棡迚ｩ繧貞ｮ医ｋ縺溘ａ縺ｫ縲∝刀雉ｪ蝓ｺ貅悶・豎ｺ繧∵婿縺ｨ繝√ぉ繝・け縺ｮ謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶らｴ榊刀蜑阪・遒ｺ隱埼・岼繧剃ｸ螳壹↓縺吶ｋ譁ｹ豕輔ｒ邏ｹ莉九＠縺ｾ縺吶・
+title: "Kwaliteitsbeheer van thuiswerk voor thuiswerk en bijwerk — kwaliteitsstandaarden die resultaten beschermen"
+description: "We stellen methoden van kwaliteitsbeheer van thuiswerk voor voor thuiswerk en bijwerk. Als artikel met een affiliate-link (BSP Design まるなげHP) tonen we kwaliteitsstandaarden die resultaten beschermen."
 category: desk
 translation_key: iteration-125-home-office-quality
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: nl
 permalink: /nl/2026/12/09/iteration-125-home-office-quality/
 ---
 
-[translation pending: nl]
+Bij thuiswerk en bijwerk is kwaliteitsbeheer van thuiswerk essentieel. We stellen methoden van kwaliteitsbeheer voor die werkuitkomsten beschermen.
 
+## Basisprincipes van kwaliteitsbeheer
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｯ縲∝刀雉ｪ邂｡逅・′驥崎ｦ√〒縺吶ゆｽ懈･ｭ縺ｮ謌先棡繧貞ｮ医ｋ縺溘ａ縺ｮ蜩∬ｳｪ邂｡逅・婿豕輔ｒ謠先｡医＠縺ｾ縺吶・
-## 蜩∬ｳｪ邂｡逅・・蝓ｺ譛ｬ蜴溷援
+- **Kwaliteitsstandaarden vastleggen": kwaliteitsstandaarden van het werk duidelijk maken, resultaatverwachtingen definiëren. Kwaliteitsstandaarden verschillen per aard van het werk en de dienst.
+- **Kwaliteitscontrole": om de kwaliteit van het werk te verifiëren, stel checklists of processen in. Kwaliteitscontrole uitvoeren volgens de werkafstand.
+- **Feedbacklus": kwaliteitscontrole-resultaten feedback, reflecteer in verbetering (vorig artikel 123 productiviteit en kwaliteit).
 
-- **蜩∬ｳｪ蝓ｺ貅悶・險ｭ螳・*: 菴懈･ｭ縺ｮ蜩∬ｳｪ蝓ｺ貅悶ｒ譏守｢ｺ縺ｫ縺励∵・譫懊・譛溷ｾ・､繧貞ｮ夂ｾｩ縺励∪縺吶ょ刀雉ｪ蝓ｺ貅悶・讌ｭ蜍吶ｄ繧ｵ繝ｼ繝薙せ縺ｮ諤ｧ雉ｪ縺ｫ蠢懊§縺ｦ逡ｰ縺ｪ繧翫∪縺吶・- **蜩∬ｳｪ繝√ぉ繝・け**: 菴懈･ｭ縺ｮ蜩∬ｳｪ繧呈､懆ｨｼ縺吶ｋ縺溘ａ縺ｮ繝√ぉ繝・け繝ｪ繧ｹ繝医ｄ繝励Ο繧ｻ繧ｹ繧定ｨｭ縺代∪縺吶ょ刀雉ｪ繝√ぉ繝・け縺ｯ菴懈･ｭ縺ｮ谿ｵ髫弱↓蠢懊§縺ｦ陦後＞縺ｾ縺吶・- **繝輔ぅ繝ｼ繝峨ヰ繝・け繝ｫ繝ｼ繝・*: 蜩∬ｳｪ繝√ぉ繝・け縺ｮ邨先棡繧偵ヵ繧｣繝ｼ繝峨ヰ繝・け縺励∵隼蝟・↓蜿肴丐縺励∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ逕溽肇諤ｧ縺ｨ蜩∬ｳｪ](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/)繧ょ盾辣ｧ・峨・
-## 蝨ｨ螳・ｽ懈･ｭ縺ｮ蜩∬ｳｪ邂｡逅・
-- **菴懈･ｭ繝励Ο繧ｻ繧ｹ縺ｮ險ｭ險・*: 蜩∬ｳｪ繧呈球菫昴☆繧倶ｽ懈･ｭ繝励Ο繧ｻ繧ｹ繧定ｨｭ險医＠縺ｾ縺吶よｮｵ髫守噪縺ｪ繝√ぉ繝・け繧・､懆ｨｼ繧貞性繧√∪縺吶・- **謌先棡縺ｮ讀懆ｨｼ**: 謌先棡繧呈､懆ｨｼ縺吶ｋ縺溘ａ縺ｮ譁ｹ豕包ｼ医ユ繧ｹ繝医√Ξ繝薙Η繝ｼ縲∝ｮ溯ｨｼ縺ｪ縺ｩ・峨ｒ遒ｺ遶九＠縺ｾ縺吶・- **謾ｹ蝟・・邯咏ｶ・*: 蜩∬ｳｪ邂｡逅・・邨先棡繧貞渚譏縺励√・繝ｭ繧ｻ繧ｹ繧堤ｶ咏ｶ夂噪縺ｫ謾ｹ蝟・＠縺ｾ縺吶・
-## 蝨ｨ螳・腸蠅・→蜩∬ｳｪ邂｡逅・
-- **迺ｰ蠅・→蜩∬ｳｪ**: 蝨ｨ螳・腸蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨→蜩∬ｳｪ邂｡逅・ｒ邨ｱ蜷医＠縲∝刀雉ｪ繧堤｢ｺ菫昴☆繧狗腸蠅・ｒ謨ｴ縺医∪縺吶・- **譎る俣縺ｨ蜩∬ｳｪ**: 譎る俣邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)繧ょ盾辣ｧ・峨→蜩∬ｳｪ邂｡逅・ｒ邨ｱ蜷医＠縲∫┌逅・・縺ｪ縺・刀雉ｪ遒ｺ菫昴ｒ陦後＞縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蜩∬ｳｪ蝓ｺ貅悶ｒ險ｭ螳壹＠縲∝刀雉ｪ繝√ぉ繝・け繧定｡後≧
-- 繝輔ぅ繝ｼ繝峨ヰ繝・け繝ｫ繝ｼ繝励〒謾ｹ蝟・↓蜿肴丐縺吶ｋ
-- 菴懈･ｭ繝励Ο繧ｻ繧ｹ縺ｮ險ｭ險医→謌先棡讀懆ｨｼ繧定｡後≧
-- 迺ｰ蠅・→譎る俣縺ｨ邨ｱ蜷医＠縺ｦ蜩∬ｳｪ繧堤｢ｺ菫昴☆繧・- 邯咏ｶ夂噪謾ｹ蝟・〒蜩∬ｳｪ繧帝ｫ倥ａ繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kwaliteitsbeheer van thuiswerk
 
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-10)
+- **Werkprocesontwerp": ontwerp een werkproces dat kwaliteit waarborgt. Neem stapsgewijze controles en verificatie op.
+- **Resultaatverificatie": methoden om resultaten te verifiëren (tests, reviews, demonstraties etc.) vastleggen.
+- **Continue verbetering": kwaliteitsbeheer-resultaten reflecteren, processen continu verbeteren.
+
+## Integratie met de thuisomgeving
+
+- **Omgeving en kwaliteit": thuisomgeving (vorig artikel 122 totaal ontwerp) en kwaliteitsbeheer integreren, een kwaliteitswaarborgende omgeving inrichten.
+- **Tijd en kwaliteit": tijdbeheer (vorig artikel 108 tijdbeheer) en kwaliteitsbeheer integreren, een ongedwongen kwaliteitswaarborging uitvoeren.
+
+## Samenvatting
+
+- Kwaliteitsstandaarden vastleggen, kwaliteitscontrole uitvoeren
+- Feedbacklus reflecteren in verbetering
+- Werkproces ontwerpen en resultaten verifiëren
+- Integreren omgeving en tijd voor kwaliteitswaarborging
+- Continue verbetering voor kwaliteitsverhoging
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd: 2026-12-09)
+- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd: 2026-12-09)

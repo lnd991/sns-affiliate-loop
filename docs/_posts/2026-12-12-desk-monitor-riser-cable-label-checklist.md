@@ -60,8 +60,6 @@ affiliate_advertiser: "楽天市場"
 - 台下は暗いので、文字の向きとコントラストを仮置きで確認する
 - サイズは台座、画面の高さ、キーボードの余白で決め、料金は送料込みの総額で比べる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

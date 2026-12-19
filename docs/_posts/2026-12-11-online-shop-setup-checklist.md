@@ -36,8 +36,6 @@ affiliate_advertiser: "おちゃのこネット"
 - 注文から発送までの流れは、表示どおりに進むか開設後に確認する
 - 問い合わせ対応と個人情報の保管範囲も合わせて見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

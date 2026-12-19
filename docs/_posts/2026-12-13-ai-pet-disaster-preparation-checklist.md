@@ -7,14 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50198-ai-pet-disaster-preparation-checklist.svg
 translation_key: ai-pet-disaster-preparation-checklist
 
-
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-
 
 ペットの避難は、当日に決めることが多すぎます。元気なうちに、家族の役割と持ち出し品を決めておくと、いざというときに迷いません。避難所はペットの受け入れ条件が場所ごとに違うため、自治体の公式情報を確認してください。
 
@@ -123,8 +119,6 @@ affiliate_advertiser: "Amazon"
 - ペット同行の避難先を自治体の公式で確認する
 - AIには氏名・住所・マイクロチップ番号を入れない
 - 半年ごとに備品と避難先を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

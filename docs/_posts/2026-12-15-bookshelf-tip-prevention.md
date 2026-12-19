@@ -69,8 +69,6 @@ affiliate_advertiser: "オフィスコム"
 
 あわせて、[収納ラックの耐荷重確認](/sns-affiliate-loop/2026/12/15/storage-rack-load-limit/)、[デスク上の引き出しの確認](/sns-affiliate-loop/2026/12/15/desk-drawer-stuck/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NITE「たんす「1.子どもがたんすによじ登り転倒」」: [ページ](https://www.nite.go.jp/jiko/chuikanki/poster/sonota/1611.html) (確認日: 2026-12-15)

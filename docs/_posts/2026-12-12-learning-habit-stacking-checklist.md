@@ -54,8 +54,6 @@ affiliate_advertiser: "楽天市場"
 - 最初は物足りないくらいの量から始め、忙しい日は最小量で終える
 - 崩れた日は失敗と数えず、決めておいた戻し方で翌日から再開する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -68,8 +68,6 @@ affiliate_advertiser: "Amazon"
 - 加湿器は窓から離し、暖房は20℃前後を目安にして上げすぎない
 - 湿度は60%以下を意識し、湿度計はデスクの高さに置く
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - パナソニック「窓に結露ができる原因は？ 結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)

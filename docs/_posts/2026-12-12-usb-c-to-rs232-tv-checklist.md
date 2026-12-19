@@ -54,8 +54,6 @@ USB-Cはコネクタの形にすぎず、給電専用ポートや充電専用ケ
 - ストレートかクロスか、必要なチップとOS対応を説明書で突き合わせる
 - 購入後は設定を一つずつ試し、動かないときはケーブル・設定値・送信コマンドの順に切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Sony Professional Displays「Serial Control」: [ページ](https://pro-bravia.sony.net/remote-display-control/serial-control/) (確認日: 2026-12-13)

@@ -42,8 +42,6 @@ affiliate_advertiser: "Amazon"
 - クランプは天板の厚みの上限と下限、粘着は貼る面の素材と跡の残り方を確認する
 - 取り付け後はグラつき、ケーブルの負担、発熱、作業スペースへの影響を確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -83,8 +83,6 @@ AIで作るとしても、次の3つを先に決めると選び直しが減り�
 
 あわせて読みたい: [AI要約の使い分け — 把握・判断・共有で任せ方を変える](/sns-affiliate-loop/2026/12/15/ai-summary-when-to-use/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Cloud「Lyria music generation」: [ページ](https://cloud.google.com/vertex-ai/generative-ai/docs/music/generate-music) (確認日: 2026-12-15)

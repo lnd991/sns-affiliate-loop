@@ -74,8 +74,6 @@ affiliate_advertiser: "楽天市場"
 - 暗号化方式はWPA2以上、できればWPA3を選ぶ
 - 2つのパスワードを初期値から変え、不要な機能と更新も見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

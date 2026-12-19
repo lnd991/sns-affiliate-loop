@@ -42,8 +42,6 @@ affiliate_advertiser: "楽天市場"
 - 寸法は外寸と内寸を区別し、棚板を実測して余白を残す
 - 耐荷重は載せる物の合計の重さで考え、設置後はぐらつき・滑り・たわみを見て配置を調整する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

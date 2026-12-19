@@ -65,8 +65,6 @@ affiliate_advertiser: "Amazon"
 
 英語の学び直しは[英語をやり直すときの確認](/sns-affiliate-loop/2026/12/15/english-restart/)、学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Windows camera, microphone, and privacy」: [ページ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (確認日: 2026-12-15)

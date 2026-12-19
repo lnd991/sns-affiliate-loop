@@ -77,8 +77,6 @@ Microsoftは原因として省電力設定、古いドライバー、一時的�
 - 接続方式ごとに見る場所を分ける
 - 別のマウス・別のPC・ハブの有無で切り分ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft サポート「Windows で Bluetooth が断続的に切断する」: [ページ](https://support.microsoft.com/ja-jp/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (確認日: 2026-12-15)

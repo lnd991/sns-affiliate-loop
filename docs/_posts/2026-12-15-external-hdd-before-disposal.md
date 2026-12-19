@@ -82,8 +82,6 @@ X は手放すHDDのドライブ文字です。容量が大きいと何時間も
 
 あわせて読みたい: [外付けSSDを手放す前のデータ整理](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/)、[在宅ワークの情報の安全な廃棄と共有解除](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - NIST「SP 800-88 Rev. 2 Guidelines for Media Sanitization」: [ページ](https://csrc.nist.gov/pubs/sp/800/88/r2/final) (確認日: 2026-12-15)

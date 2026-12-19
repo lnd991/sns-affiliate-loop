@@ -59,8 +59,6 @@ affiliate_advertiser: "楽天市場"
 
 腰に優しい環境は、高価な椅子より「足元が安定し、背もたれに寄りかかれ、画面が近すぎず遠すぎない」状態です。環境を一つ変えたら、姿勢と休憩もセットで見直し、記録で効果を確認します。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「職場のあんぜんサイト」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (確認日: 2026-12-12)

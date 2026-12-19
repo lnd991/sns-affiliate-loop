@@ -67,8 +67,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-led-meanings/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Apple Support「Recommended settings for Wi-Fi routers and access points」: [ページ](https://support.apple.com/en-us/102766) (確認日: 2026-12-15)

@@ -83,8 +83,6 @@ AIに「どの発言を根拠にしたか」をタイムスタンプや引用付
 - 同じAIに確認させず、録音・資料・計算・参加者を使う
 - 修正は版と確認者を残し、未確認を明記して共有範囲を決める
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Meet ヘルプ「Use Transcripts with Google Meet」: [ページ](https://support.google.com/meet/answer/12849897) (確認日: 2026-12-15)

@@ -55,8 +55,6 @@ affiliate_advertiser: "楽天市場"
 - 最初の一歩を5分単位に割り、始める合図と誘惑の片付けを決めておく
 - 記録は1行でよく、空いた日は翌日に小さく戻すルールで立て直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

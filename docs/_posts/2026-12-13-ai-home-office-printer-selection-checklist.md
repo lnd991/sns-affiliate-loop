@@ -10,11 +10,7 @@ affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
 
-
-
-
 ---
-
 
 プリンターは、本体の価格よりインクや紙の費用がかさむことがあります。在宅ワークでは、印刷する物と置き場所を先に決めると選びやすくなり、Wi-Fi の設定も安全に行えます。
 
@@ -132,8 +128,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 本体価格よりランニングコストを見る
 - Wi-Fi の初期パスワードを変え、更新する
 - AIには書類の中身・氏名・住所を入れない
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

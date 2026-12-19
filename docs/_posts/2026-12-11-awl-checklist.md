@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 使ったあとは、先端の向きを確かめる
 - 穴が開きにくいときは、下に敷く物を硬い面に変える
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

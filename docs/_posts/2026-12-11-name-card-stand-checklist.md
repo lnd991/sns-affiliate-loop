@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 名札を差し込んだら、座った位置から読める角度か、差し込みに無理がないかを確かめる
 - 合わないときは名札の枚数を減らすか置き場所の高さを変えて、見え方を確認し直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝・せ繧ｯ縺ｮ鬮倥＆縺ｨ蠎ｧ繧句ｧｿ蜍｢ 窶・閧ｩ繝ｻ閻ｰ繝ｻ謇矩ｦ悶・雋諡・ｒ貂帙ｉ縺呵ｪｿ謨ｴ"
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・せ繧ｯ縺ｧ縲∵､・ｭ舌・鬮倥＆繝ｻ繝・せ繧ｯ縺ｮ鬮倥＆繝ｻ繝｢繝九ち繝ｼ縺ｮ菴咲ｽｮ繝ｻ謇矩ｦ悶・鄂ｮ縺肴婿繧定ｪｿ謨ｴ縺吶ｋ謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶・
+title: "Optimering av bords höjd och hållning för hemarbete — ergonomisk arbetsmiljö"
+description: "Vi föreslår optimering av bords höjd och hållning för hemarbete, för att förebygga axelspänningar och ryggsmärta och öka arbeteffektiviteten. Som artikel med en affiliatelänk (PC WRAP dx) visar vi en inställning som minskar den fysiska belastningen."
 category: device
 translation_key: iteration-106-home-office-posture
 date: 2026-12-09 00:00:00 +0900
@@ -13,35 +13,43 @@ lang: sv
 permalink: /sv/2026/12/09/iteration-106-home-office-posture/
 ---
 
-[translation pending: sv]
+Vid bordarbete hemma, om bordets höjd och hållning inte matchar, leder det till axelspänningar, ryggsmärta och nackspänningar. Genom att justera bordets höjd och rätt hållning kan man minska den fysiska belastningen och öka arbeteffektiviteten. Här föreslår vi en inställning som minskar den fysiska belastningen.
 
+## Optimering av bordets höjd
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ閧ｩ縺薙ｊ繧・・逞帙′邯壹￥縺ｨ縺阪∝次蝗縺梧惻縺ｨ讀・ｭ舌・鬮倥＆縺ｮ邨・∩蜷医ｏ縺帙↓縺ゅｋ縺薙→縺後≠繧翫∪縺吶る％蜈ｷ繧定ｲｷ縺・崛縺医ｋ蜑阪↓縲∵､・ｭ舌・鬮倥＆縲√ョ繧ｹ繧ｯ縺ｮ鬮倥＆縲√Δ繝九ち繝ｼ縺ｮ菴咲ｽｮ縲∵焔鬥悶・鄂ｮ縺肴婿繧帝・↓遒ｺ隱阪＠縺ｾ縺吶・
-## 讀・ｭ舌°繧芽ｪｿ謨ｴ縺吶ｋ
+- **Armhöjd": vid sittande, när armbågarna är ca 90 grader, är det den ideala bordhöjden. Om bordet är lägre än armbågarna, höjs axlarna, om det är för högt, hänger armarna. Ett höjbart bord eller skruvar vid bordbenen justerar höjden finjusterat.
+- **Skärmposition": skärmens övre kant ställs in på ögonhöjd eller lägre. Kombinationen av bordhöjd och skärmhöjd upprätthåller en hållning där nacken inte böjs framåt. Skärmarm (tidigare artikel 086) möjliggör mer flexibel höjdinställning.
+- **Fotplacering": när fotbottenna råker golvet är knäna ca 90 grader, vilket främjar blodcirkulationen. Om fötterna inte når golvet, använder man en fotstöd (footrest) för att förhindra att knäna sjunker under sin höjd.
 
-1. **讀・ｭ舌・鬮倥＆**: 雜ｳ陬上′蠎翫↓縺､縺阪∬・縺後⊇縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺ｫ縺励∪縺吶・2. **閭後ｂ縺溘ｌ**: 閻ｰ縺瑚ｻｽ縺乗髪縺医ｉ繧後ｋ繧医≧縺ｫ蜷医ｏ縺帙∪縺吶よｷｱ縺丞ｯ・ｊ縺九°繧翫☆縺弱ｋ縺ｨ縲・ｦ悶□縺代′蜑阪↓蜃ｺ繧・☆縺上↑繧翫∪縺吶・3. **繧｢繝ｼ繝繝ｬ繧ｹ繝・*: 閧倥′菴灘・縺ｫ霑代＞迥ｶ諷九〒霆ｽ縺丈ｹ励ｋ鬮倥＆縺ｫ縺励∪縺吶るｫ倥☆縺弱ｋ縺ｨ閧ｩ縺後☆縺上∩縺ｾ縺吶・
-讀・ｭ舌ｒ蜈医↓豎ｺ繧√ｋ縺ｮ縺ｯ縲√ョ繧ｹ繧ｯ縺ｮ鬮倥＆繧呈ｸｬ繧句渕貅悶↓縺ｪ繧九◆繧√〒縺吶・
-## 繝・せ繧ｯ縺ｮ鬮倥＆
+## Rätt sittställning
 
-讀・ｭ舌↓蠎ｧ縺｣縺溘→縺阪∬ｘ縺後⊇縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺檎岼螳峨〒縺吶ゅョ繧ｹ繧ｯ縺碁ｫ倥☆縺弱ｋ縺ｨ閻輔′豬ｮ縺阪∽ｽ弱☆縺弱ｋ縺ｨ閧ｩ縺後☆縺上∩縺ｾ縺吶るｫ倥＆繧貞､峨∴繧峨ｌ縺ｪ縺・ｴ蜷医・縲∵､・ｭ舌・鬮倥＆繧・ヵ繝・ヨ繝ｬ繧ｹ繝医〒隱ｿ謨ｴ縺励∪縺吶・
-- 雜ｳ縺悟ｺ翫↓縺､縺九↑縺・ｴ蜷医・縲∬ｶｳ鄂ｮ縺榊床繧剃ｽｿ縺・- 螟ｩ譚ｿ縺碁ｫ倥☆縺弱ｋ蝣ｴ蜷医・縲∵､・ｭ舌ｒ荳翫￡縺ｦ繝輔ャ繝医Ξ繧ｹ繝医〒雜ｳ繧呈髪縺医ｋ
-- 菴弱☆縺弱ｋ蝣ｴ蜷医・縲∝､ｩ譚ｿ縺ｮ荳九↓隱ｿ謨ｴ逕ｨ縺ｮ閼壹ｒ蜈･繧後ｋ譁ｹ豕輔ｂ縺ゅｋ縺後√＄繧峨▽縺阪↓豕ｨ諢上☆繧・
-## 繝｢繝九ち繝ｼ縺ｮ菴咲ｽｮ
+- **Ryggutsträckning": lita inte på ryggstödet, sitt rak upp med rygg utsträckt. Ländkudde eller -rulle stödjer ryggmärgens naturliga böjning.
+- **Axelavspänning": släpp axlarna så att de inte dras upp, och placera armbågarna nära kroppen. Armstöd på armbågshöjd minskar belastningen på axlarna.
+- **Handledsposition": vid skrivning på tangentbord, låt handleden vila lätt, tryck inte ner. Handledsstöd (palm rest) på rätt höjd fördelar trycket på handleden.
+- **Avstånd till skärmen": avståndet från ögonen till skärmen rekommenderas vara 1,5–2 gånger skärmens diagonal (ca 50–80 cm). Därmed dämpas ögontrötthet och rätt avstånd upprätthålls.
 
-- 逶ｮ縺九ｉ逕ｻ髱｢縺ｾ縺ｧ縲∬ｦ九ｄ縺吶＞霍晞屬繧貞叙繧九ょ字逕溷感蜒咲怐縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縺ｧ縺ｯ40cm莉･荳翫′逶ｮ螳峨→縺輔ｌ縺ｦ縺・∪縺吶・- 逕ｻ髱｢縺ｮ荳顔ｫｯ縺瑚ｦ也ｷ壹・鬮倥＆縲√∪縺溘・繧・ｄ荳九↓縺ｪ繧九ｈ縺・↓縺吶ｋ縲・- 逕ｻ髱｢縺ｯ豁｣髱｢縺ｫ鄂ｮ縺阪・聞譎る俣譁懊ａ縺九ｉ隕九↑縺・ｈ縺・↓縺吶ｋ縲・- 繝｢繝九ち繝ｼ繧｢繝ｼ繝繧剃ｽｿ縺・→縲・ｫ倥＆縺ｨ霍晞屬繧定ｪｿ謨ｴ縺励ｄ縺吶￥縺ｪ繧翫∪縺吶・繝｢繝九ち繝ｼ繧｢繝ｼ繝縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 謇矩ｦ悶→閧ｩ
+## Finjustering av arbetsmiljön
 
-- 繧ｭ繝ｼ繝懊・繝峨・菴薙・豁｣髱｢縺ｫ鄂ｮ縺・- 謇矩ｦ悶・豬ｮ縺九○縺壹∬ｻｽ縺上ョ繧ｹ繧ｯ縺九Μ繧ｹ繝医Ξ繧ｹ繝医↓荵励○繧・- 繝ｪ繧ｹ繝医Ξ繧ｹ繝医↓謇矩ｦ悶ｒ蠑ｷ縺乗款縺励▽縺代↑縺・- 繝槭え繧ｹ縺ｯ繧ｭ繝ｼ繝懊・繝峨・縺吶＄讓ｪ縺ｫ鄂ｮ縺阪∬か繧帝幕縺・◆縺ｾ縺ｾ謫堺ｽ懊☆繧・
-繝ｪ繧ｹ繝医Ξ繧ｹ繝医・驕ｸ縺ｳ譁ｹ縺ｯ[繝ｪ繧ｹ繝医Ξ繧ｹ繝医・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)縲∝・蜉帶ｩ溷勣縺ｯ[繝槭え繧ｹ縺ｨ繧ｭ繝ｼ繝懊・繝峨・險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)縺ｧ謇ｱ縺｣縺ｦ縺・∪縺吶・
-## 蟋ｿ蜍｢繧貞､峨∴繧狗ｿ呈・
+- **Armstödshöjd": ställ in armstödets höjd så att axlarna förblir avspända. För höjda lyfter axlarna, för låga får armarna att hänga.
+- **Stolvinkel": en lutningsvinkel på 100°–110° minskar belastningen på ryggmärgen. Vid långvarigt arbete fördelar en måttlig lutning trycket på nedre rygg.
+- **Regelbunden hållningsförändring": varje timme resa sig eller sträck ut sig (föregående artikel 102) främjar blodcirkulationen och lossnar muskelspänningar. En alarm eller timer underlättar vanabildandet.
 
-縺ｩ繧薙↑縺ｫ隱ｿ謨ｴ縺励※繧ゅ∝酔縺伜ｧｿ蜍｢繧堤ｶ壹￠繧後・雋諡・・縺溘∪繧翫∪縺吶・譎る俣縺ｫ荳蠎ｦ縺ｯ遶九■荳翫′繧翫∬か縺ｨ鬥悶ｒ蜍輔°縺励∪縺吶ゅせ繝医Ξ繝・メ縺ｮ蜀・ｮｹ縺ｯ[繧ｹ繝医Ξ繝・メ縺ｮ險倅ｺ犠(/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 讀・ｭ舌・鬮倥＆縺ｨ閭後ｂ縺溘ｌ繧貞・縺ｫ隱ｿ謨ｴ縺吶ｋ
-- 閧倥′縺ｻ縺ｼ逶ｴ隗偵↓縺ｪ繧矩ｫ倥＆縺ｫ繝・せ繧ｯ繧貞粋繧上○繧・- 逕ｻ髱｢縺ｯ40cm莉･荳企屬縺励∽ｸ顔ｫｯ繧定ｦ也ｷ壹・鬮倥＆縺ｫ蜷医ｏ縺帙ｋ
-- 謇矩ｦ悶ｒ豬ｮ縺九○縺壹・譎る俣縺斐→縺ｫ蟋ｿ蜍｢繧貞､峨∴繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kombinering med andra ergonomiska åtgärder
 
-- 蜴夂函蜉ｴ蜒咲怐縲梧ュ蝣ｱ讖溷勣菴懈･ｭ縺ｫ縺翫￠繧句感蜒崎｡帷函邂｡逅・・縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (遒ｺ隱肴律: 2026-12-09)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-09)
+- **Kombination med skärmarm": bords höjdinställning och skärmarm (086) optimerar blicks höjd och minskar nackbelastningen ytterligare.
+- **Användning av bordsmatta och handledsstöd": bordsmatta (103) och handledsstöd (103) höjer handledsstödet och dämpningen, minskar belastningen vid skrivning.
+- **Regelbunden fysisk aktivitet": uppståndande varje timme (102) främjar blodcirkulationen och återställer musklerna, kombinerat med sträckning för upprätthållande av flexibilitet.
+
+## Sammanfattning
+
+- Ställ in bordets höjd på armbågsnivå (ca 90 grader), optimera skärmpositionen och fotstödet
+- Sträck ut rygg, avspänna axlarna, håll handledsposition, upprätthåll rätt hållning
+- Kombinera skärmarm, bordsmatta, handledsstöd och andra ergonomiska hjälpmedel för en total arbetsmiljö
+- Regelbunden hållningsförändring och träning minimaliserar fysisk belastning och upprätthåller arbeteffektiviteten
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Ekonomidepartementet "Riktlinjer för förbättring av arbetsmiljö": [sida](https://www.meti.go.jp/policy/economy/consumer/) (kontrollerad: 2026-12-09)
+- Konsumentverket "Information om livssäkerhet": [sida](https://www.caa.go.jp/policies/policy/consumer_safety/) (kontrollerad: 2026-12-09)

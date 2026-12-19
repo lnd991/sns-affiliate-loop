@@ -60,8 +60,6 @@ affiliate_advertiser: "楽天市場"
 - 開閉する配線はマジックテープ、動かない配線は結束バンドと使い分ける
 - 台の高さは画面の位置と目の高さで決め、設置後はぐらつきと発熱を確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 米国労働安全衛生庁（OSHA）「Computer Workstations eTool: Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-13)

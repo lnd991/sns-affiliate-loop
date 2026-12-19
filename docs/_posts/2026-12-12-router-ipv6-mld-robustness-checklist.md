@@ -78,8 +78,6 @@ MALIは RV×QI+QRI なので、RVとQIは掛け算で効きます。QIが125秒�
 - QRVは最大7で、8以上は0として送られる
 - 変更前の値を記録し、一つずつ戻して主要機能を再確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - IETF「RFC 3810: Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [ページ](https://datatracker.ietf.org/doc/rfc3810/) (確認日: 2026-12-13)

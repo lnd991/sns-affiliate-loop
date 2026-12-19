@@ -40,8 +40,6 @@ affiliate_advertiser: "Amazon"
 - 天板は荷重が2か所に集まるため、厚み・材質・補強を慎重に
 - 設置後は自重落下、干渉、天板のたわみを点検する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

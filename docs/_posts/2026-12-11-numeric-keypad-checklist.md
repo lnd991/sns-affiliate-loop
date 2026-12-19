@@ -36,8 +36,6 @@ affiliate_advertiser: "Amazon"
 - 導入後は実際に数字を入力して、キーと接続を確認する
 - ケーブルが邪魔になる場合は、取り回しを見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

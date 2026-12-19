@@ -1,45 +1,61 @@
 ---
 layout: post
-title: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蝗樒ｷ夐∈螳壹→Wi-Fi 窶・螳牙ｮ壹→螳牙・繧剃ｸ｡遶九☆繧・
-description: "蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蝗樒ｷ夐∈螳壹→Wi-Fi迺ｰ蠅・↓縺､縺・※縲∝ｮ牙ｮ壽ｧ縺ｨ繧ｻ繧ｭ繝･繝ｪ繝・ぅ縺ｮ遒ｺ隱咲せ繧呈紛逅・＠縺ｾ縺吶・
+title: "Pemilihan Talian dan Wi-Fi untuk Kerja di Rumah — Mempadankan Kestabilan dan Keselamatan"
+description: "Kami menyusun semakan pemilihan talian dan persekitaran Wi-Fi untuk kerja di rumah: kestabilan dan keselamatan."
 category: network
 translation_key: iteration-139-home-office-network
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "縺ｨ縺上→縺州B蜈・mini"
+affiliate_advertiser: "とくとくBB光 mini"
 lang: ms
 permalink: /ms/2026/12/09/iteration-139-home-office-network/
 ---
 
-[translation pending: ms]
+Dalam kerja di rumah, gangguan talian terus membawa kepada penghentian kerja. Oleh kerana mesyuarat video dan perkongsian fail menjadi utama, bukan kelajuan maksimum tetapi "tidak terputus" dan "boleh semak tetapan sendiri" menjadi paksi pemilihan. Di sini kami menyusun cara pemilihan talian dan prosedur pemisahan apabila gejala keluar.
 
+## Kriteria Pemilihan Talian
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｧ縺ｯ縲∝屓邱壹・荳榊・蜷医・縺昴・縺ｾ縺ｾ莉穂ｺ九・蛛懈ｭ｢縺ｫ縺､縺ｪ縺後ｊ縺ｾ縺吶ょ虚逕ｻ莨夊ｭｰ繧・ヵ繧｡繧､繝ｫ蜈ｱ譛峨′荳ｭ蠢・↓縺ｪ繧九◆繧√∵怙鬮倬溷ｺｦ繧医ｊ繧ゅ碁泌・繧後↑縺・％縺ｨ縲阪→縲瑚ｨｭ螳壹ｒ閾ｪ蛻・〒遒ｺ隱阪〒縺阪ｋ縺薙→縲阪′驕ｸ螳壹・霆ｸ縺ｫ縺ｪ繧翫∪縺吶ゅ％縺薙〒縺ｯ縲∝屓邱壹・驕ｸ縺ｳ譁ｹ縺ｨ縲∫裸迥ｶ縺悟・縺溘→縺阪・蛻・ｊ蛻・￠謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶・
-## 蝗樒ｷ夐∈螳壹・蝓ｺ貅・
-- **騾溷ｺｦ縺ｨ螳牙ｮ壽ｧ**: 蜍慕判莨夊ｭｰ繧・ヵ繧｡繧､繝ｫ霆｢騾√↓蠢・ｦ√↑騾溷ｺｦ繧堤｢ｺ菫昴＠縲∵磁邯壹・螳牙ｮ壽ｧ繧帝㍾隕悶＠縺ｾ縺吶・- **莠区･ｭ閠・､画峩繝ｻ荵励ｊ謠帙∴**: 迴ｾ蝨ｨ縺ｮ蝗樒ｷ壹′荳榊ｮ牙ｮ壹↑蝣ｴ蜷医∽ｺ区･ｭ閠・､画峩繧・ｹ励ｊ謠帙∴繧呈､懆ｨ弱＠縺ｾ縺呻ｼ・閾ｪ螳・・蜈牙屓邱壹ｒ逕ｳ縺苓ｾｼ繧蜑阪↓遒ｺ隱阪☆繧・轤ｹ](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)縲ー蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蜈牙屓邱壻ｹ励ｊ謠帙∴縺ｨ莠句漁謇狗ｶ壹″](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)繧ょ盾辣ｧ・峨・- **譛臥ｷ壹→辟｡邱壹・菴ｿ縺・・縺・*: 驥崎ｦ√↑菴懈･ｭ縺ｫ縺ｯ譛臥ｷ哭AN繧偵√Δ繝舌う繝ｫ遶ｯ譛ｫ縺ｫ縺ｯWi-Fi繧剃ｽｿ縺・・縺代∪縺吶・
-## Wi-Fi迺ｰ蠅・・謨ｴ蛯・
-- **繝ｫ繝ｼ繧ｿ繝ｼ驟咲ｽｮ**: 繝ｫ繝ｼ繧ｿ繝ｼ繧帝囿螳ｳ迚ｩ縺ｮ蟆代↑縺・ｴ謇縺ｫ險ｭ鄂ｮ縺励・崕豕｢縺ｮ螻翫″繧・☆縺輔ｒ遒ｺ菫昴＠縺ｾ縺吶・- **髮ｻ豕｢蟶ｯ縺ｮ菴ｿ縺・・縺・*: 5GHz蟶ｯ・磯ｫ倬溘・遏ｭ霍晞屬・峨→2.4GHz蟶ｯ・医ｄ繧・≦縺・・髟ｷ霍晞屬・峨ｒ逕ｨ騾斐↓蠢懊§縺ｦ菴ｿ縺・・縺代∪縺吶・- **荳ｭ邯吝勣繝ｻ繝｡繝・す繝･Wi-Fi**: 蠎・＞螳ｶ螻九ｄ髮ｻ豕｢縺ｮ螻翫″縺ｫ縺上＞驛ｨ螻九↓縺ｯ縲∽ｸｭ邯吝勣繧・Γ繝・す繝･Wi-Fi繧呈､懆ｨ弱＠縺ｾ縺吶・
-## 繧ｻ繧ｭ繝･繝ｪ繝・ぅ縺ｨ驕狗畑
+- **Kelajuan dan Kestabilan": Pastikan kelajuan yang diperlukan untuk mesyuarat video dan pemindahan fail, dan keutamakan kestabilan sambungan.
+- **Tukar Penyedia/Tukar Talian": Apabila talian semasa tidak stabil, pertimbangkan tukar penyedia atau tukar talian ([4 perkara semak sebelum memohon talian fiber rumah](/ms/2026/12/09/iteration-068-home-internet-line/), [tukar talian fiber kerja di rumah dan prosedur pentadbiran](/ms/2026/12/09/iteration-082-home-office-line-switch/) juga boleh berguna).
+- **Pemisahan Wayar dan Tanpa Wayar": Untuk kerja yang penting gunakan LAN wayar, untuk peranti mudah alih gunakan Wi-Fi.
 
-- **Wi-Fi繝代せ繝ｯ繝ｼ繝・*: 蠑ｷ蝗ｺ縺ｪ繝代せ繝ｯ繝ｼ繝峨ｒ險ｭ螳壹＠縲∝ｮ壽悄逧・↓螟画峩縺励∪縺吶・- **繧ｲ繧ｹ繝医ロ繝・ヨ繝ｯ繝ｼ繧ｯ**: 譚･螳｢逕ｨ繝・ヰ繧､繧ｹ逕ｨ縺ｫ繧ｲ繧ｹ繝医ロ繝・ヨ繝ｯ繝ｼ繧ｯ繧貞・髮｢縺励∪縺吶・- **繝輔ぃ繝ｼ繝繧ｦ繧ｧ繧｢譖ｴ譁ｰ**: 繝ｫ繝ｼ繧ｿ繝ｼ縺ｮ繝輔ぃ繝ｼ繝繧ｦ繧ｧ繧｢繧呈怙譁ｰ縺ｫ菫昴■縲∬ф蠑ｱ諤ｧ蟇ｾ遲悶ｒ陦後＞縺ｾ縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝阪ャ繝医Ρ繝ｼ繧ｯ繧ｻ繧ｭ繝･繝ｪ繝・ぅ](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/)繧ょ盾辣ｧ・峨・
-## 逞・憾蛻･縺ｫ蛻・ｊ蛻・￠繧・
-蝗樒ｷ壹ｄWi-Fi縺ｮ荳榊・蜷医・縲∫裸迥ｶ縺斐→縺ｫ遒ｺ隱阪☆繧句ｴ謇縺悟､峨ｏ繧翫∪縺吶よｬ｡縺ｮ陦ｨ縺ｮ鬆・↓遒ｺ隱阪☆繧九→縲∝屓邱壹◎縺ｮ繧ゅ・縺ｮ蝠城｡後°縲∝ｮ・・縺ｮWi-Fi迺ｰ蠅・・蝠城｡後°繧貞・縺代ｉ繧後∪縺吶・
-| 逞・憾 | 縺ｾ縺夂｢ｺ隱阪☆繧九％縺ｨ | 谺｡縺ｮ荳謇・|
+## Penyediaan Persekitaran Wi-Fi
+
+- **Kedudukan Router": Letakkan router di tempat yang sedikit halangan, pastikan jangkauan isyarat.
+- **Penggunaan Jalur Frekuensi": Jalur 5GHz (kelajuan tinggi, jarak pendek) dan 2.4GHz (lebih perlahan, jarak jauh) digunakan mengikut kegunaan.
+- **Penguat/Mesh Wi-Fi": Untuk rumah yang luas atau bilik yang sukar dijangkau isyarat, pertimbangkan penguat atau mesh Wi-Fi.
+
+## Keselamatan dan Operasi
+
+- **Kata Laluan Wi-Fi": Tetapkan kata laluan yang kukuh dan tukar secara berkala.
+- **Rangkaian Tetamu": Pisahkan peranti tetamu ke rangkaian berasingan.
+- **Kemas Kini Firmware": Pastikan firmware router sentiasa terkini, tangani kerentanan ([keselamatan rangkaian kerja di rumah](/ms/2026/12/09/iteration-116-home-office-network-security/) juga boleh berguna).
+
+## Pemisahan Mengikut Gejala
+
+Masalah talian/Wi-Fi berbeza mengikut gejala. Jika disemak mengikut urutan berikut, boleh memisahkan sama ada masalah pada talian itu sendiri, atau persekitaran Wi-Fi dalam rumah.
+
+| Gejala | Semak Pertama | Langkah Seterusnya |
 | --- | --- | --- |
-| 蜍慕判莨夊ｭｰ縺ｧ譏蜒上′豁｢縺ｾ繧・| 譛臥ｷ壽磁邯壹〒謾ｹ蝟・☆繧九° | 謾ｹ蝟・☆繧後・Wi-Fi蛛ｴ縺ｮ蝠城｡後→縺励※繝ｫ繝ｼ繧ｿ繝ｼ驟咲ｽｮ繧定ｦ狗峩縺・|
-| 迚ｹ螳壹・驛ｨ螻九□縺代▽縺ｪ縺後ｊ縺ｫ縺上＞ | 繝ｫ繝ｼ繧ｿ繝ｼ縺九ｉ縺ｮ霍晞屬縺ｨ髫懷ｮｳ迚ｩ | 驟咲ｽｮ縺ｮ螟画峩縲∽ｸｭ邯吝勣繧・Γ繝・す繝･Wi-Fi縺ｮ讀懆ｨ・|
-| 螟墓婿縺九ｉ驕・￥縺ｪ繧・| 譎る俣蟶ｯ縺ｫ繧医ｋ豺ｷ髮代・譛臥┌ | 驥崎ｦ√↑菴懈･ｭ繧呈怏邱壹↓遘ｻ縺吶∝屓邱夊・菴薙・隕狗峩縺励ｒ讀懆ｨ弱☆繧・|
-| 謗･邯夊・菴薙′蛻・ｌ繧・| 繧ｱ繝ｼ繝悶Ν鬘槭→繝ｩ繝ｳ繝励・迥ｶ諷・| 讖溷勣縺ｮ蜀崎ｵｷ蜍輔∽ｺ区･ｭ閠・∈縺ｮ遒ｺ隱・|
+| Mesyuarat video terhenti-henti | Sama ada sambungan wayar memperbaiki | Jika ya, masalah di Wi-Fi — semak semula kedudukan router |
+| Hanya bilik tertentu sukar sambung | Jarak dan halangan dari router | Tukar kedudukan, pertimbangkan penguat atau mesh Wi-Fi |
+| Perlahan dari petang ke malam | Sama ada kesesakan pada masa puncak | Pindahkan kerja penting ke wayar, pertimbangkan semak semula talian |
+| Sambungan sendiri terputus | Kabel dan keadaan lampu | Mulakan semula peranti, tanya penyedia |
 
-騾溷ｺｦ縺ｮ謨ｰ蛟､縺縺代〒蛻､譁ｭ縺帙★縲∽ｼ夊ｭｰ荳ｭ縺ｫ騾泌・繧後ｋ縺九←縺・°縲√ヵ繧｡繧､繝ｫ縺ｮ騾∝女菫｡縺梧ｭ｢縺ｾ繧峨↑縺・°縺ｨ縺・▲縺溷ｮ滄圀縺ｮ菴懈･ｭ諢溯ｦ壹→縺ゅｏ縺帙※遒ｺ隱阪＠縺ｾ縺吶よ焚蛟､繧呈ｸｬ繧句ｴ蜷医・縲∝酔縺俶擅莉ｶ縺ｧ隍・焚蝗樊ｸｬ縺｣縺ｦ螟牙喧繧定ｦ九ｋ繧医≧縺ｫ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 騾溷ｺｦ縺ｨ螳牙ｮ壽ｧ繧帝㍾隕悶＠縺ｦ蝗樒ｷ壹ｒ驕ｸ螳壹☆繧・- Wi-Fi迺ｰ蠅・ｒ謨ｴ蛯吶＠縲・崕豕｢蟶ｯ繧剃ｽｿ縺・・縺代ｋ
-- 繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲悶→繝輔ぃ繝ｼ繝繧ｦ繧ｧ繧｢譖ｴ譁ｰ繧貞ｾｹ蠎輔☆繧・- 螳牙ｮ壹＠縺滓磁邯壹〒縲∝惠螳・ｽ懈･ｭ縺ｮ逕溽肇諤ｧ繧貞ｮ医ｋ
+Tidak menghakimi hanya dengan nombor kelajuan, semak juga rasa kerja sebenar: sama ada terputus dalam mesyuarat, sama ada pemindahan fail tidak terhenti. Apabila mengukur, ukur beberapa kali dalam keadaan yang sama dan lihat perubahan.
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Ringkasan
 
-- IPA縲御ｸｭ蟆丈ｼ∵･ｭ縺ｮ諠・ｱ繧ｻ繧ｭ繝･繝ｪ繝・ぅ蟇ｾ遲悶ぎ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.ipa.go.jp/security/guide/sme/about.html) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-10)
+- Pilih talian dengan keutamaan kelajuan dan kestabilan
+- Sediakan persekitaran Wi-Fi, gunakan jalur frekuensi
+- Laksanakan langkah keselamatan dan kemas kini firmware
+- Sambungan stabil melindungi produktiviti kerja di rumah
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (disemak: 2026-12-10)

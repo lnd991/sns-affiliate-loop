@@ -51,8 +51,6 @@ affiliate_advertiser: "Amazon"
 2. 見る観点は2〜3個に絞り、指摘は位置・理由・提案をセットで書く。
 3. 指摘は採るか採らないかを理由つきで残し、短い時間と決めた頻度で続ける。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

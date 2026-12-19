@@ -51,8 +51,6 @@ affiliate_advertiser: "Amazon"
 - 教材を閉じて自分の言葉で書き、結論と理由を優先して要点を選ぶ
 - 書き終えたら元と照合し、ずれを直してから、範囲と詰まった箇所を一行で記録する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

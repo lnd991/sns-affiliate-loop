@@ -80,8 +80,6 @@ affiliate_advertiser: "Amazon"
 - メモは時刻と次に試すことだけ。見直しは止まった所に絞る
 - 週の固定枠と1日の上限を決め、修了条件と給付の有無も確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Microsoft Learn「トレーニング - コース、ラーニング パス、モジュール」: [ページ](https://learn.microsoft.com/ja-jp/training/) (確認日: 2026-12-15)

@@ -81,8 +81,6 @@ Appleは、HomePodは屋内の硬い表面に置き、ラジエーターやエ�
 
 あわせて読みたい: [スマートスピーカーのファームウェア更新前に確認すること — 版の確かめ方と更新中の注意](/sns-affiliate-loop/2026/12/15/smart-speaker-firmware-update/)、[マイクの清掃で壊さないコツ — 素子に触れず、外せる部品だけ洗う](/sns-affiliate-loop/2026/12/15/microphone-cleaning/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Home and Nest ヘルプ「Google Home / Google Nest デバイスのお手入れ」: [ページ](https://support.google.com/googlehome/answer/9254377?hl=ja) (確認日: 2026-12-15)

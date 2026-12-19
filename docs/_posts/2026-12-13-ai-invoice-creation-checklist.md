@@ -11,7 +11,6 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-
 請求書の発行手続きや税の計算は、既存の記事と公式情報で確認してください。この記事は、AIに下書きを作らせるときの情報管理と検算に絞ります。
 
 ## 1. 渡してよい情報を決める
@@ -99,8 +98,6 @@ affiliate_advertiser: "楽天市場"
 - 金額と税は表計算で検算する
 - 登録番号・電子保存・税の判断は公式情報と専門家に確認する
 - 送付・入金・保存の記録を残す
-
-この記事にはアフィリエイト広告を含みます。
 
 あわせて読みたい: [AIでメール返信の下書きを作るときの確認 — 要件と宛先を自分で締める](/sns-affiliate-loop/2026/12/15/ai-email-reply-draft-check/)、[AIに表を作らせるときの確認 — 元データと合計を検算する](/sns-affiliate-loop/2026/12/15/ai-data-table-check/)、[AIでプレゼン資料の構成を作るときの確認 — 目的と根拠を自分で並べる](/sns-affiliate-loop/2026/12/15/ai-presentation-outline-check/)
 

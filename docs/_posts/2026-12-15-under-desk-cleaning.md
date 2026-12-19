@@ -74,8 +74,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [ケーブルトレーの掃除と手入れ — ほこりと発熱をチェックする手順](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/), [モニター台の掃除と手入れ — 天板・下のすき間・配線を傷めずに整える](/sns-affiliate-loop/2026/12/15/monitor-stand-cleaning/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

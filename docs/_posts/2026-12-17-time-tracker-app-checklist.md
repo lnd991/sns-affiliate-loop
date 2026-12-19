@@ -48,7 +48,5 @@ Toggl Track や Clockify は、無料プランで案内されているタイム�
 
 ## 参考資料
 
-この記事にはアフィリエイト広告を含みます。
-
 - 総務省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [MHLW](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)（確認日: 2026-12-17）
 - 独立行政法人情報処理推進機構「時間管理ツールの選び方」: [IPA](https://www.ipa.go.jp/security/awareness/vendor/guide.html)（確認日: 2026-12-17）

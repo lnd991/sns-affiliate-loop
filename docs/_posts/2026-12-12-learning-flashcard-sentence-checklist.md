@@ -46,8 +46,6 @@ affiliate_advertiser: "Amazon"
 - 空所は1つ。前後の文脈と、この文での語の意味を裏に残す
 - 作った後も見直し、1日の枚数と復習量に上限を決めて続ける
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

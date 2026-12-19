@@ -69,8 +69,6 @@ Chromeは「設定」→「プライバシーとセキュリティ」→「サ�
 
 あわせて読みたい: [スキャナが読み取らないとき — 電源・接続・アプリの順に確認する](/sns-affiliate-loop/2026/12/15/scanner-wont-scan/)、[マウスが途切れる・カーソルが飛ぶとき — 接続と設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-disconnects/)、[ヘッドホンの片耳だけ聞こえるとき — 挿し込みと左右バランスから確認する](/sns-affiliate-loop/2026/12/15/headset-one-ear/), [タッチパッドのジェスチャーが効かないとき — 設定のオン・オフからドライバまで順に確認する](/sns-affiliate-loop/2026/12/15/touchpad-gesture-not-working/)、[音の出力先が勝手に切り替わるとき — 既定デバイスとアプリ側の選択から確認する](/sns-affiliate-loop/2026/12/15/audio-output-device-switch/)、[PCの起動が遅いとき — スタートアップアプリからクリーンブートまで順に確認する](/sns-affiliate-loop/2026/12/15/pc-boot-slow/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Meet ヘルプ「Fix audio issues in Google Meet」: [ページ](https://support.google.com/meet/answer/10620276) (確認日: 2026-12-15)

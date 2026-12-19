@@ -36,8 +36,6 @@ affiliate_advertiser: "EMEAO!"
 - 機能の追加や変更は、依頼前に範囲と料金条件を確認する
 - 公開後の問い合わせ対応の流れも合わせて見直す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

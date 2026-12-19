@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 設置後は手元と資料に光が届くか、調光と色温度の操作がしやすいかを確かめる
 - ケーブルが引っかかるときは、取り回しを整えてから使う
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

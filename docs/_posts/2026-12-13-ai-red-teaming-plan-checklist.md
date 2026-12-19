@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 レッドチーミングは、自分の計画に対して「どこで失敗するか」「反対する人は何と言うか」を先に考える作業です。AIは見落としを指摘する相手に向いていますが、最後は自分で判断してください。
 
 ## 1. 目的を決める
@@ -106,8 +105,6 @@ affiliate_advertiser: "Value AI Writer"
 - 事実と推測を分ける
 - 反対意見と失敗のシナリオを出す
 - 反論に対応し、変更点と理由を記録する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

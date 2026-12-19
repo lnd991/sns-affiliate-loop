@@ -7,13 +7,10 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50211-ai-year-end-tax-adjustment-checklist.svg
 translation_key: ai-year-end-tax-adjustment-checklist
 
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 年末調整は、1年間に払った保険料や税を会社に申告して、払いすぎた税を戻す手続きです。書類の金額と添付書類は必ず自分で照合し、分からない点は会社の担当者や税務署に確認してください。
 
@@ -125,8 +122,6 @@ affiliate_advertiser: "弥生シリーズ"
 - 期限より早めに出し、控えを残す
 - AIには氏名・マイナンバー・源泉徴収票画像・金額を入れない
 - 還付額と判断は会社の担当者や税務署に確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -66,8 +66,6 @@ affiliate_advertiser: "オフィスコム"
 - 運搬は平らに、角を保護して二人以上で持つ
 - 組み直したら、ネジ・机の高さ・ぐらつきを確認する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - イケア「家具の組み立てガイド集」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)

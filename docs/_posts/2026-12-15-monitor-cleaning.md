@@ -75,8 +75,6 @@ EIZOは、落ちにくい汚れは少量の水で湿らせてやさしく拭き�
 
 あわせて読みたい: [スマートスピーカーの清掃で壊さないコツ — メッシュに液体を入れない拭き方](/sns-affiliate-loop/2026/12/15/smart-speaker-cleaning/)、[プロジェクターの清掃で壊さないコツ — レンズ・エアフィルター・外装の手順](/sns-affiliate-loop/2026/12/15/projector-cleaning/)、[外付けHDDの清掃で壊さないコツ — 乾拭きから始める手入れの順番](/sns-affiliate-loop/2026/12/15/external-hdd-cleaning/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - EIZO「モニターの清掃はどうしたらいいですか？」: [ページ](https://www.eizo.co.jp/support/db/faq/1780) (確認日: 2026-12-15)

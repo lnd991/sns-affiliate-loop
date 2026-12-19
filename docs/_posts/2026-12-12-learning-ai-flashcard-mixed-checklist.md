@@ -56,8 +56,6 @@ AIが作った内容は、数字、固有名詞、否定、条件を元の教材
 - 重複は答えになる知識で数え、主の形式を1つ決めて残りは確認用にする
 - 毎回の時間と迷った理由を形式・内容に分けて記録し、週に一度、役に立たない形式を外す
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

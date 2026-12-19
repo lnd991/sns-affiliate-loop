@@ -61,8 +61,6 @@ affiliate_advertiser: "楽天市場"
 - 裏面の滑り止めと、脚の下での沈み込みを確認し、必要なら脚を避けて使う
 - 料金は送料やカット加工、交換の頻度を含めた総額で比べ、設置後にぐらつきと書きやすさを確かめる
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

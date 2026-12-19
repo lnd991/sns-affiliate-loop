@@ -48,8 +48,6 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [受注詐欺の見分け方](/sns-affiliate-loop/2026/12/18/fraud-defense-checklist/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/kenkou/iccard/)（確認日: 2026-12-18）

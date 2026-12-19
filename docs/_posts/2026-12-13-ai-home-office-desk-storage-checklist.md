@@ -10,11 +10,7 @@ affiliate: true
 affiliate_link: "https://yahoo.jp/RWtvHG"
 affiliate_advertiser: "Yahoo!ショッピング"
 
-
-
-
 ---
-
 
 収納は、物をしまう場所というより、作業を始めやすくするための仕組みです。まず何をどこで使うかを決め、机の寸法に合う物を選ぶと、片付けが続きます。
 
@@ -127,8 +123,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - ケーブルの逃げ道を決める
 - AIには氏名・住所・書類の中身を入れない
 - 1か月後に使い勝手を見直す
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

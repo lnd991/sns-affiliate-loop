@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 書き始めたら、裏表で染み出し方を確かめる
 - 波打つときは挟んで乾かし、平らな場所に保管する
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

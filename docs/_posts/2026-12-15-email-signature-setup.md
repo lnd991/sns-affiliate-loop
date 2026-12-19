@@ -63,8 +63,6 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [休暇中の自動応答メールの準備と確認 — 期間と連絡先を見直してから有効にする](/sns-affiliate-loop/2026/12/15/email-autoresponder-setup/)
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - Google Gmail ヘルプ「Create a Gmail signature - Computer」: [ページ](https://support.google.com/mail/answer/8395) (確認日: 2026-12-15)

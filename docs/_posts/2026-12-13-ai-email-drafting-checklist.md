@@ -11,7 +11,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
 ---
 
-
 メールの返信は、AIに下書きを作らせると時間を短縮できます。ただし、宛先・金額・日付・約束事は人が確認しなければなりません。送信前に、次の流れで確認してください。
 
 ## 1. 入力する前に情報を整理する
@@ -82,8 +81,6 @@ affiliate_advertiser: "Value AI Writer"
 - 日付・金額・約束は人が確認する
 - 宛先・件名・添付を送信前に見直す
 - 契約に関わる内容は上司や担当者に確認する
-
-この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

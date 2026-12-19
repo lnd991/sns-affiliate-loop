@@ -68,8 +68,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 関連する記事として、[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、[年末の事業棚卸し](/sns-affiliate-loop/2026/12/15/year-end-business-review/)、[税理士に相談する前の請求書整理](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)も参考にしてください。
 
-この記事にはアフィリエイト広告を含みます。
-
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)
