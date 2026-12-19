@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Akıllı telefon veya tableti şarj edecekseniz USB-C şarj cihazı kullanımı düşünülebilir. Seçmeden önce şarj edilecek cihazları, gereken kabloyu ve priz konumunu kontrol etmek önemlidir. Dışarı için şarj mobil pil hazırlama öncesi kontrol listesine, bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Akıllı telefon veya tableti şarj edecekseniz USB-C şarj cihazı kullanımı düşünülebilir. Seçmeden önce şarj edilecek cihazları, gereken kabloyu ve priz konumunu kontrol etmek önemlidir. Dışarı için şarj mobil pil hazırlama öncesi kontrol listesine, bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına da bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Aldıktan sonra gerçekten şarj edilebilen cihaz birleşimlerini kontrol edin. 
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-माउस प्रतिक्रिया न दे समय, कारण माउस मुख्य भाग नहीं हो सकता। बिजली देना, USB पोर्ट, हब, बैटरी, पेयरिंग, ड्राइवर कहीं एक में रुके होना बहुत है। यहाँ, Microsoft की समर्थन जानकारी के आधार पर, भार कम क्रम में पुष्टि करने की प्रक्रिया व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+माउस प्रतिक्रिया न दे समय, कारण माउस मुख्य भाग नहीं हो सकता। बिजली देना, USB पोर्ट, हब, बैटरी, पेयरिंग, ड्राइवर कहीं एक में रुके होना बहुत है। यहाँ, Microsoft की समर्थन जानकारी के आधार पर, भार कम क्रम में पुष्टि करने की प्रक्रिया व्यवस्थित करते हैं। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="माउस पहचाना न जाए तो जुड़ाव और बिजली, पेयरिंग, ड्राइवर, दूसरे PC से की पुष्टि के क्रम में देखें">
@@ -88,4 +88,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft समर्थन "Mouse and keyboard problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Change mouse settings": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Error codes in Device Manager in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en
+- Microsoft समर्थन "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच तिथि: 2026-12-15)

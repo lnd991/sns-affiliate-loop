@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Birden fazla cihazı birlikte şarj ediyorsanız şarj istasyonu kullanmayı düşünebilirsiniz. Seçmeden önce şarj edeceğiniz cihazları ve nereye konulacağını kontrol etmek önemlidir. Kablolu şarj için USB-C şarj cihazı kurulum öncesi kontrolü, temaslı şarj için kablosuz şarj cihazı kurulum öncesi kontrolü yazılarına da bakabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-माउस अचानक रुकेगा, या कर्सर बड़ा उछलेगा समय, पहले संदेह में लेने वाली बात जुड़ाव का आस-पास है। बैटरी का ख़र्च, रिसीवर तक की दूरी, Bluetooth का कटना सामान्य कारण है, और माउस मुख्य भाग की ख़राबी अंत में सोचते हैं। भार कम क्रम में पुष्टि करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+माउस अचानक रुकेगा, या कर्सर बड़ा उछलेगा समय, पहले संदेह में लेने वाली बात जुड़ाव का आस-पास है। बैटरी का ख़र्च, रिसीवर तक की दूरी, Bluetooth का कटना सामान्य कारण है, और माउस मुख्य भाग की ख़राबी अंत में सोचते हैं। भार कम क्रम में पुष्टि करते हैं। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="माउस कटते समय जुड़ाव और बैटरी, माउस सेटिंग, हस्तक्षेप और दूरी, दूसरे PC से की पुष्टि के क्रम में देखें">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft समर्थन "Mouse and keyboard problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Change mouse settings": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Bluetooth keeps disconnecting in Windows": [पृष्ठ](https://support.microsoft.com/en-us/win
+- Microsoft समर्थन "Bluetooth keeps disconnecting in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (जाँच तिथि: 2026-12-15)

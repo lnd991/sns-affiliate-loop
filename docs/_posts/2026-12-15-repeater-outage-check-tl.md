@@ -79,4 +79,4 @@ Basahin din: pagpasyahan ng lugar ng paglalagay ng repeater — pagkumpirmahin s
 - TP-Link "Tungkol sa paunang setup ng repeater (web browser)": [Pahina](https://www.tp-link.com/jp/support/faq/1577/) (Sinuri noong: 2026-12-15)
 - TP-Link "Mga hakbang ng paunang setup ng wireless LAN repeater": [Pahina](https://www.tp-link.com/jp/support/faq/1699/) (Sinuri noong: 2026-12-15)
 - NTT East "Tungkol sa sira, abala, at kalamidad": [Pahina](https://www.ntt-east.co.jp/info/trouble.html) (Sinuri noong: 2026-12-15)
-- RFC 2131 "Dynamic Ho
+- RFC 2131 "Dynamic Host Configuration Protocol": [Pahina](https://www.rfc-editor.org/rfc/rfc2131) (Sinuri noong: 2026-12-15)

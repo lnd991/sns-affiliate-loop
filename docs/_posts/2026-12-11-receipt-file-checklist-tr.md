@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Makbuzları aldığınız gibi bırakırsanız hangi döneme ait olduklarını kaybedersiniz. Dosyada bir araya getirmeden önce hangi makbuzları saklayacağınıza ve nasıl ayıracağınıza karar vermek, sonra bulmayı kolaylaştırır. Faturalarla ilgilenmek için [Faturalar ve fatura sistemi](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/); dosya kutusu seçmek için [Dosya kutusu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) da faydalıdır.
 
 ## Satın almadan önce: neleri kontrol etmeli

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Teklif, karşı tarafın sorunlarını nasıl anladığınızı ve hangi çözümün bunları çözdüğünü sınırlı bir alanda ileten bir belgedir. Yazmaya başlamadan önce neyi hangi sırayla koyacağınıza karar verirseniz iddialarınız ve kanıtlarınız uyumlu olur. Eksik maddeleri kontrol etmek için [Teklif belgesini göndermeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/estimate-sheet-checklist/); yazdıktan sonra tekrar okumak için [Rapor kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) da faydalıdır.
 
 ## Yazmadan önce: neleri kontrol etmeli

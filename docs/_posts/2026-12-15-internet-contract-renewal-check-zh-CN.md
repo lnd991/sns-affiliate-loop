@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-线路合同什么时候更新、不更新时该在何时之前联络，只靠记忆无法可靠判断。条件因运营商而异，所以不要用别处的信息定金额或期间的基准，用自己的合同书面与我的页面确认。按书面、我的页面、期限的备忘、记录的顺序进行。本简体中文版不包含日文版的联盟营销链接。
+线路合同什么时候更新、不更新时该在何时之前联络，只靠记忆无法可靠判断。条件因运营商而异，所以不要用别处的信息定金额或期间的基准，用自己的合同书面与我的页面确认。按书面、我的页面、期限的备忘、记录的顺序进行。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="更新时期按合同书面、我的页面、联络期限、记录的顺序确认">
@@ -73,4 +73,4 @@ affiliate_advertiser: "Comu"
 ## 参考资料
 
 - 日本总务省“电信消费者信息专栏｜消费者保护规则”: [页面](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (确认日期: 2026-12-15)
-- 日本总务省“互联网连接服务的品质测量等相关事宜”: [页面](https://www.soum
+- 日本总务省“互联网连接服务的品质测量等相关事宜”: [页面](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (确认日期: 2026-12-15)

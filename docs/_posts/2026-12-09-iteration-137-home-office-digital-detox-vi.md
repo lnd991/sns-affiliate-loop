@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong công việc tại nhà và nghề phụ, thời gian nhìn màn hình dễ trở nên dài. Ở đây đề xuất cách làm digital detox và cách lấy cân bằng, sắp xếp cách sống khỏe mạnh cùng màn hình.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về digital detox
 
 - **Nắm thời gian dùng màn hình**: Ghi lại mỗi ngày mình nhìn màn hình bao lâu, giảm thao tác điện thoại và máy tính một cách vô thức.

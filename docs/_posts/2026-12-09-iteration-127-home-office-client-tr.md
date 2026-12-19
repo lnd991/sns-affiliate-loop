@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evden müşterilerle ilgilenirken, iletişim ve onay kayıtları yalnızca kafanızda kalmaya eğilimlidir; bu da anlayış farkını fark etmeyi zorlaştırır. Güven yalnızca nazik ifadelerle değil, üzerinde anlaşılanların kayıt altında kalmasıyla da korunur. Burada iletişim, onay ve kayıtları tek bir akış olarak ele alma yolunu düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden müşterilerle ilgilenirken, iletişim ve onay kayıtları yalnızca kafanızda kalmaya eğilimlidir; bu da anlayış farkını fark etmeyi zorlaştırır. Güven yalnızca nazik ifadelerle değil, üzerinde anlaşılanların kayıt altında kalmasıyla da korunur. Burada iletişim, onay ve kayıtları tek bir akış olarak ele alma yolunu düzenliyoruz. 
 
 ## Müşteri iletişiminin temel ilkeleri
 

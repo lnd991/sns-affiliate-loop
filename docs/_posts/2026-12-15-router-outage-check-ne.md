@@ -81,4 +81,4 @@ NTT पूर्वी जापान, सञ्चार-सेवाको �
 
 - NTT पूर्वी जापान «खराबी·अवरोध·प्रकोप सम्बन्धमा»: [पृष्ठ](https://www.ntt-east.co.jp/info/trouble.html) (जाँच मिति: 2026-12-15)
 - TP-Link «राउटरको गति सम्बन्धमा»: [पृष्ठ](https://www.tp-link.com/jp/support/faq/690/) (जाँच मिति: 2026-12-15)
-- RFC 2131 «Dynamic Host Configuration Protoc
+- RFC 2131 «Dynamic Host Configuration Protocol»: [पृष्ठ](https://www.rfc-editor.org/rfc/rfc2131) (जाँच मिति: 2026-12-15)

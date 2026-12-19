@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 모바일 배터리는 스마트폰과 같은 리튬이온 저장전지를 쓴 소모품입니다. 수명은 시간만이 아니라 열·충전·충격·보관 방법에 따라 달라집니다. Apple의 배터리 안내와 일본 경제산업성·NITE(제품평가기술기반기구)의 안전 주의를 실마리로, 오래 쓰기 위한 점검 방법을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="모바일 배터리를 오래 쓰는 확인은 열, 충전, 보관, 이상 신호의 순으로 진행한다">
 <defs><marker id="arr-mobile-battery-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -78,4 +76,4 @@ Apple은 리튬이온 배터리의 화학적인 경년 열화에는 시간만이
 - 일본 경제산업성 「리튬이온 저장전지 탑재 제품의 사고를 조심합시다!」: [페이지](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (확인일: 2026-12-15)
 - Apple 「배터리의 구동 시간과 내용 연수를 최대한 늘리기」: [페이지](https://www.apple.com/jp/batteries/maximizing-performance/) (확인일: 2026-12-15)
 - Apple 「iPhone 배터리와 성능」: [페이지](https://support.apple.com/ja-jp/101575) (확인일: 2026-12-15)
-- 독립행정법인 제품평가기술기반기구(NITE) 「『여름 배터리』 주의�
+- 독립행정법인 제품평가기술기반기구(NITE) 「『여름 배터리』 주의」: [페이지](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (확인일: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-笔记本电脑底面浮起、触控板周围隆起等，怀疑电池鼓胀时，在继续使用之前先停止使用更安全。用力按压或强行拆解会有危险，因此按照厂商的官方指引应对。本文按顺序整理最初应采取的行动。本简体中文版不包含日文版的联盟营销链接。
+笔记本电脑底面浮起、触控板周围隆起等，怀疑电池鼓胀时，在继续使用之前先停止使用更安全。用力按压或强行拆解会有危险，因此按照厂商的官方指引应对。本文按顺序整理最初应采取的行动。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="电池鼓胀时按以下顺序应对: 停止使用、不按压、不拆卸、联系厂商、遵照指示">
@@ -72,4 +72,4 @@ PC周围的保养可参考居家办公PC的维护，二手PC的看法也可参�
 
 - Microsoft 支持"Caring for your Surface battery": [页面](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (确认日期: 2026-12-15)
 - Microsoft 支持"Product safety guidelines": [页面](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (确认日期: 2026-12-15)
-- Microsoft 支持"Caring for your battery in Windows": [页面](https://support.microsoft.
+- Microsoft 支持"Caring for your battery in Windows": [页面](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (确认日期: 2026-12-15)

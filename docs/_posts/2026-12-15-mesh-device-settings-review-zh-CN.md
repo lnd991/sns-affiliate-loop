@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Mesh Wi-Fi是多台设备作为一个网络工作的机制。增加节点时、搬家或改变布局使摆放位置变化时、固件更新时，设置会在不知不觉间与"现在的住所"不再匹配。重新审视的目的不是把全部初始化，而是在保留现状的同时，把不起作用的设置和危险的设置逐个修正。本简体中文版不包含日文版的联盟营销链接。
+Mesh Wi-Fi是多台设备作为一个网络工作的机制。增加节点时、搬家或改变布局使摆放位置变化时、固件更新时，设置会在不知不觉间与"现在的住所"不再匹配。重新审视的目的不是把全部初始化，而是在保留现状的同时，把不起作用的设置和危险的设置逐个修正。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Mesh Wi-Fi的设置重新审视按记录、摆放与连接、SSID与频段、漫游、更新与保护的顺序推进">
@@ -74,4 +74,4 @@ Wi-Fi Alliance说明，Wi-Fi EasyMesh让多个接入点联动构成一个网络�
 - Wi-Fi Alliance"Alternative Topologies"（Wi-Fi EasyMesh的说明）: [页面](https://www.wi-fi.org/alternative-topologies) (确认日期: 2026-12-15)
 - IETF RFC 1918"Address Allocation for Private Internets": [文档](https://www.rfc-editor.org/rfc/rfc1918.html) (确认日期: 2026-12-15)
 - IETF RFC 2131"Dynamic Host Configuration Protocol": [文档](https://www.rfc-editor.org/rfc/rfc2131.html) (确认日期: 2026-12-15)
-- IETF RFC 8375"Special-Use
+- IETF RFC 8375"Special-Use Domain 'home.arpa.'": [文档](https://www.rfc-editor.org/rfc/rfc8375.html) (确认日期: 2026-12-15)

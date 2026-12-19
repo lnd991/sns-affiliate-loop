@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Çevrimiçi ders, oynatma düğmesine basmakla bitmez. Toplam ünite sayısı ve gereken süre, bitirme koşulu, süre sınırı olmak üzere üçünü önceden bilmek yarıda tereddüde düşmeyi azaltır. Başlamadan önce bütün görünümü görür, ders sırasında kaydeder, en son bitirme koşulunu doğrularsınız. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Çevrimiçi ders, oynatma düğmesine basmakla bitmez. Toplam ünite sayısı ve gereken süre, bitirme koşulu, süre sınırı olmak üzere üçünü önceden bilmek yarıda tereddüde düşmeyi azaltır. Başlamadan önce bütün görünümü görür, ders sırasında kaydeder, en son bitirme koşulunu doğrularsınız. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Çevrimiçi dersi bitirme kontrolü bütün görünüm, ders planı, ilerleme ve bitirme koşulu sırasıyla yapılır">

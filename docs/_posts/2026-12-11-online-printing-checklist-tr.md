@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
 affiliate_advertiser: "いろぷり"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Broşür gibi basılı ürünler sipariş ederken online baskı kullanabilirsiniz. Sipariş vermeden önce orijinal verileri nasıl hazırlayacağınızı ve bitmiş ürünü nasıl kontrol edeceğinizi belirlemek önemlidir. Yeni yıl kartı baskısı için iş amaçlı yeni yıl kartı baskısı kontrol adımlarına, kartvizit için kartvizit sipariş adımlarına bakabilirsiniz.
 
 ## Sipariş öncesi: kontrol edilecekler

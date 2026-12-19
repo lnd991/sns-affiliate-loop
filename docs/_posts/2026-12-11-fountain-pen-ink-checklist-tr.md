@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Dolma kalem mürekkebi seçerken önce kullanacağınız mürekkebin kapsamını ve şişeden nasıl dolduracağınızı kontrol etmek içinize siner. Ucu temizleme işlemini ve mürekkebi nasıl saklayacağınızı da aynı anda belirleyin. Yedek uç fikirleri için [tükenmez kalem yedek ucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-refill-checklist/) yazısına, mürekkep takviyesi için mühür mürekkebi satın almadan önce yazısına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

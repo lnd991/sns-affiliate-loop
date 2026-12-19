@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri klipsleyerek kullanıyorsanız klip tahtası kullanmayı düşünebilirsiniz. Seçmeden önce sabitleyeceğiniz belgelerin kapsamını ve boyutunu kontrol etmek önemlidir. Belge saklamak için [belge çantası almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/), belgeleri ciltlemek için [klasör almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazılarına bakabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

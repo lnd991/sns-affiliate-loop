@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 오래된 모니터나 프로젝터를 연결할 때 VGA 단자가 필요해지는 경우가 있습니다. 단자가 나사로 고정될 수 있는지는 선이 빠지거나 화면이 나오지 않는 것을 막는 데 도움이 됩니다. 다른 단자의 케이블은 DisplayPort 케이블 도입 전 확인 글을, HDMI는 HDMI 케이블 도입 전 확인 글도 참고할 수 있습니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 ## 도입 전 확인 항목
 
 도입하기 전에 다음 항목을 확인합니다.
@@ -46,4 +44,4 @@ affiliate_advertiser: "Catchy"
 ## 출처
 
 - 일본 소비자청 "경품표시법 등": [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

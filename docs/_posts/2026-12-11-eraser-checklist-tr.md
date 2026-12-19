@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Harfleri veya çizgileri düzeltirken bir silgi edinmeyi düşünebilirsiniz. Bir tane seçmeden önce, düzelteceğiniz şeylerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için defter satın almadan önce ve fosforlu kalem satın almadan önce yazılarına da bakabilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri

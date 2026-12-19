@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Khi bắt đầu làm việc tại nhà hoặc nghề phụ, thu thập thông tin và khảo sát thị trường là chìa khóa của thành công. Đề xuất phương pháp khảo sát hỗ trợ nghề phụ bắt đầu tại nhà và quy trình ra quyết định dựa trên việc sử dụng thông tin.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về thu thập thông tin
 
 - **Phân tích bản thân**: Nắm rõ kỹ năng, sở thích, điểm mạnh, thời gian và nguồn lực của mình. Đây là nền tảng để quyết định hướng đi của nghề phụ.

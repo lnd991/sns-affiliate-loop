@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
 affiliate_advertiser: "いつでも書店"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 E-kitap, evden çalışırken iş aralarında öğrenmek için pratik bir yöntemdir. Ancak yalnızca okuyup bırakırsanız aklınızda az şey kalır ve zaman geçip gider. Burada, öğrendiklerinizin işinize yansıması için kitap seçme ve not tutma yöntemlerini düzenliyoruz.
 
 ## Kitap seçimi

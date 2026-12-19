@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역은 원문을 붙여 넣기만 하면 빠르게 번역할 수 있지만, '무엇을 넣었는지' '무엇이 나왔는지' '무엇을 근거로 남기는지'를 확인하지 않은 채 쓰면 정보의 유출이나 오역에 의한 사고로 이어집니다. 여기서는 붙여 넣기 전·번역한 후·공유하기 전의 순서로, 안전을 위한 확인을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 번역의 안전 확인은 입력을 나누고, 붙여 넣을 곳을 확인하고, 출력을 대조하고, 근거를 남기는 순으로 진행한다">
 <defs><marker id="arrow-ai-translation-safety-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

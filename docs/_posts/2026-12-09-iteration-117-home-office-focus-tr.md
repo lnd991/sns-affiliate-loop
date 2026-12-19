@@ -12,8 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel ortam kısıtlarını ortadan kaldırdı. Bunun yerine kendi konsantrasyonunuzu yönetmek daha önemli hale geldi. Bu makale, konsantrasyonu artıran ve çoklu işlemi önleyen bir ortam ve alışkanlıklar oluşturma yollarını önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
 ## Odaklanma ortamının oluşturulması

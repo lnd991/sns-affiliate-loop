@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masa çevrenizdeki çöpü toplamak isterseniz, masa çöp kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, boyutunu ve yerini kontrol etmek önemlidir. Masa düzeni için Evden Çalışma Masa Düzeni yazısına, kağıt yönetimi için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Masa çevrenizdeki çöpü toplamak isterseniz, masa çöp kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, boyutunu ve yerini kontrol etmek önemlidir. Masa düzeni için Evden Çalışma Masa Düzeni yazısına, kağıt yönetimi için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecekler
 

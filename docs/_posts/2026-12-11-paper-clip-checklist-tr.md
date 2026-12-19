@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 İnce bir belge destesini birleştirirken ataç almayı düşünebilirsiniz. Seçmeden önce şekil türlerini ve kaç yaprak sıkıştıracağınızı kontrol etmek faydalı olur. Daha büyük ataçlar için [Klasör ataçı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-clip-checklist/), ataçları saklamak için [Ataç kutusu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/clip-case-checklist/) sayfalarına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

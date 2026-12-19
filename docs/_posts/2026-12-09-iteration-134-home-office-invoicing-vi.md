@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi giao dịch tăng trong nghề phụ, việc đối chiếu phát hành hóa đơn và xác nhận nhận tiền dễ bị để sau. Tiền chưa về được nhận ra sau khi quá thời hạn ảnh hưởng không chỉ đến dòng vốn mà cả quan hệ với đối tác. Ở đây, tổ chức phương pháp theo dõi nhận tiền theo từng hóa đơn và dòng chảy liên lạc khi chưa nhận được tiền.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của quản lý hóa đơn
 
 - **Hình thức và mục ghi chép của hóa đơn**: Chỉnh hình thức và mục ghi chép của hóa đơn, chuyển đến đối tác chính xác.

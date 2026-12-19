@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Kệ sách không chỉ là đồ gia dụng để cất sách. Trong phòng làm việc tại nhà, nó là bàn thao tác ra vào tài liệu, đồng thời là bức tường đứng phía sau bàn. Nếu cứ nhồi nhét theo cảm tính, sẽ có sách cần thiết ở độ cao với tay không tới, hoặc tầng nặng dồn lên trên dễ đổ. Trước khi mua thêm, xem lại nội dung và vị trí đặt kệ sách hiện có theo thứ tự dễ lấy, độ nặng, lối đi.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Cách đặt kệ sách xem lại theo thứ tự: đo, lấy hết ra, chia theo tần suất, trả lại và cố định">
 <defs><marker id="arrBookshelfLayout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

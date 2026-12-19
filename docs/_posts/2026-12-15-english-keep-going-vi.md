@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Việc học tiếng Anh không duy trì được không hẳn là vì ý chí yếu. Nguyên nhân thường nằm ở phía cơ chế: lượng mỗi lần quá lớn, phải tự quyết định làm gì mỗi lần, không ghi lại những gì đã làm được. Ở đây, bài viết sắp xếp các mẹo để biến thời gian ngắn thành thói quen và tiếp tục bằng cách điều chỉnh qua bản ghi.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Cơ chế tiếp tục học tiếng Anh xoay theo thứ tự: bắt đầu nhỏ, khung cố định, luân phiên 4 kỹ năng, ghi chép, điều chỉnh mỗi tuần một lần">
 <defs><marker id="arr-english-keep-going" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

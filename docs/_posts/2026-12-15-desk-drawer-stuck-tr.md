@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Çekmece takıldığında aniden güçle çekmek ters etki yapar. İçinde eşya tıkanmış olması sık görülür; rayların kirlenmesi veya gevşemiş vida da neden olabilir. Açılabilen aralıkta önce içeriği kontrol edip zorlamayan sırayla nedeni ayırın. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Çekmece takıldığında aniden güçle çekmek ters etki yapar. İçinde eşya tıkanmış olması sık görülür; rayların kirlenmesi veya gevşemiş vida da neden olabilir. Açılabilen aralıkta önce içeriği kontrol edip zorlamayan sırayla nedeni ayırın. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Masa çekmecesinin içeriğini, rayları, vidaları ve gövdenin eğimini sırayla kontrol edin">

@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Phát thông tin nghề phụ, thay vì số lượng gửi đi, thu hẹp "trả lời cho ai, cho nỗi lo nào" nối tiếp đến sự dễ tiếp tục. Nếu chủ đề mơ hồ, mỗi lần lại mệt vì tìm tài liệu. Ở đây, tổ chức phương pháp chọn chủ đề gửi thông tin từ ghi chép công việc thực tế, chuyển thành kế hoạch cập nhật không gồng sức.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của marketing nội dung
 
 - **Cung cấp thông tin có giá trị**: Cung cấp thông tin hữu ích cho độc giả hoặc khách hàng, xây dựng lòng tin.

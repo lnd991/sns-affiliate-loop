@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Taşınmada ilk kararsız kalınan konu, fiber hattı «olduğu gibi taşımak» mı «yeni sözleşme açıp eski hattı iptal etmek» mi gerektiğidir. Hat hem günlük yaşamı hem işi doğrudan etkiler; işlemlerin sırası yanlış kurulursa taşınmadan hemen sonra internetin kullanılamayacağı bir dönem oluşur. Burada, servis alanının kontrolünden açılış işine ve açılış sonrası kontrole kadar sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Taşınmada ilk kararsız kalınan konu, fiber hattı «olduğu gibi taşımak» mı «yeni sözleşme açıp eski hattı iptal etmek» mi gerektiğidir. Hat hem günlük yaşamı hem işi doğrudan etkiler; işlemlerin sırası yanlış kurulursa taşınmadan hemen sonra internetin kullanılamayacağı bir dönem oluşur. Burada, servis alanının kontrolünden açılış işine ve açılış sonrası kontrole kadar sırayla düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Fiber hattın taşınması alan kontrolü, işlemin seçimi, iş gününün ayarı, açılış işi, bağlantı kontrolü sırasıyla ilerler">
@@ -80,4 +80,4 @@ NTT Doğu Japonya'nın akışı belge gönderimi, açılış işi, cihaz ayarı 
 ## Kaynaklar
 
 - NTT Doğu Japonya (NTT East) «Flets Hikari taşınma işlemleri»: [sayfa](https://flets.com/support/flets-hikari/iten/) (kontrol edildi: 2026-12-15)
-- NTT Batı Japonya (NTT West) «Fl
+- NTT Batı Japonya (NTT West) «Flets Hikari taşınma işlemleri»: [sayfa](https://flets-w.com/user/move/) (kontrol edildi: 2026-12-15)

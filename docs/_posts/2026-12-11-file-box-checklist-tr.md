@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri masanızın yanında dik tutarak saklarken dosya kutusu almayı düşünebilirsiniz. Seçmeden önce, dik konulacak belgelerin kapsamını ve kutunun derinliğini kontrol etmek önemlidir. Belgeleri bölümlere ayırma yöntemi için şeffaf dosya satın alma öncesi kontrol listesine, belgeleri dik tutup okuma yöntemi için [dosya standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) de bakabilirsiniz.
+ Belgeleri masanızın yanında dik tutarak saklarken dosya kutusu almayı düşünebilirsiniz. Seçmeden önce, dik konulacak belgelerin kapsamını ve kutunun derinliğini kontrol etmek önemlidir. Belgeleri bölümlere ayırma yöntemi için şeffaf dosya satın alma öncesi kontrol listesine, belgeleri dik tutup okuma yöntemi için [dosya standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

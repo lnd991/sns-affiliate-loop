@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görsel üretiminde "ücretsiz kullanılabilir" ifadesi dilediğiniz kadar görseli özgürce üretebileceğiniz anlamına gelmez. Ücretsiz planda görsel üretme ve düzenleme kullanılabilir; ancak kullanılabilen model ve sayı üst sınıra sahiptir, koşullar da hesaba ve bölgeye göre değişir. Burada resmî sayfalarda kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma maddelerini ve limite ulaşmadan önce yapılabilecekleri düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görsel üretiminde "ücretsiz kullanılabilir" ifadesi dilediğiniz kadar görseli özgürce üretebileceğiniz anlamına gelmez. Ücretsiz planda görsel üretme ve düzenleme kullanılabilir; ancak kullanılabilen model ve sayı üst sınıra sahiptir, koşullar da hesaba ve bölgeye göre değişir. Burada resmî sayfalarda kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma maddelerini ve limite ulaşmadan önce yapılabilecekleri düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ücretsiz kota, özellik, sayı, koşul ve ücretliye karar sırasıyla kontrol edilir">

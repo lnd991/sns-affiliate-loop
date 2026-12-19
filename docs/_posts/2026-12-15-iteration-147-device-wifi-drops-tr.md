@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Wi-Fi zaman zaman kesiliyor, sadece toplantı sırasında kopuyor, belirli bir odada yavaş. Neden tek değildir; yenisi almadan önce «hangi kapsamda oluyor» sorusunu daraltın.
 
 <figure class="article-figure">

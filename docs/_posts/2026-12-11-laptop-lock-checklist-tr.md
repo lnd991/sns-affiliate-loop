@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Dizüstü bilgisayarınızı koyacağınız yeri belirlerken dizüstü bilgisayar kilidi kullanmayı düşünebilirsiniz. Seçmeden önce kilit yuvasının konumunu ve kablo uzunluğunu kontrol etmek önemlidir. Evde çalışma bilgi güvenliği önlemleri ile dizüstü bilgisayar standının satın alma öncesi kontrolüne de göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

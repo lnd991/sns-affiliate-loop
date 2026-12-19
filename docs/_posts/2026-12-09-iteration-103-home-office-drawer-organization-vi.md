@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Muốn giữ mặt bàn rộng rãi thì cách dùng ngăn kéo có ảnh hưởng lớn. Cất mọi thứ vào trong thì đồ cần dùng không tìm thấy, ngược lại nếu tăng quá nhiều chỗ cất giữ, thời gian tìm kiếm lại càng dài ra. Ở đây, tổng hợp các bước sắp xếp ngăn kéo và quy tắc để duy trì.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Các bước sắp xếp
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kalemleri sık sık açıyorsanız, seçmeden önce neyi açacağınızı ve açacağı yeri kontrol etmek işinizi kolaylaştırır. Kurşun kalemin ucunu ve gövdesini ele almak için [kurşun kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-checklist/) sayfasına, hataları silmek için bir araç için de [silgi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/eraser-checklist/) sayfasına göz atabilirsiniz. Talaşların kolayca dökülebileceği bir yer olup olmadığına da bakın. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Kalemleri sık sık açıyorsanız, seçmeden önce neyi açacağınızı ve açacağı yeri kontrol etmek işinizi kolaylaştırır. Kurşun kalemin ucunu ve gövdesini ele almak için [kurşun kalem satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-checklist/) sayfasına, hataları silmek için bir araç için de [silgi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/eraser-checklist/) sayfasına göz atabilirsiniz. Talaşların kolayca dökülebileceği bir yer olup olmadığına da bakın. 
 
 ## Satın almadan önce kontrol edilecekler
 

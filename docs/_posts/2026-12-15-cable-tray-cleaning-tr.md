@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Masanın altındaki kablo tepsisi kabloları az görünür kılıp ayak altını derli toplu gösteren bir araçtır. Bununla birlikte kapağında ve oluklarında toz kolay birikir; çoklu priz ve fişi içine koyduysanız tozla nem üst üste gelince beklenmeyen kazaya ulaşabilir. NITE (Ürün Değerlendirme Teknoloji Temel Kuruluşu) izleme (tracking) olayını yeniden canlandırma görüntüsüyle gösterir. Fişin çevresindeki tüy toz ve nemle uçlar arasında akım geçer, kıvılcım boşalması yinelenir, kömürleşme ve iletim hâli gelir ve tutuşma başlar. Temizlik görünümü düzeltmenin yanı sıra elektriğin güvenliğini kontrol etme fırsatıdır da. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masanın altındaki kablo tepsisi kabloları az görünür kılıp ayak altını derli toplu gösteren bir araçtır. Bununla birlikte kapağında ve oluklarında toz kolay birikir; çoklu priz ve fişi içine koyduysanız tozla nem üst üste gelince beklenmeyen kazaya ulaşabilir. NITE (Ürün Değerlendirme Teknoloji Temel Kuruluşu) izleme (tracking) olayını yeniden canlandırma görüntüsüyle gösterir. Fişin çevresindeki tüy toz ve nemle uçlar arasında akım geçer, kıvılcım boşalması yinelenir, kömürleşme ve iletim hâli gelir ve tutuşma başlar. Temizlik görünümü düzeltmenin yanı sıra elektriğin güvenliğini kontrol etme fırsatıdır da. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kablo tepsisinin temizliği gücü kesme, kabloyu sökme, toz alma, silme ve kontrol sırasıyla yapılır">

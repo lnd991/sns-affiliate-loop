@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 계약서의 디지털화에는, 전자계약, 종이의 계약서의 스캔, 도착한 데이터의 보존이라는 별개의 작업이 섞여 있습니다. 필요한 확인이 다르므로, 재택근무나 부업에서 계약서를 다루는 사람을 위해, 받은 뒤의 정리까지를 순서대로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="계약서는 받으면 종이인지 전자인지를 나누고, 보존의 요건을 확인한 다음 정리와 백업을 진행한다">
 <defs><marker id="arrcontractdigitization" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

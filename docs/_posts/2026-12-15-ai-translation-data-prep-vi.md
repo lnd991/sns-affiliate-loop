@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Khi kết quả dịch AI không tự nhiên, nguyên nhân không chỉ ở phía bản dịch mà nhiều trường hợp nằm ở văn bản gốc đã đưa. Chỉ cần chuẩn văn bản gốc ngắn gọn, quyết định thuật ngữ, giữ vị trí ký hiệu thì việc xác nhận bản dịch cũng nhẹ đi. Chúng tôi tổng hợp thủ tục sắp xếp trước khi đưa vào dịch AI.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Dữ liệu đưa vào dịch AI chuẩn theo thứ tự: mục đích, văn bản gốc, thuật ngữ, ký hiệu">
 <defs><marker id="arrow-ai-translation-data-prep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

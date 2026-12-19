@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Evde çalışma ve yan işlerde evden çalışırken pazarlama ve müşteri kazanma, yan işin büyümesi için esastır. Bu makale, evde başlattığınız yan işi genişletmenin yollarını önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evde çalışma ve yan işlerde evden çalışırken pazarlama ve müşteri kazanma, yan işin büyümesi için esastır. Bu makale, evde başlattığınız yan işi genişletmenin yollarını önerir. 
 
 ## Pazarlamanın temel ilkeleri
 

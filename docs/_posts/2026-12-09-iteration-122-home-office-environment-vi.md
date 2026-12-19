@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong làm việc tại nhà và nghề phụ, việc kết hợp tập trung và sáng tạo ở một nơi thể hiện tầm quan trọng của thiết kế môi trường. Bằng việc thiết kế tổng thể môi trường làm việc tại nhà, có thể nâng cao năng suất và tính sáng tạo.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của thiết kế môi trường
 
 - **Phân tách chức năng**: Cân nhắc chia môi trường theo từng chức năng như công việc cần tập trung, công việc sáng tạo, công việc quản lý. Nếu để lẫn lộn ở một nơi, chi phí chuyển đổi sẽ tăng lên (xem thêm bài Sự tập trung khi làm việc tại nhà).

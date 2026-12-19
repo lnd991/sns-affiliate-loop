@@ -75,4 +75,4 @@ Bilang kaugnay na artikulo, ang pagkumpirma kapag nagbabago mag-isa ang resoluti
 ## Mga Sanggunian
 
 - Microsoft Support "Change display brightness and color in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Troubleshooting blank screens in Windows": [Pahina](https://support.microsoft.com/en-
+- Microsoft Support "Troubleshooting blank screens in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (Sinuri noong: 2026-12-15)

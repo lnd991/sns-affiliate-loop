@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
 
-Evden çalışma giderleri, «iş için gerekli miydi» ölçütüne göre değerlendirilir. Yine de evdeki maliyetler yaşam ve iş giderlerini birbirine karıştırır. Ulusal Vergi İdaresi'nin bilgilerine dayanarak, bilgisayar, masa ve iletişim giderlerinin nasıl ele alınacağı aşağıda düzenlenmiştir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışma giderleri, «iş için gerekli miydi» ölçütüne göre değerlendirilir. Yine de evdeki maliyetler yaşam ve iş giderlerini birbirine karıştırır. Ulusal Vergi İdaresi'nin bilgilerine dayanarak, bilgisayar, masa ve iletişim giderlerinin nasıl ele alınacağı aşağıda düzenlenmiştir. 
 
 ## 1. Gerekli giderin temeli
 

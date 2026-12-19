@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Projektör edinmeyi düşünüyorsanız, seçmeden önce yerleşimi ve bağlantı yöntemini kontrol etmek önemlidir. Ekran çevresindeki hazırlıklar için taşınabilir monitör satın almadan önce kontrol yazısına, bağlantı hazırlıkları için HDMI kablosu satın almadan önce kontrol yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli

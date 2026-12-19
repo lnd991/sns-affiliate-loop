@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Có khi định nghe bằng headset thì âm phát từ loa màn hình, hoặc bị chuyển giữa chừng cuộc họp. Đa số không phải hỏng hóc, mà thiết bị xuất mặc định đã đổi, hoặc phía ứng dụng đang chọn thiết bị khác. Xác nhận lần lượt.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi thiết bị xuất âm thanh tự chuyển, xác nhận theo thứ tự: thiết bị xuất mặc định, cài đặt loa ứng dụng, thời điểm kết nối, kết nối lại Bluetooth">
 <defs><marker id="arr54006" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -73,4 +71,4 @@ Việc chọn headset tham khảo thêm Chọn headset cho làm việc tại nh�
 ## Tài liệu tham khảo
 
 - Microsoft Support, "Khắc phục sự cố âm thanh trong Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support, "Khắc phục thiết bị xuất âm thanh bị thiếu hoặc không được phát hiện trong Windows": [trang](https://support.microsoft.com/en-us/windo
+- Microsoft Support, "Khắc phục thiết bị xuất âm thanh bị thiếu hoặc không được phát hiện trong Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (đã kiểm tra: 2026-12-15)

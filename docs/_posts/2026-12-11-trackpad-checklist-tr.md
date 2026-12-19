@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Fare yerine parmak hareketiyle kullanmak istediğinizde trackpad aday olur. Parmağın kaydığı alan ve konulma yüksekliğinin ele uygunluğu yorgunluğun şeklini değiştirir. Fare seçimi için evden çalışmada fare ve klavye yazısına, masa dizilimi için klavye tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Fare yerine parmak hareketiyle kullanmak istediğinizde trackpad aday olur. Parmağın kaydığı alan ve konulma yüksekliğinin ele uygunluğu yorgunluğun şeklini değiştirir. Fare seçimi için evden çalışmada fare ve klavye yazısına, masa dizilimi için klavye tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

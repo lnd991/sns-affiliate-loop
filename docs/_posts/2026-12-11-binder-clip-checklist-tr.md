@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri bir arada tutmak istediğinizde bağlayıcı klips kullanmayı düşünebilirsiniz. Seçmeden önce birleştirilecek belgelerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Klipsleri saklamak için klips kutusu satın almadan önce kontrol yazısına, belgeleri sabitlemek için zımba makinesi satın almadan önce kontrol yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

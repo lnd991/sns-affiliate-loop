@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khó chịu khi dùng tai nghe Bluetooth mà âm lệch khỏi miệng người trong video, hay cảm giác phản ứng của đối phương chậm trong họp web. Độ trễ có loại do chính việc gửi âm không dây và loại có thể cải thiện bằng kết nối hay cài đặt. Trước hết so sánh các cảnh để phân loại, xác nhận theo thứ tự thiết bị xuất, ghép nối, cài đặt.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi âm chậm với tai nghe Bluetooth, xác nhận theo thứ tự: so sánh cảnh, thiết bị xuất, làm lại ghép nối, cài đặt và cập nhật">
 <defs><marker id="arr54009" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -72,4 +70,4 @@ Nếu tạp âm lẫn vào, tham khảo thêm Khi tiếng ồn, tiếng ù của
 
 - Microsoft Support, "Khắc phục sự cố Bluetooth trong Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Khắc phục sự cố âm thanh trong Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Google Meet Help, "Khắc phục sự cố âm thanh t
+- Google Meet Help, "Khắc phục sự cố âm thanh trong Google Meet": [trang](https://support.google.com/meet/answer/10620276) (đã kiểm tra: 2026-12-15)

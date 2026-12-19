@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-İş veya dinlenme aralığı belirlerken süreyi ölçen bir aracı el altında bulundurmak geçişi kolaylaştırır. Mutfak zamanlayıcısında ölçülebilen sürenin uzunluğu ile çaldığında çıkardığı sesin büyüklüğünü önce kontrol etmek kullanım yeri seçmemesini sağlar. Saati sürekli gören araç için masa saati kullanmadan önce kontrol, aralık kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İş veya dinlenme aralığı belirlerken süreyi ölçen bir aracı el altında bulundurmak geçişi kolaylaştırır. Mutfak zamanlayıcısında ölçülebilen sürenin uzunluğu ile çaldığında çıkardığı sesin büyüklüğünü önce kontrol etmek kullanım yeri seçmemesini sağlar. Saati sürekli gören araç için masa saati kullanmadan önce kontrol, aralık kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

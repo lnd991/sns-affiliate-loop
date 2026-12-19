@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Mavi ekran, Windows'un güvenli bir şekilde çalışmaya devam edemeyeceğine karar verip işlemi durdurduğunda gösterdiği «hata denetimi (durdurma kodu hatası)» ekranıdır. Çoğu durumda yeniden başlatma normal kullanıma döndürür, ancak aynı durdurma kodu tekrarlanıyorsa kayıt tutmak nedeni daraltmaya yardımcı olur. Burada ekran çıktıktan hemen sonra saklanmaya değer bilgileri, bunların nerede tutulduğunu ve nasıl kullanılacağını ele alıyoruz.
 
 <figure class="article-figure">

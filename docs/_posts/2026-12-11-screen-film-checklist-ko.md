@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 화면 보호 필름을 도입하는 경우, 선택하기 전에 먼저 대응 기기와 붙이는 방법을 확인해 두는 것이 중요합니다. 아울러 크기와 떼는 방법, 보관 장소도 확인해 두면 도입 후의 절차를 파악하기 쉬워집니다. 주변 기기와의 두는 관계는 태블릿 케이스 도입 전 확인이나 웹캠 커버 도입 전 확인 글도 참고하세요.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 ## 도입 전 확인 항목
 
 도입하기 전에 다음 항목을 확인합니다.
@@ -44,4 +42,4 @@ affiliate_advertiser: "Catchy"
 ## 출처
 
 - 일본 소비자청 "경품표시법 등": [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

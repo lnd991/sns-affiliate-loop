@@ -74,4 +74,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft सहयोग «Mouse and keyboard problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Change mouse settings»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Bluetooth keeps disconnecting in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/win
+- Microsoft सहयोग «Bluetooth keeps disconnecting in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (जाँच मिति: 2026-12-15)

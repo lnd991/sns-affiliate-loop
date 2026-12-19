@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evrakları bir arada bağlayıp saklamak istediğinizde dosya klasörü kullanmayı düşünebilirsiniz. Bir tane seçmeden önce ne kadar evrak tutacağını ve boyutunu kontrol edin. Evrak saklama için evrak kutusu satın almadan önceki kontrole; evrakları dik tutmak için dosya tutucu satın almadan önceki kontrole bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

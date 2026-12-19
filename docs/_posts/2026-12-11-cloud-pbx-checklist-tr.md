@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
 affiliate_advertiser: "ナイセンクラウド"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bulut PBX, iş telefonu numarasını konumdan bağımsız kullanmanın bir yolu olarak kullanılabilir. Kullanmaya başlamadan önce kullanacağınız numarayı, dahili numara kapsamını ve çağrı yapma ve alma akışını doğrulamak önemlidir. Çağrı yönlendirme adımları ve müşteri görüşmelerini evden yürütme konularına da bakabilirsiniz.
 
 ## Kullanmaya başlamadan önceki kontroller

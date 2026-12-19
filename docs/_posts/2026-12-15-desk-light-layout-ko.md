@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책상 등은 「놓을 수 있는 장소」로 정해 버리기 쉽습니다. 하지만 같은 등이라도, 화면에 빛이 비치는 위치, 손끝에 그림자를 드리우는 위치, 눈에 빛이 들어오는 높이에서는 작업의 용이함이 달라집니다. 여기서는 화면의 비침, 손끝의 그림자, 높이와 각도, 방의 불빛과의 차이의 순으로, 배치를 다시 보는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책상 등의 배치는 화면의 비침, 손끝의 그림자, 높이와 각도, 방의 불빛과의 차이의 순으로 다시 본다">
 <defs><marker id="arrdesklightlayout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
 affiliate_advertiser: "レアジョブ英会話"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders zaman aralığını ve hazırlık adımlarını önceden belirlemek, işin akışını bozmadan öğrenmeyi sürdürmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrasında kontrol edilecek maddeleri sıralıyoruz. Çalışma süresini nasıl düzenleyeceğiniz için evden çalışma öğrenme planı yazısına, okuma ve not alma alışkanlıkları için de e-kitaplarla öğrenmeyi sürdürme yöntemi yazısına göz atabilirsiniz.
+ Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders zaman aralığını ve hazırlık adımlarını önceden belirlemek, işin akışını bozmadan öğrenmeyi sürdürmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrasında kontrol edilecek maddeleri sıralıyoruz. Çalışma süresini nasıl düzenleyeceğiniz için evden çalışma öğrenme planı yazısına, okuma ve not alma alışkanlıkları için de e-kitaplarla öğrenmeyi sürdürme yöntemi yazısına göz atabilirsiniz.
 
 ## Dersten önce karar verin
 

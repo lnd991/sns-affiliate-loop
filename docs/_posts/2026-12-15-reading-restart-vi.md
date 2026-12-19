@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Người muốn "bắt đầu lại việc đọc nhưng lần trước bỏ dở giữa chừng" càng dễ lặp lại thất bại vì cố gắng quá ngay từ đầu. Cái cần để bắt đầu lại không phải rút cục khí lực đọc, mà là thiết kế lượng đọc có thể tiếp nổi cả ngày bận. Ở đây sắp xếp quy trình đọc lại từ 1 cuốn, 10 phút, giữ nội dung lại rồi nối sang ngày mai.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bắt đầu lại việc đọc tiến hành theo thứ tự: chỉ chọn 1 cuốn, chỉ đọc 10 phút, giữ ghi chú 1 dòng, ngày mai lại mở">
 <defs><marker id="arr-reading-restart" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

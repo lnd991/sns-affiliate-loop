@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Masa lambası «konacak yere» bakılarak seçilir. Ama aynı lamba bile ekrana ışığın yansıdığı konumda, ele gölge düşüren konumda, göze ışığın girdiği yükseklikte işin kolaylığı değişir. Burada ekrana yansıma, elin gölgesi, yükseklik ve açı, odanın ışığıyla fark sırasıyla yerleşimi gözden geçirme adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masa lambası «konacak yere» bakılarak seçilir. Ama aynı lamba bile ekrana ışığın yansıdığı konumda, ele gölge düşüren konumda, göze ışığın girdiği yükseklikte işin kolaylığı değişir. Burada ekrana yansıma, elin gölgesi, yükseklik ve açı, odanın ışığıyla fark sırasıyla yerleşimi gözden geçirme adımlarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Masa lambasının yerleşimi ekrana yansıma, elin gölgesi, yükseklik ve açı, odanın ışığıyla fark sırayla gözden geçirilir">

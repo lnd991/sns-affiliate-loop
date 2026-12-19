@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-搬家时先定好线路和路由器的处理，当天就轻松。线路分“移转・新签・解约”，路由器按租借还是自有准备不同。按从确认到重新连接的顺序整理。本简体中文版不包含日文版的联盟营销链接。
+搬家时先定好线路和路由器的处理，当天就轻松。线路分“移转・新签・解约”，路由器按租借还是自有准备不同。按从确认到重新连接的顺序整理。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="搬家按区域确认、手续的选择、工程日的调整、设置的存档、开通后的重新连接的顺序推进">
@@ -93,4 +93,4 @@ NTT东日本介绍，继续照用搬家前同样的电脑和网络设备的话�
 
 - NTT东日本“Flets光的搬家手续”: [页面](https://flets.com/support/flets-hikari/iten/) (确认日期: 2026-12-15)
 - NTT东日本“简单手续网站”: [页面](https://flets.com/navigation/tetsuzuki/) (确认日期: 2026-12-15)
-- NTT西�
+- NTT西日本“Flets光 搬家的手续”: [页面](https://flets-w.com/user/move/) (确认日期: 2026-12-15)

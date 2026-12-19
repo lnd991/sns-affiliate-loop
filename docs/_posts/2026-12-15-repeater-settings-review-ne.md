@@ -76,4 +76,4 @@ affiliate_advertiser: "Comu"
 
 - जापानको आन्तरिक मामिला तथा सञ्चार मन्त्रालय «वायरलेस LAN (Wi-Fi) को सुरक्षित प्रयोग (सुरक्षा सुनिश्चित) बारे»: [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच मिति: 2026-12-15)
 - NEC Platforms «Aterm श्रृंखला Wi-Fi (ताररहित LAN) रिपिटर-काम जडान-पुष्टि-जानकारी»: [पृष्ठ](https://www.aterm.jp/support/connect/relay/index.html) (जाँच मिति: 2026-12-15)
-- बफालो «ग्राहक-समर
+- बफालो «ग्राहक-समर्थन»: [पृष्ठ](https://www.buffalo.jp/support/) (जाँच मिति: 2026-12-15)

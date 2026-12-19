@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 PC 본체가 책상 안쪽에 있으면 USB 장비를 꽂을 때마다 손을 뻗게 됩니다. USB 연장 케이블은 단자 모양과 길이가 맞는지에 따라 쓰기 편함이 달라집니다. 꽂을 장비 고르는 방법은 USB 허브 고르는 방법 글을, 데이터 보관처는 [USB 메모리 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/usb-memory-checklist/) 글도 참고할 수 있습니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 ## 도입 전 확인 항목
 
 도입하기 전에 다음 항목을 확인합니다.
@@ -44,4 +42,4 @@ PC 본체가 책상 안쪽에 있으면 USB 장비를 꽂을 때마다 손을 �
 ## 출처
 
 - 일본 소비자청 "경품표시법 등": [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

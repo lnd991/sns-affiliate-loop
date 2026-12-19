@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kamera görüntü vermediğinde, hemen arıza demeyin; bağlantı → izin → uygulama → sürücü sırasıyla kontrol edin.
 
 <figure class="article-figure">

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kartları dik şekilde sergilerken kart standı kullanmayı düşünebilirsiniz. Seçmeden önce, sergilenecek kart kapsamını ve nereye koyacağınızı kontrol etmek önemlidir. İlgili kontroller için [Kitap Standı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) ve [Dosya Standı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazılarına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

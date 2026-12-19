@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Màn hình đột nhiên thấy nhỏ hay chữ thô, bạn lo có phải màn hình hỏng. Thực tế, nhiều lý do như cài đặt độ phân giải đã đổi, chỉ tỷ lệ phóng đại đổi, kết nối hay đầu vào chuyển. Xác nhận theo thứ tự dễ sửa.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi độ phân giải màn hình đổi, kiểm tra theo thứ tự: cài đặt độ phân giải, tỷ lệ phóng đại, kết nối và đầu vào, driver">
 <defs><marker id="arr55001" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -74,4 +72,4 @@ Bức tranh toàn cảnh chọn màn hình có thể tham khảo thêm bài danh
 
 - Hỗ trợ Microsoft, "Change your screen resolution and layout in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (đã kiểm tra: 2026-12-15)
 - Hỗ trợ Microsoft, "Troubleshoot external monitor connections in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (đã kiểm tra: 2026-12-15)
-- Hỗ trợ Microsoft, "Automatically get recommended and updated hardware drivers": [trang](https://support.microsoft.com/en-us/windows/h
+- Hỗ trợ Microsoft, "Automatically get recommended and updated hardware drivers": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (đã kiểm tra: 2026-12-15)

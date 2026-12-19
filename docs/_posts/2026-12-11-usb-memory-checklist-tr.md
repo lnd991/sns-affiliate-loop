@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Veri aktarma ve saklama işinde USB bellek kullanıyorsanız bağlanacak konektörün türünü ve saklanacak verinin kapsamını kontrol etmek önemlidir. Saklama yerinin kontrolü için harici SSD hazırlama öncesi kontrol listesine, yedekleme adımları için PC yedekleme ve kurtarma yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Veri aktarma ve saklama işinde USB bellek kullanıyorsanız bağlanacak konektörün türünü ve saklanacak verinin kapsamını kontrol etmek önemlidir. Saklama yerinin kontrolü için harici SSD hazırlama öncesi kontrol listesine, yedekleme adımları için PC yedekleme ve kurtarma yazısına da bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Aldıktan sonra bağlanacak cihazda çalıştığını ve saklanacak verinin sı
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

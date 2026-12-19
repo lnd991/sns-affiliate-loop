@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirisi "bir an önce çeviriveren" araç olarak kullanışlıdır; ancak kullanım amacına göre istenen doğruluk çok değişir. Yabancı yazıyı yalnızca okumaksa bir miktar tuhaflık sorun olmaz. Buna karşılık müşteriye giden e-posta, sözleşme ve yayımlanan duyuru metninde tek bir karışma olduğu gibi kazaya dönüşür. Burada çevirme amacını "okumak, aktarmak, saklamak" üçlüsüne ayırıp yapay zekâya bırakılacak kapsamı ile insanın kontrol edeceği kapsamı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirisi "bir an önce çeviriveren" araç olarak kullanışlıdır; ancak kullanım amacına göre istenen doğruluk çok değişir. Yabancı yazıyı yalnızca okumaksa bir miktar tuhaflık sorun olmaz. Buna karşılık müşteriye giden e-posta, sözleşme ve yayımlanan duyuru metninde tek bir karışma olduğu gibi kazaya dönüşür. Burada çevirme amacını "okumak, aktarmak, saklamak" üçlüsüne ayırıp yapay zekâya bırakılacak kapsamı ile insanın kontrol edeceği kapsamı düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Çeviri, amaca bakmak, gizliliği ayırmak, çeviriyi sağlamak, yayımlamadan önce insana vermek sırasıyla karar verir">

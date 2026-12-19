@@ -42,4 +42,4 @@ Pagkatapos gamitin, tiyakin kung nagkokonekta ang mga kagamitan sa lugar ng pagg
 ## Mga Sanggunian
 
 - Consumer Affairs Agency ng Japan "Mga Tungkol sa Patakaran sa Paggalang ng mga Produkto": [Pahina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (Sinuri noong: 2026-12-11)
-- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.j
+- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)

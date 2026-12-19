@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Nhắc đến nhìn lại việc đọc, dễ nghĩ đến viết bài cảm nghĩ dài. Tuy nhiên giữa những ngày bận rộn, tiếp tục ghi chép dài là khó, bản thân việc viết trở thành mục đích. Điều quan trọng là biến nội dung đã đọc thành kiến thức và hành động của mình. Ở đây sắp xếp cách xoay ngắn bốn việc "nhớ lại, giữ một dòng, dùng, xem lại".
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Nhìn lại việc đọc xoay ngắn theo thứ tự: nhớ lại, giữ một dòng, dùng, xem lại">
 <defs><marker id="arr-reading-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

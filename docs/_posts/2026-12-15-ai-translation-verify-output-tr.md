@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirinin metni doğal görünse bile anlamı ters dönmüş veya bir rakamı eksik olabilir. Tersi olarak hafif gündelik anlatım da okurun anlayıp doğru davranmasına yetiyorsa yeterlidir. Bu yüzden "iyi görünüyor mu" değil, kullanım amacına göre geçme ölçütünü önce belirleyip hataları sınıflandırarak sayar ve her seferinde aynı adımlarla karşılaştırılabilir bir biçime koyarsınız. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirinin metni doğal görünse bile anlamı ters dönmüş veya bir rakamı eksik olabilir. Tersi olarak hafif gündelik anlatım da okurun anlayıp doğru davranmasına yetiyorsa yeterlidir. Bu yüzden "iyi görünüyor mu" değil, kullanım amacına göre geçme ölçütünü önce belirleyip hataları sınıflandırarak sayar ve her seferinde aynı adımlarla karşılaştırılabilir bir biçime koyarsınız. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ çevirinin doğrulaması, geçme ölçütünü belirlemek, hataları sınıflandırmak, örnekleri kontrol etmek, kaydedip karşılaştırmak sırasıyla ilerler">

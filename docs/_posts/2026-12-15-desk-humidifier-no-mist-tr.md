@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Masaüstü nemlendiriciden buhar çıkmadığında, arızalı olduğunu varsaymadan önce temel kontrolden başlayın. Su konmamış olması, tankın yerinden oynaması, filtrenin kirlenmesi gibi basit nedenlerle çalışmadığı az rastlanmayan bir durum değildir. Güç tarafını, su bölümünü, bakımı, konumu bu sırayla kullanım kılavuzundaki adımlara uygun biçimde kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masaüstü nemlendiriciden buhar çıkmadığında, arızalı olduğunu varsaymadan önce temel kontrolden başlayın. Su konmamış olması, tankın yerinden oynaması, filtrenin kirlenmesi gibi basit nedenlerle çalışmadığı az rastlanmayan bir durum değildir. Güç tarafını, su bölümünü, bakımı, konumu bu sırayla kullanım kılavuzundaki adımlara uygun biçimde kontrol edin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Masaüstü nemlendiriciden buhar çıkmadığında güç, su bölümü, bakım, konum sırayla kontrol edilir">

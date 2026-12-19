@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
 affiliate_advertiser: "formrun"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Yan iş web sitelerinde ve iş tanıtım sayfalarında iletişim formu bir iletişim aracı olarak kullanılır. Formu kurmadan önce, hangi alanların toplanacağını, kişisel verilerin nasıl işleneceğini ve gönderim sonrası nasıl yanıt verileceğini önceden belirlemek önemlidir. Web sitesi açmadan önceki kontroller için «Yan iş için web sitesi açmadan önce kontrol edilecekler» sayfasına, müşteri iletişiminin kaydı için «Uzaktan çalışmada müşteri iletişimi» sayfasına da göz atabilirsiniz.
+ Yan iş web sitelerinde ve iş tanıtım sayfalarında iletişim formu bir iletişim aracı olarak kullanılır. Formu kurmadan önce, hangi alanların toplanacağını, kişisel verilerin nasıl işleneceğini ve gönderim sonrası nasıl yanıt verileceğini önceden belirlemek önemlidir. Web sitesi açmadan önceki kontroller için «Yan iş için web sitesi açmadan önce kontrol edilecekler» sayfasına, müşteri iletişiminin kaydı için «Uzaktan çalışmada müşteri iletişimi» sayfasına da göz atabilirsiniz.
 
 ## Kurulumdan önce: kontrol maddeleri
 

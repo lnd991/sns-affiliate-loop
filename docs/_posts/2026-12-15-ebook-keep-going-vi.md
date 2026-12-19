@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Sách điện tử là mua dễ, nhưng khi bắt đầu đọc thì dễ dừng vì những vấp nhỏ như "không biết tiếp theo ở đâu", "chữ khó nhìn", "vị trí khác nhau giữa các thiết bị". Dù không có kẹp giấy kiểu sách giấy, nếu chỉnh cài đặt và bản ghi của ứng dụng thì dễ tiếp tục hơn. Ở đây sắp xếp thứ tự xem lại.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Để tiếp tục sách điện tử, xem lại theo thứ tự: thu hẹp thiết bị, chỉnh hiển thị, xác nhận đồng bộ, để lại 1 dòng">
 <defs><marker id="arr-ebook-keep-going" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

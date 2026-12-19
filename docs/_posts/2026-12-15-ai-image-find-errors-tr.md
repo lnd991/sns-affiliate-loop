@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görselleri ilk bakışta temiz görünse de iyi bakıldığında fazla parmak, farklı yazı veya yönü tutmayan gölge gibi hatalar kalır. Resmî belgeler de yazı çiziminin, tutarlılığın ve kompozisyon denetiminin henüz eksiksiz olmadığını belirtir. Burada, evden çalışmada veya belge hazırlığında görselleri kullanmadan önce hataları bulma sırasını ve kontrol maddelerini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görselleri ilk bakışta temiz görünse de iyi bakıldığında fazla parmak, farklı yazı veya yönü tutmayan gölge gibi hatalar kalır. Resmî belgeler de yazı çiziminin, tutarlılığın ve kompozisyon denetiminin henüz eksiksiz olmadığını belirtir. Burada, evden çalışmada veya belge hazırlığında görselleri kullanmadan önce hataları bulma sırasını ve kontrol maddelerini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ görselinde hata kontrolü, sayı ve biçim, yazı ve rakam, ışık ve perspektif, anlam ve yapı, benzerlik ve köken sırasıyla yapılır">

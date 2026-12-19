@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
 affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Evden çalışırken bağlantınız kesilirse işiniz durur. Karşılaştırma sitelerinde görünen aylık fiyata göre karar verirseniz, bağlantı tarihi veya gerçek hız beklediğinizden farklı çıkabilir. Başvurmadan önce aşağıdaki dört noktayı kontrol edin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken bağlantınız kesilirse işiniz durur. Karşılaştırma sitelerinde görünen aylık fiyata göre karar verirseniz, bağlantı tarihi veya gerçek hız beklediğinizden farklı çıkabilir. Başvurmadan önce aşağıdaki dört noktayı kontrol edin. 
 
 ## 1. Hizmet alanı ve bina koşulları
 

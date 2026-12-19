@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Kol dayama koyunca kolun dinlendiği yerdir; çok yüksekse omuz kalkar, çok alçaksa işe yaramaz. Sandalyenin oturağının yüksekliğiyle ve masanın yüksekliğiyle ilişkisini ayarlayın, gerçekten oturup kolu koyduğunuzda gücün boşalıp boşalmadığıyla karar verin. Sayıyla eşleştirmekten çok oturma hissiyle doğrulamak işe yarar. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kol dayama koyunca kolun dinlendiği yerdir; çok yüksekse omuz kalkar, çok alçaksa işe yaramaz. Sandalyenin oturağının yüksekliğiyle ve masanın yüksekliğiyle ilişkisini ayarlayın, gerçekten oturup kolu koyduğunuzda gücün boşalıp boşalmadığıyla karar verin. Sayıyla eşleştirmekten çok oturma hissiyle doğrulamak işe yarar. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kol dayama yükseklik, genişlik, öne-arka ve oturakla ilişki sırasıyla ayarlanır">

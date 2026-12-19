@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgelere mühür basarken sert bir masa, mühür izinin bulanıklaşmasını kolaylaştırır. Damga matında basmanın kolaylığı, belgelerin boyutu ile matın kalınlığının birbirine uyup uymamasına bağlıdır. Nasıl mühür basılacağı için [Damga yastığı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/stamp-pad-checklist/), mühürlerin saklanması için [Mühür kutusu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/seal-case-checklist/) yazılarına bakabilirsiniz.
 
 ## Kullanmaya başlamadan önce kontrol edilecekler

@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Có trường hợp dùng không gian thuê làm địa điểm cho các buổi gặp nhỏ hoặc họp bàn. Nếu kiểm tra trước số người, thời gian sử dụng và thiết bị trước khi đặt, việc chuẩn bị trong ngày sẽ dễ tiến hành hơn. Về việc dùng phòng họp, hãy tham khảo thêm bài Kiểm tra trước khi dùng văn phòng cho thuê và phòng họp thuê, còn chuẩn bị về địa chỉ, hãy tham khảo thêm bài Kiểm tra trước khi dùng văn phòng ảo.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi sử dụng
 
 Trước khi đặt, hãy kiểm tra các mục sau.

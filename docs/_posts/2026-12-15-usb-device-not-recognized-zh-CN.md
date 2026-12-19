@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-插上USB设备没有反应时，未必是设备故障，端口、线缆、集线器是原因的情况很多。先试换别的端口直接连接等负担小的排查。在设备管理器里看状态，就容易缩小原因的范围。本简体中文版不包含日文版的联盟营销链接。
+插上USB设备没有反应时，未必是设备故障，端口、线缆、集线器是原因的情况很多。先试换别的端口直接连接等负担小的排查。在设备管理器里看状态，就容易缩小原因的范围。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="USB设备不被识别时，按别的端口与直连、换线缆、设备管理器、用别的PC确认的顺序查看">
@@ -66,4 +66,4 @@ PC周围的保养可参考《在宅工作PC的维护》，二手PC的看法可�
 ## 参考资料
 
 - Microsoft 支持“Fix USB-C problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Error codes in Device Manager in Windows”: [页面](https://support.microsof
+- Microsoft 支持“Error codes in Device Manager in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (确认日期: 2026-12-15)

@@ -9,8 +9,9 @@ permalink: /zh-tw/2026/12/09/home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
 sponsor_unit: dxaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 在宅ワーク中に遭遇しやすい詐欺の手口と、未然防止のための対策を整理します。安心して働くために知っておくべき情報です。

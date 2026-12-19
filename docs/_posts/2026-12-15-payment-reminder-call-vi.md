@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Khi quá hạn nhận tiền mà chưa xác nhận được tiền vào, sẽ muốn gọi ngay, nhưng nếu không chuẩn bị thì câu chuyện dễ tiến triển trong tình trạng lệch nhau kiểu "đã chắc thanh toán rồi". Trước điện thoại, xác nhận theo thứ tự hóa đơn, tình trạng nhận tiền, người liên hệ, các điểm cần truyền đạt thì thành cuộc gọi ngắn dựa trên sự thật.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Trước cuộc gọi đòi tiền xác nhận theo thứ tự: hóa đơn, đối chiếu tình trạng nhận tiền, người liên hệ, ghi chú các điểm của cuộc gọi">
 <defs><marker id="arr53021" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

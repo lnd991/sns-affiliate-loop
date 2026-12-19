@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Lượng truyền dữ liệu của điện thoại có tăng hay không, xác nhận được bằng hiển thị của máy chứ không phải cảm giác. Tuy nhiên tổng hợp của máy và tổng hợp của nhà cung cấp truyền thông có cách đo khác nhau, nên cần so sánh cả hai. Xác nhận theo thứ tự: tổng, kỳ, theo ứng dụng, hiển thị nhà cung cấp.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Lượng truyền dữ liệu xác nhận theo thứ tự: tổng của máy, chọn kỳ, phân loại theo ứng dụng, đối chiếu với nhà mạng">
 <defs><marker id="arr55011" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Các bài đọc kèm: Khi xác nhận thời điểm gia hạn hợp đồng đ
 
 - Google Pixel Help, "Reduce & manage mobile data usage": [trang](https://support.google.com/pixelphone/answer/2819524?hl=en) (đã kiểm tra: 2026-12-15)
 - Apple Support, "View or change cellular data settings on iPhone": [trang](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (đã kiểm tra: 2026-12-15)
-- Google Pixel Help, "Use less mobile data with Data Sa
+- Google Pixel Help, "Use less mobile data with Data Saver": [trang](https://support.google.com/pixelphone/answer/7055392?hl=en) (đã kiểm tra: 2026-12-15)

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Web toplantıları veya müzik dinleme için sesi duymanız gerekiyorsa kulaklık almayı düşünebilirsiniz. Seçmeden önce, kulaklığın nasıl takıldığını ve hangi cihazları desteklediğini kontrol etmek önemlidir. Kulaklığı nerede saklayacağınız için kulaklık standı seçmeden önce kontrol sayfasına, sesin nasıl verildiği için PC hoparlörü seçmeden önce kontrol sayfasına da göz atabilirsiniz.
+ Web toplantıları veya müzik dinleme için sesi duymanız gerekiyorsa kulaklık almayı düşünebilirsiniz. Seçmeden önce, kulaklığın nasıl takıldığını ve hangi cihazları desteklediğini kontrol etmek önemlidir. Kulaklığı nerede saklayacağınız için kulaklık standı seçmeden önce kontrol sayfasına, sesin nasıl verildiği için PC hoparlörü seçmeden önce kontrol sayfasına da göz atabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 

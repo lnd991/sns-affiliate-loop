@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
 affiliate_advertiser: "インク革命.com"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken belge yazdırma durumları az değildir, ancak mürekkep bir sarf malzemesidir ve satın alınması unutulursa iş durur. Burada ne kadar baskı yaptığınızı takip etmeyi, mürekkep seçerken neleri kontrol edeceğinizi ve maliyetleri nasıl görünür hale getireceğinizi düzenliyoruz.
 
 ## Ne kadar baskı yaptığınızı bilin

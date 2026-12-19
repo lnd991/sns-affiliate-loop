@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ tutanağı toplantının sesini veya transkripsiyonunu bir arada girip ana fikirleri ve yapılacak işleri kısa sürede hazırlar. Buna karşılık toplantıda müşteri adı, sağlık konuşması, personel değerlendirmesi, yayımlanmamış plan gibi dışarı çıkarılmak istenmeyen bilgiler de bulunur. Burada "vermeden önce", "çıktıktan sonra" ve "paylaşmadan önce" üç aşamasında kontrol noktalarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ tutanağı toplantının sesini veya transkripsiyonunu bir arada girip ana fikirleri ve yapılacak işleri kısa sürede hazırlar. Buna karşılık toplantıda müşteri adı, sağlık konuşması, personel değerlendirmesi, yayımlanmamış plan gibi dışarı çıkarılmak istenmeyen bilgiler de bulunur. Burada "vermeden önce", "çıktıktan sonra" ve "paylaşmadan önce" üç aşamasında kontrol noktalarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ tutanağı, onay ve kapsam, verilecek bilgi, çıktının karşılaştırması, paylaşım ve saklama sırasıyla kontrol edilir">

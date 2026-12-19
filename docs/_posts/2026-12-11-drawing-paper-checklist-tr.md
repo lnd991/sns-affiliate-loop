@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 İhtiyacınız olan resim kâğıdının kalınlığı ne çizeceğinize ve hangi sanat malzemelerini kullanacağınıza göre değişir; bu yüzden önce ne çizeceğinize karar vermek seçimi kolaylaştırır. Kâğıt kalınlığı renk katmanlarını ve silgi kullanımını da etkilediğinden, ne kadar kâğıda ihtiyacınız olduğuna karar vermeden önce bir deneme çizimi yapmak güven verir. Kâğıdın ne kadar geçirgen olduğu veya kopyalama için aydınger kâğıdı satın alma rehberine, renk ayrımı ve işaretleme için [fosforlu kalem satın alma rehberine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri

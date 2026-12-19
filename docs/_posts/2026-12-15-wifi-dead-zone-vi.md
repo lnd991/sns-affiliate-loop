@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Nếu muốn một chiếc router phủ cả nhà, ở góc phòng hay cuối hành lang Wi-Fi có khi yếu đi. Trước khi thay mới, hãy xác nhận lần lượt từ việc xem lại vị trí đặt và vật cản. Cách phân loại nguyên nhân được tóm tắt theo thứ tự ít gánh nặng trước.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Nơi Wi-Fi không tới được xác nhận theo thứ tự: vị trí đặt, vật cản, băng tần, khuếch đại hay chuyển mesh">
 <defs><marker id="arr52011" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -70,4 +68,4 @@ Tư duy che phủ bằng nhiều máy hãy tham khảo checklist mesh Wi-Fi, mô
 
 - Microsoft Support, "Fix Wi-Fi connection issues in Windows": [trang](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (đã kiểm tra: 2026-12-15)
 - Apple Support, "Recommended settings for Wi-Fi routers and access points": [trang](https://support.apple.com/en-us/102766) (đã kiểm tra: 2026-12-15)
-- Buffalo, "
+- Buffalo, "Câu hỏi thường gặp": [trang](https://www.buffalo.jp/support/faq/) (đã kiểm tra: 2026-12-15)

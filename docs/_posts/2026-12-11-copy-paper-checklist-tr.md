@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Baskı ve notlar için kullanılan kâğıdı, ne için kullanacağınıza karar verdiğinizde seçmek daha kolaydır. Fotokopi kâğıdında kalınlığın kullanım durumunuza uyup uymaması, arka yüzün görünme ve kâğıt sıkışma olasılığını değiştirir. Yazdırdığınız cihazı kontrol etmek için yazıcı satın almadan önceki kontrol, üzerine yazmak için kâğıt seçmek içinse defter satın almadan önceki kontrol yazılarına da göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

@@ -84,4 +84,4 @@ Ang pagpili at pag-iisip sa kabuuan ng outlet ay makatutulong sa power at outlet
 
 - NITE "Mga Video ng Paalala (Mga Video ng Muling Paggawa ng Eksperimento atbp.) at Poster 01 Mga Home Appliance": [Pahina](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (Sinuri noong: 2026-12-15)
 - NITE "Power Cable — 7. Short circuit ng power cable dahil sa locker na natumba sa lindol": [Pahina](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (Sinuri noong: 2026-12-15)
-- Ministry of Economy, Trade and Industry ng 
+- Ministry of Economy, Trade and Industry ng Japan "Product Safety Guide": [Pahina](https://www.meti.go.jp/product_safety/) (Sinuri noong: 2026-12-15)

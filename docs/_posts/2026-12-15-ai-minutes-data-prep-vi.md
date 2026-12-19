@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Nếu đưa nguyên trạng âm thanh hay tài liệu cuộc họp vào biên bản họp AI, điểm chính có thể bị mờ, hoặc nội dung không được nói đến lại được bổ sung. Chất lượng của biên bản họp AI thay đổi lớn bởi dữ liệu đầu vào hơn là chỉ thị tóm tắt. Ở đây, chúng tôi sắp xếp dữ liệu nên chuẩn bị trước và sau cuộc họp và thứ tự xem lại trước khi đưa vào.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Dữ liệu đưa vào biên bản họp AI sắp xếp theo thứ tự: mục đích và chủ đề, âm thanh và bản thảo, tài liệu và người tham dự, thông tin cần che và ranh giới">
 <defs><marker id="arr-ai-minutes-data-prep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

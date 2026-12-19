@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Günün sonunda kısa bir kayıt bırakmak, ertesi sabahı planlamayı kolaylaştırır. Günlük rapor, ne zaman neyi yazacağınıza ve neyi devredeceğinize karar verdiğinizde daha uzun ömürlü olur. Haftalık özet için haftalık rapor satın almadan önceki kontrol; toplantı notları için tutanak satın almadan önceki kontrol yazılarına da bakın.
 
 ## Gün bitmeden önce kontrol edilecekler

@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Môi trường làm việc không phải sắp xếp một lần là xong. Nếu cảm giác ngồi ghế thay đổi, thêm màn hình, trang phục đổi theo mùa, cấu hình từng phù hợp sẽ không còn phù hợp nữa. Ở đây, tổng hợp các mục kiểm tra khi tiến hành kiểm tra định kỳ.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Ghế và bàn làm việc
 

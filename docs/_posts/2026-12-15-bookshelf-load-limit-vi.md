@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Kệ sách dễ chọn theo "chứa được bao nhiêu cuốn", nhưng vách tầng đỡ là độ nặng chứ không phải số cuốn. Nếu nhồi nhét khi còn bỏ sót tải trọng, sẽ dẫn đến cong vách tầng, tuột vách sau, đổ. Bài viết sắp xếp thứ tự muốn xác nhận trước khi đặt lên.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Tải trọng kệ sách xác nhận theo thứ tự: kiểu máy và thông số, tổng lượng và mỗi vách, độ nặng sách, lệch và cong">
 <defs><marker id="arr-bookshelf-load-limit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

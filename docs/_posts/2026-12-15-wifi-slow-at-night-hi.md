@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-दिन में समस्या न हो भी, रात होते ही Wi-Fi भारी लग सकता है। घरवालों के इस्तेमाल के जुड़ने वाले समय, डिवाइस दूर के कमरे में हिल गया हो, भीतर से सिंक या अपडेट चल रहे हों, जैसी वजहें भी सोची जा सकती हैं। जो पहले सूझे उसके क्रम से नहीं, एक जैसी शर्तों में मिलाते हुए जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+दिन में समस्या न हो भी, रात होते ही Wi-Fi भारी लग सकता है। घरवालों के इस्तेमाल के जुड़ने वाले समय, डिवाइस दूर के कमरे में हिल गया हो, भीतर से सिंक या अपडेट चल रहे हों, जैसी वजहें भी सोची जा सकती हैं। जो पहले सूझे उसके क्रम से नहीं, एक जैसी शर्तों में मिलाते हुए जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="रात ही धीमा हो, तो समय और जगह, डिवाइस की जुड़ने की जगह, भीड़ होने वाला इस्तेमाल, वायर से मिलान के क्रम में जाँचें">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Comu"
 
 - Microsoft सपोर्ट "Why is my Internet connection so slow?": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow) (जाँच तिथि: 2026-12-15)
 - Microsoft सपोर्ट "Fix Wi-Fi connection issues in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच तिथि: 2026-12-15)
-- Apple Support "Recommended settings for Wi-Fi routers and access poi
+- Apple Support "Recommended settings for Wi-Fi routers and access points": [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच तिथि: 2026-12-15)

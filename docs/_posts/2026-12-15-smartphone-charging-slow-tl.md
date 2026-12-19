@@ -75,4 +75,4 @@ Ang pagsusuri muli ng peripheral ay sumangguni din sa pagpili ng peripheral para
 ## Mga Sanggunian
 
 - Apple "Kapag masyadong mainit o masyadong malamig ang iPhone o iPad": [Pahina](https://support.apple.com/ja-jp/118431) (Sinuri noong: 2026-12-15)
-- Apple "Batte
+- Apple "Battery at performance ng iPhone": [Pahina](https://support.apple.com/ja-jp/101575) (Sinuri noong: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책장은 '몇 권 들어가는가'로 고르기 쉽지만, 선반판이 받쳐 주는 것은 권수가 아니라 무게입니다. 내하중을 놓친 채 채워 넣으면, 선반판의 처짐이나 뒤판의 빠짐, 전도로 이어집니다. 올리기 전에 확인하고 싶은 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책장의 내하중은, 모델명과 사양, 총량과 선반판별, 책의 무게, 치우침과 처짐의 순으로 확인한다">
 <defs><marker id="arr-bookshelf-load-limit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yanlış yazılmış bir karakteri silerken düzeltme bandı, kurumasını beklemeden düzeltme yapmanızı sağlar. Bant genişliğinin düzeltilecek alana uyup uymaması, çizgilerin içinde ne kadar temiz kaldığını değiştirir. Mürekkeple düzeltmek için düzeltme sıvısı satın almadan önceki kontrol listesine, yazı araçları için [tükenmez kalem satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) de bakın.
 
 ## Satın almadan önce: kontrol edilecekler

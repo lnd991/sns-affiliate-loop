@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-麦克风状态不好时，"初始化设置"看起来是手快的解决办法。但初始化不是恢复原样的操作，而是替换为默认值的操作。输入设备、音量、每个应用的许可、声音增强都会变，也有没修好却只失去设置的情况。从Microsoft和Google的官方支持整理初始化之前想完成的确认。本简体中文版不包含日文版的联盟营销链接。
+麦克风状态不好时，"初始化设置"看起来是手快的解决办法。但初始化不是恢复原样的操作，而是替换为默认值的操作。输入设备、音量、每个应用的许可、声音增强都会变，也有没修好却只失去设置的情况。从Microsoft和Google的官方支持整理初始化之前想完成的确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="麦克风的初始化在经过症状备忘、设置记录、切分之后进行，最后恢复设置">
@@ -83,4 +83,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft 支持"Fix microphone problems": [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (确认日期: 2026-12-15)
 - Microsoft 支持"Windows camera, microphone, and privacy": [页面](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (确认日期: 2026-12-15)
 - Microsoft 支持"Fix sound or audio problems in Windows": [页面](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (确认日期: 2026-12-15)
-- Google Chrome 帮助"Use your camera and mic
+- Google Chrome 帮助"Use your camera and microphone in Chrome": [页面](https://support.google.com/chrome/answer/2693767) (确认日期: 2026-12-15)

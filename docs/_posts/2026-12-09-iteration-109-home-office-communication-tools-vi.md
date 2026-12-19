@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khi làm việc tại nhà, liên lạc, họp, chia sẻ tệp, quản lý tiến độ đều qua công cụ. Có nhiều công cụ tiện lợi, nhưng nếu đưa vào sử dụng khi mục đích còn mơ hồ, liên lạc sẽ rải rác ở nhiều nơi. Ở đây, tổng hợp các điểm cần kiểm tra theo từng mục đích.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Công cụ họp video
 
 - **Số người tham dự và giới hạn thời gian**: Xác nhận có hỗ trợ cuộc họp đông người hoặc kéo dài hay không.

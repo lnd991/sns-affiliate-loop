@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Uzaktan çalışmada bir tuhaflığı fark eden de çoğu zaman yalnız siz olursunuz. Bu yüzden panikle bir şeyleri silmeye ya da kullanmaya devam etmeye çalışmayın; önceden belirlenmiş bir sırayla hareket edebilecek durumda olun. Burada «şüpheli bir e-postanın ekini açtım», «cihazı veya belgeleri kaybettim», «hesabımın ele geçirildiğinden şüpheleniyorum» olmak üzere 3 durumu kronolojik olarak düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Uzaktan çalışmada bir tuhaflığı fark eden de çoğu zaman yalnız siz olursunuz. Bu yüzden panikle bir şeyleri silmeye ya da kullanmaya devam etmeye çalışmayın; önceden belirlenmiş bir sırayla hareket edebilecek durumda olun. Burada «şüpheli bir e-postanın ekini açtım», «cihazı veya belgeleri kaybettim», «hesabımın ele geçirildiğinden şüpheleniyorum» olmak üzere 3 durumu kronolojik olarak düzenliyoruz. 
 
 ## 1. Fark ettiğiniz anda: önce «yaymayın»
 

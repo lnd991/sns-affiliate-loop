@@ -64,4 +64,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Microsoft "Taimako da Koyo na Windows": [Shafi](https://support.microsoft.com/ja-jp/windows) (ranar tabbatarwa: 2026-12-13)
-- Hukumar Ƙima da Fasahar Ƙ
+- Hukumar Ƙima da Fasahar Ƙima ta Samfurori Masu Zaman Kansu (NITE): [Shafi](https://www.nite.go.jp/) (ranar tabbatarwa: 2026-12-13)

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 ---
 
-Evden çalışmada ve yan işte ele alınan bilgi ve bilgi birikimi, zamanla biriken önemli bir varlık haline gelir. Sistematik bilgi yönetimi ve bilgi birikimi yönetimi, öğrenmeyi, çalışmayı ve yaratıcılığı geliştiren bir ortam oluşturur. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışmada ve yan işte ele alınan bilgi ve bilgi birikimi, zamanla biriken önemli bir varlık haline gelir. Sistematik bilgi yönetimi ve bilgi birikimi yönetimi, öğrenmeyi, çalışmayı ve yaratıcılığı geliştiren bir ortam oluşturur. 
 
 ## Bilgi yönetiminin temelleri
 

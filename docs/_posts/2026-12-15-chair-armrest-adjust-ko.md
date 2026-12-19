@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 암레스트는 팔을 두는 곳이지만, 너무 높으면 어깨가 움츠러들고, 낮으면 역할을 하지 못합니다. 의자의 좌면의 높이나 책상의 높이와의 관계에서 조정하고, 실제로 앉아 팔을 올렸을 때 힘이 빠지는지로 판단합니다. 수치로 맞추기보다, 앉은 감각으로 확인하는 편이 실용적입니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="암레스트는 높이, 폭, 앞뒤, 좌면과의 순으로 조정한다">
 <defs><marker id="arr53014" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

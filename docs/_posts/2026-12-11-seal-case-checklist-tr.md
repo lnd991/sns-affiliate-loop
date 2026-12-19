@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Mühürleri saklarken mühür kutusu düşünebilirsiniz. Seçmeden önce, saklayacağınız mühürlerin kapsamını ve nerede tutacağınızı kontrol etmek önemlidir. Belgeleri bir araya getirmek için [Zımba almadan önce: tutturulacak belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/); belgeleri ciltlemek için [Klasör almadan önce: hangi belgeleri tutacağı ve boyutu](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/).
 
 ## Kullanmaya başlamadan önceki kontroller

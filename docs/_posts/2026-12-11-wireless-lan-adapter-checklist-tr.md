@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Masaüstü bilgisayarı veya eski bir dizüstü bilgisayarı kablosuz bağlamak istediğinizde kablosuz LAN adaptörü, kabloları artırmadan bağlanmayı sağlar. Adaptörün kullanılabilmesi, desteklenen standartların ve takılacağı yerin cihazla uyumuna bağlıdır. Yönlendirici tarafının ayarı için mobil Wi-Fi yönlendirici kullanmadan önce kontrol, kablolamanın düzenlenmesi için LAN kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Masaüstü bilgisayarı veya eski bir dizüstü bilgisayarı kablosuz bağlamak istediğinizde kablosuz LAN adaptörü, kabloları artırmadan bağlanmayı sağlar. Adaptörün kullanılabilmesi, desteklenen standartların ve takılacağı yerin cihazla uyumuna bağlıdır. Yönlendirici tarafının ayarı için mobil Wi-Fi yönlendirici kullanmadan önce kontrol, kablolamanın düzenlenmesi için LAN kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Taktıktan sonra bağlanılacak ağın göründüğünü ve kopmadan bağlanıld
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

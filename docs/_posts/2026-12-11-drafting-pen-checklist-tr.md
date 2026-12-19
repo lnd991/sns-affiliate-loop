@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Teknik kalem, farklı kalınlıklarda çizgiler çizmeye yarayan bir araçtır; bu nedenle önce ince çizgiden kalın çizgiye hangi kalınlıklara ihtiyacınız olduğunu yazın. Uzun süre kullanım için mürekkeple doldurulan modeller çoktur; türü ve doldurma adımlarını önceden doğrulamak, çizgi ortada solarsa paniğe kapılmamanızı sağlar. Düz çizgi çizmek için temel olarak «Cetvel: teknik çizimin temelleri» yazısına bakabilirsiniz. Paralel çizgiler çizerken «Üçgen cetvel: paralel çizgiler» yazısını da okumak kalınlıklara karar vermeyi kolaylaştırır. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Teknik kalem, farklı kalınlıklarda çizgiler çizmeye yarayan bir araçtır; bu nedenle önce ince çizgiden kalın çizgiye hangi kalınlıklara ihtiyacınız olduğunu yazın. Uzun süre kullanım için mürekkeple doldurulan modeller çoktur; türü ve doldurma adımlarını önceden doğrulamak, çizgi ortada solarsa paniğe kapılmamanızı sağlar. Düz çizgi çizmek için temel olarak «Cetvel: teknik çizimin temelleri» yazısına bakabilirsiniz. Paralel çizgiler çizerken «Üçgen cetvel: paralel çizgiler» yazısını da okumak kalınlıklara karar vermeyi kolaylaştırır. 
 
 ## Kullanmadan önce kontrol edilecekler
 

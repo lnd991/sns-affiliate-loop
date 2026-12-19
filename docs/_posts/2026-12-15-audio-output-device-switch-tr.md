@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kulaklıkla dinlediğinizi sanırken monitörün hoparlöründen ses geldiği veya toplantı sırasında çıkışın değiştiği olabilir. Çoğu durumda arıza değil, varsayılan çıkış cihazının değişmiş olması ya da uygulama tarafında başka bir cihazın seçilmiş olması söz konusudur. Sırayla kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kulaklıkla dinlediğinizi sanırken monitörün hoparlöründen ses geldiği veya toplantı sırasında çıkışın değiştiği olabilir. Çoğu durumda arıza değil, varsayılan çıkış cihazının değişmiş olması ya da uygulama tarafında başka bir cihazın seçilmiş olması söz konusudur. Sırayla kontrol edin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ses çıkışı kendi kendine değiştiğinde varsayılan çıkış cihazını, uygulamanın hoparlör ayarını, bağlantı zamanını ve Bluetooth yeniden bağlanmasını bu sırayla kontrol edin">
@@ -71,4 +71,4 @@ Kulaklık seçiminde evden çalışmada kulaklık seçimi, mikrofon tarafında b
 ## Kaynaklar
 
 - Microsoft Destek «Windows'ta ses sorunlarını düzeltme»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Eksik veya algılanmayan ses çıkış cihazını düzeltme»: [sayfa](https://support.microsoft.com/en-us/wind
+- Microsoft Destek «Eksik veya algılanmayan ses çıkış cihazını düzeltme»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (kontrol edildi: 2026-12-15)

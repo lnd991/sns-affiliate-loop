@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Ses arabirimi satın almadan önce, önce neyi bağlayacağınızı yazın. Mikrofonlar ve enstrümanlar giriş jaklarına, hoparlörler ve kulaklıklar çıkış jaklarına gidecek şekilde düşünerek doğru biçimde yeterli jakınız olup olmadığını kontrol etmek seçimi kolaylaştırır. Mikrofon temelleri için [PC mikrofonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısına; kulakla kontrol için kulaklık satın almadan önceki kontrole de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

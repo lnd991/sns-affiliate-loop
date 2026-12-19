@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cep dosya, her cebe bir belge koyarak ihtiyacınız olanı hızlıca çıkarmanızı sağlayan bir araçtır. Satın almadan önce ayırmak istediğiniz belgeler için cep sayısının yeterli olup olmadığını ve belgelerin hangi yönde çıkacağını kontrol ederseniz, kullanmaya başladığınızda karışıklık yaşamazsınız. Belgeleri bir arada ciltlemek için [şeffaf sunum dosyası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/), sayfaları ayrı ayrı taşımak için de [şeffaf dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) sayfasına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Cep dosya, her cebe bir belge koyarak ihtiyacınız olanı hızlıca çıkarmanızı sağlayan bir araçtır. Satın almadan önce ayırmak istediğiniz belgeler için cep sayısının yeterli olup olmadığını ve belgelerin hangi yönde çıkacağını kontrol ederseniz, kullanmaya başladığınızda karışıklık yaşamazsınız. Belgeleri bir arada ciltlemek için [şeffaf sunum dosyası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/), sayfaları ayrı ayrı taşımak için de [şeffaf dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) sayfasına göz atabilirsiniz.  
 
 ## Satın almadan önce kontrol edilecekler
 

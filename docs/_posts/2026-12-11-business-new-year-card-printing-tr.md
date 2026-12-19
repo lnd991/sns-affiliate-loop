@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
 affiliate_advertiser: "Rakpo"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 İş yılbaşı kartları genellikle yıl sonunun yoğun döneminde hep birlikte hazırlanır. Baskıyı dış kaynağa verdiğinizde verilerdeki hatalar veya teslim süresinin kaçırılması alıcı üzerindeki izleniminizi doğrudan etkiler. Bu makalede dış kaynak kullanmadan önce adresleri, metni, adedi ve teslim sürelerini kontrol etme adımlarını düzenliyoruz.
 
 ## Adres listenizin hazırlanması

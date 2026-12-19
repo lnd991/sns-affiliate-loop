@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-鼠标没反应时，原因不一定是鼠标本体。很多时候是在供电、USB 端口、集线器、电池、配对、驱动程序中的某一处停住了。这里以 Microsoft 的支持信息为基础，整理按负担小的顺序确认的步骤。本简体中文版不包含日文版的联盟营销链接。
+鼠标没反应时，原因不一定是鼠标本体。很多时候是在供电、USB 端口、集线器、电池、配对、驱动程序中的某一处停住了。这里以 Microsoft 的支持信息为基础，整理按负担小的顺序确认的步骤。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="鼠标不被识别时按连接与电源、配对、驱动程序、另PC确认的顺序查看">
@@ -88,4 +88,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft 支持"Mouse and keyboard problems in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持"Change mouse settings": [页面](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (确认日期: 2026-12-15)
 - Microsoft 支持"Error codes in Device Manager in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持"Fix Bluetooth problems in Windows": [页面](https://support.mic
+- Microsoft 支持"Fix Bluetooth problems in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)

@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
 affiliate_advertiser: "GMOとくとくBB"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken internet bağlanmadığında, önce nedenin kendi cihazınızda mı yoksa dışarıdaki bir arızada mı olduğunu ayırmak istersiniz. Neden yönlendirici, hat operatörü veya sağlayıcı gibi farklı katmanlara ayrılabildiği için kontrol sırasını ve resmî bilgilerin nasıl okunacağını düzenliyoruz.
 
 <figure class="article-figure">

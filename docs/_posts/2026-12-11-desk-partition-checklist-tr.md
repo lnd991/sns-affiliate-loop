@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Masanızın çevresindeki alanı bölmek istiyorsanız masa paravanı düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Çalışma alanınızı bölmek için evden çalışma odağı yazısına, masadaki düzen için evden çalışma masası düzeni yazısına da bakabilirsiniz.
+ Masanızın çevresindeki alanı bölmek istiyorsanız masa paravanı düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Çalışma alanınızı bölmek için evden çalışma odağı yazısına, masadaki düzen için evden çalışma masası düzeni yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

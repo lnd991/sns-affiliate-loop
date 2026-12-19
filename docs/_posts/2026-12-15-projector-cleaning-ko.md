@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 프로젝터는 렌즈나 흡기구에 먼지가 붙으면 영상이 흐려지거나 본체에 열이 갇히기 쉬워집니다. 한편 렌즈는 섬세해서, 닦는 방법을 잘못하면 상처가 납니다. 제조사의 안내에서도 쓸 것과 피할 것이 기종마다 제시되어 있습니다. 착각으로 청소하기 전에 설명서의 절차를 확인해 두세요. 둘 곳이나 연결의 확인은 프로젝터의 도입 전 확인 글에 정리했습니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="프로젝터의 청소는 전원을 끄고 식힌 뒤 렌즈, 필터, 외장의 순으로 한다">
 <defs><marker id="arrProjectorCleaning" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -75,4 +73,4 @@ affiliate_advertiser: "Catchy"
 - BenQ 「프로젝터의 렌즈의 청소 방법을 알려주세요.」: [페이지](https://www.benq.jp/faq/detail.php?id=535) (확인일: 2026-12-15)
 - 엡손 「【프로젝터】에어필터의 청소는 어떻게 하면 좋습니까」: [페이지](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (확인일: 2026-12-15)
 - 소니 「렌즈, 외장의 손질(VPL-PHZ60/PHZ50)」: [페이지](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (확인일: 2026-12-15)
-- 소니 「본기의 표면, 프로젝터의 렌즈 표면의 손질에 대하여(HDR-PJ800)」: [페�
+- 소니 「본기의 표면, 프로젝터의 렌즈 표면의 손질에 대하여(HDR-PJ800)」: [페이지](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (확인일: 2026-12-15)

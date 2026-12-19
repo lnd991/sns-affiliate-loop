@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Hatırlamak istediğiniz içeriği küçük kartlara ayırmak onları taşımayı ve gözden geçirmeyi kolaylaştırır. Kelime kartlarında kullanım kolaylığı, her karta yazılacak miktara ve kartların nasıl bağlanacağına karar verilip verilmemesine göre değişir. Defterde düzenlemek için defter satın alma öncesi kontrol listesine, işaretleyip gözden geçirmek için [fosforlu kalem satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
+ Hatırlamak istediğiniz içeriği küçük kartlara ayırmak onları taşımayı ve gözden geçirmeyi kolaylaştırır. Kelime kartlarında kullanım kolaylığı, her karta yazılacak miktara ve kartların nasıl bağlanacağına karar verilip verilmemesine göre değişir. Defterde düzenlemek için defter satın alma öncesi kontrol listesine, işaretleyip gözden geçirmek için [fosforlu kalem satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

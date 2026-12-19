@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-«Geçen ayki faturayı kaybettik, yeniden düzenleyin» diye iletişim geldiğinde aynen aynı içerikle yeniden düzenleyip gönderirseniz ödemenin karşılaştırmasında ve KDV işlenmesinde çifte kaydın temeli olabilir. Yeniden düzenleme, ilk faturayla isteği karşılaştırıp aynı talebin çift işlenmemesi için kayıt bırakma işidir. İsteğin alınmasından gönderime kadarki sırayı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+«Geçen ayki faturayı kaybettik, yeniden düzenleyin» diye iletişim geldiğinde aynen aynı içerikle yeniden düzenleyip gönderirseniz ödemenin karşılaştırmasında ve KDV işlenmesinde çifte kaydın temeli olabilir. Yeniden düzenleme, ilk faturayla isteği karşılaştırıp aynı talebin çift işlenmemesi için kayıt bırakma işidir. İsteğin alınmasından gönderime kadarki sırayı düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Faturanın yeniden düzenlenmesi isteğin kontrolü, kopyayla karşılaştırma, numaranın kararı, yazım ile kayıt, gönderim ile saklama sırayla ilerler">

@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
 affiliate_advertiser: "SwitchBot"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Akıllı ev cihazları, aydınlatma ve cihazları otomatikleştirmenin bir yolu olarak evden çalışma ortamına da entegre edilebilir. Edinmeden önce amacı ve ayarlara yaklaşımı belirlemek, istenmeyen çalışmayı ve rahatsızlığı önlemeye yardımcı olur. Aydınlatma seçimi için evden çalışma aydınlatması yazısına, güç düzeni için de evden çalışma güç yönetimi yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

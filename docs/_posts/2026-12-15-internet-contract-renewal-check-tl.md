@@ -73,4 +73,4 @@ Basahin din: pagkumpirma ng data usage ng smartphone — pagtingin mula sa displ
 ## Mga Sanggunian
 
 - Ministry of Internal Affairs and Communications ng Japan "Telecommunications Consumer Information Corner | Consumer Protection Rules": [Pahina](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (Sinuri noong: 2026-12-15)
-- Ministry of Internal Affairs and Communications ng Japan "Tungkol sa Pagsukat ng Kalidad ng Internet Connection Service": [Pahina](https://www.soum
+- Ministry of Internal Affairs and Communications ng Japan "Tungkol sa Pagsukat ng Kalidad ng Internet Connection Service": [Pahina](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (Sinuri noong: 2026-12-15)

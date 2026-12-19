@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Ngồi làm việc lâu khi làm việc tại nhà là nguyên nhân của đau thắt lưng, cứng vai và tuần hoàn máu kém. Bằng cách chọn ghế làm việc phù hợp và thực hành cách ngồi theo công thái học, giảm gánh nặng cho cơ thể — bài tổng hợp công cụ và phương pháp nâng cao hiệu suất công việc.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Cách chọn ghế làm việc
 

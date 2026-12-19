@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 마이크의 상태가 나쁠 때 「설정 초기화」는 빠른 해결책처럼 보입니다. 하지만 초기화는 되돌리는 조작이 아니라 기본값으로 바꾸는 조작입니다. 입력 장치, 볼륨, 앱별 권한, 소리 강조까지 바뀌고, 고쳐지지 않은 채 설정만 잃을 수도 있습니다. 초기화 전에 끝내 둘 확인을 Microsoft와 Google의 공식 지원에서 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="마이크의 초기화는 증상 메모, 설정 기록, 가려내기를 거쳐 마지막에 진행하고, 마지막에 설정을 되돌린다">
 <defs><marker id="arr-microphone-before-reset" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -85,4 +83,4 @@ affiliate_advertiser: "Catchy"
 - Microsoft 지원 「Fix microphone problems」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (확인일: 2026-12-15)
 - Microsoft 지원 「Windows camera, microphone, and privacy」: [페이지](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (확인일: 2026-12-15)
-- Google Chrome 도움말 「Use your camera and micro
+- Google Chrome 도움말 「Use your camera and microphone in Chrome」: [페이지](https://support.google.com/chrome/answer/2693767) (확인일: 2026-12-15)

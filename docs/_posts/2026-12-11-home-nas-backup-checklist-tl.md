@@ -42,4 +42,4 @@ Kapag nagsimula na ang operasyon, regular na suriin kung matagumpay ang backup, 
 ## Mga Sanggunian
 
 - Personal Information Protection Commission ng Japan: [Pahina](https://www.ppc.go.jp/) (Sinuri noong: 2026-12-11)
-- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go
+- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)

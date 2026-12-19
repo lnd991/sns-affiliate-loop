@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
 affiliate_advertiser: "名刺通販ドットコム"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kartvizitlerde basılacak bilgilerde hata veya baskıya hazır verilerde eksiklik varsa yeniden basılması gerekir. Siparişten önce nelerin kontrol edileceğini belirlemek, prova ve teslim tarihi yönetimini kolaylaştırır. Basılı ürünlerin sipariş prosedürü [İş yılbaşı kartı baskısı kontrol adımları](/sns-affiliate-loop/tr/2026/12/11/business-new-year-card-printing/) yazısında da ele alınmaktadır.
 
 ## Sipariş öncesi kontrol maddeleri

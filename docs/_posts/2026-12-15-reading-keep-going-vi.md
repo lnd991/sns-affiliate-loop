@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Đọc sách là thói quen mà việc tiếp còn khó hơn việc bắt đầu. Tuần bận không đọc gộp được thì cứ thế rời xa sách. Cái cần để tiếp không phải khí lực, mà là thiết kế nhỏ thực hiện được cả ngày bận. Ở đây sắp xếp mẹo giữ lượng, thời gian, bản ghi đọc nhỏ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Mẹo tiếp tục đọc sách chỉnh theo thứ tự: quyết định lượng nhỏ, cố định thời gian, giữ 1 dòng, mỗi tuần xem lại một lần">
 <defs><marker id="arr-reading-keep-going" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

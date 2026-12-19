@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kartvizitlik seçmeden önce içine konulacak kartvizitleri ve saklama yerini kontrol etmek önemlidir. İş için kartvizit siparişi verecekseniz iş kartviziti sipariş adımlarına, belgeleri saklamak için belge kutusu edinmeden önce kontrol yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

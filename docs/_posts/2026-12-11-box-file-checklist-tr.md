@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri bir kutuda rafa kaldırmak, düz yatırmaktan daha az yer kaplar. Bir kutu dosyanın kullanım kolaylığı, monte edildiğindeki ölçülerinin saklama yerine uyup uymamasına bağlıdır. Belgeleri dik saklamak için dosya kutusu satın almadan önce kontrol yazısına, belgeleri bağlamak için [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

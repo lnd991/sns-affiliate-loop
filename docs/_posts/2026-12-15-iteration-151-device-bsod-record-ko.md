@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 블루스크린은, Windows가 안전하게 동작을 계속할 수 없다고 판단했을 때 처리를 멈추는 「버그 체크(정지 코드 오류)」의 화면입니다. 많은 것은 다시 시작으로 평소의 조작으로 돌아갈 수 있지만, 같은 정지 코드로 반복되는 경우는, 원인을 좁히기 위한 기록이 도움이 됩니다. 여기서는, 화면이 나온 직후부터 남겨 두고 싶은 정보와, 그 보관 장소·쓰는 방법을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="블루스크린이 나오면, 화면을 촬영하고, 정지 코드를 적고, 덤프와 로그를 저장한 다음에 검색이나 상담으로 나아간다">
 <defs><marker id="arr151" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -101,4 +99,4 @@ Microsoft의 분석에서는, 정지 오류의 원인은 서드파티제 드라�
 
 - Microsoft 지원 「Troubleshooting Windows unexpected restarts and stop code errors」: [페이지](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (확인일: 2026-12-15)
 - Microsoft Learn 「Stop code error or bug check troubleshooting - Windows Client」: [페이지](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (확인일: 2026-12-15)
-- Microsoft Learn 「Bug Check Code Reference - Windows drivers」: [페이지](https://learn
+- Microsoft Learn 「Bug Check Code Reference - Windows drivers」: [페이지](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (확인일: 2026-12-15)

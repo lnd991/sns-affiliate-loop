@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 자격시험의 공부는, 일이나 몸 상태, 생각보다 오르지 않는 점수가 겹치면, 정신을 차리면 멈춰 있습니다. 멈춘 뒤에 「처음부터 다시 하자」고 하면, 같은 범위에서 또 막히기 쉽습니다. 이 글에서는, 좌절 후에 공부를 재개할 때, 이유를 가르고, 공식 정보를 확인하고, 짧은 한 걸음부터 되돌아가는 순서로 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="재개는, 멈춘 이유의 정리, 공식 정보, 10분의 재개, 고정 시간대, 기록의 순서로 진행한다">
 <defs><marker id="arr-exam-restart" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

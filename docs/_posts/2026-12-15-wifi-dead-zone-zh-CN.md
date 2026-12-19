@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-想用一台路由器覆盖全家时，房间的角落或走廊尽头Wi-Fi会变弱。换新之前，先从安装位置和障碍物的重新审视按顺序确认。把原因的排查方法按负担小的顺序汇总了。本简体中文版不包含日文版的联盟营销链接。
+想用一台路由器覆盖全家时，房间的角落或走廊尽头Wi-Fi会变弱。换新之前，先从安装位置和障碍物的重新审视按顺序确认。把原因的排查方法按负担小的顺序汇总了。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Wi-Fi到不了的地方按安装位置、障碍物、频段、中继或网状化的顺序确认">
@@ -68,4 +68,4 @@ affiliate_advertiser: "Comu"
 
 - Microsoft 支持“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (确认日期: 2026-12-15)
 - Apple 支持“Recommended settings for Wi-Fi routers and access points”: [页面](https://support.apple.com/en-us/102766) (确认日期: 2026-12-15)
-- 巴法络�
+- 巴法络（BUFFALO）“常见问题”: [页面](https://www.buffalo.jp/support/faq/) (确认日期: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Khi có liên hệ "tháng trước mất hóa đơn nên mong phát hành lại", nếu cứ tạo lại cùng nội dung rồi gửi thì có thể trở thành gốc của ghi chép kép trong đối chiếu tiền vào hay xử lý thuế tiêu dùng. Phát hành lại là công việc đối chiếu hóa đơn gốc với yêu cầu và ghi chép để cùng một yêu cầu không bị xử lý hai lần. Ở đây sắp xếp trình tự từ khi nhận yêu cầu đến khi gửi.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Phát hành lại hóa đơn tiến theo thứ tự: xác nhận yêu cầu, đối chiếu bản lưu, quyết định số hiệu, biểu thị và ghi chép, gửi và lưu trữ">
 <defs><marker id="arr175" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

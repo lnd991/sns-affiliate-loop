@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Ders çalışırken bilgi kartları kullanmayı düşünüyorsanız, seçmeden önce ezberleyeceğiniz kapsamı ve kartları nasıl saklayacağınızı kontrol etmek önemlidir. Boyutu ve nasıl taşıyacağınızı ezberlemek istediğiniz kapsama göre belirleyin. Bir şeylere nasıl bakacağınız için [elektronik sözlük satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) ve [masa üstü beyaz tahta satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) de bakabilirsiniz.
+ Ders çalışırken bilgi kartları kullanmayı düşünüyorsanız, seçmeden önce ezberleyeceğiniz kapsamı ve kartları nasıl saklayacağınızı kontrol etmek önemlidir. Boyutu ve nasıl taşıyacağınızı ezberlemek istediğiniz kapsama göre belirleyin. Bir şeylere nasıl bakacağınız için [elektronik sözlük satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) ve [masa üstü beyaz tahta satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

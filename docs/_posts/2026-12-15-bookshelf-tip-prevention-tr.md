@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Kitaplık boyu uzun ve içeriği ağır olduğu ölçüde devrildiğinde etkisi büyür. Gündelik küçük sarsıntılar ve ağır kitapları üst rafa yığan diziliş bile devrilmeyi başlatır. Yerleşim yeri, diziliş, sabitlemenin gerekip gerekmediği ve deprem sonrası kontrol sırasıyla incelenir. Sabitlemenin uygulanması, yapının taşıyıcısına ve üreticinin talimatına uymayı ön koşul alır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kitaplık boyu uzun ve içeriği ağır olduğu ölçüde devrildiğinde etkisi büyür. Gündelik küçük sarsıntılar ve ağır kitapları üst rafa yığan diziliş bile devrilmeyi başlatır. Yerleşim yeri, diziliş, sabitlemenin gerekip gerekmediği ve deprem sonrası kontrol sırasıyla incelenir. Sabitlemenin uygulanması, yapının taşıyıcısına ve üreticinin talimatına uymayı ön koşul alır. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kitaplığın devrilmesini ve düşmesini önlemek yerleşim yeri, diziliş, sabitleme gereği ve deprem sonrası kontrol sırasıyla incelenir">

@@ -7,7 +7,8 @@ translation_key: iteration-114-home-office-learning
 lang: th
 permalink: /th/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-114.svgaffiliate: true
+image: /assets/img/post-114.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

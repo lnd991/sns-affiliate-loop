@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Đế màn hình trông như công cụ nâng màn hình thêm một bậc, nhưng chỉ vài cm lệch cũng thay đổi góc cổ và khoảng cách với mắt. Trước khi thay mới, xác nhận vị trí đặt theo thứ tự "ngồi, đặt, chiều cao, khoảng cách, độ ổn định".
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Vị trí đế màn hình xác nhận theo thứ tự: vị trí ngồi, chỗ đặt đế, chiều cao màn hình, khoảng cách, độ ổn định">
 <defs><marker id="arr-monitor-stand-layout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

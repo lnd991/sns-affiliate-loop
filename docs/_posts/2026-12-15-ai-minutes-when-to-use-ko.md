@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 회의 기록 만들기에 AI를 쓰면, 받아쓰기부터 요약, ToDo의 추출까지를 짧은 시간에 초안으로 만들 수 있습니다. 다만, 모든 회의를 AI에 맡기면 되는 것은 아닙니다. 발언의 동의나 정보의 기밀성, 기록에 요구하는 정확성에 따라, 어울리는 회의와 그렇지 않은 회의가 있습니다. 여기서는, 용도 구분의 판단 축과 맡길 범위의 나누는 방법을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 회의록은 회의의 목적, 기록의 종류, 정보의 기밀성을 확인한 다음 맡길 범위를 정한다">
 <defs><marker id="arr-ai-minutes-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

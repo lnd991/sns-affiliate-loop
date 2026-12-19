@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Çizim veya yazı girişi için tablet kullanacaksanız önce uyumlu cihazları ve bağlantı yöntemlerini kontrol etmek önemlidir. Kullanacağınız cihaza uygun birini seçmeden önce tablet kullanmaya başlamadan önce kontrol listesi ve [stylus kalem kullanmaya başlamadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/stylus-pen-checklist/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

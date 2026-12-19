@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-İş geçmişi belgesi bugüne kadarki işleri anlatmaya yarayan bir belgedir. Dönemlerin ve başarıların düzenli olup olmaması, okuyana iletmenin nasıl olacağını değiştirir. Temel bilgilerin yazıldığı belge için özgeçmiş hazırlamadan önce kontrol, sunulacak belgelerin saklanması için dosya kutusu kullanmadan önce kontrol yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İş geçmişi belgesi bugüne kadarki işleri anlatmaya yarayan bir belgedir. Dönemlerin ve başarıların düzenli olup olmaması, okuyana iletmenin nasıl olacağını değiştirir. Temel bilgilerin yazıldığı belge için özgeçmiş hazırlamadan önce kontrol, sunulacak belgelerin saklanması için dosya kutusu kullanmadan önce kontrol yazılarına da bakabilirsiniz. 
 
 ## Hazırlamadan önce kontrol edilecek maddeler
 

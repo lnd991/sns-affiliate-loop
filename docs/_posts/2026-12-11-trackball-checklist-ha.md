@@ -46,4 +46,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Hukumar Kare Masu Amfani ta Japan "Dokar Nuna Kyaututtuka da Sauran Dokoki": [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
-- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Inganta Gabatarwa da Aiwatar da Aikin Telework Dama": [Shafi](https://www.mhlw.go.jp/
+- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Inganta Gabatarwa da Aiwatar da Aikin Telework Dama": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)

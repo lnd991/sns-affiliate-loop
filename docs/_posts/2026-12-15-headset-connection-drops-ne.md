@@ -89,4 +89,4 @@ OS मा जडान निरन्तर रहँदा पनि बैठ
 
 - Microsoft सहयोग «Bluetooth keeps disconnecting in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Fix Bluetooth problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-
+- Microsoft सहयोग «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच मिति: 2026-12-15)

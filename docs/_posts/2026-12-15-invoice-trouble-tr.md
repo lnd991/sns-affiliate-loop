@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Fatura çevresindeki sorunların nedeni tek olmak zorunda değildir. «Fatura ulaşmadı», «ödeme süresi geçtiği hâlde ödeme gelmedi», «tutar uyuşmuyor denildi» belirtisine göre kontrol yeri ile iletişim sırası değişir. Aceleyle yeniden düzenlemeye ya da hatırlatmayı yinelemeye başlamadan önce belirtiyi ayırıp gerçekleri kaydedin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Fatura çevresindeki sorunların nedeni tek olmak zorunda değildir. «Fatura ulaşmadı», «ödeme süresi geçtiği hâlde ödeme gelmedi», «tutar uyuşmuyor denildi» belirtisine göre kontrol yeri ile iletişim sırası değişir. Aceleyle yeniden düzenlemeye ya da hatırlatmayı yinelemeye başlamadan önce belirtiyi ayırıp gerçekleri kaydedin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Faturanın sorunu belirtinin düzenlenmesi, kaydın kontrolü, karşıya iletişim, danışma · işlem sırayla karşılık bulur">

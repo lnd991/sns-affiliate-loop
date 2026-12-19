@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Dizüstü bilgisayarı masada kullanırken yerleştirme şekli ekranın konumunu değiştirir. Stand satın almadan önce yerleşim türlerini ve yüksekliği kontrol edin, ısının dağılabildiğinden emin olun. Aydınlatma yerleşimi için Evde Çalışma Aydınlatması rehberine, genel çalışma ortamınızı düzenlemek için ise Kapsamlı Evde Çalışma Ortamı Tasarımı rehberine de göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

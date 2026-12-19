@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
 affiliate_advertiser: "e☆イヤホン"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kulaklığı taktığınızda sesiniz karşıya gitmiyorsa, neden mutlaka bozuk cihaz değildir. Çoğu zaman başka bir mikrofon seçilidir, izin verilmemiştir veya susturma açıktır. En az zahmetten başlayarak sırayla kontrol ederiz.
 
 <figure class="article-figure">

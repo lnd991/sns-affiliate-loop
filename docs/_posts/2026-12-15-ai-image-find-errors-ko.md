@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 이미지는 언뜻 깨끗해 보여도 자세히 보면 손가락이 많다거나, 문자가 다르다거나, 그림자의 방향이 맞지 않는 같은 틀림이 남아 있습니다. 공식 문서도 문자의 그리기와 일관성, 구도의 제어는 아직 완전하지 않다고 밝히고 있습니다. 여기서는 재택근무나 자료 만들기에서 이미지를 쓰기 전에, 틀림을 찾는 순서와 확인 항목을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 이미지의 틀림 확인은 수와 형태, 문자와 숫자, 빛과 원근, 의미와 구조, 유사와 출처의 순으로 한다">
 <defs><marker id="arr-ai-image-find-errors" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

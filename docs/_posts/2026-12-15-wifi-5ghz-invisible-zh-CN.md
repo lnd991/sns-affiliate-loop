@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-明明看得见2.4GHz的SSID，却只有5GHz的SSID不出现在列表里。可能的原因有：终端侧不支持5GHz、路由器侧禁用了5GHz的SSID、命名方式难以区分等。从终端和路由器两侧按顺序确认。本简体中文版不包含日文版的联盟营销链接。
+明明看得见2.4GHz的SSID，却只有5GHz的SSID不出现在列表里。可能的原因有：终端侧不支持5GHz、路由器侧禁用了5GHz的SSID、命名方式难以区分等。从终端和路由器两侧按顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="看不见5GHz的SSID时，按终端的支持、SSID的显示、路由器的无线设置、距离与重启的顺序确认">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Comu"
 
 - Microsoft 支持“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (确认日期: 2026-12-15)
 - Apple 支持“Recommended settings for Wi-Fi routers and access points”: [页面](https://support.apple.com/en-us/102766) (确认日期: 2026-12-15)
-- 巴法络�
+- 巴法络（BUFFALO）“常见问题”: [页面](https://www.buffalo.jp/support/faq/) (确认日期: 2026-12-15)

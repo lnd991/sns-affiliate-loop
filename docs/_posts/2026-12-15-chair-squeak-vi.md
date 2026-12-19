@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Mỗi lần ngồi xuống ghế lại kêu "cót két" thì ngay cả giữa buổi họp yên tĩnh bạn cũng để ý đến nó. Phần lớn tiếng kêu này do ốc vít bị lỏng hoặc các bộ phận cọ vào nhau. Trước khi quyết định thay ghế, hãy kiểm tra từ việc siết ốc.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Tiếng kêu cót két của ghế được kiểm tra theo thứ tự: ốc lỏng, điểm tiếp xúc chân ghế với sàn, bánh xe, cọ giữa các bộ phận">
 <defs><marker id="arr52015" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

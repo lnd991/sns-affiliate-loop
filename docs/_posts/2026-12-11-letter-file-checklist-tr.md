@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Mektup dosyası belgeleri sert kapaklar arasında tutar ve sırtta kalınlık oluşturur; bu nedenle önce hangi belgeleri dosyalayacağınıza karar verip bölme sayısını ve kapak sertliğini bunlara göre eşleştirirseniz dosya seçmek kolaylaşır. Belgeleri ne kadar ince ayırmak istediğinizi ve kalınlığın sırt genişliğine sığıp sığmadığını kontrol etmek, daha sonra dosya değiştirme zahmetinden kurtarır. İlgili saklama seçenekleri [Dosya kutusu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) ve [Belge çantası satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazılarında ele alınmıştır.
 
 ## Satın almadan önce: kontrol edilecekler

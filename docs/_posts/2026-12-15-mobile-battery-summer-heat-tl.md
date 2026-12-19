@@ -82,4 +82,4 @@ Bilang kaugnay na artikulo, ang mga paraan kapag umiinit ang smartphone sa tag-a
 - Ministry of Economy, Trade and Industry ng Japan "Mag-ingat sa Aksidente ng mga Produktong May Lithium-Ion Storage Battery!": [Pahina](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (Sinuri noong: 2026-12-15)
 - NITE "Pag-iingat sa 'summer fatigue (summer na battery)'": [Pahina](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (Sinuri noong: 2026-12-15)
 - Apple "Kapag naging napakataas o napakababa ng temperatura ang iPhone o iPad": [Pahina](https://support.apple.com/ja-jp/118431) (Sinuri noong: 2026-12-15)
-- Consumer Affairs Agency ng Japan "Kaugnay na impormasyon ng lithium-ion battery": [P
+- Consumer Affairs Agency ng Japan "Kaugnay na impormasyon ng lithium-ion battery": [Pahina](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (Sinuri noong: 2026-12-15)

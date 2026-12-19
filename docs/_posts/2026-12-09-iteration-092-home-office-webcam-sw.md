@@ -9,6 +9,8 @@ permalink: /sw/2026/12/09/iteration-092-home-office-webcam/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 

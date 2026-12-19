@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görsel üretimi kolaydır; buna karşılık girilen malzeme, verilen istem, ortaya çıkan görsel ve sonrasındaki ele alınışın her adımında kontrol edilecek bir nokta vardır. Evden çalışmada veya yan işte görsel üretirken üretimin öncesi ve sonrasında neyin sağlanacağını "giriş, istem, çıktı, köken" olmak üzere dört bölüme ayırıp düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görsel üretimi kolaydır; buna karşılık girilen malzeme, verilen istem, ortaya çıkan görsel ve sonrasındaki ele alınışın her adımında kontrol edilecek bir nokta vardır. Evden çalışmada veya yan işte görsel üretirken üretimin öncesi ve sonrasında neyin sağlanacağını "giriş, istem, çıktı, köken" olmak üzere dört bölüme ayırıp düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ görsel üretiminin güvenlik kontrolü giriş, istem, çıktı ve köken sırasıyla yapılır">

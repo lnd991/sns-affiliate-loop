@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yanınızda taşıdığınız kitabın kapağını korumak istediğinizde kitap kapağı hasar görme ihtimalini azaltır. Takmanın kolaylığı, sarılacak kitabın boyutunun kapağın ölçüleriyle uyuşup uyuşmamasına bağlıdır. Kitabı dik tutarak okumak için [Kitap standı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/), okuduğunuz yeri işaretlemek için [Sayfa işaretçisi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/page-marker-checklist/) yazılarına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 책장은, 키가 크고 내용물이 무거운 만큼, 넘어졌을 때의 영향이 커집니다. 일상의 작은 흔들림이나, 무거운 책을 위칸에 밀어 두는 놓는 방법만으로도, 전도의 계기가 됩니다. 설치 장소, 쌓는 방법, 고정의 필요 여부, 지진 후의 점검의 순으로 확인합니다. 고정의 시공 자체는, 건물의 구조나 제조사의 지시를 지키는 것이 전제입니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="책장의 전도·낙하 방지는 설치 장소, 쌓는 방법, 고정의 필요 여부, 지진 후의 점검의 순으로 확인한다">
 <defs><marker id="arr54018" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

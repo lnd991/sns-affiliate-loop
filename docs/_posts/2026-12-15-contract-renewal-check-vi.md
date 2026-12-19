@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Với hợp đồng, nếu đợi gần đến lúc gia hạn mới xác nhận điều kiện thì có khi muốn đổi cũng không kịp. Nếu xác nhận trước việc có tự động gia hạn hay không, số tiền và phạm vi công việc, phương thức liên hệ, bạn có thể bình tĩnh quyết định gia hạn hay xem lại. Ở đây sắp xếp các mục cần xem lại trước khi gia hạn và cách để lại bản ghi khi xác nhận với đối tác.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Trước khi gia hạn hợp đồng, tiến hành theo thứ tự đọc lại hợp đồng, xác nhận thay đổi điều kiện, xác nhận với đối tác, lưu lại">
 <defs><marker id="arr52022" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

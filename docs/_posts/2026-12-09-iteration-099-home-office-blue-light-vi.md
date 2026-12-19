@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi làm việc tại nhà, thời gian nhìn màn hình dài ra, dễ cảm nhận mỏi mắt và khô mắt. Kính chặn ánh sáng xanh là một lựa chọn, nhưng khoảng cách với màn hình và cách nghỉ ngơi đôi khi có ảnh hưởng lớn hơn. Ở đây, tổng hợp phương pháp có thể tiếp tục mà không ép buộc.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Cách chọn kính chặn ánh sáng xanh
 

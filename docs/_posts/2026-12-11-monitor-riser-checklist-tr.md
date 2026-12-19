@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Monitörünüzü yerleştirdiğiniz yüksekliği ayarlamak isterseniz monitör yükseltici düşünebilirsiniz. Seçmeden önce yüksekliğini ve yerleşimini kontrol edin. Ekranın çevresindeki düzen için evden çalışma monitör kolları ve masa ergonomisi yazılarına, dizüstü bilgisayar yerleşimi için dizüstü bilgisayar yükselticisi satın almadan önce kontrol sayfasına da göz atabilirsiniz.
+ Monitörünüzü yerleştirdiğiniz yüksekliği ayarlamak isterseniz monitör yükseltici düşünebilirsiniz. Seçmeden önce yüksekliğini ve yerleşimini kontrol edin. Ekranın çevresindeki düzen için evden çalışma monitör kolları ve masa ergonomisi yazılarına, dizüstü bilgisayar yerleşimi için dizüstü bilgisayar yükselticisi satın almadan önce kontrol sayfasına da göz atabilirsiniz.
 
 ## Satın almadan önce: nelere bakmalı
 

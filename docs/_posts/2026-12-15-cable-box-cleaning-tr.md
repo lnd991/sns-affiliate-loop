@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Kablo kutusu kabloları toplayıp görünümü düzeltir; ancak içi tozun kolay biriktiği bir yerdir. Özellikle çoklu prizin ve fişin çevresi tozla nem üst üste gelince tutuşmaya yol açabilir. Burada güvenli biçimde içeriği çıkarıp temizlemeyi, kontrolü ve geri koymaya kadar adımları düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kablo kutusu kabloları toplayıp görünümü düzeltir; ancak içi tozun kolay biriktiği bir yerdir. Özellikle çoklu prizin ve fişin çevresi tozla nem üst üste gelince tutuşmaya yol açabilir. Burada güvenli biçimde içeriği çıkarıp temizlemeyi, kontrolü ve geri koymaya kadar adımları düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kablo kutusunun temizliği gücü kesme, içeriği çıkarma, kuru silme ve kontrol edip koyma sırasıyla yapılır">

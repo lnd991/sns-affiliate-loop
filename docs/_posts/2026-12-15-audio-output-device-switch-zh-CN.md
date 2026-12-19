@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-明明想用耳麦听，声音却从显示器的扬声器里出来，或者开会中途被切换——这种情况时有发生。多数情况下并不是故障，而是默认输出设备变了，或者应用程序一侧选择了别的设备。按顺序确认。本简体中文版不包含日文版的联盟营销链接。
+明明想用耳麦听，声音却从显示器的扬声器里出来，或者开会中途被切换——这种情况时有发生。多数情况下并不是故障，而是默认输出设备变了，或者应用程序一侧选择了别的设备。按顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="声音输出目标自动切换时，按默认输出设备、应用的扬声器设置、连接时机、蓝牙重新连接的顺序确认">
@@ -71,4 +71,4 @@ Windows上没问题、只有会议应用不出声时，查看应用侧的扬声�
 ## 参考资料
 
 - Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix missing or undetected audio output device in Windows”: [页面](https://support.microsoft.com/en-us/wi
+- Microsoft 支持“Fix missing or undetected audio output device in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (确认日期: 2026-12-15)

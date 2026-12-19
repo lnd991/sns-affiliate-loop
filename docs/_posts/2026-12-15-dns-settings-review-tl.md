@@ -86,4 +86,4 @@ Pagkatapos magbago, burahin ang DNS cache gamit ang `ipconfig /flushdns`, at buk
 - Google for Developers "Get Started | Public DNS": [Pahina](https://developers.google.com/speed/public-dns/docs/using) (Sinuri noong: 2026-12-15)
 - Cloudflare Docs "Set up | 1.1.1.1": [Pahina](https://developers.cloudflare.com/1.1.1.1/setup/) (Sinuri noong: 2026-12-15)
 - Microsoft Learn "ipconfig": [Pahina](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (Sinuri noong: 2026-12-15)
-- RFC 1034 "Domain Names - Con
+- RFC 1034 "Domain Names - Concepts and Facilities": [Pahina](https://www.rfc-editor.org/rfc/rfc1034.html) (Sinuri noong: 2026-12-15)

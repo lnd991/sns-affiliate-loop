@@ -7,9 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: th
 permalink: /th/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56001.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 

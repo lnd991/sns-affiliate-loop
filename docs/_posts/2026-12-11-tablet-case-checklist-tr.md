@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Tableti kılıf içinde saklamayı düşünüyorsanız tablet kılıfı kullanımı düşünülebilir. Seçmeden önce uyumlu tablet boyutunu ve yerleştirme biçimini kontrol etmek önemlidir. Tablet seçimi için [tablet hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-checklist/) yazısına, konulma biçiminin kontrolü için [tablet standı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-stand-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Tableti kılıf içinde saklamayı düşünüyorsanız tablet kılıfı kullanımı düşünülebilir. Seçmeden önce uyumlu tablet boyutunu ve yerleştirme biçimini kontrol etmek önemlidir. Tablet seçimi için [tablet hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-checklist/) yazısına, konulma biçiminin kontrolü için [tablet standı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-stand-checklist/) yazısına da bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -42,4 +42,4 @@ Aldıktan sonra tableti koyun; kapağın açılıp kapanabildiğini ve tabletin 
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

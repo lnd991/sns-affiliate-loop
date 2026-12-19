@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Ảnh tạo bằng tạo ảnh AI, dù ngoại hình nhìn qua thì gọn gàng, vẫn có trường hợp chữ bị vỡ hay số ngón tay, số đồ vật không khớp. Nếu dùng cho tài liệu hay blog, cần đánh giá không phải "đẹp hay không" mà là "thứ muốn truyền có được ghi đúng không". Ở đây, chúng tôi sắp xếp thủ tục xác nhận từ trên xuống trước khi công bố hay bàn giao ảnh tạo ra trong công việc tại nhà và nghề phụ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Kiểm chứng ảnh AI tiến hành theo thứ tự: mục đích và tiêu chuẩn, chữ và số, hình dạng và vật lý, đối chiếu với chỉ thị, nguồn gốc và bản ghi">
 <defs><marker id="arr-ai-image-verify-output" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

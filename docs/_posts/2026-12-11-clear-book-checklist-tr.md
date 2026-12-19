@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Şeffaf dosya kitabı, birden fazla cebi tek bir ciltte birleştirirken belgeleri ayrı tutmanızı sağlar; bu nedenle çok sayıda belgeyi yanınızda taşırken kullanışlıdır. Almadan önce belgelerin kapsamı ile cep sayısının örtüştüğünü doğrularsanız sonradan değiştirmek zorunda kalmazsınız. Belgeleri tek tek ayırma yöntemi için [şeffaf dosya almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısı da yardımcı olur; belgeleri dik tutarak saklamak için [dosya kutusu almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazısına göz atabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

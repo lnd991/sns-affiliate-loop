@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Do chuyển sang làm việc tại nhà, sự kìm giữ sự tập trung bởi môi trường vật lý như khi ở văn phòng không còn. Tuy nhiên, tương ứng với điều đó, việc tự bản thân kiểm soát sự tập trung trở nên quan trọng hơn. Đề xuất xây dựng môi trường và thói quen để nâng sự tập trung, ngăn đa nhiệm.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Xây dựng môi trường cho sự tập trung
 
 - **Tối thiểu hóa bàn làm việc**: Chỉ đặt trên bàn những thứ dùng đồng thời, ngoài ra cất đi (xem thêm bài [Sắp xếp thiết bị ngoại vi và cách chọn hub USB](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/) và [Phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Đồ trên bàn càng ít, môi trường càng khó để tâm trí trở nên tùy tiện.

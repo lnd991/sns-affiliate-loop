@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-笔记本电脑的寿命因放置场所、充电方式、设置、保养的积累而改变。从散走热开始，按充电、设置、保养的顺序重新审视，就容易明白哪里有勉强。本简体中文版不包含日文版的联盟营销链接。
+笔记本电脑的寿命因放置场所、充电方式、设置、保养的积累而改变。从散走热开始，按充电、设置、保养的顺序重新审视，就容易明白哪里有勉强。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="让笔记本电脑更耐用，按热、充电、设置、保养的顺序重新审视">
@@ -72,4 +72,4 @@ affiliate_advertiser: "Catchy"
 - Apple"最大限度地延长电池的驱动时间和使用年限": [页面](https://www.apple.com/jp/batteries/maximizing-performance/) (确认日期: 2026-12-15)
 - Microsoft Learn"Powercfg 的命令行选项": [页面](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (确认日期: 2026-12-15)
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
-- 日本消费者厅"锂离子电池相关信息": [�
+- 日本消费者厅"锂离子电池相关信息": [页面](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (确认日期: 2026-12-15)

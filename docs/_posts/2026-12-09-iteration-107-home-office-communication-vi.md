@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong họp trực tuyến, biểu cảm và cách lấy nhịp khác với gặp mặt trực tiếp, dẫn đến vấn đề như khó nghe rõ giọng nói, không biết lúc nào nên nói. Ngoài cấu hình thiết bị và công cụ, cần cả khéo léo trong cách tiến hành. Ở đây, tổng hợp từ khâu chuẩn bị đến theo dõi sau cuộc họp.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Chuẩn bị trước cuộc họp
 
 - **Chia sẻ chương trình nghị sự**: Gửi trước nội dung nói và phân bổ thời gian. Nếu tách riêng mục cần quyết định và mục chỉ chia sẻ, tiến trình nhanh hơn.

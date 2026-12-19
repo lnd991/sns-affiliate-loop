@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Mıknatıs klipsi belgeleri veya küçük eşyaları tutar ve metal yüzeylere yapışır. Birini seçmeden önce tutturacağınız nesnenin kalınlığını ve yüzeyin metal olup olmadığını kontrol ederseniz işiniz kolaylaşır. Yalnızca mıknatısla tutturma için [Mıknatıs satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/magnet-checklist/), yalnızca sıkıştırma için de [Bağlayıcı klips satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-clip-checklist/) yazısına göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

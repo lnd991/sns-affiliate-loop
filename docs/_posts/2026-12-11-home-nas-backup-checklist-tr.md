@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
 affiliate_advertiser: "UGREEN NAS"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Ev NAS'ı, yedekleme verilerini aynı ağ üzerinde tutmak için bir hedef olarak değerlendirilir. Kullanmaya başlamadan önce, kaydedilecek verinin kapsamını ve diğer hedeflerle rollerin nasıl ayrılacağını belirlemek, kurtarma yolunu güvenceye almayı kolaylaştırır. Yedeklemenin temelleri için evde çalışma PC yedekleme ve kurtarma sayfasına, bulut tarafındaki depolama için evde çalışma dosya paylaşımı sayfasına da göz atabilirsiniz.
+ Ev NAS'ı, yedekleme verilerini aynı ağ üzerinde tutmak için bir hedef olarak değerlendirilir. Kullanmaya başlamadan önce, kaydedilecek verinin kapsamını ve diğer hedeflerle rollerin nasıl ayrılacağını belirlemek, kurtarma yolunu güvenceye almayı kolaylaştırır. Yedeklemenin temelleri için evde çalışma PC yedekleme ve kurtarma sayfasına, bulut tarafındaki depolama için evde çalışma dosya paylaşımı sayfasına da göz atabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 

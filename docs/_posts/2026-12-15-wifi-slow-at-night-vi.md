@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Ban ngày không vấn đề nhưng tới tối Wi-Fi có khi thấy nặng. Có thể nghĩ đến các lý do: khung giờ sử dụng của gia đình chồng nhau, thiết bị chuyển sang phòng xa, đồng bộ và cập nhật chạy ngầm. Đừng theo thứ tự mình đoán mò, mà hãy xác nhận vừa so sánh trong cùng điều kiện.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi chỉ buổi tối chậm, xác nhận theo thứ tự: khung giờ và nơi dùng, điểm kết nối của thiết bị, cách dùng bị dồn, so sánh qua mạng có dây">
 <defs><marker id="arr54021" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Việc xác nhận bản thân đường truyền hãy tham khảo cách chọn 
 
 - Microsoft Support, "Why is my Internet connection so slow?": [trang](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Fix Wi-Fi connection issues in Windows": [trang](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (đã kiểm tra: 2026-12-15)
-- Apple Support, "Recommended settings for Wi-Fi ro
+- Apple Support, "Recommended settings for Wi-Fi routers and access points": [trang](https://support.apple.com/en-us/102766) (đã kiểm tra: 2026-12-15)

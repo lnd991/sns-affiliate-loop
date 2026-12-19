@@ -68,4 +68,4 @@ Mpangilio wa mawasiliano ya kazi, [mpangilio wa ulinzi wa mawasiliano ya kazi kw
 - Wizara ya Mawasiliano "Matumizi salama ya LAN yasiyo na waya (Wi-Fi) (uhakikisho wa usalama)": [Ukurasa](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (tarehe ya uangalizi: 2026-12-12)
 - Shirika binafsi wa Taalamu wa Taarifa "Hatua za usalama wa taarifa kwenye maisha ya kila siku": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/everyday.html) (tarehe ya uangalizi: 2026-12-12)
 - Shirika binafsi wa Taalamu wa Taarifa "Uhakiki wa usalama wakati wa kazi mtandaoni": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/telework.html) (tarehe ya uangalizi: 2026-12-12)
-- Shirika binafsi wa Taalamu wa Taarifa "Ukali wa ukurasa wa hatua za uzuiaji wa uingiaji haramu": [Ukuras
+- Shirika binafsi wa Taalamu wa Taarifa "Ukali wa ukurasa wa hatua za uzuiaji wa uingiaji haramu": [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/account_security.html) (tarehe ya uangalizi: 2026-12-12)

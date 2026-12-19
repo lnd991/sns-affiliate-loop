@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Trong công việc tại nhà của làm việc tại nhà và nghề phụ, hợp tác từ xa với thành viên nhóm hoặc khách hàng là quan trọng. Đề xuất phương pháp hợp tác nhóm.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của hợp tác nhóm
 
 - **Giao tiếp rõ ràng**: Chia sẻ mục đích và giá trị kỳ vọng, phòng hiểu nhầm.

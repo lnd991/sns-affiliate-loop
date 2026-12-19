@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Öğrendiklerinizi şemalarla özetlerken sıraya bakmadan tek bir deftere yazabilmek düzenlemeyi çok kolaylaştırır. Sketch defterinde kullandığınız boyama malzemesi ile kâğıt kalınlığı uyumlu olup olmamasına göre yazma deneyimi değişir; bu yüzden önce bunlara karar verin. Kâğıdın altına koyacak bir şey için yazma tahtası kullanımdan önce denetimi, gevşek sayfaları sabitlemek için panoya yapıştırma cihazı kullanımdan önce denetimi makalelerine bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli

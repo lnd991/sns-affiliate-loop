@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Tạo ảnh AI là công cụ tiện có thể chuẩn bị trong thời gian ngắn ảnh đại diện (eyecatch) blog hay hình minh họa tài liệu. Tuy nhiên, không phải cứ ảnh gì cũng giao cho AI được. Hình giải thích quy trình, ngoại hình thiết bị, hướng dẫn thao tác màn hình, chỉ một chút sai cũng làm người đọc lúng túng. Ở đây, khi chuẩn bị ảnh trong công việc tại nhà và nghề phụ, chúng tôi sắp xếp việc chọn giữa tạo ảnh AI, sơ đồ, ảnh chụp, ảnh chụp màn hình dựa trên loại thông tin ảnh nên truyền tải.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Việc làm ảnh tiến hành theo thứ tự: viết ra mục đích, phân theo độ chính xác, chọn phương tiện, xác nhận trước công bố">
 <defs><marker id="arrow-ai-image-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

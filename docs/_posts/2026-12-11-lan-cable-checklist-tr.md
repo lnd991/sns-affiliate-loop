@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Cihazları kablolu bağladığınızda LAN kablosunun uzunluğu ve güzergahı kullanım kolaylığını etkiler. Seçmeden önce bağlayacağınız cihazlar arasındaki mesafeyi ve nereye yerleştireceğinizi kontrol etmek önemlidir. Bağlantınızı kontrol etmek için «Evde çalışma hat seçimi ve Wi-Fi» yazısına, diğer kablolar için USB-C kablosu seçmeden önce kontrol yazısına da göz atabilirsiniz.
+ Cihazları kablolu bağladığınızda LAN kablosunun uzunluğu ve güzergahı kullanım kolaylığını etkiler. Seçmeden önce bağlayacağınız cihazlar arasındaki mesafeyi ve nereye yerleştireceğinizi kontrol etmek önemlidir. Bağlantınızı kontrol etmek için «Evde çalışma hat seçimi ve Wi-Fi» yazısına, diğer kablolar için USB-C kablosu seçmeden önce kontrol yazısına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 

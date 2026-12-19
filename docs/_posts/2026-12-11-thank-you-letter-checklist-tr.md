@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Teşekkür mektubu, size ne yapıldığını somut biçimde hatırlayıp o olaya duyulan teşekkürü geciktirmeden iletmek için yazılan bir yazıdır. Yazmaya başlamadan önce teşekkür konusu olayı, alıcı adının yazılışını ve gönderme zamanını yazarsanız metin ile gönderme hazırlığı birbirine uyar. Selam yazısının kurulması için hitap mektubu yazmadan önce kontrol listesine, eklenen belgelerin ele alınması için kapak yazısı kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Teşekkür mektubu, size ne yapıldığını somut biçimde hatırlayıp o olaya duyulan teşekkürü geciktirmeden iletmek için yazılan bir yazıdır. Yazmaya başlamadan önce teşekkür konusu olayı, alıcı adının yazılışını ve gönderme zamanını yazarsanız metin ile gönderme hazırlığı birbirine uyar. Selam yazısının kurulması için hitap mektubu yazmadan önce kontrol listesine, eklenen belgelerin ele alınması için kapak yazısı kontrol listesine de bakabilirsiniz. 
 
 ## Yazmaya başlamadan önce kontrol edilecekler
 

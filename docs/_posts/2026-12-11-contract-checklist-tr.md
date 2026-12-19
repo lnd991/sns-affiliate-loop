@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sözleşme, daha sonra ne üzerinde anlaşıldığını doğrulamak için kullanılan bir belgedir; bu nedenle kaldırmadan önce neyi imzaladığınızı ve nasıl saklayacağınızı kontrol edin. İmza alanlarını ve tarihleri gözden geçirin, karşı tarafa verdiğiniz nüshadan ayrı olarak kendi nüshanızın bulunduğunu onaylayın. Saklamak için bir kutu veya yer belirlemeden önce, belgelerin nasıl dik tutulacağı ve korunacağı için [dosya kutusu satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) ve [belge çantası satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazılarına göz atın.
 
 ## Saklamadan önce kontrol edilecekler

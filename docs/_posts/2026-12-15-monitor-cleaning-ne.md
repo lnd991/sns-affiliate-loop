@@ -83,4 +83,4 @@ EIZO ले, कसर मेटिने मयाइल थोरै पान
 - EIZO «मोनिटरको सफाइ कसरी गर्नुहोस्?»: [पृष्ठ](https://www.eizo.co.jp/support/db/faq/1780) (जाँच मिति: 2026-12-15)
 - EIZO «उत्पादनको क्लिनिङ·उपचार बारे (COVID-19-सम्बन्धी)»: [पृष्ठ](https://www.eizo.co.jp/support/db/faq/1856) (जाँच मिति: 2026-12-15)
 - Dell «Damage to Monitor Through Incorrect Cleaning Methods»: [पृष्ठ](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (जाँच मिति: 2026-12-15)
-- Dell «Guidance for Keeping Your Dell Technologies Equipment Clean»: [पृष्ठ](https://www.dell.com/support/kbdoc/en-us/00013
+- Dell «Guidance for Keeping Your Dell Technologies Equipment Clean»: [पृष्ठ](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (जाँच मिति: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Bilgisayarı kullanırken trackball kullanmayı düşünüyorsanız seçmeden önce yerleştirme yerini ve bağlantı yöntemini kontrol etmek önemlidir. İlgili olarak kablosuz işaretçi hazırlama öncesi kontrol listesine ve PC mikrofonu hazırlama öncesi kontrol listesine de bakabilirsiniz. Masa üzerindeki boşluğa ve bağlantı ortamına göre kontrol maddelerini sırayla inceleyin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bilgisayarı kullanırken trackball kullanmayı düşünüyorsanız seçmeden önce yerleştirme yerini ve bağlantı yöntemini kontrol etmek önemlidir. İlgili olarak kablosuz işaretçi hazırlama öncesi kontrol listesine ve PC mikrofonu hazırlama öncesi kontrol listesine de bakabilirsiniz. Masa üzerindeki boşluğa ve bağlantı ortamına göre kontrol maddelerini sırayla inceleyin. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -44,4 +44,4 @@ Aldıktan sonra yerleştirme yerine sığdığını kontrol edin. Bağlanma biç
 ## Kaynaklar
 
 - Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.j
+- Sağlık, Çalışma ve Refah Bakanlığı (Ministry of Health, Labour and Welfare) «Uygun uzaktan çalışmayı teşvik etmeye yönelik kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Công việc tại nhà trong làm việc tại nhà và nghề phụ, quản lý chất lượng là quan trọng. Đề xuất phương pháp quản lý chất lượng để bảo vệ kết quả công việc.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của quản lý chất lượng
 
 - **Thiết lập tiêu chuẩn chất lượng**: Làm rõ tiêu chuẩn chất lượng công việc, định nghĩa giá trị kỳ vọng của kết quả. Tiêu chuẩn chất lượng khác nhau theo tính chất công việc hoặc dịch vụ.

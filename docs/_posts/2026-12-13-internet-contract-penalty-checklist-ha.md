@@ -66,4 +66,5 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 ## Manazarta
 
-- Ma'aikatar Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-
+- Ma'aikatar Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-13)
+- Hukumar Kare Masu Amfani ta Japan: [Shafi](https://www.caa.go.jp/) (ranar tabbatarwa: 2026-12-13)

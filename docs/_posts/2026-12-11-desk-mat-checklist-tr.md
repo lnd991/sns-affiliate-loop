@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Masanızın çalışma yüzeyini düzenlemek istiyorsanız masa altlığı edinmeyi düşünebilirsiniz. Birini yerleştirmeden önce masanızın boyutunu, altlığın boyutunu ve kalınlığını kontrol etmek önemlidir. Masanın çevresini düzenlemek için masa üstü nemlendirici kontrol listesine, yerleşimi yeniden gözden geçirmek için dizüstü standı kontrol listesine de bakabilirsiniz.
+ Masanızın çalışma yüzeyini düzenlemek istiyorsanız masa altlığı edinmeyi düşünebilirsiniz. Birini yerleştirmeden önce masanızın boyutunu, altlığın boyutunu ve kalınlığını kontrol etmek önemlidir. Masanın çevresini düzenlemek için masa üstü nemlendirici kontrol listesine, yerleşimi yeniden gözden geçirmek için dizüstü standı kontrol listesine de bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

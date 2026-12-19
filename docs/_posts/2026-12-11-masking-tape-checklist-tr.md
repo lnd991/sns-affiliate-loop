@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Notları veya belgeleri geçici olarak tutturmak istediğinizde maske bandı almayı düşünebilirsiniz. Seçmeden önce yapıştıracağınız yeri ve boyutu kontrol etmek faydalıdır. İlgili kontroller için [Yapışkan not satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) ve [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) yazılarına bakın.
 
 ## Satın almadan önce: neleri kontrol etmeli

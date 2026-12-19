@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Toplantı kaydı hazırlığında yapay zekâ kullanmak transkripsiyondan özete, yapılacak iş çıkarımına kadar kısa sürede taslak verir. Ancak her toplantıyı yapay zekâya bırakmak gerekmez. Sözlerin onayı ile bilginin gizliliğine göre uygun olan ve olmayan toplantılar bulunur. Burada kullanım ayrımının karar eksenini ve bırakılacak kapsamın bölümleşmesini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Toplantı kaydı hazırlığında yapay zekâ kullanmak transkripsiyondan özete, yapılacak iş çıkarımına kadar kısa sürede taslak verir. Ancak her toplantıyı yapay zekâya bırakmak gerekmez. Sözlerin onayı ile bilginin gizliliğine göre uygun olan ve olmayan toplantılar bulunur. Burada kullanım ayrımının karar eksenini ve bırakılacak kapsamın bölümleşmesini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ tutanağı, toplantının amacını, kaydın türünü ve bilginin gizliliğini kontrol edip bırakılacak kapsamı belirler">

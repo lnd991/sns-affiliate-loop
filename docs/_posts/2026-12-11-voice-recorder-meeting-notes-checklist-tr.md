@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Web toplantılarının içeriğini kaydederken not alma şeklini ve kayıtların nasıl ele alınacağını önceden belirlemek, içeriği sonradan kontrol etmeyi kolaylaştırır. Sesin kontrol adımları için web toplantısında ses kontrolü yazısına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Web toplantılarının içeriğini kaydederken not alma şeklini ve kayıtların nasıl ele alınacağını önceden belirlemek, içeriği sonradan kontrol etmeyi kolaylaştırır. Sesin kontrol adımları için web toplantısında ses kontrolü yazısına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Toplantı bittikten sonra kayıttan kararları, sorumluları ve terminleri çık
 ## Kaynaklar
 
 - Japonya Kişisel Bilgileri Koruma Komisyonu: [sayfa](https://www.ppc.go.jp/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

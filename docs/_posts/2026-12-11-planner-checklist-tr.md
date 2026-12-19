@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Programınızı yönetirken bir planlayıcı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve boyutunu kontrol etmek önemlidir. Tarihleri kontrol etmek için [masa takvimi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-calendar-checklist/) sayfasına, üzerine yazacağınız kağıdı kontrol etmek için de [defter satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) sayfasına göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Programınızı yönetirken bir planlayıcı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve boyutunu kontrol etmek önemlidir. Tarihleri kontrol etmek için [masa takvimi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-calendar-checklist/) sayfasına, üzerine yazacağınız kağıdı kontrol etmek için de [defter satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) sayfasına göz atabilirsiniz.  
 
 ## Satın almadan önce kontrol edilecekler
 

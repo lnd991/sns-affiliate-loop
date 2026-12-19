@@ -13,9 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Uzaktan çalışma bilgisi; bilgisayar değiştirilirken, iş bitirilirken, istifa/taşınma/cihaz iadesi sırasında veya hesap kapatılırken elden çıkarılan bir duruma gelir. Dosyayı yalnızca görünmez yapmak, çöp kutusuna atmak veya fabrika ayarlarına döndürmek, her zaman kurtarılamaz hale getirmez. Kurumun kurallarına ve cihaz/hizmetin resmi açıklamalarına göre imha edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Uzaktan çalışma bilgisi; bilgisayar değiştirilirken, iş bitirilirken, istifa/taşınma/cihaz iadesi sırasında veya hesap kapatılırken elden çıkarılan bir duruma gelir. Dosyayı yalnızca görünmez yapmak, çöp kutusuna atmak veya fabrika ayarlarına döndürmek, her zaman kurtarılamaz hale getirmez. Kurumun kurallarına ve cihaz/hizmetin resmi açıklamalarına göre imha edin. 
 
 ## Kapsam listesi
 

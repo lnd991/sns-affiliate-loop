@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 케이블 박스는 배선을 모아 보기 좋게 정리해 주지만, 안에 먼지가 쌓이기 쉬운 장소이기도 합니다. 특히 멀티탭이나 플러그의 주변은, 먼지와 습기가 겹치면 발화의 원인이 될 수 있습니다. 여기서는, 안전하게 내용물을 꺼내 청소하고, 점검해서 되돌리기까지의 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="케이블 박스의 청소는, 전원을 끄고, 내용물을 꺼내고, 마른걸레질하고, 점검해서 되돌리는 순으로 한다">
 <defs><marker id="arr-cable-box-cleaning" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bilgisayar veya çevre birimini bağlarken bir dönüştürücü bağdaştırıcı kullanmayı düşünebilirsiniz. Bir tane seçmeden önce, kullanacağınız bağlantı noktası türlerini ve bunların desteklediği cihazları kontrol etmek önemlidir. Bağlantı temelleri için USB-C hub satın almadan önce yazısına, görüntü bağlantıları için [HDMI kablosu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/hdmi-cable-checklist/) yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

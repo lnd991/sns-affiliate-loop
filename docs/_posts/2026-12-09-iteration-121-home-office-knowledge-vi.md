@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Thông tin và tri thức xử lý trong làm việc tại nhà, nghề phụ trở thành tài sản quan trọng tích lũy theo thời gian. Qua quản lý thông tin và quản lý tri thức có hệ thống, xây dựng môi trường nâng cao học tập, công việc và tính sáng tạo.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Cơ bản về quản lý thông tin
 
 - **Phân loại nguồn thông tin**: Phân loại chủng loại và mục đích sử dụng của thông tin như thông tin xử lý trong công việc, thông tin trong học tập, thông tin trong sáng tác v.v.

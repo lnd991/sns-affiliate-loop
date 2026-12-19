@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Khi freelancer bắt đầu phát hành và nhận hóa đơn, đó là lúc cần xác nhận việc ứng phó với chế độ hóa đơn (invoice). Chế độ hóa đơn của thuế tiêu dùng đã bắt đầu từ ngày 1 tháng 10 năm 2023.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Vì sao cần hóa đơn (invoice)
 
 Khi dùng khấu trừ thuế đầu vào của thuế tiêu dùng cho doanh thu và chi phí, số thuế được tính bằng cách lấy số thuế tiêu dùng nhận được lúc bán trừ đi số thuế tiêu dùng đã trả lúc mua hàng. Điều kiện của khấu trừ này là phải lưu giữ hóa đơn (invoice) như hóa đơn hoặc biên nhận. Nếu không có hóa đơn, về nguyên tắc không nhận được khấu trừ thuế đầu vào. Trường hợp dùng chế độ thuế đơn giản hóa hoặc đặc lệ 2% hay 3%, có thể nhận khấu trừ mà không cần hóa đơn.

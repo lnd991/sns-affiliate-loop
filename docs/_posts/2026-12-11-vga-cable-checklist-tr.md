@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Eski bir monitörü veya projektörü bağlarken VGA konektörü gerekebilir. Konektörün vida ile sabitlenebilmesi, kablonun çıkmasını veya görüntünün kesilmesini önlemeye yardımcı olur. Başka konektörler için DisplayPort kablosu kullanmadan önce kontrol, HDMI için HDMI kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Eski bir monitörü veya projektörü bağlarken VGA konektörü gerekebilir. Konektörün vida ile sabitlenebilmesi, kablonun çıkmasını veya görüntünün kesilmesini önlemeye yardımcı olur. Başka konektörler için DisplayPort kablosu kullanmadan önce kontrol, HDMI için HDMI kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -44,4 +44,4 @@ Bağladıktan sonra vidaları hafifçe sıkın; ekranın görüntü verip vermed
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

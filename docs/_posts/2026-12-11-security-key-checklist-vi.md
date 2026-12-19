@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi thêm phương thức xác nhận khác lúc đăng nhập, có trường hợp cân nhắc dùng khóa bảo mật (security key). Trước khi chọn, điều quan trọng là xác nhận dịch vụ tương thích và cách kết nối. Về bảo vệ thiết bị, hãy tham khảo thêm bài Kiểm tra trước khi dùng khóa máy laptop; về xác nhận màn hình, hãy tham khảo thêm bài Kiểm tra trước khi dùng nắp che webcam.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi dùng
 
 Trước khi dùng, hãy kiểm tra các mục sau.
@@ -44,4 +42,4 @@ Sau khi dùng, hãy kết nối với dịch vụ và xác nhận các bước x
 ## Tài liệu tham khảo
 
 - Cơ quan Người tiêu dùng Nhật Bản, "Luật về quà tặng không hợp lý và biểu thị gây nhầm lẫn": [trang](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (đã kiểm tra: 2026-12-11)
-- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp
+- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (đã kiểm tra: 2026-12-11)

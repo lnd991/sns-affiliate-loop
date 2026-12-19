@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirisi hızlı taslak çeviri hazırlar; ancak sözleşme veya duyuru metninde terimin kayması ile özne karışması olduğu gibi kalır. Yalnızca akıcılıkla yargılamayın; özgün metinle yan yana koyup anlamın ters dönüp dönmediğini ve terimlerin bir olup olmadığını kontrol edin. Kısa cümlelere bölerek karşılaştırırsanız hatayı fark etmesi kolaylaşır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirisi hızlı taslak çeviri hazırlar; ancak sözleşme veya duyuru metninde terimin kayması ile özne karışması olduğu gibi kalır. Yalnızca akıcılıkla yargılamayın; özgün metinle yan yana koyup anlamın ters dönüp dönmediğini ve terimlerin bir olup olmadığını kontrol edin. Kısa cümlelere bölerek karşılaştırırsanız hatayı fark etmesi kolaylaşır. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Çeviri kontrolü, özgün metni bölmek, terimleri eşitlemek, sayısal değerleri kontrol etmek, sesli söyleyerek sağlamak sırasıyla ilerler">

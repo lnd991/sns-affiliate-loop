@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Một nhiệm vụ hay một khối học tập tốn bao nhiêu thời gian thì thường khó nắm được cho đến khi làm xong. Với đồng hồ bấm giờ, bạn có thể đo thẳng từ thời điểm bắt đầu đến lúc dừng, đồng thời lưu được từng vòng (lap) theo từng khoảng, nên sau đó có thể xem lại chênh lệch giữa dự kiến và thực tế. Nếu muốn dùng thời gian đã đo để hình thành thói quen, nếu đọc cùng bài Thói quen học tập khi làm việc tại nhà và nghề phụ và bài Quản lý thời gian khi làm việc tại nhà thì sẽ dễ quyết định cách dùng bản ghi hơn.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Các mục cần kiểm tra trước khi dùng
 
 Trước khi mua, hãy kiểm tra 6 điểm sau dựa trên cách sử dụng thực tế của bạn.

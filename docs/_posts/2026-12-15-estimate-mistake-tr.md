@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Teklif belgesini gönderdikten sonra miktarın çarpımının yanlış olması, vergi satırının kayması, adres yazımının hatalı olması fark edilebilir. Aynı numarayla sessizce yeniden hazırlarsanız karşı tarafın elindeki sürümle uyuşmazlık çıkar ve «kaç üzerinden anlaşıldı» sonradan sorun olur. Fark ettiğiniz andan itibaren düzeltmenin sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Teklif belgesini gönderdikten sonra miktarın çarpımının yanlış olması, vergi satırının kayması, adres yazımının hatalı olması fark edilebilir. Aynı numarayla sessizce yeniden hazırlarsanız karşı tarafın elindeki sürümle uyuşmazlık çıkar ve «kaç üzerinden anlaşıldı» sonradan sorun olur. Fark ettiğiniz andan itibaren düzeltmenin sırasını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Teklif belgesinin düzeltilmesi hatanın belirlenmesi, etkinin kararı, düzeltmenin bildirilmesi, düzeltilmiş sürüm ve kayıt sırayla ilerler">

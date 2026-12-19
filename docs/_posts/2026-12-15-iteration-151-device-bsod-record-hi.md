@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-ब्लू स्क्रीन, Windows को सुरक्षित रूप से काम जारी रखना संभव नहीं फ़ैसला करने पर प्रक्रिया रोकने वाली 'बग चेक (स्टॉप कोड त्रुटि)' की स्क्रीन है। अधिकतर फिर से शुरू करने से रोज़ के संचालन में वापस आ सकते हैं, पर वही स्टॉप कोड से दोहराता हो, तो कारण सीमित करने के लिए रिकॉर्ड काम आता है। यहाँ, स्क्रीन आने के तुरंत बाद से बचा रखना चाहती जानकारी और, उसका भंडारण स्थान·उपयोग का तरीका व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+ब्लू स्क्रीन, Windows को सुरक्षित रूप से काम जारी रखना संभव नहीं फ़ैसला करने पर प्रक्रिया रोकने वाली 'बग चेक (स्टॉप कोड त्रुटि)' की स्क्रीन है। अधिकतर फिर से शुरू करने से रोज़ के संचालन में वापस आ सकते हैं, पर वही स्टॉप कोड से दोहराता हो, तो कारण सीमित करने के लिए रिकॉर्ड काम आता है। यहाँ, स्क्रीन आने के तुरंत बाद से बचा रखना चाहती जानकारी और, उसका भंडारण स्थान·उपयोग का तरीका व्यवस्थित करता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="ब्लू स्क्रीन आए, तो स्क्रीन का फ़ोटो लें, स्टॉप कोड नोट करें, डंप और लॉग बचाकर फिर खोज या परामर्श की ओर बढ़ें">
@@ -99,4 +99,4 @@ Microsoft के विश्लेषण में, स्टॉप त्र�
 
 - Microsoft समर्थन "Troubleshooting Windows unexpected restarts and stop code errors": [पृष्ठ](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (जाँच तिथि: 2026-12-15)
 - Microsoft Learn "Stop code error or bug check troubleshooting - Windows Client": [पृष्ठ](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (जाँच तिथि: 2026-12-15)
-- Microsoft Learn "Bug Check Code Reference - Windows drivers": [पृष्ठ](https://learn.microsoft.com/e
+- Microsoft Learn "Bug Check Code Reference - Windows drivers": [पृष्ठ](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (जाँच तिथि: 2026-12-15)

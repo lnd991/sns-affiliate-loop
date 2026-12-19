@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Çalışma materyallerinde, ezberlemek istediğiniz ifadeleri kırmızı yazıp üzerini kırmızı katmanla kapatabilirsiniz. Almadan önce, hangi kapsamı gizlemek istediğinizi ve katman boyutunun elinizdeki materyallere uygun olup olmadığını doğrulamak seçim yapmayı kolaylaştırır. Metni gizleyen bir mekanizma için [kelime kartı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/flashcard-checklist/) yazısına; renkle işaretleme için [fosforlu kalem kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce kontrol maddeleri

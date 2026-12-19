@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Mesh Wi-Fi là cơ chế nhiều thiết bị vận hành như một mạng thống nhất. Khi thêm node, khi chỗ đặt thay đổi vì chuyển nhà hay sắp xếp lại nội thất, khi firmware được cập nhật, cấu hình thường vô tình không còn khớp với "ngôi nhà hiện tại". Mục đích của việc xem lại không phải khởi tạo lại tất cả, mà là giữ nguyên hiện trạng và sửa từng cái một các cấu hình không phát huy tác dụng và cấu hình nguy hiểm.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Xem lại cấu hình mesh Wi-Fi tiến theo thứ tự: ghi lại, vị trí và kết nối, SSID và băng tần, roaming, cập nhật và bảo vệ">
 <defs><marker id="arr-mesh-device-settings-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Cuối cùng, cập nhật firmware của toàn bộ node về cùng một hệ,
 - Wi-Fi Alliance, "Alternative Topologies" (giải thích về Wi-Fi EasyMesh): [trang](https://www.wi-fi.org/alternative-topologies) (đã kiểm tra: 2026-12-15)
 - IETF RFC 1918, "Address Allocation for Private Internets": [tài liệu](https://www.rfc-editor.org/rfc/rfc1918.html) (đã kiểm tra: 2026-12-15)
 - IETF RFC 2131, "Dynamic Host Configuration Protocol": [tài liệu](https://www.rfc-editor.org/rfc/rfc2131.html) (đã kiểm tra: 2026-12-15)
-- IETF RFC 8375, "Special-Use Domain 
+- IETF RFC 8375, "Special-Use Domain 'home.arpa.'": [tài liệu](https://www.rfc-editor.org/rfc/rfc8375.html) (đã kiểm tra: 2026-12-15)

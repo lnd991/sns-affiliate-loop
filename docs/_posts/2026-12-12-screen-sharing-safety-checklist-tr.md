@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Ekran paylaşımı kullanışlıdır, ancak paylaşılan şeyin ekranın yalnızca bir kısmı olduğu garanti edilmez. Bildirimler, diğer pencereler, tarayıcı geçmişi, sohbetler, masaüstü dosyaları ve ses katılımcılara ulaşabilir. Paylaşıma başlamadan ve bitirmeden önce kısa bir kontrol yapılır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Ekran paylaşımı kullanışlıdır, ancak paylaşılan şeyin ekranın yalnızca bir kısmı olduğu garanti edilmez. Bildirimler, diğer pencereler, tarayıcı geçmişi, sohbetler, masaüstü dosyaları ve ses katılımcılara ulaşabilir. Paylaşıma başlamadan ve bitirmeden önce kısa bir kontrol yapılır. 
 
 ## Toplantı hazırlığı
 

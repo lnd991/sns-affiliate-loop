@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Kopya kâğıdında gereken boyut, alttaki şekli veya yazıyı kopyalama amacına göre değişir. Kullanmaya başlamadan önce kopyalanacak kapsamı ve kâğıt boyutunu ölçerseniz yarı yolda yetmemek veya taşmak gibi hataları azaltabilirsiniz. Kopyalanacak miktarın keşfi için defter hazırlama öncesi kontrol listesine, çizgi çekme aracı için cetvel hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kopya kâğıdında gereken boyut, alttaki şekli veya yazıyı kopyalama amacına göre değişir. Kullanmaya başlamadan önce kopyalanacak kapsamı ve kâğıt boyutunu ölçerseniz yarı yolda yetmemek veya taşmak gibi hataları azaltabilirsiniz. Kopyalanacak miktarın keşfi için defter hazırlama öncesi kontrol listesine, çizgi çekme aracı için cetvel hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

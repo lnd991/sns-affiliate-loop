@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Sách điện tử tiện ở chỗ có thể để lại đánh dấu và ghi chú trong khi đọc. Nhưng bản ghi đó chỉ tích tụ trong cửa hàng hay ứng dụng, không còn lại trên giá sách như sách giấy. Để không thành "ghi chú kia đi đâu rồi" khi thay thiết bị hay xóa sách, hãy tổ chức chia 3 tình huống: đọc・đọc xong・xem lại.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bản ghi sách điện tử được để lại theo thứ tự: đánh dấu, xác nhận đồng bộ, ghi ra, ghi chú lại">
 <defs><marker id="arr-ebook-record" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

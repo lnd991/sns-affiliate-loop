@@ -80,4 +80,4 @@ Ang daloy ng NTT East ay 3 hakbang: pagpapadala ng mga dokumento, construction w
 ## Mga Sanggunian
 
 - NTT East "Mga Pamamaraan ng Paglipat ng FLET'S Hikari": [Pahina](https://flets.com/support/flets-hikari/iten/) (Sinuri noong: 2026-12-15)
-- NTT West "Mga Pamama
+- NTT West "Mga Pamamaraan ng Paglipat ng FLET'S Hikari": [Pahina](https://flets-w.com/user/move/) (Sinuri noong: 2026-12-15)

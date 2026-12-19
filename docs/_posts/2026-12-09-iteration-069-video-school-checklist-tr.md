@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 ---
 
-Video düzenlemeyi öğrenmenin kendi başına öğrenme, kitap, çevrimiçi kurs ve okul gibi birçok yolu vardır. Kurslarda kayıttan sonra iptal veya para iadesi konusunda anlaşmazlıklar çıkabilir; bu yüzden kayıt düğmesine basmadan önce neleri kontrol edeceğinizi belirleyin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Video düzenlemeyi öğrenmenin kendi başına öğrenme, kitap, çevrimiçi kurs ve okul gibi birçok yolu vardır. Kurslarda kayıttan sonra iptal veya para iadesi konusunda anlaşmazlıklar çıkabilir; bu yüzden kayıt düğmesine basmadan önce neleri kontrol edeceğinizi belirleyin. 
 
 ## 1. Yasayla zorunlu bilgilendirmeler
 

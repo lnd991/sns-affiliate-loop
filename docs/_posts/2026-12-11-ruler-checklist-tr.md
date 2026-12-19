@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Eşya ölçerken cetvel kullanımı düşünülebilir. Seçmeden önce ölçülecek eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için kâğıt kesme makinesi hazırlama öncesi kontrol listesine ve defter hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Eşya ölçerken cetvel kullanımı düşünülebilir. Seçmeden önce ölçülecek eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için kâğıt kesme makinesi hazırlama öncesi kontrol listesine ve defter hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

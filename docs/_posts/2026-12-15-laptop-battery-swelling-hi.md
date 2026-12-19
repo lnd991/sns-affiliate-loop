@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-नोटबुक PC का नीचे का तल उठ जाता है, टचपैड के आस-पास उभरता है आदि, बैटरी की सूजन संदिग्ध हो, तो जारी उपयोग से पहले उपयोग रोकना सुरक्षित है। ज़ोर से दबाना या बेवजह अलग करना ख़तरनाक है, इसलिए निर्माता के आधिकारिक मार्गदर्शन के अनुसार प्रतिक्रिया करें। यह लेख में, सबसे पहले लेने चाहिए क्रिया क्रम में व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+नोटबुक PC का नीचे का तल उठ जाता है, टचपैड के आस-पास उभरता है आदि, बैटरी की सूजन संदिग्ध हो, तो जारी उपयोग से पहले उपयोग रोकना सुरक्षित है। ज़ोर से दबाना या बेवजह अलग करना ख़तरनाक है, इसलिए निर्माता के आधिकारिक मार्गदर्शन के अनुसार प्रतिक्रिया करें। यह लेख में, सबसे पहले लेने चाहिए क्रिया क्रम में व्यवस्थित करता है। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="बैटरी सूज जाए तो उपयोग रोकें, न दबाएँ, न अलग करें, निर्माता से संपर्क करके, निर्देश के अनुसार क्रम में प्रतिक्रिया करें">
@@ -72,4 +72,4 @@ PC के आस-पास की देखभाल वर्क फ़्र�
 
 - Microsoft समर्थन "Caring for your Surface battery": [पृष्ठ](https://support.microsoft.com/en-us/surface/battery/caring-for-your-surface-battery) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Product safety guidelines": [पृष्ठ](https://support.microsoft.com/en-us/surface/product-safety-guidelines) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Caring for your battery in Windows": [पृष्ठ](https://support.microsoft.com/en-us/win
+- Microsoft समर्थन "Caring for your battery in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows) (जाँच तिथि: 2026-12-15)

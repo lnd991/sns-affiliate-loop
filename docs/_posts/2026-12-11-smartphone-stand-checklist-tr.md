@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Web toplantıları veya çekim için akıllı telefon kullanıyorsanız bir stand edinmeyi düşünebilirsiniz. Telefonunuzu yerleştirmeden önce, standın tipini ve şarj kablosunun nasıl döşeneceğini kontrol etmek önemlidir. Kamera seçimi için uzaktan çalışma için web kamerası yazısına, ses kontrolü için de web toplantısı ses kontrolü yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

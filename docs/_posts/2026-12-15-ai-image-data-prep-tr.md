@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görsel üretimi yalnızca istemin verildiği bir iş değildir. Mevcut fotoğrafın düzenlenmesi veya kişi ile ürün referans görsellerinin birleştirilmesi gibi elde bulunan malzemenin girişe verildiği durumlar artıyor. Malzeme adları veya biçimleri karışıksa hangi görselin ne görevi olduğu anlaşılmaz, yeniden üretim artar. Vermeden önce verileri amaç ve çıktı, malzemenin görevi, biçim ve boyut, hak ve kayıt olmak üzere dört bölüme ayırıp düzenleme adımlarını özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görsel üretimi yalnızca istemin verildiği bir iş değildir. Mevcut fotoğrafın düzenlenmesi veya kişi ile ürün referans görsellerinin birleştirilmesi gibi elde bulunan malzemenin girişe verildiği durumlar artıyor. Malzeme adları veya biçimleri karışıksa hangi görselin ne görevi olduğu anlaşılmaz, yeniden üretim artar. Vermeden önce verileri amaç ve çıktı, malzemenin görevi, biçim ve boyut, hak ve kayıt olmak üzere dört bölüme ayırıp düzenleme adımlarını özetliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Görsel üretimine verilecek verilerin düzenlenmesi, amaç ile çıktı, malzemenin görevi, biçim ve boyut, hak ve kayıt sırasıyla ilerler">

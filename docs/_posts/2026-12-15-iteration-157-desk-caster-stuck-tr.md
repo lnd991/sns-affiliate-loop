@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sandalye tekerleği küçük bir parçadır, ama dönmesi zorlaşınca oturduğunuz yerden biraz hareket etmek için bile güç harcarsınız. Zorla çekmek zemini çizebilir, tekerleği aşındırabilir. Yeni sandalye veya tekerlek almadan önce nedeni «zemin uyumu», «toz dolanması», «kilitleyici», «mil oturması ve kırılma» olarak dörde ayırıp sırayla kontrol ederseniz, düzeltilebilecek noktayı görmek kolaylaşır.
 
 <figure class="article-figure">

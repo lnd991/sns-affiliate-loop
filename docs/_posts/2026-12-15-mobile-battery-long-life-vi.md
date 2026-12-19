@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Pin dự phòng là vật tiêu hao dùng cùng loại pin tích điện lithium-ion như điện thoại. Tuổi thọ không chỉ do thời gian, mà thay đổi theo nhiệt, sạc, va đập, và cách bảo quản. Dựa theo hướng dẫn pin của Apple và lưu ý an toàn của Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản cùng NITE (Tổ chức cơ sở đánh giá kỹ thuật sản phẩm), ở đây sắp xếp cách xem lại để dùng lâu.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Các xác nhận để pin dự phòng dùng lâu thực hiện theo thứ tự: nhiệt, sạc, bảo quản, dấu hiệu bất thường">
 <defs><marker id="arr-mobile-battery-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -78,4 +76,4 @@ Các bài đọc kèm: Cách dùng để giá đỡ máy tính bảng dùng đư
 - Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hãy chú ý sự cố của sản phẩm lắp pin tích điện lithium-ion!": [trang](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (đã kiểm tra: 2026-12-15)
 - Apple, "Tối đa hóa thời gian và tuổi thọ pin": [trang](https://www.apple.com/jp/batteries/maximizing-performance/) (đã kiểm tra: 2026-12-15)
 - Apple, "Pin và hiệu năng của iPhone": [trang](https://support.apple.com/ja-jp/101575) (đã kiểm tra: 2026-12-15)
-- Tổ chức cơ sở đánh giá kỹ thuật sản phẩm độc lập (NITE), "Hãy cẩn thận 'mệt mỏi mùa hè (pin mùa hè)'":
+- Tổ chức cơ sở đánh giá kỹ thuật sản phẩm độc lập (NITE), "Hãy cẩn thận 'mệt mỏi mùa hè (pin mùa hè)'": [trang](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (đã kiểm tra: 2026-12-15)

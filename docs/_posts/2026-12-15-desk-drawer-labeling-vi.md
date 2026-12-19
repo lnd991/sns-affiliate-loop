@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Mỗi lần mở ngăn kéo lại phải tìm đồ bên trong, bạn sẽ muốn dán nhãn. Nhưng nếu dán nhãn trong khi đồ vẫn lộn xộn thì những từ mơ hồ như "đồ lặt vặt", "khác" tăng lên, cuối cùng lại chẳng hiểu gì. Quan trọng là thứ tự: trước khi dán, lấy đồ ra phân loại, quyết định lời trên nhãn rồi mới dán.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Dán nhãn được kiểm tra theo thứ tự: lấy đồ ra phân loại, quyết định lời, vị trí dán, cách đặt đồ">
 <defs><marker id="arr55008" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

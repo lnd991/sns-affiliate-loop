@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Başvuru belgelerini hazırlarken özgeçmişte bir madde eksik kalırsa, bunu teslimden sonra fark edersiniz. Yazılacak maddelere ve fotoğrafın nasıl kullanılacağına önceden karar vermek, yeniden yazma işini azaltır. İş geçmişini ayrıntılı yazdığınız belge için iş geçmişi belgesi hazırlama öncesi kontrol listesine, başvuru belgelerinin saklanması için şeffaf dosya hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Başvuru belgelerini hazırlarken özgeçmişte bir madde eksik kalırsa, bunu teslimden sonra fark edersiniz. Yazılacak maddelere ve fotoğrafın nasıl kullanılacağına önceden karar vermek, yeniden yazma işini azaltır. İş geçmişini ayrıntılı yazdığınız belge için iş geçmişi belgesi hazırlama öncesi kontrol listesine, başvuru belgelerinin saklanması için şeffaf dosya hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Yazmadan önce kontrol edilecekler
 

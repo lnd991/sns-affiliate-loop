@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi làm việc tại nhà, ranh giới giữa bắt đầu và kết thúc giờ làm dễ trở nên mơ hồ. Nếu quyết định sẵn cách bắt đầu và cách kết thúc công việc, việc chuyển đổi sự tập trung trở nên dễ hơn và giảm được thời gian làm việc lan man. Ở đây, tổng hợp các thói quen có thể duy trì không gắng sức.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Trước khi bắt đầu làm việc
 

@@ -71,4 +71,4 @@ Bluetooth हेडसेटमा, पावर फेरि खोल्दा
 ## सन्दर्भहरू
 
 - Microsoft सहयोग «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Fix missing or undetected audio output device in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardwar
+- Microsoft सहयोग «Fix missing or undetected audio output device in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (जाँच मिति: 2026-12-15)

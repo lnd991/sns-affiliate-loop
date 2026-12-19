@@ -9,6 +9,8 @@ permalink: /ne/2026/12/09/home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 

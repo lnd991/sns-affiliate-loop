@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Bir haftalık işinize geriye dönüp baktığınızda gelecek hafta neye öncelik vereceğiniz görünür hale gelir. Haftalık raporda yazma süresinin uzunluğu, sayıların toplama şeklinin belirlenip belirlenmemiş olmasına göre değişir. Günlük kayıtlar için günlük rapor kullanmadan önce kontrol, derlenen kayıtların paylaşımı için rapor kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Bir haftalık işinize geriye dönüp baktığınızda gelecek hafta neye öncelik vereceğiniz görünür hale gelir. Haftalık raporda yazma süresinin uzunluğu, sayıların toplama şeklinin belirlenip belirlenmemiş olmasına göre değişir. Günlük kayıtlar için günlük rapor kullanmadan önce kontrol, derlenen kayıtların paylaşımı için rapor kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Yazmadan önce kontrol edilecek maddeler
 

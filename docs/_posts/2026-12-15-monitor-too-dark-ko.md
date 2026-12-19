@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 화면이 어두워 글자를 읽기 힘든 채 돌아오지 않을 때, 모니터 본체의 고장이라고는 할 수 없습니다. 밝기의 설정이 내려가 있다, 다른 입력이 선택되어 있다, 케이블이나 전원의 접촉이 나쁘다, 같은 원인이 많습니다. 고치기 쉬운 순서로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="모니터가 어두운 채로 돌아오지 않을 때는 밝기 설정, 모니터 쪽의 메뉴, 입력 전환과 연결, 전원의 순으로 확인한다">
 <defs><marker id="arr54002" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -77,4 +75,4 @@ affiliate_advertiser: "Catchy"
 ## 출처
 
 - Microsoft 지원 「Change display brightness and color in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Troubleshooting blank screens in Windows」: [페이지](https://support.microsoft.com/
+- Microsoft 지원 「Troubleshooting blank screens in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (확인일: 2026-12-15)

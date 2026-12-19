@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Düzenlemek için etiket hazırlıyorsanız etiket yazıcısı edinmeyi düşünebilirsiniz. Seçmeden önce neyi basacağınızı ve bant türünü kontrol etmek önemlidir. Masa çevrenizi düzenlemek için evde çalışma masası düzeni, kağıt dosyaları düzenlemek için [evrak imha makinesi seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/) yazılarına da göz atabilirsiniz.
+ Düzenlemek için etiket hazırlıyorsanız etiket yazıcısı edinmeyi düşünebilirsiniz. Seçmeden önce neyi basacağınızı ve bant türünü kontrol etmek önemlidir. Masa çevrenizi düzenlemek için evde çalışma masası düzeni, kağıt dosyaları düzenlemek için [evrak imha makinesi seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 

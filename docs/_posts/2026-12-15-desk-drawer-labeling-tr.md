@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Çekmeceden her açılışta içerik aranıyorsa etiket takmak gelir. Ancak içerik dağınıkken yalnızca etiket takmak "küçük eşya", "diğerleri" gibi belirsiz sözleri çoğaltıp sonunda anlaşılmaz hâle getirir. Takmadan önce içeriği çıkarıp sınıflandırmayı ve etiketin sözünü belirledikten sonra takma sırası önemlidir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Çekmeceden her açılışta içerik aranıyorsa etiket takmak gelir. Ancak içerik dağınıkken yalnızca etiket takmak "küçük eşya", "diğerleri" gibi belirsiz sözleri çoğaltıp sonunda anlaşılmaz hâle getirir. Takmadan önce içeriği çıkarıp sınıflandırmayı ve etiketin sözünü belirledikten sonra takma sırası önemlidir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Etiketleme içeriği çıkarıp sınıflandırmayı, sözü belirlemeyi, takma konumu ve içeriğin yerleşimini sırayla kontrol eder">

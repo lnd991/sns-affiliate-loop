@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-扫描仪不开始读取时，原因未必在扫描仪本体。电源没开、没作为设备追加到PC、读取应用没有被选择，多数是其中之一。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+扫描仪不开始读取时，原因未必在扫描仪本体。电源没开、没作为设备追加到PC、读取应用没有被选择，多数是其中之一。按负担小的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="扫描仪读不出来时，按电源与连接、扫描仪的追加、应用的选择、原稿与上盖的顺序确认">
@@ -78,4 +78,4 @@ PC周围的手维护可参考《在宅工作PC的维护》，周边设备的选�
 
 - Microsoft 支持“Install and use a scanner in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix printer connection and printing problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix printer not found and printer not recognized errors in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardwa
+- Microsoft 支持“Fix printer not found and printer not recognized errors in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-not-found-and-printer-not-recognized-errors-in-windows) (确认日期: 2026-12-15)

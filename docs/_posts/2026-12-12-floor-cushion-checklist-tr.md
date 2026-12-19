@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Uzun süre oturarak çalışmada oturma yüzeyinin yüksekliği az değişse bile bel ve diz hissi değişir. Yer minderi eklemek oturma yüzeyini yükseltir; bu yüzden masa ile yükseklik uyumuna önce bakmak gerekir. Ayak altını düzenlemek için ayak dayanağı kullanmadan önce kontrol, el altı desteği için masa minderli ve bilek dayanağı yazısına birlikte bakın. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Uzun süre oturarak çalışmada oturma yüzeyinin yüksekliği az değişse bile bel ve diz hissi değişir. Yer minderi eklemek oturma yüzeyini yükseltir; bu yüzden masa ile yükseklik uyumuna önce bakmak gerekir. Ayak altını düzenlemek için ayak dayanağı kullanmadan önce kontrol, el altı desteği için masa minderli ve bilek dayanağı yazısına birlikte bakın. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

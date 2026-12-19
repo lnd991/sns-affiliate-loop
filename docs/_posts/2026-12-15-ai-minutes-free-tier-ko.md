@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 회의록 도구의 '무료로 쓸 수 있다'는 말은, 회의를 몇 시간이든 받아쓰기할 수 있다는 뜻이 아닙니다. 무료 한도는 '한 달에 몇 분' '1회에 몇 분' 'AI 요약은 몇 번'이 따로 정해져 있는 경우가 많고, 기능에 따라서는 유료 플랜만 있는 경우도 있습니다. 여기서는 각 서비스의 공식 페이지에서 확인할 수 있는 범위를 바탕으로, 무료 한도를 읽는 순서와 상한에 닿기 전에 할 수 있는 일을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="무료 한도는 월의 분 수, 1회의 상한, 횟수와 기능, 조건과 자동 갱신의 순으로 확인한다">
 <defs><marker id="arr-ai-minutes-free-tier" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-संगीत रोके होने पर भी "भूँ" की आवाज़ सुनाई दे, या आवाज़ ऊँची करते ही खुरदुरी लगे, तो स्पीकर के उपकरण की ख़राबी ही नहीं, केबल की साँठ-गाँठ या जोड़ने के तरीक़े वजह हो सकते हैं। आवाज़ के निकलने के तरीक़े देखकर फिर क्रम से जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+संगीत रोके होने पर भी "भूँ" की आवाज़ सुनाई दे, या आवाज़ ऊँची करते ही खुरदुरी लगे, तो स्पीकर के उपकरण की ख़राबी ही नहीं, केबल की साँठ-गाँठ या जोड़ने के तरीक़े वजह हो सकते हैं। आवाज़ के निकलने के तरीक़े देखकर फिर क्रम से जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="स्पीकर का नॉइज़·हम आवाज़, आवाज़ के साथ का रिश्ता, केबल, बिजली के आस-पास, सेटिंग के क्रम में जाँचें">
@@ -78,4 +78,4 @@ Windows के "सेटिंग"→"सिस्टम"→"ध्वनि" �
 
 - Microsoft सपोर्ट "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft सपोर्ट "Automatically get recommended and updated hardware drivers": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (जाँच तिथि: 2026-12-15)
-- Microsoft सपोर्ट "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en
+- Microsoft सपोर्ट "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच तिथि: 2026-12-15)

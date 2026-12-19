@@ -70,4 +70,4 @@ Kapag may paghahalo ng noise, tingnan ang speaker hum at noise, at ang paraan ng
 
 - Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Google Meet Help "Fix audio iss
+- Google Meet Help "Fix audio issues in Google Meet": [Pahina](https://support.google.com/meet/answer/10620276) (Sinuri noong: 2026-12-15)

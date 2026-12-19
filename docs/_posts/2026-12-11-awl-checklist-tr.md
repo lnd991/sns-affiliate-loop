@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bız, kâğıtta küçük delikler açmak veya katlama çizgileri eklemek istediğinizde işe yarar. Ucun inceliği ile tutuşunuzun dengeli olması, hedeflediğiniz noktaya ne kadar kolay isabet edeceğinizi değiştirir. Delik açan aletler için matkaplı delme aracı satın almadan önceki kontrol; kesme aletleri için de maket bıçağı satın almadan önceki kontrol işinize yarar.
 
 ## Kullanmadan önceki kontrol maddeleri

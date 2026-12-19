@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kitapları bir arada tutarken kitaplık edinmeyi düşünebilirsiniz. Seçmeden önce koyacağınız kitapların kapsamını ve nereye koyacağınızı kontrol etmek önemlidir. Kitapları dik tutmak için [kitap desteği satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/bookend-checklist/) yazısına, belgeleri dik tutan saklama için [dosya standı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

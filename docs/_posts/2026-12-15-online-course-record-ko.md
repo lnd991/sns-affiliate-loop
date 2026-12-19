@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 온라인 강좌는 수료증은 메일, 영수증은 카드의 내역, 노트는 다른 앱, 라는 상태가 되기 쉽습니다. 나중에 「무엇을 배웠는지」를 일이나 신고의 설명에 쓸 때, 기록이 흩어져 있으면 찾는 것만으로 시간이 걸립니다. 남길 것을 먼저 정하고, 수강 전·수강 중·수료 후의 순서로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="강좌의 기록은 강좌 정보, 수강 메모, 수료증, 영수증의 순으로 모으고, 마지막에 한 곳에 저장한다">
 <defs><marker id="arr-online-course-record" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

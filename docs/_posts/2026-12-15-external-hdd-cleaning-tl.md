@@ -77,4 +77,4 @@ Basahin din: mga tip na hindi masira sa paglilinis ng mouse — mga alisinn bago
 ## Mga Sanggunian
 
 - I-O DATA "Manual ng HDD-UT Series": [Pahina](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (Sinuri noong: 2026-12-15)
-- Buffalo "Tamang paghawak ng external hard disk na bumabawas ang panganib ng sira at pinoprotektahan ang da
+- Buffalo "Tamang paghawak ng external hard disk na bumabawas ang panganib ng sira at pinoprotektahan ang data": [Pahina](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (Sinuri noong: 2026-12-15)

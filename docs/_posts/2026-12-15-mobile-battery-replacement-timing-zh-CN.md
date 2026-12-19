@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-移动电源的更换，比起使用年数，用本体的状态和充电的变化判断。日本经济产业省呼吁，蓄电池因强冲击或高温损伤时有时会导致发热・起火，充电中或使用中感到异常的热时，马上关机中止充电。这里从马上该更换的征兆开始依次确认。本简体中文版不包含日文版的联盟营销链接。
+移动电源的更换，比起使用年数，用本体的状态和充电的变化判断。日本经济产业省呼吁，蓄电池因强冲击或高温损伤时有时会导致发热・起火，充电中或使用中感到异常的热时，马上关机中止充电。这里从马上该更换的征兆开始依次确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="移动电源按安全的征兆、容量的变化、规格与召回、手机本体的电池的顺序确认">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Catchy"
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
 - 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'": [页面](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (确认日期: 2026-12-15)
 - Apple"iPhone的电池与性能": [页面](https://support.apple.com/ja-jp/101575) (确认日期: 2026-12-15)
-- 日本消费者厅"锂离子电池相关信息": [�
+- 日本消费者厅"锂离子电池相关信息": [页面](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (确认日期: 2026-12-15)

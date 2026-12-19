@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Müşteriye belge verilirken, bağlantı gönderilmeden önce karşı taraf, kapsam, süre ve kaldırma yöntemi 4 nokta belirlenir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Müşteriye belge verilirken, bağlantı gönderilmeden önce karşı taraf, kapsam, süre ve kaldırma yöntemi 4 nokta belirlenir. 
 
 ## Ä°zinler karÅŸÄ± taraf baÅŸÄ±na en az olarak belirlenir
 

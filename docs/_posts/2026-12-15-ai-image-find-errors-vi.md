@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Ảnh AI dù nhìn qua thì đẹp, nhưng nếu nhìn kỹ thì vẫn còn lỗi như thừa ngón tay, chữ sai, hướng bóng lệch. Tài liệu chính thức cũng cho rằng việc vẽ chữ, tính nhất quán và kiểm soát bố cục vẫn chưa hoàn hảo. Ở đây, chúng tôi sắp xếp thứ tự tìm lỗi và các mục cần kiểm tra trước khi dùng ảnh trong công việc tại nhà hoặc làm tài liệu.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Xác nhận lỗi của ảnh AI tiến hành theo thứ tự: số và hình dạng, chữ và số, ánh sáng và phối cảnh, ý nghĩa và cấu trúc, tương tự và nguồn gốc">
 <defs><marker id="arr-ai-image-find-errors" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

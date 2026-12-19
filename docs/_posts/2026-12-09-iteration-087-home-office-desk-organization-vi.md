@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Khi làm việc tại nhà, PC, màn hình, văn phòng phẩm, tài liệu v.v. dễ trải rộng trên bàn. Khi không gian làm việc hẹp, thời gian tìm tài liệu tăng và sự tập trung cũng dễ bị gián đoạn. Ở đây, tổng hợp cách sắp xếp mặt bàn dựa trên tần suất sử dụng.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Nắm hiện trạng
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Ekran koruyucu film düşünüyorsanız, seçmeden önce hangi cihazla uyumlu olduğunu ve nasıl uygulanacağını kontrol etmek önemlidir. Boyutu, nasıl çıkarılacağını ve nerede saklanacağını da kontrol etmek, kurulum sonrası adımları anlamayı kolaylaştırır. Diğer çevre birimleriyle yerleşim için «Tablet kılıfı kurulum öncesi kontrol» ve «Web kamerası kapağı kurulum öncesi kontrol» yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 번역의 '무료로 쓸 수 있다'는 말은, 서비스에 따라 내용이 전혀 다릅니다. 화면에서 쓰는 번역 도구는 월의 문자 수와 기능으로 나뉘고, API는 월의 무료분이나 1시간당의 상한으로 나뉩니다. 숫자만의 비교에서는 기능이나 상한의 차이를 놓칩니다. 여기서는 각사의 공식 페이지에서 확인할 수 있었던 범위부터, 무료 한도의 읽는 법과 부족하지 않은지를 확인하는 절차를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="무료 한도는 문자 수, 쓸 수 있는 기능, 데이터의 취급, 용도로 부족하지 않은지의 순으로 확인한다">
 <defs><marker id="arrow-ai-translation-free-tier" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

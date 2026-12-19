@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Khi thiết bị kết nối bằng LAN có dây tăng lên, có trường hợp cân nhắc dùng switching hub. Trước khi chọn, điều quan trọng là xác nhận số thiết bị kết nối và nơi đặt. Về chuẩn bị cáp, hãy tham khảo thêm bài Kiểm tra trước khi dùng cáp LAN; về sắp xếp quanh kết nối, hãy tham khảo thêm bài Kiểm tra trước khi dùng hub USB-C.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi dùng
 
 Trước khi dùng, hãy kiểm tra các mục sau.
@@ -46,4 +44,4 @@ Là các bài liên quan, bạn có thể cùng xác nhận thêm bài Kiểm tr
 ## Tài liệu tham khảo
 
 - Cơ quan Người tiêu dùng Nhật Bản, "Luật về quà tặng không hợp lý và biểu thị gây nhầm lẫn": [trang](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (đã kiểm tra: 2026-12-11)
-- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/s
+- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (đã kiểm tra: 2026-12-11)

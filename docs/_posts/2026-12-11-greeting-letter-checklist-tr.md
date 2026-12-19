@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Selamlama mektubu, mevsimlik ifadeleri ve muhataba duyulan saygıyı kısa bir mesajla ileten bir belgedir. Yazmaya başlamadan önce neyi yazacağınızı ve ne zaman göndereceğinizi belirlemek, ifadelerin ve zamanlamanın uyumlu olmasına yardımcı olur. İfadeleri nasıl bir araya getireceğiniz için teşekkür mektubu göndermeden önce kontrol listesine, duyuru unsurları için duyuru mektubu göndermeden önce kontrol listesine de bakabilirsiniz.
 
 ## Yazmadan önceki kontrol maddeleri

@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 외장 HDD는, 백업이나 동영상의 저장 장소로 오래 쓰는 기기입니다. 표면의 먼지를 털고 싶은 것뿐이라도, 전원이 켜진 상태로 닦거나, 알코올로 세게 문지르면, 오히려 손상을 앞당길 수 있습니다. 여기서는, 제조사의 취급 설명서를 따라, 겉면만 안전하게 손질하는 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="외장 HDD의 손질은 전원을 끄고, 단자를 빼고, 마른걸레질하고, 말려서 되돌리는 순서로 행한다">
 <defs><marker id="arr-external-hdd-cleaning" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -79,4 +77,4 @@ IODATA의 취급 설명서는, 본체의 휴대나 손질 전에 전원을 끄�
 ## 출처
 
 - 아이오데이터 기기 「HDD-UT 시리즈 취급 설명서」: [페이지](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (확인일: 2026-12-15)
-- 버팔로 「고장 위험을 줄이고, 데이터를 지키는, 올바른 외장 하드디스크 다루는 방법
+- 버팔로 「고장 위험을 줄이고, 데이터를 지키는, 올바른 외장 하드디스크 다루는 방법」: [페이지](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (확인일: 2026-12-15)

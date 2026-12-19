@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 헤드셋을 쓰고 있는데 목소리가 닿지 않을 때, 원인은 기기의 고장이라고 할 수 없습니다. 다른 마이크가 선택되어 있다, 권한이 허가되어 있지 않다, 뮤트가 남아 있다, 중 하나인 일이 많습니다. 부담이 적은 순서로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="마이크가 쓰이지 않을 때는 입력 디바이스, OS의 허가, 앱의 허가, 뮤트와 연결의 순서로 확인한다">
 <defs><marker id="arr149" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -79,4 +77,4 @@ Chrome은 「설정」→「개인 정보 및 보안」→「사이트 설정」
 - Google Meet 도움말 「Fix audio issues in Google Meet」: [페이지](https://support.google.com/meet/answer/10620276) (확인일: 2026-12-15)
 - Google Chrome 도움말 「Use your camera and microphone in Chrome」: [페이지](https://support.google.com/chrome/answer/2693767) (확인일: 2026-12-15)
 - Microsoft 지원 「Windows camera, microphone, and privacy」: [페이지](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/win
+- Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (확인일: 2026-12-15)

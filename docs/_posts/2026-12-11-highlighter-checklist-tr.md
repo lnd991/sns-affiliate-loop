@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri veya defterleri işaretlerken flörsens almayı düşünebilirsiniz. Seçmeden önce, işaretleyeceğiniz kapsamı ve nerede saklayacağınızı kontrol etmek faydalıdır. İlgili kontroller için defter seçmeden önce kontrol ve yapışkan not seçmeden önce kontrol sayfalarına bakabilirsiniz.
+ Belgeleri veya defterleri işaretlerken flörsens almayı düşünebilirsiniz. Seçmeden önce, işaretleyeceğiniz kapsamı ve nerede saklayacağınızı kontrol etmek faydalıdır. İlgili kontroller için defter seçmeden önce kontrol ve yapışkan not seçmeden önce kontrol sayfalarına bakabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 

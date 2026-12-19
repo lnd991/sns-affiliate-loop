@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi cắm thiết bị USB mà không có phản hồi, không nhất thiết là hỏng thiết bị; nhiều trường hợp nguyên nhân là cổng, cáp hay hub. Trước tiên hãy thử phân loại ít gánh nặng như nối trực tiếp vào cổng khác. Xem trạng thái trong Trình quản lý thiết bị thì dễ thu hẹp nguyên nhân hơn.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi thiết bị USB không được nhận dạng, xem theo thứ tự: cổng khác và nối trực tiếp, đổi cáp, xác nhận thiết bị, xác nhận bằng PC khác">
 <defs><marker id="arr52007" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -75,4 +73,4 @@ Chăm sóc quanh PC hãy tham khảo thêm bảo trì PC khi làm việc tại n
 ## Tài liệu tham khảo
 
 - Microsoft Support, "Fix USB-C problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support, "Error codes in Device Manager in Windows": [trang](https://support.microsoft.c
+- Microsoft Support, "Error codes in Device Manager in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (đã kiểm tra: 2026-12-15)

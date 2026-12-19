@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bir kart demetini taşırken onları kart halkasına geçirmek bir seçenektir. Satın almadan önce, bir araya toplamak istediğiniz kartların delik boyutunun halka çapına uyup uymadığını kontrol edin. Klipsleri ve küçük eşyaları saklamak için Klips Kutusu Kullanmadan Önce Kontrol, bir kâğıt yığınını sıkıştırmak için [Kıskaç Klips Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-clip-checklist/) farklı bir birleştirme yöntemi kullanır.
 
 ## Satın almadan önce: kontrol edilecekler

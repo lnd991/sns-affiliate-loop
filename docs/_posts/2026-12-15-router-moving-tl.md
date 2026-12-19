@@ -93,4 +93,4 @@ Basahin din: pamamaraan ng paglipat ng fiber line — mula sa pagpili ng paglipa
 
 - NTT East "Pamamaraan ng Paglipat ng FLET'S Hikari": [Pahina](https://flets.com/support/flets-hikari/iten/) (Sinuri noong: 2026-12-15)
 - NTT East "Simpleng Site ng Proseso": [Pahina](https://flets.com/navigation/tetsuzuki/) (Sinuri noong: 2026-12-15)
-- NTT West "FLE
+- NTT West "FLET'S Hikari Pamamaraan ng Paglipat": [Pahina](https://flets-w.com/user/move/) (Sinuri noong: 2026-12-15)

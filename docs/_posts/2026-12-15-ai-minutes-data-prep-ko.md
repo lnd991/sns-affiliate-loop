@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 회의의 음성이나 자료를 그대로 AI 회의록에 넘기면, 요점이 흐려지거나 말하지 않은 내용이 보충되기도 합니다. AI 회의록의 결과는 요약의 지시보다 입력 데이터에 따라 크게 달라집니다. 여기서는 회의의 전후로 갖춰 둘 데이터와, 넘기기 전에 다시 보는 순서를 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="AI 회의록에 넘기는 데이터는 목적과 안건, 음성과 원고, 자료와 참가자, 가릴 정보와 구분을 순서대로 정리한다">
 <defs><marker id="arr-ai-minutes-data-prep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

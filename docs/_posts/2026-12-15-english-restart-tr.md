@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-İngilizce öğrenmenin durması her zaman iradenin zayıflığından değildir. Hedefin çok büyük olması, materyalin uymaması, kesintisiz sürenin bulunamaması gibi sürdürülememe nedeni kişiden kişiye değişir. Yeniden başlarken baştan yapmak yerine durma nedenini ayırıp bugünkü yaşamınıza uyan büyüklüğe yeniden kurmak kestirmedir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İngilizce öğrenmenin durması her zaman iradenin zayıflığından değildir. Hedefin çok büyük olması, materyalin uymaması, kesintisiz sürenin bulunamaması gibi sürdürülememe nedeni kişiden kişiye değişir. Yeniden başlarken baştan yapmak yerine durma nedenini ayırıp bugünkü yaşamınıza uyan büyüklüğe yeniden kurmak kestirmedir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="İngilizce öğrenmenin yeniden başlaması durma nedeni, bulunduğunuz yer, tek hedef, sabit kutu, kayıt ve ayarlama sırayla ilerler">

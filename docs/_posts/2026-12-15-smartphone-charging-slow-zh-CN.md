@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-充电比以前花更长时间时，可能与线缆和充电器的组合、连接的电源、机身的温度有关。在买新充电器之前，先换一下手头的组合来比较。本简体中文版不包含日文版的联盟营销链接。
+充电比以前花更长时间时，可能与线缆和充电器的组合、连接的电源、机身的温度有关。在买新充电器之前，先换一下手头的组合来比较。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="手机充电慢时，按线缆・充电器、电源、接口、温度・使用状况的顺序确认">
@@ -75,4 +75,4 @@ affiliate_advertiser: "Catchy"
 ## 参考资料
 
 - Apple“如果iPhone或iPad温度过高或过低”: [页面](https://support.apple.com/ja-jp/118431) (确认日期: 2026-12-15)
-- Apple�
+- Apple“iPhone的电池与性能”: [页面](https://support.apple.com/ja-jp/101575) (确认日期: 2026-12-15)

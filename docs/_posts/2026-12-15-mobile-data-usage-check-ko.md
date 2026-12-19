@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 스마트폰에서 통신량이 늘었는지는 감각이 아니라 단말의 표시로 확인할 수 있습니다. 다만 단말의 집계와 통신 사업자의 집계는 측정 방법이 다르므로, 양쪽을 비교해 볼 필요가 있습니다. 합계, 기간, 앱별, 사업자 표시 순으로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="데이터 통신량은 단말의 합계, 기간, 앱별 내역, 사업자 표시와 대조의 순으로 확인한다">
 <defs><marker id="arr55011" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ affiliate_advertiser: "Comu"
 
 - Google Pixel 도움말 「Reduce & manage mobile data usage」: [페이지](https://support.google.com/pixelphone/answer/2819524?hl=en) (확인일: 2026-12-15)
 - Apple 지원 「View or change cellular data settings on iPhone」: [페이지](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (확인일: 2026-12-15)
-- Google Pixel 도움말 「Use less mobile data with Data Sa
+- Google Pixel 도움말 「Use less mobile data with Data Saver」: [페이지](https://support.google.com/pixelphone/answer/7055392?hl=en) (확인일: 2026-12-15)

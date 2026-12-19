@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-居家办公的桌子周围，PC、显示器、充电器等容易集中到一个电源插排上。它是每天通电而发热的部件，使用方式会让劣化加快。按通往危险的顺序整理确认项目。本简体中文版不包含日文版的联盟营销链接。
+居家办公的桌子周围，PC、显示器、充电器等容易集中到一个电源插排上。它是每天通电而发热的部件，使用方式会让劣化加快。按通往危险的顺序整理确认项目。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="电源插排按额定的确认、灰尘对策、线缆保护、异常时更换的顺序重新审视">
@@ -84,4 +84,4 @@ PC 和显示器的耗电量比较小，吹风机、电热水壶、取暖器具�
 
 - NITE"提醒视频（再现实验影像等）・海报 01 家电产品": [页面](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (确认日期: 2026-12-15)
 - NITE"电源线"7. 因地震倒下的柜子导致电源线短路"": [页面](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (确认日期: 2026-12-15)
-- 日本经济�
+- 日本经济产业省"产品安全指南": [页面](https://www.meti.go.jp/product_safety/) (确认日期: 2026-12-15)

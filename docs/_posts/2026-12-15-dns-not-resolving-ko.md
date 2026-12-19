@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 「서버를 찾을 수 없습니다」라고 표시되는데, Wi-Fi 자체는 연결되어 있는 경우가 있습니다. 이때 의심할 것은, 이름 확인을 담당하는 DNS입니다. IP 주소로 연결할 수 있는지로 가려내면, 원인의 장소가 보입니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="이름 확인이 되지 않을 때는 IP 연결, 캐시, DNS 설정, 라우터의 순으로 확인한다">
 <defs><marker id="arr52012" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ IP 주소의 취득이 자동 설정일 때, DNS 서버도 라우터에서 건�
 
 - Microsoft Learn 「ipconfig」: [페이지](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (확인일: 2026-12-15)
 - Microsoft Learn 「nslookup」: [페이지](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (확인일: 2026-12-15)
-- Google for Developers 「Troubleshooting | Public DNS」: [
+- Google for Developers 「Troubleshooting | Public DNS」: [페이지](https://developers.google.com/speed/public-dns/docs/troubleshooting) (확인일: 2026-12-15)

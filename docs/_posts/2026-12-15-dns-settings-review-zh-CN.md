@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-线路更换、路由器更换、工作用终端的追加。在这些时机的前后，有时只有DNS的设置旧着留下。重看的目的不是塞进“变快的设置”，而是掌握现在哪里指定了什么，减少无法说明的覆盖。前提是更改之前先做成能恢复的状态。本简体中文版不包含日文版的联盟营销链接。
+线路更换、路由器更换、工作用终端的追加。在这些时机的前后，有时只有DNS的设置旧着留下。重看的目的不是塞进“变快的设置”，而是掌握现在哪里指定了什么，减少无法说明的覆盖。前提是更改之前先做成能恢复的状态。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="DNS设置的重看按记录、现状确认、优先项目、逐项更改、确认与记录的顺序进行">
@@ -86,4 +86,4 @@ DNS的角色分为代行查询的解析器（resolver）与持有域信息的权
 - Google for Developers“Get Started | Public DNS”: [页面](https://developers.google.com/speed/public-dns/docs/using) (确认日期: 2026-12-15)
 - Cloudflare Docs“Set up | 1.1.1.1”: [页面](https://developers.cloudflare.com/1.1.1.1/setup/) (确认日期: 2026-12-15)
 - Microsoft Learn“ipconfig”: [页面](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (确认日期: 2026-12-15)
-- RFC 1034“Domain Names - Conce
+- RFC 1034“Domain Names - Concepts and Facilities”: [页面](https://www.rfc-editor.org/rfc/rfc1034.html) (确认日期: 2026-12-15)

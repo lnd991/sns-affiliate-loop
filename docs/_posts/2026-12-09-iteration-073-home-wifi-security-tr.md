@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evde iş için Wi-Fi kullanıldığında, bağlı cihazların yönetimi ve şifreleme ayarları kontrol edilir. Kablosuz LAN, kabloların yerini tutacak şekilde kullanıldığından, iletişim içeriğinin dinlenme riski taşır. Şirket ofisinden farklı olarak, donanım yöneticisi bunu sizin için denetlemez; bu yüzden ayarları pratikte kendiniz kontrol edersiniz.
 
 ## Ev Wi-Fi kullanıcıları için önlemler

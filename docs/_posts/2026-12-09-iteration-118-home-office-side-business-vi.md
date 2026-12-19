@@ -16,8 +16,6 @@ affiliate_advertiser: "弥生シリーズ"
 
 Có nhiều người thu nhập qua làm việc tại nhà hoặc nghề phụ, nhưng khi mới bắt đầu nghề phụ, chuẩn bị và xây dựng môi trường là quan trọng. Đề xuất bước đầu tiên để bắt đầu nghề phụ tại nhà và cơ bản của chuẩn bị khai nghiệp.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Chuẩn bị trước khi bắt đầu nghề phụ
 
 - **Mục đích và mục tiêu nghề phụ**: Làm rõ mục đích nghề phụ (tăng thu nhập, kinh nghiệm, thu nhận kỹ năng v.v.), đặt mục tiêu số tiền.

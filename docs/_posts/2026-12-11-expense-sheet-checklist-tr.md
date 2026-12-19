@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Cebinizden ödediğiniz masrafların geri ödenmesi sürecinde, tutarların dayanağının düzenli olması raporun kaç kez geri gönderileceğini değiştirir. Masraf raporu, makbuzların nasıl ekleneceğine ve toplamın nasıl kontrol edileceğine önceden karar verilirse daha kolay yazılır. Makbuzların saklanması için makbuz dosyası gönderim öncesi kontrol listesine, iş seyahatlerinin kaydı için [iş seyahati raporu gönderim öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/business-trip-report-checklist/) de bakabilirsiniz.
+ Cebinizden ödediğiniz masrafların geri ödenmesi sürecinde, tutarların dayanağının düzenli olması raporun kaç kez geri gönderileceğini değiştirir. Masraf raporu, makbuzların nasıl ekleneceğine ve toplamın nasıl kontrol edileceğine önceden karar verilirse daha kolay yazılır. Makbuzların saklanması için makbuz dosyası gönderim öncesi kontrol listesine, iş seyahatlerinin kaydı için [iş seyahati raporu gönderim öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/business-trip-report-checklist/) de bakabilirsiniz.
 
 ## Başlamadan önce: neleri kontrol etmeli
 

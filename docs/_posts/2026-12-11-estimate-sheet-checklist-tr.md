@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Teklif belgesi, kalem başına dökümü ve tutarı, alıcıyı ve geçerlilik süresini tek sayfada ileten bir belgedir. Yazılacak maddeleri önceden belirlemek, eksik döküm ve unutulan geçerlilik tarihi riskini azaltır. Geçerlilik süresinin, düzenleme tarihinden itibaren gün sayısı olarak mı yoksa son tarih olarak mı yazılacağına önceden karar verin. Tutarların nasıl ifade edileceği için fatura ve fatura sistemi kontrolüne, alınan belgelerin düzenlenmesi için makbuz dosyası gönderim öncesi kontrol listesine de bakabilirsiniz.
+ Teklif belgesi, kalem başına dökümü ve tutarı, alıcıyı ve geçerlilik süresini tek sayfada ileten bir belgedir. Yazılacak maddeleri önceden belirlemek, eksik döküm ve unutulan geçerlilik tarihi riskini azaltır. Geçerlilik süresinin, düzenleme tarihinden itibaren gün sayısı olarak mı yoksa son tarih olarak mı yazılacağına önceden karar verin. Tutarların nasıl ifade edileceği için fatura ve fatura sistemi kontrolüne, alınan belgelerin düzenlenmesi için makbuz dosyası gönderim öncesi kontrol listesine de bakabilirsiniz.
 
 ## Yazmadan önce: neleri kontrol etmeli
 

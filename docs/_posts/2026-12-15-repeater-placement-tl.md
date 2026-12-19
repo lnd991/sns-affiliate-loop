@@ -69,4 +69,4 @@ Kapag hindi lumalawak ang saklaw, balikan din ang kombinasyon ng mga kagamitan. 
 
 - TP-Link "Paano hanapin ang pinakamainam na lugar ng paglalagay ng repeater": [Pahina](https://www.tp-link.com/jp/support/faq/3103/) (Sinuri noong: 2026-12-15)
 - TP-Link "Kapag hindi umaabot sa inaasahan ang paglawak kahit inilagay ang repeater": [Pahina](https://www.tp-link.com/jp/support/faq/3052/) (Sinuri noong: 2026-12-15)
-- Buffalo "Paano kumakalat ang signal ng Wi-Fi
+- Buffalo "Paano kumakalat ang signal ng Wi-Fi": [Pahina](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (Sinuri noong: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Yazın dışarıda ve pencere kenarında taşınabilir pil ısınmaya yatkındır. Isı birikirse yıpranma ve kaza riski yükseldiğinden koyma yeri, şarj, kullanım sırası ve anormallik belirtisi sırasıyla kontrol edeceğiz. Ürün seçimi taşınabilir pilin kurulum öncesi kontrolü yazısında değinilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yazın dışarıda ve pencere kenarında taşınabilir pil ısınmaya yatkındır. Isı birikirse yıpranma ve kaza riski yükseldiğinden koyma yeri, şarj, kullanım sırası ve anormallik belirtisi sırasıyla kontrol edeceğiz. Ürün seçimi taşınabilir pilin kurulum öncesi kontrolü yazısında değinilir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Taşınabilir pilin yaz ısısı önlemleri koyma yeri, şarj, kullanım sırası ve anormallik belirtisi sırasıyla kontrol edilir">
@@ -82,4 +82,4 @@ Birlikte okunabilecekler: telefonun yazın ısınması karşısında önlemler �
 - Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) «Lityum iyon batarya takılı ürünlük kazalara dikkat edin!»: [sayfa](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (kontrol edildi: 2026-12-15)
 - Ürün Değerlendirme Teknoloji Temel Kuruluşu (NITE) «Yaz bitkinliğine (yazın bataryasına) dikkat»: [sayfa](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (kontrol edildi: 2026-12-15)
 - Apple «iPhone ve iPad çok yüksek ya da çok düşük sıcaklığa maruz kaldığında»: [sayfa](https://support.apple.com/ja-jp/118431) (kontrol edildi: 2026-12-15)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sa
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (kontrol edildi: 2026-12-15)

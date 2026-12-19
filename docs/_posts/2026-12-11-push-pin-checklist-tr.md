@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kâğıt veya kart sabitlemek istediğinizde raptiye kullanmayı düşünebilirsiniz. Seçmeden önce neyi sabitleyeceğinizi ve nereye koyacağınızı kontrol etmek önemlidir. İlgili kontroller: [Masaüstü beyaz tahta satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) ve [Yapışkan not satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/).
 
 ## Satın almadan önce: neleri kontrol etmeli

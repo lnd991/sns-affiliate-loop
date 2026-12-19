@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
 affiliate_advertiser: "ココナラ"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Web sitesi yapımı, tasarım, yazarlık, video prodüksiyonu ve benzeri işleri dışarıya verirken, sipariş vermeden önce ihtiyaçlarınızı ve koşullarınızı netleştirmek yanlış anlamaları önlemeye yardımcı olur. Burada sipariş sırasında kontrol edilecek maddeleri ve talebinize neler yazmanız gerektiğini düzenledik.
 
 ## Dışarıya vermenin ön koşullarını doğrulama

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sandalyenizle hareket ettiğiniz yerde zemini korumak istiyorsanız sandalye matı kullanmayı düşünebilirsiniz. Seçmeden önce boyutunu ve zemin malzemenizi kontrol edin.
 
 ## Almadan önce: kontrol edilecekler

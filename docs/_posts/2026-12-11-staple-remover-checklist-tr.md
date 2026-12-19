@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Zımba çıkarıcıda gereken uç biçimi ve tutuş, çıkarılacak tellerin kalınlığına ve sayısına göre değişir; bu yüzden önce çıkarılacak telleri listelemek seçimi kolaylaştırır. Belgelerde kalan telleri sayın, tellerin derin mi bükük mü olduğunu görün, sonra sapın elinize rahat oturup oturmadığını kontrol edin. Tel çıkardıktan sonraki idare için zımba hazırlama öncesi kontrol listesine, yeniden bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Zımba çıkarıcıda gereken uç biçimi ve tutuş, çıkarılacak tellerin kalınlığına ve sayısına göre değişir; bu yüzden önce çıkarılacak telleri listelemek seçimi kolaylaştırır. Belgelerde kalan telleri sayın, tellerin derin mi bükük mü olduğunu görün, sonra sapın elinize rahat oturup oturmadığını kontrol edin. Tel çıkardıktan sonraki idare için zımba hazırlama öncesi kontrol listesine, yeniden bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

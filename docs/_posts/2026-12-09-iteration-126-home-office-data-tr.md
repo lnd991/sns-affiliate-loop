@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Yan iş dahil evden çalışırken iş verileri birikme eğilimindedir. Bu verileri sistematik olarak yönetmek, işte verimliliği ve kaliteyi korumaya yardımcı olur. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Yan iş dahil evden çalışırken iş verileri birikme eğilimindedir. Bu verileri sistematik olarak yönetmek, işte verimliliği ve kaliteyi korumaya yardımcı olur. 
 
 ## Veri yönetiminin temel ilkeleri
 

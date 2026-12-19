@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Sayfaları değiştirerek kullanmak notları yeniden sıralamayı ve yeniden yazmayı kolaylaştırır. Delikli yaprakta, delik aralığı dosyalayıcınızla eşleştiğinde sayfa çevirme keyfi değişir. Defterin tamamını seçmek için [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), yazmak için bir kalem içinse [Tükenmez kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) yazılarına göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

@@ -73,4 +73,4 @@ Ang exterior ay punasan nang magaan gamit ang malambot na tela. Kapag mabigat an
 - BenQ "Pakipaliwanag ang paraan ng paglilinis ng lens ng projector.": [Pahina](https://www.benq.jp/faq/detail.php?id=535) (Sinuri noong: 2026-12-15)
 - Epson "[Projector] Paano dapat linisin ang air filter?": [Pahina](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (Sinuri noong: 2026-12-15)
 - Sony "Pangangalaga ng lens at exterior (VPL-PHZ60/PHZ50)": [Pahina](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (Sinuri noong: 2026-12-15)
-- Sony "Tungkol sa pangangalaga ng ibabaw ng unit at ng lens surface ng projector (HDR-PJ800)": [Pahin
+- Sony "Tungkol sa pangangalaga ng ibabaw ng unit at ng lens surface ng projector (HDR-PJ800)": [Pahina](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (Sinuri noong: 2026-12-15)

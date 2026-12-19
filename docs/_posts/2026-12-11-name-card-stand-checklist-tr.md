@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. İsim kartlık, takılan kartı dik tutan bir gereçtir; bu nedenle önce takacağınız kartın kalınlığını ve boyutunu ölçmek seçimi kolaylaştırır. Yuvanın yeterli genişlikte olup olmadığını ve açının oturduğunuz yerden okunabilir olup olmadığını ürün bilgileriyle karşılaştırarak kontrol edin. Kartları saklamak için [kart klasörü satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/business-card-folder-checklist/) sayfasına, kart tutan standlar için her şeyin toplandığı [kart standı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/card-stand-checklist/) sayfasına göz atabilirsiniz.
+ İsim kartlık, takılan kartı dik tutan bir gereçtir; bu nedenle önce takacağınız kartın kalınlığını ve boyutunu ölçmek seçimi kolaylaştırır. Yuvanın yeterli genişlikte olup olmadığını ve açının oturduğunuz yerden okunabilir olup olmadığını ürün bilgileriyle karşılaştırarak kontrol edin. Kartları saklamak için [kart klasörü satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/business-card-folder-checklist/) sayfasına, kart tutan standlar için her şeyin toplandığı [kart standı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/card-stand-checklist/) sayfasına göz atabilirsiniz.
 
 ## Satın almadan önce: nelere bakmalı
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B6%B2%E6%99%B6%E3%82%AF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Ekranda toz, parmak izi, cilt yağı gibi farklı özellikte kirler birikir. Hiçbir şeyi kontrol etmeden silmeye başlarsanız tozu sürükleyerek ekrana çizik atabilir veya kaplamaya uygun olmayan temizleme sıvısıyla renk değişimi oluşturabilirsiniz. Önce kullanım kılavuzunda o ekran için neyin kullanılabileceğini kontrol edin. Toz temizliği için [hava fırlatıcısı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/) ve klavye çevresinin korunması için [klavye kapağı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/keyboard-cover-checklist/) makalelerine de bakabilirsiniz.
 
 ## Kullanımdan önceki kontrol maddeleri

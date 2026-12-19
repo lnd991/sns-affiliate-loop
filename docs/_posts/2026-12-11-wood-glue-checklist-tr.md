@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Ahşap levhaları veya çubukları birleştireceğinizde neyi yapıştıracağınızı ve nereye nasıl süreceğinizi önceden belirlemeniz işin belirsizleşmesini önler. Sürme kapsamını ve bastırma şeklini kontrol etme için yapıştırıcı çubuğu kullanmadan önce kontrol, yapıştırma konumunu geçici sabitleme yöntemi için çift taraflı bant kullanmadan önce kontrol yazılarına da bakabilirsiniz. Tutkal, sürülmesinden sabitlenmesine kadarki düzenlemeye göre sonucu değiştirdiğinden kuruma süresi ile aletin bakımını da önceden gözden geçirin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Ahşap levhaları veya çubukları birleştireceğinizde neyi yapıştıracağınızı ve nereye nasıl süreceğinizi önceden belirlemeniz işin belirsizleşmesini önler. Sürme kapsamını ve bastırma şeklini kontrol etme için yapıştırıcı çubuğu kullanmadan önce kontrol, yapıştırma konumunu geçici sabitleme yöntemi için çift taraflı bant kullanmadan önce kontrol yazılarına da bakabilirsiniz. Tutkal, sürülmesinden sabitlenmesine kadarki düzenlemeye göre sonucu değiştirdiğinden kuruma süresi ile aletin bakımını da önceden gözden geçirin. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

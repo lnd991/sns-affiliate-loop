@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Pencere kenarındaki masa aydınlık görünür, ama güneş ışığı çalışmanızı «ekranı görmenin zorlaşması» ve «cihazların ısınması» olarak iki şekilde etkiler. Pencereye olan mesafeyi, ışık kesmeyi ve cihazların yerleşimini biraz değiştirmek yükü hafifletir. Üreticilerin kamuya açık bilgilerine dayanarak kontrol sırasını düzenliyoruz.
 
 <figure class="article-figure">

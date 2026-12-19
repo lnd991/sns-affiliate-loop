@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Belgeleri kalın bir demet olarak saklıyorsanız, önce bağlama mekanizmasına ve kapak sertliğine bakarsanız düz dosya seçimi kolaylaşır. Düz bağlama mekanizması, üst üste konmuş sayfaları aralarına sıkıştırarak tutar; bu nedenle bağlanacak belgelerin kalınlığına ve aralığına karar verip uygun olanı arayın. İlgili kontroller [halkalı klasör satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [şeffaf kitap satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) toplanmıştır.
+ Belgeleri kalın bir demet olarak saklıyorsanız, önce bağlama mekanizmasına ve kapak sertliğine bakarsanız düz dosya seçimi kolaylaşır. Düz bağlama mekanizması, üst üste konmuş sayfaları aralarına sıkıştırarak tutar; bu nedenle bağlanacak belgelerin kalınlığına ve aralığına karar verip uygun olanı arayın. İlgili kontroller [halkalı klasör satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [şeffaf kitap satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) toplanmıştır.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

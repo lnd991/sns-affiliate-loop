@@ -9,12 +9,12 @@ permalink: /ko/2026/12/09/iteration-074-video-edit-pc/
 date: "2026-12-09 00:00:00 +0900"
 image: "/assets/img/post-074.svg"
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 영상 편집에 쓰는 PC는 편집 소프트웨어의 동작 요건을 확인한 뒤 구입을 결정할 필요가 있습니다. 여기서는 OS의 지원 상황과 편집 소프트웨어의 시스템 요건을 확인하는 시점으로 정리합니다.
-
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
 
 ## 영상 편집에 필요한 OS와 소프트웨어 요건
 

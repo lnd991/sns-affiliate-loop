@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 AI 채팅은 글 초안부터 아이디어 내기까지 폭넓게 쓸 수 있지만, 무엇이든 물으면 되는 도구는 아닙니다. 최신 사실, 정확한 계산, 개인정보의 다루는 법에 따라 어울리는 상대가 달라집니다. 여기서는 재택근무나 부업에서 작업을 맡기기 전에 AI 채팅·검색·표 계산·사람(자신) 중 어느 쪽에 배분할지 정하는 기준을 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="작업은 글에는 AI 채팅, 사실에는 검색과 1차 자료, 계산에는 표 계산, 판단과 개인정보에는 사람에게 배분한다">
 <defs><marker id="arrow-ai-chat-when-to-use" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

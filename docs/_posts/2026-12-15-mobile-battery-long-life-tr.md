@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Taşınabilir pil, telefonla aynı lityum iyon bataryayı kullanan bir tüketim ürünüdür. Ömrü yalnızca zamanla değil ısı, şarj, darbe ve saklama biçimiyle de değişir. Apple'ın pil yönergesiyle Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı'nın (METI) ve Ürün Değerlendirme Teknoloji Temel Kuruluşu'nun (NITE) güvenlik uyarısını ipucu alıp uzun kullanmanın gözden geçirme biçimini düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Taşınabilir pil, telefonla aynı lityum iyon bataryayı kullanan bir tüketim ürünüdür. Ömrü yalnızca zamanla değil ısı, şarj, darbe ve saklama biçimiyle de değişir. Apple'ın pil yönergesiyle Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı'nın (METI) ve Ürün Değerlendirme Teknoloji Temel Kuruluşu'nun (NITE) güvenlik uyarısını ipucu alıp uzun kullanmanın gözden geçirme biçimini düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Taşınabilir pili uzun kullanmanın kontrolü ısıdan kaçınma, şarja bakma, saklamayı ayarlama ve anormallik kontrolü sırasıyla yapılır">
@@ -76,4 +76,4 @@ Birlikte okunabilecekler: tablet standını uzun süre kullanmak — yük, açı
 - Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) «Lityum iyon batarya takılı ürünlük kazalara dikkat edin!»: [sayfa](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (kontrol edildi: 2026-12-15)
 - Apple «Pilin çalışma süresini ve ömrünü en üst düzeye çıkarma»: [sayfa](https://www.apple.com/jp/batteries/maximizing-performance/) (kontrol edildi: 2026-12-15)
 - Apple «iPhone'un pili ve performansı»: [sayfa](https://support.apple.com/ja-jp/101575) (kontrol edildi: 2026-12-15)
-- Ürün Değerlendirme Teknoloji Temel Kuruluşu (NITE) «Yaz bitkinliğine (yazın bataryasına) dikkat»
+- Ürün Değerlendirme Teknoloji Temel Kuruluşu (NITE) «Yaz bitkinliğine (yazın bataryasına) dikkat»: [sayfa](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (kontrol edildi: 2026-12-15)

@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 메시 Wi-Fi는 여러 기기가 하나의 네트워크로 작동하는 방식입니다. 노드를 늘렸을 때, 이사나 가구 배치 변경으로 둔 곳이 바뀌었을 때, 펌웨어가 업데이트되었을 때, 설정은 어느새 「지금의 집」과 맞지 않게 됩니다. 점검의 목적은 전부 초기화하는 것이 아니라, 현 상태를 남긴 채 효과 없는 설정과 위험한 설정을 하나씩 고치는 것입니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="메시 Wi-Fi의 설정 점검은 기록, 배치와 연결, SSID와 대역, 로밍, 업데이트와 보호 순으로 진행한다">
 <defs><marker id="arr-mesh-device-settings-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ Wi-Fi Alliance는 Wi-Fi EasyMesh가 여러 액세스 포인트를 연동해 하�
 - Wi-Fi Alliance 「Alternative Topologies」(Wi-Fi EasyMesh 설명): [페이지](https://www.wi-fi.org/alternative-topologies) (확인일: 2026-12-15)
 - IETF RFC 1918 「Address Allocation for Private Internets」: [문서](https://www.rfc-editor.org/rfc/rfc1918.html) (확인일: 2026-12-15)
 - IETF RFC 2131 「Dynamic Host Configuration Protocol」: [문서](https://www.rfc-editor.org/rfc/rfc2131.html) (확인일: 2026-12-15)
-- IETF RFC 8375 「Special-Us
+- IETF RFC 8375 「Special-Use Domain 'home.arpa.'」: [문서](https://www.rfc-editor.org/rfc/rfc8375.html) (확인일: 2026-12-15)

@@ -12,8 +12,6 @@ affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışma veya yan işten gelir elde eden serbest çalışanlar için gider kaydı ve fatura işlemleri, işletmeyi koruyan önemli pratik görevlerdir. Uygun gider kaydı ve akıcı bir fatura akışı, vergi sorunlarını ve işletmenin yürütülmesindeki karışıklığı önler. Bu makale, evden çalışırken gider yönetimi ve fatura işlemleri için pratik adımlar önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 
 ## Gider kaydının temelleri

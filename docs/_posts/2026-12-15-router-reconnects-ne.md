@@ -80,4 +80,4 @@ Windows को नोटबुक PC आदिमा, विद्युत-ब�
 - Microsoft समर्थन «Fix Wi-Fi connection issues in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच मिति: 2026-12-15)
 - Apple Support «Recommended settings for Wi-Fi routers and access points»: [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच मिति: 2026-12-15)
 - जापानको आन्तरिक मामिला तथा सञ्चार मन्त्रालय «वायरलेस LAN (Wi-Fi) को सुरक्षित प्रयोग (सुरक्षा सुनिश्चित) बारे»: [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच मिति: 2026-12-15)
-- IETF RFC 2131 «Dynamic Host Configuration Protoc
+- IETF RFC 2131 «Dynamic Host Configuration Protocol»: [पृष्ठ](https://www.rfc-editor.org/rfc/rfc2131) (जाँच मिति: 2026-12-15)

@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-中继器（repeater）往往按放置时的设置长期使用。主路由的更换、搬家、安全设置的变更、连接终端的增加一发生，就常常只有中继器拖着旧的设置。这里整理重新审视中继器的设置时确认的顺序。画面的项目名和显示的信息因机型而异，请把各公司的手册放在手边推进。本简体中文版不包含日文版的联盟营销链接。
+中继器（repeater）往往按放置时的设置长期使用。主路由的更换、搬家、安全设置的变更、连接终端的增加一发生，就常常只有中继器拖着旧的设置。这里整理重新审视中继器的设置时确认的顺序。画面的项目名和显示的信息因机型而异，请把各公司的手册放在手边推进。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="中继器的设置重看，按记录、连接状态、SSID与加密、并用与更新的顺序确认">
@@ -75,4 +75,5 @@ affiliate_advertiser: "Comu"
 ## 参考资料
 
 - 总务省“关于无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-15)
-- NEC Platforms“Aterm系列 Wi-Fi（无线LAN）中继功能 连接确认信息”: [页面](https://www.aterm.jp/support/connect/relay/index.html) (确认日期: 2026-1
+- NEC Platforms“Aterm系列 Wi-Fi（无线LAN）中继功能 连接确认信息”: [页面](https://www.aterm.jp/support/connect/relay/index.html) (确认日期: 2026-12-15)
+- Buffalo“客户支持”: [页面](https://www.buffalo.jp/support/) (确认日期: 2026-12-15)

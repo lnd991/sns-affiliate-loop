@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde notları ve takvimi düzenlemek isterseniz, masa beyaz tahtası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve neyle yazacağınızı kontrol edin. Evde masa düzenlemesi için «Evden Çalışma Masa Düzeni» yazısına, yazma ortamını düzenlemek için de «Kitap Standı Kullanmadan Önce Kontrol» yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Masa üzerinde notları ve takvimi düzenlemek isterseniz, masa beyaz tahtası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve neyle yazacağınızı kontrol edin. Evde masa düzenlemesi için «Evden Çalışma Masa Düzeni» yazısına, yazma ortamını düzenlemek için de «Kitap Standı Kullanmadan Önce Kontrol» yazısına göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecekler
 

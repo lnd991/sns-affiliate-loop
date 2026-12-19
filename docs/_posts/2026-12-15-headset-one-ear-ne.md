@@ -71,4 +71,4 @@ Bluetooth हेडफोनमा एक-कान मात्रै सुन
 ## सन्दर्भहरू
 
 - Microsoft सहयोग «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच मिति: 2026-12-15)
-- Microsoft सहयोग «Fix Bluetooth audio only playing in one channel»: [पृष्ठ](https://support.microsoft.com/en-us/windows/ha
+- Microsoft सहयोग «Fix Bluetooth audio only playing in one channel»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (जाँच मिति: 2026-12-15)

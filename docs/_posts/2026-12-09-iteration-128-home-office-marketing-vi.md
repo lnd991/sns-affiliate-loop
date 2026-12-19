@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Marketing và thu hút khách trong công việc tại nhà của làm việc tại nhà, nghề phụ là không thể thiếu cho sự tăng trưởng của nghề phụ. Đề xuất phương pháp để mở rộng nghề phụ bắt đầu tại nhà.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Nguyên tắc cơ bản của marketing
 
 - **Đề xuất giá trị rõ ràng**: Làm rõ cung cấp cái gì, cung cấp giá trị như thế nào, áp dụng vào marketing.

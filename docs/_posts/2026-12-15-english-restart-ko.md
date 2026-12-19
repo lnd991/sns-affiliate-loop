@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 영어 학습이 멈추는 것은, 의지가 약해서라고는 할 수 없습니다. 목표가 너무 컸다든가, 교재가 맞지 않았다든가, 정해진 시간을 확보할 수 없었다든가, 계속할 수 없게 된 이유는 사람마다 다릅니다. 재개할 때는, 처음부터 다시 하는 것이 아니라, 멈춘 이유를 나눠 지금의 생활에 맞는 크기로 다시 만드는 것이 지름길입니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="영어 학습의 재개는, 멈춘 이유, 현위치, 1개의 목표, 고정 시간대, 기록과 조정의 순으로 진행한다">
 <defs><marker id="arr-english-restart" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

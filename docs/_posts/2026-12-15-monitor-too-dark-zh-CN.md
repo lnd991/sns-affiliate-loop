@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-画面暗得文字难读且回不来时，不一定是显示器本体的故障。亮度设置被调低、选了别的输入、线缆或电源接触不良等原因居多。按容易修复的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+画面暗得文字难读且回不来时，不一定是显示器本体的故障。亮度设置被调低、选了别的输入、线缆或电源接触不良等原因居多。按容易修复的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="显示器偏暗回不来时按亮度设置、显示器一侧的菜单、输入切换与连接、电源的顺序确认">
@@ -75,4 +75,4 @@ affiliate_advertiser: "Catchy"
 ## 参考资料
 
 - Microsoft 支持"Change display brightness and color in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持"Troubleshooting blank screens in Windows": [页面](https://support.microsoft.com/en-
+- Microsoft 支持"Troubleshooting blank screens in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) (确认日期: 2026-12-15)

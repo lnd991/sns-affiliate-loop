@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Hediye veya belge sararken kraft kağıdın elinizde olması işinizi kolaylaştırır. Sarılacak nesnenin boyutunun kağıt kalınlığıyla uyuşup uyuşmadığını önceden belirlemek kırışma olasılığını azaltır. Sarım için [zarf kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/), sardıktan sonra saklamak için [dosya kutusu kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazılarına da göz atabilirsiniz.
+ Hediye veya belge sararken kraft kağıdın elinizde olması işinizi kolaylaştırır. Sarılacak nesnenin boyutunun kağıt kalınlığıyla uyuşup uyuşmadığını önceden belirlemek kırışma olasılığını azaltır. Sarım için [zarf kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/), sardıktan sonra saklamak için [dosya kutusu kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 

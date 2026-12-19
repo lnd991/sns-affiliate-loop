@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Evden çalışırken ev dışındaki bir yerden iş yapıyorsanız veya halka açık Wi-Fi kullanıyorsanız iletişim hattının kontrolü önem kazanır. VPN, cihaz ile bağlanılan hedef arasında şifrelenmiş bir iletişim yolu oluşturan bir yapıdır; kullanırken izlenecek kontrol adımlarını önceden belirlemek işin başında telaşlanmayı önler. Burada bağlanmadan önce kontrol edilecek maddeleri ve sorun anında ayırt etme adımlarını özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Evden çalışırken ev dışındaki bir yerden iş yapıyorsanız veya halka açık Wi-Fi kullanıyorsanız iletişim hattının kontrolü önem kazanır. VPN, cihaz ile bağlanılan hedef arasında şifrelenmiş bir iletişim yolu oluşturan bir yapıdır; kullanırken izlenecek kontrol adımlarını önceden belirlemek işin başında telaşlanmayı önler. Burada bağlanmadan önce kontrol edilecek maddeleri ve sorun anında ayırt etme adımlarını özetliyoruz. 
 
 ## Kullanım ön koşullarını kontrol edin
 
@@ -53,4 +53,4 @@ Ağın bütününde alınan önlemler için evden çalışmada ağ güvenliği, 
 ## Kaynaklar
 
 - Japonya İçişleri ve Haberleşme Bakanlığı «Kablosuz LAN'ın (Wi-Fi) güvenli kullanımı (güvenliğin sağlanması)»: [sayfa](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

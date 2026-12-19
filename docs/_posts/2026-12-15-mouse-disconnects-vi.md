@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi chuột bỗng dừng lại, hay con trỏ bay lớn, cái nghi đầu tiên là quanh kết nối. Cạn pin, khoảng cách đến receiver, ngắt kết nối Bluetooth là nguyên nhân thường gặp, và lỗi bản thân chuột suy nghĩ sau cùng. Xác nhận theo thứ tự ít tải.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Khi chuột đứt quãng, xem theo thứ tự: kết nối và pin, cấu hình chuột, nhiễu và khoảng cách, xác nhận ở máy khác">
 <defs><marker id="arr52002" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -69,4 +67,4 @@ Các bài đọc kèm: Khi con trỏ chuột tự động di chuyển — xác n
 
 - Microsoft Support, "Mouse and keyboard problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support, "Change mouse settings": [trang](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (đã kiểm tra: 2026-12-15)
-- Microsoft Support, "Bluetooth keeps disconnecting in Windows": [trang](https://support.microsoft.com
+- Microsoft Support, "Bluetooth keeps disconnecting in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (đã kiểm tra: 2026-12-15)

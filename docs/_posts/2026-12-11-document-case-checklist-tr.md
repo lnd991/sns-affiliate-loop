@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri bir arada saklamak isterseniz belge kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, saklanacak belgelerin kapsamını ve boyutunu kontrol etmek önemlidir. Belgeleri dik olarak saklamak için Dosya Standı Kullanmadan Önce Kontrol yazısına, artık ihtiyaç duymadığınız belgeler için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Belgeleri bir arada saklamak isterseniz belge kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, saklanacak belgelerin kapsamını ve boyutunu kontrol etmek önemlidir. Belgeleri dik olarak saklamak için Dosya Standı Kullanmadan Önce Kontrol yazısına, artık ihtiyaç duymadığınız belgeler için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecekler
 

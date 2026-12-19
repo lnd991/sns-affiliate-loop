@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kulaklıkta yalnızca tek tarafın duyulmamasında önce kablonun kopmasından şüphelenilir; ancak fişin yarım takılması ya da sol-sağ dengesinin ayarı da aynı belirtiyi verir. Bluetooth'ta tek kanalın çalınması sorunu da bildirilmiştir. Yükü en az olan sırayla kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Kulaklıkta yalnızca tek tarafın duyulmamasında önce kablonun kopmasından şüphelenilir; ancak fişin yarım takılması ya da sol-sağ dengesinin ayarı da aynı belirtiyi verir. Bluetooth'ta tek kanalın çalınması sorunu da bildirilmiştir. Yükü en az olan sırayla kontrol edin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Tek kulak duyulduğunda takılma ve sol-sağ, denge ayarı, Bluetooth yeniden bağlantı, başka cihaz kontrolü sırayla görülür">
@@ -71,4 +71,4 @@ Kulaklık seçimi evden çalışma için headset seçimi yazısına, toplantı s
 ## Kaynaklar
 
 - Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Fix Bluetooth audio only playing in one channel»: [sayfa](https://support.microsoft.com/en-us
+- Microsoft Destek «Fix Bluetooth audio only playing in one channel»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (kontrol edildi: 2026-12-15)

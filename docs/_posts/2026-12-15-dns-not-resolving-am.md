@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-«ሰርቨሩ አልተገኘም» የሚል መልእክት ሲታይ ግን ዊፋይው ራሱ ተገናኝቷል የሚል ሁኔታ ሊኖር ይችላል። በዚህ ጊዜ የሚጠረገው ስም መፍታትን የሚያከናውነው DNS ነው። በIP አድራሻ መገናኘት መቻል በመነሳት ሲመረምሩ፣ የመንስኤው ቦታ ይታያል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+«ሰርቨሩ አልተገኘም» የሚል መልእክት ሲታይ ግን ዊፋይው ራሱ ተገናኝቷል የሚል ሁኔታ ሊኖር ይችላል። በዚህ ጊዜ የሚጠረገው ስም መፍታትን የሚያከናውነው DNS ነው። በIP አድራሻ መገናኘት መቻል በመነሳት ሲመረምሩ፣ የመንስኤው ቦታ ይታያል። 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="ስም መፍታት ሲወጣ በIP ግንኙነት፣ ካሽ፣ የDNS ማዋቀሪያ፣ የራውተር ጎን በቅደም ተከተል ማረጋገጥ">
@@ -74,4 +74,4 @@ IP አድራሻ ማግኘት በራስ-ሰር ማዋቀሪያ ከሆነ፣ የDN
 
 - Microsoft Learn «ipconfig»: [ገጽ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft Learn «nslookup»: [ገጽ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (የተረጋገጠበት ቀን: 2026-12-15)
-- Google for Developers «Troubleshooting | Public DNS»: [ገጽ](https://dev
+- Google for Developers «Troubleshooting | Public DNS»: [ገጽ](https://developers.google.com/speed/public-dns/docs/troubleshooting) (የተረጋገጠበት ቀን: 2026-12-15)

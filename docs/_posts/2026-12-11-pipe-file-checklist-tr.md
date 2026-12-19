@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Boru dosya, belgeleri içine koyup boruyu kapatarak bir arada tutan bir yapıdır; bu nedenle önce açılıp kapanmasının kolaylığını ve nereye koyacağınızı kontrol ederseniz seçim yapmak kolaylaşır. Borunun takılmadan sonuna kadar kapanıp kapanmadığı ve belgelerdeki deliklerin metal bağlantı parçalarına denk gelip gelmediği satın almadan önce kontrol edilmesi gereken şeylerdir. İlgili kontroller [klasör dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [düz dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/flat-file-checklist/) sayfalarında toplanmıştır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Boru dosya, belgeleri içine koyup boruyu kapatarak bir arada tutan bir yapıdır; bu nedenle önce açılıp kapanmasının kolaylığını ve nereye koyacağınızı kontrol ederseniz seçim yapmak kolaylaşır. Borunun takılmadan sonuna kadar kapanıp kapanmadığı ve belgelerdeki deliklerin metal bağlantı parçalarına denk gelip gelmediği satın almadan önce kontrol edilmesi gereken şeylerdir. İlgili kontroller [klasör dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [düz dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/flat-file-checklist/) sayfalarında toplanmıştır.  
 
 ## Satın almadan önce kontrol edilecekler
 

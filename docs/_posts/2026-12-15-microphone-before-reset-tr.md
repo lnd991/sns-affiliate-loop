@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Mikrofon bozulduğunda «ayarları sıfırlamak» hızlı bir çözüm gibi görünür. Ancak sıfırlama geri alma işlemi değil varsayılan değerle değiştirme işlemidir. Giriş aygıtı, ses düzeyi, uygulama başına izinler, sesin iyileştirilmesine kadar değişir ve düzelmeden yalnızca ayarları kaybetmeniz de olur. Sıfırlamadan önce tamamlanacak kontrolü Microsoft ile Google'ın resmî desteğinden düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Mikrofon bozulduğunda «ayarları sıfırlamak» hızlı bir çözüm gibi görünür. Ancak sıfırlama geri alma işlemi değil varsayılan değerle değiştirme işlemidir. Giriş aygıtı, ses düzeyi, uygulama başına izinler, sesin iyileştirilmesine kadar değişir ve düzelmeden yalnızca ayarları kaybetmeniz de olur. Sıfırlamadan önce tamamlanacak kontrolü Microsoft ile Google'ın resmî desteğinden düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Mikrofonun sıfırlanması belirtinin not edilmesi, ayarların kaydedilmesi ve ayırt etmeden geçtikten sonra yapılır, en son ayar geri konur">
@@ -83,4 +83,4 @@ Birlikte okunabilecekler: monitörün ayarlarını sıfırlamadan önce kontrol 
 - Microsoft Destek «Fix microphone problems»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Windows camera, microphone, and privacy»: [sayfa](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (kontrol edildi: 2026-12-15)
-- Google Chrome Yardımı «Use your camera and micro
+- Google Chrome Yardımı «Use your camera and microphone in Chrome»: [sayfa](https://support.google.com/chrome/answer/2693767) (kontrol edildi: 2026-12-15)

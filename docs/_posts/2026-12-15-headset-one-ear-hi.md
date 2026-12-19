@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-हेडफ़ोन के एक तरफ़ से ही आवाज़ सुनाई न दे, तो पहले केबल के टूटने को संदेह में लेना आसान है, पर प्लग का आधा डाला होना या बाएँ-दाएँ बैलेंस की सेटिंग से भी वही लक्षण होता है। Bluetooth में केवल एक चैनल चलने वाली ख़राबी भी रिपोर्ट हुई है। भार कम होने के क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।
+हेडफ़ोन के एक तरफ़ से ही आवाज़ सुनाई न दे, तो पहले केबल के टूटने को संदेह में लेना आसान है, पर प्लग का आधा डाला होना या बाएँ-दाएँ बैलेंस की सेटिंग से भी वही लक्षण होता है। Bluetooth में केवल एक चैनल चलने वाली ख़राबी भी रिपोर्ट हुई है। भार कम होने के क्रम में जाँचें। 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="केवल एक कान सुनाई दे तो डालना और बाएँ-दाएँ, बैलेंस सेटिंग, Bluetooth दोबारा जुड़ाव, दूसरे उपकरण जाँच के क्रम में देखें">
@@ -71,4 +71,4 @@ Bluetooth हेडफ़ोन में केवल एक कान सु�
 ## संदर्भ
 
 - Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix Bluetooth audio only playing in one channel": [पृष्ठ](https://support.microsoft.com/en-us/windows/ha
+- Microsoft समर्थन "Fix Bluetooth audio only playing in one channel": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (जाँच तिथि: 2026-12-15)

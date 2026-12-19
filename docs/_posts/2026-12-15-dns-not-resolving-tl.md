@@ -74,4 +74,4 @@ Basahin din: pagkumpirma kapag hindi makakonekta sa VPN — paghihiwalay sa pagk
 
 - Microsoft Learn "ipconfig": [Pahina](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (Sinuri noong: 2026-12-15)
 - Microsoft Learn "nslookup": [Pahina](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (Sinuri noong: 2026-12-15)
-- Google for Developers "Troubleshooting | Public DNS": [
+- Google for Developers "Troubleshooting | Public DNS": [Pahina](https://developers.google.com/speed/public-dns/docs/troubleshooting) (Sinuri noong: 2026-12-15)

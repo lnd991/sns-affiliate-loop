@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Dịch AI dịch nhanh chỉ bằng cách dán văn bản gốc, nhưng nếu dùng mà không xác nhận "đã đưa gì vào", "nhận được gì ra" và "lưu căn cứ gì" thì sẽ dẫn đến rò rỉ thông tin hoặc sự cố do dịch sai. Ở đây, bài viết sắp xếp các xác nhận an toàn theo thứ tự: trước khi dán, sau khi dịch, trước khi chia sẻ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Xác nhận an toàn của dịch AI tiến hành theo thứ tự: phân tách dữ liệu nhập, xác nhận nơi dán, đối chiếu đầu ra, lưu căn cứ">
 <defs><marker id="arrow-ai-translation-safety-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

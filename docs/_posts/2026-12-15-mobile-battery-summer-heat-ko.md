@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 여름의 외출지나 창가에서는 모바일 배터리가 뜨거워지기 쉽습니다. 열이 갇히면 열화와 사고의 위험이 올라가므로, 두는 곳, 충전, 사용 중, 이상 신호의 순서로 확인합니다. 제품의 고르기는 모바일 배터리 도입 전 확인 글에서 다룹니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="모바일 배터리의 여름 열 대책은 두는 곳, 충전, 사용 중, 이상 신호의 순으로 확인한다">
 <defs><marker id="arr-mobile-battery-summer-heat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -84,4 +82,4 @@ affiliate_advertiser: "Catchy"
 - 일본 경제산업성 「리튬이온 저장전지 탑재 제품의 사고를 조심합시다!」: [페이지](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (확인일: 2026-12-15)
 - 독립행정법인 제품평가기술기반기구(NITE) 「『여름 배터리』 주의」: [페이지](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (확인일: 2026-12-15)
 - Apple 「iPhone이나 iPad가 지나치게 고온 또는 저온이 된 경우」: [페이지](https://support.apple.com/ja-jp/118431) (확인일: 2026-12-15)
-- 일본 소비자청 「리튬이온 전지 관련 정보」: [�
+- 일본 소비자청 「리튬이온 전지 관련 정보」: [페이지](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (확인일: 2026-12-15)

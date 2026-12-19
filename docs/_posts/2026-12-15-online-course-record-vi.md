@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Khóa học trực tuyến dễ thành trạng thái: chứng chỉ hoàn thành ở mail, biên lai ở sao kê thẻ, vở ở ứng dụng khác. Sau này khi dùng "đã học gì" cho giải thích công việc hay kê khai, nếu bản ghi tản mát thì mất thời gian chỉ để tìm. Quyết định trước cái để giữ, sắp xếp theo thứ tự trước học, trong khi học, sau hoàn thành.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bản ghi khóa học gom theo thứ tự: thông tin khóa, ghi chú học, chứng chỉ hoàn thành, biên lai, cuối cùng lưu về một nơi">
 <defs><marker id="arr-online-course-record" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

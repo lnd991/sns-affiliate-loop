@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 영어의 학습 기록은, 남기는 것 자체가 목적이 되면 오래가지 않습니다. 중요한 것은, 나중에 되돌아봤을 때 「다음은 무엇을 할지」를 정할 수 있는 기록입니다. 쓸 항목을 좁히고, 기능별로 나누고, 주에 한 번만 다시 보는 형태로 하면, 부담을 늘리지 않고 계속할 수 있습니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="영어 학습의 기록은, 1줄로 남기는, 기능으로 나누는, 교재와 범위를 쓰는, 주에 한 번 보는, 목표를 갱신하는 순으로 돌린다">
 <defs><marker id="arrEnglishRecord" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

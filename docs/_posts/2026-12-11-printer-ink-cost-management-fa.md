@@ -54,4 +54,4 @@ affiliate_advertiser: "Catchy"
 ## منابع
 
 - آژانس امور مصرف‌کننده ژاپنی «قانون برچسب‌گذاری عادلانه»: [صفحه](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (تاریخ بررسی: 2026-12-11)
-- وزارت بهداشت، کار و رفاه اجتماعی ژاپن «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/s
+- وزارت بهداشت، کار و رفاه اجتماعی ژاپن «دستورالعمل ترویج استقرار و اجرای مناسب دورکاری»: [صفحه](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاریخ بررسی: 2026-12-11)

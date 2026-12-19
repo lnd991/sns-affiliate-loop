@@ -72,4 +72,4 @@ Basahin din: Mga hakbang sa pagtukoy ng dahilan ng bara o bahid ng tinta sa prin
 ## Mga Sanggunian
 
 - Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)
-- Ministry of Health, Labour and Welfare ng Japan "Mga Kaugnay na Proyekto sa Pagsusulong ng Telework": [Pahina](https://www.mhlw.g
+- Ministry of Health, Labour and Welfare ng Japan "Mga Kaugnay na Proyekto sa Pagsusulong ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (Sinuri noong: 2026-12-11)

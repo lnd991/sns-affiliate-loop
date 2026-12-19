@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Mühür basarken damga yastığı edinmeyi düşünebilirsiniz. Seçmeden önce, kullanacağınız mühürlerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için [Zımba makinesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/) ve [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazılarına bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Mühür basarken damga yastığı edinmeyi düşünebilirsiniz. Seçmeden önce, kullanacağınız mühürlerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. İlgili kontroller için [Zımba makinesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/) ve [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazılarına bakabilirsiniz. 
 
 ## Kullanmaya başlamadan önce kontrol edilecekler
 

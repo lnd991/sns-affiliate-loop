@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 저녁에 해가 지면, 낮에는 문제가 없던 방이 갑자기 어둡게 느껴집니다. 조명을 궁리할 때는, 방 전체를 한꺼번에 밝게 하는 것보다, 손끝의 밝기부터 순서대로 정돈하면 무리가 없습니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="저녁 방의 조명은 손끝의 조명, 방 전체의 불빛, 화면의 밝기, 조명의 위치의 순서로 정돈한다">
 <defs><marker id="arr52019" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

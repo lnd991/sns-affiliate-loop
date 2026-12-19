@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 유선 LAN으로 연결하는 기기가 늘었을 때 스위칭 허브의 도입을 검토하는 경우가 있습니다. 고르기 전에 연결할 기기의 수와 두는 장소를 확인해 두는 것이 중요합니다. 케이블 준비는 LAN 케이블 도입 전 확인 글에서, 연결 주변의 정리는 USB-C 허브 도입 전 확인 글에서도 참고할 수 있습니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 ## 도입 전 확인 항목
 
 도입하기 전에 다음 항목을 확인합니다.
@@ -46,4 +44,4 @@ affiliate_advertiser: "Comu"
 ## 출처
 
 - 일본 소비자청 "경품표시법 등": [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.g
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

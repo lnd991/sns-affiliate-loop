@@ -7,9 +7,10 @@ translation_key: iteration-075-home-office-security
 lang: th
 permalink: /th/2026/12/09/iteration-075-home-office-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-075.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-075.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 

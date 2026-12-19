@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Öğrenme süresinin kaydında doğruluktan önce «sürdürülebilir olmak» gelir. İnce etiketleri ve konu sınıflamalarını fazla çoğaltırsanız kaydın kendisi yük olup sürmez. Yalnızca başlangıçla bitişi bırakıp haftada bir kez geri bakan en küçük yöntemi düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Öğrenme süresinin kaydında doğruluktan önce «sürdürülebilir olmak» gelir. İnce etiketleri ve konu sınıflamalarını fazla çoğaltırsanız kaydın kendisi yük olup sürmez. Yalnızca başlangıçla bitişi bırakıp haftada bir kez geri bakan en küçük yöntemi düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Öğrenme kaydı başlangıcın kaydı, bitişin kaydı, konu ekleme ve haftalık bakma sırasıyla ilerler">

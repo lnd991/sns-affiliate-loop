@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 온라인 강좌는 재생 버튼만 눌렀다고 끝나지 않습니다. 전체 단원 수와 소요 시간, 수료 조건, 기한 3가지를 먼저 파악해 두면 중간에 헤매기 어렵습니다. 시작 전에 전체 그림을 보고, 수강 중에 기록하고, 마지막에 수료 조건을 확인하는 순서로 진행합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="온라인 강좌를 끝내는 확인은 전체 그림, 수강 계획, 진행 상황, 수료 조건 순으로 진행한다">
 <defs><marker id="arr54036" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

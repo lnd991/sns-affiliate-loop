@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Ổ HDD ngoài là thiết bị dùng lâu làm nơi lưu backup và video. Chỉ muốn lau bụi bề mặt, nhưng nếu lau khi vẫn còn cấp điện hay chà mạnh bằng cồn, có khi lại làm hỏng nhanh hơn. Ở đây, theo hướng dẫn sử dụng của nhà sản xuất, sắp xếp thứ tự chăm sóc an toàn chỉ phần vỏ ngoài.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Chăm sóc HDD ngoài tiến theo thứ tự: tắt nguồn, rút đầu cắm, lau khô, lau khô rồi gắn lại">
 <defs><marker id="arr-external-hdd-cleaning" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -79,4 +77,4 @@ Tiếng kêu kít kít, cót cót có thể không phải bụi mà là dấu hi
 ## Tài liệu tham khảo
 
 - I-O Data Device "Hướng dẫn sử dụng dòng HDD-UT": [trang](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (đã kiểm tra: 2026-12-15)
-- Buffalo "Cách dùng HDD ngoài đúng để giảm nguy cơ hỏng hóc, bảo vệ dữ liệu
+- Buffalo "Cách dùng HDD ngoài đúng để giảm nguy cơ hỏng hóc, bảo vệ dữ liệu": [trang](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (đã kiểm tra: 2026-12-15)

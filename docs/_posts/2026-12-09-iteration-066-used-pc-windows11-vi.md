@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 PC cũ dù cùng một mã máy cũng có thời gian sử dụng được khác nhau tùy vào trạng thái hệ điều hành và tình trạng hỗ trợ. Trước khi quyết định chỉ dựa vào giá, hãy kiểm tra thời hạn của hệ điều hành và các yêu cầu của Windows 11.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Trước tiên, xem thời hạn hỗ trợ
 

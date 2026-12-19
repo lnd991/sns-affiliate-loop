@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-蓝屏是Windows判断无法继续安全运行时而停止处理的“Bug检查（停止代码错误）”画面。多数情况重启后就能回到平时的操作，但如果以同一个停止代码反复出现，用于缩小原因范围的记录就有用。这里整理画面出现后想留下的信息，以及其保管处・用法。本简体中文版不包含日文版的联盟营销链接。
+蓝屏是Windows判断无法继续安全运行时而停止处理的“Bug检查（停止代码错误）”画面。多数情况重启后就能回到平时的操作，但如果以同一个停止代码反复出现，用于缩小原因范围的记录就有用。这里整理画面出现后想留下的信息，以及其保管处・用法。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="出现蓝屏时，拍摄屏幕，记下停止代码，保存转储与日志，然后进行检索或咨询">
@@ -99,4 +99,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft 支持“Troubleshooting Windows unexpected restarts and stop code errors”: [页面](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (确认日期: 2026-12-15)
 - Microsoft Learn“Stop code error or bug check troubleshooting - Windows Client”: [页面](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (确认日期: 2026-12-15)
-- Microsoft Learn“Bug Check Code Reference - Windows drivers”: [页面](https://learn.mi
+- Microsoft Learn“Bug Check Code Reference - Windows drivers”: [页面](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (确认日期: 2026-12-15)

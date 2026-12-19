@@ -66,4 +66,4 @@ Zaidi ya kuwepo kwa beti, acha uwezo wa kurudisha data zinazohitajika, kwa hatua
 ## Vyanzo
 
 - Shirika la Kuhamasisha Teknolojia ya Taarifa la Japani (IPA) "Tahadhari za Usalama wa Taarifa katika Maisha ya Kila Siku" — Beti ya Mara kwa Marada na Sheria ya 321: [Ukurasa](https://www.ipa.go.jp/security/anshin/measures/everyday.html) (tarehe ya uangalizi: 2026-12-12)
-- Kituo cha Uratibu cha JPCERT "FAQ ya Kusoma Ikishambuliwa na Shambulio la Ransomware la Uingizaji" — Uokoaji wa Madhar
+- Kituo cha Uratibu cha JPCERT "FAQ ya Kusoma Ikishambuliwa na Shambulio la Ransomware la Uingizaji" — Uokoaji wa Madhara: [Ukurasa](https://www.jpcert.or.jp/magazine/security/ransom-faq.html) (tarehe ya uangalizi: 2026-12-12)

@@ -12,8 +12,6 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken iş bilgilerini evdeki cihazlar ve ağlarla işlersiniz. Bu nedenle e-posta ve web sitelerini taklit eden oltalama dolandırıcılıklarına karşı önlem almak önemlidir. Japonya İçişleri ve İletişim Bakanlığı'nın «Vatandaşlar için Siber Güvenlik Sitesi»nde oltalama dolandırıcılıklarına ve hedefli saldırılara yönelik önlemler gösterilmiştir.
 
 ## Oltalama dolandırıcılığı hakkında temel bilinç

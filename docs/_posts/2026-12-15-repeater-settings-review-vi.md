@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Bộ khuếch đại (repeater) thường bị dùng lâu với nguyên trạng cài đặt từ lúc lắp đặt. Khi có thay router chính, chuyển nhà, đổi cài đặt bảo mật hay tăng số thiết bị kết nối, có khi chỉ riêng bộ khuếch đại vẫn ôm cài đặt cũ. Ở đây, sắp xếp thứ tự các mục cần kiểm tra khi xem lại cài đặt bộ khuếch đại. Vì tên mục trên màn hình và thông tin hiển thị khác nhau theo kiểu máy, hãy tiến hành với hướng dẫn sử dụng của từng hãng ở bên cạnh.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Việc xem lại cài đặt bộ khuếch đại được kiểm tra theo thứ tự: ghi lại, trạng thái kết nối, SSID và mã hóa, dùng chung và cập nhật">
 <defs><marker id="arr-repeater-settings-review" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -78,4 +76,4 @@ Các lưu ý như cập nhật xong thì cài đặt bị khởi tạo lại, m�
 
 - Bộ Nội vụ và Truyền thông Nhật Bản, "Về việc sử dụng an toàn mạng LAN không dây (Wi-Fi) (bảo đảm an ninh)": [trang](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (đã kiểm tra: 2026-12-15)
 - NEC Platforms, "Thông tin xác nhận kết nối chức năng lặp Wi-Fi (LAN không dây) dòng Aterm": [trang](https://www.aterm.jp/support/connect/relay/index.html) (đã kiểm tra: 2026-12-15)
-- Buf
+- Buffalo, "Hỗ trợ khách hàng": [trang](https://www.buffalo.jp/support/) (đã kiểm tra: 2026-12-15)

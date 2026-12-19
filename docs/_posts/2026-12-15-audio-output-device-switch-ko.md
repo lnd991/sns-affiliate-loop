@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 헤드셋으로 듣고 있으리라 생각했는데 모니터의 스피커에서 소리가 나거나, 회의 중에 바뀌는 일이 있습니다. 대부분의 경우는 고장이 아니라, 기본 출력 장치가 바뀌었거나 앱 쪽에서 다른 기기가 선택되어 있는 경우입니다. 순서대로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="소리 출력 대상이 멋대로 바뀔 때는 기본 출력 장치, 앱의 스피커 설정, 연결의 타이밍, Bluetooth 재연결의 순으로 확인한다">
 <defs><marker id="arr54006" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -73,4 +71,4 @@ Bluetooth 헤드셋에서는, 전원을 껐다 켜거나 절전 모드 복귀로
 ## 출처
 
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix missing or undetected audio output device in Windows」: [페이지](https://support.microsoft.com/en-us
+- Microsoft 지원 「Fix missing or undetected audio output device in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (확인일: 2026-12-15)

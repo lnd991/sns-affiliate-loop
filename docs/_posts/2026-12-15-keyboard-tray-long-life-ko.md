@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 키보드 트레이는 팔의 무게를 받아내면서 몇 번이나 몸쪽으로 끌어내고, 위아래로 움직이는 부품입니다. 조정이 안 되기 시작할 때는 대개 「고정이 느슨해진다」, 「가동부가 무거워진다」, 「때 때문에 움직임이 매끄럽지 않다」 중 하나에 해당합니다. 교체하기 전에 이 순서로 점검하면, 조정으로 고칠 수 있는 것인지, 수명이라고 생각해야 할 것인지 가리기 쉬워집니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="키보드 트레이의 점검은 고정, 가동부, 청소, 올리는 물건 순으로 진행한다">
 <defs><marker id="arr-keyboard-tray-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

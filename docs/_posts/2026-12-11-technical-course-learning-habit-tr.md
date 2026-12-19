@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Evden çalışma aralarında teknik kurs veya uzaktan eğitim kursuyla öğrenirken katılım süresini ve ders materyallerinin ilerleyişini önceden kontrol ederseniz yarı yolda durmak daha zor olur. Burada derse kayıt olmadan önce kontrol edilecek maddeleri ve devam ederken kayıt tutma yöntemini düzenliyoruz. Çalışma saatlerinin planlanması için evden çalışma öğrenim planı yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Evden çalışma aralarında teknik kurs veya uzaktan eğitim kursuyla öğrenirken katılım süresini ve ders materyallerinin ilerleyişini önceden kontrol ederseniz yarı yolda durmak daha zor olur. Burada derse kayıt olmadan önce kontrol edilecek maddeleri ve devam ederken kayıt tutma yöntemini düzenliyoruz. Çalışma saatlerinin planlanması için evden çalışma öğrenim planı yazısına da bakabilirsiniz. 
 
 ## Derse kayıt olmadan önce kontrol edilecekler
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Satış ortaklığı reklamlarında, okuyucunun özgür ve makul bir şekilde seçim yapabilmesini sağlamak önemlidir. Bir makalede reklam bulunup bulunmadığı, gerçeklerin doğrulanabildiği kapsam, herhangi bir tavsiyenin dayanağı ve doğrulanmamış koşullar ayrı ayrı ele alınır. Burada, belirli bir ürün veya hizmet tavsiye etmeden, yayınlamadan önce yapılması gereken kontrolleri düzenliyoruz. Bu makalede reklam gösteriliyorsa, o reklamı makaledeki değerlendirmelerden ayrı olarak okuyun.
 
 ## 1. Reklam olduğunu, anlaşılır bir konumda gösterin

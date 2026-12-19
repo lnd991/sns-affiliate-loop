@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Máy quét là công cụ "giảm giấy". Hãy chọn dựa trên tốc độ nạp hai mặt và tích hợp OCR biến chữ đã quét thành dạng có thể tìm kiếm.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Vướng mắc thường gặp
 
 **Trường hợp hay gặp: Quét xong là xong, không tìm kiếm được** — Đã số hóa nhưng không có tên nên không tìm được
@@ -56,4 +54,4 @@ Cách chọn ứng dụng OCR và quét tài liệu, cách chọn dịch vụ l�
 ## Tài liệu tham khảo
 
 - Cơ quan số của Chính phủ Nhật Bản (Digital Agency), "Hướng dẫn về số hóa thủ tục hành chính": [trang](https://www.digital.go.jp/policies/online-procedure-guideline) (đã kiểm tra: 2026-12-18)
-- IPA (Cơ quan Thúc đẩy Xử lý Thông tin Nhật Bản
+- IPA (Cơ quan Thúc đẩy Xử lý Thông tin Nhật Bản), "10 mối đe dọa an ninh thông tin": [trang](https://www.ipa.go.jp/) (đã kiểm tra: 2026-12-18)

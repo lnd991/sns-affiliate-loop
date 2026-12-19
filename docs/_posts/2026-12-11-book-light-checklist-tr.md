@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kitap ışığı almayı düşünüyorsanız, seçmeden önce montaj yerini ve parlaklık ayarını kontrol etmek önemlidir. Kitabı koyduğunuz yere göre [kitap standı kontrol yazısına](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) da bakabilirsiniz. Masa genelinde aydınlatma için evden çalışma masa aydınlatması yazısına da göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

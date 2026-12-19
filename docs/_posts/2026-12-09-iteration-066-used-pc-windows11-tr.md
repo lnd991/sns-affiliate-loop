@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
 
-Aynı model numarası olsa bile, ikinci el bir bilgisayarın kullanılabilir süresi işletim sistemi durumuna ve destek durumuna göre değişir. Yalnızca fiyata göre karar vermeden önce, işletim sisteminin son tarihini ve Windows 11 gereksinimlerini kontrol edin. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Aynı model numarası olsa bile, ikinci el bir bilgisayarın kullanılabilir süresi işletim sistemi durumuna ve destek durumuna göre değişir. Yalnızca fiyata göre karar vermeden önce, işletim sisteminin son tarihini ve Windows 11 gereksinimlerini kontrol edin. 
 
 ## Önce destek son tarihine bakın
 

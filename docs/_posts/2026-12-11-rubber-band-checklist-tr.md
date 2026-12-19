@@ -14,7 +14,7 @@ affiliate_advertiser: "オフィスコム"
 
 ---
 
-Belgeleri veya küçük eşyaları toplamak için lastik bant kullanımı düşünülebilir. Seçmeden önce toplanacak eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için ataç kutusu hazırlama öncesi kontrol listesine ve kalem kutusu hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Belgeleri veya küçük eşyaları toplamak için lastik bant kullanımı düşünülebilir. Seçmeden önce toplanacak eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için ataç kutusu hazırlama öncesi kontrol listesine ve kalem kutusu hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

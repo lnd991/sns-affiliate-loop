@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 온라인 강좌는 신청할 때까지는 의욕으로 진행해도, 일이나 집안일의 사이에 보다가 열지 않게 되기 쉽습니다. 이어가는 요령은 기를 더하는 것이 아니라, 한 번을 작게 하고 정해진 시간에 진행하고 어긋남을 기록으로 되돌리는 것입니다. 이어가기 위한 조립을 순서대로 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="이어가는 구조는 고정 시간, 한 번의 축소, 기록, 주말의 조정, 월 1회의 점검의 순으로 돌린다">
 <defs><marker id="arr-online-course-keep-going" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

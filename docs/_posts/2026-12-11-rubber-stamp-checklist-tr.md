@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Belgelere aynı damgayı tekrar tekrar basarken kauçuk damga iş yükünü azaltır. Sapın tutuluşu ve mürekkep takviyesinin kolaylığı, basım kolaylığını değiştirir. Damganın basıldığı taban için damga matı hazırlama öncesi kontrol listesine, mürekkep kullanımı için damga mürekkebi hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Belgelere aynı damgayı tekrar tekrar basarken kauçuk damga iş yükünü azaltır. Sapın tutuluşu ve mürekkep takviyesinin kolaylığı, basım kolaylığını değiştirir. Damganın basıldığı taban için damga matı hazırlama öncesi kontrol listesine, mürekkep kullanımı için damga mürekkebi hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

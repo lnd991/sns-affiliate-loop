@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Cụm từ "được dùng miễn phí" của dịch AI mang nội dung hoàn toàn khác nhau tùy dịch vụ. Công cụ dịch dùng từ màn hình bị giới hạn bằng số ký tự mỗi tháng và tính năng, còn API bị giới hạn bằng phần miễn phí mỗi tháng hoặc giới hạn mỗi giờ. Chỉ so sánh bằng con số sẽ bỏ sót khác biệt về tính năng và giới hạn. Ở đây, dựa trên phạm vi có thể xác nhận ở các trang chính thức của từng hãng, bài viết sắp xếp cách đọc giới hạn miễn phí và thủ tục xác nhận có đủ dùng hay không.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Giới hạn miễn phí được xác nhận theo thứ tự: số ký tự, tính năng dùng được, cách xử lý dữ liệu, có đủ cho nhu cầu">
 <defs><marker id="arrow-ai-translation-free-tier" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

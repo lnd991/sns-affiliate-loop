@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Yapışkan notları edinirken, seçim yapmadan önce bunları nereye yapıştıracağınızı ve hangi boyutu kullanacağınızı kontrol etmek önemlidir. Gereken adedi ve nasıl saklayacağınızı da yere ve boyuta uygun şekilde önceden düşünürseniz, aldıktan sonra kullanımı kolaylaşır. İlgili fikirler için [satın almadan önce masa beyaz tahtası](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) ve satın almadan önce defter yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

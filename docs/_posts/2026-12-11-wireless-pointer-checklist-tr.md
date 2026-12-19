@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-İş sırasında işaretçinin bağlantısının kopması veya şarjın bitmesi işi durdurmaya yatkındır. Seçmeden önce bağlantı yöntemi ile şarjın nasıl alınacağını kontrol etmek önemlidir. Web toplantısı çevresinin kontrolü için web toplantısında ses kontrolü, kamera ayarı için evden çalışmada web kamerası yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İş sırasında işaretçinin bağlantısının kopması veya şarjın bitmesi işi durdurmaya yatkındır. Seçmeden önce bağlantı yöntemi ile şarjın nasıl alınacağını kontrol etmek önemlidir. Web toplantısı çevresinin kontrolü için web toplantısında ses kontrolü, kamera ayarı için evden çalışmada web kamerası yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -44,4 +44,4 @@ Kullanmaya başladıktan sonra kullanılacak cihaza bağlanabildiğini ve şarj 
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.j
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

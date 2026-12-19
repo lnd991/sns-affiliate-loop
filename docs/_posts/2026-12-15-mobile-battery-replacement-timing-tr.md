@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Taşınabilir pilin yenilenmesini kullanım yılından çok gövdenin durumu ve şarjdaki değişim karara bağlar. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), bataryanın güçlü darbeyle ve yüksek sıcaklıkta zarar görmesinin ısınmaya ve tutuşmaya ulaşabileceğini bildirerek şarj sırasında ya da kullanım sırasında anormal ısı hissedilince hemen kapatıp şarjı durdurmayı istiyor. Burada hemen yenilenmesi gereken belirtiden başlayıp sırayla kontrol edeceğiz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Taşınabilir pilin yenilenmesini kullanım yılından çok gövdenin durumu ve şarjdaki değişim karara bağlar. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), bataryanın güçlü darbeyle ve yüksek sıcaklıkta zarar görmesinin ısınmaya ve tutuşmaya ulaşabileceğini bildirerek şarj sırasında ya da kullanım sırasında anormal ısı hissedilince hemen kapatıp şarjı durdurmayı istiyor. Burada hemen yenilenmesi gereken belirtiden başlayıp sırayla kontrol edeceğiz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Taşınabilir pil güvenlik belirtisi, kapasite değişimi, standart ve geri çağrma, telefonun kendi pili sırasıyla kontrol edilir">
@@ -74,4 +74,4 @@ Birlikte okunabilecekler: çoklu prizin yenileme zamanının seçimi — yıpran
 - Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) «Lityum iyon batarya takılı ürünlük kazalara dikkat edin!»: [sayfa](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (kontrol edildi: 2026-12-15)
 - Ürün Değerlendirme Teknoloji Temel Kuruluşu (NITE) «Yaz bitkinliğine (yazın bataryasına) dikkat»: [sayfa](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (kontrol edildi: 2026-12-15)
 - Apple «iPhone'un pili ve performansı»: [sayfa](https://support.apple.com/ja-jp/101575) (kontrol edildi: 2026-12-15)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sa
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (kontrol edildi: 2026-12-15)

@@ -44,4 +44,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Gabatar da Telework da Kuma Aiwatar da Shi Yadda Ya Dace": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)
-- Hukumar Kare Bayanan Sirri ta Japan "Dokar Kare 
+- Hukumar Kare Bayanan Sirri ta Japan "Dokar Kare Bayanan Sirri da Sauransu": [Shafi](https://www.ppc.go.jp/personalinfo/) (ranar tabbatarwa: 2026-12-11)

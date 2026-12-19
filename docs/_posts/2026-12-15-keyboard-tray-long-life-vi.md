@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 Khay bàn phím là bộ phận chịu trọng lượng cánh tay, bị kéo ra phía trước nhiều lần, chuyển động lên xuống. Khi trục trặc, phần lớn rơi vào một trong: "cố định bị lỏng", "phần chuyển động trở nên nặng", "bẩn làm trơn trượt kém". Trước khi thay mới, điểm tra theo thứ tự này thì dễ phân biệt thứ có thể sửa bằng điều chỉnh hay thứ nên coi là hết tuổi thọ.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Điểm tra khay bàn phím theo thứ tự cố định, phần chuyển động, vệ sinh, đồ đặt lên">
 <defs><marker id="arr-keyboard-tray-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

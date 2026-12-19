@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bir zarf seçerken, gönderdiğiniz belgelerin düzgün sığıp sığmadığını önceden kontrol etmek, kapattıktan sonra yeniden koymak zorunda kalmanızı önler. İçine koymak istediğiniz belgelerin türlerini ve sayısını yazın, katlanmadan mı yoksa katlanarak mı gireceklerine karar verin ve zarfın ölçüleriyle karşılaştırın. Belgeleri düzenleme yöntemi için [şeffaf dosya kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/), belgeleri dik saklama yöntemi için [belge çantası kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri

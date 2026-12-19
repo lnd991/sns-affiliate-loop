@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-鼠标突然停下、光标大幅跳动时，首先怀疑的是连接周围。电池耗尽、到接收器的距离、蓝牙断开是常见原因，鼠标本体的故障留到最后考虑。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+鼠标突然停下、光标大幅跳动时，首先怀疑的是连接周围。电池耗尽、到接收器的距离、蓝牙断开是常见原因，鼠标本体的故障留到最后考虑。按负担小的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="鼠标断连时按连接与电池、鼠标设置、干扰与距离、另PC确认的顺序查看">
@@ -74,4 +74,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft 支持"Mouse and keyboard problems in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持"Change mouse settings": [页面](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (确认日期: 2026-12-15)
-- Microsoft 支持"Bluetooth keeps disconnecting in Windows": [页面](https://support.microsoft.
+- Microsoft 支持"Bluetooth keeps disconnecting in Windows": [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (确认日期: 2026-12-15)

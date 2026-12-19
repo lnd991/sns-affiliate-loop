@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Khi dán miếng dán bảo vệ màn hình, điều quan trọng là trước hết xác nhận thiết bị tương thích và cách dán trước khi chọn. Cùng với đó, nếu xác nhận cả kích thước, cách tháo và nơi cất giữ, việc nắm các bước sau khi dán sẽ dễ hơn. Về cách đặt với các thiết bị ngoại vi, hãy tham khảo thêm bài Kiểm tra trước khi dùng ốp máy tính bảng và bài Kiểm tra trước khi dùng nắp che webcam.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 ## Mục cần kiểm tra trước khi dán
 
 Trước khi dán, hãy kiểm tra các mục sau.
@@ -44,4 +42,4 @@ Sau khi dán, hãy xác nhận có dán được vào màn hình của thiết b
 ## Tài liệu tham khảo
 
 - Cơ quan Người tiêu dùng Nhật Bản, "Luật về quà tặng không hợp lý và biểu thị gây nhầm lẫn": [trang](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (đã kiểm tra: 2026-12-11)
-- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp
+- Bộ Y tế, Lao động và Phúc lợi Nhật Bản, "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp": [trang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (đã kiểm tra: 2026-12-11)

@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
 affiliate_advertiser: "bookrun"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken müşterilerle ve diğer paydaşlarla toplantı tarihi ayarlamak zaman alabilir. Aday tarihlerin nasıl önerileceğini ve teyit adımlarını önceden belirlemek, yazışma sayısını azaltabilir. Gününüzü düzenlemek için evden çalışmada zaman yönetimi yazısına, müşteri görüşmelerini kaydetmek için evden çalışmada müşteri iletişimi yazısına bakabilirsiniz.
 
 ## Aday tarihleri önermeden önce kontrol edilecek maddeler

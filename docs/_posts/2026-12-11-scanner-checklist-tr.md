@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri elektronik veri olarak işlemek istediğinizde tarayıcı düşünebilirsiniz. Seçmeden önce bağlantı yöntemini ve yerleşimi kontrol etmek önemlidir. İşlediğiniz verileri saklamak için «Bilgisayar yedekleme ve kurtarma», bağlantı çevresindeki ekipman için USB-C hub almadan önce kontrol yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

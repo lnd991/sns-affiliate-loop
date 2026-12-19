@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Kumaş bant, karton kutuları kapatırken veya zemine serilen kabloları geçici olarak sabitlerken kullanılır. Yapıştıracağınız yüzeyin türünü ve elle mi aletle mi keseceğinizi önceden belirlemek yeniden yapıştırmayı azaltır. Kumaş tabanlı bant elle yırtılabilir, ancak kesim kenarı eğik kalma eğilimindedir; bu nedenle kesme yönünü ve hedef uzunluğu kullanmadan önce belirleyin. Eşyaları paketlemeden önce kraft kağıt almadan önce kontrol ve gönderirken kullanılan kap için zarf almadan önce kontrol yazılarına da göz atabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

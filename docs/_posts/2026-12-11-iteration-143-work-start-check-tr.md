@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Uzaktan çalışmada, işe başlamadan önceki küçük bir arıza sabah çalışmanızı durdurabilir. Gevşek bir güç kablosu, kararsız bir bağlantı, açılması gereken ama bulunamayan bir belge. İş başladıktan sonra bunları araştırmak zaman alır; bu nedenle başlamadan önceki birkaç dakikada sırayla kontrol etmek sorun gidermeyi hızlandırır. Bu makale, günde beş dakikada tamamlanabilecek bir iş öncesi kontrolü sunar.
+ Uzaktan çalışmada, işe başlamadan önceki küçük bir arıza sabah çalışmanızı durdurabilir. Gevşek bir güç kablosu, kararsız bir bağlantı, açılması gereken ama bulunamayan bir belge. İş başladıktan sonra bunları araştırmak zaman alır; bu nedenle başlamadan önceki birkaç dakikada sırayla kontrol etmek sorun gidermeyi hızlandırır. Bu makale, günde beş dakikada tamamlanabilecek bir iş öncesi kontrolü sunar.
 
 ## İş öncesi kontrolün beş maddesi
 

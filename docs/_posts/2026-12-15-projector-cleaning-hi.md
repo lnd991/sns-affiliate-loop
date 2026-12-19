@@ -73,4 +73,4 @@ affiliate_advertiser: "Catchy"
 - BenQ "प्रोजेक्टर के लेंस की सफ़ाई का तरीक़ा बताएँ।": [पृष्ठ](https://www.benq.jp/faq/detail.php?id=535) (जाँच तिथि: 2026-12-15)
 - Epson "[प्रोजेक्टर] एयर फ़िल्टर की सफ़ाई कैसे करें": [पृष्ठ](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (जाँच तिथि: 2026-12-15)
 - Sony "लेंस, बाहरी आवरण की देखभाल (VPL-PHZ60/PHZ50)": [पृष्ठ](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (जाँच तिथि: 2026-12-15)
-- Sony "इस यंत्र की सतह, प्रोजेक्टर के लेंस की सतह की देखभाल के बारे में (HDR-PJ800)": [पृष्ठ](https://he
+- Sony "इस यंत्र की सतह, प्रोजेक्टर के लेंस की सतह की देखभाल के बारे में (HDR-PJ800)": [पृष्ठ](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (जाँच तिथि: 2026-12-15)

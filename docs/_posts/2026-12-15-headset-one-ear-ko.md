@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 헤드폰의 한쪽만 소리가 들리지 않을 때, 케이블의 단선을 먼저 의심하기 쉽지만, 플러그의 반쯤 꽂힘이나 좌우 밸런스의 설정에서도 같은 증상이 됩니다. Bluetooth에서는 한 채널만 재생되는 문제도 보고되어 있습니다. 부담이 적은 순서로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="한쪽 귀만 들릴 때는 꽂기와 좌우, 밸런스 설정, Bluetooth 재연결, 다른 기기 확인의 순서로 본다">
 <defs><marker id="arr52003" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -73,4 +71,4 @@ Bluetooth 헤드폰에서 한쪽 귀만 들리는 경우는, Microsoft도 전용
 ## 출처
 
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix Bluetooth audio only playing in one channel」: [페이지](https://support.microsoft.com/
+- Microsoft 지원 「Fix Bluetooth audio only playing in one channel」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (확인일: 2026-12-15)

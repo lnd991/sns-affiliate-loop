@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Müşterilerden aldığınız kartvizitleri daha sonra bulabilmek için düzenlemeye değer. Kartvizit klasörü seçerken kartvizitlerin sığıp sığmadığına ve yeterli katman olup olmadığına ek olarak kartvizitleri ekleme sırasını belirlemek de karışıklığı azaltır. Kartviziti hızlıca çıkarmak için [kartvizitlik satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/business-card-case-checklist/) yazısına, belgelerin tamamını saklamak için [şeffaf dosya satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısı da faydalıdır.
 
 ## Satın almadan önce: kontrol edilecekler

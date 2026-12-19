@@ -13,9 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI"
 affiliate_advertiser: "インターリンク専用VPN"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Dosyalar e-posta eki, sohbet, paylaşılan sürücü, indirme bağlantısı, bulut paylaşım bağlantısı gibi birçok yolla iletilebilir. Yöntem ne kadar pratik olsa da alıcı, erişim kapsamı, saklama yeri ve geri alma yolu belirlenmemişse gereğinden fazla kişiye ulaşabilir veya sonradan geri alınamayabilir. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Dosyalar e-posta eki, sohbet, paylaşılan sürücü, indirme bağlantısı, bulut paylaşım bağlantısı gibi birçok yolla iletilebilir. Yöntem ne kadar pratik olsa da alıcı, erişim kapsamı, saklama yeri ve geri alma yolu belirlenmemişse gereğinden fazla kişiye ulaşabilir veya sonradan geri alınamayabilir. 
 
 ## Paylaşmadan önceki kontrol
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirisinde "ücretsiz kullanılabilir" ifadesinin içeriği hizmete göre tamamen değişir. Ekrandan kullanılan çeviri aracı ayın karakter sayısı ve özellikle sınırlanırken API ayın ücretsiz payı veya saat başı üst sınırla sınırlanır. Yalnızca rakam karşılaştırması özellik ve üst sınır farkını gözden kaçırır. Burada her şirketin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma yöntemini ve yetip yetmeyeceğini sağlama adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirisinde "ücretsiz kullanılabilir" ifadesinin içeriği hizmete göre tamamen değişir. Ekrandan kullanılan çeviri aracı ayın karakter sayısı ve özellikle sınırlanırken API ayın ücretsiz payı veya saat başı üst sınırla sınırlanır. Yalnızca rakam karşılaştırması özellik ve üst sınır farkını gözden kaçırır. Burada her şirketin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma yöntemini ve yetip yetmeyeceğini sağlama adımlarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ücretsiz kota, karakter sayısı, kullanılabilen özellik, verilerin ele alınışı ve kullanım amacına yeterlilik sırasıyla kontrol edilir">

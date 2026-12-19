@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
 Để duy trì và nâng cao chất lượng truyền thông khi làm việc tại nhà, bài viết tổng hợp thủ tục hành chính và các điểm cần kiểm tra khi chuyển đổi đường truyền quang. Việc chuyển đổi từ nhà cung cấp hiện tại sang nhà cung cấp mới, nếu làm sai thủ tục, có thể khiến đường truyền tạm thời không dùng được, vì vậy chuẩn bị trước là quan trọng.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Trình tự chuyển đổi
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masanızın çevresinde çoklu priz kullanırken, seçmeden önce takacağınız cihazları ve prizi nereye yerleştireceğinizi kontrol etmek önemlidir. Takacağınız cihazların türlerini ve sayısını ve yerleştireceğiniz alanı düzenlemek seçim yapmanızı kolaylaştırır. Genel kablo düzeni için evden çalışmada elektrik ve prizler, güç konusunda başka bir seçenek için de [taşınabilir güç istasyonu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/portable-power-checklist/) sayfasına göz atabilirsiniz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Masanızın çevresinde çoklu priz kullanırken, seçmeden önce takacağınız cihazları ve prizi nereye yerleştireceğinizi kontrol etmek önemlidir. Takacağınız cihazların türlerini ve sayısını ve yerleştireceğiniz alanı düzenlemek seçim yapmanızı kolaylaştırır. Genel kablo düzeni için evden çalışmada elektrik ve prizler, güç konusunda başka bir seçenek için de [taşınabilir güç istasyonu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/portable-power-checklist/) sayfasına göz atabilirsiniz. 
 
 ## Satın almadan önce kontrol edilecekler
 

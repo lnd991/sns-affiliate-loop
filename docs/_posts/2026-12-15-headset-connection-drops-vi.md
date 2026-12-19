@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 Giữa cuộc họp tiếng mất. Chỉ mic bị đứt. Quay lại từ sleep thì cứ mỗi lần bị đứt. Cùng "kết nối bị đứt" nhưng chỗ xem đổi theo có dây hay Bluetooth, tiếng hay mic. Trước khi thay mới, sắp xếp trình tự thu hẹp nguyên nhân lấy cách đứt và kiểu kết nối làm manh mối.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ghi cách đứt, xác nhận kiểu kết nối, tiết kiệm điện và driver, nhiễu và khoảng cách, xác nhận bằng thiết bị khác — phân loại theo thứ tự đó">
 <defs><marker id="arr-headset-connection-drops" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -91,4 +89,4 @@ Nếu đứt ở PC nào cũng vậy thì nghi thân headset, tham vấn nhà s�
 
 - Microsoft Support "Bluetooth keeps disconnecting in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support "Fix sound or audio problems in Windows": [trang](https://support.microso
+- Microsoft Support "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (đã kiểm tra: 2026-12-15)

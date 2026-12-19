@@ -9,12 +9,12 @@ permalink: /vi/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
 Chuột, bàn phím, ổ đĩa ngoài, camera v.v., khi thiết bị ngoại vi tăng thì cáp cũng tăng. Dùng hub USB có thể gom các kết nối lại, nhưng chọn sai cách thì phát sinh bất tiện như tốc độ không đạt, không sạc được. Ở đây, tổng hợp các bước sắp xếp và các điểm cần kiểm tra của hub.
-
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
 
 ## Các bước sắp xếp thiết bị ngoại vi
 

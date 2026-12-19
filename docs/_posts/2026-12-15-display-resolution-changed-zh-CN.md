@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-画面突然显得小、文字显得粗糙时，会担心是不是显示器坏了。实际上，分辨率设置变了、只有缩放比例变了、连接或输入切换了之类的理由居多。按容易修复的顺序确认。本简体中文版不包含日文版的联盟营销链接。
+画面突然显得小、文字显得粗糙时，会担心是不是显示器坏了。实际上，分辨率设置变了、只有缩放比例变了、连接或输入切换了之类的理由居多。按容易修复的顺序确认。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="画面分辨率变化时按分辨率的设置、缩放比例、连接与输入、驱动的顺序确认">
@@ -72,4 +72,4 @@ affiliate_advertiser: "Catchy"
 
 - Microsoft支持“Change your screen resolution and layout in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (确认日期: 2026-12-15)
 - Microsoft支持“Troubleshoot external monitor connections in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (确认日期: 2026-12-15)
-- Microsoft支持“Automatically get recommended and updated hardware drivers”: [页面](https://support.microsoft.com/en-us/window
+- Microsoft支持“Automatically get recommended and updated hardware drivers”: [页面](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (确认日期: 2026-12-15)

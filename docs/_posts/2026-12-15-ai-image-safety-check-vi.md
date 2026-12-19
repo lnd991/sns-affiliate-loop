@@ -16,8 +16,6 @@ affiliate_advertiser: "CJ School"
 
 Tạo ảnh AI tuy tiện, nhưng ở đâu đó trong tư liệu nhập vào, chỉ thị, ảnh tạo ra và cách xử lý sau đó đều có điểm cần xác nhận. Khi tạo ảnh trong công việc tại nhà và nghề phụ, chúng tôi chia việc xác nhận gì trước và sau khi tạo thành bốn phần "đầu vào, chỉ thị, đầu ra, nguồn gốc" để sắp xếp.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Xác nhận an toàn của tạo ảnh AI tiến hành theo thứ tự: đầu vào, chỉ thị, đầu ra, nguồn gốc">
 <defs><marker id="arr-ai-image-safety-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

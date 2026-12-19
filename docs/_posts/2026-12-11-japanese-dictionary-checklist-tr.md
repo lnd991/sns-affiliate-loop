@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir. Okuyamadığınız bir kanji veya anlamı belirsiz bir kelimeyle karşılaştığınızda Japonca sözlük, sayfayı parmağınızla izleyerek arama yapmanızı sağlar. Aranacak kelimeleri önce yazıp gojuon sırasına göre mi yoksa kanji köküne göre mi arayacağınıza karar verirseniz seçerken tereddüt etmezsiniz. Elinizdeki benzer kullanımları da kapsamak isterseniz [elektronik sözlük seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) sayfasına, kelime bulmak için ipuçları isterseniz [indeks tabı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) sayfasına da göz atabilirsiniz.
+ Okuyamadığınız bir kanji veya anlamı belirsiz bir kelimeyle karşılaştığınızda Japonca sözlük, sayfayı parmağınızla izleyerek arama yapmanızı sağlar. Aranacak kelimeleri önce yazıp gojuon sırasına göre mi yoksa kanji köküne göre mi arayacağınıza karar verirseniz seçerken tereddüt etmezsiniz. Elinizdeki benzer kullanımları da kapsamak isterseniz [elektronik sözlük seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) sayfasına, kelime bulmak için ipuçları isterseniz [indeks tabı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) sayfasına da göz atabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 

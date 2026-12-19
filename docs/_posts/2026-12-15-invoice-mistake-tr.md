@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Faturayı gönderdikten sonra tutarın basamak hatası ya da adres yazımının hatalı olması fark edilebilir; aynen yeniden düzenleyip göndermek istenir. Ancak karşı tarafın ödeme kontrolü bitmeden yeni fatura gönderilirse ödeme çift olabilir. Japonya Ulusal Vergi Ajansı'nın soru-cevabında da faturanın yazılı maddelerinde hata olduğundaki karşılık, düzeltilmiş sürümün verilmesi ve saklanmasına kadar gösterilir. Burada fark ettiğiniz andan düzeltilmiş sürümün verilmesi bitinceye kadarki sırayı düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Faturayı gönderdikten sonra tutarın basamak hatası ya da adres yazımının hatalı olması fark edilebilir; aynen yeniden düzenleyip göndermek istenir. Ancak karşı tarafın ödeme kontrolü bitmeden yeni fatura gönderilirse ödeme çift olabilir. Japonya Ulusal Vergi Ajansı'nın soru-cevabında da faturanın yazılı maddelerinde hata olduğundaki karşılık, düzeltilmiş sürümün verilmesi ve saklanmasına kadar gösterilir. Burada fark ettiğiniz andan düzeltilmiş sürümün verilmesi bitinceye kadarki sırayı düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Faturadaki hataya fark etme, belirleme, iletişim, düzeltilmiş sürümün verilmesi, saklama sırayla karşılık verilir">

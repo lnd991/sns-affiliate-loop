@@ -16,8 +16,6 @@ affiliate_advertiser: "オフィスコム"
 
 앉을 때마다 '삐걱삐걱' 소리가 나면, 조용한 회의의 최중에도 신경 쓰이는 것입니다. 삐걱거리는 소리의 대부분은, 나사의 풀림이나 부품끼리의 마찰이 원인입니다. 교체하기 전에, 조임부터 순서대로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="의자의 삐걱거리는 소리는 나사의 풀림, 다리와 바닥의 접점, 캐스터, 부품의 마찰의 순으로 확인한다">
 <defs><marker id="arr52015" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
 ---
 
-Video düzenleme için kullanılacak bilgisayarda, satın alma kararı vermeden önce düzenleme yazılımının çalışma gereksinimleri teyit edilmelidir. Burada, işletim sistemi destek durumu ve düzenleme yazılımının sistem gereksinimlerinin kontrol edilmesi açısından ele alınmaktadır. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Video düzenleme için kullanılacak bilgisayarda, satın alma kararı vermeden önce düzenleme yazılımının çalışma gereksinimleri teyit edilmelidir. Burada, işletim sistemi destek durumu ve düzenleme yazılımının sistem gereksinimlerinin kontrol edilmesi açısından ele alınmaktadır. 
 
 ## Video düzenleme için işletim sistemi ve yazılım gereksinimleri
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-中继器（repeater）是把主路由的电波重新送出的设备。放错位置就没有效果。以厂商的介绍为依据，整理决定的顺序。本简体中文版不包含日文版的联盟营销链接。
+中继器（repeater）是把主路由的电波重新送出的设备。放错位置就没有效果。以厂商的介绍为依据，整理决定的顺序。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 190" width="100%" role="img" aria-label="中继器放在主路由与使用房间之间、主路由电波能到达的范围内">
@@ -69,4 +69,4 @@ TP-Link介绍，避开镜子、大块金属、墙壁、柜子，离开微波炉�
 
 - TP-Link“寻找中继器最佳放置位置的方法”: [页面](https://www.tp-link.com/jp/support/faq/3103/) (确认日期: 2026-12-15)
 - TP-Link“放置了中继器却不能如愿扩展范围时”: [页面](https://www.tp-link.com/jp/support/faq/3052/) (确认日期: 2026-12-15)
-- Buffalo“Wi-Fi电波的传播方式�
+- Buffalo“Wi-Fi电波的传播方式”: [页面](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (确认日期: 2026-12-15)

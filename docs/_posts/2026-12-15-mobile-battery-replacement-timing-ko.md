@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 모바일 배터리의 교체는 사용 연수보다 본체의 상태와 충전의 변화로 판단합니다. 일본 경제산업성은 저장전지가 강한 충격이나 고온으로 손상되면 발열·발화로 이어질 수 있다며, 충전 중이나 사용 중에 이상한 열을 느끼면 바로 전원을 끄고 충전을 중단하라고 당부합니다. 여기서는 바로 바꿔야 할 신호부터 순서대로 확인합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="모바일 배터리는 안전 신호, 용량 변화, 규격과 리콜, 스마트폰 본체 전지의 순으로 확인한다">
 <defs><marker id="arr-mobile-battery-replacement-timing" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -76,4 +74,4 @@ affiliate_advertiser: "Catchy"
 - 일본 경제산업성 「리튬이온 저장전지 탑재 제품의 사고를 조심합시다!」: [페이지](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (확인일: 2026-12-15)
 - 독립행정법인 제품평가기술기반기구(NITE) 「『여름 배터리』 주의」: [페이지](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (확인일: 2026-12-15)
 - Apple 「iPhone 배터리와 성능」: [페이지](https://support.apple.com/ja-jp/101575) (확인일: 2026-12-15)
-- 일본 소비자청 「리튬이온 전지 관련 정보」: [�
+- 일본 소비자청 「리튬이온 전지 관련 정보」: [페이지](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (확인일: 2026-12-15)

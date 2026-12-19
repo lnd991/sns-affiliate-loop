@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
 affiliate_advertiser: "インク革命.com"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Evden çalışırken belge yazdırmaya çalıştığınızda harfler soluk çıkıyor, renk gelmiyor ya da sayfa boş geliyorsa, yazıcının arızası çoğu zaman baskıdan hemen önce fark edilir. Burada evde kullanılan mürekkep püskürtmeli yazıcıyı esas alarak, yeni yazıcıya geçmeden veya tamir ettirmeden önce kendiniz kontrol edebileceğiniz sırayı düzenliyoruz. Lazer yazıcılar mürekkep yerine toner kullandığı için kontrol edilecek yerlerin farklı olduğuna dikkat edin.
 
 <figure class="article-figure">

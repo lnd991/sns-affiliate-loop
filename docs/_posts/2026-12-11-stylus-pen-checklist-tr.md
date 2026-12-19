@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Tablette not alıyor veya çalışıyorsanız stilus kalem edinmeyi düşünebilirsiniz. Seçim yapmadan önce, uyumlu cihazlara ilişkin kılavuzu ve nasıl şarj edileceğini kontrol etmek önemlidir. Tabletin hazırlanması için satın almadan önce tablet kontrolü, yerleşim için satın almadan önce kitap standı kontrolü yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Hat sözleşmesinin ne zaman yenilendiği, yenilenmeyeceği durumunda ne zamana kadar haber verilmesi gerektiği, yalnızca hatırlamakla kesin karar verilemez. Koşullar operatörden operatöre değiştiğinden tutarı veya süreyi başkasının bilgisiyle belirlemeyin; kendi sözleşme belgeniz ve kendi sayfanızdan (mypage) kontrol edin. Belge, kendi sayfası, süresinin notu, kayıt sırasıyla ilerleyin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Hat sözleşmesinin ne zaman yenilendiği, yenilenmeyeceği durumunda ne zamana kadar haber verilmesi gerektiği, yalnızca hatırlamakla kesin karar verilemez. Koşullar operatörden operatöre değiştiğinden tutarı veya süreyi başkasının bilgisiyle belirlemeyin; kendi sözleşme belgeniz ve kendi sayfanızdan (mypage) kontrol edin. Belge, kendi sayfası, süresinin notu, kayıt sırasıyla ilerleyin. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yenileme dönemi sözleşme belgesi, kendi sayfası, iletişim süresi, kayıt ve gözden geçirme sırasıyla kontrol edilir">
@@ -73,4 +73,4 @@ Birlikte okunabilecekler: Akıllı telefonun veri trafiğini kontrol ettiğinizd
 ## Kaynaklar
 
 - Japonya İçişleri ve Haberleşme Bakanlığı (Ministry of Internal Affairs and Communications) «Telekomünikasyon tüketici bilgisi köşesi · Tüketiciyi koruma kuralı»: [sayfa](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (kontrol edildi: 2026-12-15)
-- Japonya İçişleri ve Haberleşme Bakanlığı (Ministry of Internal Affairs and Communications) «İnternet bağlantı hizmetinin kalitesinin ölçümüyle ilgili hususlar»: [sayfa](https://www.soumu.
+- Japonya İçişleri ve Haberleşme Bakanlığı (Ministry of Internal Affairs and Communications) «İnternet bağlantı hizmetinin kalitesinin ölçümüyle ilgili hususlar»: [sayfa](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (kontrol edildi: 2026-12-15)

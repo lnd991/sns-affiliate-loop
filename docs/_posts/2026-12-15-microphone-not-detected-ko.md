@@ -16,8 +16,6 @@ affiliate_advertiser: "Catchy"
 
 「마이크가 인식되지 않는다」고 해도, 목록에 아예 없는지, 목록에는 있는데 미터가 움직이지 않는지, 특정 앱에서만 못 쓰는지에 따라 볼 곳이 달라집니다. 교체 전에 연결, Windows 권한, 앱, 드라이버 순으로 가려내면 고칠 수 있는 곳이 보입니다. Microsoft와 Google의 공식 지원에 따라 정리합니다.
 
-이 한국어 버전에는 일본어 버전의 제휴 마케팅 링크가 포함되어 있지 않습니다.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="마이크가 인식되지 않을 때는 연결과 입력 대상, Windows의 권한, 앱과 브라우저, 드라이버와 다른 PC 순으로 확인한다">
 <defs><marker id="arr-microphone-not-detected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -87,4 +85,4 @@ Windows 쪽에서 허용되어 있어도 앱 쪽에 권한이 없으면 쓸 수 
 - Microsoft 지원 「Fix microphone problems」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (확인일: 2026-12-15)
 - Microsoft 지원 「Windows camera, microphone, and privacy」: [페이지](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (확인일: 2026-12-15)
-- Google Chrome 도움말 「Use your camera and micro
+- Google Chrome 도움말 「Use your camera and microphone in Chrome」: [페이지](https://support.google.com/chrome/answer/2693767) (확인일: 2026-12-15)

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Tutar kontrolü işlerinde hesap makinesi kullanabilirsiniz. Bir tane seçmeden önce tuş düzenini ve ekranın ne kadar kolay okunduğunu kontrol etmek önemlidir. Belgelerle ilgili kontroller için Faturalar ve Fatura Sistemi, masa üzerindeki yerleşim için Ev Ofisi Masa Düzeni yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler

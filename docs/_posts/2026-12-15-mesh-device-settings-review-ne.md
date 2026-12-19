@@ -74,4 +74,4 @@ Wi-Fi Alliance ले, Wi-Fi EasyMesh ले धेरै एक्सेस-प
 - Wi-Fi Alliance «Alternative Topologies» (Wi-Fi EasyMesh को व्याख्या): [पृष्ठ](https://www.wi-fi.org/alternative-topologies) (जाँच मिति: 2026-12-15)
 - IETF RFC 1918 «Address Allocation for Private Internets»: [दस्तावेज](https://www.rfc-editor.org/rfc/rfc1918.html) (जाँच मिति: 2026-12-15)
 - IETF RFC 2131 «Dynamic Host Configuration Protocol»: [दस्तावेज](https://www.rfc-editor.org/rfc/rfc2131.html) (जाँच मिति: 2026-12-15)
-- IETF RFC 8375 «Special-Use Domain 'home.arpa.'»: [दस�
+- IETF RFC 8375 «Special-Use Domain 'home.arpa.'»: [दस्तावेज](https://www.rfc-editor.org/rfc/rfc8375.html) (जाँच मिति: 2026-12-15)

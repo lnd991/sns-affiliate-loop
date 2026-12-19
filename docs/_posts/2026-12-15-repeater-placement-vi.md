@@ -16,8 +16,6 @@ affiliate_advertiser: "Comu"
 
 Bộ khuếch đại (repeater) là thiết bị gửi lại sóng của router chính. Đặt sai vị trí thì không phát huy tác dụng. Dựa trên hướng dẫn của nhà sản xuất, sắp xếp thứ tự các bước quyết định.
 
-Phiên bản tiếng Việt này không chứa các liên kết tiếp thị liên kết từ phiên bản tiếng Nhật.
-
 <figure class="article-figure">
 <svg viewBox="0 0 800 190" width="100%" role="img" aria-label="Bộ khuếch đại được đặt giữa router chính và phòng sử dụng, trong phạm vi sóng của router chính tới được">
 <defs><marker id="arr-repeater-placement" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
@@ -71,4 +69,4 @@ Nếu phạm vi không mở rộng được, hãy xem lại cả sự kết hợ
 
 - TP-Link, "Cách tìm vị trí đặt phù hợp nhất cho thiết bị lặp": [trang](https://www.tp-link.com/jp/support/faq/3103/) (đã kiểm tra: 2026-12-15)
 - TP-Link, "Khi đặt thiết bị lặp nhưng không mở rộng phạm vi như mong muốn": [trang](https://www.tp-link.com/jp/support/faq/3052/) (đã kiểm tra: 2026-12-15)
-- Buffalo, "Cách sóng Wi-Fi lan truyền":
+- Buffalo, "Cách sóng Wi-Fi lan truyền": [trang](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (đã kiểm tra: 2026-12-15)

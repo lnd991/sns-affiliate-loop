@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belge yazdırırken yazıcı edinmeyi düşünebilirsiniz. Seçmeden önce nereye koyacağınızı ve nasıl bağlayacağınızı kontrol etmek faydalıdır. Yazıcı için yer hazırlamayı [Yazıcı standı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/printer-stand-checklist/) yazısından, kâğıt işlerini ise [Laminatör satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laminator-checklist/) yazısından okuyabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli

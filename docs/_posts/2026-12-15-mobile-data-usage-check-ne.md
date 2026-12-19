@@ -74,4 +74,4 @@ affiliate_advertiser: "Comu"
 
 - Google Pixel सहयोग «Reduce & manage mobile data usage»: [पृष्ठ](https://support.google.com/pixelphone/answer/2819524?hl=en) (जाँच मिति: 2026-12-15)
 - Apple सहयोग «View or change cellular data settings on iPhone»: [पृष्ठ](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (जाँच मिति: 2026-12-15)
-- Google Pixel सहयोग «Use less mobile data with Data Saver»: [पृष्�
+- Google Pixel सहयोग «Use less mobile data with Data Saver»: [पृष्ठ](https://support.google.com/pixelphone/answer/7055392?hl=en) (जाँच मिति: 2026-12-15)

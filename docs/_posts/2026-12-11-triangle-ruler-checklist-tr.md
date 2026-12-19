@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Şekil çizerken dik açıyı ve paralel çizgileri düzgün çekebilmeniz aracın nasıl tutturulduğuna bağlıdır. Üçgen cetvelde kullanım kolaylığı, ölçeğin okunabilmesine ve iki cetvel birlikte kullanıldığında açıların uyuşup uyuşmamasına göre değişir. Düz ölçüm aracı için cetvel hazırlama öncesi kontrol listesine, açı ölçme aracı için iletki hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Şekil çizerken dik açıyı ve paralel çizgileri düzgün çekebilmeniz aracın nasıl tutturulduğuna bağlıdır. Üçgen cetvelde kullanım kolaylığı, ölçeğin okunabilmesine ve iki cetvel birlikte kullanıldığında açıların uyuşup uyuşmamasına göre değişir. Düz ölçüm aracı için cetvel hazırlama öncesi kontrol listesine, açı ölçme aracı için iletki hazırlama öncesi kontrol listesine de bakabilirsiniz. 
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

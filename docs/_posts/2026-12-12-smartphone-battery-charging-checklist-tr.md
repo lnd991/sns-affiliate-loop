@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Akıllı telefon her gün şarj edildiği için şarj cihazı, kablo ve konum çoğu zaman düşünmeden belirlenir. Lityum iyon bataryalar ısı ve şarj düzeyinin aşırı yüksek veya düşük kalmasıyla bozulur; bu yüzden alışkanlığı gözden geçirmeden önce elinizdeki cihazı ve şarj ortamını kontrol edin. Dışarıda şarj için [taşınabilir batarya kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/), kablo seçimi için USB-C kablo kullanımdan önce denetimi, şarj cihazı kontrolü için USB-C şarj cihazı kullanımdan önce denetimi makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Akıllı telefon her gün şarj edildiği için şarj cihazı, kablo ve konum çoğu zaman düşünmeden belirlenir. Lityum iyon bataryalar ısı ve şarj düzeyinin aşırı yüksek veya düşük kalmasıyla bozulur; bu yüzden alışkanlığı gözden geçirmeden önce elinizdeki cihazı ve şarj ortamını kontrol edin. Dışarıda şarj için [taşınabilir batarya kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/), kablo seçimi için USB-C kablo kullanımdan önce denetimi, şarj cihazı kontrolü için USB-C şarj cihazı kullanımdan önce denetimi makalelerine de bakabilirsiniz. 
 
 ## Kullanmadan önceki kontrol maddeleri
 

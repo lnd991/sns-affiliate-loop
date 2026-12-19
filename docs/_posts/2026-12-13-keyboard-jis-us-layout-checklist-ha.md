@@ -68,4 +68,5 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 ## Manazarta
 
-- Microsoft "Taimako da Koyo na Windows": [Shafi](https://support.microsoft.com/ja-jp/windows) (ranar tabbatarwa: 2026-12-13
+- Microsoft "Taimako da Koyo na Windows": [Shafi](https://support.microsoft.com/ja-jp/windows) (ranar tabbatarwa: 2026-12-13)
+- Google Shigarwar Harshen Japan: [Shafi](https://www.google.co.jp/ime/) (ranar tabbatarwa: 2026-12-13)

@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-İngilizce öğrenmenin gözden geçirmesi defteri güzelce doldurmak için değildir. Yapılanları kaydetmek, yapılamamanın nedenini ayırt etmek, sonraki 1 haftada denenecek 1 şeyi belirlemek içindir. Burada kısa sürede sürdürülebilir gözden geçirme adımını kayıt, ayrıştırma, sonraki hamle, ayda 1 bulunduğunuz yerin kontrolü sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+İngilizce öğrenmenin gözden geçirmesi defteri güzelce doldurmak için değildir. Yapılanları kaydetmek, yapılamamanın nedenini ayırt etmek, sonraki 1 haftada denenecek 1 şeyi belirlemek içindir. Burada kısa sürede sürdürülebilir gözden geçirme adımını kayıt, ayrıştırma, sonraki hamle, ayda 1 bulunduğunuz yerin kontrolü sırayla düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="İngilizce öğrenmenin gözden geçirmesi 1 satırlık kayıt, nedenin ayrıştırılması, sonraki hamle, ayda 1 bulunduğunuz yerin kontrolü sırayla döndürülür">

@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ görsel üretimiyle yapılan görseller ilk bakışta düzgün görünse de yazılar bozulmuş, parmak veya nesne sayısı tutmayabilir. Belge veya blogda kullanacaksanız karar "temiz mi" değil "aktarılacak şey doğru görünüyor mu" üzerinden verilmelidir. Burada evden çalışmada veya yan işte üretilen görselleri yayımlama ve teslim öncesinde yukarıdan aşağıya sağlama adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ görsel üretimiyle yapılan görseller ilk bakışta düzgün görünse de yazılar bozulmuş, parmak veya nesne sayısı tutmayabilir. Belge veya blogda kullanacaksanız karar "temiz mi" değil "aktarılacak şey doğru görünüyor mu" üzerinden verilmelidir. Burada evden çalışmada veya yan işte üretilen görselleri yayımlama ve teslim öncesinde yukarıdan aşağıya sağlama adımlarını düzenliyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ görselinin doğrulaması, amaç ve ölçüt, yazı ve rakam, biçim ve fizik, istemle karşılaştırma, köken ve kayıt sırasıyla yapılır">

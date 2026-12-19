@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
-Aile işleri ve iş teslim tarihleri aynı takvimde karışırsa gözden kaçırma veya çift rezervasyon olur. Paylaşım «her şeyi tek yere koymak» değil, kullanım amacına göre ayırıp yetkiyi daraltmaktır. Randevu ayarlama için [randevu planlama nasıl yapılır](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/), ekibin paylaşım kuralları için [uzaktan ekiple işbirliği](/sns-affiliate-loop/tr/2026/12/09/iteration-131-home-office-collaboration/) makalelerine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Aile işleri ve iş teslim tarihleri aynı takvimde karışırsa gözden kaçırma veya çift rezervasyon olur. Paylaşım «her şeyi tek yere koymak» değil, kullanım amacına göre ayırıp yetkiyi daraltmaktır. Randevu ayarlama için [randevu planlama nasıl yapılır](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/), ekibin paylaşım kuralları için [uzaktan ekiple işbirliği](/sns-affiliate-loop/tr/2026/12/09/iteration-131-home-office-collaboration/) makalelerine de bakabilirsiniz. 
 
 ## Paylaşılacak kapsamı önce belirleyin
 

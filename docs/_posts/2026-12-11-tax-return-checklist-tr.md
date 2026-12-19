@@ -14,7 +14,7 @@ affiliate_advertiser: "弥生シリーズ"
 
 ---
 
-Yıllık vergi beyannamesi (kakutei shinkoku) hazırlığında, belgeleri aklınıza geldiğinde toplamakla yetinirseniz eksikler ve tekrarlar kalması kolaylaşır. Önce bir yılın belgelerini eksiksiz toplayıp gelir ve gider kayıtlarıyla karşılaştırdıktan sonra, topluca saklanacak yeri belirlemek işi kolaylaştırır. Makbuzların düzenlenmesi için makbuz dosyası hazırlama öncesi kontrol listesine, faturaların ele alınması için fatura ve invoice uygulaması yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yıllık vergi beyannamesi (kakutei shinkoku) hazırlığında, belgeleri aklınıza geldiğinde toplamakla yetinirseniz eksikler ve tekrarlar kalması kolaylaşır. Önce bir yılın belgelerini eksiksiz toplayıp gelir ve gider kayıtlarıyla karşılaştırdıktan sonra, topluca saklanacak yeri belirlemek işi kolaylaştırır. Makbuzların düzenlenmesi için makbuz dosyası hazırlama öncesi kontrol listesine, faturaların ele alınması için fatura ve invoice uygulaması yazısına da bakabilirsiniz. 
 
 ## Hazırlıkta kontrol edilecek maddeler
 

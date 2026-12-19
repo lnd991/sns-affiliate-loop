@@ -14,7 +14,7 @@ affiliate_advertiser: "CJ School"
 
 ---
 
-Yapay zekâ çevirinin sonucu tuhaflaştığında sebep yalnızca çeviri tarafında değildir; çoğu kez verilen özgün metinde bulunur. Özgün metni kısaltıp düzenlemek, terimleri belirlemek ve simgelerin yerini korumak bile çevirinin kontrolünü kolaylaştırır. Yapay zekâ çevirisine vermeden önceki düzenleme adımlarını topluyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Yapay zekâ çevirinin sonucu tuhaflaştığında sebep yalnızca çeviri tarafında değildir; çoğu kez verilen özgün metinde bulunur. Özgün metni kısaltıp düzenlemek, terimleri belirlemek ve simgelerin yerini korumak bile çevirinin kontrolünü kolaylaştırır. Yapay zekâ çevirisine vermeden önceki düzenleme adımlarını topluyoruz. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yapay zekâ çevirisine verilecek veriler, amaç, özgün metin, terim ve simge sırasıyla düzenlenir">

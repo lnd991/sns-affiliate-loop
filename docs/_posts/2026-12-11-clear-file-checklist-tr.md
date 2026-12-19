@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Belgeleri ayrı ayrı taşırken şeffaf dosya kullanmayı düşünebilirsiniz. Seçmeden önce içine koyacağınız belgelerin boyutunu ve cep sayısını kontrol etmek önemlidir. Ciltleme yöntemleri için [klasör almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/), belgeleri dik tutarak saklamak için [dosya standı almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazılarına bakabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler

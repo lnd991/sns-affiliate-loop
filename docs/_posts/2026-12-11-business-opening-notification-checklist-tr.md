@@ -13,8 +13,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
 affiliate_advertiser: "弥生のかんたん開業届"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bireysel işletme sahibi olarak çalışmaya başlıyorsanız, işletme açılışına eşlik eden bildirimleri hazırlamanız gerekir. Sunmadan önce doldurulacak maddeleri, bunların nereye sunulacağını ve kopyanızı nasıl saklayacağınızı kontrol etmek prosedürü ilerletmeyi kolaylaştırır. Evde yan işe başlama yöntemi için Evde Yan İşe Başlama, faturalandırmayı düzenlemek için Serbest Çalışanların Gider Muhasebesi ve Fatura Prosedürleri yazılarına da bakabilirsiniz.
 
 ## Sunmadan önce kontrol edilecek maddeler

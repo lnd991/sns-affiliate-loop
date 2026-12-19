@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%88%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
-
 Bir görevin veya çalışma bloğunun ne kadar sürdüğünü bitmeden bilmek zordur. Kronometre başlat-durdur arasını tam olarak ölçer ve her bölüm için tur kaydı da tutar; böylece sonradan tahmin ile gerçekleşen arasındaki farka bakabilirsiniz. Ölçtüğünüz zamanı alışkanlık oluşturmak için kullanacaksanız, bunu [evden çalışma ve ek iş için öğrenme alışkanlıkları](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/) ve [evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) ile birlikte okumak, kayıtlarla ne yapacağınıza karar vermeyi kolaylaştırır.
 
 ## Satın almadan önce: neleri kontrol etmeli

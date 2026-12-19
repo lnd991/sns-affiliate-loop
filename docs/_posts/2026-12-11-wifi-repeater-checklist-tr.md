@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Evde veya işyerinde kablosuz iletişim kapsamını gözden geçireceğinizde Wi-Fi tekrarlayıcı kullanmayı düşünebilirsiniz. Seçmeden önce konumu ile bağlanacak cihazları kontrol etmek önemlidir. Ayrıca mesh Wi-Fi kullanmadan önce kontrol ve mobil Wi-Fi yönlendirici kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Evde veya işyerinde kablosuz iletişim kapsamını gözden geçireceğinizde Wi-Fi tekrarlayıcı kullanmayı düşünebilirsiniz. Seçmeden önce konumu ile bağlanacak cihazları kontrol etmek önemlidir. Ayrıca mesh Wi-Fi kullanmadan önce kontrol ve mobil Wi-Fi yönlendirici kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -42,4 +42,4 @@ Kullanmaya başladıktan sonra koyduğunuz yerden bağlanacak cihazlara bağlan�
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Adil Etiketleme Kanunu ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
-- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/
+- Japonya Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

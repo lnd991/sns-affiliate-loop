@@ -85,4 +85,4 @@ Windows पट्टिबाट अनुमति भए पनि, एप प
 - Microsoft सहयोग «Fix microphone problems»: [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Windows camera, microphone, and privacy»: [पृष्ठ](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (जाँच मिति: 2026-12-15)
 - Microsoft सहयोग «Fix sound or audio problems in Windows»: [पृष्ठ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (जाँच मिति: 2026-12-15)
-- Google Chrome सहयोग «Use your camera and microphone in Chrome»: [�
+- Google Chrome सहयोग «Use your camera and microphone in Chrome»: [पृष्ठ](https://support.google.com/chrome/answer/2693767) (जाँच मिति: 2026-12-15)
