@@ -53,5 +53,5 @@ Cách chọn ứng dụng OCR và quét tài liệu, cách chọn dịch vụ l�
 
 ## Tài liệu tham khảo
 
-- Cơ quan số của Chính phủ Nhật Bản (Digital Agency), "Hướng dẫn về số hóa thủ tục hành chính": [trang](https://www.digital.go.jp/policies/online-procedure-guideline) (đã kiểm tra: 2026-12-18)
+- Cơ quan số của Chính phủ Nhật Bản (Digital Agency), "Hướng dẫn về số hóa thủ tục hành chính": [trang](https://www.digital.go.jp/policies/administrative_procedures_online) (đã kiểm tra: 2026-12-18)
 - IPA (Cơ quan Thúc đẩy Xử lý Thông tin Nhật Bản), "10 mối đe dọa an ninh thông tin": [trang](https://www.ipa.go.jp/) (đã kiểm tra: 2026-12-18)

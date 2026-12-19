@@ -59,5 +59,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-17）
+- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-17）
 - 独立行政法人情報処理推進機構「セキュリティ」: [IPA](https://www.ipa.go.jp/security/)（確認日: 2026-12-17）

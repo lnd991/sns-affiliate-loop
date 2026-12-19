@@ -51,4 +51,4 @@ affiliate_advertiser: "Amazon"
 ## 参考資料
 
 - 独立行政法人IPA「情報セキュリティ10大脅威」: [IPA](https://www.ipa.go.jp/)（確認日: 2026-12-18）
-- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline)（確認日: 2026-12-18）
+- デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-18）

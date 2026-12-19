@@ -53,5 +53,5 @@ Mga kaugnay na mababasa: disenyo ng multi-monitor
 
 ## Mga Sanggunian
 
-- Digital Agency ng Japan "Gabay tungkol sa Pag-online ng mga Proseso sa Pamamahalaang Pampubliko": [Digital Agency](https://www.digital.go.jp/policies/online-procedure-guideline) (Sinuri noong: 2026-12-18)
+- Digital Agency ng Japan "Gabay tungkol sa Pag-online ng mga Proseso sa Pamamahalaang Pampubliko": [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online) (Sinuri noong: 2026-12-18)
 - IPA (Information-technology Promotion Agency) "Sampung Pangunahing Banta sa Seguridad ng Impormasyon": [IPA](https://www.ipa.go.jp/) (Sinuri noong: 2026-12-18)
