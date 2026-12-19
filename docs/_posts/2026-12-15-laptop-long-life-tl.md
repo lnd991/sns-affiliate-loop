@@ -7,9 +7,10 @@ translation_key: laptop-long-life
 lang: tl
 permalink: /tl/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -71,4 +72,4 @@ Basahin din: paraan ng paggamit na pinapahaba ang buhay ng mobile battery — pa
 - Apple "Pinapahaba nang Pinakamalaki ang Oras ng Pagpapatakbo at Haba ng Buhay ng Battery": [Pahina](https://www.apple.com/jp/batteries/maximizing-performance/) (Sinuri noong: 2026-12-15)
 - Microsoft Learn "Powercfg Command-Line Options": [Pahina](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (Sinuri noong: 2026-12-15)
 - Ministry of Economy, Trade and Industry ng Japan "Mag-ingat sa Aksidente ng mga Produktong May Lithium-Ion Storage Battery!": [Pahina](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (Sinuri noong: 2026-12-15)
-- Consumer Affairs Agency ng Japan "Impormasyon na Kaugnay ng Lithium-Ion Battery": [Pahina](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (Sinuri noong: 2026-12-15)
+- Consumer Affairs Agency ng Japan "Impormasyon na Kaugnay ng Lithium-Ion Battery": [P

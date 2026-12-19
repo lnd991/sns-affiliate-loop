@@ -7,9 +7,10 @@ translation_key: laptop-battery-gauge-checklist
 lang: ha
 permalink: /ha/2026/12/13/laptop-battery-gauge-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1229.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-1229.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -69,4 +70,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Microsoft "Taimako da Koyo na Windows": [Shafi](https://support.microsoft.com/ja-jp/windows) (ranar tabbatarwa: 2026-12-13)
-- Hukumar Kimanta Fasahar Samfura Mai Zaman Kanta ta Japan (NITE): [Shafi](https://www.nite.go.jp/) (ranar tabbatarwa: 2026-12-13)
+- Hukumar Kimanta Fasahar

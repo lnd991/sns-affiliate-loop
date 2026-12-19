@@ -7,9 +7,10 @@ translation_key: repeater-placement
 lang: tl
 permalink: /tl/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -68,4 +69,4 @@ Kapag hindi lumalawak ang saklaw, balikan din ang kombinasyon ng mga kagamitan. 
 
 - TP-Link "Paano hanapin ang pinakamainam na lugar ng paglalagay ng repeater": [Pahina](https://www.tp-link.com/jp/support/faq/3103/) (Sinuri noong: 2026-12-15)
 - TP-Link "Kapag hindi umaabot sa inaasahan ang paglawak kahit inilagay ang repeater": [Pahina](https://www.tp-link.com/jp/support/faq/3052/) (Sinuri noong: 2026-12-15)
-- Buffalo "Paano kumakalat ang signal ng Wi-Fi": [Pahina](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (Sinuri noong: 2026-12-15)
+- Buffalo "Paano kumakalat ang signal ng Wi-Fi

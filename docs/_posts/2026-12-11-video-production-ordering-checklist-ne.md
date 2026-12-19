@@ -7,7 +7,8 @@ translation_key: video-production-ordering-checklist
 lang: ne
 permalink: /ne/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-189.svgaffiliate: true
+image: /assets/img/post-189.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 

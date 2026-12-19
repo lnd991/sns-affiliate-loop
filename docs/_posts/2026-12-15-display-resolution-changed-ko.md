@@ -7,9 +7,10 @@ translation_key: display-resolution-changed
 lang: ko
 permalink: /ko/2026/12/15/display-resolution-changed/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-55001.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-55001.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ Windows Update나 그래픽스 드라이버의 업데이트의 직후부터 바�
 
 - Microsoft 지원 「Change your screen resolution and layout in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Troubleshoot external monitor connections in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Automatically get recommended and updated hardware drivers」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (확인일: 2026-12-15)
+- Microsoft 지원 「Automatically get recommended and updated hardware drivers」: [페이지](https://support.microsoft.com/en-us/win

@@ -7,9 +7,10 @@ translation_key: external-hdd-cleaning
 lang: ko
 permalink: /ko/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52210.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -78,4 +79,4 @@ IODATA의 취급 설명서는, 본체의 휴대나 손질 전에 전원을 끄�
 ## 출처
 
 - 아이오데이터 기기 「HDD-UT 시리즈 취급 설명서」: [페이지](https://www.iodata.jp/lib/manual/hdd-utb/index.html#p1_2) (확인일: 2026-12-15)
-- 버팔로 「고장 위험을 줄이고, 데이터를 지키는, 올바른 외장 하드디스크 다루는 방법」: [페이지](https://www.buffalo.jp/topics/trouble/detail/recovery_0016.html) (확인일: 2026-12-15)
+- 버팔로 「고장 위험을 줄이고, 데이터를 지키는, 올바른 외장 하드디스크 다루는 방법

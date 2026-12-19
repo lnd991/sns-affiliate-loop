@@ -7,9 +7,10 @@ translation_key: fiber-line-moving
 lang: am
 permalink: /am/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -79,4 +80,4 @@ affiliate_advertiser: "即モバ"
 ## ምንጮች
 
 - የNTT ምሥራቅ ጃፓን «የፍሬትስ ብርሃን የቤት መቅጻት ሂደት»: [ገጽ](https://flets.com/support/flets-hikari/iten/) (የተረጋገጠበት ቀን: 2026-12-15)
-- የNTT ምዕራብ ጃፓን «የፍሬትስ ብርሃን የቤት መቅጻት ሂደት»: [ገጽ](https://flets-w.com/user/move/) (የተረጋገጠበት ቀን: 2026-12-15)
+- የNTT ምዕራብ ጃፓን «የፍሬትስ ብርሃን የቤት መቅጻ

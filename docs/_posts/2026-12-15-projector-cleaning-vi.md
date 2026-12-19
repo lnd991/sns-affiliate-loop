@@ -7,9 +7,10 @@ translation_key: projector-cleaning
 lang: vi
 permalink: /vi/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52208.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -74,4 +75,4 @@ Vỏ ngoài lau nhẹ bằng khăn mềm. Khi bẩn nặng, thấm vào khăn ch
 - BenQ, "Xin cho biết cách vệ sinh ống kính máy chiếu": [trang](https://www.benq.jp/faq/detail.php?id=535) (đã kiểm tra: 2026-12-15)
 - Epson, "[Máy chiếu] Nên vệ sinh bộ lọc gió như thế nào": [trang](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (đã kiểm tra: 2026-12-15)
 - Sony, "Bảo dưỡng ống kính, vỏ ngoài (VPL-PHZ60/PHZ50)": [trang](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (đã kiểm tra: 2026-12-15)
-- Sony, "Về bảo dưỡng bề mặt máy, bề mặt ống kính máy chiếu (HDR-PJ800)": [trang](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (đã kiểm tra: 2026-12-15)
+- Sony, "Về bảo dưỡng bề mặt máy, bề mặt ống kính máy chiếu (HDR-PJ800)": [trang](

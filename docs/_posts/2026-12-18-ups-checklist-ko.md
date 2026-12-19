@@ -7,9 +7,10 @@ translation_key: ups-checklist
 lang: ko
 permalink: /ko/2026/12/18/ups-checklist/
 date: "2026-12-18 00:00:00 +0900"
-image: "/assets/img/post-60069.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-60069.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -55,4 +56,4 @@ UPS는 「정전 시에 저장하고 안전하게 끄는」 시간을 사는 도
 ## 출처
 
 - 독립행정법인 IPA "정보보안 10대 위협": [IPA](https://www.ipa.go.jp/) (확인일: 2026-12-18)
-- 일본 경제산업성 "사이버보안 경영 가이드라인": [METI](https://www.meti.go.jp/policy/netsecurity/downloadfiles/guideline_v2.0.pdf) (확인일: 2026-12-18)
+- 일본 경제산업성 "사이버보안 경영 가이드라인": [

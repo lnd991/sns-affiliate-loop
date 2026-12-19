@@ -7,9 +7,10 @@ translation_key: home-nas-backup-checklist
 lang: tl
 permalink: /tl/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-158.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -41,4 +42,4 @@ Kapag nagsimula na ang operasyon, regular na suriin kung matagumpay ang backup, 
 ## Mga Sanggunian
 
 - Personal Information Protection Commission ng Japan: [Pahina](https://www.ppc.go.jp/) (Sinuri noong: 2026-12-11)
-- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)
+- Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go

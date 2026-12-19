@@ -7,9 +7,10 @@ translation_key: mobile-battery-long-life
 lang: vi
 permalink: /vi/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -77,4 +78,4 @@ Các bài đọc kèm: Cách dùng để giá đỡ máy tính bảng dùng đư
 - Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hãy chú ý sự cố của sản phẩm lắp pin tích điện lithium-ion!": [trang](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (đã kiểm tra: 2026-12-15)
 - Apple, "Tối đa hóa thời gian và tuổi thọ pin": [trang](https://www.apple.com/jp/batteries/maximizing-performance/) (đã kiểm tra: 2026-12-15)
 - Apple, "Pin và hiệu năng của iPhone": [trang](https://support.apple.com/ja-jp/101575) (đã kiểm tra: 2026-12-15)
-- Tổ chức cơ sở đánh giá kỹ thuật sản phẩm độc lập (NITE), "Hãy cẩn thận 'mệt mỏi mùa hè (pin mùa hè)'": [trang](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (đã kiểm tra: 2026-12-15)
+- Tổ chức cơ sở đánh giá kỹ thuật sản phẩm độc lập (NITE), "Hãy cẩn thận 'mệt mỏi mùa hè (pin mùa hè)'":

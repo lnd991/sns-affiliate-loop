@@ -7,9 +7,10 @@ translation_key: speaker-hum-noise
 lang: tl
 permalink: /tl/2026/12/15/speaker-hum-noise/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53003.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-53003.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -77,4 +78,4 @@ Basahin din: kapag natatagalan ang tunog sa Bluetooth earphone — pagkumpirmahi
 
 - Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Automatically get recommended and updated hardware drivers": [Pahina](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (Sinuri noong: 2026-12-15)
+- Microsoft Support "Fix Bluetooth problems in Windows": [Pahina](https://support.mic

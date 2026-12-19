@@ -7,9 +7,10 @@ translation_key: wifi-slow-at-night
 lang: hi
 permalink: /hi/2026/12/15/wifi-slow-at-night/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54021.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-54021.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -73,4 +74,4 @@ affiliate_advertiser: "即モバ"
 
 - Microsoft सपोर्ट "Why is my Internet connection so slow?": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow) (जाँच तिथि: 2026-12-15)
 - Microsoft सपोर्ट "Fix Wi-Fi connection issues in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (जाँच तिथि: 2026-12-15)
-- Apple Support "Recommended settings for Wi-Fi routers and access points": [पृष्ठ](https://support.apple.com/en-us/102766) (जाँच तिथि: 2026-12-15)
+- Apple Support "Recommended settings for Wi-Fi routers and access poi

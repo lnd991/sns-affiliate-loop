@@ -7,9 +7,10 @@ translation_key: vga-cable-checklist
 lang: ko
 permalink: /ko/2026/12/11/vga-cable-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-429.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-429.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -45,4 +46,4 @@ affiliate_advertiser: "即モバ"
 ## 출처
 
 - 일본 소비자청 "경품표시법 등": [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)
+- 일본 후생노동성 "텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인": [페이지](https://www.mhlw

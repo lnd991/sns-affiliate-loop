@@ -7,9 +7,10 @@ translation_key: vga-cable-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-429.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-429.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -43,4 +44,4 @@ affiliate_advertiser: "即モバ"
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)
-- 日本厚生劳动省“推进远程办公适当导入与实施的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)
+- 日本厚生劳动省“推进远程办公适当导入与实施的指南”: [页面](https://www.mhlw.go

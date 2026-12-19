@@ -7,9 +7,10 @@ translation_key: iteration-149-device-headset-mic-not-used
 lang: tl
 permalink: /tl/2026/12/15/device-headset-mic-not-used/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51005.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-51005.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -76,4 +77,4 @@ Basahin din: pagkumpirma kapag hindi nagbabasa ang scanner — kumpirmahin sa pa
 - Google Meet Help "Fix audio issues in Google Meet": [Pahina](https://support.google.com/meet/answer/10620276) (Sinuri noong: 2026-12-15)
 - Google Chrome Help "Use your camera and microphone in Chrome": [Pahina](https://support.google.com/chrome/answer/2693767) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Windows camera, microphone, and privacy": [Pahina](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (Sinuri noong: 2026-12-15)
+- Microsoft Support "Fix sound or audio problems in Windows": [Pahina](https://support.microsoft.com/en-us/window

@@ -7,9 +7,10 @@ translation_key: power-strip-long-life
 lang: ne
 permalink: /ne/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -83,4 +84,4 @@ PC र मोनिटर खपत-शक्ति तुलनात्मक 
 
 - जापानको उत्पादन मूल्याङ्कन प्राविधिक आधार संस्था (NITE) «सतर्कता-भिडियो (पुनः-परीक्षण-तस्बिर आदि)·पोस्टर 01 गृह-यन्त्र»: [पृष्ठ](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (जाँच मिति: 2026-12-15)
 - जापानको उत्पादन मूल्याङ्कन प्राविधिक आधार संस्था (NITE) «पावर-कोर्ड «7. भूकम्पमा पल्टिएको लकरबाट पावर-कोर्ड छोटो-जडान»»: [पृष्ठ](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (जाँच मिति: 2026-12-15)
-- जापानको अर्थ, व्यापार तथा उद्योग मन्त्रालय «उत्पादन-सुरक्षा-निर्देशिका»: [पृष्ठ](https://www.meti.go.jp/product_safety/) (जाँच मिति: 2026-12-15)
+- जापानको अर्थ, व्यापार तथा उद्योग मन्त्रालय «उत्पादन-सुरक्षा-निर्देशि�

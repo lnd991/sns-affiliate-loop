@@ -7,9 +7,10 @@ translation_key: scanner-wont-scan
 lang: tl
 permalink: /tl/2026/12/15/scanner-wont-scan/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56033.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56033.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -77,4 +78,4 @@ Basahin din: pagkumpirmahin kapag madilim ang scan at hindi mabasa — pagwawast
 
 - Microsoft Support "Install and use a scanner in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (Sinuri noong: 2026-12-15)
 - Microsoft Support "Fix printer connection and printing problems in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows) (Sinuri noong: 2026-12-15)
-- Microsoft Support "Fix printer not found and printer not recognized errors in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-not-found-and-printer-not-recognized-errors-in-windows) (Sinuri noong: 2026-12-15)
+- Microsoft Support "Fix printer not found and printer not recognized errors in Windows": [Pahina](https://support.microsoft.com/en-us/windows/hardwa

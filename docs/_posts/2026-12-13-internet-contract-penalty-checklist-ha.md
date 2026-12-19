@@ -7,9 +7,10 @@ translation_key: internet-contract-penalty-checklist
 lang: ha
 permalink: /ha/2026/12/13/internet-contract-penalty-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1222.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-1222.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -65,5 +66,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 ## Manazarta
 
-- Ma'aikatar Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-13)
-- Hukumar Kare Masu Amfani ta Japan: [Shafi](https://www.caa.go.jp/) (ranar tabbatarwa: 2026-12-13)
+- Ma'aikatar Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-

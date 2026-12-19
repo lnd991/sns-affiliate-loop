@@ -7,9 +7,10 @@ translation_key: fixed-ip-vpn-checklist
 lang: tl
 permalink: /tl/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-170.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-170.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -41,4 +42,4 @@ Kapag nagsimula na ang paggamit, tiyakin kung nasa kinakailangang saklaw para sa
 ## Mga Sanggunian
 
 - Ministry of Health, Labour and Welfare ng Japan "Gabay sa Tamang Pagpapakilala at Pagsasagawa ng Telework": [Pahina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (Sinuri noong: 2026-12-11)
-- Personal Information Protection Commission ng Japan "Mga Tungkol sa Batas sa Pagprotekta ng Personal na Impormasyon": [Pahina](https://www.ppc.go.jp/personalinfo/) (Sinuri noong: 2026-12-11)
+- Personal Information Protection Commission ng Japan "Mga Tungkol sa Batas sa Pagprotekt

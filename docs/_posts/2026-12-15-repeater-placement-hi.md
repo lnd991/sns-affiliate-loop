@@ -7,9 +7,10 @@ translation_key: repeater-placement
 lang: hi
 permalink: /hi/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -68,4 +69,4 @@ TP-Link, आईना, बड़ी धातु, दीवार, कैबि�
 
 - TP-Link "रिपीटर की सबसे उपयुक्त रखने की जगह ढूँढ़ने का तरीका": [पृष्ठ](https://www.tp-link.com/jp/support/faq/3103/) (जाँच तिथि: 2026-12-15)
 - TP-Link "रिपीटर लगाने पर भी मनचाहा दायरा न बढ़े, ऐसा हो तो": [पृष्ठ](https://www.tp-link.com/jp/support/faq/3052/) (जाँच तिथि: 2026-12-15)
-- बफ़ालो "Wi-Fi की रेडियो तरंगों के फैलने का तरीका": [पृष्ठ](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (जाँच तिथि: 2026-12-15)
+- बफ़ालो "Wi-Fi की रेडियो तरंगों के फैलने का तरीका": [पृष्ठ](h

@@ -7,9 +7,10 @@ translation_key: monitor-before-reset
 lang: ko
 permalink: /ko/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56014.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56014.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -83,4 +84,4 @@ affiliate_advertiser: "即モバ"
 
 - Microsoft 「Change your screen resolution and layout in Windows」: [페이지](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (확인일: 2026-12-15)
 - BenQ 「화면이 표시되지 않습니다」: [페이지](https://www.benq.com/ja-jp/support/faq/0117012r.html) (확인일: 2026-12-15)
-- BenQ 「번인이란 무엇입니까? 그것을 회피하거나 해소하는 방법을 알려주세요.」: [페이지](https://www.benq.com/ja-jp/support/faq/0122011.html) (확인일: 2026-12-15)
+- BenQ 「번인이란 무엇입니까? 그것을 회피하거나 해소하는 방법을 알�

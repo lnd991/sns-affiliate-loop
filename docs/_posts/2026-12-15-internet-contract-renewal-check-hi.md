@@ -7,9 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: hi
 permalink: /hi/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -72,4 +73,4 @@ affiliate_advertiser: "即モバ"
 ## संदर्भ
 
 - जापान आंतरिक मामलों और संचार मंत्रालय "दूरसंचार उपभोक्ता सूचना कॉर्नर｜उपभोक्ता संरक्षण नियम": [पृष्ठ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (जाँच तिथि: 2026-12-15)
-- जापान आंतरिक मामलों और संचार मंत्रालय "इंटरनेट कनेक्शन सेवा की गुणवत्ता के मापन आदि संबंधी बातें": [पृष्ठ](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (जाँच तिथि: 2026-12-15)
+- जापान आंतरिक मामलों और संचार मंत्रालय "इंटरनेट कनेक्शन सेवा की गुणवत्ता के मापन आदि संबंधी बातें": [पृष्ठ](https://www.soumu.go.jp/menu_

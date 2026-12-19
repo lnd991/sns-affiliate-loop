@@ -7,9 +7,10 @@ translation_key: repeater-settings-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52225.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52225.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -74,5 +75,4 @@ affiliate_advertiser: "即モバ"
 ## 参考资料
 
 - 总务省“关于无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-15)
-- NEC Platforms“Aterm系列 Wi-Fi（无线LAN）中继功能 连接确认信息”: [页面](https://www.aterm.jp/support/connect/relay/index.html) (确认日期: 2026-12-15)
-- Buffalo“客户支持”: [页面](https://www.buffalo.jp/support/) (确认日期: 2026-12-15)
+- NEC Platforms“Aterm系列 Wi-Fi（无线LAN）中继功能 连接确认信息”: [页面](https://www.aterm.jp/support/connect/relay/index.html) (确认日期: 2026-1

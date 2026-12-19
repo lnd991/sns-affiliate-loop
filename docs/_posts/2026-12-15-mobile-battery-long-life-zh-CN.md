@@ -7,9 +7,10 @@ translation_key: mobile-battery-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -75,4 +76,4 @@ Apple说明，锂离子电池的化学性经年劣化不只与时间有关，还
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
 - Apple"最大限度地延长电池的驱动时间和使用年限": [页面](https://www.apple.com/jp/batteries/maximizing-performance/) (确认日期: 2026-12-15)
 - Apple"iPhone的电池与性能": [页面](https://support.apple.com/ja-jp/101575) (确认日期: 2026-12-15)
-- 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'": [页面](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (确认日期: 2026-12-15)
+- 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'

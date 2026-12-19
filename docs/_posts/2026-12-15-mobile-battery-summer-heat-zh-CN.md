@@ -7,9 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56009.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -81,4 +82,4 @@ affiliate_advertiser: "即モバ"
 - 日本经济产业省"当心搭载锂离子蓄电池产品的事故！": [页面](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (确认日期: 2026-12-15)
 - 独立行政法人产品评价技术基盘机构（NITE）"请当心'夏疲（夏天的电池）'": [页面](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (确认日期: 2026-12-15)
 - Apple"iPhone或iPad变得过热或过冷时": [页面](https://support.apple.com/ja-jp/118431) (确认日期: 2026-12-15)
-- 日本消费者厅"锂离子电池相关信息": [页面](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (确认日期: 2026-12-15)
+- 日本消费者厅"锂离子电池相关信息": [�

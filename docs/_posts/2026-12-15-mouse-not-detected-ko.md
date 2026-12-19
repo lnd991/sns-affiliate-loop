@@ -7,9 +7,10 @@ translation_key: mouse-not-detected
 lang: ko
 permalink: /ko/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56021.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -89,4 +90,4 @@ affiliate_advertiser: "即モバ"
 - Microsoft 지원 「Mouse and keyboard problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Change mouse settings」: [페이지](https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings) (확인일: 2026-12-15)
 - Microsoft 지원 「Error codes in Device Manager in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
+- Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.

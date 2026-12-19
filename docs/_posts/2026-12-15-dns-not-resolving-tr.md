@@ -7,9 +7,10 @@ translation_key: dns-not-resolving
 lang: tr
 permalink: /tr/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -73,4 +74,4 @@ Birlikte okunabilecekler: VPN'e bağlanılamadığında kontrol — hat, giriş 
 
 - Microsoft Learn «ipconfig»: [sayfa](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (kontrol edildi: 2026-12-15)
 - Microsoft Learn «nslookup»: [sayfa](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (kontrol edildi: 2026-12-15)
-- Google for Developers «Troubleshooting | Public DNS»: [sayfa](https://developers.google.com/speed/public-dns/docs/troubleshooting) (kontrol edildi: 2026-12-15)
+- Google for Developers «Troubleshooting | Public DNS»: [s

@@ -7,9 +7,10 @@ translation_key: internet-contract-renewal-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/internet-contract-renewal-check/
-image: /assets/img/post-55012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -74,4 +75,4 @@ Cơ bản chọn tuyến, hãy tham khảo bài [tuyến Internet ở nhà]; xem
 ## Tài liệu tham khảo
 
 - Bộ Tổng vụ Nhật Bản "Góc thông tin người tiêu dùng viễn thông｜Quy tắc bảo vệ người tiêu dùng": [trang](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (đã kiểm tra: 2026-12-15)
-- Bộ Tổng vụ Nhật Bản "Về đo lường chất lượng v.v. của dịch vụ kết nối Internet": [trang](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (đã kiểm tra: 2026-12-15)
+- Bộ Tổng vụ Nhật Bản "Về đo lường chất lượng v.v. của dịch vụ kết nối Internet": [trang](https://www.soumu.g

@@ -7,9 +7,10 @@ translation_key: projector-cleaning
 lang: hi
 permalink: /hi/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52208.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -72,4 +73,4 @@ affiliate_advertiser: "即モバ"
 - BenQ "प्रोजेक्टर के लेंस की सफ़ाई का तरीक़ा बताएँ।": [पृष्ठ](https://www.benq.jp/faq/detail.php?id=535) (जाँच तिथि: 2026-12-15)
 - Epson "[प्रोजेक्टर] एयर फ़िल्टर की सफ़ाई कैसे करें": [पृष्ठ](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (जाँच तिथि: 2026-12-15)
 - Sony "लेंस, बाहरी आवरण की देखभाल (VPL-PHZ60/PHZ50)": [पृष्ठ](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (जाँच तिथि: 2026-12-15)
-- Sony "इस यंत्र की सतह, प्रोजेक्टर के लेंस की सतह की देखभाल के बारे में (HDR-PJ800)": [पृष्ठ](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (जाँच तिथि: 2026-12-15)
+- Sony "इस यंत्र की सतह, प्रोजेक्टर के लेंस की सतह की देखभाल के बारे में (HDR-PJ800)": [पृष्ठ](https://he

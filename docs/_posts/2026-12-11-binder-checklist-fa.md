@@ -7,7 +7,8 @@ translation_key: binder-checklist
 lang: fa
 permalink: /fa/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-270.svgaffiliate: true
+image: /assets/img/post-270.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 

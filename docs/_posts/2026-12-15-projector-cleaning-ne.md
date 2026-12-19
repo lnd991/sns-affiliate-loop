@@ -7,9 +7,10 @@ translation_key: projector-cleaning
 lang: ne
 permalink: /ne/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52208.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -72,4 +73,4 @@ affiliate_advertiser: "即モバ"
 - BenQ «प्रोजेक्टरको लेन्स सफा गर्ने-तरिका बताउनुहोस्।»: [पृष्ठ](https://www.benq.jp/faq/detail.php?id=535) (जाँच मिति: 2026-12-15)
 - एप्सन «[प्रोजेक्टर] हावा-फिल्टरको सफाइ कस्तो गर्नुपर्छ»: [पृष्ठ](https://faq2.epson.jp/smart/Detail.aspx?id=51900) (जाँच मिति: 2026-12-15)
 - सोनी «लेन्स, बाहिरी-खोलको हेरचाह (VPL-PHZ60/PHZ50)»: [पृष्ठ](https://helpguide.sony.net/vpl/phz50/v1/ja/contents/TP1000002729.html) (जाँच मिति: 2026-12-15)
-- सोनी «यो-यन्त्रको सतह, प्रोजेक्टरको लेन्स-सतहको हेरचाहबारे (HDR-PJ800)»: [पृष्ठ](https://helpguide.sony.net/gbmig/44895050/v1/jp/contents/TP0000235047.html) (जाँच मिति: 2026-12-15)
+- सोनी «यो-यन्त्रको सतह, प्रोजेक्टरको लेन्स-सतहको हेरचाहबारे (HDR-PJ800)»: [पृष्ठ](https://he

@@ -7,9 +7,10 @@ translation_key: audio-output-device-switch
 lang: hi
 permalink: /hi/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54006.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-54006.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -70,4 +71,4 @@ Bluetooth हेडसेट में, बिजली बंद-चालू �
 ## संदर्भ
 
 - Microsoft समर्थन "Fix sound or audio problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix missing or undetected audio output device in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (जाँच तिथि: 2026-12-15)
+- Microsoft समर्थन "Fix missing or undetected audio output device in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardwar

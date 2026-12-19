@@ -7,9 +7,10 @@ translation_key: display-resolution-changed
 lang: am
 permalink: /am/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55001.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -71,4 +72,4 @@ affiliate_advertiser: "即モバ"
 
 - Microsoft ድጋፍ «Change your screen resolution and layout in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
 - Microsoft ድጋፍ «Troubleshoot external monitor connections in Windows»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (የተረጋገጠበት ቀን: 2026-12-15)
-- Microsoft ድጋፍ «Automatically get recommended and updated hardware drivers»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) (የተረጋገጠበት ቀን: 2026-12-15)
+- Microsoft ድጋፍ «Automatically get recommended and updated hardware drivers»: [ገጽ](https://support.microsoft.com/en-us/windows/hardware/drivers/

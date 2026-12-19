@@ -7,7 +7,8 @@ translation_key: learning-note-index-checklist
 lang: ha
 permalink: /ha/2026/12/13/learning-note-index-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1224.svgaffiliate: true
+image: /assets/img/post-1224.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

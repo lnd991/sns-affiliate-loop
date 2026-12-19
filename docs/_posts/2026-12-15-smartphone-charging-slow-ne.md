@@ -7,9 +7,10 @@ translation_key: smartphone-charging-slow
 lang: ne
 permalink: /ne/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53010.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-53010.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -74,4 +75,4 @@ PC को USB-पोर्ट वा हबबाटको चार्ज, क�
 ## सन्दर्भहरू
 
 - Apple «iPhone वा iPad धेरै तातो वा चिसो भएको अवस्था»: [पृष्ठ](https://support.apple.com/ja-jp/118431) (जाँच मिति: 2026-12-15)
-- Apple «iPhone को ब्याट्री र कार्यक्षमता»: [पृष्ठ](https://support.apple.com/ja-jp/101575) (जाँच मिति: 2026-12-15)
+- Apple «iPhone को ब्याट्री र कार्यक्षम�

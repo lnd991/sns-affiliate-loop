@@ -7,9 +7,10 @@ translation_key: lan-cable-checklist
 lang: sw
 permalink: /sw/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-205.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-205.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -41,4 +42,4 @@ Ukianza kutumia, kagua ikiwa vifaa vinavyounganishwa vinatumika na ikiwa urefu w
 ## Vyanzo
 
 - Shirika la Uhifadhi wa Wateja la Japani "Sera ya Lebo ya Uhakika na Kanuni Zinazohusiana": [Ukurasa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Kukuza Telekazi Sahihi": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (tarehe ya uangalizi: 2026-12-11)
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Kukuza Telekazi Sahihi": [Ukurasa](https://www.mhlw.go.jp/stf

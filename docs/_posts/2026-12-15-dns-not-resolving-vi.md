@@ -7,9 +7,10 @@ translation_key: dns-not-resolving
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/dns-not-resolving/
-image: /assets/img/post-52012.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52012.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -75,4 +76,4 @@ Xác nhận bản thân đường truyền có thể tham khảo thêm bài các
 
 - Microsoft Learn, "ipconfig": [trang](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "nslookup": [trang](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (đã kiểm tra: 2026-12-15)
-- Google for Developers, "Troubleshooting | Public DNS": [trang](https://developers.google.com/speed/public-dns/docs/troubleshooting) (đã kiểm tra: 2026-12-15)
+- Google for Developers, "Troubleshooting | Public DNS": [tr

@@ -7,9 +7,10 @@ translation_key: headset-connection-drops
 lang: tr
 permalink: /tr/2026/12/15/headset-connection-drops/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52009.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52009.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -88,4 +89,4 @@ Birlikte okunabilecekler: Mikrofonun bağlantısı koptuğunda ayırt etme sıra
 
 - Microsoft Destek «Bluetooth keeps disconnecting in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (kontrol edildi: 2026-12-15)
 - Microsoft Destek «Fix Bluetooth problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (kontrol edildi: 2026-12-15)
+- Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.micros

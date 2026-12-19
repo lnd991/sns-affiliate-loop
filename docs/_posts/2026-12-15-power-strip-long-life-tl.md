@@ -7,9 +7,10 @@ translation_key: power-strip-long-life
 lang: tl
 permalink: /tl/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -83,4 +84,4 @@ Ang pagpili at pag-iisip sa kabuuan ng outlet ay makatutulong sa power at outlet
 
 - NITE "Mga Video ng Paalala (Mga Video ng Muling Paggawa ng Eksperimento atbp.) at Poster 01 Mga Home Appliance": [Pahina](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (Sinuri noong: 2026-12-15)
 - NITE "Power Cable — 7. Short circuit ng power cable dahil sa locker na natumba sa lindol": [Pahina](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (Sinuri noong: 2026-12-15)
-- Ministry of Economy, Trade and Industry ng Japan "Product Safety Guide": [Pahina](https://www.meti.go.jp/product_safety/) (Sinuri noong: 2026-12-15)
+- Ministry of Economy, Trade and Industry ng 

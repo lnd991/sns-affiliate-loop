@@ -7,9 +7,10 @@ translation_key: power-strip-long-life
 lang: hi
 permalink: /hi/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -83,4 +84,4 @@ PC और मॉनिटर तुलनात्मक रूप से खप
 
 - NITE "सावधानी वीडियो (पुनर्निर्मित प्रयोग आदि)·पोस्टर 01 घरेलू उपकरण": [पृष्ठ](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (जाँच तिथि: 2026-12-15)
 - NITE "पावर कॉर्ड '7. भूकंप में पलटी अलमारी से पावर कॉर्ड का शॉर्ट'": [पृष्ठ](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (जाँच तिथि: 2026-12-15)
-- जापान अर्थ, व्यापार और उद्योग मंत्रालय "उत्पाद सुरक्षा गाइड": [पृष्ठ](https://www.meti.go.jp/product_safety/) (जाँच तिथि: 2026-12-15)
+- जापान अर्थ, व्यापार और उद्योग मंत्रालय "उत्पाद सुरक्षा गा�

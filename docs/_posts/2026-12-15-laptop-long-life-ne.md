@@ -7,9 +7,10 @@ translation_key: laptop-long-life
 lang: ne
 permalink: /ne/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -71,4 +72,4 @@ Windows मा, `powercfg /batteryreport` चलाउँदा ब्याट�
 - Apple «ब्याट्रीको चल्ने-समय र टिकाउ-अवधि अधिकतम लम्ब्याउने»: [पृष्ठ](https://www.apple.com/jp/batteries/maximizing-performance/) (जाँच मिति: 2026-12-15)
 - Microsoft Learn «Powercfg को कमान्ड-लाइन विकल्प»: [पृष्ठ](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (जाँच मिति: 2026-12-15)
 - जापानको अर्थ-उद्योग मन्त्रालय «लिथियम-आयन-विद्युतीय-भण्डार-स्थापित-उत्पादनको दुर्घटनाबाट सावधान हुनुहोस्!»: [पृष्ठ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (जाँच मिति: 2026-12-15)
-- जापानको उपभोक्ता-एजेन्सी «लिथियम-आयन-ब्याट्री-सम्बन्धी-सूचना»: [पृष्ठ](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (जाँच मिति: 2026-12-15)
+- जापानको उपभोक्ता-एजेन्सी «लिथियम-आयन-ब्याट्री-सम्बन्धी-सूचना»: [पृष्ठ](https:

@@ -7,9 +7,10 @@ translation_key: fixed-ip-vpn-checklist
 lang: ne
 permalink: /ne/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-170.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-170.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -41,4 +42,4 @@ affiliate_advertiser: "即モバ"
 ## सन्दर्भहरू
 
 - जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच मिति: 2026-12-11)
-- जापानको व्यक्तिगत सूचना संरक्षण आयोग "व्यक्तिगत सूचना संरक्षण ऐन आदि": [पृष्ठ](https://www.ppc.go.jp/personalinfo/) (जाँच मिति: 2026-12-11)
+- जापानको व्यक्तिगत सूचना संरक्षण आयोग "व्यक्तिगत सूचना संरक्षण ऐन आ

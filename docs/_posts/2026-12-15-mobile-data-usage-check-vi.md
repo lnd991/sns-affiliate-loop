@@ -7,9 +7,10 @@ translation_key: mobile-data-usage-check
 lang: vi
 permalink: /vi/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-55011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -75,4 +76,4 @@ Các bài đọc kèm: Khi xác nhận thời điểm gia hạn hợp đồng đ
 
 - Google Pixel Help, "Reduce & manage mobile data usage": [trang](https://support.google.com/pixelphone/answer/2819524?hl=en) (đã kiểm tra: 2026-12-15)
 - Apple Support, "View or change cellular data settings on iPhone": [trang](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (đã kiểm tra: 2026-12-15)
-- Google Pixel Help, "Use less mobile data with Data Saver": [trang](https://support.google.com/pixelphone/answer/7055392?hl=en) (đã kiểm tra: 2026-12-15)
+- Google Pixel Help, "Use less mobile data with Data Sa

@@ -7,9 +7,10 @@ translation_key: mobile-battery-long-life
 lang: ne
 permalink: /ne/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -75,4 +76,4 @@ Apple ले, लिथियम-आयन ब्याट्रीको रा
 - जापानको अर्थ, व्यापार तथा उद्योग मन्त्रालय «लिथियम-आयन विद्युत-सञ्चय ब्याट्री जडित उत्पादनको दुर्घटनाबाट सतर्क हुनुहोस्!»: [पृष्ठ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (जाँच मिति: 2026-12-15)
 - Apple «ब्याट्रीको चल्ने समय र टिकाउ वर्ष अधिकतम बढाउने»: [पृष्ठ](https://www.apple.com/jp/batteries/maximizing-performance/) (जाँच मिति: 2026-12-15)
 - Apple «iPhone को ब्याट्री र प्रदर्शन»: [पृष्ठ](https://support.apple.com/ja-jp/101575) (जाँच मिति: 2026-12-15)
-- जापानको स्वतन्त्र प्रशासनिक संस्था उत्पादन मूल्याङ्कन प्राविधिक आधार संस्था (NITE) «गर्मी-ब्याट्री (गर्मीको ब्याट्री) बाट सतर्क हुनुहोस्»: [पृष्ठ](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (जाँच मिति: 2026-12-15)
+- जापानको स्वतन्त्र प्रशासनिक संस्था उत्पादन मूल्याङ्कन प्राविधिक आधार संस्था (NITE) «गर्मी-ब्याट्री (गर्मीको ब्याट्री) बाट सतर्क हुनुहोस्»: [पृष्ठ](h

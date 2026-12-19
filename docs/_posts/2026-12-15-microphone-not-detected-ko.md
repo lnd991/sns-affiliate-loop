@@ -7,9 +7,10 @@ translation_key: microphone-not-detected
 lang: ko
 permalink: /ko/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52005.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -86,4 +87,4 @@ Windows 쪽에서 허용되어 있어도 앱 쪽에 권한이 없으면 쓸 수 
 - Microsoft 지원 「Fix microphone problems」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (확인일: 2026-12-15)
 - Microsoft 지원 「Windows camera, microphone, and privacy」: [페이지](https://support.microsoft.com/en-us/windows/windows-camera-microphone-and-privacy-a83257bc-e990-d54a-d212-b5e41beba857) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (확인일: 2026-12-15)
-- Google Chrome 도움말 「Use your camera and microphone in Chrome」: [페이지](https://support.google.com/chrome/answer/2693767) (확인일: 2026-12-15)
+- Google Chrome 도움말 「Use your camera and micro

@@ -7,7 +7,8 @@ translation_key: ai-prompt-basics-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1306.svgaffiliate: true
+image: /assets/img/post-1306.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

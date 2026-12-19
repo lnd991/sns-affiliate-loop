@@ -7,9 +7,10 @@ translation_key: laptop-long-life
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/laptop-long-life/
-image: /assets/img/post-56013.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ Bụi tích ở cửa hút hay cửa thoát khí thì nhiệt bị giữ lại. 
 - Apple, "Kéo dài tối đa thời gian hoạt động và tuổi thọ pin": [trang](https://www.apple.com/jp/batteries/maximizing-performance/) (đã kiểm tra: 2026-12-15)
 - Microsoft Learn, "Tùy chọn dòng lệnh Powercfg": [trang](https://learn.microsoft.com/ja-jp/windows-hardware/design/device-experiences/powercfg-command-line-options) (đã kiểm tra: 2026-12-15)
 - Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản, "Hãy cẩn thận với sự cố sản phẩm tích hợp pin lithium-ion!": [trang](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (đã kiểm tra: 2026-12-15)
-- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan pin lithium-ion": [trang](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (đã kiểm tra: 2026-12-15)
+- Cơ quan Người tiêu dùng Nhật Bản, "Thông tin liên quan pin lithium-ion": [tra

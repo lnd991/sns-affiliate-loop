@@ -7,9 +7,10 @@ translation_key: home-nas-backup-checklist
 lang: sw
 permalink: /sw/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-158.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -41,4 +42,4 @@ Uendeshaji unapoanza, thibitisha mara kwa mara kama nakala rudufu inafanikiwa, n
 ## Vyanzo
 
 - Tume ya Ulinzi wa Taarifa Binafsi: [Ukurasa](https://www.ppc.go.jp/) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Uendelezaji wa Uanzishwaji na Utekelezaji Sahihi wa Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (tarehe ya uangalizi: 2026-12-11)
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Uendelezaji wa Uanzishwaji na Utekelezaji Sahihi wa Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf

@@ -7,9 +7,10 @@ translation_key: webcam-light-checklist
 lang: ha
 permalink: /ha/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-362.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-362.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -43,4 +44,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Hukumar Kare Masu Amfani ta Japan "Dokokin Nuni Mai Kyau na Kayayyaki da sauransu": [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
-- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Ci gaban Ƙaddamarwa da Aiwatar da Telework Yadda Ya Dace": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)
+- Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan "Jagorar Ci gaban Ƙaddamarwa da Aiwatar da Telework Yadda Ya Dace": [Shafi](https://www.mhlw.go.jp/

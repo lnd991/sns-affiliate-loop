@@ -7,9 +7,10 @@ translation_key: smartphone-charging-slow
 lang: hi
 permalink: /hi/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53010.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-53010.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -74,4 +75,4 @@ affiliate_advertiser: "即モバ"
 ## संदर्भ
 
 - Apple "iPhone या iPad बहुत गर्म या ठंडा हो जाए, ऐसी स्थिति": [पृष्ठ](https://support.apple.com/ja-jp/118431) (जाँच तिथि: 2026-12-15)
-- Apple "iPhone की बैटरी और परफ़ॉर्मेंस": [पृष्ठ](https://support.apple.com/ja-jp/101575) (जाँच तिथि: 2026-12-15)
+- Apple "iPhone की बैटरी और परफ़ॉर्मे�

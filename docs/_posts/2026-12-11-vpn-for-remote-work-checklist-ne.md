@@ -7,9 +7,10 @@ translation_key: vpn-for-remote-work-checklist
 lang: ne
 permalink: /ne/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-149.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-149.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -52,4 +53,4 @@ affiliate_advertiser: "即モバ"
 ## सन्दर्भहरू
 
 - जापानको आन्तरिक मामिला तथा सञ्चार मन्त्रालय "वायरलेस LAN (Wi-Fi) को सुरक्षित प्रयोग (सुरक्षा सुनिश्चित) बारे": [पृष्ठ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (जाँच मिति: 2026-12-11)
-- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच मिति: 2026-12-11)
+- जापानको स्वास्थ्य, श्रम तथा कल्याण मन्त्रालय "टेलिवर्कको उपयुक्त परिचय तथा कार्यान्वयनका लागि दिशानिर्देश": [पृष्ठ](https://www.mhlw.go.jp/stf/seisaku

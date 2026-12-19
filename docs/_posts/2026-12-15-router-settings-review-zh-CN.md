@@ -7,9 +7,10 @@ translation_key: router-settings-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/router-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52081.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52081.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -83,4 +84,4 @@ SSID避开初始值和“linksys”“buffalo”之类的通用名，用自己�
 
 - 总务省“关于无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-15)
 - Apple Support“Recommended settings for Wi-Fi routers and access points”: [页面](https://support.apple.com/en-us/102766) (确认日期: 2026-12-15)
-- Microsoft Support“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (确认日期: 2026-12-15)
+- Microsoft Support“Fix Wi-Fi connection issues in Windows”: [页面](https://support.microsoft.com/en-us/window

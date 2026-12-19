@@ -7,9 +7,10 @@ translation_key: dns-not-resolving
 lang: ko
 permalink: /ko/2026/12/15/dns-not-resolving/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52012.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-52012.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -75,4 +76,4 @@ IP 주소의 취득이 자동 설정일 때, DNS 서버도 라우터에서 건�
 
 - Microsoft Learn 「ipconfig」: [페이지](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (확인일: 2026-12-15)
 - Microsoft Learn 「nslookup」: [페이지](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) (확인일: 2026-12-15)
-- Google for Developers 「Troubleshooting | Public DNS」: [페이지](https://developers.google.com/speed/public-dns/docs/troubleshooting) (확인일: 2026-12-15)
+- Google for Developers 「Troubleshooting | Public DNS」: [

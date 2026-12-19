@@ -7,9 +7,10 @@ translation_key: headset-not-detected
 lang: ko
 permalink: /ko/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52004.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -77,4 +78,4 @@ Bluetooth의 헤드셋은, 전원이 들어오고, 충전되고, PC 가까이 �
 - Microsoft 지원 「Fix missing or undetected audio output device in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix microphone problems」: [페이지](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (확인일: 2026-12-15)
 - Microsoft 지원 「Fix Bluetooth problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix USB-C problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (확인일: 2026-12-15)
+- Microsoft 지원 「Fix USB-C problems in Windows」: [페이지](https:

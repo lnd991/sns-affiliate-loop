@@ -7,9 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: tr
 permalink: /tr/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56001.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -73,4 +74,4 @@ Birlikte okunabilecekler: çoklu prizin yenileme zamanının seçimi — yıpran
 - Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) «Lityum iyon batarya takılı ürünlük kazalara dikkat edin!»: [sayfa](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (kontrol edildi: 2026-12-15)
 - Ürün Değerlendirme Teknoloji Temel Kuruluşu (NITE) «Yaz bitkinliğine (yazın bataryasına) dikkat»: [sayfa](https://www.nite.go.jp/jiko/chuikanki/press/2025fy/prs250626.html) (kontrol edildi: 2026-12-15)
 - Apple «iPhone'un pili ve performansı»: [sayfa](https://support.apple.com/ja-jp/101575) (kontrol edildi: 2026-12-15)
-- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_safety/other/other_003/) (kontrol edildi: 2026-12-15)
+- Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Lityum iyon pil ile ilgili bilgiler»: [sa

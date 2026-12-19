@@ -7,7 +7,8 @@ translation_key: air-duster-checklist
 lang: ha
 permalink: /ha/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-359.svgaffiliate: true
+image: /assets/img/post-359.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
 

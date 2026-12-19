@@ -7,9 +7,10 @@ translation_key: vpn-for-remote-work-checklist
 lang: sw
 permalink: /sw/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-149.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-149.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -52,4 +53,4 @@ Ulinzi wote wa mtandao, [usalama wa mtandao wa kazi nyumbani](/sns-affiliate-loo
 ## Vyanzo
 
 - Wizara ya Mawasiliano "Matumizi salama ya LAN yasiyo na waya (Wi-Fi) (uhakikisho wa usalama)": [Ukurasa](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (tarehe ya uangalizi: 2026-12-11)
-- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shiguto/guideline.html) (tarehe ya uangalizi: 2026-12-11)
+- Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani "Mwongozo wa Utekelezaji Sahihi na Kuendeleza Telewaza": [Ukurasa](https://www.mhlw.go.jp/stf/

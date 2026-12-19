@@ -7,9 +7,10 @@ translation_key: headset-not-detected
 lang: hi
 permalink: /hi/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52004.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -75,4 +76,4 @@ Bluetooth हेडसेट में, बिजली चालू है, च
 - Microsoft समर्थन "Fix missing or undetected audio output device in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix microphone problems": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (जाँच तिथि: 2026-12-15)
 - Microsoft समर्थन "Fix Bluetooth problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft समर्थन "Fix USB-C problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (जाँच तिथि: 2026-12-15)
+- Microsoft समर्थन "Fix USB-C problems in Windows": [पृष्ठ](https://support.micros

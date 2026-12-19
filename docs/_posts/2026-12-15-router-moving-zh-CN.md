@@ -7,9 +7,10 @@ translation_key: router-moving
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52096.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52096.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -92,4 +93,4 @@ NTT东日本介绍，继续照用搬家前同样的电脑和网络设备的话�
 
 - NTT东日本“Flets光的搬家手续”: [页面](https://flets.com/support/flets-hikari/iten/) (确认日期: 2026-12-15)
 - NTT东日本“简单手续网站”: [页面](https://flets.com/navigation/tetsuzuki/) (确认日期: 2026-12-15)
-- NTT西日本“Flets光 搬家的手续”: [页面](https://flets-w.com/user/move/) (确认日期: 2026-12-15)
+- NTT西�

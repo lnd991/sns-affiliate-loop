@@ -7,9 +7,10 @@ translation_key: iteration-151-device-bsod-record
 lang: hi
 permalink: /hi/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51007.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-51007.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -98,4 +99,4 @@ Microsoft के विश्लेषण में, स्टॉप त्र�
 
 - Microsoft समर्थन "Troubleshooting Windows unexpected restarts and stop code errors": [पृष्ठ](https://support.microsoft.com/windows/resolving-blue-screen-errors-in-windows-60b01860-58f2-be66-7516-5c45a66ae3c6) (जाँच तिथि: 2026-12-15)
 - Microsoft Learn "Stop code error or bug check troubleshooting - Windows Client": [पृष्ठ](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/stop-code-error-troubleshooting) (जाँच तिथि: 2026-12-15)
-- Microsoft Learn "Bug Check Code Reference - Windows drivers": [पृष्ठ](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) (जाँच तिथि: 2026-12-15)
+- Microsoft Learn "Bug Check Code Reference - Windows drivers": [पृष्ठ](https://learn.microsoft.com/e

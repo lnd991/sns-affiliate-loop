@@ -7,9 +7,10 @@ translation_key: mesh-device-settings-review
 lang: vi
 permalink: /vi/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52226.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -75,4 +76,4 @@ Cuối cùng, cập nhật firmware của toàn bộ node về cùng một hệ,
 - Wi-Fi Alliance, "Alternative Topologies" (giải thích về Wi-Fi EasyMesh): [trang](https://www.wi-fi.org/alternative-topologies) (đã kiểm tra: 2026-12-15)
 - IETF RFC 1918, "Address Allocation for Private Internets": [tài liệu](https://www.rfc-editor.org/rfc/rfc1918.html) (đã kiểm tra: 2026-12-15)
 - IETF RFC 2131, "Dynamic Host Configuration Protocol": [tài liệu](https://www.rfc-editor.org/rfc/rfc2131.html) (đã kiểm tra: 2026-12-15)
-- IETF RFC 8375, "Special-Use Domain 'home.arpa.'": [tài liệu](https://www.rfc-editor.org/rfc/rfc8375.html) (đã kiểm tra: 2026-12-15)
+- IETF RFC 8375, "Special-Use Domain 

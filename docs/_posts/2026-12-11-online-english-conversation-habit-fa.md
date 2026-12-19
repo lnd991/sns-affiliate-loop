@@ -7,7 +7,8 @@ translation_key: online-english-conversation-habit
 lang: fa
 permalink: /fa/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-152.svgaffiliate: true
+image: /assets/img/post-152.svg
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

@@ -7,9 +7,10 @@ translation_key: usb-device-not-recognized
 lang: hi
 permalink: /hi/2026/12/15/usb-device-not-recognized/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56024.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-56024.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -72,4 +73,4 @@ USB हब इस्तेमाल हो, तो हब हटाकर, प�
 ## संदर्भ
 
 - Microsoft सपोर्ट "Fix USB-C problems in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows) (जाँच तिथि: 2026-12-15)
-- Microsoft सपोर्ट "Error codes in Device Manager in Windows": [पृष्ठ](https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows) (जाँच तिथि: 2026-12-15)
+- Microsoft सपोर्ट "Error codes in Device Manager in Windows": [पृष्ठ](https://support.microsoft.com/en-us/w

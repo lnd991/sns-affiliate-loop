@@ -7,9 +7,10 @@ translation_key: audio-output-device-switch
 lang: ko
 permalink: /ko/2026/12/15/audio-output-device-switch/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54006.svg"affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: "/assets/img/post-54006.svg"
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -72,4 +73,4 @@ Bluetooth 헤드셋에서는, 전원을 껐다 켜거나 절전 모드 복귀로
 ## 출처
 
 - Microsoft 지원 「Fix sound or audio problems in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (확인일: 2026-12-15)
-- Microsoft 지원 「Fix missing or undetected audio output device in Windows」: [페이지](https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows) (확인일: 2026-12-15)
+- Microsoft 지원 「Fix missing or undetected audio output device in Windows」: [페이지](https://support.microsoft.com/en-us

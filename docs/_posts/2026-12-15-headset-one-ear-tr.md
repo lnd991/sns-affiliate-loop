@@ -7,9 +7,10 @@ translation_key: headset-one-ear
 lang: tr
 permalink: /tr/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52003.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -70,4 +71,4 @@ Kulaklık seçimi evden çalışma için headset seçimi yazısına, toplantı s
 ## Kaynaklar
 
 - Microsoft Destek «Fix sound or audio problems in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (kontrol edildi: 2026-12-15)
-- Microsoft Destek «Fix Bluetooth audio only playing in one channel»: [sayfa](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel) (kontrol edildi: 2026-12-15)
+- Microsoft Destek «Fix Bluetooth audio only playing in one channel»: [sayfa](https://support.microsoft.com/en-us

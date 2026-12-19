@@ -7,9 +7,10 @@ translation_key: repeater-placement
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -68,4 +69,4 @@ TP-Link介绍，避开镜子、大块金属、墙壁、柜子，离开微波炉�
 
 - TP-Link“寻找中继器最佳放置位置的方法”: [页面](https://www.tp-link.com/jp/support/faq/3103/) (确认日期: 2026-12-15)
 - TP-Link“放置了中继器却不能如愿扩展范围时”: [页面](https://www.tp-link.com/jp/support/faq/3052/) (确认日期: 2026-12-15)
-- Buffalo“Wi-Fi电波的传播方式”: [页面](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (确认日期: 2026-12-15)
+- Buffalo“Wi-Fi电波的传播方式�

@@ -7,9 +7,10 @@ translation_key: ipv4-over-ipv6-method-checklist
 lang: ha
 permalink: /ha/2026/12/13/ipv4-over-ipv6-method-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1231.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-1231.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -59,4 +60,4 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 ## Manazarta
 
 - Ma'aikatar Harkokin Cikin Gida da Sadarwa ta Japan "Manufar ICT": [Shafi](https://www.soumu.go.jp/menu_seisaku/ictseisaku/) (ranar tabbatarwa: 2026-12-13)
-- NTT Gabas ta Japan "Flets Hikari NEXT": [Shafi](https://flets.com/flets-hikari/next/) (ranar tabbatarwa: 2026-12-13)
+- NTT Gabas ta 

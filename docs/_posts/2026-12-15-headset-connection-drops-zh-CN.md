@@ -7,9 +7,10 @@ translation_key: headset-connection-drops
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/headset-connection-drops/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52009.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52009.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -88,4 +89,4 @@ OS上连接还持续、只有会议中掉线的话，怀疑应用一侧。在会
 
 - Microsoft 支持“Bluetooth keeps disconnecting in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (确认日期: 2026-12-15)
 - Microsoft 支持“Fix Bluetooth problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (确认日期: 2026-12-15)
-- Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (确认日期: 2026-12-15)
+- Microsoft 支持“Fix sound or audio problems in Windows”: [页面](https://support.micr

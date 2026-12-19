@@ -7,9 +7,10 @@ translation_key: dns-settings-review
 lang: tr
 permalink: /tr/2026/12/15/dns-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52085.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52085.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -85,4 +86,4 @@ Değiştirdikten sonra `ipconfig /flushdns` ile DNS'in önbelleğini silip taray
 - Google for Developers «Get Started | Public DNS»: [sayfa](https://developers.google.com/speed/public-dns/docs/using) (kontrol edildi: 2026-12-15)
 - Cloudflare Docs «Set up | 1.1.1.1»: [sayfa](https://developers.cloudflare.com/1.1.1.1/setup/) (kontrol edildi: 2026-12-15)
 - Microsoft Learn «ipconfig»: [sayfa](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) (kontrol edildi: 2026-12-15)
-- RFC 1034 «Domain Names - Concepts and Facilities»: [sayfa](https://www.rfc-editor.org/rfc/rfc1034.html) (kontrol edildi: 2026-12-15)
+- RFC 1034 «Domain Names - Conce

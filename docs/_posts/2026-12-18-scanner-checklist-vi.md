@@ -7,9 +7,10 @@ translation_key: scanner-checklist
 lang: vi
 permalink: /vi/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-60071.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-60071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -55,4 +56,4 @@ Cách chọn ứng dụng OCR và quét tài liệu, cách chọn dịch vụ l�
 ## Tài liệu tham khảo
 
 - Cơ quan số của Chính phủ Nhật Bản (Digital Agency), "Hướng dẫn về số hóa thủ tục hành chính": [trang](https://www.digital.go.jp/policies/online-procedure-guideline) (đã kiểm tra: 2026-12-18)
-- IPA (Cơ quan Thúc đẩy Xử lý Thông tin Nhật Bản), "10 mối đe dọa an ninh thông tin": [trang](https://www.ipa.go.jp/) (đã kiểm tra: 2026-12-18)
+- IPA (Cơ quan Thúc đẩy Xử lý Thông tin Nhật Bản

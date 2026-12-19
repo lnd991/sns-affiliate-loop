@@ -7,9 +7,10 @@ translation_key: power-strip-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -83,4 +84,4 @@ PC 和显示器的耗电量比较小，吹风机、电热水壶、取暖器具�
 
 - NITE"提醒视频（再现实验影像等）・海报 01 家电产品": [页面](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (确认日期: 2026-12-15)
 - NITE"电源线"7. 因地震倒下的柜子导致电源线短路"": [页面](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/1052.html) (确认日期: 2026-12-15)
-- 日本经济产业省"产品安全指南": [页面](https://www.meti.go.jp/product_safety/) (确认日期: 2026-12-15)
+- 日本经济�

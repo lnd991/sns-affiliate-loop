@@ -7,9 +7,10 @@ translation_key: repeater-placement
 lang: ne
 permalink: /ne/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
+affiliate_advertiser: "Comu"
 
 ---
 
@@ -70,4 +71,4 @@ TP-Link ले, ऐना वा ठूलो फलाम, पर्खाल, 
 
 - TP-Link «रिपिटरको उपयुक्त स्थापना-ठाउँ खोज्ने तरिका»: [पृष्ठ](https://www.tp-link.com/jp/support/faq/3103/) (जाँच मिति: 2026-12-15)
 - TP-Link «रिपिटर स्थापना गरे पनि सोचेजस्तो दायरा विस्तार हुन नसकेको अवस्थामा»: [पृष्ठ](https://www.tp-link.com/jp/support/faq/3052/) (जाँच मिति: 2026-12-15)
-- बफालो «Wi-Fi तरंग कसरी फैलिन्छ»: [पृष्ठ](https://www.buffalo.jp/topics/select/detail/wifi-radiowave.html) (जाँच मिति: 2026-12-15)
+- बफालो «Wi-Fi तरंग कसरी फैलिन्छ»: [पृष्ठ](h

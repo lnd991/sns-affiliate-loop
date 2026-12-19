@@ -7,9 +7,10 @@ translation_key: headset-connection-drops
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/headset-connection-drops/
-image: /assets/img/post-52009.svgaffiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+image: /assets/img/post-52009.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
+affiliate_advertiser: "Catchy"
 
 ---
 
@@ -90,4 +91,4 @@ Nếu đứt ở PC nào cũng vậy thì nghi thân headset, tham vấn nhà s�
 
 - Microsoft Support "Bluetooth keeps disconnecting in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/bluetooth-keeps-disconnecting-in-windows) (đã kiểm tra: 2026-12-15)
 - Microsoft Support "Fix Bluetooth problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) (đã kiểm tra: 2026-12-15)
-- Microsoft Support "Fix sound or audio problems in Windows": [trang](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (đã kiểm tra: 2026-12-15)
+- Microsoft Support "Fix sound or audio problems in Windows": [trang](https://support.microso

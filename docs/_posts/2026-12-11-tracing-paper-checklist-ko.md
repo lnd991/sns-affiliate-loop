@@ -7,7 +7,8 @@ translation_key: tracing-paper-checklist
 lang: ko
 permalink: /ko/2026/12/11/tracing-paper-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-371.svg"affiliate: true
+image: "/assets/img/post-371.svg"
+affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 
