@@ -46,4 +46,4 @@ Windows 11の最小要件を満たしているか確認します。CPU・TPM・�
 ## 參考資料
 
 - マイクロソフト「Windows 11 の仕様とシステム要件」: [ページ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (確認日期: 2026-12-09)
-- 楽天市場「PC スペック比較ガイド」: [ページ](https://rakuten.co.jp/pc/) (確認日期: 2026-12-09)
+- 楽天市場「PC スペック比較ガイド」: [ページ](https://search.rakuten.co.jp/) (確認日期: 2026-12-09)

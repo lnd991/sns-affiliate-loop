@@ -50,5 +50,5 @@ IPv6は「混雑するIPv4を避けられる接続方式」です。夜の速度
 
 ## 参考資料
 
-- 総務省「電波の有効利用」: [総務省](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_ijoho/index.html)（確認日: 2026-12-18）
+- 総務省「電波の有効利用」: [総務省](https://www.tele.soumu.go.jp/)（確認日: 2026-12-18）
 - デジタル庁「行政手続のオンライン化に関するガイドライン」: [Digital Agency](https://www.digital.go.jp/policies/administrative_procedures_online)（確認日: 2026-12-18）

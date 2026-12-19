@@ -56,4 +56,4 @@ affiliate_advertiser: "Amazon"
 ## 参考資料
 
 - 厚生労働省「令和7年度雇用均等基本調査」結果（報道発表資料）: [厚生労働省](https://www.mhlw.go.jp/content/11901000/001755414.pdf)（確認日: 2026-12-17）
-- 厚生労働省「雇用均等基本調査」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/71.html)（確認日: 2026-12-17）
+- 厚生労働省「雇用均等基本調査」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/71-r07.html)（確認日: 2026-12-17）

@@ -48,5 +48,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 総務省「情報通信白書 2025年版」: [総務省](https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/2025/index.html)（確認日: 2026-12-17）
-- 独立行政法人情報処理推進機構「ファイル共有の安全な方法」: [IPA](https://www.ipa.go.jp/security/awareness/vendor/guide.html)（確認日: 2026-12-17）
+- 総務省「情報通信白書 2025年版」: [総務省](https://www.soumu.go.jp/johotsusintokei/whitepaper/)（確認日: 2026-12-17）
+- 独立行政法人情報処理推進機構「ファイル共有の安全な方法」: [IPA](https://www.ipa.go.jp/security/)（確認日: 2026-12-17）
