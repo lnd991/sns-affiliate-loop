@@ -61,4 +61,4 @@ Denna artikel innehåller affiliate-annonser.
 ## Källor
 
 - Arbetsmiljöverket "Riktlinjer för arbetsmiljöledning vid arbete med informationsutrustning": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (kontrollerad: 2026-12-09)
-- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (kontrollerad: 2026-12-09)
+- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-09)

@@ -59,4 +59,4 @@ permalink: /he/2026/12/09/iteration-140-home-office-learning-plan/
 ## מקורות
 
 - משרד הבריאות, העבודה והרווחה „עבודה צדדית ומשותפת”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (נבדק: 2026-12-10)
-- משרד הבריאות, העבודה והרווחה „קידום עבודה מרחוק ומאמצים קשורים”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (נבדק: 2026-12-10)
+- משרד הבריאות, העבודה והרווחה „קידום עבודה מרחוק ומאמצים קשורים”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (נבדק: 2026-12-10)

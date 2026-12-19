@@ -58,4 +58,4 @@ Denna artikel innehåller affiliate-annonser.
 ## Källor
 
 - IPA "Riktlinjer för informationssäkerhet för små och medelstora företag": [sida](https://www.ipa.go.jp/security/guide/sme/about.html) (kontrollerad: 2026-12-10)
-- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (kontrollerad: 2026-12-10)
+- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-10)

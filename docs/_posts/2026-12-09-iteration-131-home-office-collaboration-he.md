@@ -44,5 +44,5 @@ permalink: /he/2026/12/09/iteration-131-home-office-collaboration/
 
 ## מקורות
 
-- משרד הבריאות, העבודה והרווחה „מדריך לקידום יישום נאות של עבודה מרחוק”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (נבדק: 2026-12-10)
+- משרד הבריאות, העבודה והרווחה „מדריך לקידום יישום נאות של עבודה מרחוק”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (נבדק: 2026-12-10)
 - משרד הבריאות, העבודה והרווחה „קידום עבודה מרחוק ומאמצים קשורים”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (נבדק: 2026-12-10)

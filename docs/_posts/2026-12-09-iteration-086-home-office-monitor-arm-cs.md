@@ -46,4 +46,4 @@ Tento článek obsahuje affiliateskou reklamu.
 ## Zdroje
 
 - Ministerstvo práce a sociálních věcí „Příručka k managementu pracovní hygieny při práci s informačními zařízeními“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (zkontrolováno: 2026-12-10)
-- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (zkontrolováno: 2026-12-10)
+- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-10)

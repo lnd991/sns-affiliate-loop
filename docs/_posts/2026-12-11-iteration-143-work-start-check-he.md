@@ -54,4 +54,4 @@ permalink: /he/2026/12/11/iteration-143-work-start-check/
 ## מקורות
 
 - משרד הבריאות, העבודה והרווחה „הנחיות לניהול היגיינה תעסוקתית בעבודה עם ציוד מידע”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (נבדק: 2026-12-11)
-- משרד הבריאות, העבודה והרווחה „הנחיות לקידום יישום נאות של עבודה מרחוק”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (נבדק: 2026-12-11)
+- משרד הבריאות, העבודה והרווחה „הנחיות לקידום יישום נאות של עבודה מרחוק”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (נבדק: 2026-12-11)

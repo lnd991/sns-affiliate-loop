@@ -44,5 +44,5 @@ Tento článek obsahuje affiliateskou reklamu.
 
 ## Zdroje
 
-- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (zkontrolováno: 2026-12-10)
+- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-10)
 - Ministerstvo práce a sociálních věcí „Prosužení práce z domova a související opatření“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (zkontrolováno: 2026-12-10)

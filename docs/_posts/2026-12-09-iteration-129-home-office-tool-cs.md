@@ -45,4 +45,4 @@ Tento článek obsahuje affiliateskou reklamu.
 ## Zdroje
 
 - IPA „Příručka k opatřením zabezpečení informací pro malé a střední podniky“: [stránka](https://www.ipa.go.jp/security/guide/sme/about.html) (zkontrolováno: 2026-12-10)
-- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (zkontrolováno: 2026-12-10)
+- Ministerstvo práce a sociálních věcí „Příručka k řádnému zavedení a realizaci práce z domova“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-10)

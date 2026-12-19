@@ -44,5 +44,5 @@ Denna artikel innehåller affiliate-annonser.
 
 ## Källor
 
-- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (kontrollerad: 2026-12-10)
-- Arbetsmiljöverket "Förespråkande spridning av telework och relaterade insatser": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/telework.html) (kontrollerad: 2026-12-10)
+- Arbetsmiljöverket "Riktlinjer för förslagande införande och genomförande av telework": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-10)
+- Arbetsmiljöverket "Förespråkande spridning av telework och relaterade insatser": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (kontrollerad: 2026-12-10)

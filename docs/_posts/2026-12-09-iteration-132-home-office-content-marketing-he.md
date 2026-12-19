@@ -44,4 +44,4 @@ permalink: /he/2026/12-09/iteration-132-home-office-content-marketing/
 ## מקורות
 
 - משרד הבריאות „עבודה צדדית ומשותפת”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (נבדק: 2026-12-10)
-- משרד הבריאות „קידום עבודה מרחוק ומאמצים קשורים”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigito/guideline.html) (נבדק: 2026-12-10)
+- משרד הבריאות „קידום עבודה מרחוק ומאמצים קשורים”: [עמוד](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (נבדק: 2026-12-10)
