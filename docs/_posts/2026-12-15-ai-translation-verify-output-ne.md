@@ -7,7 +7,10 @@ translation_key: ai-translation-verify-output
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-verify-output/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52179.svg
+image: /assets/img/post-52179.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवादको अनुवाद-पाठ, प्राकृतिक देखिए पनि अर्थ उल्टिएको वा, सङ्ख्या एक छुटेको हुन सक्छ। उल्टो, अलि अमिलो भाषा-शैली भए पनि, पाठकले बुझी ठीक व्यवहार गर्न मिल्ने भने पुग्छ। त्यसैले «राम्रो देखिन्छ कि» नभई, प्रयोगअनुसारको उत्तीर्ण-मापदण्ड पहिले निर्धारण गरी, गल्ती वर्गीकरण गरी गन्ने, हरेक पटक उही प्रक्रियाबाट तुलना गर्न मिल्ने ढाँचा बनाउनुहोस्।

@@ -7,7 +7,10 @@ translation_key: procedure-checklist
 lang: tl
 permalink: /tl/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-411.svg
+image: /assets/img/post-411.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag paulit-ulit na ginagawa ang parehong gawain, nakatutulong ang pagtatala nito sa isang procedure manual upang madaling maulit ang parehong resulta kahit magpalit ang tagapagpatupad. Bago magsimulang magsulat, kung napagpasyahan muna kung hanggang saang gawain bubuuin bilang iisang set ng mga hakbang at kung saan isisingit ang mga sandali ng pagsusuri, mababawasan ang pagsisikap na ayusin ito pagkatapos. Para sa pagsasaayos ng pang-araw-araw na tala, makatutulong ang mga kailangang tingnan bago gumawa ng daily report, at para sa pagbuo ng pagkakasunod-sunod ng mga ibabahagi, ang mga kailangang tingnan bago gumawa ng report.

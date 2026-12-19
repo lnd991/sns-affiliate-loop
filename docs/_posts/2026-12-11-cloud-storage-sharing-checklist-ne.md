@@ -7,7 +7,10 @@ translation_key: cloud-storage-sharing-checklist
 lang: ne
 permalink: /ne/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-154.svg
+image: /assets/img/post-154.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा फाइल सेयर गर्ने बेला क्लाउड स्टोरेजको सेयरको दायरा वा अनुमतिको सेटिङ जाँचेर राख्दा नचाहिने सेयर वा गलत प्रकाशन रोक्न सकिन्छ। यहाँ प्रयोग गर्नुअघि जाँच्ने बुँदा र चलाउँदाको जाँच क्रम सङ्गठित गरिएको छ।

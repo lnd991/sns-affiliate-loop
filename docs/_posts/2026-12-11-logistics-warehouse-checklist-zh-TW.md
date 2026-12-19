@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 銷售商品的業務中，在家自行保管或出貨有時會成為負擔。考慮使用物流倉庫時，先確認要保管的商品、進出庫流程與契約條件很重要。店鋪的開設可參考網路商店開設的確認步驟，地址相關的準備可參考虛擬辦公室的使用前確認。

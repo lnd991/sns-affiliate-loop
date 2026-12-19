@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 提案書是在有限篇幅內，傳達如何理解對方課題、要用哪個方案解決的文件。開始撰寫前，先決定要放什麼、依什麼順序排列，主張與依據就能相互契合。確認項目是否有遺漏的方法可參考估價單的導入前確認，寫完後的重新閱讀可參考[報告書導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/report-checklist/)。

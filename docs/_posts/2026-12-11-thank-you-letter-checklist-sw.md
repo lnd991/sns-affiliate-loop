@@ -7,7 +7,10 @@ translation_key: thank-you-letter-checklist
 lang: sw
 permalink: /sw/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-414.svg
+image: /assets/img/post-414.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Barua ya shukrani, kile kilichofanywa kumbukwa kwa undani, na shukrani kwa tukio hilo kutolewe bila kuchelewa. Kabla ya kuanza kuandika, tukio la shukrani, njia ya kuandika anwani, mwisho wa kutuma yandikwe awali, maudhui na utaiyari wa kutuma hukamalishwa. Mpangilio wa salamu, [uthibitisho kabla ya kuandika barua ya salamu](/sns-affiliate-loop/sw/2026/12/11/greeting-letter-checklist/), utekelezaji wa nyaraka zilizoungwa, [uthibitisho kabla ya kuandika barua ya kutuma](/sns-affiliate-loop/sw/2026/12/11/cover-letter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

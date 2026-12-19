@@ -7,7 +7,10 @@ translation_key: english-keep-going
 lang: am
 permalink: /am/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 የእንግሊዝኛ ትምህርት ማቋረጡ ዝቅተኛ ፈቃድ ስለሆነ አይደለም። የአንድ ጊዜ ጥቅል በጣም መበዛቱ፣ ምን እንደሚያደርጉ በእያንዳንዱ ጊዜ መወሰን፣ የተሳካውን አለመመዝገብ የመሳሰሉ የሥርዓት ጎኖች ላይ መንስኤው ሊሆን ይችላል። እዚህ ላይ፣ አጭር ጊዜን በልማድ በማድረግ፣ በመመዝገብ ማስተካከል ለመቀጠል ዘዴዎችን እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

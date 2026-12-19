@@ -7,7 +7,10 @@ translation_key: staple-refill-checklist
 lang: hi
 permalink: /hi/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-391.svg
+image: /assets/img/post-391.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 स्टेपलर पिन में, यंत्र के मुताबिक़ आकार का चिह्न और पिन की टाँग की लंबाई मेल न खाए तो ठीक से अंदर नहीं आ सकती है। भरने से पहले ख़ाली हुए पिन के डिब्बे या यंत्र पर लिखे आकार से जाँचें, और बची पिन कहाँ रखनी है, यह तक तय कर लें तो अगली बार भरते समय भ्रम नहीं होता। यंत्र की ओर से पुष्टि ‘स्टेपलर लेने से पहले की पुष्टि’, और निकाली हुई पिन का सुलझाव [स्टेपल रिमूवर लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/staple-remover-checklist/) में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

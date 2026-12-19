@@ -7,7 +7,10 @@ translation_key: drafting-pen-checklist
 lang: ne
 permalink: /ne/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-439.svg
+image: /assets/img/post-439.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ड्राफ्टिङ पेन एउटै रेखा तन्काएर बनाउने औजार भएकाले, पातलो रेखादेखि बाक्लो रेखासम्म कुन मोटाइ चाहिन्छ भन्ने कुरा पहिले लेखी राख्नुहोस्। स्याही भरेर लामो समय प्रयोग गर्ने औजार पनि धेरै भएकाले, प्रकार र भर्ने क्रम जाँचेर राख्दा बीचमा रेखा धमिलिए पनि हतार हुँदैन। सीधा रेखा तान्ने आधारका लागि रूलर किन्नुअघिको जाँचसम्बन्धी लेख, र समानान्तर रेखा तान्दा त्रिभुज-रूलरसम्बन्धी लेख पनि एकैसाथ पढ्दा मोटाइ छान्न सजिलो हुन्छ।

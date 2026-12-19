@@ -7,7 +7,10 @@ translation_key: minutes-checklist
 lang: fa
 permalink: /fa/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-404.svg
+image: /assets/img/post-404.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 پس از پایان جلسه، وقتی تصمیم‌ها را به کلمه باقی می‌گذارید، بررسی بعدی آسان‌تر می‌شود. کارآمدی صورت‌جلسه به این بستگی دارد که تصمیم‌گیری‌شده‌ها و کارهای بعدی از آن قابل خواندن باشد. آماده‌سازی جلسه را بررسی پیش از راه‌اندازی دفتر (Notebook) و مرتب‌سازی رکوردهای نوشته‌شده را بررسی پیش از راه‌اندازی برچسب نشانک (Index Tab) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

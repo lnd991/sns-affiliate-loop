@@ -7,7 +7,10 @@ translation_key: utility-knife-checklist
 lang: ne
 permalink: /ne/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-368.svg
+image: /assets/img/post-368.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागज सीधा काट्न चाहेमा, कटर चक्कुमा ब्लेड निकाल्ने तरिकाले प्रयोगको सजिलोपन फरक पार्छ। काट्ने वस्तु र ब्लेडको लम्बाइ मिल्छ कि भनेर पहिले नै निर्धारण गरेर राख्दा, अनावश्यक बल लाग्न कम हुन्छ। सीधा काट्दा तल राख्ने कुरा कटिङ म्याट किन्नुअघिको जाँच, रेखा तान्ने औजारका लागि रुलर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: receipt-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-363.svg
+image: /assets/img/post-363.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang mga resibo, kapag iniwan lamang pagkatapos matanggap, ay hindi na malalaman kung para sa anong panahon. Bago isama sa file, kapag pinasya muna kung aling mga resibo ang pananatilihin at kung paano hahatiin, mas madali itong hanapin sa hinaharap. Para sa paghahawak sa mga invoice, makatutulong ang invoice at invoice system; para sa pagpili ng file box, ang mga titingnan bago bumili ng file box.

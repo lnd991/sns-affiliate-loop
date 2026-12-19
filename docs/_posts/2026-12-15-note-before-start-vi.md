@@ -7,7 +7,10 @@ translation_key: note-before-start
 lang: vi
 permalink: /vi/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52118.svg
+image: /assets/img/post-52118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Định ghi sổ mà tay dừng ngay vài phút đầu. Phân vân viết gì, phiền chọn công cụ, viết rồi mà chưa từng đọc lại. Những vấp váp như vậy phòng được không phải sau khi bắt đầu viết, mà bằng giảm các quyết định trước khi bắt đầu. Ở đây sắp xếp các mục muốn xác nhận trước khi bắt đầu sổ phục vụ học tập.

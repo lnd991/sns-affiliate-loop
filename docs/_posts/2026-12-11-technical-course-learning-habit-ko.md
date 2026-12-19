@@ -7,7 +7,10 @@ translation_key: technical-course-learning-habit
 lang: ko
 permalink: /ko/2026/12/11/technical-course-learning-habit/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-155.svg"
+image: "/assets/img/post-155.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 재택근무 사이에 기술 강좌나 통신 강좌로 배울 때는 수강 기간이나 교재의 진행 방법을 미리 확인해 두면 중간에 멈추기 어려워집니다. 여기서는 수강 전에 확인할 항목과 계속할 때의 기록 방법을 정리합니다. 학습 시간의 구성 방법은 재택근무의 학습 플랜 글도 참고할 수 있습니다.

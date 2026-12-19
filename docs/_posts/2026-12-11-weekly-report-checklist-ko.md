@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: ko
 permalink: /ko/2026/12/11/weekly-report-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-409.svg"
+image: "/assets/img/post-409.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 일주일의 일을 되돌아보면 다음 주에 무엇을 우선할지가 보입니다. 주간 보고서는 숫자를 모으는 방법이 정해져 있는지에 따라 쓰는 시간의 길이가 달라집니다. 매일의 기록은 일일 보고서 도입 전 확인 글을, 정리한 기록의 공유는 보고서 도입 전 확인 글도 참고하세요.

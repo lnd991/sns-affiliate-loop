@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 確認金額時，可能會使用計算機。選購前，先確認按鍵配置與顯示的可讀性很重要。文件相關的確認可參考 請款單與發票制度，桌面上的配置也可參考 在家工作的桌面整理。

@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: ko
 permalink: /ko/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 마이크의 상태가 나쁠 때 「설정 초기화」는 빠른 해결책처럼 보입니다. 하지만 초기화는 되돌리는 조작이 아니라 기본값으로 바꾸는 조작입니다. 입력 장치, 볼륨, 앱별 권한, 소리 강조까지 바뀌고, 고쳐지지 않은 채 설정만 잃을 수도 있습니다. 초기화 전에 끝내 둘 확인을 Microsoft와 Google의 공식 지원에서 정리합니다.

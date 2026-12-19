@@ -7,7 +7,10 @@ translation_key: desk-calendar-checklist
 lang: fa
 permalink: /fa/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-220.svg
+image: /assets/img/post-220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که روی میز تاریخ را بررسی می‌کنیم، ممکن است راه‌اندازی تقویم رومیزی را در نظر بگیریم. پیش از انتخاب، مهم است محل قرارگیری و بزرگی نمایش را بررسی کنیم. دستگاه بررسی زمان را بررسی پیش از راه‌اندازی ساعت رومیزی و مرتب‌سازی اطراف میز را مرتب‌سازی میز کار خانگی نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

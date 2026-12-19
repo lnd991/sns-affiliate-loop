@@ -7,7 +7,10 @@ translation_key: iteration-116-home-office-network-security
 lang: tl
 permalink: /tl/2026/12/09/home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-116.svg
+image: /assets/img/post-116.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa pagtibay ng work-from-home, ang kapaligiran ng network sa bahay ang nagiging saligan ng trabaho. Sa pamamagitan ng wastong mga hakbang sa seguridad at ng paggamit ng VPN, nabubuo ang proteksyon ng data sa trabaho at ang ligtas na kapaligiran ng remote access.

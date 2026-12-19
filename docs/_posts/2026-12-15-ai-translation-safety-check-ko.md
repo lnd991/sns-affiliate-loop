@@ -7,7 +7,10 @@ translation_key: ai-translation-safety-check
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-safety-check/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52174.svg"
+image: "/assets/img/post-52174.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역은 원문을 붙여 넣기만 하면 빠르게 번역할 수 있지만, '무엇을 넣었는지' '무엇이 나왔는지' '무엇을 근거로 남기는지'를 확인하지 않은 채 쓰면 정보의 유출이나 오역에 의한 사고로 이어집니다. 여기서는 붙여 넣기 전·번역한 후·공유하기 전의 순서로, 안전을 위한 확인을 정리합니다.

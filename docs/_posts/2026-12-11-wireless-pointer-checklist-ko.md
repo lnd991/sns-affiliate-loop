@@ -7,7 +7,10 @@ translation_key: wireless-pointer-checklist
 lang: ko
 permalink: /ko/2026/12/11/wireless-pointer-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-236.svg"
+image: "/assets/img/post-236.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 작업 중에 포인터의 연결이 끊기거나 충전이 부족해지면 작업이 멈추기 쉽습니다. 고르기 전에 연결 방법과 충전 확보 방법을 확인해두는 것이 중요합니다. 웹 회의 관련의 확인은 웹 회의의 음성 점검 글도, 카메라 설정은 재택근무의 웹캠 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: monitor-stand-layout
 lang: ko
 permalink: /ko/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52213.svg
+image: /assets/img/post-52213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 모니터 받침대는 화면을 한 단계 올리는 도구로 보이지만 몇 센티미터의 어긋남으로 목의 각도와 눈과의 거리가 바뀝니다. 바꾸기 전에 배치를 「앉기·두기·높이·거리·안정성」의 순으로 확인합니다.

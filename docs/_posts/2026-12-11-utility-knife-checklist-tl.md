@@ -7,7 +7,10 @@ translation_key: utility-knife-checklist
 lang: tl
 permalink: /tl/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-368.svg
+image: /assets/img/post-368.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag gusto nang putulin ang papel nang tuwid, nababago ang kadalian ng paggamit ng utility knife ayon sa paraan ng paglabas ng talim. Kapag napasyahan muna kung tumutugma ang puputulin sa haba ng talim, nababawasan ang pilit na pwersa. Para sa pang-ilalim kapag pumuputol nang tuwid, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng cutting mat, at para sa kagamitan sa pagguhit ng linya, ang mga kailangang tingnan bago gumamit ng ruler.

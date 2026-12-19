@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/desk-top-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52041.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌板上方常常不知不覺就依「放不放得下」來決定。但即使是同樣的工具，擺放位置也會改變觀看角度、手臂的延伸方式與桌板的剩餘空間，並影響工作中的姿勢。這裡依螢幕、鍵盤與滑鼠、深度、桌板邊緣與高度、配線的順序，整理重新檢視桌板配置的步驟。距離與角度的基準參考了美國勞動安全衛生署（OSHA）的電腦工作站資料。厚生勞動省的遠距工作指引中也有確認居家作業環境的檢查清單，請一併對照。本繁體中文版不包含日文版的聯盟行銷連結。

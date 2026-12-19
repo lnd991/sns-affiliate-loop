@@ -7,7 +7,10 @@ translation_key: printer-checklist
 lang: fa
 permalink: /fa/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-273.svg
+image: /assets/img/post-273.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 در هنگام چاپ اسناد، ممکن است راه‌اندازی پرینتر را در نظر بگیرید. انتخاب قبل، مهم است محل قرارگیری و روش اتصال را تأیید کنید. تنظیم محل قرارگیری را بررسی پیش از راه‌اندازی استند پرینتر و کارهای کاغذ را بررسی پیش از راه‌اندازی لaminator نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

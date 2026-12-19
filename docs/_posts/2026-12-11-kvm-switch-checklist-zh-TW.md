@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 考慮導入 KVM 切換器時，選購之前先確認要連接的設備與切換方式是很重要的。周邊設備的接法可參考 USB-C 集線器的導入前確認，連接到畫面的方式可參考 HDMI 線材的導入前確認。

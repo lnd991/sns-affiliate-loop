@@ -7,7 +7,10 @@ translation_key: clear-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-319.svg
+image: /assets/img/post-319.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag hihiwalayin at dadalhin ang mga dokumento, maaaring isaalang-alang ang paggamit ng clear file. Bago pumili, mahalagang tiyakin ang laki ng mga dokumentong isasama at ang bilang ng mga pocket. Para sa pagtatali ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng binder, at para sa pag-iimbak ng mga dokumento nang nakatayo, ang mga kailangang tingnan bago gumamit ng file stand.

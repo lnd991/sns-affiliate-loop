@@ -7,7 +7,10 @@ translation_key: learn-review-notes-method
 lang: hi
 permalink: /hi/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52040.svg
+image: /assets/img/post-52040.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 समीक्षा नोट जारी न रहने का कारण, अधिकतर 'लंबा लिखने की कोशिश करना' है। छोटा ढाँचा तय करेंगे, और ठोकर खाया बिंदु और अगला कदम ही बचाएँगे, तो व्यस्त दिन में भी जारी रख सकते हैं। लिखी सामग्री सप्ताह में एक बार फिर देखें, और अगली सीखने में लागू करें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

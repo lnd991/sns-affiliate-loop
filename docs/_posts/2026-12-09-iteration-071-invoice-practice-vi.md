@@ -7,7 +7,10 @@ translation_key: iteration-071-invoice-practice
 lang: vi
 permalink: /vi/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-071.svg
+image: /assets/img/post-071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Khi freelancer bắt đầu phát hành và nhận hóa đơn, đó là lúc cần xác nhận việc ứng phó với chế độ hóa đơn (invoice). Chế độ hóa đơn của thuế tiêu dùng đã bắt đầu từ ngày 1 tháng 10 năm 2023.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-322.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在白板上書寫的內容變多時，可能會考慮購入白板筆。選購前，先確認要寫什麼、要怎麼擦掉，這很重要。板面的準備可參考桌上型白板的選購前確認，擦不掉的書寫內容處理可參考油性麥克筆的選購前確認。

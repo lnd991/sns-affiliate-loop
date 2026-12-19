@@ -7,7 +7,10 @@ translation_key: domain-registration-checklist
 lang: ne
 permalink: /ne/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-145.svg
+image: /assets/img/post-145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 साइड जब वा व्यक्तिगत व्यवसायमा होमपेज राख्दा डोमेन लिने काम सुरुकै चरणमा निर्धारण गर्नुपर्छ। लिने काम आफैमा सजिलो भए पनि दर्ता गर्ने व्यक्तिको सूचना कति दायरासम्म सार्वजनिक हुने र नवीकरणको म्याद व्यवस्थापन गलत भए पछि प्रक्रियामा झन्झट लाग्छ। यहाँ दर्ताको बेला र त्यसपछिको व्यवस्थापनमा जाँच्न चाहिने क्रम जोडिएको छ।

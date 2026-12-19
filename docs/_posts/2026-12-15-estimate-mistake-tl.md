@@ -7,7 +7,10 @@ translation_key: estimate-mistake
 lang: tl
 permalink: /tl/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52165.svg
+image: /assets/img/post-52165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Pagkatapos ipadala ang estimate, maaaring mapansin ang mali sa multiplication ng dami, ang paglipat ng linya ng consumption tax, o ang mali sa pangalan ng padadalhan. Kapag tahimik na ginawa muli sa parehong numero, magkakasalungat sa bersyon na nasa kamay ng kabila, at pagkatapos magiging problema ang "sa magkano napagkasunduan". Iniaayos ang pagkakasunod ng pagwawasto mula sa oras ng pagkakapansin.

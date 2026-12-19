@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/speaker-hum-noise/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53003.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 明明音樂停了卻聽到「嗡」的聲音，或只有調高音量時聲音粗糙時，不一定是喇叭本體的故障，可能是線材的走法或連接方式造成的。先觀察聲音的出現方式再依序確認。本繁體中文版不包含日文版的聯盟行銷連結。

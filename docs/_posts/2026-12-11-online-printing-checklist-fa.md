@@ -7,7 +7,10 @@ translation_key: online-printing-checklist
 lang: fa
 permalink: /fa/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-180.svg
+image: /assets/img/post-180.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگام سفارش محصولات چاپی مانند بروشور، ممکن است از چاپ آنلاین استفاده کنید. پیش از سفارش، مهم است آماده‌سازی داده‌های نسخه نهایی و روش بررسی محصول نهایی را تعیین کنید. چاپ کارت سال نو را مراحل بررسی چاپ کارت سال نو برای کار و سفارش کارت ویزیت را مراحل سفارش کارت ویزیت برای کار نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

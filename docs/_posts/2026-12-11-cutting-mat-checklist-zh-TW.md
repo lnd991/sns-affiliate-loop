@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 裁切紙張時，有墊材就不怕桌面受傷。切割墊會因刻度位置與作業大小是否相符，而影響使用便利性。裁切工具可參考美工刀的購買前確認，畫線工具可參考直尺的購買前確認。

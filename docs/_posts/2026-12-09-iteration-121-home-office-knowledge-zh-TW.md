@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 居家工作、副業中處理的資訊與知識，會隨時間累積成重要的資產。透過系統性的資訊管理與知識管理，建構提高學習、業務與創造力的環境。

@@ -7,7 +7,10 @@ translation_key: chair-armrest-adjust
 lang: tl
 permalink: /tl/2026/12/15/chair-armrest-adjust/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53014.svg
+image: /assets/img/post-53014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang armrest ay lugar kung saan inilalagay ang braso, ngunit kapag masyadong mataas, nakakataas ang balikat; kapag masyadong mababa, walang silbi. I-adjust ito kaugnay ng taas ng seat ng upuan at ng taas ng desk, at magpasya ayon sa kung nababakante ang pwersa kapag umupo at inilagay ang braso. Mas praktikal na kumpirmahin sa pakiramdam ng pagkaupo kaysa pagtugma sa mga bilang.

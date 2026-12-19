@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/laptop-battery-swelling/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56019.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 筆電的底面浮起、觸控板的周圍隆起等懷疑電池膨脹時，繼續使用之前先停止使用比較安全。用力按壓或硬拆解有危險，請遵循製造商的官方說明對應。這裡依序整理首先要採取的行動。本繁體中文版不包含日文版的聯盟行銷連結。

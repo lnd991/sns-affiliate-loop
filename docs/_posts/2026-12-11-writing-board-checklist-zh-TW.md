@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 打開筆記本書寫時，下方有堅硬的面，筆壓會更容易傳達。墊板的書寫手感，取決於尺寸與硬度是否適合書寫的紙張。紙張的選擇方式可參考筆記本的選購前確認，書寫工具可參考原子筆的選購前確認。

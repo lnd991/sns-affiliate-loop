@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 lang: tl
 permalink: /tl/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52232.svg
+image: /assets/img/post-52232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang e-book ay madaling bilhin, ngunit kapag nagsimulang magbasa, madaling tumigil sa maliliit na hadlang tulad ng "hindi alam ang kasunod", "mahirap makita ang mga titik", at "magkaiba ang posisyon sa ibang device". Kahit walang papel na bookmark, nagiging madali ang pagpapatuloy kung aayusin ang setting at tala ng application. Dito, iniaayos ang pagkakasunod ng pagsusuri muli.

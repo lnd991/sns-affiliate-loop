@@ -7,7 +7,10 @@ translation_key: displayport-cable-checklist
 lang: ne
 permalink: /ne/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-428.svg
+image: /assets/img/post-428.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 मोनिटर र कम्प्युटर जोड्ने बेला पोर्टको आकार मिल्छ कि भन्नेमा पर्दा देखिन्छ कि तय हुन्छ। डिस्प्लेपोर्ट केबलमा पोर्टको आकार र केबलको लम्बाइ राख्ने ठाउँसँग मिल्छ कि भन्ने पहिले नै जाँचेर राख्दा भर पर्ने हुन्छ। अरू पोर्टका केबलका लागि HDMI केबल किन्नुअघिको जाँच, र पुरानो मोनिटरका लागि VGA केबल किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

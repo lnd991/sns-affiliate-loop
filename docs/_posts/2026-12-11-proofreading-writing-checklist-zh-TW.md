@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 工作用文在寫完之後進行潤稿與校對，可以避免錯誤與不易閱讀之處。無論是對外發布的文章，還是給客戶的聯絡，都能使用相同的確認流程。發布內容的企劃可參考內容行銷的進行方式，客戶應對可參考在宅工作的客戶應對。

@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: tr
 permalink: /tr/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Taşınabilir pilin yenilenmesini kullanım yılından çok gövdenin durumu ve şarjdaki değişim karara bağlar. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), bataryanın güçlü darbeyle ve yüksek sıcaklıkta zarar görmesinin ısınmaya ve tutuşmaya ulaşabileceğini bildirerek şarj sırasında ya da kullanım sırasında anormal ısı hissedilince hemen kapatıp şarjı durdurmayı istiyor. Burada hemen yenilenmesi gereken belirtiden başlayıp sırayla kontrol edeceğiz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

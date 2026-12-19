@@ -7,7 +7,10 @@ translation_key: push-pin-checklist
 lang: fa
 permalink: /fa/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-309.svg
+image: /assets/img/post-309.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 وقتی کاغذ یا کارت را نصب می‌کنید، ممکن است تهیه پونز را در نظر بگیرید. پیش از انتخاب، مهم است اقلام بسته‌شونده و محل قرارگیری را بررسی کنید. برای بررسی‌های مرتبط، «بررسی پیش از تهیه وایت‌برد رومیزی» و «بررسی پیش از تهیه یادداشت چسبان» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

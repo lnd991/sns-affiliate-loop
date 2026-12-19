@@ -7,7 +7,10 @@ translation_key: domain-registration-checklist
 lang: sw
 permalink: /sw/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-145.svg
+image: /assets/img/post-145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Biashara pamoja au biashara binafsi inapokuwa na HP, upataji wa kiwango unahitajika hatua za mapema. Upataji mwenyewe ni rahisi, lakini eneo la ushirikiano wa taarifa za usajili na usimamizi wa mwisho wa usasisho kinapotezwa, hatua za baadaye zinapata msongamano. Hapa, hatua za wakati wa usajili na usimamizi wa baadaye zinazohitajika kuhubiriwa zimeandikwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: webcam-cover-checklist
 lang: ha
 permalink: /ha/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-229.svg
+image: /assets/img/post-229.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana son rufe kyamararka bayan ka gama kira, za ka iya yin la'akari da rufin kyamarar intanet. Kafin ka zaɓa, yana da muhimmanci ka duba yadda ake ɗora shi da yadda ake buɗewa da rufewa. Game da duba kyamara a kusa, daidaita ayyukanka ta hanyar aikin gida na kyamarar intanet, game da sarrafa bayanai kuma duba matakan tsaron bayanai na aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

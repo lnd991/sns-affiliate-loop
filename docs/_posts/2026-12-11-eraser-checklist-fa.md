@@ -7,7 +7,10 @@ translation_key: eraser-checklist
 lang: fa
 permalink: /fa/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-297.svg
+image: /assets/img/post-297.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که حروف یا خط‌ها را اصلاح می‌کنیم، ممکن است راه‌اندازی پاک‌کن را در نظر بگیریم. پیش از انتخاب، مهم است محدوده محتوای اصلاح و محل قرارگیری را بررسی کنیم. بررسی‌های مرتبط را بررسی پیش از راه‌اندازی دفترچه و بررسی پیش از راه‌اندازی ماژیک هایلایت نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mouse-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-351.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 滑鼠的動作不穩定時，細微操作就會偏離目標。滑鼠墊的舒適度，會因表面材質與背面止滑是否適合桌面而不同。桌面上的配置可參考桌墊的選購前確認，輸入設備的選擇可參考在家工作的滑鼠與鍵盤。

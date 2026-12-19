@@ -7,7 +7,10 @@ translation_key: bluetooth-audio-delay
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/bluetooth-audio-delay/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54009.svg
+image: /assets/img/post-54009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 蓝牙耳机上视频的口型与声音错位、或Web会议中感觉对方的反应延迟，都很不方便。延迟既有无线传声本身带来的，也有靠连接和设置能改善的。先比较场景加以区分，再按输出设备、配对、设置的顺序确认。本简体中文版不包含日文版的联盟营销链接。

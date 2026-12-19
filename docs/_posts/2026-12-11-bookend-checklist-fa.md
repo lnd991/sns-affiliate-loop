@@ -7,7 +7,10 @@ translation_key: bookend-checklist
 lang: fa
 permalink: /fa/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-235.svg
+image: /assets/img/post-235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 قفسه کتاب یا روی میز کتاب بازچینی، کتاب‌پا راه‌اندازی در نظر بگیرید. انتخاب قبل، سایز کتاب قرار و محل قرارگیری را تأیید کنید. هم‌خوانی، تأیید قبل از راه‌اندازی استند کتاب و تأیید قبل از راه‌اندازی استند فایل هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

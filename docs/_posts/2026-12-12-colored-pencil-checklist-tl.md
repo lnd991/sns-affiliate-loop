@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
 translation_key: colored-pencil-checklist
 lang: tl
-permalink: /tl/2026/12/12/colored-pencil-checklist/
+permalink: /tl/2026/12/12/colored-pencil-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag ginamit ang colored pencil sa paghihiwalay ng mga tala sa notebook o sa pagkukulay ng mga guhit, naihihiwalay ang kahulugan ayon sa kulay kaya mas madaling sundan ang nilalaman kapag binabalikan. Kung masyadong marami ang kulay, nalilito sa pagpili, kaya una, piliin muna ang mga kulay na gagamitin bago magsama-sama. Para sa kagamitan sa pag-aayos ng lead, makatutulong ang mga kailangang tingnan bago bumili ng pencil sharpener, at para sa kagamitan sa pagwawasto muli, ang mga kailangang tingnan bago bumili ng eraser.

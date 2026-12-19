@@ -7,7 +7,10 @@ translation_key: sales-report-checklist
 lang: ko
 permalink: /ko/2026/12/11/sales-report-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-435.svg"
+image: "/assets/img/post-435.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 매출 보고서는 어떤 숫자를 합산할지와 누구에게 어떻게 공유할지에 따라, 읽는 방법이 달라집니다. 집계하기 전에 대상의 범위와 기간의 구분을 통일해 두면, 나중에 숫자가 어긋나기 어렵습니다. 주 단위의 숫자는 주간 보고서 도입 전 확인 글에서, 정리한 내용의 전달 방법은 [보고서 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/report-checklist/) 글도 참고하세요.

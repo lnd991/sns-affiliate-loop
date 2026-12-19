@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 lang: ko
 permalink: /ko/2026/12/15/ai-image-data-prep/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52187.svg"
+image: "/assets/img/post-52187.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지 생성은 프롬프트만 넘기는 도구가 아닙니다. 기존 사진의 편집이나, 인물·상품의 참조 이미지 조합처럼 손에 있는 소재를 입력으로 쓰는 장면이 늘고 있습니다. 소재의 이름과 형식이 제각각이면 어느 이미지가 어떤 역할인지 알 수 없어 다시 만드는 일이 늘어납니다. 넘기기 전에 데이터를 '용도와 출력·소재의 역할·형식과 크기·권리와 기록'의 넷으로 나눠 정리하는 절차를 정리합니다.

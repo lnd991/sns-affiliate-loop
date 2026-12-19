@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-minutes-safety-check/
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Biên bản họp AI nhập gộp âm thanh hay bản ghi chép của cuộc họp, và tạo trong thời gian ngắn điểm chính hay việc phải làm (ToDo). Ngược lại, cuộc họp còn chứa cả thông tin không muốn đưa ra ngoài như tên khách hàng, câu chuyện sức khỏe, đánh giá nhân sự, kế hoạch chưa công bố. Ở đây, chúng tôi sắp xếp điểm cần xác nhận trong ba giai đoạn "trước khi đưa, sau khi có kết quả, trước khi chia sẻ".

@@ -7,7 +7,10 @@ translation_key: iteration-076-home-office-fraud
 lang: tl
 permalink: /tl/2026/12/09/home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-076.svg
+image: /assets/img/post-076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nagtatrabaho sa bahay, hinihawakan ang impormasyon para sa trabaho gamit ang mga device at komunikasyon sa loob ng tahanan. Dahil dito, mahalagang magsagawa ng mga kontra-hakbang sa mga pamamaraan ng phishing scam na nagpapanggap na email o website. Sa "Cybersecurity Site para sa mga Mamamayan" na inilathala ng Ministry of Internal Affairs and Communications ng Japan, ipinapakita ang mga kontra-hakbang sa phishing scam at targeted attack.

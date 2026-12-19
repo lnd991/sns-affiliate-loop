@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52187.svg
+image: /assets/img/post-52187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI图像生成并不只是提交提示词。现有照片的编辑、人物或商品参照图片的组合等，把手头的素材作为输入的场景正在增多。如果素材的名称和格式各不相同，就分不清哪张图承担什么角色，重做的次数会增加。这里汇总在交付之前把数据按“用途与输出、素材的角色、格式与尺寸、权利与记录”四类整理的步骤。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: smartphone-tripod-checklist
 lang: tl
 permalink: /tl/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-208.svg
+image: /assets/img/post-208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Para sa pag-shoot o pag-record, maaaring isaalang-alang ang paglagay ng tripod para sa cellphone. Bago pumili, mahalagang tiyakin ang paraan ng paglalagay at ang pagsasaayos ng taas. Para sa paglalagay sa ibabaw ng mesa, makatutulong ang pagkumpirma bago maglagay ng phone stand, at para sa kapaligiran ng pag-shoot, ang web camera sa work-from-home.

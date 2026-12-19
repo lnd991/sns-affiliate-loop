@@ -7,7 +7,10 @@ translation_key: oil-marker-checklist
 lang: fa
 permalink: /fa/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-314.svg
+image: /assets/img/post-314.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 برای علامت‌گذاری اسناد یا ابزار، ممکن است راه‌اندازی ماژیک روغنی را در نظر بگیرید. پیش از انتخاب، مهم است محدوده اشیاء علامت‌گذارده و محل قرارگیری را بررسی کنید. بررسی‌های مرتبط را بررسی پیش از راه‌اندازی ماژیک هایلایتر (Highlighter) و بررسی پیش از راه‌اندازی خودکار (Ballpoint Pen) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: pencil-sharpener-checklist
 lang: tl
 permalink: /tl/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-317.svg
+image: /assets/img/post-317.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kung madalas magtasa ng lapis, kapag tiniyakin muna bago pumili ang lapis na itatasa at ang lugar ng paglalagay, mas madaling ituloy ang gawain. Para sa paghawak sa dulo at katawan ng lapis, makatutulong ang [mga kailangang tingnan bago bumili ng lapis](/sns-affiliate-loop/tl/2026/12/11/pencil-checklist/), at para sa kasangkapan sa pagbura ng mga maling sinulat, ang mga kailangang tingnan bago bumili ng eraser. Tingnan din nang sabay kung madaling mahulog ang mga tinga ng lapis sa lugar.

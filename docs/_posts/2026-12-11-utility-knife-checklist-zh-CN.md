@@ -7,7 +7,10 @@ translation_key: utility-knife-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-368.svg
+image: /assets/img/post-368.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 想把纸裁得笔直时，美工刀的使用手感会随刀刃的伸出方式而变化。事先确定要切割的物品与刀刃长度是否匹配，就不容易用力过度。笔直切割用的垫板可参考《切割垫的购买前确认》，画线的工具可参考《曲线尺购买前确认》。本简体中文版不包含日文版的联盟营销链接。

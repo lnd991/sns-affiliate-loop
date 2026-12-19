@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: am
 permalink: /am/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI ምስል ምህረት ቀላል ቢሆንም የሚያስገቡት የመረጃ ምንጭ፣ መመሪያ፣ የተሠራ ምስል፣ ቀጥሎው አያያዝ ሁሉም የሚረጋገጥ ነገር አለው። በቤት ውስጥ ሥራ ወይም ተጨማሪ ሥራ ምስል ሲሠሩ የምህረት በፊትና በኋላ ምን እንደሚረጋገጥ ግብዓት/መመሪያ/ውጤት/መንስኤ በሚል አራት ከፍቶ እናዘጋጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

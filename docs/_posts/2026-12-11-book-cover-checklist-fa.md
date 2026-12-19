@@ -7,7 +7,10 @@ translation_key: book-cover-checklist
 lang: fa
 permalink: /fa/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-416.svg
+image: /assets/img/post-416.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 کتاب جابجا کردن، جلد محافظت، کاور کتاب راحت می‌شود. سایز کتاب و ابعاد کاور هم‌خوانی برای، راحت بسته شدن تغییر می‌کند. روش بایستا خواندن کتاب در تأیید قبل از راه‌اندازی استند کتاب، روش نشانه‌گذاری صفحه در تأیید قبل از راه‌اندازی نشانه‌بر صفحه هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

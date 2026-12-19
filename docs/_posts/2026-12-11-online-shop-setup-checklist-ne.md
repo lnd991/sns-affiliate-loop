@@ -7,7 +7,10 @@ translation_key: online-shop-setup-checklist
 lang: ne
 permalink: /ne/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-169.svg
+image: /assets/img/post-169.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 साइड जबमा सामान बिक्री गर्ने अवस्थामा, नेट सप खोल्दा सामान दर्ता मात्र होइन, भुक्तानी, डेलिभरी र सोधपुछको जवाफको तयारी पनि चाहिन्छ। खोल्नुअघि जाँच्नुपर्ने बुँदाहरू सङ्गठित गरेर राख्दा बिक्री सुरु भएपछिको झमेला रोक्न सकिन्छ। डोमेन प्राप्ति साइड जब होमपेजको डोमेन प्राप्ति क्रमसम्बन्धी लेख, र सर्भरको सम्झौता साइड जब होमपेजको भाडामा लिने सर्भर सम्झौताअघिको जाँच क्रमसम्बन्धी लेख पनि सहयोगी हुन्छ।

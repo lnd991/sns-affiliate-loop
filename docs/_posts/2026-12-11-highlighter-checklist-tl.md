@@ -7,7 +7,10 @@ translation_key: highlighter-checklist
 lang: tl
 permalink: /tl/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-294.svg
+image: /assets/img/post-294.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag magmamarka sa mga dokumento o notebook, maaaring isaalang-alang ang paggamit ng highlighter. Bago pumili, mahalagang tiyakin ang saklaw ng pagmamarka at ang lugar ng paglalagyan. Para sa kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago bumili ng notebook at ang mga kailangang tingnan bago bumili ng sticky notes.

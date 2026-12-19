@@ -7,7 +7,10 @@ translation_key: pc-microphone-checklist
 lang: tl
 permalink: /tl/2026/12/11/pc-microphone-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-256.svg
+image: /assets/img/post-256.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gagamitin sa web conference o sa mga tawag, maaaring isaalang-alang ang paggamit ng PC microphone. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang paraan ng pagkonekta. Para sa pagsubok sa tunog, makatutulong ang audio check para sa web conference, at para sa mga kagamitang gagamitin nang magkasama, ang mga kailangang tingnan bago bumili ng headphone.

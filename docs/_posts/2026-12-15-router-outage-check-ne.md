@@ -7,7 +7,10 @@ translation_key: router-outage-check
 lang: ne
 permalink: /ne/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52076.svg
+image: /assets/img/post-52076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 इन्टरनेट अचानक जडान नहुँदा, सबैभन्दा पहिले राउटर शंका गर्न मन लाग्छ। तर लाइन-व्यवसायीको अवरोध भए, राउटर पुनः-सुरु गरे पनि साटे पनि फरक पर्दैन। उल्टो राउटर कारण भए, अवरोध-जानकारी कुरे पनि फर्किँदैन। पहिले «लाइन-पक्ष हो कि, यन्त्र-पक्ष हो कि» छुट्याएर जाँच्नुहोस्।

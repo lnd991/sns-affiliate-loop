@@ -7,7 +7,10 @@ translation_key: work-history-checklist
 lang: ko
 permalink: /ko/2026/12/11/work-history-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-401.svg"
+image: "/assets/img/post-401.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 경력기술서는 그동안의 일을 전하기 위한 서류입니다. 기간과 실적이 정리되어 있는지에 따라 읽는 사람에게 전달되는 정도가 달라집니다. 기본 정보를 쓰는 서류는 이력서 도입 전 확인 글을, 제출 서류의 보관은 파일 박스 도입 전 확인 글도 참고하세요.

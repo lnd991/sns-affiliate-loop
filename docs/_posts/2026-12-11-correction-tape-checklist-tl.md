@@ -7,7 +7,10 @@ translation_key: correction-tape-checklist
 lang: tl
 permalink: /tl/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-384.svg
+image: /assets/img/post-384.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag binubura ang maling nasulat, ang katangian ng correction tape ay maaari itong ayusin nang hindi naghihintay na matuyo. Nagbabago ang hindi paglagpas sa gilid ayon sa kung tugma ang lapad ng tape at ang saklaw ng aayusin. Para sa paraan ng pag-ayos gamit ang tinta, makatutulong ang [mga kailangang tingnan bago gumamit ng correction fluid](/sns-affiliate-loop/tl/2026/12/11/correction-fluid-checklist/), at para sa kasangkapang pangsulat, ang mga kailangang tingnan bago gumamit ng ballpen.

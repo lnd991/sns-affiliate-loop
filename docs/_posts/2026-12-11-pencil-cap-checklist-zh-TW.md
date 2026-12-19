@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 把削好的鉛筆放入鉛筆盒時，筆芯可能會折斷或弄髒。鉛筆筆蓋的套緊程度，會隨是否與鉛筆粗細相符而改變。鉛筆的選擇可參考[鉛筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-checklist/)，削筆工具可參考[削鉛筆機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-sharpener-checklist/)。

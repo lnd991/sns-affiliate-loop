@@ -7,7 +7,10 @@ translation_key: double-sided-tape-checklist
 lang: ne
 permalink: /ne/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-308.svg
+image: /assets/img/post-308.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 वस्तु जोड्नुपर्ने अवस्थामा दुवैतर्फी टेप प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि टाँस्ने वस्तुको दायरा र राख्ने ठाउँ जाँच्नु जरुरी छ। टाँसेर चिनो लगाउने तरिकाका लागि मास्किङ टेप किन्नुअघिको जाँचसम्बन्धी लेख, र लगाएर टाँस्ने तरिकाका लागि [ग्लु स्टिक किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/glue-stick-checklist/) पनि सहयोगी हुन्छ।

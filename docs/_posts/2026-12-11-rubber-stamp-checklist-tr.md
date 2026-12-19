@@ -7,7 +7,10 @@ translation_key: rubber-stamp-checklist
 lang: tr
 permalink: /tr/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-380.svg
+image: /assets/img/post-380.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Belgelere aynı damgayı tekrar tekrar basarken kauçuk damga iş yükünü azaltır. Sapın tutuluşu ve mürekkep takviyesinin kolaylığı, basım kolaylığını değiştirir. Damganın basıldığı taban için damga matı hazırlama öncesi kontrol listesine, mürekkep kullanımı için damga mürekkebi hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

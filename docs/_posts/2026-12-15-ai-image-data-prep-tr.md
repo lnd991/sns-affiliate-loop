@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 lang: tr
 permalink: /tr/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52187.svg
+image: /assets/img/post-52187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ görsel üretimi yalnızca istemin verildiği bir iş değildir. Mevcut fotoğrafın düzenlenmesi veya kişi ile ürün referans görsellerinin birleştirilmesi gibi elde bulunan malzemenin girişe verildiği durumlar artıyor. Malzeme adları veya biçimleri karışıksa hangi görselin ne görevi olduğu anlaşılmaz, yeniden üretim artar. Vermeden önce verileri amaç ve çıktı, malzemenin görevi, biçim ve boyut, hak ve kayıt olmak üzere dört bölüme ayırıp düzenleme adımlarını özetliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

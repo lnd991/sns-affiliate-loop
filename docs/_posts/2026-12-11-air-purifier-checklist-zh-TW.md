@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在桌面周邊考慮使用小型空氣清淨機時，選購前先確認擺放位置與保養方法很重要。相關確認可參考桌上型加濕器的選購前確認，以及在家工作的桌面整理。

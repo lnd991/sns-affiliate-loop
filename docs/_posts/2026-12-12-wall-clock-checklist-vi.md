@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 translation_key: wall-clock-checklist
 lang: vi
 permalink: /vi/2026/12/12/wall-clock-checklist/
-image: /assets/img/post-440.svg
+image: /assets/img/post-440.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Đồng hồ treo tường chỉ cần ngẩng đầu lên là biết giờ ngay cả khi đang làm việc, nên phù hợp với người muốn dùng mặt bàn rộng rãi. Tuy nhiên, nếu không quyết định trước chiều cao và hướng lắp thì ánh sáng phản chiếu có thể khiến đồng hồ khó đọc. Về công cụ xem giờ ngay tại chỗ, hãy tham khảo thêm bài Kiểm tra trước khi dùng đồng hồ để bàn; về cách sắp xếp thời gian trong ngày, hãy tham khảo thêm bài Quản lý thời gian khi làm việc tại nhà.

@@ -7,7 +7,10 @@ translation_key: electronic-memo-pad-checklist
 lang: ne
 permalink: /ne/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-239.svg
+image: /assets/img/post-239.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 विद्युतीय मेमो-प्याड प्रयोग गर्ने विकल्प सोच्ने अवस्थामा, छान्नुअघि लेख्ने ठाउँ र मेट्ने तरिका जाँचेर राख्नु जरुरी छ। डेस्कमाथि लेख्ने तरिकाका लागि डेस्क-ह्वाइटबोर्ड किन्नुअघिको जाँचसम्बन्धी लेख, र ठूलो स्क्रिनमा काम गर्ने तरिकाका लागि ट्याब्लेट किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ। राख्ने ठाउँ र आकार पनि एकैसाथ जाँचेर राख्दा छान्न सजिलो हुन्छ।

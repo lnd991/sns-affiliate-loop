@@ -7,7 +7,10 @@ translation_key: voice-recorder-meeting-notes-checklist
 lang: tr
 permalink: /tr/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-157.svg
+image: /assets/img/post-157.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Web toplantılarının içeriğini kaydederken not alma şeklini ve kayıtların nasıl ele alınacağını önceden belirlemek, içeriği sonradan kontrol etmeyi kolaylaştırır. Sesin kontrol adımları için web toplantısında ses kontrolü yazısına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

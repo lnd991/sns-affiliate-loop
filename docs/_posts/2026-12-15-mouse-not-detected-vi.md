@@ -7,7 +7,10 @@ translation_key: mouse-not-detected
 lang: vi
 permalink: /vi/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svg
+image: /assets/img/post-56021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi chuột không phản ứng, nguyên nhân không nhất thiết là bản thân chuột. Nhiều khi đang dừng ở đâu đó: cấp nguồn, cổng USB, hub, pin, pairing, driver. Ở đây, dựa trên thông tin hỗ trợ của Microsoft, sắp xếp trình tự xác nhận theo thứ tự ít tải.

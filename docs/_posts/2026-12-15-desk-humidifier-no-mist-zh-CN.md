@@ -7,7 +7,10 @@ translation_key: desk-humidifier-no-mist
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54012.svg
+image: /assets/img/post-54012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌上加湿器不出雾时，先别断定是故障，从基本的确认开始。没加水、水箱移位、滤芯变脏这类单纯原因导致停止的情况并不少。按电源、供水、保养、摆放位置的顺序，沿说明书的步骤确认。本简体中文版不包含日文版的联盟营销链接。

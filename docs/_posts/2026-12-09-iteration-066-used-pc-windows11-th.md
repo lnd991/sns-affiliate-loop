@@ -7,7 +7,10 @@ translation_key: iteration-066-used-pc-windows11
 lang: th
 permalink: /th/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-066.svg
+image: /assets/img/post-066.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 พีซีมือสองแม้จะเป็นรุ่นเดียวกัน ก็อาจมีระยะเวลาที่ใช้งานได้แตกต่างกันตามสถานะของระบบปฏิบัติการและสถานะการสนับสนุน ก่อนตัดสินใจจากราคาเพียงอย่างเดียว ให้ตรวจสอบกำหนดเวลาของ OS และข้อกำหนดของ Windows 11 ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

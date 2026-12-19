@@ -7,7 +7,10 @@ translation_key: switching-hub-checklist
 lang: tl
 permalink: /tl/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-246.svg
+image: /assets/img/post-246.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag dumami ang mga kagamitang ikinakabit sa pamamagitan ng wired LAN, maaaring isaalang-alang ang paglagay ng switching hub. Bago pumili, mahalagang tiyakin ang bilang ng ikakabit na kagamitan at ang lugar ng paglalagay. Para sa paghahanda ng cable, makatutulong ang pagkumpirma bago maglagay ng LAN cable, at para sa paglilinis sa paligid ng koneksyon, ang pagkumpirma bago maglagay ng USB-C hub.

@@ -7,7 +7,10 @@ translation_key: index-tab-checklist
 lang: sw
 permalink: /sw/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-330.svg
+image: /assets/img/post-330.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Karatazi au daftari zinapokuwa zinahitaji alama kwenye upande, endeksi inaweza kuingizwa. Kabla ya kukamba, alama zinazotakiwa na eneo la kukamba zimeandikwa awali ili kuchagua kwa urahisi. Uthibitisho wa nyaraka kabla ya kugawanya, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/), ugawanyiko wa nyaraka zilizoungwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) pia vinaweza kusaidia. Ili kupunguza mzigo wa kufuta baada ya kukamba, eneo limo kwa limo limeandikwa kuhubiriwe awali.

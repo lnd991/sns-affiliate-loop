@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 通話結束後想遮住攝影機時，可能會考慮使用網路攝影機鏡頭蓋。選購前，先確認安裝方式與開闔方式很重要。攝影機周邊的確認可參考居家工作的網路攝影機，資訊的處理可參考居家工作的資訊安全對策。

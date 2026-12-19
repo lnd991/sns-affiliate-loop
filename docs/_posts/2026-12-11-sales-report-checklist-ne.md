@@ -7,7 +7,10 @@ translation_key: sales-report-checklist
 lang: ne
 permalink: /ne/2026/12/11/sales-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-435.svg
+image: /assets/img/post-435.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 बिक्री रिपोर्टमा कुन अङ्क जोड्ने र कसलाई कसरी साझा गर्ने भन्नेले पढ्ने तरिका फरक पर्छ। जोड्नुअघि समावेश गर्ने दायरा र अवधिको विभाजन एकनास मिलाएर राख्दा पछि अङ्क नमिल्ने सम्भावना घट्छ। हप्ता एकाइका अङ्कका लागि हप्तावारी रिपोर्ट लेख्नुअघिको जाँच, मिलाएको विषयवस्तु बताउने तरिकाका लागि प्रतिवेदन लेख्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

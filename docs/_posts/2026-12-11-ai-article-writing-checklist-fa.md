@@ -7,7 +7,10 @@ translation_key: ai-article-writing-checklist
 lang: fa
 permalink: /fa/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-161.svg
+image: /assets/img/post-161.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 ابزار ساخت مقاله AI پیش‌نویس بسازید، مراحل تأیید قبل از انتشار باید شخص انجام دهد. به ویژه، عدد یا نام اختصاصی، مبنای تأیید، بیان شرایط و شرایط، محتوای واقعی و تفاوت نداشته باشد را مرور کنید. برنامه محتوای انتشار در نحوه پیشروی بازاریابی محتوا، مقاله شامل تبلیغ در چک‌لیست قبل از قرار دادن تبلیغات وابسته در مقاله هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

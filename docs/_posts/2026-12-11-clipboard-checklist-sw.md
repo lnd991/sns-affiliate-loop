@@ -7,7 +7,10 @@ translation_key: clipboard-checklist
 lang: sw
 permalink: /sw/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-275.svg
+image: /assets/img/post-275.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nyaraka zinapokuwa zinahitaji kukamatiwa kwa ajili ya kuzitumia, bodi ya klipu inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazokamatiwa na ukubwa kuhubiriwe. Uhifadhi wa nyaraka, uthibitisho kabla ya kuingiza keshi ya nyaraka, nyaraka zinazounganishwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

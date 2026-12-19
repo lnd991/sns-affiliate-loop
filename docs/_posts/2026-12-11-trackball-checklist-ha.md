@@ -7,7 +7,10 @@ translation_key: trackball-checklist
 lang: ha
 permalink: /ha/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-263.svg
+image: /assets/img/post-263.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana la'akari da gabatar da trackball don sarrafa kwamfuta, yana da muhimmanci ka duba wurin ajiyewa da hanyar haɗawa kafin ka zaɓa. A matsayin abin da ke da alaƙa, duba kuma tabbatar da mai nuni marar waya kafin saya da tabbatar da maƙerašo na kwamfuta kafin saya. Bisa sararin da ke kan tebur da yanayin haɗawa, duba abubuwa ɗaya bayan ɗaya. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

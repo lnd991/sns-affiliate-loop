@@ -7,7 +7,10 @@ translation_key: scanner-wont-scan
 lang: th
 permalink: /th/2026/12/15/scanner-wont-scan/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56033.svg
+image: /assets/img/post-56033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อการอ่านเอกสารด้วยเครื่องสแกนไม่เริ่มขึ้น สาเหตุอาจไม่ใช่ตัวเครื่องสแกน มักเป็นกรณีใดกรณีหนึ่งเช่น ยังไม่เปิดไฟเลี้ยง ยังไม่ได้เพิ่มอุปกรณ์ใน PC หรือยังไม่ได้เลือกแอปอ่านเอกสาร ให้ตรวจจากภาระที่น้อยก่อน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

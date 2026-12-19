@@ -7,7 +7,10 @@ translation_key: business-card-ordering-checklist
 lang: sw
 permalink: /sw/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-151.svg
+image: /assets/img/post-151.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kadi ya biashara ya kazi, makosa ya taarifa zinazowekwa au data ya uingizio isiyokamilika kunaweza kuhitaji kuunda upya. Kabla ya kuagiza, vipengele vya uthibitisho viwekezwe ili ukaguzi na mwisho uweze kudhibitiwa. Hatua za agizo la chapisho, [hatua za ukaguzi wa chapisho ya kadi ya mihadarati ya kazi](/sns-affiliate-loop/sw/2026/12/11/business-new-year-card-printing/) pia zimejumuishwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

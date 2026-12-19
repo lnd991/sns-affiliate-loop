@@ -7,7 +7,10 @@ translation_key: drawer-organizer-checklist
 lang: ne
 permalink: /ne/2026/12/11/drawer-organizer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-300.svg
+image: /assets/img/post-300.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ड्रअरभित्र साना सामान छुट्टाछुट्टै राख्नुपर्ने अवस्थामा ड्रअरको सामान-व्यवस्थापन सामग्री प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि राख्ने साना सामानको दायरा र राख्ने ठाउँ जाँच्नु जरुरी छ। साना सामान राख्ने तरिकाका लागि डेस्क ट्रे किन्नुअघिको जाँचसम्बन्धी लेख, र लेख्ने सामग्री राख्ने व्यवस्थाका लागि पेन केस किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

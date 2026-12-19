@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: tr
 permalink: /tr/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 «Mikrofon tanınmıyor» derken listede hiç görünmemek, listede görünüp gösterge hareket etmemek, yalnızca belirli uygulamada kullanılamamak durumlarında bakılacak yer değişir. Yenileme kararından önce bağlantıyı, Windows iznini, uygulamayı ve sürücüyü sırayla ayırt ederseniz düzeltilebilir yeri bulursunuz. Microsoft ile Google'ın resmî desteğine uygun düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

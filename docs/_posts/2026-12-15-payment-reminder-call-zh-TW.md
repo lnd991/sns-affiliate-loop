@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 超過入金期限仍確認不到入金時，會想馬上撥電話，但沒有準備就打，話容易在「應該已經付了」的歧異下進行。電話前依請款單・入金狀況・聯絡對象・要傳達的要點的順序確認，就能打成基於事實的簡短電話。本繁體中文版不包含日文版的聯盟行銷連結。

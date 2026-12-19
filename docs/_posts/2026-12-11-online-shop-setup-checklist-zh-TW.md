@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 以副業販售商品時，開設網路商店不僅要登錄商品，還需要準備付款、配送與客服對應。開設前先整理確認項目，就能預防開始販售後的糾紛。網域的取得可參考副業網站的網域取得步驟，伺服器的簽約可參考副業網站租用伺服器簽約前的確認步驟。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在宅工作每天使用電腦，灰塵累積、散熱變差、空間減少。大型故障出現前對狀態確認，可減少作業中斷。此處整理日常可進行的維護。

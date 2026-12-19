@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI图像生成虽然简便，但输入的素材、指示、做好的图片、之后的处理，每个环节都有应确认之处。这里把居家工作和副业中制作图片时，生成前后该核对什么，分为“输入、指示、输出、来源”四项整理。本简体中文版不包含日文版的联盟营销链接。

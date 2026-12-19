@@ -7,7 +7,10 @@ translation_key: iteration-093-home-office-wrist-rest
 lang: th
 permalink: /th/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-093.svg
+image: /assets/img/post-093.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อพิมพ์งานเป็นเวลานานในงานที่บ้าน ข้อมือและท่อนแขนได้รับภาระ แผ่นรองโต๊ะและที่รองข้อมือเป็นเครื่องมือที่พยุงข้อมือ และยับยั้งรอยขีดข่วนหรือการลื่นของผิวโต๊ะ แต่ถ้าใช้ผิดวิธีก็อาจเพิ่มภาระได้ ที่นี่สรุปวิธีเลือกและวิธีใช้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

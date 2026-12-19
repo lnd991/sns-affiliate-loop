@@ -7,7 +7,10 @@ translation_key: clear-book-checklist
 lang: sw
 permalink: /sw/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-333.svg
+image: /assets/img/post-333.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Bukla wazi, bochi nyingi zimeunganishwa kwenye daftari mmoja, nyaraka zinaweza kugawanywa hivi karibuni. Hii ni chombo cha urahisi wakati nyaraka zinazobebewa ni nyingi. Kabla ya kununua, nyaraka zinazowekwa na idadi ya bochi zinazolingana kuhubiriwe. Nyaraka zilizoandikwa moja kwa moja, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/), nyaraka zilizoimara, [uthibitisho kabla ya kuingiza sanduku la faili](/sns-affiliate-loop/sw/2026/12/11/file-box-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

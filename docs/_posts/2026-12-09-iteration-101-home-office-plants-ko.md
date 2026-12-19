@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: ko
 permalink: /ko/2026/12/09/iteration-101-home-office-plants/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-101.svg"
+image: "/assets/img/post-101.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책상에 초록이 있으면 화면에서 시선을 뗐을 때 기분을 전환하기 쉬워집니다. 한편 두는 장소나 물주기의 관리를 잘못하면 잎이 상하거나 흙과 물로 책상을 더럽히기도 합니다. 여기서는 재택근무의 책상에 식물을 둘 때의 사고방식을 정리합니다.

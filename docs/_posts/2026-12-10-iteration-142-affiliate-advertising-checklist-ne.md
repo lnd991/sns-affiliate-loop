@@ -7,7 +7,10 @@ translation_key: iteration-142-affiliate-advertising-checklist
 lang: ne
 permalink: /ne/2026/12/10/affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
-image: /assets/img/post-142.svg
+image: /assets/img/post-142.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 एफिलिएट विज्ञापनमा पाठकले स्वतन्त्र र युक्तिपूर्वक छनोट गर्न मिल्ने अवस्था कायम राख्नु महत्त्वपूर्ण हुन्छ। लेखमा विज्ञापन छ भन्ने कुरा, तथ्य पुष्टि भएको दायरा, सिफारिसको आधार, पुष्टि नभएका शर्त छुट्टाछुट्टै राख्ने। यहाँ खास उत्पादन वा सेवा सिफारिस नगरी प्रकाशनअघिको जाँचको क्रम सङ्गठित गरिएको छ। यो लेखमै विज्ञापन देखिने अवस्था भए, त्यो विज्ञापन र लेखको निर्णय छुट्टाछुट्टै बुझ्नुहोस्।

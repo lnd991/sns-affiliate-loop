@@ -7,7 +7,10 @@ translation_key: external-hdd-cleaning
 lang: ne
 permalink: /ne/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52210.svg
+image: /assets/img/post-52210.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 एक्सटर्नल HDD, ब्याक-अप वा भिडियोको भण्डारण-ठाउँका रूपमा लामो समय प्रयोग हुने यन्त्र हो। सतहको धुलो झार्न चाहेको मात्रै भए पनि, बिजुली चलेकै अवस्थामा पुछ्ने वा, रक्सीले बलियो कुल्चिने हुँदा उल्टो बिग्रन चाँडो पार्न सक्छ। यहाँ, निर्माताको निर्देशिका-अनुसार, बाहिर-पक्ष मात्र सुरक्षित रूपमा स्याहार गर्ने क्रम सङ्गठित गरिएको छ।

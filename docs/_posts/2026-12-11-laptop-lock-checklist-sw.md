@@ -7,7 +7,10 @@ translation_key: laptop-lock-checklist
 lang: sw
 permalink: /sw/2026/12/11/laptop-lock-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-228.svg
+image: /assets/img/post-228.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kompyuta inapokuwa imewekwa eneo, kifaa cha kinga cha kompyuta kinaweza kuingizwa. Kabla ya kuchagua, nafasi ya kichwo na urefu wa kamba kuhubiriwe. Hatua za usalama wa taarifa za kazi nyumbani, [hatua za usalama wa taarifa za kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-075-home-office-security/), [uthibitisho kabla ya kuingiza stendi ya kompyuta](/sns-affiliate-loop/sw/2026/12/11/laptop-stand-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

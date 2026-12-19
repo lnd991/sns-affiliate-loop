@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: sw
 permalink: /sw/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-101.svg
+image: /assets/img/post-101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mimea ya kijani kwenye meza hufanya iwe rahisi kubadilisha mtazamo wakati unapoondoka kwenye skrini. Hata hivyo, makosa ya eneo la kuweka na usimamizi wa maji huweza kuleta majani kuharibika au kuchafua meza na maji na udongo. Hapa tunaweka sawa mtazamo wa kuweka mimea kwenye meza ya kazi nyumbani. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

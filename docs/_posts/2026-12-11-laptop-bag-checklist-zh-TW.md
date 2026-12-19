@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/laptop-bag-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-398.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 配合要攜帶的筆電選包時，先決定本體能收納的尺寸，以及要用肩背或手提攜帶。尺寸的確認可參考[筆電的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-checklist/)，攜帶目的地的擺放方式可與[筆電支架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-stand-checklist/)一起閱讀，更容易縮小必要條件。

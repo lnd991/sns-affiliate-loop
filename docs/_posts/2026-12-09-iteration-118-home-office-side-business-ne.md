@@ -7,7 +7,10 @@ translation_key: iteration-118-home-office-side-business
 lang: ne
 permalink: /ne/2026/12/09/home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-118.svg
+image: /assets/img/post-118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबबाट आम्दानी कमाउने मानिस धेरै छन्, तर साइड जब नयाँ सुरु गर्दा, तयारी र वातावरण निर्माण महत्त्वपूर्ण हुन्छ। घरबाट साइड जब सुरु गर्ने पहिलो कदम र व्यवसाय सुरुको तयारीको आधार सुझाव गरिएको छ।

@@ -7,7 +7,10 @@ translation_key: cable-tray-checklist
 lang: tl
 permalink: /tl/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-352.svg
+image: /assets/img/post-352.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kung bubuklurin ang mga cable sa ilalim ng mesa, mas madaling pumili kung mapagpapasyahan muna kung saan at paano ikakabit ang tray. Tiyakin ang paraan ng pagpipinid sa ilalim ng ibabaw ng mesa at ang kapal at bilang ng mga cable na ipapasok bago ikumpara ang laki. Para sa pagsasaayos sa paligid ng mesa, makatutulong ang mga kailangang tingnan bago gumamit ng cable box, at para sa pagbubuklod ng mga cable, ang [mga kailangang tingnan bago gumamit ng cable tie](/sns-affiliate-loop/tl/2026/12/11/cable-tie-checklist/).

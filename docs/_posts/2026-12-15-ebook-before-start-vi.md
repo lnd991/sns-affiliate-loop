@@ -7,7 +7,10 @@ translation_key: ebook-before-start
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ebook-before-start/
-image: /assets/img/post-52236.svg
+image: /assets/img/post-52236.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sách điện tử là cài ứng dụng rồi mua sách là đọc được ngay. Nhưng nếu không quyết trước khi bắt đầu, sẽ nảy sinh rắc rối như không đọc được trên thiết bị khác, phí tiếp tục ngoài ý muốn, không tìm thấy ghi chú. Ở đây sắp xếp các mục muốn xác nhận trước khi bắt đầu đọc và trước khi đăng ký.

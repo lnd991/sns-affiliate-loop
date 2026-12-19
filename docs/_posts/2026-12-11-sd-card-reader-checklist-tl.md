@@ -7,7 +7,10 @@ translation_key: sd-card-reader-checklist
 lang: tl
 permalink: /tl/2026/12/11/sd-card-reader-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-241.svg
+image: /assets/img/post-241.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nagpapapasok ng mga larawan o data sa loob ng SD card sa isang kagamitan, maaaring isaalang-alang ang paglagay ng SD card reader. Bago pumili, mahalagang tiyakin ang uri ng card na babasahin at ang paraan ng koneksyon. Para sa paghahanda ng lugar ng pag-iimbak, tingnan din ang pagkumpirma bago maglagay ng external SSD, at para sa pag-beripika sa kagamitang ikakabit, ang pagkumpirma bago maglagay ng tablet.

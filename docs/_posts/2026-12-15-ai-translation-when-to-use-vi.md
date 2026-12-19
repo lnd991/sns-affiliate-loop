@@ -7,7 +7,10 @@ translation_key: ai-translation-when-to-use
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-translation-when-to-use/
-image: /assets/img/post-52184.svg
+image: /assets/img/post-52184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Dịch AI tiện lợi như công cụ "dịch tạm", nhưng độ chính xác yêu cầu khác nhau lớn theo mục đích. Nếu chỉ đọc bài viết nước ngoài, chút thiếu tự nhiên không thành vấn đề. Ngược lại, với email gửi khách hàng, hợp đồng, văn bản hướng dẫn công bố, một nhầm lẫn là sự cố ngay. Ở đây, chia mục đích dịch thành 3 loại "đọc, truyền đạt, lưu lại", sắp xếp phạm vi giao cho AI và phạm vi người xác nhận.

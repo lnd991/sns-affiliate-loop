@@ -7,7 +7,10 @@ translation_key: project-file-checklist
 lang: fa
 permalink: /fa/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-346.svg
+image: /assets/img/post-346.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که اسناد هر پرونده زیاد می‌شوند، اینکه چه می‌باشد درهم می‌ریزد. پرونده پروژه، تعداد تقسیم‌بندی و روش حمل‌و‌نقل بگونه‌ای باشد که تنظیم آسان‌تر باشد. حمل‌و‌نقل اسناد را بررسی پیش از راه‌اندازی پرونده کیس و حفظ آنها را بررسی پیش از راه‌اندازی کتاب شافف نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

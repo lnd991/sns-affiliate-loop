@@ -7,7 +7,10 @@ translation_key: red-sheet-checklist
 lang: ko
 permalink: /ko/2026/12/11/red-sheet-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-370.svg"
+image: "/assets/img/post-370.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 교재에서는 외우고 싶은 어구를 빨간 글자로 쓰고, 빨간 시트를 겹쳐 가리기도 합니다. 도입하기 전에 어느 범위를 가리고 싶은지, 시트의 크기가 손에 있는 교재에 맞는지 확인해 두면 고르기 쉬워집니다. 글자를 가리는 방식은 단어 카드 도입 전 확인 글에서, 색을 이용한 표시의 붙이는 방법은 형광펜 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: fountain-pen-ink-checklist
 lang: fa
 permalink: /fa/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-389.svg
+image: /assets/img/post-389.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که جوهر خودکار انتخاب می‌کنید، آرامش‌بخش است که ابتدا محدوده جوهر مورد استفاده و چگونگی شارژ از بطری را بررسی کنید. مراحل شستن نوک قلم و روش نگهداری را نیز هم‌زمان تصمیم بگیرید. برای ایده مغزی یدک، بررسی پیش از راه‌اندازی مغزی خودکار و برای روش شارژ جوهر، بررسی پیش از راه‌اندازی مرکب مُهر را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

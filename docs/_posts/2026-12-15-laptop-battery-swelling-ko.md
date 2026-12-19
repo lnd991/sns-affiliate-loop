@@ -7,7 +7,10 @@ translation_key: laptop-battery-swelling
 lang: ko
 permalink: /ko/2026/12/15/laptop-battery-swelling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56019.svg
+image: /assets/img/post-56019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 노트북 바닥이 뜨고, 터치패드 주위가 부풀어 오르는 등 배터리 부풀음이 의심될 때는, 계속 쓰기 전에 사용을 멈추는 것이 안전합니다. 세게 누르거나 무리하게 분해하면 위험하므로, 제조사의 공식 안내에 따라 대응합니다. 이 글에서는 처음 취해야 할 행동을 순서대로 정리합니다.

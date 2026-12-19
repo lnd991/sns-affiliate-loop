@@ -7,7 +7,10 @@ translation_key: receipt-mistake
 lang: ne
 permalink: /ne/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52166.svg
+image: /assets/img/post-52166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 रसिद, प्राप्त-भएकै बेला ध्यान नपरे पनि, खर्च-सङ्गठनको चरणमा «अरे?» हुन सक्छ। प्रापक-नाम खाली, रकमको अंक फरक, मिति अर्को दिन, दर्ता-नम्बर भेटिँदैन——। तर, हतारमा आफै फेर्ने वा फाल्ने प्रतिक्रिया सबैभन्दा ठीक हुँदैन। यहाँ, पुष्टि र मिलाइको क्रम सङ्गठित गरिएको छ।

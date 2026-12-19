@@ -7,7 +7,10 @@ translation_key: headphone-checklist
 lang: ha
 permalink: /ha/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-249.svg
+image: /assets/img/post-249.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Lokacin da ake sauraron sauti a taron yanar gizo ko kunna kiɗa, za ka iya la'akari da gabatar da belin kai. Kafin ka zaɓa, yana da muhimmanci ka duba yadda za a sa shi da na'urorin da suka dace. Don duba wurin ajiyewa, duba Abubuwan da za a duba kafin gabatar da matsayin belin kai, kuma don yadda za a fitar da sauti, duba Abubuwan da za a duba kafin gabatar da lasifikan kwamfuta. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

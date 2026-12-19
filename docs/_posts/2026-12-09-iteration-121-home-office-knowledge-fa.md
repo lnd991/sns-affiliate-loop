@@ -7,7 +7,10 @@ translation_key: iteration-121-home-office-knowledge
 lang: fa
 permalink: /fa/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-121.svg
+image: /assets/img/post-121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 اطلاعات و دانشی که در کار در خانه و کار دوم به کار می‌آید، با گذشت زمان به سرمایه‌ای مهم تبدیل می‌شود. با مدیریت نظام‌مند اطلاعات و دانش، محیطی برای ارتقای یادگیری، کار و خلاقیت می‌سازیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

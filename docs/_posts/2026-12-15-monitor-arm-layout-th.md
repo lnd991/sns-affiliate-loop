@@ -7,7 +7,10 @@ translation_key: monitor-arm-layout
 lang: th
 permalink: /th/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52044.svg
+image: /assets/img/post-52044.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 แม้ติดแขนจับจอมอนิเตอร์แล้ว แต่หน้าจอสูงไป ใกล้ไป หรือเวลาขยับแขนแล้วสายถูกดึง เช่นนั้น ก่อนจะซื้อแขนใหม่ ให้ทบทวนการวางเป็นลำดับ เกณฑ์ไม่ใช่ขอบเขตการเคลื่อนของแขน แต่คือตำแหน่งนั่งของคุณและวิธีมองหน้าจอ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

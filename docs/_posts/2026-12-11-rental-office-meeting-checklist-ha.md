@@ -7,7 +7,10 @@ translation_key: rental-office-meeting-checklist
 lang: ha
 permalink: /ha/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-163.svg
+image: /assets/img/post-163.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 A matsayin wurin taro da abokan ciniki ko aikin mai zurfi, akwai lokacin da za ka yi amfani da ofishin haya ko ɗakin taro na haya. Kafin ka yi rajista, idan ka tabbatar da manufa da sharuɗɗan amfani, za ka iya hana matsala a ranar amfani. Yadda za a ci gaba da hulɗa da abokan ciniki a aikin gida, da kuma yadda za a tsara bayanan kuɗi na 'yancin aiki, duba su a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

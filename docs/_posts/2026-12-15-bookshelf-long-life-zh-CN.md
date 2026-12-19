@@ -7,7 +7,10 @@ translation_key: bookshelf-long-life
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/bookshelf-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52218.svg
+image: /assets/img/post-52218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 书架是一旦摆好就多年原样使用的家具。不只是擦灰，时不时看看湿气、重量、松动，就能不更换而长久使用。木质层板、金属框架、玻璃门等，材质不同弱点也不同。这里按日常保养和按季节检查的顺序整理。本简体中文版不包含日文版的联盟营销链接。

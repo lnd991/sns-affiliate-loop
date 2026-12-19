@@ -7,7 +7,10 @@ translation_key: online-course-keep-going
 lang: vi
 permalink: /vi/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52106.svg
+image: /assets/img/post-52106.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Khóa học trực tuyến, dù tiến hăng đến chỗ đăng ký, khi xem trong khe giữa công việc và việc nhà thì dễ không mở nữa. Mẹo tiếp không phải thêm khí thế, mà là thu nhỏ mỗi lần, tiến bằng khung cố định, dựng lại độ lệch bằng bản ghi. Sắp xếp cách lắp ghép để tiếp theo thứ tự.

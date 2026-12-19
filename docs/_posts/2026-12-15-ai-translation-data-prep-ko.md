@@ -7,7 +7,10 @@ translation_key: ai-translation-data-prep
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-data-prep/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52189.svg"
+image: "/assets/img/post-52189.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역의 결과가 부자연스러울 때, 원인은 번역문 쪽만이 아니라 넘긴 원문에 있는 경우가 적지 않습니다. 원문을 짧게 정리하고, 용어를 정하고, 기호의 위치를 지키는 것만으로도 번역문의 확인은 편해집니다. AI 번역에 넘기기 전의 정리 절차를 정리합니다.

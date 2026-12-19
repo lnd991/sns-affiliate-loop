@@ -7,7 +7,10 @@ translation_key: headset-before-reset
 lang: ko
 permalink: /ko/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svg
+image: /assets/img/post-52017.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 헤드셋이 연결되지 않는다, 한쪽에서 소리가 나지 않는다, 회의에서 마이크가 인식되지 않는다. 그럴 때 처음 시도하고 싶어지는 것이 초기화입니다. 다만 초기화하면, 페어링의 기록이나 소리에 맞춘 설정이 사라지고, 다시 하는 수고가 듭니다. 원인이 충전 부족이나 PC의 설정이라면, 초기화해도 증상은 변하지 않습니다. 공식 정보를 바탕으로, 초기화 전에 확인하는 순서를 정리합니다.

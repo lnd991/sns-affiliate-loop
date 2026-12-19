@@ -7,7 +7,10 @@ translation_key: audiobook-before-start
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/audiobook-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52237.svg
+image: /assets/img/post-52237.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 “想试试有声书”而注册了会员，却没有收听的时间，坚持不下去；或者音量不合适，耳朵疲惫。这类绊脚石在一定程度上可以靠开始前的确认来避免。这里整理申请之前想决定的目的、设备、费用、声音4点，以及开始收听之后笔记的记录方式。本简体中文版不包含日文版的联盟营销链接。

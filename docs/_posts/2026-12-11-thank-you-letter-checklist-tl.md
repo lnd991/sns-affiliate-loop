@@ -7,7 +7,10 @@ translation_key: thank-you-letter-checklist
 lang: tl
 permalink: /tl/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-414.svg
+image: /assets/img/post-414.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang thank-you letter ay isang sulat para tiyak na maalala kung ano ang ginawa para sa iyo at maiparating nang hindi nalalate ang pasasalamat sa pangyayaring iyon. Kapag isinusulat muna ang mga pangyayaring pasasalamatan, ang paraan ng pagsulat ng pangalan ng tatanggap, at ang panahon ng pagpapadala bago magsimula, magtutugma ang nilalaman at ang paghahanda sa pagpapadala. Para sa pagbuo ng mensahe ng pagbati, makatutulong ang mga kailangang tingnan bago gumamit ng greeting letter, at para sa paghawak sa mga dokumentong isasama, ang mga kailangang tingnan bago gumamit ng cover letter.

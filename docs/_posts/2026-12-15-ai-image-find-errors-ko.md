@@ -7,7 +7,10 @@ translation_key: ai-image-find-errors
 lang: ko
 permalink: /ko/2026/12/15/ai-image-find-errors/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52197.svg"
+image: "/assets/img/post-52197.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지는 언뜻 깨끗해 보여도 자세히 보면 손가락이 많다거나, 문자가 다르다거나, 그림자의 방향이 맞지 않는 같은 틀림이 남아 있습니다. 공식 문서도 문자의 그리기와 일관성, 구도의 제어는 아직 완전하지 않다고 밝히고 있습니다. 여기서는 재택근무나 자료 만들기에서 이미지를 쓰기 전에, 틀림을 찾는 순서와 확인 항목을 정리합니다.

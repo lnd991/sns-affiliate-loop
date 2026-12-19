@@ -7,7 +7,10 @@ translation_key: chair-squeak
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/chair-squeak/
-image: /assets/img/post-52015.svg
+image: /assets/img/post-52015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mỗi lần ngồi xuống ghế lại kêu "cót két" thì ngay cả giữa buổi họp yên tĩnh bạn cũng để ý đến nó. Phần lớn tiếng kêu này do ốc vít bị lỏng hoặc các bộ phận cọ vào nhau. Trước khi quyết định thay ghế, hãy kiểm tra từ việc siết ốc.

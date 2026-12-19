@@ -7,7 +7,10 @@ translation_key: minutes-checklist
 lang: tl
 permalink: /tl/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-404.svg
+image: /assets/img/post-404.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Pagkatapos ng pulong, mas madaling balikan sa susunod kapag naitala sa mga salita ang mga napagpasyahan. Ang halaga ng minutes ng pulong ay nakasalalay kung mababasa rito ang mga napagpasyahan at ang mga susunod na gawain. Para sa paghahanda sa pulong, maaari ring tingnan ang pagsusuri bago gumamit ng notebook, at para sa pagsasaayos ng mga nakasulat na tala, ang pagsusuri bago gumamit ng index tab.

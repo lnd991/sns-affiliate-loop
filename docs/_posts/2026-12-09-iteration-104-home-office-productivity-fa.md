@@ -7,7 +7,10 @@ translation_key: iteration-104-home-office-productivity
 lang: fa
 permalink: /fa/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-104.svg
+image: /assets/img/post-104.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در دورکاری، مرز میان شروع و پایان کار معمولاً مبهم می‌شود. اگر روش شروع و پایان کار را از پیش مشخص کنید، جابه‌جایی میان تمرکز آسان‌تر می‌شود و زمان‌هایی که کار بی‌هدف ادامه پیدا می‌کند کاهش می‌یابد. در اینجا عادت‌هایی را مرور می‌کنیم که می‌توان بدون فشار ادامه داد. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

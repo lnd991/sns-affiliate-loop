@@ -7,7 +7,10 @@ translation_key: ai-prompt-basics-checklist
 lang: ne
 permalink: /ne/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1306.svg
+image: /assets/img/post-1306.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI लाई दिइने निर्देशन राम्ररी काम नगर्दा, कारण AI को क्षमताभन्दा पनि "दिइएको जानकारी कम हुनु" मा हुने बढी हुन्छ। पठाउने बटन थिच्नुअघि तलका 6 बुँदा माथिदेखि क्रमशः जाँच्दा फेरि गर्नुपर्ने काम घट्छ।

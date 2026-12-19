@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: ne
 permalink: /ne/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI बैठक-मिनेट, बैठकको आवाज वा ट्रान्सक्रिप्ट एकैपटक इनपुट गरी, मुख्य बुँदा र ToDo छोटो समयमा बनाउँछ। तर, बैठकमा ग्राहकको नाम, स्वास्थ्यको कुरा, कर्मचारी-मूल्याङ्कन, सार्वजनिक नभएको योजना जस्ता, बाहिर निकाल्न नचाहेका सूचना पनि समावेश हुन्छन्। यहाँ «पठाउनुअघि» «आएपछि» «साझा गर्नुअघि» तीन चरणमा जाँच्नुपर्ने बुँदा सङ्गठित गरिएको छ।

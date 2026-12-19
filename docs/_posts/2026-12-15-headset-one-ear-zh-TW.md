@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52003.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 耳機單邊聽不到聲音時，容易先懷疑線材斷線，但插頭半插或左右平衡的設定也會出現相同症狀。藍牙也有只播放單聲道的故障報告。從負擔少的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 購買音訊介面前，先把要連接什麼寫出來。以麥克風或樂器接到輸入端子、喇叭或耳機接到輸出端子的預想，先確認端子數量與形狀是否足夠，會更容易挑選。輸入的基本可參考 PC 麥克風的選購前確認，耳邊的確認可參考耳機的選購前確認。

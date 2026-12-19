@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 與客戶開會或需要專注作業時，有時會使用出租辦公室或會議室出租。申辦前先確認用途與使用條件，就能避免使用當天發生問題。客戶應對的進行方式可參考在宅工作的客戶應對，記錄的整理可參考自由工作者的經費列報與請款手續。

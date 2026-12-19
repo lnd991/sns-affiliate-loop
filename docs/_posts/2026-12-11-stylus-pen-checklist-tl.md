@@ -7,7 +7,10 @@ translation_key: stylus-pen-checklist
 lang: tl
 permalink: /tl/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-232.svg
+image: /assets/img/post-232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gumagawa ng memo o trabaho gamit ang tablet, maaaring isaalang-alang ang paggamit ng stylus pen. Bago pumili, mahalagang tiyakin ang gabay sa katugmang kagamitan at ang paraan ng charging. Para sa paghahanda ng tablet, makatutulong ang pagkumpirma bago gumamit ng tablet, at para sa pag-aayos ng lugar ng paglalagay, ang pagkumpirma bago maglagay ng book stand.

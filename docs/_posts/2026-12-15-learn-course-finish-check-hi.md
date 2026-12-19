@@ -7,7 +7,10 @@ translation_key: learn-course-finish-check
 lang: hi
 permalink: /hi/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54036.svg
+image: /assets/img/post-54036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ऑनलाइन कोर्स, प्ले बटन दबाने ही से पूरा नहीं होता। समग्र की इकाई संख्या और लगने वाला समय, पूरा होने की शर्तें, सीमा तीन बिंदु पहले पकड़ रखेंगे, तो बीच में उलझना कम होगा। शुरुआत से पहले समग्र रूप देखें, पढ़ाई के बीच रिकॉर्ड करें, और अंत में पूरा होने की शर्तें पक्का करें इस क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

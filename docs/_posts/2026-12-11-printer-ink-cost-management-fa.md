@@ -7,7 +7,10 @@ translation_key: printer-ink-cost-management
 lang: fa
 permalink: /fa/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-148.svg
+image: /assets/img/post-148.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در کار منزل، فرصت چاپ اسناد کم نیست، اما چریک مصرفی است و اگر فراموش بخرید کار متوقف می‌شود. اینجا، حجم چاپ، موارد تأیید هنگام خرید چریک، و مراحل دید کردن هزینه را فراهم می‌کنیم.

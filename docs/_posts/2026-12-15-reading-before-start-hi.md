@@ -7,7 +7,10 @@ translation_key: reading-before-start
 lang: hi
 permalink: /hi/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52117.svg
+image: /assets/img/post-52117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 "किताब पढ़ेंगे" सोचा था, पर कुछ पृष्ठों में रुक जाते हैं। कारण सिर्फ़ जोश नहीं, शुरू करने से पहले की तैयारी की कमी में ज़्यादा होता है। पढ़ने का उद्देश्य, उपलब्ध समय, पढ़ने की जगह पहले तय कर रखें, तो किताब खोलने के बाद दुविधा नहीं होती। यहाँ, पढ़ना शुरू करने से पहले पुष्टि करने लायक़ बिंदु व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

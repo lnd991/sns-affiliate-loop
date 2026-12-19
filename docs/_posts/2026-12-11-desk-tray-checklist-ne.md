@@ -7,7 +7,10 @@ translation_key: desk-tray-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-237.svg
+image: /assets/img/post-237.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 साना सामान डेस्कमुनि एकैठो गर्नुपर्ने अवस्थामा डेस्क ट्रे प्रयोग गर्ने विकल्प सोच्न सकिन्छ। किन्नुअघि राख्ने वस्तुको दायरा र राख्ने ठाउँ जाँच्नु जरुरी छ। घरबाट काम गर्दा डेस्कमुनिको व्यवस्थापनसम्बन्धी लेख, र लेख्ने सामग्री राख्ने व्यवस्थाका लागि पेन होल्डर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

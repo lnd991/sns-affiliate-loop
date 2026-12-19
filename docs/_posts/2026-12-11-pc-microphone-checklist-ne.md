@@ -7,7 +7,10 @@ translation_key: pc-microphone-checklist
 lang: ne
 permalink: /ne/2026/12/11/pc-microphone-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-256.svg
+image: /assets/img/post-256.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 वेब मिटिङ वा कलमा प्रयोग गर्ने अवस्थामा, PC माइक्रोफोन प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, राख्ने ठाउँ र जोड्ने तरिका पुष्टि गरिराख्नु महत्त्वपूर्ण छ। आवाज जाँच्ने तरिकाका लागि वेब मिटिङको अडियो जाँच, र सँगै प्रयोग गर्ने यन्त्रका लागि हेडफोन प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

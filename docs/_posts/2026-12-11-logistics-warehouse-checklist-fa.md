@@ -7,7 +7,10 @@ translation_key: logistics-warehouse-checklist
 lang: fa
 permalink: /fa/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-177.svg
+image: /assets/img/post-177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 در کسب‌وکاری که کالاها را می‌فروشید، نگهداری یا ارسال در خانه ممکن است سنگین شود. هنگامی که استفاده از انبار لجستیک را در نظر می‌گیرید، مهم است کالاهای نگهداری‌شونده و جریان ورود و خروج کالا و شرایط قرارداد را بررسی کنید. راه‌اندازی فروشگاه را بررسی پیش از راه‌اندازی فروشگاه اینترنتی و آماده‌سازی مربوط به نشانی را بررسی پیش از استفاده از دفتر مجازی نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

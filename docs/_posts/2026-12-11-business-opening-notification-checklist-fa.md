@@ -7,7 +7,10 @@ translation_key: business-opening-notification-checklist
 lang: fa
 permalink: /fa/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-171.svg
+image: /assets/img/post-171.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 کارآفرین فردی به عنوان کار، افتتاح با اعلام آمادگی لازم. ارائه قبل، موارد درج و دفتر ارائه، نگهداری کپی را تأیید کنید. راه‌اندازی کار دوم در خانه در شروع کار دوم در خانه، هزینه و فاکتور ف्री‌لنس در احتساب هزینه و مراحل فاکتور فری‌لنس هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

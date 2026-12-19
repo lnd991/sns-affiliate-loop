@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 製作標籤來整理時，可能會考慮導入標籤機。選購之前，先確認要列印的物品與膠帶種類是很重要的。桌面周邊的整理可參考在家工作的桌面整理，紙類整理可參考碎紙機的導入前確認。

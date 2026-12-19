@@ -7,7 +7,10 @@ translation_key: desk-trash-bin-checklist
 lang: fa
 permalink: /fa/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-204.svg
+image: /assets/img/post-204.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که زباله‌های اطراف میز را جمع می‌کنیم، ممکن است راه‌اندازی سطل زباله میز را در نظر بگیریم. پیش از انتخاب، مهم است اندازه و محل قرارگیری را بررسی کنیم. چیدمان روی میز را مرتب‌سازی میز کار خانگی و نحوه برخورد با کاغذها را بررسی پیش از راه‌اندازی دستگاه کاغذخردکن نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

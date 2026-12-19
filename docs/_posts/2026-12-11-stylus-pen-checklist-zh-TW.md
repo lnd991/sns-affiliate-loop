@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 使用平板做筆記或工作時，可能會考慮導入觸控筆。選擇前，先確認對應裝置的說明與充電方式很重要。平板的準備可參考「平板的導入前確認」，放置位置的安排可參考「閱讀架的導入前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

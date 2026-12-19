@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 lang: tl
 permalink: /tl/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang keyboard tray ay isang bahaging gumagalaw pataas at pababa habang tinatanggap ang bigat ng braso at paulit-ulit na hinihila sa harap. Kapag sumasama ang kondisyon, kadalasan ay umaangkop sa alinman sa "lumuluwag ang pagkakabit", "mabigat ang mga gumagalaw na bahagi", o "hindi madulas dahil sa dumi". Bago palitan, kung susuriin sa order na ito, madaling makilala kung maaayos sa pagsasaayos o dapat ituring na haba ng buhay.

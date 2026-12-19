@@ -7,7 +7,10 @@ translation_key: ups-checklist
 lang: ko
 permalink: /ko/2026/12/18/ups-checklist/
 date: "2026-12-18 00:00:00 +0900"
-image: "/assets/img/post-60069.svg"
+image: "/assets/img/post-60069.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 UPS는 「정전 시에 저장하고 안전하게 끄는」 시간을 사는 도구입니다. 용량과 연결할 장비의 소비 전력 합계로 고릅니다.

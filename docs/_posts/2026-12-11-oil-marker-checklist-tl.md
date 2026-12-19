@@ -7,7 +7,10 @@ translation_key: oil-marker-checklist
 lang: tl
 permalink: /tl/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-314.svg
+image: /assets/img/post-314.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Para sa paglalagay ng marka sa mga dokumento o kasangkapan, maaaring isaalang-alang ang paggamit ng oil-based marker. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na bibigyan ng marka at ang lugar ng paglalagyan. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng highlighter at ng ballpoint pen.

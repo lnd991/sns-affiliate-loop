@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在居家工作與副業的居家作業中，動力的維持與持續左右成果。與辦公室不同，自我管理全部成為自己的責任，因此整備維持動力的機制很重要。本繁體中文版不包含日文版的聯盟行銷連結。

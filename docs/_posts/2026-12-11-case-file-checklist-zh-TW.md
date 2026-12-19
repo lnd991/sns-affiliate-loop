@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 攜帶文件時，有時會想選擇能闔上、內容物不會散落的款式。手提檔案夾的易用性，取決於扣具種類與有無內隔板是否合適。整理較薄文件的方法可參考[透明文件套導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-holder-checklist/)，大量保存的方法也可參考 文件收納盒導入前確認。

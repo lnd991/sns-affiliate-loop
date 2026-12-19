@@ -7,7 +7,10 @@ translation_key: monitor-arm-layout
 lang: ko
 permalink: /ko/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52044.svg
+image: /assets/img/post-52044.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 모니터 암을 달았는데 화면이 너무 높다, 너무 가깝다, 암을 움직이면 케이블이 잡아당겨진다. 그럴 때는 새 암을 사기 전에 배치를 순서대로 다시 봅니다. 기준이 되는 것은 암의 가동 범위가 아니라 자신의 앉는 위치와 화면의 보이는 방식입니다.

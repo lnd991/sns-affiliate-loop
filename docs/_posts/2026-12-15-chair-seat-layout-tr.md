@@ -7,7 +7,10 @@ translation_key: chair-seat-layout
 lang: tr
 permalink: /tr/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52042.svg
+image: /assets/img/post-52042.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sandalyede otururken "kendiliğinden yoruluyorum", "belim yuvarlağıyor", "bacaklarım uyuşuyor" hissediliyorsa neden destekliğe değil oturağın konumunda olabilir. Oturak gövdenin temeli olduğundan birkaç santimlik kayma bütün duruşu etkiler. Burada yükseklik, derinlik, eğim ve masayla ilişki sırasıyla eldeki sandalyede gözden geçirilebilecek noktaları düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

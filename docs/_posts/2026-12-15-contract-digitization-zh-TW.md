@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52162.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 合約書的數位化，混雜著電子合約、紙本合約書的掃描、收受資料的保存等各自不同的作業。因為必要的確認不同，這裡為在遠距工作或副業中處理合約書的人，整理到收受之後的整頓為止的順序。本繁體中文版不包含日文版的聯盟行銷連結。

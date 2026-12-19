@@ -7,7 +7,10 @@ translation_key: binder-checklist
 lang: ha
 permalink: /ha/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-270.svg
+image: /assets/img/post-270.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan kana ɗaure takardu ka adana su, za ka iya yin la'akari da mai ɗaure fayil. Kafin ka zaɓa, yana da muhimmanci ka duba iyakar takardun da za a ɗaure da girma. Game da ajiye takardu, duba abubuwan da za a duba kafin saya don akwatin takardu, game da ajiyar takardu a tsaye kuma duba abubuwan da za a duba kafin saya don mai riƙe fayil. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

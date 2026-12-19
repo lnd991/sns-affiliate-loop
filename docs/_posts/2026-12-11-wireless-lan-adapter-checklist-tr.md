@@ -7,7 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: tr
 permalink: /tr/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svg
+image: /assets/img/post-396.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Masaüstü bilgisayarı veya eski bir dizüstü bilgisayarı kablosuz bağlamak istediğinizde kablosuz LAN adaptörü, kabloları artırmadan bağlanmayı sağlar. Adaptörün kullanılabilmesi, desteklenen standartların ve takılacağı yerin cihazla uyumuna bağlıdır. Yönlendirici tarafının ayarı için mobil Wi-Fi yönlendirici kullanmadan önce kontrol, kablolamanın düzenlenmesi için LAN kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: iteration-089-home-office-lighting
 lang: tl
 permalink: /tl/2026/12/09/home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-089.svg
+image: /assets/img/post-089.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag matagal nakatitig sa monitor sa work-from-home, nagbabago ang paraan ng pagkapagod ng mata ayon sa liwanag at direksyon ng ilaw. Kapag masyadong maliwanag o masyadong madilim, parehong nagiging bigat ito kaya iniaayos ito ayon sa nilalaman ng gawain at oras. Iniaayos dito ang mga pangunahing kaisipan sa desk lighting.

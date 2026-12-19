@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: th
 permalink: /th/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 แม้จะพูดว่า "ไมโครโฟนไม่ถูกรู้จัก" ก็ต่างกันว่าไม่ปรากฏในรายการเลย ปรากฏในรายการแต่มาตรวัดไม่ขยับ หรือใช้ไม่ได้เฉพาะแอปบางตัว สิ่งที่ต้องดูจึงต่างกัน ก่อนซื้อใหม่ ถ้าแยกสาเหตุเป็นลำดับ การเชื่อมต่อ สิทธิ์ของ Windows แอป ไดรเวอร์ ก็จะพบจุดที่แก้ได้ จัดตามการสนับสนุนอย่างเป็นทางการของ Microsoft และ Google ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

@@ -7,7 +7,10 @@ translation_key: business-new-year-card-printing
 lang: sw
 permalink: /sw/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-147.svg
+image: /assets/img/post-147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kadi za mihadarati ya kazi, mwezi wa mwisho wa mwaka unahitaji kuandaliwa. Chapisho kinachopelekezwa nje, makosa ya data au kukosa mwisho yanaweza kuathiri mtazamo wa wateja. Hapa, kabla ya kuagiza nje, orodha ya anwani, maudhui, idadi, na mwisho zimehubiriwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

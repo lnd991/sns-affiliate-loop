@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-image-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52177.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 用 AI 圖像生成製作的圖像，即使乍看外觀整齊，仍可能文字崩壞、手指或物品數量不符。要用在資料或部落格，需要以「想傳達的內容是否正確呈現」而非「是否漂亮」來判斷。以下整理在遠距工作或副業製作的圖像，於公開、交付前從上到下依序確認的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: ai-image-free-tier
 lang: tl
 permalink: /tl/2026/12/15/ai-image-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52192.svg
+image: /assets/img/post-52192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang "libreng magagamit" ng AI image generation ay hindi nangangahulugang malayang paggawa ng kahit ilang piraso. Kahit sa libreng plano, magagamit ang paggawa at pag-edit ng imahe, ngunit may limitasyon sa gagamiting modelo at sa bilang ng paggamit, at nagbabago ang kundisyon ayon sa account at rehiyon. Dito, batay sa saklaw na makikita sa opisyal na pahina, iniaayos ang mga aytem na susuriin sa pagbasa ng libreng tier at ang mga sipag na magagawa bago maabot ang limitasyon.

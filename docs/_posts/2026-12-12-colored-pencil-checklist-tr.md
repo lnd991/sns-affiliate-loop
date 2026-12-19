@@ -7,7 +7,10 @@ translation_key: colored-pencil-checklist
 lang: tr
 permalink: /tr/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-444.svg
+image: /assets/img/post-444.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Defterlerde renk ayrımı veya şekil boyamada renkli kalem kullanmak anlamı renkle ayırmayı sağlar; sonra geri bakınca içeriği izlemek kolaylaşır. Renk sayısı fazla olunca seçim de zorlaşır, önce kullanılacak renkleri belirleyip sonra tamamlayın. Mine düzenleme aleti için kalemtraş kullanmadan önce kontrol, düzeltme aleti için silgi kullanmadan önce kontrol yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

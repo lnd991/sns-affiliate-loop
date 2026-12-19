@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/monitor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-394.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 選擇螢幕時，不要只看外觀大小，先確認是否符合放置位置與連接的設備。畫面尺寸與端子種類，直接影響作業的便利性與纜線的配置。想提高高度時可參考[螢幕架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/monitor-riser-checklist/)，想調整位置時可參考螢幕懸臂的選購前確認。

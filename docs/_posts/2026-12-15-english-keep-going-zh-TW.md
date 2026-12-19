@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52108.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英語學習無法持續，未必是因為意志薄弱。原因常出在機制這一側：單次分量太大、每次都要決定做什麼、沒有記錄做到的事。這裡整理把短時間變成習慣、用記錄調整以持續的訣竅。本繁體中文版不包含日文版的聯盟行銷連結。

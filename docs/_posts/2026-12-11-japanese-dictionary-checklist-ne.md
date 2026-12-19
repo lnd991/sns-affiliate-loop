@@ -7,7 +7,10 @@ translation_key: japanese-dictionary-checklist
 lang: ne
 permalink: /ne/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-431.svg
+image: /assets/img/post-431.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नपढिने कान्जी वा अर्थ अस्पष्ट शब्द भेटिएको बेला जापानी राष्ट्रिय भाषा कोश भनेको छापिएको पानामा औँला दौडाउँदै खोज्न मिल्ने किताब हो। खोज्न चाहेको शब्द पहिले लेखेर राख्ने, र ऐनो ताल क्रमबाट खोज्ने कि कान्जीको वर्गबाट खोज्ने भनेर तय गर्दा छान्दा द्विधा रहँदैन। हातमै यस्तै प्रयोजन पुर्‍याउने यन्त्र चाहिए इलेक्ट्रोनिक कोश प्रयोग गर्नुअघिको जाँच, र शब्द खोज्ने इसारा राख्ने हो भने [इनडेक्स ट्याब प्रयोग गर्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/index-tab-checklist/) पनि सहयोगी हुन्छ।

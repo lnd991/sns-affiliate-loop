@@ -7,7 +7,10 @@ translation_key: iteration-116-home-office-network-security
 lang: ne
 permalink: /ne/2026/12/09/home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-116.svg
+image: /assets/img/post-116.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्ने बानी बसेसँगै, घरको नेटवर्क वातावरण कामको आधार बन्छ। उपयुक्त सुरक्षा उपाय र VPN को उपयोगबाट, कामको डेटाको संरक्षण र सुरक्षित रिमोट एक्सेस वातावरण निर्माण गर्नुहोस्।

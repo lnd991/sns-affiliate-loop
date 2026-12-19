@@ -7,7 +7,10 @@ translation_key: cable-holder-checklist
 lang: ha
 permalink: /ha/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-242.svg
+image: /assets/img/post-242.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kebulun sun warwatse a kan tebur, za ka yi la'akari da mai riƙe kebul. Kafin ka zaɓa, yana da muhimmanci ka tabbatar da iyakar kebulun da za a gyara da wurin. Don tsarin kewayen caji, dubawar tashar caji kafin saya, kuma don zaɓar kebul, [Dubawar kebul na USB-C kafin saya](/sns-affiliate-loop/ha/2026/12/11/usb-c-cable-checklist/) ma tana da amfani. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

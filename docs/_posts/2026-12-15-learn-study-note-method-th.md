@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: th
 permalink: /th/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 บันทึกการเรียน สิ่งที่สำคัญไม่ใช่การคัดลอกให้สวย แต่การเก็บไว้ในรูปที่ระลึกได้ทีหลัง ถ้าคัดลอกกระดานหรือเอกสารตามเดิม ปริมาณที่อ่านเพิ่มแต่ไม่รู้ว่าเข้าใจหรือไม่ การจำกัดวัตถุประสงค์และประเด็นสำคัญ แล้วสรุปสั้น ๆ ด้วยคำของตัวเอง เป็นนิสัยที่เพิ่มประสิทธิภาพการทบทวน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

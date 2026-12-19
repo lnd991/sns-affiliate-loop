@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 使用量角器時，將中心對齊要測量的角的頂點，依 0 度刻度重疊在哪一邊，讀法會有所不同。首先決定要測量的角度範圍，並在圖上寫下是半圓還是全圓、要用內側還是外側刻度，就不會迷惘。畫直線的工具可參考直尺的導入前確認，繪製草圖的紙張可參考方格紙的導入前確認。

@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: ko
 permalink: /ko/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 학습 노트는 예쁘게 베끼는 것보다 나중에 떠올릴 수 있는 형태로 남기는 것이 중요합니다. 판서나 자료를 그대로 베끼면 읽는 양은 늘어도 이해했는지는 알 수 없습니다. 목적과 요점을 좁히고 자기 말로 짧게 다시 정리하는 습관이 복습의 효율을 올립니다.

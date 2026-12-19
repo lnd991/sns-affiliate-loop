@@ -7,7 +7,10 @@ translation_key: planner-checklist
 lang: ne
 permalink: /ne/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-286.svg
+image: /assets/img/post-286.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 तालिका व्यवस्थापन गर्नुपर्ने अवस्थामा, प्लानर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, लेख्ने तालिका र आकार पुष्टि गरिराख्नु महत्त्वपूर्ण छ। मिति जाँच्ने तरिकाका लागि टेबल क्यालेन्डर प्रयोग सुरु गर्नुअघिको जाँच, र लेख्ने कागजको जाँचका लागि नोटबुक प्रयोग सुरु गर्नुअघिको जाँच पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: direct-mail-shipping-checklist
 lang: tl
 permalink: /tl/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-178.svg
+image: /assets/img/post-178.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag magsasama-samang magpapadala ng mga abiso at iba pa, maaaring ipagkatiwala sa labas ang gawaing pagpapadala. Bago mag-order, mahalagang itakda ang uri ng mga ipapadala, ang paghawak sa data ng mga tatanggap, at ang panahon ng pagpapadala. Para sa mga abiso sa pamamagitan ng email, makatutulong ang mga kailangang tingnan bago gumamit ng email delivery, at para sa pag-iimbak at pagpapadala ng mga produkto, ang mga kailangang tingnan bago gumamit ng logistics warehouse.

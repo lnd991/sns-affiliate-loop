@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: vi
 permalink: /vi/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Đọc sách là thói quen mà việc tiếp còn khó hơn việc bắt đầu. Tuần bận không đọc gộp được thì cứ thế rời xa sách. Cái cần để tiếp không phải khí lực, mà là thiết kế nhỏ thực hiện được cả ngày bận. Ở đây sắp xếp mẹo giữ lượng, thời gian, bản ghi đọc nhỏ.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 為了維持並提升居家工作時的通訊品質，本文整理轉換光纖線路時的行政手續與應確認的要點。從目前的網路服務商轉換到新的網路服務商時，若手續出錯，線路可能會暫時無法使用，因此事前準備相當重要。本繁體中文版不包含日文版的聯盟行銷連結。

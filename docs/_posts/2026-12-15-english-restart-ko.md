@@ -7,7 +7,10 @@ translation_key: english-restart
 lang: ko
 permalink: /ko/2026/12/15/english-restart/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52123.svg"
+image: "/assets/img/post-52123.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 영어 학습이 멈추는 것은, 의지가 약해서라고는 할 수 없습니다. 목표가 너무 컸다든가, 교재가 맞지 않았다든가, 정해진 시간을 확보할 수 없었다든가, 계속할 수 없게 된 이유는 사람마다 다릅니다. 재개할 때는, 처음부터 다시 하는 것이 아니라, 멈춘 이유를 나눠 지금의 생활에 맞는 크기로 다시 만드는 것이 지름길입니다.

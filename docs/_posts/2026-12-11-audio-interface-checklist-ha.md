@@ -7,7 +7,10 @@ translation_key: audio-interface-checklist
 lang: ha
 permalink: /ha/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-430.svg
+image: /assets/img/post-430.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kafin ka saya na'urar sauti, fara rubuta abin da za ka haɗa. Idan ka yi tunanin haɗa makirufo da kayan kiɗa zuwa tashar shiga, kuma lasifika da belun kunne zuwa tashar fita, tabbatar da ko adadi da siffar tashoshi sun isa zai sauƙaƙa zaɓi. Don ainihin shigarwa, dubawar makirufo na PC kafin saya, kuma don tabbatarwa kusa da kunne, Dubawar belun kunne kafin saya ma tana da amfani. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

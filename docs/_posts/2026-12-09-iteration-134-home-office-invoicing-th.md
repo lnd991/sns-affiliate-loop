@@ -7,7 +7,10 @@ translation_key: iteration-134-home-office-invoicing
 lang: th
 permalink: /th/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-134.svg
+image: /assets/img/post-134.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 เมื่อธุรกรรมของงานเสริมเพิ่มขึ้น การประสานการออกใบแจ้งหนี้กับการยืนยันการรับเงินเข้ามักถูกเลื่อนไปหลัง ยอดค้างรับที่รู้หลังผ่านกำหนด มีผลไม่เพียงการหมุนเวียนเงินทุน แต่กระทบความสัมพันธ์กับคู่ค้าด้วย ที่นี่สรุปวิธีติดตามการรับเงินเข้าตามใบแจ้งหนี้ และกระแสการติดต่อเมื่อยังไม่ได้รับชำระ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

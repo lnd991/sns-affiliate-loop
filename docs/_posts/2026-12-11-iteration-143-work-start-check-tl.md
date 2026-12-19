@@ -7,7 +7,10 @@ translation_key: iteration-143-work-start-check
 lang: tl
 permalink: /tl/2026/12/11/work-start-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-143.svg
+image: /assets/img/post-143.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa work-from-home, ang maliliit na depekto bago magsimula ng trabaho ay maaaring huminto sa gawain sa buong umaga. Maluwag na koneksyon ng power cable, hindi matatag na linya, mga dokumentong dapat sana'y bubuksan ngunit hindi matagpuan. Kung pagkatapos ng trabaho pa lang sasaliksikin ang mga ito nang sabay-sabay, tatagal ito, kaya't mas mabilis ang pagtukoy ng sanhi kung susuriin ang mga ito nang sunud-sunod sa ilang minuto bago magsimula. Iniaayos dito ang paraan ng pagbuo ng pre-work check na natatapos sa 5 minuto araw-araw.

@@ -7,7 +7,10 @@ translation_key: loose-leaf-checklist
 lang: ne
 permalink: /ne/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-327.svg
+image: /assets/img/post-327.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोटपेज साट्दै प्रयोग गर्दा क्रम बदल्न र फेरि लेख्न सजिलो हुन्छ। लुज लिफमा प्वालको दूरी बाँध्ने औजारसँग मिल्छ कि भन्नेले पल्टाउने अनुभूति बदलिन्छ। नोटबुक छान्ने समग्र तरिकाका लागि नोटबुक प्रयोग गर्नुअघिको जाँच, लेख्ने कलमका लागि बलपेन प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

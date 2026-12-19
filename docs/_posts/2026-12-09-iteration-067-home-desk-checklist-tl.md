@@ -7,7 +7,10 @@ translation_key: iteration-067-home-desk-checklist
 lang: tl
 permalink: /tl/2026/12/09/home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Hindi tulad sa opisina ng kompanya, ang kapaligiran ng desk sa bahay ay maaaring sariling pasyahan. Sa kabilang banda, walang nagsusuri nito para sa iyo. Ipinapakita ng "Gabay sa Kalusugang Panggawa sa Paggamit ng mga Kagamitang Pang-impormasyon" ng Ministry of Health, Labour and Welfare ng Japan ang mga kaisipan sa pagsasaayos ng kapaligiran at paraan ng trabaho sa computer. Bago bumili ng bagong upuan o desk, suriin ang kasalukuyang kapaligiran sa 6 na aytem.

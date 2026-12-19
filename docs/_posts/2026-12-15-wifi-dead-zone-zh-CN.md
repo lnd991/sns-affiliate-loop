@@ -7,7 +7,10 @@ translation_key: wifi-dead-zone
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/wifi-dead-zone/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56038.svg
+image: /assets/img/post-56038.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想用一台路由器覆盖全家时，房间的角落或走廊尽头Wi-Fi会变弱。换新之前，先从安装位置和障碍物的重新审视按顺序确认。把原因的排查方法按负担小的顺序汇总了。本简体中文版不包含日文版的联盟营销链接。

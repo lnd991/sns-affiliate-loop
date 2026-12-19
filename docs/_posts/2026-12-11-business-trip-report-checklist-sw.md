@@ -7,7 +7,10 @@ translation_key: business-trip-report-checklist
 lang: sw
 permalink: /sw/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-434.svg
+image: /assets/img/post-434.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Bada ya kurudi kutoka kwa safari ya kazi, ratiba na matumizi ya mkono zilinganishwe, mahali pa kwenda, tarehe, na kiasi cha matumizi haliwezi kueleweka. Ripoti, rekodi ya usafiri na rekodi ya matumizi zinazokuwa kwa mpangilio sawa, msomaji anaweza kuhubiri kwa urahisi. Hisabu ya matumizi ya safari, uthibitisho kabla ya kuingiza fomu ya hisabu ya matumizi, upangaji wa risiti, uthibitisho kabla ya kuingiza faili ya risiti pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

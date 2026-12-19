@@ -7,7 +7,10 @@ translation_key: english-review
 lang: am
 permalink: /am/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52133.svg
+image: /assets/img/post-52133.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 የእንግሊዝኛ ትምህርት የመመልከት ዓላማ ማስታወሻውን በሚያምር በመሙላት አይደለም። ያደረጉትን መመዝገብ፣ ያልቻሉትን ምክንያት መለየት፣ ቀጣዩን ሳምንት የሚሞክሩትን ነገር አንዱን መወሰን በመነሳት ነው። እዚህ ላይ፣ በአጭር ጊዜ የሚቀጥል የመመልከት ሂደትን፣ መመዝገብ፣ መከፋፈል፣ ቀጣዩ እርምጃ፣ በወር አንድ ጊዜ የአሁኑን ቦታ ማረጋገጥ በቅደም ተከተል እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

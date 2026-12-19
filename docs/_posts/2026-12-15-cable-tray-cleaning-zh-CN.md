@@ -7,7 +7,10 @@ translation_key: cable-tray-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52048.svg
+image: /assets/img/post-52048.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌子下方的理线槽是让布线不显眼、脚边整洁的工具。但盖板和沟槽容易积灰，插线板和插头放在其中时，灰尘与湿气叠加可能导致意想不到的事故。NITE（产品评价技术基础机构）用再现影像展示了积污导电现象。这是插头周围的棉絮和湿气使刀片之间有电流通过，反复火花放电而碳化、导电化，最终起火的现象。清扫不只是整理外观，也是确认用电安全的机会。本简体中文版不包含日文版的联盟营销链接。

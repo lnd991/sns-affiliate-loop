@@ -7,7 +7,10 @@ translation_key: smartphone-gimbal-checklist
 lang: ne
 permalink: /ne/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-268.svg
+image: /assets/img/post-268.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 खिच्तो वा प्रसारणमा स्मार्टफोन प्रयोग गर्ने अवस्थामा, स्मार्टफोनको जिम्बल लगाउने विकल्प सोच्न सकिन्छ। छान्नुअघि, जोड्ने स्मार्टफोनको आकार र जडान गर्ने तरिका जाँची राख्नु जरुरी छ। स्थिर गरेर खिच्ने तरिका स्मार्टफोनको त्रिपोडको जडानअघि जाँच, पीसी प्रयोग गरेर खिच्ने वातावरण घरबाट काम गर्दाको वेबक्यामसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

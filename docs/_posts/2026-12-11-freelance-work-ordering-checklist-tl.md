@@ -7,7 +7,10 @@ translation_key: freelance-work-ordering-checklist
 lang: tl
 permalink: /tl/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-150.svg
+image: /assets/img/post-150.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag ipinagagawa ang paggawa ng website, disenyo, pagsusulat, paggawa ng video, at iba pa sa iba, maiiwasan ang hindi pagkakaintindihan kung aayusin muna ang mga kinakailangan at kundisyon bago mag-order. Iniaayos dito ang mga bagay na susuriin sa pag-order at ang mga isusulat sa liham ng paghiling.

@@ -7,7 +7,10 @@ translation_key: iteration-114-home-office-learning
 lang: tl
 permalink: /tl/2026/12/09/home-office-learning/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-114.svg
+image: /assets/img/post-114.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang patuloy na pagkatuto ng mga bagong kasanayan sa work-from-home o side job ay nagiging sangang-daan ng paglaki. Ngunit kapag walang gawi ng pagpapatuloy sa pag-aaral, madaling matapos lamang sa maikling pag-aaral. Iminumungkahi dito ang paraan ng pagdidisenyo ng tuloy-tuloy na gawi sa pag-aaral at ng epektibong pagsulong ng sariling pagpapaunlad.

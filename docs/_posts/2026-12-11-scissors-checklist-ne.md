@@ -7,7 +7,10 @@ translation_key: scissors-checklist
 lang: ne
 permalink: /ne/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-291.svg
+image: /assets/img/post-291.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागज वा टेप काट्ने अवस्थामा कैंची प्रयोग गर्ने विकल्प सोचिन्छ। छनोट गर्नुअघि काट्ने सामग्रीको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। एकसाथ काट्ने तरिकाका लागि कागज काट्ने यन्त्र किन्नुअघिको जाँच, टेप काट्ने तरिकाका लागि टेप कटर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

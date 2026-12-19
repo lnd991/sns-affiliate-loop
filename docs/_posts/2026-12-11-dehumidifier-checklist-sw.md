@@ -7,7 +7,10 @@ translation_key: dehumidifier-checklist
 lang: sw
 permalink: /sw/2026/12/11/dehumidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-271.svg
+image: /assets/img/post-271.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Unyevu wa ndani unapokusudia kupunguzwa, kifaa cha kupunguza unyevu kinaweza kuingizwa. Kabla ya kuchagua, eneo la kusakina na utekelezaji wa chombo kuhubiriwe. Vifaa vya kuongeza unyevu, uthibitisho kabla ya kuingiza chaguzi cha joto hewa, vifaa vya hewa, [uthibitisho kabla ya kuingiza kisafisha hewa kidogo](/sns-affiliate-loop/sw/2026/12/11/air-purifier-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

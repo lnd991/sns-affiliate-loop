@@ -7,7 +7,10 @@ translation_key: safety-pin-checklist
 lang: ko
 permalink: /ko/2026/12/11/safety-pin-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-313.svg"
+image: "/assets/img/post-313.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 서류나 소품을 고정하기 위해, 안전핀의 도입을 검토하는 일이 있습니다. 고르기 전에, 고정할 물건의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 관련 확인은 압핀 도입 전 확인 글이나 마스킹 테이프 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: ai-translation-free-tier
 lang: tr
 permalink: /tr/2026/12/15/ai-translation-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52194.svg
+image: /assets/img/post-52194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ çevirisinde "ücretsiz kullanılabilir" ifadesinin içeriği hizmete göre tamamen değişir. Ekrandan kullanılan çeviri aracı ayın karakter sayısı ve özellikle sınırlanırken API ayın ücretsiz payı veya saat başı üst sınırla sınırlanır. Yalnızca rakam karşılaştırması özellik ve üst sınır farkını gözden kaçırır. Burada her şirketin resmî sayfasında kontrol edilebilen kapsam üzerinden ücretsiz kotayı okuma yöntemini ve yetip yetmeyeceğini sağlama adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

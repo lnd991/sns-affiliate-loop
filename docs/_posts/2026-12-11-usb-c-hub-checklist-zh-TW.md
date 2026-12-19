@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 筆記型電腦端子較少時，可考慮用 USB-C 集線器增加連接對象。選購前先確認要連接的裝置、所需端子與電源取得方式很重要。放置方式的重新檢視可參考筆記型電腦支架的選購前確認，周邊裝置整體的確認可參考在家工作的周邊裝置。

@@ -7,7 +7,10 @@ translation_key: external-dvd-drive-checklist
 lang: ne
 permalink: /ne/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-280.svg
+image: /assets/img/post-280.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 एक्सटर्नल DVD ड्राइभ प्रयोग गर्ने विकल्प सोच्दा, पढ्ने डिस्कको प्रकार र जडान गर्ने तरिका पहिले नै जाँचीराख्नु जरुरी छ। जडानसम्बन्धी तयारीका लागि USB मेमोरी किन्नुअघिको जाँच, डिस्क पढ्ने कामको व्यवस्थाका लागि SD कार्ड रिडर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

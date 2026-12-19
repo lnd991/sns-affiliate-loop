@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
 translation_key: floor-cushion-checklist
 lang: tl
-permalink: /tl/2026/12/12/floor-cushion-checklist/
+permalink: /tl/2026/12/12/floor-cushion-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa mahahabang oras ng pag-upo, mababago ang pakiramdam ng baywang at tuhod sa kaunting pagkakaiba lamang ng taas ng kinuupuan. Kapag nagdagdag ng isang floor cushion, tataas ang kinuupuan, kaya nararapat na unang tingnan ang kombinasyon ng taas kasama ang desk. Para sa pagsasaayos ng mga paa, makatutulong ang mga kailangang tingnan bago bumili ng footrest, at para sa suporta sa kamay, ang desk mat at wrist rest.

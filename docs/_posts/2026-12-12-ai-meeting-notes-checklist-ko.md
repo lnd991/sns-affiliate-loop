@@ -7,7 +7,10 @@ translation_key: ai-meeting-notes-checklist
 lang: ko
 permalink: /ko/2026/12/12/ai-meeting-notes-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-1305.svg"
+image: "/assets/img/post-1305.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI에 회의 녹음이나 문자 기록을 넘기면 메모 초안을 짧은 시간에 만들 수 있습니다. 한편, 동의 없이 녹음하거나 문자 기록의 오류를 그대로 공유하면 나중에 정정하는 수고나 정보 유출의 원인이 됩니다. AI는 초안을 만드는 담당으로 정하고, 다음 6가지를 사람 쪽에서 확인합니다.

@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: tl
 permalink: /tl/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-377.svg
+image: /assets/img/post-377.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag nagsusulat habang nakabukas ang notebook, mas madaling makarating ang presyon ng panulat kung may matigas na ibabaw sa ilalim. Sa writing board, nagbabago ang pakiramdam sa pagsulat ayon sa tugma ng laki at tigas ng papel na isusulatan. Para sa paraan ng pagpili ng papel, makatutulong ang pagsusuri bago gumamit ng notebook, at para sa kasangkapan sa pagsulat, ang pagsusuri bago gumamit ng ballpoint pen.

@@ -7,7 +7,10 @@ translation_key: book-stand-checklist
 lang: tl
 permalink: /tl/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-196.svg
+image: /assets/img/post-196.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag bubuksan ang mga libro o sanggunian habang nagtatrabaho, maaaring isaalang-alang ang paggamit ng book stand. Bago pumili, mahalagang tiyakin ang laki ng ilalagay na mga sanggunian at ang lugar ng paglalagyan sa ibabaw ng desk. Para sa paglalagay sa palibot ng screen, makatutulong ang mga kailangang tingnan bago bumili ng smartphone stand, at para sa pagsulong ng pag-aaral, ang mga gawiang pag-aaral para sa work-from-home at side job.

@@ -7,7 +7,10 @@ translation_key: wifi-slow-at-night
 lang: vi
 permalink: /vi/2026/12/15/wifi-slow-at-night/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54021.svg
+image: /assets/img/post-54021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ban ngày không vấn đề nhưng tới tối Wi-Fi có khi thấy nặng. Có thể nghĩ đến các lý do: khung giờ sử dụng của gia đình chồng nhau, thiết bị chuyển sang phòng xa, đồng bộ và cập nhật chạy ngầm. Đừng theo thứ tự mình đoán mò, mà hãy xác nhận vừa so sánh trong cùng điều kiện.

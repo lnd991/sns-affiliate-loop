@@ -7,7 +7,10 @@ translation_key: compass-checklist
 lang: fa
 permalink: /fa/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-318.svg
+image: /assets/img/post-318.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که دایره می‌کشیم، ممکن است راه‌اندازی پرگار را در نظر بگیریم. پیش از انتخاب، مهم است بزرگی دایره‌ای که می‌خواهید بکشید و محل استفاده را بررسی کنیم. بررسی‌های مرتبط را نیز بررسی پیش از راه‌اندازی خط‌کش و بررسی پیش از راه‌اندازی مداد مکانیکی ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

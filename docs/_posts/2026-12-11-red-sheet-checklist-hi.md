@@ -7,7 +7,10 @@ translation_key: red-sheet-checklist
 lang: hi
 permalink: /hi/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-370.svg
+image: /assets/img/post-370.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अध्ययन सामग्री में याद करने चाहे शब्द लाल अक्षरों में लिखकर, लाल शीट ऊपर रखकर छिपाया जाता है। अपनाने से पहले किस दायरे को छिपाना है और शीट का आकार हाथ की अध्ययन सामग्री से मेल खाता है या नहीं, जाँच लें तो चुनना आसान हो जाता है। अक्षर छिपाने की व्यवस्था शब्द कार्ड खरीदने से पहले की पुष्टि में, और रंग से निशान लगाने का तरीका हाइलाइटर लेने से पहले की पुष्टि में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

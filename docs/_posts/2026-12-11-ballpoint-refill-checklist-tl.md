@@ -7,7 +7,10 @@ translation_key: ballpoint-refill-checklist
 lang: tl
 permalink: /tl/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-388.svg
+image: /assets/img/post-388.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag pumayat ang tinta matapos magsulat nang tuloy-tuloy, may paraan na palitan lamang ang refill nang hindi pinapalitan ang katawan. Nakasalalay sa pagkatugma ng modelo ng katawan at ng haba ng refill kung maayos itong kakasya. Para sa pagpili ng katawan, makatutulong ang mga kailangang tingnan bago bumili ng ballpoint pen, at para sa pagpapuno ng tinta, ang mga kailangang tingnan bago bumili ng fountain pen ink.

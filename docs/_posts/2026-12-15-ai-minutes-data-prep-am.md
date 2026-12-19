@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: am
 permalink: /am/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 የስብሰባውን ድምፅ ወይም ሰነዶች እንዳሉ ወደ AI የስብሰባ ማስታወሻ ሲላኩ፣ ዋና ዋና ነገሮች ይደበላላሉ ወይም ያልተነገሩ ይዘቶች ይጨመራሉ። የAI የስብሰባ ማስታወሻ ጥራት ከማጠቃለያ ትዕዛዙ ይልቅ በግብዓት መረጃው ይበዛል። እዚህ የስብሰባውን ቀድሞና ኋላ የሚዘጋጁ መረጃዎችንና ከመላክ በፊት የሚመለከተውን ቅደም ተከተል እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

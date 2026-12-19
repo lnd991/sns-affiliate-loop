@@ -7,7 +7,10 @@ translation_key: desk-humidifier-checklist
 lang: fa
 permalink: /fa/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-181.svg
+image: /assets/img/post-181.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 در اطراف میز کار خانگی، ممکن است راه‌اندازی دستگاه رطوبت‌ساز میز را در نظر بگیریم. پیش از گذاشتن، مهم است بررسی محل قرارگیری و روش آب‌دهی و دفعات نگهداری را انجام دهیم. چیدمان نورپردازی را نورپردازی کار خانگی و چیدمان کل محیط کار را طراحی جامع محیط کار خانگی نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

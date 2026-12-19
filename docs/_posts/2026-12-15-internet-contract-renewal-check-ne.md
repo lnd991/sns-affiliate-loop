@@ -7,7 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: ne
 permalink: /ne/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svg
+image: /assets/img/post-55012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 लाइन-सम्झौता कहिले नवीकरण हुन्छ, नवीकरण नगर्ने हो भने कहिलेसम्ममा सम्पर्क गर्नुपर्छ भन्ने कुरा, सम्झेर मात्रै भरपर्दो निर्णय हुँदैन। सर्त सेवा-प्रदायकअनुसार फरक हुने हुँदा, रकम वा अवधिको मापदण्ड अरूको सूचनाबाट निर्धारण नगरी, आफ्नै सम्झौता-कागजात र माइ-पेजबाट पुष्टि गर्नुहोस्। कागजात, माइ-पेज, म्यादको मेमो, रेकर्डको क्रममा अगाडि बढ्नुहोस्।

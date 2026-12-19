@@ -7,7 +7,10 @@ translation_key: headset-connection-drops
 lang: ko
 permalink: /ko/2026/12/15/headset-connection-drops/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52009.svg
+image: /assets/img/post-52009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 회의 도중에 소리가 사라진다. 마이크만 끊긴다. 절전 모드에서 돌아오면 매번 끊겨 있다. 같은 「연결이 끊긴다」라도, 유선인지 Bluetooth인지, 소리인지 마이크인지에 따라 볼 장소가 달라집니다. 교체하기 전에, 끊기는 방식과 연결 방식을 단서로 원인을 좁히는 절차를 정리합니다.

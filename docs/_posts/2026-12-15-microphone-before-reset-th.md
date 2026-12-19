@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: th
 permalink: /th/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อไมโครโฟนอาการไม่ดี "เริ่มต้นการตั้งค่าใหม่" ดูเป็นวิธีแก้ที่รวดเร็ว แต่การเริ่มต้นใหม่ไม่ใช่การดำเนินการย้อนกลับ แต่เป็นการแทนที่ด้วยค่ามาตรฐาน อุปกรณ์อินพุต ระดับเสียง สิทธิ์ต่อแอป ไปจนถึงการเน้นเสียงก็เปลี่ยน และบางครั้งก็เสียการตั้งค่าโดยไม่หาย จัดสิ่งที่ควรตรวจก่อนเริ่มต้นใหม่ จากการสนับสนุนอย่างเป็นทางการของ Microsoft และ Google ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

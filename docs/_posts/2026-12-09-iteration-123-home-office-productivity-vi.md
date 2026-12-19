@@ -7,7 +7,10 @@ translation_key: iteration-123-home-office-productivity
 lang: vi
 permalink: /vi/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-123.svg
+image: /assets/img/post-123.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Trong làm việc tại nhà và nghề phụ, để kết hợp năng suất và chất lượng, thiết kế bản thân công việc là quan trọng. Đề xuất phương pháp nâng cao năng suất và chất lượng của công việc tại nhà.

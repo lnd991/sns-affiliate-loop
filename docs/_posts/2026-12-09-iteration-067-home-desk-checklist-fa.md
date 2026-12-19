@@ -7,7 +7,10 @@ translation_key: iteration-067-home-desk-checklist
 lang: fa
 permalink: /fa/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 برخلاف دفتر شرکت، محیط میز کار در خانه را خودتان تعیین می‌کنید. از طرف دیگر، هیچ‌کس به‌جای شما آن را بررسی نمی‌کند. راهنمای «مدیریت بهداشت حرفه‌ای در کار با تجهیزات رایانه‌ای» وزارت بهداشت، کار و رفاه اجتماعی ژاپن، شیوه سامان‌دهی محیط و روش کار در کار با کامپیوتر را توضیح می‌دهد. قبل از تعویض صندلی یا میز، محیط فعلی خود را با ۶ مورد بررسی کنید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

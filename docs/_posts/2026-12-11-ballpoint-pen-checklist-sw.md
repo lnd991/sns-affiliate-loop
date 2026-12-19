@@ -7,7 +7,10 @@ translation_key: ballpoint-pen-checklist
 lang: sw
 permalink: /sw/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-295.svg
+image: /assets/img/post-295.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Wakati unapokuwa na andiko kwenye daftari au nyaraka, kuingiza kalamu ya bobo kinaweza kuzingatiwa. Kabla ya kuchagua, eneo la kuandika na eneo la kuweka kuhubiriwe. Utaiyari wa eneo la kuandika, uthibitisho kabla ya kuingiza daftari, utekelezaji wa vifaa vya kuandika, uthibitisho kabla ya kuingiza keshi ya kalamu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

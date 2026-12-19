@@ -7,7 +7,10 @@ translation_key: iteration-140-home-office-learning-plan
 lang: tl
 permalink: /tl/2026/12/09/home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-140.svg
+image: /assets/img/post-140.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Para matutunan ang bagong kasanayan habang ipinagpapatuloy ang work-from-home o side job, kailangan ang parehong pagtatiyak ng oras at paraan ng pagpapatuloy. Kahit magtakda ng layunin sa pag-aaral, marami ang gumuguho sa plano dahil sa kabusugan ng trabaho. Iniaayos dito ang paraan ng pagbuo ng planong nagpapatuloy nang walang pagpupuwersa at ang paraan ng pagtatala at pagrepaso.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 想用背誦卡學習時，選購前先確認記憶範圍與保管方法很重要。配合記憶範圍，也請一併確認尺寸與攜帶方式。查詢方式可參考[電子辭典的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/electronic-dictionary-checklist/)與桌面白板的選購前確認。

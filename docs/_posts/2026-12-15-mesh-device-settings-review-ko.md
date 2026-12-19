@@ -7,7 +7,10 @@ translation_key: mesh-device-settings-review
 lang: ko
 permalink: /ko/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svg
+image: /assets/img/post-52226.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 메시 Wi-Fi는 여러 기기가 하나의 네트워크로 작동하는 방식입니다. 노드를 늘렸을 때, 이사나 가구 배치 변경으로 둔 곳이 바뀌었을 때, 펌웨어가 업데이트되었을 때, 설정은 어느새 「지금의 집」과 맞지 않게 됩니다. 점검의 목적은 전부 초기화하는 것이 아니라, 현 상태를 남긴 채 효과 없는 설정과 위험한 설정을 하나씩 고치는 것입니다.

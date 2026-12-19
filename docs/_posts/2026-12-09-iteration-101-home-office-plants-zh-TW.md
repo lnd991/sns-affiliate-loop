@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌上有綠植，螢幕視線を離れたときに気分を切り替えやすくなります。一方で、置場所や水管理の誤りにより、葉が傷んだり、土や水でデスクを汚したりします。此處整理在宅工作のデスクに植物を置くときの方法。

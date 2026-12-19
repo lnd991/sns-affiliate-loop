@@ -7,7 +7,10 @@ translation_key: resume-checklist
 lang: tl
 permalink: /tl/2026/12/11/resume-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-400.svg
+image: /assets/img/post-400.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag naghahanda ng mga dokumento para sa aplikasyon, kapag may kulang na item sa resume, mapapansin mo ito pagkatapos isumite. Kapag napagpasyahan nang una ang mga isusulat na item at ang paghawak sa litrato, mababawasan ang muling pagsulat. Para sa dokumentong detalyadong naglalahad ng karanasan sa trabaho, makatutulong ang mga kailangang tingnan bago magsulat ng work history document, at para sa pag-iimbak ng mga dokumento ng aplikasyon, ang mga kailangang tingnan bago gumamit ng clear file.

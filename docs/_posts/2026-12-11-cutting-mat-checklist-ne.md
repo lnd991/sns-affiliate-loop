@@ -7,7 +7,10 @@ translation_key: cutting-mat-checklist
 lang: ne
 permalink: /ne/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-369.svg
+image: /assets/img/post-369.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागज काट्दा डेस्कमा घोचिन नदिने तलको सतह भए भर पर्ने हुन्छ। कटिङ म्याट मितेरीको स्थान र आफ्नो कामको आकारसँग मिल्छ कि भन्नेले प्रयोगको सजिलोपन फरक पर्छ। काट्ने औजारका लागि कटर नाइफ किन्नुअघिको जाँच, रेखा तान्ने औजारका लागि रुलर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

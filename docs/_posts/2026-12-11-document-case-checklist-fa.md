@@ -7,7 +7,10 @@ translation_key: document-case-checklist
 lang: fa
 permalink: /fa/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-238.svg
+image: /assets/img/post-238.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که اسناد را یک‌جا نگهداری می‌کنیم، ممکن است راه‌اندازی کیف اسناد را در نظر بگیریم. پیش از انتخاب، مهم است محدوده اسناد قرارگرفته و اندازه را بررسی کنیم. نگهداری عمودی اسناد را بررسی پیش از راه‌اندازی پایه فایل و نحوه برخورد با اسناد غیرلازم را بررسی پیش از راه‌اندازی دستگاه کاغذخردکن نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

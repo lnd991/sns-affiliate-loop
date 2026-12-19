@@ -7,7 +7,10 @@ translation_key: dns-settings-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/dns-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52085.svg
+image: /assets/img/post-52085.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 线路更换、路由器更换、工作用终端的追加。在这些时机的前后，有时只有DNS的设置旧着留下。重看的目的不是塞进“变快的设置”，而是掌握现在哪里指定了什么，减少无法说明的覆盖。前提是更改之前先做成能恢复的状态。本简体中文版不包含日文版的联盟营销链接。

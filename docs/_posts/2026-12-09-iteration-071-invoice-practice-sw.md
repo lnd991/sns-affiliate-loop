@@ -7,7 +7,10 @@ translation_key: iteration-071-invoice-practice
 lang: sw
 permalink: /sw/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-071.svg
+image: /assets/img/post-071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Wakati wafanyabiashara bure wanapoanza kutoa na kupokea fomu za uliza, wakati wa kuhakikisha utekelezaji wa mfumo wa Invoisi unafika. Mfumo wa Invoisi wa kodi ya bidhaa ulianza tarehe 1 Oktoba 2023. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 報銷代墊費用時，金額依據是否齊全會影響被退回的次數。費用報銷單若先決定收據的黏貼方式與合計的確認，會更容易填寫。收據的保存可參考收據文件夾的選購前確認，出差的記錄可參考出差報告單的選購前確認。

@@ -7,7 +7,10 @@ translation_key: contract-renewal-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/contract-renewal-check/
-image: /assets/img/post-52022.svg
+image: /assets/img/post-52022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Với hợp đồng, nếu đợi gần đến lúc gia hạn mới xác nhận điều kiện thì có khi muốn đổi cũng không kịp. Nếu xác nhận trước việc có tự động gia hạn hay không, số tiền và phạm vi công việc, phương thức liên hệ, bạn có thể bình tĩnh quyết định gia hạn hay xem lại. Ở đây sắp xếp các mục cần xem lại trước khi gia hạn và cách để lại bản ghi khi xác nhận với đối tác.

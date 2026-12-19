@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在家工作與客戶推進業務時，會產生契約書寄送與交換的麻煩。使用電子契約時，締結前確認與對方的合意內容、本人確認方式、締結後的保管方式也很重要。客戶應對的進行方式可參考在家工作的客戶應對，請款相關的整理可參考自由工作者的費用列計與請款手續。

@@ -7,7 +7,10 @@ translation_key: iteration-130-home-office-self-management
 lang: tl
 permalink: /tl/2026/12/09/home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-130.svg
+image: /assets/img/post-130.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa trabaho sa bahay sa work-from-home o side job, ang sariling pamamahala at lakas ng pagpapatuloy ang nagpapasya ng resulta. Hindi tulad sa opisyo, ang lahat ng sariling pamamahala ay sariling responsibilidad, kaya mahalaga ang pagbuo ng mekanismo ng self-management.

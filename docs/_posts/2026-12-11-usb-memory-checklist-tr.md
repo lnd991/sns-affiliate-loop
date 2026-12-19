@@ -7,7 +7,10 @@ translation_key: usb-memory-checklist
 lang: tr
 permalink: /tr/2026/12/11/usb-memory-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-206.svg
+image: /assets/img/post-206.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Veri aktarma ve saklama işinde USB bellek kullanıyorsanız bağlanacak konektörün türünü ve saklanacak verinin kapsamını kontrol etmek önemlidir. Saklama yerinin kontrolü için harici SSD hazırlama öncesi kontrol listesine, yedekleme adımları için PC yedekleme ve kurtarma yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

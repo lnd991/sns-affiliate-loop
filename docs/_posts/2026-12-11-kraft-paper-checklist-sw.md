@@ -7,7 +7,10 @@ translation_key: kraft-paper-checklist
 lang: sw
 permalink: /sw/2026/12-11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-375.svg
+image: /assets/img/post-375.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Zawadi au nyaraka zinapokambwa, karatasi ya kerafti inaweza kukambwa kwa urahisi. Ukubwa wa vitu na uzito wa karatasi kinacholingana, huongeza urahisi. Barua pepe ya kukamba, [uthibitisho kabla ya kuingiza barua pepe](/sns-affiliate-loop/sw/2026/12/11/envelope-checklist/), uhifadhi baada ya kukamba, [uthibitisho kabla ya kuingiza sanduku la faili](/sns-affiliate-loop/sw/2026/12/11/file-box-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

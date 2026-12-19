@@ -7,7 +7,10 @@ translation_key: iteration-114-home-office-learning
 lang: ne
 permalink: /ne/2026/12/09/home-office-learning/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-114.svg
+image: /assets/img/post-114.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबबाट नयाँ सीप सिकिरहनु विकासको स्रोत हुन्छ। तर सिकाइ जारी राख्ने बानी नभए, छोटो अवधिको सिकाइमा टुङ्गिने अवस्था धेरै हुन्छ। जारी रहने सिकाइको बानी डिजाइन गरेर, आफैलाई विकास गर्ने कुरा प्रभावकारी रूपमा अगाडि बढाउने तरिका सुझाव गरिएको छ।

@@ -7,7 +7,10 @@ translation_key: hanging-file-checklist
 lang: fa
 permalink: /fa/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-343.svg
+image: /assets/img/post-343.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 فایل آویز، نگهداری است که اسناد را با تب جدا کرده و در کشو آویزان می‌کند. پیش از خرید، اگر بررسی کنید تب کجا قرار می‌گیرد و ریل با کشوی موجود سازگار است یا خیر، بعداً نیاز به جایگزینی نمی‌شود. روش ایستاده گذاشتن اسناد را بررسی پیش از راه‌اندازی باکس فایل و روش تقسیم داخل کشو را بررسی پیش از راه‌اندازی سازماندهی کشو نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: thermo-hygrometer-checklist
 lang: ko
 permalink: /ko/2026/12/11/thermo-hygrometer-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-269.svg"
+image: "/assets/img/post-269.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 실내 온도와 습도를 확인할 때 온습도계 도입을 검토하는 경우가 있습니다. 고르기 전에 두는 곳과 표시 읽는 방법을 확인해 두는 것이 중요합니다. 습도 관련 가전은 책상용 가습기 도입 전 확인 글을, 공기 관련 가전은 소형 공기청정기 도입 전 확인 글도 참고할 수 있습니다.

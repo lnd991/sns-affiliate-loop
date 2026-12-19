@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-543.svg
 translation_key: home-office-air-quality-checklist
 lang: tl
-permalink: /tl/2026/12/12/home-office-air-quality-checklist/
+permalink: /tl/2026/12/12/home-office-air-quality-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag mahahabang oras ang ginugol sa bahay, ang pagsasara ng hangin, katuyuan, at alikabok ay dahan-dahang nakakaapekto sa konsentrasyon sa trabaho. Bago bumili ng mga kagamitan sa air quality, kung una pang mapagpapasyahan ang "gusto bang mag-bentilasyon, ayusin ang kahalumigmigan, o bawasan ang alikabok", nababawasan ang mga walang kuwentang bibilhin. Para sa pagbaba ng kahalumigmigan, makatutulong ang mga kailangang tingnan bago bumili ng dehumidifier; kapag nababahala sa katuyuan, ang mga kailangang tingnan bago bumili ng desk humidifier; at para sa paglaban sa alikabok, ang mga kailangang tingnan bago bumili ng maliit na air purifier.

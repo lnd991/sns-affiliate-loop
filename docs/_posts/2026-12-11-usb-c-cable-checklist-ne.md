@@ -7,7 +7,10 @@ translation_key: usb-c-cable-checklist
 lang: ne
 permalink: /ne/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-194.svg
+image: /assets/img/post-194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 यन्त्र जडान वा चार्ज गर्दा, USB-C केबलको लम्बाइ र कनेक्टरको दिशाले प्रयोगको सजिलोपनमा असर पार्छ। छनोट गर्नुअघि, प्रयोग गर्ने यन्त्र र राख्ने ठाउँको दूरी जाँचीराख्नु जरुरी छ। जडान वातावरणको जाँच USB-C हब किन्नुअघिको जाँच, चार्जरको जाँच [USB-C चार्जर किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/usb-charger-checklist/) पनि हेर्नुहोस्।

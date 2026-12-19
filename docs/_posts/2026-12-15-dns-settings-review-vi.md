@@ -7,7 +7,10 @@ translation_key: dns-settings-review
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/dns-settings-review/
-image: /assets/img/post-52085.svg
+image: /assets/img/post-52085.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Chuyển đường truyền, thay router, thêm thiết bị đầu cuối dùng cho công việc. Trước và sau những dịp đó, có khi chỉ cài đặt DNS còn sót lại cũ. Mục đích xem lại không phải là đưa vào "cài đặt nhanh hơn", mà là nắm được bây giờ ở đâu đang chỉ định cái gì, giảm sự ghi đè không giải thích được. Điều kiện tiên quyết là tạo trạng thái có thể quay về trước khi đổi.

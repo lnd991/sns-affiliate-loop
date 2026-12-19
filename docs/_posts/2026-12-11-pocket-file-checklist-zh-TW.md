@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 口袋檔案夾是讓每個口袋各放一張文件，以便立刻取出所需那張的工具。購買前先確認相對於想分類的文件數量，口袋數量是否足夠，以及文件會以哪個方向取出，開始使用後就不會迷惘。集中裝訂文件的方法可參考透明資料簿的選購前確認，逐張分開攜帶的方法可參考透明資料夾的選購前確認。

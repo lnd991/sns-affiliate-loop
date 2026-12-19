@@ -7,7 +7,10 @@ translation_key: hole-punch-checklist
 lang: ne
 permalink: /ne/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-376.svg
+image: /assets/img/post-376.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात फाइलमा बाँध्नका लागि प्वाल पार्नुपर्ने अवस्था हुन्छ। होल पञ्चले प्वालको स्थान र पार्ने सङ्ख्या कागजातसँग मिल्छ कि भन्नेमा राम्ररी प्वाल पर्छ कि पर्दैन भन्ने फरक पर्छ। बाँध्ने औजारका लागि रिङ फाइल प्रयोग गर्नुअघिको जाँच, र प्वाल परेका कागजात मिलाउने तरिकाका लागि बाइन्डर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 調整螢幕放置高度時，可能會考慮選購螢幕架。選購前，先確認高度與放置位置是很重要的。畫面周圍的配置可參考在家工作的螢幕懸臂與桌面周邊人體工學，筆記型電腦的放置方式可參考筆電支架的選購前確認。

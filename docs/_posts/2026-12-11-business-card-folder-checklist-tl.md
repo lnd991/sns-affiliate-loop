@@ -7,7 +7,10 @@ translation_key: business-card-folder-checklist
 lang: tl
 permalink: /tl/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-324.svg
+image: /assets/img/post-324.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang mga business card na natanggap mula sa mga kliyente ay nais nakaayos upang madaling mahanap sa hinaharap. Kapag pumipili ng business card folder, bukod sa laki kung saan pumapasok ang mga business card at sa sapat na bilang ng mga hanay, magiging madali ang pagpapasya kung napagpasyahan na ang pagkakasunud-sunod ng pagdaragdag. Para sa paraan ng agarang pagkuha ng mga business card, tingnan din ang [Mga kailangang tingnan bago bumili ng business card case](/sns-affiliate-loop/tl/2026/12/11/business-card-case-checklist/), at para sa pag-iimbak ayon sa dokumento, ang mga kailangang tingnan bago bumili ng clear file.

@@ -7,7 +7,10 @@ translation_key: iteration-102-home-office-stretch
 lang: ne
 permalink: /ne/2026/12/09/home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-102.svg
+image: /assets/img/post-102.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा एउटै मुद्रा लामो समय रहँदा काँध, घाँटी र कम्मरमा तनाव जम्न सजिलो हुन्छ। स्ट्रेच विशेष औजार बिना पनि सुरु गर्न मिल्छ, तर दुखाइ छ वा पुरानो रोग छ भने बिना जोखिम रहनु पहिलो शर्त हो। यहाँ कामको बीचमा गर्न मिल्ने चालहरू सङ्गठित गरिएका छन्।

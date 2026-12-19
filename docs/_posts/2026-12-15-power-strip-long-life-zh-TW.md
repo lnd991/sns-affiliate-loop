@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52011.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在家工作的桌面周邊，PC、螢幕、充電器等容易集中到一個電源排插。每天通電、零件會發熱，使用方式會加快劣化。依往危險的順序，整理確認項目。本繁體中文版不包含日文版的聯盟行銷連結。

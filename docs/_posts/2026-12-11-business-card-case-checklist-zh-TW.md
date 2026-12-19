@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 選購名片盒之前，先確認要放入的名片與保管場所是很重要的。名片的下單可參考[商用名片的下單流程](/sns-affiliate-loop/zh-tw/2026/12/11/business-card-ordering-checklist/)，文件保管可參考文件收納匣的導入前確認。

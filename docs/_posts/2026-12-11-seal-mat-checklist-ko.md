@@ -7,7 +7,10 @@ translation_key: seal-mat-checklist
 lang: ko
 permalink: /ko/2026/12/11/seal-mat-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-364.svg"
+image: "/assets/img/post-364.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 서류에 인장을 찍을 때 책상이 딱딱하면 날인이 흐려지기 쉽습니다. 날인 매트는 찍을 서류의 크기와 매트의 두께가 맞는지에 따라 찍기 쉬움이 달라집니다. 인장 찍는 방법은 스탬프 패드 도입 전 확인 글을, 인장의 보관은 [인장 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/seal-case-checklist/) 글도 참고하세요.

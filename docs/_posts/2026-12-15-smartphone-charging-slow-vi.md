@@ -7,7 +7,10 @@ translation_key: smartphone-charging-slow
 lang: vi
 permalink: /vi/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53010.svg
+image: /assets/img/post-53010.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi thời gian sạc lâu hơn trước, có thể liên quan đến tổ hợp cáp và bộ sạc, nguồn điện kết nối, nhiệt độ thân máy. Trước khi mua bộ sạc mới, hãy đổi tổ hợp đang có để so sánh.

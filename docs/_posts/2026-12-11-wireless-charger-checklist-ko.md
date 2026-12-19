@@ -7,7 +7,10 @@ translation_key: wireless-charger-checklist
 lang: ko
 permalink: /ko/2026/12/11/wireless-charger-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-193.svg"
+image: "/assets/img/post-193.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 스마트폰을 올려두기만 하면 충전할 수 있는 환경을 갖추려는 경우 대응 기기와 놓을 장소의 확인이 중요합니다. 도입하기 전에 충전할 기기와 전원 확보 방법을 확인해둡니다. 케이블 충전은 USB-C 충전기 도입 전 확인 글을, 외출용 충전은 모바일 배터리 도입 전 확인 글도 참고하세요.

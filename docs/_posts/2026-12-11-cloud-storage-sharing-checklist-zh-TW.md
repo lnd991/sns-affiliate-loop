@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在家工作共享檔案時，先確認雲端儲存的共享範圍與權限設定，可以避免不必要的共享或錯誤公開。以下整理使用前應確認的項目，以及運用中的確認步驟。

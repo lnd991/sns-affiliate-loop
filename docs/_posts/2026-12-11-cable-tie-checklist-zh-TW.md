@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cable-tie-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要束起桌下的線纜時，可能會考慮導入束線帶。選購前，先確認要整理的線纜範圍與長度選擇方式很重要。固定線纜的方法可參考[線纜固定器導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-holder-checklist/)，線纜的收納也可參考線纜收納盒導入前確認。

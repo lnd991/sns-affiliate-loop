@@ -7,7 +7,10 @@ translation_key: memo-stand-checklist
 lang: hi
 permalink: /hi/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-305.svg
+image: /assets/img/post-305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 मेमो स्टैंड लेने पर विचार करते समय चुनने से पहले खड़ा करने वाले मेमो का दायरा और रखने की जगह पुष्टि कर लें। संबंधित जाँच के लिए स्टिकी नोट्स लेने से पहले की पुष्टि और डेस्क व्हाइटबोर्ड लेने से पहले की पुष्टि भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

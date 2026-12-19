@@ -7,7 +7,10 @@ translation_key: learn-review-notes-method
 lang: ne
 permalink: /ne/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52040.svg
+image: /assets/img/post-52040.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पुनरावलोकन-नोट जारी नरहने कारण, बढीजसो «लामो लेख्ने खोज्नु» हो। छोटो ढाँचा निर्धारण गरी, अड्किएको-ठाउँ र अर्को कदम मात्रै बाँकी राख्दा, व्यस्त दिनमा पनि जारी राख्न मिल्छ। लेखिएको सामग्री हप्तामा 1 पटक फेरि हेरी, अर्को सिकाइमा झल्काउनुहोस्।

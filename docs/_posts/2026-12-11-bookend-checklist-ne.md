@@ -7,7 +7,10 @@ translation_key: bookend-checklist
 lang: ne
 permalink: /ne/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-235.svg
+image: /assets/img/post-235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किताबको ताक वा डेस्कमा किताब फेरि मिलाएर राख्दा बुक एन्ड प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि राख्ने किताबको आकार र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। साथै [बुक स्ट्यान्ड किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/book-stand-checklist/) र फाइल स्ट्यान्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

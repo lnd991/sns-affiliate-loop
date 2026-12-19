@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-362.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 選購網路攝影機補光燈前，先寫出想照射的範圍到哪裡，以及要如何安裝到攝影機或螢幕上，確認起來會更順利。臉部位置會隨坐姿改變，因此不要先入為主，要確認能否在實際坐著的狀態下測試。安裝周邊的確認可參考[網路攝影機鏡頭蓋的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/webcam-cover-checklist/)，畫面周邊的照明可參考螢幕掛燈的選購前確認。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52121.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 線上課程在工作與家事之間觀看，幾週後有時就不再打開。與其靠幹勁從頭重來，確認停在哪裡、重新切成能開始的大小才是捷徑。整理挫折後到重新開始的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: letter-case-checklist
 lang: ne
 permalink: /ne/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-276.svg
+image: /assets/img/post-276.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डाकका चिठ्ठीपत्र र लिफाफा एकैठाउँमा राख्ने अवस्थामा, लेटर केस प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि, हाल्ने चिठ्ठीपत्रको दायरा र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। कागजात उभ्याएर राख्ने भण्डारणका लागि फाइल स्टान्ड किन्नुअघिको जाँच, साना सामान राख्ने ठाउँका लागि डेस्क ट्रे किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

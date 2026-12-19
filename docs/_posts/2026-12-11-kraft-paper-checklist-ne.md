@@ -7,7 +7,10 @@ translation_key: kraft-paper-checklist
 lang: ne
 permalink: /ne/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-375.svg
+image: /assets/img/post-375.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 उपहार वा कागजात बेर्दा क्राफ्ट कागज भए सजिलै बेर्न सकिन्छ। बेर्ने वस्तुको आकार र कागजको बाक्लोपन मिल्छ कि पहिले नै निर्धारण गर्दा झ्याउँ लाग्न कम हुन्छ। बेर्न प्रयोग गर्ने लिफाफाका लागि लिफाफा किन्नुअघिको जाँच, बेरेपछिको भण्डारणका लागि फाइल बक्स किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

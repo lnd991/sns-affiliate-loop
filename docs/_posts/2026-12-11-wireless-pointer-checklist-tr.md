@@ -7,7 +7,10 @@ translation_key: wireless-pointer-checklist
 lang: tr
 permalink: /tr/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-236.svg
+image: /assets/img/post-236.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 İş sırasında işaretçinin bağlantısının kopması veya şarjın bitmesi işi durdurmaya yatkındır. Seçmeden önce bağlantı yöntemi ile şarjın nasıl alınacağını kontrol etmek önemlidir. Web toplantısı çevresinin kontrolü için web toplantısında ses kontrolü, kamera ayarı için evden çalışmada web kamerası yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

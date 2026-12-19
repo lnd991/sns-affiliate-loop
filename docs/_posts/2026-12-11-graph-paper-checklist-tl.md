@@ -7,7 +7,10 @@ translation_key: graph-paper-checklist
 lang: tl
 permalink: /tl/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-373.svg
+image: /assets/img/post-373.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa graph paper, ang pagitan ng mga guhit ng sukat ang siyang direktang magsisilbing batayan ng mga dimensyon ng mga guhit at talahanayan, kaya kung pagpapasyahan muna ang ano at gaano kalapit ang isusulat bago magsimula, mababawasan ang pagsisikap na muling isulat ito pagkatapos. Magandang sukatin muna ang pagitan ng mga grid, at tiyakin sa draft kung kasya ba sa isang kuwadro ang isusulat at ilang kuwadro ang gagamitin bago pumili, upang maging panatag. Para sa paggamit ng mga grid, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa pagbasa ng mga dimensyon, ang mga kailangang tingnan bago bumili ng ruler.

@@ -7,7 +7,10 @@ translation_key: tablet-case-checklist
 lang: ha
 permalink: /ha/2026/12/11/tablet-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-245.svg
+image: /assets/img/post-245.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Lokacin da za ka ajiye kwamfutar hannu cikin akwati, akwai lokacin da za ka yi tunanin ɗaukar akwatin kwamfutar hannu. Kafin zaɓa, yana da muhimmanci ka tabbatar da girman kwamfutar hannu da ya dace da yadda za a saka. Yadda za a zaɓi kwamfutar hannu, duba Abubuwan da za a duba kafin ɗaukar kwamfutar hannu, kuma duba wurin ajiyewa, duba abubuwan da za a duba kafin ɗaukar tsayuwar kwamfutar hannu a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

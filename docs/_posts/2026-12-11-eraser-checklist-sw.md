@@ -7,7 +7,10 @@ translation_key: eraser-checklist
 lang: sw
 permalink: /sw/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-297.svg
+image: /assets/img/post-297.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Herufi au mistari zinapokuwa zinahitaji urekebisho, kisu cha kufuta kinaweza kuingizwa. Kabla ya kuchagua, maudhui ya urekebisho na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza daftari, [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

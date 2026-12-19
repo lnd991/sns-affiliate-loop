@@ -7,7 +7,10 @@ translation_key: iteration-082-home-office-line-switch
 lang: tl
 permalink: /tl/2026/12/09/home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-082.svg
+image: /assets/img/post-082.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Para mapanatili at mapabuti ang kalidad ng komunikasyon sa work-from-home, iniaayos dito ang mga prosesong pampagawa at mga puntong dapat tingnan kapag nagpapalit ng fiber line. Ang paglipat mula sa kasalukuyang provider patungo sa bagong provider ay maaaring magpahinto pansamantala sa linya kapag nagkamali sa proseso, kaya mahalaga ang paghahanda bago ito.

@@ -7,7 +7,10 @@ translation_key: reading-restart
 lang: vi
 permalink: /vi/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52125.svg
+image: /assets/img/post-52125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Người muốn "bắt đầu lại việc đọc nhưng lần trước bỏ dở giữa chừng" càng dễ lặp lại thất bại vì cố gắng quá ngay từ đầu. Cái cần để bắt đầu lại không phải rút cục khí lực đọc, mà là thiết kế lượng đọc có thể tiếp nổi cả ngày bận. Ở đây sắp xếp quy trình đọc lại từ 1 cuốn, 10 phút, giữ nội dung lại rồi nối sang ngày mai.

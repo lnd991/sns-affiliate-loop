@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52004.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 說「耳機麥克風無法辨識」，有線的 USB、USB-C、3.5mm、藍牙各自的原因位置不同。買新裝置之前，先依連線方式切分問題，能修的地方就會浮現。這裡以 Windows 為中心整理確認的順序。本繁體中文版不包含日文版的聯盟行銷連結。

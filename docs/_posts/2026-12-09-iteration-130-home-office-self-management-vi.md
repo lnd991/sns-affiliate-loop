@@ -7,7 +7,10 @@ translation_key: iteration-130-home-office-self-management
 lang: vi
 permalink: /vi/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-130.svg
+image: /assets/img/post-130.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Trong công việc tại nhà của làm việc tại nhà và nghề phụ, tự quản lý và sức duy trì chi phối kết quả. Khác với văn phòng, tự quản lý đều là trách nhiệm của bản thân, nên việc chỉnh cơ chế tự quản lý bản thân là quan trọng.

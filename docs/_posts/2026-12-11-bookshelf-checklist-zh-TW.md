@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 需要集中放置書籍時，可能會考慮導入書櫃。選購之前，先確認放置書籍的範圍與放置位置是很重要的。立書的工具可參考[書擋的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/bookend-checklist/)，直立收納文件可參考文件架的導入前確認。

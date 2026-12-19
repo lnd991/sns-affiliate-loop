@@ -7,7 +7,10 @@ translation_key: sd-card-reader-checklist
 lang: ne
 permalink: /ne/2026/12/11/sd-card-reader-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-241.svg
+image: /assets/img/post-241.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 SD कार्डभित्रका फोटो वा डेटा यन्त्रमा ल्याउने अवस्थामा, SD कार्ड रिडर लगाउने विकल्प सोच्न सकिन्छ। छान्नुअघि, पढ्ने कार्डको प्रकार र जडान गर्ने तरिका जाँची राख्नु जरुरी छ। राख्ने ठाउँको तयारी बाहिरी SSD को जडानअघि जाँच, जडान गर्ने यन्त्रको जाँच ट्याब्लेटको जडानअघि जाँचसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

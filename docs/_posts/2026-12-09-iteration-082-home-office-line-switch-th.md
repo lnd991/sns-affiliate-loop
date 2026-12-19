@@ -7,7 +7,10 @@ translation_key: iteration-082-home-office-line-switch
 lang: th
 permalink: /th/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-082.svg
+image: /assets/img/post-082.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เพื่อรักษาและยกระดับคุณภาพการสื่อสารในงานที่บ้าน สรุปขั้นตอนธุรการและประเด็นที่ต้องตรวจสอบเมื่อทำการย้ายสายไฟเบอร์ การย้ายจากผู้ให้บริการอินเทอร์เน็ตปัจจุบันไปยังผู้ให้บริการรายใหม่นั้น หากขั้นตอนผิดพลาดอาจทำให้ใช้สายไม่ได้ชั่วคราว จึงต้องเตรียมล่วงหน้าให้ดี ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

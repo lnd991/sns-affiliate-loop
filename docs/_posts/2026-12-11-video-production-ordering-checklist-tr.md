@@ -7,7 +7,10 @@ translation_key: video-production-ordering-checklist
 lang: tr
 permalink: /tr/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-189.svg
+image: /assets/img/post-189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 İşletmenizin tanıtımı veya açıklaması için video kullanacaksanız prodüksiyonu dışarıdan talep edebilirsiniz. Sipariş vermeden önce amacı, gerekli malzemeleri, süreyi ve teslim tarihini belirlemek önemlidir. Dış kaynak kullanımının genel işleyişi için işi dışarıdan sipariş ederken kontrol adımları, yayın planlaması için içerik pazarlamasının yürütülmesi yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

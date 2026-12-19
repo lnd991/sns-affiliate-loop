@@ -7,7 +7,10 @@ translation_key: ai-meeting-notes-checklist
 lang: sw
 permalink: /sw/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1305.svg
+image: /assets/img/post-1305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ukitoa kwa AI rekodi ya mkutano au sauti yake ili ibadilishwe kuwa maandishi, unaweza kuunda rasimu za maandishi kwa muda mfupi. Kwa upande mwingine, kurekodi bila kupata ridhaa au kushiriki makosa ya ubadilishaji sauti kama yalivyo husababisha taabu ya marekebisho na uvujaji wa taarifa baadaye. Amua kwamba AI ni yule anayeiunda rasimu, na pointi sita zifuatazo zithibitishwe na binadamu. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

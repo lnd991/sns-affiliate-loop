@@ -7,7 +7,10 @@ translation_key: proposal-checklist
 lang: tl
 permalink: /tl/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-407.svg
+image: /assets/img/post-407.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang proposal ay dokumentong nagpapahayag, sa makitid na espasyo ng papel, kung paano nauunawaan ang mga isyu ng kausap at kung aling panukala ang gagamitin upang lutasin ito. Bago magsimulang magsulat, kung napagpasyahan kung ano ang isasama at anong pagkakasunod-sunod ang itatalaga, magtutugma ang mga paninindigan at ang mga batayan. Para sa pagtiyak sa mga nakaligtaang bahagi, makatutulong ang mga kailangang tingnan bago gumawa ng estimate sheet, at para sa muling pagbasa pagkatapos isulat, ang mga kailangang tingnan bago gumawa ng report.

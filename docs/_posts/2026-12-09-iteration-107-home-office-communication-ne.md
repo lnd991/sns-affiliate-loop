@@ -7,7 +7,10 @@ translation_key: iteration-107-home-office-communication
 lang: ne
 permalink: /ne/2026/12/09/home-office-communication/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-107.svg
+image: /assets/img/post-107.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 अनलाइन बैठकमा अनुहारको भाव र बीचको नाडी लिने तरिका आमनेसामनेभन्दा फरक हुने हुँदा, आवाज सुन्न गाह्रो हुने, कहिले बोल्ने हुँदैन जस्ता समस्या हुन्छन्। यन्त्र र उपकरणको सेटिङमात्र होइन, चलाउने तरिकाको चतुराइ पनि चाहिन्छ। यहाँ, तयारीदेखि बैठकपछिको फलोअपसम्म सङ्गठित गरिएको छ।

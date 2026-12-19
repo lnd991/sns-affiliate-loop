@@ -7,7 +7,10 @@ translation_key: usb-device-not-recognized
 lang: hi
 permalink: /hi/2026/12/15/usb-device-not-recognized/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56024.svg
+image: /assets/img/post-56024.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 USB उपकरण लगाने पर भी कोई प्रतिक्रिया न हो, तो उपकरण की ख़राबी ही नहीं, पोर्ट, केबल या हब वजह होना बहुधा होता है। पहले दूसरे पोर्ट से सीधे जोड़ना जैसे, बोझ कम अलग-करने से आज़माएँ। डिवाइस मैनेजर से हालत देखेंगे, तो वजह छोटी करना आसान होता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

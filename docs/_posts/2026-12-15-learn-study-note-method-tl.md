@@ -7,7 +7,10 @@ translation_key: learn-study-note-method
 lang: tl
 permalink: /tl/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56023.svg
+image: /assets/img/post-56023.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa study notes, mas mahalaga ang pag-iwan sa anyong maipagbabalik-tanaw pagkatapos kaysa sa malinis na pagkopya. Kapag kinopya nang gaya-gaya ang nakasulat sa board at mga materyales, dadami ang babasahin ngunit hindi malalaman kung naunawaan. Ang kaugalian na tipunin ang layunin at mga mahalagang punto, at maikling buurin muli sa sariling salita, ay nagpapataas ng kahusayan ng review.

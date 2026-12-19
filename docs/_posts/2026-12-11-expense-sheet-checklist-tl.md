@@ -7,7 +7,10 @@ translation_key: expense-sheet-checklist
 lang: tl
 permalink: /tl/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-433.svg
+image: /assets/img/post-433.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag isinusulong ang reimbursement ng mga gastusing inunang sagot mula sa sariling bulsa, nagbabago ang bilang ng mga pagbabalik ayon sa pagkakabuo ng batayan ng mga halaga. Ang expense sheet ay nagiging madaling isulat kung napapasyahan nang maaga ang paraan ng pagdikit ng mga resibo at ang pagsusuri ng kabuuan. Para sa pag-iimbak ng mga resibo, makatutulong ang mga kailangang tingnan bago gumamit ng receipt file, at para sa tala ng mga biyahe sa trabaho, ang mga kailangang tingnan bago gumawa ng business trip report.

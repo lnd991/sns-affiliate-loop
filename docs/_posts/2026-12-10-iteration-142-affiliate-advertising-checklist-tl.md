@@ -7,7 +7,10 @@ translation_key: iteration-142-affiliate-advertising-checklist
 lang: tl
 permalink: /tl/2026/12/10/affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
-image: /assets/img/post-142.svg
+image: /assets/img/post-142.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa advertisement ng affiliate, mahalagang panatilihin ang kalagayan kung saan ang mga mambabasa ay makapagpasya nang kusang-loob at makatuwiran. Ihiwalay ang pagkakaroon ng advertisement sa artikulo, ang saklaw na nakumpirma ang mga katotohanan, ang batayan ng rekomendasyon, at ang mga kondisyong hindi pa nakumpirma. Hindi nirerekomenda dito ang mga partikular na produkto o serbisyo; iniaayos ang pagkakasunod ng pagsusuri bago i-publish. Kung may advertisement ding ipinapakita sa mismong artikulong ito, basahin nang hiwalay ang paghatol sa advertisement at sa artikulo.

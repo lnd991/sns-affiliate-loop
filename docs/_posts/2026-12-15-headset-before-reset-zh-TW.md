@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52017.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 耳機麥克風連不上、單邊沒有聲音、會議中麥克風不被辨識。這種時候最先想試的就是初始化。然而一旦初始化，配對記錄與配合聲音的設定會消失，重來的功夫也不少。如果原因是電池沒電或 PC 的設定，初始化也不會改變症狀。以官方資訊為基礎，整理初始化前要確認的順序。本繁體中文版不包含日文版的聯盟行銷連結。

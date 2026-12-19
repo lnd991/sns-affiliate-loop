@@ -7,7 +7,10 @@ translation_key: desk-light-checklist
 lang: sw
 permalink: /sw/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-353.svg
+image: /assets/img/post-353.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mwanga wa meza, kazi ya mkono na nyaraka zinazotakiwa kumwagiliwa, eneo la kumwagilia na eneo la kusakina kinabadilisha. Kwanza eneo lililotakiwa kumwagiliwa kwenye meza kuhubiriwa, na nafasi ya mwanga mwenyewe kupatikana. Mwanga sawa wa meza, skrini, uthibitisho kabla ya kuingiza mwanga wa skrini, kusoma mkono, [uthibitisho kabla ya kuingiza mwanga wa kusoma](/sns-affiliate-loop/sw/2026/12/11/book-light-checklist/) na matumizi tofauti.

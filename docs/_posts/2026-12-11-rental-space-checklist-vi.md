@@ -7,7 +7,10 @@ translation_key: rental-space-checklist
 lang: vi
 permalink: /vi/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-179.svg
+image: /assets/img/post-179.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Có trường hợp dùng không gian thuê làm địa điểm cho các buổi gặp nhỏ hoặc họp bàn. Nếu kiểm tra trước số người, thời gian sử dụng và thiết bị trước khi đặt, việc chuẩn bị trong ngày sẽ dễ tiến hành hơn. Về việc dùng phòng họp, hãy tham khảo thêm bài Kiểm tra trước khi dùng văn phòng cho thuê và phòng họp thuê, còn chuẩn bị về địa chỉ, hãy tham khảo thêm bài Kiểm tra trước khi dùng văn phòng ảo.

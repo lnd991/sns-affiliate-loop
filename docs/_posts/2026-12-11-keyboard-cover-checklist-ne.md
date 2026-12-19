@@ -7,7 +7,10 @@ translation_key: keyboard-cover-checklist
 lang: ne
 permalink: /ne/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-230.svg
+image: /assets/img/post-230.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किबोर्ड प्रयोग नगर्ने बेला ढाक्नुपर्ने अवस्थामा, किबोर्ड कभर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि आकार र जडान गर्ने तरिका जाँचेर राख्नु जरुरी छ। इनपुट यन्त्र छान्ने तरिकाका लागि घरबाट काम गर्दाको माउस र किबोर्डसम्बन्धी लेख, डेस्कमाथि राख्ने तरिकाका लागि घरबाट काम गर्दाको डेस्क व्यवस्थापनसम्बन्धी लेख पनि हेर्नुहोस्।

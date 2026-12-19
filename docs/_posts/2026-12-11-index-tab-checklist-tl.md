@@ -7,7 +7,10 @@ translation_key: index-tab-checklist
 lang: tl
 permalink: /tl/2026/12/11/index-tab-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-330.svg
+image: /assets/img/post-330.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nais maglagay ng mga marka sa gilid ng mga dokumento o notebook upang paikliin ang oras ng paghahanap, ang paggamit ng index ay isa sa mga kandidato. Kung isusulat muna bago bumili kung aling mga pahina o dokumento ang bibigyan ng pamagat at sa anong posisyon ididikit ang tab, mas madaling pumili. Para sa pagsusuri bago isama-sama ang mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng clear file, at para sa pagsasaayos ng mga dokumentong naitali, ang mga kailangang tingnan bago bumili ng binder. Upang mabawasan ang pagsisikap na alisin pagkatapos idikit, iguhit muna sa papel nang isang beses ang posisyon at tiyakin ito.

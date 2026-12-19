@@ -7,7 +7,10 @@ translation_key: online-course-record
 lang: th
 permalink: /th/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52111.svg
+image: /assets/img/post-52111.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 คอร์สออนไลน์มักอยู่ในสภาพที่ใบรับรองการจบอยู่ในอีเมล ใบเสร็จอยู่ในรายการบัตร โน้ตอยู่อีกแอปหนึ่ง เวลานำ ได้เรียนอะไรไป ไปใช้อธิบายในงานหรือการยื่นแบบภาษีในภายหลัง ถ้าบันทึกกระจัดกระจาย การค้นหาเพียงอย่างเดียวก็ใช้เวลา ให้กำหนดสิ่งที่จะเก็บไว้ก่อน แล้วจัดระเบียบตามลำดับ ก่อนเรียน ระหว่างเรียน หลังจบ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

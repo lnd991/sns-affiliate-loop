@@ -7,7 +7,10 @@ translation_key: proposal-checklist
 lang: ne
 permalink: /ne/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-407.svg
+image: /assets/img/post-407.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 प्रस्ताव पत्र भनेको, सामुको समस्यालाई कसरी बुझे र कुन उपायले समाधान गर्ने भन्ने कुरा सीमित पानाभित्र जनाउने कागजात हो। लेख्न सुरु गर्नुअघि के राख्ने र कुन क्रममा मिलाउने भनेर निर्धारण गरेर राख्दा, दाबी र आधार एकअर्कासँग मिल्छन्। बुँदा छुटेको छ कि भनेर पुष्टि गर्ने क्रमका लागि मूल्य अनुमान पत्र लेख्नुअघिको जाँच, लेखिसकेपछि फेरि पढ्ने कुराका लागि [प्रतिवेदन लेख्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/report-checklist/) पनि सहयोगी हुन्छ।

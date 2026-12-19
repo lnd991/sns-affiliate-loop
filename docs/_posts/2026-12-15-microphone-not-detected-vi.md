@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: vi
 permalink: /vi/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Dù nói "micro không được nhận diện", nơi cần xem sẽ khác nhau giữa: không xuất hiện ngay cả trong danh sách, có trong danh sách nhưng đồng hồ không chạy, hay chỉ không dùng được ở một ứng dụng nhất định. Trước khi thay mới, nếu tách nguyên nhân theo thứ tự kết nối, quyền của Windows, ứng dụng, driver, sẽ tìm được chỗ sửa được. Ở đây sắp xếp theo hỗ trợ chính thức của Microsoft và Google.

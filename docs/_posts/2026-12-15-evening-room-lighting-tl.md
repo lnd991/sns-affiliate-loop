@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: tl
 permalink: /tl/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag lumubog ang araw sa hapon, ang kuwartong walang problema sa umaga ay bigla nang madilim ang pakiramdam. Kapag gagamit ng mga tip sa ilaw, sa halip na gawing maliwanag nang sabay-sabay ang buong kuwarto, walang pilit kapag inayos mula sa liwanag ng kamay sa pagkakasunod.

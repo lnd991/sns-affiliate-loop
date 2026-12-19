@@ -7,7 +7,10 @@ translation_key: speaker-hum-noise
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/speaker-hum-noise/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53003.svg
+image: /assets/img/post-53003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 明明没有播放音乐却能听到“嗡”的声音，或者只在调大音量时声音发毛，这时未必是音箱本体故障，也可能是线缆的走向或连接方式造成的。先观察声音出现的方式，再按顺序确认。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: desk-drawer-stuck
 lang: ne
 permalink: /ne/2026/12/15/desk-drawer-stuck/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53015.svg
+image: /assets/img/post-53015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 दराज अड्किने बेला, अचानक बल लगाएर तान्नु उल्टो असर गर्छ। भित्र सामग्री भरिएकै हुने अवस्था धेरै छ, र रेलको फोहोर वा खुकुलिएको स्क्रु कारण हुन पनि सक्छ। खोल्न मिल्ने दायरामा पहिले भित्री सामग्री पुष्टि गरी, असजिलो नपर्ने क्रममा कारण छुट्याउनुहोस्।

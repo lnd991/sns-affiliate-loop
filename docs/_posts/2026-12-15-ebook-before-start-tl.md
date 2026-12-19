@@ -7,7 +7,10 @@ translation_key: ebook-before-start
 lang: tl
 permalink: /tl/2026/12/15/ebook-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52236.svg
+image: /assets/img/post-52236.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang e-book, kapag nag-install ng application at bumili ng aklat, ay mababasa agad. Ngunit kapag hindi napasyahan bago magsimula, may lilitaw na mga problema tulad ng hindi mabasa sa ibang device, paulit-ulit na singil na hindi sinasadya, at hindi mahanap ang memo. Dito, iniaayos ang mga item na gusto kumpirmahin bago magbasa at bago mag-apply.

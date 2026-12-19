@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 テレワークにおける労働時間の管理は、事業者の努力義務ですが、自己管理も重要です。健康を守り、適切な労働時間を確保します。
 

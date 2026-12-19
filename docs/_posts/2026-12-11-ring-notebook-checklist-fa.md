@@ -7,7 +7,10 @@ translation_key: ring-notebook-checklist
 lang: fa
 permalink: /fa/2026/12/11/ring-notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-332.svg
+image: /assets/img/post-332.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 وقتی می‌خواهید صفحه را صاف باز کنید و بنویسید، دفتر حلقه‌دار راحت‌تر است. اینکه محل حلقه‌ها و اندازه کاغذ با هم هماهنگ باشند، راحتی نوشتن را تغییر می‌دهد. برای انتخاب دفتر، «بررسی پیش از تهیه دفتر» و برای دفترهای قابل جایگزینی، «بررسی پیش از تهیه لوز لیف» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

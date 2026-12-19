@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要分開攜帶文件時，可能會考慮導入透明資料夾。選購前，先確認放入文件的尺寸與內袋數量很重要。裝訂文件的方法可參考 打孔夾導入前確認，立起收納文件的方法也可參考 文件架導入前確認。

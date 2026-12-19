@@ -7,7 +7,10 @@ translation_key: mouse-checklist
 lang: sw
 permalink: /sw/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-392.svg
+image: /assets/img/post-392.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mausi inayotumika kila siku, ukubwa wa mkono unayolingana huvumbua uchovu. Unapochagua, sauti ya kibonyezo na njia ya uunganisho pia kuhubiriwe ili utendaji baada ya kununua uweze kufikiriwa. Mtazamo wote wa vifaa vya uingizo, [uthibitisho kabla ya kuingiza mausi na kiborodishi](/sns-affiliate-loop/sw/2026/12/09/iteration-088-home-office-input-devices/), njia ya kusawazisha uvuti, [uthibitisho kabla ya kuingiza padi ya mausi](/sns-affiliate-loop/sw/2026/12/11/mouse-pad-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

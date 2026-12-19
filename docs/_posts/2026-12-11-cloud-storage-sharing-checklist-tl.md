@@ -7,7 +7,10 @@ translation_key: cloud-storage-sharing-checklist
 lang: tl
 permalink: /tl/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-154.svg
+image: /assets/img/post-154.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nagbabahagi ng mga file sa work-from-home, maiiwasan ang mga hindi kinakailangang pagbabahagi at ang pagkalathala nang hindi sinasadya kung titingnan muna ang mga setting ng saklaw ng pagbabahagi at pahintulot ng cloud storage. Sa artikulong ito, inaayos ang mga aytem na titingnan bago gamitin at ang mga hakbang sa pagsusuri habang ginagamit.

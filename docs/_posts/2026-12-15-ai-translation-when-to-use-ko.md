@@ -7,7 +7,10 @@ translation_key: ai-translation-when-to-use
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-when-to-use/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52184.svg"
+image: "/assets/img/post-52184.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역은 '일단 번역하는' 도구로는 편리하지만, 용도에 따라 요구되는 정확함은 크게 다릅니다. 해외 기사를 읽기만 한다면 어느 정도의 부자연스러움은 문제가 되지 않습니다. 반면 고객에게 보내는 메일, 계약서, 공개하는 안내문에서는 한 번의 잘못된 교환이 그대로 사고가 됩니다. 여기서는 번역하는 목적을 '읽기·전달·보존'의 3가지로 나누고, AI에 맡기는 범위와 사람이 확인하는 범위를 정리합니다.

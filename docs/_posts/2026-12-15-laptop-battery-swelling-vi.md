@@ -7,7 +7,10 @@ translation_key: laptop-battery-swelling
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/laptop-battery-swelling/
-image: /assets/img/post-56019.svg
+image: /assets/img/post-56019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mặt dưới laptop bị hở, quanh touchpad phồng lên v.v., khi nghi pin bị phồng, an toàn hơn là dừng sử dụng trước khi tiếp tục dùng. Ấn mạnh hay tháo rời ép buộc đều nguy hiểm, nên đối ứng theo hướng dẫn chính thức của nhà sản xuất. Bài này tóm tắt theo thứ tự các hành động nên làm đầu tiên.

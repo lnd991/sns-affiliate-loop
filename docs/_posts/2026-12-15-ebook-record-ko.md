@@ -7,7 +7,10 @@ translation_key: ebook-record
 lang: ko
 permalink: /ko/2026/12/15/ebook-record/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52235.svg"
+image: "/assets/img/post-52235.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 전자책은, 읽으면서 하이라이트나 메모를 남길 수 있는 것이 편리합니다. 하지만 그 기록은 스토어나 앱 안에 쌓이기만 하고, 종이책처럼 책장에 남는 것은 아닙니다. 기기를 바꿨을 때나 책을 삭제했을 때 「그 메모는 어디로」가 되지 않도록, 읽는·다 읽는·되돌아보는 3가지 장면으로 나눠 정리합니다.

@@ -7,7 +7,10 @@ translation_key: internet-contract-renewal-check
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/internet-contract-renewal-check/
-image: /assets/img/post-55012.svg
+image: /assets/img/post-55012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Hợp đồng tuyến gia hạn khi nào, nếu không gia hạn thì phải liên hệ trước khi nào, chỉ nhớ trong đầu không phán đoán chắc chắn được. Vì điều kiện khác nhau theo nhà cung cấp, đừng quyết mốc số tiền hay thời hạn theo thông tin nơi khác, mà xác nhận bằng hồ sơ hợp đồng và My Page của chính mình. Tiến theo thứ tự: hồ sơ, My Page, ghi nhớ thời hạn, bản ghi.

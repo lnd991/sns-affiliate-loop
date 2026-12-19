@@ -7,7 +7,10 @@ translation_key: book-cover-checklist
 lang: sw
 permalink: /sw/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-416.svg
+image: /assets/img/post-416.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Wakati unataka kulinda ukurasa wa mbele wa kitabu unayekwenda nayo, kivuli cha kitabu kinaweza kufanya lisivunjike. Ukubwa wa kitabu na kipimo cha kivuli kilingana, urahisi wa kuweka hubadilika. Njia ya kusoma kitabu ukiimara, [uthibitisho kabla ya kuingiza stendi ya kitabu](/sns-affiliate-loop/sw/2026/12/11/book-stand-checklist/), njia ya kuweka alama ya eneo uliosoma, uthibitisho kabla ya kuingiza alama ya ukurasa pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: iteration-115-home-office-freelance-business
 lang: vi
 permalink: /vi/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-115.svg
+image: /assets/img/post-115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Đối với freelancer thu nhập qua làm việc tại nhà hoặc nghề phụ, ghi nhận chi phí và thủ tục xuất hóa đơn là công việc thực tế quan trọng bảo vệ sự nghiệp. Ghi nhận chi phí phù hợp và luồng xuất hóa đơn suôn sẻ ngăn vấn đề về thuế và rối loạn trong vận hành sự nghiệp. Đề xuất công việc thực tế quản lý chi phí và thủ tục xuất hóa đơn khi làm việc tại nhà.

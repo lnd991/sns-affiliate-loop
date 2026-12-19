@@ -7,7 +7,10 @@ translation_key: iteration-115-home-office-freelance-business
 lang: th
 permalink: /th/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-115.svg
+image: /assets/img/post-115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 สำหรับฟรีแลนซ์ที่มีรายได้จากงานที่บ้านและงานเสริม การบันทึกค่าใช้จ่ายและขั้นตอนการออกใบแจ้งหนี้เป็นงานปฏิบัติสำคัญที่คุ้มครองกิจการ การบันทึกค่าใช้จ่ายที่เหมาะสมและกระแสการออกใบแจ้งหนี้ที่ราบรื่น ป้องกันปัญหาทางภาษีและความสับสนในการดำเนินกิจการ ข้อเสนองานปฏิบัติเรื่องการจัดการค่าใช้จ่ายและขั้นตอนการออกใบแจ้งหนี้ในงานที่บ้าน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

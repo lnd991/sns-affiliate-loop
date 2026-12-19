@@ -7,7 +7,10 @@ translation_key: ai-chat-free-tier
 lang: ko
 permalink: /ko/2026/12/15/ai-chat-free-tier/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52191.svg"
+image: "/assets/img/post-52191.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 채팅의 "무료로 쓸 수 있다"는 말은 모든 기능을 무제한으로 쓸 수 있다는 뜻이 아닙니다. 기본 채팅은 널리 쓸 수 있는 한편, 이미지 생성·음성·파일 첨부·조사 기능 등에는 횟수의 상한이 있는 경우가 있습니다. 여기서는 주요 3개 서비스의 공식 페이지에서 확인할 수 있는 범위를 바탕으로, 무료 한도의 읽는 법과 상한에 걸렸을 때의 대처를 정리합니다.

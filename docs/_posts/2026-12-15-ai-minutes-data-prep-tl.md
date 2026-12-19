@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: tl
 permalink: /tl/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag ibinigay nang diretso sa AI Minutes ang audio at dokumento ng pulong, maaaring malabo ang mga pangunahing punto o madagdag ang mga hindi natalakay. Ang kalabasan ng AI Minutes ay malaki ang pagbabago sa input data kaysa sa instruksyon ng pagbubuod. Dito, iniaayos ang mga datang dapat makuha bago at pagkatapos ng pulong at ang pagkakasunod ng pagsusuri bago ibigay.

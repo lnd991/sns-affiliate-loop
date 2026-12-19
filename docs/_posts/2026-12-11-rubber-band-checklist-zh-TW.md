@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/rubber-band-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-310.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 為了整理文件或小物，可能會考慮導入橡皮筋。選購之前，先確認要捆綁的物品範圍與放置位置很重要。相關的確認可參考夾子收納盒的導入前確認與筆袋的導入前確認。

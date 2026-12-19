@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/letter-opener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-293.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 想重新檢視拆郵件的作業時，可能會考慮購入拆信刀。選購前，先確認要拆的郵件與擺放位置很重要。相關的確認可參考裁紙機的選購前確認與碎紙機的選購前確認。

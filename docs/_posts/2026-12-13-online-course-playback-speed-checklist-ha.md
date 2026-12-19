@@ -7,7 +7,10 @@ translation_key: online-course-playback-speed-checklist
 lang: ha
 permalink: /ha/2026/12/13/online-course-playback-speed-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1214.svg
+image: /assets/img/post-1214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kallon bidiyo da sauri zai iya rage lokaci, amma bai dace da dukkan abun ciki ba. Bayanin matakai, lissafi, da sabbin ra'ayoyi na iya zama masu sauƙin fahimta a saurin al'ada. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52018.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 麥克風狀況不佳時，「初始化設定」看起來是快速的解決方法。但初始化不是把東西變回原樣的操作，而是換成預設值的操作。輸入設備、音量、每個應用程式的權限、音效強化都會改變，也可能沒修好卻先失去了設定。整理初始化之前想先完成的確認，以 Microsoft 與 Google 的官方支援為依據。本繁體中文版不包含日文版的聯盟行銷連結。

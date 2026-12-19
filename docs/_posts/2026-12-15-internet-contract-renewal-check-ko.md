@@ -7,7 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: ko
 permalink: /ko/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svg
+image: /assets/img/post-55012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 회선 계약이 언제 갱신되는지, 갱신하지 않는 경우 언제까지 연락해야 하는지는, 기억하고 있는 것만으로는 확실하게 판단할 수 없습니다. 조건은 사업자마다 다르므로, 금액이나 기간의 기준을 다른 곳의 정보로 정하지 말고, 자신의 계약 서면과 마이페이지로 확인합니다. 서면, 마이페이지, 기한의 메모, 기록의 순서로 진행합니다.

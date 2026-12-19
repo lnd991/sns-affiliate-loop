@@ -7,7 +7,10 @@ translation_key: iteration-069-video-school-checklist
 lang: fa
 permalink: /fa/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-069.svg
+image: /assets/img/post-069.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 روش‌های یادگیری ویرایش ویدیو متنوع است: خودآموز، کتاب، دوره‌های آنلاین و آموزشگاه. دوره‌ها به‌خاطر لغو و بازپرداخت بعد از ثبت‌نام معمولاً به اختلاف می‌انجامند، پس قبل از زدن دکمه ثبت‌نام، مواردی را که باید بررسی کنید از قبل تعیین کنید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

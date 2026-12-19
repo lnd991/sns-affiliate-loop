@@ -7,7 +7,10 @@ translation_key: router-outage-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/router-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52076.svg
+image: /assets/img/post-52076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 互联网突然连不上，最先想怀疑路由器。但若是线路运营商的故障，重启也好更换也好路由器都不会有变化。相反若路由器是原因，等故障信息也不会恢复。先分开“线路侧还是终端侧”确认。本简体中文版不包含日文版的联盟营销链接。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/smartwatch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-421.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 能在手腕上確認時間與通知，就能減少工作中切換畫面的次數。智慧手錶是否容易持續使用，取決於螢幕尺寸與充電方式是否適合生活。桌上的時鐘可參考桌上時鐘選購前確認，重新檢視工作環境也可參考在家工作的姿勢。

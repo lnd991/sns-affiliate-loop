@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 案件一多，文件就容易不知道放在哪裡。專案檔案夾的整理便利性，取決於隔板數量與攜帶方式是否合適。整批搬運文件的方法可參考手提檔案夾的導入前確認，分類保存的方法可參考透明資料冊的導入前確認。

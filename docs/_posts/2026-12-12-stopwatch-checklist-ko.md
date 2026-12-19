@@ -7,7 +7,10 @@ translation_key: stopwatch-checklist
 lang: ko
 permalink: /ko/2026/12/12/stopwatch-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-443.svg"
+image: "/assets/img/post-443.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 하나의 작업이나 학습 블록에 얼마나 시간이 들었는지는 끝나고 나야 알기 어려운 것입니다. 스톱워치라면 시작한 시점부터 멈출 때까지를 그대로 잴 수 있을 뿐 아니라 구간별 랩도 남길 수 있으므로, 견적과 실적의 차이를 나중에 돌아볼 수 있습니다. 잰 시간을 습관 만들기에 활용하려면 재택근무와 부업의 학습 습관 글이나 재택근무의 시간 관리 글과 함께 읽으면 기록의 용도를 정하기 쉬워집니다.

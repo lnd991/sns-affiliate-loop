@@ -7,7 +7,10 @@ translation_key: security-camera-checklist
 lang: ne
 permalink: /ne/2026/12/11/security-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-277.svg
+image: /assets/img/post-277.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 सुरक्षा क्यामेरा प्रयोग गर्ने विकल्प सोच्ने अवस्थामा, छनोट गर्नुअघि राख्ने ठाउँ र जोड्ने तरिका जाँचीराख्नु जरुरी छ। भित्रपट्टिको वेबक्यामेरा वरपरको बारेमा वेबक्यामेरा कभर किन्नुअघिको जाँच, काममा प्रयोग गर्ने क्यामेराका लागि घरबाट काम गर्ने वेबक्यामेरासम्बन्धी लेख पनि सहयोगी हुन्छ।

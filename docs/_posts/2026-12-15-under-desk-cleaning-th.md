@@ -7,7 +7,10 @@ translation_key: under-desk-cleaning
 lang: th
 permalink: /th/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52051.svg
+image: /assets/img/post-52051.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ใต้โต๊ะเป็นจุดที่ลมระบายของ PC ฝุ่นพื้น ปลั๊กไฟแยกช่อง และล้อเลื่อนเก้าอี้ทับซ้อนกัน ยิ่งมองไม่เห็นก็ยิ่งรู้ตัวทีหลังเมื่อฝุ่นจับตัวแน่น ไม่เพียงดูดฝุ่น ถ้ากำหนดลำดับไว้ในฐานะจุดที่จัดการกับไฟฟ้า ก็จะดูแลได้อย่างปลอดภัย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

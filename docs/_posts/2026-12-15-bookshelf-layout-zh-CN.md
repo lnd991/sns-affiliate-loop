@@ -7,7 +7,10 @@ translation_key: bookshelf-layout
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/bookshelf-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52212.svg
+image: /assets/img/post-52212.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 书架不只是收书的家具。在居家办公的房间里，它是取出放回资料的操作台，也是立在桌子背后的墙。漫不经心地塞满放着，需要的书就会处在够不着的高度，重的层集中在上层也容易倾倒。在添置之前，把现有书架的内容和摆放位置，按易取性、重量、通道的顺序重新审视。本简体中文版不包含日文版的联盟营销链接。

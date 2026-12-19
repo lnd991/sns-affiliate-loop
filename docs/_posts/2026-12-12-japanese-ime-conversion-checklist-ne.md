@@ -7,7 +7,10 @@ translation_key: japanese-ime-conversion-checklist
 lang: ne
 permalink: /ne/2026/12/12/japanese-ime-conversion-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-732.svg
+image: /assets/img/post-732.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 जापानी भाषा इनपुटको गति टाइप गर्ने मात्र नभई "रूपान्तरण गर्ने, सच्याउने, पक्का गर्ने" पटकको संख्याले तय हुन्छ। गलत रूपान्तरण घटाई, बढी प्रयोग हुने शब्द दर्ता गर्दा, उही वाक्यमा पनि किबोर्ड थिच्ने पटक र तनाव फरक पर्छ।

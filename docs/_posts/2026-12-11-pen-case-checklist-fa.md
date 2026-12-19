@@ -7,7 +7,10 @@ translation_key: pen-case-checklist
 lang: fa
 permalink: /fa/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-281.svg
+image: /assets/img/post-281.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که ابزار نوشتن را یکجا قرار می‌دهید، ممکن است راه‌اندازی جامدادی را در نظر بگیرید. پیش از انتخاب، مهم است محدوده ابزار نوشتن قرارگرفته و محل قرارگیری را بررسی کنید. روش نگهداری ایستاده را «بررسی پیش از راه‌اندازی جامدادی ایستاده (Pen Holder)» و محل قرارگیری اشیاء کوچک را بررسی پیش از راه‌اندازی سینی میز (Desk Tray) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

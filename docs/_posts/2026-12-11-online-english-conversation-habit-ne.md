@@ -7,7 +7,10 @@ translation_key: online-english-conversation-habit
 lang: ne
 permalink: /ne/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-152.svg
+image: /assets/img/post-152.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 घरबाट काम गर्ने बीचमा अनलाइन अंग्रेजी कुराकानी निरन्तर गर्दा कक्षा लिने समय र तयारीको क्रम पहिले तोकेर राख्दा कामको बहाव नतोडी सिकाइ जारी राख्न सजिलो हुन्छ। यहाँ, कक्षा अघि, कक्षा बीचमा र कक्षा पछि जाँच्नुपर्ने बुँदाहरू सङ्गठित गरिएको छ। सिकाइको समय मिलाउने तरिका घरबाट काम गर्ने बेलाको सिकाइ योजनासम्बन्धी लेख, र पढाइ र नोट लेख्ने बानी इ-बुकबाट सिकाइ निरन्तर राख्ने तरिकासम्बन्धी लेख पनि सहयोगी हुन्छ।

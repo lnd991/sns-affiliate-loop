@@ -7,7 +7,10 @@ translation_key: mouse-pad-checklist
 lang: fa
 permalink: /fa/2026/12/11/mouse-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-351.svg
+image: /assets/img/post-351.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 اگر حرکت ماوس پایدار نباشد، در عملیات ظریف، هدف جابه‌جا می‌شود. در پد ماوس، حالت استفاده با هم‌خوانی جنس سطح و ضدلغزش پشتی با میز تغییر می‌کند. چیدمان روی میز را بررسی پیش از راه‌اندازی زیردستی میز (Desk Mat) و انتخاب دستگاه‌های ورودی را ماوس و صفحه‌کلید در دورکاری نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

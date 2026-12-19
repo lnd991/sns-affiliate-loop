@@ -7,7 +7,10 @@ translation_key: ballpoint-pen-checklist
 lang: ha
 permalink: /ha/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-295.svg
+image: /assets/img/post-295.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Idan kana rubuta wa a cikin littafin rubutu ko a kan takardu, za ka iya yin la'akari da karɓar alkalamin ballpoint. Kafin ka zaɓa, yana da muhimmanci ka tabbatar da iyakar abin da za ka rubuta da wurin ajiyewa. Don shirya wurin rubutu, duba Abubuwan da za a duba kafin saya na akwatin alkalami /sns-affiliate-loop/ha/2026/12/11/pen-case-checklist.md. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

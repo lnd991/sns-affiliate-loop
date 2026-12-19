@@ -7,7 +7,10 @@ translation_key: rubber-band-checklist
 lang: ne
 permalink: /ne/2026/12/11/rubber-band-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-310.svg
+image: /assets/img/post-310.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागजात वा साना सामग्री गाँठो पार्न, रबर ब्यान्ड प्रयोग गर्ने विकल्प सोचिन्छ। छनोट गर्नुअघि गाँठो पार्ने सामग्रीको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। सम्बन्धित जाँचका लागि क्लिप केस किन्नुअघिको जाँच वा कलम केस किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: mechanical-pencil-checklist
 lang: ne
 permalink: /ne/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-316.svg
+image: /assets/img/post-316.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 साना अक्षर वा चित्र लेख्ने अवस्थामा मेकानिकल पेन्सिल प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि मिल्ने लेडको मोटाइ र नक थिच्दा बाहिर निस्कने परिमाण जाँचेर राख्नु जरुरी छ। साधारण पेन्सिलका लागि पेन्सिल प्रयोग गर्नुअघिको जाँच, लेख्ने ठाउँको तयारीका लागि नोटबुक प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: ai-image-when-to-use
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-image-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52182.svg
+image: /assets/img/post-52182.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI图像生成是能在短时间内备好博客题图和资料插图的便利工具。不过，并不是任何图片都可以交给AI。说明步骤的图、设备的外观、屏幕的操作说明，哪怕一点错误也会让读者迷惑。这里整理在居家工作和副业中备图时，从图片应传达的信息种类出发，选择AI图像生成、图解、照片、屏幕截图哪一种的标准。本简体中文版不包含日文版的联盟营销链接。

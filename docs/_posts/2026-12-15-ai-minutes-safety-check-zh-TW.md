@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52173.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 會議記錄把會議的語音或逐字稿整體輸入，短時間內做出要點與 ToDo。另一方面，會議中包含客戶名稱、健康的話題、人事考核、未公開的計畫等不想外流的資訊。本文以「傳送前」「產出後」「共享前」三個階段，整理該確認的重點。本繁體中文版不包含日文版的聯盟行銷連結。

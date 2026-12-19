@@ -7,7 +7,10 @@ translation_key: usb-charger-checklist
 lang: tr
 permalink: /tr/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-192.svg
+image: /assets/img/post-192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Akıllı telefon veya tableti şarj edecekseniz USB-C şarj cihazı kullanımı düşünülebilir. Seçmeden önce şarj edilecek cihazları, gereken kabloyu ve priz konumunu kontrol etmek önemlidir. Dışarı için şarj mobil pil hazırlama öncesi kontrol listesine, bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

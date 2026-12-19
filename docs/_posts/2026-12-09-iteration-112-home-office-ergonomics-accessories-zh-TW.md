@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想要整理工作環境時，各種道具會映入眼簾。但道具不是越多越舒適。先調整高度與位置，再用道具補足仍不足的部分，這樣的順序比較務實。本文整理考量的順序與確認要點。本繁體中文版不包含日文版的聯盟行銷連結。

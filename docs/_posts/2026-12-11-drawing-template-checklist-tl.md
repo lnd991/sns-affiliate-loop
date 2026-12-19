@@ -7,7 +7,10 @@ translation_key: drawing-template-checklist
 lang: tl
 permalink: /tl/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-438.svg
+image: /assets/img/post-438.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang shape template ay kasangkapan na ipinapasok ang kagamitan sa pagsusulat sa mga butas tulad ng bilog, tatsulok, at kuwadrado, at sinusundan ang gilid upang iguhit ang kontura. Mas madaling pumili kung isulat muna ang mga hugging nais iguhit at subukan sa papel kung dadaan ba ang katawan ng pen sa butas, o kung napakalaki ng butas at nanginginig ang linya. Para sa mga kasangkapan sa pagsukat ng deretsang linya at anggulo, makatutulong ang mga kailangang tingnan bago bumili ng triangle ruler at ng protractor.

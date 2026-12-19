@@ -7,7 +7,10 @@ translation_key: fiber-line-moving
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/fiber-line-moving/
-image: /assets/img/post-52097.svg
+image: /assets/img/post-52097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Điều đầu phân vân khi chuyển nhà là tuyến cáp quang "chuyển dịch nguyên trạng hay ký mới rồi hủy tuyến cũ". Vì tuyến gắn trực tiếp cả cuộc sống lẫn công việc, nếu sai thứ tự thủ tục sẽ có khoảng thời gian ngay sau chuyển nhà không dùng được mạng. Ở đây sắp xếp theo thứ tự từ xác nhận vùng cung cấp đến thi công thông tuyến, xác nhận sau khi thông tuyến.

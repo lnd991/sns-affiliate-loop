@@ -7,7 +7,10 @@ translation_key: ebook-before-start
 lang: th
 permalink: /th/2026/12/15/ebook-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52236.svg
+image: /assets/img/post-52236.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 หนังสืออิเล็กทรอนิกส์ เมื่อติดตั้งแอปแล้วซื้อหนังสือก็อ่านได้ทันที อย่างไรก็ตาม ถ้าไม่กำหนดก่อนเริ่ม ปัญหาก็จะเกิดขึ้น เช่น อ่านไม่ได้ในอุปกรณ์อื่น ค่าบริการต่อเนื่องโดยไม่ได้ตั้งใจ หรือโน้ตหาไม่เจอ ที่นี่จัดรายการที่อยากตรวจก่อนเริ่มอ่านและก่อนสมัคร ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

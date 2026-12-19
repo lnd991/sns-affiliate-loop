@@ -7,7 +7,10 @@ translation_key: iteration-087-home-office-desk-organization
 lang: fa
 permalink: /fa/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-087.svg
+image: /assets/img/post-087.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در کار خانگی، PC، نمایشگر، لوازم تحریر، اسناد راحت روی میز پراکنده می‌شوند. فضای کار تنگ شود، وقت جستجوی اسناد زیاد، تمرکز هم قطع می‌شود. اینجا بر اساس فرکانس استفاده، روش سازماندهی روی میز را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

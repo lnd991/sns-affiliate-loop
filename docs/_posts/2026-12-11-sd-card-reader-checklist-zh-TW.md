@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/sd-card-reader-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 將SD卡中的照片或資料匯入裝置時，可能會考慮導入SD讀卡機。選擇前，先確認讀取的卡片種類與連接方式很重要。儲存位置的準備可參考「外接 SSD 的選購前確認」，連接裝置的確認可參考「平板的導入前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

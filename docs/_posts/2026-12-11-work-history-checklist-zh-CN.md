@@ -7,7 +7,10 @@ translation_key: work-history-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-401.svg
+image: /assets/img/post-401.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 职务经历书是传达过往工作经历的文件。期间和实绩是否整理得当，决定能否传达给阅读者。书写基本信息的文件可参考《履历书的导入前确认》，提交文件的保管可参考《文件盒的导入前确认》。本简体中文版不包含日文版的联盟营销链接。

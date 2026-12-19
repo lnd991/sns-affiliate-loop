@@ -7,7 +7,10 @@ translation_key: business-card-ordering-checklist
 lang: ne
 permalink: /ne/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-151.svg
+image: /assets/img/post-151.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कामका लागि व्यवसायिक कार्डमा लेखिने सूचनाको गल्ती वा पेस गर्ने डेटाको कमजोरी भए फेरि बनाउनुपर्ने हुन्छ। अर्डर दिनुअघि जाँच्ने बुँदा तय गरेर राख्दा प्रूफ र डेलिभरी अवधिको व्यवस्थापन सजिलो हुन्छ। छापिएका सामग्री अर्डर गर्ने क्रम [कामका लागि नयाँ वर्षको कार्ड छापाइको जाँच क्रम](/sns-affiliate-loop/ne/2026/12/11/business-new-year-card-printing/)मा पनि सम्हालिएको छ।

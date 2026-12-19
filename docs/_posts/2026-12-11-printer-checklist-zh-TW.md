@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-273.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 需要列印文件時，有時會考慮導入印表機。在挑選之前，先確認放置位置與連接方式是很重要的。放置位置的準備可參考[印表機支架導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/printer-stand-checklist/)，紙張相關作業也可參考護貝機的導入前確認。

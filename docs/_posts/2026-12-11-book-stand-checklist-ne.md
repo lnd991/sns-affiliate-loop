@@ -7,7 +7,10 @@ translation_key: book-stand-checklist
 lang: ne
 permalink: /ne/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-196.svg
+image: /assets/img/post-196.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किताब वा सामग्री खोलेर काम गर्नुपर्ने अवस्थामा बुक स्ट्यान्ड प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि राख्ने सामग्रीको आकार र डेस्कमा राख्ने ठाउँ जाँचीराख्नु जरुरी छ। स्क्रिन वरपर राख्ने तरिकाका लागि स्मार्टफोन स्ट्यान्ड किन्नुअघिको जाँच, पढाइ अगाडि बढाउने तरिकाका लागि घरबाट काम गर्दा र साइड जब गर्दाको पढाइ बानीसम्बन्धी लेख पनि हेर्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: english-restart
 lang: tl
 permalink: /tl/2026/12/15/english-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52123.svg
+image: /assets/img/post-52123.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang pagtigil ng pag-aaral ng Ingles ay hindi laging dahil sa mahinang kalooban. Magkakaiba ang dahilan kung bakit hindi natuloy, tulad ng sobrang laki ng layunin, hindi akma ang materyal, at hindi nakukuha ang sapat na oras. Sa muling pagsisimula, ang pinakamaikling daan ay hindi ang magsimula muli mula sa simula, kundi ang paghiwalay ng dahilan ng pagtigil at pagtatayo muli sa laking akma sa kasalukuyang buhay.

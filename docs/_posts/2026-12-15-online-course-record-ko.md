@@ -7,7 +7,10 @@ translation_key: online-course-record
 lang: ko
 permalink: /ko/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52111.svg
+image: /assets/img/post-52111.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 온라인 강좌는 수료증은 메일, 영수증은 카드의 내역, 노트는 다른 앱, 라는 상태가 되기 쉽습니다. 나중에 「무엇을 배웠는지」를 일이나 신고의 설명에 쓸 때, 기록이 흩어져 있으면 찾는 것만으로 시간이 걸립니다. 남길 것을 먼저 정하고, 수강 전·수강 중·수료 후의 순서로 정리합니다.

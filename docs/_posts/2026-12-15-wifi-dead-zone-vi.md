@@ -7,7 +7,10 @@ translation_key: wifi-dead-zone
 lang: vi
 permalink: /vi/2026/12/15/wifi-dead-zone/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56038.svg
+image: /assets/img/post-56038.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Nếu muốn một chiếc router phủ cả nhà, ở góc phòng hay cuối hành lang Wi-Fi có khi yếu đi. Trước khi thay mới, hãy xác nhận lần lượt từ việc xem lại vị trí đặt và vật cản. Cách phân loại nguyên nhân được tóm tắt theo thứ tự ít gánh nặng trước.

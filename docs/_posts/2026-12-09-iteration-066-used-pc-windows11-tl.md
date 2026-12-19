@@ -7,7 +7,10 @@ translation_key: iteration-066-used-pc-windows11
 lang: tl
 permalink: /tl/2026/12/09/used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-066.svg
+image: /assets/img/post-066.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kahit pareho ang model number ng secondhand na PC, nagbabago ang panahong magagamit ito ayon sa kalagayan ng OS at sa kalagayan ng supporta. Bago magpasya sa halaga lamang, suriin ang deadline ng OS at ang mga kinakailangan ng Windows 11.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52110.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 閱讀是比起開始，持續更難的習慣。忙碌的週無法一次讀完，就這樣離開書本。持續需要的不是幹勁，而是忙碌的日子也能執行的小設計。這裡整理把閱讀量・時間・記錄保持得小的訣竅。本繁體中文版不包含日文版的聯盟行銷連結。

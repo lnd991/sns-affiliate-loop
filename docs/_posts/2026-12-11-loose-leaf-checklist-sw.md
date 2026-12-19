@@ -7,7 +7,10 @@ translation_key: loose-leaf-checklist
 lang: sw
 permalink: /sw/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-327.svg
+image: /assets/img/post-327.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Daftari inapobadilishwa wakati wa matumizi, mpangilio wa kubadilisha au kuandika upya huwa rahisi. Rufu rifu, umbali wa vivo unalingana na vifaa vya kuzungushwa, huamua hali ya kugeuza. Uchaguzi wa daftari jumla, [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/), kalamu ya kuandika, [uthibitisho kabla ya kuingiza kalamu ya bobo](/sns-affiliate-loop/sw/2026/12/11/ballpoint-pen-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/headset-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-354.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 耳麥若一直放在桌上，線材容易纏繞。有了架子就能掛著，放置位置也會固定。耳麥的選擇可參考居家辦公的耳麥選擇，線材整理可參考線材收納盒的選購前確認。

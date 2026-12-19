@@ -7,7 +7,10 @@ translation_key: bookshelf-long-life
 lang: am
 permalink: /am/2026/12/15/bookshelf-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52218.svg
+image: /assets/img/post-52218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 የመጽሐፍ መደርደሪያ አንዴ ከተቀመጠ በኋላ ለብዙ ዓመታት እንደነበረው የሚጠቀሙት የቤት እቃ ነው። አቧራን መሻረፍ ብቻ ሳይሆን፣ እርጥበትን፣ ክብደትንና ዝለልን አልፎ አልፎ ሲመለከቱ፣ ሳይተካ ረጅም ጊዜ መጠቀም ይቻላል። የእንጨት መደርደሪያ ሰሌዳ፣ የብረት ፍሬም፣ የአሳሳቢ በር ወዘተ እንደ ቁሳቁሱ ዓይነት ደካማ ጎኖቹ ይለያያሉ። የዕለት ተዕለት እንክብካቤንና በየጊዜው የሚደረግን ምርመራ በቅደም ተከተል እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

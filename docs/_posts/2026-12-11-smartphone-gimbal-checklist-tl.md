@@ -7,7 +7,10 @@ translation_key: smartphone-gimbal-checklist
 lang: tl
 permalink: /tl/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-268.svg
+image: /assets/img/post-268.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gumagamit ng cellphone sa pagkuha ng larawan o video o sa live streaming, maaaring isaalang-alang ang paglagay ng gimbal para sa cellphone. Bago pumili, mahalagang tiyakin ang laki ng cellphone na ikakabit at ang paraan ng koneksyon. Para sa paraan ng pag-shoot na nakapirmi, tingnan din ang pagkumpirma bago maglagay ng tripod para sa cellphone, at para sa kapaligiran ng pag-shoot gamit ang computer, ang webcam sa work-from-home.

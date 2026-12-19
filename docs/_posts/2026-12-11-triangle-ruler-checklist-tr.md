@@ -7,7 +7,10 @@ translation_key: triangle-ruler-checklist
 lang: tr
 permalink: /tr/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-436.svg
+image: /assets/img/post-436.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Şekil çizerken dik açıyı ve paralel çizgileri düzgün çekebilmeniz aracın nasıl tutturulduğuna bağlıdır. Üçgen cetvelde kullanım kolaylığı, ölçeğin okunabilmesine ve iki cetvel birlikte kullanıldığında açıların uyuşup uyuşmamasına göre değişir. Düz ölçüm aracı için cetvel hazırlama öncesi kontrol listesine, açı ölçme aracı için iletki hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

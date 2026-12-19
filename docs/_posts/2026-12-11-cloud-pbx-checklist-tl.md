@@ -7,7 +7,10 @@ translation_key: cloud-pbx-checklist
 lang: tl
 permalink: /tl/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-190.svg
+image: /assets/img/post-190.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang cloud PBX ay ginagamit bilang sistema na nagpapahintulot na magamit sa anumang lugar ang mga numero ng telepono para sa negosyo. Bago ito i-install, mahalagang tiyakin ang gagamiting numero, saklaw ng mga extension, at daloy ng papasok at papalabas na tawag. Para sa paraan ng pagtanggap ng mga tawag, makatutulong ang mga hakbang sa paggamit ng call forwarding, at para sa tala ng pakikipag-ugnayan sa mga kliyente, ang paghawak sa mga kliyente sa work-from-home.

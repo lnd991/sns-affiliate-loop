@@ -7,7 +7,10 @@ translation_key: meeting-scheduling-checklist
 lang: fa
 permalink: /fa/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-165.svg
+image: /assets/img/post-165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 در دورکاری، ممکن است تنظیم زمان‌بندی جلسه با مشتری یا ذی‌نفعان زمان‌بر شود. اگر روش پیشنهاد تاریخ و ساعت نامزد و مراحل تأیید را از پیش تعیین کنید، تعداد رفت‌وآمد پیام‌ها کم می‌شود. چیدن روز را مدیریت زمان در دورکاری و ثبت پاسخ به مشتری را پاسخ به مشتری در دورکاری نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

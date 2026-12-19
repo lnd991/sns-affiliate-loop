@@ -7,7 +7,10 @@ translation_key: iteration-124-home-office-stress
 lang: vi
 permalink: /vi/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-124.svg
+image: /assets/img/post-124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Công việc tại nhà trong làm việc tại nhà và nghề phụ có thể có các yếu tố căng thẳng khác so với văn phòng. Từ làm việc trước màn hình lâu, cảm giác cô đơn, cảm giác trách nhiệm quá mức, yếu tố môi trường v.v., cần có quản lý và nâng cao sức khỏe tổng thể để phòng căng thẳng và rối loạn tinh thần, thể chất.

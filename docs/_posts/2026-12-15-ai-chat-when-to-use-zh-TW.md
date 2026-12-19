@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-chat-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52181.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 聊天從文章草稿到發想點子都能廣泛使用，但並不是什麼都拿來問就對了的工具。依照最新事實、精確計算、個人資訊的處理，適合的對象會不同。以下整理在遠距工作或副業委託工作前，決定分配給 AI 聊天、搜尋、試算表、人（自己）哪一方的基準。本繁體中文版不包含日文版的聯盟行銷連結。

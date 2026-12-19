@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 lang: tl
 permalink: /tl/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svg
+image: /assets/img/post-52012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 May mga pagkakataong ipinapakita ang "Hindi makita ang server" kahit konektado ang mismong Wi-Fi. Ang pinagsuspetsahan sa oras na ito ay ang DNS na may responsabilidad sa name resolution. Kapag ihihiwalay gamit ang kung makakonekta ba gamit ang IP address, makikita ang lugar ng sanhi.

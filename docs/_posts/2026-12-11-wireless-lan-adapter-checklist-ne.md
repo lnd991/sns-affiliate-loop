@@ -7,7 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: ne
 permalink: /ne/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svg
+image: /assets/img/post-396.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 डेस्कटप पीसी वा पुरानो ल्यापटपलाई ताररहित सञ्जालमा जोड्न चाहँदा वायरलेस LAN एडाप्टर भए तार बढाउन नपरी जडान गर्न मिल्छ। एडाप्टरले मिल्ने मापदण्ड र घुसाउने ठाउँ यन्त्रसँग मिल्छ कि भन्नेले प्रयोग गर्न मिल्छ कि फरक पार्छ। राउटरपट्टिको सेटिङका लागि मोबाइल वाइ-फाइ राउटर प्रयोग गर्नुअघिको जाँच, र तारको व्यवस्थापनका लागि LAN केबल प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

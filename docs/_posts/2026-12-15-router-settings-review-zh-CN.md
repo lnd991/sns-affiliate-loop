@@ -7,7 +7,10 @@ translation_key: router-settings-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/router-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52081.svg
+image: /assets/img/post-52081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 路由器往往按放置时的设置一用几年。搬家、线路的换运营商、终端的更换、来客用Wi-Fi的追加一重叠，管理画面里就混着“现在还需要设置”和“旧日的残留”。重看不是把设置全部改掉，而是记录现状，从优先度高的项目1个1个确认。管理画面的基本可参考《路由器管理画面初始设置确认清单》，变更前的保存可参考《路由器设置备份前确认清单》，点检的观点也可参考《自家Wi-Fi安全点检开始前的确认清单》。本简体中文版不包含日文版的联盟营销链接。

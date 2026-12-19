@@ -7,7 +7,10 @@ translation_key: monitor-stand-layout
 lang: tl
 permalink: /tl/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52213.svg
+image: /assets/img/post-52213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Tingnan ang monitor stand na kagamitan na nagtataas ng screen nang isang hakbang, ngunit ilang sentimetro ng paglihis ay nagpapabago sa anggulo ng leeg at distansya mula sa mata. Bago bumili muli, tiyakin ang kaayusan sa pagkakasunod ng "umupo, ilagay, taas, distansya, katatagan".

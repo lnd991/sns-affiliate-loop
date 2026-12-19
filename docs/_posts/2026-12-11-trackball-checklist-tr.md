@@ -7,7 +7,10 @@ translation_key: trackball-checklist
 lang: tr
 permalink: /tr/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-263.svg
+image: /assets/img/post-263.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bilgisayarı kullanırken trackball kullanmayı düşünüyorsanız seçmeden önce yerleştirme yerini ve bağlantı yöntemini kontrol etmek önemlidir. İlgili olarak kablosuz işaretçi hazırlama öncesi kontrol listesine ve PC mikrofonu hazırlama öncesi kontrol listesine de bakabilirsiniz. Masa üzerindeki boşluğa ve bağlantı ortamına göre kontrol maddelerini sırayla inceleyin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

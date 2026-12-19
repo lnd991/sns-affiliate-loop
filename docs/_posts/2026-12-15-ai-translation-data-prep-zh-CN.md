@@ -7,7 +7,10 @@ translation_key: ai-translation-data-prep
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52189.svg
+image: /assets/img/post-52189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI翻译的结果不自然时，原因往往不只在译文，也常常在交出去的原文。只要把原文整理得短一些、定好术语、守住符号的位置，译文的确认就会轻松。这里汇总交给AI翻译之前的整理步骤。本简体中文版不包含日文版的联盟营销链接。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在考慮購入電子備忘板時，選購前先確認書寫位置與清除方式很重要。在桌面上書寫的方法可參考桌面白板的選購前確認，大畫面的作業可參考平板電腦的選購前確認。連同放置位置與尺寸一起確認，會更容易挑選。

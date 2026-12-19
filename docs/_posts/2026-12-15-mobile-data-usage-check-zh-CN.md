@@ -7,7 +7,10 @@ translation_key: mobile-data-usage-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svg
+image: /assets/img/post-55011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 手机的数据流量是否变多了，不用靠感觉，通过手机上的显示就能确认。不过，手机的统计与运营商的统计测量方式不同，需要两边对照查看。按合计、期间、按应用、运营商显示的顺序确认。本简体中文版不包含日文版的联盟营销链接。

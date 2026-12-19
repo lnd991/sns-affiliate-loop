@@ -7,7 +7,10 @@ translation_key: ai-translation-safety-check
 lang: tl
 permalink: /tl/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52174.svg
+image: /assets/img/post-52174.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang AI translation ay mabilis makasalin sa pag-paste lamang ng orihinal na teksto, ngunit kapag ginamit nang walang pagkumpirma ng "ano ang inilagay", "ano ang lumabas", at "ano ang pinagbabatayan", mauugnay ito sa pagtagas ng impormasyon o aksidente dahil sa maling salin. Dito, sa pagkakasunod ng bago i-paste, pagkatapos isalin, at bago ibahagi, iniaayos ang mga pagkumpirma para sa kaligtasan.

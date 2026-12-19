@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52183.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 用 AI 製作會議記錄，從逐字稿到摘要、ToDo 的抽取都能短時間完成草稿。但並非所有會議都該交給 AI。依發言的同意與資訊的機密程度、記錄要求的正確性，有適合的會議與不適合的會議。本文整理使用區分的判斷軸與分工方式。本繁體中文版不包含日文版的聯盟行銷連結。

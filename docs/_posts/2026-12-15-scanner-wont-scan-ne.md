@@ -7,7 +7,10 @@ translation_key: scanner-wont-scan
 lang: ne
 permalink: /ne/2026/12/15/scanner-wont-scan/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56033.svg
+image: /assets/img/post-56033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्क्यानरबाट पढ्ने-काम सुरु नहुँदा, कारण स्क्यानर-यन्त्र आफै हुँदैन। विद्युत खोलिएको छैन, PC मा यन्त्र-रूपमा थपिएको छैन, पढ्ने-एप छानिएको छैन, यी मध्ये कुनै हुने प्रायः छ। भार कम भएको क्रमबाट जाँच्नुहोस्।

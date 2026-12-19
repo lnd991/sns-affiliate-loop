@@ -7,7 +7,10 @@ translation_key: contract-renewal-check
 lang: ko
 permalink: /ko/2026/12/15/contract-renewal-check/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52022.svg"
+image: "/assets/img/post-52022.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 계약은, 갱신의 시기가 가까워진 다음에 조건을 확인하면, 바꾸고 싶어도 시간이 안 맞는 일이 있습니다. 자동 갱신의 유무, 금액이나 업무 범위, 연락 방법을 확인해 두면, 갱신할지 다시 볼지를 차분하게 판단할 수 있습니다. 여기서는, 갱신 전에 다시 볼 항목과, 상대에게 확인할 때의 기록의 남기는 방법을 정리합니다.

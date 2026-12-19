@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 过了入款期限仍确认不到入金时，会想马上打电话，但没有准备就打，谈话容易在"应该已经付过了"的错位中推进。电话之前按发票・入金状况・联系方式・传达要点的顺序确认，就能打成基于事实的简短电话。本简体中文版不包含日文版的联盟营销链接。

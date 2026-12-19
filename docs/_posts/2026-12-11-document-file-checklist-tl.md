@@ -7,7 +7,10 @@ translation_key: document-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/document-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-345.svg
+image: /assets/img/post-345.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag pinagsasama ang mga dokumento sa isang file at inilalagay sa shelf, mas madaling hanapin ang mga ito kapag kailangan. Sa document file, nakasalalay sa uri ng pangkabit at sa paraan ng pagkuha ng mga dokumento kung gaano kadali ang pang-araw-araw na paglalagay at pagkuha. Kapag napagpasyahan na ang dami ng ilalagay na mga dokumento, unang tiyakin ang mga hakbang sa pagbubukas at pagsasara ng pangkabit at ang direksiyon ng paglalabas at pagpasok ng mga dokumento. Ang mga kaugnay na pagsusuri ay nakabuod din sa mga kailangang tingnan bago bumili ng flat file at ng case file.

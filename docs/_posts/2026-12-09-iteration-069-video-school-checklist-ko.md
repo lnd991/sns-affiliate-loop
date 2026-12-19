@@ -7,7 +7,10 @@ translation_key: iteration-069-video-school-checklist
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-069-video-school-checklist/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-069.svg"
+image: "/assets/img/post-069.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 영상 편집을 배우는 방법은 독학, 서적, 온라인 강좌, 스쿨 등 다양합니다. 강좌는 신청 후의 해지나 환불로 분쟁이 생기기 쉬우므로, 신청 버튼을 누르기 전에 확인할 항목을 정해 둡니다.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/mobile-wifi-router-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在外或移動中需要網際網路連線時，可能會考慮選購 Mobile Wi-Fi 路由器。選購前，先確認合約內容與使用場所是很重要的。攜帶設備的充電可參考[行動電源的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mobile-battery-checklist/)，附螢幕設備的確認可參考平板的選購前確認。

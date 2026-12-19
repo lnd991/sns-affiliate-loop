@@ -7,7 +7,10 @@ translation_key: cellophane-tape-checklist
 lang: ne
 permalink: /ne/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-312.svg
+image: /assets/img/post-312.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागजको छेउ थाम्नुपर्ने वा वस्तु अस्थायी रूपमा टाँस्नुपर्ने अवस्थामा सेलोफेन टेप प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि टेपको चौडाइ र टाँस्ने सतहको दायरा जाँचीराख्नु जरुरी छ। काट्ने औजारका लागि टेप कटर किन्नुअघिको जाँच, टाँस्ने तरिकाका लागि दुवैतर्फी टेप किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

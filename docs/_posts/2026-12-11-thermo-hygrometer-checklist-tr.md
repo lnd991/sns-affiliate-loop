@@ -7,7 +7,10 @@ translation_key: thermo-hygrometer-checklist
 lang: tr
 permalink: /tr/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-269.svg
+image: /assets/img/post-269.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Oda sıcaklığını ve nemi kontrol etmek istediğinizde termo-higrometre (sıcaklık-nem ölçer) kullanımı düşünülebilir. Seçmeden önce yerleştirme yerini ve göstergenin okunmasını kontrol etmek önemlidir. Nemle ilgili ev aletleri için masa üstü nemlendirici hazırlama öncesi kontrol listesine, hava ile ilgili ev aletleri için küçük hava temizleyici hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

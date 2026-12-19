@@ -7,7 +7,10 @@ translation_key: cushion-envelope-checklist
 lang: sw
 permalink: /sw/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-367.svg
+image: /assets/img/post-367.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Vitu vinavyovunjika au vinavyo na uzito zinapotumwa, barua pepe inayoweza kukamba na kulinda ndani inahitajika. Kabla ya kutumia, ukubwa wa vitu na uzito wa kinga, njia ya kufunga kuhubiriwa. Barua pepe jumla, uthibitisho kabla ya kuingiza barua pepe, uhifadhi wa nyaraka, uthibitisho kabla ya kuingiza keshi ya nyaraka pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

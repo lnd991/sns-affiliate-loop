@@ -7,7 +7,10 @@ translation_key: ai-meeting-notes-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1305.svg
+image: /assets/img/post-1305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 把会议的录音或转写文本交给AI，可以在短时间内做出记录草稿。另一方面，如果没有取得同意就录音，或者把转写的错误原样共享，日后就会带来订正的麻烦或信息泄露。把AI定位为制作草稿的担当，以下6点由人来确认。本简体中文版不包含日文版的联盟营销链接。

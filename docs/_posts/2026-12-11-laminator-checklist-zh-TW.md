@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/laminator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要用護貝膜包覆文件時，可能會考慮導入護貝機。選購之前，先確認要護貝的文件範圍與放置位置是很重要的。文件保管可參考文件收納匣的導入前確認，工作用名片的準備可參考工作用名片的訂購步驟。

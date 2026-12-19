@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-368.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 想筆直裁切紙張時，美工刀的易用性會因刀片推出方式而不同。先確定要切割的物品與刀片長度是否合適，就較不易施加過大的力。筆直裁切的墊板可參考切割墊的選購前確認，畫線工具可參考尺的選購前確認。

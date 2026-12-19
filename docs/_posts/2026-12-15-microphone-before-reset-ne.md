@@ -7,7 +7,10 @@ translation_key: microphone-before-reset
 lang: ne
 permalink: /ne/2026/12/15/microphone-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-52018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 माइकको अवस्था नराम्रो हुँदा «सेटिङ रिसेट» छिटो-समाधान जस्तो देखिन्छ। तर रिसेट, फर्काउने काम होइन, पूर्व-निर्धारित-मानले फेर्ने काम हो। इनपुट-यन्त्र, भोल्युम, एप-अनुसारको अनुमति, आवाज-प्रबलीकरणसम्म फेरिन्छ, र नमिलेकै अवस्थामा सेटिङ मात्रै गुम्न पनि सक्छ। रिसेटअघि सक्नुपर्ने जाँच Microsoft र Google को आधिकारिक सहयोग-सामग्रीबाट सङ्गठित गरिएको छ।

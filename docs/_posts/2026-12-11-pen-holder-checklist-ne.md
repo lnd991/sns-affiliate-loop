@@ -7,7 +7,10 @@ translation_key: pen-holder-checklist
 lang: ne
 permalink: /ne/2026/12/11/pen-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-226.svg
+image: /assets/img/post-226.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 टेबलमाथि लेखन सामग्री व्यवस्थित गर्ने अवस्थामा, पेन स्ट्यान्ड प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि, राख्ने सामग्रीको दायरा र राख्ने ठाउँ पुष्टि गरिराख्नु महत्त्वपूर्ण छ। टेबलमाथिको व्यवस्थापनका लागि घरबाट काम गर्ने डेस्क सफा सुथरा राख्ने, र कागजात भण्डारण गर्ने तरिकाका लागि फाइल स्ट्यान्ड प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

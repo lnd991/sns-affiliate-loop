@@ -7,7 +7,10 @@ translation_key: keyboard-tray-layout
 lang: tr
 permalink: /tr/2026/12/15/keyboard-tray-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52214.svg
+image: /assets/img/post-52214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Klavyeyi doğrudan tablaya koyduğunuzda omuz yükselir, bilek geri bükülür, fare uzak kalır gibi garip his oluşabilir. Klavye tepsisi böyle anlarda ayar yöntemlerinden biridir ama takmak sorunu çözmez; yükseklik ya da genişlik uymazsa başka bir zorlanma çıkar. Burada OSHA'nın (ABD İş Güvenliği ve Sağlığı İdaresi) bilgisayar iş istasyonu belgesine dayanarak yükseklik, açı, genişlik, çarpışma, ayak altı sırayla kontrol adımını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

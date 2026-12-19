@@ -7,7 +7,10 @@ translation_key: ebook-learning-habit
 lang: sw
 permalink: /sw/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-146.svg
+image: /assets/img/post-146.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kati ya kazi nyumbani, vitabu vya mtandaoni ni rahisi. Hata hivyo, kusoma pekee huishi kwenye kumbukumbu, na muda pekee unapita. Hapa, kutoka kuchagua vitabu hadi kukumbusha, matumizi ya elimu inayobaki kwenye kazi zimepangwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

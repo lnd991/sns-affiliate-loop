@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-minutes-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52193.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 會議記錄工具的「可以免費使用」，並不代表能把會議不受時間限制地轉成逐字稿。免費額度多半分別訂有「每月幾分鐘」「每次幾分鐘」「AI 摘要幾次」，有的功能則只有付費方案才有。本文以各服務官方頁面可確認的範圍為基礎，整理解讀免費額度的順序，以及碰到上限前能做的事。本繁體中文版不包含日文版的聯盟行銷連結。

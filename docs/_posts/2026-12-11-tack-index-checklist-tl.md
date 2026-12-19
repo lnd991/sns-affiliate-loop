@@ -7,7 +7,10 @@ translation_key: tack-index-checklist
 lang: tl
 permalink: /tl/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-335.svg
+image: /assets/img/post-335.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagbubukas ng makakapal na sangguniang materyales, nagiging maikli ang oras ng paghahanap kung alam kung nasaan ang bawat kabanata. Sa tack index, nagbabago ang kadalian ng pagbukas ng mga pahina ayon sa kung maayos ang pagkakasunod ng paglalagay at ang taas nito. Para sa paraan ng paghahati ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng index tab, at para sa paraan ng pagtatali, ang mga kailangang tingnan bago gumamit ng binder.

@@ -7,7 +7,10 @@ translation_key: smart-home-device-checklist
 lang: ha
 permalink: /ha/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-160.svg
+image: /assets/img/post-160.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Za a iya haɗa na'urar gida mai wayo a cikin yanayin aikin gida a matsayin hanya ta sarrafa haske da na'urorin gida a atomatik. Kafin ɗauka, idan ka yanke shawarar manufa da tunanin saituna, za ka iya hana aiki ba daidai ba da wahalar amfani. Yadda za a zaɓi haske a aikin gida, da kuma tsarin wutar lantarki a aikin gida, duba su a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

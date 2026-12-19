@@ -7,7 +7,10 @@ translation_key: iteration-132-home-office-content-marketing
 lang: vi
 permalink: /vi/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-132.svg
+image: /assets/img/post-132.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Phát thông tin nghề phụ, thay vì số lượng gửi đi, thu hẹp "trả lời cho ai, cho nỗi lo nào" nối tiếp đến sự dễ tiếp tục. Nếu chủ đề mơ hồ, mỗi lần lại mệt vì tìm tài liệu. Ở đây, tổ chức phương pháp chọn chủ đề gửi thông tin từ ghi chép công việc thực tế, chuyển thành kế hoạch cập nhật không gồng sức.

@@ -7,7 +7,10 @@ translation_key: smartphone-work-communication-checklist
 lang: sw
 permalink: /sw/2026/12/17/smartphone-work-communication-checklist/
 date: 2026-12-17 00:00:00 +0900
-image: /assets/img/post-2157.svg
+image: /assets/img/post-2157.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Simu inapotumia mawasiliano ya kazi nyumbani, urahisi unapo na hali ya "wakati wote unaweza kupigwa" inazaliwa. Ili kulinda mawasiliano, ugawanyiko wa akaunti na mpangilio wa arifa unahitajika. Hapa, utendaji wa mawasiliano ya simu umepangwa.

@@ -7,7 +7,10 @@ translation_key: tack-index-checklist
 lang: ha
 permalink: /ha/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-335.svg
+image: /assets/img/post-335.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Lokacin da kake juya manyan takardu, sanin inda kowane babi yake yana rage lokacin nemo shi. Tare da tack index, sauƙin juyawa ya dogara da ko tsarin manna wa da tsawoyin sun daidaita. Don hanyar raba takardu, duba Abubuwan da za a duba kafin saya na index, kuma don hanyar ɗaurewa, duba Abubuwan da za a duba kafin saya na mai ɗaurawa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

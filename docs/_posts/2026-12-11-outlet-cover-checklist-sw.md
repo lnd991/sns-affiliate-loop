@@ -7,7 +7,10 @@ translation_key: outlet-cover-checklist
 lang: sw
 permalink: /sw/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-425.svg
+image: /assets/img/post-425.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mazingira yenye watoto au wanyama, soketi zisizotumika zinataka kuzuiliwa. Kifaa cha kinga cha soketi, umbo la soketi zinazokamilishwa na urahisi wa kufungua na kufunga kinacholingana, kuchagua kunakuwa rahisi. Upanga wa umeme, [uthibitisho kabla ya kuingiza tapu ya umeme](/sns-affiliate-loop/sw/2026/12/11/power-tap-checklist/), upanga wa mshipa, [uthibitisho kabla ya kuingiza kifaa cha kinga cha mshipa](/sns-affiliate-loop/sw/2026/12/11/cable-cover-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

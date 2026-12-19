@@ -7,7 +7,10 @@ translation_key: bookmark-checklist
 lang: fa
 permalink: /fa/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-303.svg
+image: /assets/img/post-303.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 کتاب محل خواندن تقسیم، نشانه‌بر کتاب راه‌اندازی در نظر بگیرید. انتخاب قبل، محدوده کتاب بغل و محل قرارگیری را تأیید کنید. آمادگی محل نوشتن در تأیید قبل از راه‌اندازی دفترچه، روش بایستا خواندن کتاب در تأیید قبل از راه‌اندازی استند کتاب هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

@@ -7,7 +7,10 @@ translation_key: chair-seat-layout
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52042.svg
+image: /assets/img/post-52042.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 坐在椅子上总觉得“累”“腰弓起来”“腿发麻”时，原因有时不在靠背，而在座面的位置。座面是身体的地基，几厘米的偏移会影响整个姿势。这里按高度、深度、倾角、与桌子的关系的顺序，整理用现有椅子就能重新审视的要点。本简体中文版不包含日文版的联盟营销链接。

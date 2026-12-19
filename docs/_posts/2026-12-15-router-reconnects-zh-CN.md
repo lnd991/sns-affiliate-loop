@@ -7,7 +7,10 @@ translation_key: router-reconnects
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52101.svg
+image: /assets/img/post-52101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Wi-Fi每隔几分钟断开又连上，Web会议和网络作业就会中途停下。路由器的指示灯灭了再亮是“重启”，指示灯亮着只有终端断开是“重连”，可疑的地方不同。整理负担小的排查顺序。本简体中文版不包含日文版的联盟营销链接。

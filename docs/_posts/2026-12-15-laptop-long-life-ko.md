@@ -7,7 +7,10 @@ translation_key: laptop-long-life
 lang: ko
 permalink: /ko/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56013.svg
+image: /assets/img/post-56013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 노트북의 수명은 두는 곳, 충전 방법, 설정, 손질의 쌓임에 따라 달라집니다. 열을 빼내는 것에서 시작해 충전, 설정, 손질 순으로 다시 보면 어디에 무리가 걸리는지 알기 쉬워집니다.

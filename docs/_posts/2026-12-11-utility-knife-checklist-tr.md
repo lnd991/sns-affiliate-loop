@@ -7,7 +7,10 @@ translation_key: utility-knife-checklist
 lang: tr
 permalink: /tr/2026/12/11/utility-knife-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-368.svg
+image: /assets/img/post-368.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kağıdı düz bir hat ile kesmek istediğinizde maket bıçağında kullanım kolaylığı, bıçağın uzatılma şekline göre değişir. Keseceğiniz malzeme ile bıçak uzunluğunun uyumunu önceden belirlemek, bıçakta aşırı kuvvet oluşmasını azaltır. Düz kesimde altlık olarak kesme matı kullanmadan önce kontrol, çizgi çizmek için cetvel kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

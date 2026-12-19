@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 以手機拍攝或直播時，可能會考慮導入手機雲台。選擇前，先確認安裝的手機大小與連接方式很重要。固定拍攝的方式可參考「手機用三腳架的導入前確認」，使用電腦的拍攝環境可參考「在家工作的網路攝影機與影像通話環境」。本繁體中文版不包含日文版的聯盟行銷連結。

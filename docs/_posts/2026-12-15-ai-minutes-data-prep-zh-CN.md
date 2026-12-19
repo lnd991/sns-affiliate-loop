@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 把会议的语音和资料原样交给AI会议记录，要点会变得模糊，也可能补上没有说过的内容。AI会议记录的成色，比起摘要的指示，更大程度上由输入数据决定。这里整理会议前后应备齐的数据，以及交付之前重新审视的顺序。本简体中文版不包含日文版的联盟营销链接。

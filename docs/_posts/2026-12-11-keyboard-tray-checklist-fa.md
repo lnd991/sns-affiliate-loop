@@ -7,7 +7,10 @@ translation_key: keyboard-tray-checklist
 lang: fa
 permalink: /fa/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-225.svg
+image: /assets/img/post-225.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که صفحه‌کلید را زیر میز قرار می‌دهیم، ممکن است راه‌اندازی سینی صفحه‌کلید را در نظر بگیریم. پیش از انتخاب، مهم است محل نصب و ارتفاع را بررسی کنیم. برای انتخاب دستگاه‌های ورودی، ماوس و صفحه‌کلید در کار خانگی و بررسی محیط میز را فهرست بررسی محیط میز کار خانگی نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

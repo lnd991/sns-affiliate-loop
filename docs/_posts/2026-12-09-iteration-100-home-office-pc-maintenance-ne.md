@@ -7,7 +7,10 @@ translation_key: iteration-100-home-office-pc-maintenance
 lang: ne
 permalink: /ne/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-100.svg
+image: /assets/img/post-100.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा PC दैनिक प्रयोग गर्दै जाँदा धुलो जम्छ, हावा निस्कने मार्ग खराब हुन्छ र खाली क्षमता घट्दै जान्छ। ठूलो समस्या देखिएपछि सम्हाल्ने होइन, नियमित अवस्था जाँचेर राख्दा काम बीचमा रोकिने अवस्था घटाउन सकिन्छ। यहाँ दैनिक गर्न मिल्ने मर्मत सङ्गठित गरिएको छ।

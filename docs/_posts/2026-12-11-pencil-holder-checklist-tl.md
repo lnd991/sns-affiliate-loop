@@ -7,7 +7,10 @@ translation_key: pencil-holder-checklist
 lang: tl
 permalink: /tl/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-418.svg
+image: /assets/img/post-418.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang pencil holder ay kasangkapan na tinutusukan ang maiikling lapis upang madagdagan ang haba habang ginagamit. Kung tiyakin muna bago gamitin kung tugma ang kapal at haba ng lapis na itutusok at kung kumportable sa kamay kapag hinawakan, mababawasan ang pagyanig sa gitna ng paggamit. Para sa pagpili mismo ng lapis, makatutulong ang [mga kailangang tingnan bago bumili ng lapis](/sns-affiliate-loop/tl/2026/12/11/pencil-checklist/), at para sa kasangkapan sa pangangalaga ng dulo, ang [mga kailangang tingnan bago bumili ng pencil cap](/sns-affiliate-loop/tl/2026/12/11/pencil-cap-checklist/).

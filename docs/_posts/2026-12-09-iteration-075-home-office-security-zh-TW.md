@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/home-office-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 在宅ワークにおける情報セキュリティのリスクを低減する5つのポイントを整理します。快適で安全なテレワーク環境を整えます。
 

@@ -7,7 +7,10 @@ translation_key: iteration-079-home-office-pc-maintenance
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-079.svg"
+image: "/assets/img/post-079.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택에서 업무용 PC를 쓰는 경우 OS나 소프트웨어의 갱신은 보안 대책으로서 중요합니다. 특히 Windows 10의 지원 종료 후에는 Windows 11로의 이행과 갱신 확인이 필요해집니다. 여기서는 Microsoft의 지원 상황과 갱신 방침에 근거해 재택근무에서의 PC 갱신 절차를 정리합니다.

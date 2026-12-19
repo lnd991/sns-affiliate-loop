@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在桌面上立起整理文件時，可能會考慮購入文件架。選購前，先確認要放置文件的尺寸與放置位置很重要。桌面周圍的整理可參考居家工作的桌面整理，立起閱讀的機器可參考書架的選購前確認。

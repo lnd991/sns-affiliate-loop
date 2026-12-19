@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在書櫃或桌面上重新排列書籍時，可能會考慮導入書擋。選購之前，先確認放置書籍的尺寸與放置位置是很重要的。同時也可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)與文件架的導入前確認。

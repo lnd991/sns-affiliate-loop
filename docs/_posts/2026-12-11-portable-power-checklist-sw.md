@@ -7,7 +7,10 @@ translation_key: portable-power-checklist
 lang: sw
 permalink: /sw/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-240.svg
+image: /assets/img/post-240.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kutokapita umeme au nje ya nyumbani vifaa vinavyochajiwa, umeme ya mkononi inaweza kuingizwa. Kabla ya kuchagua, vifaa vinavyochajiwa na eneo la kusakina kuhubiriwe. Mpangilio wa umeme, [umeme na soketi za kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-083-home-office-power/), chaguo za mkononi, [uthibitisho kabla ya kuingiza betri ya mkononi](/sns-affiliate-loop/sw/2026/12/11/mobile-battery-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

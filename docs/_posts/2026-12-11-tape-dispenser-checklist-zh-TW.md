@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/tape-dispenser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-289.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 日常使用膠帶時，有時會考慮導入膠帶台。選購前，先確認使用膠帶的範圍與放置場所是很重要的。整理文件的工具可參考活頁夾的導入前確認，黏貼便條的工具可參考[便利貼的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)。

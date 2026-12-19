@@ -7,7 +7,10 @@ translation_key: iteration-081-home-office-backup
 lang: th
 permalink: /th/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-081.svg
+image: /assets/img/post-081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เพื่อปกป้องข้อมูลพีซีที่ใช้ในงานที่บ้าน สรุปขั้นตอนการสำรองข้อมูลและการกู้คืนระบบ Windows 11 มีฟังก์ชันสำรองข้อมูลที่ใช้ได้ทันทีตั้งแต่การตั้งค่าเริ่มต้น ที่นี่อาศัยแนวทางของ Microsoft สรุปการตั้งค่าการสำรองข้อมูลล่วงหน้าและขั้นตอนกู้คืนเมื่อระบบมีปัญหา ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

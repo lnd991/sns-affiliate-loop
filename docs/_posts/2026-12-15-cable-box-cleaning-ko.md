@@ -7,7 +7,10 @@ translation_key: cable-box-cleaning
 lang: ko
 permalink: /ko/2026/12/15/cable-box-cleaning/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52217.svg"
+image: "/assets/img/post-52217.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 케이블 박스는 배선을 모아 보기 좋게 정리해 주지만, 안에 먼지가 쌓이기 쉬운 장소이기도 합니다. 특히 멀티탭이나 플러그의 주변은, 먼지와 습기가 겹치면 발화의 원인이 될 수 있습니다. 여기서는, 안전하게 내용물을 꺼내 청소하고, 점검해서 되돌리기까지의 절차를 정리합니다.

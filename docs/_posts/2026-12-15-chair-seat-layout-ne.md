@@ -7,7 +7,10 @@ translation_key: chair-seat-layout
 lang: ne
 permalink: /ne/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52042.svg
+image: /assets/img/post-52042.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कुर्सीमा बस्दा "किन किन थाक्छ", "कम्मर गोलो हुन्छ", "खुट्टा निन्दा लाग्छ" जस्तो महसुस हुँदा, कारण टेक्नेभन्दा पनि बस्ने सतहको स्थानमा हुन सक्छ। बस्ने सतह शरीरको आधार हो, त्यसैले केही सेन्टिमिटरको फरकले समग्र मुद्रामा असर पार्छ। यहाँ, उचाइ, गहिराइ, झुकाव, डेस्कसँगको सम्बन्धको क्रममा, अहिलेको कुर्सीमै पुनर्विचार मिल्ने बुँदाहरू सङ्गठित गरिएको छ।

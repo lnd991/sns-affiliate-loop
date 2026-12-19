@@ -7,7 +7,10 @@ translation_key: ringi-checklist
 lang: tr
 permalink: /tr/2026/12/11/ringi-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-432.svg
+image: /assets/img/post-432.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Şirket içinde işleri ilerletmek için, karar verecek kişiye konuyu iletip onay alınması gereken durumlar vardır. Ringi onay belgesinde, onay yetkilisinin karar vermesini kolaylaştıran bir sırayla yazılıp yazılmadığı, onay sürecinin ne kadar süreceğini değiştirir. Rapor biçimi için rapor hazırlama öncesi kontrol listesine, teklif biçimi için teklif hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

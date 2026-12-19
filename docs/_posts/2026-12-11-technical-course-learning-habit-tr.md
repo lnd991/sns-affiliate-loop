@@ -7,7 +7,10 @@ translation_key: technical-course-learning-habit
 lang: tr
 permalink: /tr/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-155.svg
+image: /assets/img/post-155.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Evden çalışma aralarında teknik kurs veya uzaktan eğitim kursuyla öğrenirken katılım süresini ve ders materyallerinin ilerleyişini önceden kontrol ederseniz yarı yolda durmak daha zor olur. Burada derse kayıt olmadan önce kontrol edilecek maddeleri ve devam ederken kayıt tutma yöntemini düzenliyoruz. Çalışma saatlerinin planlanması için evden çalışma öğrenim planı yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52189.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯的結果不自然時，原因往往不只在譯文，也在交出去的原文。只要把原文切短整理、決定術語、守住符號的位置，譯文的確認就會輕鬆許多。以下整理交給 AI 翻譯前的整理步驟。本繁體中文版不包含日文版的聯盟行銷連結。

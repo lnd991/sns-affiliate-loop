@@ -7,7 +7,10 @@ translation_key: card-stand-checklist
 lang: ne
 permalink: /ne/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-306.svg
+image: /assets/img/post-306.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कार्ड उभ्याएर देखाउने बेला कार्ड स्ट्यान्ड प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि उभ्याउने कार्डको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। सम्बन्धित जाँचका लागि बुक स्ट्यान्ड किन्नुअघिको जाँच र फाइल स्ट्यान्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

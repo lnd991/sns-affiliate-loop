@@ -7,7 +7,10 @@ translation_key: headset-not-detected
 lang: ko
 permalink: /ko/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svg
+image: /assets/img/post-52004.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 「헤드셋이 인식되지 않는다」고 해도, 유선의 USB, USB-C, 3.5mm, Bluetooth에서는 원인의 장소가 달라집니다. 새 기기를 사기 전에 연결 방식별로 가리면, 고칠 수 있는 곳이 보입니다. 여기서는, Windows를 중심으로 확인하는 순서를 정리합니다.

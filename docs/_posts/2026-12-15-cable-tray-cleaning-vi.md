@@ -7,7 +7,10 @@ translation_key: cable-tray-cleaning
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/cable-tray-cleaning/
-image: /assets/img/post-52048.svg
+image: /assets/img/post-52048.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khay cáp dưới bàn là đồ che dây điện để gọn gàng chân. Tuy nhiên, nắp và rãnh dễ tích bụi, và nếu đặt ổ cắm nhiều ổ hay phích cắm trong đó, khi bụi và ẩm chồng lên nhau có thể dẫn đến tai nạn không ngờ. NITE (Cơ sở Đánh giá Công nghệ Sản phẩm) chỉ hiện tượng tracking bằng hình ảnh tái hiện. Là hiện tượng dòng điện chạy giữa các chân do bông bụi và ẩm quanh phích cắm, lặp tia lửa điện, than hóa, dẫn điện, thành cháy. Lau dọn không chỉ chỉnh lại vẻ ngoài, mà cũng là cơ hội xác nhận an toàn điện.

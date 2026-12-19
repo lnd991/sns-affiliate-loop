@@ -7,7 +7,10 @@ translation_key: webcam-cover-checklist
 lang: ko
 permalink: /ko/2026/12/11/webcam-cover-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-229.svg"
+image: "/assets/img/post-229.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 통화를 마친 뒤 카메라를 가리려는 경우 웹캠 커버 도입을 검토하게 됩니다. 고르기 전에 부착 방법과 개폐 방법을 확인해두는 것이 중요합니다. 카메라 주변의 확인은 재택근무의 웹캠 글을, 정보 취급은 재택근무의 정보 보안 대책 글도 참고하세요.

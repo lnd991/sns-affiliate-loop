@@ -7,7 +7,10 @@ translation_key: under-monitor-storage-checklist
 lang: ko
 permalink: /ko/2026/12/11/under-monitor-storage-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-426.svg"
+image: "/assets/img/post-426.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 모니터 아래 틈에 물건을 정리해 두면 상판 앞쪽을 넓게 쓸 수 있습니다. 먼저 넣고 싶은 물건의 높이와 모니터 아래 끝에서 상판까지의 높이를 재 둡니다. 높이의 생각 방법은 모니터 받침대 도입 전 확인 글을, 앞쪽 정리는 책상용 트레이 도입 전 확인 글도 참고할 수 있습니다.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在家工作的空檔持續線上英語會話時，先決定上課的時段與準備的步驟，就能在不打亂工作節奏的情況下持續學習。這裡整理上課前、上課中、上課後要確認的項目。學習時間的安排可參考在家工作的學習計畫，閱讀與筆記的習慣可參考以電子書持續學習的巧思。

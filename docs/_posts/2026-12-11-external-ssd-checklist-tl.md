@@ -7,7 +7,10 @@ translation_key: external-ssd-checklist
 lang: tl
 permalink: /tl/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-197.svg
+image: /assets/img/post-197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag naghahanda ng lugar ng pag-iimbak para sa datos ng trabaho, maaaring isaalang-alang ang paggamit ng external SSD. Bago pumili, mahalagang tiyakin ang port ng koneksyon at ang saklaw ng datos na iimbak. Para sa mga hakbang sa backup, makatutulong ang PC backup at pagbabalik (recovery), at para sa network storage, ang mga kailangang tingnan bago bumili ng NAS para sa tahanan.

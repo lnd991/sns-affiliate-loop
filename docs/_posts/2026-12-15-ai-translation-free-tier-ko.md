@@ -7,7 +7,10 @@ translation_key: ai-translation-free-tier
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-free-tier/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52194.svg"
+image: "/assets/img/post-52194.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역의 '무료로 쓸 수 있다'는 말은, 서비스에 따라 내용이 전혀 다릅니다. 화면에서 쓰는 번역 도구는 월의 문자 수와 기능으로 나뉘고, API는 월의 무료분이나 1시간당의 상한으로 나뉩니다. 숫자만의 비교에서는 기능이나 상한의 차이를 놓칩니다. 여기서는 각사의 공식 페이지에서 확인할 수 있었던 범위부터, 무료 한도의 읽는 법과 부족하지 않은지를 확인하는 절차를 정리합니다.

@@ -7,7 +7,10 @@ translation_key: invoice-trouble
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/invoice-trouble/
-image: /assets/img/post-52145.svg
+image: /assets/img/post-52145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Rắc rối quanh hóa đơn không nhất thiết nguyên nhân chỉ là một. Tùy triệu chứng "hóa đơn chưa đến", "qua hạn thanh toán mà không có tiền vào", "bị nói số tiền không khớp", chỗ xác nhận và thứ tự liên hệ đổi khác. Trước khi vội làm lại hay đòi liên tục, hãy chia triệu chứng và ghi lại sự thật.

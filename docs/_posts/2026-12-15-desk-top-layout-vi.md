@@ -7,7 +7,10 @@ translation_key: desk-top-layout
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/desk-top-layout/
-image: /assets/img/post-52041.svg
+image: /assets/img/post-52041.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Trên mặt bàn, thường hay quyết theo "đặt vừa chỗ hay không". Nhưng cùng một dụng cụ, vị trí đặt làm thay đổi góc nhìn, cách với của cánh tay, phần dư của mặt bàn, ảnh hưởng cả tư thế khi làm việc. Ở đây sắp xếp thủ tục xem lại bố trí mặt bàn theo thứ tự: màn hình, bàn phím và chuột, độ sâu, mép và độ cao mặt bàn, đi dây. Mốc khoảng cách và góc tham khảo tài liệu computer workstations của Cơ quan An toàn và Sức khỏe Nghề nghiệp Hoa Kỳ (OSHA). Hướng dẫn telework của Bộ Y tế, Lao động và Phúc lợi (Nhật Bản) cũng có danh mục kiểm tra môi trường làm việc tại nhà, nên đối chiếu cùng lúc.

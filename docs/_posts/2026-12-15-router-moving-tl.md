@@ -7,7 +7,10 @@ translation_key: router-moving
 lang: tl
 permalink: /tl/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52096.svg
+image: /assets/img/post-52096.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa paglipat ng bahay, nagiging madali ang araw mismo kapag nauna nang napasyahan ang paghawak sa linya at router. Ang linya ay nahahati sa "paglipat · bagong kontrata · pagkansela", at ang router ay nagbabago ang paghahanda depende kung rental o sarili. Iniaayos ang pagkakasunod mula sa pagkumpirmahin hanggang sa muling pagkonekta.

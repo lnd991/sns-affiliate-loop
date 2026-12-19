@@ -7,7 +7,10 @@ translation_key: direct-mail-shipping-checklist
 lang: ne
 permalink: /ne/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-178.svg
+image: /assets/img/post-178.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 सूचना-पत्र आदि एकैपटक पठाउनुपर्ने अवस्थामा पठाउने काम बाहिरका सेवालाई दिने विकल्प सोच्न सकिन्छ। अर्डर गर्नुअघि पठाउने सामग्रीको प्रकार, ठेगाना-डेटा सम्हाल्ने तरिका र पठाउने समय निर्धारण गरेर राख्नु जरुरी छ। इमेलबाट सूचना दिने विकल्पका लागि इमेल पठाउने सेवा प्रयोग गर्नुअघिको जाँच, र मालसामान राख्ने र पठाउने विकल्पका लागि लजिस्टिक्स गोदाम प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

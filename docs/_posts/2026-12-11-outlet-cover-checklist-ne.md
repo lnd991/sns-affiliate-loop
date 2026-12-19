@@ -7,7 +7,10 @@ translation_key: outlet-cover-checklist
 lang: ne
 permalink: /ne/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-425.svg
+image: /assets/img/post-425.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 बच्चा वा पाल्नुपाल्ता जनावर भएको वातावरणमा प्रयोग नगरिरहेको प्लग-मुख ढाक्न मन लाग्छ। आउटलेट कभरमा ढाक्ने मुखको आकार र खोल्न-बन्द गर्न सजिलो छ कि भनेर पहिले जाँच्दा छनोट गर्न सजिलो हुन्छ। पावर वरिपरिको व्यवस्था पावर ट्याप प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख, र तारको व्यवस्था केबल कभर प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: exam-restart
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52124.svg
+image: /assets/img/post-52124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 资格考试的学习，一旦工作、身体状态、比预想更不涨的分数叠加起来，回过神时已经停了下来。停下之后想着“从头再来”，常常又在同一范围卡住。本文整理受挫后重新开始学习时，把理由分开、确认官方信息、从短的一步恢复起来的顺序。本简体中文版不包含日文版的联盟营销链接。

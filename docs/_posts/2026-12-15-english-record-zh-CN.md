@@ -7,7 +7,10 @@ translation_key: english-record
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英语学习记录，如果把记录本身当目的就长久不了。重要的是事后回看时能决定“下次做什么”的记录。收窄要写的项目、按技能区分、做成每周只重看一次的形式，就能不增加负担地坚持。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: red-sheet-checklist
 lang: sw
 permalink: /sw/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-370.svg
+image: /assets/img/post-370.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Vyuo vinaweza kuandika neno lililotakiwa kukumbuswa kwa rangi nyekundu, kisha kugawanya sehemu nyeusi ili kuficha. Kabla ya kuingiza, eneo lililotakiwa kuficha na ukubwa wa sehemu kinacholingana na vyuo vya mkono kuhubiriwe awali ili kuchagua kwa urahisi. Mfumo wa kuficha maneno, [uthibitisho kabla ya kuingiza kadi ya neno](/sns-affiliate-loop/sw/2026/12/11/flashcard-checklist/), njia ya kuweka alama kwa rangi, [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

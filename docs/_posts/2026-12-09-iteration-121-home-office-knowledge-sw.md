@@ -7,7 +7,10 @@ translation_key: iteration-121-home-office-knowledge
 lang: sw
 permalink: /sw/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-121.svg
+image: /assets/img/post-121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kazi nyumbani na biashara pamoja, habari na maarifa zinazotumika huwa na rasilimali muhimu zinazozidisha kwa muda. Usimamizi wa habari na maarifa wa mfumo, elimu, kazi, uumbaji huongozwa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 想立起資料展示時，有畫架就不必用手拿。要放置的物品尺寸與設置場所的寬度是否相符，是選擇的關鍵。立起閱讀的方法可參考書立的選購前確認，展示的巧思可參考名牌架的選購前確認。

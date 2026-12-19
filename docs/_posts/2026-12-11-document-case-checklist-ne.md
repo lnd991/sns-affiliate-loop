@@ -7,7 +7,10 @@ translation_key: document-case-checklist
 lang: ne
 permalink: /ne/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-238.svg
+image: /assets/img/post-238.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात जोडेर भण्डारण गर्ने अवस्थामा डकुमेन्ट केस प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि हाल्ने कागजातको दायरा र आकार जाँचेर राख्नु जरुरी छ। कागजात उभ्याएर भण्डारण गर्ने तरिकाका लागि फाइल स्ट्यान्ड किन्नुअघिको जाँच, आवश्यक नभएका कागजात सम्हाल्ने तरिकाका लागि स्रेडर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

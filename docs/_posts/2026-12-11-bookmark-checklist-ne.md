@@ -7,7 +7,10 @@ translation_key: bookmark-checklist
 lang: ne
 permalink: /ne/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-303.svg
+image: /assets/img/post-303.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 किताबको कुन ठाउँसम्म पढियो भन्ने थाहा राख्न चाहेमा बुकमार्क प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि बीचमा राख्ने किताबको दायरा र राख्ने ठाउँ जाँचीराख्नु जरुरी छ। लेख्ने ठाउँको तयारीका लागि नोटबुक किन्नुअघिको जाँच, किताब उभ्याएर पढ्ने तरिकाका लागि [बुक स्ट्यान्ड किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/book-stand-checklist/) पनि हेर्नुहोस्।

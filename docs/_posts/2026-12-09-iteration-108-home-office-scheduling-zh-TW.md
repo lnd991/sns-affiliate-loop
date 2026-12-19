@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家工作時，没有通勤與下班的界線，時間的使用方式交由自己決定。排太多行程不行，什麼都不決定也無法持續專注。本文整理一天的安排方式與減少妨礙專注因素的方法。本繁體中文版不包含日文版的聯盟行銷連結。

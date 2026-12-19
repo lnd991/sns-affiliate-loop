@@ -7,7 +7,10 @@ translation_key: router-moving
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52096.svg
+image: /assets/img/post-52096.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 搬家时先定好线路和路由器的处理，当天就轻松。线路分“移转・新签・解约”，路由器按租借还是自有准备不同。按从确认到重新连接的顺序整理。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: sketchbook-checklist
 lang: am
 permalink: /am/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-445.svg
+image: /assets/img/post-445.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 የተማሩትን ነገር በስዕል ሲያጠቃልሉ፣ ቅደም ተከተልን ሳያስቡ በአንድ መጽሐፍ ላይ መጻፍ የሚቻል ኖትቡክ ካለ ማደራጀቱ ይቀላል ይሆናል። የስዕል መጽሐፍ የሚጠቀሙት የስዕል ቁሳቁስና የወረቀቱ ውፍረት ሲስማማ የመጻፍ ስሜቱ ይለወጣል፤ ስለዚህ በፊት ይወስኑ። ወረቀቱ ሥር የሚቀመጥ መሣሪያ የወረቀት መደረፊያ ከማስገባት በፊት ማረጋገጫን፣ የተጀመረ መጻፊያ ወረቀትን የሚይዝ መሣሪያንም የክሊፕቦርድ ከማስገባት በፊት ማረጋገጫን ተጨማሪ መረጃ አድርጉ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

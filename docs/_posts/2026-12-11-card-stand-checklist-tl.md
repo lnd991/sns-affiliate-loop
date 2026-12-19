@@ -7,7 +7,10 @@ translation_key: card-stand-checklist
 lang: tl
 permalink: /tl/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-306.svg
+image: /assets/img/post-306.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag itatayo ang mga card upang ipakita, maaaring isaalang-alang ang paggamit ng card stand. Bago pumili, mahalagang tiyakin ang saklaw ng mga card na itatayo at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng book stand at ang mga kailangang tingnan bago gumamit ng file stand.

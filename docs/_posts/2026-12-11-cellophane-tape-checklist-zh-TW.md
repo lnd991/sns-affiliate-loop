@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要固定紙張邊緣，或暫時黏貼物品時，可能會考慮導入透明膠帶。選購前，先確認膠帶寬度與黏貼面範圍很重要。裁切工具可參考 膠帶台導入前確認，黏貼方法也可參考 雙面膠帶導入前確認。

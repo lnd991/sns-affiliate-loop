@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 業務手冊不是做完就結束，而是在使用者手邊持續更新才真正有用。開始撰寫前，先決定要收錄到哪些步驟、變更由誰如何反映，之後的修改就會減少。步驟的盤點方式可參考程序書的製作前確認，向關係人分享的方式可參考會議紀錄的撰寫前確認。

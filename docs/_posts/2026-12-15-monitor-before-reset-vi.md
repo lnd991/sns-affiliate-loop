@@ -7,7 +7,10 @@ translation_key: monitor-before-reset
 lang: vi
 permalink: /vi/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56014.svg
+image: /assets/img/post-56014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi màn hình hoạt động không ổn, có khi nghĩ rằng "khởi tạo cấu hình là hết". Tuy nhiên khởi tạo không phải thao tác đưa về trạng thái trước, mà là thao tác thay bằng giá trị xuất xưởng. Độ sáng, màu, chuyển đầu vào, cho đến cấu hình dành cho gaming đều thay đổi cùng một lúc. Nếu nguyên nhân triệu chứng ở chỗ khác, chỉ tốn công làm lại cấu hình. Ở đây sắp xếp các việc nên hoàn tất trước khi reset.

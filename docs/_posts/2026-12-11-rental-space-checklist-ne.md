@@ -7,7 +7,10 @@ translation_key: rental-space-checklist
 lang: ne
 permalink: /ne/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-179.svg
+image: /assets/img/post-179.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 साना भेला वा छलफलको ठाउँका रूपमा, रेन्टल स्पेस प्रयोग गर्ने अवस्था हुन्छ। बुकिङ गर्नुअघि मानिसको सङ्ख्या, प्रयोग समय र सुविधा जाँची राखे, तोकिएको दिनको तयारी अघि बढाउन सजिलो हुन्छ। बैठक कोठाको प्रयोग "रेन्टल अफिस र भाडाको बैठक कोठाको प्रयोगअघि जाँच"सम्बन्धी लेख, ठेगानाका वरपरको तयारी "भर्चुअल अफिसको प्रयोगअघि जाँच"सम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

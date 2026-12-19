@@ -7,7 +7,10 @@ translation_key: bookshelf-layout
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/bookshelf-layout/
-image: /assets/img/post-52212.svg
+image: /assets/img/post-52212.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kệ sách không chỉ là đồ gia dụng để cất sách. Trong phòng làm việc tại nhà, nó là bàn thao tác ra vào tài liệu, đồng thời là bức tường đứng phía sau bàn. Nếu cứ nhồi nhét theo cảm tính, sẽ có sách cần thiết ở độ cao với tay không tới, hoặc tầng nặng dồn lên trên dễ đổ. Trước khi mua thêm, xem lại nội dung và vị trí đặt kệ sách hiện có theo thứ tự dễ lấy, độ nặng, lối đi.

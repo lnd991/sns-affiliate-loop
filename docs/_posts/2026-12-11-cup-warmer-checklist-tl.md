@@ -7,7 +7,10 @@ translation_key: cup-warmer-checklist
 lang: tl
 permalink: /tl/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-234.svg
+image: /assets/img/post-234.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag iniiwan ang inumin sa ibabaw ng mesa, maaaring isaalang-alang ang paggamit ng cup warmer. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang paraan ng pagkuha ng kuryente. Para sa mga kagamitan sa paligid ng mesa, makatutulong ang mga kailangang tingnan bago gumamit ng desk humidifier, at para sa pagkakaayos sa ibabaw ng mesa, ang pagsasaayos ng mesa sa work-from-home.

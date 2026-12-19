@@ -7,7 +7,10 @@ translation_key: graphics-tablet-checklist
 lang: fa
 permalink: /fa/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-255.svg
+image: /assets/img/post-255.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که در کارهای ترسیم یا ورود حروف از تبلت استفاده می‌کنیم، ابتدا مهم است دستگاه سازگار و روش اتصال را بررسی کنیم. پیش از انتخاب متناسب با دستگاه مورد استفاده، بررسی پیش از راه‌اندازی تبلت و بررسی پیش از راه‌اندازی قلم Stylus را نیز هم‌زمان بررسی کنید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

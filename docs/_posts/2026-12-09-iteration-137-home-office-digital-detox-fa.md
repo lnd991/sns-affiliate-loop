@@ -7,7 +7,10 @@ translation_key: iteration-137-home-office-digital-detox
 lang: fa
 permalink: /fa/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-137.svg
+image: /assets/img/post-137.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کار و کار دوم کار در خانه، زمان دیدن صفحه طولانی راحت می‌شود. دیجیتال دتاکس و تعادل را پیشنهاد، صفحه و رابطه سالم را تنظیم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

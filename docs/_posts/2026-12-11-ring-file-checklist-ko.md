@@ -7,7 +7,10 @@ translation_key: ring-file-checklist
 lang: ko
 permalink: /ko/2026/12/11/ring-file-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-347.svg"
+image: "/assets/img/post-347.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 서류를 펼친 채로 참조하는 일이 많다면, 링으로 철하는 형식이 어울립니다. 링 파일은 링 지름과 구멍 뚫기의 위치가 서류에 맞는지에 따라 넘기기의 쉬움이 정해집니다. 구멍을 뚫기 전에 서류를 보관하는 방법은 문서 파일 도입 전 확인 글에서, 철하는 방법은 바인더 도입 전 확인 글도 참고하세요.

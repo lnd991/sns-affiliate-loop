@@ -7,7 +7,10 @@ translation_key: iteration-073-home-wifi-security
 lang: ne
 permalink: /ne/2026/12/09/home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-073.svg
+image: /assets/img/post-073.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरमा Wi-Fi प्रयोग गरेर काम गर्दा जडान हुने यन्त्रको व्यवस्थापन र इन्क्रिप्सन सेटिङ जाँच्नुहोस्। वायरलेस LAN केबलको साटो प्रयोग गर्ने प्रकृतिको हुने हुँदा सञ्चारको विषयवस्तु अरूले पढ्ने खतरा छ। कम्पनीको कार्यालय भन्दा फरक, उपकरण व्यवस्थापनको जिम्मेवार व्यक्तिले जाँचिदिँदैन, त्यसैले प्रयोगकर्ता आफैले सेटिङ जाँच्ने व्यावहारिक काम हुन्छ।

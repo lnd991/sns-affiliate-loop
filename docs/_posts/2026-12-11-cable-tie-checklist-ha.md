@@ -7,7 +7,10 @@ translation_key: cable-tie-checklist
 lang: ha
 permalink: /ha/2026/12/11/cable-tie-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-315.svg
+image: /assets/img/post-315.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana ɗaura kebulun da ke bayan tebur, za ka yi la'akari da ɗaurin kebul. Kafin ka zaɓa, yana da muhimmanci ka tabbatar da iyakar kebulun da za a ɗaura da yadda ake zaɓar tsayi. Don hanyar gyara kebul, dubawar mai riƙe kebul kafin saya, kuma don adanar kebul, dubawar akwatin kebul kafin saya ma tana da amfani. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

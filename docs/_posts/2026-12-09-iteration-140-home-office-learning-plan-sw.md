@@ -7,7 +7,10 @@ translation_key: iteration-140-home-office-learning-plan
 lang: sw
 permalink: /sw/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-140.svg
+image: /assets/img/post-140.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kazi nyumbani na biashara pamoja, ujuzi mpya kupatikana, muda uhakikishwe na njia za kudumu zinahitajika. Malengo ya elimu yaliwekwa, lakini mashughuli huweza kupunguza mpangilio. Hapa, mpangilio wa elimu usio na mzigo na njia za kurekodi na kuhubiri zimepangwa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

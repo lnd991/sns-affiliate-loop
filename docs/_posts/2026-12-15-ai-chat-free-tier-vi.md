@@ -7,7 +7,10 @@ translation_key: ai-chat-free-tier
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-chat-free-tier/
-image: /assets/img/post-52191.svg
+image: /assets/img/post-52191.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Cụm từ "được dùng miễn phí" của AI chat không có nghĩa là mọi tính năng đều dùng không giới hạn. Trong khi chat cơ bản dùng được rộng rãi thì tạo ảnh, âm thanh, đính kèm tệp, tính năng tra cứu, v.v. có thể bị đặt giới hạn số lần. Ở đây, dựa trên phạm vi có thể xác nhận ở trang chính thức của 3 dịch vụ chính, chúng tôi sắp xếp cách đọc giới hạn miễn phí và cách xử lý khi chạm giới hạn.

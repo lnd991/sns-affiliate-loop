@@ -7,7 +7,10 @@ translation_key: case-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-337.svg
+image: /assets/img/post-337.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag dadalhin ang mga dokumento, may pagkakataong gusto piliin ang masasarado nang hindi kumakalat ang nilalaman. Sa case file, ang kaginhawaan ay nakasalalay sa kung tugma ang uri ng pagsasara at ang presensya ng panloob na divider. Para sa pagbubuklod ng mga manipis na dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng clear holder](/sns-affiliate-loop/tl/2026/12/11/clear-holder-checklist/), at para sa pag-iimbak ng maraming dokumento, ang mga kailangang tingnan bago gumamit ng document case.

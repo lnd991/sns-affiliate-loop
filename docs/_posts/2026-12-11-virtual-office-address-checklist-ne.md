@@ -7,7 +7,10 @@ translation_key: virtual-office-address-checklist
 lang: ne
 permalink: /ne/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-166.svg
+image: /assets/img/post-166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 घरबाट काम गर्दा, घरको ठेगाना काम दिने पक्षलाई जानकारी दिन हिच्किचाहट हुन सक्छ। भर्चुअल अफिस ठेगाना लेखन वा हुलाकी चिठ्ठी लिन प्रयोग गरिन्छ, तर आवेदन दिनुअघि प्रयोग गर्न मिल्ने दायरा जाँचीराख्नु जरुरी छ। मिटिङ कोठाको प्रयोग रेन्टल अफिस र भाडाको मिटिङ कोठा प्रयोग गर्नुअघिको जाँच, ग्राहक सम्हाल्ने कुराको रेकर्ड घरबाट काम गर्दाको ग्राहक व्यवस्थापनसम्बन्धी लेख पनि हेर्नुहोस्।

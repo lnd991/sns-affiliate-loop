@@ -7,7 +7,10 @@ translation_key: invoice-mistake
 lang: am
 permalink: /am/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52164.svg
+image: /assets/img/post-52164.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 የደረሰኝ ሰነዱን ከላኩ በኋላ የመጠን ስህተት ወይም የተቀባዩ ስም ስህተት ሲያገኙ፣ ተመሳሳይ ይዘት ያለውን እንደገና በመሥራት መላክ ይፈልጋሉ። ነገር ግን፣ የተቀባዩን የክፍያ ማነጻጸር ሥራ ሳይበቃ አዲስ ሰነድ ቢላኩ፣ ክፍያው ሁለት ጊዜ ሊከፈል ይችላል። በየጃፓን ብሔራዊ የግብር ኤጀንሲ ጥያቄና መልስ ላይም፣ የሰነዱ ማስቀመጫ ጽሑፎች ስህተት ሲኖር የሚደረገው አያያዝ፣ የተስተካከለ እትም መስጠትና ማስቀመጥን ይጨምራል። እዚህ ላይ፣ ከማግኘት እስከ የተስተካከለ እትም ማስተላለፍ ቅደም ተከተልን እናደራጃለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

@@ -7,7 +7,10 @@ translation_key: numeric-keypad-checklist
 lang: tl
 permalink: /tl/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-218.svg
+image: /assets/img/post-218.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag maraming gawaing pag-input ng numero, maaaring isaalang-alang ang paggamit ng numeric keypad. Bago pumili, mahalagang tiyakin ang ayos ng mga boto at ang paraan ng koneksiyon. Para sa pagsusuri ng halaga ng pera, makatutulong ang mga kailangang tingnan bago gumamit ng calculator, at para sa pagpili ng mga input device, ang mouse at keyboard para sa work-from-home.

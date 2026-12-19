@@ -7,7 +7,10 @@ translation_key: file-stand-checklist
 lang: ha
 permalink: /ha/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-219.svg
+image: /assets/img/post-219.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana son tsara takardu tsaye a tebur, za ka iya yin la'akari da gabatar da majajjin fayil. Kafin ka zaɓa, yana da muhimmanci ka duba girman takardun da za a ajiye da wurin ajiyewa. Don tsara kewayen tebur, ka duba Shirya tebur a aikin gida, kuma dangane da kayan aikin karanta tsaye, ka duba Abubuwan da za a duba kafin saya na majajjin littafi. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

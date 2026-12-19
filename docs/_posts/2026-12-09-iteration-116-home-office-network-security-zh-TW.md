@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 隨著居家工作的定型化，自家網路環境成為工作的基礎。透過適切的資安對策與VPN的運用，建構業務資料的保護與安全的遠端存取環境。

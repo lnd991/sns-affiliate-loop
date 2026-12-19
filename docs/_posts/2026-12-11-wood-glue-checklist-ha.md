@@ -7,7 +7,10 @@ translation_key: wood-glue-checklist
 lang: ha
 permalink: /ha/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-383.svg
+image: /assets/img/post-383.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Lokacin liƙa allunan itace ko katakai, idan ka fara yanke shawara game da abin da za a liƙa da kuma inda za a shafa ta yaya, aikin ba zai karkace ba. Don tabbatar da iyakar shafawa da yadda ake dannawa, duba Dubawar man liƙa kafin saya, kuma don yadda ake riƙe wurin liƙawa na ɗan lokaci, dubawar tef mai bangarorin biyu kafin saya ma tana da amfani. Domin sakamako yana canzawa bisa ga shirin daga shafawa har zuwa gyarawa, za mu duba lokacin busarwa da kula da kayan aiki tare. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

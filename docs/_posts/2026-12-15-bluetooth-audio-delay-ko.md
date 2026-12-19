@@ -7,7 +7,10 @@ translation_key: bluetooth-audio-delay
 lang: ko
 permalink: /ko/2026/12/15/bluetooth-audio-delay/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54009.svg"
+image: "/assets/img/post-54009.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bluetooth 이어폰에서 영상의 입모양과 소리가 어긋나거나, 웹 회의에서 상대의 반응이 늦게 느껴지면 불편합니다. 지연에는 무선으로 소리를 보내는 것 자체에 의한 것과, 연결이나 설정으로 개선할 수 있는 것이 있습니다. 먼저 상황을 비교해 가르고, 출력 장치, 페어링, 설정의 순으로 확인합니다.

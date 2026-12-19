@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: tl
 permalink: /tl/2026/12/09/home-office-plants/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-101.svg
+image: /assets/img/post-101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag may berde sa desk, mas madaling mapalitan ang pakiramdam kapag inilalayo ang tingin mula sa screen. Sa kabilang banda, kapag nagkamali sa pamamahala ng lugar ng paglalagay o pagdidilig, nasasaktan ang mga dahon o nadudumihan ang desk ng lupa o tubig. Iniaayos dito ang mga kaisipan sa paglalagay ng halaman sa desk ng work-from-home.

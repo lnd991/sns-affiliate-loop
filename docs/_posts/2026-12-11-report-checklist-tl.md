@@ -7,7 +7,10 @@ translation_key: report-checklist
 lang: tl
 permalink: /tl/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-405.svg
+image: /assets/img/post-405.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag ibinubuod nang maikli at ipinapahayag ang resulta ng pananaliksik, kapag tiyak ang istruktura ng report, hindi nalilito ang mambabasa. Kapag napagpasyahan nang una kung ilalagay muna ang konklusyon at ang batayan pagkatapos, mas madaling isulat ang ulat. Para sa tala ng pulong, makatutulong ang mga kailangang tingnan bago magsulat ng minutes, at para sa anyo ng mungkahi, ang mga kailangang tingnan bago magsulat ng proposal.

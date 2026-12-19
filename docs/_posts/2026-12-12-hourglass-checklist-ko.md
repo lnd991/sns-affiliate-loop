@@ -7,7 +7,10 @@ translation_key: hourglass-checklist
 lang: ko
 permalink: /ko/2026/12/12/hourglass-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-442.svg"
+image: "/assets/img/post-442.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 집중의 구간을 몇 분으로 할지 정할 때 모래시계의 모래가 다 떨어질 때까지의 길이를 기준으로 삼으면, 남은 시간을 숫자가 아니라 모래의 줄어드는 모습으로 볼 수 있습니다. 모래시계는 건전지도 소리도 쓰지 않고 뒤집으면 같은 길이를 반복할 수 있으므로, 책상 위에 하나만 두어도 구간의 신호가 됩니다. 작업 환경을 정리하는 이야기는 재택근무의 디지털 디톡스 글을, 하루의 시간 조립은 재택근무의 시간 관리 글도 참고하세요.

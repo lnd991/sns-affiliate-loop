@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家工作的長時間作業容易造成視覺負荷與姿勢不良，也是降低工作效率的原因。透過導入螢幕支架與調整桌面周邊的人體工學設定，可以將視線高度最佳化，減輕肩膀與頸部的負擔。本文整理提升工作效率的設定要點。本繁體中文版不包含日文版的聯盟行銷連結。

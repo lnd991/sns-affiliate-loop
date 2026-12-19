@@ -7,7 +7,10 @@ translation_key: english-record
 lang: tr
 permalink: /tr/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 İngilizcenin öğrenme kaydında yazmak kendi başına amaca dönüşerse uzun sürmez. Önemli olan sonradan geri baktığınızda «sırada ne yapacağım» kararını verebileceğiniz kayıttır. Yazılacak maddeyi daraltıp beceriye ayırırsanız ve haftada yalnızca bir kez gözden geçirme biçimine alırsanız yükü artırmadan sürdürebilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: page-marker-checklist
 lang: tl
 permalink: /tl/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-417.svg
+image: /assets/img/post-417.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang page marker ay kasangkapan na manipis na ipinipitin sa pahinang tinutukoy ng libro o materyales bilang pananda. Bago ito gamitin, mas madaling makapagdesisyon kung natukoy kung aling mga pahina ipipitin at kung paano ito iimbak kapag hindi ginagamit. Para sa mga kasangkapang gumagawa ng pananda sa papel sa parehong paraan, maaari ring tingnan ang pagsusuri bago gumamit ng bookmark at ang pagsusuri bago gumamit ng sticky notes.

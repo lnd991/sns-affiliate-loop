@@ -7,7 +7,10 @@ translation_key: desk-tray-checklist
 lang: sw
 permalink: /sw/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-237.svg
+image: /assets/img/post-237.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Vitu vidogo vya meza zinapokuwa zimepangwa pamoja, treya ya meza inaweza kuingizwa. Kabla ya kuchagua, vitu vinazowekwa na eneo la kusakina kuhubiriwe. Upanga wa meza, [upanga wa meza wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-087-home-office-desk-organization/), utekelezaji wa kalamu, uthibitisho kabla ya kuingiza kepoti ya kalamu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

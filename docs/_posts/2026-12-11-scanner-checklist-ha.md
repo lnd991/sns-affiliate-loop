@@ -7,7 +7,10 @@ translation_key: scanner-checklist
 lang: ha
 permalink: /ha/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-215.svg
+image: /assets/img/post-215.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan kana son kula da takardu a matsayin bayanan lantarki, za ka iya yin la'akari da shigar da sikana. Kafin ka zaɓa, yana da muhimmanci ka duba hanyar haɗi da wurin sanyawa. Don ajiye bayanan da za a kula da su, duba Ajiyewar kwamfuta da dawo da ita, kuma don na'urorin da ke kewaye da haɗi, duba Duba shigarwar cibiyar USB-C. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

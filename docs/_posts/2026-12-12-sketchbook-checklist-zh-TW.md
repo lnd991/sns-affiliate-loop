@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 用圖整理所學內容時，若有一本能不在意順序、寫滿一整本的筆記本，整理起來會更輕鬆。素描本的書寫感受會因所用畫材與紙張厚度是否相符而不同，因此先決定好。墊在紙下的工具可參考「墊板的導入前確認」，固定未寫完紙張的工具可參考「板夾的導入前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

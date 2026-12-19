@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要把文件集中裝訂時，有時會考慮導入釘書機。選購前，先確認要裝訂的文件範圍與放置場所是很重要的。裝訂文件的方法可參考活頁夾的導入前確認，整理文件的方法可參考裁紙機的導入前確認。

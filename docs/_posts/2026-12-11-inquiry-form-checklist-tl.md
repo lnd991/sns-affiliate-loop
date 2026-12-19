@@ -7,7 +7,10 @@ translation_key: inquiry-form-checklist
 lang: tl
 permalink: /tl/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-172.svg
+image: /assets/img/post-172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa mga home page ng side job at mga pahina ng pagpapakilala ng trabaho, ginagamit ang inquiry form bilang paraan ng pakikipag-ugnayan. Bago i-install ang form, mahalagang pagpapasyahan ang mga aytem na kukunin, ang paghawak sa personal na impormasyon, at ang pagtugon pagkatapos ipadala. Para sa pagsusuri bago buksan ang home page, makatutulong ang mga bagay na titingnan bago magtayo ng HP para sa side job, at para sa pagtatala ng pakikipag-ugnayan sa mga customer, ang pakikipag-ugnayan sa mga client para sa work-from-home.

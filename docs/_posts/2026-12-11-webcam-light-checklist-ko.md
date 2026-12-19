@@ -7,7 +7,10 @@ translation_key: webcam-light-checklist
 lang: ko
 permalink: /ko/2026/12/11/webcam-light-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-362.svg"
+image: "/assets/img/post-362.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 웹캠 조명을 고르기 전에 비추고 싶은 범위가 어디까지인지, 카메라나 모니터에 어떻게 부착할지 적어두면 확인이 진행됩니다. 얼굴 위치는 앉는 자세에 따라 달라지므로 정해두지 말고 실제로 앉은 상태에서 시험해볼 수 있는지 살펴둡니다. 부착 관련 확인은 [웹캠 커버 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/webcam-cover-checklist/) 글도, 화면 주변의 조명은 모니터 라이트바 도입 전 확인 글도 참고하세요.

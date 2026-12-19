@@ -7,7 +7,10 @@ translation_key: clear-holder-checklist
 lang: tl
 permalink: /tl/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-329.svg
+image: /assets/img/post-329.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag gustong dalhin nang buo ang mga ibinigay na kagamitan, mas hindi kumakalat ang mga dokumento kapag may clear holder. Dahil maraming pahinang isasama, ang kapal at ang presensya o wala ng pang-ipit ang nakaaapekto sa kaginhawaan. Para sa paghihiwalay isa-isa, makatutulong ang [mga kailangang tingnan bago gumamit ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/), at para sa pagdala ng mga dokumento nang hindi magagalaw, ang mga kailangang tingnan bago gumamit ng document case.

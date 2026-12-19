@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-276.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要集中放置郵件或信封時，可能會考慮購入信件匣。選購前，先確認要收納的郵件範圍與擺放位置很重要。直立收納文件可參考文件架的選購前確認，小物的放置處可參考桌上托盤的選購前確認。

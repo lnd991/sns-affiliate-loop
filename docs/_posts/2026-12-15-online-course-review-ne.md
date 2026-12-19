@@ -7,7 +7,10 @@ translation_key: online-course-review
 lang: ne
 permalink: /ne/2026/12/15/online-course-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52131.svg
+image: /assets/img/post-52131.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अनलाइन कोर्स, भिडियो हेरेर सक्ने बेलामा, अझै हातमा केही बाँकी रहँदैन। पुनरावलोकन लामो-समयको पुनरावलोकन होइन, हेरेकै बेला सम्झने, अभ्यासमा प्रयोग गर्ने, छोटो रेकर्ड गर्ने, पछि फेरि हेर्ने—यो छोटो-प्रक्रियाको दोहोर्‍याइ काफी छ।

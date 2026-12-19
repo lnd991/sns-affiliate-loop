@@ -7,7 +7,10 @@ translation_key: tracing-paper-checklist
 lang: tl
 permalink: /tl/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-371.svg
+image: /assets/img/post-371.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang laking kailangan ng tracing paper ay nagbabago ayon sa gamit na paggaya ng mga hugis o teksto sa ilalim. Bago ito gamitin, kapag sinusukat muna ang saklaw ng gagayahin at ang laki ng papel, nababawasan ang mga pagkakamali tulad ng pagkakulang sa gitna o pagkalampas. Para sa pagtatantya ng daming gagayahin, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng notebook, at para sa kagamitan sa pagguhit ng linya, ang mga kailangang tingnan bago gumamit ng ruler.

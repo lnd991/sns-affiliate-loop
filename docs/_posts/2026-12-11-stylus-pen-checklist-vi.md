@@ -7,7 +7,10 @@ translation_key: stylus-pen-checklist
 lang: vi
 permalink: /vi/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-232.svg
+image: /assets/img/post-232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi ghi chú hay làm việc trên máy tính bảng, có trường hợp cân nhắc dùng bút cảm ứng (stylus pen). Trước khi chọn, điều quan trọng là xác nhận hướng dẫn thiết bị tương thích và cách sạc. Về chuẩn bị máy tính bảng, hãy tham khảo thêm bài Kiểm tra trước khi dùng máy tính bảng; về sắp xếp nơi đặt, hãy tham khảo thêm bài Kiểm tra trước khi dùng giá đỡ sách.

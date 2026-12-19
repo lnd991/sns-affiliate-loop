@@ -7,7 +7,10 @@ translation_key: desk-light-layout
 lang: tr
 permalink: /tr/2026/12/15/desk-light-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52045.svg
+image: /assets/img/post-52045.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Masa lambası «konacak yere» bakılarak seçilir. Ama aynı lamba bile ekrana ışığın yansıdığı konumda, ele gölge düşüren konumda, göze ışığın girdiği yükseklikte işin kolaylığı değişir. Burada ekrana yansıma, elin gölgesi, yükseklik ve açı, odanın ışığıyla fark sırasıyla yerleşimi gözden geçirme adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

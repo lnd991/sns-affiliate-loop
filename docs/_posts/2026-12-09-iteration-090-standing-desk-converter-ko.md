@@ -7,7 +7,10 @@ translation_key: iteration-090-standing-desk-converter
 lang: ko
 permalink: /ko/2026/12/09/iteration-090-standing-desk-converter/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-090.svg"
+image: "/assets/img/post-090.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 스탠딩 데스크 컨버터는 기존 책상 위에 놓고 높이를 바꾸는 기구입니다. 새 책상을 사지 않고도 앉는 자세와 선 자세를 전환할 수 있지만, 장시간 계속 서 있는 것이 목적이 아닙니다. 여기서는 선택 방법과 사용 구분의 주의점을 정리합니다.

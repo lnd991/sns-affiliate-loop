@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56021.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 滑鼠沒有反應時，原因不一定是滑鼠本體。常常是在供電、USB 埠、集線器、電池、配對、驅動程式的某一處卡住了。這裡以 Microsoft 的支援資訊為基礎，整理從負擔少的順序確認的手續。本繁體中文版不包含日文版的聯盟行銷連結。

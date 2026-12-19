@@ -7,7 +7,10 @@ translation_key: ai-translation-data-prep
 lang: th
 permalink: /th/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52189.svg
+image: /assets/img/post-52189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 เมื่อผลการแปลด้วย AI ไม่เป็นธรรมชาติ สาเหตุมักไม่ได้อยู่ที่ฝั่งคำแปลเพียงอย่างเดียว แต่อยู่ที่ต้นฉบับที่ส่งไปด้วยก็บ่อย เพียงจัดต้นฉบับให้สั้น กำหนดศัพท์ และรักษาตำแหน่งของสัญลักษณ์ การตรวจคำแปลก็ง่ายขึ้น สรุปขั้นตอนการจัดระเบียบก่อนส่งให้การแปลด้วย AI ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

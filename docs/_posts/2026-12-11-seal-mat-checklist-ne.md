@@ -7,7 +7,10 @@ translation_key: seal-mat-checklist
 lang: ne
 permalink: /ne/2026/12/11/seal-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-364.svg
+image: /assets/img/post-364.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजातमा छाप हान्ने बेला, टेबल कडा भए छापको आकृति सजिलै फिका पर्छ। छाप म्याटमा छाप हान्ने कागजातको आकार र म्याटको बाक्लोपन मिल्छ कि भन्नेले छाप हान्न सजिलो हुन्छ कि भन्ने फरक पर्छ। छाप हान्ने तरिकाका लागि स्टाम्प प्याड किन्नुअघिको जाँच, छाप भण्डारण गर्ने तरिकाका लागि [छाप केस किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/seal-case-checklist/) पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: trackball-checklist
 lang: ne
 permalink: /ne/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-263.svg
+image: /assets/img/post-263.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 PC को सञ्चालनमा ट्र्याकबल प्रयोग गर्ने विकल्प सोच्ने हो भने, छनोट गर्नुअघि राख्ने ठाउँ र जडान गर्ने तरिका जाँचीराख्नु जरुरी छ। सम्बन्धित जाँचका रूपमा वायरलेस पोइन्टर किन्नुअघिको जाँच र PC माइक किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्। डेस्कमाथिको ठाउँ र जडान वातावरणअनुसार, जाँच्नुपर्ने बुँदाहरू क्रमशः जाँच्नुहोस्।

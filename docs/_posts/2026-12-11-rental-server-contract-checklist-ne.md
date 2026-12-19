@@ -7,7 +7,10 @@ translation_key: rental-server-contract-checklist
 lang: ne
 permalink: /ne/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-153.svg
+image: /assets/img/post-153.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 साइड जबको होमपेज खोल्दा, डोमेन प्राप्तिका साथै, राख्ने ठाउँ हुने रेन्टल सर्भरको करार शर्त पहिले नै जाँची राख्ने। होमपेज आफैका जाँच बुँदा "साइड जबमा HP खोल्नुअघि जाँच्नुपर्ने कुराहरू"सम्बन्धी लेख, डोमेन प्राप्तिको क्रम "साइड जबको HP डोमेन प्राप्ति"सम्बन्धी लेखमा सङ्ग्रहित छन्।

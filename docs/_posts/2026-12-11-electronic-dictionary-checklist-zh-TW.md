@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 學習或工作需要查詞時，可能會考慮購入電子辭典。選購前，先確認查詢詞彙的範圍與放置位置很重要。學習的進行方式可參考居家工作與副業的學習習慣，擺放環境的整理可參考書架的選購前確認。

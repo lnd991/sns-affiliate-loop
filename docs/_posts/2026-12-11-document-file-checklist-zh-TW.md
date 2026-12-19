@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/document-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 把文件整理成一本排在架上，需要時就更容易找到。文件夾會因固定夾具的種類與取出文件的方式是否合適，而改變每天取放的便利性。決定要放入的文件量後，先確認開閉夾具的步驟與抽出插入文件的方向。相關確認也整理在扁平文件夾的選購前確認與盒式文件夾的選購前確認。

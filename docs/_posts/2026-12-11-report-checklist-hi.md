@@ -7,7 +7,10 @@ translation_key: report-checklist
 lang: hi
 permalink: /hi/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-405.svg
+image: /assets/img/post-405.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 जाँचे हुए नतीजे को छोटा करके बताने के समय रिपोर्ट का ढाँचा तय है तो पढ़ने वाला भ्रमित नहीं होता। निष्कर्ष पहले रखना है या आधार बाद में रखना है, पहले तय कर लें तो लिखना आसान हो जाता है। बैठक का रिकॉर्ड मीटिंग मिनट्स लिखने से पहले की पुष्टि में, और प्रस्ताव का रूप [प्रस्ताव पत्र लिखने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/proposal-checklist/) में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

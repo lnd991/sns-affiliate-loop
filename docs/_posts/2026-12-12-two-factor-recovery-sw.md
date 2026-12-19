@@ -7,7 +7,10 @@ translation_key: two-factor-recovery
 lang: sw
 permalink: /sw/2026/12/12/two-factor-recovery/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-879.svg
+image: /assets/img/post-879.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Uthibitisho wa hatua ya pili (uthibitisho wa vipengele vingi) ni hatua ya kuzuia uingiaji haramu hata kama nenosiri limevuzwa. Hata hivyo, njia ya pili ikiwekwa kwenye simu moja tu, wakati chombo kinapotea hailingiwi. Mwelekeo wa uthibitisho huwezeshewa wakati wa hali ya kawaida.

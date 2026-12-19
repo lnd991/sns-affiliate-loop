@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要集中保管文件時，可能會考慮導入文件盒。選購前，先確認要放入的文件範圍與尺寸是很重要的事。文件的直立收納可參考文件架的選購前確認，不需要的文件的處理可參考碎紙機的選購前確認。

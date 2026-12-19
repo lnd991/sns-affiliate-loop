@@ -7,7 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: ne
 permalink: /ne/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svg
+image: /assets/img/post-56009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 गर्मीको बाहिर-ठाउँ वा झ्याल-किनारमा मोबाइल ब्याट्री तातो हुँदै जान्छ। तातो जम्दा गिराइ र दुर्घटनाको जोखिम बढ्ने हुँदा, राख्ने ठाउँ, चार्ज, प्रयोग बेला, असामान्यताका संकेतको क्रममा जाँच्नुहोस्। उत्पादन छनोटको तरिका मोबाइल ब्याट्रीको लागि-पूर्व जाँचसम्बन्धी लेखमा छलफल गरिएको छ।

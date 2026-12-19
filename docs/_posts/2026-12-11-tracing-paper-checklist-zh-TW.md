@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 描圖紙會依描繪下方圖形或文字等用途，所需尺寸有所不同。開始使用前先量好描繪範圍與紙張尺寸，可減少中途不夠用或超出範圍的失誤。描繪量的估算可參考筆記本的選購前確認，畫線工具可參考尺的選購前確認。

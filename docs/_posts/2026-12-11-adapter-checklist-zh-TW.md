@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 連接電腦或周邊設備時，可能會考慮使用轉接頭。選購前，先確認要連接的端子種類與相容設備很重要。連接周邊的確認可參考 USB-C 集線器的選購前確認，影像連接可參考 HDMI 線材的選購前確認。

@@ -7,7 +7,10 @@ translation_key: iteration-074-video-edit-pc
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-074-video-edit-pc/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-074.svg"
+image: "/assets/img/post-074.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 영상 편집에 쓰는 PC는 편집 소프트웨어의 동작 요건을 확인한 뒤 구입을 결정할 필요가 있습니다. 여기서는 OS의 지원 상황과 편집 소프트웨어의 시스템 요건을 확인하는 시점으로 정리합니다.

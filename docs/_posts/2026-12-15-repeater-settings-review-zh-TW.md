@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52225.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 中繼器（repeater）常以設置時的設定長期使用。主機的更換、搬遷、安全設定的變更、連接裝置的增加，會使只有中繼器還拖著舊設定。這裡整理重新檢視中繼器設定時確認的順序。畫面的項目名稱與顯示的資訊因機型而異，請把各公司的手冊放在手邊進行。本繁體中文版不包含日文版的聯盟行銷連結。

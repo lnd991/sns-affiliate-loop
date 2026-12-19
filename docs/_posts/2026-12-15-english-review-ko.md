@@ -7,7 +7,10 @@ translation_key: english-review
 lang: ko
 permalink: /ko/2026/12/15/english-review/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52133.svg"
+image: "/assets/img/post-52133.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 영어 학습의 되돌아보기는, 노트를 예쁘게 채우는 것이 목적이 아닙니다. 한 것을 기록하고, 못한 이유를 가려내고, 다음 1주일에 시도할 것을 1개 정하기 위한 것입니다. 여기서는, 짧은 시간으로 계속할 수 있는 되돌아보기의 절차를, 기록, 분류, 다음 한 수, 월 1회의 현위치 확인의 순으로 정리합니다.

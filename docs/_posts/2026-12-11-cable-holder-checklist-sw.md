@@ -7,7 +7,10 @@ translation_key: cable-holder-checklist
 lang: sw
 permalink: /sw/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-242.svg
+image: /assets/img/post-242.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kamba zinapokuwa zimepangwa vibaya kwenye meza, mkono wa kamba kinaweza kuingizwa. Kabla ya kuchagua, kamba zinazodhibitiwa na eneo la kusakina kuhubiriwe. Mipangilio ya kupakia, [uthibitisho kabla ya kuingiza kituo cha kupakia](/sns-affiliate-loop/sw/2026/12/11/charging-station-checklist/], uchaguzi wa kamba, uthibitisho kabla ya kuingiza kamba ya USB-C pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

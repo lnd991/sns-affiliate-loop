@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/headset-connection-drops/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52009.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 會議進行中聲音消失。只有麥克風斷線。從睡眠恢復後每次都斷線。同樣是「連線中斷」，有線還是藍牙、聲音還是麥克風，要看的地方就不同。換新之前，以中斷的方式與連線方式為線索收斂原因的步驟在此整理。本繁體中文版不包含日文版的聯盟行銷連結。

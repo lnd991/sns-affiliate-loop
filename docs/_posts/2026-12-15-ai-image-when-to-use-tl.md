@@ -7,7 +7,10 @@ translation_key: ai-image-when-to-use
 lang: tl
 permalink: /tl/2026/12/15/ai-image-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52182.svg
+image: /assets/img/post-52182.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang AI image generation ay isang maginhawang kasangkapan na maaaring maghanda ng blog thumbnail o ilustrasyon ng dokumento sa maikling panahon. Gayunpaman, hindi lahat ng imahe ay maaaring ipagkatiwala sa AI. Ang diagram na nagpapaliwanag ng mga hakbang, ang anyo ng kagamitan, at ang paliwanag ng pagpapatakbo ng screen ay maaaring iligaw ang mambabasa kahit sa maliit na pagkakamali. Dito, kapag naghahanda ng mga imahe para sa work-from-home o side job, iniaayos kung alin ang pipiliin sa AI image generation, diagram, litrato, at screenshot mula sa uri ng impormasyong dapat ipahayag ng imahe.

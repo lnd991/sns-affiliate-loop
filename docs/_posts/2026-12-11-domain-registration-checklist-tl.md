@@ -7,7 +7,10 @@ translation_key: domain-registration-checklist
 lang: tl
 permalink: /tl/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-145.svg
+image: /assets/img/post-145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag magkakaroon ng website para sa side job o indibidwal na negosyo, kailangang mapasyahan nang maaga ang pagkuha ng domain. Kahit madali ang mismong pagkuha, kung mali ang pamamahala ng saklaw ng paglalathala ng impormasyon ng rehistrado o ng deadline ng pag-renew, magkakaroon ng karagdagang gawain sa mga proseso sa hinaharap. Iniaayos dito ang mga hakbang na nais tiyakin sa panahon ng rehistrasyon at sa sumunod na pamamahala.

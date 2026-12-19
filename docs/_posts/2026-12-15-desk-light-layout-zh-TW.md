@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/desk-light-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52045.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌上檯燈容易用「放得下的位置」決定。但同一盞燈，在光會映入畫面的位置、在手邊落下陰影的位置、光會進入眼睛的高度，作業的容易度都會改變。這裡依畫面反光、手邊陰影、高度與角度、與室內燈光的明暗差的順序，整理重新檢視配置的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 會議結束後，將決定的事項以文字留下，之後會比較容易確認。會議紀錄是否有用，取決於能否從中讀出決定事項與接下來要做的事。會議的準備可參考筆記本的選購前確認，寫下的紀錄整理可參考索引標籤的選購前確認。

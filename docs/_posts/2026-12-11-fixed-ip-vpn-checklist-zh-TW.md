@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-170.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 需要從外部連線到自宅的機器時，會考慮使用固定 IP 或專用 VPN。申辦前，先確認連線目標的機器與線路的組合、驗證資訊的管理方法很重要。一般 VPN 的確認可參考居家工作使用 VPN 時的確認步驟，自宅 NAS 的購入可參考自宅 NAS 的選購前確認。

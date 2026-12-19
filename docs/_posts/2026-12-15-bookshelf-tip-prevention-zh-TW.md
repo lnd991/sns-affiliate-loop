@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54018.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 書櫃越高、內容物越重，倒下時的影響就越大。日常的小搖晃，或把重的書集中到上層的放法，都可能成為傾倒的開端。依設置位置、堆放方式、是否需要固定、地震後點檢的順序確認。固定施工本身，以遵守建物結構與製造商指示為前提。本繁體中文版不包含日文版的聯盟行銷連結。

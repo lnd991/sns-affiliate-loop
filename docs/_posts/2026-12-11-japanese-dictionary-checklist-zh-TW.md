@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 遇到讀不出的漢字或意思模糊的詞語時，國語辭典可以一邊用手指沿著紙面一邊查詢。先寫出想查的詞語，並決定要從五十音順還是漢字部首查起，挑選時就不會猶豫。若想用身邊工具滿足類似用途，可參考電子辭典的導入前確認；若要為詞語加上尋找的線索，可參考[索引標籤的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/index-tab-checklist/)。

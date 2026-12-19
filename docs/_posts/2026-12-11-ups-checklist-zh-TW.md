@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 為了停電時也不讓裝置停止運作，可能會考慮選購 UPS。選購前先確認要連接的裝置與放置位置很重要。電源周邊的一般確認可參考在家工作的電源與插座，其他電源的放置方式可參考行動電源的選購前確認。

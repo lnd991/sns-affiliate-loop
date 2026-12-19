@@ -7,7 +7,10 @@ translation_key: english-review
 lang: hi
 permalink: /hi/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52133.svg
+image: /assets/img/post-52133.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अंग्रेज़ी सीखने की समीक्षा, नोट सुंदर भरना लक्ष्य नहीं है। किया हुआ दर्ज करें, न हो पाने का कारण पहचानें, अगले 1 हफ़्ते में आज़माना 1 चीज़ तय करने के लिए है। यहाँ, छोटे समय से चल सकने वाली समीक्षा की प्रक्रिया, दर्ज किया, छँटाई, अगला क़दम, महीने में 1 बार वर्तमान स्थिति पुष्टि के क्रम में व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

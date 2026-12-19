@@ -7,7 +7,10 @@ translation_key: book-cover-checklist
 lang: ne
 permalink: /ne/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-416.svg
+image: /assets/img/post-416.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 बोकेर हिँड्ने किताबको बाहिरी पाना जोगाउन चाहेमा बुक कभर हुँदा कम क्षति हुन्छ। बेर्ने किताबको आकार र कभरको नाप मिल्छ कि भन्ने कुराले लगाउन सजिलो हुने बदलिन्छ। किताब उभ्याएर पढ्ने तरिकाका लागि [बुक स्ट्यान्ड किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/book-stand-checklist/), पढेको ठाउँ चिन्ह लगाउने तरिकाका लागि पेज मार्कर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

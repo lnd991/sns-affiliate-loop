@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 將麥克風放在桌面上時，可能會考慮選購麥克風懸臂。選購前，先確認安裝位置與適用的麥克風是很重要的。麥克風本體的確認可參考 PC 麥克風的選購前確認，整體音訊的確認可參考 Web 會議的音訊檢查。

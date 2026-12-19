@@ -7,7 +7,10 @@ translation_key: note-before-start
 lang: hi
 permalink: /hi/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52118.svg
+image: /assets/img/post-52118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नोट लेने निकलते ही, पहले कुछ मिनटों में हाथ रुक जाता है। क्या लिखें, इसमें उलझना, उपकरण चुनने में परेशानी, लिख तो दिया पर एक बार भी फिर न देखना। ऐसे ठोकर लिखना शुरू करने के बाद नहीं, शुरू करने से पहले निर्णयों की संख्या घटाकर रखने से टल सकती हैं। यहाँ, सीखने के लिए नोट शुरू करने से पहले पुष्टि करने लायक़ बिंदु व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

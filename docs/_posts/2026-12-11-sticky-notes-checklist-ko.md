@@ -7,7 +7,10 @@ translation_key: sticky-notes-checklist
 lang: ko
 permalink: /ko/2026/12/11/sticky-notes-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-285.svg"
+image: "/assets/img/post-285.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 포스트잇을 도입하는 경우 고르기 전에 붙일 장소와 크기를 확인해 두는 것이 중요합니다. 붙일 장소와 크기에 맞춰 필요한 매수와 보관 방식도 함께 생각해 두면 도입 후에 쓰기 편해집니다. 함께 책상용 화이트보드 도입 전 확인과 노트 도입 전 확인 글도 참고할 수 있습니다.

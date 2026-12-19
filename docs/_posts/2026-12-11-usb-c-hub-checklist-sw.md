@@ -7,7 +7,10 @@ translation_key: usb-c-hub-checklist
 lang: sw
 permalink: /sw/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-184.svg
+image: /assets/img/post-184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kichwo cha kompyuta kikipokuwa kidogo, habu ya USB-C inatumika kuongeza vifaa vinavyounganishwa. Kabla ya kuingiza, vifaa vinavyounganishwa na kichwo vinavyohitajika, njia ya kupata umeme kuhubiriwe. Upya wa njia ya kuweka, [uthibitisho kabla ya kuingiza stendi ya kompyuta](/sns-affiliate-loop/sw/2026/12/11/laptop-stand-checklist/), uthibitisho wote wa vifaa vya mwenendo, [vifaa vya mwenendo wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-105-home-office-peripherals/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

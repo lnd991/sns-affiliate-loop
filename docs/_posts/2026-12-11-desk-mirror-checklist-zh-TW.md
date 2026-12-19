@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 通話前想確認儀容時，可能會考慮購入桌上鏡。選購前，先確認擺放位置與大小很重要。攝影機周圍的確認可參考在家工作的網路攝影機，桌面上的配置可參考在家工作的桌面整理。

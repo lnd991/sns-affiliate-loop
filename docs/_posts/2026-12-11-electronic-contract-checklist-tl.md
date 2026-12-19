@@ -7,7 +7,10 @@ translation_key: electronic-contract-checklist
 lang: tl
 permalink: /tl/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-164.svg
+image: /assets/img/post-164.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag ipinapagusad ang mga gawain kasama ang mga customer sa work-from-home, nagkakaroon ng gawain sa pagpapadala at pagpapalitan ng mga kontrata. Kahit gagamit ng electronic contract, mahalagang unang tiyakin ang nilalaman ng kasunduan sa kabila, ang paraan ng beripikasyon ng pagkakakilanlan, at ang paraan ng pag-iimbak pagkatapos ng pagpapatibay. Para sa proseso ng pagtugon sa mga customer, makatutulong ang pagtugon sa mga kliyente para sa work-from-home, at para sa pagsasaayos sa paligid ng pagsingil, ang pagtatala ng mga gastos at proseso ng pagsingil para sa freelancer.

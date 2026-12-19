@@ -7,7 +7,10 @@ translation_key: virtual-office-address-checklist
 lang: tr
 permalink: /tr/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-166.svg
+image: /assets/img/post-166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Evden çalışırken ev adresinizi iş partnerinize bildirmekte tereddüt edebilirsiniz. Sanal ofis adres gösterimi ve postaların alınması için kullanılır; başvurmadan önce adresin hangi kapsamda kullanılabileceğini kontrol etmek önemlidir. Toplantı odası kullanımı için kiralık ofis ve toplantı odası kullanmadan önce kontrol, müşteri işlerinin kaydı için evden çalışmada müşteri karşılama yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

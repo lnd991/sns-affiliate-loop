@@ -7,7 +7,10 @@ translation_key: english-keep-going
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/english-keep-going/
-image: /assets/img/post-52108.svg
+image: /assets/img/post-52108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Việc học tiếng Anh không duy trì được không hẳn là vì ý chí yếu. Nguyên nhân thường nằm ở phía cơ chế: lượng mỗi lần quá lớn, phải tự quyết định làm gì mỗi lần, không ghi lại những gì đã làm được. Ở đây, bài viết sắp xếp các mẹo để biến thời gian ngắn thành thói quen và tiếp tục bằng cách điều chỉnh qua bản ghi.

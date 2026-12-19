@@ -7,7 +7,10 @@ translation_key: sd-card-reader-checklist
 lang: ko
 permalink: /ko/2026/12/11/sd-card-reader-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-241.svg"
+image: "/assets/img/post-241.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 SD 카드 속의 사진이나 데이터를 기기로 가져올 때 SD 카드 리더 도입을 검토하는 경우가 있습니다. 선택하기 전에 읽어 들일 카드의 종류와 연결 방법을 확인해 두는 것이 중요합니다. 저장 위치의 준비는 외장 SSD 도입 전 확인 글을, 연결할 기기의 확인은 태블릿 도입 전 확인 글도 참고하세요.

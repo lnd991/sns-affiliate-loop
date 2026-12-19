@@ -7,7 +7,10 @@ translation_key: desk-mat-sliding
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/desk-mat-sliding/
-image: /assets/img/post-54015.svg
+image: /assets/img/post-54015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Nguyên nhân thảm bàn bị lệch thường là chồng chất của không chỉ bản thân thảm mà cả mặt bàn, trạng thái mặt sau, cách di chuyển của đồ đặt lên thảm. Trước khi thêm chống trượt, xác nhận chỗ nào đang trượt. Xem lại theo thứ tự mặt bàn, mặt sau, đồ đặt, kích thước.

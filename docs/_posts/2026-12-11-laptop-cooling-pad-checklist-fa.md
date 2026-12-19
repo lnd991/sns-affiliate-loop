@@ -7,7 +7,10 @@ translation_key: laptop-cooling-pad-checklist
 lang: fa
 permalink: /fa/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-195.svg
+image: /assets/img/post-195.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که لپ‌تاپ را مدت طولانی استفاده می‌کنیم، ممکن است راه‌اندازی پایه خنک‌کننده را در نظر بگیریم. پیش از انتخاب، مهم است محل خروجی هوای لپ‌تاپ و محل قرارگیری را بررسی کنیم. برای بررسی ارتفاع و روش قرار دادن، بررسی پیش از راه‌اندازی پایه لپ‌تاپ و زیربنای محل قرارگیری را بررسی پیش از راه‌اندازی زیرانداز میز نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

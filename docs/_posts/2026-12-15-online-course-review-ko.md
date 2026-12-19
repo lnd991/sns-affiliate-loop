@@ -7,7 +7,10 @@ translation_key: online-course-review
 lang: ko
 permalink: /ko/2026/12/15/online-course-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52131.svg
+image: /assets/img/post-52131.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 온라인 강좌는 영상을 다 본 시점에서는 아직 손에 아무것도 남지 않습니다. 되돌아보기는 긴 복습이 아니라, 본 직후에 떠올리고, 연습으로 쓰고, 짧게 기록하고, 나중에 다시 보는, 짧은 절차의 반복이면 충분합니다.

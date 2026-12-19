@@ -7,7 +7,10 @@ translation_key: business-trip-report-checklist
 lang: fa
 permalink: /fa/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-434.svg
+image: /assets/img/post-434.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 سفر کار بازگشت، برنامه و دست هزینه را بغل، رفته مکان، تاریخ، هزینه پول را توضیح وضعیت بگذارید. گزارش، سجل جابجایی و سجل هزینه، هم‌ ترتيب برای قابل پیگیری، خواننده راحت تأیید می‌کند. جمع‌آوری هزینه سفر در تأیید قبل از فاکتور تسویه هزینه، رسید در تأیید قبل از راه‌اندازی فایل رسید هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

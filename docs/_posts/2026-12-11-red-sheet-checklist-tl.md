@@ -7,7 +7,10 @@ translation_key: red-sheet-checklist
 lang: tl
 permalink: /tl/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-370.svg
+image: /assets/img/post-370.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa mga kagamitang panturo, minsan ang mga pariralang nais tandaan ay isinusulat sa pulang teksto at itinatago sa pamamagitan ng pagpatong ng pulang sheet. Bago bumili, kapag tinukoy muna kung anong saklaw ang nais itago at tiniyak kung angkop ang laki ng sheet sa mga kagamitang hawak, mas madali ang pagpili. Para sa mekanismo ng pagtatago ng teksto, makatutulong ang mga titingnan bago bumili ng word card; para sa paggamit ng kulay sa pagmamarka, ang mga titingnan bago bumili ng highlighter.

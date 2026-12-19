@@ -7,7 +7,10 @@ translation_key: ai-meeting-notes-checklist
 lang: ne
 permalink: /ne/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1305.svg
+image: /assets/img/post-1305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI लाई बैठकको रेकर्डिङ वा टाइप प्रतिलिपि दिँदा मेमोको मस्यौदा छोटो समयमा बनाउन मिल्छ। अर्कोतर्फ, सहमति लिन नचाहँदै रेकर्ड गर्दा वा टाइप प्रतिलिपिको गल्ती जस्ताको तस्तै साझा गर्दा पछि सच्याउने झन्झट र सूचना लिक हुने कारण बन्छ। AI लाई मस्यौदा बनाउने जिम्मेवारी तोकेर, तलका 6 बुँदा मानिसको पट्टिबाट जाँच्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: sandpaper-checklist
 lang: ko
 permalink: /ko/2026/12/11/sandpaper-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-382.svg"
+image: "/assets/img/post-382.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 종이나 나무의 모서리를 다듬을 때는 갈 대상의 범위와 어느 입자부터 시작할지를 먼저 정해 두면 망설이지 않습니다. 입자는 거친 것에서 고운 것으로 진행하는 순서로 선택하고, 도중에 가루를 털어내면서 대면 작업을 이어가기 쉬워집니다. 밑에 깔 물건은 커팅 매트 도입 전 확인 글을, 선을 그어 범위를 정할 때는 자 도입 전 확인 글도 참고하세요.

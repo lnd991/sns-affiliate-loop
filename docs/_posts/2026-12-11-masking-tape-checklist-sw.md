@@ -7,7 +7,10 @@ translation_key: masking-tape-checklist
 lang: sw
 permalink: /sw/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-290.svg
+image: /assets/img/post-290.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kumbukumbu au nyaraka zinapokuwa zinahitaji kukamwa kwa muda, tepu ya masking inaweza kuingizwa. Kabla ya kuchagua, eneo la kukamba na ukubwa kuhubiriwe. Uthibitisho unayohusiana, [uthibitisho kabla ya kuingiza sticky notes](/sns-affiliate-loop/sw/2026/12/11/sticky-notes-checklist/), [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

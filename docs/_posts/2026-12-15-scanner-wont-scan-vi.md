@@ -7,7 +7,10 @@ translation_key: scanner-wont-scan
 lang: vi
 permalink: /vi/2026/12/15/scanner-wont-scan/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56033.svg
+image: /assets/img/post-56033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi máy quét không bắt đầu quét, nguyên nhân không nhất thiết là thân máy quét. Nhiều trường hợp là một trong các lý do: chưa bật nguồn, chưa được thêm vào PC như một thiết bị, chưa chọn ứng dụng quét. Xác nhận theo thứ tự ít gánh nặng trước.

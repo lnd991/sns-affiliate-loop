@@ -7,7 +7,10 @@ translation_key: mouse-disconnects
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56026.svg
+image: /assets/img/post-56026.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 鼠标突然停下、光标大幅跳动时，首先怀疑的是连接周围。电池耗尽、到接收器的距离、蓝牙断开是常见原因，鼠标本体的故障留到最后考虑。按负担小的顺序确认。本简体中文版不包含日文版的联盟营销链接。

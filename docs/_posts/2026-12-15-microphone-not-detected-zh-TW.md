@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52005.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 即使說「麥克風無法辨識」，連清單裡都沒有、清單裡有但電表不動、只有特定應用程式不能用，看的地方都不同。在換新之前，依連接、Windows 的權限、應用程式、驅動程式的順序切分，就能找到可以修的地方。依 Microsoft 與 Google 的官方支援整理。本繁體中文版不包含日文版的聯盟行銷連結。

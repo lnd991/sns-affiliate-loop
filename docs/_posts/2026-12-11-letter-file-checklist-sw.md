@@ -7,7 +7,10 @@ translation_key: letter-file-checklist
 lang: sw
 permalink: /sw/2026/12/11/letter-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-336.svg
+image: /assets/img/post-336.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Faili la barua lina jalada gumu linaloshika nyaraka kati yake, hivyo mgongo unakuwa na unene. Ukitanguliza kukamata nyaraka utakazoweka, kisha ulinganisha idadi ya vigawanyo na ugumu wa jalada, kuchagua kunakuwa rahisi. Ukiangalia hadi nyaraka zitakavyogawanywa na kama unene wake unaingia kwenye upana wa mgongo, jitihada ya kubadilisha baadaye inapungua. Njia za kuhifadhi zenye matumizi yanayofanana zimekusanywa pia kwenye ukaguzi kabla ya kununua boksi la faili na ukaguzi kabla ya kununua kesi ya nyaraka. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

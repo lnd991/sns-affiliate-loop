@@ -7,7 +7,10 @@ translation_key: iteration-110-home-office-workstation-assessment
 lang: sw
 permalink: /sw/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-110.svg
+image: /assets/img/post-110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mazingira ya kazi hayazuiwi kwa mara moja. Rahisi ya kiti inabadilika, skrini huongezwa, mavazi ya msimu huweza kufanya mipangilio iliyokubalika isifanye kazi. Hapa tunaweka sawa pointi za kukagua wakati wa ukagua mara kwa mara. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

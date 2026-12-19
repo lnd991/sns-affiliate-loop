@@ -7,7 +7,10 @@ translation_key: cable-label-checklist
 lang: sw
 permalink: /sw/2026/12/12/cable-label-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-522.svg
+image: /assets/img/post-522.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kebo zikitatika nyuma ya meza, kila unapobadilisha hutambui ni ipi ni ipi, na mara nyingi hukivuta kimakosa. Ukiweka lebo, unatambua mara moja je, ni chaja au ni monita. Hata hivyo, ukiweka bila kufikiria mahali pa kuweka na nyenzo, huharibika haraka au herufi huwa ndogo kiasi cha kusomeka. Kabla ya kupanga kebo, [Uthibitisho wa awali wa kishikio cha kebo](/sns-affiliate-loop/sw/2026/12/11/cable-holder-checklist/), ukitaka kuficha waya juu ya meza, Uthibitisho wa awali wa boksi ya waya ya meza, na kwa umeme, Uthibitisho wa awali wa power tap pia vitumike kama rejeo. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

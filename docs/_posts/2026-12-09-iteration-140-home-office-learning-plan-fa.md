@@ -7,7 +7,10 @@ translation_key: iteration-140-home-office-learning-plan
 lang: fa
 permalink: /fa/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-140.svg
+image: /assets/img/post-140.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 کار و کار دوم نو مهارت بدست، وقت و نحوه ادامه هر دو لازم. هدف یادlearning بگذارید هم، شلوغی برنامه خراب افراد کم نیست. اینجا، بی‌زحمت ادامه برنامه یادlearning نحوه بساز، رکورد و مرور را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

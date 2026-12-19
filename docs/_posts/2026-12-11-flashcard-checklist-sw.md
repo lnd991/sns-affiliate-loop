@@ -7,7 +7,10 @@ translation_key: flashcard-checklist
 lang: sw
 permalink: /sw/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-331.svg
+image: /assets/img/post-331.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Maudhui yanayotakiwa kukumbusha zinapogawanywa kwenye kadi ndogo, kubeba na kuangalia tena kurahisika. Kadi ya neno, kiasi cha kuandika kwa kila kadi na njia ya kuzungushwa kinacholingana, huongeza urahisi. Upangaji wa daftari, uthibitisho kabla ya kuingiza daftari, njia ya kuweka alama na kuhubiri, [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

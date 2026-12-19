@@ -7,7 +7,10 @@ translation_key: switching-hub-checklist
 lang: th
 permalink: /th/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-246.svg
+image: /assets/img/post-246.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่ออุปกรณ์ที่เชื่อมต่อด้วย LAN แบบมีสายเพิ่มขึ้น อาจพิจารณาใช้สวิตชิงฮับ ก่อนเลือก สิ่งสำคัญคือตรวจสอบจำนวนอุปกรณ์ที่จะเชื่อมต่อและที่วางไว้ล่วงหน้า สำหรับการเตรียมสาย ดูบทความการตรวจสอบก่อนซื้อสาย LAN และการจัดระเบียบรอบการเชื่อมต่อ ดูบทความการตรวจสอบก่อนซื้อฮับ USB-C ด้วย ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

@@ -7,7 +7,10 @@ translation_key: awl-checklist
 lang: ne
 permalink: /ne/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-381.svg
+image: /assets/img/post-381.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कागजमा सानो छेद पार्ने वा मोड्ने रेखा बनाउने बेला छेद पार्ने सुई (अल) प्रयोग गर्न सकिन्छ। टुप्पोको पातलोपन र समात्ने तरिकाको सन्तुलन मिल्छ कि भन्नेले, लक्षित स्थानमा ठीक पार्न सजिलो हुन्छ कि भन्ने फरक पर्छ। छेद पार्ने औजारका लागि पञ्च लिनुअघिको जाँचसम्बन्धी लेख, काट्ने औजारका लागि कटर छुरी लिनुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

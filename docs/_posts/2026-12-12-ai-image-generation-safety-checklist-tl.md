@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
 translation_key: ai-image-generation-safety-checklist
 lang: tl
-permalink: /tl/2026/12/12/ai-image-generation-safety-checklist/
+permalink: /tl/2026/12/12/ai-image-generation-safety-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang mga AI image ay maaaring gawin muli, ngunit kapag na-publish na, mananatili ang mga ito sa mga resulta ng paghahanap, sa social media, at sa mga deliverable. Kung hihiwalin ang pagsusuri bago gumawa at bago i-publish, mas madaling ipaliwanag ang pinagmulan at ang saklaw ng paggamit.

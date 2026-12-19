@@ -7,7 +7,10 @@ translation_key: iteration-079-home-office-pc-maintenance
 lang: sw
 permalink: /sw/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-079.svg
+image: /assets/img/post-079.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Wakati unatumia PC ya kazi nyumbani, usasisho wa OS na programu ni muhimu kwa vitendo vya usalama. Haswa baada ya mwisho wa msada wa Windows 10, uhamisho kwenda Windows 11 na uthibitisho wa usasisho unahitajika. Hapa tunagawanya hatua za usasisho wa PC kwa kazi nyumbani kulingana na hali ya msada na mwelekeo wa usasisho wa Microsoft. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

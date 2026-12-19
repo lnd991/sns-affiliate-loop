@@ -7,7 +7,10 @@ translation_key: footrest-checklist
 lang: ha
 permalink: /ha/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-186.svg
+image: /assets/img/post-186.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana aiki na dogon lokaci a tebur, za ka iya yin la'akari da shigar da takalmin ƙafa don shirya wurin ɗora ƙafafu. Kafin ka ɗora shi, yana da muhimmanci ka tabbata game da tsayin kujera da yadda ake ɗora ƙafa, da hanyar daidaita kusurwa. Don zaɓin kujera, duba Kujerar aikin gida, kuma don sake dubar matsayi, duba Matsayin jiki a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

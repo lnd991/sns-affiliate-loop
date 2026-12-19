@@ -7,7 +7,10 @@ translation_key: whiteboard-eraser-checklist
 lang: ko
 permalink: /ko/2026/12/11/whiteboard-eraser-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-323.svg"
+image: "/assets/img/post-323.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 보드에 쓴 글자를 지워도 옅게 남으면 다음 글씨가 보기 어려워집니다. 지우개는 지우는 면의 재질과 손잡이 형태가 맞는지에 따라 사용 편의성이 달라집니다. 보드 준비는 책상용 화이트보드 도입 전 확인 글을, 쓰는 도구는 [화이트보드 마커 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/whiteboard-marker-checklist/) 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: iteration-090-standing-desk-converter
 lang: ne
 permalink: /ne/2026/12/09/standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-090.svg
+image: /assets/img/post-090.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्ट्यान्डिङ डेस्क कन्भर्टर पहिले भएको डेस्कको माथि राखेर उचाइ बदल्ने उपकरण हो। नयाँ डेस्क नकिनी बस्ने र उभिने अवस्था बदल्न मिल्छ, तर लामो समय उभिरहनु उद्देश्य होइन। यहाँ छान्ने तरिका र प्रयोग बाँड्दा ध्यान दिनुपर्ने बुँदा सङ्गठित गरिएका छन्।

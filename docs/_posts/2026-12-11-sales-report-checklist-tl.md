@@ -7,7 +7,10 @@ translation_key: sales-report-checklist
 lang: tl
 permalink: /tl/2026/12/11/sales-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-435.svg
+image: /assets/img/post-435.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sa sales report, nagbabago ang paraan ng pagbasa depende sa kung aling mga numero ang isasama sa total at kung kanino at paano ito ibabahagi. Bago mag-total, kapag nakaayos na ang saklaw ng mga sasamahin at ang paghahati ng panahon, mas hindi magkakalayo ang mga numero pagkatapos. Para sa mga lingguhang numero, makatutulong ang mga kailangang tingnan bago gumawa ng weekly report, at para sa paraan ng paghahatid ng mga pinagsama-samang nilalaman, ang [mga kailangang tingnan bago magsulat ng report](/sns-affiliate-loop/tl/2026/12/11/report-checklist/).

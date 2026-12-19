@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 lang: tl
 permalink: /tl/2026/12/15/ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag naramdamang "wala sa inaasahang lugar ang pangunahing tauhan" o "naiilibing sa background" sa AI image generation, hindi lamang ang limitasyon ng modelo ang dahilan. Ang parehong inirerekomenda ng mga opisyal na dokumento ay ang paghahati ng komposisyon sa mga tiyak na impormasyon tulad ng pangunahing tauhan, pagkakalagay, ratio, at pananaw, hindi sa mga salita ng hangin. Para sa mga gumagamit ng imahe sa trabaho at paggawa ng dokumento, iniaayos ang pagkakasunod ng pagtukoy.

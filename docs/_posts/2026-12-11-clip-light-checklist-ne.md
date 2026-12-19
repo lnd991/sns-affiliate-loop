@@ -7,7 +7,10 @@ translation_key: clip-light-checklist
 lang: ne
 permalink: /ne/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-361.svg
+image: /assets/img/post-361.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किताब वा हातमुनि मात्र उज्यालो पार्न चाहेको बेला क्लिप लाइट राख्ने ठाउँ नलिई प्रयोग गर्न मिल्छ। क्लिप गर्ने ठाउँको मोटाइ र उज्यालो पार्ने दायरा मिल्छ कि भनेर पहिले जाँच्दा प्रयोग गर्न सजिलो हुन्छ। पूरै डेस्कको उज्यालोका लागि डेस्क लाइट किन्नुअघिको जाँच, स्क्रिन वरपरको उज्यालोका लागि मोनिटर लाइट बार किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

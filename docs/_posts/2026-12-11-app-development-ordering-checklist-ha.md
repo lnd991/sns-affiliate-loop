@@ -7,7 +7,10 @@ translation_key: app-development-ordering-checklist
 lang: ha
 permalink: /ha/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-176.svg
+image: /assets/img/post-176.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 A matsayin hanyar bayar da sanarwa don aiki na gefe ko kasuwanci, wani lokacin ana ba da aikin haɓaka manhaja ga ɗayan. Kafin ka ba da aikin, yana da muhimmanci ka tsara ayyukan da ake buƙata da yanayin amfani da iyakar kulawa. Game da yadda ake ci gaba da ba da ayyuka gaba ɗaya, duba tsarin tabbatarwa lokacin da ake ba da aiki ga ɗayan, game da kwangilar uwar garken kuma duba tsarin tabbatarwa kafin kwangilar uwar garken haya don aiki na gefe. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

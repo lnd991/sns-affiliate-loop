@@ -7,7 +7,10 @@ translation_key: freelance-work-ordering-checklist
 lang: ne
 permalink: /ne/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-150.svg
+image: /assets/img/post-150.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 वेबसाइट निर्माण, डिजाइन, लेखन, भिडियो निर्माण जस्ता काम आउटसोर्स गर्दा, आदेश दिनुअघि आवश्यकता र सर्त मिलाएर राख्दा बुझाइको फरक पर्ने समस्या रोक्न सकिन्छ। यहाँ, आदेश दिँदा जाँच्नुपर्ने बुँदा र अनुरोध-पत्रमा लेखेर राख्नुपर्ने कुरा मिलाएर प्रस्तुत गरिएको छ।

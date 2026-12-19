@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: vi
 permalink: /vi/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Khi quá hạn nhận tiền mà chưa xác nhận được tiền vào, sẽ muốn gọi ngay, nhưng nếu không chuẩn bị thì câu chuyện dễ tiến triển trong tình trạng lệch nhau kiểu "đã chắc thanh toán rồi". Trước điện thoại, xác nhận theo thứ tự hóa đơn, tình trạng nhận tiền, người liên hệ, các điểm cần truyền đạt thì thành cuộc gọi ngắn dựa trên sự thật.

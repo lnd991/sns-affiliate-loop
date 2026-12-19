@@ -7,7 +7,10 @@ translation_key: box-file-checklist
 lang: fa
 permalink: /fa/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-344.svg
+image: /assets/img/post-344.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 سند باکس جمع قفسه، جای کم‌تر از قرار تخت می‌گیرد. فایل باکس، مونتاژ وقت ابعاد که محل قرارگیری هم‌خوانی برای، راحت استفاده تغییر می‌کند. روش بایستا در تأیید قبل از راه‌اندازی باکس فایل، بایند سند در تأیید قبل از راه‌اندازی بایندر هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/notebook-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-419.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 一次攜帶多本筆記本時，封面與內頁在包包裡容易受損。筆記本套的取放便利性，取決於收納冊數與扣具種類是否合適。筆記本本身的選擇可參考[筆記本的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)，攜帶的巧思可參考筆電包的選購前確認。

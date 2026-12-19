@@ -7,7 +7,10 @@ translation_key: cover-letter-checklist
 lang: tl
 permalink: /tl/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-412.svg
+image: /assets/img/post-412.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagpapadala ng mga dokumento, makikita agad kung ano ang naipadala kapag may kasamang cover letter. Kung tiyakin muna kung tugma ang tatanggap at ang mga nakalakip na bagay, mas mababawasan ang hindi pagkakaintindihan pagkatapos ipadala. Para sa paraan ng pagbalot ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng envelope, at para sa pag-aayos ng mga dokumento bago ipadala, ang mga kailangang tingnan bago gumamit ng clear file.

@@ -7,7 +7,10 @@ translation_key: clipboard-checklist
 lang: tl
 permalink: /tl/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-275.svg
+image: /assets/img/post-275.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag ipipit ang mga dokumento upang hawakan, maaaring isaalang-alang ang paggamit ng clipboard. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong ipipit at ang laki. Para sa pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng document case, at para sa pagtatali ng mga dokumento, ang mga kailangang tingnan bago gumamit ng binder.

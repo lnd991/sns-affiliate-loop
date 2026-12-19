@@ -7,7 +7,10 @@ translation_key: notebook-cover-checklist
 lang: ne
 permalink: /ne/2026/12/11/notebook-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-419.svg
+image: /assets/img/post-419.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 धेरै नोटबुक एकैसाथ बोक्दा कभर र भित्री कागज झोलाभित्र सजिलै बिग्रन्छ। नोटबुक कभरमा राख्ने सङ्ख्या र बाँध्ने उपकरणको प्रकार मिल्छ कि भन्नेले भित्र-बाहिर गर्न सजिलो हुने कुरा तय हुन्छ। नोटबुक आफै छनोट नोटबुक प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख, र बोक्ने तरिका ल्यापटप झोला प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

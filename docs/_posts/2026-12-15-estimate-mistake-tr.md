@@ -7,7 +7,10 @@ translation_key: estimate-mistake
 lang: tr
 permalink: /tr/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52165.svg
+image: /assets/img/post-52165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Teklif belgesini gönderdikten sonra miktarın çarpımının yanlış olması, vergi satırının kayması, adres yazımının hatalı olması fark edilebilir. Aynı numarayla sessizce yeniden hazırlarsanız karşı tarafın elindeki sürümle uyuşmazlık çıkar ve «kaç üzerinden anlaşıldı» sonradan sorun olur. Fark ettiğiniz andan itibaren düzeltmenin sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

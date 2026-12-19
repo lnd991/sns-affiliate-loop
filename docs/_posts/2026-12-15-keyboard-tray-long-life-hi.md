@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 lang: hi
 permalink: /hi/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कीबोर्ड ट्रे, बाँह का भार झेलते हुए, कई बार अपनी ओर खिंचती है, और ऊपर-नीचे हिलने वाला भाग है। बिगड़ने के समय, अधिकतर 'निश्चित ढीला होता है', 'चलने वाला भाग भारी होता है', 'मैल से सरकता नहीं' में से कोई फिट होता है। बदलने से पहले, इस क्रम में निरीक्षण करेंगे, तो समायोजन से ठीक होने वाला है या, आयु मानना चाहिए, पहचानना आसान होगा। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

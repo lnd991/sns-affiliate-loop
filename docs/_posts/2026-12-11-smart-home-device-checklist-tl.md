@@ -7,7 +7,10 @@ translation_key: smart-home-device-checklist
 lang: tl
 permalink: /tl/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-160.svg
+image: /assets/img/post-160.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang smart home device ay maaari ring isama sa kapaligiran ng work-from-home bilang paraan ng pag-automate sa pagpapatakbo ng ilaw at mga appliance. Kapag tinukoy muna bago maglagay ang gamit at ang kaisipan sa setting, naiiwasan ang maling paggana at ang kahirapan sa paggamit. Para sa paraan ng pagpili ng ilaw, tingnan din ang mga ilaw sa work-from-home, at para sa pagsasaayos sa paligid ng kuryente, ang pamamahala ng kuryente sa work-from-home.

@@ -7,7 +7,10 @@ translation_key: footrest-checklist
 lang: ne
 permalink: /ne/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-186.svg
+image: /assets/img/post-186.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमा लामो समय काम गर्दा खुट्टा राख्ने ठाउँ मिलाउन फुटरेस्ट प्रयोग गर्ने विकल्प सोच्न सकिन्छ। राख्नुअघि कुर्सीको उचाइ, खुट्टा राख्ने तरिका र कोण मिलाउने तरिका जाँचीराख्नु जरुरी छ। कुर्सी छनोटका लागि [घरबाट काम गर्ने कुर्सीसम्बन्धी लेख](/sns-affiliate-loop/ne/2026/12/09/home-office-chair/), र मुद्रा पुनर्विचारका लागि घरबाट काम गर्ने मुद्रासम्बन्धी लेख पनि सहयोगी हुन्छ।

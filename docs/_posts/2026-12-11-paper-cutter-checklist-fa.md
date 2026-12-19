@@ -7,7 +7,10 @@ translation_key: paper-cutter-checklist
 lang: fa
 permalink: /fa/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-253.svg
+image: /assets/img/post-253.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که کاغذها را یکجا و مرتب می‌برید، ممکن است راه‌اندازی دستگاه برش کاغذ را در نظر بگیرید. پیش از انتخاب، مهم است محدوده کاغذهای بریده‌شونده و محل قرارگیری را بررسی کنید. نحوه برخورد با اسناد غیرلازم را «بررسی پیش از راه‌اندازی کاغذخردکن (Shredder)» و نگهداری اسناد را بررسی پیش از راه‌اندازی کیس سند (Document Case) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

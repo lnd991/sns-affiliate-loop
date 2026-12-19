@@ -7,7 +7,10 @@ translation_key: file-box-checklist
 lang: tl
 permalink: /tl/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-320.svg
+image: /assets/img/post-320.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag itinatayo ang mga dokumento at isinasama sa gilid ng mesa, maaaring isaalang-alang ang paggamit ng file box. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong itatayo at ang lalim ng box. Para sa paraan ng paghahati ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng clear file, at para sa paraan ng pagbabasa ng mga dokumentong itinatayo, ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/).

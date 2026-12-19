@@ -7,7 +7,10 @@ translation_key: double-sided-tape-checklist
 lang: tl
 permalink: /tl/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-308.svg
+image: /assets/img/post-308.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag ipagdudikit ang mga bagay, maaaring isaalang-alang ang paggamit ng double-sided tape. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na ididikit at ang lugar ng paglalagay. Para sa pagdidikit at pagbibigay ng marka, makatutulong ang mga kailangang tingnan bago bumili ng masking tape, at para sa paraan ng pagpapahid at pagdidikit, ang mga kailangang tingnan bago bumili ng glue stick.

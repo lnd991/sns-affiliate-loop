@@ -7,7 +7,10 @@ translation_key: ebook-learning-habit
 lang: tl
 permalink: /tl/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-146.svg
+image: /assets/img/post-146.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Para sa pag-aaral sa mga pahinga ng work-from-home, maginhawa ang mga ebook. Ngunit kung sa pagbabasa lang matatapos, mahihirapang manatili sa alaala at ang oras lang ang lilipas. Iniaayos dito, mula sa paraan ng pagpili ng libro hanggang sa paraan ng pag-iwan ng mga tala, ang paggamit na nananatili ang pag-aaral sa trabaho.

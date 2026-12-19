@@ -7,7 +7,10 @@ translation_key: bookshelf-layout
 lang: tr
 permalink: /tr/2026/12/15/bookshelf-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52212.svg
+image: /assets/img/post-52212.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kitaplık yalnızca kitap kaldıran bir mobilya değildir. Evden çalışılan odada belgeleri alıp koyduğunuz bir çalışma yüzeyi ve masanın arkasında duran bir duvardır. Olduğu gibi doldurulup bırakılırsa gerekli kitap erişilemeyen yükseklikte kalır veya ağırlıklı raf üste yığılıp devrilme eğilimi kazanır. Yeni bir kitaplık almadan önce eldeki kitaplığın içeriğini ve yerini alınabilirlik, ağırlık ve geçit sırasıyla gözden geçirin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

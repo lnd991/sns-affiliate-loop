@@ -7,7 +7,10 @@ translation_key: english-review
 lang: tr
 permalink: /tr/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52133.svg
+image: /assets/img/post-52133.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 İngilizce öğrenmenin gözden geçirmesi defteri güzelce doldurmak için değildir. Yapılanları kaydetmek, yapılamamanın nedenini ayırt etmek, sonraki 1 haftada denenecek 1 şeyi belirlemek içindir. Burada kısa sürede sürdürülebilir gözden geçirme adımını kayıt, ayrıştırma, sonraki hamle, ayda 1 bulunduğunuz yerin kontrolü sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

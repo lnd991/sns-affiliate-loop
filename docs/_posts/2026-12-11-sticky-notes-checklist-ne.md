@@ -7,7 +7,10 @@ translation_key: sticky-notes-checklist
 lang: ne
 permalink: /ne/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-285.svg
+image: /assets/img/post-285.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 स्टिकी नोट प्रयोग गर्ने अवस्थामा, छनोट गर्नुअघि टाँस्ने ठाउँ र आकार जाँचेर राख्नु जरुरी छ। टाँस्ने ठाउँ र आकारसँग मिलाएर चाहिने पानासङ्ख्या वा भण्डारण गर्ने तरिकासमेत सोचेर राख्दा प्रयोग सुरु गरेपछि सजिलो हुन्छ। एकसाथ डेस्क ह्वाइटबोर्ड किन्नुअघिको जाँच वा नोटबुक किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

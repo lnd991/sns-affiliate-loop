@@ -7,7 +7,10 @@ translation_key: home-nas-backup-checklist
 lang: ne
 permalink: /ne/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-158.svg
+image: /assets/img/post-158.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरको NAS भनेको ब्याकअप डेटा उही नेटवर्कभित्र राख्ने भण्डारण स्थानका रूपमा विचार गरिन्छ। प्रयोग गर्नुअघि भण्डारण गर्ने डेटाको दायरा र अर्को भण्डारण स्थानसँगको भूमिका बाँडफाँड तय गर्दा पुनःप्राप्तिको उपाय सुरक्षित गर्न सजिलो हुन्छ। ब्याकअपको आधारका लागि घरबाट काम गर्दाको PC ब्याकअप र पुनःप्राप्तिसम्बन्धी लेख, र क्लाउडतर्फको भण्डारणका लागि घरबाट काम गर्दाको फाइल सेयरिङसम्बन्धी लेख पनि सहयोगी हुन्छ।

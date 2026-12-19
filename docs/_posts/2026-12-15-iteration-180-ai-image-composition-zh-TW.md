@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51036.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 用 AI 圖像生成時覺得「主角不在想的位置」「被背景埋沒」，原因不一定是模型的極限。官方文件共同建議的，是把構圖不用氣氛的詞語、而是分成主角・配置・比例・視角等具體資訊來寫。這裡為工作上或製作資料會用到圖像的人，整理指定的順序。本繁體中文版不包含日文版的聯盟行銷連結。

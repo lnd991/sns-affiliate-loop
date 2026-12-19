@@ -7,7 +7,10 @@ translation_key: speaker-hum-noise
 lang: ne
 permalink: /ne/2026/12/15/speaker-hum-noise/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53003.svg
+image: /assets/img/post-53003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 सङ्गीत रोकिरहेको अवस्थामा «बुः» आवाज सुनिने, वा आवाज बढाएको बेला मात्रै खस्रो हुने हो, स्पिकर-यन्त्रको खराबी हुँदैन, केबलको बहाव वा जडान-तरिका कारण हुन सक्छ। आवाजको निस्कने-तरिका निरीक्षण गरेपछि क्रमैसँग जाँच्नुहोस्।

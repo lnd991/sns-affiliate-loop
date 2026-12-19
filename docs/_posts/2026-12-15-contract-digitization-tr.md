@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: tr
 permalink: /tr/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sözleşmenin dijitalleştirilmesi, elektronik sözleşme, kâğıt sözleşmenin taranması ve gelen verinin saklanması gibi ayrı işlerin birbirine karıştığı bir alandır. Gerekli kontroller farklı olduğundan evden çalışma ve yan işte sözleşme ele alanlar için alındıktan sonraki düzenlemeye kadar sırayla düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

@@ -7,7 +7,10 @@ translation_key: clipboard-checklist
 lang: fa
 permalink: /fa/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-275.svg
+image: /assets/img/post-275.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که اسناد را ثابت کرده با آن‌ها کار می‌کنیم، ممکن است راه‌اندازی تخته‌گیره را در نظر بگیریم. پیش از انتخاب، مهم است محدوده اسناد ثابت‌شده و اندازه را بررسی کنیم. نگهداری اسناد را بررسی پیش از راه‌اندازی کیف اسناد و روش دوختن اسناد را بررسی پیش از راه‌اندازی بایندر نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

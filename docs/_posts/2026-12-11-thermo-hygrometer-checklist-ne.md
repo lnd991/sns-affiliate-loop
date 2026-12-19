@@ -7,7 +7,10 @@ translation_key: thermo-hygrometer-checklist
 lang: ne
 permalink: /ne/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-269.svg
+image: /assets/img/post-269.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कोठाको तापक्रम र आर्द्रता जाँच्ने अवस्थामा तापक्रम तथा आर्द्रता मापक प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि राख्ने ठाउँ र प्रदर्शनी पढ्ने तरिका जाँचेर राख्नु जरुरी छ। आर्द्रतासम्बन्धी उपकरण डेस्क ह्युमिडिफायर किन्नुअघिको जाँच, वायुसम्बन्धी उपकरण सानो वायु शुद्धीकरण यन्त्र किन्नुअघिको जाँच पनि सहयोगी हुन्छ।

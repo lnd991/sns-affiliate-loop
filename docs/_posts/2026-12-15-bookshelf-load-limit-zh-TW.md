@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/bookshelf-load-limit/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52221.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 選書櫃時容易以「能放幾本書」來判斷，但層板支撐的不是冊數而是重量。若在忽略承重的情況下塞滿書籍，可能導致層板下垂、背板脫落或傾倒。這裡整理放置書籍前想要確認的順序。本繁體中文版不包含日文版的聯盟行銷連結。

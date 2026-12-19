@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 長時間坐著工作時，座面高度只要差一點點，腰或膝蓋的感受就會不同。加一個坐墊會提高座面，所以最好先看看與桌子的高度搭配。整理腳部可參考「腳踏墊的選購前確認」，手部的支撐可參考「桌墊與手腕靠墊」。

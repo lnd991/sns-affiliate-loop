@@ -7,7 +7,10 @@ translation_key: planner-checklist
 lang: fa
 permalink: /fa/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-286.svg
+image: /assets/img/post-286.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که برنامه‌ها را مدیریت می‌کنید، ممکن است راه‌اندازی برنامه‌ریز را در نظر بگیرید. پیش از انتخاب، مهم است برنامه‌های نوشته‌شونده و اندازه را بررسی کنید. روش بررسی تاریخ‌ها را بررسی پیش از راه‌اندازی تقویم رومیزی (Desk Calendar) و بررسی کاغذ نوشته‌شونده را بررسی پیش از راه‌اندازی دفتر (Notebook) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: phone-forwarding-checklist
 lang: fa
 permalink: /fa/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-167.svg
+image: /assets/img/post-167.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که در دورکاری در کار تمرکز می‌کنید، ممکن است پاسخ به تلفن کاری به تعویق بیفتد. در صورت استفاده از تلفن منتقل‌شونده، اگر مقصد انتقال، ساعات پاسخ‌گویی و روش ثبت پیام‌ها را از پیش تعیین کنید، از جا افتادن پاسخ به تماس‌ها جلوگیری می‌شود. روش پیشبرد پاسخ به مشتری را پاسخ به مشتری در دورکاری و تنظیم زمان‌بندی را روش تنظیم زمان‌بندی جلسات نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: ai-translation-free-tier
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52194.svg
+image: /assets/img/post-52194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवादको «निःशुल्कमा प्रयोग मिल्छ» भन्ने कुरा, सेवाअनुसार सामग्री पूर्ण फरक हुन्छ। स्क्रिनबाट प्रयोग गर्ने अनुवाद-औजार महिनाको अक्षर-सङ्ख्या र सुविधाबाट सीमित हुन्छ, API महिनाको निःशुल्क रकम वा 1 घण्टाको माथिल्लो सीमाबाट सीमित हुन्छ। अंकबाट मात्र तुलना गर्दा, सुविधा वा माथिल्लो सीमाको फरक छुट्छ। यहाँ, प्रत्येक कम्पनीको आधिकारिक पृष्ठमा पुष्टि मिल्ने दायराबाट, निःशुल्क सीमा पढ्ने तरिका र, पुग्छ कि पुष्टि गर्ने प्रक्रिया सङ्गठित गरिएको छ।

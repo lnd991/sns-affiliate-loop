@@ -7,7 +7,10 @@ translation_key: proofreading-writing-checklist
 lang: ne
 permalink: /ne/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-162.svg
+image: /assets/img/post-162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कामको लेख लेखिसकेपछि सुधार र प्रूफ जाँच गर्दा, गल्ती वा पढ्न गाह्रो हुनु रोक्न सकिन्छ। प्रचारका लागि लेख्ने कामको लेखमा पनि, ग्राहकलाई जनाउने सन्देशमा पनि, उही जाँचको क्रम प्रयोग गर्न सकिन्छ। प्रचार सामग्रीको योजनाका लागि कन्टेन्ट मार्केटिङ अगाडि बढाउने तरिकासम्बन्धी लेख, ग्राहक सम्झौताका लागि घरबाट काम गर्दाको ग्राहक व्यवस्थापनसम्बन्धी लेख पनि सहयोगी हुन्छ।

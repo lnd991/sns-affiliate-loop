@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56026.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 滑鼠突然停止、游標大幅跳動時，首先懷疑的是連接周邊。電池的消耗、到接收器的距離、藍牙的斷線是常見的原因，滑鼠本體的故障最後考慮。從負擔少的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

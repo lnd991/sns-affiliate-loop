@@ -7,7 +7,10 @@ translation_key: iteration-079-home-office-pc-maintenance
 lang: ne
 permalink: /ne/2026/12/09/home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-079.svg
+image: /assets/img/post-079.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट कामका लागि PC प्रयोग गर्दा OS र सफ्टवेयरको अद्यावधिक सुरक्षा उपायका रूपमा महत्त्वपूर्ण हुन्छ। विशेष गरी Windows 10को सपोर्ट समाप्तिपछि Windows 11 मा सार्ने र अद्यावधिक पुष्टि जरुरी हुन्छ। यहाँ Microsoftको सपोर्ट अवस्था र अद्यावधिक नीतिका आधारमा घरबाट काम गर्दाको PC अद्यावधिकको क्रम सङ्गठित गरिएको छ।

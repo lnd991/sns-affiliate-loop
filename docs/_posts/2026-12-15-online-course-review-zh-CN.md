@@ -7,7 +7,10 @@ translation_key: online-course-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/online-course-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52131.svg
+image: /assets/img/post-52131.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在线讲座，看完视频的时点，手边还什么都没留下。回顾不是长时间的复习，而是看完之后马上回忆、在练习中使用、简短记录、过些日子重看，这样的短步骤的重复就足够。本简体中文版不包含日文版的联盟营销链接。

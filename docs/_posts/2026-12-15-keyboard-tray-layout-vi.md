@@ -7,7 +7,10 @@ translation_key: keyboard-tray-layout
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/keyboard-tray-layout/
-image: /assets/img/post-52214.svg
+image: /assets/img/post-52214.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi đặt bàn phím trực tiếp trên mặt bàn, có thể có cảm giác khó chịu như vai bị nâng lên, cổ tay bị ngửa, chuột quá xa. Khay bàn phím là một phương án điều chỉnh lúc như vậy, nhưng không phải gắn vào là giải quyết; nếu chiều cao hay chiều rộng không khớp thì lại tạo ra gồng gánh khác. Ở đây, dựa trên tài liệu trạm làm việc máy tính của OSHA (Cơ quan An toàn và Sức khỏe Nghề nghiệp Hoa Kỳ), tóm tắt trình tự kiểm tra theo thứ tự chiều cao, góc nghiêng, chiều rộng, xung đột, chân.

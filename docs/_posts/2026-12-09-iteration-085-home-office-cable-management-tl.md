@@ -7,7 +7,10 @@ translation_key: iteration-085-home-office-cable-management
 lang: tl
 permalink: /tl/2026/12/09/home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-085.svg
+image: /assets/img/post-085.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa work-from-home, dumadami ang mga cable ng PC, monitor, printer, speaker at iba pa, kaya madaling magulo ang ibabaw ng lamesa at ang lugar ng paa. Ang magugulong cable ay hindi lang nakakasira ng itsura — dumadami rin ang alikabok at nagiging dahilan ng pagatisod ng paa. Iniaayos dito ang mga kaisipan sa pag-aayos ng cable sa loob ng saklaw na kaya nang walang pilit.

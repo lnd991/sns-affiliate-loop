@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: ko
 permalink: /ko/2026/12/11/writing-board-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-377.svg"
+image: "/assets/img/post-377.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 노트를 펼쳐 놓고 쓸 때 아래에 딱딱한 면이 있으면 필압이 잘 전달됩니다. 종이받침은 쓰는 종이의 크기와 딱딱함이 맞는지에 따라 쓰는 느낌이 달라집니다. 종이 고르는 방법은 노트 도입 전 확인 글을, 쓰는 도구는 볼펜 도입 전 확인 글도 참고하세요.

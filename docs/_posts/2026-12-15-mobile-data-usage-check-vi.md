@@ -7,7 +7,10 @@ translation_key: mobile-data-usage-check
 lang: vi
 permalink: /vi/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svg
+image: /assets/img/post-55011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Lượng truyền dữ liệu của điện thoại có tăng hay không, xác nhận được bằng hiển thị của máy chứ không phải cảm giác. Tuy nhiên tổng hợp của máy và tổng hợp của nhà cung cấp truyền thông có cách đo khác nhau, nên cần so sánh cả hai. Xác nhận theo thứ tự: tổng, kỳ, theo ứng dụng, hiển thị nhà cung cấp.

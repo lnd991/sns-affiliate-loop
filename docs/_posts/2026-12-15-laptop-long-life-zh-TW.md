@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56013.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 筆電的壽命，因放置場所、充電的方式、設定、保養的累積而變。從散熱開始，依充電、設定、保養的順序重新檢視，就容易知道哪裡有負擔。本繁體中文版不包含日文版的聯盟行銷連結。

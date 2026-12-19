@@ -7,7 +7,10 @@ translation_key: iteration-120-home-office-finance
 lang: sw
 permalink: /sw/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-120.svg
+image: /assets/img/post-120.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kazi nyumbani na biashara pamoja, mapato yaliyopatikana, usimamizi wa mapato na matumizi na mpangilio wa fedha ni muhimu kwa kulinda biashara. Hapa tunapendekeza njia ya kuimarisha msingi wa kiuchumi wa biashara pamoja na kudumisha utawala. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

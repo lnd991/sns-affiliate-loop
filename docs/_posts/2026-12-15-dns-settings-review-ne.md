@@ -7,7 +7,10 @@ translation_key: dns-settings-review
 lang: ne
 permalink: /ne/2026/12/15/dns-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52085.svg
+image: /assets/img/post-52085.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 लाइन सार्ने, राउटर फेर्ने, कामका लागि यन्त्र थप्ने। यस्ता अवसरको अगाडि-पछि, DNS को सेटिङ मात्र पुरानो नै बाँकी रहन सक्छ। पुनर्विचारको उद्देश्य «छिटो हुने सेटिङ» हाल्ने होइन, अहिले कहाँ के तोकिएको छ समात्नु र, व्याख्या नमिल्ने अधिलेखन घटाउनु हो। फेर्नुअघि फर्काउन मिल्ने अवस्था बनाइराख्नु आधार-सर्त हो।

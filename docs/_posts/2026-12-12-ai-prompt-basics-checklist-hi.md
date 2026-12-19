@@ -7,7 +7,10 @@ translation_key: ai-prompt-basics-checklist
 lang: hi
 permalink: /hi/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1306.svg
+image: /assets/img/post-1306.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI को दिया निर्देश ठीक से काम न करे, तो कारण अक्सर AI की क्षमता से ज़्यादा 'दी गई सूचना की कमी' में होता है। भेजने का बटन दबाने से पहले, निम्नलिखित 6 बिंदु ऊपर से क्रम से जाँचें, तो दोहराव कम होता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

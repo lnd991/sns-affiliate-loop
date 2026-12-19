@@ -7,7 +7,10 @@ translation_key: highlighter-checklist
 lang: ne
 permalink: /ne/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-294.svg
+image: /assets/img/post-294.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 कागजात वा नोटबुकमा चिनो लगाउने अवस्थामा हाइलाइटर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि चिनो लगाउने दायरा र राख्ने ठाउँ जाँच्नु जरुरी छ। सम्बन्धित जाँचका लागि नोटबुक प्रयोग गर्नुअघिको जाँच र स्टिकी नोट प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

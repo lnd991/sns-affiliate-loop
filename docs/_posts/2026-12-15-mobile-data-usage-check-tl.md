@@ -7,7 +7,10 @@ translation_key: mobile-data-usage-check
 lang: tl
 permalink: /tl/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55011.svg
+image: /assets/img/post-55011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kung nadagdagan ang dami ng komunikasyon sa smartphone, makakumpirma sa pagpapakita ng device, hindi sa pakiramdam. Ngunit magkaiba ang paraan ng pagsukat ng pagbubuod ng device at ng carrier, kaya kinakailangang paghambingin ang pareho. Kumpirmahin sa pagkakasunod ng kabuuan, panahon, bawat app, at pagpapakita ng carrier.

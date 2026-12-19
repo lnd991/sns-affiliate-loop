@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 蓋章機會多時，印色會逐漸變淡。印泥能否長久使用，取決於補充是否方便與蓋子是否密合。蓋章的底座可參考[押印墊的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-mat-checklist/)；印章的保管可參考[印章盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-case-checklist/)。

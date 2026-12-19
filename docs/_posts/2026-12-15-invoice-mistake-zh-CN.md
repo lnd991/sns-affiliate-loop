@@ -7,7 +7,10 @@ translation_key: invoice-mistake
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52164.svg
+image: /assets/img/post-52164.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 发票发出之后，注意到金额的位数错误或抬头错误时，总忍不住想按同样的内容重做一份再发。但在对方的入账核对完成之前发送新的发票，支付有时会重复。国税厅的Q&A里，发票记载事项有误时的应对，也示到修正版的交付与保存为止。这里整理从注意到时点开始到发完修正版的顺序。本简体中文版不包含日文版的联盟营销链接。

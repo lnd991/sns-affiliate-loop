@@ -7,7 +7,10 @@ translation_key: ai-translation-data-prep
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-translation-data-prep/
-image: /assets/img/post-52189.svg
+image: /assets/img/post-52189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Khi kết quả dịch AI không tự nhiên, nguyên nhân không chỉ ở phía bản dịch mà nhiều trường hợp nằm ở văn bản gốc đã đưa. Chỉ cần chuẩn văn bản gốc ngắn gọn, quyết định thuật ngữ, giữ vị trí ký hiệu thì việc xác nhận bản dịch cũng nhẹ đi. Chúng tôi tổng hợp thủ tục sắp xếp trước khi đưa vào dịch AI.

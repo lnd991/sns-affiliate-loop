@@ -7,7 +7,10 @@ translation_key: minutes-checklist
 lang: hi
 permalink: /hi/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-404.svg
+image: /assets/img/post-404.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 बैठक खत्म होने के बाद तय हुई बातें शब्दों में छोड़ देने पर बाद में पुष्टि करना आसान हो जाता है। मीटिंग मिनट्स तब उपयोगी बनते हैं जब निर्णय और अगले काम पढ़कर समझे जा सकें। बैठक की तैयारी नोटबुक लेने से पहले की पुष्टि में, और लिखे रिकॉर्ड की व्यवस्था इंडेक्स टैब लेने से पहले की पुष्टि में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: hi
 permalink: /hi/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 अनुबंध पत्र का डिजिटलीकरण में, इलेक्ट्रॉनिक अनुबंध, काग़ज़ के अनुबंध पत्र का स्कैन, मिले डेटा का संरक्षण जैसे अलग-अलग कार्य मिले होते हैं। आवश्यक पुष्टि अलग होती है, इसलिए वर्क फ़्रॉम होम या साइड बिज़नेस में अनुबंध पत्र संभालने वालों के लिए, प्राप्त करने के बाद की व्यवस्था तक को क्रम से व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

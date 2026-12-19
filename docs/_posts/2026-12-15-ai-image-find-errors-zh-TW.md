@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-image-find-errors/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52197.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 圖像即使乍看很漂亮，仔細看仍會殘留手指過多、文字不同、影子方向不對等錯誤。官方文件也指出，文字的描繪、一致性、構圖的控制尚未完全。以下整理在遠距工作或製作資料使用圖像前，找出錯誤的順序與確認項目。本繁體中文版不包含日文版的聯盟行銷連結。

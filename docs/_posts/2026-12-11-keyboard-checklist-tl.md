@@ -7,7 +7,10 @@ translation_key: keyboard-checklist
 lang: tl
 permalink: /tl/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-393.svg
+image: /assets/img/post-393.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag mahabang oras nagta-type, nakasalalay sa pagkapares ng ayos ng mga key sa mga daliri ang antas ng pagkapagod. Sa keyboard, mas madaling pumili kung matutukoy muna ang layout at ang agwat ng mga key. Para sa pagpili ng wireless, makatutulong ang mga kailangang tingnan bago bumili ng wireless keyboard, at para sa suporta ng mga pulso, ang desk mat at wrist rest.

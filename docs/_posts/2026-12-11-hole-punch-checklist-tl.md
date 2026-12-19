@@ -7,7 +7,10 @@ translation_key: hole-punch-checklist
 lang: tl
 permalink: /tl/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-376.svg
+image: /assets/img/post-376.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 May mga pagkakataong bubutasan ang mga dokumento upang maitali sa file. Sa hole punch, nakasalalay sa pagkatugma ng posisyon ng mga butas at ng bilang ng mga bubutasang pahina sa mga dokumento kung malilinis ang pagkakabutas. Para sa kagamitan sa pagtatali, makatutulong ang mga kailangang tingnan bago bumili ng ring file, at para sa paraan ng pagsasama-sama ng mga dokumentong may butas, ang mga kailangang tingnan bago bumili ng binder.

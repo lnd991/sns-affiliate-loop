@@ -7,7 +7,10 @@ translation_key: ring-light-checklist
 lang: tl
 permalink: /tl/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-259.svg
+image: /assets/img/post-259.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa paghahanda sa pag-shoot o pag-stream, maaaring isaalang-alang ang paggamit ng ring light. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang paraan ng pag-adjust ng liwanag. Para sa paghahanda ng camera, makatutulong ang webcam para sa work-from-home, at para sa paraan ng pagpapirmi, ang mga kailangang tingnan bago gumamit ng tripod para sa smartphone.

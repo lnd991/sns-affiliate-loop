@@ -7,7 +7,10 @@ translation_key: document-case-checklist
 lang: sw
 permalink: /sw/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-238.svg
+image: /assets/img/post-238.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nyaraka zinapokuwa zinahitaji kuhifadhiwa pamoja, keshi ya nyaraka inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazowekwa na ukubwa kuhubiriwe. Utekelezaji wa nyaraka zilizoimara, uthibitisho kabla ya kuingiza kituo cha faili, nyaraka zisizohitajika, uthibitisho kabla ya kuingiza shinredda pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

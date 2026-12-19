@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在宅工作長時間打字可能導致手腕負擔。桌墊與手腕支撐工具有助於支撐手腕、抑制桌面傷痕與滑動。但使用方法誤會反而增加負擔。此處整理選擇與使用方法。

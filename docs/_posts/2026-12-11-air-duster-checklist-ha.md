@@ -7,7 +7,10 @@ translation_key: air-duster-checklist
 lang: ha
 permalink: /ha/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-359.svg
+image: /assets/img/post-359.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ƙurar da ta taru a aƙunar madannai ko a wuraren samun iska ba ta da sauƙin cirewa ta hanyar sharewa kaɗai. Idan ka fara yanke shawarar wurin busawa da alkiblar bututar, turshin iska ba zai warwatsa a kewaye ba cikin sauƙi. Don yadda ake amfani da madannai, duba Tabbatarwa kafin shigar da murfin madannai, kuma don tsaftace kewayen tebur, duba Tabbatarwa kafin shigar da mai tsaftace allo. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

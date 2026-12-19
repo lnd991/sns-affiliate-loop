@@ -7,7 +7,10 @@ translation_key: desk-humidifier-no-mist
 lang: tl
 permalink: /tl/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54012.svg
+image: /assets/img/post-54012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag walang lumalabas na hamog sa desk humidifier, simulan ang mga pangunahing kumpirmahin bago ipagpalagay na sira. Madalas huminto sa mga simpleng dahilan tulad ng walang tubig, nalihis ang tank, o marumi ang filter. Kumpirmahin sa pagkakasunod ng kuryente, tubig, pag-aalaga, at lugar ng paglalagay, ayon sa mga hakbang ng manual.

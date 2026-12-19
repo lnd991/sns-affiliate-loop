@@ -7,7 +7,10 @@ translation_key: bookshelf-layout
 lang: ko
 permalink: /ko/2026/12/15/bookshelf-layout/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52212.svg"
+image: "/assets/img/post-52212.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책장은 책을 수납하기 위한 가구만이 아닙니다. 재택근무의 방에서는 자료를 꺼내고 넣는 작업대이자, 책상 뒤에 서 있는 벽이기도 합니다. 어렴풋이 채워 넣은 채로 두면, 필요한 책이 닿지 않는 높이에 있거나, 무거운 칸이 위로 쏠려 넘어지기 쉬워지기도 합니다. 더 사기 전에, 지금 있는 책장의 내용과 놓는 장소를, 꺼내기 쉬움, 무게, 통로의 순으로 다시 봅니다.

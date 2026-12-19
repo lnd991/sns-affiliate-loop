@@ -7,7 +7,10 @@ translation_key: iteration-097-home-office-privacy-filter
 lang: ko
 permalink: /ko/2026/12/09/iteration-097-home-office-privacy-filter/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-097.svg"
+image: "/assets/img/post-097.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서는 화면에 표시되는 고객 정보나 채팅 내용이 가족이나 방문자의 눈에 들어올 수 있습니다. 프라이버시 필터는 화면을 정면에서는 보이지만 비스듬한 방향에서는 보기 어렵게 만드는 도구입니다. 다만 필터만으로 정보 유출을 막을 수 있는 것은 아닙니다. 여기서는 선택 방법과 다른 대책을 정리합니다.

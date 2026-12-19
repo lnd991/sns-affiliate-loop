@@ -7,7 +7,10 @@ translation_key: hole-punch-checklist
 lang: fa
 permalink: /fa/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-376.svg
+image: /assets/img/post-376.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که اسناد را در فایل می‌دوخت، موقعیت‌هایی پیش می‌آید که سوراخ لازم است. با سوراخ‌کن، تمیز سوراخ شدن یا عدم شدن، با سازگاری محل سوراخ و تعداد برگ‌ها با اسناد تغییر می‌کند. برای ابزار دوخت، بررسی پیش از راه‌اندازی فایل حلقه‌ای و برای روش یکجا کردن اسناد سوراخ‌شده، بررسی پیش از راه‌اندازی بایندر را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: iteration-122-home-office-environment
 lang: tl
 permalink: /tl/2026/12/09/home-office-environment/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-122.svg
+image: /assets/img/post-122.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa work-from-home o side job, ang pagtatangka ng pagsasama ng focus at paglikha sa iisang lugar ay nagpapakita ng kahalagahan ng disenyo ng kapaligiran. Sa komprehensibong disenyo ng kapaligiran sa bahay, mapapataas ang produktibidad at pagkamalikhain.

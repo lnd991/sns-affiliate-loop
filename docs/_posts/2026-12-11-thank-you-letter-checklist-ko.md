@@ -7,7 +7,10 @@ translation_key: thank-you-letter-checklist
 lang: ko
 permalink: /ko/2026/12/11/thank-you-letter-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-414.svg"
+image: "/assets/img/post-414.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 감사 편지는 무엇을 받았는지를 구체적으로 떠올리고, 그 일에 대한 감사를 늦지 않게 전하기 위한 문서입니다. 쓰기 시작하기 전에 감사의 대상이 되는 일, 받는 사람 적는 방법, 보내는 시기를 적어 두면 문면과 발송 준비가 맞물립니다. 인사말 문장 구성은 인사장 도입 전 확인 글을, 동봉하는 서류를 다루는 방법은 송부서 도입 전 확인 글도 참고할 수 있습니다.

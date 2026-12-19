@@ -7,7 +7,10 @@ translation_key: smartphone-gimbal-checklist
 lang: vi
 permalink: /vi/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-268.svg
+image: /assets/img/post-268.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi dùng điện thoại để quay phim hay livestream, có trường hợp cân nhắc dùng gimbal cho điện thoại. Trước khi chọn, điều quan trọng là xác nhận kích thước điện thoại lắp vào và cách kết nối. Về phương pháp quay cố định, hãy xem bài [Kiểm tra trước khi dùng chân máy cho điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-tripod-checklist/); về môi trường quay dùng máy tính, hãy tham khảo thêm bài Webcam khi làm việc tại nhà.

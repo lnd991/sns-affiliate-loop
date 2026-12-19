@@ -7,7 +7,10 @@ translation_key: iteration-099-home-office-blue-light
 lang: vi
 permalink: /vi/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-099.svg
+image: /assets/img/post-099.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi làm việc tại nhà, thời gian nhìn màn hình dài ra, dễ cảm nhận mỏi mắt và khô mắt. Kính chặn ánh sáng xanh là một lựa chọn, nhưng khoảng cách với màn hình và cách nghỉ ngơi đôi khi có ảnh hưởng lớn hơn. Ở đây, tổng hợp phương pháp có thể tiếp tục mà không ép buộc.

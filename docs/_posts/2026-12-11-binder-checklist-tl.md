@@ -7,7 +7,10 @@ translation_key: binder-checklist
 lang: tl
 permalink: /tl/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-270.svg
+image: /assets/img/post-270.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag itinatali at iniimbak ang mga dokumento, maaaring isaalang-alang ang paggamit ng binder. Bago pumili, mahalagang tiyakin ang saklaw at laki ng mga dokumentong itatali. Para sa pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng document case, at para sa pag-iimbak nang nakatayo ang mga dokumento, ang mga kailangang tingnan bago bumili ng file stand.

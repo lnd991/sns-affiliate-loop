@@ -7,7 +7,10 @@ translation_key: ai-chat-free-tier
 lang: tl
 permalink: /tl/2026/12/15/ai-chat-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52191.svg
+image: /assets/img/post-52191.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang salitang "libreng magagamit" ng AI chat ay hindi nangangahulugang lahat ng tampok ay walang hanggang magagamit. Habang malawak na magagamit ang pangunahing chat, maaaring may limitasyon sa bilang ng paggamit sa paggawa ng imahe, boses, pag-attach ng file, mga tampok sa pagsasaliksik, at iba pa. Dito, batay sa saklaw na makikita sa mga opisyal na pahina ng tatlong pangunahing serbisyo, iniaayos ang paraan ng pagbasa ng libreng tier at ang mga paraan ng pagtugon kapag naabot ang limitasyon.

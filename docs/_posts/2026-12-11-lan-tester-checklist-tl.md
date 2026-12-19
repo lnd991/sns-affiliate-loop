@@ -7,7 +7,10 @@ translation_key: lan-tester-checklist
 lang: tl
 permalink: /tl/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-257.svg
+image: /assets/img/post-257.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag susuriin ang pagkakakonekta ng LAN cable, maaaring isaalang-alang ang paggamit ng LAN tester. Bago pumili, mahalagang tiyakin ang saklaw ng mga cableng susuriin at ang paraan ng pagkonekta. Para sa paghahanda ng mga kable, makatutulong ang [mga kailangang tingnan bago bumili ng LAN cable](/sns-affiliate-loop/tl/2026/12/11/lan-cable-checklist/), at para sa pagsasaayos sa paligid ng mga koneksyon, ang mga kailangang tingnan bago bumili ng switching hub.

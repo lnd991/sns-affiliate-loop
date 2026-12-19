@@ -7,7 +7,10 @@ translation_key: invoice-mistake
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/invoice-mistake/
-image: /assets/img/post-52164.svg
+image: /assets/img/post-52164.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sau khi gửi hóa đơn, khi nhận ra sai bậc số tiền hay sai tên người nhận, muốn làm lại cùng nội dung và gửi ngay. Nhưng nếu gửi hóa đơn mới trước khi đối phương đối chiếu tiền vào thì việc thanh toán có thể trùng nhau. Trong Q&A của Cục Thuế Quốc gia Nhật Bản cũng cho biết đối ứng khi có sai trong các mục ghi của hóa đơn, bao gồm cả việc phát hành bản sửa và lưu trữ. Ở đây sắp xếp thứ tự từ khi nhận ra cho tới khi gửi xong bản sửa.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/audiobook-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52237.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 想著「想試試有聲書」而註冊，卻沒有聽的時間而難以持續；或者音量不合，耳朵疲勞。這類絆腳之處，某種程度能靠開始前的確認避免。以下整理申請前想決定的目的、裝置、費用、聲音四點，以及開始聆聽後的筆記方式。本繁體中文版不包含日文版的聯盟行銷連結。

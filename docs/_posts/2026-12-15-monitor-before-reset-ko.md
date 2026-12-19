@@ -7,7 +7,10 @@ translation_key: monitor-before-reset
 lang: ko
 permalink: /ko/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56014.svg
+image: /assets/img/post-56014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 모니터의 상태가 좋지 않을 때 「설정을 초기화하면 고쳐진다」고 생각할 수 있습니다. 하지만 초기화는 되돌리는 조작이 아니라 공장 출하 시의 값으로 바꿔 놓는 조작입니다. 밝기, 색, 입력 전환, 게이밍용 설정까지 한꺼번에 바뀝니다. 증상의 원인이 다른 곳에 있으면 설정을 다시 하는 수고만 늘어납니다. 여기서는 리셋 전에 끝내 두고 싶은 확인을 정리합니다.

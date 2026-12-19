@@ -7,7 +7,10 @@ translation_key: shredder-checklist
 lang: vi
 permalink: /vi/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-200.svg
+image: /assets/img/post-200.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi xử lý tài liệu không còn cần thiết tại nhà, có trường hợp cân nhắc dùng máy hủy tài liệu. Trước khi chọn, điều quan trọng là xác nhận phạm vi tài liệu cần hủy và nơi đặt. Về cách xử lý thông tin, hãy tham khảo thêm bài Đối sách an ninh thông tin khi làm việc tại nhà; về cách sắp xếp trên bàn, hãy tham khảo thêm bài Sắp xếp bàn làm việc khi làm việc tại nhà.

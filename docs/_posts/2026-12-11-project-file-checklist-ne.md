@@ -7,7 +7,10 @@ translation_key: project-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-346.svg
+image: /assets/img/post-346.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 काम अनुसार कागजात बढ्दै जाँदा, कहाँ के छ भन्ने बुझ्न गाह्रो हुँदै जान्छ। परियोजना फाइलको मिलाउन सजिलो हुनु पार्टिसनको सङ्ख्या र बोकेर हिँड्ने तरिका मिल्छ कि भन्नेमा निर्भर हुन्छ। कागजात भेला गरेर ओसार्ने तरिकाका लागि केस फाइल प्रयोग गर्नुअघिको जाँच, छुट्टै भण्डारण गर्ने तरिकाका लागि क्लियर बुक प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 把想記住的內容分成小卡片，會更容易攜帶與回顧。單字卡的好用程度，取決於一張卡片的書寫量與裝訂方式是否已決定。用筆記本整理的方法可參考筆記本的選購前確認，做記號回顧的方法可參考螢光筆的選購前確認。

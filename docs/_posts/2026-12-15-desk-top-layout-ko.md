@@ -7,7 +7,10 @@ translation_key: desk-top-layout
 lang: ko
 permalink: /ko/2026/12/15/desk-top-layout/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52041.svg"
+image: "/assets/img/post-52041.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 탁상판 위는, 무심코 「놓을 수 있는가」로 정해 버리기 쉽습니다. 하지만 같은 도구라도, 놓는 위치에 따라 보는 각도, 팔의 닿는 방식, 탁상판의 남는 방식이 달라지고, 작업 중의 자세에도 영향을 줍니다. 여기서는 모니터, 키보드와 마우스, 깊이, 탁상판의 끝과 높이, 배선의 순으로, 탁상판의 배치를 다시 보는 절차를 정리합니다. 거리나 각도의 기준은 미국 직업안전보건청(OSHA)의 컴퓨터 워크스테이션 자료를 참고하고 있습니다. 일본 후생노동성의 텔레워크 가이드라인에도, 집의 작업 환경을 확인하는 체크리스트가 있으므로, 함께 맞춰 보세요.

@@ -7,7 +7,10 @@ translation_key: cable-box-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/cable-box-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52217.svg
+image: /assets/img/post-52217.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 电缆收纳盒能把布线收拢、让外观整洁，但也是容易积灰的地方。尤其插线板和插头周围，灰尘与湿气叠加时可能成为起火的原因。这里整理安全取出内部清扫、检查之后放回为止的步骤。本简体中文版不包含日文版的联盟营销链接。

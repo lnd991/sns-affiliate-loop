@@ -7,7 +7,10 @@ translation_key: mechanical-pencil-checklist
 lang: tl
 permalink: /tl/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-316.svg
+image: /assets/img/post-316.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag magsusulat ng maliliit na letra o guhit, maaaring isaalang-alang ang paggamit ng mechanical pencil. Bago pumili, mahalagang tiyakin ang kapal ng lead na sinusuportahan at ang daming nailalabas sa bawat pindot. Para sa ordinaryong lapis, maaari ring tingnan ang pagsusuri bago gumamit ng pencil, at para sa paghahanda ng lugar na pagsusulatan, ang pagsusuri bago gumamit ng notebook.

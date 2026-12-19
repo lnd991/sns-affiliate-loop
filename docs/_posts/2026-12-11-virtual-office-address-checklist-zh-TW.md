@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在家工作時，向工作對象告知自家地址可能會感到猶豫。虛擬辦公室常用於地址標示或收件，但申請前先確認可利用的範圍很重要。會議室利用可參考租賃辦公室與會議室出租的利用前確認，客戶應對紀錄可參考在家工作的客戶應對。

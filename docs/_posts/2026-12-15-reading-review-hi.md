@@ -7,7 +7,10 @@ translation_key: reading-review
 lang: hi
 permalink: /hi/2026/12/15/reading-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52135.svg
+image: /assets/img/post-52135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढ़ने की समीक्षा कहते ही, प्रभाव लंबा लेख लिखना दिमाग में आता है। पर व्यस्त दिनों में लंबा रिकॉर्ड जारी रखना कठिन है, और लिखना ख़ुद ही लक्ष्य बन जाता है। ज़रूरी बात, पढ़ी सामग्री अपनी जानकारी या काम में बदलना है। यहाँ "याद करें·एक पंक्ति में बचाएँ·उपयोग करें·फिर देखें" चारों को, छोटे चक्र में चलाने का तरीक़ा व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

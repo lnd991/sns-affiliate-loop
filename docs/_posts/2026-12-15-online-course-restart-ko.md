@@ -7,7 +7,10 @@ translation_key: online-course-restart
 lang: ko
 permalink: /ko/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52121.svg
+image: /assets/img/post-52121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 온라인 강좌는 일이나 집안일의 사이에 보다가 몇 주 만에 열지 않게 될 수 있습니다. 기로 처음부터 다시 하는 것이 아니라, 어디서 멈췄는지를 확인하고 재시작할 수 있는 크기로 다시 나누는 것이 지름길입니다. 좌절 후 재시작까지의 절차를 정리합니다.

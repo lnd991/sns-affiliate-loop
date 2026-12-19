@@ -7,7 +7,10 @@ translation_key: storage-rack-load-limit
 lang: vi
 permalink: /vi/2026/12/15/storage-rack-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52061.svg
+image: /assets/img/post-52061.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Rack chứa đồ nếu chọn theo "chịu được bao nhiêu" thay vì "có mấy tầng" thì sau khi đặt sẽ bớt lo lắng. Nhận ra độ võng sau khi đã đặt thiết bị và sách lên là quá muộn, nên hãy đọc chỉ dẫn tải trọng trước khi đặt. Ở đây, sắp xếp cách đọc chỉ dẫn và thủ tục xác nhận trước khi lắp đặt.

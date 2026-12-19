@@ -7,7 +7,10 @@ translation_key: clear-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-319.svg
+image: /assets/img/post-319.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात छुट्याएर बोक्ने अवस्थामा क्लियर फाइल प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि हाल्ने कागजातको आकार र पोकेटको सङ्ख्या जाँचीराख्नु जरुरी छ। कागजात बाँध्ने तरिकाका लागि बाइन्डर किन्नुअघिको जाँच, कागजात उभ्याएर राख्ने तरिकाका लागि फाइल स्ट्यान्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

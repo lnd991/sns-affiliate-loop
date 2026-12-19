@@ -7,7 +7,10 @@ translation_key: iteration-068-home-internet-line
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-068-home-internet-line/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-068.svg"
+image: "/assets/img/post-068.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서는 회선이 멈추면 일이 멈춥니다. 비교 사이트의 월액만 보고 결정하면 개통일이나 실제 속도에서 예상이 빗나갈 수 있습니다. 신청하기 전에 다음 4가지를 확인합니다.

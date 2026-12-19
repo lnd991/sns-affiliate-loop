@@ -7,7 +7,10 @@ translation_key: sketchbook-checklist
 lang: tl
 permalink: /tl/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-445.svg
+image: /assets/img/post-445.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag ibubuod sa larawan ang mga natutunan, nagiging madali ang pagsasaayos kapag may kuwadernang maaaring punan sa isang libro nang hindi pinapansin ang pagkakasunod-sunod. Ang sketchbook ay nagbabago ang ginhawa ng pagsusulat ayon sa pagtutugma ng gagamiting art materials at ang kapal ng papel, kaya pagpasyahan ito nang maaga. Para sa kasangkapang inilalagay sa ilalim ng papel, makatutulong ang pagkumpirma bago gumamit ng writing board, at para sa kasangkapang humahawak sa natapusang papel, ang pagkumpirma bago gumamit ng clipboard.

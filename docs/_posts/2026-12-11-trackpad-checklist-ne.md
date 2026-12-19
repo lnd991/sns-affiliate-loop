@@ -7,7 +7,10 @@ translation_key: trackpad-checklist
 lang: ne
 permalink: /ne/2026/12/11/trackpad-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-355.svg
+image: /assets/img/post-355.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 माउसभन्दा औँलाको चालले चलाउन चाहेमा, ट्र्याकप्याड उम्मेदवार बन्न सक्छ। औँला चिल्लाउने क्षेत्र र राख्ने उचाइ हातलाई मिल्छ कि भन्नेले थाक्ने तरिका फरक पार्छ। माउस छान्ने तरिका घरबाट काम गर्दाको माउस र किबोर्डसम्बन्धी लेखमा, डेस्कको व्यवस्था किबोर्ड ट्रे किन्नुअघिको जाँचसम्बन्धी लेखमा पनि हेर्नुहोस्।

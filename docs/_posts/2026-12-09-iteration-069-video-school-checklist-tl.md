@@ -7,7 +7,10 @@ translation_key: iteration-069-video-school-checklist
 lang: tl
 permalink: /tl/2026/12/09/video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-069.svg
+image: /assets/img/post-069.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Iba't iba ang mga paraan ng pag-aaral ng video editing: self-study, mga aklat, mga online course, paaralan, at iba pa. Madaling maging suliranin ang mga course sa pagkansela o pagbabalik ng bayad pagkatapos ng aplikasyon, kaya itakda ang mga aytem na susuriin bago pindutin ang apply button.

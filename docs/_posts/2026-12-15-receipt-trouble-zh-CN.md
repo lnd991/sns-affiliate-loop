@@ -7,7 +7,10 @@ translation_key: receipt-trouble
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/receipt-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52147.svg
+image: /assets/img/post-52147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 收据的纠纷，比起刚收到时，更多是在汇总经费的时期或确定申告之前发现。没有抬头、金额对不上、把同一张收据重复记账了、用电子收到的却不知道保存方法。症状不同确认的地方和改正方法也不同，所以先分开种类再行动。本简体中文版不包含日文版的联盟营销链接。

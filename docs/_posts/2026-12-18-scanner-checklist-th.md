@@ -7,7 +7,10 @@ translation_key: scanner-checklist
 lang: th
 permalink: /th/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-60071.svg
+image: /assets/img/post-60071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เครื่องสแกนเนอร์คือเครื่องมือสำหรับ "ลดกระดาษ" เลือกจากความเร็วของการป้อนแบบสองด้าน และการเชื่อมต่อ OCR ที่ทำให้ตัวอักษรที่อ่านแล้วอยู่ในรูปที่ค้นหาได้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

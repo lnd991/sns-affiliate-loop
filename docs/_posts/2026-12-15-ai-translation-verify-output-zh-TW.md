@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-translation-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52179.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯的譯文，即使看起來自然，也可能意義反轉或漏掉一個數字。反過來，即使措辭稍微口語，只要讀者能理解並正確行動就夠了。因此不要問「看起來好不好」，而是先決定每個用途的合格基準，分類並計數錯誤，做成每次都能以相同步驟比較的形式。本繁體中文版不包含日文版的聯盟行銷連結。

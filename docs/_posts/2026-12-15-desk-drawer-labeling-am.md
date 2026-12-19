@@ -7,7 +7,10 @@ translation_key: desk-drawer-labeling
 lang: am
 permalink: /am/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55008.svg
+image: /assets/img/post-55008.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ሳጥኑ በየሚከፈትበት ጊዜ ውስጥ ነገር ሲፈልጉ፣ መለያ ያስቡ። ነገር ግን፣ ውስጠ ነገር እንደነበረው አብሮ መለያ ሳይሆን ብቻ ቢቀመጥ፣ «ትንንሽ ነገር»፣ «ሌሎች» የመሳሰሉ ያልተገለጹ ቃላት ይጨምራሉ፣ ስለዚህ የመጨረሻ ያልተረዳ ይሆናል። ማስቀመጫ ከመጀመርዎ በፊት ውስጠ ነገሮችን ወጥተው ይከፋፍሉ፣ የመለያ ቃል የተወሰነ ከሆነ የሚቀመጥበት ቅደም ተከተል ወሳኝ ነው። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

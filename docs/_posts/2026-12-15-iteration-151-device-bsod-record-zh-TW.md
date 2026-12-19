@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 藍屏是 Windows 判斷無法安全繼續運作時停止處理的「錯誤檢查（停止代碼錯誤）」畫面。多數情況重新開機就能回到平常的操作，但若以相同的停止代碼反覆出現，用來收斂原因的記錄就有幫助。這裡整理畫面出現後想留住的資訊，以及保存場所與用法。本繁體中文版不包含日文版的聯盟行銷連結。

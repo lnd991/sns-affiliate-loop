@@ -7,7 +7,10 @@ translation_key: internet-fax-usage-checklist
 lang: fa
 permalink: /fa/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-156.svg
+image: /assets/img/post-156.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که برای ارسال و دریافت اسناد از FAX استفاده می‌کنیم، در کار خانگی روش استفاده از FAX اینترنتی وجود دارد. پیش از شروع استفاده، اگر روش دریافت شماره و نحوه برخورد با داده‌های دریافتی را بررسی کنید، عملیات پایدار می‌شود. برای مدیریت اسناد مانند صورت‌حساب، مدیریت صورت‌حساب و پرداخت کار دوم را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

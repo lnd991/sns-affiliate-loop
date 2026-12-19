@@ -7,7 +7,10 @@ translation_key: hdmi-cable-checklist
 lang: ne
 permalink: /ne/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-202.svg
+image: /assets/img/post-202.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 यन्त्र र डिस्प्ले जोड्ने अवस्थामा HDMI केबलको ज्याकको प्रकार र लम्बाइले प्रयोगको सजिलोपनमा असर पार्छ। छान्नुअघि जोड्ने यन्त्र र राख्ने ठाउँबीचको दूरी जाँचेर राख्नु जरुरी छ। अन्य केबलका लागि USB-C केबल प्रयोग गर्नुअघिको जाँच, र जडान वातावरणको जाँचका लागि USB-C हब प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

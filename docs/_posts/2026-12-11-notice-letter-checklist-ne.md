@@ -7,7 +7,10 @@ translation_key: notice-letter-checklist
 lang: ne
 permalink: /ne/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-415.svg
+image: /assets/img/post-415.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 भेला वा प्रक्रियाको जानकारी पठाउँदा, मिति-समय र जवाफ पठाउने ठेगाना बुझ्न सजिलो छ कि भन्नेले पाउने मान्छेको चाल बदलिन्छ। निमन्त्रणा पत्रमा लेख्ने विषयको क्रम पहिले तोकेर राख्दा छुट कम हुन्छ। धन्यवादको पाठ धन्यवाद पत्र लेखुअघिको जाँचसम्बन्धी लेख, र पठाउने पाठ संलग्नक पत्र लेखुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

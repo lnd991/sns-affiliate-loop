@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cable-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-357.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 線纜在桌邊掉落時，用線纜夾固定會更容易整理走線。先確認黏貼面的材質與穿線線纜的粗細是否相符，就比較不容易失敗。整理線纜的方法可參考[束線帶導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tie-checklist/)，桌下配線也可參考[理線槽導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tray-checklist/)。

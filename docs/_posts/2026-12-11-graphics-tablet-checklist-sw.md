@@ -7,7 +7,10 @@ translation_key: graphics-tablet-checklist
 lang: sw
 permalink: /sw/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-255.svg
+image: /assets/img/post-255.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ukitumia teboleti katika kazi ya kuchora picha au kuandika herufi, ni muhimu kwanza kukagua vifaa vinavyolingana na njia ya kuunganisha. Kabla ya kuchagua kulingana na kifaa utakachotumia, kagua pia ukaguzi kabla ya kuanza kutumia teboleti na ukaguzi kabla ya kuanza kutumia kalamu ya stilasi. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

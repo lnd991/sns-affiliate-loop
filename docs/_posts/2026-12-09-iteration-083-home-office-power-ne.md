@@ -7,7 +7,10 @@ translation_key: iteration-083-home-office-power
 lang: ne
 permalink: /ne/2026/12/09/home-office-power/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-083.svg
+image: /assets/img/post-083.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा प्रयोग गर्ने PC, मोनिटर, प्रिन्टर जस्ता परिधीय यन्त्रको पावर र विद्युत सकेट छान्ने तरिका, सुरक्षित तारजोडका बुँदा यहाँ सङ्गठित गरिएका छन्। घरायसी विद्युत सकेटको क्षमता भन्दा बढी यन्त्र जडान गर्दा तातिने र आगलागी हुने जोखिम हुन्छ। यहाँ विद्युत सुरक्षाको आधारभूत ज्ञान र घरायसी कार्यालयमा उपयुक्त तारजोड यन्त्र छान्ने तरिका दिइएको छ।

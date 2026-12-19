@@ -7,7 +7,10 @@ translation_key: microphone-arm-checklist
 lang: ne
 permalink: /ne/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-261.svg
+image: /assets/img/post-261.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 माइक डेस्कमाथि राख्ने अवस्थामा माइक आर्म प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि जडान गर्ने ठाउँ र मिल्ने माइक जाँचेर राख्नु जरुरी छ। माइकको मुख्य भागको जाँचका लागि पीसी माइक प्रयोग गर्नुअघिको जाँच, र आवाज समग्रको जाँचका लागि वेब बैठकको आवाज जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

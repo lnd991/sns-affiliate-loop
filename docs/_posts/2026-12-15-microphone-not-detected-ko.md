@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: ko
 permalink: /ko/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 「마이크가 인식되지 않는다」고 해도, 목록에 아예 없는지, 목록에는 있는데 미터가 움직이지 않는지, 특정 앱에서만 못 쓰는지에 따라 볼 곳이 달라집니다. 교체 전에 연결, Windows 권한, 앱, 드라이버 순으로 가려내면 고칠 수 있는 곳이 보입니다. Microsoft와 Google의 공식 지원에 따라 정리합니다.

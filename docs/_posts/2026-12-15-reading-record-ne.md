@@ -7,7 +7,10 @@ translation_key: reading-record
 lang: ne
 permalink: /ne/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svg
+image: /assets/img/post-52115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढाइको रेकर्ड, प्रतिक्रिया लामो लेख्ने-खोज गर्दा गर्दै जारी रहँदैन। पढेर-सकेपछि «के लेखिएको थियो» सम्झन-नसकी, उही किताब फेरि सुरुदेखि खोल्ने अवस्था भए, चाहिने कुरा विस्तृत-सार होइन, भोलिको आफ्नै निम्तिको छोटो-गुनासो हो। यहाँ, 1 किताब-प्रति 1 कागजको नोट बिना-जोर बाँकी राखी, पछि प्रयोग-हुने आकार बनाउने प्रक्रिया सङ्गठित गरिएको छ।

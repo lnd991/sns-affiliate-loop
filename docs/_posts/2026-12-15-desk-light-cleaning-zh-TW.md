@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/desk-light-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52047.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌上檯燈是每天在身邊使用的工具。一直開著，燈罩上會堆積灰塵，手碰過的燈臂會留下指紋。灰塵會使光變濁，也會讓光源周邊的熱悶著。照明器具是用電的東西，即使只是隨手擦拭也需要注意。這裡整理確認安全後，按部位推進清潔與點檢的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

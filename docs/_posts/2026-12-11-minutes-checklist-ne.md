@@ -7,7 +7,10 @@ translation_key: minutes-checklist
 lang: ne
 permalink: /ne/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-404.svg
+image: /assets/img/post-404.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 बैठक सकिएपछि निर्णय भएका कुरा लेखेर राख्दा पछि जाँच्न सजिलो हुन्छ। बैठक मिनेट निर्णय र अर्को गर्नुपर्ने काम बुझ्न मिल्छ कि भन्नेमा उपयोगिता बदलिन्छ। बैठकको तयारीका लागि नोटबुक प्रयोग गर्नुअघिको जाँच, लेखिएको अभिलेख मिलाउने कामका लागि इन्डेक्स ट्याब प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 導入螢幕保護貼時，選擇前先確認對應的裝置與貼附方式很重要。同時確認大小、拆除方式與保管位置，導入後的步驟會更容易掌握。與週邊設備的擺放關係可參考「平板保護殼的導入前確認」與「網路攝影機鏡頭蓋選購前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

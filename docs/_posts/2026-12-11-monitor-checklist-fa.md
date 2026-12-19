@@ -7,7 +7,10 @@ translation_key: monitor-checklist
 lang: fa
 permalink: /fa/2026/12/11/monitor-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-394.svg
+image: /assets/img/post-394.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که مانیتور انتخاب می‌کنید، فقط بر اساس بزرگی ظاهری تصمیم نگیرید؛ نخست بررسی کنید با محل قرارگیری و دستگاه متصل‌شونده هم‌خوان است یا نه. اندازه صفحه‌نمایش و نوع پورت‌ها مستقیماً بر سهولت کار و مسیر عبور کابل اثر می‌گذارند. برای بالا بردن ارتفاع را «بررسی پیش از راه‌اندازی پایه مانیتور (Monitor Riser)» و برای جابه‌جایی موقعیت را بازوی مانیتور در دورکاری نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

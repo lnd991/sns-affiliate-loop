@@ -7,7 +7,10 @@ translation_key: wifi-slow-at-night
 lang: th
 permalink: /th/2026/12/15/wifi-slow-at-night/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54021.svg
+image: /assets/img/post-54021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 บางครั้งกลางวันไม่มีปัญหา แต่พอถึงกลางคืน Wi-Fi จะรู้สึกหนัก สาเหตุที่คิดได้คือ ช่วงเวลาที่การใช้ของครอบครัวทับซ้อนกัน อุปกรณ์ย้ายไปห้องไกล หรือการซิงค์และการอัปเดตทำงานอยู่เบื้องหลัง ให้ตรวจโดยเทียบในเงื่อนไขเดียวกัน ไม่ใช่ตามลำดับที่นึกขึ้นได้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

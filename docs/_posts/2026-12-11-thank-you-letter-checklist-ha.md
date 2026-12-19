@@ -7,7 +7,10 @@ translation_key: thank-you-letter-checklist
 lang: ha
 permalink: /ha/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-414.svg
+image: /assets/img/post-414.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Wasiƙar godiya rubutu ne da za a tuna ainihin abin da aka yi, a kuma isar da godiya ga wannan lamari ba tare da jinkiri ba. Kafin ka fara rubutawa, rubuta abin da ake godiya a kai, yadda za a rubuta adireshin mai karɓa, da lokacin aikawa, rubutun da shirin aikawa za su dace. Don tsara rubutun gaishe-gaishe, duba Abubuwan da za a duba kafin gabatar da wasiƙar gaishe-gaishe, kuma don yadda za a kula da takardun da aka haɗa, duba Abubuwan da za a duba kafin gabatar da wasiƙar haɗe. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

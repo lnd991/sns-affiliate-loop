@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 數字輸入作業較多時，可能會考慮購入數字鍵盤。選購前，先確認按鍵配置與連接方式很重要。金額的確認可參考計算機的選購前確認，輸入設備的選擇可參考在家工作的滑鼠與鍵盤。

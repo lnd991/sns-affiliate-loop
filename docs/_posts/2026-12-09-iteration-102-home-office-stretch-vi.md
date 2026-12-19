@@ -7,7 +7,10 @@ translation_key: iteration-102-home-office-stretch
 lang: vi
 permalink: /vi/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-102.svg
+image: /assets/img/post-102.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi làm việc tại nhà mà giữ nguyên một tư thế trong thời gian dài, vai, cổ và lưng dễ bị tích tụ căng thẳng. Giãn cơ có thể bắt đầu mà không cần dụng cụ đặc biệt, nhưng nếu đang đau hoặc có bệnh nền thì trước hết không nên gắng sức. Ở đây, tổng hợp các động tác có thể làm trong giờ nghỉ giữa các phiên làm việc.

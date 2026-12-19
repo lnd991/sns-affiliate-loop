@@ -7,7 +7,10 @@ translation_key: ai-translation-review-checklist
 lang: ne
 permalink: /ne/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1307.svg
+image: /assets/img/post-1307.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवादले दस्तावेज वा इमेलको मस्यौदा छोटो समयमा बनाउन सके पनि, अर्थ छुट्ने, शब्द प्रयोगमा फरक पर्ने, अस्वाभाविक अभिव्यक्ति बाँकी रहन्छ। साझेदारलाई पठाउने दस्तावेज वा प्रकाशित गर्ने लेखमा, प्रयोग गर्नुअघिको जाँचको क्रम तय गरेर राख्दा छुटाउने सम्भावना घट्छ। उपकरण छनोटमा AI लेखन उपकरण छान्ने तरिका, गोप्य सूचनाको व्यवहारमा AI च्याट सुरक्षित प्रयोग गर्ने जाँचसूची पनि सहयोगी हुन्छ।

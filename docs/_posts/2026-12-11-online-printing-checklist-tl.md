@@ -7,7 +7,10 @@ translation_key: online-printing-checklist
 lang: tl
 permalink: /tl/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-180.svg
+image: /assets/img/post-180.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag mag-oorder ng mga nakalimbag na bagay tulad ng flyer, maaaring gumamit ng online printing. Bago mag-order, mahalagang napasyahan ang paghahanda ng data ng orihinal at ang paraan ng pagsusuri ng resulta. Para sa paglimbag ng New Year card, makatutulong ang mga hakbang sa pagsusuri ng paglimbag ng New Year card para sa trabaho, at para sa pag-order ng business card, ang mga hakbang sa pag-order ng business card para sa trabaho.

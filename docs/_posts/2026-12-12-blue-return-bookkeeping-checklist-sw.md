@@ -7,7 +7,10 @@ translation_key: blue-return-bookkeeping-checklist
 lang: sw
 permalink: /sw/2026/12/12/blue-return-bookkeeping-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-741.svg
+image: /assets/img/post-741.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ripoti ya bluu ya kodi ni mfumo wa Japani unaoruhusu, kwa kuandika daftari vizuri, kupata punguzo la kodi na upelekaji wa hasara mbele, n.k. Ukiwaacha tarehe na mpangilio wa rekodi ukiwa umewekwa, huhangaiki wakati wa utoaji wa taarifa za kodi za uhakikisho. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

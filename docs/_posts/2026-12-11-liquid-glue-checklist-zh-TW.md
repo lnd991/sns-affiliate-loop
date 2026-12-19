@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 液態膠水若先決定刷毛塗抹的範圍與用量，就能減少溢出與乾燥不均。先確認要黏貼物品的材質與大小，不要一次擴大塗抹面，少量多次地上膠。使用附刷毛的容器時可參考口紅膠的選購前確認，接合木板的情況可參考木工膠的選購前確認，一起閱讀更容易了解塗法的差異。

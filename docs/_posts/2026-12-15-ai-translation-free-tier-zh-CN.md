@@ -7,7 +7,10 @@ translation_key: ai-translation-free-tier
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-translation-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52194.svg
+image: /assets/img/post-52194.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI翻译的“可以免费使用”，因服务而内容完全不同。从画面使用的翻译工具按每月字符数和功能划分，API按每月免费份或每小时的上限划分。只比数字，会看漏功能和上限的区别。这里从各公司官方页面可以确认的范围出发，整理免费额度的读法和确认是否够用的步骤。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: scale-checklist
 lang: ha
 permalink: /ha/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-447.svg
+image: /assets/img/post-447.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan ka auna nauyin takardun ko kaya da za a aika a gaba, wahalar manna hatimi ko ƙara kuɗin jigilar kaya zai ragu. Ma'aunin nauyi yana canza yadda ake amfani da shi gwargwadon ko nauyin abin da za a auna da naúrar nunin sun dace, don haka kafin ajiyewa ka rubuta abin da za a auna. Don hanyar haɗa takardu, duba Abubuwan da za a duba kafin saya na amel, kuma don hanyar aika abubuwan da za su karye, duba Abubuwan da za a duba kafin saya na amel mai faɗi. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

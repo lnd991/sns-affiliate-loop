@@ -7,7 +7,10 @@ translation_key: ai-image-verify-output
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-image-verify-output/
-image: /assets/img/post-52177.svg
+image: /assets/img/post-52177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ảnh tạo bằng tạo ảnh AI, dù ngoại hình nhìn qua thì gọn gàng, vẫn có trường hợp chữ bị vỡ hay số ngón tay, số đồ vật không khớp. Nếu dùng cho tài liệu hay blog, cần đánh giá không phải "đẹp hay không" mà là "thứ muốn truyền có được ghi đúng không". Ở đây, chúng tôi sắp xếp thủ tục xác nhận từ trên xuống trước khi công bố hay bàn giao ảnh tạo ra trong công việc tại nhà và nghề phụ.

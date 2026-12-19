@@ -7,7 +7,10 @@ translation_key: printer-stand-checklist
 lang: fa
 permalink: /fa/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-267.svg
+image: /assets/img/post-267.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 در هنگام فراهم کردن محل قرار دادن پرینتر، ممکن است راه‌اندازی استند پرینتر را در نظر بگیرید. انتخاب قبل، مهم است ابعاد پرینتر قرارگیرنده و محل قرارگیری را تأیید کنید. مدیریت اسناد زائد را بررسی پیش از راه‌اندازی شِردر و حفظ اسناد را بررسی پیش از راه‌اندازی پرونده اسناد نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

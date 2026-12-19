@@ -7,7 +7,10 @@ translation_key: iteration-090-standing-desk-converter
 lang: th
 permalink: /th/2026/12/09/iteration-090-standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-090.svg
+image: /assets/img/post-090.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 แท่นยกโต๊ะสำหรับยืนทำงานคืออุปกรณ์ที่วางบนโต๊ะเดิมเพื่อเปลี่ยนความสูง ใช้สลับท่านั่งกับท่ายืนได้โดยไม่ต้องซื้อโต๊ะใหม่ แต่จุดมุ่งหมายไม่ใช่การยืนต่อเนื่องเป็นเวลานาน ที่นี่สรุปวิธีเลือกและข้อควรระวังในการใช้สลับท่าทาง ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

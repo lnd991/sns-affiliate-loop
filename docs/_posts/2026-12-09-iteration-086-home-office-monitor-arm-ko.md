@@ -7,7 +7,10 @@ translation_key: iteration-086-home-office-monitor-arm
 lang: ko
 permalink: /ko/2026/12/09/iteration-086-home-office-monitor-arm/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-086.svg"
+image: "/assets/img/post-086.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서의 장시간 작업은 시각적 부하와 자세의 무너짐을 일으키기 쉽고 작업 효율을 낮추는 원인이 됩니다. 모니터 암의 도입과 책상 주변의 인체공학적 설정으로 시선의 높이를 최적화하고 어깨와 목의 부담을 줄일 수 있습니다. 여기서는 작업 효율을 높이는 셋업의 포인트를 정리합니다.

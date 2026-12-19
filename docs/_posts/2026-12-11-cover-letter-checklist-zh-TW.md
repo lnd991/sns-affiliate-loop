@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 寄送文件時，附上附函就能一眼看出寄了什麼。先確認收件者與隨附件是否相符，可以減少寄出後的錯誤。文件的包裝方式可參考信封的購買前確認，寄送前的文件整理可參考透明資料夾的購買前確認。

@@ -7,7 +7,10 @@ translation_key: iteration-069-video-school-checklist
 lang: ne
 permalink: /ne/2026/12/09/video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-069.svg
+image: /assets/img/post-069.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 भिडियो सम्पादन सिक्ने तरिका आफैले सिक्ने, किताब, अनलाइन कोर्स, स्कुल आदि विभिन्न छन्। कोर्स भर्नापछिको समाप्ति वा फिर्तामा विवाद हुन सजिलो हुने हुँदा, भर्नाको बटन थिच्नुअघि जाँच्ने बुँदा तोकेर राख्नुहोस्।

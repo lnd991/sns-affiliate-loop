@@ -7,7 +7,10 @@ translation_key: headset-not-detected
 lang: tr
 permalink: /tr/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svg
+image: /assets/img/post-52004.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 «Headset algılanmıyor» dense de kablolu USB, USB-C, 3.5mm ve Bluetooth'ta nedenin yeri değişir. Yeni cihaz satın almadan önce bağlantı yöntemine göre ayırt ederseniz düzeltilebilir kısım görünür hâle gelir. Burada Windows'u merkez alarak kontrol sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

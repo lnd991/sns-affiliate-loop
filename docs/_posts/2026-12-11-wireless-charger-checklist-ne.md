@@ -7,7 +7,10 @@ translation_key: wireless-charger-checklist
 lang: ne
 permalink: /ne/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-193.svg
+image: /assets/img/post-193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्मार्टफोन राख्दैमा चार्ज हुने वातावरण बनाउने अवस्थामा, मिल्ने यन्त्र र राख्ने ठाउँको जाँच जरुरी छ। प्रयोग सुरु गर्नुअघि चार्ज गर्ने यन्त्र र बिजुली लिने तरिका जाँचेर राख्नुहोस्। केबलबाट चार्ज गर्ने तरिकाका लागि युएसबी-सी चार्जर किन्नुअघिको जाँच, बाहिर जाँदाको चार्जका लागि मोबाइल ब्याट्री प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: protractor-checklist
 lang: tl
 permalink: /tl/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-378.svg
+image: /assets/img/post-378.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa protractor, iniaayos ang gitna sa tuktok ng anggulong nais sukatin, at nag-iiba ang paraan ng pagbasa depende sa kung aling gilid ang tumatapat sa 0-degree na skala. Unang pasyarin ang saklaw ng anggulong susukatin; upang hindi malito, isulat sa guhit kung semikircle o buong bilog ang gagamitin, at kung aling skala — ang panloob o panlabas. Para sa kasangkapang gumuguhit ng tuwid na linya, kapaki-pakinabang din ang mga titingnan bago bumili ng ruler, at para sa papel na pinaguguhitan ng drafts, ang mga titingnan bago bumili ng graph paper.

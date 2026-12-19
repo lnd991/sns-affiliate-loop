@@ -7,7 +7,10 @@ translation_key: reading-restart
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52125.svg
+image: /assets/img/post-52125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 越是“想重新开始读书，但上次中途受挫”的人，越容易一开始太过用力而重复同样的失败。重新开始需要的不是挤出读书的干劲，而是忙碌的日子也能坚持的阅读量设计。这里整理从1本・10分钟重新读起、留下内容并连到第二天的步骤。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 lang: tl
 permalink: /tl/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54006.svg
+image: /assets/img/post-54006.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Minsan akala mo nakikinig ka sa headset ngunit may tunog mula sa speaker ng monitor, o nagpapalit sa gitna ng pulong. Sa maraming kaso, hindi ito sira kundi nagbago ang default na output device o may ibang kagamitan ang napili sa panig ng app. Suriin sa pagkakasunod.

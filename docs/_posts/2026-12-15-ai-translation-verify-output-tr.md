@@ -7,7 +7,10 @@ translation_key: ai-translation-verify-output
 lang: tr
 permalink: /tr/2026/12/15/ai-translation-verify-output/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52179.svg
+image: /assets/img/post-52179.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ çevirinin metni doğal görünse bile anlamı ters dönmüş veya bir rakamı eksik olabilir. Tersi olarak hafif gündelik anlatım da okurun anlayıp doğru davranmasına yetiyorsa yeterlidir. Bu yüzden "iyi görünüyor mu" değil, kullanım amacına göre geçme ölçütünü önce belirleyip hataları sınıflandırarak sayar ve her seferinde aynı adımlarla karşılaştırılabilir bir biçime koyarsınız. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

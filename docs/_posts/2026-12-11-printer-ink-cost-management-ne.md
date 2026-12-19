@@ -7,7 +7,10 @@ translation_key: printer-ink-cost-management
 lang: ne
 permalink: /ne/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-148.svg
+image: /assets/img/post-148.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दा सामग्री प्रिन्ट गर्ने अवसर कम हुँदैन, तर स्याही खपत हुने सामग्री हो र किन्न बिर्सिए काम रोकिन्छ। यहाँ, प्रिन्टको परिमाण बुझ्ने, स्याही छान्दाका जाँच्नुपर्ने बुँदा र खर्च देखिने बनाउने क्रम सङ्गठित गरिएको छ।

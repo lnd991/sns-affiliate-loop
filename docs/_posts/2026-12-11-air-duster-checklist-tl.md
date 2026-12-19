@@ -7,7 +7,10 @@ translation_key: air-duster-checklist
 lang: tl
 permalink: /tl/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-359.svg
+image: /assets/img/post-359.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang alikabok na naipon sa mga pagitan ng keyboard at sa mga butas ng bentilasyon ay minsan mahirap alisin sa pagpupunas lamang. Ang air duster, kapag tinukoy muna ang lugar na bubugahan ng hangin at ang direksyon ng nozzle bago gamitin, ay mas hindi kumakalat sa paligid. Para sa paggamit ng keyboard, makatutulong ang mga kailangang tingnan bago bumili ng keyboard cover, at para sa paglilinis sa palibot ng desk, ang mga kailangang tingnan bago bumili ng monitor cleaner.

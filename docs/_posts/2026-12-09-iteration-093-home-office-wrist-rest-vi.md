@@ -7,7 +7,10 @@ translation_key: iteration-093-home-office-wrist-rest
 lang: vi
 permalink: /vi/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-093.svg
+image: /assets/img/post-093.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi gõ phím lâu khi làm việc tại nhà, cổ tay và cẳng tay chịu gánh nặng. Lót bàn làm việc và đế cổ tay là dụng cụ đỡ cổ tay, hạn chế trầy xước và trượt của mặt bàn. Tuy nhiên, nếu dùng sai cách có thể làm tăng gánh nặng. Ở đây, tổng hợp cách chọn và cách dùng.

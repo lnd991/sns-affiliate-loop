@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/magnet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-321.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 用磁鐵固定紙張或小物時，先確認要固定的物品與吸附面兩者，會更容易挑選。要確認想固定的物品是否為可吸附磁鐵的材質，以及吸附面是否為金屬，這點很重要。相關的確認可參考圖釘的選購前確認與桌上白板的選購前確認。

@@ -7,7 +7,10 @@ translation_key: magnetic-board-checklist
 lang: ha
 permalink: /ha/2026/12/11/magnetic-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-340.svg
+image: /assets/img/post-340.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan ka yanke shawarar abubuwan da kake son manna wa allon maganatiƙi tun farko, za ka iya rage faɗin soron da ake buƙata da yadda za a ɗaura shi. Kafin ka yanke shawarar manna shi a bango ko tsaye shi a gefen tebur, tabbatar ko wuri ne da zai iya tallafa wa allon, da kuma ko amfani ne da ya dace da nauyin abubuwan da za a manna. An taƙaita tsarin amfani na kusa a Dubawa kafin ka kawo farar allo na tebur da Dubawa kafin ka kawo maganatiƙi. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

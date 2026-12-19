@@ -7,7 +7,10 @@ translation_key: ai-translation-find-errors
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-find-errors/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52199.svg
+image: /assets/img/post-52199.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवाद, व्याकरणतः प्राकृतिक अनुवाद-पाठ फर्काउने धेरै हुन्छ। तर, प्राकृतिक पढिनु र, मूल पाठको अर्थ ठीकसँग पुर्‍याइएको छ, छुट्टाछुट्टै कुरा हुन्। गल्ती, अर्थ उल्टिने, सर्त छुट्ने, सङ्ख्या फेरिने जस्ता रूपमा साँझै मिसिन्छ। यहाँ, अनुवाद-पाठ सुरुदेखि अन्त्यसम्म बराबर मात्रामा दोहोर्‍याएर पढ्नुको सट्टा, गल्ती निस्कन सजिलो ठाउँदेखि क्रमशः, खोजी वर्गीकरण गर्ने प्रक्रिया सङ्गठित गरिएको छ।

@@ -7,7 +7,10 @@ translation_key: cable-tray-cleaning
 lang: tr
 permalink: /tr/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52048.svg
+image: /assets/img/post-52048.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Masanın altındaki kablo tepsisi kabloları az görünür kılıp ayak altını derli toplu gösteren bir araçtır. Bununla birlikte kapağında ve oluklarında toz kolay birikir; çoklu priz ve fişi içine koyduysanız tozla nem üst üste gelince beklenmeyen kazaya ulaşabilir. NITE (Ürün Değerlendirme Teknoloji Temel Kuruluşu) izleme (tracking) olayını yeniden canlandırma görüntüsüyle gösterir. Fişin çevresindeki tüy toz ve nemle uçlar arasında akım geçer, kıvılcım boşalması yinelenir, kömürleşme ve iletim hâli gelir ve tutuşma başlar. Temizlik görünümü düzeltmenin yanı sıra elektriğin güvenliğini kontrol etme fırsatıdır da. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

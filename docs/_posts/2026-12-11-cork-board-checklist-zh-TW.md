@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 把便條或行程表釘在牆上，看到的次數就會增加。軟木佈告板會因要固定的物品重量與圖釘種類是否相符，而影響使用感受。圖釘的選擇可參考圖釘的購買前確認，便條的運用可參考便利貼的購買前確認。

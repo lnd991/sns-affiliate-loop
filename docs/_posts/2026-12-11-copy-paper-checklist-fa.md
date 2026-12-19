@@ -7,7 +7,10 @@ translation_key: copy-paper-checklist
 lang: fa
 permalink: /fa/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-372.svg
+image: /assets/img/post-372.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 کاغذی که برای چاپ یا یادداشت استفاده می‌شود، با تصمیم‌گیری کاربرد، انتخاب آسان‌تر می‌شود. در کاغذ کپی، سازگاری موقعیت استفاده و ضخامت کاغذ، پس‌زدن جوهر از پشت و سهولت گیرکردن را تغییر می‌دهد. بررسی دستگاه چاپ را بررسی پیش از راه‌اندازی پرینتر و انتخاب کاغذ نوشتن را بررسی پیش از راه‌اندازی دفترچه نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
 translation_key: ai-meeting-notes-checklist
 lang: tl
-permalink: /tl/2026/12/12/ai-meeting-notes-checklist/
+permalink: /tl/2026/12/12/ai-meeting-notes-checklist/affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag ipinapasa sa AI ang recording o transcription ng pulong, magagawa ang draft ng memo sa maikling panahon. Sa kabilang banda, kung magre-record nang walang pahintulot o ibabahagi nang direkta ang mga mali sa transcription, magiging sanhi ito ng kaguluhan sa pagwawasto o ng pagtagas ng impormasyon sa hinaharap. Itakda na ang AI ang tagagawa ng draft, at ang susunod na anim na bagay ay tiyakin ng tao.

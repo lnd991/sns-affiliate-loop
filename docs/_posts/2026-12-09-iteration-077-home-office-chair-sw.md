@@ -7,7 +7,10 @@ translation_key: iteration-077-home-office-chair
 lang: sw
 permalink: /sw/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-077.svg
+image: /assets/img/post-077.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Wakati unakazini nyumbani, kulala kwa muda mrefu kunapanya hatari ya msongo wa mgongo na mabaguzi ya nafasi. Toffauti na ofisini, msimamizi wa vifaa haikujengi, hivyo mtumiaji mwenyewe anahitaji kuchagua na kuweka kiti. Hapa tunagawanya uchunguzi na mipangilio ya kiti kulingana na mwongozo wa Wizara ya Afya, Kazi na Ustawi wa Jamii ya Japani kwa usafi wa kazi ya taasisi za habari. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

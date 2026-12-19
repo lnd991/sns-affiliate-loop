@@ -7,7 +7,10 @@ translation_key: wifi-5ghz-invisible
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/wifi-5ghz-invisible/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54022.svg
+image: /assets/img/post-54022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 明明看得见2.4GHz的SSID，却只有5GHz的SSID不出现在列表里。可能的原因有：终端侧不支持5GHz、路由器侧禁用了5GHz的SSID、命名方式难以区分等。从终端和路由器两侧按顺序确认。本简体中文版不包含日文版的联盟营销链接。

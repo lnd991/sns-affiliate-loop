@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-minutes-data-prep/
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nếu đưa nguyên trạng âm thanh hay tài liệu cuộc họp vào biên bản họp AI, điểm chính có thể bị mờ, hoặc nội dung không được nói đến lại được bổ sung. Chất lượng của biên bản họp AI thay đổi lớn bởi dữ liệu đầu vào hơn là chỉ thị tóm tắt. Ở đây, chúng tôi sắp xếp dữ liệu nên chuẩn bị trước và sau cuộc họp và thứ tự xem lại trước khi đưa vào.

@@ -7,7 +7,10 @@ translation_key: dns-not-resolving
 lang: ko
 permalink: /ko/2026/12/15/dns-not-resolving/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52012.svg"
+image: "/assets/img/post-52012.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 「서버를 찾을 수 없습니다」라고 표시되는데, Wi-Fi 자체는 연결되어 있는 경우가 있습니다. 이때 의심할 것은, 이름 확인을 담당하는 DNS입니다. IP 주소로 연결할 수 있는지로 가려내면, 원인의 장소가 보입니다.

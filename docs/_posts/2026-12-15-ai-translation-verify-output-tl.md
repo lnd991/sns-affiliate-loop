@@ -7,7 +7,10 @@ translation_key: ai-translation-verify-output
 lang: tl
 permalink: /tl/2026/12/15/ai-translation-verify-output/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52179.svg
+image: /assets/img/post-52179.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang salin ng AI translation, kahit mukhang natural, ay maaaring mabaligtad ang kahulugan o may isang kulang na numero. Sa kabaliktaran, kahit bahagyang magaspang ang pagpapahayag, sapat na kung naiintindihan ng mambabasa at maaaring kumilos nang tama. Kaya't sa halip na "mukhang maganda ba", unang pagpasyahan ang pamantayan ng pagpasa ayon sa layunin, uriin at bilangin ang mga mali, at gawing anyong maihahambing sa parehong hakbang sa bawat pagkakataon.

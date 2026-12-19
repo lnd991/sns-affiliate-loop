@@ -7,7 +7,10 @@ translation_key: work-history-checklist
 lang: tr
 permalink: /tr/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-401.svg
+image: /assets/img/post-401.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 İş geçmişi belgesi bugüne kadarki işleri anlatmaya yarayan bir belgedir. Dönemlerin ve başarıların düzenli olup olmaması, okuyana iletmenin nasıl olacağını değiştirir. Temel bilgilerin yazıldığı belge için özgeçmiş hazırlamadan önce kontrol, sunulacak belgelerin saklanması için dosya kutusu kullanmadan önce kontrol yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

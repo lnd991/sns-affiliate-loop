@@ -7,7 +7,10 @@ translation_key: kitchen-timer-checklist
 lang: ha
 permalink: /ha/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-441.svg
+image: /assets/img/post-441.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Lokacin da za ka yanke aiki ko hutu, idan akwai kayan aikin auna lokaci guda zai sauƙaƙa sauyawa. Agogon ɗakin girki, idan ka tabbatar da tsawon lokacin da zai iya auna da kuma girman sautin da yake yi idan ya yi ruri kafin ka zaɓa, ba za ka zaɓi wurin amfani ba. Kayan da ake gani akai-akai don lokaci, duba Abubuwan da za a duba kafin ɗaukar agogon tebur, kuma yadda za a tsara lokacin rabuwa, duba abubuwan da ke cikin Gudanar da lokaci a aikin gida a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

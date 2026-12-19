@@ -7,7 +7,10 @@ translation_key: ebook-before-start
 lang: ko
 permalink: /ko/2026/12/15/ebook-before-start/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52236.svg"
+image: "/assets/img/post-52236.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 전자책은, 앱을 넣고 책을 사면 바로 읽을 수 있습니다. 하지만 시작하기 전에 정해 두지 않으면, 다른 기기에서 읽을 수 없다든가, 의도치 않게 요금이 계속된다든가, 메모를 찾을 수 없다든가 하는 곤란한 일이 생깁니다. 여기서는, 읽기 시작하기 전과 신청 전에 확인하고 싶은 항목을 정리합니다.

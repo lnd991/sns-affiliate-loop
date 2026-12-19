@@ -7,7 +7,10 @@ translation_key: desk-light-cleaning
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/desk-light-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52047.svg
+image: /assets/img/post-52047.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌面台灯是每天在身边使用的工具。一直开着，灯罩上会积灰，手碰过的支架会留指纹。灰尘让光变浊，也把光源周围的热量捂在里面。照明器具是用电的东西，随手一擦也需要注意。这里整理先确认安全、再按部位推进清扫与检查的步骤。本简体中文版不包含日文版的联盟营销链接。

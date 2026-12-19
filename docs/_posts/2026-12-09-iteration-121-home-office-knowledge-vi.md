@@ -7,7 +7,10 @@ translation_key: iteration-121-home-office-knowledge
 lang: vi
 permalink: /vi/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-121.svg
+image: /assets/img/post-121.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Thông tin và tri thức xử lý trong làm việc tại nhà, nghề phụ trở thành tài sản quan trọng tích lũy theo thời gian. Qua quản lý thông tin và quản lý tri thức có hệ thống, xây dựng môi trường nâng cao học tập, công việc và tính sáng tạo.

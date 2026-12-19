@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 lang: ko
 permalink: /ko/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 키보드 트레이는 팔의 무게를 받아내면서 몇 번이나 몸쪽으로 끌어내고, 위아래로 움직이는 부품입니다. 조정이 안 되기 시작할 때는 대개 「고정이 느슨해진다」, 「가동부가 무거워진다」, 「때 때문에 움직임이 매끄럽지 않다」 중 하나에 해당합니다. 교체하기 전에 이 순서로 점검하면, 조정으로 고칠 수 있는 것인지, 수명이라고 생각해야 할 것인지 가리기 쉬워집니다.

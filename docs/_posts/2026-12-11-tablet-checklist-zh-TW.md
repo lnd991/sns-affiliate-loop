@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 要用平板瀏覽或輸入時，有時會考慮導入。選購前，先確認尺寸與連接方式是很重要的。放置方式可參考[平板支架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-stand-checklist/)，小型裝置的放置方式可參考手機支架的導入前確認。

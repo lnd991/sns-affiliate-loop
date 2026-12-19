@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: tl
 permalink: /tl/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-409.svg
+image: /assets/img/post-409.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag binalikan ang isang linggo ng trabaho, makikita kung ano ang uunahin sa susunod na linggo. Sa lingguhang ulat, nagbabago ang haba ng oras ng pagsulat ayon sa natutukoy ba ang paraan ng pagkulekta ng mga numero. Para sa pang-araw-araw na tala, makatutulong ang pagsusuri bago gumawa ng daily report, at para sa pagbabahagi ng naisama nang tala, ang pagsusuri bago gumawa ng report.

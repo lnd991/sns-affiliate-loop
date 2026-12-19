@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 要對齊裁切紙張時，可能會考慮購入裁切機。選購前，先確認裁切用紙的範圍與放置位置很重要。不要文件的處理可參考碎紙機的選購前確認，文件的保存可參考文件收納盒的選購前確認。

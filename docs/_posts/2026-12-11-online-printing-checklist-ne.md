@@ -7,7 +7,10 @@ translation_key: online-printing-checklist
 lang: ne
 permalink: /ne/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-180.svg
+image: /assets/img/post-180.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 परिचयपत्रिका जस्ता छापिने सामग्री अर्डर गर्ने अवस्थामा अनलाइन प्रिन्टिङ प्रयोग गर्न सकिन्छ। अर्डर गर्नुअघि मूल फाइलको तयारी र तयारी कसरी जाँच्ने भन्ने कुरा तोकेर राख्नु जरुरी छ। नयाँ वर्षको ग्रिटिङ कार्ड छाप्ने कुरा कामका लागि नयाँ वर्षको कार्ड प्रिन्टिङको जाँच क्रमसम्बन्धी लेख, र बिजनेस कार्ड अर्डर कामका लागि बिजनेस कार्ड अर्डर गर्ने क्रमसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: daily-report-checklist
 lang: fa
 permalink: /fa/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-408.svg
+image: /assets/img/post-408.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 با ثبت کوتاه در پایان روز، تصمیم‌گیری چیدمان فردا صبح آسان‌تر می‌شود. گزارش روزانه با تصمیم‌گیری درباره اینکه در چه مرحله‌ای چه بنویسید و چه چیزی را منتقل کنید، دوام می‌آورد. روش گردآوری هفتگی را بررسی پیش از راه‌اندازی گزارش هفتگی و ثبت جلسه را بررسی پیش از راه‌اندازی صورت‌جلسه نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

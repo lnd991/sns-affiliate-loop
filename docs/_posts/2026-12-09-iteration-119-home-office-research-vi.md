@@ -7,7 +7,10 @@ translation_key: iteration-119-home-office-research
 lang: vi
 permalink: /vi/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-119.svg
+image: /assets/img/post-119.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Khi bắt đầu làm việc tại nhà hoặc nghề phụ, thu thập thông tin và khảo sát thị trường là chìa khóa của thành công. Đề xuất phương pháp khảo sát hỗ trợ nghề phụ bắt đầu tại nhà và quy trình ra quyết định dựa trên việc sử dụng thông tin.

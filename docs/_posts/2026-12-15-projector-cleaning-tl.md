@@ -7,7 +7,10 @@ translation_key: projector-cleaning
 lang: tl
 permalink: /tl/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52208.svg
+image: /assets/img/post-52208.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa projector, kapag may alikabok sa lens o intake, humahalo ang imahe o madaling maiipon ang init sa katawan. Sa kabilang banda, ang lens ay delikado at kapag mali ang paraan ng pagpunas, may gasgas. Kahit sa gabay ng manufacturer, ipinapakita bawat modelo kung ano ang gagamitin at iwasan. Bago maglinis nang may palagay, kumpirmahin ang mga hakbang sa manual. Ang pagkumpirmahin ng lugar ng paglalagay at koneksyon ay ibinubuod sa pagkumpirmahin bago ang paggamit ng projector.

@@ -7,7 +7,10 @@ translation_key: video-production-ordering-checklist
 lang: ko
 permalink: /ko/2026/12/11/video-production-ordering-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-189.svg"
+image: "/assets/img/post-189.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 사업 안내나 설명에 영상을 사용하는 경우 제작을 외부에 의뢰할 때가 있습니다. 발주하기 전에 목적과 필요한 소재, 길이와 납기를 정해두는 것이 중요합니다. 외주 전반의 진행 방법은 업무를 외주할 때의 확인 절차 글을, 발신 기획은 콘텐츠 마케팅의 진행 방법 글도 참고하세요.

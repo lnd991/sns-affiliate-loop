@@ -7,7 +7,10 @@ translation_key: binder-checklist
 lang: ne
 permalink: /ne/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-270.svg
+image: /assets/img/post-270.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात बाँधेर भण्डारण गर्ने अवस्थामा बाइन्डर लिने सोच्न सकिन्छ। छान्नुअघि बाँध्ने कागजातको दायरा र आकार जाँचेर राख्नु जरुरी छ। कागजात भण्डारणका लागि कागजातको केस लिनुअघिको जाँचसम्बन्धी लेख, कागजात उभ्याएर राख्ने भण्डारणका लागि फाइल स्ट्यान्ड लिनुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

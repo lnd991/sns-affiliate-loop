@@ -7,7 +7,10 @@ translation_key: iteration-078-home-office-pc-choice
 lang: fa
 permalink: /fa/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-078.svg
+image: /assets/img/post-078.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در کار در خانه، انتخاب نوت‌بوک یا دسکتاپ بر اساس محتوای کار تغییر می‌کند. اگر دنبال قابلیت حمل هستید نوت‌بوک، اگر گسترش و کارایی مهم است دسکتاپ مناسب است. اینجا بر اساس پیش‌نیازهای OS و محتوای کار، نکات قضاوت را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

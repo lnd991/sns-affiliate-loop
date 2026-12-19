@@ -7,7 +7,10 @@ translation_key: data-entry-outsourcing-checklist
 lang: fa
 permalink: /fa/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-175.svg
+image: /assets/img/post-175.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که کار ورود مدارک افزایش می‌یابد، ممکن است درخواست از بیرون را در نظر بگیریم. پیش از سفارش، مهم است تعیین محدوده کار مورد نظر و قالب ورودی و روش بررسی. برای روش کلی برون‌سپاری، مراحل بررسی هنگام برون‌سپاری کار را و برای مرتب‌سازی داده، مدیریت داده کار خانگی را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

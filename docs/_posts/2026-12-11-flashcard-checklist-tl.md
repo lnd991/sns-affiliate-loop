@@ -7,7 +7,10 @@ translation_key: flashcard-checklist
 lang: tl
 permalink: /tl/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-331.svg
+image: /assets/img/post-331.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag hinahati ang nilalamang tandaan sa maliliit na card, mas madali itong dalhin at balikan. Sa word card, nagbabago ang kadalian ng paggamit ayon sa nakatakdang dami ng isusulat sa bawat card at sa paraan ng pagtali. Para sa paraan ng pagsasama-sama sa notebook, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa paraan ng pagbabalik-tanaw gamit ang mga marka, ang mga kailangang tingnan bago bumili ng highlighter.

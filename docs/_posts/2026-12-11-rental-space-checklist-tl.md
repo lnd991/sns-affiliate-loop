@@ -7,7 +7,10 @@ translation_key: rental-space-checklist
 lang: tl
 permalink: /tl/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-179.svg
+image: /assets/img/post-179.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 May mga pagkakataong ginagamit ang rental space bilang lugar ng maliliit na pagtitipon o pulong. Bago mag-reserve, kapag tiningnan muna ang bilang ng tao, oras ng paggamit, at kagamitan, mas madaling isagawa ang paghahanda sa araw mismo. Para sa paggamit ng conference room, tingnan din ang pagkumpirma bago gumamit ng rental office at pinaparentang conference room, at para sa paghahanda sa paligid ng address, ang pagkumpirma bago gumamit ng virtual office.

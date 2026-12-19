@@ -7,7 +7,10 @@ translation_key: rental-server-contract-checklist
 lang: vi
 permalink: /vi/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-153.svg
+image: /assets/img/post-153.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Khi mở trang chủ nghề phụ, cùng với việc đăng ký tên miền, hãy xác nhận trước điều kiện hợp đồng của máy chủ thuê làm nơi cài đặt. Những mục cần kiểm tra về bản thân trang chủ được tổng hợp trong bài Các việc cần kiểm tra trước khi mở trang chủ bằng nghề phụ, còn các bước đăng ký tên miền được tổng hợp trong bài Đăng ký tên miền cho trang chủ nghề phụ.

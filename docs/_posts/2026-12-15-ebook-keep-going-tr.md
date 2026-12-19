@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 lang: tr
 permalink: /tr/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52232.svg
+image: /assets/img/post-52232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 E-kitabı alması kolaydır; ama okumaya başlayınca «nereye geldiğim belirsiz», «harfler zor görülüyor», «başka cihazda konum farklı» gibi küçük takılmalarla durma eğilimi taşır. Kâğıt yer imi olmasa da uygulamanın ayarı ile kaydı düzenlenirse sürdürmesi kolaylaşır. Burada gözden geçirme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

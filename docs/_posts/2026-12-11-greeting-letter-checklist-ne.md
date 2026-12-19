@@ -7,7 +7,10 @@ translation_key: greeting-letter-checklist
 lang: ne
 permalink: /ne/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-413.svg
+image: /assets/img/post-413.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 अभिवादन-पत्र भनेको, मौसमी शब्द र अर्को पक्षप्रतिको आदर छोटो पाठमा राखेर पठाउने कागजात हो। लेख्न सुरु गर्नुअघि के लेख्ने र कहिले पठाउने भन्ने कुरा निर्धारण गरेर राख्दा, पाठ र समयसँग तालमेल मिल्छ। पाठ बनाउने तरिकाका लागि धन्यवाद-पत्र तयार गर्नुअघिको जाँचसम्बन्धी लेख, र सूचना-पत्रका तत्वहरूका लागि सूचना-पत्र तयार गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: ko
 permalink: /ko/2026/12/15/ai-minutes-safety-check/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52173.svg"
+image: "/assets/img/post-52173.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 회의록은 회의의 음성이나 받아쓰기를 한꺼번에 입력해, 요점이나 ToDo를 짧은 시간에 만듭니다. 한편 회의에는 고객 이름, 건강 이야기, 인사 평가, 미공개의 계획 등 밖으로 꺼내고 싶지 않은 정보도 포함됩니다. 여기서는 '넘기기 전' '나온 뒤' '공유하기 전'의 세 단계로 확인할 포인트를 정리합니다.

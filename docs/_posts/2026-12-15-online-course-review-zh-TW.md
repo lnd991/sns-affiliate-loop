@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/online-course-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52131.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 線上課程，看完影片的時點，手上還什麼都沒留下。回顧不是長時間的複習，看完後馬上回想、在演習使用、簡短記錄、之後回看，靠這樣短步驟的反覆就足夠。本繁體中文版不包含日文版的聯盟行銷連結。

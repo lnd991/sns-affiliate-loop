@@ -7,7 +7,10 @@ translation_key: reading-before-start
 lang: th
 permalink: /th/2026/12/15/reading-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52117.svg
+image: /assets/img/post-52117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 คิดว่า จะอ่านหนังสือเถอะ แต่ก็หยุดตั้งแต่ไม่กี่หน้า สาเหตุไม่ใช่แค่ความมีพลัง แต่มักอยู่ที่การเตรียมก่อนเริ่มไม่พอ ถ้ากำหนดจุดประสงค์การอ่าน เวลาที่ใช้ได้ และสถานที่อ่านไว้ก่อน เมื่อเปิดหนังสือแล้วก็จะไม่ลังเล ที่นี่จะจัดรายการที่ควรตรวจสอบก่อนเริ่มอ่านหนังสือ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

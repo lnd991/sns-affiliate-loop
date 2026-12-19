@@ -7,7 +7,10 @@ translation_key: webcam-light-checklist
 lang: tl
 permalink: /tl/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-362.svg
+image: /assets/img/post-362.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Bago pumili ng webcam light, uusad ang pagsusuri kung isusulat muna kung hanggang saan ang saklaw na gusto iilawan at kung paano ito ikakabit sa camera o monitor. Dahil nagbabago ang posisyon ng mukha ayon sa paraan ng pag-upo, huwag itong itakda nang pauna at tingnan kung masusubukan ito sa aktwal na nakaupo. Para sa pagsusuri sa pagkabit, makatutulong ang [Pagsusuri Bago Gumamit ng Webcam Cover](/sns-affiliate-loop/tl/2026/12/11/webcam-cover-checklist/), at para sa pag-iilaw sa paligid ng screen, ang pagsusuri bago gumamit ng monitor light bar.

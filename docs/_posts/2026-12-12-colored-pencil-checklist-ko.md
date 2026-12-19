@@ -7,7 +7,10 @@ translation_key: colored-pencil-checklist
 lang: ko
 permalink: /ko/2026/12/12/colored-pencil-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-444.svg"
+image: "/assets/img/post-444.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 노트의 구분 쓰기나 그림의 색칠에 색연필을 쓰면 색으로 의미를 나눠둘 수 있어 나중에 다시 볼 때 내용을 따라가기 쉬워집니다. 색 수가 너무 많으면 고르는 데 애매해지므로 먼저 쓸 색을 정한 뒤 갖춥니다. 심을 다듬는 도구는 연필깎이 도입 전 확인 글을, 고치는 도구는 지우개 도입 전 확인 글도 참고하세요.

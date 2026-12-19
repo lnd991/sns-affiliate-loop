@@ -7,7 +7,10 @@ translation_key: sandpaper-checklist
 lang: tr
 permalink: /tr/2026/12/11/sandpaper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-382.svg
+image: /assets/img/post-382.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kâğıdın veya ahşabın kenarlarını düzeltirken, zımparalanacak alanın kapsamını ve hangi tane numarasından başlanacağını önceden belirlemek işi kolaylaştırır. Tane numarasını kabadan inceye doğru ilerleyecek sırayla seçin; arada talaşı temizleyerek uygulamak işi sürdürmeyi kolaylaştırır. Altına serilecek şey için kesme matı hazırlama öncesi kontrol listesine, çizgi çekip alanı belirlerken [cetvel hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/) yazısına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

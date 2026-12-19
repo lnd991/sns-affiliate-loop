@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: th
 permalink: /th/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 การสร้างภาพด้วย AI ใช้ง่าย ในขณะเดียวกันก็มีจุดที่ต้องตรวจสอบอยู่ในทุกขั้น ไม่ว่าจะเป็นวัสดุที่ป้อน คำสั่ง ภาพที่ได้ และการจัดการหลังจากนั้น เมื่อสร้างภาพในงานทำงานที่บ้านหรืองานเสริม จะจัดระเบียบว่าก่อนและหลังการสร้างต้องตรวจสอบอะไร โดยแบ่งเป็นสี่หมวด "ข้อมูลนำเข้า คำสั่ง ผลลัพธ์ ที่มา" ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

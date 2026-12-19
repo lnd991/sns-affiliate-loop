@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 收據若就這樣放著，會漸漸分不清是哪個時期的。在整理進檔案夾之前，先決定要保留哪些收據、如何分類，之後就更容易尋找。請款單的處理可參考請款單與發票制度，檔案盒的挑選方式可參考檔案盒的導入前確認。

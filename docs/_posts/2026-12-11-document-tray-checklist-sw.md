@@ -7,7 +7,10 @@ translation_key: document-tray-checklist
 lang: sw
 permalink: /sw/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-338.svg
+image: /assets/img/post-338.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Treya ya nyaraka, mabali kila moja nyaraka zinagawanywa, hivyo nyaraka zinazowekwa na idadi ya mabali kuhubiriwa awali. Uzito wa kila bali na uwepo wa kizuizi cha kuvuta zikulinganishwa ili kuchagua. Eneo la uhifadhi, uthibitisho kabla ya kuingiza utekelezaji wa drawa, meza kwenye juu, [uthibitisho kabla ya kuingiza treya ya meza](/sns-affiliate-loop/sw/2026/12/11/desk-tray-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

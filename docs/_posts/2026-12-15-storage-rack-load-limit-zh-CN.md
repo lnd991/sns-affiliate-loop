@@ -7,7 +7,10 @@ translation_key: storage-rack-load-limit
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/storage-rack-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52061.svg
+image: /assets/img/post-52061.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 收纳架按“能承多少重”而不是“有几层”来选，放好之后的不安就会减少。等放上设备和书之后才发现弯曲就晚了，所以在放上去之前先读承重标识。这里整理标识的读法和安装前的确认步骤。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: scissors-checklist
 lang: tl
 permalink: /tl/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-291.svg
+image: /assets/img/post-291.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag pumuputol ng papel o teyp, maaaring isaalang-alang ang paggamit ng scissors. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na puputulin at ang lugar ng paglalagay. Para sa paraan ng pagputol nang marami-rami, makatutulong ang mga kailangang tingnan bago gumamit ng paper cutter, at para sa pagputol ng teyp, ang mga kailangang tingnan bago gumamit ng tape cutter.

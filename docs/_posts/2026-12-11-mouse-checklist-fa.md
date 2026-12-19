@@ -7,7 +7,10 @@ translation_key: mouse-checklist
 lang: fa
 permalink: /fa/2026/12/11/mouse-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-392.svg
+image: /assets/img/post-392.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ماوس روزانه‌ای که استفاده می‌کنید، بسته به هم‌خوانی با اندازه دست، میزان خستگی را تغییر می‌دهد. هنگام انتخاب، بررسی هم‌زمان صدای کلیک و روش اتصال نیز باعث می‌شود سهولت استفاده پس از خرید قابل تصورتر باشد. نگر کلی دستگاه‌های ورودی را ماوس و صفحه‌کلید در دورکاری و روش تنظیم لغزش را بررسی پیش از راه‌اندازی پد ماوس (Mouse Pad) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

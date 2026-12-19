@@ -7,7 +7,10 @@ translation_key: iteration-175-business-reissue-invoice
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/iteration-175-business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51031.svg
+image: /assets/img/post-51031.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 当收到"上个月的请求书弄丢了，请重新开具"这样的联络时，如果照原样重新制作相同内容并发送，在入账核对或消费税处理上可能成为重复记账的原因。重新开具是对照原始请求书与请求进行核对，并做好记录以免同一笔请求被重复处理的工作。这里整理从接受请求到发送为止的顺序。本简体中文版不包含日文版的联盟营销链接。

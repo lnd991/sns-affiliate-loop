@@ -7,7 +7,10 @@ translation_key: lan-cable-checklist
 lang: tl
 permalink: /tl/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-205.svg
+image: /assets/img/post-205.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag ikokonekta ang mga kagamitan sa pamamagitan ng kable, nakaaapekto sa kadalian ng paggamit ang haba ng LAN cable at ang daanan ng wiring. Bago pumili, mahalagang tiyakin ang distansya ng mga kagamitang ikokonekta at ang lugar ng paglalagay. Para sa pagsusuri sa paligid ng linya ng koneksyon, makatutulong ang pagpili ng linya at Wi-Fi para sa work-from-home, at para sa ibang mga kable, ang mga kailangang tingnan bago bumili ng USB-C cable.

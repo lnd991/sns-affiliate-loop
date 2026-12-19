@@ -7,7 +7,10 @@ translation_key: receipt-trouble
 lang: vi
 permalink: /vi/2026/12/15/receipt-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52147.svg
+image: /assets/img/post-52147.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Sự cố về biên lai thường không được phát hiện ngay khi nhận, mà hay được tìm thấy vào lúc tổng hợp chi phí hay trước kỳ kê khai quyết toán. Không có tên người nhận, số tiền không khớp, đã ghi hai lần cùng một biên lai, nhận bản điện tử nhưng không biết cách lưu trữ. Tùy hiện tượng mà nơi cần xác nhận và cách sửa cũng khác nhau, nên trước hết phân loại rồi mới hành động.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/chair-armrest-adjust/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53014.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 扶手是放手的地方，太高會聳肩，太低就失去作用。要配合椅座高度與桌面高度的關係來調整，實際坐下把手放上去時，以力量能否放鬆來判斷。比起用數值對齊，用坐著的感覺確認更實用。本繁體中文版不包含日文版的聯盟行銷連結。

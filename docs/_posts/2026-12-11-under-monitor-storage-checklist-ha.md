@@ -7,7 +7,10 @@ translation_key: under-monitor-storage-checklist
 lang: ha
 permalink: /ha/2026/12/11/under-monitor-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-426.svg
+image: /assets/img/post-426.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan ka tattara ƙananan abubuwa a tsakanin ƙarƙashin mai lura, za ka iya amfani da bangaren gaban saman tebur ɗinka sosai. Da farko, auna tsayin ƙananan abubuwan da kake son sakawa, da kuma tsayin da ke tsakanin ƙarshen mai lurar zuwa saman tebur. Don tunanin tsawo, duba tabbatar da naurar ɗaga mai lura kafin saya, kuma don tsara bangaren gaba, duba tabbatar da tire na tebur kafin saya ma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

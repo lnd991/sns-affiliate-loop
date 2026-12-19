@@ -7,7 +7,10 @@ translation_key: reading-restart
 lang: ko
 permalink: /ko/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52125.svg
+image: /assets/img/post-52125.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 「독서를 다시 시작하고 싶지만 지난번에는 도중에 좌절했다」는 사람일수록, 처음에 무리하게 힘을 내서 같은 실패를 반복하기 쉽습니다. 재시작에 필요한 것은 읽을 기력을 짜내는 것이 아니라, 바쁜 날에도 이어갈 수 있는 읽는 양의 설계입니다. 여기서는 1권·10분부터 다시 읽고, 내용을 남겨 다음 날로 이어가는 절차를 정리합니다.

@@ -7,7 +7,10 @@ translation_key: direct-mail-shipping-checklist
 lang: sw
 permalink: /sw/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-178.svg
+image: /assets/img/post-178.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Barua za maelekezo n.k. zinapotumwa pamoja, utendaji wa kutuma kinaweza kuagizwa nje. Kabla ya kuagiza, vitu vinazotumwa, data ya anwani, mwisho wa kutuma imekubaliwa. Matumizi ya barua pepe, uthibitisho kabla ya matumizi ya utangazaji wa barua pepe, uhifadhi na kutuma bidhaa, uthibitisho kabla ya matumizi ya stoa ya ustawi pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: box-file-checklist
 lang: ha
 permalink: /ha/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-344.svg
+image: /assets/img/post-344.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan ka tattara takardu cikin akwati ka ajiye su a kan ɗaki, ba za su ɗauki wuri kamar shimfiɗa su ba. Fayil ɗin akwati, sauƙin amfani da shi ya canza gwargwadon ko girman sa idan an haɗa ya dace da wurin ajiyewa. Hanyar ajiyewa a tsaye, duba abubuwan da za a duba kafin ɗaukar akwatin fayil a matsayin rubutu kawai, kuma hanyar ɗinka takardu, duba abubuwan da za a duba kafin ɗaukar ɗinki a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

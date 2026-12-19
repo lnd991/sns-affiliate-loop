@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 圖形模板是把書寫工具穿過圓、三角、四角等孔洞，沿著邊緣描繪輪廓的工具。先寫出想畫的圖形，在紙上試試要用的筆軸是否能穿過孔洞、孔洞是否太大導致線條偏移，會更容易選擇。測量直線與角度的工具可參考三角板的選購前確認與量角器的選購前確認。

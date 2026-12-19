@@ -7,7 +7,10 @@ translation_key: repeater-outage-check
 lang: hi
 permalink: /hi/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52223.svg
+image: /assets/img/post-52223.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घर भर के Wi-Fi को बढ़ाने के लिए रखा गया रिपीटर ख़राब हो जाए, तो मुख्य राउटर भी लाइन भी शक करने लगते हैं। पर रिपीटर "मुख्य राउटर और डिवाइस के बीच" घुसा हुआ सिर्फ़ 1 हॉप भर है। अलग-करना, रिपीटर से जुड़े हैं या नहीं, मुख्य राउटर से रेडियो तरंगें ले पा रहे हैं या नहीं, फिर लाइन की तरफ़ है या नहीं, इसी क्रम में बढ़ना छोटा रास्ता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

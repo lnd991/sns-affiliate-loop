@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 如果經常需要攤開文件參照，用環裝訂的形式比較合適。環形資料夾好不好翻，取決於環徑與打孔位置是否配合文件。打孔前的文件保存方法，可參考文件夾的導入前確認；裝訂方式，可參考活頁夾的導入前確認。

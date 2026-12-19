@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 lang: ko
 permalink: /ko/2026/12/15/ebook-keep-going/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52232.svg"
+image: "/assets/img/post-52232.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 전자책은 사는 것은 간단해도, 읽기 시작하면 「이어지는 부분을 모르겠다」「글자가 보기 어렵다」「다른 기기에서는 위치가 다르다」 같은 작은 걸림돌로 멈추기 쉽습니다. 종이의 책갈피가 없어도, 앱의 설정과 기록을 정리하면 계속하기 쉬워집니다. 여기서는 다시 볼 순서를 정리합니다.

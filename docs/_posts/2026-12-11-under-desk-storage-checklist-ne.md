@@ -7,7 +7,10 @@ translation_key: under-desk-storage-checklist
 lang: ne
 permalink: /ne/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-427.svg
+image: /assets/img/post-427.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमुनि कुर्सीको बस्ने सतह वा घुँडाको चाल र दराज खोल्ने-बन्द गर्ने क्रम एकअर्कासँग ठोक्किन सजिलो ठाउँ हो। भण्डारण राख्नुअघि, खुट्टाको भित्री भागमा कति खाली ठाउँ छ र दराज तान्दा अगाडि कति निस्कन्छ भनेर नापेर राख्दा, राख्ने ठाउँमा द्विविधा हुँदैन। दराजभित्रको मिलाउने कुरा ड्रअर अर्गनाइजर किन्नुअघिको जाँच, तारजाली मिलाउने तरिका केबल ट्रे किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

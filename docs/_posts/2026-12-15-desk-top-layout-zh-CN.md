@@ -7,7 +7,10 @@ translation_key: desk-top-layout
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/desk-top-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52041.svg
+image: /assets/img/post-52041.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌面板上方，容易不知不觉按“放不放得下”决定。但同样的工具，放置位置不同，看的角度、手臂的伸法、桌面板的余量都会变化，也影响作业中的姿势。这里按显示器、键盘与鼠标、进深、桌面板的边缘与高度、布线的顺序，整理重看桌面板布局的步骤。距离与角度的基准参考了美国职业安全卫生管理局（OSHA）的计算机工作站资料。日本厚生劳动省的远程办公指南中也有确认自家作业环境的检查清单，请一并对照。本简体中文版不包含日文版的联盟营销链接。

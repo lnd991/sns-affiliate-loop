@@ -7,7 +7,10 @@ translation_key: ai-prompt-basics-checklist
 lang: ko
 permalink: /ko/2026/12/12/ai-prompt-basics-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-1306.svg"
+image: "/assets/img/post-1306.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI에 대한 지시가 잘 되지 않을 때, 원인은 AI의 능력보다 "넘겨준 정보의 부족"에 있는 경우가 많습니다. 보내기 버튼을 누르기 전에 다음 6가지를 위에서부터 순서대로 확인하면 다시 하는 일이 줄어듭니다.

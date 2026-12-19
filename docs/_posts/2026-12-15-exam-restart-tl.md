@@ -7,7 +7,10 @@ translation_key: exam-restart
 lang: tl
 permalink: /tl/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52124.svg
+image: /assets/img/post-52124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang pag-aaral ng pagsusulit sa sertipiko, kapag nagtama ang trabaho o kondisyon ng katawan at ang score na hindi umangat tulad ng inaasahan, napansin na lamang na huminto. Kapag "magsisimula muli mula sa simula" pagkatapos huminto, madaling mabara muli sa parehong saklaw. Sa artikulong ito, sa muling pagsisimula ng pag-aaral pagkatapos ng pagkabigo, iniaayos ang mga hakbang sa pagkakasunod ng paghihiwalay ng dahilan, pagkumpirma ng opisyal na impormasyon, at pagbabalik mula sa maikling hakbang.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 雲端 PBX 可作為不受地點限制、使用業務電話號碼的機制。導入前，先確認要使用的號碼與分機範圍、來去電流程很重要。電話的接聽方式可參考轉接電話的使用步驟，客戶對應的記錄可參考在家工作的客戶對應。

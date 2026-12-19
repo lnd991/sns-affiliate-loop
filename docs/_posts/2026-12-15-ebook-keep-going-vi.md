@@ -7,7 +7,10 @@ translation_key: ebook-keep-going
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ebook-keep-going/
-image: /assets/img/post-52232.svg
+image: /assets/img/post-52232.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sách điện tử là mua dễ, nhưng khi bắt đầu đọc thì dễ dừng vì những vấp nhỏ như "không biết tiếp theo ở đâu", "chữ khó nhìn", "vị trí khác nhau giữa các thiết bị". Dù không có kẹp giấy kiểu sách giấy, nếu chỉnh cài đặt và bản ghi của ứng dụng thì dễ tiếp tục hơn. Ở đây sắp xếp thứ tự xem lại.

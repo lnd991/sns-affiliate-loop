@@ -7,7 +7,10 @@ translation_key: business-opening-notification-checklist
 lang: tl
 permalink: /tl/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-171.svg
+image: /assets/img/post-171.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag magsisimula ng trabaho bilang sole proprietor, kinakailangan ang paghahanda sa mga abiso kaugnay ng pagsisimula ng negosyo. Bago isumite, mas madaling ituloy ang mga proseso kung titingnan muna ang mga itatalang aytem, ang padadalhan ng pagsusumite, at ang paraan ng pag-iimbak ng kopya. Para sa pagsisimula ng side job sa bahay, makatutulong ang pagsisimula ng side job sa work-from-home, at para sa pagsasaayos ng mga invoice at bayaran, ang pagtatala ng gastos at proseso ng pagbabayad ng freelancer.

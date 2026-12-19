@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 黏貼紙張時，可能會考慮使用口紅膠。選購前，先確認要黏貼的對象範圍與放置位置很重要。黏貼並做記號的方法可參考紙膠帶的選購前確認；黏貼便箋的方法可參考便條紙的選購前確認。

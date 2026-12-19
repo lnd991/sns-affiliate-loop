@@ -7,7 +7,10 @@ translation_key: flash-card-checklist
 lang: ne
 permalink: /ne/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-274.svg
+image: /assets/img/post-274.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढाइमा घोक्ने कार्ड प्रयोग गर्ने विकल्प सोच्दा, छान्नुअघि घोक्ने दायरा र भण्डारण गर्ने तरिका जाँचीराख्नु जरुरी छ। घोक्ने दायराअनुसार आकार र बोकेर हिँड्ने तरिका पनि एकसाथ जाँच्नुहोस्। खोजी गर्ने तरिकाका लागि इलेक्ट्रोनिक डिक्सनरी किन्नुअघिको जाँच र डेस्क ह्वाइटबोर्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

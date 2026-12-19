@@ -7,7 +7,10 @@ translation_key: reading-review
 lang: ne
 permalink: /ne/2026/12/15/reading-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52135.svg
+image: /assets/img/post-52135.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 पढाइको पुनरावलोकन भन्दा, प्रतिक्रिया-लेखन लामो लेख्ने कुरा दिमागमा आउन-सजिलो छ। तर, व्यस्त-दिनमा लामो-रेकर्ड जारी-राख्नु गाह्रो हुँदा, लेखन-आफै लक्ष्य बनिन्छ। महत्त्वपूर्ण कुरा, पढेको विषय-वस्तु आफ्नै ज्ञान वा व्यवहारमा फेर्नु हो। यहाँ «सम्झने·1 हरफमा बाँकी राख्ने·प्रयोग गर्ने·फेरि हेर्ने» 4 छोटो घुमाउने-तरिका सङ्गठित गरिएको छ।

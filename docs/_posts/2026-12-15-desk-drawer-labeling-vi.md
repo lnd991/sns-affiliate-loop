@@ -7,7 +7,10 @@ translation_key: desk-drawer-labeling
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/desk-drawer-labeling/
-image: /assets/img/post-55008.svg
+image: /assets/img/post-55008.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mỗi lần mở ngăn kéo lại phải tìm đồ bên trong, bạn sẽ muốn dán nhãn. Nhưng nếu dán nhãn trong khi đồ vẫn lộn xộn thì những từ mơ hồ như "đồ lặt vặt", "khác" tăng lên, cuối cùng lại chẳng hiểu gì. Quan trọng là thứ tự: trước khi dán, lấy đồ ra phân loại, quyết định lời trên nhãn rồi mới dán.

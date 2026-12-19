@@ -7,7 +7,10 @@ translation_key: reading-record
 lang: tl
 permalink: /tl/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svg
+image: /assets/img/post-52115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang tala ng pagbabasa, kapag pinipiling magsulat nang mahaba ng saloobin, hindi nagpapatuloy. Kung hindi maaalala pagkatapos bumasa kung "ano ang nakasulat" at binubuksan muli ang parehong libro mula sa simula, ang kailangan ay hindi detalyadong buod kundi maikling gabay para sa hinaharap na ikaw. Dito, iniaayos ang mga hakbang na walang pilit na nag-iwan ng isang pahinang memo bawat libro at ginagawang magagamit mamaya.

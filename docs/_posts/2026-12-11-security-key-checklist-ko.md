@@ -7,7 +7,10 @@ translation_key: security-key-checklist
 lang: ko
 permalink: /ko/2026/12/11/security-key-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-250.svg"
+image: "/assets/img/post-250.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 로그인 시 별도의 확인 방법을 더할 때 보안 키 도입을 검토하는 경우가 있습니다. 선택하기 전에 대응 서비스와 연결하는 방법을 확인해 두는 것이 중요합니다. 기기의 보호는 노트PC용 잠금 도입 전 확인 글을, 화면의 확인은 웹캠 커버 도입 전 확인 글도 참고하세요.

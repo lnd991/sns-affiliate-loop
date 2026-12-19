@@ -7,7 +7,10 @@ translation_key: iteration-072-telework-work-hours
 lang: fa
 permalink: /fa/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-072.svg
+image: /assets/img/post-072.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 با راه‌اندازی دورکاری، مدیریت ساعات کار بین دفتر و خانه به یک چالش تبدیل می‌شود. وزارت بهداشت، کار و رفاه اجتماعی ژاپن راهنمای «ترویج استقرار و اجرای مناسب دورکاری» را منتشر کرده است.

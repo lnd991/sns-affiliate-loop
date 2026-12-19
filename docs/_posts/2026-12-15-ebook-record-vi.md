@@ -7,7 +7,10 @@ translation_key: ebook-record
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ebook-record/
-image: /assets/img/post-52235.svg
+image: /assets/img/post-52235.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sách điện tử tiện ở chỗ có thể để lại đánh dấu và ghi chú trong khi đọc. Nhưng bản ghi đó chỉ tích tụ trong cửa hàng hay ứng dụng, không còn lại trên giá sách như sách giấy. Để không thành "ghi chú kia đi đâu rồi" khi thay thiết bị hay xóa sách, hãy tổ chức chia 3 tình huống: đọc・đọc xong・xem lại.

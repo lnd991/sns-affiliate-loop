@@ -7,7 +7,10 @@ translation_key: desk-whiteboard-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-207.svg
+image: /assets/img/post-207.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमुनि मेमो र आगामी योजना व्यवस्थित गर्नुपर्ने अवस्थामा डेस्क ह्वाइटबोर्ड प्रयोग गर्ने विकल्प सोच्न सकिन्छ। किन्नुअघि राख्ने ठाउँ र लेख्ने औजार जाँच्नु जरुरी छ। घरबाट काम गर्दा डेस्कमुनिको व्यवस्थापनसम्बन्धी लेख, र लेख्ने वातावरण मिलाउने बुक स्टान्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

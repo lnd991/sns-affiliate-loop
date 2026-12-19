@@ -7,7 +7,10 @@ translation_key: headset-before-reset
 lang: ne
 permalink: /ne/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svg
+image: /assets/img/post-52017.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 हेडसेट जडान हुँदैन, एक-पक्षबाट आवाज आउँदैन, बैठकमा माइक चिनिँदैन। त्यस्तो बेला सबैभन्दा पहिले प्रयास गर्न मन लाग्ने पुनःसेट हो। तर पुनःसेट गर्दा पेयरिङ-रेकर्ड र आवाज-अनुरूपको सेटिङ मेटिन्छ, र फेरि-गर्ने मेहनत लाग्छ। कारण चार्ज-सकिएको वा PC को सेटिङ भए, पुनःसेट गरे पनि लक्षण फेरिँदैन। आधिकारिक सूचनामा आधारित भई, पुनःसेटअघि जाँच्ने क्रम सङ्गठित गरिएको छ।

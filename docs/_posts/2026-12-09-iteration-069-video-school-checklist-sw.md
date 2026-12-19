@@ -7,7 +7,10 @@ translation_key: iteration-069-video-school-checklist
 lang: sw
 permalink: /sw/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-069.svg
+image: /assets/img/post-069.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Njia za kujifunza uhariri wa video ni pamoja na kujifunza pekee, vitabu, vipindi vya mtandaoni, na shule n.k. Vipindi vinaweza kuwa na matatizo ya kufutisha na marejesho baada ya kuomba, hivyo amua vipengele vya kukagua kabla ya kubofya kitufe cha kuomba. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -7,7 +7,10 @@ translation_key: virtual-office-address-checklist
 lang: ha
 permalink: /ha/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-166.svg
+image: /assets/img/post-166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan kana aiki daga gida, wani lokaci za ka ji jinkiri game da ba da adireshin gidanka ga wurin aiki. Ana amfani da ofis na kama-da-wane don rubutun adireshi da karɓar wasiƙa, amma yana da muhimmanci ka duba iyakar amfani kafin ka yi rajista. Don amfani da ɗakin taro, duba abin da za a duba kafin amfani da ofis haya da ɗakin taro haya, don rubuce-rubucen mu'amalar abokan ciniki kuma duba mu'amalar abokan ciniki na aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

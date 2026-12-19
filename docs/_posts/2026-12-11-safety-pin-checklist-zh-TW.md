@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 為了固定文件或小物，可能會考慮導入安全別針。選購之前，先確認要固定的物品範圍與放置位置很重要。相關的確認可參考圖釘的導入前確認與遮蔽膠帶的導入前確認。

@@ -7,7 +7,10 @@ translation_key: mobile-battery-long-life
 lang: vi
 permalink: /vi/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svg
+image: /assets/img/post-52013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Pin dự phòng là vật tiêu hao dùng cùng loại pin tích điện lithium-ion như điện thoại. Tuổi thọ không chỉ do thời gian, mà thay đổi theo nhiệt, sạc, va đập, và cách bảo quản. Dựa theo hướng dẫn pin của Apple và lưu ý an toàn của Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản cùng NITE (Tổ chức cơ sở đánh giá kỹ thuật sản phẩm), ở đây sắp xếp cách xem lại để dùng lâu.

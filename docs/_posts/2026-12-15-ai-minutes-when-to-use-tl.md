@@ -7,7 +7,10 @@ translation_key: ai-minutes-when-to-use
 lang: tl
 permalink: /tl/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52183.svg
+image: /assets/img/post-52183.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag gumamit ng AI sa paggawa ng tala ng pulong, maaaring mag-draft sa maikling panahon mula transcript hanggang buod at pagkuha ng ToDo. Gayunpaman, hindi lahat ng pulong ay dapat ipagkatiwala sa AI. Depende sa pahintulot sa mga pahayag, sensitibo ng impormasyon, at kinakailangang kawastuhan ng tala, may mga pulong na angkop at hindi. Dito, iniaayos ang axis ng pagpapasya sa pagpili at ang paraan ng paghahati ng saklaw na ipagkakatiwala.

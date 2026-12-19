@@ -7,7 +7,10 @@ translation_key: paper-cutter-checklist
 lang: tl
 permalink: /tl/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-253.svg
+image: /assets/img/post-253.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag magpuputol ng mga papel na nakaayos, maaaring isaalang-alang ang paggamit ng paper cutter. Bago pumili, mahalagang tiyakin ang saklaw ng puputulin na papel at ang lugar ng paglalagay. Para sa paghawak sa mga dokumentong hindi na kailangan, makatutulong ang mga kailangang tingnan bago bumili ng shredder, at para sa pag-iimbak ng mga dokumento, ang document case.

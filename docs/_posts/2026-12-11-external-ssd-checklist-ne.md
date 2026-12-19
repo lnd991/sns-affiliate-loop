@@ -7,7 +7,10 @@ translation_key: external-ssd-checklist
 lang: ne
 permalink: /ne/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-197.svg
+image: /assets/img/post-197.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 कामको डेटा राख्ने ठाउँ तयार गर्नुपर्ने अवस्थामा बाहिरी एसएसडी प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि जडान गर्ने पोर्ट र राख्ने डेटाको दायरा जाँचीराख्नु जरुरी छ। ब्याकअपको क्रम पीसी ब्याकअप र पुनर्प्राप्तिसम्बन्धी लेख, नेटवर्क भण्डारण ठाउँ घरको नास किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

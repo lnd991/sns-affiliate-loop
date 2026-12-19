@@ -7,7 +7,10 @@ translation_key: iteration-143-work-start-check
 lang: sw
 permalink: /sw/2026/12/11/work-start-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-143.svg
+image: /assets/img/post-143.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Katika kazi ya nyumbani, hitilafu ndogo kabla ya kuanza kazi inaweza kusimamisha kazi ya asubuhi yote. Kebo ya nishati isiyoingizwa vizuri, mtandao usiotuliana, nyaraka isiyopatikana ingawa inapaswa kufunguka. Kubechunguza haya yote baada ya kazi kunachukua muda, kwa hivyo ukikagua kwa mpangilio kwenye dakika chache kabla ya kuanza, kugawanya sababu kunakuwa haraka. Hapa, jinsi ya kupanga ukaguzi kabla ya kuanza kazi unaokamilika kwa dakika 5 kila siku umeandikwa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

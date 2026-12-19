@@ -7,7 +7,10 @@ translation_key: wood-glue-checklist
 lang: tr
 permalink: /tr/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-383.svg
+image: /assets/img/post-383.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ahşap levhaları veya çubukları birleştireceğinizde neyi yapıştıracağınızı ve nereye nasıl süreceğinizi önceden belirlemeniz işin belirsizleşmesini önler. Sürme kapsamını ve bastırma şeklini kontrol etme için yapıştırıcı çubuğu kullanmadan önce kontrol, yapıştırma konumunu geçici sabitleme yöntemi için çift taraflı bant kullanmadan önce kontrol yazılarına da bakabilirsiniz. Tutkal, sürülmesinden sabitlenmesine kadarki düzenlemeye göre sonucu değiştirdiğinden kuruma süresi ile aletin bakımını da önceden gözden geçirin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

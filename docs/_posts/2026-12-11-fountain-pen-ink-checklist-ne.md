@@ -7,7 +7,10 @@ translation_key: fountain-pen-ink-checklist
 lang: ne
 permalink: /ne/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-389.svg
+image: /assets/img/post-389.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 फाउन्टेन पेनको स्याही छान्दा पहिले प्रयोग गर्ने स्याहीको दायरा र बोतलबाट कसरी भर्ने भन्ने कुरा जाँचेर राख्दा भर पर्ने हुन्छ। पेनको टुप्पो धुने क्रम र भण्डारण गर्ने तरिका पनि एकसाथ निर्धारण गर्नुहोस्। रिफिलबारे सोच्ने तरिकाका लागि बलपेनको रिफिल किन्नुअघिको जाँच, स्याही भर्ने तरिकाका लागि छाप हाल्ने स्याही किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

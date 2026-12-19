@@ -7,7 +7,10 @@ translation_key: wifi-5ghz-invisible
 lang: vi
 permalink: /vi/2026/12/15/wifi-5ghz-invisible/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54022.svg
+image: /assets/img/post-54022.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Có khi SSID 2.4GHz thì thấy được nhưng chỉ riêng SSID 5GHz không xuất hiện trong danh sách. Có thể nghĩ đến các lý do: thiết bị không hỗ trợ 5GHz, SSID 5GHz bị tắt ở phía router, cách đặt tên khó phân biệt. Hãy xác nhận lần lượt từ cả thiết bị và router.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 以個人事業主身分開始工作時，需要準備開業相關的申報（開業届）。提出前先確認要填寫的項目、提出窗口與副本的保管方法，手續會更順利。居家副業的開始方式可參考「在家開始副業」，請款相關的整理可參考「自由工作者的費用列報與請款手續」。

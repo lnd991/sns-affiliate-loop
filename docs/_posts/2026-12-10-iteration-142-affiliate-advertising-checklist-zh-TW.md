@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 聯盟廣告重要的是讓讀者能自主且合理地選擇。要把文章中有廣告、能確認到的事實範圍、推薦的依據、尚未確認的條件分開。以下不推薦特定商品或服務，而是整理公開前的確認順序。若本文本身也顯示廣告，請把該廣告與文章的判斷分開閱讀。

@@ -7,7 +7,10 @@ translation_key: learn-review-notes-method
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52040.svg
+image: /assets/img/post-52040.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 复盘笔记坚持不下去的原因，多半是"想写长"。定好短的模板，只留下卡壳点和下一步，再忙的日子也能坚持。写下的内容每周回顾一次，反映到下一次的学习中。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: stylus-pen-checklist
 lang: ko
 permalink: /ko/2026/12/11/stylus-pen-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-232.svg"
+image: "/assets/img/post-232.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 태블릿으로 메모나 작업을 하는 경우 스타일러스펜의 도입을 검토하는 경우가 있습니다. 고르기 전에 대응하는 기기의 안내와 충전 방법을 확인해 두는 것이 중요합니다. 태블릿 준비는 [태블릿 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-checklist/) 글에서, 두는 장소의 배치는 북스탠드 도입 전 확인 글에서도 참고할 수 있습니다.

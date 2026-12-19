@@ -7,7 +7,10 @@ translation_key: repeater-placement
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/repeater-placement/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52256.svg
+image: /assets/img/post-52256.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 中继器（repeater）是把主路由的电波重新送出的设备。放错位置就没有效果。以厂商的介绍为依据，整理决定的顺序。本简体中文版不包含日文版的联盟营销链接。

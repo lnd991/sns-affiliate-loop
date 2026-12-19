@@ -7,7 +7,10 @@ translation_key: iteration-149-device-headset-mic-not-used
 lang: ko
 permalink: /ko/2026/12/15/iteration-149-device-headset-mic-not-used/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51005.svg
+image: /assets/img/post-51005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 헤드셋을 쓰고 있는데 목소리가 닿지 않을 때, 원인은 기기의 고장이라고 할 수 없습니다. 다른 마이크가 선택되어 있다, 권한이 허가되어 있지 않다, 뮤트가 남아 있다, 중 하나인 일이 많습니다. 부담이 적은 순서로 확인합니다.

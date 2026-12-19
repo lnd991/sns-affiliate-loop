@@ -7,7 +7,10 @@ translation_key: pipe-file-checklist
 lang: ha
 permalink: /ha/2026/12/11/pipe-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-348.svg
+image: /assets/img/post-348.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Fayil ɗin bututu tsari ne da ake rufewa bututun bayan an saka takardu don tattara su, don haka idan ka fara tabbatar da sauƙin buɗewa da rufewa da wurin ajiyewa, zaɓe zai yi sauƙi. Ko bututun ba ya tsaya a tsakiya sai ya rufe zuwa ƙarshe, ko ramukan takardu sun yi daidai da wurin kayan ƙarfe, su ne abubuwan da kake son gani kafin saya. Abubuwan duba masu alaƙa an tattara su a cikin abubuwan da za a duba kafin ɗaukar ɗinki da abubuwan da za a duba kafin ɗaukar fayil ɗin lebur a matsayin rubutu kawai. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

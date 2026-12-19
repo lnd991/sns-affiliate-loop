@@ -7,7 +7,10 @@ translation_key: mouse-not-detected
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56021.svg
+image: /assets/img/post-56021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 鼠标没反应时，原因不一定是鼠标本体。很多时候是在供电、USB 端口、集线器、电池、配对、驱动程序中的某一处停住了。这里以 Microsoft 的支持信息为基础，整理按负担小的顺序确认的步骤。本简体中文版不包含日文版的联盟营销链接。

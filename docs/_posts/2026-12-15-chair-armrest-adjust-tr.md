@@ -7,7 +7,10 @@ translation_key: chair-armrest-adjust
 lang: tr
 permalink: /tr/2026/12/15/chair-armrest-adjust/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53014.svg
+image: /assets/img/post-53014.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kol dayama koyunca kolun dinlendiği yerdir; çok yüksekse omuz kalkar, çok alçaksa işe yaramaz. Sandalyenin oturağının yüksekliğiyle ve masanın yüksekliğiyle ilişkisini ayarlayın, gerçekten oturup kolu koyduğunuzda gücün boşalıp boşalmadığıyla karar verin. Sayıyla eşleştirmekten çok oturma hissiyle doğrulamak işe yarar. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

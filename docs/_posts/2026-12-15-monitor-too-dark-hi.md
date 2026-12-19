@@ -7,7 +7,10 @@ translation_key: monitor-too-dark
 lang: hi
 permalink: /hi/2026/12/15/monitor-too-dark/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54002.svg
+image: /assets/img/post-54002.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्क्रीन अंधेरी होकर अक्षर पढ़ना कठिन छूटें नहीं समय, मॉनिटर मुख्य भाग की ख़राबी नहीं हो सकता। चमक की सेटिंग नीची है, दूसरा इनपुट चुना हुआ है, केबल या बिजली का संपर्क ख़राब है, जैसा कारण बहुत हैं। ठीक करना आसान क्रम में पुष्टि करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52096.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 搬遷時，先決定線路與路由器的處理方式，當天會輕鬆。線路分為「移轉・新申請・解約」，路由器因租借或自備而準備方式不同。從確認到重新連接依序整理。本繁體中文版不包含日文版的聯盟行銷連結。

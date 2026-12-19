@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 畫用紙會因描繪內容與使用的畫材而需要不同厚度，因此先決定要畫什麼，會更容易選擇。紙張厚度也會影響疊塗與橡皮擦的使用方式，先試畫再決定需要的量比較安心。紙張的透光與描寫方式可參考描圖紙的選購前確認，顏色區分與做記號可參考螢光筆的選購前確認。

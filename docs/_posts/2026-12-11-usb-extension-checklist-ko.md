@@ -7,7 +7,10 @@ translation_key: usb-extension-checklist
 lang: ko
 permalink: /ko/2026/12/11/usb-extension-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-397.svg"
+image: "/assets/img/post-397.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 PC 본체가 책상 안쪽에 있으면 USB 장비를 꽂을 때마다 손을 뻗게 됩니다. USB 연장 케이블은 단자 모양과 길이가 맞는지에 따라 쓰기 편함이 달라집니다. 꽂을 장비 고르는 방법은 USB 허브 고르는 방법 글을, 데이터 보관처는 [USB 메모리 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/usb-memory-checklist/) 글도 참고할 수 있습니다.

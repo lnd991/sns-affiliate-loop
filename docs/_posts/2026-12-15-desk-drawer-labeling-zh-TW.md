@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55008.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 每次拉開抽屜都在找東西時，就會想貼標籤。但若內容還亂著只貼標籤，「小物」「其他」之類模糊的用語會增加，結果還是搞不清楚。貼之前先取出內容分類，決定標籤用語再貼，這個順序很重要。本繁體中文版不包含日文版的聯盟行銷連結。

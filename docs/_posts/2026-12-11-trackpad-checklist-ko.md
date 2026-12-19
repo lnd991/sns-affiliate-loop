@@ -7,7 +7,10 @@ translation_key: trackpad-checklist
 lang: ko
 permalink: /ko/2026/12/11/trackpad-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-355.svg"
+image: "/assets/img/post-355.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 마우스보다 손가락 이동으로 조작하고 싶을 때 트랙패드가 후보가 됩니다. 손가락을 미끄러뜨리는 면적과 두는 높이가 손에 맞는지에 따라 피로해지는 정도가 달라집니다. 마우스 고르는 방법은 재택근무의 마우스와 키보드 글을, 책상 배치는 키보드 트레이 도입 전 확인 글도 참고할 수 있습니다.

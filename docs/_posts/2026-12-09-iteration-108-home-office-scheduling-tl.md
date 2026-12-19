@@ -7,7 +7,10 @@ translation_key: iteration-108-home-office-scheduling
 lang: tl
 permalink: /tl/2026/12/09/home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-108.svg
+image: /assets/img/post-108.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa work-from-home, dahil walang paghahati ng pagpasok at pag-uwi, nakasalalay sa sarili ang paggamit ng oras. Kahit punuin nang labis ang plano, o kabaligtaran, walang pinagpapasyahan, hindi tuloy ang konsentrasyon. Iniaayos dito ang paraan ng pagbuo ng araw at ang pagbabawas ng mga salik na humahadlang sa konsentrasyon.

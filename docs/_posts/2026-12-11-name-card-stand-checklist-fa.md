@@ -7,7 +7,10 @@ translation_key: name-card-stand-checklist
 lang: fa
 permalink: /fa/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-342.svg
+image: /assets/img/post-342.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 پایه کارت نام از نوع قرار دادن کارت در شکاف است؛ بنابراین اگر از پیش ضخامت و اندازه کارت‌های قرارگرفته را اندازه بگیرید، انتخاب آسان‌تر می‌شود. پهناي شکاف، کافی بودن فضای آن و زاویه قابل خواندن از موقعیت نشسته را با راهنما تطبیق می‌دهید و بررسی می‌کنید. بررسی سمت نگهداری کارت‌ها را بررسی پیش از راه‌اندازی پوشه کارت ویزیت (Business Card Folder) و پایه قرار دادن کارت‌ها را بررسی پیش از راه‌اندازی پایه کارت (Card Stand) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

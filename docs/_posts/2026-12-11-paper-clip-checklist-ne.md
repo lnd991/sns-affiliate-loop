@@ -7,7 +7,10 @@ translation_key: paper-clip-checklist
 lang: ne
 permalink: /ne/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-311.svg
+image: /assets/img/post-311.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 पातलो कागजातको मुट्टी जोड्ने अवस्थामा पेपर क्लिप प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि आकारको प्रकार र जोड्ने कागजातको पृष्ठसङ्ख्या जाँचेर राख्नु जरुरी छ। ठूला क्लिप बाइन्डर क्लिप प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख, र क्लिपको भण्डारण क्लिप केस प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

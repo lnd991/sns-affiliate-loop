@@ -7,7 +7,10 @@ translation_key: ai-minutes-free-tier
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-minutes-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52193.svg
+image: /assets/img/post-52193.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI会议记录工具的“可以免费使用”，并不意味着多少小时的会议都能转录。免费额度往往把“1个月多少分钟”“1次多少分钟”“AI摘要多少次”分开决定，有的功能只有付费版才有。这里以各服务官方页面可以确认的范围为基础，整理读免费额度的顺序和撞到上限之前能做的事。本简体中文版不包含日文版的联盟营销链接。

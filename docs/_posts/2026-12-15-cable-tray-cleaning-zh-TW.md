@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52048.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌子下方的理線槽是讓配線不顯眼、整理腳邊空間的工具。但蓋板與溝槽容易積灰塵，若電源排插或插頭就放在裡面，灰塵與濕氣疊加時可能引發意想不到的事故。NITE（產品評價技術基盤機構）以重現影片展示了積污導電現象：插頭周邊的棉絮與濕氣使金屬片之間有電流通過，反覆火花放電而碳化、導電化，最終起火。清潔不只是整理外觀，也是確認用電安全的機會。本繁體中文版不包含日文版的聯盟行銷連結。

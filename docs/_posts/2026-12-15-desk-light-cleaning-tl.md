@@ -7,7 +7,10 @@ translation_key: desk-light-cleaning
 lang: tl
 permalink: /tl/2026/12/15/desk-light-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52047.svg
+image: /assets/img/post-52047.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang desk light ay kasangkapang ginagamit araw-araw sa tabi. Kapag iniwanang nakasindi, naipon ang alikabok sa ibabaw ng cover, at naiwan ang bakas ng daliri sa arm na hinawakan. Ang alikabok ay nagpapalabo sa ilaw, at nananatiling nakatatanggap ng init sa paligid ng pinagmumulan ng ilaw. Dahil ang mga lighting fixture ay gumagamit ng kuryente, kailangan ng pag-iingat kahit basta-basta pagpupunas lamang. Dito, iniaayos ang mga hakbang na magpatuloy sa paglilinis at pagsusuri bawat bahagi pagkatapos kumpirmahin ang kaligtasan.

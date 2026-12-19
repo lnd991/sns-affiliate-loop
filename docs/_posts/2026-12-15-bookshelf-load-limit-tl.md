@@ -7,7 +7,10 @@ translation_key: bookshelf-load-limit
 lang: tl
 permalink: /tl/2026/12/15/bookshelf-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52221.svg
+image: /assets/img/post-52221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang bookshelf ay madalas piliin ayon sa "ilang libro ang kasya", ngunit ang sinusuportahan ng shelf board ay hindi bilang ng libro kundi bigat. Kapag nagpasiksik nang hindi napapansin ang load capacity, mauwi ito sa pagyuko ng shelf board, pagkakalabas ng back panel, o pagkatumba. Iniaayos dito ang pagkakasunod na dapat kumpirmahin bago isalang ang mga libro.

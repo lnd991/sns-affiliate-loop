@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: ne
 permalink: /ne/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-188.svg
+image: /assets/img/post-188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 वेब मिटिङ वा खिच्तोमा स्मार्टफोन प्रयोग गर्ने अवस्थामा, स्ट्यान्ड राख्ने विकल्प सोच्न सकिन्छ। राख्नुअघि, राख्ने तरिकाको प्रकार र चार्ज केबलको व्यवस्था जाँची राख्नु जरुरी छ। क्यामेराको छनोट घरबाट काम गर्दाको वेबक्याम, आवाजको जाँच वेब मिटिङको आवाज जाँचसम्बन्धी लेख पनि सन्दर्भ लिनुहोस्।

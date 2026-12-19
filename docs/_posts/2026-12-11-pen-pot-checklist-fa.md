@@ -7,7 +7,10 @@ translation_key: pen-pot-checklist
 lang: fa
 permalink: /fa/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-325.svg
+image: /assets/img/post-325.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 اگر روی میز ابزار نوشتن را به‌صورت ایستاده استفاده می‌کنید، راه‌اندازی جامدادی گلدانی گزینه خواهد بود. پیش از خرید، محدوده ابزار نوشتن قرارگرفته و محل قرارگیری را بررسی کنید. در نگهداری ابزار نوشتن، اگر می‌خواهید یکجا حمل کنید بررسی پیش از راه‌اندازی جامدادی (Pen Case) و اگر فقط می‌خواهید کم‌عمق بایستید بررسی پیش از راه‌اندازی جامدادی ایستاده (Pen Holder) را ببینید؛ کاربرد این دو فرق دارد.

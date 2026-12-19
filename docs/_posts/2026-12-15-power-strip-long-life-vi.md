@@ -7,7 +7,10 @@ translation_key: power-strip-long-life
 lang: vi
 permalink: /vi/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svg
+image: /assets/img/post-52011.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Quanh bàn làm việc tại nhà, PC, màn hình, bộ sạc, v.v. dễ dồn về một ổ cắm. Vì là bộ phận cấp điện mỗi ngày và sinh nhiệt, cách dùng quyết định tốc độ xuống cấp. Sắp xếp các mục kiểm tra theo thứ tự dẫn đến nguy hiểm.

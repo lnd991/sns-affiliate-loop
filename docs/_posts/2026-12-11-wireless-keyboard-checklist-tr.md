@@ -7,7 +7,10 @@ translation_key: wireless-keyboard-checklist
 lang: tr
 permalink: /tr/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-262.svg
+image: /assets/img/post-262.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Klavye kablosunu taşımak istemiyorsanız kablosuz klavye kullanmayı düşünebilirsiniz. Seçmeden önce bağlantı yöntemi ile konumu kontrol etmek önemlidir. Yerleşimin ayarı için klavye tepsisi kullanmadan önce kontrol, klavyenin korunması için klavye kapağı kullanmadan önce kontrol yazılarına da göz atabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

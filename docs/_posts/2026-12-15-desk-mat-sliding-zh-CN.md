@@ -7,7 +7,10 @@ translation_key: desk-mat-sliding
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/desk-mat-sliding/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54015.svg
+image: /assets/img/post-54015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌垫移位的原因，往往不只是垫子本身，还叠加了桌面板的表面、背面的状态、垫上物品的移动方式。在追加防滑之前，先确认在哪里滑。按桌面板、背面、放置物、尺寸的顺序重看。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: stapler-checklist
 lang: ko
 permalink: /ko/2026/12/11/stapler-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-288.svg"
+image: "/assets/img/post-288.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 서류를 모아서 묶는 경우 호치키스의 도입을 검토하는 경우가 있습니다. 고르기 전에 묶을 서류의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 서류를 묶는 방법은 바인더 도입 전 확인 글에서, 서류를 정리하는 방법은 재단기 도입 전 확인 글에서도 참고할 수 있습니다.

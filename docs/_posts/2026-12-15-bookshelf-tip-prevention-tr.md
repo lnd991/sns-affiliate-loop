@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 lang: tr
 permalink: /tr/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54018.svg
+image: /assets/img/post-54018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kitaplık boyu uzun ve içeriği ağır olduğu ölçüde devrildiğinde etkisi büyür. Gündelik küçük sarsıntılar ve ağır kitapları üst rafa yığan diziliş bile devrilmeyi başlatır. Yerleşim yeri, diziliş, sabitlemenin gerekip gerekmediği ve deprem sonrası kontrol sırasıyla incelenir. Sabitlemenin uygulanması, yapının taşıyıcısına ve üreticinin talimatına uymayı ön koşul alır. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

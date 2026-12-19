@@ -7,7 +7,10 @@ translation_key: sandpaper-checklist
 lang: tl
 permalink: /tl/2026/12/11/sandpaper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-382.svg
+image: /assets/img/post-382.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag pinapantay ang mga gilid ng papel o kahoy, kapag napagpasyahan nang una ang saklaw ng mga bagay na iispiruhan at kung aling grit ang sisimulan, hindi ka malilito. Piliin ang grit sa pagkakasunod-sunod na nagpapatuloy mula sa magaspang papunta sa pinong pinino, at kapag dinidikitan habang inaalis ang dumi sa gitna ng trabaho, mas madaling ituloy ang gawain. Para sa bagay na ilalagay sa ilalim, makatutulong ang mga kailangang tingnan bago gumamit ng cutting mat, at para sa pagguhit ng linya para itakda ang saklaw, ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/).

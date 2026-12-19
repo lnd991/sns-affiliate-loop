@@ -7,7 +7,10 @@ translation_key: liquid-glue-checklist
 lang: tl
 permalink: /tl/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-386.svg
+image: /assets/img/post-386.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa liquid glue, kung itatakda muna ang saklaw at dami ng ihahid gamit ang brush, mababawasan ang labis na pagkahid at hindi pantay na pagtuyo. Tiyakin ang materyal at laki ng ididikit, at dumikit nang paunti-unti nang hindi pinapalawak nang sobra ang papahiran. Kapag gumagamit ng lalagyang may brush, makatutulong ang [mga kailangang tingnan bago bumili ng glue stick](/sns-affiliate-loop/tl/2026/12/11/glue-stick-checklist/), at kapag pinagsasama ang mga kahoy, makatutulong din ang mga kailangang tingnan bago bumili ng wood glue — malinaw ang pagkakaiba ng mga paraan ng paghahid kapag pinagsama ang mga ito.

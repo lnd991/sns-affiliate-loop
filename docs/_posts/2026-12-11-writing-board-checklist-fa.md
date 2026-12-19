@@ -7,7 +7,10 @@ translation_key: writing-board-checklist
 lang: fa
 permalink: /fa/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-377.svg
+image: /assets/img/post-377.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 وقتی دفتر را باز نگه می‌دارید و می‌نویسید، وجود سطح سختی در زیر آن باعث می‌شود فشار قلم بهتر منتقل شود. در زیرمشق، اینکه اندازه کاغذ نوشتنی و سختی آن هماهنگ باشد، راحتی نوشتن را تغییر می‌دهد. برای انتخاب کاغذ، «بررسی پیش از تهیه دفتر» و برای ابزار نوشتن، «بررسی پیش از تهیه خودکار» را نیز ببینید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

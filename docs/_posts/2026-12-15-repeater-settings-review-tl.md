@@ -7,7 +7,10 @@ translation_key: repeater-settings-review
 lang: tl
 permalink: /tl/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52225.svg
+image: /assets/img/post-52225.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang repeater ay madalas gamitin nang matagal sa setting noong inilagay ito. Kapag may pagpapalit ng parent unit, paglipat ng bahay, pagbabago ng setting ng seguridad, o pagdami ng mga terminal na kumokonekta, maaaring ang repeater lamang ang nakadikit sa lumang setting. Dito, iniaayos ang pagkakasunod ng pagkumpirmahin kapag susuriin muli ang setting ng repeater. Dahil magkakaiba ang pangalan ng item sa screen at ang ipinapakitang impormasyon ayon sa modelo, isagawa habang nasa kamay ang manwal ng bawat kumpanya.

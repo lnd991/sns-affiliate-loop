@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/scanner-wont-scan/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56033.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 掃描器讀取沒有開始時，原因不一定是掃描器本體。多半是電源沒有開、沒有作為設備加入 PC、讀取應用程式沒有被選擇的其中之一。從負擔少的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

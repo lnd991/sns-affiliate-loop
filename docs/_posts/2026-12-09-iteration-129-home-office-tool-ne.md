@@ -7,7 +7,10 @@ translation_key: iteration-129-home-office-tool
 lang: ne
 permalink: /ne/2026/12/09/home-office-tool/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-129.svg
+image: /assets/img/post-129.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबमा घरमै हुने काममा, रिमोट कामका लागि उपकरण प्रयोग गर्दा, उत्पादकत्व र दक्षता बढाउन सकिन्छ। रिमोट कामका लागि उपकरणको प्रयोग विधि सुझाव गरिएको छ।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 只想照亮書本或手邊時，夾式檯燈不佔空間。先確認夾取處的厚度與照明範圍是否相符，使用起來會更順手。整體桌面的照明可參考桌面檯燈的購買前確認，螢幕周圍的照明可參考螢幕燈條的購買前確認。

@@ -7,7 +7,10 @@ translation_key: audio-interface-checklist
 lang: ne
 permalink: /ne/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-430.svg
+image: /assets/img/post-430.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 अडियो इन्टरफेस किन्नुअघि पहिले के जडान गर्ने हो लेखी राख्नुहोस्। माइक र बाजा इनपुट पोर्टमा, स्पिकर र हेडफोन आउटपुट पोर्टमा जडान गर्ने सोचमा, पोर्टको सङ्ख्या र आकार पुग्छ कि जाँचेर राख्दा छान्न सजिलो हुन्छ। इनपुटको आधारभूत कुराका लागि PC माइक लिनुअघिको जाँचसम्बन्धी लेख, कानमा सुनेर जाँच्ने कुराका लागि इयरफोन लिनुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

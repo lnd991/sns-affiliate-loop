@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 導入便利貼時，選購前先確認黏貼位置與尺寸是很重要的。配合黏貼位置與尺寸，一併考慮需要的張數與保管方式，導入後會更好用。同時也可參考桌上白板選購前確認與筆記本的導入前確認。

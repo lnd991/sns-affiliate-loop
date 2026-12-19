@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英語會話 App 常被用在工作的空檔，以短時間練習口說。為了能持續，先決定練習的時段與複習方法很重要。以課程形式學習可參考持續線上英語會話的訣竅，聽力學習可參考用有聲書學習的訣竅。

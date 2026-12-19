@@ -7,7 +7,10 @@ translation_key: monitor-stand-layout
 lang: ne
 permalink: /ne/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52213.svg
+image: /assets/img/post-52213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 मोनिटर-स्ट्यान्ड पर्दा एक-तह माथि उठाउने औजारजस्तो देखिन्छ, तर केही सेन्टिमिटरको सराइले घाँटीको कोण र आँखासँगको दूरी फेरिन्छ। फेर्नुअघि, स्थान-मिलाइ «बस्ने, राख्ने, उचाइ, दूरी, स्थिरता»को क्रममा पुष्टि गर्नुहोस्।

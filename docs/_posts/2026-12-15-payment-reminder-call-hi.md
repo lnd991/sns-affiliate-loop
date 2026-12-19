@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: hi
 permalink: /hi/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 भुगतान की समय-सीमा बीत जाने पर भी भुगतान पुष्ट न हो, तो जल्दी फ़ोन उठाने का मन होता है, पर तैयारी रहित हो, तो "पहले ही भुगतान हो गया होगा" वाले मतभेद में ही बात आगे बढ़ने लगती है। फ़ोन से पहले, चालान·भुगतान स्थिति·संपर्क·बताने वाले मुख्य बिंदु के क्रम में पुष्टि करें, तो तथ्य आधारित छोटी कॉल बनती है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

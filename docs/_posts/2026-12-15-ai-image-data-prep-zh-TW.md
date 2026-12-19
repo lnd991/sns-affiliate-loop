@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52187.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 圖像生成並不是只傳提示詞就結束。編輯既有照片、組合人物或商品的參考圖像等，把手邊素材當作輸入的場面正在增加。素材的名稱與形式凌亂時，會分不清哪張圖是什麼角色，重做的次數就會增加。以下整理在傳送前，把資料分成「用途與輸出、素材的角色、格式與大小、權利與記錄」四部分整理的步驟。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: iteration-067-home-desk-checklist
 lang: "ko"
 permalink: /ko/2026/12/09/iteration-067-home-desk-checklist/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-067.svg"
+image: "/assets/img/post-067.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 회사 사무실과 달리 자택의 책상 환경은 스스로 정할 수 있습니다. 반면 아무도 점검해 주지 않습니다. 일본 후생노동성의 「정보기기 작업에 있어서의 노동위생 관리를 위한 가이드라인」은 PC 작업의 환경과 작업 방법을 정비하는 사고방식을 보여줍니다. 의자나 책상을 바꾸기 전에 지금 있는 환경을 6개 항목으로 확인합니다.

@@ -7,7 +7,10 @@ translation_key: keyboard-tray-long-life
 lang: ne
 permalink: /ne/2026/12/15/keyboard-tray-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52220.svg
+image: /assets/img/post-52220.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किबोर्ड-ट्रे, हातको तौल लिँदै, पटक-पटक अगाडि तानिने र माथि-तल चल्ने भाग हो। हालत नराम्रो हुँदा, प्रायः «स्थिर ढिलिन्छ», «चल्ने-भाग भारी हुन्छ», «मैलाले लसुक हुँदैन» मध्ये कुनै एकमा पर्छ। साट्नुअघि यो क्रममा निरीक्षण गर्दा, मिलाइबाट सच्याउन मिल्ने कि, आयुका रूपमा विचार गर्नुपर्ने कि छुट्याउन सजिलो हुन्छ।

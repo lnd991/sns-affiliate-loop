@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 開設副業網站時，除了取得網域之外，也要事先確認作為放置處的租用伺服器之契約條件。網站本身的確認事項彙整於「居家工作的網站檢查清單」，網域取得的步驟彙整於「副業網站的網域取得」。本繁體中文版不包含日文版的聯盟行銷連結。

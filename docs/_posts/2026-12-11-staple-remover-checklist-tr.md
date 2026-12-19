@@ -7,7 +7,10 @@ translation_key: staple-remover-checklist
 lang: tr
 permalink: /tr/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-379.svg
+image: /assets/img/post-379.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Zımba çıkarıcıda gereken uç biçimi ve tutuş, çıkarılacak tellerin kalınlığına ve sayısına göre değişir; bu yüzden önce çıkarılacak telleri listelemek seçimi kolaylaştırır. Belgelerde kalan telleri sayın, tellerin derin mi bükük mü olduğunu görün, sonra sapın elinize rahat oturup oturmadığını kontrol edin. Tel çıkardıktan sonraki idare için zımba hazırlama öncesi kontrol listesine, yeniden bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

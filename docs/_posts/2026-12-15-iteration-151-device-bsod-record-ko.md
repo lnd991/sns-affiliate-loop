@@ -7,7 +7,10 @@ translation_key: iteration-151-device-bsod-record
 lang: ko
 permalink: /ko/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51007.svg
+image: /assets/img/post-51007.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 블루스크린은, Windows가 안전하게 동작을 계속할 수 없다고 판단했을 때 처리를 멈추는 「버그 체크(정지 코드 오류)」의 화면입니다. 많은 것은 다시 시작으로 평소의 조작으로 돌아갈 수 있지만, 같은 정지 코드로 반복되는 경우는, 원인을 좁히기 위한 기록이 도움이 됩니다. 여기서는, 화면이 나온 직후부터 남겨 두고 싶은 정보와, 그 보관 장소·쓰는 방법을 정리합니다.

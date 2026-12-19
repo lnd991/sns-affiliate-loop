@@ -7,7 +7,10 @@ translation_key: wireless-keyboard-checklist
 lang: ko
 permalink: /ko/2026/12/11/wireless-keyboard-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-262.svg"
+image: "/assets/img/post-262.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 키보드의 케이블을 다루지 않으려는 경우 무선 키보드 도입을 검토하게 됩니다. 고르기 전에 연결 방법과 놓을 장소를 확인해두는 것이 중요합니다. 놓임의 조정은 키보드 트레이 도입 전 확인 글을, 키보드의 보호는 키보드 커버 도입 전 확인 글도 참고하세요.

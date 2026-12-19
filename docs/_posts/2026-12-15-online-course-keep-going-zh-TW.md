@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/online-course-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52106.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 線上課程，報名時靠氣勢推進，但在工作與家事之間觀看的過程中，往往就不再打開了。持續的訣竅不是加強幹勁，而是把單次變小、用固定的時段推進、用記錄把偏差拉回。依序整理持續的架構。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: lan-tester-checklist
 lang: ne
 permalink: /ne/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-257.svg
+image: /assets/img/post-257.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 LAN केबलको जडान जाँच्ने अवस्थामा, LAN टेस्टर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि, जाँच्ने केबलको दायरा र जोड्ने तरिका जाँचेर राख्नु जरुरी छ। केबल तयार गर्ने कुराका लागि [LAN केबल किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/lan-cable-checklist/), जडान वरपरको व्यवस्थापनका लागि स्विचिङ हब किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

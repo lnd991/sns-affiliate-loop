@@ -7,7 +7,10 @@ translation_key: string-file-checklist
 lang: tl
 permalink: /tl/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-349.svg
+image: /assets/img/post-349.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 May mga pagkakataong nais pagsamahin ang mga dokumentong para sa pag-iimbak nang hindi binubuksan at isinara. Sa string file, nagbabago ang kadaliang hindi masira ang mga dokumento ayon sa kung tugma ang paghawak sa panali at ang direksyon ng pagpasok-paglabas. Para sa anyong may pang-ipit, makatutulong ang mga kailangang tingnan bago gumamit ng case file, at para sa paraan ng paghahati-hati ng mga dokumento nang detalyado, ang mga kailangang tingnan bago gumamit ng index tab.

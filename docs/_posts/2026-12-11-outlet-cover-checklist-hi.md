@@ -7,7 +7,10 @@ translation_key: outlet-cover-checklist
 lang: hi
 permalink: /hi/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-425.svg
+image: /assets/img/post-425.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 बच्चे या पालतू जानवर वाले माहौल में इस्तेमाल में न आ रहे सॉकेट बंद करने का मन करता है। आउटलेट कवर में ढकने वाले सॉकेट का आकार और खोलने-बंद करने में आसानी मेल खाती है या नहीं, पहले जाँच लें तो चुनना आसान हो जाता है। बिजली के साधनों की व्यवस्था पावर टैप लगाने से पहले की पुष्टि में, और तारों की व्यवस्था केबल कवर लेने से पहले की पुष्टि में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

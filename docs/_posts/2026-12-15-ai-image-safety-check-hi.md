@@ -7,7 +7,10 @@ translation_key: ai-image-safety-check
 lang: hi
 permalink: /hi/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52172.svg
+image: /assets/img/post-52172.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI चित्र जनरेशन आसान है, इसके साथ ही इनपुट करने वाली सामग्री, निर्देश, बनी हुई चित्र, उसके बाद का व्यवहार, कहीं भी जाँचने योग्य बिंदु हैं। वर्क फ्रॉम होम या साइड बिज़नेस में चित्र बनाते समय, जनरेशन के पहले-बाद क्या पक्का करना है, यह 'इनपुट, निर्देश, आउटपुट, उद्गम' के चार में बाँटकर व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

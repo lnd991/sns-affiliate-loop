@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/reading-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52135.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 說到閱讀的回顧，容易想到寫長篇的感想文。但在忙碌的日子裡持續長的記錄很難，寫作本身會變成目的。重要的是把讀過的內容變成自己的知識與行動。這裡整理把「回想・一行留下・使用・回看」四個用短時間循環的方法。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: ai-image-verify-output
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-image-verify-output/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52177.svg
+image: /assets/img/post-52177.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 用AI图像生成做出的图片，即使乍看整齐，也可能文字崩坏，或手指和物体的数量对不上。要用于资料或博客，就必须以“是否正确映出想传达的东西”来判断，而不是“漂不漂亮”。这里整理在居家工作和副业中制作的图片在公开、交付之前，自上而下逐步核对的步骤。本简体中文版不包含日文版的联盟营销链接。

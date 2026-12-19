@@ -7,7 +7,10 @@ translation_key: iteration-142-affiliate-advertising-checklist
 lang: fa
 permalink: /fa/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
-image: /assets/img/post-142.svg
+image: /assets/img/post-142.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 تبلیغات وابسته، خواننده که به صورت خودمختار و منطقی انتخاب کند، حالت را حفظ کردن مهم است. مقاله تبلیغ دارد، واقعیت تأیید شده، توصیه، مبنای توصیه، شرط تأیید نشده را تقسیم بگذارید. اینجا محصول یا خدمات خاص را توصیه نمی‌کنیم، قبل از انتشار ترتیب تأیید را می‌کنیم. این مقاله خود هم ممکن است تبلیغ نمایش داده شود، آن تبلیغ و قضاوت مقاله را تقسیم بخوانید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

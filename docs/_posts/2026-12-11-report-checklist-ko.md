@@ -7,7 +7,10 @@ translation_key: report-checklist
 lang: ko
 permalink: /ko/2026/12/11/report-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-405.svg"
+image: "/assets/img/post-405.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 조사한 결과를 짧게 정리하여 전할 때, 보고서의 구성이 정해져 있으면 읽는 사람이 헤매지 않습니다. 결론을 앞에 둘지, 근거를 뒤에 둘지를 먼저 정해 두면 쓰기 쉬워집니다. 회의의 기록은 회의록 도입 전 확인 글에서, 제안의 형태는 제안서 도입 전 확인 글도 참고하세요.

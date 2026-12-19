@@ -7,7 +7,10 @@ translation_key: router-reconnects
 lang: th
 permalink: /th/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52101.svg
+image: /assets/img/post-52101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 ถ้า Wi-Fi หลุดทุกไม่กี่นาทีแล้วเชื่อมต่อใหม่ การประชุมทางวิดีโอหรืองานออนไลน์จะหยุดกลางคัน ถ้าไฟของเราเตอร์ดับแล้วติดใหม่ นั่นคือ "การรีสตาร์ต" แต่ถ้าไฟยังติดค้างและมีเพียงอุปกรณ์ที่หลุด นั่นคือ "การเชื่อมต่อใหม่" ซึ่งจุดที่ต้องสงสัยต่างกัน ที่นี่สรุปขั้นตอนแยกสาเหตุจากภาระที่น้อยก่อน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

@@ -7,7 +7,10 @@ translation_key: mouse-disconnects
 lang: vi
 permalink: /vi/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56026.svg
+image: /assets/img/post-56026.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi chuột bỗng dừng lại, hay con trỏ bay lớn, cái nghi đầu tiên là quanh kết nối. Cạn pin, khoảng cách đến receiver, ngắt kết nối Bluetooth là nguyên nhân thường gặp, và lỗi bản thân chuột suy nghĩ sau cùng. Xác nhận theo thứ tự ít tải.

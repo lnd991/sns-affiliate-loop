@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: ko
 permalink: /ko/2026/12/15/contract-digitization/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52162.svg"
+image: "/assets/img/post-52162.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 계약서의 디지털화에는, 전자계약, 종이의 계약서의 스캔, 도착한 데이터의 보존이라는 별개의 작업이 섞여 있습니다. 필요한 확인이 다르므로, 재택근무나 부업에서 계약서를 다루는 사람을 위해, 받은 뒤의 정리까지를 순서대로 정리합니다.

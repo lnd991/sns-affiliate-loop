@@ -7,7 +7,10 @@ translation_key: rental-server-contract-checklist
 lang: tl
 permalink: /tl/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-153.svg
+image: /assets/img/post-153.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagbubukas ng side job na website, kasama ng pagkuha ng domain, tiyakin muna ang mga kundisyon ng kontrata ng rental server kung saan ito ilalagay. Ang mga bagay na titingnan sa mismong website ay nakaayos sa artikulong mga kailangang kumpirmahin bago magbukas ng website para sa side job, at ang mga hakbang ng pagkuha ng domain ay sa pagkuha ng domain para sa side job na website.

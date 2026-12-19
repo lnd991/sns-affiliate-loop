@@ -7,7 +7,10 @@ translation_key: internet-contract-renewal-check
 lang: tl
 permalink: /tl/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55012.svg
+image: /assets/img/post-55012.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kung kailan na-re-renew ang line contract, at hanggang kailan dapat makipag-ugnayan kung hindi mag-renew, ay hindi masisigurong mahuhusgahan sa pag-alaala lamang. Dahil iba-iba ang kundisyon bawat operator, huwag ipasya sa impormasyon ng iba ang gabay sa halaga at panahon; kumpirmahin sa sariling contract document at My Page. Isulong sa pagkakasunod ng document, My Page, tala ng deadline, at pagtatala.

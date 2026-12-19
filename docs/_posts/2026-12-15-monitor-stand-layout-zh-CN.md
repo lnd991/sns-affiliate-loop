@@ -7,7 +7,10 @@ translation_key: monitor-stand-layout
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52213.svg
+image: /assets/img/post-52213.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 显示器支架看起来只是把画面抬高一段的工具，但几厘米的偏差就会改变脖子的角度和与眼睛的距离。在换购之前，把摆放按"坐・放・高度・距离・稳定性"的顺序确认。本简体中文版不包含日文版的联盟营销链接。

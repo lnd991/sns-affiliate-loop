@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/tablet-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-245.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 要把平板放進保護殼保管時，有時會考慮導入平板保護殼。選購前，先確認對應的平板尺寸與放入方式是很重要的。平板的選法可參考[平板的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-checklist/)，放置方式的確認可參考[平板支架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-stand-checklist/)。

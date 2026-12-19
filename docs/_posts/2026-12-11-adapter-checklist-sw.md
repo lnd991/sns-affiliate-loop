@@ -7,7 +7,10 @@ translation_key: adapter-checklist
 lang: sw
 permalink: /sw/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-278.svg
+image: /assets/img/post-278.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kompyuta au vifaa vya pamoja unapounganishwa, uchaguzi wa kibadilishi kinaweza kuzingatiwa. Kabla ya kuchagua, aina ya mstari na vifaa vinavyolingana uhubiriwe. Uthibitisho wa mwingiliano, uthibitisho kabla ya kuingiza USB-C hub, uunganisho wa picha, [uthibitisho kabla ya kuingiza kablo HDMI](/sns-affiliate-loop/sw/2026/12/11/hdmi-cable-checklist/) pia vinaweza kusaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

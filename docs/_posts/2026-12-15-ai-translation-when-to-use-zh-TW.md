@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52184.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 翻譯作為「先翻再說」的工具很方便，但用途不同，要求的正確性差異很大。只是讀國外的文章，一些不自然不成問題；另一方面，寄給客戶的郵件、契約書、公開的說明文，一個弄錯就會直接變成事故。本文把翻譯的目的分成「閱讀、傳達、留存」三種，整理交給 AI 的範圍與由人確認的範圍。本繁體中文版不包含日文版的聯盟行銷連結。

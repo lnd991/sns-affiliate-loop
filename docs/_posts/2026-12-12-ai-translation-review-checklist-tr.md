@@ -7,7 +7,10 @@ translation_key: ai-translation-review-checklist
 lang: tr
 permalink: /tr/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1307.svg
+image: /assets/img/post-1307.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Yapay zekâ çevirisi belge ve e-postaların taslağını kısa sürede hazırlar; ama anlam eksikleri, terim tutarsızlıkları ve doğal olmayan ifadeler bırakır. İş ortaklarına gönderilecek veya yayımlanacak metinlerde kullanım öncesi kontrol sırasını belirlemek gözden kaçanları azaltır. Araç seçimi için yapay zekâ yazım aracı seçme kontrol listesi, gizli bilginin ele alınışı için yapay zekâ sohbetini güvenli kullanma kontrol listesi yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

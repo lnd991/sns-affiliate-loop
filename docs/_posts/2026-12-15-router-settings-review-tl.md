@@ -7,7 +7,10 @@ translation_key: router-settings-review
 lang: tl
 permalink: /tl/2026/12/15/router-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52081.svg
+image: /assets/img/post-52081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang router ay maaaring gamitin nang maraming taon sa setting noong inilagay ito. Kapag nagsanib ang paglipat ng bahay, pagpapalit ng linya, pagpapalit ng terminal, pagdaragdag ng Wi-Fi para sa bisita at iba pa, nahahalo sa administration screen ang "setting na kinakailangan pa ngayon" at "bakas ng nakaraan". Ang pagsusuri muli ay hindi ang pagbabago ng lahat ng setting, kundi ang pagtatala ng kasalukuyang kalagayan at pagkumpirmahin isa-isa mula sa mga item na mataas ang priyoridad. Ang batayan ng administration screen ay sumangguni din sa checklist ng pagkumpirmahin ng paunang setup sa administration screen ng router, ang pag-save bago ang pagbabago ay sa checklist bago ang backup ng setting ng router, at ang pananaw ng pagsusuri ay sa checklist ng pagkumpirmahin bago simulan ang pagsusuri ng seguridad ng home Wi-Fi.

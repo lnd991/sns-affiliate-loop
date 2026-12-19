@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: hi
 permalink: /hi/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 शाम को सूरज ढलेगा, तो दिन में समस्या न था कमरा अचानक अंधेरा अनुभूति होने लगता है। रोशनी में चाल करते समय, कमरे की पूरी एक बार में रोशन करने से भी, हाथ की रोशनी से क्रम में व्यवस्थित करें, तो बेवजह नहीं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

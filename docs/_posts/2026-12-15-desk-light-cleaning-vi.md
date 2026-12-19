@@ -7,7 +7,10 @@ translation_key: desk-light-cleaning
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/desk-light-cleaning/
-image: /assets/img/post-52047.svg
+image: /assets/img/post-52047.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Đèn bàn là dụng cụ dùng hằng ngày bên cạnh. Bật liên tục thì bụi tích trên chụp đèn, cần mà tay chạm vào thì để lại vân tay. Bụi làm ánh sáng đục, và có khi vẫn đang hứng nhiệt quanh nguồn sáng. Thiết bị chiếu sáng là thứ dùng điện, nên chỉ lau qua loa cũng cần chú ý. Ở đây sắp xếp thủ tục xác nhận an toàn trước rồi tiến hành vệ sinh và kiểm tra theo từng bộ phận.

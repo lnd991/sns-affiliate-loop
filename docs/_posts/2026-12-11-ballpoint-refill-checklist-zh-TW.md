@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 持續書寫而墨水變淡時，有不換筆身、只換筆芯的方法。替換筆芯能否確實裝好，取決於筆身型號與筆芯長度是否相合。筆身的選法可參考[原子筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/ballpoint-pen-checklist/)，墨水補充可參考鋼筆墨水的選購前確認。

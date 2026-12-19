@@ -7,7 +7,10 @@ translation_key: wireless-lan-adapter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-396.svg
+image: /assets/img/post-396.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想把台式电脑或旧笔记本电脑连接到无线网络时，有了无线LAN网卡，无需增加布线即可连接。网卡能否使用，取决于支持的规格和插入位置是否与设备匹配。路由器侧的设置可参考《移动Wi-Fi路由器引入前确认》，布线的整理可参考《LAN线缆导入前确认》。本简体中文版不包含日文版的联盟营销链接。

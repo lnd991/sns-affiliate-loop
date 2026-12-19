@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/portable-monitor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-201.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 想將筆電畫面橫向擴展來作業時，可能會考慮選購行動螢幕。選購前，先確認連接方式與放置位置很重要。筆電的放置方式可參考筆電支架的選購前確認，螢幕周邊的配置可參考在家工作的螢幕支架與桌面人體工學。

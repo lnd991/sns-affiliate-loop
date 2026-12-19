@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 用喇叭聆聽 PC 聲音時，可能會考慮選購 PC 喇叭。選購前，先確認連接方式與放置位置很重要。聲音的確認步驟可參考網路會議的聲音檢查，耳麥的選用可參考在家工作的耳麥選擇。

@@ -7,7 +7,10 @@ translation_key: evening-room-lighting
 lang: ko
 permalink: /ko/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-52019.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 저녁에 해가 지면, 낮에는 문제가 없던 방이 갑자기 어둡게 느껴집니다. 조명을 궁리할 때는, 방 전체를 한꺼번에 밝게 하는 것보다, 손끝의 밝기부터 순서대로 정돈하면 무리가 없습니다.

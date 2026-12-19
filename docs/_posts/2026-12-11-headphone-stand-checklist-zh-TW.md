@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/headphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在書桌上使用耳機時，可能會考慮使用耳機架。選購前，先確認放置位置與尺寸很重要。耳機的處理可參考居家辦公的耳麥選擇，書桌周邊的設備可參考 PC 喇叭的選購前確認。

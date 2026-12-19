@@ -7,7 +7,10 @@ translation_key: learn-review-notes-method
 lang: ko
 permalink: /ko/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52040.svg
+image: /assets/img/post-52040.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 회고 노트가 이어지지 않는 원인은 대개 「길게 쓰려는」 것입니다. 짧은 형식을 정해 막힌 점과 다음 한 걸음만 남기면 바쁜 날에도 이어갈 수 있습니다. 쓴 내용은 주에 한 번 다시 보고 다음 학습에 반영합니다.

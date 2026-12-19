@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56001.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 行動電源的更換，不是用使用年數，而是依機身的狀態與充電的變化判斷。經濟產業省呼籲，蓄電池受到強烈的衝擊或高溫損傷時，可能導致發熱・起火，充電中或使用中感覺到異常的熱時，請立刻關閉電源停止充電。這裡從應該立刻更換的徵兆依序確認。本繁體中文版不包含日文版的聯盟行銷連結。

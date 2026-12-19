@@ -7,7 +7,10 @@ translation_key: cork-board-checklist
 lang: fa
 permalink: /fa/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-339.svg
+image: /assets/img/post-339.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که یادداشت‌ها یا جدول برنامه‌ها را روی دیوار نصب می‌کنیم، دفعات دیده‌شدن افزایش می‌یابد. در تخته چوب‌پنبه، راحتی استفاده با سازگاری سنگینی اقلام ثابت‌شده و نوع سوزن تغییر می‌کند. برای روش انتخاب پین فشاری، بررسی پیش از راه‌اندازی پین فشاری را و برای چیدمان یادداشت‌های چسبان، بررسی پیش از راه‌اندازی برچسب چسبان را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

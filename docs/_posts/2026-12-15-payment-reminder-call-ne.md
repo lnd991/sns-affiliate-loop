@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: ne
 permalink: /ne/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 भुक्तानी-म्याद नाघे पनि भुक्तानी पुष्टि नहुँदा, चाँडो फोन गर्ने-सोच आउँछ, तर तयारी बिना गर्दा «पहिले नै तिरिसकियो होला» भन्ने फरक-फरक-बुझाइकै बीचमा कुरा अगाडि बढ्न-सजिलो हुन्छ। फोनअघि, बिल·भुक्तानी-अवस्था·सम्पर्क-ठाउँ·भन्नुपर्ने मुख्य-बुँदाको क्रममा जाँच्दा, तथ्य-आधारित छोटो फोन बनाउन-मिल्छ।

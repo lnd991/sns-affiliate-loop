@@ -7,7 +7,10 @@ translation_key: invoice-trouble
 lang: ne
 permalink: /ne/2026/12/15/invoice-trouble/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52145.svg
+image: /assets/img/post-52145.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 इन्भ्वाइस-वरपरको समस्या, कारण एउटै हुनुपर्ने हुँदैन। «इन्भ्वाइस आएन», «भुक्तानी-म्याद नाघे पनि भुक्तानी आएन», «रकम मिलेन भनियो» भन्ने लक्षण अनुसार, जाँच्ने ठाउँ र सम्पर्कको क्रम फेरिन्छ। हतारमा फेरि बनाउने वा अनुरोध दोहोर्याउनुअघि, लक्षण छुट्याई तथ्य रेकर्ड गर्नुहोस्।

@@ -7,7 +7,10 @@ translation_key: displayport-cable-checklist
 lang: fa
 permalink: /fa/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-428.svg
+image: /assets/img/post-428.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که نمایشگر و کامپیوتر را متصل می‌کنیم، نمایش یا عدم نمایش با سازگاری شکل ترمینال تعیین می‌شود. در کابل DisplayPort، آرامش‌بخش است که پیش از این بررسی کنیم شکل ترمینال و طول کابل با محل نصب سازگار است یا خیر. کابل ترمینال دیگر را بررسی پیش از راه‌اندازی کابل HDMI و نمایشگرهای قدیمی را بررسی پیش از راه‌اندازی کابل VGA نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

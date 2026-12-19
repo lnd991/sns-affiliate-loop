@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56003.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 螢幕的畫面上灰塵或指紋明顯時，會想用面紙快速擦掉。但液晶面板的表面很纖細，布或液體用錯，會導致傷痕或變色。這裡以 EIZO 與 Dell 的官方支援說明為基礎，整理不弄壞的手續。本繁體中文版不包含日文版的聯盟行銷連結。

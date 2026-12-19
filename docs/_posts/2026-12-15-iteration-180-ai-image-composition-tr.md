@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 lang: tr
 permalink: /tr/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI görsel üretiminde «ana özne istediğim yerde yok», «arka planda gömülüyor» hissettiğinizde neden yalnızca modelin sınırı olmak zorunda değildir. Resmi belgelerin ortak önerisi, kompozisyonu his diliyle değil ana özne · yerleşim · oran · bakış açısı gibi somut bilgiye ayırarak yazmaktır. İş ve belge hazırlamada görsel kullananlar için belirtme sırasını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

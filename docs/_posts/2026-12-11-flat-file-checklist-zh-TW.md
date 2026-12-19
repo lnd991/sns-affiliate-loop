@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 若要把文件以有厚度的整疊保管，先看扁平文件夾的裝訂夾具與封面硬度，會更容易挑選。平的裝訂夾具是將文件疊放後夾住的型式，先決定要裝訂的文件厚度與範圍，再找適合的產品。相關的確認也整理在活頁夾的選購前確認與透明資料本的選購前確認。

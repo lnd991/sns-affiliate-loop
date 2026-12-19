@@ -7,7 +7,10 @@ translation_key: ai-minutes-safety-check
 lang: hi
 permalink: /hi/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52173.svg
+image: /assets/img/post-52173.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI कार्यवृत्त, बैठक की आवाज़ या ट्रांसक्रिप्ट को एक साथ इनपुट करके, मुख्य बिंदु या ToDo छोटे समय में बनाता है। दूसरी ओर, बैठक में ग्राहक का नाम, स्वास्थ्य की बात, मानव संसाधन का मूल्यांकन, अप्रकाशित योजना आदि, बाहर निकालना न चाहती सूचना भी शामिल होती है। यहाँ 'देने से पहले', 'निकलने के बाद', 'साझा करने से पहले' के 3 चरणों में जाँचने वाले बिंदु व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

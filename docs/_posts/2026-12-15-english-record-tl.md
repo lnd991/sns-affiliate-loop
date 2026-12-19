@@ -7,7 +7,10 @@ translation_key: english-record
 lang: tl
 permalink: /tl/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang tala ng pag-aaral ng Ingles ay hindi tumatagal kapag ang mismong pagtatala ang layunin. Ang mahalaga ay talang napagpapasyahan ang "ano ang susunod na gagawin" kapag bumalik sa kalaunan. Kapag bibilugan ang mga item na isusulat, hihiwalayin kada kasanayan, at gagawin sa anyo ng pagsusuri muli isang beses kada linggo lamang, matutuloy nang hindi dinadagdagan ang pasanin.

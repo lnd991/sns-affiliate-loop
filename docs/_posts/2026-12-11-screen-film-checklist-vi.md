@@ -7,7 +7,10 @@ translation_key: screen-film-checklist
 lang: vi
 permalink: /vi/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-264.svg
+image: /assets/img/post-264.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi dán miếng dán bảo vệ màn hình, điều quan trọng là trước hết xác nhận thiết bị tương thích và cách dán trước khi chọn. Cùng với đó, nếu xác nhận cả kích thước, cách tháo và nơi cất giữ, việc nắm các bước sau khi dán sẽ dễ hơn. Về cách đặt với các thiết bị ngoại vi, hãy tham khảo thêm bài Kiểm tra trước khi dùng ốp máy tính bảng và bài Kiểm tra trước khi dùng nắp che webcam.

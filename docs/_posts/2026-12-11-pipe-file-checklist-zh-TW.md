@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/pipe-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 管式檔案夾是在插入文件後，將管夾闔起整理的結構，先確認開閉是否容易與放置位置，選購起來會更順利。管夾是否不會中途卡住、能闔到最後，文件孔位是否對齊金屬件的位置，都是購買前想查看的重點。相關的確認也整理在活頁夾的選購前確認與平式檔案夾的選購前確認中。

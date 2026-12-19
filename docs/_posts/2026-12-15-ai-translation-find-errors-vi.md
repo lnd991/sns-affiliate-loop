@@ -7,7 +7,10 @@ translation_key: ai-translation-find-errors
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-translation-find-errors/
-image: /assets/img/post-52199.svg
+image: /assets/img/post-52199.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Dịch AI thường trả lại văn bản tiếng Nhật nghe có vẻ tự nhiên về mặt ngữ pháp. Tuy nhiên, đọc tự nhiên và truyền đúng nghĩa của văn bản gốc là chuyện khác. Lỗi lặng lẽ chen vào dưới dạng nghĩa bị đảo, điều kiện bị thiếu, con số bị thay đổi. Ở đây, thay vì đọc lại bản dịch đồng đều từ đầu đến cuối, chúng tôi sắp xếp thủ tục tìm và phân loại theo thứ tự từ chỗ dễ sinh lỗi.

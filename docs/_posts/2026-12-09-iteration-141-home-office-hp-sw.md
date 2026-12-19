@@ -7,7 +7,10 @@ translation_key: iteration-141-home-office-hp
 lang: sw
 permalink: /sw/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-141.svg
+image: /assets/img/post-141.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Biashara pamoja nyumbani, tovuti ni eneo la utangazaji wa habari. Hapa, lengo na lengwa waziwe, mpangilio kutoka kufikiria mpangilio, kuhubiri baada ya kutangazwa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

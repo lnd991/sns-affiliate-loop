@@ -7,7 +7,10 @@ translation_key: memo-stand-checklist
 lang: tl
 permalink: /tl/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-305.svg
+image: /assets/img/post-305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag isinaalang-alang ang paggamit ng memo stand, tiyakin muna bago pumili ang saklaw ng mga memong itatayo at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, maaari ring tingnan ang pagsusuri bago gumamit ng sticky notes at ang pagsusuri bago gumamit ng desk whiteboard.

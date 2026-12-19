@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 不使用鍵盤時要覆蓋的話，可能會考慮導入鍵盤保護罩。選購之前，先確認尺寸與安裝方式是很重要的。輸入裝置的選法可參考在家工作的滑鼠與鍵盤，桌面上的配置可參考在家工作的桌面整理。

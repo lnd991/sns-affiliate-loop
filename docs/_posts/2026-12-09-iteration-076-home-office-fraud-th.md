@@ -7,7 +7,10 @@ translation_key: iteration-076-home-office-fraud
 lang: th
 permalink: /th/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-076.svg
+image: /assets/img/post-076.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อทำงานที่บ้าน จะใช้เครื่องปลายทางและการสื่อสารในบ้านจัดการสารสนเทศงาน จึงสำคัญที่จะวางมาตรการต่อกลอุบายฟิชชิงที่แฝงเป็นอีเมลหรือเว็บไซต์ เว็บไซต์ "ความปลอดภัยไซเบอร์สำหรับประชาชน" ที่กระทรวงกิจการภายในและการสื่อสารญี่ปุ่นเผยแพร่ แสดงมาตรการต่อฟิชชิงและการโจมตีแบบมุ่งเป้า ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

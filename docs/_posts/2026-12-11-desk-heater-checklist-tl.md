@@ -7,7 +7,10 @@ translation_key: desk-heater-checklist
 lang: tl
 permalink: /tl/2026/12/11/desk-heater-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-387.svg
+image: /assets/img/post-387.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa desk heater, kung itatakda muna ang lugar ng paglalagay at ang paraan ng pagkuha ng kuryente bago pumili, hindi na malilito sa pag-install kapag dumating ito. Sukatin ang espasyo sa paanan at ang posisyon ng saksakan, at tiyakin din sa gabay ang paraan ng paglipat ng temperatura at ang paggamit ng timer. Para sa pagsasaayos ng paglalagayan ng mga paa, makatutulong ang mga kailangang tingnan bago bumili ng footrest, at para sa paghahambing ng mga paraan ng pag-iinit ng paanan, ang mga kailangang tingnan bago bumili ng foot warmer.

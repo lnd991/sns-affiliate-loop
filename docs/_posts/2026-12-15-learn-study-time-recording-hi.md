@@ -7,7 +7,10 @@ translation_key: learn-study-time-recording
 lang: hi
 permalink: /hi/2026/12/15/learn-study-time-recording/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53033.svg
+image: /assets/img/post-53033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 सीखने के समय का रिकॉर्ड, सटीकता से भी 'जारी रखा जा सकता है' पहले है। बारीक टैग या विषय वर्गीकरण बहुत बढ़ाएँगे, तो रिकॉर्ड ख़ुद ही भार बनकर नहीं चलता। शुरुआत और अंत ही बचाकर, सप्ताह में एक बार ही फिर देखने वाला न्यूनतम तरीका संकलित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

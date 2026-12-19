@@ -7,7 +7,10 @@ translation_key: iteration-113-home-office-work-life-balance
 lang: ne
 permalink: /ne/2026/12/09/home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-113.svg
+image: /assets/img/post-113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्ने प्रचलन बस्दा, काम र निजी जीवनको सीमा रेखा अस्पष्ट हुन सजिलो हुन्छ। डेस्कलाई काम गर्ने ठाउँमा निश्चित गर्नु मात्र होइन, परिवारसँग बिताउने तरिका र समय प्रयोग गर्ने तरिका मिलाएर, कामको ध्यान कायम राख्दै परिवारसँगको सम्बन्ध पनि राम्रो राख्ने वातावरण बनाउनुहोस्।

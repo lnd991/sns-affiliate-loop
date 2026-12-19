@@ -7,7 +7,10 @@ translation_key: fiber-line-moving
 lang: ko
 permalink: /ko/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52097.svg
+image: /assets/img/post-52097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 이사에서 처음으로 헤매는 것이, 광회선을 「그대로 이전할지」, 「새로 계약하고 옛 회선을 해지할지」입니다. 회선은 생활과 일 양쪽에 직결되므로, 절차의 순서를 잘못하면, 이사 직후에 네트를 쓸 수 없는 기간이 생깁니다. 여기서는, 제공 지역의 확인부터 개통 공사, 개통 후의 확인까지를 순서대로 정리합니다.

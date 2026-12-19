@@ -7,7 +7,10 @@ translation_key: business-card-folder-checklist
 lang: fa
 permalink: /fa/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-324.svg
+image: /assets/img/post-324.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 طرف معامله دریافت کارت ویزیت، بعد جستجو راحت، مرتب بگذارید. پوشه کارت ویزیت انتخاب، سایز کارت، تعداد جیب، جهت باز، اضافه کردن ترتیب بگذارید، تردید سخت می‌شود. خارج کردن سریع کارت در تأیید قبل از راه‌اندازی کیس کارت ویزیت، سند به سند ذخیره در تأیید قبل از راه‌اندازی فایل شفاف هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

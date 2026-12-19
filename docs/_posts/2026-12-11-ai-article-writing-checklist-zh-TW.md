@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 即使使用 AI 文章生成工具製作草稿，公開前的確認步驟仍須由人進行。尤其數值與專有名詞要確認依據，標示或條件的表現要檢視是否與實際內容不符。發佈內容的企劃可參考內容行銷的進行方式，含廣告文章的確認可參考[在文章加入聯盟廣告前的標示、內容與合作確認](/sns-affiliate-loop/zh-tw/2026/12/10/iteration-142-affiliate-advertising-checklist/)。

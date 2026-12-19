@@ -7,7 +7,10 @@ translation_key: bookshelf-load-limit
 lang: ne
 permalink: /ne/2026/12/15/bookshelf-load-limit/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52221.svg
+image: /assets/img/post-52221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किताबको ताक "कति पुस्तक अटाउँछ" भन्ने आधारले छान्ने बानी हुन्छ, तर ताक-बोर्डले थाम्ने कुरा पुस्तकको सङ्ख्या होइन, तौल हो। भार-क्षमता छोडेरै भरिभराउ गर्दा ताक-बोर्ड थाँती लाग्ने, पछिल्लो बोर्ड निस्कने, पल्टिने समस्यामा जान्छ। राख्नुअघि जाँच गर्न चाहेको क्रम यहाँ सङ्गठित गरिएको छ।

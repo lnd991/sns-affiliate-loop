@@ -7,7 +7,10 @@ translation_key: ups-checklist
 lang: tl
 permalink: /tl/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-254.svg
+image: /assets/img/post-254.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag gustong hindi matigil ang mga kagamitan kahit may pagkawala ng kuryente, maaaring isaalang-alang ang paggamit ng UPS. Bago pumili, mahalagang tiyakin ang mga kagamitang ikokonekta at ang lugar ng paglalagyan. Para sa pangkalahatang pagsusuri sa paligid ng power supply, makatutulong ding tingnan ang power at outlet para sa work-from-home, at para sa ibang paraan ng pagkakaroon ng pinagkukunan ng kuryente, ang mga kailangang tingnan bago gumamit ng portable power.

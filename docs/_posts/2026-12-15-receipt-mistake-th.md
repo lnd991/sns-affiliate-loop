@@ -7,7 +7,10 @@ translation_key: receipt-mistake
 lang: th
 permalink: /th/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52166.svg
+image: /assets/img/post-52166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 ใบเสร็จ แม้ไม่สังเกตทันทีตอนรับ ก็มักเกิด อ้าว? ตอนที่รวมค่าใช้จ่าย ชื่อผู้รับว่างเปล่า เลขจำนวนเงินผิด วันที่เป็นวันอื่น ไม่เห็นหมายเลขจดทะเบียน อย่างไรก็ตาม การรีบเขียนแก้เองหรือทิ้งเสีย คือการรับมือที่แย่ที่สุด ที่นี่จะจัดลำดับการตรวจสอบและวิธีแก้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

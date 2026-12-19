@@ -7,7 +7,10 @@ translation_key: mesh-device-settings-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52226.svg
+image: /assets/img/post-52226.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mesh Wi-Fi是多台设备作为一个网络工作的机制。增加节点时、搬家或改变布局使摆放位置变化时、固件更新时，设置会在不知不觉间与"现在的住所"不再匹配。重新审视的目的不是把全部初始化，而是在保留现状的同时，把不起作用的设置和危险的设置逐个修正。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: colored-pencil-checklist
 lang: sw
 permalink: /sw/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-444.svg
+image: /assets/img/post-444.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Daftari inapokuwa inagawanywa au mweupe wa mweupe unaorangisha, penseli za rangi hutumiwa, rangi huweza kugawa maana, kwa hivyo wakati wa kurejea kuangalia maudhui yanafuata kwa urahisi. Rangi nyingi zinapokuwa zina changanya uchaguzi, kwanza rangi zinazotumika ziamuliwe kabla ya kuzuia. Chombo cha kurekebisha chini, [uthibitisho kabla ya kuingiza kuchuja penseli](/sns-affiliate-loop/sw/2026/12/11/pencil-sharpener-checklist/), chombo cha kuandika upya, [uthibitisho kabla ya kuingiza kisu cha kufuta](/sns-affiliate-loop/sw/2026/12/11/eraser-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

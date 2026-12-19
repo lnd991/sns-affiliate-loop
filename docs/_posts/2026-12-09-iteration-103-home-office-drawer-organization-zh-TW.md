@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 要保持桌面寬敞，抽屜的使用方式影響很大。什麼都塞進去的話，會找不到需要的東西；反之收納增加太多的話，尋找的時間反而變長。本文整理抽屜的整理步驟與維持的規則。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: desk-mat-sliding
 lang: th
 permalink: /th/2026/12/15/desk-mat-sliding/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54015.svg
+image: /assets/img/post-54015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 สาเหตุที่แผ่นรองโต๊ะเลื่อน มักเป็นการซ้อนทับกันไม่เฉพาะตัวแผ่นรองเอง แต่รวมถึงผิวของแผ่นท็อป สภาพด้านล่าง และวิธีเคลื่อนของสิ่งของที่วางบนแผ่นรอง ก่อนเพิ่มแผ่นกันลื่น ให้ตรวจว่าเลื่อนที่ไหน ให้ทบทวนตามลำดับ แผ่นท็อป ด้านล่าง สิ่งของที่วาง และขนาด ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

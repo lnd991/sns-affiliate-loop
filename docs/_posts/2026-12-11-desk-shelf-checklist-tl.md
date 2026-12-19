@@ -7,7 +7,10 @@ translation_key: desk-shelf-checklist
 lang: tl
 permalink: /tl/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-360.svg
+image: /assets/img/post-360.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag dumadami ang mga bagay sa ibabaw ng desk, lumilitaw ang nais na magdagdag ng istante at pagsunurin ang mga ito nang pataas. Sa desk shelf, nagbabago ang kadalian ng paggamit ng mesa ayon sa pagkatugma ng bigat ng mga ilalagay at ang paraan ng pag-install. Para sa pag-iimbak sa ibabaw ng mesa, makatutulong ang mga kailangang tingnan bago gumamit ng pen pot, at para sa taas ng screen, ang mga kailangang tingnan bago gumamit ng monitor riser.

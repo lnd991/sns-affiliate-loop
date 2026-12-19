@@ -7,7 +7,10 @@ translation_key: headset-before-reset
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svg
+image: /assets/img/post-52017.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 耳麦连不上、只有一边出声、会议里麦克风不被识别。这种时候最先想试的是初始化。但初始化会消掉配对的记录和按音色调好的设置，重做起来费工夫。如果原因是没电或PC的设置，初始化也不会改变症状。基于官方信息，整理初始化之前确认的顺序。本简体中文版不包含日文版的联盟营销链接。

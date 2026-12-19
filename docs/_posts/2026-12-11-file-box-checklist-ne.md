@@ -7,7 +7,10 @@ translation_key: file-box-checklist
 lang: ne
 permalink: /ne/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-320.svg
+image: /assets/img/post-320.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात उभ्याएर मेजको छेउमा राख्ने अवस्थामा फाइल बक्स प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि उभ्याउने कागजातको दायरा र बक्सको गहिराइ जाँचीराख्नु जरुरी छ। कागजात छुट्याउने तरिकाका लागि क्लियर फाइल किन्नुअघिको जाँच, कागजात उभ्याएर पढ्ने तरिकाका लागि [फाइल स्ट्यान्ड किन्नुअघिको जाँच — राख्ने कागजात र आकारको जाँच](/sns-affiliate-loop/ne/2026/12/11/file-stand-checklist/) पनि हेर्नुहोस्।

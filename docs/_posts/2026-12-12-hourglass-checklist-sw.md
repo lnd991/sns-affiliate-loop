@@ -7,7 +7,10 @@ translation_key: hourglass-checklist
 lang: sw
 permalink: /sw/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-442.svg
+image: /assets/img/post-442.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Muda wa kusikiliza unapokuwa unatakiwa kuamua, muda wa mchanga wa saa ya mchanga kupungua kisherikishi kinatumika kama kielelezo, muda uliobaki unaweza kuonekana si kwa nambari bali kwa kupungua kwa mchanga. Saa ya mchanga haitumii betri wala sauti, na kigeugeu tu huisha muda sawa mara kwa mara, kwa hivyo kuweka kwenye meza pekee huwa ni ishara ya kigawanyo. Mazingira ya kazi, [dijitali detoksi ya kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-137-home-office-digital-detox/), mpangilio wa muda wa siku, [usimamizi wa muda wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-108-home-office-scheduling/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

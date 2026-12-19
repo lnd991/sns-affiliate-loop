@@ -7,7 +7,10 @@ translation_key: whiteboard-marker-checklist
 lang: ne
 permalink: /ne/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-322.svg
+image: /assets/img/post-322.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ह्वाइटबोर्डमा लेख्ने विषयवस्तु बढ्दै जाँदा मार्कर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छान्नुअघि के लेख्ने र कसरी मेटाउने जाँचेर राख्नु जरुरी छ। पाटीको तयारीका लागि डेस्क ह्वाइटबोर्ड किन्नुअघिको जाँच, र मेटिन छैन भन्ने लेखाइ सम्हाल्नुका लागि तेल आधारित मार्कर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

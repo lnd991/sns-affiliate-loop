@@ -7,7 +7,10 @@ translation_key: chair-squeak
 lang: ko
 permalink: /ko/2026/12/15/chair-squeak/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52015.svg"
+image: "/assets/img/post-52015.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 앉을 때마다 '삐걱삐걱' 소리가 나면, 조용한 회의의 최중에도 신경 쓰이는 것입니다. 삐걱거리는 소리의 대부분은, 나사의 풀림이나 부품끼리의 마찰이 원인입니다. 교체하기 전에, 조임부터 순서대로 확인합니다.

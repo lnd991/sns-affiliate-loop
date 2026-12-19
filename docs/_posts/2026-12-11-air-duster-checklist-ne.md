@@ -7,7 +7,10 @@ translation_key: air-duster-checklist
 lang: ne
 permalink: /ne/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-359.svg
+image: /assets/img/post-359.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 किबोर्डका खाँबा वा हावा निस्कने खाँबमा जम्मा भएको धुलो मेट्दा मात्र सजिलै हट्दैन। एयर डस्टर फुकाउने ठाउँ र नोजलको दिशा निर्धारण गरेपछि प्रयोग गर्दा वरपर फैलिन कम हुन्छ। किबोर्डको प्रयोगका लागि किबोर्ड कभर किन्नुअघिको जाँच, डेस्क वरपरको सफा गर्ने कामका लागि मोनिटर क्लिनर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

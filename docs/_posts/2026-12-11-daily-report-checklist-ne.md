@@ -7,7 +7,10 @@ translation_key: daily-report-checklist
 lang: ne
 permalink: /ne/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-408.svg
+image: /assets/img/post-408.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 दिनको अन्त्यमा छोटो रेकर्ड राख्दा भोलिपल्ट बिहानको तयारी निर्धारण गर्न सजिलो हुन्छ। दैनिक रिपोर्ट कहिले के लेखेर के भोलिपल्टसम्म बाँकी राख्ने निर्धारण गरेर राख्दा लामो समयसम्म चल्छ। हप्ता एकाइमा जोड्ने तरिका हप्तावारी रिपोर्ट लेख्नुअघिको जाँच, बैठकको रेकर्ड बैठक मिनेट लेख्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

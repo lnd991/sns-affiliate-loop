@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 作為小型聚會或洽談的地點，有時會使用租借空間。預約前先確認人數、使用時間與設備，當天的準備會比較容易進行。會議室的使用可參考「出租辦公室與會議室出租的使用前確認」，地址相關的準備可參考「虛擬辦公室的使用前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

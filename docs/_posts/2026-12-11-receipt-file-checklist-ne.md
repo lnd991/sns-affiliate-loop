@@ -7,7 +7,10 @@ translation_key: receipt-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-363.svg
+image: /assets/img/post-363.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 रसिद प्राप्त भएको मात्रै थन्क्याइराख्दा, कहिलेको हो भन्ने बुझ्न गाह्रो हुन्छ। फाइलमा मिलाउनुअघि, कुन रसिद राख्ने, कसरी छुट्याउने भनेर निर्धारण गरेर राख्दा, पछि खोज्न सजिलो हुन्छ। बिल सम्हाल्ने कुराका लागि बिल र इन्भ्वाइस प्रणालीसम्बन्धी लेख, फाइल बक्स छान्ने तरिकाका लागि फाइल बक्स प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

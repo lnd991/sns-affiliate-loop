@@ -7,7 +7,10 @@ translation_key: iteration-107-home-office-communication
 lang: th
 permalink: /th/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-107.svg
+image: /assets/img/post-107.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ในการประชุมออนไลน์ สีหน้าและการจังหวะพูดต่างจากการพบตัวต่อตัว เกิดปัญหาอย่างเสียงฟังไม่ชัดหรือไม่รู้จังหวะที่ควรพูดได้ นอกจากการตั้งค่าอุปกรณ์และเครื่องมือแล้ว ยังต้องออกแบบวิธีดำเนินการด้วย ที่นี่สรุปตั้งแต่การเตรียมจนถึงการติดตามหลังประชุม ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

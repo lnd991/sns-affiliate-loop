@@ -7,7 +7,10 @@ translation_key: ai-translation-when-to-use
 lang: ne
 permalink: /ne/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52184.svg
+image: /assets/img/post-52184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI अनुवाद «के न के अनुवाद गरिदिऊँ» भन्ने उपकरणका रूपमा सुविधाजनक छ, तर प्रयोगअनुसार माग गरिने शुद्धता धेरै फरक हुन्छ। विदेशी लेख पढ्ने मात्र भने, अलिकति अनौठोपन समस्या हुँदैन। अर्कोतर्फ, ग्राहकलाई पठाउने इमेल, सम्झौता-पत्र, सार्वजनिक गर्ने सूचना-पत्रमा, एउटा साटासाट नै त्यसै दुर्घटना बन्छ। यहाँ, अनुवादको उद्देश्यलाई «पढ्ने·बुझाउने·राख्ने» 3 मा विभाजन गरी, AI लाई जिम्मा लगाउने दायरा र मानिसले जाँच्ने दायरा सङ्गठित गर्छौं।

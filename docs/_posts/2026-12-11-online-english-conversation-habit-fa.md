@@ -7,7 +7,10 @@ translation_key: online-english-conversation-habit
 lang: fa
 permalink: /fa/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-152.svg
+image: /assets/img/post-152.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگام ادامه مکالمه انگلیسی آنلاین در فواصل دورکاری، اگر بازه زمانی شرکت در کلاس و مراحل آماده‌سازی را از پیش تعیین کنید، یادگیری بدون برهم‌زدن جریان کار ادامه می‌یابد. در اینجا، موارد بررسی پیش از کلاس، حین کلاس و پس از کلاس را به‌ترتیب ارائه می‌دهیم. روش چیدن زمان یادگیری را برنامه یادگیری در دورکاری و عادت کتاب‌خوانی و یادداشت‌برداری را تدابیر ادامه یادگیری با کتاب الکترونیکی نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

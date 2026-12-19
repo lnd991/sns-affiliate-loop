@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/sandpaper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-382.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要修整紙張或木材的邊角時，先決定要磨削的物品範圍與從哪個番數開始，就不會猶豫。番數依由粗到細的順序選擇，過程中一邊清除粉塵一邊磨削，作業比較容易持續。墊在下面的物品可參考切割墊的導入前確認；要劃線決定範圍時可參考[直尺的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/ruler-checklist/)。

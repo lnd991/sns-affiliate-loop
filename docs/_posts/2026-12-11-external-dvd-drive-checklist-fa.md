@@ -7,7 +7,10 @@ translation_key: external-dvd-drive-checklist
 lang: fa
 permalink: /fa/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-280.svg
+image: /assets/img/post-280.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 هنگامی که راه‌اندازی درایو DVD خارجی را در نظر می‌گیریم، مهم است نوع دیسک‌های خوانده‌شونده و روش اتصال را از پیش بررسی کنیم. برای آماده‌سازی اتصال، بررسی پیش از راه‌اندازی حافظه USB و برای مرتب‌سازی مربوط به خواندن، بررسی پیش از راه‌اندازی کارت‌خوان SD را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

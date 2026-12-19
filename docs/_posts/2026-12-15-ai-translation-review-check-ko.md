@@ -7,7 +7,10 @@ translation_key: ai-translation-review-check
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-review-check/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52032.svg"
+image: "/assets/img/post-52032.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역은 빠르게 하역문을 만들 수 있지만, 계약서나 안내문에서는 용어의 어긋남이나 주어의 바꿔 씀이 그대로 남습니다. 유창함만으로 판단하지 말고, 원문과 나란히 놓고 의미가 반전하지 않았는지, 용어가 맞춰져 있는지를 확인합니다. 짧은 문장으로 나눠 비교하면 틀림을 알아차리기 쉬워집니다.

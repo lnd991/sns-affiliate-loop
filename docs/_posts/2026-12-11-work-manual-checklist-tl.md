@@ -7,7 +7,10 @@ translation_key: work-manual-checklist
 lang: tl
 permalink: /tl/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-410.svg
+image: /assets/img/post-410.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang work manual ay hindi natatapos sa paggawa lamang; ito ay naging kapaki-pakinabang lamang kapag ina-update sa kamay ng gumagamit. Bago magsimulang magsulat, babawasan ang mga pagwawasto pagkatapos kung napagpasyahan kung hanggang saang hakbang ang isasama at kung sino at paano magpapakita ng mga pagbabago. Para sa paraan ng paglilista ng mga hakbang, makatutulong ang pagsusuri bago gumawa ng procedure document, at para sa paraan ng pagbabahagi sa mga kaugnay na tao, ang pagsusuri bago gumawa ng minutes.

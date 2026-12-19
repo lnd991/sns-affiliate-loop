@@ -7,7 +7,10 @@ translation_key: security-key-checklist
 lang: vi
 permalink: /vi/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-250.svg
+image: /assets/img/post-250.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Khi thêm phương thức xác nhận khác lúc đăng nhập, có trường hợp cân nhắc dùng khóa bảo mật (security key). Trước khi chọn, điều quan trọng là xác nhận dịch vụ tương thích và cách kết nối. Về bảo vệ thiết bị, hãy tham khảo thêm bài Kiểm tra trước khi dùng khóa máy laptop; về xác nhận màn hình, hãy tham khảo thêm bài Kiểm tra trước khi dùng nắp che webcam.

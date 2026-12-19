@@ -7,7 +7,10 @@ translation_key: compass-checklist
 lang: ne
 permalink: /ne/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-318.svg
+image: /assets/img/post-318.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 गोलो बनाउँदा कम्पास लिने सोच्न सकिन्छ। छान्नुअघि बनाउन चाहेको गोलोको आकार र कहाँ प्रयोग गर्ने जाँचेर राख्नु जरुरी छ। सम्बन्धित जाँचका लागि रुलर लिनुअघिको जाँच वा मेकानिकल पेन्सिल लिनुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

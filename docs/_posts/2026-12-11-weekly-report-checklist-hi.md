@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: hi
 permalink: /hi/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-409.svg
+image: /assets/img/post-409.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 एक हफ़्ते के काम पर नज़र डालें, तो अगले हफ़्ते क्या पहले रखना है, साफ़ दिखता है। साप्ताहिक रिपोर्ट में आँकड़े इकट्ठा करने का तरीका तय है या नहीं, इससे लिखने में लगने वाले समय की लंबाई बदल जाती है। रोज़ का रिकॉर्ड ‘डेली रिपोर्ट लेने से पहले की पुष्टि’ में, और इकट्ठा किए रिकॉर्ड की साझेदारी ‘रिपोर्ट लेने से पहले की पुष्टि’ में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

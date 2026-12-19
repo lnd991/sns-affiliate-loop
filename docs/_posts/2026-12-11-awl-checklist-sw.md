@@ -7,7 +7,10 @@ translation_key: awl-checklist
 lang: sw
 permalink: /sw/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-381.svg
+image: /assets/img/post-381.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Awuli inaweza kutumika wakati unapofunga vivo vidogo kwenye karatasi au kufanya vivo vya kugawanya. Utulivu wa mwisho na mwelekeo wa mkono huamua urahisi wa kufanya kazi kwenye eneo lililolengwa. Vifaa vya kufunga, [uthibitisho kabla ya kuingiza panchi](/sns-affiliate-loop/sw/2026/12/11/hole-punch-checklist/), vifaa vya kukata, uthibitisho kabla ya kuingiza kisu cha umeme pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

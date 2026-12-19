@@ -7,7 +7,10 @@ translation_key: ai-image-generation-safety-checklist
 lang: ne
 permalink: /ne/2026/12/12/ai-image-generation-safety-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1304.svg
+image: /assets/img/post-1304.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI तस्बिर फेरि बनाउन मिल्छ, तर एकपटक सार्वजनिक भएपछि खोज नतिजा, सामाजिक सञ्जाल र बुझाइएका काममा बाँकी रहन्छ। बनाउनुअघि र सार्वजनिक गर्नुअघिको जाँच छुट्याउँदा स्रोत र प्रयोगको दायरा बताउन सजिलो हुन्छ।

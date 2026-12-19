@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 要整理較薄的文件堆時，可能會考慮購入迴紋針。選購前，先確認形狀種類與夾附的文件張數很重要。較大的夾子可參考長尾夾的選購前確認，夾子的收納可參考夾子收納盒的選購前確認。

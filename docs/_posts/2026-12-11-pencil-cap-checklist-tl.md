@@ -7,7 +7,10 @@ translation_key: pencil-cap-checklist
 lang: tl
 permalink: /tl/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-390.svg
+image: /assets/img/post-390.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag isasama sa lalagyan ng mga lapis ang kaka-tasa na lapis, maaaring mabali o marumi ang dulo. Sa pencil cap, nakasalalay sa pagkakatugma sa kapal ng lapis ang tindi ng pagkakapit. Para sa pagpili ng lapis, makatutulong ang [mga kailangang tingnan bago bumili ng lapis](/sns-affiliate-loop/tl/2026/12/11/pencil-checklist/), at para sa kasangkapan sa pagtasa, ang [mga kailangang tingnan bago bumili ng pencil sharpener](/sns-affiliate-loop/tl/2026/12/11/pencil-sharpener-checklist/).

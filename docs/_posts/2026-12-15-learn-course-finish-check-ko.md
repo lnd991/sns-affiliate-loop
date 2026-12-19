@@ -7,7 +7,10 @@ translation_key: learn-course-finish-check
 lang: ko
 permalink: /ko/2026/12/15/learn-course-finish-check/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54036.svg
+image: /assets/img/post-54036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 온라인 강좌는 재생 버튼만 눌렀다고 끝나지 않습니다. 전체 단원 수와 소요 시간, 수료 조건, 기한 3가지를 먼저 파악해 두면 중간에 헤매기 어렵습니다. 시작 전에 전체 그림을 보고, 수강 중에 기록하고, 마지막에 수료 조건을 확인하는 순서로 진행합니다.

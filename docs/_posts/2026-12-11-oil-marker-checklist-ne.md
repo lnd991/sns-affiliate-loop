@@ -7,7 +7,10 @@ translation_key: oil-marker-checklist
 lang: ne
 permalink: /ne/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-314.svg
+image: /assets/img/post-314.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 कागजात वा औजारमा चिनो लगाउनका लागि तेलमा आधारित मार्कर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि चिनो लगाउने वस्तुको दायरा र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। सम्बन्धित जाँच हाइलाइटर प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख र बलपोइन्ट पेन प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

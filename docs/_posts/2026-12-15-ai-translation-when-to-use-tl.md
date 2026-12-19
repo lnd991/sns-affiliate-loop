@@ -7,7 +7,10 @@ translation_key: ai-translation-when-to-use
 lang: tl
 permalink: /tl/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52184.svg
+image: /assets/img/post-52184.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ang AI translation ay maginhawa bilang kasangkapang "isalin muna", ngunit lubos na magkaiba ang hinahangad na kawastuhan ayon sa layunin. Kung pagbabasahin lamang ang artikulo sa ibang bansa, hindi problema ang kaunting di-likas. Sa kabilang banda, sa email na ipapadala sa customer, kontrata, at gabay na ilalathala, ang isang maling pagpapalit ay direkta nang aksidente. Dito, hinihiwalay ang layunin ng pagsasalin sa tatlo na "bumasa, magpahayag, panatilihin", at iniaayos ang saklaw na ipagkakatiwala sa AI at saklaw na kinukumpirma ng tao.

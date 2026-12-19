@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52013.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 行動電源是與智慧型手機相同的鋰離子蓄電池製成的消耗品。壽命不只取決於時間，也隨熱・充電・衝擊・保管的方式而改變。以 Apple 的電池說明與經濟產業省・NITE（產品評價技術基盤機構）的安全注意為線索，整理長久使用的重新檢視方式。本繁體中文版不包含日文版的聯盟行銷連結。

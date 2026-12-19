@@ -7,7 +7,10 @@ translation_key: cable-cover-checklist
 lang: sw
 permalink: /sw/2026/12/11/cable-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-424.svg
+image: /assets/img/post-424.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ukuta kwenye miguu kamba zinapoelekezwa, miguu huwa wazi na usafi huwa rahisi. Kivuli cha kamba, kamba zinazopitia na chombo cha kukamba kinacholingana, huvutia kidogo. Upangaji wa kamba, [uthibitisho kabla ya kuingiza kamba ya kamba](/sns-affiliate-loop/sw/2026/12/11/cable-tie-checklist/), upangaji chini ya meza, [uthibitisho kabla ya kuingiza treya ya kamba](/sns-affiliate-loop/sw/2026/12/11/cable-tray-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: safety-pin-checklist
 lang: hi
 permalink: /hi/2026/12/11/safety-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-313.svg
+image: /assets/img/post-313.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 दस्तावेज़ या छोटी वस्तुएँ बाँधने के लिए सेफ़्टी पिन अपनाने पर विचार किया जाता है। चुनने से पहले बाँधने वाली वस्तुओं का दायरा और रखने की जगह पुष्टि कर लेना ज़रूरी है। मिलती-जुलती पुष्टि ‘पुश पिन लेने से पहले की पुष्टि’ और ‘मास्किंग टेप लेने से पहले की पुष्टि’ में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: ai-image-generation-safety-checklist
 lang: ko
 permalink: /ko/2026/12/12/ai-image-generation-safety-checklist/
 date: "2026-12-12 00:00:00 +0900"
-image: "/assets/img/post-1304.svg"
+image: "/assets/img/post-1304.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지는 다시 만들 수 있지만, 공개하면 검색 결과나 SNS, 납품물에 남습니다. 만들기 전과 공개 전의 확인을 나누면 출처와 이용 범위를 설명하기 쉬워집니다.

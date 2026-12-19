@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/display-resolution-changed/
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Màn hình đột nhiên thấy nhỏ hay chữ thô, bạn lo có phải màn hình hỏng. Thực tế, nhiều lý do như cài đặt độ phân giải đã đổi, chỉ tỷ lệ phóng đại đổi, kết nối hay đầu vào chuyển. Xác nhận theo thứ tự dễ sửa.

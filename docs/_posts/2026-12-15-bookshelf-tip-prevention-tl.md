@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 lang: tl
 permalink: /tl/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54018.svg
+image: /assets/img/post-54018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ang bookshelf, dahil mataas at mabigat ang laman, ay malaki ang epekto kapag natumba. Ang maliliit na pagyanig sa pang-araw-araw, o ang paraan ng paglalagay na isiniksik ang mga mabibigat na libro sa itaas na antas, ay nagiging pangyayari ng pagkatumba. Kumpirmahin sa pagkakasunod ng lugar ng paglalagay, paraan ng pagtutumpak, pagkakailangan ng pagkakabit, at pagsusuri pagkatapos ng lindol. Ang mismong gawain ng pagkakabit ay nakasalig sa pagsunod sa istruktura ng gusali at mga tagubilin ng manufacturer.

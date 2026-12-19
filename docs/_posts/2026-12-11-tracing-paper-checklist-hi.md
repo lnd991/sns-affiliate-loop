@@ -7,7 +7,10 @@ translation_key: tracing-paper-checklist
 lang: hi
 permalink: /hi/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-371.svg
+image: /assets/img/post-371.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 ट्रेसिंग पेपर में ज़रूरी आकार इस बात से बदलता है कि नीचे रखी आकृति या अक्षर उतारने (कॉपी करने) का काम कैसा है। इस्तेमाल शुरू करने से पहले उतारने की सीमा और काग़ज़ का आकार नाप लें, तो बीच में कम पड़ने या बाहर निकल जाने जैसी चूक कम होती है। उतारने की मात्रा का अनुमान ‘नोटबुक लेने से पहले की पुष्टि’ में, और रेखा खींचने वाला सामान ‘स्केल लेने से पहले की पुष्टि’ में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

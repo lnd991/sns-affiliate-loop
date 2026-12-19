@@ -7,7 +7,10 @@ translation_key: home-nas-backup-checklist
 lang: fa
 permalink: /fa/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-158.svg
+image: /assets/img/post-158.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 NAS خانگی به‌عنوان مقصدی که داده‌های پشتیبان را روی شبکه یکسان قرار می‌دهد، ارزیابی می‌شود. اگر پیش از راه‌اندازی، محدوده داده‌های ذخیره‌شونده و تقسیم نقش با مقصد ذخیره دیگر را تصمیم بگیرید، فراهم کردن وسیله بازیابی آسان‌تر می‌شود. برای اصول پشتیبان‌گیری، پشتیبان‌گیری و بازیابی کامپیوتر در کار خانگی و برای ذخیره سمت ابری، اشتراک فایل در کار خانگی را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

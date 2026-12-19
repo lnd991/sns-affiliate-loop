@@ -7,7 +7,10 @@ translation_key: smartphone-tripod-checklist
 lang: ko
 permalink: /ko/2026/12/11/smartphone-tripod-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-208.svg"
+image: "/assets/img/post-208.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 촬영이나 녹화를 위해 스마트폰 삼각대 도입을 검토하는 경우가 있습니다. 선택하기 전에 두는 방식과 높이의 조절을 확인해 두는 것이 중요합니다. 책상 위에 두는 방식은 [스마트폰 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/smartphone-stand-checklist/) 글을, 촬영 환경은 재택근무의 웹캠 글도 참고하세요.

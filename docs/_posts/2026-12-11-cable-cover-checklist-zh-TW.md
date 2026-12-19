@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cable-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-424.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 沿著牆壁鋪設線纜，腳邊會更清爽，也更容易打掃。配線槽是否不容易翹起，取決於穿線線纜的數量與黏貼面的材質是否相符。束起線纜的方法可參考[束線帶導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tie-checklist/)，桌下整理也可參考[理線槽導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tray-checklist/)。

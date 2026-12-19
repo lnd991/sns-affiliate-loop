@@ -7,7 +7,10 @@ translation_key: ai-image-free-tier
 lang: ko
 permalink: /ko/2026/12/15/ai-image-free-tier/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52192.svg"
+image: "/assets/img/post-52192.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지 생성의 '무료로 쓸 수 있다'는 말은 몇 장이든 자유롭게 만들 수 있다는 뜻이 아닙니다. 무료 플랜에서도 이미지의 생성이나 편집을 쓸 수 있지만, 쓸 수 있는 모델과 횟수에는 상한이 있고, 조건도 계정이나 지역에 따라 달라집니다. 여기서는 공식 페이지에서 확인할 수 있는 범위를 바탕으로, 무료 한도를 읽어 내는 확인 항목과 상한에 닿기 전에 할 수 있는 요령을 정리합니다.

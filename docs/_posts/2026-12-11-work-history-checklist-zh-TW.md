@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 職務經歷表是傳達至今工作經歷的文件。期間與實績是否整理得宜，會影響讀者能否理解。記載基本資料的文件可參考履歷表的撰寫前確認，提交文件的保存可參考檔案盒的選購前確認。

@@ -7,7 +7,10 @@ translation_key: floor-cushion-checklist
 lang: ne
 permalink: /ne/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-446.svg
+image: /assets/img/post-446.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 लामो समय बसेर गर्ने काममा, बस्ने सतहको उचाइ अलिकति फरक पर्दा मात्रै पनि कम्मर र घुँडाको अनुभव फरक पर्छ। जबुतो एक थप्दा बस्ने सतह माथि उठ्ने हुँदा, डेस्कसँगको उचाइको मेल पहिले हेरेर राख्नु राम्रो हुन्छ। खुट्टा मिलाउने भए फुटरेस्ट प्रयोग गर्नुअघिको जाँच, हातको आड भए डेस्क म्याट र रिस्ट रेस्ट पनि सँगै सहयोगी हुन्छ।

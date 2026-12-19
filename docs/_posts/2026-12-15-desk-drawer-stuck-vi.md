@@ -7,7 +7,10 @@ translation_key: desk-drawer-stuck
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/desk-drawer-stuck/
-image: /assets/img/post-53015.svg
+image: /assets/img/post-53015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi ngăn kéo bị kẹt, mạnh tay kéo ngay là phản tác dụng. Nhiều trường hợp chỉ là đồ bên trong bị chẹn, cũng có khi do ray bẩn hay ốc lỏng. Trong phạm vi mở được, xác nhận đồ trước, rồi tách nguyên nhân theo thứ tự không gượng ép.

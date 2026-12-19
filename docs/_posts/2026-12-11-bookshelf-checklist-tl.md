@@ -7,7 +7,10 @@ translation_key: bookshelf-checklist
 lang: tl
 permalink: /tl/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-283.svg
+image: /assets/img/post-283.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag magsasama-sama ng mga libro sa iisang lugar, maaaring isaalang-alang ang paggamit ng bookshelf. Bago pumili, mahalagang tiyakin ang saklaw ng ilalagyang mga libro at ang lugar ng paglalagyan. Para sa kasangkapang pumipigil sa pagkatagilid ng mga libro, tingnan din ang [Mga kailangang tingnan bago bumili ng bookend](/sns-affiliate-loop/tl/2026/12/11/bookend-checklist/), at para sa pag-iimbak ng mga dokumentong nakatayo, ang mga kailangang tingnan bago bumili ng file stand.

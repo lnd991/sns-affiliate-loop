@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: ne
 permalink: /ne/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 स्क्रिन अचानक सानो देखिने वा, अक्षर खुर्किलो देखिने हुँदा, मोनिटर बिग्रियो कि भन्ने चिन्ता लाग्छ। वास्तवमा, रेजोलुसनको सेटिङ फेरिएको, ठूलो देखाउने दर मात्र फेरिएको, जडान वा इनपुट सारिएको, जस्ता कारण धेरै हुन्छन्। सच्याउन सजिलो क्रममा जाँच्नुहोस्।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-326.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 磁鐵夾用來夾住文件或小物，再吸附在金屬面上。選購前，先確認要固定物品的厚度與吸附面是否為金屬，會更容易挑選。只用磁鐵固定的方式可參考[磁鐵的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnet-checklist/)，只用夾的方式可參考長尾夾的選購前確認。

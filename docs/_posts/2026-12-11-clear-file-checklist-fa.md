@@ -7,7 +7,10 @@ translation_key: clear-file-checklist
 lang: fa
 permalink: /fa/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-319.svg
+image: /assets/img/post-319.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 هنگامی که اسناد را جدا کرده حمل می‌کنیم، ممکن است راه‌اندازی فایل شفاف را در نظر بگیریم. پیش از انتخاب، مهم است اندازه اسناد قرارگرفته و تعداد جیب‌ها را بررسی کنیم. روش دوختن اسناد را بررسی پیش از راه‌اندازی بایندر و روش قرار دادن ایستاده اسناد را بررسی پیش از راه‌اندازی پایه فایل نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

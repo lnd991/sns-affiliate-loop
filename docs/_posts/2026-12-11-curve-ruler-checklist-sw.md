@@ -7,7 +7,10 @@ translation_key: curve-ruler-checklist
 lang: sw
 permalink: /sw/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-437.svg
+image: /assets/img/post-437.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ramani au grafu kama vile, mweupe usio wa mstari unaweza kuchorwa kwa mkono. Mistari ya mweupe, nafasi ya kuteka imekubaliwa awali, mistari ya mwisho huwa na mweupe. Vifaa vya mstari, uthibitisho kabla ya kuingiza mistari, vifaa vya pembe, uthibitisho kabla ya kuingiza mistari ya pembetatu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

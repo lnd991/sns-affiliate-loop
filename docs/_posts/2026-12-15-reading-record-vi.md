@@ -7,7 +7,10 @@ translation_key: reading-record
 lang: vi
 permalink: /vi/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52115.svg
+image: /assets/img/post-52115.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Bản ghi đọc sách càng cố viết cảm nghĩ dài càng không tiếp nổi. Nếu đọc xong không nhớ được "trong sách viết gì" mà lại mở từ đầu cùng cuốn sách, cái cần không phải tóm tắt chi tiết mà là manh mối ngắn cho chính mình tương lai. Ở đây sắp xếp quy trình thoải mái giữ 1 tờ ghi chú mỗi cuốn và biến thành dạng dùng được sau này.

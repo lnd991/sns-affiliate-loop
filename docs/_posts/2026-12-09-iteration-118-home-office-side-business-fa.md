@@ -7,7 +7,10 @@ translation_key: iteration-118-home-office-side-business
 lang: fa
 permalink: /fa/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-118.svg
+image: /assets/img/post-118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 در کار و کار دوم خانگی برای درآمد کسب، کار دوم نو starten، آمادگی و محیط‌سازی مهم است. خانه کار دوم اولین قدم و پایه‌های آمادگی افتتاح را پیشنهاد می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

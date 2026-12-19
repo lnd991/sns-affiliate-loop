@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在書桌前長時間工作時，為了整理腳的擺放位置，可能會考慮使用腳踏墊。放置前，先確認椅子高度、腳的擺放方式與角度調整方法很重要。椅子的選擇可參考居家辦公的椅子，姿勢的調整可參考居家辦公的姿勢。

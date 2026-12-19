@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/desk-humidifier-no-mist/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54012.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌上型加濕器沒有噴霧時，先從基本的確認開始，不要直接認定故障。沒有加水、水箱沒放正、濾網髒污等單純原因而停止的情況並不少。依電源周邊、水路、保養、放置位置的順序，沿著說明書的步驟確認。本繁體中文版不包含日文版的聯盟行銷連結。

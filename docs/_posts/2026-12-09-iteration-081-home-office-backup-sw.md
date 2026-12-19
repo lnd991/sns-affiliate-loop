@@ -7,7 +7,10 @@ translation_key: iteration-081-home-office-backup
 lang: sw
 permalink: /sw/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-081.svg
+image: /assets/img/post-081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ili kulinda data ya PC inayotumiwa kwenye kazi nyumbani, tunaweka sawa hatua za beti na uokoaji wa mfumo. Windows 11 ina vipengele vya beti vinavyoweza kutumika mara moja baada ya mipangilio ya awali. Hapa, kulingana na mwongozo wa Microsoft, tunaweka sawa mipangilio ya beti ya awali na hatua za uokoaji wakati wa matatizo ya mfumo. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

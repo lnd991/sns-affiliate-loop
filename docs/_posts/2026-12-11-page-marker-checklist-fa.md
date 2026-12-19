@@ -7,7 +7,10 @@ translation_key: page-marker-checklist
 lang: fa
 permalink: /fa/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-417.svg
+image: /assets/img/post-417.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 نشانگر صفحه ابزاری است که نازک بین صفحه مورد نظر کتاب یا سند قرار می‌گیرد و نشانه می‌گذارد. پیش از شروع استفاده، اگر تعیین کنید که بین کدام صفحه قرار می‌گیرد و هنگام استفاده نگه‌داری می‌شود، سرگردانی کم می‌شود. ابزارهای مشابه نشانه‌گذاری کاغذ را در بررسی پیش از راه‌اندازی نشانک کتاب (Bookmark) و «بررسی پیش از راه‌اندازی برچسب‌چسبان (Sticky Notes)» نیز می‌توان دید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

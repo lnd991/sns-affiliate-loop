@@ -7,7 +7,10 @@ translation_key: iteration-119-home-office-research
 lang: tl
 permalink: /tl/2026/12/09/home-office-research/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-119.svg
+image: /assets/img/post-119.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Sa pagsisimula ng work-from-home o side job, ang pagkolekta ng impormasyon at pagsasaliksik ng merkado ang susi ng tagumpay. Iniaalok dito ang mga paraan ng pagsisiyasat na sumusuporta sa side job na sisimulan sa bahay at ang proseso ng pagpapasya gamit ang impormasyon.

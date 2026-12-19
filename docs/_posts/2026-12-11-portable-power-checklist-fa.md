@@ -7,7 +7,10 @@ translation_key: portable-power-checklist
 lang: fa
 permalink: /fa/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-240.svg
+image: /assets/img/post-240.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در هنگام قطعی برق یا در بیرون برای شارژ دستگاه‌ها، ممکن است راه‌اندازی پاوربانک حمل‌و‌نقل را در نظر بگیرید. انتخاب قبل، مهم است دستگاه‌های شارژ‌شونده و محل قرارگیری را تأیید کنید. تنظیم محیط برق را بررسی پیش از راه‌اندازی برق و پریز در منزل و گزینه‌های حمل‌و‌نقل را بررسی پیش از راه‌اندازی پاوربانک موبایل نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

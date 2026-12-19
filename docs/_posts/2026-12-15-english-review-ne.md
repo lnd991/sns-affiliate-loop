@@ -7,7 +7,10 @@ translation_key: english-review
 lang: ne
 permalink: /ne/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52133.svg
+image: /assets/img/post-52133.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अङ्ग्रेजी सिकाइको पुनरावलोकन, नोट सुन्दर भर्नु उद्देश्य होइन। गरेको कुरा रेकर्ड गरी, नमिलेको कारण छुट्याई, अर्को 1 हप्तामा प्रयास गर्ने कुरा 1 निर्धारण गर्नका लागि हो। यहाँ, छोटो समयमा जारी रहने पुनरावलोकनको क्रम, रेकर्ड, वर्गीकरण, अर्को कदम, महिनामा एक पटक अहिलेको स्थान-पुष्टिको क्रममा सङ्गठित गरिएको छ।

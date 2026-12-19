@@ -7,7 +7,10 @@ translation_key: mobile-battery-long-life
 lang: ne
 permalink: /ne/2026/12/15/mobile-battery-long-life/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52013.svg
+image: /assets/img/post-52013.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 मोबाइल ब्याट्री स्मार्टफोनजस्तै लिथियम-आयन विद्युत-सञ्चय ब्याट्री प्रयोग गर्ने खर्चिलो सामान हो। आयु समयमात्रै होइन, तातो, चार्ज, झट्का, भण्डारण गर्ने तरिकाले फरक पर्छ। Apple को ब्याट्री-सूचना, र जापानको अर्थ, व्यापार तथा उद्योग मन्त्रालय तथा NITE (उत्पादन मूल्याङ्कन प्राविधिक आधार संस्था) को सुरक्षा-सतर्कतालाई आधार बनाई, लामो प्रयोगका लागि फेरि हेर्ने तरिका सङ्गठित गरिएको छ।

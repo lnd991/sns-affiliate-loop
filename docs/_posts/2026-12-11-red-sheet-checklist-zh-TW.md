@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-370.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 教材中，有時會將想記住的詞句用紅字書寫，再重疊紅色透明片來遮蓋。導入前先確認想遮蓋的範圍，以及透明片尺寸是否適合手邊教材，就能更容易挑選。遮蓋文字的機制可參考單字卡的導入前確認，使用顏色標記的方法可參考螢光筆的導入前確認。

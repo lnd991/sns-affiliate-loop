@@ -7,7 +7,10 @@ translation_key: dns-settings-review
 lang: tl
 permalink: /tl/2026/12/15/dns-settings-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52085.svg
+image: /assets/img/post-52085.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Paglipat ng linya, pagbili ng bagong router, pagdaragdag ng device para sa trabaho. Sa paligid ng mga oportunidad na ito, maaaring manatiling luma ang DNS setting lamang. Ang layunin ng pagsusuri muli ay hindi ang paglalagay ng "mas mabilis na setting", kundi ang pag-unawa kung saan at ano ang kasalukuyang itinatakda, at ang pagbabawas ng pag-overwrite na hindi maipaliliwanag. Ang palagay ay paghahanda ng kalagayang maaaring ibalik bago magbago.

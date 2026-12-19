@@ -7,7 +7,10 @@ translation_key: video-production-ordering-checklist
 lang: tl
 permalink: /tl/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-189.svg
+image: /assets/img/post-189.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag gagamitin ang video para sa pagpapakilala o pagpapaliwanag ng negosyo, maaaring ipagawa sa labas ang production. Bago mag-order, mahalagang napasyahan muna ang layunin, ang kinakailangang materyales, at ang haba ng video at deadline. Para sa pangkalahatang pagpapatuloy ng outsourcing, makatutulong ang mga hakbang sa pagsusuri kapag ipapaupa ang gawain, at para sa pagpaplano ng pagbabahagi ng nilalaman, ang pagpapatuloy ng content marketing.

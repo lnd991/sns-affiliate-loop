@@ -7,7 +7,10 @@ translation_key: voice-recorder-meeting-notes-checklist
 lang: ha
 permalink: /ha/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-157.svg
+image: /assets/img/post-157.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Lokacin da ake yin rikodin abin da ya faru a taro na yanar gizo, idan ka riga ka yanke yadda za a riƙa ɗaukar bayanan da kuma yadda za a kula da rikodin, za a yi sauƙi a duba abin da ke ciki daga baya. Don matakan duba sauti, duba Duba sautin taro na yanar gizo kuma. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

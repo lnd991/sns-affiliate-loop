@@ -7,7 +7,10 @@ translation_key: ring-file-checklist
 lang: ne
 permalink: /ne/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-347.svg
+image: /assets/img/post-347.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात खोलेकै अवस्थामा हेर्ने काम बढी हुन्छ भने, रिङले कोर्ने ढाँचा उपयुक्त हुन्छ। रिङ फाइलमा रिङको व्यास र प्वाल पार्ने स्थान कागजातसँग मिल्छ कि भन्नेले पल्टाउन सजिलो हुन्छ कि भन्ने निर्धारण गर्छ। प्वाल पार्नुअघि कागजात राख्ने तरिकाका लागि डकुमेन्ट फाइल किन्नुअघिको जाँच, कोर्ने तरिकाका लागि बाइन्डर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

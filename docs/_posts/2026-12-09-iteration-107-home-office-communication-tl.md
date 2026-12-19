@@ -7,7 +7,10 @@ translation_key: iteration-107-home-office-communication
 lang: tl
 permalink: /tl/2026/12/09/home-office-communication/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-107.svg
+image: /assets/img/post-107.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa mga online meeting, naiiba ang ekspresyon ng mukha at ang pagtitikin ng agwat kumpara sa personal, kaya may mga problemang gaya ng mahirap marinig ang boses at hindi malaman ang tamang oras ng pagsasalita. Bukod sa setting ng mga kagamitan at tool, kailangan din ng mga diskarte sa pagpapatakbo. Iniaayos dito mula sa paghahanda hanggang sa follow-up pagkatapos ng meeting.

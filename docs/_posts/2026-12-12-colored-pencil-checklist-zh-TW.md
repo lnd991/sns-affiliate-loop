@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在筆記上區分用途或用於圖解上色時，使用色鉛筆能以顏色區分意義，之後回頭查看也更容易掌握內容。顏色太多反而會猶豫不決，所以先決定要用的顏色再湊齊。整理筆芯的工具可參考「削鉛筆機的選購前確認」，重寫的工具可參考「橡皮擦的選購前確認」。

@@ -7,7 +7,10 @@ translation_key: cable-tray-checklist
 lang: ha
 permalink: /ha/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-352.svg
+image: /assets/img/post-352.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Idan kana son tattara kebul ɗin da ke ƙarƙashin tebur, idan ka fara yanke a ina da yadda za a ɗaura tire ɗin, zai fi sauƙi ka zaɓa. Bayan ka tabbata game da ɗaura shi a bayan saman tebur da kauri da adadin kebul ɗin da za a bi da shi, kwatanta girma. Don ajiyar da ke kewayen tebur, duba Tabbatarwa kafin shigar da akwatunan kebul, kuma don yadda za a ɗaure kebul, duba Tabbatarwa kafin shigar da ɗaurewar kebul. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

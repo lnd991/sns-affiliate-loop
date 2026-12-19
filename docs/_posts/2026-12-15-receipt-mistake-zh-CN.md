@@ -7,7 +7,10 @@ translation_key: receipt-mistake
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52166.svg
+image: /assets/img/post-52166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 收据即使刚收到时没注意，到汇总经费的阶段也可能“咦？”一下。抬头空着、金额位数不对、日期是别的日子、找不到登录号码——。不过，慌忙自己改写或扔掉是最不好的应对。这里整理确认和改正方法的顺序。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: business-card-folder-checklist
 lang: ne
 permalink: /ne/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-324.svg
+image: /assets/img/post-324.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कारोबारी संस्थाबाट पाएको व्यवसायिक कार्ड पछि खोजेर निकाल्न मिल्ने गरी मिलाएर राख्न चाहिन्छ। व्यवसायिक कार्डको फोल्डर छान्दा, कार्ड अटाउने साइज हो कि, तहको सङ्ख्या पुग्छ कि भन्नेका साथै थप्ने क्रम निर्धारण गरेर राख्दा जम्मा पर्न कम हुन्छ। कार्ड तुरुन्तै निकाल्ने तरिकाका लागि [व्यवसायिक कार्डको केस किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/business-card-case-checklist/), कागजातसहित भण्डारण गर्ने तरिकाका लागि क्लियर फाइल किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

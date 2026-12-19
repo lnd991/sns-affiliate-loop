@@ -7,7 +7,10 @@ translation_key: learn-study-time-recording
 lang: ko
 permalink: /ko/2026/12/15/learn-study-time-recording/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53033.svg
+image: /assets/img/post-53033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 학습 시간의 기록은 정확함보다 「이어질 수 있는 것」이 먼저입니다. 잘게 나눈 태그나 과목 분류를 늘리면 기록 자체가 부담이 되어 이어지지 않습니다. 시작과 종료만 남기고 주에 한 번만 다시 보는 최소 방법을 정리합니다.

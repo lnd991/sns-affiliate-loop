@@ -7,7 +7,10 @@ translation_key: security-camera-checklist
 lang: ko
 permalink: /ko/2026/12/11/security-camera-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-277.svg"
+image: "/assets/img/post-277.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 방범 카메라 도입을 검토하는 경우, 선택하기 전에 두는 장소와 연결 방법을 확인해 두는 것이 중요합니다. 실내의 웹캠 주변은 웹캠 커버 도입 전 확인 글을, 업무로 쓰는 카메라는 재택근무의 웹캠 글도 참고하세요.

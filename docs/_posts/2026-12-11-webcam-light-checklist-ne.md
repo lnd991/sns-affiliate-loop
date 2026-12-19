@@ -7,7 +7,10 @@ translation_key: webcam-light-checklist
 lang: ne
 permalink: /ne/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-362.svg
+image: /assets/img/post-362.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 वेबक्याम लाइट छान्नुअघि कति दायरासम्म उज्यालो पार्न चाहन्छु र क्यामेरा वा मोनिटरमा कसरी जडान गर्ने भनेर लेखेर राख्दा जाँच अगाडि बढ्छ। अनुहारको स्थान बस्ने तरिकाले फरक पर्ने हुँदा एकै ठाउँमा निर्धारण नगरी, वास्तवमै बसेको अवस्थामा परीक्षण गर्न मिल्छ कि हेर्नुहोस्। जडान वरपरको जाँचका लागि [वेबक्याम कभर प्रयोग गर्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/webcam-cover-checklist/), स्क्रिन वरपरको उज्यालोका लागि मोनिटर लाइट बार प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: iteration-151-device-bsod-record
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/iteration-151-device-bsod-record/
-image: /assets/img/post-51007.svg
+image: /assets/img/post-51007.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Màn hình xanh là màn hình "bug check (lỗi mã dừng)" mà Windows dừng xử lý khi quyết định không thể tiếp tục hoạt động an toàn. Phần lớn có thể quay lại thao tác thường bằng khởi động lại, nhưng nếu lặp lại cùng một mã dừng thì bản ghi để thu hẹp nguyên nhân có ích. Ở đây tóm tắt thông tin muốn lưu ngay sau khi màn hình xuất hiện, cùng nơi lưu trữ và cách dùng của nó.

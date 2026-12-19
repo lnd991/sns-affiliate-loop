@@ -7,7 +7,10 @@ translation_key: docking-station-checklist
 lang: ne
 permalink: /ne/2026/12/12/docking-station-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-491.svg
+image: /assets/img/post-491.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 नोटबुकमा डकिङ स्टेसन थप्दा पर्दा, किबोर्ड, माउस, नेटवर्क आदि एकैपटक जोड्न सकिन्छ र काम गर्ने बेला केबल निकाल्न-घुसाउने झन्झट घट्छ। तर सबै नोटबुक र डकिङ स्टेसनको जोडीले एकसरह काम गराउँछ भन्ने हुँदैन। सबैभन्दा पहिले नोटबुकको पोर्ट र जोड्न चाहेका उपकरणको सूची बनाएर राख्नु जरुरी छ। पोर्ट वरपरको आधारभूत कुराका लागि USB-C हब किन्नुअघिको जाँच, पर्दा जोड्ने कुराका लागि [डिस्प्लेपोर्ट केबल किन्नुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/displayport-cable-checklist/), र बिजुली वरपरका लागि पावर ट्याप किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

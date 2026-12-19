@@ -7,7 +7,10 @@ translation_key: portable-power-checklist
 lang: tl
 permalink: /tl/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-240.svg
+image: /assets/img/post-240.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nagcha-charge ng mga kagamitan sa oras ng pagkawala ng kuryente o sa labas, maaaring isaalang-alang ang paggamit ng portable power station. Bago pumili, mahalagang tiyakin ang mga kagamitang icha-charge at ang lugar ng paglalagay. Para sa pagsasaayos ng mga bagay na de-kuryente, makatutulong ang mga outlet at kuryente para sa work-from-home, at para sa mga portable na opsyon, ang pagsusuri bago gumamit ng mobile battery.

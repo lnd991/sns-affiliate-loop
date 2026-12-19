@@ -7,7 +7,10 @@ translation_key: iteration-091-home-office-chair
 lang: th
 permalink: /th/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-091.svg
+image: /assets/img/post-091.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 การนั่งทำงานเป็นเวลานานในงานที่บ้านเป็นสาเหตุของอาการปวดเอว บ่าแข็ง และการไหลเวียนโลหิตไม่ดี การเลือกเก้าอี้ทำงานที่เหมาะสมและการนั่งตามหลักเออร์โกโนมิกส์ช่วยลดภาระต่อร่างกาย ที่นี่สรุปเครื่องมือและวิธีการเพื่อเพิ่มประสิทธิภาพการทำงาน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

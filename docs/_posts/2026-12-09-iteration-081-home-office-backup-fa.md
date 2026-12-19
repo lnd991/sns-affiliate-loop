@@ -7,7 +7,10 @@ translation_key: iteration-081-home-office-backup
 lang: fa
 permalink: /fa/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-081.svg
+image: /assets/img/post-081.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 برای حفاظت داده‌های کامپیوتر استفاده شده در کار خانگی، مراحل پشتیبان‌گیری و بازیابی سیستم را کنید. Windows 11 قابلیت پشتیبان‌گیری قابل استفاده در تنظیم اولیه دارد. اینجا بر اساس دستورالعمل‌های مایکروسافت، تنظیم پیشین پشتیبان‌گیری و مراحل بازیابی در باطل سیستمی را می‌کنیم. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

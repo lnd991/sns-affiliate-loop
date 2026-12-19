@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 在AI图像生成中感觉"主角不在想的位置""被背景淹没"时，原因不一定只是模型的极限。官方文档共同推荐的是，不要用氛围的语言写构图，而是分成主角・配置・比例・视角这样的具体信息来写。面向在工作和资料制作中使用图像的人，这里整理指定的顺序。本简体中文版不包含日文版的联盟营销链接。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 若要整理桌下線纜，先決定托盤要安裝在哪裡、如何安裝，會更容易選購。確認固定在桌板背面的方式，以及穿線線纜的粗細與數量後，再比較尺寸。桌面周邊的收納可參考線纜收納盒導入前確認，束起線纜的方法可參考[束線帶導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tie-checklist/)。

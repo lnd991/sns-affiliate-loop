@@ -7,7 +7,10 @@ translation_key: magnetic-board-checklist
 lang: sw
 permalink: /sw/2026/12/11/magnetic-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-340.svg
+image: /assets/img/post-340.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Bodi ya maginetti, vitu vinavyotakiwa kukamwa kuhubiriwe awali, ukubwa wa uso unaohitajika na njia ya kusakina huhakikishwa. Kabla ya kuamua kuisakinisha kwenye ukuta au kuweka upande wa meza, kama eneo linaweza kushikilia bodi, na matumizi yanayolingana na uzito wa vitu vinavyokamwa kuhubiriwe. Utekelezaji karibu, [uthibitisho kabla ya kuingiza bodi ya haita ya meza](/sns-affiliate-loop/sw/2026/12/11/desk-whiteboard-checklist/), [uthibitisho kabla ya kuingiza maginetti](/sns-affiliate-loop/sw/2026/12/11/magnet-checklist/) pia zimepangwa pamoja. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

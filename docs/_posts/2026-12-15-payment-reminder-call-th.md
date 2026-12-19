@@ -7,7 +7,10 @@ translation_key: payment-reminder-call
 lang: th
 permalink: /th/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53021.svg
+image: /assets/img/post-53021.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 เมื่อเลยกำหนดชำระแล้วแต่ยังยืนยันการรับชำระไม่ได้ ก็อยากโทรทันที แต่ถ้าไม่มีการเตรียม เรื่องมักดำเนินไปอยู่ในความขัดแย้งว่า จ่ายไปแล้วนี่ ก่อนโทร ถ้าตรวจตามลำดับ ใบแจ้งหนี้ สถานะการรับชำระ ผู้ติดต่อ และประเด็นที่จะสื่อ ก็ทำให้เป็นสายสั้น ๆ ที่ยึดข้อเท็จจริงได้ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

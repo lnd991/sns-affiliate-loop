@@ -7,7 +7,10 @@ translation_key: work-manual-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-410.svg
+image: /assets/img/post-410.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 业务手册不是做完就结束了，而是在使用者的手中不断更新之后才发挥作用。在动笔之前，先决定要写到哪个步骤为止、由谁如何反映变更，就能减少事后的修改。步骤的梳理方法可参考《操作手册的撰写前确认》，向相关人员共享的方式可参考《会议纪要的导入前确认》。本简体中文版不包含日文版的联盟营销链接。

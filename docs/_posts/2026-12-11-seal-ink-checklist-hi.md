@@ -7,7 +7,10 @@ translation_key: seal-ink-checklist
 lang: hi
 permalink: /hi/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-365.svg
+image: /assets/img/post-365.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 छाप लगाने के मौक़े ज़्यादा हों तो छाप की स्याही (शूनिकू) धीरे-धीरे पतली होती जाती है। सील इंक में भरने की आसानी और ढक्कन बंद होने के तरीक़े से लंबे समय तक इस्तेमाल हो पाना बदल जाता है। छाप लगाने का आधार [सील मैट लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/seal-mat-checklist/), और सील रखना [सील (हँको) केस लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/seal-case-checklist/) में भी देखें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

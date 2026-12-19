@@ -7,7 +7,10 @@ translation_key: webcam-light-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-362.svg
+image: /assets/img/post-362.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在选择摄像头补光灯之前，先列出想照亮的范围到哪里、如何安装在相机或显示器上，确认工作就会顺利推进。脸的位置会随坐姿变化，所以不要一开始定死，而要确认能否以实际坐下的状态试用。安装方面的确认可参考《网络摄像头保护盖购买前确认》，屏幕周围的照明可参考《显示器灯条导入前确认》。本简体中文版不包含日文版的联盟营销链接。

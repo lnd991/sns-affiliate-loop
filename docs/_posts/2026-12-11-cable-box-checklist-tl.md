@@ -7,7 +7,10 @@ translation_key: cable-box-checklist
 lang: tl
 permalink: /tl/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-287.svg
+image: /assets/img/post-287.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag isinasaayos ang mga cable sa palibot ng desk, maaaring isaalang-alang ang paggamit ng cable box. Bago pumili, mahalagang tiyakin ang saklaw ng mga cable na ilalagay at ang lugar ng paglalagyan. Para sa paraan ng pagpapirmi ng mga cable, makatutulong ang mga kailangang tingnan bago bumili ng cable holder, at para sa pagkuha ng kuryente, ang mga kailangang tingnan bago bumili ng power tap.

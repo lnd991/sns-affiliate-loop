@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: ko
 permalink: /ko/2026/12/11/smartphone-stand-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-188.svg"
+image: "/assets/img/post-188.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 웹 회의나 촬영에서 스마트폰을 쓸 때 스탠드 도입을 검토하는 경우가 있습니다. 놓기 전에 두는 방식의 종류와 충전 케이블 배선을 확인해 두는 것이 중요합니다. 카메라 고르는 방법은 재택근무의 웹캠 글을, 음성의 확인은 웹 회의의 음성 체크 글도 참고하세요.

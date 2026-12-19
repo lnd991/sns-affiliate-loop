@@ -7,7 +7,10 @@ translation_key: vga-cable-checklist
 lang: ne
 permalink: /ne/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-429.svg
+image: /assets/img/post-429.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 पुरानो मोनिटर वा प्रोजेक्टर जडान गर्दा, VGA कनेक्टर चाहिन सक्छ। कनेक्टर स्क्रूले स्थिर गर्न मिल्छ कि भन्ने कुरा, तार झिकिने वा देखिन छाड्ने समस्या रोक्न सहयोगी हुन्छ। अर्को कनेक्टरको केबलका लागि DisplayPort केबल किन्नुअघिको जाँच, HDMI का लागि HDMI केबल किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

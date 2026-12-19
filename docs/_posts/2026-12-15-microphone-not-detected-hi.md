@@ -7,7 +7,10 @@ translation_key: microphone-not-detected
 lang: hi
 permalink: /hi/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-52005.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 'माइक पहचाना नहीं जाता' कहने पर भी, सूची में तक नहीं दिखता, सूची में दिखता है पर मीटर नहीं हिलता, विशिष्ट ऐप में ही उपयोग नहीं, इनमें देखने की जगह बदलती है। बदलने से पहले, जुड़ाव, Windows की अनुमति, ऐप, ड्राइवर क्रम में अलग करेंगे, तो ठीक कर सकने वाली जगह मिलती है। Microsoft और Google की आधिकारिक समर्थन के अनुसार व्यवस्थित करता है। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

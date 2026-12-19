@@ -7,7 +7,10 @@ translation_key: contract-checklist
 lang: sw
 permalink: /sw/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-406.svg
+image: /assets/img/post-406.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Fomu ya mkataba, maudhui yaliyolingana yaliyopatikana baadaye kwa ajili ya kuhakikisha. Kabla ya kuhifadhi, "nilisaidini nini" na "niliyachukua vipi" kuhubiriwe. Nafasi ya sahihi na tarehe zilipangwa, nakala zilizopelekea mwenyewe zilizobaki kwenye mkono zikulinganishwa. Kabla ya kuamua sanduku au eneo la kuhifadhi, uthibitisho kabla ya kuingiza sanduku la faili na uthibitisho kabla ya kuingiza keshi ya nyaraka kwa njia ya kuweka na kusakinisha nyaraka kinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

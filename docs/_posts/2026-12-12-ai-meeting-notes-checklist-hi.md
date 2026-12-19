@@ -7,7 +7,10 @@ translation_key: ai-meeting-notes-checklist
 lang: hi
 permalink: /hi/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1305.svg
+image: /assets/img/post-1305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI को बैठक की रिकॉर्डिंग या ट्रांसक्रिप्ट देने से, नोट्स का प्रारूप थोड़े समय में बन सकता है। दूसरी ओर, सहमति लिए बिना रिकॉर्ड करने या ट्रांसक्रिप्ट की गलतियों को ज्यों का त्यों साझा करने से, बाद में सुधार का काम या सूचना रिसाव का कारण बनता है। AI को प्रारूप बनाने की भूमिका तय करके, निम्नलिखित 6 बिंदु मानव-पक्ष से जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

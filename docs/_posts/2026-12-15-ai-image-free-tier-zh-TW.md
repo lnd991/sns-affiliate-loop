@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ai-image-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52192.svg
-sponsor_unit: bizair300
+sponsor_unit: bizair300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 圖像生成的「可以免費使用」，並不代表能自由製作無限張。免費方案也能使用圖像的生成與編輯，但可用模型與次數有上限，條件也因帳號或地區而不同。以下以官方頁面可確認的範圍為基礎，整理解讀免費額度時的確認項目，以及碰到上限前能下的功夫。本繁體中文版不包含日文版的聯盟行銷連結。

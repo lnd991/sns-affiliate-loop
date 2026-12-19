@@ -7,7 +7,10 @@ translation_key: iteration-143-work-start-check
 lang: fa
 permalink: /fa/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-143.svg
+image: /assets/img/post-143.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 در کار خانگی، ایرادهای کوچک پیش از شروع کار ممکن است کار صبح را متوقف کند. تماس ضعیف کابل برق، ناپایداری خط، پیدا نشدن سندی که باید باز شود. چون بررسی همه‌این‌ها پس از کار زمان‌بر است، بازرسی به‌ترتیب در چند دقیقه پیش از شروع کار، تفکیک علت را سریع‌تر می‌کند. در اینجا، روش ساخت بررسی پیش از شروع کار را که هر روز در ۵ دقیقه تمام می‌شود، به‌ترتیب ارائه می‌دهیم. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

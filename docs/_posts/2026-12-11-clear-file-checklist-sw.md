@@ -7,7 +7,10 @@ translation_key: clear-file-checklist
 lang: sw
 permalink: /sw/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-319.svg
+image: /assets/img/post-319.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Nyaraka zinapokuwa zinagawanywa kwa ajili ya kubebewa, faili wazi inaweza kuingizwa. Kabla ya kuchagua, ukubwa wa nyaraka na idadi ya bochi kuhubiriwe. Nyaraka zinazounganishwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/), nyaraka zilizoimara, [uthibitisho kabla ya kuingiza kituo cha faili](/sns-affiliate-loop/sw/2026/12/11/file-stand-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

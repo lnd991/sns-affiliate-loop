@@ -7,7 +7,10 @@ translation_key: iteration-080-home-office-website-checklist
 lang: vi
 permalink: /vi/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-080.svg
+image: /assets/img/post-080.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Trường hợp mở trang web cho công việc phụ hoặc kinh doanh cá nhân, nếu sắp xếp trước vì mục đích gì, đến ai, truyền đạt điều gì — không chỉ design — thì có thể giảm việc chậm chân trong sản xuất và vận hành.

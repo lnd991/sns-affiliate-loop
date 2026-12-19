@@ -7,7 +7,10 @@ translation_key: ai-minutes-data-prep
 lang: ne
 permalink: /ne/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52188.svg
+image: /assets/img/post-52188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 बैठकको आवाज वा सामग्री जस्ताको तस्तै AI बैठक-मिनेटमा दिँदा, मुख्य बुँदा धमिलो हुनु वा बोलिएकै नभएको सामग्री थपिनु हुन सक्छ। AI बैठक-मिनेटको गुण, सारांशको निर्देशनभन्दा पनि इनपुट डाटाबाट ठूलो फरक पर्छ। यहाँ, बैठकको अगाडि-पछि तयार राख्न चाहिने डाटा र, दिनुअघि फेरि हेर्ने क्रम सङ्गठित गरिएको छ।

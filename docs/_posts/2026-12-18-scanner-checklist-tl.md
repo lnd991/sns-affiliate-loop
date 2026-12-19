@@ -7,7 +7,10 @@ translation_key: scanner-checklist
 lang: tl
 permalink: /tl/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-60071.svg
+image: /assets/img/post-60071.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ang scanner ay kasangkapang "nagpapabawas sa papel". Pumili ayon sa bilis ng duplex feeding at sa pagsasama ng OCR na ginagawang narahahan ang mga nabasang teksto.

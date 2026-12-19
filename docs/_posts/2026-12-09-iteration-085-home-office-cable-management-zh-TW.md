@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 居家工作時，電腦、螢幕、印表機、喇叭等的線材會增加，桌面與腳下容易變得凌亂。纏繞的線材不僅影響美觀，還容易積塵，也是絆腳的原因。本文整理在合理範圍內整理線材的思考方式。本繁體中文版不包含日文版的聯盟行銷連結。

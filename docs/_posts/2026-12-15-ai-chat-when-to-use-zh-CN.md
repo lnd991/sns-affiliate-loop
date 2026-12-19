@@ -7,7 +7,10 @@ translation_key: ai-chat-when-to-use
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-chat-when-to-use/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52181.svg
+image: /assets/img/post-52181.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI聊天从文章起草到出主意都能广泛使用，但它并不是什么都可以问的工具。最新的事实、精确的计算、个人信息的处理，适合的对象各不相同。这里整理在居家工作和副业中委托作业之前，决定分派给AI聊天、搜索、电子表格、人（自己）中哪一方的标准。本简体中文版不包含日文版的联盟营销链接。

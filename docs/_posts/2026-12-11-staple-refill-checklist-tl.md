@@ -7,7 +7,10 @@ translation_key: staple-refill-checklist
 lang: tl
 permalink: /tl/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-391.svg
+image: /assets/img/post-391.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag hindi tugma sa stapler ang size symbol ng staple at ang haba ng mga paa nito, maaaring hindi itong maayos na pumasok. Bago mag-refill, tiyakin ang laki sa napunuan nang staple box o sa marka ng stapler, at kung napapasyahan kung saan iiimbak ang mga sobrang staple, hindi na malilito sa susunod na refill. Para sa pagsusuri ng mismong stapler, makatutulong ang [mga kailangang tingnan bago gumamit ng stapler](/sns-affiliate-loop/tl/2026/12/11/stapler-checklist/), at para sa paghawak sa mga staple na inalis na, ang [mga kailangang tingnan bago gumamit ng staple remover](/sns-affiliate-loop/tl/2026/12/11/staple-remover-checklist/).

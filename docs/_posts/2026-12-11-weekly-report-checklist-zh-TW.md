@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 回顧一週的工作，就能看出下週該優先做什麼。週報的撰寫時間長短，取決於是否已決定數字的蒐集方式。每天的紀錄可參考日報的撰寫前確認，彙整紀錄的分享可參考報告書的撰寫前確認。

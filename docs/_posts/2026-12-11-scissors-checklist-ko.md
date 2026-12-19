@@ -7,7 +7,10 @@ translation_key: scissors-checklist
 lang: ko
 permalink: /ko/2026/12/11/scissors-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-291.svg"
+image: "/assets/img/post-291.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 종이나 테이프를 자를 때 가위 도입을 검토하는 경우가 있습니다. 선택하기 전에 자를 대상의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 한꺼번에 자르는 방법은 재단기 도입 전 확인 글을, 테이프를 자르는 방법은 테이프 커터 도입 전 확인 글도 참고하세요.

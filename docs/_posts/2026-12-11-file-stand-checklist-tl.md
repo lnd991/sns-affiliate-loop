@@ -7,7 +7,10 @@ translation_key: file-stand-checklist
 lang: tl
 permalink: /tl/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-219.svg
+image: /assets/img/post-219.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag inaayos ang mga dokumento nang nakatayo sa mesa, maaaring isaalang-alang ang paggamit ng file stand. Bago pumili, mahalagang tiyakin ang laki ng mga dokumentong ilalagay at ang lugar ng paglalagyan. Para sa pag-aayos ng paligid ng mesa, makatutulong ang pag-aayos ng desk para sa work-from-home, at para sa mga kagamitang binabasa nang nakatayo, ang mga kailangang tingnan bago bumili ng book stand.

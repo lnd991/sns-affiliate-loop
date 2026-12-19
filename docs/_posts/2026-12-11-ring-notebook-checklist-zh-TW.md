@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ring-notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-332.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 想讓頁面平整攤開書寫時，環裝筆記本會比較好用。環的位置與紙張大小是否合適，會影響書寫的感受。筆記本的選擇可參考筆記本的導入前確認；可替換頁面的筆記本可參考活頁紙的導入前確認。

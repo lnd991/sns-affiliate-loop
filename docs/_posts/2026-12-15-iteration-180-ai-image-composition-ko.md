@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 lang: ko
 permalink: /ko/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 이미지 생성에서 「생각한 장소에 주인공이 없다」, 「배경에 묻힌다」고 느꼈을 때, 원인은 모델의 한계만이라고 할 수 없습니다. 공식 문서가 공통으로 권하는 것은, 구도를 분위기의 말이 아니라, 주인공·배치·비율·시점 같은 구체적인 정보로 나누어 적는 것입니다. 일이나 자료 만들기에서 이미지를 쓰는 사람을 향해, 지정하는 순서를 정리합니다.

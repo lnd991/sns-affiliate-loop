@@ -7,7 +7,10 @@ translation_key: iteration-117-home-office-focus
 lang: th
 permalink: /th/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-117.svg
+image: /assets/img/post-117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 จากการย้ายมาทำงานที่บ้าน การกดสมาธิด้วยสภาพแวดล้อมทางกายภาพอย่างเมื่ออยู่ออฟฟิศหายไป แต่เท่ากับการควบคุมสมาธิด้วยตัวเองยิ่งสำคัญขึ้น ข้อเสนอการสร้างสภาพแวดล้อมและนิสัยเพื่อเพิ่มสมาธิและป้องกันการทำหลายงานพร้อมกัน ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

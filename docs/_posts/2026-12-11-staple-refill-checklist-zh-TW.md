@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 釘書針若尺寸記號與針腳長度跟機身不合，有時會裝不進去。補充前，先用空掉的針盒或機身上的標示確認尺寸，並決定多餘的針要放在哪裡保管，下次補充時就不會猶豫。機身方面的確認可參考[釘書機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stapler-checklist/)，拔除的針的處理可參考[拔釘器的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/staple-remover-checklist/)。

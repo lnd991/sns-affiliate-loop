@@ -7,7 +7,10 @@ translation_key: curve-ruler-checklist
 lang: ne
 permalink: /ne/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-437.svg
+image: /assets/img/post-437.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 नक्सा वा ग्राफजस्ता सिधा रेखाले तान्न नमिल्ने वक्र हातले तान्नुपर्ने अवस्था हुन्छ। कर्भ रुलर राख्ने स्थान निर्धारण गरेपछि रेखा तान्दा जोडिने ठाउँ मिलेर जान्छ। सिधा रेखा तान्ने औजारका लागि रुलर किन्नुअघिको जाँच, कोण जाँच्ने औजारका लागि ट्रायंगल रुलर किन्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

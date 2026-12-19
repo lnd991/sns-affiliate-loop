@@ -7,7 +7,10 @@ translation_key: phone-forwarding-checklist
 lang: ha
 permalink: /ha/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-167.svg
+image: /assets/img/post-167.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Lokacin da kake mai da hankali kan aiki a aikin gida, amsa wayar aiki na iya jinkirtacce. Idan za ka yi amfani da wayar turawa, idan ka yanke inda za a tura da lokacin karɓa, da hanyar rubuta saƙonni a gaba, za ka iya hana barin wayoyi ba tare da amsawa ba. Dangane da yadda ake gudanar da mu'amalar abokan ciniki, ka duba Mu'amalar abokan ciniki a aikin gida, kuma dangane da shirya kwanaki, ka duba Yadda ake shirya kwanakin taro. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

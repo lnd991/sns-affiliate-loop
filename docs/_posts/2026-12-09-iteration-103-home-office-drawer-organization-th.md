@@ -7,7 +7,10 @@ translation_key: iteration-103-home-office-drawer-organization
 lang: th
 permalink: /th/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-103.svg
+image: /assets/img/post-103.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 การใช้ลิ้นชักมีผลต่อการรักษาพื้นที่โต๊ะให้กว้าง ถ้าเอาอะไรก็เก็บด้นเข้าไป สิ่งที่ต้องการจะหาไม่เจอ ในทางกลับกันถ้าเพิ่มที่จัดเก็บมากเกินไป เวลาค้นหากลับยาวขึ้น ที่นี่สรุปขั้นตอนการจัดระเบียบลิ้นชักและกฎสำหรับการรักษา ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

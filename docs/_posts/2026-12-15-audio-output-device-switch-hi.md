@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 lang: hi
 permalink: /hi/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54006.svg
+image: /assets/img/post-54006.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 हेडसेट से सुन रहा समझते थे, मॉनिटर के स्पीकर से आवाज़ निकलती है, या बैठक के बीच बदल जाता है, ऐसा होता है। अधिकांश स्थिति में खराबी नहीं, डिफ़ॉल्ट आउटपुट डिवाइस बदल गया है या, ऐप पक्ष में अलग उपकरण चुना गया है। क्रम में जाँचें। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

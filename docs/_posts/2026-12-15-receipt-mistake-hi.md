@@ -7,7 +7,10 @@ translation_key: receipt-mistake
 lang: hi
 permalink: /hi/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52166.svg
+image: /assets/img/post-52166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 रसीद, मिलने के ठीक बाद दिखे नहीं भी, व्यय जुटाने के चरण में "अरे?" हो सकता है। नाम ख़ाली, राशि का अंक अलग, तारीख़ दूसरे दिन, पंजीकरण संख्या नहीं दिख रही——। पर घबराकर ख़ुद फिर लिखना या फेंकना सबसे ख़राब प्रतिक्रिया है। यहाँ, पुष्टि और ठीक करने का क्रम व्यवस्थित करते हैं। यह हिन्दी संस्करण जापानी संस्करण के एफिलिएट लिंक को शामिल नहीं करता है।

@@ -7,7 +7,10 @@ translation_key: pencil-holder-checklist
 lang: fa
 permalink: /fa/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-418.svg
+image: /assets/img/post-418.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 نگه‌دارنده مداد ابزاری است که مداد کوتاه‌شده را در خود فرو می‌کند و ضمن جبران طول، از آن استفاده می‌کنید. پیش از استفاده، اگر هم‌خوانی ضخامت و طول مداد فرو شده و هم‌خوانی آن با دست هنگام گرفتن را بررسی کنید، لقی در میانه استفاده کم می‌شود. روش انتخاب خود مداد را بررسی پیش از راه‌اندازی مداد (Pencil) و ابزار محافظت از مغزی را بررسی پیش از راه‌اندازی درپوش مداد (Pencil Cap) نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

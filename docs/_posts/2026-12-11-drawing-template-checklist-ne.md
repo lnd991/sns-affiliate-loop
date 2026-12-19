@@ -7,7 +7,10 @@ translation_key: drawing-template-checklist
 lang: ne
 permalink: /ne/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-438.svg
+image: /assets/img/post-438.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 आकृति-टेम्प्लेट भनेको गोलो, त्रिभुज वा चारकुने जस्ता प्वालमा लेख्ने सामग्री छिराएर, किनारसँग टाँसेर बाहिरी रेखा कोर्ने औजार हो। कोर्न चाहेको आकृति पहिले लेखी, प्रयोग गर्ने पेनको खाँबो प्वालबाट जान्छ कि, वा प्वाल धेरै ठूलो भएर रेखा डग्छ कि भन्ने कुरा कागजमाथि परीक्षण गरेर राख्दा छान्न सजिलो हुन्छ। सीधा रेखा वा कोण नाप्ने औजारका लागि त्रिभुज-रूलर किन्नुअघिको जाँच र प्रोट्याक्टर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

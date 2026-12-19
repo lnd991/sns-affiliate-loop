@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: ne
 permalink: /ne/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 मोबाइल ब्याट्री फेर्ने निर्णय प्रयोग-वर्ष नभई, मूल-शरीरको अवस्था र चार्जको परिवर्तनबाट गर्नुहोस्। जापानको अर्थ, व्यापार तथा उद्योग मन्त्रालयले, विद्युत-सञ्चय ब्याट्री बलियो झट्का वा उच्च-तापमा क्षति भए तातो हुने·आगो लाग्ने अवस्थासम्म जान सक्ने भएकाले, चार्ज वा प्रयोग बेला असामान्य तातो महसुस भए तुरुन्तै पावर बन्द गरी चार्ज रोक्न आग्रह गरेको छ। यहाँ, तुरुन्तै फेर्नुपर्ने संकेतबाट क्रमशः जाँच्ने क्रम देखाइएको छ।

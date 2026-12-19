@@ -7,7 +7,10 @@ translation_key: printer-checklist
 lang: ne
 permalink: /ne/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-273.svg
+image: /assets/img/post-273.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागजात प्रिन्ट गर्नुपर्ने अवस्थामा, प्रिन्टर प्रयोगमा ल्याउने विकल्प सोच्न सकिन्छ। छान्नुअघि राख्ने ठाउँ र जडान गर्ने तरिका जाँचेर राख्नु जरुरी छ। राख्ने ठाउँको तयारीका लागि [प्रिन्टर स्ट्यान्ड प्रयोगमा ल्याउनुअघिको जाँच](/sns-affiliate-loop/ne/2026/12/11/printer-stand-checklist/), कागजसम्बन्धी कामका लागि लेमिनेटर प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: desk-drawer-stuck
 lang: tr
 permalink: /tr/2026/12/15/desk-drawer-stuck/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53015.svg
+image: /assets/img/post-53015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Çekmece takıldığında aniden güçle çekmek ters etki yapar. İçinde eşya tıkanmış olması sık görülür; rayların kirlenmesi veya gevşemiş vida da neden olabilir. Açılabilen aralıkta önce içeriği kontrol edip zorlamayan sırayla nedeni ayırın. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

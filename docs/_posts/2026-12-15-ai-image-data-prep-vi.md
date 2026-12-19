@@ -7,7 +7,10 @@ translation_key: ai-image-data-prep
 date: 2026-12-15 00:00:00 +0900
 lang: vi
 permalink: /vi/2026/12/15/ai-image-data-prep/
-image: /assets/img/post-52187.svg
+image: /assets/img/post-52187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Tạo ảnh AI không phải chỉ đưa prompt là xong. Những trường hợp dùng tư liệu sẵn có làm đầu vào như chỉnh sửa ảnh hiện có hay kết hợp ảnh tham chiếu của nhân vật, sản phẩm đang tăng lên. Nếu tên và định dạng tư liệu lộn xộn thì không biết ảnh nào đảm nhiệm vai trò gì, việc làm lại tăng lên. Chúng tôi tổng hợp thủ tục chia và sắp dữ liệu thành bốn phần "mục đích và đầu ra, vai trò của tư liệu, định dạng và kích thước, quyền và bản ghi" trước khi đưa vào.

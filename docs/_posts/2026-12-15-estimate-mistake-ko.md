@@ -7,7 +7,10 @@ translation_key: estimate-mistake
 lang: ko
 permalink: /ko/2026/12/15/estimate-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52165.svg
+image: /assets/img/post-52165.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 견적서를 보낸 뒤에 수량의 곱셈 실수나 소비세 행의 어긋남, 수취인의 오류를 알아차리는 일이 있습니다. 같은 번호 그대로 말없이 다시 만들면, 상대가 가지고 있는 판과 어긋나서 「얼마로 합의했는가」가 나중에 문제가 됩니다. 알아챈 시점부터의 정정 순서를 정리합니다.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/sound-absorption-panel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-258.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 當視訊會議的聲音在房間內產生迴音時，可能會考慮導入吸音板。選擇前，先確認安裝位置與大小很重要。聲音的整體確認可參考「視訊會議的音訊檢查」，工作環境的區隔可參考「在家工作的專注力」。本繁體中文版不包含日文版的聯盟行銷連結。

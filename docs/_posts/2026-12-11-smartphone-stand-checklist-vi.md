@@ -7,7 +7,10 @@ translation_key: smartphone-stand-checklist
 lang: vi
 permalink: /vi/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-188.svg
+image: /assets/img/post-188.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Khi dùng điện thoại trong họp trực tuyến hay quay phim, có trường hợp cân nhắc dùng giá đỡ. Trước khi đặt, điều quan trọng là xác nhận loại kiểu đặt và cách đi dây cáp sạc. Về cách chọn camera, hãy tham khảo thêm bài Webcam khi làm việc tại nhà; về kiểm tra âm thanh, hãy tham khảo thêm bài Kiểm tra âm thanh họp trực tuyến.

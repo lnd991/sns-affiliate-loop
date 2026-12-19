@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 登入時想加入另一種確認方式時，可能會考慮導入安全金鑰。選擇前，先確認對應的服務與連接方式很重要。裝置的保護可參考「筆電鎖的選購前確認」，螢幕的確認可參考「網路攝影機鏡頭蓋選購前確認」。本繁體中文版不包含日文版的聯盟行銷連結。

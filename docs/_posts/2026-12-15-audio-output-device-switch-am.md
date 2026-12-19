@@ -7,7 +7,10 @@ translation_key: audio-output-device-switch
 lang: am
 permalink: /am/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54006.svg
+image: /assets/img/post-54006.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 በጆሮ ማዳመጫ ማዳመጥ በሚመስል ጊዜ ድምጹ ከሞኒተሩ ስፒከር ሊወጣ ይችላል፣ በስብሰባ ወቅትም ሊቀየር ይችላል። በአብዛኛው አጋጣሚ ብልሽት አይደለም፣ የነባሩ ወደ ውጭ መሣሪያ ተቀይሯል ወይም አፕሊኬሽኑ ሌላ መሣሪያ መርጧል። በቅደም ተከተል እናረጋግጣለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

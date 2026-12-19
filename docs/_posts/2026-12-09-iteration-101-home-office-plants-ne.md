@@ -7,7 +7,10 @@ translation_key: iteration-101-home-office-plants
 lang: ne
 permalink: /ne/2026/12/09/home-office-plants/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-101.svg
+image: /assets/img/post-101.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमा हरियो भए स्क्रिनबाट दृष्टि हटाउँदा मन फेर्न सजिलो हुन्छ। तर राख्ने ठाउँ वा पानी हाल्ने व्यवस्था गलत भए पात सुक्ने, माटो वा पानीले डेस्क फोहोर हुने हुन्छ। यहाँ घरबाट काम गर्ने डेस्कमा बिरुवा राख्दाको सोच सङ्गठित गरिएको छ।

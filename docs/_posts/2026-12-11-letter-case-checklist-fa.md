@@ -7,7 +7,10 @@ translation_key: letter-case-checklist
 lang: fa
 permalink: /fa/2026/12/11/letter-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-276.svg
+image: /assets/img/post-276.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که مکاتبات پستی یا پاکت‌ها را یک‌جا قرار می‌دهیم، ممکن است راه‌اندازی کیف نامه را در نظر بگیریم. پیش از انتخاب، مهم است محدوده مکاتبات پستی قرارگرفته و محل قرارگیری را بررسی کنیم. نگهداری ایستاده اسناد را بررسی پیش از راه‌اندازی پایه فایل و محل قرار دادن لوازم کوچک را بررسی پیش از راه‌اندازی سینی میز نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

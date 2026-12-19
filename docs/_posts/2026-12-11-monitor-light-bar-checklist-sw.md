@@ -7,7 +7,10 @@ translation_key: monitor-light-bar-checklist
 lang: sw
 permalink: /sw/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-187.svg
+image: /assets/img/post-187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Ukinunua taa inayowekwa juu ya monitor, ni muhimu kukagua nafasi ya kuweka na kurekebisha mwangaza mapema. Kabla ya kuweka, kagua mchanganyiko na monitor na jinsi ya kupata umeme. Kwa mpangilio wa mwanga kwa ujumla, rejea mwanga wa kazi nyumbani, na kwa mazingira ya miguu, rejea ukaguzi kabla ya kununua stendi ya miguu. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

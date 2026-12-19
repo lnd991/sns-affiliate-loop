@@ -7,7 +7,10 @@ translation_key: cork-board-checklist
 lang: ne
 permalink: /ne/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-339.svg
+image: /assets/img/post-339.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 मेमो वा तालिका भित्तामा टाँसेर राख्दा आँखामा पर्ने पटक बढ्छ। कर्क बोर्ड टाँस्ने वस्तुको तौल र पिनको प्रकारसँग मिल्छ कि भन्नेले प्रयोगको अनुभूति फरक पर्छ। पुस पिन छान्ने तरिकाका लागि पुस पिन प्रयोग गर्नुअघिको जाँच, टाँस्ने मेमोको चलखेलका लागि स्टिकी नोट प्रयोग गर्नुअघिको जाँचसम्बन्धी लेख पनि हेर्नुहोस्।

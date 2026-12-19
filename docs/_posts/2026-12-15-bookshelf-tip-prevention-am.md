@@ -7,7 +7,10 @@ translation_key: bookshelf-tip-prevention
 lang: am
 permalink: /am/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-54018.svg
+image: /assets/img/post-54018.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 የመጽሐፍ መደርደሪያ ረጅም ሲሆን ውስጡም ከባድ ስለሚሆን፣ ሲወድቅ ሊኖረው የሚችለው ተጽዕኖ ትልቅ ነው። የዕለት ተዕለት ትንንሽ መንቀጥቀጦች ወይም ከባድ መጽሐፎችን ወደ ላይኛው ወረድ ማድረስ የመገልበጥ መንስኤ ሊሆኑ ይችላሉ። የማስቀመጫ ቦታ፣ የማሰማሪያ ዘዴ፣ የማጣበቅ አስፈላጊነት፣ እና የመሬት መንቀጥቀጥ በኋላ ምርመራ በቅደም ተከተል ይረጋገጣሉ። የማጣበቅ ሥራው ራሱ በሕንፃው አወቃቀርና በአምራቹ መመሪያ መጠበቅ ላይ የተመሠረተ ነው። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።

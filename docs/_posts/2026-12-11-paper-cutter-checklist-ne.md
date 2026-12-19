@@ -7,7 +7,10 @@ translation_key: paper-cutter-checklist
 lang: ne
 permalink: /ne/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-253.svg
+image: /assets/img/post-253.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 कागज बराबर मिलाएर काट्ने अवस्थामा पेपर कटर प्रयोग गर्ने विकल्प सोच्न सकिन्छ। छनोट गर्नुअघि काट्ने कागजको दायरा र राख्ने ठाउँ जाँचेर राख्नु जरुरी छ। नचाहिने कागजातको व्यवस्थापन श्रेडर प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख, र कागजातको भण्डारण डकुमेन्ट केस प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

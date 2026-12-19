@@ -7,7 +7,10 @@ translation_key: iteration-131-home-office-collaboration
 lang: vi
 permalink: /vi/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-131.svg
+image: /assets/img/post-131.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Trong công việc tại nhà của làm việc tại nhà và nghề phụ, hợp tác từ xa với thành viên nhóm hoặc khách hàng là quan trọng. Đề xuất phương pháp hợp tác nhóm.

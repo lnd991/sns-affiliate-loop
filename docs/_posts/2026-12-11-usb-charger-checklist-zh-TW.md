@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 為智慧型手機或平板電腦充電時，可能會考慮選購 USB-C 充電器。選購前先確認要充電的裝置、所需線材與插座位置很重要。外出用的充電可參考行動電源的選購前確認，連接環境的確認可參考 [USB-C 集線器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)。

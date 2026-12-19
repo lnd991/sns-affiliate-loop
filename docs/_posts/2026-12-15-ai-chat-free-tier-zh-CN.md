@@ -7,7 +7,10 @@ translation_key: ai-chat-free-tier
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/ai-chat-free-tier/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52191.svg
+image: /assets/img/post-52191.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI聊天所说的“可以免费使用”，并不意味着所有功能都能无限使用。基本的聊天可以广泛使用，但图像生成、语音、文件附加、调研功能等可能设有次数上限。这里以三大主要服务的官方页面可以确认的范围为基础，整理免费额度的读法和撞到上限时的应对。本简体中文版不包含日文版的联盟营销链接。

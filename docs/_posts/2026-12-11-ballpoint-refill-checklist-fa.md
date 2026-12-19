@@ -7,7 +7,10 @@ translation_key: ballpoint-refill-checklist
 lang: fa
 permalink: /fa/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-388.svg
+image: /assets/img/post-388.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 نوشتن ادامه، حبر کم شد، بدنه را تغییر ندهید، فقط فنر تعویض روش وجود دارد. فنر، مدل بدنه و طول فنر که هم‌خوانی برای، درست جا شدن تغییر می‌کند. انتخاب بدنه در تأیید قبل از راه‌اندازی خودکار، تکمیل حبر در تأیید قبل از راه‌اندازی حبر خودکار فانتزی هم کنید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

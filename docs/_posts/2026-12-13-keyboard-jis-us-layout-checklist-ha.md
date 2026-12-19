@@ -7,7 +7,10 @@ translation_key: keyboard-jis-us-layout-checklist
 lang: ha
 permalink: /ha/2026/12/13/keyboard-jis-us-layout-checklist/
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1221.svg
+image: /assets/img/post-1221.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Idan tsarin madannai da tsarin da OS yake ganewa sun bambanta, shigarwar alamomi da maɓallan sauyawa za ta karkace. Duba bayyanarsa da saiti duka. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -7,7 +7,10 @@ translation_key: weekly-report-checklist
 lang: ne
 permalink: /ne/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-409.svg
+image: /assets/img/post-409.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 एक हप्ताको काम फर्केर हेर्दा अर्को हप्ता केमा जोड दिने स्पष्ट हुन्छ। हप्तावारी रिपोर्टमा अंक जम्मा गर्ने तरिका निर्धारण भए नभएकाले लेख्ने समयको लम्बाइ फरक पर्छ। दैनिक रेकर्डका लागि दैनिक रिपोर्ट लेख्नुअघिको जाँच, र सङ्ग्रह गरेको रेकर्ड साझा गर्नुका लागि रिपोर्ट लेख्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

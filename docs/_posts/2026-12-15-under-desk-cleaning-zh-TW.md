@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/under-desk-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52051.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 桌下是 PC 的排氣、地板的灰塵、延長線插座、椅子的腳輪重疊的地方。正因為不容易看見，灰塵固化後才容易察覺。不只是吸塵，作為處理電的地方先決定順序，就能安全保養。本繁體中文版不包含日文版的聯盟行銷連結。

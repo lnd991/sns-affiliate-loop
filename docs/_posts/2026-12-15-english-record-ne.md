@@ -7,7 +7,10 @@ translation_key: english-record
 lang: ne
 permalink: /ne/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52113.svg
+image: /assets/img/post-52113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 अङ्ग्रेजीको सिकाइ-रेकर्ड, रेकर्ड गर्नु आफै उद्देश्य हुँदै जाए लामो समयसम्म चल्दैन। महत्त्वपूर्ण कुरा, पछि फेरि हेर्दा «अर्को पटक के गर्ने» निर्धारण गर्न मिल्ने रेकर्ड हो। लेख्ने बुँदा सीमित गरी, सीप-प्रति छुट्याई, हप्तामा एक पटक मात्र पुनरावलोकन गर्ने आकार बनाए, भार नबढाई जारी राख्न मिल्छ।

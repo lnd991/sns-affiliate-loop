@@ -7,7 +7,10 @@ translation_key: document-case-checklist
 lang: tl
 permalink: /tl/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-238.svg
+image: /assets/img/post-238.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag magsasama-sama at mag-iimbak ng mga dokumento, maaaring isaalang-alang ang paggamit ng document case. Bago pumili, mahalagang tiyakin ang saklaw ng ilalagay na mga dokumento at ang laki. Para sa patayong pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng file stand, at para sa paghawak sa mga dokumentong hindi na kailangan, ang mga kailangang tingnan bago bumili ng shredder.

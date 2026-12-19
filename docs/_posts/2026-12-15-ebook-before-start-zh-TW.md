@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/ebook-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52236.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 電子書籍裝好應用程式、買好書就能馬上閱讀。但若不先決定好再開始，就會出現在別的設備上讀不了、費用非預期地持續、找不到筆記等困擾。這裡整理開始閱讀前與申請前想確認的項目。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: ko
 permalink: /ko/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 모바일 배터리의 교체는 사용 연수보다 본체의 상태와 충전의 변화로 판단합니다. 일본 경제산업성은 저장전지가 강한 충격이나 고온으로 손상되면 발열·발화로 이어질 수 있다며, 충전 중이나 사용 중에 이상한 열을 느끼면 바로 전원을 끄고 충전을 중단하라고 당부합니다. 여기서는 바로 바꿔야 할 신호부터 순서대로 확인합니다.

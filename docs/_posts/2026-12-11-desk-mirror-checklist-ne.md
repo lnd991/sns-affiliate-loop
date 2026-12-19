@@ -7,7 +7,10 @@ translation_key: desk-mirror-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-222.svg
+image: /assets/img/post-222.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 कल गर्नुअघि लिहाज हेर्नुपर्ने अवस्थामा टेबल ऐना प्रयोग गर्ने विकल्प सोच्न सकिन्छ। किन्नुअघि राख्ने ठाउँ र आकार जाँच्नु जरुरी छ। क्यामेरा वरपरको जाँचसम्बन्धी लेख र घरबाट काम गर्दा डेस्कमुनिको व्यवस्थापनसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-149.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 在居家工作以外的場所工作，或使用公共 Wi-Fi 時，確認通訊路徑很重要。VPN 是在裝置與連線目的地之間建立加密通訊通道的機制，事先決定使用時的確認步驟，在現場就不會手忙腳亂。以下整理連線前應確認的項目，以及發生問題時的排查方式。

@@ -7,7 +7,10 @@ translation_key: chair-squeak
 lang: th
 permalink: /th/2026/12/15/chair-squeak/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52015.svg
+image: /assets/img/post-52015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 ทุกครั้งที่นั่งแล้วมีเสียงลั่น "ครืด ๆ" ก็เป็นสิ่งที่รบกวนใจแม้แต่กลางการประชุมอันเงียบสงบ เสียงลั่นส่วนใหญ่เกิดจากน็อตที่หลวมหรือการเสียดสีกันของชิ้นส่วน ก่อนเปลี่ยนเครื่อง ให้ตรวจสอบจากการขันแน่นตามลำดับ ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

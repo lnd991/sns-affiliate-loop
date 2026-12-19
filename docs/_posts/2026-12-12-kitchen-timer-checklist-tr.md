@@ -7,7 +7,10 @@ translation_key: kitchen-timer-checklist
 lang: tr
 permalink: /tr/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-441.svg
+image: /assets/img/post-441.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 İş veya dinlenme aralığı belirlerken süreyi ölçen bir aracı el altında bulundurmak geçişi kolaylaştırır. Mutfak zamanlayıcısında ölçülebilen sürenin uzunluğu ile çaldığında çıkardığı sesin büyüklüğünü önce kontrol etmek kullanım yeri seçmemesini sağlar. Saati sürekli gören araç için masa saati kullanmadan önce kontrol, aralık kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

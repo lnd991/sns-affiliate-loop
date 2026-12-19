@@ -7,7 +7,10 @@ translation_key: iteration-082-home-office-line-switch
 lang: ne
 permalink: /ne/2026/12/09/home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-082.svg
+image: /assets/img/post-082.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 घरबाट काम गर्दाको सञ्चार गुणस्तर कायम राख्न र सुधार्न, फाइबर लाइन फेरबदल गर्ने बेलाको कागजाती कार्यवाही र जाँच्नुपर्ने बुँदाहरू यहाँ सङ्गठित गरिएका छन्। अहिलेको प्रोभाइडरबाट नयाँ प्रोभाइडरमा फेरबदल गर्दा प्रक्रिया गलत भए अस्थायी रूपमा लाइन चल्दैन, त्यसैले पहिले नै तयारी गर्नु महत्त्वपूर्ण हुन्छ।

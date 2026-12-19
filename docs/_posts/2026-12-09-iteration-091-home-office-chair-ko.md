@@ -7,7 +7,10 @@ translation_key: iteration-091-home-office-chair
 lang: ko
 permalink: /ko/2026/12/09/iteration-091-home-office-chair/
 date: "2026-12-09 00:00:00 +0900"
-image: "/assets/img/post-091.svg"
+image: "/assets/img/post-091.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 재택근무에서의 장시간 앉아 하는 작업은 요통이나 어깨결림, 혈액순환 불량의 원인이 됩니다. 적절한 데스크 체어를 고르고 인체공학적인 앉는 방식을 실천함으로써 몸에 가는 부담을 줄이고 작업 효율을 높이는 도구와 방법을 정리합니다.

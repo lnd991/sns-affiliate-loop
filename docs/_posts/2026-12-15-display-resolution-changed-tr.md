@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: tr
 permalink: /tr/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-55001.svg
+image: /assets/img/post-55001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ekran bir anda küçük görünmeye ya da harfler kaba görünmeye başlarsa monitörün bozulduğundan korkulur. Gerçekte çözünürlük ayarının değişmesi, yalnızca büyütme oranının değişmesi, bağlantı veya girişin değişmesi gibi nedenler çoğunluktadır. Kolay düzeltilebilir sırada kontrol edin. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

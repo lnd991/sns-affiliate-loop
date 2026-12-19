@@ -7,7 +7,10 @@ translation_key: contract-digitization
 lang: tl
 permalink: /tl/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52162.svg
+image: /assets/img/post-52162.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang digitalization ng mga kontrata ay may halo-halong magkakahiwalay na gawain: e-kontrata, pag-scan ng kontratang papel, at pag-iimbak ng datong natanggap. Dahil magkakaiba ang mga kailangang kumpirmahin, para sa mga taong humahawak ng mga kontrata sa work-from-home o side job, iniaayos nang sunod-sunod hanggang sa pagsasaayos pagkatapos matanggap.

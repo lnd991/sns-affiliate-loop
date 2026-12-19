@@ -7,7 +7,10 @@ translation_key: headset-one-ear
 lang: tl
 permalink: /tl/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-52003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag walang naririnig na tunog sa isang gilid ng headphone, madalas paghihinalaan muna ang pagkakaputol ng cable, ngunit nagiging parehong sintomas din ang kalahating pasok ng plug at ang setting ng balanse ng kaliwa't kanan. Sa Bluetooth, may naiulat ding depekto na nagpe-playback lamang sa isang channel. Kumpirmahin sa pagkakasunod ng mas magaang pasan.

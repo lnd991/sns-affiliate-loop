@@ -7,7 +7,10 @@ translation_key: iteration-103-home-office-drawer-organization
 lang: sw
 permalink: /sw/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-103.svg
+image: /assets/img/post-103.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Ili kudumisha meza wazi, matumizi ya drawa huwa na athari. Ikiwa umeweka yote, hutapatikana vinavyohitajika, na kinyume chake, ikiwa umeongeza utekelezaji, muda wa kutafuta huongeza. Hapa tunaweka sawa hatua za upanga wa drawa na kanuni za kudumisha. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

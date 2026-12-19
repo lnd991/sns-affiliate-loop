@@ -7,7 +7,10 @@ translation_key: english-record
 lang: ko
 permalink: /ko/2026/12/15/english-record/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52113.svg"
+image: "/assets/img/post-52113.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 영어의 학습 기록은, 남기는 것 자체가 목적이 되면 오래가지 않습니다. 중요한 것은, 나중에 되돌아봤을 때 「다음은 무엇을 할지」를 정할 수 있는 기록입니다. 쓸 항목을 좁히고, 기능별로 나누고, 주에 한 번만 다시 보는 형태로 하면, 부담을 늘리지 않고 계속할 수 있습니다.

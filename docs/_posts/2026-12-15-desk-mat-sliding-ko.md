@@ -7,7 +7,10 @@ translation_key: desk-mat-sliding
 lang: ko
 permalink: /ko/2026/12/15/desk-mat-sliding/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-54015.svg"
+image: "/assets/img/post-54015.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 책상 매트가 미끄러지는 원인은 매트 자체뿐만 아니라, 탁상판의 표면, 뒷면의 상태, 매트 위에 놓는 물건의 움직이는 방식이 겹쳐 있는 경우가 많습니다. 미끄럼 방지를 더하기 전에, 어디서 미끄러지는지를 확인합니다. 탁상판, 뒷면, 물건, 크기의 순으로 다시 봅니다.

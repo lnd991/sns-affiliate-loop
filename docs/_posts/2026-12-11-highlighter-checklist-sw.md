@@ -7,7 +7,10 @@ translation_key: highlighter-checklist
 lang: sw
 permalink: /sw/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-294.svg
+image: /assets/img/post-294.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Nyaraka au daftari zinapokuwa zinahitaji alama, kalamu ya fluorensenti inaweza kuingizwa. Kabla ya kuchagua, eneo la kuweka alama na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza daftari, uthibitisho kabla ya kuingiza sticky notes pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

@@ -7,7 +7,10 @@ translation_key: iteration-113-home-office-work-life-balance
 lang: tl
 permalink: /tl/2026/12/09/home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-113.svg
+image: /assets/img/post-113.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa pagkakatatag ng work-from-home, madaling magulong malabo ang hangganan sa pagitan ng trabaho at pribadong buhay. Hindi lamang pag-aayos ng desk bilang lugar ng trabaho; sa pamamagitan ng pagsasaayos ng paraan ng pagsasama sa pamilya at ng paggamit ng oras, binubuo ang kapaligiran na napapanatili ang konsentrasyon sa trabaho habang pinananatiling maganda ang relasyon sa pamilya.

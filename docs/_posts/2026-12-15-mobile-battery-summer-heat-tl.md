@@ -7,7 +7,10 @@ translation_key: mobile-battery-summer-heat
 lang: tl
 permalink: /tl/2026/12/15/mobile-battery-summer-heat/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56009.svg
+image: /assets/img/post-56009.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa mga pupuntahan sa tag-araw o sa tabi ng bintana, madaling uminit ang mobile battery. Dahil tumataas ang panganib ng paglala at aksidente kapag naiipon ang init, kumpirmahin sa pagkakasunod ng lugar ng paglalagay, charging, habang ginagamit, at mga senyales ng abnormal. Nahawakan ang paraan ng pagpili ng produkto sa pagkumpirma bago ang paggamit ng mobile battery.

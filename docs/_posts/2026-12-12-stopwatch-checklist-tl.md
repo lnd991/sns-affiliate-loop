@@ -7,7 +7,10 @@ translation_key: stopwatch-checklist
 lang: tl
 permalink: /tl/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-443.svg
+image: /assets/img/post-443.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kung gaano katagal ang isang gawain o learning block ay mahirap malaman hanggang sa matapos ito. Sa stopwatch, masusukat nang direkta mula sa pagsisimula hanggang sa paghinto, at maiiwan din ang lap sa bawat seksyon, kaya maaaring balikan sa huli ang pagitan ng tantiya at aktwal na resulta. Kapag gagamitin ang nasukat na oras sa pagbuo ng gawi, madaling makapagpasya sa gamit ng tala kapag binasa ito kasama ang gawi sa pag-aaral sa work-from-home at side job at ang pamamahala ng oras sa work-from-home.

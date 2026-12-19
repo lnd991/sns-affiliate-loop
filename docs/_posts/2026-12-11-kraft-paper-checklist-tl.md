@@ -7,7 +7,10 @@ translation_key: kraft-paper-checklist
 lang: tl
 permalink: /tl/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-375.svg
+image: /assets/img/post-375.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag babalutan ang regalo o mga dokumento, napapadali ang pagbabalot kung may kraft paper. Kung pagpapasyahan muna kung tugma ang laki ng papabalanutin at ang kapal ng papel, mababawasan ang pagkakaroon ng mga lulot. Para sa mga sobreng gagamitin sa pagbabalot, makatutulong ang mga kailangang tingnan bago bumili ng envelope, at para sa pag-iimbak pagkatapos balutin, ang mga kailangang tingnan bago bumili ng file box.

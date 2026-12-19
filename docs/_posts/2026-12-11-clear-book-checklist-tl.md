@@ -7,7 +7,10 @@ translation_key: clear-book-checklist
 lang: tl
 permalink: /tl/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-333.svg
+image: /assets/img/post-333.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Ang clear book ay kagamitan na madaling gamitin kapag maraming dadalhing dokumento, dahil maaaring ihiwalay ang mga dokumento habang nakatali ang maraming pocket sa iisang libro. Kungtitiyak bago bumili na tugma ang saklaw ng mga dokumentong isasama at ang bilang ng mga pocket, maiiwasan ang pagpapalit pagkatapos. Para sa paghihiwalay sa mga dokumento isa-isa, makatutulong ang [mga kailangang tingnan bago gumamit ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/), at para sa pag-iimbak ng mga dokumento nang nakatayo, ang mga kailangang tingnan bago gumamit ng file box.

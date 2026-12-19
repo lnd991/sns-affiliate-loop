@@ -7,7 +7,10 @@ translation_key: desk-shelf-checklist
 lang: ne
 permalink: /ne/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-360.svg
+image: /assets/img/post-360.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्कमुनिका वस्तु बढ्दै जाँदा शेल्फ थपेर ठाडै राख्ने सोच आउँछ। डेस्क शेल्फमा राख्ने वस्तुको तौल र स्थापना गर्ने तरिका मिल्छ कि भन्नेमा टेबलको सुविधा फरक पर्छ। टेबलमुनिको सामान राख्ने व्यवस्थाका लागि पेन पट किन्नुअघिको जाँच, र स्क्रिनको उचाइका लागि मोनिटर राइजर किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

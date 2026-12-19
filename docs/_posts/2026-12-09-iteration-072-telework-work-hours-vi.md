@@ -7,7 +7,10 @@ translation_key: iteration-072-telework-work-hours
 lang: vi
 permalink: /vi/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-072.svg
+image: /assets/img/post-072.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Khi áp dụng làm việc từ xa, vấn đề đặt ra là quản lý giờ làm việc giữa văn phòng và nhà như thế nào. Bộ Y tế, Lao động và Phúc lợi Nhật Bản công bố "Hướng dẫn thúc đẩy triển khai và thực hiện làm việc từ xa phù hợp".

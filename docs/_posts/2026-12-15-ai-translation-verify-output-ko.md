@@ -7,7 +7,10 @@ translation_key: ai-translation-verify-output
 lang: ko
 permalink: /ko/2026/12/15/ai-translation-verify-output/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-52179.svg"
+image: "/assets/img/post-52179.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI 번역의 번역문은, 자연스러워 보여도 의미가 반전해 있거나 숫자가 하나 빠져 있을 때가 있습니다. 반대로 조금 허술한 말투라도, 읽는 사람이 이해하고 바르게 행동할 수 있다면 충분합니다. 그래서 '그럴듯한지'가 아니라, 용도별 합격 기준을 먼저 정하고, 틀림을 분류해 세고, 매번 같은 절차로 비교할 수 있는 형태로 만듭니다.

@@ -7,7 +7,10 @@ translation_key: wood-glue-checklist
 lang: tl
 permalink: /tl/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-383.svg
+image: /assets/img/post-383.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag nagdidikit ng mga tabla o kahit na piraso ng kahoy, hindi magugulo ang trabaho kung napagpasyahan muna kung ano ang ididikit at saan at paano magpapahid. Para sa pagsusuri sa saklaw ng pagpapahid at sa paraan ng pagdidin, makatutulong ang pagsusuri bago gumamit ng glue stick, at para sa paraan ng pansamantalang pagpirmi ng posisyon ng ididikit, ang pagsusuri bago gumamit ng double-sided tape. Dahil nagbabago ang kalabasan ng glue ayon sa pagkakaayos mula pagkatapos magpahid hanggang sa pagpirmi, tingnan din ang oras ng pagpapatuyo at ang pag-aalaga ng mga kagamitan.

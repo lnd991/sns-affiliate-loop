@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52164.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 送出請款單之後才發現金額錯位或抬頭有誤，會忍不住想用同樣內容重做一份送出。但是，在對方完成入金核對之前送出新的請款單，付款可能重複。在國稅廳的 Q&A 中也顯示，請款單記載事項有誤時的對應，包含修正版的開立與保存。這裡整理從發現當下到送出修正版結束的順序。本繁體中文版不包含日文版的聯盟行銷連結。

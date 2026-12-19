@@ -7,7 +7,10 @@ translation_key: resume-checklist
 lang: ko
 permalink: /ko/2026/12/11/resume-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-400.svg"
+image: "/assets/img/post-400.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 지원 서류를 갖출 때, 이력서의 항목이 빠져 있으면 제출한 뒤에 알게 됩니다. 쓸 항목과 사진의 다루는 방법을 먼저 정해 두면, 다시 쓰는 일을 줄일 수 있습니다. 경력을 자세히 쓰는 서류는 경력기술서 도입 전 확인 글에서, 지원 서류의 보관은 클리어 파일 도입 전 확인 글도 참고하세요.

@@ -7,7 +7,10 @@ translation_key: monitor-cleaning
 lang: ko
 permalink: /ko/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56003.svg
+image: /assets/img/post-56003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 모니터 화면에 먼지나 지문이 눈에 띄면 티슈로 살짝 닦고 싶어집니다. 하지만 액정 패널의 표면은 섬세해서 천이나 액체를 잘못 쓰면 상처나 변색으로 이어집니다. 여기서는 EIZO와 Dell의 공식 지원 안내를 바탕으로 망가뜨리지 않기 위한 절차를 정리합니다.

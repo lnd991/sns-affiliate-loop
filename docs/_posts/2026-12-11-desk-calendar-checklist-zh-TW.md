@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 在工作桌上確認日期時，可能會考慮購入桌上月曆。選購前，先確認擺放位置與顯示大小很重要。確認時間的機器可參考[桌上時鐘選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-clock-checklist/)，桌面周圍的整理可參考在家工作的桌面整理。

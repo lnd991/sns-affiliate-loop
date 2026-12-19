@@ -7,7 +7,10 @@ translation_key: projector-checklist
 lang: fa
 permalink: /fa/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-266.svg
+image: /assets/img/post-266.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 در هنگام راه‌اندازی پروجکتور، قبل از انتخاب، محل قرارگیری و روش اتصال را تأیید کردن مهم است. تنظیم صفحه را بررسی پیش از راه‌اندازی نمایشگر حمل‌و‌نقل و تنظیم اتصال را بررسی پیش از راه‌اندازی کابل HDMI نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

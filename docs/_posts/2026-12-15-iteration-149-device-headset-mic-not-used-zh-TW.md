@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/iteration-149-device-headset-mic-not-used/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51005.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 戴著耳機麥克風卻傳不出聲音時，原因不一定是裝置的故障。多半是選了別的麥克風、權限沒有允許、靜音還留著的其中之一。從負擔少的順序確認。本繁體中文版不包含日文版的聯盟行銷連結。

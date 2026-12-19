@@ -7,7 +7,10 @@ translation_key: iteration-072-telework-work-hours
 lang: tl
 permalink: /tl/2026/12/09/telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-072.svg
+image: /assets/img/post-072.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Kapag nagpatibay ng telework, nagiging isyu ang kung paano pamahalaan ang oras ng trabaho sa pagitan ng opisina at bahay. Inilathala ng Ministry of Health, Labour and Welfare ng Japan ang gabay sa pagtataguyod ng wastong pagpapakilala at pagsasagawa ng telework.

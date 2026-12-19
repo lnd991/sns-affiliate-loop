@@ -7,7 +7,10 @@ translation_key: kraft-paper-checklist
 lang: fa
 permalink: /fa/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-375.svg
+image: /assets/img/post-375.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 هنگامی که هدایا یا اسناد را می‌پیچیم، وجود کاغذ کرافت پیچیدن را آسان می‌کند. اگر از پیش سازگاری اندازه شیء پیچیده‌شونده و ضخامت کاغذ را تصمیم بگیرید، چروک کمتر می‌شود. برای پاکت پیچیدن، بررسی پیش از راه‌اندازی پاکت و برای نگهداری پس از پیچیدن، بررسی پیش از راه‌اندازی باکس فایل را نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

@@ -7,7 +7,10 @@ translation_key: chair-squeak
 lang: tl
 permalink: /tl/2026/12/15/chair-squeak/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52015.svg
+image: /assets/img/post-52015.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kapag may naririnig na tunog na "kiriring" tuwing umuupo, napapansin ito kahit sa gitna ng tahimik na miting. Karamihan sa mga tunog ng pagkakasidhi ay dulot ng kalagan ng turnilyo o pagkiskis ng mga bahagi. Bago palitan, kumpirmahin mula sa paghihigpit.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 副業的網站或工作介紹頁面，常會使用洽詢表單作為聯絡方式。設置表單前，先決定要收集的欄位、個人資料的處理方式，以及送出後的回覆因應是很重要的。網站開設前的確認可參考開設副業網站前應確認的事項，客戶應對的紀錄可參考在家工作的客戶應對。

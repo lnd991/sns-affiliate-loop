@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/english-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52113.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英語的學習記錄，若把記錄本身當目的，就無法長久。重要的是，回顧時能決定「下次做什麼」的記錄。聚焦要寫的項目、依技能分類、做成每週只回顧一次的形態，就能不增加負擔地持續。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52166.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 收據即使剛收到時沒有注意到，彙整經費的階段有時會覺得「咦？」。抬頭空白、金額位數不同、日期是別天、找不到登記編號——。不過，慌著自己改寫或丟棄是最糟的對應。這裡整理確認與修正方式的順序。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: display-resolution-changed
 lang: ko
 permalink: /ko/2026/12/15/display-resolution-changed/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-55001.svg"
+image: "/assets/img/post-55001.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 화면이 갑자기 작게 보이거나, 글자가 거칠게 보이면, 모니터의 고장이 아닌가 걱정됩니다. 실제로는 해상도의 설정이 바뀌었다든가, 확대율만 바뀌었다든가, 연결이나 입력이 전환되었다는 이유가 많습니다. 고치기 쉬운 순서로 확인합니다.

@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
-sponsor_unit: dx
+sponsor_unit: dxaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 要一次為多台裝置充電時，可能會考慮導入充電站。選購前，先確認要充電的裝置與放置位置很重要。線纜充電可參考 USB-C 充電器導入前確認，放上即充可參考 無線充電器導入前確認。

@@ -7,7 +7,10 @@ translation_key: desk-top-layout
 lang: tl
 permalink: /tl/2026/12/15/desk-top-layout/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52041.svg
+image: /assets/img/post-52041.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Sa ibabaw ng top board, madalas napagpapasyahan ito kung "maaari bang ilagay". Ngunit kahit parehong kagamitan, nagbabago ang anggulo ng pagtingin, ang paraan ng pag-abot ng braso, at ang natitirang espasyo ng top board ayon sa posisyon ng paglalagay, at nakaaapekto rin ito sa posisyon habang nagtatrabaho. Dito, iniaayos ang mga hakbang na suriin muli ang kaayusan ng top board sa pagkakasunod ng monitor, keyboard at mouse, lalim, gilid at taas ng top board, at mga kable. Ang gabay sa layo at anggulo ay batay sa mga dokumento ng computer workstation ng OSHA ng Estados Unidos. Ang telework guideline ng Ministry of Health, Labour and Welfare ng Japan ay mayroon ding checklist sa pagkumpirma ng working environment sa bahay, kaya patnubayan din dito.

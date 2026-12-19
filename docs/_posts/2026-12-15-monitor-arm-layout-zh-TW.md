@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/monitor-arm-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52044.svg
-sponsor_unit: fhv
+sponsor_unit: fhvaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 裝了螢幕懸臂，畫面卻太高、太近，一動懸臂纜線就被拉扯。這種時候，在買新的懸臂之前，先依序重新檢視配置。基準不是懸臂的可動範圍，而是自己的坐姿位置與畫面的觀看方式。本繁體中文版不包含日文版的聯盟行銷連結。

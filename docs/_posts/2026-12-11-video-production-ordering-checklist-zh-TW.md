@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 在事業介紹或說明中使用影片時，可能會將製作委外。發包前先確定目的、所需素材、長度與交期很重要。委外整體的進行方式可參考將工作委外時的確認步驟，內容發布的企劃可參考內容行銷的進行方式。

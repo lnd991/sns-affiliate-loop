@@ -7,7 +7,10 @@ translation_key: air-purifier-checklist
 lang: ne
 permalink: /ne/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-231.svg
+image: /assets/img/post-231.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 डेस्क वरपर सानो वायु शुद्धीकरण यन्त्र प्रयोग गर्ने विकल्प सोच्ने हो भने, छनोट गर्नुअघि राख्ने ठाउँ र सरसफाइ गर्ने तरिका जाँचीराख्नु जरुरी छ। सम्बन्धित जाँचका रूपमा टेबलमा राख्ने ह्युमिडिफायर किन्नुअघिको जाँच र घरबाट काम गर्दाको डेस्क व्यवस्थापनसम्बन्धी लेख पनि हेर्नुहोस्।

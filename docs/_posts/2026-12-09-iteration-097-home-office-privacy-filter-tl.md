@@ -7,7 +7,10 @@ translation_key: iteration-097-home-office-privacy-filter
 lang: tl
 permalink: /tl/2026/12/09/home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-097.svg
+image: /assets/img/post-097.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Sa work-from-home, maaaring makita ng pamilya o mga bisita ang impormasyon ng customer at nilalaman ng chat na ipinapakita sa screen. Ang privacy filter ay kagamitan na kahit makita mula sa harap ng screen, mahirap makita mula sa tabi. Ngunit hindi lubos na napipigilan ng filter lamang ang pagtagas ng impormasyon. Iniaayos dito ang paraan ng pagpili at ang ibang mga hakbang.

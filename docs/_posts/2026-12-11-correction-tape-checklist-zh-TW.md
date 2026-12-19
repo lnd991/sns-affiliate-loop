@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
-sponsor_unit: eqh
+sponsor_unit: eqhaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 擦掉寫錯的字時，修正帶的特點是不必等待乾燥。帶寬與修正範圍是否相符，會影響不易超出範圍的程度。以墨水修正的方法可參考[修正液的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/correction-fluid-checklist/)，書寫工具可參考原子筆的購買前確認。

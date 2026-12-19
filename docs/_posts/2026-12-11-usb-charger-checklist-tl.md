@@ -7,7 +7,10 @@ translation_key: usb-charger-checklist
 lang: tl
 permalink: /tl/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-192.svg
+image: /assets/img/post-192.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag magchacharge ng smartphone o tablet, maaaring isaalang-alang ang paggamit ng USB-C charger. Bago pumili, mahalagang tiyakin ang mga kagamitang ichacharge, ang kinakailangang cable, at ang posisyon ng outlet. Para sa pag-charge sa labas, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng mobile battery, at para sa pagsusuri sa kapaligiran ng koneksyon, ang mga kailangang tingnan bago gumamit ng USB-C hub.

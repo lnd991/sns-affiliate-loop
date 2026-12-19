@@ -7,7 +7,10 @@ translation_key: iteration-124-home-office-stress
 lang: sw
 permalink: /sw/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-124.svg
+image: /assets/img/post-124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kazi nyumbani na biashara pamoja, msongo unavutoka kazi tofauti na ofisini. Kazi za skrini kwa muda mrefu, upelelezi, wajibu mwingi, mazingira n.k., msongo na hali isiyo njema ya akili na mwili kuzuilishwa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

@@ -7,7 +7,10 @@ translation_key: mobile-battery-replacement-timing
 lang: vi
 permalink: /vi/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56001.svg
+image: /assets/img/post-56001.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Thay pin dự phòng phán đoán bằng trạng thái thân máy và thay đổi của sạc, hơn là số năm dùng. Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản kêu gọi rằng nếu pin tích điện bị hư hại do va đập mạnh hay nhiệt độ cao thì có khi dẫn đến sinh nhiệt, bốc cháy, nên nếu cảm nhận nhiệt bất thường trong khi sạc hay sử dụng thì tắt nguồn ngay và dừng sạc. Ở đây xác nhận theo thứ tự từ dấu hiệu nên thay ngay.

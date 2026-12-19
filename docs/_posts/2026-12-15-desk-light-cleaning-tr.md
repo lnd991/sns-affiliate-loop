@@ -7,7 +7,10 @@ translation_key: desk-light-cleaning
 lang: tr
 permalink: /tr/2026/12/15/desk-light-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52047.svg
+image: /assets/img/post-52047.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Masa lambası her gün yanınızda kullandığınız bir araçtır. Yanık bırakırsanız kapağın üstünde toz birikir, elin değdiği kolda parmak izi kalır. Toz ışığı bulandırır ve ışık kaynağının çevresindeki ısının üzerine kalmasına da yol açabilir. Aydınlatma aracı elektrik kullandığından gelişigüzel silmek bile dikkat ister. Burada güvenliği doğruladıktan sonra bölüm bölüm temizlik ve denetimi ilerletme adımlarını düzenliyoruz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.

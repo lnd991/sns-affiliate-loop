@@ -7,7 +7,10 @@ translation_key: learn-study-time-recording
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/learn-study-time-recording/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-53033.svg
+image: /assets/img/post-53033.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 学习时间的记录，比起准确性，"能坚持"更优先。标签和科目分类增加太多，记录本身就成为负担而坚持不了。只留下开始与结束，汇总每周只重新审视一次的最小方法。本简体中文版不包含日文版的联盟营销链接。

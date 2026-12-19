@@ -7,7 +7,10 @@ translation_key: english-review
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52133.svg
+image: /assets/img/post-52133.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英语学习的回顾，目的不是把笔记本填得漂亮。它是为了记录做过的事、分辨没做到的理由、决定下一周要试的1件事而存在的。这里把短时间能坚持的回顾步骤，按记录、分拣、下一步、每月1次的现状确认的顺序整理。本简体中文版不包含日文版的联盟营销链接。

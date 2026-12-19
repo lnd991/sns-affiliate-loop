@@ -7,7 +7,10 @@ translation_key: air-duster-checklist
 lang: sw
 permalink: /sw/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-359.svg
+image: /assets/img/post-359.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kifaa cha kuhifadhi kati ya vichochoro vya kibodishi na mizigo ya hewa changa, kwa kufuta pekee haivyopatikani. Eaa dasta, eneo la kupiga na mwelekeo wa nozuli iliwahiwe, mazingira hazitaririki. Utekelezaji wa kibodishi, [uthibitisho kabla ya kuingiza kifaa cha kinga ya kibodishi](/sns-affiliate-loop/sw/2026/12/11/keyboard-cover-checklist/), usafi wa mazingira ya meza, uthibitisho kabla ya kuingiza safi ya skrini pia vinaweza kusaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

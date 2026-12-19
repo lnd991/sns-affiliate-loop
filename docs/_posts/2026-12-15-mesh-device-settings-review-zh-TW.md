@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52226.svg
-sponsor_unit: flets728
+sponsor_unit: flets728affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Mesh Wi-Fi 是多台設備作為一個網路運作的機制。增加節點時、因搬家或改變格局而放置位置改變時、韌體更新時，設定總會在不知不覺間與「現在的住家」不再相符。重新檢視的目的不是全部初始化，而是在保留現況的情況下，把沒生效的設定與危險的設定一一修正。本繁體中文版不包含日文版的聯盟行銷連結。

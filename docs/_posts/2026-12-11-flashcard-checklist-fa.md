@@ -7,7 +7,10 @@ translation_key: flashcard-checklist
 lang: fa
 permalink: /fa/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-331.svg
+image: /assets/img/post-331.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 هنگامی که محتوای مورد نظر برای حفظ را در کارت‌های کوچک تقسیم کنید، حمل و مرور آن آسان‌تر می‌شود. راحتی استفاده کارت واژه با تصمیم‌گیری مقدار نوشتاری روی هر کارت و روش دوخت تغییر می‌کند. روش خلاصه‌کردن در دفترچه را بررسی پیش از راه‌اندازی دفترچه و روش علامت‌گذاری و مرور را بررسی پیش از راه‌اندازی ماژیک هایلایت نیز ببینید. این مقاله شامل تبلیغات وابسته (لینک‌های محصول) می‌باشد.

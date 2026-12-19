@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 寄送易碎或較厚的物品時，先確認信封是否能包覆並保護內容物，會比較安心。緩衝信封袋會因裝入物品的大小、緩衝材厚度與封口方式是否相符，而影響使用便利性。信封的一般須知可參考信封的購買前確認，文件收納可參考文件收納盒的購買前確認。

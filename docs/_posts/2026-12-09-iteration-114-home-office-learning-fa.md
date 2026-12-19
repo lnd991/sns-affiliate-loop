@@ -7,7 +7,10 @@ translation_key: iteration-114-home-office-learning
 lang: fa
 permalink: /fa/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-114.svg
+image: /assets/img/post-114.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 کار و کار دوم خانگی، مهارت نو یادگیری ادامه، منبع رشد است. اما عادت یادگیری نباشد، یادگیری کوتاه‌مدت تمام می‌شود. عادت یادگیری را طراحی کنید، خودآموزی را موثر پیش ببرید. این نسخه فارسی شامل لینک تبلیغاتی نسخه ژاپنی نیست.

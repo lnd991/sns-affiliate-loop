@@ -7,7 +7,10 @@ translation_key: desk-drawer-labeling
 lang: ko
 permalink: /ko/2026/12/15/desk-drawer-labeling/
 date: "2026-12-15 00:00:00 +0900"
-image: "/assets/img/post-55008.svg"
+image: "/assets/img/post-55008.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 서랍을 열 때마다 내용물을 찾고 있다면, 라벨을 붙이고 싶어집니다. 다만, 내용물이 어지러운 채 라벨만 붙이면, '소품' '기타' 같은 애매한 말이 늘어나, 결국 알 수 없게 되기 쉽습니다. 붙이기 전에 내용물을 꺼내 분류하고, 라벨의 문구를 정한 다음에 붙이는 순서가 중요합니다.

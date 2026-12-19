@@ -7,7 +7,10 @@ translation_key: mechanical-pencil-checklist
 lang: sw
 permalink: /sw/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-316.svg
+image: /assets/img/post-316.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Ukiandika herufi au michoro ndogo, kunaweza kufikiriwa kununua penseli ya kubonyeza. Kabla ya kuchagua, ni muhimu kukagua unene wa ledi unaofaa na kiasi kinachotoka kwa kubonyeza mara moja. Kwa penseli ya kawaida, rejea ukaguzi kabla ya kununua penseli, na kwa maandalizi ya mahali pa kuandika, rejea ukaguzi kabla ya kununua daftari. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

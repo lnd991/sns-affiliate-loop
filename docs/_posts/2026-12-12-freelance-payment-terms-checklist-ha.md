@@ -7,7 +7,10 @@ translation_key: freelance-payment-terms-checklist
 lang: ha
 permalink: /ha/2026/12/12/freelance-payment-terms-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-738.svg
+image: /assets/img/post-738.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Idan aiki ya ci gaba ba tare da haɗuwar sakamako da biyan kuɗi ba, jinkirin shigar kuɗi ko bambancin adadi na iya faruwa. Ana bincika a lokutan kwangila, miƙawa, da shigar kuɗi guda uku. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

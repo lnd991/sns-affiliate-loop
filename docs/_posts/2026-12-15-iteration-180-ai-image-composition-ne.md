@@ -7,7 +7,10 @@ translation_key: iteration-180-ai-image-composition
 lang: ne
 permalink: /ne/2026/12/15/ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-51036.svg
+image: /assets/img/post-51036.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 AI-तस्बिर-सिर्जनामा «सोचेको ठाउँमा मुख्य-पात्र छैन», «पृष्ठभूमिमा डुबेको छ» महसुस भए, कारण मोडेलको सीमा मात्रै हुनुपर्ने हुँदैन। आधिकारिक-दस्तावेजले साझा रूपमा आग्रह गर्ने कुरा, संरचना वातावरण-भावनाको शब्द होइन, मुख्य-पात्र·स्थान·अनुपात·दृष्टि-बिन्दु जस्तो ठोस सूचनामा बाँडेर लेख्नु हो। काम वा सामग्री-निर्माणमा तस्बिर प्रयोग गर्ने मान्छेका लागि, निर्दिष्ट गर्ने क्रम सङ्गठित गरिएको छ।

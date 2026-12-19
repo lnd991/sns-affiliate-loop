@@ -7,7 +7,10 @@ translation_key: iteration-117-home-office-focus
 lang: sw
 permalink: /sw/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-117.svg
+image: /assets/img/post-117.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Mabadiliko ya kazi nyumbani, mipaka ya mazingira ya ofisini iliyokuwa kuzuia uwazo hayako. Hata hivyo, uwazo binafsi unakuwa muhimu zaidi. Hapa tunapendekeza mazingira na tabia za kupunguza kazi pamoja na kuongeza uwazo. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

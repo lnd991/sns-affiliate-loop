@@ -7,7 +7,10 @@ translation_key: security-key-checklist
 lang: tl
 permalink: /tl/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-250.svg
+image: /assets/img/post-250.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nagdaragdag ng ibang paraan ng pag-beripika sa pag-login, maaaring isaalang-alang ang paglagay ng security key. Bago pumili, mahalagang tiyakin ang katugmang serbisyo at ang paraan ng koneksyon. Para sa proteksyon ng kagamitan, tingnan din ang pagkumpirma bago maglagay ng lock para sa laptop, at para sa pag-beripika sa screen, ang pagkumpirma bago maglagay ng webcam cover.

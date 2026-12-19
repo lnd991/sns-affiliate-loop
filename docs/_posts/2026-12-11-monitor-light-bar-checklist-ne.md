@@ -7,7 +7,10 @@ translation_key: monitor-light-bar-checklist
 lang: ne
 permalink: /ne/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-187.svg
+image: /assets/img/post-187.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 मोनिटरको माथि जडान गर्ने लाइट बार प्रयोग गर्ने अवस्थामा राख्ने स्थान र उज्यालो मिलाउने कुरा जाँचेर राख्नु जरुरी छ। जडान गर्नुअघि मोनिटरसँगको मिलान र पावर लिने तरिका जाँचेर राख्नुहोस्। पूरै कोठाको प्रकाश व्यवस्था घरबाट काम गर्ने बेलाको उज्यालोसम्बन्धी लेख, र खुट्टामुनिको वातावरण फुटरेस्ट प्रयोग सुरु गर्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

@@ -7,7 +7,10 @@ translation_key: reading-keep-going
 lang: th
 permalink: /th/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52110.svg
+image: /assets/img/post-52110.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 การอ่านหนังสือ เป็นนิสัยที่ การทำให้ต่อเนื่อง ยากกว่า การเริ่ม ถ้าสัปดาห์ยุ่งแล้วอ่านรวบไม่ได้ ก็จะเลิกหนังสือไปเลย สิ่งที่จำเป็นเพื่อให้ต่อเนื่องไม่ใช่พลัง แต่เป็นโครงสร้างเล็ก ๆ ที่ทำได้แม้วันยุ่ง ที่นี่จะจัดเคล็ดลับรักษาปริมาณ เวลา และการบันทึกให้เล็ก ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

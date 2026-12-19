@@ -8,7 +8,10 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52161.svg
-sponsor_unit: easyfactor300
+sponsor_unit: easyfactor300affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 把收據用資料留下，尋找與確定申報的準備都會變輕鬆。不過，這不是「拍下來保存就好」的話題，紙本收據與電子收到的收據，在電子帳簿保存法上的保存方式會分開。為在家工作或副業處理經費文件的人，整理從分類到檔案整理的流程。本繁體中文版不包含日文版的聯盟行銷連結。

@@ -7,7 +7,10 @@ translation_key: planner-checklist
 lang: tl
 permalink: /tl/2026/12/11/planner-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-286.svg
+image: /assets/img/post-286.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 Kapag pamamahalaan ang mga iskedyul, maaaring isaalang-alang ang paggamit ng planner. Bago pumili, mahalagang tiyakin ang mga isusulat na iskedyul at ang laki. Para sa paraan ng pagtiyak ng mga petsa, makatutulong ang mga kailangang tingnan bago bumili ng desk calendar, at para sa pagtiyak sa papel na susulatan, ang mga kailangang tingnan bago bumili ng notebook.

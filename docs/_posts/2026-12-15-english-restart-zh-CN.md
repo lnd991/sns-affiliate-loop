@@ -7,7 +7,10 @@ translation_key: english-restart
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/english-restart/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52123.svg
+image: /assets/img/post-52123.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 英语学习停下来，未必是因为意志薄弱。目标定得太大、教材不合适、抽不出整块时间等，坚持不下去的理由因人而异。重新开始时，与其从头重来，不如把停下来的理由分开，改造成适合现在生活的大小，这才是捷径。本简体中文版不包含日文版的联盟营销链接。

@@ -7,7 +7,10 @@ translation_key: monitor-cleaning
 lang: th
 permalink: /th/2026/12/15/monitor-cleaning/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-56003.svg
+image: /assets/img/post-56003.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 เมื่อฝุ่นหรือรอยนิ้วมือเด่นบนจอมอนิเตอร์ ก็อยากเช็ดด้วยกระดาษทิชชูทันที แต่ผิวแผง LCD ละเอียดอ่อน ถ้าเลือกผ้าหรือของเหลวผิด จะนำไปสู่รอยขีดข่วนและการเปลี่ยนสี ที่นี่จัดขั้นตอนเพื่อไม่ให้เสียหาย โดยอ้างอิงคำแนะนำสนับสนุนอย่างเป็นทางการของ EIZO และ Dell ภาษาไทยเวอร์ชันนี้ไม่มีลิงก์พันธมิตรจากเวอร์ชันภาษาญี่ปุ่น

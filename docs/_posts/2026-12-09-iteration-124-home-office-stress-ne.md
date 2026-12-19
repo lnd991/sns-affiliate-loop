@@ -7,7 +7,10 @@ translation_key: iteration-124-home-office-stress
 lang: ne
 permalink: /ne/2026/12/09/home-office-stress/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-124.svg
+image: /assets/img/post-124.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 घरबाट काम गर्दा वा साइड जबमा घरमै हुने काम, कार्यालयसँग तुलना गर्दा तनावका कारण फरक हुन सक्छ। लामो समय स्क्रिन हेरेर गरिने काम, एक्लोपन, अत्यधिक जिम्मेवारीको भावना, वातावरणीय कारण आदिबाट, तनाव वा शरीर-मनको बिग्रन रोक्न व्यवस्थापन र वेलनेस सुधार आवश्यक हुन्छ।

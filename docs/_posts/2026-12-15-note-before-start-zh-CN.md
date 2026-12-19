@@ -7,7 +7,10 @@ translation_key: note-before-start
 lang: zh-CN
 permalink: /zh-cn/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52118.svg
+image: /assets/img/post-52118.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
+
 ---
 
 想记笔记，最初几分钟手就停住。不知道该写什么、为选工具烦恼、写了却一次也没重读过。这样的绊脚不是在开始写之后，而是靠事先减少"开始前的决定"来防止。这里整理开始学习笔记之前想先确认的项目。本简体中文版不包含日文版的联盟营销链接。

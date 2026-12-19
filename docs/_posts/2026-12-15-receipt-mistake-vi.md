@@ -7,7 +7,10 @@ translation_key: receipt-mistake
 lang: vi
 permalink: /vi/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52166.svg
+image: /assets/img/post-52166.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
+
 ---
 
 Biên lai tuy không nhận ra ngay khi nhận, nhưng có khi đến giai đoạn tổng hợp chi phí lại thấy "à, lạ nhỉ". Tên người nhận bỏ trống, số tiền sai bậc, ngày lại là ngày khác, không thấy số đăng ký. Tuy nhiên, hoảng loạn tự tay sửa hay vứt đi là cách ứng xử tệ nhất. Ở đây sắp xếp thứ tự xác nhận và cách sửa.

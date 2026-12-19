@@ -7,7 +7,10 @@ translation_key: iteration-099-home-office-blue-light
 lang: sw
 permalink: /sw/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
-image: /assets/img/post-099.svg
+image: /assets/img/post-099.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Katika kazi ya nyumbani, muda wa kutazama skrini huwa mrefu, na ni rahisi kuhisi kuchoka kwa macho na kukauka. Miwani ya kuchuja mwanga wa bluu ni njia moja ya kuchagua, lakini mara nyingine umbali kutoka skrini na jinsi ya kupumzika huwa na athari kubwa zaidi. Hapa tunapanga njia ambazo zinaweza kuendelezwa bila kulazimisha. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.

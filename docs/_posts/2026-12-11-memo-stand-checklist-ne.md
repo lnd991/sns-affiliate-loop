@@ -7,7 +7,10 @@ translation_key: memo-stand-checklist
 lang: ne
 permalink: /ne/2026/12/11/memo-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-305.svg
+image: /assets/img/post-305.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 मेमो स्ट्यान्ड प्रयोग गर्ने विकल्प सोच्दा छान्नुअघि उभ्याउने मेमोको दायरा र राख्ने ठाउँ जाँचेर राख्नुहोस्। सम्बन्धित जाँचका लागि स्टिकी नोट प्रयोग गर्नुअघिको जाँच वा डेस्क ह्वाइटबोर्ड किन्नुअघिको जाँचसम्बन्धी लेख पनि सहयोगी हुन्छ।

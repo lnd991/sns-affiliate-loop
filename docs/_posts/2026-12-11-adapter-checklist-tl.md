@@ -7,7 +7,10 @@ translation_key: adapter-checklist
 lang: tl
 permalink: /tl/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-278.svg
+image: /assets/img/post-278.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
+affiliate_advertiser: "即モバ"
+
 ---
 
 Kapag nagkokonekta ng computer o mga peripheral device, maaaring isaalang-alang ang paggamit ng conversion adapter. Bago pumili, mahalagang tiyakin ang uri ng terminal na ikakabit at ang mga katugmang kagamitan. Para sa pagsusuri sa mga koneksyon, makatutulong ang mga kailangang tingnan bago bumili ng USB-C hub, at para sa koneksyon ng video, ang mga kailangang tingnan bago bumili ng HDMI cable.

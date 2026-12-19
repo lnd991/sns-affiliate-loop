@@ -7,7 +7,10 @@ translation_key: copy-paper-checklist
 lang: sw
 permalink: /sw/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
-image: /assets/img/post-372.svg
+image: /assets/img/post-372.svgaffiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 Kuchapisha au kukumbusha kunaweza kutumia karatasi. Kabla ya kuchagua, matumizi na uzito wa karatasi kuhubiriwe. Vifaa vya kuchapisha, uthibitisho kabla ya kuingiza chapishi, uchaguzi wa karatasi ya kuandika, uthibitisho kabla ya kuingiza daftari pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).

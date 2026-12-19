@@ -7,7 +7,10 @@ translation_key: tablet-stand-checklist
 lang: ko
 permalink: /ko/2026/12/11/tablet-stand-checklist/
 date: "2026-12-11 00:00:00 +0900"
-image: "/assets/img/post-198.svg"
+image: "/assets/img/post-198.svg"affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
+
 ---
 
 태블릿을 놓고 작업이나 시청을 하는 경우 태블릿 스탠드의 도입을 검토하는 경우가 있습니다. 고르기 전에 태블릿의 크기와 두는 장소를 확인해 두는 것이 중요합니다. 작은 기기의 두는 방법은 스마트폰 스탠드 도입 전 확인 글에서, 자료의 두는 방법은 북스탠드 도입 전 확인 글에서도 참고할 수 있습니다.
