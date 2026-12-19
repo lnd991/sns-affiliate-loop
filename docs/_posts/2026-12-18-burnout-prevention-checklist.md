@@ -50,5 +50,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/kenkou/iccard/)（確認日: 2026-12-18）
+- 総務省「テレワークの推進」: [総務省](https://www.soumu.go.jp/main_sosiki/joho_tsusin/telework/)（確認日: 2026-12-18）
 - 独立行政法人IPA「情報セキュリティ10大脅威」: [IPA](https://www.ipa.go.jp/)（確認日: 2026-12-18）
