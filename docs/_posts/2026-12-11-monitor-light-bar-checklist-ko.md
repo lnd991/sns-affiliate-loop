@@ -94,8 +94,6 @@ affiliate_advertiser: "Amazon"
 
 
 
-이 한국어판에는 일본어판의 제휴 링크가 포함되어 있지 않습니다.
-
 
 
 
