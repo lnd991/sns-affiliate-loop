@@ -3,7 +3,7 @@ layout: null
 sitemap: false
 ---
 [
-{% assign ja_posts = site.posts | where: "lang", "ja" %}
+{% assign ja_posts = site.posts | where_exp: "post", "(post.lang == nil or post.lang == 'ja') and post.title != nil" %}
 {% for post in ja_posts %}
 {% assign cat_label = post.category | default: site.data.editorial.default_category %}
 {% for category in site.data.editorial.categories %}{% if category.key == post.category %}{% assign cat_label = category.label %}{% break %}{% endif %}{% endfor %}

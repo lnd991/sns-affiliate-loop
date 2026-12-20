@@ -69,7 +69,7 @@ layout: null
   </script>
 </head>
 <body>
-  {% assign ja_posts = site.posts | where: "lang", "ja" %}
+  {% assign ja_posts = site.posts | where_exp: "post", "(post.lang == nil or post.lang == 'ja') and post.title != nil" %}
   <a class="skip-link" href="#main">本文へスキップ</a>
   <header class="site">
     <div class="inner">
