@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Not standı düşünüyorsanız, seçmeden önce sergileyeceğiniz notların kapsamını ve koyacağınız yeri kontrol edin. İlgili kontroller için [Yapışkan not satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) ve [Masa üstü beyaz tahta satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazılarına da bakabilirsiniz. Bu sürüm, Japonca sürümde bulunan satış ortaklığı bağlantısını içermez.
+Not standı düşünüyorsanız, seçmeden önce sergileyeceğiniz notların kapsamını ve koyacağınız yeri kontrol edin. İlgili kontroller için [Yapışkan not satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) ve [Masa üstü beyaz tahta satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
