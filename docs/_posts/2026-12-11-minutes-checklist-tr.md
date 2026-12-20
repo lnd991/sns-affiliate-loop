@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Toplantı bittikten sonra kararlaştırılanları yazıya dökmek, sonradan kontrol etmeyi kolaylaştırır. Tutanağın işe yarayıp yaramaması, kararların ve sonraki eylemlerin tutanaktan okunup okunamamasına bağlıdır. Toplantıya hazırlık için [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) yazısına; yazdıklarınızı düzenlemek için [İndeks sekmesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) yazısı da yardımcı olur. Bu sürüm, Japonca sürümde bulunan satış ortaklığı bağlantısını içermez.
+Toplantı bittikten sonra kararlaştırılanları yazıya dökmek, sonradan kontrol etmeyi kolaylaştırır. Tutanağın işe yarayıp yaramaması, kararların ve sonraki eylemlerin tutanaktan okunup okunamamasına bağlıdır. Toplantıya hazırlık için [Defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) yazısına; yazdıklarınızı düzenlemek için [İndeks sekmesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/) yazısı da yardımcı olur. 
 
 ## Satın almadan önce: neleri kontrol etmeli
 
