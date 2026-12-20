@@ -8,7 +8,7 @@ sitemap: false
 > {{ site.data.editorial.description }}。対象読者は「{{ site.data.editorial.audience }}」です。
 
 Base URL: {{ site.url }}{{ site.baseurl }}/
-{% assign latest_ja_post = site.posts | where_exp: "post", "(post.lang == nil or post.lang == 'ja') and post.title != nil" | first %}
+{% assign latest_ja_post = site.posts | where_exp: "post", "post.title != nil" | where_exp: "post", "post.lang == nil or post.lang == 'ja'" | first %}
 最終更新記事: {{ latest_ja_post.date | date: "%Y-%m-%d" }} [{{ latest_ja_post.title }}]({{ latest_ja_post.url | absolute_url }})
 サイトマップ: {{ '/sitemap.xml' | absolute_url }}
 RSS: {{ '/feed.xml' | absolute_url }}
@@ -40,7 +40,7 @@ RSS: {{ '/feed.xml' | absolute_url }}
 
 {{ category.description }}
 
-{% assign ja_posts = site.posts | where_exp: "post", "(post.lang == nil or post.lang == 'ja') and post.title != nil" %}
+{% assign ja_posts = site.posts | where_exp: "post", "post.title != nil" | where_exp: "post", "post.lang == nil or post.lang == 'ja'" %}
 {% assign cat_posts = ja_posts | where: "category", category.key %}
 {% for post in cat_posts limit: 100 %}
 - [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}

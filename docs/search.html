@@ -46,7 +46,7 @@ sitemap: false
       </form>
     </div>
 
-    {% assign ja_posts = site.posts | where_exp: "post", "(post.lang == nil or post.lang == 'ja') and post.title != nil" %}
+    {% assign ja_posts = site.posts | where_exp: "post", "post.title != nil" | where_exp: "post", "post.lang == nil or post.lang == 'ja'" %}
     <div class="topic-filter" id="search-filters" role="group" aria-label="カテゴリーで絞り込む">
       <button type="button" class="active" data-category="all">すべて <span>{{ ja_posts | size }}</span></button>
       {% for category in site.data.editorial.categories %}
