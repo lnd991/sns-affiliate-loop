@@ -8,7 +8,7 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
-sponsor_unit: flets728affiliate: true
+sponsor_unit: "flets728affiliate: true"
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP"
 affiliate_advertiser: "Comu"

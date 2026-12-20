@@ -8,7 +8,7 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
-sponsor_unit: eqhaffiliate: true
+sponsor_unit: "eqhaffiliate: true"
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 
