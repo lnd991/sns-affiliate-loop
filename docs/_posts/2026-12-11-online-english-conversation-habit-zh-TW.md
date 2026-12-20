@@ -8,7 +8,7 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
-sponsor_unit: eqhaffiliate: true
+sponsor_unit: "eqhaffiliate: true"
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 

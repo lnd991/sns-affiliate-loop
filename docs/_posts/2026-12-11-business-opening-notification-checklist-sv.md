@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "髢区･ｭ螻翫・謠仙・謇矩・窶・蛟倶ｺｺ莠区･ｭ荳ｻ縺ｮ髢区･ｭ貅門ｙ"
-description: "髢区･ｭ螻翫ｒ謠仙・縺吶ｋ蜑阪↓縲∽ｺ区･ｭ縺ｮ蜀・ｮｹ縲・幕讌ｭ譌･縲∫ｴ咲ｨ主慍縲∵署蜃ｺ蜈医∵而縺医・菫晉ｮ｡縺ｪ縺ｩ縲∝倶ｺｺ莠区･ｭ荳ｻ縺ｮ髢区･ｭ貅門ｙ縺ｮ遒ｺ隱肴焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・
+description: "髢区･ｭ螻翫ｒ謠仙・縺吶ｋ蜑阪↓縲∽ｺ区･ｭ縺ｮ蜀・ｮｹ縲・幕讌ｭ譌･縲∫ｴ咲ｨ主慍縲∵署蜃ｺ蜈医∵而縺医・菫晉ｮ｡縺ｪ縺ｩ縲∝倶ｺｺ莠区･ｭ荳ｻ縺ｮ髢区･ｭ貅門ｙ縺ｮ遒ｺ隱肴焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
 category: business
 translation_key: business-opening-notification-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "蠑･逕溘・縺九ｓ縺溘ｓ髢区･ｭ螻・
+affiliate_advertiser: "蠑･逕溘・縺九ｓ縺溘ｓ髢区･ｭ螻・"
 lang: sv
 permalink: /sv/2026/12/11/business-opening-notification-checklist/
 ---

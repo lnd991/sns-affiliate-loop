@@ -8,7 +8,7 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/staple-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
-sponsor_unit: dxaffiliate: true
+sponsor_unit: "dxaffiliate: true"
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 

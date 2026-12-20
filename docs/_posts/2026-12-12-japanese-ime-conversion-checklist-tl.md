@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 translation_key: japanese-ime-conversion-checklist
 lang: tl
-permalink: /tl/2026/12/12/japanese-ime-conversion-checklist/affiliate: true
+permalink: "/tl/2026/12/12/japanese-ime-conversion-checklist/affiliate: true"
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 
