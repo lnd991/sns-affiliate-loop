@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
 # GitHub Pages 標準の「pushのたびに即ビルド」では、並行セッションの頻繁なpushで
-# ビルドがキャンセルされ続けることがあるため、デバウンス付きのActionsデプロイに切り替える。
-# - 4分待ってから新しいpushがないか確認し、あったら自分はスキップ（最新の実行が担当）
+# ビルドがキャンセルされ続けることがあるため、Actionsデプロイに切り替える。
 # - concurrency で同時実行は1本に制限（新しい実行が来たら古いのはキャンセル）
+# - 最新のコミットのみをデプロイし、古いビルドは打ち切る
 
 on:
   push:
@@ -33,20 +33,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - id: debounce
-        name: Debounce (skip if a newer commit was pushed)
-        run: |
-          sleep 240
-          git fetch origin main
-          if [ "$(git rev-parse origin/main)" != "$(git rev-parse HEAD)" ]; then
-            echo "Newer commit detected; skipping this run"
-            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Cache Jekyll build
-        if: steps.debounce.outputs.should_deploy == 'true'
         uses: actions/cache@v4
         with:
           path: docs/.jekyll-cache
@@ -55,19 +42,16 @@ jobs:
             jekyll-${{ runner.os }}-
 
       - name: Build site
-        if: steps.debounce.outputs.should_deploy == 'true'
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./docs
           destination: ./_site
 
       - name: Upload artifact
-        if: steps.debounce.outputs.should_deploy == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment
-        if: steps.debounce.outputs.should_deploy == 'true'
         uses: actions/deploy-pages@v4
