@@ -46,7 +46,7 @@ Než se dokončí instalace nového připojení a ověření spojení, současn�
 - Podmínky zrušení současného připojení
 - LAN specifikace používaného počítače
 
-Souvisejícím článkem je [přepnutí optického připojení pro práci z domova a úřední procedury](/cs/2026/12/09/iteration-082-home-office-line-switch/) a [bezpečnost informací při práci z domova](/cs/2026/12/09/iteration-075-home-office-security/), které lze také zkontrolovat.
+Souvisejícím článkem je [přepnutí optického připojení pro práci z domova a úřední procedury](/sns-affiliate-loop/cs/2026/12/09/iteration-082-home-office-line-switch/) a [bezpečnost informací při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-075-home-office-security/), které lze také zkontrolovat.
 
 ## Shrnutí
 

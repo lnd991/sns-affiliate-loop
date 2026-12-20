@@ -25,7 +25,7 @@ Při práci z domova a podnikání se čas strávený u obrazovky snadno prodlu�
 
 - **Pravidlo 20-20-20**: každých 20 minut se podívejte 20 stop (cca 6 metrů) daleko po 20 sekund, abyste uvolnili únavu očí.
 - **Ochrana před modrým světlem**: v noci využíváte funkci oříznutí modrého světla nebo nastavení barevné teploty, abyste snížili vliv na spánek.
-- **Póza a přestávky**: vyhýbejte se dlouhému sedění, pravidelně vstaňte a provádějte střečing ([správa stresu při práci z domova](/cs/2026/12/09/iteration-124-home-office-stress/) také může být užitečné).
+- **Póza a přestávky**: vyhýbejte se dlouhému sedění, pravidelně vstaňte a provádějte střečing ([správa stresu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-124-home-office-stress/) také může být užitečné).
 
 ## Obhoda offline aktivit
 

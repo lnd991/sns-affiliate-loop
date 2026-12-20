@@ -4,7 +4,7 @@ title: "무선 LAN 어댑터 도입 전 확인 — 대응 규격과 꽂을 장�
 description: "무선 LAN 어댑터를 도입하기 전에 연결할 기기, 대응 규격, 꽂을 장소, 안테나 유무, 설정 방법, 요금 조건을 확인하는 절차를 정리합니다."
 category: network
 translation_key: wireless-lan-adapter-checklist
-lang: ko
+lang: "ko"
 permalink: /ko/2026/12/11/wireless-lan-adapter-checklist/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-396.svg"

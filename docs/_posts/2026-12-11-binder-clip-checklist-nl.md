@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝繝悶Ν繧ｯ繝ｪ繝・・縺ｮ蟆主・蜑咲｢ｺ隱・窶・縺ｾ縺ｨ繧√ｋ譖ｸ鬘槭→鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繝繝悶Ν繧ｯ繝ｪ繝・・繧貞ｰ主・縺吶ｋ蜑阪↓縲√∪縺ｨ繧√ｋ譖ｸ鬘槭・遽・峇縲∫ｽｮ縺榊ｴ謇縲∽ｽｿ縺・婿縲∝､ｧ縺阪＆縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een binderclip — controle van te groeperen documenten en opslagplaats"
+description: "Vóór invoering van een binderclip ordenen we de controleprocedure van het bereik van te groeperen documenten, opslagplaats, gebruiks wijze, formaat, verwijderwijze en prijsvoorwaarden."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: binder-clip-checklist
@@ -13,29 +13,36 @@ lang: nl
 permalink: /nl/2026/12/11/binder-clip-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u documenten bundelt en groepeert, kunt u overwegen een binderclip in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen documenten en de opslagplaats te controleren. Raadpleeg voor clipopslag de [controle vóór invoering van clipkoffer](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), en voor de methode om documenten vast te zetten de [controle vóór invoering van nietmachine](/sns-affiliate-loop/2026/12/11/stapler-checklist/).
 
+## Controlepunten vóór invoering
 
-譖ｸ鬘槭ｒ譚溘・縺ｦ縺ｾ縺ｨ繧√ｋ蝣ｴ蜷医√ム繝悶Ν繧ｯ繝ｪ繝・・縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲√∪縺ｨ繧√ｋ譖ｸ鬘槭・遽・峇縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ゅけ繝ｪ繝・・縺ｮ蜿守ｴ阪・[繧ｯ繝ｪ繝・・繧ｱ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/clip-case-checklist/)縲∵嶌鬘槭ｒ縺ｨ繧√ｋ譁ｹ豕輔・[繝帙ャ繝√く繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/stapler-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 縺ｾ縺ｨ繧√ｋ譖ｸ鬘槭・遽・峇 | 縺ｾ縺ｨ繧√ｋ譖ｸ鬘槭・遞ｮ鬘槭→譫壽焚縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 鄂ｮ縺榊ｴ謇 | 繝繝悶Ν繧ｯ繝ｪ繝・・繧堤ｽｮ縺丞ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 菴ｿ縺・婿 | 縺ｯ縺輔・謇矩・′蛻・°繧九° |
-| 螟ｧ縺阪＆ | 鄂ｮ縺榊ｴ謇縺ｫ蜈･繧句､ｧ縺阪＆縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ螟悶＠譁ｹ | 螟悶☆謇矩・′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Bereik van te groeperen documenten | Zijn het type en het aantal te groeperen documenten bepaald |
+| Opslagplaats | Is er een plaats gereserveerd om binderclips neer te leggen |
+| Gebruikswijze | Is de procedure voor het klemmen bekend |
+| Formaat | Is uit de handleiding bekend of het formaat in de opslagplaats past |
+| Verwijderwijze | Is de verwijderprocedure bekend |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵嶌鬘槭ｒ縺ｯ縺輔∩縲√∪縺ｨ繧√ｄ縺吶＞縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ゅ∪縺ｨ繧√▼繧峨＞蝣ｴ蜷医・縲√∪縺ｨ繧√ｋ譖ｸ鬘槭・遽・峇繧定ｦ狗峩縺励∪縺吶ょ､悶＠縺･繧峨＞蝣ｴ蜷医・縲∝叙繧雁､悶＠譁ｹ繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー繧ｼ繝繧ｯ繝ｪ繝・・縺ｮ蟆主・蜑咲｢ｺ隱・窶・縺ｾ縺ｨ繧√ｋ譖ｸ鬘槭→鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/paper-clip-checklist/)縲ー譁・式縺ｮ蟆主・蜑咲｢ｺ隱・窶・謚ｼ縺輔∴繧区嶌鬘槭→鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/paperweight-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓譖ｸ鬘槭・遽・峇縲∫ｽｮ縺榊ｴ謇縲∽ｽｿ縺・婿縲∝､ｧ縺阪＆縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・譖ｸ鬘槭ｒ縺ｯ縺輔∩縲√∪縺ｨ繧√ｄ縺吶＞縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°遒ｺ隱阪☆繧・- 縺ｾ縺ｨ繧√▼繧峨＞蝣ｴ蜷医・縲√∪縺ｨ繧√ｋ譖ｸ鬘槭・遽・峇繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Controle na invoering
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Klem na invoering de documenten en controleer het gemak van groeperen en of het in de opslagplaats past. Als groeperen moeilijk is, herzie het bereik van te groeperen documenten. Als verwijderen moeilijk is, herzie de verwijderwijze.
+
+Als gerelateerde artikelen kunt u ook [controle vóór invoering van paperclip — controle van te groeperen documenten en opslagplaats](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/) en [controle vóór invoering van papiergewicht — controle van vast te zetten documenten en opslagplaats](/sns-affiliate-loop/2026/12/11/paperweight-checklist/) controleren.
+
+## Samenvatting
+
+- Vóór invoering controleren: documentbereik, opslagplaats, gebruikswijze, formaat, verwijderwijze, prijsvoorwaarden
+- Na invoering documenten klemmen en groeperingsgemak en inpassing controleren
+- Als groeperen moeilijk is, het bereik van te groeperen documenten herzien
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

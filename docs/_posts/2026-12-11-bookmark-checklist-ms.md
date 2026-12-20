@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝悶ャ繧ｯ繝槭・繧ｯ縺ｮ蟆主・蜑咲｢ｺ隱・窶・謖溘・譛ｬ縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繝悶ャ繧ｯ繝槭・繧ｯ繧貞ｰ主・縺吶ｋ蜑阪↓縲∵検繧譛ｬ縺ｮ遽・峇縲∝､ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∵椢謨ｰ縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Semakan Sebelum Pelaksanaan Penanda Buku — Semakan Buku Diselitkan dan Tempat Simpanan"
+description: "Sebelum melaksanakan penanda buku, kami menyusun prosedur untuk menyemak skop buku diselitkan, saiz, tempat simpanan, bilangan keping, kaedah penyimpanan dan syarat harga."
 category: learn
 date: 2026-12-11 00:00:00 +0900
 translation_key: bookmark-checklist
@@ -13,28 +13,34 @@ lang: ms
 permalink: /ms/2026/12/11/bookmark-checklist/
 ---
 
-[translation pending: ms]
+Apabila mahu mengetahui tempat bacaan buku, anda mungkin mempertimbangkan pelaksanaan penanda buku (bookmark). Sebelum memilih, penting untuk menyemak skop buku diselitkan dan tempat simpanan. Untuk persediaan tempat menulis rujuk [semakan sebelum pelaksanaan buku nota](/sns-affiliate-loop/2026/12/11/notebook-checklist/), dan untuk membaca dengan buku berdiri [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/2026/12/11/book-stand-checklist/).
 
+## Item Semakan Sebelum Pelaksanaan
 
-譛ｬ縺ｮ隱ｭ繧蝣ｴ謇繧貞・縺九ｋ繧医≧縺ｫ縺吶ｋ蝣ｴ蜷医√ヶ繝・け繝槭・繧ｯ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∵検繧譛ｬ縺ｮ遽・峇縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶よ嶌縺丞ｴ謇縺ｮ貅門ｙ縺ｯ[繝弱・繝医・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/notebook-checklist/)縲∵悽繧堤ｫ九※縺ｦ隱ｭ繧譁ｹ豕輔・[繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/book-stand-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Sebelum pelaksanaan, semak item berikut.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Item Semakan | Apa yang disemak |
 | --- | --- |
-| 謖溘・譛ｬ縺ｮ遽・峇 | 謖溘・譛ｬ縺ｮ遞ｮ鬘槭→蜴壹＆縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 螟ｧ縺阪＆ | 譛ｬ縺ｫ蜈･繧句､ｧ縺阪＆縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 繝悶ャ繧ｯ繝槭・繧ｯ繧堤ｽｮ縺丞ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 譫壽焚 | 逕ｨ諢上☆繧区椢謨ｰ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 菫晉ｮ｡譁ｹ豕・| 菫晉ｮ｡縺吶ｋ譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Skop buku diselitkan | Adakah jenis dan ketebalan buku diselitkan ditentukan |
+| Saiz | Adakah saiz yang masuk ke buku diketahui daripada panduan |
+| Tempat simpanan | Adakah tempat meletakkan penanda buku disediakan |
+| Bilangan keping | Adakah bilangan keping untuk disediakan ditentukan |
+| Kaedah penyimpanan | Adakah kaedah menyimpan diketahui |
+| Syarat harga | Adakah kaedah paparan harga dan jumlah bayaran sebenar diketahui |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵悽縺ｫ謖溘ｓ縺ｧ縲∝ｴ謇縺悟・縺九ｋ縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ょ・縺九ｊ縺ｫ縺上＞蝣ｴ蜷医・縲∵検繧譛ｬ縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶らｽｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・縲∫ｽｮ縺丞ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓譛ｬ縺ｮ遽・峇縲∝､ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∵椢謨ｰ縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・譛ｬ縺ｫ謖溘ｓ縺ｧ縲∝ｴ謇縺悟・縺九ｋ縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°遒ｺ隱阪☆繧・- 蛻・°繧翫↓縺上＞蝣ｴ蜷医・縲∵検繧譛ｬ縺ｮ遽・峇繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Semakan Selepas Pelaksanaan
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Selepas pelaksanaan, selitkan ke buku dan semak sama ada tempat diketahui dan sama ada muat ke tempat simpanan. Jika sukar difahami, semak semula skop buku diselitkan. Jika tempat simpanan tidak sesuai, laraskan tempat meletakkan.
+
+## Ringkasan
+
+- Sebelum pelaksanaan semak skop buku, saiz, tempat simpanan, bilangan keping, kaedah penyimpanan, syarat harga
+- Selepas pelaksanaan selitkan ke buku dan semak ketahuan tempat dan muat ke tempat simpanan
+- Jika sukar difahami, semak semula skop buku diselitkan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Agensi Pengguna "Undang-Undang Hadiah dan Perwakilan dll.": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-11)
+- Kementerian Kesihatan, Buruh dan Kebajikan "Garis Panduan bagi Promosi Pelaksanaan Telework yang Sesuai": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝懊・繝ｫ繝壹Φ縺ｮ蟆主・蜑咲｢ｺ隱・窶・譖ｸ縺丞・螳ｹ縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繝懊・繝ｫ繝壹Φ繧貞ｰ主・縺吶ｋ蜑阪↓縲∵嶌縺丞・螳ｹ縺ｮ遽・峇縲∫ｽｮ縺榊ｴ謇縲∵崛縺域婿縲∝､ｧ縺阪＆縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením kuličkového pera — ověření obsahu psaní a místa uložení"
+description: "Před zavedením kuličkového pera uspořádáváme postup kontroly rozsahu obsahu psaní, místa uložení, výměny náplně, velikosti, způsobu uložení a podmínek ceny."
 category: learn
 date: 2026-12-11 00:00:00 +0900
 translation_key: ballpoint-pen-checklist
@@ -13,29 +13,36 @@ lang: cs
 permalink: /cs/2026/12/11/ballpoint-pen-checklist/
 ---
 
-[translation pending: cs]
+Při psaní do zápisníků nebo dokumentů můžete zvažovat zavedení kuličkového pera. Před výběrem je důležité ověřit rozsah psaného obsahu a místo uložení. Pro přípravu místa psaní se podívejte na [kontrolu před zavedením zápisníku](/sns-affiliate-loop/2026/12/11/notebook-checklist/), pro uložení psacích potřeb na [kontrolu před zavedením penálu](/sns-affiliate-loop/2026/12/11/pen-case-checklist/).
 
+## Položky kontroly před zavedením
 
-繝弱・繝医ｄ譖ｸ鬘槭↓譖ｸ縺丞ｴ蜷医√・繝ｼ繝ｫ繝壹Φ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∵嶌縺丞・螳ｹ縺ｮ遽・峇縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶よ嶌縺丞ｴ謇縺ｮ貅門ｙ縺ｯ[繝弱・繝医・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/notebook-checklist/)縲∫ｭ・ｨ倡畑蜈ｷ縺ｮ蜿守ｴ阪・[繝壹Φ繧ｱ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/pen-case-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 譖ｸ縺丞・螳ｹ縺ｮ遽・峇 | 譖ｸ縺丞・螳ｹ縺ｨ驥上′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 鄂ｮ縺榊ｴ謇 | 繝懊・繝ｫ繝壹Φ繧堤ｽｮ縺丞ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 譖ｿ縺域婿 | 闃ｯ繧呈崛縺医ｋ謇矩・′蛻・°繧九° |
-| 螟ｧ縺阪＆ | 鄂ｮ縺榊ｴ謇縺ｫ蜈･繧句､ｧ縺阪＆縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 菫晉ｮ｡譁ｹ豕・| 蛟偵＠縺ｦ鄂ｮ縺九↑縺・ｿ晉ｮ｡譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah psaného obsahu | Je určen obsah a množství psaní |
+| Místo uložení | Je zajištěno místo pro položení pera |
+| Způsob výměny | Je znám postup výměny náplně |
+| Velikost | Je z návodu známa velikost, která se vejde na místo uložení |
+| Způsob uložení | Je znám způsob uložení bez položení na stranu |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∝ｮ滄圀縺ｫ譖ｸ縺・※縲∵嶌縺阪ｄ縺吶＞縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶よ嶌縺阪▼繧峨＞蝣ｴ蜷医・縲∵嶌縺丞・螳ｹ縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶らｽｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・縲∫ｽｮ縺丞ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー陬ｽ蝗ｳ繝壹Φ縺ｮ蟆主・蜑咲｢ｺ隱・窶・邱壹・螟ｪ縺輔→繧､繝ｳ繧ｯ縺ｮ陬懷・](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓譖ｸ縺丞・螳ｹ縺ｮ遽・峇縲∫ｽｮ縺榊ｴ謇縲∵崛縺域婿縲∝､ｧ縺阪＆縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・螳滄圀縺ｫ譖ｸ縺・※縲∵嶌縺阪ｄ縺吶＞縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°遒ｺ隱阪☆繧・- 譖ｸ縺阪▼繧峨＞蝣ｴ蜷医・縲∵嶌縺丞・螳ｹ縺ｮ遽・峇繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po zavedení napište skutečně a ověřte pohodlnost psaní a to, zda se vejde na místo uložení. Pokud je psaní obtížné, přehodnoťte rozsah psaného obsahu. Pokud místo uložení nesedí, upravte místo položení.
+
+Jako související článek lze společně ověřit i [kontrolu před zavedením kreslicího pera — tloušťka čáry a doplňování inkoustu](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/).
+
+## Shrnutí
+
+- Před zavedením ověřit rozsah psaného obsahu, místo uložení, způsob výměny, velikost, způsob uložení, podmínky ceny
+- Po zavedení skutečně psát a ověřit pohodlnost psaní a vložení na místo
+- Pokud je psaní obtížné, přehodnotit rozsah psaného obsahu
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

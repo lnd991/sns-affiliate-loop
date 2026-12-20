@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繧ｪ繝ｼ繝・ぅ繧ｪ繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蜈･蜉帷ｫｯ蟄舌→鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｪ繝ｼ繝・ぅ繧ｪ繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ繧貞ｰ主・縺吶ｋ蜑阪↓縲√▽縺ｪ縺先ｩ溷勣縲∝・蜉帷ｫｯ蟄舌→蜃ｺ蜉帷ｫｯ蟄舌∫ｽｮ縺榊ｴ謇縲・崕貅舌・蜿悶ｊ譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Semakan Sebelum Beli Antara Muka Audio — Semakan Terminal Input dan Tempat Letak"
+description: "Sebelum membeli antara muka audio, kami menyusun prosedur semakan kaedah sambungan, terminal input dan output, tempat letak, cara ambil kuasa dan syarat harga."
 category: device
 date: 2026-12-11 00:00:00 +0900
 translation_key: audio-interface-checklist
@@ -13,29 +13,34 @@ lang: ms
 permalink: /ms/2026/12/11/audio-interface-checklist/
 ---
 
-[translation pending: ms]
+Sebelum membeli antara muka audio, tuliskan dahulu apa yang akan disambung. Dengan andaian mikrofon dan alat muzik disambung ke terminal input, dan pembesar suara dan fon telinga ke terminal output, semak bilangan dan bentuk terminal — pilihan menjadi lebih mudah. Asas input rujuk [semakan sebelum pelaksanaan mikrofon PC](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), dan semakan di telinga [semakan sebelum pelaksanaan fon telinga](/sns-affiliate-loop/2026/12/11/earphone-checklist/).
 
+## Item Semakan Sebelum Pelaksanaan
 
-繧ｪ繝ｼ繝・ぅ繧ｪ繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ繧定ｲｷ縺・燕縺ｫ縲√∪縺壻ｽ輔ｒ縺､縺ｪ縺舌・縺九ｒ譖ｸ縺榊・縺励∪縺吶ゅ・繧､繧ｯ繧・･ｽ蝎ｨ縺ｯ蜈･蜉帷ｫｯ蟄舌∈縲√せ繝斐・繧ｫ繝ｼ繧・・繝・ラ繝帙Φ縺ｯ蜃ｺ蜉帷ｫｯ蟄舌∈縺､縺ｪ縺先Φ螳壹〒縲∫ｫｯ蟄舌・謨ｰ縺ｨ蠖｢縺瑚ｶｳ繧翫ｋ縺九ｒ遒ｺ隱阪＠縺ｦ縺翫￥縺ｨ驕ｸ縺ｳ繧・☆縺上↑繧翫∪縺吶ょ・蜉帙・蝓ｺ譛ｬ縺ｯ[PC繝槭う繧ｯ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)縲∬ｳ蜈・〒縺ｮ遒ｺ隱阪・[繧､繝､繝帙Φ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/earphone-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Sebelum pelaksanaan, semak item berikut.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Item Semakan | Apa yang disemak |
 | --- | --- |
-| 縺､縺ｪ縺先ｩ溷勣 | 繝槭う繧ｯ縲∵･ｽ蝎ｨ縲√せ繝斐・繧ｫ繝ｼ縲√・繝・ラ繝帙Φ縺ｪ縺ｩ縲√▽縺ｪ縺蝉ｺ亥ｮ壹・讖溷勣繧呈嶌縺榊・縺励◆縺・|
-| 蜈･蜉帷ｫｯ蟄・| 繝槭う繧ｯ逕ｨ縺ｨ讌ｽ蝎ｨ逕ｨ縺ｧ縺ｯ遶ｯ蟄舌・蠖｢縺碁＆縺・◆繧√∵ｩ溷勣縺斐→縺ｫ蜷医≧蜈･蜉帙′縺・￥縺､縺ゅｋ縺狗｢ｺ縺九ａ縺溘° |
-| 蜃ｺ蜉帷ｫｯ蟄・| 繧ｹ繝斐・繧ｫ繝ｼ縺ｨ繝倥ャ繝峨・繝ｳ縺ｮ荳｡譁ｹ繧剃ｽｿ縺・→縺阪√◎繧後◇繧後・遶ｯ蟄舌→蛻・ｊ譖ｿ縺域婿豕輔′蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 繝・せ繧ｯ荳翫〒繧ｱ繝ｼ繝悶Ν縺悟ｱ翫″縲√▽縺ｾ縺ｿ繧貞屓縺吝ｹ・ｒ蜿悶ｌ繧倶ｽ咲ｽｮ縺ｫ鄂ｮ縺代ｋ縺・|
-| 髮ｻ貅舌・蜿悶ｊ譁ｹ | USB邨ｦ髮ｻ縺矩崕貅舌い繝繝励ち繝ｼ縺九〒縲∫ｩｺ縺阪・繝ｼ繝医ｄ繧ｳ繝ｳ繧ｻ繝ｳ繝医ｒ遒ｺ菫昴〒縺阪ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 莉伜ｱ槫刀縺ｮ譛臥┌繧ょ性繧√※縲∵侭驥代・陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Peranti disambung | Adakah peranti yang akan disambung seperti mikrofon, alat muzik, pembesar suara, fon telinga dituliskan |
+| Terminal input | Memandangkan bentuk terminal berbeza antara mikrofon dan alat muzik, adakah disemak berapa input yang sesuai bagi setiap alat |
+| Terminal output | Adakah kaedah penukaran antara terminal diketahui apabila menggunakan pembesar suara dan fon telinga |
+| Tempat letak | Bolehkah diletakkan di kedudukan di mana kabel sampai di atas meja dan ada ruang memutar kenop |
+| Cara ambil kuasa | Bolehkah port kosong atau soket disediakan bergantung kepada bekalan USB atau penyesuai kuasa |
+| Syarat harga | Termasuk ada atau tiadanya aksesori, adakah kaedah paparan harga dan jumlah bayaran sebenar diketahui |
 
-## 蟆主・蠕後・遒ｺ隱・
-縺､縺ｪ縺・□繧峨∝・蜉帷ｫｯ蟄舌↓繝槭う繧ｯ繧・･ｽ蝎ｨ繧・縺､縺壹▽縺､縺ｪ縺弱√▽縺ｾ縺ｿ・医ご繧､繝ｳ・峨ｒ荳贋ｸ九＆縺帙◆縺ｨ縺阪↓髻ｳ縺ｮ螟ｧ縺阪＆縺悟､峨ｏ繧九°繧定ｦ九∪縺吶ゅせ繝斐・繧ｫ繝ｼ縺ｨ繝倥ャ繝峨・繝ｳ繧貞・繧頑崛縺医∝・蜉帛・縺梧ｭ｣縺励￥螟峨ｏ繧九°繧ら｢ｺ縺九ａ縺ｾ縺吶る崕貅舌・縲ゞSB邨ｦ髮ｻ縺ｪ繧画磁邯壼・縺ｮ繝昴・繝医′螳牙ｮ壹＠縺ｦ縺・ｋ縺九ｒ縲・崕貅舌い繝繝励ち繝ｼ縺ｪ繧峨さ繝ｳ繧ｻ繝ｳ繝医・菴咲ｽｮ繧定ｦ九※遒ｺ隱阪＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓縲√▽縺ｪ縺先ｩ溷勣縲∝・蜉帷ｫｯ蟄舌→蜃ｺ蜉帷ｫｯ蟄舌∫ｽｮ縺榊ｴ謇縲・崕貅舌・蜿悶ｊ譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 縺､縺ｪ縺・□繧峨∝・蜉帙＃縺ｨ縺ｫ繧ｲ繧､繝ｳ縺ｮ縺､縺ｾ縺ｿ縺ｧ髻ｳ縺ｮ螟ｧ縺阪＆縺悟､峨ｏ繧九°縲∝・蜉帛・縺ｮ蛻・ｊ譖ｿ縺医′縺ｧ縺阪ｋ縺九ｒ隕九ｋ
-- 髮ｻ貅舌・邨ｦ髮ｻ譁ｹ豕輔↓蜷医ｏ縺帙※縲∫ｩｺ縺阪・繝ｼ繝医ｄ繧ｳ繝ｳ繧ｻ繝ｳ繝医・菴咲ｽｮ繧堤｢ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Semakan Selepas Pelaksanaan
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Selepas sambungan, sambungkan mikrofon dan alat muzik satu persatu ke terminal input dan lihat sama ada kekuatan bunyi berubah apabila kenop (gain) digerakkan naik turun. Tukar antara pembesar suara dan fon telinga dan pastikan destinasi output bertukar dengan betul. Untuk kuasa, semak sama ada port sambungan stabil bagi bekalan USB, dan posisi soket bagi penyesuai kuasa.
+
+## Ringkasan
+
+- Sebelum pelaksanaan semak peranti disambung, terminal input dan output, tempat letak, cara ambil kuasa, syarat harga
+- Selepas sambungan lihat sama ada kekuatan bunyi berubah dengan kenop gain dan sama ada penukaran destinasi output boleh dilakukan
+- Untuk kuasa semak posisi port kosong atau soket mengikut kaedah bekalan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Agensi Pengguna "Undang-Undang Hadiah dan Perwakilan dll.": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-11)
+- Kementerian Kesihatan, Buruh dan Kebajikan "Garis Panduan bagi Promosi Pelaksanaan Telework yang Sesuai": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-11)

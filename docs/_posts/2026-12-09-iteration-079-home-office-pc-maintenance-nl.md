@@ -50,5 +50,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Microsoft "Specificaties en systeemvereisten voor Windows 11": [pagina](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (gecontroleerd: 2026-12-09)
-- Microsoft "Einde van ondersteuning voor Windows 10, Windows 8.1, Windows 7": [pagina](https://www.microsoft.com/ja-jp/windows/end-of-support) (gecontroleerd: 2026-12-09)
+- Microsoft "Specificaties en systeemvereisten voor Windows 11": [pagina](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (gecontroleerd op: 2026-12-09)
+- Microsoft "Einde van ondersteuning voor Windows 10, Windows 8.1, Windows 7": [pagina](https://www.microsoft.com/ja-jp/windows/end-of-support) (gecontroleerd op: 2026-12-09)

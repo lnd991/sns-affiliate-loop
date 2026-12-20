@@ -23,14 +23,14 @@ Při práci z domova a podnikání využití nástrojů pro vzdálenou práci zv
 
 ## Způsoby využití nástrojů pro vzdálenou práci
 
-- **Kolaborace**: využíváte nástroje vhodné pro týmovou práci ([komunikační nástroje pro práci z domova](/cs/2026/12/09/iteration-109-home-office-communication-tools/) také mohou být užitečné).
+- **Kolaborace**: využíváte nástroje vhodné pro týmovou práci ([komunikační nástroje pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-109-home-office-communication-tools/) také mohou být užitečné).
 - **Sdílení souborů**: integrujete sdílení souborů a správu dokumentů, usnadníte tok informací.
-- **Správa projektů**: využíváte nástroje pro správu projektů, vizualizujete úkoly a pokrok ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
+- **Správa projektů**: využíváte nástroje pro správu projektů, vizualizujete úkoly a pokrok ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
 
 ## Integrace domácího prostředí a nástrojů
 
-- **Domácí prostředí a nástroje**: integrujete domácí prostředí ([komplexní návrh pracovního místa pro práci z domova](/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné) a využití nástrojů pro zvýšení produktivity.
-- **Správa času a nástroje**: správa času ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné) a využití nástrojů pro zvýšení produktivity.
+- **Domácí prostředí a nástroje**: integrujete domácí prostředí ([komplexní návrh pracovního místa pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné) a využití nástrojů pro zvýšení produktivity.
+- **Správa času a nástroje**: správa času ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné) a využití nástrojů pro zvýšení produktivity.
 
 ## Shrnutí
 

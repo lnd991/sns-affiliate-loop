@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繧ｱ繝ｼ繝悶Ν繧ｿ繧､縺ｮ蟆主・蜑咲｢ｺ隱・窶・縺ｾ縺ｨ繧√ｋ繧ｱ繝ｼ繝悶Ν縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｱ繝ｼ繝悶Ν繧ｿ繧､繧貞ｰ主・縺吶ｋ蜑阪↓縲√∪縺ｨ繧√ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲・聞縺輔・驕ｸ縺ｳ譁ｹ縲∫ｽｮ縺榊ｴ謇縲∫ｷ繧∵婿縲∝・繧頑婿縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een kabelbinder — controle van te groeperen kabels en lengtekeuze"
+description: "Wanneer u kabels onder het bureau bundelt, kunt u overwegen een kabelbinder in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen kabels en de lengtekeuze te controleren. Raadpleeg voor kabelbevestiging de controle van de kabelhouder, en voor kabelopslag de controle van de kabelbox."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: cable-tie-checklist
@@ -13,29 +13,36 @@ lang: nl
 permalink: /nl/2026/12/11/cable-tie-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u kabels onder het bureau bundelt, kunt u overwegen een kabelbinder in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen kabels en de lengtekeuze te controleren. Raadpleeg voor kabelbevestiging de [controle vóór invoering van kabelhouder](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/), en voor kabelopslag de [controle vóór invoering van kabelbox](/sns-affiliate-loop/2026/12/11/cable-box-checklist/).
 
+## Controlepunten vóór invoering
 
-繝・せ繧ｯ陬上・繧ｱ繝ｼ繝悶Ν繧呈據縺ｭ繧句ｴ蜷医√こ繝ｼ繝悶Ν繧ｿ繧､縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲√∪縺ｨ繧√ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縺ｨ髟ｷ縺輔・驕ｸ縺ｳ譁ｹ繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ゅこ繝ｼ繝悶Ν繧貞崋螳壹☆繧区婿豕輔・[繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)縲√こ繝ｼ繝悶Ν縺ｮ蜿守ｴ阪・[繧ｱ繝ｼ繝悶Ν繝懊ャ繧ｯ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-box-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 縺ｾ縺ｨ繧√ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇 | 譚溘・繧九こ繝ｼ繝悶Ν縺ｮ遞ｮ鬘槭→譛ｬ謨ｰ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 髟ｷ縺輔・驕ｸ縺ｳ譁ｹ | 譚溘・螟ｪ縺輔↓蜷医≧髟ｷ縺輔′縲∵｡亥・縺ｧ蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 譚溘・縺溘こ繝ｼ繝悶Ν繧堤ｽｮ縺丞ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 邱繧∵婿 | 邱繧√ｋ蜷代″縺ｨ蠑ｷ縺輔・逶ｮ螳峨′蛻・°繧九° |
-| 蛻・ｊ譁ｹ | 菴吶▲縺溽ｫｯ繧貞・繧区婿豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Bereik van kabels te groeperen | Zijn het type en het aantal te bundelen kabels bepaald |
+| Lengtekeuze | Is de lengte passend bij de bundeldikte bekend uit de handleiding |
+| Opslagplaats | Is er een plaats gereserveerd voor de gebundelde kabels |
+| Aanhaalmethode | Zijn de aanhaalrichting en de krachtmaat bekend |
+| Snijmethode | Is de snijmethode van het overtollige uiteinde bekend |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨√こ繝ｼ繝悶Ν繧呈據縺ｭ縺ｦ縲∫ｷ繧√☆縺弱★縺ｫ蝗ｺ螳壹〒縺阪ｋ縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜿弱∪繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶らｷ繧√☆縺弱ｋ蝣ｴ蜷医・縲∫ｷ繧√ｋ蠑ｷ縺輔ｒ隕狗峩縺励∪縺吶る聞縺輔′菴吶ｋ蝣ｴ蜷医・縲∝・繧倶ｽ咲ｽｮ繧定ｪｿ謨ｴ縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー繝槭え繧ｹ繝舌Φ繧ｸ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/)縲ー繧ｫ繝ｼ繝峨Μ繝ｳ繧ｰ縺ｮ蟆主・蜑咲｢ｺ隱・窶・縺ｾ縺ｨ繧√ｋ繧ｫ繝ｼ繝峨→逶ｴ蠕・・遒ｺ隱江(/sns-affiliate-loop/2026/12/11/card-ring-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲・聞縺輔・驕ｸ縺ｳ譁ｹ縲∫ｽｮ縺榊ｴ謇縲∫ｷ繧∵婿縲∝・繧頑婿縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・繧ｱ繝ｼ繝悶Ν繧呈據縺ｭ縺ｦ縲∫ｷ繧√☆縺弱★縺ｫ蝗ｺ螳壹〒縺阪ｋ縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜿弱∪繧九°遒ｺ隱阪☆繧・- 邱繧√☆縺弱ｋ蝣ｴ蜷医・縲∫ｷ繧√ｋ蠑ｷ縺輔ｒ隕狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Controle na invoering
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Bundel na invoering de kabels en controleer of ze te bevestigen zijn zonder te strak aan te halen en of ze in de opslagplaats passen. Als te strak aangehaald wordt, herzie de aanhaalkracht. Als er lengte overblijft, stel de snijpositie bij.
+
+Als gerelateerde artikelen kunt u ook [controle vóór invoering van muisbungee — controle van te bevestigen kabel en opslagplaats](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) en [controle vóór invoering van kaartring — controle van te groeperen kaarten en diameter](/sns-affiliate-loop/2026/12/11/card-ring-checklist/) controleren.
+
+## Samenvatting
+
+- Vóór invoering controleren: kabelbereik, lengtekeuze, opslagplaats, aanhaalmethode, snijmethode, prijsvoorwaarden
+- Na invoering kabels bundelen en bevestiging zonder te strak aanhalen en inpassing controleren
+- Als te strak aangehaald, de aanhaalkracht herzien
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

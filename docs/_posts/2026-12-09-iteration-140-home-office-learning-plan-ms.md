@@ -19,7 +19,7 @@ Untuk terus memperoleh kemahiran baharu sambil meneruskan kerja di rumah dan sam
 
 - **Penetapan Matlamat": Apa yang mahu dipelajari, hingga bila mahu dicapai — tentukan secara konkret.
 - **Penetapan Keutamaan": Mengikut keperluan kerja di rumah dan sampingan, tetapkan keutamaan pembelajaran.
-- **Agihan Masa": Setiap minggu pastikan masa untuk pembelajaran, buat pelan yang tidak memberatkan ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
+- **Agihan Masa": Setiap minggu pastikan masa untuk pembelajaran, buat pelan yang tidak memberatkan ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
 
 ## Kaedah Penambahbaikan Kemahiran
 
@@ -29,9 +29,9 @@ Untuk terus memperoleh kemahiran baharu sambil meneruskan kerja di rumah dan sam
 
 ## Penyediaan Persekitaran Pembelajaran
 
-- **Tempat untuk Fokus": Sediakan ruang untuk pembelajaran, tetapkan persekitaran yang boleh fokus ([reka bentuk komprehensif tempat kerja di rumah](/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna).
-- **Peranti dan Alat": Sediakan peranti dan perisian yang diperlukan untuk pembelajaran ([pemilihan dan penjagaan peranti untuk kerja di rumah](/ms/2026/12/09/iteration-138-home-office-device-maintenance/) juga boleh berguna).
-- **Rekod dan Semakan": Rekodkan kandungan pembelajaran dan kemajuan, tetapkan supaya boleh dicari kemudian ([pengurusan maklumat dan pengetahuan untuk kerja di rumah](/ms/2026/12/09/iteration-121-home-office-knowledge/), [pengurusan data untuk kerja di rumah](/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
+- **Tempat untuk Fokus": Sediakan ruang untuk pembelajaran, tetapkan persekitaran yang boleh fokus ([reka bentuk komprehensif tempat kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna).
+- **Peranti dan Alat": Sediakan peranti dan perisian yang diperlukan untuk pembelajaran ([pemilihan dan penjagaan peranti untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-138-home-office-device-maintenance/) juga boleh berguna).
+- **Rekod dan Semakan": Rekodkan kandungan pembelajaran dan kemajuan, tetapkan supaya boleh dicari kemudian ([pengurusan maklumat dan pengetahuan untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-121-home-office-knowledge/), [pengurusan data untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
 
 ## Semakan Mingguan Rekod Pembelajaran
 
@@ -57,5 +57,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (semak pada: 2026-12-10)

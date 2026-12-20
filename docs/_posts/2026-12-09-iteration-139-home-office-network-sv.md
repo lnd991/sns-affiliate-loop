@@ -18,7 +18,7 @@ Vid hemarbete leder ett fel på internetuppkopplingen direkt till arbetsstopp. E
 ## Urvalskriterier för uppkopplingen
 
 - **Hastighet och stabilitet": Säkerställ den hastighet som krävs för videosammanträden och filöverföring, och lägg vikt vid uppkopplingens stabilitet.
-- **Byt provider/byte": Om den nuvarande uppkopplingen är instabil, överväg byt av provider eller byte ([4 kontrollpunkter innan du ansluter hemfiber](/sv/2026/12/09/iteration-068-home-internet-line/), [byte av fiberprovider för hemarbete](/sv/2026/12/09/iteration-082-home-office-line-switch/) kan också vara användbar).
+- **Byt provider/byte": Om den nuvarande uppkopplingen är instabil, överväg byt av provider eller byte ([4 kontrollpunkter innan du ansluter hemfiber](/sns-affiliate-loop/sv/2026/12/09/iteration-068-home-internet-line/), [byte av fiberprovider för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-082-home-office-line-switch/) kan också vara användbar).
 - **Skillnad mellan kabel och trådlöst": För viktigt arbete kabelanslutet LAN, för mobila enheter Wi-Fi.
 
 ## Utformning av Wi-Fi-miljö
@@ -31,7 +31,7 @@ Vid hemarbete leder ett fel på internetuppkopplingen direkt till arbetsstopp. E
 
 - **Wi-Fi-lösenord": Ställ in ett starkt lösenord och ändra det regelbundet.
 - **Gästnätverk": Skiljd gästenheter åt i ett separat nätverk.
-- **Firmware-uppdateringar": Håll router-firmware uppdaterad, åtgärda sårbarheter ([nätverkssäkerhet för hemarbete](/sv/2026/12/09/iteration-116-home-office-network-security/) kan också vara användbar).
+- **Firmware-uppdateringar": Håll router-firmware uppdaterad, åtgärda sårbarheter ([nätverkssäkerhet för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-116-home-office-network-security/) kan också vara användbar).
 
 ## Isolering per symptom
 

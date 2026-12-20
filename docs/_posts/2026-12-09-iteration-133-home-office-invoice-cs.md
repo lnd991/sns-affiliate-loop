@@ -23,8 +23,8 @@ Při práci z domova a podnikání je zpracování faktur a výdajů důležité
 
 ## Zpracování výdajů
 
-- **Evidence výdajů**: pečlivě evidujte výdaje a proveďte daňové zpracování ([fakturace pro freelancery při práci z domova](/cs/2026/12/09/iteration-115-home-office-freelance-business/) také mohou být užitečné).
-- **Finanční plánování a výdaje**: integrujte finanční plánování ([finanční plánování podnikatele](/cs/2026/12/09/iteration-120-home-office-finance/) také mohou být užitečné) a výdaje pro řízení peněžních toků.
+- **Evidence výdajů**: pečlivě evidujte výdaje a proveďte daňové zpracování ([fakturace pro freelancery při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-115-home-office-freelance-business/) také mohou být užitečné).
+- **Finanční plánování a výdaje**: integrujte finanční plánování ([finanční plánování podnikatele](/sns-affiliate-loop/cs/2026/12/09/iteration-120-home-office-finance/) také mohou být užitečné) a výdaje pro řízení peněžních toků.
 
 ## Práce z domova a systém faktur
 

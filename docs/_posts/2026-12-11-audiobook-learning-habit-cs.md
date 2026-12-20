@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繧ｪ繝ｼ繝・ぅ繧ｪ繝悶ャ繧ｯ縺ｧ蟄ｦ縺ｶ蟾･螟ｫ 窶・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蜷磯俣縺ｮ閨ｴ縺肴婿縺ｨ繝｡繝｢"
-description: "繧ｪ繝ｼ繝・ぅ繧ｪ繝悶ャ繧ｯ縺ｧ蟄ｦ縺ｶ縺ｨ縺阪↓縲∬・縺乗凾髢薙・豎ｺ繧∵婿縲√Γ繝｢縺ｮ蜿悶ｊ譁ｹ縲∝・螳ｹ縺ｮ遒ｺ隱肴焔鬆・ｒ謨ｴ逅・＠縲∬ｪｭ譖ｸ鄙呈・縺ｨ邨・∩蜷医ｏ縺帙ｋ譁ｹ豕輔ｒ縺ｾ縺ｨ繧√∪縺吶・"
+title: "Nápady na učení přes audioknihy — výběr poslechového času a metody zápisu"
+description: "Při učení přes audioknihy uspořádáváme výběr poslechového času, metodu zápisu a postup ověření obsahu a shrnujeme způsob, jak jej sladit s návyky čtení."
 category: learn
-translation_key: audiobook-learning-habit
 date: 2026-12-11 00:00:00 +0900
+translation_key: audiobook-learning-habit
 image: /assets/img/post-159.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
@@ -13,28 +13,33 @@ lang: cs
 permalink: /cs/2026/12/11/audiobook-learning-habit/
 ---
 
-[translation pending: cs]
+Audioknihy jsou způsob, jak si vyslechnout obsah knihy během cesty nebo mezi prací. Abychom neskončili pouze u poslechu, je dobré si předem určit poslechový čas a způsob zápisu — obsah je pak snazší využít v práci. Návyky čtení papíru a e-knih naleznete v [nápadech na pokračování učení přes e-knihy](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), plán učení v [plánu učení pro práci z domova](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/).
 
+## Položky kontroly před poslechem
 
-繧ｪ繝ｼ繝・ぅ繧ｪ繝悶ャ繧ｯ縺ｯ縲∫ｧｻ蜍墓凾髢薙ｄ菴懈･ｭ縺ｮ蜷磯俣縺ｫ譛ｬ縺ｮ蜀・ｮｹ繧定・縺乗婿豕輔〒縺吶り・縺上□縺代〒邨ゅｏ繧峨○縺ｪ縺・◆繧√↓縲∬・縺乗凾髢薙→繝｡繝｢縺ｮ蜿悶ｊ譁ｹ繧呈ｱｺ繧√※縺翫￥縺ｨ縲∝・螳ｹ繧剃ｻ穂ｺ九↓豢ｻ縺九＠繧・☆縺上↑繧翫∪縺吶らｴ吶ｄ髮ｻ蟄先嶌邀阪・隱ｭ譖ｸ鄙呈・縺ｯ[髮ｻ蟄先嶌邀阪〒蟄ｦ縺ｳ繧堤ｶ壹￠繧句ｷ･螟ｫ](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)縲∝ｭｦ鄙定ｨ育判縺ｯ[蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ蟄ｦ鄙偵・繝ｩ繝ｳ](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 閨ｴ縺丞燕縺ｮ遒ｺ隱埼・岼
+Před začátkem poslechu ověřte následující položky.
 
-閨ｴ縺榊ｧ九ａ繧句燕縺ｫ縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 逶ｮ逧・| 閨ｴ縺乗悽繧帝∈縺ｶ逅・罰縺ｨ縲∝ｾ励◆縺・％縺ｨ縺梧・遒ｺ縺ｫ縺ｪ縺｣縺ｦ縺・ｋ縺・|
-| 譎る俣蟶ｯ | 遘ｻ蜍墓凾髢薙ｄ莨第・譎る俣縺ｪ縺ｩ縲・寔荳ｭ縺励※閨ｴ縺代ｋ譎る俣蟶ｯ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 蜀咲函迺ｰ蠅・| 髻ｳ螢ｰ縺瑚◇縺榊叙繧翫ｄ縺吶＞迺ｰ蠅・→縲∫ｫｯ譛ｫ縺ｮ蜈・崕繧・壻ｿ｡迥ｶ諷九′遒ｺ菫昴〒縺阪ｋ縺・|
-| 繝｡繝｢縺ｮ譁ｹ豕・| 豌励↓縺ｪ繧狗ｮ・園繧定ｨ倬鹸縺吶ｋ譁ｹ豕包ｼ医Γ繝｢蟶ｳ縲∬ｨ倬鹸繧｢繝励Μ縺ｪ縺ｩ・峨′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 蛻ｩ逕ｨ繝励Λ繝ｳ縺ｮ譁咎≡陦ｨ遉ｺ縺ｨ縲∝ｮ滄圀縺ｮ謾ｯ謇募・螳ｹ縺ｫ鬟溘＞驕輔＞縺後↑縺・° |
+| Účel | Je jasný důvod výběru poslouchané knihy a to, co z ní chcete získat |
+| Časové pásmo | Je určen časový úsek umožňující soustředěný poslech, např. čas cesty nebo přestávky |
+| Přehrávací prostředí | Lze zajistit prostředí s dobře slyšitelným zvukem a nabití zařízení či stav připojení |
+| Metoda zápisu | Je určen způsob záznamu zajímavých částí (zápisník, aplikace pro záznam atd.) |
+| Podmínky ceny | Nejsou ve sporu zobrazení ceny plánu využití a skutečný obsah platby |
 
-## 閨ｴ縺・◆蠕後・遒ｺ隱・
-閨ｴ縺咲ｵゅｏ縺｣縺溘ｉ縲√Γ繝｢縺励◆邂・園繧定ｦ狗峩縺励∽ｻ穂ｺ九↓菴ｿ縺医ｋ險縺・屓縺励ｄ謇矩・ｒ1縺､豎ｺ繧√※縺翫″縺ｾ縺吶ょ・螳ｹ縺ｮ遒ｺ隱阪ｄ蠑慕畑縺悟ｿ・ｦ√↑蝣ｴ蜷医・縲∝・縺ｮ譖ｸ邀阪〒隧ｲ蠖鍋ｮ・園繧堤｢ｺ隱阪＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 閨ｴ縺丞燕縺ｫ逶ｮ逧・∵凾髢灘ｸｯ縲∝・逕溽腸蠅・√Γ繝｢縺ｮ譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 閨ｴ縺・◆蠕後・繝｡繝｢繧定ｦ狗峩縺励∽ｻ穂ｺ九↓菴ｿ縺医ｋ鬆・岼繧・縺､豎ｺ繧√ｋ
-- 豁｣遒ｺ縺ｪ遒ｺ隱阪′蠢・ｦ√↑蜀・ｮｹ縺ｯ蜈・・譖ｸ邀阪〒隧ｲ蠖鍋ｮ・園繧堤｢ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po poslechu
 
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ髢｢騾｣諠・ｱ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (遒ｺ隱肴律: 2026-12-11)
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
+Po poslechu si projděte zapsané části a určte jednu formulaci nebo postup, který lze využít v práci. Pokud je nutné ověřit obsah nebo citovat, ověřte odpovídající část v původní knize.
+
+## Shrnutí
+
+- Před poslechem ověřit účel, časové pásmo, přehrávací prostředí, metodu zápisu, podmínky ceny
+- Po poslechu projít zápis a určit jednu položku využitelnou v práci
+- Obsah vyžadující přesnou kontrolu ověřit v původní knize
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Informace o teleworku“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (zkontrolováno: 2026-12-11)
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)

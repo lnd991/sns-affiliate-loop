@@ -24,13 +24,13 @@ Pro práci z domova a podnikání je marketing a přilákání klientů nezbytn�
 ## Metody získávání klientů
 
 - **Online získávání**: web, blog, sociální sítě, reklama — zvažujete online získávání. Online získávání je při práci z domova realizovatelné.
-- **Doporučení a netvorking**: doporučení a sítě pro získávání na bázi důvěry ([práce s klienty při práci z domova](/cs/2026/12/09/iteration-127-home-office-client/) také může být užitečné).
-- **Content marketing**: poskytování užitečných informací pro zbudování známosti brandu a důvěry ([získávání informací a tržní výzkum pro podnikání](/cs/2026/12/09/iteration-119-home-office-research/) také může být užitečné).
+- **Doporučení a netvorking**: doporučení a sítě pro získávání na bázi důvěry ([práce s klienty při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-127-home-office-client/) také může být užitečné).
+- **Content marketing**: poskytování užitečných informací pro zbudování známosti brandu a důvěry ([získávání informací a tržní výzkum pro podnikání](/sns-affiliate-loop/cs/2026/12/09/iteration-119-home-office-research/) také může být užitečné).
 
 ## Integrace marketingu a domácího prostředí
 
-- **Domácí prostředí a marketing**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/cs/2026/12/09/iteration-122-home-office-environment/) také může být užitečné) a marketingu pro podporu marketingové aktivity.
-- **Správa času a marketing**: správa času ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také může být užitečné) a marketing pro dosažení udržitelné marketingové aktivity.
+- **Domácí prostředí a marketing**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/) také může být užitečné) a marketingu pro podporu marketingové aktivity.
+- **Správa času a marketing**: správa času ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také může být užitečné) a marketing pro dosažení udržitelné marketingové aktivity.
 
 ## Shrnutí
 

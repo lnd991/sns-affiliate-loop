@@ -57,5 +57,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd: 2026-12-09)
-- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd: 2026-12-09)
+- Ministerie van Economie, Handel en Industrie "Richtlijnen voor verbetering van de werkomgeving": [pagina](https://www.meti.go.jp/policy/economy/consumer/) (gecontroleerd op: 2026-12-09)
+- Consumentenagentschap "Informatie over leefveiligheid": [pagina](https://www.caa.go.jp/policies/policy/consumer_safety/) (gecontroleerd op: 2026-12-09)

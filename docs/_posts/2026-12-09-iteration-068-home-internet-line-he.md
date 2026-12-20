@@ -46,7 +46,7 @@ permalink: /he/2026/12/09/iteration-068-home-internet-line/
 - תנאי ביטול הקו הנוכחי
 - תקן ה-LAN של המחשב שבשימוש
 
-מאמר קשור הוא [החלפת ספק אינטרנט אופטי לעבודה מהבית והליכים מנהליים](/he/2026/12/09/iteration-082-home-office-line-switch/) ו[אבטחת מידע לעבודה מהבית](/he/2026/12/09/iteration-075-home-office-security/), שגם אותם ניתן לבדוק.
+מאמר קשור הוא [החלפת ספק אינטרנט אופטי לעבודה מהבית והליכים מנהליים](/sns-affiliate-loop/he/2026/12/09/iteration-082-home-office-line-switch/) ו[אבטחת מידע לעבודה מהבית](/sns-affiliate-loop/he/2026/12/09/iteration-075-home-office-security/), שגם אותם ניתן לבדוק.
 
 ## סיכום
 

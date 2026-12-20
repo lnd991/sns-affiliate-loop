@@ -1,43 +1,48 @@
 ---
 layout: post
-title: "繝懊ャ繧ｯ繧ｹ繝輔ぃ繧､繝ｫ縺ｮ蟆主・蜑咲｢ｺ隱・窶・邨・∩遶九※譁ｹ縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繝懊ャ繧ｯ繧ｹ繝輔ぃ繧､繝ｫ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝・繧後ｋ譖ｸ鬘槭・遽・峇縲∫ｵ・∩遶九※譁ｹ縲∝､ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∝叙繧雁・縺玲婿縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een archiefbox — controle van op te bergen documenten en assemblage"
+description: "Vóór invoering van een archiefbox ordenen we de controleprocedure van het bereik van op te bergen documenten, assemblagemethode, formaat, opslagplaats, uittrekmethode en prijsvoorwaarden."
 category: business
 date: 2026-12-11 00:00:00 +0900
 translation_key: box-file-checklist
-image: /assets/img/post-344.svg
+image: /assets/img/post-278.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 lang: nl
 permalink: /nl/2026/12/11/box-file-checklist/
 ---
 
-[translation pending: nl]
+Als u documenten samengevat in een doos opbergt en op de plank plaatst, neemt dat minder ruimte in dan plat neerleggen. Bij een archiefbox verandert het gebruiksgemak naar gelang de overeenkomst van de assemblageafmetingen met de opslagplaats. Raadpleeg voor staande opslag de [controle vóór invoering van bestandsdoos](/sns-affiliate-loop/2026/12/11/file-box-checklist/), en voor het inbinden van documenten de [controle vóór invoering van binder](/sns-affiliate-loop/2026/12/11/binder-checklist/).
 
+## Controlepunten vóór invoering
 
-譖ｸ鬘槭ｒ邂ｱ縺ｫ縺ｾ縺ｨ繧√※譽壹↓蜿弱ａ繧九→縲∝ｹｳ鄂ｮ縺阪ｈ繧翫ｂ蝣ｴ謇繧貞叙繧翫∪縺帙ｓ縲ゅ・繝・け繧ｹ繝輔ぃ繧､繝ｫ縺ｯ縲∫ｵ・∩遶九※縺溘→縺阪・蟇ｸ豕輔′鄂ｮ縺榊ｴ謇縺ｫ蜷医≧縺九〒菴ｿ縺・ｄ縺吶＆縺悟､峨ｏ繧翫∪縺吶らｫ九※縺ｦ蜿弱ａ繧区婿豕輔・[繝輔ぃ繧､繝ｫ繝懊ャ繧ｯ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/file-box-checklist/)縲∵嶌鬘槭ｒ邯ｴ縺倥ｋ譁ｹ豕輔・[繝舌う繝ｳ繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/binder-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 蜈･繧後ｋ譖ｸ鬘槭・遽・峇 | 蜈･繧後ｋ譖ｸ鬘槭・遞ｮ鬘槭→驥上′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 邨・∩遶九※譁ｹ | 謚倥ｊ逶ｮ繧・ｷｮ縺苓ｾｼ縺ｿ縺ｮ謇矩・′蛻・°繧九° |
-| 螟ｧ縺阪＆ | 譽壹↓蜈･繧句ｯｸ豕輔′縲∵｡亥・縺ｧ蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 驥阪・鄂ｮ縺阪°邵ｦ鄂ｮ縺阪°繧呈ｱｺ繧√※縺・ｋ縺・|
-| 蜿悶ｊ蜃ｺ縺玲婿 | 譖ｸ鬘槭ｒ蜃ｺ縺吝哨縺ｮ蜷代″縺悟・縺九ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Bereik van op te bergen documenten | Zijn het type en de hoeveelheid op te bergen documenten bepaald |
+| Assemblagemethode | Is de procedure van vouwen en insteken bekend |
+| Formaat | Is uit de handleiding bekend of de afmeting op de plank past |
+| Opslagplaats | Is bepaald of gestapeld of staand geplaatst wordt |
+| Uittrekmethode | Is de richting van de opening om documenten uit te nemen bekend |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-邨・∩遶九※縺ｦ縺九ｉ縲∝ｺ輔′豬ｮ縺九↑縺・°縺ｨ縲∵嶌鬘槭ｒ蜈･繧後◆縺ｨ縺阪↓蛛ｴ髱｢縺瑚・繧峨∩縺吶℃縺ｪ縺・°繧定ｦ九∪縺吶ょｺ輔′豬ｮ縺上→縺阪・縲∵釜繧顔岼繧呈款縺苓ｾｼ縺ｿ逶ｴ縺励∪縺吶り・繧峨・縺ｨ縺阪・縲∝・繧後ｋ驥上ｒ貂帙ｉ縺吶°縲∫ｮｱ繧貞｢励ｄ縺励※蛻・￠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓譖ｸ鬘槭・遽・峇縲∫ｵ・∩遶九※譁ｹ縲∝､ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∝叙繧雁・縺玲婿縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・縲∝ｺ輔′豬ｮ縺九↑縺・°縺ｨ縲∝・髱｢縺瑚・繧峨∩縺吶℃縺ｪ縺・°隕九ｋ
-- 閹ｨ繧峨・縺ｨ縺阪・縲∝・繧後ｋ驥上ｒ貂帙ｉ縺吶°縲∫ｮｱ繧貞｢励ｄ縺励※蛻・￠繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-縺ゅｏ縺帙※隱ｭ縺ｿ縺溘＞: [讌ｭ蜍吶ヵ繧｡繧､繝ｫ縺ｮ蜷榊燕縺ｮ莉倥￠譁ｹ縺ｨ菫晏ｭ伜ｴ謇縺ｮ遒ｺ隱・窶・蠕後〒謗｢縺帙ｋ蜷榊燕縺ｫ縺昴ｍ縺医ｋ](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+## Controle na invoering
 
-## 蜿り・ｳ・侭
+Controleer na assemblage of de bodem niet omhoog komt en of de zijkanten niet te veel uitpuilen bij het inleggen van documenten. Als de bodem omhoog komt, duw de vouwen opnieuw in. Als het uitpuilt, verminder de hoeveelheid of voeg dozen toe en verdeel.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Aanbevolen om te lezen: [Controle van naamgeving van werkbestanden en opslagplaats — verenigen naar namen die later vindbaar zijn](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+
+## Samenvatting
+
+- Vóór invoering controleren: documentbereik, assemblagemethode, formaat, opslagplaats, uittrekmethode, prijsvoorwaarden
+- Na invoering zien of de bodem niet omhoog komt en de zijkanten niet te veel uitpuilen
+- Als het uitpuilt, de hoeveelheid verminderen of dozen toevoegen en verdelen
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

@@ -43,7 +43,7 @@ Sebelum mula kerja semak permukaan kerja, kecerahan paparan, peranti, kerusi, me
 
 Garis panduan menyatakan bahawa pada kerja yang sentiasa menggunakan paparan dan papan kekunci 4 jam atau lebih sehari, pemeriksaan kesihatan kerja dengan peranti maklumat oleh majikan dikehendaki. Jika berkenaan pada anda, semak pada majikan atau pihak kontrak. Jika sakit mata atau bahu berterusan, jangan menghakim sendiri, rujuk institusi perubatan.
 
-Artikel berkaitan ialah [kerusi untuk kerja di rumah](/ms/2026/12/09/iteration-077-home-office-chair/) dan [tumpuan untuk kerja di rumah](/ms/2026/12/09/iteration-117-home-office-focus/) yang juga boleh disemak.
+Artikel berkaitan ialah [kerusi untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-077-home-office-chair/) dan [tumpuan untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-117-home-office-focus/) yang juga boleh disemak.
 
 ## Ringkasan
 
@@ -58,5 +58,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-09)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Senarai Letak Bebarung Keselamatan dan Kesihatan Pekerjaan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (disemak: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-09)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Senarai Letak Bebarung Keselamatan dan Kesihatan Pekerjaan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (semak pada: 2026-12-09)

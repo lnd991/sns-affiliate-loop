@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繧ｱ繝ｼ繝悶Ν繧ｯ繝ｪ繝・・縺ｮ蟆主・蜑咲｢ｺ隱・窶・雋ｼ繧矩擇縺ｨ騾壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遒ｺ隱・"
-description: "繧ｱ繝ｼ繝悶Ν繧ｯ繝ｪ繝・・繧貞ｰ主・縺吶ｋ蜑阪↓縲・壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∬ｲｼ繧矩擇縲∝､ｧ縺阪＆縲∝叙繧贋ｻ倥￠譁ｹ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontroll före införande av kabelklämma — kontroll av klisteryta och genomförda kablar"
+description: "När en kabel faller från skrivbordskanten gör fästning med kabelklämma föringen lättare. Att i förväg kontrollera överensstämmelsen mellan klisterytans material och genomförda kablers tjocklek minskar fel. Se kontrollen av kabelbinders och kontrollen av kabelbricka."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: cable-clip-checklist
@@ -13,29 +13,34 @@ lang: sv
 permalink: /sv/2026/12/11/cable-clip-checklist/
 ---
 
-[translation pending: sv]
+När en kabel faller från skrivbordskanten gör fästning med kabelklämma föringen lättare. Att i förväg kontrollera överensstämmelsen mellan klisterytans material och genomförda kablers tjocklek minskar fel. Se [kontrollen före införande av kabelbinders](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) och [kontrollen före införande av kabelbricka](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
 
+## Kontrollpunkter före införande
 
-譛ｺ縺ｮ遶ｯ縺ｧ繧ｱ繝ｼ繝悶Ν縺瑚誠縺｡縺ｦ縺励∪縺・→縺阪√こ繝ｼ繝悶Ν繧ｯ繝ｪ繝・・縺ｧ逡吶ａ繧九→蜿悶ｊ蝗槭＠縺後＠繧・☆縺上↑繧翫∪縺吶りｲｼ繧矩擇縺ｮ邏譚舌→縲・壹☆繧ｱ繝ｼ繝悶Ν縺ｮ螟ｪ縺輔′蜷医▲縺ｦ縺・ｋ縺九ｒ蜈医↓遒ｺ縺九ａ繧九→螟ｱ謨励＠縺ｫ縺上￥縺ｪ繧翫∪縺吶ゅこ繝ｼ繝悶Ν繧偵∪縺ｨ繧√ｋ譁ｹ豕輔・[繧ｱ繝ｼ繝悶Ν繧ｿ繧､縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)縲∵惻荳九・驟咲ｷ壹・[繧ｱ繝ｼ繝悶Ν繝医Ξ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Före införande kontrollera följande punkter.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Kontrollpunkt | Vad som kontrolleras |
 | --- | --- |
-| 騾壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇 | 騾壹☆繧ｱ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縺ｨ螟ｪ縺輔′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 雋ｼ繧矩擇 | 雋ｼ繧矩擇縺ｮ邏譚舌′蛻・°繧九° |
-| 螟ｧ縺阪＆ | 繧ｱ繝ｼ繝悶Ν縺碁壹ｋ蜀・ｾ・°縲∵｡亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ莉倥￠譁ｹ | 雋ｼ繧句燕縺ｫ髱｢繧呈強縺乗焔鬆・′蛻・°繧九° |
-| 蜿悶ｊ螟悶＠譁ｹ | 縺ｯ縺後☆縺ｨ縺阪・豕ｨ諢冗せ縺悟・縺九ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Omfång av genomförda kablar | Är antal och tjocklek av genomförda kablar bestämda |
+| Klisteryta | Är klisterytans material känt |
+| Storlek | Är den innerdiameter som kabeln går genom känd från vägledningen |
+| Installationsmetod | Är förfarandet att torka ytan före klistring känt |
+| Borttagningsmetod | Är uppmärksamheterna vid avdragning kända |
+| Prisvillkor | Är visningsmetoden för pris och det faktiska totalbeloppet kända |
 
-## 蟆主・蠕後・遒ｺ隱・
-雋ｼ縺｣縺ｦ縺九ｉ繧ｱ繝ｼ繝悶Ν繧帝壹＠縲∵栢縺題誠縺｡縺ｪ縺・°繧定ｦ九∪縺吶り誠縺｡繧九→縺阪・縲∬ｲｼ繧矩擇繧呈強縺咲峩縺励※縺九ｉ雋ｼ繧顔峩縺励∪縺吶ゅこ繝ｼ繝悶Ν縺後″縺､縺・→縺阪・縲∝､ｪ縺輔・驕輔≧繧ｯ繝ｪ繝・・縺ｫ螟峨∴繧九°縲∵悽謨ｰ繧呈ｸ帙ｉ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∬ｲｼ繧矩擇縲∝､ｧ縺阪＆縲∝叙繧贋ｻ倥￠譁ｹ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・繧ｱ繝ｼ繝悶Ν繧帝壹＠縲∵栢縺題誠縺｡縺ｪ縺・°隕九ｋ
-- 關ｽ縺｡繧九→縺阪・縲∬ｲｼ繧矩擇繧呈強縺咲峩縺励※縺九ｉ雋ｼ繧顔峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontroll efter införande
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+För efter klistring fram kabeln och se om den inte faller ut. Om den faller, torka ytan igen och klistra igen. Om kabeln är spänd, byt till klämma med annan tjocklek eller minska antalet.
+
+## Sammanfattning
+
+- Före införande kontrollera kabelomfång, klisteryta, storlek, installationsmetod, borttagningsmetod, prisvillkor
+- Efter införande föra fram kabel och se utfall
+- Om den faller, torka ytan igen och klistra igen
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Konsumentverket „Lagen om presenter och vilseledande representation etc.": [sida](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrollerad: 2026-12-11)
+- Häls-, arbets- och välfärdsdepartementet „Riktlinjer för främjande av lämplig införsel och genomförande av distansarbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-11)

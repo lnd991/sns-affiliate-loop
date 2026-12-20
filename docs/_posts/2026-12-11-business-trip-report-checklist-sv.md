@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "蜃ｺ蠑ｵ蝣ｱ蜻頑嶌縺ｮ蟆主・蜑咲｢ｺ隱・窶・譌・ｨ九→邨瑚ｲｻ縺ｮ遯√″蜷医ｏ縺・"
-description: "蜃ｺ蠑ｵ蝣ｱ蜻頑嶌繧偵∪縺ｨ繧√ｋ蜑阪↓縲∵嶌縺城・岼縺ｮ遽・峇縲∵羅遞九・謨ｴ逅・∫ｵ瑚ｲｻ縺ｨ縺ｮ遯√″蜷医ｏ縺帙・伜庶譖ｸ縺ｮ譛臥┌縲∵署蜃ｺ蜈医∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontroll före införande av tjänsterapport — jämförelse av resplan och kostnader"
+description: "Efter återkomst från tjänsteresa ordnar vi resplanen och kostnaderna i handen till ett tillstånd där besökta platser, datum och utgifna belopp kan förklaras. Om rörelseregistrering och utgiftsregistrering kan följas i samma ordning är läsningen lätt för läsaren."
 category: business
 date: 2026-12-11 00:00:00 +0900
 translation_key: business-trip-report-checklist
@@ -13,33 +13,36 @@ lang: sv
 permalink: /sv/2026/12/11/business-trip-report-checklist/
 ---
 
-[translation pending: sv]
+Efter återkomst från tjänsteresa ordnar vi resplanen och kostnaderna i handen till ett tillstånd där besökta platser, datum och utgifna belopp kan förklaras. Om rörelseregistrering och utgiftsregistrering kan följas i samma ordning är läsningen lätt för läsaren. Se [kontrollen före införande av kostnadsräkning](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/) för sammanställning av resekostnader och [kontrollen före införande av kvittofil](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/) för ordning av kvitton.
 
+## Kontrollpunkter före skapandet
 
-蜃ｺ蠑ｵ縺九ｉ謌ｻ縺｣縺溘ｉ縲∵羅遞玖｡ｨ縺ｨ謇句・縺ｮ邨瑚ｲｻ繧剃ｸｦ縺ｹ縺ｦ縲∬｡後▲縺溷ｴ謇繝ｻ譌･莉倥・菴ｿ縺｣縺滄≡鬘阪ｒ隱ｬ譏弱〒縺阪ｋ迥ｶ諷九↓縺励※縺翫″縺ｾ縺吶ょｱ蜻頑嶌縺ｯ縲∫ｧｻ蜍輔・險倬鹸縺ｨ謾ｯ蜃ｺ縺ｮ險倬鹸縺悟酔縺倬・〒霑ｽ縺医ｋ縺ｨ縲∬ｪｭ縺ｿ謇九′遒ｺ隱阪＠繧・☆縺上↑繧翫∪縺吶よ羅雋ｻ縺ｮ髮・ｨ医・[邨瑚ｲｻ邊ｾ邂玲嶌縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)縲・伜庶譖ｸ縺ｮ謨ｴ逅・・[鬆伜庶譖ｸ繝輔ぃ繧､繝ｫ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 菴懈・蜑阪・遒ｺ隱埼・岼
+Innan skrivandet fyll i följande punkter medan du jämför med resplanen.
 
-譖ｸ縺榊ｧ九ａ繧句燕縺ｫ縲∵ｬ｡縺ｮ鬆・岼繧呈羅遞玖｡ｨ縺ｨ遯√″蜷医ｏ縺帙↑縺後ｉ蝓九ａ縺ｦ縺・″縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Kontrollpunkt | Vad som kontrolleras |
 | --- | --- |
-| 譖ｸ縺城・岼縺ｮ遽・峇 | 蜃ｺ蠑ｵ縺ｮ逶ｮ逧・∵悄髢薙∬ｨｪ蝠丞・縲∵・譫懊∵ｬ｡縺ｫ繧・ｋ縺薙→縺御ｸ譫壹〒霑ｽ縺医ｋ遽・峇縺ｫ蜿弱∪縺｣縺ｦ縺・ｋ縺・|
-| 譌・ｨ九・謨ｴ逅・| 蜃ｺ逋ｺ縺ｨ蛻ｰ逹縺ｮ譎ょ綾縲∽ｹ励ｊ邯吶℃縲∝ｮｿ豕翫＠縺滓律縺後∽ｺ亥ｮ夊｡ｨ縺ｨ螳滄圀縺ｮ鬆・↓荳ｦ繧薙〒縺・ｋ縺・|
-| 邨瑚ｲｻ縺ｨ縺ｮ遯√″蜷医ｏ縺・| 莠､騾夊ｲｻ繝ｻ螳ｿ豕願ｲｻ繝ｻ鬟溯ｲｻ縺ｪ縺ｩ縺ｮ蜷郁ｨ医′縲∵羅遞九・蜷・律縺ｨ蟇ｾ蠢懊＠縺ｦ縺・ｋ縺・|
-| 鬆伜庶譖ｸ縺ｮ譛臥┌ | 螳ｿ豕翫・莠､騾壹・莨夐｣溘・鬆伜庶譖ｸ縺後◎繧阪＞縲・≡鬘阪・隱ｭ繧√↑縺・・繧定ｪｬ譏弱〒縺阪ｋ縺・|
-| 謠仙・蜈・| 荳雁昇繝ｻ邨檎炊繝ｻ謇螻樣Κ鄂ｲ縺ｮ隱ｰ縺ｫ縲∫ｴ吶°繝・・繧ｿ縺九√←縺ｮ蠖｢蠑上〒蜃ｺ縺吶° |
-| 譁咎≡譚｡莉ｶ | 蜊ｰ蛻ｷ繧・Ψ騾√∫ｲｾ邂励↓豺ｻ縺医ｋ逕ｨ邏吶↑縺ｩ縺ｮ雋ｻ逕ｨ繧定ｦ玖ｾｼ縺ｿ縲∫ｷ城｡阪〒逕ｨ諢上〒縺阪ｋ縺・|
+| Omfång av skrivna poster | Ryms tjänsteresans syfte, period, besökta platser, resultat, nästa steg inom det på en sida följbara omfånget |
+| Ordning av resplanen | Är avgångs- och ankomsttider, byten och övernattningsdagar ordnade i planens och verklighetens ordning |
+| Jämförelse med kostnader | Stämmer summan av transport, boende, mat etc. med resplanens respektive dagar |
+| Förekomst av kvitton | Är kvitton för boende, transport, samkväm kompletta och kan poster med oläsligt belopp förklaras |
+| Inlämningsställe | Till vem av chef, ekonomi, avdelning — papper eller data och i vilket format |
+| Prisvillkor | Är kostnadsuppskattning av tryck, post, blanketter till räkning kända och kan totalbeloppet förberedas |
 
-## 謠仙・蜑阪・遒ｺ隱・
-譖ｸ縺堺ｸ翫￡縺溘ｉ縲∵羅遞九・蜷・律繧剃ｸ翫°繧芽ｿｽ縺・↑縺後ｉ縲√◎縺ｮ譌･縺ｮ遘ｻ蜍輔→謾ｯ蜃ｺ縺悟酔縺倩｡後↓荳ｦ繧薙〒縺・ｋ縺九ｒ遒ｺ縺九ａ縺ｾ縺吶る伜庶譖ｸ縺ｮ縺ｪ縺・髪蜃ｺ縺ｯ縲・≡鬘阪→逅・罰繧呈悽譁・↓譖ｸ縺肴ｷｻ縺医※縺翫￥縺ｨ縲∫｢ｺ隱阪☆繧句・縺後◎縺薙〒豁｢縺ｾ繧翫∪縺帙ｓ縲よ署蜃ｺ蜈医・蠖｢蠑上→謇ｿ隱阪・鬆・分繧ゅ・√ｋ逶ｴ蜑阪↓隕狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 菴懈・蜑阪↓縲∵嶌縺冗ｯ・峇縲∵羅遞九∫ｵ瑚ｲｻ縲・伜庶譖ｸ縲∵署蜃ｺ蜈医∵侭驥第擅莉ｶ繧呈羅遞玖｡ｨ縺ｨ遯√″蜷医ｏ縺帙ｋ
-- 謠仙・蜑阪↓縲∝推譌･縺ｮ遘ｻ蜍輔→謾ｯ蜃ｺ縺悟ｯｾ蠢懊＠縺ｦ縺・ｋ縺九・伜庶譖ｸ縺ｮ縺ｪ縺・・縺ｮ隱ｬ譏弱ｒ隱ｭ縺ｿ霑斐☆
-- 謠仙・蜈医・蠖｢蠑上→謇ｿ隱阪・鬆・分繧堤｢ｺ縺九ａ縺ｦ縺九ｉ騾√ｋ
+## Kontroll före inlämning
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-縺ゅｏ縺帙※隱ｭ縺ｿ縺溘＞: [隕狗ｩ阪ｂ繧翫′蜷医ｏ縺ｪ縺・→縺阪・蜀肴署譯・窶・蛟､蠑輔″繧医ｊ蜈医↓譚｡莉ｶ繧偵◎繧阪∴逶ｴ縺兢(/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+Följ efter avslutat skrivande resplanens respektive dag uppifrån och verifiera att dagens rörelse och utgift ligger på samma rad. Utgifter utan kvitto, om belopp och skäl läggs till i texten, stannar kontrollören inte där. Ompröva inlämningsställets format och godkännandeordningen strax före sändning.
 
-## 蜿り・ｳ・侭
+## Sammanfattning
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+- Före skapandet jämföra skrivomfång, resplan, kostnader, kvitton, inlämningsställe, prisvillkor med resplanen
+- Före inlämning läsa om rörelse- och utgiftsförklaring per dag och poster utan kvitto
+- Skicka efter kontroll av inlämningsställets format och godkännandeordning
+
+Rekommenderas att läsa: [Återbud när offerten inte stämmer — jämna förutsättningar före rabatt](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Konsumentverket „Lagen om presenter och vilseledande representation etc.": [sida](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrollerad: 2026-12-11)
+- Häls-, arbets- och välfärdsdepartementet „Riktlinjer för främjande av lämplig införsel och genomförande av distansarbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-11)

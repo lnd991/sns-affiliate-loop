@@ -23,8 +23,8 @@ Dalam kerja di rumah dan sampingan, sistem invois dan pemprosesan perbelanjaan a
 
 ## Pemprosesan Perbelanjaan
 
-- **Rekod Perbelanjaan": Rekodkan perbelanjaan dengan tepat dan jalankan pemprosesan cukai ([invois freelans untuk kerja di rumah](/ms/2026/12/09/iteration-115-home-office-freelance-business/) juga boleh berguna).
-- **Pelan Kewangan dan Perbelanjaan": Integrasikan pelan kewangan ([pelan kewangan sampingan](/ms/2026/12/09/iteration-120-home-office-finance/) juga boleh berguna) dan perbelanjaan untuk mengurus aliran tunai.
+- **Rekod Perbelanjaan": Rekodkan perbelanjaan dengan tepat dan jalankan pemprosesan cukai ([invois freelans untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-115-home-office-freelance-business/) juga boleh berguna).
+- **Pelan Kewangan dan Perbelanjaan": Integrasikan pelan kewangan ([pelan kewangan sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-120-home-office-finance/) juga boleh berguna) dan perbelanjaan untuk mengurus aliran tunai.
 
 ## Kerja di Rumah dan Sistem Invois
 
@@ -52,5 +52,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- e-Gov Carian Undang-Undang "Akta Cukai Perkhidmatan": [halaman](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (disemak: 2026-12-10)
+- e-Gov Carian Undang-Undang "Akta Cukai Perkhidmatan": [halaman](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (semak pada: 2026-12-10)

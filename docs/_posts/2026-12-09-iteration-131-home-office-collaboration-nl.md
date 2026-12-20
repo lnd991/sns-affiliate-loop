@@ -23,14 +23,14 @@ Bij thuiswerk en zij-in komsten is remote samenwerking met teamleden en klanten 
 
 ## Praktijk van remote samenwerking
 
-- **Regelmatige vergaderingen**: Houd regelmatige online vergaderingen, deel voortgang en uitdagingen ([organisatie van online vergaderingen](/nl/2026/12/09/iteration-107-home-office-communication/) kan ook nuttig zijn).
-- **Delen van bestanden en documenten": Integreer cloudopslag en documentbeheer, stroomlijn bestandsdelen ([databeheer voor thuiswerk](/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
-- **Taakbeheer": Gebruik projectbeheer- of taakbeheertools, visualiseer taken en deadlines ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn).
+- **Regelmatige vergaderingen**: Houd regelmatige online vergaderingen, deel voortgang en uitdagingen ([organisatie van online vergaderingen](/sns-affiliate-loop/nl/2026/12/09/iteration-107-home-office-communication/) kan ook nuttig zijn).
+- **Delen van bestanden en documenten": Integreer cloudopslag en documentbeheer, stroomlijn bestandsdelen ([databeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
+- **Taakbeheer": Gebruik projectbeheer- of taakbeheertools, visualiseer taken en deadlines ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn).
 
 ## Integratie van thuismilieu en teamsamenwerking
 
-- **Thuismilieu en samenwerking": Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en teamsamenwerking om samenwerking te ondersteunen.
-- **Tijdbeheer en samenwerking": Tijdbeheer ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn) en samenwerking voor efficiënte samenwerking.
+- **Thuismilieu en samenwerking": Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en teamsamenwerking om samenwerking te ondersteunen.
+- **Tijdbeheer en samenwerking": Tijdbeheer ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn) en samenwerking voor efficiënte samenwerking.
 
 ## Samenvatting
 
@@ -44,5 +44,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Telework verspreidingsbevordering gerelateerde projecten": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Telework verspreidingsbevordering gerelateerde projecten": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (gecontroleerd op: 2026-12-10)

@@ -23,14 +23,14 @@ Při práci z domova a podnikání udržení motivation a kontinuita určují v�
 
 ## Udržení motivation při práci z domova
 
-- **Pravidelný pohled zpět**: pravidelný pohled zpět, abyste si uvědomili růst ([samospráva při práci z domova](/cs/2026/12/09/iteration-130-home-office-self-management/) také mohou být užitečné).
-- **Spojení s kolegy**: připojíte se k online komunitám nebo kolegům, změníte osamělost ([kolaborace vzdáleného týmu](/cs/2026/12/09/iteration-131-home-office-collaboration/) také mohou být užitečné).
-- **Učení a růst**: učíte se nové dovednosti, realizujete růst ([návyky učení při práci z domova a podnikání](/cs/2026/12/09/iteration-114-home-office-learning/) také mohou být užitečné).
+- **Pravidelný pohled zpět**: pravidelný pohled zpět, abyste si uvědomili růst ([samospráva při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-130-home-office-self-management/) také mohou být užitečné).
+- **Spojení s kolegy**: připojíte se k online komunitám nebo kolegům, změníte osamělost ([kolaborace vzdáleného týmu](/sns-affiliate-loop/cs/2026/12/09/iteration-131-home-office-collaboration/) také mohou být užitečné).
+- **Učení a růst**: učíte se nové dovednosti, realizujete růst ([návyky učení při práci z domova a podnikání](/sns-affiliate-loop/cs/2026/12/09/iteration-114-home-office-learning/) také mohou být užitečné).
 
 ## Domácí prostředí a udržení motivation
 
-- **Domácí prostředí a motivation**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné) a motivation pro zajištění prostředí, ve kterém se dobře pracuje.
-- **Správa stresu a motivation**: integrace správy stresu ([správa stresu při práci z domova](/cs/2026/12/09/iteration-124-home-office-stress/) také mohou být užitečné) a motivation pro spojení zdraví duše/těla a produktivity.
+- **Domácí prostředí a motivation**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné) a motivation pro zajištění prostředí, ve kterém se dobře pracuje.
+- **Správa stresu a motivation**: integrace správy stresu ([správa stresu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-124-home-office-stress/) také mohou být užitečné) a motivation pro spojení zdraví duše/těla a produktivity.
 
 ## Shrnutí
 

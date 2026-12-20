@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ蝣ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇縲∝崋螳壼ｴ謇縲∝叙繧贋ｻ倥￠譁ｹ縲√こ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Semakan Sebelum Pelaksanaan Pemegang Kabel — Semakan Kabel Dikuatkan dan Tempat"
+description: "Apabila kabel bertaburan di atas meja, anda mungkin mempertimbangkan pelaksanaan pemegang kabel. Sebelum memilih, penting untuk menyemak skop kabel dikuatkan dan tempat. Untuk susunan sekitar pengecasan rujuk semakan stesen pengecas, dan untuk pemilihan kabel semakan kabel USB-C."
 category: desk
-translation_key: cable-holder-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: cable-holder-checklist
 image: /assets/img/post-242.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
@@ -13,30 +13,36 @@ lang: ms
 permalink: /ms/2026/12/11/cable-holder-checklist/
 ---
 
-[translation pending: ms]
+Apabila kabel bertaburan di atas meja, anda mungkin mempertimbangkan pelaksanaan pemegang kabel. Sebelum memilih, penting untuk menyemak skop kabel dikuatkan dan tempat. Untuk susunan sekitar pengecasan rujuk [semakan sebelum pelaksanaan stesen pengecas](/sns-affiliate-loop/2026/12/11/charging-station-checklist/), dan untuk pemilihan kabel [semakan sebelum pelaksanaan kabel USB-C](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/).
 
+## Item Semakan Sebelum Pelaksanaan
 
-繧ｱ繝ｼ繝悶Ν縺後ョ繧ｹ繧ｯ荳翫〒謨｣繧峨°繧句ｴ蜷医√こ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇縺ｨ蝣ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ょ・髮ｻ縺ｾ繧上ｊ縺ｮ驟咲ｽｮ縺ｯ[蜈・崕繧ｹ繝・・繧ｷ繝ｧ繝ｳ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/charging-station-checklist/)縲√こ繝ｼ繝悶Ν縺ｮ驕ｸ縺ｳ譁ｹ縺ｯ[USB-C繧ｱ繝ｼ繝悶Ν縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Sebelum pelaksanaan, semak item berikut.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Item Semakan | Apa yang disemak |
 | --- | --- |
-| 蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν | 蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遞ｮ鬘槭→譛ｬ謨ｰ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 蝗ｺ螳壼ｴ謇 | 繝帙Ν繝繝ｼ繧貞崋螳壹☆繧句ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 蜿悶ｊ莉倥￠譁ｹ | 蜿悶ｊ莉倥￠繧区婿豕輔′蛻・°繧九° |
-| 繧ｱ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ | 蝗ｺ螳壹〒縺阪ｋ譛ｬ謨ｰ縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ螟悶＠譁ｹ | 蜿悶ｊ螟悶☆譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Kabel dikuatkan | Adakah jenis dan bilangan kabel dikuatkan ditentukan |
+| Tempat pemasangan | Adakah tempat memasang pemegang disediakan |
+| Kaedah pemasangan | Adakah kaedah pemasangan diketahui |
+| Bilangan kabel | Adakah bilangan kabel yang boleh dikuatkan diketahui daripada panduan |
+| Cara keluarkan | Adakah kaedah mengeluarkan diketahui |
+| Syarat harga | Adakah kaedah paparan harga dan jumlah bayaran sebenar diketahui |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨√こ繝ｼ繝悶Ν繧貞崋螳壹＠縺ｦ縲√★繧後↑縺・°縺ｨ縲∝叙繧雁､悶○繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ゅ★繧後ｋ蝣ｴ蜷医・縲∝崋螳壼ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶よ悽謨ｰ縺悟粋繧上↑縺・ｴ蜷医・縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー繝槭え繧ｹ繝舌Φ繧ｸ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/)縲ー繧ｳ繝ｳ繧ｻ繝ｳ繝医き繝舌・縺ｮ蟆主・蜑咲｢ｺ隱・窶・隕・≧蟾ｮ縺苓ｾｼ縺ｿ蜿｣縺ｨ髢矩哩縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∝崋螳壼ｴ謇縲∝叙繧贋ｻ倥￠譁ｹ縲√こ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・繧ｱ繝ｼ繝悶Ν繧貞崋螳壹＠縺ｦ縲√★繧後↑縺・°縺ｨ縲∝叙繧雁､悶○繧九°遒ｺ隱阪☆繧・- 縺壹ｌ繧句ｴ蜷医・縲∝崋螳壼ｴ謇繧定ｪｿ謨ｴ縺吶ｋ
+## Semakan Selepas Pelaksanaan
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Selepas pelaksanaan, kuatkan kabel dan semak sama ada tidak beralih dan boleh dikeluarkan. Jika beralih, laraskan tempat pemasangan. Jika bilangan tidak sepadan, semak semula skop kabel dikuatkan.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan bungee tetikus — semakan kabel dikuatkan dan tempat simpanan](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) dan [semakan sebelum pelaksanaan penutup soket — semakan soket dilindungi dan buka-tutup](/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/).
+
+## Ringkasan
+
+- Sebelum pelaksanaan semak skop kabel, tempat pemasangan, kaedah pemasangan, bilangan kabel, cara keluarkan, syarat harga
+- Selepas pelaksanaan kuatkan kabel dan semak alihan dan pengeluaran
+- Jika beralih, laraskan tempat pemasangan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Agensi Pengguna "Undang-Undang Hadiah dan Perwakilan dll.": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-11)
+- Kementerian Kesihatan, Buruh dan Kebajikan "Garis Panduan bagi Promosi Pelaksanaan Telework yang Sesuai": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-11)

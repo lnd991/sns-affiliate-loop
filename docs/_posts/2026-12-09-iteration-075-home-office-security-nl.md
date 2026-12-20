@@ -62,4 +62,4 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Binnenlandse Zaken en Communicatie "Cybersecurity-site voor burgers": [Cybersecurity-site voor burgers](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (gecontroleerd: 2026-12-09)
+- Ministerie van Binnenlandse Zaken en Communicatie "Cybersecurity-site voor burgers": [Cybersecurity-site voor burgers](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (gecontroleerd op: 2026-12-09)

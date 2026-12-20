@@ -23,14 +23,14 @@ Dalam kerja di rumah dan sampingan, kolaborasi jauh dengan ahli pasukan dan pela
 
 ## Amalan Kolaborasi Jauh
 
-- **Mesyuarat Berkala**: Adakan mesyuarat dalam talian secara berkala, kongsikan kemajuan dan isu ([cara menjalankan mesyuarat dalam talian](/ms/2026/12/09/iteration-107-home-office-communication/) juga boleh berguna).
-- **Perkongsian Fail dan Dokumen**: Integrasikan storan awan dan pengurusan dokumen, mudahkan perkongsian fail ([pengurusan data kerja di rumah](/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
-- **Pengurusan Tugas**: Manfaatkan alat pengurusan projek atau tugas, visualisasikan tugas dan tarikh jatuh tempo ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
+- **Mesyuarat Berkala**: Adakan mesyuarat dalam talian secara berkala, kongsikan kemajuan dan isu ([cara menjalankan mesyuarat dalam talian](/sns-affiliate-loop/ms/2026/12/09/iteration-107-home-office-communication/) juga boleh berguna).
+- **Perkongsian Fail dan Dokumen**: Integrasikan storan awan dan pengurusan dokumen, mudahkan perkongsian fail ([pengurusan data kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
+- **Pengurusan Tugas**: Manfaatkan alat pengurusan projek atau tugas, visualisasikan tugas dan tarikh jatuh tempo ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
 
 ## Integrasi Persekitaran Rumah dan Kolaborasi Pasukan
 
-- **Persekitaran Rumah dan Kolaborasi**: Integrasi persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan kolaborasi pasukan untuk menyokong kolaborasi.
-- **Pengurusan Masa dan Kolaborasi**: Pengurusan masa ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan kolaborasi untuk kolaborasi yang berkesan.
+- **Persekitaran Rumah dan Kolaborasi**: Integrasi persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan kolaborasi pasukan untuk menyokong kolaborasi.
+- **Pengurusan Masa dan Kolaborasi**: Pengurusan masa ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan kolaborasi untuk kolaborasi yang berkesan.
 
 ## Ringkasan
 
@@ -44,5 +44,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Promosi Penyebaran Telework dan Perkhidmatan Berkaitan": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (semak pada: 2026-12-10)

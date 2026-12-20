@@ -40,7 +40,7 @@ permalink: /he/2026/12/09/iteration-097-home-office-privacy-filter/
 - מסך בהיר מדי קל יותר להציץ
 - עובי המסנן עלול להקשות על סגירת הלפטופ
 
-מאמרים על מיקום המסך ותאורה — [מאמר תאורת שולחן](/he/2026/12/09/iteration-089-home-office-lighting/), אמצעי רשת — [מאמר אבטחת Wi-Fi](/he/2026/12/09/iteration-073-home-wifi-security/) עשויים להיות מועילים גם כן.
+מאמרים על מיקום המסך ותאורה — [מאמר תאורת שולחן](/sns-affiliate-loop/he/2026/12/09/iteration-089-home-office-lighting/), אמצעי רשת — [מאמר אבטחת Wi-Fi](/sns-affiliate-loop/he/2026/12/09/iteration-073-home-wifi-security/) עשויים להיות מועילים גם כן.
 
 ## סיכום
 

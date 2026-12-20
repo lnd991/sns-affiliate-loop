@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "蜷榊絢繧ｱ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蜈･繧後ｋ蜷榊絢縺ｨ菫晉ｮ｡蝣ｴ謇縺ｮ遒ｺ隱・"
-description: "蜷榊絢繧ｱ繝ｼ繧ｹ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝・繧後ｋ蜷榊絢縺ｮ遽・峇縲∝､ｧ縺阪＆縲∽ｿ晉ｮ｡蝣ｴ謇縲・幕縺鷹哩繧√・譁ｹ豕輔∝叙繧雁・縺玲婿縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontroll före införande av visitkortsask — kontroll av visitkort att förvara och förvaringsplats"
+description: "Innan val av visitkortsask är det viktigt att kontrollera visitkort att förvara och förvaringsplats. Se beställningsförfarandet för arbetsvisitkort för visitkortsbeställning och kontrollen före införande av dokumentväska för dokumentförvaring."
 category: business
-translation_key: business-card-case-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: business-card-case-checklist
 image: /assets/img/post-252.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
@@ -13,28 +13,34 @@ lang: sv
 permalink: /sv/2026/12/11/business-card-case-checklist/
 ---
 
-[translation pending: sv]
+Innan val av visitkortsask är det viktigt att kontrollera visitkort att förvara och förvaringsplatsen. Se [beställningsförfarandet för arbetsvisitkort](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/) för visitkortsbeställning och [kontrollen före införande av dokumentväska](/sns-affiliate-loop/2026/12/11/document-case-checklist/) för dokumentförvaring.
 
+## Kontrollpunkter före införande
 
-蜷榊絢繧ｱ繝ｼ繧ｹ繧帝∈縺ｶ蜑阪↓縲∝・繧後ｋ蜷榊絢縺ｨ菫晉ｮ｡蝣ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ょ錐蛻ｺ縺ｮ逋ｺ豕ｨ縺ｫ縺､縺・※縺ｯ[莉穂ｺ句髄縺大錐蛻ｺ縺ｮ逋ｺ豕ｨ謇矩・(/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)縲∵嶌鬘槭・菫晉ｮ｡縺ｫ縺､縺・※縺ｯ[譖ｸ鬘槭こ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/document-case-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Före införande kontrollera följande punkter.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Kontrollpunkt | Vad som kontrolleras |
 | --- | --- |
-| 蜈･繧後ｋ蜷榊絢縺ｮ遽・峇 | 蜈･繧後ｋ蜷榊絢縺ｮ遽・峇縺梧｡亥・縺ｧ蛻・°繧九° |
-| 螟ｧ縺阪＆ | 蜈･繧後ｋ蜷榊絢縺ｮ螟ｧ縺阪＆縺ｫ蜷医≧蠎・＆縺梧｡亥・縺ｧ蛻・°繧九° |
-| 菫晉ｮ｡蝣ｴ謇 | 菫晉ｮ｡縺吶ｋ蝣ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 髢九￠髢峨ａ縺ｮ譁ｹ豕・| 髢九￠髢峨ａ縺ｮ譁ｹ豕輔′譯亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ蜃ｺ縺玲婿 | 蠢・ｦ√↑縺ｨ縺阪↓蜿悶ｊ蜃ｺ縺呎婿豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′譯亥・縺ｧ蛻・°繧九° |
+| Omfång av visitkort att förvara | Är omfånget av visitkort att förvara känt från vägledningen |
+| Storlek | Är bredden som passar storleken på visitkort att förvara känd från vägledningen |
+| Förvaringsplats | Är en förvaringsplats säkrad |
+| Öppnings- och stängningsmetod | Är öppnings- och stängningsmetoden känd från vägledningen |
+| Uttagningsmetod | Är uttagningsmetoden vid behov känd |
+| Prisvillkor | Är visningsmetoden för pris och det faktiska totalbeloppet kända från vägledningen |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∝錐蛻ｺ縺悟庶縺ｾ縺｣縺ｦ菫晉ｮ｡蝣ｴ謇縺ｫ蜈･繧九％縺ｨ繧堤｢ｺ隱阪＠縺ｾ縺吶る幕縺鷹哩繧√ｄ蜿悶ｊ蜃ｺ縺励↓縺上＞蝣ｴ蜷医・縲∝・繧後ｋ鬆・分縺ｨ鄂ｮ縺肴婿繧定ｦ狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓縲∝・繧後ｋ蜷榊絢縺ｮ遽・峇縲∝､ｧ縺阪＆縲∽ｿ晉ｮ｡蝣ｴ謇縲・幕縺鷹哩繧√・譁ｹ豕輔∝叙繧雁・縺玲婿縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・蜷榊絢縺悟庶縺ｾ縺｣縺ｦ菫晉ｮ｡蝣ｴ謇縺ｫ蜈･繧九％縺ｨ繧堤｢ｺ隱阪☆繧・- 髢九￠髢峨ａ繧・叙繧雁・縺励↓縺上＞蝣ｴ蜷医・縲∝・繧後ｋ鬆・分縺ｨ鄂ｮ縺肴婿繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontroll efter införande
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Kontrollera efter införandet att visitkorten ryms och går in på förvaringsplatsen. Om öppning/stängning eller uttagning är svår, ompröva inmatningsordningen och läggningssättet.
+
+## Sammanfattning
+
+- Före införande kontrollera omfång visitkort att förvara, storlek, förvaringsplats, öppnings- och stängningsmetod, uttagningsmetod, prisvillkor
+- Efter införande kontrollera att visitkorten ryms och går in på förvaringsplatsen
+- Om öppning/stängning eller uttagning är svår, ompröva inmatningsordning och läggningssätt
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Konsumentverket „Lagen om presenter och vilseledande representation etc.": [sida](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrollerad: 2026-12-11)
+- Häls-, arbets- och välfärdsdepartementet „Riktlinjer för främjande av lämplig införsel och genomförande av distansarbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-11)

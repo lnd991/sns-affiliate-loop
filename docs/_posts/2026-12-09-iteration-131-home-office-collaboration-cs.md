@@ -23,14 +23,14 @@ Při práci z domova a podnikání je vzdálená spolupráce s členy týmu a kl
 
 ## Praxe vzdálené spolupráce
 
-- **Pravidelné schůzky**: pravidelné online schůzky pro sdílení pokroku a problémů ([organizace online schůzek](/cs/2026/12/09/iteration-107-home-office-communication/) také může být užitečné).
-- **Sdílení souborů a dokumentů**: integrace cloudového úložiště a správy dokumentů, zjednodušíte sdílení souborů ([správa dat při práci z domova](/cs/2026/12/09/iteration-126-home-office-data/) také může být užitečné).
-- **Správa úkolů**: využíváte nástroje pro správu projektů/úkolů, vizualizujete úkoly a termíny ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
+- **Pravidelné schůzky**: pravidelné online schůzky pro sdílení pokroku a problémů ([organizace online schůzek](/sns-affiliate-loop/cs/2026/12/09/iteration-107-home-office-communication/) také může být užitečné).
+- **Sdílení souborů a dokumentů**: integrace cloudového úložiště a správy dokumentů, zjednodušíte sdílení souborů ([správa dat při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-126-home-office-data/) také může být užitečné).
+- **Správa úkolů**: využíváte nástroje pro správu projektů/úkolů, vizualizujete úkoly a termíny ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
 
 ## Integrace domácího prostředí a týmové spolupráce
 
-- **Domácí prostředí a spolupráce**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/cs/2026/12/09/iteration-122-home-office-environment/) také může být užitečné) a týmové spolupráce pro podporu spolupráce.
-- **Správa času a spolupráce**: správa času ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné) a spolupráce pro efektivní spolupráci.
+- **Domácí prostředí a spolupráce**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/) také může být užitečné) a týmové spolupráce pro podporu spolupráce.
+- **Správa času a spolupráce**: správa času ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné) a spolupráce pro efektivní spolupráci.
 
 ## Shrnutí
 

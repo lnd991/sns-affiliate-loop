@@ -23,7 +23,7 @@ Als het aantal transacties voor zij-in komsten toeneemt, wordt het uitgeven van 
 
 ## Manieren van betalingsbeheer
 
-- **Betalingsschema": Beheer het betalingsschema en plan de kasstroom ([financieel beheer voor zij-in komsten](/nl/2026/12/09/iteration-120-home-office-finance/) kan ook nuttig zijn).
+- **Betalingsschema": Beheer het betalingsschema en plan de kasstroom ([financieel beheer voor zij-in komsten](/sns-affiliate-loop/nl/2026/12/09/iteration-120-home-office-finance/) kan ook nuttig zijn).
 - **Keuze van betaalmiddel": Kies een betaalmiddel met inachtneming van kosten en timing.
 - **Bevestiging van betaling": Bevestig de ontvangst van betaling en los niet-betaalde bedragen vroegtijdig op.
 
@@ -56,7 +56,7 @@ Als betaling na de vervaldatum niet bevestigd is, neem contact op met de volgend
 - Voor het verzenden, controleer of er geen fouten zitten in de betalingsgegevens aan onze kant.
 - Bewaar de contactdatum in de beheertabel en bepaal de volgende controledatum.
 
-Een gerelateerd artikel is [Factuursysteem en kosten voor zij-in komsten — Controlepunten voor belastingdoeleinden](/nl/2026/12/09/iteration-133-home-office-invoice/), dat ook gecontroleerd kan worden.
+Een gerelateerd artikel is [Factuursysteem en kosten voor zij-in komsten — Controlepunten voor belastingdoeleinden](/sns-affiliate-loop/nl/2026/12/09/iteration-133-home-office-invoice/), dat ook gecontroleerd kan worden.
 
 ## Samenvatting
 
@@ -69,5 +69,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- e-Gov wetten zoeken "Omzetbelastingwet": [pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd: 2026-12-10)
+- e-Gov wetten zoeken "Omzetbelastingwet": [pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-10)

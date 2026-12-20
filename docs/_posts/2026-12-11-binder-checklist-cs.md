@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繝舌う繝ｳ繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・邯ｴ縺倥ｋ譖ｸ鬘槭→螟ｧ縺阪＆縺ｮ遒ｺ隱・"
-description: "繝舌う繝ｳ繝繝ｼ繧貞ｰ主・縺吶ｋ蜑阪↓縲∫ｶｴ縺倥ｋ譖ｸ鬘槭・遽・峇縲∝､ｧ縺阪＆縲∫ｶｴ縺俶婿縲∽ｿ晉ｮ｡蝣ｴ謇縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením pořadače — ověření svazovaných dokumentů a velikosti"
+description: "Před zavedením pořadače uspořádáváme postup kontroly rozsahu svazovaných dokumentů, velikosti, způsobu svazování, místa uložení, způsobu vyjmutí a podmínek ceny."
 category: business
-translation_key: binder-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: binder-checklist
 image: /assets/img/post-270.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
@@ -13,29 +13,36 @@ lang: cs
 permalink: /cs/2026/12/11/binder-checklist/
 ---
 
-[translation pending: cs]
+Když svazujete a ukládáte dokumenty, můžete zvažovat zavedení pořadače. Před výběrem je důležité ověřit rozsah a velikost svazovaných dokumentů. Pro uložení dokumentů se podívejte na [kontrolu před zavedením obalu na dokumenty](/sns-affiliate-loop/2026/12/11/document-case-checklist/), pro stojaté uložení dokumentů na [kontrolu před zavedením stojanu na soubory](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
 
+## Položky kontroly před zavedením
 
-譖ｸ鬘槭ｒ邯ｴ縺倥※菫晉ｮ｡縺吶ｋ蝣ｴ蜷医√ヰ繧､繝ｳ繝繝ｼ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∫ｶｴ縺倥ｋ譖ｸ鬘槭・遽・峇縺ｨ螟ｧ縺阪＆繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶よ嶌鬘槭・菫晉ｮ｡縺ｯ[譖ｸ鬘槭こ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/document-case-checklist/)縲∵嶌鬘槭ｒ遶九※繧句庶邏阪・[繝輔ぃ繧､繝ｫ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/file-stand-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 邯ｴ縺倥ｋ譖ｸ鬘槭・遽・峇 | 邯ｴ縺倥ｋ譖ｸ鬘槭・遞ｮ鬘槭→驥上′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 螟ｧ縺阪＆ | 譖ｸ鬘槭′蜈･繧句､ｧ縺阪＆縺九∵｡亥・縺ｧ蛻・°繧九° |
-| 邯ｴ縺俶婿 | 邯ｴ縺倥ｋ譁ｹ豕輔′蛻・°繧九° |
-| 菫晉ｮ｡蝣ｴ謇 | 繝舌う繝ｳ繝繝ｼ繧剃ｿ晉ｮ｡縺吶ｋ蝣ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 蜿悶ｊ螟悶＠譁ｹ | 譖ｸ鬘槭ｒ蜿悶ｊ螟悶☆譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah svazovaných dokumentů | Je určen typ a množství svazovaných dokumentů |
+| Velikost | Je z návodu známa velikost, do které se dokumenty vejdou |
+| Způsob svazování | Je znám způsob svazování |
+| Místo uložení | Je zajištěno místo pro uložení pořadače |
+| Způsob vyjmutí | Je znám způsob vyjmutí dokumentů |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵嶌鬘槭ｒ邯ｴ縺倥※縲・幕縺鷹哩繧√〒縺阪ｋ縺九→縲∽ｿ晉ｮ｡蝣ｴ謇縺ｫ蜈･繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ょ・繧峨↑縺・ｴ蜷医・縲∫ｶｴ縺倥ｋ譖ｸ鬘槭・遽・峇繧定ｦ狗峩縺励∪縺吶る幕縺鷹哩繧√＠縺ｫ縺上＞蝣ｴ蜷医・縲∫ｶｴ縺俶婿繧堤｢ｺ隱阪＠逶ｴ縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー螳ｶ譌上・繝√・繝縺ｧ莠亥ｮ壹ｒ蜈ｱ譛峨☆繧九き繝ｬ繝ｳ繝繝ｼ險ｭ螳咯(/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓譖ｸ鬘槭・遽・峇縲∝､ｧ縺阪＆縲∫ｶｴ縺俶婿縲∽ｿ晉ｮ｡蝣ｴ謇縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・譖ｸ鬘槭ｒ邯ｴ縺倥※縲・幕縺鷹哩繧√〒縺阪ｋ縺九→縲∽ｿ晉ｮ｡蝣ｴ謇縺ｫ蜈･繧九°遒ｺ隱阪☆繧・- 蜈･繧峨↑縺・ｴ蜷医・縲∫ｶｴ縺倥ｋ譖ｸ鬘槭・遽・峇繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po zavedení svazejte dokumenty a ověřte otevírání a zavírání a to, zda se vejde na místo uložení. Pokud se nevejde, přehodnoťte rozsah svazovaných dokumentů. Pokud je otevírání obtížné, znovu ověřte způsob svazování.
+
+Jako související článek lze společně ověřit i [nastavení kalendáře pro sdílení plánů v rodině a týmu](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/).
+
+## Shrnutí
+
+- Před zavedením ověřit rozsah dokumentů, velikost, způsob svazování, místo uložení, způsob vyjmutí, podmínky ceny
+- Po zavedení svázat dokumenty a ověřit otevírání a zavírání a vložení na místo
+- Pokud se nevejde, přehodnotit rozsah svazovaných dokumentů
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

@@ -23,8 +23,8 @@ När man arbetar hemma faller hantering av enheter, data och konton alltmer på 
 
 ## Säkerhet vid hemarbete
 
-- **Dataskydd": Skydda data som behandlas vid hemarbete på ett lämpligt sätt och förhindra läckage ([datahantering för hemarbete](/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbar).
-- **Nätverkssäkerhet": Säkerställ nätverkssäkerhet ([nätverkssäkerhet för hemarbete](/sv/2026/12/09/iteration-116-home-office-network-security/) kan också vara användbar) för säker kommunikation.
+- **Dataskydd": Skydda data som behandlas vid hemarbete på ett lämpligt sätt och förhindra läckage ([datahantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbar).
+- **Nätverkssäkerhet": Säkerställ nätverkssäkerhet ([nätverkssäkerhet för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-116-home-office-network-security/) kan också vara användbar) för säker kommunikation.
 - **Enhetssäkerhet": Säkerställ säkerheten för de enheter du använder, och utför virusskydd och uppdateringar.
 
 ## Efterlevnad och föreskrifter

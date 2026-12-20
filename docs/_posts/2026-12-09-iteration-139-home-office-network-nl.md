@@ -18,7 +18,7 @@ Bij thuiswerk leidt een storing van de internetverbinding direct tot werkstilsta
 ## Selectiecriteria voor de verbinding
 
 - **Snelheid en stabiliteit": Zorg voor de benodigde snelheid voor videovergaderingen en bestandsoverdracht, en leg de nadruk op verbindingsstabiliteit.
-- **Providerwisseling/overstappen": Als de huidige verbinding onstabiel is, overweeg providerwisseling of overstappen ([4 controlepuntjes voordat u huishoudelijk glasvezel aansluit](/nl/2026/12/09/iteration-068-home-internet-line/), [wisseling van glasvezelprovider voor thuiswerk](/nl/2026/12/09/iteration-082-home-office-line-switch/) kan ook nuttig zijn).
+- **Providerwisseling/overstappen": Als de huidige verbinding onstabiel is, overweeg providerwisseling of overstappen ([4 controlepuntjes voordat u huishoudelijk glasvezel aansluit](/sns-affiliate-loop/nl/2026/12/09/iteration-068-home-internet-line/), [wisseling van glasvezelprovider voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-082-home-office-line-switch/) kan ook nuttig zijn).
 - **Verschil tussen bedraad en draadloos": Voor belangrijk werk bedraad LAN, voor mobiele apparaten Wi-Fi.
 
 ## Inrichting van Wi-Fi-omgeving
@@ -31,7 +31,7 @@ Bij thuiswerk leidt een storing van de internetverbinding direct tot werkstilsta
 
 - **Wi-Fi-wachtwoord": Stel een sterk wachtwoord in en wijzig dit regelmatig.
 - **Gastennetwerk": Scheid gastapparaten af in een apart netwerk.
-- **Firmware-updates": Houd de firmware van de router up-to-date, los kwetsbaarheden op ([netwerkbeveiliging voor thuiswerk](/nl/2026/12/09/iteration-116-home-office-network-security/) kan ook nuttig zijn).
+- **Firmware-updates": Houd de firmware van de router up-to-date, los kwetsbaarheden op ([netwerkbeveiliging voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-116-home-office-network-security/) kan ook nuttig zijn).
 
 ## Isoleren per symptoom
 
@@ -57,5 +57,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
+- IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)

@@ -23,8 +23,8 @@ Vid hemarbete och hemma sidolinje är fakturasystemet och bearbetning av kostnad
 
 ## Bearbetning av kostnader
 
-- **Registrering av kostnader": Registrera kostnader noggrant och genomför skattebearbetning ([fakturering för freelancers hemarbete](/sv/2026/12/09/iteration-115-home-office-freelance-business/) kan också vara användbar).
-- **Finansiell planering och kostnader": Integrera finansiell planering ([finansiell planering för hemma sidolinje](/sv/2026/12/09/iteration-120-home-office-finance/) kan också vara användbar) och kostnader för att hantera kassaflöde.
+- **Registrering av kostnader": Registrera kostnader noggrant och genomför skattebearbetning ([fakturering för freelancers hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-115-home-office-freelance-business/) kan också vara användbar).
+- **Finansiell planering och kostnader": Integrera finansiell planering ([finansiell planering för hemma sidolinje](/sns-affiliate-loop/sv/2026/12/09/iteration-120-home-office-finance/) kan också vara användbar) och kostnader för att hantera kassaflöde.
 
 ## Hemarbete och fakturasystem
 

@@ -18,7 +18,7 @@ Dalam kerja di rumah, gangguan talian terus membawa kepada penghentian kerja. Ol
 ## Kriteria Pemilihan Talian
 
 - **Kelajuan dan Kestabilan": Pastikan kelajuan yang diperlukan untuk mesyuarat video dan pemindahan fail, dan keutamakan kestabilan sambungan.
-- **Tukar Penyedia/Tukar Talian": Apabila talian semasa tidak stabil, pertimbangkan tukar penyedia atau tukar talian ([4 perkara semak sebelum memohon talian fiber rumah](/ms/2026/12/09/iteration-068-home-internet-line/), [tukar talian fiber kerja di rumah dan prosedur pentadbiran](/ms/2026/12/09/iteration-082-home-office-line-switch/) juga boleh berguna).
+- **Tukar Penyedia/Tukar Talian": Apabila talian semasa tidak stabil, pertimbangkan tukar penyedia atau tukar talian ([4 perkara semak sebelum memohon talian fiber rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-068-home-internet-line/), [tukar talian fiber kerja di rumah dan prosedur pentadbiran](/sns-affiliate-loop/ms/2026/12/09/iteration-082-home-office-line-switch/) juga boleh berguna).
 - **Pemisahan Wayar dan Tanpa Wayar": Untuk kerja yang penting gunakan LAN wayar, untuk peranti mudah alih gunakan Wi-Fi.
 
 ## Penyediaan Persekitaran Wi-Fi
@@ -31,7 +31,7 @@ Dalam kerja di rumah, gangguan talian terus membawa kepada penghentian kerja. Ol
 
 - **Kata Laluan Wi-Fi": Tetapkan kata laluan yang kukuh dan tukar secara berkala.
 - **Rangkaian Tetamu": Pisahkan peranti tetamu ke rangkaian berasingan.
-- **Kemas Kini Firmware": Pastikan firmware router sentiasa terkini, tangani kerentanan ([keselamatan rangkaian kerja di rumah](/ms/2026/12/09/iteration-116-home-office-network-security/) juga boleh berguna).
+- **Kemas Kini Firmware": Pastikan firmware router sentiasa terkini, tangani kerentanan ([keselamatan rangkaian kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-116-home-office-network-security/) juga boleh berguna).
 
 ## Pemisahan Mengikut Gejala
 
@@ -57,5 +57,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
+- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)

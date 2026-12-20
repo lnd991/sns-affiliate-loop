@@ -18,19 +18,19 @@ Při práci z domova a podnikání se PC, periferie a další zařízení stáva
 ## Kritéria výběru zařízení
 
 - **Volba podle účelu**: podle obsahu práce z domova (kancelář, editace videa, programování atd.) určujete potřebné specifikace.
-- **Využití gebrauchten/opravených výrobků**: pro snížení nákladů se zároveň zajištěním kvality zvažujete i gebrauchte PC a refurbished produkty ([použití gebrauchte PC pro práci](/cs/2026/12/09/iteration-066-used-pc-windows11/) také mohou být užitečné).
+- **Využití gebrauchten/opravených výrobků**: pro snížení nákladů se zároveň zajištěním kvality zvažujete i gebrauchte PC a refurbished produkty ([použití gebrauchte PC pro práci](/sns-affiliate-loop/cs/2026/12/09/iteration-066-used-pc-windows11/) také mohou být užitečné).
 - **Rozšiřitelnost a opravitelnost**: ověříte, zda je možné rozšiřit paměť a úložiště, zda jsou dostupné díly pro opravu.
 
 ## Údržba a prodloužení životnosti
 
 - **Pravidelné čištění**: klávesnice, myš, monitor, vnitřek PC pravidelně čištíte.
 - **Aktualizace softwaru**: OS a aplikace držíte v nejnovější verzi, udržujete bezpečnost a výkon.
-- **Zálohování**: důležitá data pravidelně zálohujete, snižujete riziko při poruše ([zálohování a obnova PC pro práci z domova](/cs/2026/12/09/iteration-081-home-office-backup/) také mohou být užitečné).
+- **Zálohování**: důležitá data pravidelně zálohujete, snižujete riziko při poruše ([zálohování a obnova PC pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-081-home-office-backup/) také mohou být užitečné).
 
 ## Spolupráce s periferiemi
 
-- **Monitor a periferie**: monitorní ruka, klávesnice, myš atd., periferie související s pracovní efektivitou, uspořádáte ([monitorní ruka a ergonomie pracoviště pro práci z domova](/cs/2026/12/09/iteration-086-home-office-monitor-arm/), [organizace periferií a výběr USB hubu](/cs/2026/12/09/iteration-105-home-office-peripherals/) také mohou být užitečné).
-- **Správa kabelů**: kable uspořádáte, abyste je neodpojili ani nepoškodili omylem ([organizace kabelového vedení pro práci z domova](/cs/2026/12/09/iteration-085-home-office-cable-management/) také mohou být užitečné).
+- **Monitor a periferie**: monitorní ruka, klávesnice, myš atd., periferie související s pracovní efektivitou, uspořádáte ([monitorní ruka a ergonomie pracoviště pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-086-home-office-monitor-arm/), [organizace periferií a výběr USB hubu](/sns-affiliate-loop/cs/2026/12/09/iteration-105-home-office-peripherals/) také mohou být užitečné).
+- **Správa kabelů**: kable uspořádáte, abyste je neodpojili ani nepoškodili omylem ([organizace kabelového vedení pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-085-home-office-cable-management/) také mohou být užitečné).
 - **Správa napájení**: nepotřebná zařízení vypínáte, apod., důsledně spravujete napájení.
 
 ## Shrnutí

@@ -1,40 +1,46 @@
 ---
 layout: post
-title: "繧｢繝励Μ髢狗匱縺ｮ逋ｺ豕ｨ謇矩・窶・蠢・ｦ√↑讖溯・縺ｮ謨ｴ逅・→遒ｺ隱埼・岼"
-description: "繧｢繝励Μ髢狗匱繧堤匱豕ｨ縺吶ｋ縺ｨ縺阪↓縲∝ｿ・ｦ√↑讖溯・縲∝茜逕ｨ迺ｰ蠅・√ョ繝ｼ繧ｿ縺ｮ謇ｱ縺・∽ｿ晏ｮ医・遽・峇縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Item Semakan Sebelum Pesanan Pembangunan Aplikasi — Penyusunan Fungsi Diperlukan dan Syarat"
+description: "Apabila memesan pembangunan aplikasi kepada pihak luar sebagai medium maklumat kerja sampingan atau perniagaan, penting untuk menyusun fungsi diperlukan, persekitaran gunaan dan skop penyelenggaraan sebelum memesan."
 category: business
-translation_key: app-development-ordering-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: app-development-ordering-checklist
 image: /assets/img/post-176.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_advertiser: "A8.net"
 lang: ms
 permalink: /ms/2026/12/11/app-development-ordering-checklist/
 ---
 
-[translation pending: ms]
+Apabila memesan pembangunan aplikasi kepada pihak luar sebagai medium maklumat kerja sampingan atau perniagaan, penting untuk menyusun fungsi diperlukan, persekitaran gunaan dan skop penyelenggaraan sebelum memesan. Untuk pesanan luar secara amnya rujuk [prosedur semakan ketika memesan kerja kepada pihak luar](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), dan untuk kontrak pelayan [prosedur semakan sebelum kontrak pelayan sewa untuk HP sampingan](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
 
+## Item Semakan Sebelum Pesanan
 
-蜑ｯ讌ｭ繧・ｺ区･ｭ縺ｮ譯亥・謇区ｮｵ縺ｨ縺励※縲√い繝励Μ縺ｮ髢狗匱繧貞､夜Κ縺ｸ萓晞ｼ縺吶ｋ蝣ｴ蜷医′縺ゅｊ縺ｾ縺吶ら匱豕ｨ縺吶ｋ蜑阪↓縲∝ｿ・ｦ√↑讖溯・縺ｨ蛻ｩ逕ｨ迺ｰ蠅・∽ｿ晏ｮ医・遽・峇繧呈紛逅・＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ょ､匁ｳｨ蜈ｨ闊ｬ縺ｮ騾ｲ繧∵婿縺ｯ[莉穂ｺ九ｒ螟匁ｳｨ縺吶ｋ縺ｨ縺阪・遒ｺ隱肴焔鬆・(/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/)縲√し繝ｼ繝舌・縺ｮ螂醍ｴ・・[蜑ｯ讌ｭHP縺ｮ繝ｬ繝ｳ繧ｿ繝ｫ繧ｵ繝ｼ繝舌・螂醍ｴ・燕縺ｮ遒ｺ隱肴焔鬆・(/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 逋ｺ豕ｨ蜑阪・遒ｺ隱埼・岼
+Sebelum memesan, semak item berikut.
 
-逋ｺ豕ｨ縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Item Semakan | Apa yang disemak |
 | --- | --- |
-| 蠢・ｦ√↑讖溯・ | 繧｢繝励Μ縺ｫ蠢・ｦ√↑讖溯・縺ｨ縲∽ｸ崎ｦ√↑讖溯・縺ｮ蛻・ｊ蛻・￠縺後〒縺阪※縺・ｋ縺・|
-| 蛻ｩ逕ｨ迺ｰ蠅・| 蛻ｩ逕ｨ縺吶ｋ莠ｺ縺ｮ迺ｰ蠅・→縲∝ｯｾ蠢懊☆繧狗ｫｯ譛ｫ縺ｮ遽・峇縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 繝・・繧ｿ縺ｮ謇ｱ縺・| 菫晏ｭ倥☆繧区ュ蝣ｱ縺ｮ遞ｮ鬘槭→縲∽ｿ晉ｮ｡蝣ｴ謇縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 逕ｻ髱｢縺ｮ譯亥・ | 蛻ｩ逕ｨ閠・∈縺ｮ譯亥・譁・→縲∬｡ｨ遉ｺ縺吶ｋ諠・ｱ縺梧ｺ門ｙ縺ｧ縺阪※縺・ｋ縺・|
-| 菫晏ｮ医・遽・峇 | 蜈ｬ髢句ｾ後・菫晏ｮ医・遽・峇縺ｨ縲・｣邨｡譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Fungsi diperlukan | Adakah pembahagian antara fungsi diperlukan untuk aplikasi dan fungsi tidak diperlukan telah dilakukan |
+| Persekitaran gunaan | Adakah persekitaran pengguna dan skop peranti padanan ditentukan |
+| Pengendalian data | Adakah jenis maklumat yang disimpan dan tempat simpanan ditentukan |
+| Panduan skrin | Adakah teks panduan kepada pengguna dan maklumat paparan disediakan |
+| Skop penyelenggaraan | Adakah skop penyelenggaraan selepas terbit dan kaedah hubungan diketahui |
+| Syarat harga | Adakah kaedah paparan harga dan jumlah bayaran sebenar diketahui |
 
-## 逋ｺ豕ｨ蠕後・遒ｺ隱・
-髢狗匱縺悟ｧ九∪縺｣縺溘ｉ縲∝ｿ・ｦ√↑讖溯・縺御ｻ墓ｧ倥←縺翫ｊ縺ｫ逕ｨ諢上＆繧後※縺・ｋ縺九ｒ遒ｺ隱阪＠縺ｾ縺吶よｩ溯・縺ｮ霑ｽ蜉繧・､画峩縺檎函縺倥◆蝣ｴ蜷医・縲∽ｾ晞ｼ蜑阪↓遽・峇縺ｨ譁咎≡譚｡莉ｶ繧堤｢ｺ隱阪＠縺ｾ縺吶ょ・髢句ｾ後・蝠上＞蜷医ｏ縺帛ｯｾ蠢懊・豬√ｌ繧ょ粋繧上○縺ｦ隕狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 逋ｺ豕ｨ蜑阪↓蠢・ｦ√↑讖溯・縲∝茜逕ｨ迺ｰ蠅・√ョ繝ｼ繧ｿ縺ｮ謇ｱ縺・∫判髱｢縺ｮ譯亥・縲∽ｿ晏ｮ医・遽・峇縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 讖溯・縺ｮ霑ｽ蜉繧・､画峩縺ｯ縲∽ｾ晞ｼ蜑阪↓遽・峇縺ｨ譁咎≡譚｡莉ｶ繧堤｢ｺ隱阪☆繧・- 蜈ｬ髢句ｾ後・蝠上＞蜷医ｏ縺帛ｯｾ蠢懊・豬√ｌ繧ょ粋繧上○縺ｦ隕狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Semakan Selepas Pesanan
 
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
+Selepas pembangunan bermula, semak sama ada fungsi diperlukan disediakan mengikut spesifikasi. Jika penambahan atau perubahan fungsi berlaku, sahkan skop dan syarat harga sebelum meminta. Semak semula juga aliran tindak balas pertanyaan selepas terbit.
+
+## Ringkasan
+
+- Sebelum pesanan semak fungsi diperlukan, persekitaran gunaan, pengendalian data, panduan skrin, skop penyelenggaraan, syarat harga
+- Untuk penambahan atau perubahan fungsi sahkan skop dan syarat harga sebelum meminta
+- Semak semula juga aliran tindak balas pertanyaan selepas terbit
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Kesihatan, Buruh dan Kebajikan "Garis Panduan bagi Promosi Pelaksanaan Telework yang Sesuai": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-11)
+- Agensi Pengguna "Undang-Undang Hadiah dan Perwakilan dll.": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-11)

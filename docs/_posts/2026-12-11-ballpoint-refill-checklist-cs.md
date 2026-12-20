@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝懊・繝ｫ繝壹Φ譖ｿ縺郁官縺ｮ蟆主・蜑咲｢ｺ隱・窶・譛ｬ菴薙→縺ｮ驕ｩ蜷医→莠､謠帶焔鬆・"
-description: "繝懊・繝ｫ繝壹Φ譖ｿ縺郁官繧貞ｰ主・縺吶ｋ蜑阪↓縲∵崛縺医ｋ闃ｯ縺ｮ遽・峇縲∵悽菴薙→縺ｮ驕ｩ蜷医∬官縺ｮ髟ｷ縺輔∽ｺ､謠帶焔鬆・∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením náhradní náplně kuličkového pera — kompatibilita s tělem a postup výměny"
+description: "Před zavedením náhradní náplně kuličkového pera uspořádáváme postup kontroly typu náplně, kompatibility s tělem, délky náplně, postupu výměny, způsobu uložení a podmínek ceny."
 category: learn
 date: 2026-12-11 00:00:00 +0900
 translation_key: ballpoint-refill-checklist
@@ -13,29 +13,34 @@ lang: cs
 permalink: /cs/2026/12/11/ballpoint-refill-checklist/
 ---
 
-[translation pending: cs]
+Když inkoust zeslábne po dlouhém psaní, existuje způsob, jak vyměnit pouze náplň bez výměny těla. U náhradní náplně se podle shody typu těla a délky náplně mění, zda se správně usadí. Pro výběr těla se podívejte na [kontrolu před zavedením kuličkového pera](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), pro doplňování inkoustu na [kontrolu před zavedením inkoustu do plnícího pera](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/).
 
+## Položky kontroly před zavedením
 
-譖ｸ縺咲ｶ壹￠縺ｦ繧､繝ｳ繧ｯ縺瑚埋縺上↑縺｣縺溘→縺阪∵悽菴薙ｒ螟峨∴縺壹↓闃ｯ縺縺第崛縺医ｋ譁ｹ豕輔′縺ゅｊ縺ｾ縺吶よ崛縺郁官縺ｯ縲∵悽菴薙・蝙九→闃ｯ縺ｮ髟ｷ縺輔′蜷医▲縺ｦ縺・ｋ縺九〒縲√″縺｡繧薙→蜿弱∪繧九°縺悟､峨ｏ繧翫∪縺吶よ悽菴薙・驕ｸ縺ｳ譁ｹ縺ｯ[繝懊・繝ｫ繝壹Φ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)縲√う繝ｳ繧ｯ縺ｮ陬懷・縺ｯ[荳・ｹｴ遲・う繝ｳ繧ｯ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 譖ｿ縺医ｋ闃ｯ縺ｮ遽・峇 | 闃ｯ縺ｮ蝙狗分縺梧悽菴薙→蜷医≧縺・|
-| 譛ｬ菴薙→縺ｮ驕ｩ蜷・| 蟇ｾ蠢懆｡ｨ縺ｧ蝙九ｒ遒ｺ縺九ａ縺溘° |
-| 闃ｯ縺ｮ髟ｷ縺・| 譛ｬ菴薙↓蜈･繧矩聞縺輔°縲∵｡亥・縺ｧ蛻・°繧九° |
-| 莠､謠帶焔鬆・| 蛻・ｧ｣縺吶ｋ鬆・ｺ上′蛻・°繧九° |
-| 菫晉ｮ｡譁ｹ豕・| 蜈育ｫｯ繧剃ｸ翫↓縺励※鄂ｮ縺代ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah vyměňované náplně | Odpovídá typ náplně tělu |
+| Kompatibilita s tělem | Byl typ ověřen v tabulce kompatibility |
+| Délka náplně | Je z návodu známa délka, která se vejde do těla |
+| Postup výměny | Je známo pořadí rozebírání |
+| Způsob uložení | Lze položit hrotem vzhůru |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-莠､謠帙＠縺ｦ縺九ｉ譖ｸ縺・※縺ｿ縺ｦ縲√う繝ｳ繧ｯ縺悟・繧九°縺ｨ縲∬官縺後＄繧峨▽縺九↑縺・°繧定ｦ九∪縺吶ょ・縺ｪ縺・→縺阪・縲∬官縺悟･･縺ｾ縺ｧ蜈･縺｣縺ｦ縺・ｋ縺狗｢ｺ縺九ａ縺ｾ縺吶ゅ＄繧峨▽縺上→縺阪・縲∵悽菴薙→縺ｮ驕ｩ蜷医ｒ遒ｺ縺九ａ逶ｴ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓闃ｯ縺ｮ蝙狗分縲∵悽菴薙→縺ｮ驕ｩ蜷医∬官縺ｮ髟ｷ縺輔∽ｺ､謠帶焔鬆・∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 莠､謠帛ｾ後・譖ｸ縺・※縺ｿ縺ｦ縲√う繝ｳ繧ｯ縺悟・繧九°縺ｨ縲√＄繧峨▽縺九↑縺・°隕九ｋ
-- 蜃ｺ縺ｪ縺・→縺阪・縲∬官縺悟･･縺ｾ縺ｧ蜈･縺｣縺ｦ縺・ｋ縺狗｢ｺ縺九ａ繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po výměně napište a sledujte, zda jde inkoust a zda se náplň netřese. Pokud nejde, ověřte, zda je náplň zasunuta až dozadu. Když se třese, znovu ověřte kompatibilitu s tělem.
+
+## Shrnutí
+
+- Před zavedením ověřit typ náplně, kompatibilitu s tělem, délku náplně, postup výměny, způsob uložení, podmínky ceny
+- Po výměně psát a sledovat, zda jde inkoust a netřese se
+- Pokud nejde, ověřit, zda je náplň zasunuta až dozadu
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

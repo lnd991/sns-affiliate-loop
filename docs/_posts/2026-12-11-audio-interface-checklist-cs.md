@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繧ｪ繝ｼ繝・ぅ繧ｪ繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蜈･蜉帷ｫｯ蟄舌→鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｪ繝ｼ繝・ぅ繧ｪ繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ繧貞ｰ主・縺吶ｋ蜑阪↓縲√▽縺ｪ縺先ｩ溷勣縲∝・蜉帷ｫｯ蟄舌→蜃ｺ蜉帷ｫｯ蟄舌∫ｽｮ縺榊ｴ謇縲・崕貅舌・蜿悶ｊ譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před nákupem audio rozhraní — ověření vstupních konektorů a umístění"
+description: "Před nákupem audio rozhraní uspořádáváme postup kontroly způsobu připojení, vstupních a výstupních konektorů, umístění, způsobu napájení a podmínek ceny."
 category: device
 date: 2026-12-11 00:00:00 +0900
 translation_key: audio-interface-checklist
@@ -13,29 +13,34 @@ lang: cs
 permalink: /cs/2026/12/11/audio-interface-checklist/
 ---
 
-[translation pending: cs]
+Před nákupem audio rozhraní si nejprve vypište, co chcete připojit. S představou, že mikrofony a nástroje připojíte ke vstupním konektorům a reproduktory a sluchátka k výstupním, ověřte si počet a tvar konektorů — výběr pak bude snazší. Základy vstupu naleznete v [kontrole před zavedením PC mikrofonu](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), kontrola u ucha v [kontrole před zavedením sluchátek](/sns-affiliate-loop/2026/12/11/earphone-checklist/).
 
+## Položky kontroly před zavedením
 
-繧ｪ繝ｼ繝・ぅ繧ｪ繧､繝ｳ繧ｿ繝ｼ繝輔ぉ繝ｼ繧ｹ繧定ｲｷ縺・燕縺ｫ縲√∪縺壻ｽ輔ｒ縺､縺ｪ縺舌・縺九ｒ譖ｸ縺榊・縺励∪縺吶ゅ・繧､繧ｯ繧・･ｽ蝎ｨ縺ｯ蜈･蜉帷ｫｯ蟄舌∈縲√せ繝斐・繧ｫ繝ｼ繧・・繝・ラ繝帙Φ縺ｯ蜃ｺ蜉帷ｫｯ蟄舌∈縺､縺ｪ縺先Φ螳壹〒縲∫ｫｯ蟄舌・謨ｰ縺ｨ蠖｢縺瑚ｶｳ繧翫ｋ縺九ｒ遒ｺ隱阪＠縺ｦ縺翫￥縺ｨ驕ｸ縺ｳ繧・☆縺上↑繧翫∪縺吶ょ・蜉帙・蝓ｺ譛ｬ縺ｯ[PC繝槭う繧ｯ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)縲∬ｳ蜈・〒縺ｮ遒ｺ隱阪・[繧､繝､繝帙Φ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/earphone-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 縺､縺ｪ縺先ｩ溷勣 | 繝槭う繧ｯ縲∵･ｽ蝎ｨ縲√せ繝斐・繧ｫ繝ｼ縲√・繝・ラ繝帙Φ縺ｪ縺ｩ縲√▽縺ｪ縺蝉ｺ亥ｮ壹・讖溷勣繧呈嶌縺榊・縺励◆縺・|
-| 蜈･蜉帷ｫｯ蟄・| 繝槭う繧ｯ逕ｨ縺ｨ讌ｽ蝎ｨ逕ｨ縺ｧ縺ｯ遶ｯ蟄舌・蠖｢縺碁＆縺・◆繧√∵ｩ溷勣縺斐→縺ｫ蜷医≧蜈･蜉帙′縺・￥縺､縺ゅｋ縺狗｢ｺ縺九ａ縺溘° |
-| 蜃ｺ蜉帷ｫｯ蟄・| 繧ｹ繝斐・繧ｫ繝ｼ縺ｨ繝倥ャ繝峨・繝ｳ縺ｮ荳｡譁ｹ繧剃ｽｿ縺・→縺阪√◎繧後◇繧後・遶ｯ蟄舌→蛻・ｊ譖ｿ縺域婿豕輔′蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 繝・せ繧ｯ荳翫〒繧ｱ繝ｼ繝悶Ν縺悟ｱ翫″縲√▽縺ｾ縺ｿ繧貞屓縺吝ｹ・ｒ蜿悶ｌ繧倶ｽ咲ｽｮ縺ｫ鄂ｮ縺代ｋ縺・|
-| 髮ｻ貅舌・蜿悶ｊ譁ｹ | USB邨ｦ髮ｻ縺矩崕貅舌い繝繝励ち繝ｼ縺九〒縲∫ｩｺ縺阪・繝ｼ繝医ｄ繧ｳ繝ｳ繧ｻ繝ｳ繝医ｒ遒ｺ菫昴〒縺阪ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 莉伜ｱ槫刀縺ｮ譛臥┌繧ょ性繧√※縲∵侭驥代・陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Připojovaná zařízení | Byly vypsány připojované přístroje, jako mikrofon, nástroj, reproduktor, sluchátka |
+| Vstupní konektor | Vzhledem k jinému tvaru konektoru pro mikrofony a nástroje bylo ověřeno, kolik vhodných vstupů pro každý přístroj je |
+| Výstupní konektor | Je znám způsob přepínání konektorů, když se používají reproduktor i sluchátka |
+| Umístění | Lze umístit na pozici, kde na stole dosáhne kabel a je prostor pro otáčení knobů |
+| Způsob napájení | Lze zajistit volné porty či zásuvky podle toho, zda je USB napájení či síťový adaptér |
+| Podmínky ceny | Včetně přítomnosti příslušenství je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-縺､縺ｪ縺・□繧峨∝・蜉帷ｫｯ蟄舌↓繝槭う繧ｯ繧・･ｽ蝎ｨ繧・縺､縺壹▽縺､縺ｪ縺弱√▽縺ｾ縺ｿ・医ご繧､繝ｳ・峨ｒ荳贋ｸ九＆縺帙◆縺ｨ縺阪↓髻ｳ縺ｮ螟ｧ縺阪＆縺悟､峨ｏ繧九°繧定ｦ九∪縺吶ゅせ繝斐・繧ｫ繝ｼ縺ｨ繝倥ャ繝峨・繝ｳ繧貞・繧頑崛縺医∝・蜉帛・縺梧ｭ｣縺励￥螟峨ｏ繧九°繧ら｢ｺ縺九ａ縺ｾ縺吶る崕貅舌・縲ゞSB邨ｦ髮ｻ縺ｪ繧画磁邯壼・縺ｮ繝昴・繝医′螳牙ｮ壹＠縺ｦ縺・ｋ縺九ｒ縲・崕貅舌い繝繝励ち繝ｼ縺ｪ繧峨さ繝ｳ繧ｻ繝ｳ繝医・菴咲ｽｮ繧定ｦ九※遒ｺ隱阪＠縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓縲√▽縺ｪ縺先ｩ溷勣縲∝・蜉帷ｫｯ蟄舌→蜃ｺ蜉帷ｫｯ蟄舌∫ｽｮ縺榊ｴ謇縲・崕貅舌・蜿悶ｊ譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 縺､縺ｪ縺・□繧峨∝・蜉帙＃縺ｨ縺ｫ繧ｲ繧､繝ｳ縺ｮ縺､縺ｾ縺ｿ縺ｧ髻ｳ縺ｮ螟ｧ縺阪＆縺悟､峨ｏ繧九°縲∝・蜉帛・縺ｮ蛻・ｊ譖ｿ縺医′縺ｧ縺阪ｋ縺九ｒ隕九ｋ
-- 髮ｻ貅舌・邨ｦ髮ｻ譁ｹ豕輔↓蜷医ｏ縺帙※縲∫ｩｺ縺阪・繝ｼ繝医ｄ繧ｳ繝ｳ繧ｻ繝ｳ繝医・菴咲ｽｮ繧堤｢ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po připojení připojte ke vstupním konektorům postupně mikrofon a nástroj a sledujte, zda se při otáčení knobu (gain) mění hlasitost. Přepněte reproduktor a sluchátka a ověřte, zda se výstup správně mění. Napájení ověřte podle toho, zda je při USB napájení cílový port stabilní, a u síťového adaptéře podle pozice zásuvky.
+
+## Shrnutí
+
+- Před zavedením ověřit připojovaná zařízení, vstupní a výstupní konektory, umístění, způsob napájení, podmínky ceny
+- Po připojení sledovat, zda se knobem gain mění hlasitost a zda lze přepínat výstup
+- Napájení ověřit podle způsobu napájení, pozici volných portů či zásuvky
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

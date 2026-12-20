@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繝悶ャ繧ｯ繧ｨ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繝悶ャ繧ｯ繧ｨ繝ｳ繝峨ｒ蟆主・縺吶ｋ蜑阪↓縲∫ｽｮ縺乗悽縺ｮ螟ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∝ｮ牙ｮ壽ｧ縲∬ｨｭ鄂ｮ縺ｮ譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením knižní zábran (bookend) — ověření velikosti knih a místa uložení"
+description: "Před zavedením knižních zábran uspořádáváme postup kontroly velikosti umísťovaných knih, místa uložení, stability, způsobu instalace, způsobu uložení a podmínek ceny."
 category: desk
-translation_key: bookend-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: bookend-checklist
 image: /assets/img/post-235.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
@@ -13,29 +13,36 @@ lang: cs
 permalink: /cs/2026/12/11/bookend-checklist/
 ---
 
-[translation pending: cs]
+Když na knihovně nebo na stole znovu uspořádáváte knihy, můžete zvažovat zavedení knižních zábran (bookend). Před výběrem je důležité ověřit velikost umísťovaných knih a místo uložení. Podívejte se také na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/2026/12/11/book-stand-checklist/) a [kontrolu před zavedením stojanu na soubory](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
 
+## Položky kontroly před zavedením
 
-譛ｬ譽壹ｄ繝・せ繧ｯ荳翫〒譛ｬ繧剃ｸｦ縺ｹ逶ｴ縺吶→縺阪√ヶ繝・け繧ｨ繝ｳ繝峨・蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∫ｽｮ縺乗悽縺ｮ螟ｧ縺阪＆縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ゅ≠繧上○縺ｦ縲ー繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/book-stand-checklist/)繧Ъ繝輔ぃ繧､繝ｫ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/file-stand-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆ | 鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆縺梧｡亥・縺ｧ蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 譛ｬ繧剃ｸｦ縺ｹ繧句ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 螳牙ｮ壽ｧ | 譛ｬ縺悟偵ｌ縺ｫ縺上＞鄂ｮ縺肴婿縺ｫ縺ｪ縺｣縺ｦ縺・ｋ縺・|
-| 險ｭ鄂ｮ縺ｮ譁ｹ豕・| 險ｭ鄂ｮ縺ｮ謇矩・′譯亥・縺ｧ遒ｺ隱阪〒縺阪ｋ縺・|
-| 蜿守ｴ肴婿豕・| 菴ｿ繧上↑縺・→縺阪↓蜿守ｴ阪〒縺阪ｋ螟ｧ縺阪＆縺・|
-| 譁咎≡譚｡莉ｶ | 螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′譯亥・縺ｧ蛻・°繧九° |
+| Velikost umísťovaných knih | Je z návodu známa velikost umísťovaných knih |
+| Místo uložení | Je zajištěno místo pro řazení knih |
+| Stabilita | Je uložení takové, že knihy se snadno nepřevrhují |
+| Způsob instalace | Lze z návodu ověřit postup instalace |
+| Způsob uložení | Je to velikost, kterou lze uložit, když se nepoužívá |
+| Podmínky ceny | Je z návodu známa skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵悽繧堤ｽｮ縺・◆縺ｨ縺阪↓蛯ｾ縺阪′縺ｪ縺・°繧堤｢ｺ隱阪＠縺ｾ縺吶ょだ縺丞ｴ蜷医・縲∫ｽｮ縺乗悽縺ｮ荳ｦ縺ｹ譁ｹ縺ｨ險ｭ鄂ｮ縺ｮ菴咲ｽｮ繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー譛ｬ譽壹・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺乗悽縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/bookshelf-checklist/)縲ー繝・せ繧ｯ逕ｨ繧ｴ繝溽ｮｱ縺ｮ蟆主・蜑咲｢ｺ隱・窶・螟ｧ縺阪＆縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/)縲ー繝・せ繧ｯ縺ｮ繝悶ャ繧ｯ繧ｨ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱・窶・譛ｬ縺ｮ驥上→鄂ｮ縺榊ｴ謇縺ｫ蜷医ｏ縺帙◆驕ｸ縺ｳ譁ｹ](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∝ｮ牙ｮ壽ｧ縲∬ｨｭ鄂ｮ縺ｮ譁ｹ豕輔∝庶邏肴婿豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・譛ｬ繧堤ｽｮ縺・◆縺ｨ縺阪↓蛯ｾ縺阪′縺ｪ縺・°遒ｺ隱阪☆繧・- 蛯ｾ縺丞ｴ蜷医・縲∫ｽｮ縺乗悽縺ｮ荳ｦ縺ｹ譁ｹ縺ｨ險ｭ鄂ｮ縺ｮ菴咲ｽｮ繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po zavedení ověřte, zda při položení knihy není naklonění. Pokud se naklání, přehodnoťte způsob řazení umísťovaných knih a pozici instalace.
+
+Jako související články lze společně ověřit i [kontrolu před zavedením knihovny — ověření umísťovaných knih a místa uložení](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [kontrolu před zavedením koše na stole — ověření velikosti a místa uložení](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) a [kontrolu před zavedením knižní zábrany na stole — způsob výběru podle množství knih a místa uložení](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/).
+
+## Shrnutí
+
+- Před zavedením ověřit velikost umísťovaných knih, místo uložení, stabilitu, způsob instalace, způsob uložení, podmínky ceny
+- Po zavedení ověřit, zda při položení knihy není naklonění
+- Pokud se naklání, přehodnotit způsob řazení knih a pozici instalace
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavenění a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

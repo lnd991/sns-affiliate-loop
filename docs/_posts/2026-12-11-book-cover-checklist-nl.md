@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繝悶ャ繧ｯ繧ｫ繝舌・縺ｮ蟆主・蜑咲｢ｺ隱・窶・蛹・・譛ｬ縺ｨ莉倥￠螟悶＠縺ｮ遒ｺ隱・"
-description: "繝悶ャ繧ｯ繧ｫ繝舌・繧貞ｰ主・縺吶ｋ蜑阪↓縲∝桁繧譛ｬ縺ｮ遽・峇縲∝､ｧ縺阪＆縲∽ｻ倥￠螟悶＠縲∫ｴ吶・雉ｪ縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een boekhoezen — controle van het ingepakte boek en aan- en uittrekken"
+description: "Vóór invoering van een boekhoes ordenen we de controleprocedure van het bereik van ingepakte boeken, formaat, aan- en uittrekken, papierkwaliteit, opslagmethode en prijsvoorwaarden."
 category: learn
 date: 2026-12-11 00:00:00 +0900
 translation_key: book-cover-checklist
@@ -13,29 +13,34 @@ lang: nl
 permalink: /nl/2026/12/11/book-cover-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u de omslag van een boek dat u meedraagt wilt beschermen, is het met een boekhoes minder vatbaar voor beschadiging. Naar gelang de overeenkomst tussen de grootte van het ingepakte boek en de afmetingen van de hoes verandert het gemak van aanbrengen. Raadpleeg voor lezen met een staand boek de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), en voor het markeren van de leesplaats de [controle vóór invoering van paginamarker](/sns-affiliate-loop/2026/12/11/page-marker-checklist/).
 
+## Controlepunten vóór invoering
 
-謖√■豁ｩ縺乗悽縺ｮ陦ｨ邏吶ｒ螳医ｊ縺溘＞縺ｨ縺阪√ヶ繝・け繧ｫ繝舌・縺後≠繧九→蛯ｷ縺ｿ縺ｫ縺上￥縺ｪ繧翫∪縺吶ょ桁繧譛ｬ縺ｮ螟ｧ縺阪＆縺ｨ繧ｫ繝舌・縺ｮ蟇ｸ豕輔′蜷医▲縺ｦ縺・ｋ縺九〒縲∽ｻ倥￠繧・☆縺輔′螟峨ｏ繧翫∪縺吶よ悽繧堤ｫ九※縺ｦ隱ｭ繧譁ｹ豕輔・[繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/book-stand-checklist/)縲∬ｪｭ繧蝣ｴ謇繧貞魂縺呎婿豕輔・[繝壹・繧ｸ繝槭・繧ｫ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/page-marker-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 蛹・・譛ｬ縺ｮ遽・峇 | 蛹・・譛ｬ縺ｮ螟ｧ縺阪＆縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 螟ｧ縺阪＆ | 譁・ｺｫ縺句腰陦梧悽縺九∝ｯｸ豕輔′蜷医≧縺・|
-| 莉倥￠螟悶＠ | 謚倥ｊ霑斐＠縺ｮ蟾ｮ縺苓ｾｼ縺ｿ譁ｹ縺悟・縺九ｋ縺・|
-| 邏吶・雉ｪ | 遐ｴ繧後↓縺上＞縺狗｢ｺ縺九ａ縺溘° |
-| 菫晉ｮ｡譁ｹ豕・| 菴ｿ繧上↑縺・→縺阪↓蟷ｳ繧峨↓鄂ｮ縺代ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Bereik van ingepakte boeken | Is de grootte van het in te pakken boek bepaald |
+| Formaat | Is het een bunko- of tankobon-uitgave en passen de afmetingen |
+| Aan- en uittrekken | Is de invoermethode van de omslag bekend |
+| Papierkwaliteit | Is gecontroleerd of hij niet gemakkelijk scheurt |
+| Opslagmethode | Kan hij plat gelegd worden wanneer niet in gebruik |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-莉倥￠縺ｦ縺九ｉ譛ｬ繧帝幕縺・※縲∬｡ｨ邏吶′繧√￥繧翫ｄ縺吶＞縺九→縲∵釜繧願ｿ斐＠縺悟､悶ｌ縺ｪ縺・°繧定ｦ九∪縺吶ょ崋縺・→縺阪・縲∝ｷｮ縺苓ｾｼ繧菴咲ｽｮ繧貞ｰ代＠螟峨∴縺ｾ縺吶ょ､悶ｌ繧・☆縺・→縺阪・縲∵悽縺ｮ蜴壹∩縺ｨ繧ｫ繝舌・縺ｮ蟇ｸ豕輔′蜷医▲縺ｦ縺・ｋ縺狗｢ｺ縺九ａ縺ｾ縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓蛹・・譛ｬ縺ｮ遽・峇縲∝､ｧ縺阪＆縲∽ｻ倥￠螟悶＠縲∫ｴ吶・雉ｪ縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 莉倥￠縺ｦ縺九ｉ譛ｬ繧帝幕縺・※縲√ａ縺上ｊ繧・☆縺・°縺ｨ縲∝､悶ｌ縺ｪ縺・°隕九ｋ
-- 蝗ｺ縺・→縺阪・縲∝ｷｮ縺苓ｾｼ繧菴咲ｽｮ繧貞､峨∴繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Controle na invoering
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Open na aanbrengen het boek en kijk of de omslag makkelijk om te slaan is en of de omslag niet losraakt. Als hij stug is, verander iets de invoerpositie. Als hij gemakkelijk losraakt, controleer of de dikte van het boek overeenkomt met de afmetingen van de hoes.
+
+## Samenvatting
+
+- Vóór invoering controleren: bereik ingepakte boeken, formaat, aan- en uittrekken, papierkwaliteit, opslagmethode, prijsvoorwaarden
+- Na aanbrengen het boek openen en omslaggemak en losraken controleren
+- Als hij stug is, de invoerpositie veranderen
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

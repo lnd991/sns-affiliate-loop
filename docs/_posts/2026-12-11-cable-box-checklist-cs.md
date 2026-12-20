@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繧ｱ繝ｼ繝悶Ν繝懊ャ繧ｯ繧ｹ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蜈･繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｱ繝ｼ繝悶Ν繝懊ャ繧ｯ繧ｹ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝・繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∫ｽｮ縺榊ｴ謇縲∝､ｧ縺阪＆縲∝叙繧雁・縺玲婿縲√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavenením kabelového boxu — ověření kabelů k vložení a místa uložení"
+description: "Při seskupování kabelů kolem stolu můžete zvažovat zavenené kabelového boxu. Před výběrem je důležité ověřit rozsah kabelů k vložení a místo uložení. Pro upevnění kabelů se podívejte na kontrolu před zavenením kabelového držáku, pro připojení napájení na kontrolu před zavenením prodlužovacího kabelu."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: cable-box-checklist
@@ -13,28 +13,34 @@ lang: cs
 permalink: /cs/2026/12/11/cable-box-checklist/
 ---
 
-[translation pending: cs]
+Při seskupování kabelů kolem stolu můžete zvažovat zavenené kabelového boxu. Před výběrem je důležité ověřit rozsah kabelů k vložení a místo uložení. Pro upevnění kabelů se podívejte na [kontrolu před zavenením kabelového držáku](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/), pro připojení napájení na [kontrolu před zavenením prodlužovacího kabelu](/sns-affiliate-loop/2026/12/11/power-tap-checklist/).
 
+## Položky kontroly před zavenením
 
-繝・せ繧ｯ縺ｾ繧上ｊ縺ｮ繧ｱ繝ｼ繝悶Ν繧偵∪縺ｨ繧√ｋ蝣ｴ蜷医√こ繝ｼ繝悶Ν繝懊ャ繧ｯ繧ｹ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∝・繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ゅこ繝ｼ繝悶Ν繧貞崋螳壹☆繧区婿豕輔・[繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)縲・崕貅舌・蜿悶ｊ譁ｹ縺ｯ[髮ｻ貅舌ち繝・・縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/power-tap-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavenením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 蜈･繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇 | 蜈･繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遞ｮ鬘槭→譛ｬ謨ｰ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 鄂ｮ縺榊ｴ謇 | 繝懊ャ繧ｯ繧ｹ繧堤ｽｮ縺丞ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 螟ｧ縺阪＆ | 鄂ｮ縺榊ｴ謇縺ｫ蜈･繧句､ｧ縺阪＆縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ蜃ｺ縺玲婿 | 繧ｱ繝ｼ繝悶Ν繧貞叙繧雁・縺呎婿豕輔′蛻・°繧九° |
-| 繧ｱ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠ | 繧ｱ繝ｼ繝悶Ν繧帝壹☆菴咲ｽｮ縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah kabelů k vložení | Je určen typ a počet kabelů k vložení |
+| Místo uložení | Je zajištěno místo pro položení boxu |
+| Velikost | Je z návodu známa velikost, která se vejde na místo uložení |
+| Způsob vyjmutí | Je znám způsob vyjmutí kabelů |
+| Vedení kabelů | Je z návodu známa pozice vedení kabelů |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨√こ繝ｼ繝悶Ν繧貞・繧後※縲∝叙繧雁・縺励ｄ縺吶＞縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ょ叙繧雁・縺励↓縺上＞蝣ｴ蜷医・縲∝・繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶る壹☆菴咲ｽｮ縺悟粋繧上↑縺・ｴ蜷医・縲√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠繧定ｪｿ謨ｴ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∫ｽｮ縺榊ｴ謇縲∝､ｧ縺阪＆縲∝叙繧雁・縺玲婿縲√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・繧ｱ繝ｼ繝悶Ν繧貞・繧後※縲∝叙繧雁・縺励ｄ縺吶＞縺九→縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°遒ｺ隱阪☆繧・- 蜿悶ｊ蜃ｺ縺励↓縺上＞蝣ｴ蜷医・縲∝・繧後ｋ繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavenením
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po zavenením vložte kabely a ověřte snadnost vyjmutí a to, zda se vejde na místo uložení. Pokud je vyjímání obtížné, přehodnoťte rozsah kabelů k vložení. Pokud pozice vedení nesedí, upravte vedení kabelů.
+
+## Shrnutí
+
+- Před zavenením ověřit rozsah kabelů, místo uložení, velikost, způsob vyjmutí, vedení kabelů, podmínky ceny
+- Po zavenením vložit kabely a ověřit snadnost vyjmutí a vložení na místo
+- Pokud je vyjímání obtížné, přehodnotit rozsah kabelů k vložení
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavenění a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

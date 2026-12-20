@@ -23,14 +23,14 @@ Vid hemarbete och sidolinje bestämmer självledning och uthållighet resultatet
 
 ## Självledning vid hemarbete
 
-- **Tidsblock": Dela upp arbets tiden i block, gör en tydlig skillnad på fokustid och pauser ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar).
-- **Visualisering av uppgifter": ToDo-lista, kanbantavla för visualisering av framsteg ([datahantering för hemarbete](/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbar).
+- **Tidsblock": Dela upp arbets tiden i block, gör en tydlig skillnad på fokustid och pauser ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar).
+- **Visualisering av uppgifter": ToDo-lista, kanbantavla för visualisering av framsteg ([datahantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbar).
 - **Utvärdering och förbättring": Regelbunden utvärdering för att identifiera förbättringsområden för självledning.
 
 ## Integration av hemmiljö och självledning
 
-- **Hemmiljö och självledning": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och självledning för att stödja självledning.
-- **Stresshantering och självledning": Integrera stresshantering ([stresshantering för hemarbete](/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar) och självledning för att koppla samman psykisk/fysisk hälsa och produktivitet.
+- **Hemmiljö och självledning": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och självledning för att stödja självledning.
+- **Stresshantering och självledning": Integrera stresshantering ([stresshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar) och självledning för att koppla samman psykisk/fysisk hälsa och produktivitet.
 
 ## Sammanfattning
 

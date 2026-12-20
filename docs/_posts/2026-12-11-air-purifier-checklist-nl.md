@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "蟆丞梛遨ｺ豌玲ｸ・ｵ・ｩ溘・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺榊ｴ謇縺ｨ謇句・繧後・遒ｺ隱・"
-description: "蟆丞梛遨ｺ豌玲ｸ・ｵ・ｩ溘ｒ蟆主・縺吶ｋ蜑阪↓縲∫ｽｮ縺榊ｴ謇縲∵焔蜈･繧後・譁ｹ豕輔・崕貅舌・蜿悶ｊ譁ｹ縲√ヵ繧｣繝ｫ繧ｿ繝ｼ縺ｮ謇ｱ縺・√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een kleine luchtzuiveraar — controle van plaatsing en onderhoudsmethode"
+description: "Wanneer u invoering van een kleine luchtzuiveraar rond het bureau overweegt, is het vóór de keuze belangrijk de plaatsing en de onderhoudsmethode te controleren. Raadpleeg als gerelateerde controles de controle van de bureauluchtbevochtiger en de bureau-organisatie bij thuiswerk."
 category: desk
-translation_key: air-purifier-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: air-purifier-checklist
 image: /assets/img/post-231.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
@@ -13,28 +13,34 @@ lang: nl
 permalink: /nl/2026/12/11/air-purifier-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u invoering van een kleine luchtzuiveraar rond het bureau overweegt, is het vóór de keuze belangrijk de plaatsing en de onderhoudsmethode te controleren. Raadpleeg als gerelateerde controles de [controle vóór invoering van bureauluchtbevochtiger](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) en de [bureau-organisatie bij thuiswerk](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
 
+## Controlepunten vóór invoering
 
-繝・せ繧ｯ縺ｾ繧上ｊ縺ｧ蟆丞梛遨ｺ豌玲ｸ・ｵ・ｩ溘・蟆主・繧呈､懆ｨ弱☆繧句ｴ蜷医・∈縺ｶ蜑阪↓鄂ｮ縺榊ｴ謇縺ｨ謇句・繧後・譁ｹ豕輔ｒ遒ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶る未騾｣縺吶ｋ遒ｺ隱阪→縺励※縲ー蜊謎ｸ雁刈貉ｿ蝎ｨ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)縺ｨ[蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・せ繧ｯ謨ｴ逅・(/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 鄂ｮ縺榊ｴ謇 | 繝・せ繧ｯ荳翫〒譛ｬ菴薙ｒ鄂ｮ縺丞ｴ謇繧呈｡亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 謇句・繧後・譁ｹ豕・| 譛ｬ菴薙・謇句・繧後ｒ陦後≧鬆ｻ蠎ｦ縺ｨ譁ｹ豕輔ｒ譯亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 髮ｻ貅舌・蜿悶ｊ譁ｹ | 髮ｻ貅舌ｒ蜿悶ｋ菴咲ｽｮ縺ｨ謗･邯壽婿豕輔ｒ譯亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ謇ｱ縺・| 繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ莠､謠帶凾譛溘→謇ｱ縺・婿繧呈｡亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 繧ｱ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠ | 繧ｱ繝ｼ繝悶Ν繧貞ｼ輔￥邨瑚ｷｯ縺ｨ蜿守ｴ肴婿豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Plaatsing | Is in de handleiding gecontroleerd waar de hoofdeenheid op het bureau komt |
+| Onderhoudsmethode | Zijn in de handleiding frequentie en methode van onderhoud van de hoofdeenheid gecontroleerd |
+| Aansluiting van stroom | Zijn in de handleiding de stroompositie en de verbindingsmethode gecontroleerd |
+| Behandeling van het filter | Zijn in de handleiding de vervangingsperiode van het filter en de behandelingswijze gecontroleerd |
+| Kabelgeleiding | Zijn het trekpad van de kabel en de opslagmethode bekend |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∫ｽｮ縺・◆蝣ｴ謇縺ｧ驍ｪ鬲斐↓縺ｪ繧峨↑縺・°縺ｨ縲∵焔蜈･繧後ｒ陦後≧謇矩・ｒ遒ｺ隱阪＠縺ｾ縺吶らｽｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・菴咲ｽｮ繧定ｪｿ謨ｴ縺励∵焔蜈･繧後・謇矩・′蛻・°繧翫↓縺上＞蝣ｴ蜷医・譯亥・繧定ｦ狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓鄂ｮ縺榊ｴ謇縲∵焔蜈･繧後・譁ｹ豕輔・崕貅舌・蜿悶ｊ譁ｹ縲√ヵ繧｣繝ｫ繧ｿ繝ｼ縺ｮ謇ｱ縺・√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・鄂ｮ縺・◆蝣ｴ謇縺ｧ驍ｪ鬲斐↓縺ｪ繧峨↑縺・°縺ｨ縲∵焔蜈･繧後ｒ陦後≧謇矩・ｒ遒ｺ隱阪☆繧・- 鄂ｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・菴咲ｽｮ繧定ｪｿ謨ｴ縺励∵焔蜈･繧後・謇矩・′蛻・°繧翫↓縺上＞蝣ｴ蜷医・譯亥・繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Controle na invoering
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Controleer na invoering of de geplaatste locatie niet hindert en de onderhoudsprocedure. Als de plaatsing niet past, stel de positie bij; als de onderhoudsprocedure onduidelijk is, herzie de handleiding.
+
+## Samenvatting
+
+- Vóór invoering controleren: plaatsing, onderhoudsmethode, stroomaansluiting, filterbehandeling, kabelgeleiding, prijsvoorwaarden
+- Na invoering controleren of de plaatsing niet hindert en de onderhoudsprocedure
+- Als de plaatsing niet past, positie bijstellen; als de onderhoudsprocedure onduidelijk is, handleiding herzien
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

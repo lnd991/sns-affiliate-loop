@@ -23,14 +23,14 @@ Dalam kerja di rumah dan sampingan, penggunaan alat untuk kerja jauh boleh menin
 
 ## Kaedah Penggunaan Alat Kerja Jauh
 
-- **Kolaborasi**: Gunakan alat yang sesuai untuk kerja pasukan ([alat komunikasi kerja di rumah](/ms/2026/12/09/iteration-109-home-office-communication-tools/) juga boleh berguna).
+- **Kolaborasi**: Gunakan alat yang sesuai untuk kerja pasukan ([alat komunikasi kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-109-home-office-communication-tools/) juga boleh berguna).
 - **Perkongsian Fail**: Integrasikan perkongsian fail dan pengurusan dokumen, mudahkan aliran maklumat.
-- **Pengurusan Projek**: Gunakan alat pengurusan projek, visualisasikan tugas dan kemajuan ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
+- **Pengurusan Projek**: Gunakan alat pengurusan projek, visualisasikan tugas dan kemajuan ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
 
 ## Integrasi Persekitaran Rumah dan Alat
 
-- **Persekitaran Rumah dan Alat**: Integrasikan persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan penggunaan alat untuk meningkatkan produktiviti.
-- **Pengurusan Masa dan Alat**: Pengurusan masa ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan penggunaan alat untuk meningkatkan produktiviti.
+- **Persekitaran Rumah dan Alat**: Integrasikan persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan penggunaan alat untuk meningkatkan produktiviti.
+- **Pengurusan Masa dan Alat**: Pengurusan masa ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan penggunaan alat untuk meningkatkan produktiviti.
 
 ## Ringkasan
 
@@ -44,5 +44,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
+- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)

@@ -23,14 +23,14 @@ Vid hemarbete och sidolinje kan användning av verktyg för fjärrarbete öka pr
 
 ## Sätt att använda fjärrarbetsverktyg
 
-- **Samarbete**: Använd verktyg lämpliga för lagarbete ([kommunikationsverktyg för hemarbete](/sv/2026/12/09/iteration-109-home-office-communication-tools/) kan också vara användbara).
+- **Samarbete**: Använd verktyg lämpliga för lagarbete ([kommunikationsverktyg för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-109-home-office-communication-tools/) kan också vara användbara).
 - **Fildelning": Integrera fildelning och dokumenthantering, effektivisera informationsflödet.
-- **Projekthantering": Använd projekthanteringsverktyg, visualisera uppgifter och framsteg ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbara).
+- **Projekthantering": Använd projekthanteringsverktyg, visualisera uppgifter och framsteg ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbara).
 
 ## Integration av hemmiljö och verktyg
 
-- **Hemmiljö och verktyg**: Integrera hemmiljön ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och verktygsanvändning för att öka produktiviteten.
-- **Tidshantering och verktyg": Tidshantering ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar) och verktygsanvändning för att öka produktiviteten.
+- **Hemmiljö och verktyg**: Integrera hemmiljön ([omfattande design av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och verktygsanvändning för att öka produktiviteten.
+- **Tidshantering och verktyg": Tidshantering ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar) och verktygsanvändning för att öka produktiviteten.
 
 ## Sammanfattning
 

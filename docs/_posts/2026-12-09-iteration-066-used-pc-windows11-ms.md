@@ -54,7 +54,7 @@ Apabila sampai, pertama sekali gunakan Windows Update dan cipta pemacu pemulihan
 
 Tetapan pengurusan kata laluan dan penyulitan cakera juga selesaikan sebelum mengurus data kerja. Syarat waranti dan pengembalian ambil gambar dan catat sebelum memulakan tetapan awal, supaya mudah disemak kemudian.
 
-Artikel berkaitan ialah [pengesahan keperluan PC untuk pengeditan video](/ms/2026/12/09/iteration-074-video-edit-pc/) dan [kemas kini dan penyelenggaraan PC untuk kerja di rumah](/ms/2026/12/09/iteration-079-home-office-pc-maintenance/) yang juga boleh disemak.
+Artikel berkaitan ialah [pengesahan keperluan PC untuk pengeditan video](/sns-affiliate-loop/ms/2026/12/09/iteration-074-video-edit-pc/) dan [kemas kini dan penyelenggaraan PC untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-079-home-office-pc-maintenance/) yang juga boleh disemak.
 
 ## Ringkasan
 
@@ -67,5 +67,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (disemak: 2026-12-09)
-- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (disemak: 2026-12-09)
+- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (semak pada: 2026-12-09)
+- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (semak pada: 2026-12-09)

@@ -51,5 +51,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Microsoft "Windows 11 back-up en herstel": [pagina](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (gecontroleerd: 2026-12-09)
-- Microsoft "Einde van ondersteuning voor Windows 10, Windows 8.1, Windows 7": [pagina](https://www.microsoft.com/ja-jp/windows/end-of-support) (gecontroleerd: 2026-12-09)
+- Microsoft "Windows 11 back-up en herstel": [pagina](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (gecontroleerd op: 2026-12-09)
+- Microsoft "Einde van ondersteuning voor Windows 10, Windows 8.1, Windows 7": [pagina](https://www.microsoft.com/ja-jp/windows/end-of-support) (gecontroleerd op: 2026-12-09)

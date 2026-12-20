@@ -1,43 +1,54 @@
 ---
 layout: post
-title: "莉穂ｺ句髄縺大ｹｴ雉迥ｶ蜊ｰ蛻ｷ縺ｮ遒ｺ隱肴焔鬆・窶・螳帛錐繝ｻ譁・擇繝ｻ邏肴悄繧貞､匁ｳｨ蜑阪↓謨ｴ縺医ｋ"
-description: "莉穂ｺ句髄縺代・蟷ｴ雉迥ｶ蜊ｰ蛻ｷ繧貞､匁ｳｨ縺吶ｋ縺ｨ縺阪↓縲∝ｮ帛錐髱｢繝ｻ譁・擇繝ｻ譫壽焚繝ｻ邏肴悄陦ｨ遉ｺ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controleprocedure van nieuwjaarskaartdruk voor werk — ordening van adressen, teksten, aantal en levertijd vóór uitbesteding"
+description: "Nieuwjaarskaarten voor werk worden samengevat voorbereid in de drukke periode aan het jaareinde. Als u het drukken uitbesteedt, beïnvloeden datafouten en gemiste levertijden de indruk bij de geadresseerde. Hier ordenen we de controleprocedure van adressen, teksten, aantal en levertijd vóór uitbesteding."
 category: business
-translation_key: business-new-year-card-printing
 date: 2026-12-11 00:00:00 +0900
+translation_key: business-new-year-card-printing
 image: /assets/img/post-147.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
-affiliate_advertiser: "Rakpo"
+affiliate_advertiser: "A8.net"
 lang: nl
 permalink: /nl/2026/12/11/business-new-year-card-printing/
 ---
 
-[translation pending: nl]
+Nieuwjaarskaarten voor werk worden samengevat voorbereid in de drukke periode aan het jaareinde. Als u het drukken uitbesteedt, beïnvloeden datafouten en gemiste levertijden de indruk bij de geadresseerde. Hier ordenen we de controleprocedure van adressen, teksten, aantal en levertijd vóór uitbesteding.
 
+## Ordening van de adressenlijst
 
-莉穂ｺ九・蟷ｴ雉迥ｶ縺ｯ縲∝ｹｴ譛ｫ縺ｮ蠢吶＠縺・凾譛溘↓縺ｾ縺ｨ繧√※貅門ｙ縺吶ｋ縺薙→縺ｫ縺ｪ繧翫∪縺吶ょ魂蛻ｷ繧貞､匁ｳｨ縺吶ｋ蝣ｴ蜷医√ョ繝ｼ繧ｿ縺ｮ髢馴＆縺・ｄ邏肴悄縺ｮ隕玖誠縺ｨ縺励′縺昴・縺ｾ縺ｾ螻翫￠蜈医∈縺ｮ蜊ｰ雎｡縺ｫ蠖ｱ髻ｿ縺励∪縺吶ゅ％縺薙〒縺ｯ縲∝､匁ｳｨ縺吶ｋ蜑阪↓螳帛錐繝ｻ譁・擇繝ｻ譫壽焚繝ｻ邏肴悄繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・
-## 螳帛錐繝ｪ繧ｹ繝医・謨ｴ蛯・
-譛蛻昴↓騾√ｊ蜈医・繝ｪ繧ｹ繝医ｒ謨ｴ縺医∪縺吶ゆｽ乗園骭ｲ縺ｮ驥崎､・ｄ縲・閨ｷ繝ｻ遘ｻ霆｢縺ｪ縺ｩ縺ｧ蜿､縺上↑縺｣縺溷ｮ帛・縺後↑縺・°繧堤｢ｺ隱阪＠縺ｾ縺吶ゆｼ夂､ｾ蜷阪ｄ諡・ｽ楢・錐縺ｮ陦ｨ險倥・縲∝叙蠑募・縺斐→縺ｫ豁｣蠑上↑陦ｨ險倥〒邨ｱ荳縺励∪縺吶ょｮ帛錐髱｢縺ｮ蜊ｰ蛻ｷ繧貞､匁ｳｨ縺吶ｋ蝣ｴ蜷医・縲・Ψ萓ｿ逡ｪ蜿ｷ繝ｻ菴乗園繝ｻ豌丞錐縺ｮ荳ｦ縺ｳ縺ｨ縲∵枚蟄玲焚縺ｮ螟壹＞螳帛・縺ｧ繧ゅ・縺後″縺ｮ譫縺ｫ蜿弱∪繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶・
-## 譁・擇縺ｨ繝・じ繧､繝ｳ縺ｮ遒ｺ隱・
-譁・擇縺ｯ縲・√ｊ蜈医→縺ｮ髢｢菫ゅ↓蜷医▲縺溷・螳ｹ縺ｫ縺励∪縺吶ら岼荳翫・蜿門ｼ募・蜷代￠縺ｨ縲∵勸谿ｵ繧・ｊ蜿悶ｊ縺ｮ縺ゅｋ逶ｸ謇句髄縺代〒縺ｯ縲∬ｨ闡蛾▲縺・ｒ蛻・￠縺ｦ閠・∴縺ｾ縺吶ゅョ繧ｶ繧､繝ｳ繧帝∈縺ｶ縺ｨ縺阪・縲∵肩諡ｶ譁・′隱ｭ縺ｿ繧・☆縺・､ｧ縺阪＆縺ｧ蜈･繧九°縲∽ｼ夂､ｾ蜷阪ｄ螻句捷縺ｮ蜈･繧倶ｽ咲ｽｮ繧堤｢ｺ隱阪＠縺ｾ縺吶ょ・逵溘ｄ繧､繝ｩ繧ｹ繝医ｒ菴ｿ縺・ｴ蜷医・縲∝魂蛻ｷ蠕後・隕九∴譁ｹ繧呈｡豁｣繝・・繧ｿ縺ｧ遒ｺ隱阪＠縺ｾ縺吶・
-## 譫壽焚縺ｨ邏肴悄縺ｮ遒ｺ隱・
-譫壽焚縺ｯ縲・√ｊ蜈医・謨ｰ縺ｫ莠亥ｙ繧貞刈縺医※豎ｺ繧√∪縺吶ょ魂蛻ｷ繧ｵ繝ｼ繝薙せ縺ｮ逕ｳ縺苓ｾｼ縺ｿ逕ｻ髱｢縺ｧ縺ｯ縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+Eerst wordt de adressenlijst bijgewerkt. Controleer dubbelingen in het adresboek en of er adressen zijn verouderd door pensionering of verhuizing. Maak de spelling van bedrijfsnamen en verantwoordelijkheidnamen voor elke zakelijke relatie uniek op de officiële spelling. Als u het drukken van de adreszijde uitbesteedt, controleer de rangschikking van postcode, adres en naam en of adressen met veel tekens in het frame van de briefkaart passen.
+
+## Controle van tekst en ontwerp
+
+Pas de tekst aan de relatie met de geadresseerde aan. Voor hogere zakelijke relaties en voor personen met wie u gewoonlijk communiceert, overweeg een andere woordkeuze. Controleer bij het kiezen van ontwerp of de groettekst in leesbare grootte past en de positie van bedrijfsnaam of handelsnaam. Bij gebruik van foto's of illustraties controleer het uiterlijk na druk in proefdata.
+
+## Controle van aantal en levertijd
+
+Bepaal het aantal door een reserve toe te voegen aan het aantal geadresseerden. Controleer op het inschrijfscherm van de afdrukdienst de volgende punten.
+
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 譫壽焚縺ｨ譁咎≡ | 譫壽焚縺斐→縺ｮ譁咎≡縺ｫ縲√・縺後″莉｣繧・∵侭縺悟性縺ｾ繧後ｋ縺九←縺・° |
-| 邏肴悄 | 豕ｨ譁・°繧牙ｱ翫￥縺ｾ縺ｧ縺ｮ逶ｮ螳峨→縲∝ｹｴ譛ｫ蟷ｴ蟋九・蜿嶺ｻ倡ｷ蛻・|
-| 螳帛錐蜊ｰ蛻ｷ縺ｮ譛臥┌ | 螳帛錐髱｢繧ょ魂蛻ｷ縺ｫ蜷ｫ縺ｾ繧後ｋ縺九←縺・° |
-| 譬｡豁｣縺ｮ譁ｹ豕・| 繝・・繧ｿ蜈･遞ｿ蠕後・遒ｺ隱肴婿豕輔→縲∽ｿｮ豁｣縺ｮ蜿ｯ蜷ｦ |
+| Aantal en prijs | Is de prijs per aantal inclusief kaartprijs en verzendkosten |
+| Levertijd | Richttijd van bestelling tot ontvangst en aanmeldingssluiting rond de jaarwisseling |
+| Aanwezigheid van adresdruk | Is de adreszijde inbegrepen bij het drukken |
+| Proefmethode | Controlemethode na data-invoer en mogelijkheid van correctie |
 
-陦ｨ遉ｺ縺輔ｌ繧区擅莉ｶ縺ｯ繧ｵ繝ｼ繝薙せ縺ｫ繧医▲縺ｦ逡ｰ縺ｪ繧九◆繧√∫筏縺苓ｾｼ縺ｿ蜑阪↓蜈ｬ蠑上・譯亥・縺ｧ遒ｺ隱阪＠縺ｾ縺吶らｴ肴悄縺ｯ縲∝ｱ翫＞縺ｦ縺九ｉ螳帛錐繧剃ｻ募・縺代ｋ譎る俣繧りｦ玖ｾｼ繧薙〒豎ｺ繧√∪縺吶・
-## 譬｡豁｣縺ｮ遒ｺ隱・
-蜈･遞ｿ蠕後・縲∵｡豁｣縺ｧ螳帛錐縺ｮ隱､蟄励ｄ譁・擇縺ｮ隱､繧翫ｒ蠢・★遒ｺ隱阪＠縺ｾ縺吶ら音縺ｫ縲∵焚蟄励・蜈･縺｣縺滉ｽ乗園繧・ｻｺ迚ｩ蜷阪∵球蠖楢・錐縺ｯ隕玖誠縺ｨ縺励ｄ縺吶＞縺溘ａ縲∝・縺ｮ繝ｪ繧ｹ繝医→1莉ｶ縺壹▽辣ｧ蜷医＠縺ｾ縺吶ゆｿｮ豁｣縺悟ｿ・ｦ√↑蝣ｴ蜷医・縲∫ｷ蛻・ｈ繧雁燕縺ｫ萓晞ｼ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 螳帛錐繝ｪ繧ｹ繝医・驥崎､・→蜿､縺・ｮ帛・繧帝勁縺阪∬｡ｨ險倥ｒ邨ｱ荳縺励※縺九ｉ貂｡縺・- 譁・擇縺ｯ逶ｸ謇九→縺ｮ髢｢菫ゅ↓蜷医ｏ縺帙※險闡蛾▲縺・ｒ蛻・￠縲∬ｪｭ縺ｿ繧・☆縺・ョ繧ｶ繧､繝ｳ繧帝∈縺ｶ
-- 譫壽焚繝ｻ譁咎≡縺ｮ蜀・ｨｳ繝ｻ邏肴悄繝ｻ螳帛錐蜊ｰ蛻ｷ縺ｮ譛臥┌繧偵∫筏縺苓ｾｼ縺ｿ蜑阪↓蜈ｬ蠑上・譯亥・縺ｧ遒ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+De getoonde voorwaarden verschillen per dienst, controleer daarom vóór aanmelding in de officiële handleiding. Bepaal de levertijd met inbegrip van de tijd om adressen te sorteren na ontvangst.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕輔・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-11)
+## Controle van de proef
+
+Controleer na data-invoer in de proef noodzakelijk spel- en tekstfouten in de adressen. Vooral adressen met cijfers, gebouwnamen en verantwoordelijkheidnamen zijn gemakkelijk over het hoofd te zien, dus vergelijk één voor één met de originele lijst. Als correctie nodig is, vraag vóór de deadline.
+
+## Samenvatting
+
+- Adressenlijst inleveren na verwijdering van dubbelingen en verouderde adressen en uniformeren van spelling
+- Tekst verdelen in woordkeuze naar relatie met geadresseerde en leesbaar ontwerp kiezen
+- Aantal, prijsopbouw, levertijd, aanwezigheid adresdruk vóór aanmelding controleren in officiële handleiding
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Nevenwerkzaamheden": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-11)
