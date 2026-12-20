@@ -25,7 +25,7 @@ Vid hemarbete och hemma sidolinje tenderar skärmtiden att bli lång. Vi föresl
 
 - **20-20-20-regeln": Var 20:e minut, titta 20 fot (ca 6 meter) bort i 20 sekunder, för att lättja ögontrötthet.
 - **Blåljussskydd": På natten, använd blåljusfilter-funktionen eller färg temperatur inställning, för att minska påverkan på sömnen.
-- **Hållning och pauser": Undvik långvarigt sittande, res dig regelbundet och gör sträckövningar ([stresshantering för hemarbete](/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar).
+- **Hållning och pauser": Undvik långvarigt sittande, res dig regelbundet och gör sträckövningar ([stresshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar).
 
 ## Berikning av offlinea aktiviteter
 

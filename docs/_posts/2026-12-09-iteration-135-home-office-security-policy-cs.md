@@ -23,8 +23,8 @@ Při práci z domova spadá správa zařízení, dat a účtů stále více na v
 
 ## Bezpečnost při práci z domova
 
-- **Ochrana dat**: Chraňte data zpracovávaná při práci z domova vhodným způsobem a zabraňte úniku ([správa dat při práci z domova](/cs/2026/12/09/iteration-126-home-office-data/) může být také užitečná).
-- **Bezpečnost sítě**: Zajistěte bezpečnost sítě ([bezpečnost sítě při práci z domova](/cs/2026/12/09/iteration-116-home-office-network-security/) může být také užitečná) pro bezpečnou komunikaci.
+- **Ochrana dat**: Chraňte data zpracovávaná při práci z domova vhodným způsobem a zabraňte úniku ([správa dat při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-126-home-office-data/) může být také užitečná).
+- **Bezpečnost sítě**: Zajistěte bezpečnost sítě ([bezpečnost sítě při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-116-home-office-network-security/) může být také užitečná) pro bezpečnou komunikaci.
 - **Bezpečnost zařízení**: Zajistěte bezpečnost zařízení, která používáte, a provádějte ochranu proti virům a aktualizace.
 
 ## Dodržování předpisů a pravidel

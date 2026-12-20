@@ -19,7 +19,7 @@ För att fortsätta förvärva nya kompetenser medans man driver hemarbete och h
 
 - **Målsättning": Vad vill man lära sig, till när vill man uppnå — bestäm konkret.
 - **Prioritering": Enligt behoven av hemarbete och hemma sidolinje, bestäm prioriteringar för lärande.
-- **Tidsutdelning": Varje vecka säkerställ tid för lärande, ställ upp en plan utan överbeläggning ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar).
+- **Tidsutdelning": Varje vecka säkerställ tid för lärande, ställ upp en plan utan överbeläggning ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar).
 
 ## Sätt att utveckla kompetenser
 
@@ -29,9 +29,9 @@ För att fortsätta förvärva nya kompetenser medans man driver hemarbete och h
 
 ## Förberedelse av lärandemiljö
 
-- **Plats för fokus": Sätt undan en plats för lärande, ordna en miljö för fokus ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar).
-- **Enheter och verktyg": Förbered de enheter och programvara som behövs för lärande ([enhetsval och underhåll för hemarbete](/sv/2026/12/09/iteration-138-home-office-device-maintenance/) kan också vara användbar).
-- **Registrering och översikt": Registrera lärandeinnehåll och framsteg, ordna för lätt sökning ([informations- och kunskapshantering för hemarbete](/sv/2026/12/09/iteration-121-home-office-knowledge/), [datahantering för hemarbete](/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbara).
+- **Plats för fokus": Sätt undan en plats för lärande, ordna en miljö för fokus ([omfattande design av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar).
+- **Enheter och verktyg": Förbered de enheter och programvara som behövs för lärande ([enhetsval och underhåll för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-138-home-office-device-maintenance/) kan också vara användbar).
+- **Registrering och översikt": Registrera lärandeinnehåll och framsteg, ordna för lätt sökning ([informations- och kunskapshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-121-home-office-knowledge/), [datahantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbara).
 
 ## Veckovis översyn av läranderegistreringar
 

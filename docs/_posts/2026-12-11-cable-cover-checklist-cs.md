@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "驟咲ｷ壹き繝舌・縺ｮ蟆主・蜑咲｢ｺ隱・窶・騾壹☆繧ｱ繝ｼ繝悶Ν縺ｨ雋ｼ繧矩擇縺ｮ遒ｺ隱・"
-description: "驟咲ｷ壹き繝舌・繧貞ｰ主・縺吶ｋ蜑阪↓縲・壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∬ｲｼ繧矩擇縲・聞縺輔∝・繧頑婿縲∬ｧ偵・蜃ｦ逅・∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavenením krytu kabelů — ověření provlékaných kabelů a lepené plochy"
+description: "Když vedete kabel podél zdi, je prostor u nohou uklizený a úklid je snazší. U krytu kabelů se podle shody počtu provlékaných kabelů a materiálu lepené plochy mění přilnavost. Se podívejte na kontrolu před zavenením kabelové pásky a kontrolu před zavenením kabelového žlabu."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: cable-cover-checklist
@@ -13,29 +13,34 @@ lang: cs
 permalink: /cs/2026/12/11/cable-cover-checklist/
 ---
 
-[translation pending: cs]
+Když vedete kabel podél zdi, je prostor u nohou uklizený a úklid je snazší. U krytu kabelů se podle shody počtu provlékaných kabelů a materiálu lepené plochy mění přilnavost. Se podívejte na [kontrolu před zavenením kabelové pásky](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) a [kontrolu před zavenením kabelového žlabu](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
 
+## Položky kontroly před zavenením
 
-螢∵ｲｿ縺・↓繧ｱ繝ｼ繝悶Ν繧帝吶ｏ縺帙ｋ縺ｨ縲∬ｶｳ蜈・′縺吶▲縺阪ｊ縺励※謗・勁繧ゅ＠繧・☆縺上↑繧翫∪縺吶る・邱壹き繝舌・縺ｯ縲・壹☆繧ｱ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縺ｨ雋ｼ繧矩擇縺ｮ邏譚舌′蜷医▲縺ｦ縺・ｋ縺九〒縲∵ｵｮ縺阪↓縺上＆縺悟､峨ｏ繧翫∪縺吶ゅこ繝ｼ繝悶Ν繧呈據縺ｭ繧区婿豕輔・[繧ｱ繝ｼ繝悶Ν繧ｿ繧､縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)縲∵惻荳九・謨ｴ逅・・[繧ｱ繝ｼ繝悶Ν繝医Ξ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavenením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 騾壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇 | 騾壹☆譛ｬ謨ｰ縺ｨ螟ｪ縺輔′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 雋ｼ繧矩擇 | 螢√ｄ譛ｺ縺ｮ邏譚舌′蛻・°繧九° |
-| 髟ｷ縺・| 騾吶ｏ縺帙◆縺・ｷ晞屬縺ｫ雜ｳ繧翫ｋ縺・|
-| 蛻・ｊ譁ｹ | 遶ｯ繧貞・繧区婿豕輔′蛻・°繧九° |
-| 隗偵・蜃ｦ逅・| 譖ｲ縺後ｊ隗偵〒縺ｩ縺・桶縺・°豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah provlékaných kabelů | Je určen počet a tloušťka provlékaných kabelů |
+| Lepená plocha | Je znám materiál zdi či stolu |
+| Délka | Stačí pro vzdálenost, kterou chcete vést |
+| Způsob řezání | Je znám způsob řezání konce |
+| Zpracování rohů | Je určeno zacházení v zatáčkách |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-雋ｼ縺｣縺ｦ縺九ｉ繧ｱ繝ｼ繝悶Ν繧帝壹＠縲∵ｵｮ縺・※縺・↑縺・°縺ｨ縲∬搭縺碁哩縺ｾ繧九°繧定ｦ九∪縺吶よｵｮ縺上→縺阪・縲∬ｲｼ繧矩擇繧呈強縺・※縺九ｉ雋ｼ繧顔峩縺励∪縺吶る哩縺ｾ繧峨↑縺・→縺阪・縲・壹☆譛ｬ謨ｰ繧呈ｸ帙ｉ縺吶°縲∝､ｪ縺・こ繝ｼ繝悶Ν繧貞・縺代∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∬ｲｼ繧矩擇縲・聞縺輔∝・繧頑婿縲∬ｧ偵・蜃ｦ逅・∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 雋ｼ縺｣縺ｦ縺九ｉ縲∵ｵｮ縺・※縺・↑縺・°縺ｨ縲∬搭縺碁哩縺ｾ繧九°隕九ｋ
-- 豬ｮ縺上→縺阪・縲∬ｲｼ繧矩擇繧呈強縺・※縺九ｉ雋ｼ繧顔峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavenením
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po nalepení provlékněte kabel a sledujte, zda se neodlepuje a zda se zavírá kryt. Když se odlepuje, otřete lepenou plochu a nalepte znovu. Když se nezavírá, snižte počet provlékaných kabelů nebo oddělte tlusté kabely.
+
+## Shrnutí
+
+- Před zavenením ověřit rozsah kabelů, lepenou plochu, délku, způsob řezání, zpracování rohů, podmínky ceny
+- Po nalepení sledovat odlepení a zavírání krytu
+- Když se odlepuje, otřít plochu a nalepit znovu
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavenění a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

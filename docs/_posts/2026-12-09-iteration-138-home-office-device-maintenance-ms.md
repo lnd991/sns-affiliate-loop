@@ -18,19 +18,19 @@ Dalam kerja di rumah dan sampingan, PC, peranti pinggir, dan sebagainya menjadi 
 ## Kriteria Pemilihan Peranti
 
 - **Pemilihan Mengikut Kegunaan": Mengikut kandungan kerja di rumah (pejabat, suntingan video, pengaturcaraan, dll.), tentukan spesifikasi yang diperlukan.
-- **Penggunaan Barang Terpakai/Diperbaharui": Bagi mengurangkan kos sambil memastikan kualiti, pertimbangkan juga PC terpakai dan produk diperbaharui ([penggunaan PC terpakai untuk kerja](/ms/2026/12/09/iteration-066-used-pc-windows11/) juga boleh berguna).
+- **Penggunaan Barang Terpakai/Diperbaharui": Bagi mengurangkan kos sambil memastikan kualiti, pertimbangkan juga PC terpakai dan produk diperbaharui ([penggunaan PC terpakai untuk kerja](/sns-affiliate-loop/ms/2026/12/09/iteration-066-used-pc-windows11/) juga boleh berguna).
 - **Kebolehpanjangan dan Kebolehyperbaikan": Semak sama ada boleh menambah memori dan storan, sama ada bahagian untuk pembaikan mudah diperolehi.
 
 ## Penyelenggaraan dan Panjang Hayat
 
 - **Pembersihan Berkala": Papan kekunci, tetikus, monitor, dalaman PC dibersihkan secara berkala.
 - **Kemas Kini Perisian": OS dan aplikasi dikemaskini ke versi terkini, mengekalkan keselamatan dan prestasi.
-- **Sandaran": Data yang penting disandarkan secara berkala, mengurangkan risiko pada waktu rosak ([sandaran dan pemulihan PC untuk kerja di rumah](/ms/2026/12/09/iteration-081-home-office-backup/) juga boleh berguna).
+- **Sandaran": Data yang penting disandarkan secara berkala, mengurangkan risiko pada waktu rosak ([sandaran dan pemulihan PC untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-081-home-office-backup/) juga boleh berguna).
 
 ## Kerjasama dengan Peranti Pinggir
 
-- **Monitor dan Peranti Pinggir": Lengan monitor, papan kekunci, tetikus, dll., peranti pinggir yang berkaitan langsung dengan kecekapan kerja, ditata ([lengan monitor dan ergonomi meja kerja untuk kerja di rumah](/ms/2026/12/09/iteration-086-home-office-monitor-arm/), [penataan peranti pinggir dan pemilihan hub USB](/ms/2026/12/09/iteration-105-home-office-peripherals/) juga boleh berguna).
-- **Pengurusan Kabel": Kabel diuruskan, supaya tidak terlepas atau rosak secara tidak sengaja ([penataan kabel untuk kerja di rumah](/ms/2026/12/09/iteration-085-home-office-cable-management/) juga boleh berguna).
+- **Monitor dan Peranti Pinggir": Lengan monitor, papan kekunci, tetikus, dll., peranti pinggir yang berkaitan langsung dengan kecekapan kerja, ditata ([lengan monitor dan ergonomi meja kerja untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-086-home-office-monitor-arm/), [penataan peranti pinggir dan pemilihan hub USB](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/) juga boleh berguna).
+- **Pengurusan Kabel": Kabel diuruskan, supaya tidak terlepas atau rosak secara tidak sengaja ([penataan kabel untuk kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-085-home-office-cable-management/) juga boleh berguna).
 - **Pengurusan Kuasa": Peranti yang tidak diperlukan dimatikan, dll., urus kuasa dengan tekun.
 
 ## Ringkasan
@@ -44,5 +44,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)

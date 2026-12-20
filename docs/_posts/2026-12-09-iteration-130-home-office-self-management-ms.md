@@ -23,14 +23,14 @@ Dalam kerja di rumah dan sampingan, pengurusan diri dan daya tahan menentukan ke
 
 ## Pengurusan Diri dalam Kerja di Rumah
 
-- **Blok Masa**: Masa kerja dalam blok, pemisahan jelas antara masa fokus dan masa rehat ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
-- **Visualisasi Tugas**: Senarai ToDo, papan kanban untuk visualisasi kemajuan ([pengurusan data kerja di rumah](/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
+- **Blok Masa**: Masa kerja dalam blok, pemisahan jelas antara masa fokus dan masa rehat ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna).
+- **Visualisasi Tugas**: Senarai ToDo, papan kanban untuk visualisasi kemajuan ([pengurusan data kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
 - **Menilai Kembali dan Penambahbaikan**: Menilai kembali secara berkala untuk mengenal pasti matlamat penambahbaikan pengurusan diri.
 
 ## Integrasi Persekitaran Rumah dan Pengurusan Diri
 
-- **Persekitaran Rumah dan Pengurusan Diri**: Integrasi persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan pengurusan diri untuk menyokong pengurusan diri.
-- **Pengurusan Stres dan Pengurusan Diri**: Integrasi pengurusan stres ([pengurusan stres kerja di rumah](/ms/2026/12/09/iteration-124-home-office-stress/) juga boleh berguna) dan pengurusan diri untuk menyekat kesihatan minda/jasmani dan produktiviti.
+- **Persekitaran Rumah dan Pengurusan Diri**: Integrasi persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan pengurusan diri untuk menyokong pengurusan diri.
+- **Pengurusan Stres dan Pengurusan Diri**: Integrasi pengurusan stres ([pengurusan stres kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-124-home-office-stress/) juga boleh berguna) dan pengurusan diri untuk menyekat kesihatan minda/jasmani dan produktiviti.
 
 ## Ringkasan
 
@@ -44,5 +44,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (semak pada: 2026-12-10)

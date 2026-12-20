@@ -23,8 +23,8 @@ Als je thuis werkt, valt het beheer van apparaten, data en accounts steeds vaker
 
 ## Beveiliging bij thuiswerk
 
-- **Databescherming": Bescherm data die bij thuiswerk verwerkt wordt op passende wijze en voorkom lekkage ([databeheer voor thuiswerk](/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
-- **Netwerkbeveiliging": Zorg voor netwerkbeveiliging ([netwerkbeveiliging voor thuiswerk](/nl/2026/12/09/iteration-116-home-office-network-security/) kan ook nuttig zijn) voor veilige communicatie.
+- **Databescherming": Bescherm data die bij thuiswerk verwerkt wordt op passende wijze en voorkom lekkage ([databeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
+- **Netwerkbeveiliging": Zorg voor netwerkbeveiliging ([netwerkbeveiliging voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-116-home-office-network-security/) kan ook nuttig zijn) voor veilige communicatie.
 - **Apparaatbeveiliging": Zorg voor de beveiliging van de apparaten die je gebruikt, en voer antivirusmaatregelen en updates uit.
 
 ## Compliance en voorschriften
@@ -54,5 +54,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd: 2026-12-10)
-- IPA "10 grootste bedreigingen voor informatiebeveiliging": [pagina](https://www.ipa.go.jp/security/10threats/) (gecontroleerd: 2026-12-10)
+- IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd op: 2026-12-10)
+- IPA "10 grootste bedreigingen voor informatiebeveiliging": [pagina](https://www.ipa.go.jp/security/10threats/) (gecontroleerd op: 2026-12-10)

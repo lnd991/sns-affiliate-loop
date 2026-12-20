@@ -19,7 +19,7 @@ Om nieuwe vaardigheden te verwerven tijdens het voortzetten van thuiswerk en zij
 
 - **Doelstelling": Wat wil je leren, tot wanneer wil je het bereiken — bepaal concrete.
 - **Prioritering": Volgends de behoeften van thuiswerk en zij-in komsten, stel prioriteiten voor leren.
-- **Tijdsallocatie": Elke week reserveer tijd voor leren, stel een plan op zonder overbelasting ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn).
+- **Tijdsallocatie": Elke week reserveer tijd voor leren, stel een plan op zonder overbelasting ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn).
 
 ## Methodes van vaardigheidsverbetering
 
@@ -29,9 +29,9 @@ Om nieuwe vaardigheden te verwerven tijdens het voortzetten van thuiswerk en zij
 
 ## Inrichting van leeformgeving
 
-- **Plaats voor focus": Reserveer een plek voor leren, regel een omgeving voor focus ([compleet ontwerp van thuiswerkplek](/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn).
-- **Apparaten en tools": Bereid de benodigde apparaten en software voor voor leren ([apparaatselectie en onderhoud voor thuiswerk](/nl/2026/12/09/iteration-138-home-office-device-maintenance/) kan ook nuttig zijn).
-- **Registratie en herziening": Registreer leerininhoud en voortgang, regel voor makkelijk zoeken ([informatie- en kennisbeheer voor thuiswerk](/nl/2026/12/09/iteration-121-home-office-knowledge/), [databeheer voor thuiswerk](/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
+- **Plaats voor focus": Reserveer een plek voor leren, regel een omgeving voor focus ([compleet ontwerp van thuiswerkplek](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn).
+- **Apparaten en tools": Bereid de benodigde apparaten en software voor voor leren ([apparaatselectie en onderhoud voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-138-home-office-device-maintenance/) kan ook nuttig zijn).
+- **Registratie en herziening": Registreer leerininhoud en voortgang, regel voor makkelijk zoeken ([informatie- en kennisbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-121-home-office-knowledge/), [databeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
 
 ## Wekelijkse herziening van leerregistraties
 
@@ -57,5 +57,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Telework verspreidingsbevordering gerelateerde projecten": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Telework verspreidingsbevordering gerelateerde projecten": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (gecontroleerd op: 2026-12-10)

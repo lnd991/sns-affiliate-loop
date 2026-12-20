@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "隱ｭ譖ｸ逕ｨ繝ｩ繧､繝医・蟆主・蜑咲｢ｺ隱・窶・蜿悶ｊ莉倥￠蝣ｴ謇縺ｨ譏弱ｋ縺輔・遒ｺ隱・"
-description: "隱ｭ譖ｸ逕ｨ繝ｩ繧､繝医ｒ蟆主・縺吶ｋ蜑阪↓縲∝叙繧贋ｻ倥￠蝣ｴ謇縲∵・繧九＆縺ｮ隱ｿ謨ｴ縲・崕貅舌・蜿悶ｊ譁ｹ縲∫ｽｮ縺榊ｴ謇縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een leeslamp — controle van montageplaats en helderheidsregeling"
+description: "Wanneer u invoering van een leeslamp overweegt, is het vóór de keuze belangrijk de montageplaats en de helderheidsregeling te controleren. Naar de positie van het boek raadpleeg ook de controle van de boekenstandaard. Voor het idee van de verlichting van het hele bureau zie de bureausverlichting bij thuiswerk."
 category: desk
-translation_key: book-light-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: book-light-checklist
 image: /assets/img/post-227.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
@@ -13,30 +13,36 @@ lang: nl
 permalink: /nl/2026/12/11/book-light-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u invoering van een leeslamp overweegt, is het vóór de keuze belangrijk de montageplaats en de helderheidsregeling te controleren. Naar de positie van het boek raadpleeg ook de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/2026/12/11/book-stand-checklist/). Voor het idee van de verlichting van het hele bureau zie de [bureausverlichting bij thuiswerk](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/).
 
+## Controlepunten vóór invoering
 
-隱ｭ譖ｸ逕ｨ繝ｩ繧､繝医・蟆主・繧呈､懆ｨ弱☆繧句ｴ蜷医・∈縺ｶ蜑阪↓蜿悶ｊ莉倥￠蝣ｴ謇縺ｨ譏弱ｋ縺輔・隱ｿ謨ｴ繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶よ悽繧堤ｽｮ縺丈ｽ咲ｽｮ縺ｫ蜷医ｏ縺帙※縲ー繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/book-stand-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲ゅョ繧ｹ繧ｯ蜈ｨ菴薙・辣ｧ譏弱・閠・∴譁ｹ縺ｯ[蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・せ繧ｯ辣ｧ譏讃(/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 蜿悶ｊ莉倥￠蝣ｴ謇 | 繝ｩ繧､繝医ｒ蜿悶ｊ莉倥￠繧句ｴ謇縺ｨ譁ｹ豕輔′譯亥・縺ｧ蛻・°繧九° |
-| 譏弱ｋ縺輔・隱ｿ謨ｴ | 譏弱ｋ縺輔ｒ隱ｿ謨ｴ縺吶ｋ譁ｹ豕輔′譯亥・縺ｧ蛻・°繧九° |
-| 髮ｻ貅舌・蜿悶ｊ譁ｹ | 髮ｻ貅舌・蜿悶ｊ譁ｹ縺ｨ蠢・ｦ√↑謗･邯壽婿豕輔′譯亥・縺ｧ蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 譛ｬ繧・焔繧堤ｽｮ縺丞ｴ謇繧貞ｦｨ縺偵↑縺・ｽｮ縺榊ｴ謇縺・|
-| 繧ｱ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠ | 繧ｱ繝ｼ繝悶Ν繧帝壹☆驕鍋ｭ九ｒ遒ｺ菫昴〒縺阪ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Montageplaats | Is de montageplaats en -methode van de lamp bekend uit de handleiding |
+| Helderheidsregeling | Is de methode om de helderheid te regelen bekend uit de handleiding |
+| Stroomaansluiting | Zijn de stroomvoorziening en de benodigde verbindingsmethode bekend uit de handleiding |
+| Opslagplaats | Is het een opslagplaats die de plaats voor het boek of de hand niet hindert |
+| Kabelgeleiding | Kan de route voor het leiden van de kabel gewaarborgd worden |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∝叙繧贋ｻ倥￠縺溷ｴ謇縺悟ｮ牙ｮ壹＠縺ｦ縺・ｋ縺九ｒ遒ｺ隱阪＠縺ｾ縺吶よ・繧九＆繧定ｪｿ謨ｴ縺吶ｋ譁ｹ豕輔ｒ遒ｺ隱阪＠縲∬ｦ九∴縺ｫ縺上＞蝣ｴ蜷医・蜷代″繧・ｽｮ縺榊ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶ゅこ繝ｼ繝悶Ν縺悟ｼ輔▲縺九°繧句ｴ蜷医・縲・壹＠譁ｹ繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー繧ｯ繝ｪ繝・・繝ｩ繧､繝医・蟆主・蜑咲｢ｺ隱・窶・謖溘・蝣ｴ謇縺ｨ辣ｧ繧峨☆遽・峇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/clip-light-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓蜿悶ｊ莉倥￠蝣ｴ謇縲∵・繧九＆縺ｮ隱ｿ謨ｴ縲・崕貅舌・蜿悶ｊ譁ｹ縲∫ｽｮ縺榊ｴ謇縲√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・蜿悶ｊ莉倥￠縺溷ｴ謇縺悟ｮ牙ｮ壹＠縺ｦ縺・ｋ縺九ｒ遒ｺ隱阪☆繧・- 隕九∴縺ｫ縺上＞蝣ｴ蜷医ｄ繧ｱ繝ｼ繝悶Ν縺悟ｼ輔▲縺九°繧句ｴ蜷医・縲∫ｽｮ縺榊ｴ謇繧・壹＠譁ｹ繧定ｪｿ謨ｴ縺吶ｋ
+## Controle na invoering
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Controleer na invoering of de montageplaats stabiel is. Controleer de helderheidsregeling en als het moeilijk te zien is, stel de richting of opslagplaats bij. Als de kabel blijft haken, herzie de geleidingsroute.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Als gerelateerd artikel kunt u ook [controle vóór invoering van klemmlamp — controle van klemplaats en verlichtingsbereik](/sns-affiliate-loop/2026/12/11/clip-light-checklist/) controleren.
+
+## Samenvatting
+
+- Vóór invoering controleren: montageplaats, helderheidsregeling, stroomaansluiting, opslagplaats, kabelgeleiding, prijsvoorwaarden
+- Na invoering controleren of de montageplaats stabiel is
+- Bij slecht zicht of haken van de kabel opslagplaats of geleidingsroute bijstellen
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

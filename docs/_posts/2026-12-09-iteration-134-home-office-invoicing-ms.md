@@ -23,7 +23,7 @@ Apabila transaksi sampingan meningkat, pengeluaran invois dan pengesahan pembaya
 
 ## Kaedah Pengurusan Pembayaran
 
-- **Jadual Pembayaran**: Urus jadual pembayaran dan pelan aliran tunai ([pengurusan pendapatan dan perbelanjaan sampingan](/ms/2026/12/09/iteration-120-home-office-finance/) juga boleh berguna).
+- **Jadual Pembayaran**: Urus jadual pembayaran dan pelan aliran tunai ([pengurusan pendapatan dan perbelanjaan sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-120-home-office-finance/) juga boleh berguna).
 - **Pemilihan Cara Pembayaran**: Pilih cara pembayaran dengan mempertimbangkan caj dan penempatan masa.
 - **Pengesahan Pembayaran**: Sahkan penerimaan pembayaran dan selesaikan yang belum diterima pada peringkat awal.
 
@@ -56,7 +56,7 @@ Jika pembayaran tidak disahkan selepas tarikh jatuh tempo, hubungi dengan elemen
 - Sebelum menghantar, semak sama ada tiada kesilapan dalam maklumat akaun pembayaran di pihak kita.
 - Simpan tarikh hubungi dalam jadual pengurusan dan tetapkan masa semakan seterusnya.
 
-Artikel berkaitan ialah [Sistem Invois dan Perbelanjaan untuk Sampingan — Semakan Bagi Tujuan Cukai](/ms/2026/12/09/iteration-133-home-office-invoice/), yang juga boleh disemak.
+Artikel berkaitan ialah [Sistem Invois dan Perbelanjaan untuk Sampingan — Semakan Bagi Tujuan Cukai](/sns-affiliate-loop/ms/2026/12/09/iteration-133-home-office-invoice/), yang juga boleh disemak.
 
 ## Ringkasan
 
@@ -69,5 +69,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- e-Gov Carian Undang-Undang "Akta Cukai Perkhidmatan": [halaman](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (disemak: 2026-12-10)
+- e-Gov Carian Undang-Undang "Akta Cukai Perkhidmatan": [halaman](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Sampingan dan Kerja Bersama": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (semak pada: 2026-12-10)

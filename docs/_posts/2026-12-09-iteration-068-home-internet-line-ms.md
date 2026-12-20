@@ -46,7 +46,7 @@ Sehinggalah pemasangan talian baharu dan semakan sambungan selesai, talian sedia
 - Syarat pembatalan talian sedia ada
 - Spesifikasi LAN PC yang digunakan
 
-Artikel berkaitan ialah [penukaran talian optik kerja di rumah dan prosedur pentadbiran](/ms/2026/12/09/iteration-082-home-office-line-switch/) dan [dasar keselamatan maklumat kerja di rumah](/ms/2026/12/09/iteration-075-home-office-security/) yang juga boleh disemak.
+Artikel berkaitan ialah [penukaran talian optik kerja di rumah dan prosedur pentadbiran](/sns-affiliate-loop/ms/2026/12/09/iteration-082-home-office-line-switch/) dan [dasar keselamatan maklumat kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-075-home-office-security/) yang juga boleh disemak.
 
 ## Ringkasan
 
@@ -59,6 +59,6 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- NTT East Japan "Permohonan Baharu Flet's Hikari": [halaman](https://flets.com/flets-hikari/application/) (disemak: 2026-12-09)
-- NTT East Japan "Flet's Hikari Next (untuk rumah teres)": [halaman](https://flets.com/flets-hikari/next/) (disemak: 2026-12-09)
-- NTT East Japan "Punca Peningkatan Kelajuan Komunikasi": [halaman](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (disemak: 2026-12-09)
+- NTT East Japan "Permohonan Baharu Flet's Hikari": [halaman](https://flets.com/flets-hikari/application/) (semak pada: 2026-12-09)
+- NTT East Japan "Flet's Hikari Next (untuk rumah teres)": [halaman](https://flets.com/flets-hikari/next/) (semak pada: 2026-12-09)
+- NTT East Japan "Punca Peningkatan Kelajuan Komunikasi": [halaman](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (semak pada: 2026-12-09)

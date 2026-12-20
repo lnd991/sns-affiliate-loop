@@ -54,7 +54,7 @@ Po doručení nejprve aplikujte Windows Update a vytvořte zotavovací disk. Př
 
 Nastavení správy hesel a šifrování disku také proveďte před zpracováním pracovních dat. Podmínky záruky a vrácení si pofotografujte a zapište před začátkem počátečního nastavení, abyste je snadno ověřili později.
 
-Souvisejícím článkem je [ověření požadavků PC pro editaci videa](/cs/2026/12/09/iteration-074-video-edit-pc/) a [aktualizace a údržba PC pro práci z domova](/cs/2026/12/09/iteration-079-home-office-pc-maintenance/), které lze také zkontrolovat.
+Souvisejícím článkem je [ověření požadavků PC pro editaci videa](/sns-affiliate-loop/cs/2026/12/09/iteration-074-video-edit-pc/) a [aktualizace a údržba PC pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-079-home-office-pc-maintenance/), které lze také zkontrolovat.
 
 ## Shrnutí
 

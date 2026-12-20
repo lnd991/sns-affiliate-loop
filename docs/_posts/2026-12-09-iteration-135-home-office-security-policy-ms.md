@@ -23,8 +23,8 @@ Apabila bekerja di rumah, pengurusan peranti, data, akaun semakin menjadi tanggu
 
 ## Keselamatan dalam Kerja di Rumah
 
-- **Pelindungan Data": Lindungi data yang dikendalikan dalam kerja di rumah dengan sewajarnya, elakkan kebocoran ([pengurusan data kerja di rumah](/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
-- **Keselamatan Rangkaian": Pastikan keselamatan rangkaian ([keselamatan rangkaian kerja di rumah](/ms/2026/12/09/iteration-116-home-office-network-security/) juga boleh berguna) untuk menjalankan komunikasi yang selamat.
+- **Pelindungan Data": Lindungi data yang dikendalikan dalam kerja di rumah dengan sewajarnya, elakkan kebocoran ([pengurusan data kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-126-home-office-data/) juga boleh berguna).
+- **Keselamatan Rangkaian": Pastikan keselamatan rangkaian ([keselamatan rangkaian kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-116-home-office-network-security/) juga boleh berguna) untuk menjalankan komunikasi yang selamat.
 - **Keselamatan Peranti": Pastikan keselamatan peranti yang digunakan, dan jalankan tindakan anti-virus dan kemas kini.
 
 ## Pemantapan dan Peraturan
@@ -54,5 +54,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (disemak: 2026-12-10)
-- IPA "10 Ancaman Terbesar Keselamatan Maklumat": [halaman](https://www.ipa.go.jp/security/10threats/) (disemak: 2026-12-10)
+- IPA "Garis Panduan Tindakan Keselamatan Maklumat untuk Perniagaan Kecil dan Sederhana": [halaman](https://www.ipa.go.jp/security/guide/sme/about.html) (semak pada: 2026-12-10)
+- IPA "10 Ancaman Terbesar Keselamatan Maklumat": [halaman](https://www.ipa.go.jp/security/10threats/) (semak pada: 2026-12-10)

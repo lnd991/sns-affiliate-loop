@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繝悶ャ繧ｯ繧ｨ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "繝悶ャ繧ｯ繧ｨ繝ｳ繝峨ｒ蟆主・縺吶ｋ蜑阪↓縲∫ｽｮ縺乗悽縺ｮ螟ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∝ｮ牙ｮ壽ｧ縲∬ｨｭ鄂ｮ縺ｮ譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontroll före införande av bokstöd (bookend) — kontroll av storlek på böcker att ställa och förvaringsplats"
+description: "Före införande av bokstöd ordnar vi kontrollförfarandet för storlek på böcker att ställa, förvaringsplats, stabilitet, installationsmetod, förvaringsmetod och prisvillkor."
 category: desk
-translation_key: bookend-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: bookend-checklist
 image: /assets/img/post-235.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
@@ -13,29 +13,36 @@ lang: sv
 permalink: /sv/2026/12/11/bookend-checklist/
 ---
 
-[translation pending: sv]
+När man ordnar om böcker på bokhyllan eller skrivbordet kan införande av bokstöd (bookend) övervägas. Före valet är det viktigt att kontrollera storleken på böcker att ställa och förvaringsplatsen. Se även [kontroll före införande av bokstöd](/sns-affiliate-loop/2026/12/11/book-stand-checklist/) och [kontroll före införande av filställning](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
 
+## Kontrollpunkter före införande
 
-譛ｬ譽壹ｄ繝・せ繧ｯ荳翫〒譛ｬ繧剃ｸｦ縺ｹ逶ｴ縺吶→縺阪√ヶ繝・け繧ｨ繝ｳ繝峨・蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∫ｽｮ縺乗悽縺ｮ螟ｧ縺阪＆縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ゅ≠繧上○縺ｦ縲ー繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/book-stand-checklist/)繧Ъ繝輔ぃ繧､繝ｫ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/file-stand-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Före införande kontrollera följande punkter.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Kontrollpunkt | Vad som kontrolleras |
 | --- | --- |
-| 鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆ | 鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆縺梧｡亥・縺ｧ蛻・°繧九° |
-| 鄂ｮ縺榊ｴ謇 | 譛ｬ繧剃ｸｦ縺ｹ繧句ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 螳牙ｮ壽ｧ | 譛ｬ縺悟偵ｌ縺ｫ縺上＞鄂ｮ縺肴婿縺ｫ縺ｪ縺｣縺ｦ縺・ｋ縺・|
-| 險ｭ鄂ｮ縺ｮ譁ｹ豕・| 險ｭ鄂ｮ縺ｮ謇矩・′譯亥・縺ｧ遒ｺ隱阪〒縺阪ｋ縺・|
-| 蜿守ｴ肴婿豕・| 菴ｿ繧上↑縺・→縺阪↓蜿守ｴ阪〒縺阪ｋ螟ｧ縺阪＆縺・|
-| 譁咎≡譚｡莉ｶ | 螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′譯亥・縺ｧ蛻・°繧九° |
+| Storlek på böcker att ställa | Är storleken på böcker att ställa känd från vägledningen |
+| Förvaringsplats | Är en plats att ställa böcker säkrad |
+| Stabilitet | Är uppställningen sådan att böckerna inte lätt välter |
+| Installationsmetod | Kan installationsförfarandet kontrolleras från vägledningen |
+| Förvaringsmetod | Är det en storlek som kan förvaras när den inte används |
+| Prisvillkor | Är det faktiska totalbeloppet känt från vägledningen |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵悽繧堤ｽｮ縺・◆縺ｨ縺阪↓蛯ｾ縺阪′縺ｪ縺・°繧堤｢ｺ隱阪＠縺ｾ縺吶ょだ縺丞ｴ蜷医・縲∫ｽｮ縺乗悽縺ｮ荳ｦ縺ｹ譁ｹ縺ｨ險ｭ鄂ｮ縺ｮ菴咲ｽｮ繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー譛ｬ譽壹・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺乗悽縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/bookshelf-checklist/)縲ー繝・せ繧ｯ逕ｨ繧ｴ繝溽ｮｱ縺ｮ蟆主・蜑咲｢ｺ隱・窶・螟ｧ縺阪＆縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/)縲ー繝・せ繧ｯ縺ｮ繝悶ャ繧ｯ繧ｨ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱・窶・譛ｬ縺ｮ驥上→鄂ｮ縺榊ｴ謇縺ｫ蜷医ｏ縺帙◆驕ｸ縺ｳ譁ｹ](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓鄂ｮ縺乗悽縺ｮ螟ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∝ｮ牙ｮ壽ｧ縲∬ｨｭ鄂ｮ縺ｮ譁ｹ豕輔∝庶邏肴婿豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・譛ｬ繧堤ｽｮ縺・◆縺ｨ縺阪↓蛯ｾ縺阪′縺ｪ縺・°遒ｺ隱阪☆繧・- 蛯ｾ縺丞ｴ蜷医・縲∫ｽｮ縺乗悽縺ｮ荳ｦ縺ｹ譁ｹ縺ｨ險ｭ鄂ｮ縺ｮ菴咲ｽｮ繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontroll efter införande
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Kontrollera efter införandet om det inte är lutning när böcker ställs. Om den lutar, ompröva sättet att ställa böckerna och installationspositionen.
+
+Som relaterade artiklar kan även [kontroll före införande av bokhylla — kontroll av böcker att ställa och förvaringsplats](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [kontroll före införande av skrivbordskorg — kontroll av storlek och förvaringsplats](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) och [kontroll före införande av skrivbordsbokstöd — urvalsmetod efter bokmängd och förvaringsplats](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/) kontrolleras.
+
+## Sammanfattning
+
+- Före införande kontrollera storlek på böcker att ställa, förvaringsplats, stabilitet, installationsmetod, förvaringsmetod, prisvillkor
+- Efter införande kontrollera om det inte är lutning när böcker ställs
+- Om den lutar, ompröva sättet att ställa böckerna och installationspositionen
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Konsumentverket „Lagen om presenter och vilseledande representation etc.": [sida](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrollerad: 2026-12-11)
+- Häls-, arbets- och välfärdsdepartementet „Riktlinjer för främjande av lämplig införsel och genomförande av distansarbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-11)

@@ -23,14 +23,14 @@ Informationsutsändning för hemma sidolinje handlar mer om "vem, vilken oro att
 
 ## Utsändningsmetoder
 
-- **Blogg & artiklar": Utsänd användbar information som bloggar eller artikeler, vinna läsare ([marknadsföring för hemma sidolinje](/sv/2026/12/09/iteration-128-home-office-marketing/) kan också vara användbar).
+- **Blogg & artiklar": Utsänd användbar information som bloggar eller artikeler, vinna läsare ([marknadsföring för hemma sidolinje](/sns-affiliate-loop/sv/2026/12/09/iteration-128-home-office-marketing/) kan också vara användbar).
 - **Sociala medier utsändning": Använd sociala medier för att sprida information och vinna följare eller kunder.
 - **E-postnyhetsbrev": Använd e-postnyhetsbrev för att upprätthålla relationen med befintliga eller potentiella kunder.
 
 ## Integration av hemmiljö och innehållsmarknadsföring
 
-- **Hemmiljö och informationsutsändning": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och innehållsmarknadsföring för att stödja utsändning.
-- **Tidshantering och informationsutsändning": Integrera tidshantering ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar) och utsändning, för att realisera hållbara utsändningsaktiviteter.
+- **Hemmiljö och informationsutsändning": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och innehållsmarknadsföring för att stödja utsändning.
+- **Tidshantering och informationsutsändning": Integrera tidshantering ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar) och utsändning, för att realisera hållbara utsändningsaktiviteter.
 
 ## Upplägg av tema och uppdatering
 

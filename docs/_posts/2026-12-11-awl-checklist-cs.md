@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "逶ｮ謇薙■縺ｮ蟆主・蜑咲｢ｺ隱・窶・菴ｿ縺・ｴ髱｢縺ｨ蜈育ｫｯ縺ｮ謇ｱ縺・・遒ｺ隱・"
-description: "逶ｮ謇薙■繧貞ｰ主・縺吶ｋ蜑阪↓縲∽ｽｿ縺・ｴ髱｢縺ｮ遽・峇縲∵戟縺｡譁ｹ縲∝・遶ｯ縺ｮ謇ｱ縺・∫ｩｴ繧帝幕縺代ｋ菴咲ｽｮ縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením jehly (awl) — ověření použití a zacházení s hrotem"
+description: "Před zavedením jehly uspořádáváme postup kontroly rozsahu použití, způsobu držení, zacházení s hrotem, pozice díry, způsobu uložení a podmínek ceny."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: awl-checklist
@@ -13,28 +13,34 @@ lang: cs
 permalink: /cs/2026/12/11/awl-checklist/
 ---
 
-[translation pending: cs]
+Když děláte do papíru malé díry nebo děláte přehyby, můžete použít jehlu (awl). Podle toho, zda odpovídá rovnováha mezi tenkou špičkou a způsobem držení, se mění snadnost zásahu zamýšlené pozice. Pro nástroje na díry se podívejte na [kontrolu před zavedením děrovačky](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), pro nástroje na řezání na [kontrolu před zavedením řezacího nože](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/).
 
+## Položky kontroly před zavedením
 
-邏吶↓蟆上＆縺ｪ遨ｴ繧帝幕縺代◆繧翫∵釜繧顔岼繧剃ｻ倥￠縺溘ｊ縺吶ｋ縺ｨ縺阪∫岼謇薙■縺御ｽｿ縺医∪縺吶ょ・遶ｯ縺ｮ邏ｰ縺輔→謖√■譁ｹ縺ｮ繝舌Λ繝ｳ繧ｹ縺悟粋縺｣縺ｦ縺・ｋ縺九〒縲∫漁縺｣縺滉ｽ咲ｽｮ縺ｫ蠖薙※繧・☆縺輔′螟峨ｏ繧翫∪縺吶らｩｴ繧帝幕縺代ｋ驕灘・縺ｯ[繝代Φ繝√・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/hole-punch-checklist/)縲∝・繧矩％蜈ｷ縺ｯ[繧ｫ繝・ち繝ｼ繝翫う繝輔・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/utility-knife-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 菴ｿ縺・ｴ髱｢縺ｮ遽・峇 | 遨ｴ繧帝幕縺代ｋ縺区釜繧顔岼縺区ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 謖√■譁ｹ | 謠｡縺｣縺溘→縺阪↓貊代ｉ縺ｪ縺・°遒ｺ縺九ａ縺溘° |
-| 蜈育ｫｯ縺ｮ謇ｱ縺・| 蜈育ｫｯ繧堤ｫ九※縺ｦ鄂ｮ縺九↑縺・婿豕輔′蛻・°繧九° |
-| 遨ｴ繧帝幕縺代ｋ菴咲ｽｮ | 荳九↓菴輔ｒ謨ｷ縺上°豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 菫晉ｮ｡譁ｹ豕・| 繧ｭ繝｣繝・・縺後≠繧九°縲√＠縺ｾ縺・婿縺悟・縺九ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah použití | Je určeno, zda dělat díry, nebo přehyby |
+| Způsob držení | Bylo ověřeno, zda při sevření neklouže |
+| Zacházení s hrotem | Je znám způsob, jak hrot neopírat |
+| Pozice díry | Je určeno, co položit pod |
+| Způsob uložení | Je známo, zda má krytku a jak ji uložit |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-菴ｿ縺｣縺溘≠縺ｨ縺ｯ縲∝・遶ｯ繧呈惻縺ｫ蜷代￠縺ｦ鄂ｮ縺・※縺・↑縺・°繧堤｢ｺ縺九ａ縺ｾ縺吶らｩｴ縺碁幕縺阪↓縺上＞縺ｨ縺阪・縲∽ｸ九↓謨ｷ縺冗黄繧堤｡ｬ縺・擇縺ｫ螟峨∴縺ｾ縺吶よｻ代ｋ繧医≧縺ｪ繧峨∵戟縺｡謇九↓謖・・菴咲ｽｮ繧呈ｱｺ繧√※縺九ｉ菴ｿ縺・∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓菴ｿ縺・ｴ髱｢縲∵戟縺｡譁ｹ縲∝・遶ｯ縺ｮ謇ｱ縺・∫ｩｴ縺ｮ菴咲ｽｮ縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 菴ｿ縺｣縺溘≠縺ｨ縺ｯ縲∝・遶ｯ縺ｮ蜷代″繧堤｢ｺ縺九ａ繧・- 遨ｴ縺碁幕縺阪↓縺上＞縺ｨ縺阪・縲∽ｸ九↓謨ｷ縺冗黄繧堤｡ｬ縺・擇縺ｫ螟峨∴繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po použití ověřte, zda hrot nejsmeřuje k desce. Když se díra dělá těžko, změňte položený předmět na tvrdý povrch. Pokud klouže, určte pozici prstů na držadle a pak použijte.
+
+## Shrnutí
+
+- Před zavedením ověřit použití, způsob držení, zacházení s hrotem, pozici díry, způsob uložení, podmínky ceny
+- Po použití ověřit směr hrotu
+- Když se díra dělá těžko, změnit položený předmět na tvrdý povrch
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

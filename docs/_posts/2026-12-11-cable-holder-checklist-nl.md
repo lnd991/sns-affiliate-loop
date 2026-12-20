@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ蝣ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇縲∝崋螳壼ｴ謇縲∝叙繧贋ｻ倥￠譁ｹ縲√こ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een kabelhouder — controle van te bevestigen kabels en plaats"
+description: "Wanneer kabels over het bureau verspreid raken, kunt u overwegen een kabelhouder in te voeren. Vóór de keuze is het belangrijk het bereik van te bevestigen kabels en de plaats te controleren. Raadpleeg voor het ordenen rond opladen de controle van de laadstation, en voor kabelkeuze de controle van de USB-C-kabel."
 category: desk
-translation_key: cable-holder-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: cable-holder-checklist
 image: /assets/img/post-242.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
@@ -13,30 +13,36 @@ lang: nl
 permalink: /nl/2026/12/11/cable-holder-checklist/
 ---
 
-[translation pending: nl]
+Wanneer kabels over het bureau verspreid raken, kunt u overwegen een kabelhouder in te voeren. Vóór de keuze is het belangrijk het bereik van te bevestigen kabels en de plaats te controleren. Raadpleeg voor het ordenen rond opladen de [controle vóór invoering van laadstation](/sns-affiliate-loop/2026/12/11/charging-station-checklist/), en voor kabelkeuze de [controle vóór invoering van USB-C-kabel](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/).
 
+## Controlepunten vóór invoering
 
-繧ｱ繝ｼ繝悶Ν縺後ョ繧ｹ繧ｯ荳翫〒謨｣繧峨°繧句ｴ蜷医√こ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇縺ｨ蝣ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ょ・髮ｻ縺ｾ繧上ｊ縺ｮ驟咲ｽｮ縺ｯ[蜈・崕繧ｹ繝・・繧ｷ繝ｧ繝ｳ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/charging-station-checklist/)縲√こ繝ｼ繝悶Ν縺ｮ驕ｸ縺ｳ譁ｹ縺ｯ[USB-C繧ｱ繝ｼ繝悶Ν縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν | 蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遞ｮ鬘槭→譛ｬ謨ｰ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 蝗ｺ螳壼ｴ謇 | 繝帙Ν繝繝ｼ繧貞崋螳壹☆繧句ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 蜿悶ｊ莉倥￠譁ｹ | 蜿悶ｊ莉倥￠繧区婿豕輔′蛻・°繧九° |
-| 繧ｱ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ | 蝗ｺ螳壹〒縺阪ｋ譛ｬ謨ｰ縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ螟悶＠譁ｹ | 蜿悶ｊ螟悶☆譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Te bevestigen kabels | Zijn het type en het aantal te bevestigen kabels bepaald |
+| Bevestigingsplaats | Is er een plaats gereserveerd om de houder te bevestigen |
+| Installatiemethode | Is de installatiemethode bekend |
+| Aantal kabels | Is het aantal kabels dat bevestigd kan worden bekend uit de handleiding |
+| Verwijderwijze | Is de verwijdermethode bekend |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨√こ繝ｼ繝悶Ν繧貞崋螳壹＠縺ｦ縲√★繧後↑縺・°縺ｨ縲∝叙繧雁､悶○繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ゅ★繧後ｋ蝣ｴ蜷医・縲∝崋螳壼ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶よ悽謨ｰ縺悟粋繧上↑縺・ｴ蜷医・縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー繝槭え繧ｹ繝舌Φ繧ｸ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/)縲ー繧ｳ繝ｳ繧ｻ繝ｳ繝医き繝舌・縺ｮ蟆主・蜑咲｢ｺ隱・窶・隕・≧蟾ｮ縺苓ｾｼ縺ｿ蜿｣縺ｨ髢矩哩縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∝崋螳壼ｴ謇縲∝叙繧贋ｻ倥￠譁ｹ縲√こ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・繧ｱ繝ｼ繝悶Ν繧貞崋螳壹＠縺ｦ縲√★繧後↑縺・°縺ｨ縲∝叙繧雁､悶○繧九°遒ｺ隱阪☆繧・- 縺壹ｌ繧句ｴ蜷医・縲∝崋螳壼ｴ謇繧定ｪｿ謨ｴ縺吶ｋ
+## Controle na invoering
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Bevestig na invoering de kabels en controleer of ze niet verschuiven en of ze verwijderbaar zijn. Als ze verschuiven, stel de bevestigingsplaats bij. Als het aantal niet past, herzie het bereik van te bevestigen kabels.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Als gerelateerde artikelen kunt u ook [controle vóór invoering van muisbungee — controle van te bevestigen kabel en opslagplaats](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) en [controle vóór invoering van stopcontactafdekking — controle van afgedekte stopcontacten en openen/sluiten](/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/) controleren.
+
+## Samenvatting
+
+- Vóór invoering controleren: kabelbereik, bevestigingsplaats, installatiemethode, aantal kabels, verwijderwijze, prijsvoorwaarden
+- Na invoering kabels bevestigen en verschuiving en verwijdering controleren
+- Als ze verschuiven, de bevestigingsplaats bijstellen
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

@@ -39,7 +39,7 @@ Vid beställning avproduktion kontrollerar man i förväg leveranser (antal sido
 
 Före publicering kontrollerar man kontaktuppgifter, trasiga länkar, visningsbrott, mobilvisning, och efter publicering fastställer man informationsuppdatering och underhåll. Även vid egen produktion kontrollerar man rättighetsmärkning och användarrättigheter, och kopierar inte texter, bilder, material utan behörighet.
 
-En relaterad artikel är [fakturor och faktureringssystem](/sns-affiliate-loop/sv/2026/12/09/iteration-071-invoice-practice/) och [webbplatsproduktion och dragande sidor för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-141-home-office-hp/), som också kan kontrolleras.
+En relaterad artikel är [fakturor och faktureringssystem](/sns-affiliate-loop/sv/2026/12/09/iteration-071-invoice-practice/) och [webbplatsproduktion och dragande sidor för hemarbete](/sns-affiliate-loop/sv/2026/12/10/iteration-141-home-office-hp/), som också kan kontrolleras.
 
 ## Sammanfattning
 

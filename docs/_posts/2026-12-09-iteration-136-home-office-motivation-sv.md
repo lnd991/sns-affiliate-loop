@@ -23,14 +23,14 @@ Vid hemarbete och hemma sidolinje bestämmer upprätthållande av motivation och
 
 ## Upprätthållande av motivation vid hemarbete
 
-- **Regelbunden utvärdering": Utvärdera regelbundet tillväxten ([självledning för hemarbete](/sv/2026/12/09/iteration-130-home-office-self-management/) kan också vara användbar).
-- **Koppling till kollegor": Anslut till online-communities eller kollegor, minska ensamhet ([samarbete i fjärrteam](/sv/2026/12/09/iteration-131-home-office-collaboration/) kan också vara användbart).
-- **Lärande och tillväxt": Lär nya färdigheter, upplev tillväxt ([lärandevanor för hemarbete och hemma sidolinje](/sv/2026/12/09/iteration-114-home-office-learning/) kan också vara användbara).
+- **Regelbunden utvärdering": Utvärdera regelbundet tillväxten ([självledning för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-130-home-office-self-management/) kan också vara användbar).
+- **Koppling till kollegor": Anslut till online-communities eller kollegor, minska ensamhet ([samarbete i fjärrteam](/sns-affiliate-loop/sv/2026/12/09/iteration-131-home-office-collaboration/) kan också vara användbart).
+- **Lärande och tillväxt": Lär nya färdigheter, upplev tillväxt ([lärandevanor för hemarbete och hemma sidolinje](/sns-affiliate-loop/sv/2026/12/09/iteration-114-home-office-learning/) kan också vara användbara).
 
 ## Hemmiljö och upprätthållande av motivation
 
-- **Hemmiljö och motivation": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och motivation för att säkerställa en miljö där man kan arbeta bra.
-- **Stresshantering och motivation": Integrera stresshantering ([stresshantering för hemarbete](/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar) och motivation för att balansera psykisk/fysisk hälsa och produktivitet.
+- **Hemmiljö och motivation": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och motivation för att säkerställa en miljö där man kan arbeta bra.
+- **Stresshantering och motivation": Integrera stresshantering ([stresshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-124-home-office-stress/) kan också vara användbar) och motivation för att balansera psykisk/fysisk hälsa och produktivitet.
 
 ## Sammanfattning
 

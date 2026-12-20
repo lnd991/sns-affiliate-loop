@@ -23,14 +23,14 @@ Penyiaran maklumat untuk sampingan, lebih daripada kuantiti penyiaran, menumpuka
 
 ## Kaedah Penyiaran Kandungan
 
-- **Blog & Artikel**: Siar maklumat yang berguna sebagai blog atau artikel, peroleh pembaca ([pemasaran untuk sampingan di rumah](/ms/2026/12/09/iteration-128-home-office-marketing/) juga boleh berguna).
+- **Blog & Artikel**: Siar maklumat yang berguna sebagai blog atau artikel, peroleh pembaca ([pemasaran untuk sampingan di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-128-home-office-marketing/) juga boleh berguna).
 - **Penyiaran Media Sosial": Manfaatkan media sosial untuk menyebarkan maklumat dan memperoleh pengikut atau pelanggan.
 - **Majalah E-mel": Gunakan majalah e-mel untuk mengekalkan hubungan dengan pelanggan既有 atau calon pelanggan.
 
 ## Integrasi Persekitaran Rumah dan Pemasaran Kandungan
 
-- **Persekitaran Rumah dan Penyiaran Maklumat": Integrasikan persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan pemasaran kandungan untuk menyokong penyiaran.
-- **Pengurusan Masa dan Penyiaran": Integrasikan pengurusan masa ([pengurusan masa kerja di rumah](/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan penyiaran, untuk mewujudkan penyiaran yang berterusan.
+- **Persekitaran Rumah dan Penyiaran Maklumat": Integrasikan persekitaran rumah ([reka bentuk komprehensif tempat kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/) juga boleh berguna) dan pemasaran kandungan untuk menyokong penyiaran.
+- **Pengurusan Masa dan Penyiaran": Integrasikan pengurusan masa ([pengurusan masa kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/) juga boleh berguna) dan penyiaran, untuk mewujudkan penyiaran yang berterusan.
 
 ## Penyusunan Tema dan Kemas Kini
 
@@ -56,5 +56,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Agensi Pengguna "Akta Paparan Barangan": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (disemak: 2026-12-10)
-- Pejabat Statistik Kerajaan (e-Stat): [halaman](https://www.e-stat.go.jp/) (disemak: 2026-12-10)
+- Agensi Pengguna "Akta Paparan Barangan": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-10)
+- Pejabat Statistik Kerajaan (e-Stat): [halaman](https://www.e-stat.go.jp/) (semak pada: 2026-12-10)

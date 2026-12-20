@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "驟咲ｷ壹き繝舌・縺ｮ蟆主・蜑咲｢ｺ隱・窶・騾壹☆繧ｱ繝ｼ繝悶Ν縺ｨ雋ｼ繧矩擇縺ｮ遒ｺ隱・"
-description: "驟咲ｷ壹き繝舌・繧貞ｰ主・縺吶ｋ蜑阪↓縲・壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∬ｲｼ繧矩擇縲・聞縺輔∝・繧頑婿縲∬ｧ偵・蜃ｦ逅・∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een kabelafdekking — controle van doorgevoerde kabels en te beplakken oppervlak"
+description: "Wanneer u een kabel langs de muur leidt, is de voetenruimte netjes en is schoonmaken gemakkelijker. Bij een kabelafdekking verandert de aanhechting naar gelang de overeenkomst van het aantal doorgevoerde kabels en het materiaal van het te beplakken oppervlak. Zie de kabelbindercontrole en de kabelbakcontrole."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: cable-cover-checklist
@@ -13,29 +13,34 @@ lang: nl
 permalink: /nl/2026/12/11/cable-cover-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u een kabel langs de muur leidt, is de voetenruimte netjes en is schoonmaken gemakkelijker. Bij een kabelafdekking verandert de aanhechting naar gelang de overeenkomst van het aantal doorgevoerde kabels en het materiaal van het te beplakken oppervlak. Zie de [controle vóór invoering van kabelbinder](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) en de [controle vóór invoering van kabelbak](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
 
+## Controlepunten vóór invoering
 
-螢∵ｲｿ縺・↓繧ｱ繝ｼ繝悶Ν繧帝吶ｏ縺帙ｋ縺ｨ縲∬ｶｳ蜈・′縺吶▲縺阪ｊ縺励※謗・勁繧ゅ＠繧・☆縺上↑繧翫∪縺吶る・邱壹き繝舌・縺ｯ縲・壹☆繧ｱ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縺ｨ雋ｼ繧矩擇縺ｮ邏譚舌′蜷医▲縺ｦ縺・ｋ縺九〒縲∵ｵｮ縺阪↓縺上＆縺悟､峨ｏ繧翫∪縺吶ゅこ繝ｼ繝悶Ν繧呈據縺ｭ繧区婿豕輔・[繧ｱ繝ｼ繝悶Ν繧ｿ繧､縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)縲∵惻荳九・謨ｴ逅・・[繧ｱ繝ｼ繝悶Ν繝医Ξ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 騾壹☆繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇 | 騾壹☆譛ｬ謨ｰ縺ｨ螟ｪ縺輔′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 雋ｼ繧矩擇 | 螢√ｄ譛ｺ縺ｮ邏譚舌′蛻・°繧九° |
-| 髟ｷ縺・| 騾吶ｏ縺帙◆縺・ｷ晞屬縺ｫ雜ｳ繧翫ｋ縺・|
-| 蛻・ｊ譁ｹ | 遶ｯ繧貞・繧区婿豕輔′蛻・°繧九° |
-| 隗偵・蜃ｦ逅・| 譖ｲ縺後ｊ隗偵〒縺ｩ縺・桶縺・°豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Bereik van doorgevoerde kabels | Zijn het aantal en de dikte van doorgevoerde kabels bepaald |
+| Te beplakken oppervlak | Is het materiaal van de muur of het bureau bekend |
+| Lengte | Volstaat voor de afstand die u wilt leiden |
+| Snijmethode | Is de snijmethode van het uiteinde bekend |
+| Behandeling van hoeken | Is de behandeling bij bochten bepaald |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-雋ｼ縺｣縺ｦ縺九ｉ繧ｱ繝ｼ繝悶Ν繧帝壹＠縲∵ｵｮ縺・※縺・↑縺・°縺ｨ縲∬搭縺碁哩縺ｾ繧九°繧定ｦ九∪縺吶よｵｮ縺上→縺阪・縲∬ｲｼ繧矩擇繧呈強縺・※縺九ｉ雋ｼ繧顔峩縺励∪縺吶る哩縺ｾ繧峨↑縺・→縺阪・縲・壹☆譛ｬ謨ｰ繧呈ｸ帙ｉ縺吶°縲∝､ｪ縺・こ繝ｼ繝悶Ν繧貞・縺代∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∬ｲｼ繧矩擇縲・聞縺輔∝・繧頑婿縲∬ｧ偵・蜃ｦ逅・∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 雋ｼ縺｣縺ｦ縺九ｉ縲∵ｵｮ縺・※縺・↑縺・°縺ｨ縲∬搭縺碁哩縺ｾ繧九°隕九ｋ
-- 豬ｮ縺上→縺阪・縲∬ｲｼ繧矩擇繧呈強縺・※縺九ｉ雋ｼ繧顔峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Controle na invoering
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Voer na beplakking de kabel door en kijk of die niet loslaat en of het deksel sluit. Als het loslaat, veeg het te beplakken oppervlak af en plak opnieuw. Als het niet sluit, verminder het aantal doorgevoerde kabels of verdeel dikke kabels.
+
+## Samenvatting
+
+- Vóór invoering controleren: kabelbereik, te beplakken oppervlak, lengte, snijmethode, hoekbehandeling, prijsvoorwaarden
+- Na beplakking loslaten en sluiten van het deksel zien
+- Als het loslaat, het oppervlak afvegen en opnieuw plakken
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

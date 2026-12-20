@@ -42,7 +42,7 @@ Dalam kerja di rumah dan sampingan, laman web (HP) menjadi tapak penyiaran sendi
 
 Artikel ini mengandungi iklan afiliat.
 
-## Sumber
+## Rujukan
 
-- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (disemak: 2026-12-09)
-- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (disemak: 2026-12-09)
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (semak pada: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (semak pada: 2026-12-09)

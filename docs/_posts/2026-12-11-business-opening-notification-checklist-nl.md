@@ -1,40 +1,46 @@
 ---
 layout: post
-title: "髢区･ｭ螻翫・謠仙・謇矩・窶・蛟倶ｺｺ莠区･ｭ荳ｻ縺ｮ髢区･ｭ貅門ｙ"
-description: "髢区･ｭ螻翫ｒ謠仙・縺吶ｋ蜑阪↓縲∽ｺ区･ｭ縺ｮ蜀・ｮｹ縲・幕讌ｭ譌･縲∫ｴ咲ｨ主慍縲∵署蜃ｺ蜈医∵而縺医・菫晉ｮ｡縺ｪ縺ｩ縲∝倶ｺｺ莠区･ｭ荳ｻ縺ｮ髢区･ｭ貅門ｙ縺ｮ遒ｺ隱肴焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controleprocedure van openingverklaring — voorbereiding van bedrijfsstart voor zelfstandige"
+description: "Wanneer u werk begint als zelfstandige is voorbereiding van de openingverklaring nodig. Vóór het indienen is de procedure gemakkelijker als u de te vermelden items, de inzendplaats en de kopie-opslag controleert."
 category: business
-translation_key: business-opening-notification-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: business-opening-notification-checklist
 image: /assets/img/post-171.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "蠑･逕溘・縺九ｓ縺溘ｓ髢区･ｭ螻・"
+affiliate_advertiser: "A8.net"
 lang: nl
 permalink: /nl/2026/12/11/business-opening-notification-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u werk begint als zelfstandige is voorbereiding van de openingverklaring nodig. Vóór het indienen is de procedure gemakkelijker als u de te vermelden items, de inzendplaats en de kopie-opslag controleert. Voor het starten van bijwerk vanuit huis raadpleeg [bijwerk starten vanuit huis](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), en voor het ordenen rond facturering [kostenaftrek en factureringsprocessen van freelancer](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/).
 
+## Controlepunten vóór inzending
 
-蛟倶ｺｺ莠区･ｭ荳ｻ縺ｨ縺励※莉穂ｺ九ｒ蟋九ａ繧句ｴ蜷医・幕讌ｭ縺ｫ莨ｴ縺・ｱ雁・縺ｮ貅門ｙ縺悟ｿ・ｦ√↓縺ｪ繧翫∪縺吶よ署蜃ｺ縺吶ｋ蜑阪↓縲∬ｨ倩ｼ峨☆繧矩・岼縺ｨ謠仙・蜈医∵而縺医・菫晉ｮ｡譁ｹ豕輔ｒ遒ｺ隱阪＠縺ｦ縺翫￥縺ｨ縲∵焔邯壹″繧帝ｲ繧√ｄ縺吶￥縺ｪ繧翫∪縺吶ょ惠螳・〒縺ｮ蜑ｯ讌ｭ縺ｮ蟋九ａ譁ｹ縺ｯ[蝨ｨ螳・〒蜑ｯ讌ｭ繧貞ｧ九ａ繧犠(/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)縲∬ｫ区ｱゅ∪繧上ｊ縺ｮ謨ｴ逅・・[繝輔Μ繝ｼ繝ｩ繝ｳ繧ｹ縺ｮ邨瑚ｲｻ險井ｸ翫→隲区ｱよ焔邯壹″](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 謠仙・蜑阪・遒ｺ隱埼・岼
+Vóór het indienen controleert u de volgende punten.
 
-謠仙・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 莠区･ｭ縺ｮ蜀・ｮｹ | 陦後≧莠区･ｭ縺ｮ蜀・ｮｹ繧偵∵･ｭ蜍吶↓蜷医ｏ縺帙※險倩ｼ峨〒縺阪ｋ縺・|
-| 髢区･ｭ譌･ | 莠区･ｭ繧帝幕蟋九☆繧区律縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 邏咲ｨ主慍 | 邏咲ｨ主慍縺ｨ縺励※險倩ｼ峨☆繧倶ｽ乗園縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 螻句捷 | 螻句捷繧剃ｽｿ縺・ｴ蜷医・陦ｨ險倥′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 謠仙・蜈・| 謠仙・縺吶ｋ遯灘哨縺ｨ謠仙・譁ｹ豕輔′蛻・°繧九° |
-| 謗ｧ縺医・菫晉ｮ｡ | 謠仙・蠕後↓謌ｻ繧区而縺医・菫晉ｮ｡蝣ｴ謇縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
+| Inhoud van het bedrijf | Kan de inhoud van het uitgevoerde bedrijf worden vermeld volgens de taak |
+| Startdatum | Is de dag van het starten van het bedrijf bepaald |
+| Belastingplaats | Is het adres om als belastingplaats te vermelden bepaald |
+| Bedrijfsnaam | Is de spelling bij gebruik van bedrijfsnaam bepaald |
+| Inzendplaats | Is het inzendloket en de inzendmethode bekend |
+| Kopie-opslag | Is de opslagplaats van de na inzending terugkerende kopie bepaald |
 
-## 謠仙・蠕後・遒ｺ隱・
-謠仙・縺檎ｵゅｏ縺｣縺溘ｉ縲∵而縺医ｒ菫晉ｮ｡縺励∽ｺ区･ｭ縺ｫ髢｢縺吶ｋ險倬鹸縺ｨ荳邱偵↓謨ｴ逅・＠縺ｾ縺吶ゆｽ乗園繧・ｱ句捷縺ｪ縺ｩ險倩ｼ牙・螳ｹ縺ｫ螟画峩縺檎函縺倥◆蝣ｴ蜷医・縲∝ｿ・ｦ√↑謇狗ｶ壹″縺後↑縺・°遒ｺ隱阪＠縺ｾ縺吶らｨ主漁縺ｫ髢｢縺吶ｋ蛟句挨縺ｮ蛻､譁ｭ縺ｯ縲∝叙蠑輔・蜀・ｮｹ縺ｫ蠢懊§縺ｦ遒ｺ隱阪＠縺ｪ縺後ｉ騾ｲ繧√※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 謠仙・蜑阪↓莠区･ｭ縺ｮ蜀・ｮｹ縲・幕讌ｭ譌･縲∫ｴ咲ｨ主慍縲∝ｱ句捷縲∵署蜃ｺ蜈医∵而縺医・菫晉ｮ｡繧堤｢ｺ隱阪☆繧・- 謠仙・蠕後・謗ｧ縺医ｒ菫晉ｮ｡縺励∽ｺ区･ｭ縺ｮ險倬鹸縺ｨ荳邱偵↓謨ｴ逅・☆繧・- 險倩ｼ牙・螳ｹ縺ｫ螟画峩縺檎函縺倥◆蝣ｴ蜷医・縲∝ｿ・ｦ√↑謇狗ｶ壹″縺後↑縺・°遒ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Controle na inzending
 
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-11)
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
+Bewaar na inzending de kopie en orden die met de registraties over het bedrijf. Als wijziging optreedt in de vermelde inhoud, zoals adres of bedrijfsnaam, controleer of procedures nodig zijn. Individueel oordeel over belastingen voer uit terwijl u verifieert volgens de inhoud van transacties.
+
+## Samenvatting
+
+- Vóór inzending controleren: bedrijfsinhoud, startdatum, belastingplaats, bedrijfsnaam, inzendplaats, kopie-opslag
+- Na inzending de kopie bewaren en ordenen met bedrijfsregistraties
+- Bij wijziging in vermelde inhoud controleren of procedures nodig zijn
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Ministerie van Gezondheid, Arbeid en Welzijn „Nevenwerkzaamheden": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-11)
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)

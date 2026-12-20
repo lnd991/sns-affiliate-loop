@@ -23,14 +23,14 @@ Informatie-uitzending voor zij-in komsten gaat meer over "wie, welke zorg beantw
 
 ## Methodes van uitzending
 
-- **Blog & artikelen": Zendt nuttige informatie uit als blogs of artikelen, werven lezers ([marketing voor zij-in komsten thuis](/nl/2026/12/09/iteration-128-home-office-marketing/) kan ook nuttig zijn).
+- **Blog & artikelen": Zendt nuttige informatie uit als blogs of artikelen, werven lezers ([marketing voor zij-in komsten thuis](/sns-affiliate-loop/nl/2026/12/09/iteration-128-home-office-marketing/) kan ook nuttig zijn).
 - **Sociale media uitzending": Gebruik sociale media om informatie te verspreiden en volgers of klanten te werven.
 - **E-mailnieuwsbrief": Gebruik e-mailnieuwsbrieven om de relatie met bestaande of potentiële klanten te handhaven.
 
 ## Integratie van thuismilieu en contentmarketing
 
-- **Thuismilieu en informatie-uitzending": Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en contentmarketing om uitzending te ondersteunen.
-- **Tijdbeheer en informatie-uitzending": Integreer tijdbeheer ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn) en uitzending, om duurzame uitzendactiviteiten te realiseren.
+- **Thuismilieu en informatie-uitzending": Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en contentmarketing om uitzending te ondersteunen.
+- **Tijdbeheer en informatie-uitzending": Integreer tijdbeheer ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn) en uitzending, om duurzame uitzendactiviteiten te realiseren.
 
 ## Opbouw van thema en update
 
@@ -56,5 +56,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Consumentenagentschap "Wet op de weergave van prijzen": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd: 2026-12-10)
-- Overheidsstatistieken portaal (e-Stat): [pagina](https://www.e-stat.go.jp/) (gecontroleerd: 2026-12-10)
+- Consumentenagentschap "Wet op de weergave van prijzen": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-10)
+- Overheidsstatistieken portaal (e-Stat): [pagina](https://www.e-stat.go.jp/) (gecontroleerd op: 2026-12-10)

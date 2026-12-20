@@ -43,7 +43,7 @@ Voor aanvang van het werk controleert u het werkvlak, de helderheid van het sche
 
 De richtlijnen geven aan dat bij werk dat constant een scherm en toetsenbord gebruikt, 4 uur of meer per dag, een preventieve keuring van arbeid met informatieapparatuur door de werkgever wordt vereist. Als dit op u van toepassing is, controleert u bij de werkgever of de contractpartij. Als oog- of schouderpijn aanhoudt, oordeel niet zelf, raadpleeg een medisch instituut.
 
-Een verwant artikel is [stoel voor thuiswerk](/nl/2026/12/09/iteration-077-home-office-chair/) en [concentratie voor thuiswerk](/nl/2026/12/09/iteration-117-home-office-focus/), die u ook kunt controleren.
+Een verwant artikel is [stoel voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-077-home-office-chair/) en [concentratie voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/), die u ook kunt controleren.
 
 ## Samenvatting
 
@@ -58,5 +58,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd: 2026-12-09)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Overzicht van folders voor veiligheid en gezondheid": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (gecontroleerd: 2026-12-09)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-09)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Overzicht van folders voor veiligheid en gezondheid": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html) (gecontroleerd op: 2026-12-09)

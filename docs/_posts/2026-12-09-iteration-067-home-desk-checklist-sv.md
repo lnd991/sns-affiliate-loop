@@ -43,7 +43,7 @@ Innan arbetsstart granska arbetsytan, skärmens ljusstyrka, utrustning, stol, bo
 
 Riktlinjerna anger att vid arbete som ständigt använder skärm och tangentbord 4 timmar eller mer per dag, krävs en förebyggande hälsokontroll för arbete med informationsutrustning av arbetsgivaren. Om detta gäller dig, granska hos arbetsgivaren eller kontraktspart. Om ögon- eller axelvård kvarstår, döma inte själv, rådför dig med en medicinsk institution.
 
-En relaterad artikel är [stol för hemarbete](/sv/2026/12/09/iteration-077-home-office-chair/) och [fokus för hemarbete](/sv/2026/12/09/iteration-117-home-office-focus/), som också kan granskas.
+En relaterad artikel är [stol för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-077-home-office-chair/) och [fokus för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-117-home-office-focus/), som också kan granskas.
 
 ## Sammanfattning
 

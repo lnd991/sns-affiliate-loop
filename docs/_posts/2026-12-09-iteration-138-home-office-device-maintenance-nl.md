@@ -18,19 +18,19 @@ Bij thuiswerk en zij-in komsten zijn PC, randapparatuur, etc. de basis van het w
 ## Selectiecriteria voor apparaten
 
 - **Keuze volgens doel": Volgens de inhoud van thuiswerk (kantoor, video-editing, programmeren, etc.) bepaal de benodigde specificaties.
-- **Gebruik van tweedehands/herstelde producten": Om kosten te drukken terwijl kwaliteit gewaarborgd wordt, overweeg ook tweedehands PC's en herstelde producten ([gebruik van tweedehands PC voor werk](/nl/2026/12/09/iteration-066-used-pc-windows11/) kan ook nuttig zijn).
+- **Gebruik van tweedehands/herstelde producten": Om kosten te drukken terwijl kwaliteit gewaarborgd wordt, overweeg ook tweedehands PC's en herstelde producten ([gebruik van tweedehands PC voor werk](/sns-affiliate-loop/nl/2026/12/09/iteration-066-used-pc-windows11/) kan ook nuttig zijn).
 - **Uitbreidbaarheid en reparatiemogelijkheid": Controleer of geheugen en opslag uitgebreid kunnen worden, of reparatieonderdelen beschikbaar zijn.
 
 ## Onderhoud en verlenging van levensduur
 
 - **Regelmatige reiniging": Toetsenbord, muis, monitor, PC-binnenkant reinigen regelmatig.
 - **Software-updates": OS en applicaties houden op de nieuwste versie, onderhouden beveiliging en prestaties.
-- **Back-up": Belangrijke data regelmatig back-uppen, risico bij defect verminderen ([back-up en herstel PC voor thuiswerk](/nl/2026/12/09/iteration-081-home-office-backup/) kan ook nuttig zijn).
+- **Back-up": Belangrijke data regelmatig back-uppen, risico bij defect verminderen ([back-up en herstel PC voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-081-home-office-backup/) kan ook nuttig zijn).
 
 ## Samenwerking met randapparatuur
 
-- **Monitor en randapparatuur": Monitorarm, toetsenbord, muis, etc., randapparatuur die direct gerelateerd is aan werkefficiëntie, ordenen ([monitorarm en ergonomie werkplek voor thuiswerk](/nl/2026/12/09/iteration-086-home-office-monitor-arm/), [orden van randapparatuur en keuze USB-hub](/nl/2026/12/09/iteration-105-home-office-peripherals/) kan ook nuttig zijn).
-- **Kabelbeheer": Kabels ordenen, zodat ze niet per ongeluk loskomen of beschadigd raken ([kabelbeheer voor thuiswerk](/nl/2026/12/09/iteration-085-home-office-cable-management/) kan ook nuttig zijn).
+- **Monitor en randapparatuur": Monitorarm, toetsenbord, muis, etc., randapparatuur die direct gerelateerd is aan werkefficiëntie, ordenen ([monitorarm en ergonomie werkplek voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-086-home-office-monitor-arm/), [orden van randapparatuur en keuze USB-hub](/sns-affiliate-loop/nl/2026/12/09/iteration-105-home-office-peripherals/) kan ook nuttig zijn).
+- **Kabelbeheer": Kabels ordenen, zodat ze niet per ongeluk loskomen of beschadigd raken ([kabelbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-085-home-office-cable-management/) kan ook nuttig zijn).
 - **Stroombeheer": Onnodige apparaten uitschakelen, etc., stroombeheer thorough.
 
 ## Samenvatting
@@ -44,5 +44,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)

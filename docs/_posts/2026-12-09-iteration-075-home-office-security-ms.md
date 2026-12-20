@@ -62,4 +62,4 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Dalam Negeri dan Komunikasi "Laman Keselamatan Siber untuk Rakyat": [Laman Keselamatan Siber untuk Rakyat](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (disemak: 2026-12-09)
+- Kementerian Dalam Negeri dan Komunikasi "Laman Keselamatan Siber untuk Rakyat": [Laman Keselamatan Siber untuk Rakyat](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (semak pada: 2026-12-09)

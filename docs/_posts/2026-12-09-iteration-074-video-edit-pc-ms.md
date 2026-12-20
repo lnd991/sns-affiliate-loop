@@ -50,6 +50,6 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (disemak: 2026-12-09)
-- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (disemak: 2026-12-09)
-- Blackmagic Design "DaVinci Resolve – Tech Specs": [DaVinci Resolve – Tech Specs](https://www.blackmagicdesign.com/products/davinciresolve/techspecs) (disemak: 2026-12-09)
+- Microsoft "Specifikasi dan Keperluan Sistem Windows 11": [halaman](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (semak pada: 2026-12-09)
+- Microsoft "Tamat Sokongan Windows 10, Windows 8.1, Windows 7": [halaman](https://www.microsoft.com/ja-jp/windows/end-of-support) (semak pada: 2026-12-09)
+- Blackmagic Design "DaVinci Resolve – Tech Specs": [DaVinci Resolve – Tech Specs](https://www.blackmagicdesign.com/products/davinciresolve/techspecs) (semak pada: 2026-12-09)

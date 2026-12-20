@@ -54,7 +54,7 @@ Na ontvangst past u eerst Windows Update toe en maakt u een herstelschijf aan. V
 
 Instellingen voor wachtwoordbeheer en schijfversleuteling moet u ook voltooien voordat u werkt met werkgegevens. Garantie- en retourneervoorwaarden fotografeert u en noteert u voor de initiële instelling, zodat u ze later eenvoudig kunt controleren.
 
-Een verwant artikel is [controle van pc-vereisten voor videobewerking](/nl/2026/12/09/iteration-074-video-edit-pc/) en [update en onderhoud van pc voor thuiswerk](/nl/2026/12/09/iteration-079-home-office-pc-maintenance/), die u ook kunt controleren.
+Een verwant artikel is [controle van pc-vereisten voor videobewerking](/sns-affiliate-loop/nl/2026/12/09/iteration-074-video-edit-pc/) en [update en onderhoud van pc voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-079-home-office-pc-maintenance/), die u ook kunt controleren.
 
 ## Samenvatting
 
@@ -67,5 +67,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Microsoft "Specificaties en systeemvereisten voor Windows 11": [pagina](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (gecontroleerd: 2026-12-09)
-- Microsoft "Einde van ondersteuning voor Windows 10, Windows 8.1, Windows 7": [pagina](https://www.microsoft.com/ja-jp/windows/end-of-support) (gecontroleerd: 2026-12-09)
+- Microsoft "Specificaties en systeemvereisten voor Windows 11": [pagina](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (gecontroleerd op: 2026-12-09)
+- Microsoft "Einde van ondersteuning voor Windows 10, Windows 8.1, Windows 7": [pagina](https://www.microsoft.com/ja-jp/windows/end-of-support) (gecontroleerd op: 2026-12-09)

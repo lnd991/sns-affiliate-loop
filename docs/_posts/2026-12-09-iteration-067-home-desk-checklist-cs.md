@@ -43,7 +43,7 @@ Před začátkem práce ověříte pracovní plochu, jas displeje, zařízení, 
 
 Směrnice uvádí, že při práci, která neustále používá displej a klávesnici, 4 a více hodin denně, je vyžadována preventivní prohlídka informační práce ze strany pracodavatele. Pokud to na Vás vztahuje, ověřte u zaměstnavatele nebo smluvní strany. Pokud bolest očí nebo ramene potrvává, nesoudíte sami, poraďte se s lékařem.
 
-Souvisejícím článkem je [židle pro práci z domova](/cs/2026/12/09/iteration-077-home-office-chair/) a [koncentrace při práci z domova](/cs/2026/12/09/iteration-117-home-office-focus/), které lze také zkontrolovat.
+Souvisejícím článkem je [židle pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-077-home-office-chair/) a [koncentrace při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-117-home-office-focus/), které lze také zkontrolovat.
 
 ## Shrnutí
 

@@ -63,5 +63,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd: 2026-12-09)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-09)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-09)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-09)

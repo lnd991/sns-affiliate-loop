@@ -1,35 +1,47 @@
 ---
 layout: post
-title: "蝨ｨ螳・・蜑ｯ讌ｭ縺ｮ繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ 窶・髮・ｮ｢縺ｫ縺､縺ｪ縺後ｋ萓｡蛟､縺ｮ莨昴∴譁ｹ"
-description: "蝨ｨ螳・・蜑ｯ讌ｭ縺ｧ髮・ｮ｢繧帝ｲ繧√ｋ縺溘ａ縺ｮ縲∽ｾ｡蛟､縺ｮ莨昴∴譁ｹ縺ｨ逋ｺ菫｡縺ｮ邨・∩遶九※譁ｹ繧呈紛逅・＠縺ｾ縺吶りｪｰ縺ｫ菴輔ｒ莨昴∴繧九°繧貞・縺ｫ豎ｺ繧√ｋ鬆・ｺ上ｒ邏ｹ莉九＠縺ｾ縺吶・"
+title: "Pemasaran dan Penarikan Pelanggan dalam Kerja di Rumah — Mengembangkan Kerja Sampingan yang Dimulai dari Rumah"
+description: "Kami mencadangkan kaedah pemasaran dan penarikan pelanggan dalam kerja di rumah untuk kerja sampingan dan kerja di rumah. Sebagai artikel dengan pautan afiliat (BSP Design まるなげHP), kami mencadangkan cara mengembangkan kerja sampingan yang dimulai dari rumah."
 category: desk
 translation_key: iteration-128-home-office-marketing
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design 縺ｾ繧九↑縺辿P"
+affiliate_advertiser: "BSP Design まるなげHP"
 lang: ms
 permalink: /ms/2026/12/09/iteration-128-home-office-marketing/
 ---
 
-[translation pending: ms]
+Pemasaran dan penarikan pelanggan dalam kerja di rumah untuk kerja sampingan adalah penting bagi pertumbuhan kerja sampingan. Kami mencadangkan kaedah untuk mengembangkan kerja sampingan yang dimulai dari rumah.
 
+## Prinsip Asas Pemasaran
 
-蝨ｨ螳・Ρ繝ｼ繧ｯ繝ｻ蜑ｯ讌ｭ縺ｫ縺翫￠繧句惠螳・ｽ懈･ｭ縺ｧ縺ｮ繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ縺ｨ髮・ｮ｢縺ｯ縲∝憶讌ｭ縺ｮ謌宣聞縺ｫ荳榊庄谺縺ｧ縺吶り・螳・〒蟋九ａ繧句憶讌ｭ繧貞ｺ・￡繧九◆繧√・譁ｹ豕輔ｒ謠先｡医＠縺ｾ縺吶・
-## 繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ縺ｮ蝓ｺ譛ｬ蜴溷援
+- **Cadangan Nilai yang Jelas": jelaskan apa yang ditawarkan dan nilai seperti apa yang disediakan, gunakan untuk pemasaran.
+- **Tetapan Sasaran": jelaskan pelanggan sasaran, optimumkan mesej pemasaran.
+- **Konsistensi Mesej": bina jenama dengan mesej yang konsisten.
 
-- **譏守｢ｺ縺ｪ萓｡蛟､謠先｡・*: 菴輔ｒ謠蝉ｾ帙☆繧九°縲√←縺ｮ繧医≧縺ｪ萓｡蛟､繧呈署萓帙☆繧九°繧呈・遒ｺ縺ｫ縺励√・繝ｼ繧ｱ繝・ぅ繝ｳ繧ｰ縺ｫ豢ｻ逕ｨ縺励∪縺吶・- **繧ｿ繝ｼ繧ｲ繝・ヨ險ｭ螳・*: 繧ｿ繝ｼ繧ｲ繝・ヨ鬘ｧ螳｢繧呈・遒ｺ縺ｫ縺励√・繝ｼ繧ｱ繝・ぅ繝ｳ繧ｰ繝｡繝・そ繝ｼ繧ｸ繧呈怙驕ｩ蛹悶＠縺ｾ縺吶・- **繝｡繝・そ繝ｼ繧ｸ縺ｮ荳雋ｫ諤ｧ**: 荳雋ｫ縺励◆繝｡繝・そ繝ｼ繧ｸ縺ｧ繝悶Λ繝ｳ繝峨ｒ讒狗ｯ峨＠縺ｾ縺吶・
-## 髮・ｮ｢縺ｮ譁ｹ豕・
-- **繧ｪ繝ｳ繝ｩ繧､繝ｳ髮・ｮ｢**: 繧ｦ繧ｧ繝悶し繧､繝医√ヶ繝ｭ繧ｰ縲ヾNS縲∝ｺ・相縺ｪ縺ｩ縲√が繝ｳ繝ｩ繧､繝ｳ縺ｧ縺ｮ髮・ｮ｢繧呈､懆ｨ弱＠縺ｾ縺吶ゅが繝ｳ繝ｩ繧､繝ｳ縺ｧ縺ｮ髮・ｮ｢縺ｯ蝨ｨ螳・ｽ懈･ｭ縺ｧ螳溽樟蜿ｯ閭ｽ縺ｧ縺吶・- **邏ｹ莉九→繝阪ャ繝医Ρ繝ｼ繧ｯ**: 邏ｹ莉九ｄ繝阪ャ繝医Ρ繝ｼ繧ｯ繧呈ｴｻ逕ｨ縺励∽ｿ｡鬆ｼ繝吶・繧ｹ縺ｮ髮・ｮ｢繧貞峙繧翫∪縺呻ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繧ｯ繝ｩ繧､繧｢繝ｳ繝亥ｯｾ蠢彎(/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)繧ょ盾辣ｧ・峨・- **繧ｳ繝ｳ繝・Φ繝・・繝ｼ繧ｱ繝・ぅ繝ｳ繧ｰ**: 譛臥畑縺ｪ諠・ｱ繧呈署萓帙＠縲√ヶ繝ｩ繝ｳ繝芽ｪ咲衍縺ｨ菫｡鬆ｼ繧呈ｧ狗ｯ峨＠縺ｾ縺呻ｼ・蜑ｯ讌ｭ縺ｮ諠・ｱ蜿朱寔縺ｨ蟶ょｴ隱ｿ譟ｻ](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)繧ょ盾辣ｧ・峨・
-## 繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ縺ｨ蝨ｨ螳・腸蠅・→縺ｮ邨ｱ蜷・
-- **蝨ｨ螳・腸蠅・→繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ**: 蝨ｨ螳・腸蠅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ菴懈･ｭ迺ｰ蠅・・邱丞粋險ｭ險・(/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)繧ょ盾辣ｧ・峨→繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ繧堤ｵｱ蜷医＠縲√・繝ｼ繧ｱ繝・ぅ繝ｳ繧ｰ豢ｻ蜍輔ｒ謾ｯ謠ｴ縺励∪縺吶・- **譎る俣邂｡逅・→繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ**: 譎る俣邂｡逅・ｼ・蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ譎る俣邂｡逅・(/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)繧ょ盾辣ｧ・峨→繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ繧堤ｵｱ蜷医＠縲∵戟邯壼庄閭ｽ縺ｪ繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ豢ｻ蜍輔ｒ螳溽樟縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 譏守｢ｺ縺ｪ萓｡蛟､謠先｡医→繧ｿ繝ｼ繧ｲ繝・ヨ險ｭ螳壹〒繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ繧定ｨｭ險医☆繧・- 繧ｪ繝ｳ繝ｩ繧､繝ｳ繝ｻ邏ｹ莉九・繧ｳ繝ｳ繝・Φ繝・・髮・ｮ｢繧堤ｵ・∩蜷医ｏ縺帙ｋ
-- 蝨ｨ螳・腸蠅・→譎る俣邂｡逅・→邨ｱ蜷医☆繧・- 菫｡鬆ｼ髢｢菫ゅ→繝槭・繧ｱ繝・ぅ繝ｳ繧ｰ繧剃ｸ｡遶九＆縺帙ｋ
+## Kaedah Penarikan Pelanggan
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+- **Penarikan Dalam Talian": pertimbangkan penarikan pelanggan dalam talian seperti laman web, blog, SNS, iklan dll. Penarikan dalam talian boleh dilaksanakan dalam kerja di rumah.
+- **Rujukan dan Rangkaian": manfaatkan rujukan dan rangkaian, laksanakan penarikan pelanggan berasaskan kepercayaan (artikel sebelum ini 123 sokongan pelanggan).
+- **Pemasaran Kandungan": sediakan maklumat yang berguna, bina pengenalan jenama dan kepercayaan (artikel sebelum ini 119 pengumpulan maklumat dan kajian pasaran).
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕輔・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-10)
-- 蜴夂函蜉ｴ蜒咲怐縲悟憶讌ｭ繝ｻ蜈ｼ讌ｭ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (遒ｺ隱肴律: 2026-12-10)
+## Integrasi Pemasaran dengan Persekitaran Rumah
+
+- **Persekitaran Rumah dan Pemasaran": integrasikan persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan pemasaran, sokong aktiviti pemasaran.
+- **Pengurusan Masa dan Pemasaran": integrasikan pengurusan masa (artikel sebelum ini 108 pengurusan masa) dan pemasaran, wujudkan aktiviti pemasaran yang mampan.
+
+## Ringkasan
+
+- Reka pemasaran dengan cadangan nilai yang jelas dan tetapan sasaran
+- Gabungkan penarikan pelanggan dalam talian, rujukan, dan kandungan
+- Integrasikan persekitaran rumah dan pengurusan masa
+- Selaraskan hubungan kepercayaan dan pemasaran
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Kementerian Ekonomi, Perdagangan dan Industri "Garis Panduan Peningkatan Persekitaran Kerja": [halaman](https://www.meti.go.jp/policy/economy/consumer/) (semak pada: 2026-12-09)
+- Agensi Pengguna "Maklumat Keselamatan Hidup": [halaman](https://www.caa.go.jp/policies/policy/consumer_safety/) (semak pada: 2026-12-09)

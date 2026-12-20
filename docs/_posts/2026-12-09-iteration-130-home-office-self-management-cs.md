@@ -23,14 +23,14 @@ Při práci z domova a podnikání samospráva a vytrvalost určují výsledek. 
 
 ## Samospráva při práci z domova
 
-- **Časové bloky**: pracovní čas v blocích, jasné oddělení koncentračního času a přestávek ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
-- **Vizualizace úkolů**: ToDo seznam, kanbanová deska pro vizualizaci pokroku ([správa dat při práci z domova](/cs/2026/12/09/iteration-126-home-office-data/) také mohou být užitečné).
+- **Časové bloky**: pracovní čas v blocích, jasné oddělení koncentračního času a přestávek ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
+- **Vizualizace úkolů**: ToDo seznam, kanbanová deska pro vizualizaci pokroku ([správa dat při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-126-home-office-data/) také mohou být užitečné).
 - **Pohled zpět a zlepšení**: pravidelný pohled zpět pro identifikaci bodů zlepšení samosprávy.
 
 ## Integrace domácího prostředí a samosprávy
 
-- **Domácí prostředí a samospráva**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné) a samosprávy pro podporu samosprávy.
-- **Správa stresu a samospráva**: integrace správy stresu ([správa stresu při práci z domova](/cs/2026/12/09/iteration-124-home-office-stress/) také mohou být užitečné) a samosprávy pro spojení zdraví duše/těla a produktivity.
+- **Domácí prostředí a samospráva**: integrace domácího prostředí ([komplexní návrh pracovního místa pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné) a samosprávy pro podporu samosprávy.
+- **Správa stresu a samospráva**: integrace správy stresu ([správa stresu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-124-home-office-stress/) také mohou být užitečné) a samosprávy pro spojení zdraví duše/těla a produktivity.
 
 ## Shrnutí
 

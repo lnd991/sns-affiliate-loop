@@ -23,7 +23,7 @@ När antalet transaktioner för hemma sidolinje ökar, skjuts utfärdande av fak
 
 ## Sätt att hantera betalningar
 
-- **Betalningsschema": Hantera betalningsschema och planera kassaflöde ([finansiell planering för hemma sidolinje](/sv/2026/12/09/iteration-120-home-office-finance/) kan också vara användbar).
+- **Betalningsschema": Hantera betalningsschema och planera kassaflöde ([finansiell planering för hemma sidolinje](/sns-affiliate-loop/sv/2026/12/09/iteration-120-home-office-finance/) kan också vara användbar).
 - **Val av betalningsmedel": Välj betalningsmedel med hänsyn till avgifter och tidpunkt.
 - **Bekräftelse av betalning": Bekräfta mottagen betalning och lös obetalda belopp tidigt.
 
@@ -56,7 +56,7 @@ Om betalning inte bekräftats efter förfallodag, ta kontakt med följande eleme
 - Innan utsändning, kontrollera att det inte finns fel i betalningsuppgifterna på vår sida.
 - Spara kontaktdatum i hanteringstabellen och bestäm nästa kontrolltidpunkt.
 
-En relaterad artikel är [Fakturasystem och kostnader för hemma sidolinje — Kontrollpunkter för skattesyften](/sv/2026/12/09/iteration-133-home-office-invoice/), som också kan kontrolleras.
+En relaterad artikel är [Fakturasystem och kostnader för hemma sidolinje — Kontrollpunkter för skattesyften](/sns-affiliate-loop/sv/2026/12/09/iteration-133-home-office-invoice/), som också kan kontrolleras.
 
 ## Sammanfattning
 

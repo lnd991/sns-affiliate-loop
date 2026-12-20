@@ -39,7 +39,7 @@ Pokud objednáte výrobu, předem ověříte výstupy (počet stránek, počet d
 
 Před zveřejněním ověříte kontakty, přerušené odkazy, zobrazení, zobrazení na chytrých telefonech, a po zveřejnění určíte aktualizaci informací a údržbu. I při vlastní výrobě ověříte právní označení a oprávnění k použití a nepřenese texty, obrázky, materiály bez oprávnění.
 
-Souvisejícím článkem je [fakturace a fakturační systém](/sns-affiliate-loop/cs/2026/12/09/iteration-071-invoice-practice/) a [výroba webových stránek a přilákavé stránky pro siding](/sns-affiliate-loop/cs/2026/12/09/iteration-141-home-office-hp/), které lze také zkontrolovat.
+Souvisejícím článkem je [fakturace a fakturační systém](/sns-affiliate-loop/cs/2026/12/09/iteration-071-invoice-practice/) a [výroba webových stránek a přilákavé stránky pro siding](/sns-affiliate-loop/cs/2026/12/10/iteration-141-home-office-hp/), které lze také zkontrolovat.
 
 ## Shrnutí
 

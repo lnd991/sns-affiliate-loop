@@ -1,112 +1,44 @@
 ---
-
-
 layout: "post"
-title: "        "
-description: "  ,     , , ,     ."
+title: "안내장 도입 전 확인 — 일시와 회신처 점검"
+description: "안내장을 쓰기 전에 안내할 내용의 범위, 일시 쓰는 방법, 장소 쓰는 방법, 회신처 확인, 보낼 시기, 요금 조건을 확인하는 절차를 정리합니다."
 category: "business"
 translation_key: "notice-letter-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/notice-letter-checklist/"
+permalink: "/ko/2026/12/11/notice-letter-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-415.svg"
-
-
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
+모임이나 절차의 안내를 보낼 때 일시와 회신처가 알기 쉬운지에 따라 받는 사람의 행동이 달라집니다. 안내장은 쓸 내용의 순서를 정해 두면 빠뜨림이 적어집니다. 감사의 글은 [감사장 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/thank-you-letter-checklist/), 송부의 글은 [송부장 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/cover-letter-checklist/) 글도 참고하세요.
 
-공지문을 도입할 때, 쓸 내용의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 감사 편지 도입 방법은 [감사 편지 도입 전 확인]과, 청구서 도입 방법은 [청구서 도입 전 확인]도 참고하세요.
+## 쓰기 전 확인 항목
 
-
-
-
-
-## 도입 전 확인 항목
-
-
-
-
-
-도입하기 전에, 다음 항목을 확인합니다.
-
-
-
-
+쓰기 전에 다음 항목을 확인합니다.
 
 | 확인 항목 | 확인할 내용 |
-
-
 | --- | --- |
+| 안내할 내용의 범위 | 목적·일시·장소·준비물이 갖춰져 있는가 |
+| 일시 쓰는 방법 | 요일까지 쓸지 정해져 있는가 |
+| 장소 쓰는 방법 | 주소와 건물 이름이 정확한가 |
+| 회신처 확인 | 회신 방법과 마감이 있는가 |
+| 보낼 시기 | 도착일로부터 거꾸로 계산했는가 |
+| 요금 조건 | 용지와 우송 비용을 알 수 있는가 |
 
+## 발송 전 확인
 
-| 쓸 내용의 범위 | 쓸 내용의 종류와 양 |
-
-
-| 배치 장소 | 두는 장소 |
-
-
-| 사용 방법 | 사용 방법 |
-
-
-| 크기 | 크기 |
-
-
-| 보관 방법 | 보관 방법 |
-
-
-| 가격 조건 | 가격의 표시 방식과 실제 결제 총액 |
-
-
-
-
-
-## 도입 후 확인
-
-
-
-
-
-도입したら, 실제로 공지문을 사용하여, 잘 붙이는지와 배치 장소에 드는지 확인합니다. 배치 장소가 맞지 않는 경우에는, 두는 장소를 조정합니다. 관련하는 기사로서, [감사 편지 도입 전 확인]과 [청구서 도입 전 확인]도 함께 확인할 수 있습니다.
-
-
-
-
+보내기 전에 일시와 장소를 일정표와 대조합니다. 회신처의 연락 수단이 지금도 쓸 수 있는지 확인합니다. 참석 여부에 따라 문구를 나눠 쓰는 경우에는 양쪽 문면을 준비한 뒤 보냅니다.
 
 ## 정리
 
-
-
-
-
-- 도입 전에 쓸 내용의 범위와 배치 장소, 사용 방법, 크기, 보관 방법, 가격 조건을 확인한다
-
-
-- 도입 후는 실제로 공지문을 사용하여, 잘 붙이는지와 배치 장소에 드는지 확인한다
-
-
-- 배치 장소가 맞지 않는 경우에는, 두는 장소를 조정한다
-
-
-
-
-
-
-
-
+- 쓰기 전에 내용, 일시, 장소, 회신처, 보낼 시기, 비용을 확인한다
+- 보내기 전에 일시와 장소를 일정표와 대조한다
+- 회신처의 연락 수단을 쓸 수 있는지 확인한다
 
 ## 출처
 
-
-
-
-
-- 소비자청「景品表示法等」: [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-
-
-- 고용노동부「재택 근무의 적절한 도입 및 실시 추진을 위한 가이드라인」: [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)
-
-
+- 일본 소비자청 (Consumer Affairs Agency) 「경품표시법 등」: [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
+- 일본 후생노동성 「텔레워크의 적절한 도입 및 실시 추진을 위한 가이드라인」: [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)

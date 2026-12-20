@@ -40,7 +40,7 @@ Filtr je účinný pro pohledy z dálky, ale má omezení při přímém fotogra
 - Příliš jasná obrazovka se snáze podívá
 - Tloušťka filtru může ztížit zavírání notebooku
 
-Články o rozvržení obrazovky a osvětlení — [článek o настільném osvětlení](/cs/2026/12/09/iteration-089-home-office-lighting/), síťová opatření — [článek o Wi-Fi bezpečnosti](/cs/2026/12/09/iteration-073-home-wifi-security/) také mohou být užitečné.
+Články o rozvržení obrazovky a osvětlení — [článek o настільném osvětlení](/sns-affiliate-loop/cs/2026/12/09/iteration-089-home-office-lighting/), síťová opatření — [článek o Wi-Fi bezpečnosti](/sns-affiliate-loop/cs/2026/12/09/iteration-073-home-wifi-security/) také mohou být užitečné.
 
 ## Shrnutí
 

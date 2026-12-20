@@ -25,7 +25,7 @@ Bij thuiswerk en zij-in komsten neigt de schermtijd ertoe lang te worden. We ste
 
 - **20-20-20-regel": Elke 20 minuten kijk 20 voet (ca. 6 meter) ver voor 20 seconden, om oogmoeidheid te verlichten.
 - **Blauwlichtmaatregelen": 's Nachts gebruik de blauwlichtfilter-functie of kleurtemperatuurinstelling, om de invloed op de slaap te verminderen.
-- **Houding en pauzes": Vermijd langdurig zitten, sta regelmatig op en doe strekovoefeningen ([stresbeheer voor thuiswerk](/nl/2026/12/09/iteration-124-home-office-stress/) kan ook nuttig zijn).
+- **Houding en pauzes": Vermijd langdurig zitten, sta regelmatig op en doe strekovoefeningen ([stresbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-124-home-office-stress/) kan ook nuttig zijn).
 
 ## Verrijking van offlinete activiteiten
 
@@ -45,5 +45,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor arbeidsomgevingsmanagement bij werk met informatieapparatuur": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)

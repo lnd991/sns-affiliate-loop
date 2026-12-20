@@ -19,7 +19,7 @@ Při práci z domova a podnikání si chcete přiřazovat nové dovednosti, je p
 
 - **Stanovení cílů**: co se chcete naučit, do kdy chcete dosáhnout — konkrétně.
 - **Prioritizace**: podle potřeb práce z domova a podnikání určujete priority učení.
-- **Rozdělění času**: každý týden zajistíte čas na učení, plán bez přetížení ([správa pracovního času při práci z domova](/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
+- **Rozdělění času**: každý týden zajistíte čas na učení, plán bez přetížení ([správa pracovního času při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/) také mohou být užitečné).
 
 ## Způsoby zdokonalování
 
@@ -29,9 +29,9 @@ Při práci z domova a podnikání si chcete přiřazovat nové dovednosti, je p
 
 ## Příprava učebního prostředí
 
-- **Místo pro koncentraci**: vyhraďte prostor pro učení, uspořádejte prostředí pro koncentraci ([komplexní návrh pracovního místa pro práci z domova](/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné).
-- **Zařízení a nástroje**: připravíte zařízení a software pro učení ([výběr a údržba zařízení pro práci z domova](/cs/2026/12/09/iteration-138-home-office-device-maintenance/) také mohou být užitečné).
-- **Záznamy a přehledy**: zapisujete obsah učení a pokrok, uspořádáváte pro snadné hledání ([správa informací a znalostí pro práci z domova](/cs/2026/12/09/iteration-121-home-office-knowledge/), [správa dat při práci z domova](/cs/2026/12/09/iteration-126-home-office-data/) také mohou být užitečné).
+- **Místo pro koncentraci**: vyhraďte prostor pro učení, uspořádejte prostředí pro koncentraci ([komplexní návrh pracovního místa pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/) také mohou být užitečné).
+- **Zařízení a nástroje**: připravíte zařízení a software pro učení ([výběr a údržba zařízení pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-138-home-office-device-maintenance/) také mohou být užitečné).
+- **Záznamy a přehledy**: zapisujete obsah učení a pokrok, uspořádáváte pro snadné hledání ([správa informací a znalostí pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-121-home-office-knowledge/), [správa dat při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-126-home-office-data/) také mohou být užitečné).
 
 ## Týdenní přehled záznamů o učení
 

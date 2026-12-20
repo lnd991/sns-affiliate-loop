@@ -23,14 +23,14 @@ Bij thuiswerk en zij-in komsten bepalen motivatiebehoud en doorzettingsvermogen 
 
 ## Motivatiebehoud bij thuiswerk
 
-- **Regelmatige evaluatie": Evalueer regelmatig de groei ([zelfmanagement voor thuiswerk](/nl/2026/12/09/iteration-130-home-office-self-management/) kan ook nuttig zijn).
-- **Verbinding met collega's": Maak verbinding met online communities of collega's, verminder eenzaamheid ([collaboratie van remote teams](/nl/2026/12/09/iteration-131-home-office-collaboration/) kan ook nuttig zijn).
-- **Leren en groeien": Leer nieuwe vaardigheden, ervaar groei ([leergewoontes voor thuiswerk en zij-in komsten](/nl/2026/12/09/iteration-114-home-office-learning/) kan ook nuttig zijn).
+- **Regelmatige evaluatie": Evalueer regelmatig de groei ([zelfmanagement voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-130-home-office-self-management/) kan ook nuttig zijn).
+- **Verbinding met collega's": Maak verbinding met online communities of collega's, verminder eenzaamheid ([collaboratie van remote teams](/sns-affiliate-loop/nl/2026/12/09/iteration-131-home-office-collaboration/) kan ook nuttig zijn).
+- **Leren en groeien": Leer nieuwe vaardigheden, ervaar groei ([leergewoontes voor thuiswerk en zij-in komsten](/sns-affiliate-loop/nl/2026/12/09/iteration-114-home-office-learning/) kan ook nuttig zijn).
 
 ## Thuismilieu en motivatiebehoud
 
-- **Thuismilieu en motivatie": Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en motivatiebehoud om een omgeving te waarborgen waarin goed gewerkt kan worden.
-- **Stresbeheer en motivatie": Integreer stresbeheer ([stresbeheer voor thuiswerk](/nl/2026/12/09/iteration-124-home-office-stress/) kan ook nuttig zijn) en motivatiebehoud om geestelijke/lichamelijke gezondheid en productiviteit in balans te brengen.
+- **Thuismilieu en motivatie": Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en motivatiebehoud om een omgeving te waarborgen waarin goed gewerkt kan worden.
+- **Stresbeheer en motivatie": Integreer stresbeheer ([stresbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-124-home-office-stress/) kan ook nuttig zijn) en motivatiebehoud om geestelijke/lichamelijke gezondheid en productiviteit in balans te brengen.
 
 ## Samenvatting
 
@@ -44,5 +44,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)

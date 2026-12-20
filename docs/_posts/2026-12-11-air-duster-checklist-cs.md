@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "繧ｨ繧｢繝繧ｹ繧ｿ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蜷ｹ縺丞ｴ謇縺ｨ繝弱ぜ繝ｫ縺ｮ謇ｱ縺・・遒ｺ隱・"
-description: "繧ｨ繧｢繝繧ｹ繧ｿ繝ｼ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝聖縺丞ｴ謇縺ｮ遽・峇縲√ヮ繧ｺ繝ｫ縺ｮ謇ｱ縺・∝匐蟆・・蜷代″縲∽ｿ晉ｮ｡譁ｹ豕輔√＃縺ｿ縺ｮ鬟帙・謨｣繧翫∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením vzduchového čističe — ověření míst foukání a zacházení s tryskou"
+description: "Před zavedením vzduchového čističe uspořádáváme postup kontroly rozsahu míst foukání, zacházení s tryskou, směru postřiku, způsobu uložení, rozléhání prachu a podmínek ceny."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: air-duster-checklist
@@ -13,29 +13,36 @@ lang: cs
 permalink: /cs/2026/12/11/air-duster-checklist/
 ---
 
-[translation pending: cs]
+Prus v mezerách klávesnice a větracích otvorech je někdy obtížné odstranit pouze otřením. Vzduchový čistič se lépe rozptyluje do okolí, když si před použitím určíte místo foukání a směr trysky. Pro zacházení s klávesnicí se podívejte na [kontrolu před zavedením krytu klávesnice](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/), pro úklid kolem stolu na [kontrolu před zavedením čističe monitoru](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/).
 
+## Položky kontroly před zavedením
 
-繧ｭ繝ｼ繝懊・繝峨・髫咎俣繧・壽ｰ怜哨縺ｫ縺溘∪縺｣縺溘⊇縺薙ｊ縺ｯ縲∵強縺上□縺代〒縺ｯ蜿悶ｊ縺ｫ縺上＞縺薙→縺後≠繧翫∪縺吶ゅお繧｢繝繧ｹ繧ｿ繝ｼ縺ｯ縲∝聖縺丞ｴ謇縺ｨ繝弱ぜ繝ｫ縺ｮ蜷代″繧呈ｱｺ繧√※縺九ｉ菴ｿ縺・→縲∝捉蝗ｲ縺ｫ謨｣繧峨・繧翫↓縺上￥縺ｪ繧翫∪縺吶ゅく繝ｼ繝懊・繝峨・謇ｱ縺・・[繧ｭ繝ｼ繝懊・繝峨き繝舌・縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)縲√ョ繧ｹ繧ｯ蜻ｨ繧翫・謗・勁縺ｯ[繝｢繝九ち繝ｼ繧ｯ繝ｪ繝ｼ繝翫・縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 蜷ｹ縺丞ｴ謇縺ｮ遽・峇 | 蜷ｹ縺丞ｴ謇縺ｮ遞ｮ鬘槭′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 繝弱ぜ繝ｫ縺ｮ謇ｱ縺・| 莉伜ｱ槭ヮ繧ｺ繝ｫ縺ｮ莉倥￠譁ｹ縺悟・縺九ｋ縺・|
-| 蝎ｴ蟆・・蜷代″ | 荳雁髄縺阪↓菴ｿ繧上↑縺・ｳｨ諢上′譯亥・縺ｫ縺ゅｋ縺・|
-| 縺斐∩縺ｮ鬟帙・謨｣繧・| 鬟帙ｓ縺縺斐∩繧貞女縺代ｋ譁ｹ豕輔ｒ豎ｺ繧√※縺・ｋ縺・|
-| 菫晉ｮ｡譁ｹ豕・| 菴ｿ縺｣縺溷ｾ後・鄂ｮ縺肴婿縺悟・縺九ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Rozsah míst foukání | Je určen typ míst foukání |
+| Zacházení s tryskou | Je znám způsob nasazení přiložené trysky |
+| Směr postřiku | Je v návodu upozornění na nepoužívání směrem vzhůru |
+| Rozléhání prachu | Je určen způsob zachycení rozlétnutého prachu |
+| Způsob uložení | Je znám způsob uložení po použití |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-菴ｿ縺・ｵゅｏ縺｣縺溘ｉ縲∬ｿ代￥縺ｫ縺斐∩縺後◆縺ｾ縺｣縺ｦ縺・↑縺・°繧呈強縺榊叙繧翫∪縺吶ゅ⊇縺薙ｊ縺梧綾縺｣縺ｦ縺上ｋ繧医≧縺ｪ繧峨∝聖縺丞燕縺ｫ霆ｽ縺乗祉髯､讖溘ｒ縺九￠縺ｦ縺翫″縺ｾ縺吶ゅヮ繧ｺ繝ｫ縺悟､悶ｌ縺溘→縺阪・縲∝ｷｮ縺苓ｾｼ縺ｿ逶ｴ縺励※縺九ｉ菴ｿ縺・∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー逶ｮ謇薙■縺ｮ蟆主・蜑咲｢ｺ隱・窶・菴ｿ縺・ｴ髱｢縺ｨ蜈育ｫｯ縺ｮ謇ｱ縺・・遒ｺ隱江(/sns-affiliate-loop/2026/12/11/awl-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓蜷ｹ縺丞ｴ謇縲√ヮ繧ｺ繝ｫ縲∝匐蟆・・蜷代″縲√＃縺ｿ縺ｮ蜃ｦ逅・∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・縲∬ｿ代￥縺ｫ縺斐∩縺後◆縺ｾ縺｣縺ｦ縺・↑縺・°諡ｭ縺榊叙繧・- 縺ｻ縺薙ｊ縺梧綾縺｣縺ｦ縺上ｋ縺ｨ縺阪・縲∝聖縺丞燕縺ｫ霆ｽ縺乗祉髯､讖溘ｒ縺九￠繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po použití otřete, zda se poblíž nenahromadil prach. Pokud se prach vrací, před foukáním lehce vypouštějte vysavačem. Když spadne tryska, zapojte ji znovu a použijte.
+
+Jako související článek lze společně ověřit i [kontrolu před zavedením jehly — ověření použití a zacházení s hrotem](/sns-affiliate-loop/2026/12/11/awl-checklist/).
+
+## Shrnutí
+
+- Před zavedením ověřit místo foukání, trysku, směr postřiku, likvidaci prachu, způsob uložení, podmínky ceny
+- Po zavedení otřít, zda se poblíž nenahromadil prach
+- Když se prach vrací, před foukáním lehce vysát
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

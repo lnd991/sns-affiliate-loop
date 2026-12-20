@@ -46,7 +46,7 @@ Förrän installationen av den nya uppkopplingen och verifieringen av anslutning
 - Uppsägningsvillkor för den nuvarande uppkopplingen
 - LAN-specifikationer för den dator som ska användas
 
-En relaterad artikel är [byte av fiberleverantör för hemarbete och administrativa procedurer](/sv/2026/12/09/iteration-082-home-office-line-switch/) och [informationssäkerhet för hemarbete](/sv/2026/12/09/iteration-075-home-office-security/), som också kan kontrolleras.
+En relaterad artikel är [byte av fiberleverantör för hemarbete och administrativa procedurer](/sns-affiliate-loop/sv/2026/12/09/iteration-082-home-office-line-switch/) och [informationssäkerhet för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-075-home-office-security/), som också kan kontrolleras.
 
 ## Sammanfattning
 

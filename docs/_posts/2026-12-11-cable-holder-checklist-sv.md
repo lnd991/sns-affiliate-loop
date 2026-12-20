@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ蝣ｴ謇縺ｮ遒ｺ隱・"
-description: "繧ｱ繝ｼ繝悶Ν繝帙Ν繝繝ｼ繧貞ｰ主・縺吶ｋ蜑阪↓縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇縲∝崋螳壼ｴ謇縲∝叙繧贋ｻ倥￠譁ｹ縲√こ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontroll före införande av kabelhållare — kontroll av kablar att fästa och plats"
+description: "När kablar sprids över skrivbordet kan införande av kabelhållare övervägas. Före valet är det viktigt att kontrollera omfånget av kablar att fästa och platsen. Se kontrollen av laddningsstation för ordning kring laddning och kontrollen av USB-C-kabel för kabelval."
 category: desk
-translation_key: cable-holder-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: cable-holder-checklist
 image: /assets/img/post-242.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
@@ -13,30 +13,36 @@ lang: sv
 permalink: /sv/2026/12/11/cable-holder-checklist/
 ---
 
-[translation pending: sv]
+När kablar sprids över skrivbordet kan införande av kabelhållare övervägas. Före valet är det viktigt att kontrollera omfånget av kablar att fästa och platsen. Se [kontrollen före införande av laddningsstation](/sns-affiliate-loop/2026/12/11/charging-station-checklist/) för ordning kring laddning och [kontrollen före införande av USB-C-kabel](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/) för kabelval.
 
+## Kontrollpunkter före införande
 
-繧ｱ繝ｼ繝悶Ν縺後ョ繧ｹ繧ｯ荳翫〒謨｣繧峨°繧句ｴ蜷医√こ繝ｼ繝悶Ν繝帙Ν繝繝ｼ縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇縺ｨ蝣ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ょ・髮ｻ縺ｾ繧上ｊ縺ｮ驟咲ｽｮ縺ｯ[蜈・崕繧ｹ繝・・繧ｷ繝ｧ繝ｳ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/charging-station-checklist/)縲√こ繝ｼ繝悶Ν縺ｮ驕ｸ縺ｳ譁ｹ縺ｯ[USB-C繧ｱ繝ｼ繝悶Ν縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Före införande kontrollera följande punkter.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Kontrollpunkt | Vad som kontrolleras |
 | --- | --- |
-| 蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν | 蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遞ｮ鬘槭→譛ｬ謨ｰ縺梧ｱｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 蝗ｺ螳壼ｴ謇 | 繝帙Ν繝繝ｼ繧貞崋螳壹☆繧句ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 蜿悶ｊ莉倥￠譁ｹ | 蜿悶ｊ莉倥￠繧区婿豕輔′蛻・°繧九° |
-| 繧ｱ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ | 蝗ｺ螳壹〒縺阪ｋ譛ｬ謨ｰ縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 蜿悶ｊ螟悶＠譁ｹ | 蜿悶ｊ螟悶☆譁ｹ豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Kablar att fästa | Är typ och antal kablar att fästa bestämda |
+| Fästplats | Är en plats att fästa hållaren säkrad |
+| Installationsmetod | Är installationsmetoden känd |
+| Antal kablar | Är antalet kablar som kan fästas känt från vägledningen |
+| Borttagningsmetod | Är borttagningsmetoden känd |
+| Prisvillkor | Är visningsmetoden för pris och det faktiska totalbeloppet kända |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨√こ繝ｼ繝悶Ν繧貞崋螳壹＠縺ｦ縲√★繧後↑縺・°縺ｨ縲∝叙繧雁､悶○繧九°繧堤｢ｺ隱阪＠縺ｾ縺吶ゅ★繧後ｋ蝣ｴ蜷医・縲∝崋螳壼ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶よ悽謨ｰ縺悟粋繧上↑縺・ｴ蜷医・縲∝崋螳壹☆繧九こ繝ｼ繝悶Ν縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶・
-髢｢騾｣縺吶ｋ險倅ｺ九→縺励※縲ー繝槭え繧ｹ繝舌Φ繧ｸ繝ｼ縺ｮ蟆主・蜑咲｢ｺ隱・窶・蝗ｺ螳壹☆繧九こ繝ｼ繝悶Ν縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/)縲ー繧ｳ繝ｳ繧ｻ繝ｳ繝医き繝舌・縺ｮ蟆主・蜑咲｢ｺ隱・窶・隕・≧蟾ｮ縺苓ｾｼ縺ｿ蜿｣縺ｨ髢矩哩縺ｮ遒ｺ隱江(/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/)繧ょ粋繧上○縺ｦ遒ｺ隱阪〒縺阪∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓繧ｱ繝ｼ繝悶Ν縺ｮ遽・峇縲∝崋螳壼ｴ謇縲∝叙繧贋ｻ倥￠譁ｹ縲√こ繝ｼ繝悶Ν縺ｮ譛ｬ謨ｰ縲∝叙繧雁､悶＠譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・繧ｱ繝ｼ繝悶Ν繧貞崋螳壹＠縺ｦ縲√★繧後↑縺・°縺ｨ縲∝叙繧雁､悶○繧九°遒ｺ隱阪☆繧・- 縺壹ｌ繧句ｴ蜷医・縲∝崋螳壼ｴ謇繧定ｪｿ謨ｴ縺吶ｋ
+## Kontroll efter införande
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Fäst efter införandet kablarna och kontrollera om de inte flyttas och om de kan tas bort. Om de flyttas, justera fästplatsen. Om antalet inte stämmer, ompröva omfånget av kablar att fästa.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Som relaterade artiklar kan även [kontroll före införande av musbungee — kontroll av kabel att fästa och förvaringsplats](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) och [kontroll före införande av uttagskydd — kontroll av täckta uttag och öppning/stängning](/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/) kontrolleras.
+
+## Sammanfattning
+
+- Före införande kontrollera kabelomfång, fästplats, installationsmetod, antal kablar, borttagningsmetod, prisvillkor
+- Efter införande fästa kablar och kontrollera flyttning och borttagning
+- Om de flyttas, justera fästplatsen
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Konsumentverket „Lagen om presenter och vilseledande representation etc.": [sida](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrollerad: 2026-12-11)
+- Häls-, arbets- och välfärdsdepartementet „Riktlinjer för främjande av lämplig införsel och genomförande av distansarbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-11)

@@ -25,7 +25,7 @@ Dalam kerja di rumah dan sampingan, masa melihat skrin cenderung menjadi panjang
 
 - **Peraturan 20-20-20": Setiap 20 minit, lihat ke hadapan 20 kaki (kira-kira 6 meter) selama 20 saat, untuk meringankan keletihan mata.
 - **Tindakan Menentang Cahaya Biru": Pada malam hari, gunakan fungsi potong cahaya biru atau penyesuaian suhu warna, untuk mengurangkan kesan kepada tidur.
-- **Postur dan Rehat": Elakkan duduk dalam masa panjang, bangun secara berkala dan lakukan regangan ([pengurusan stres kerja di rumah](/ms/2026/12/09/iteration-124-home-office-stress/) juga boleh berguna).
+- **Postur dan Rehat": Elakkan duduk dalam masa panjang, bangun secara berkala dan lakukan regangan ([pengurusan stres kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-124-home-office-stress/) juga boleh berguna).
 
 ## Pengkayaan Aktiviti Luar Talian
 
@@ -45,5 +45,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (disemak: 2026-12-10)
-- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (disemak: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan Pengurusan Kesihatan Pekerjaan untuk Kerja dengan Peranti Maklumat": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (semak pada: 2026-12-10)
+- Kementerian Kesihatan, Buruh dan Kesejahteraan "Garis Panduan untuk Pelaksanaan Telework yang Sepatutnya": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-10)

@@ -29,7 +29,7 @@ Kontrola se provádí vždy ve stejném pořadí následujících 5 položek. Po
 
 ## Kontrola zdroje a nabíjení
 
-Nejprve ověříte okolí zdroje. U notebooku nejen zbytek baterie, ale i to, zda je nabíjecí kabel jistě připojen. U stolního počítače a monitoru nejen to, zda se obrazovka rozsvítí, ale i to, zda kabel není zachycen nohou stolu nebo výstavou. U zařízení, u kterých vás zajímá teplo, ověříte také, že okolo vstupního otvoru není nic umístěno. Kontrola okolí zdroje se řeší také v [kontrole zdroje a zásuvek](/cs/2026/12/09/iteration-083-home-office-power/).
+Nejprve ověříte okolí zdroje. U notebooku nejen zbytek baterie, ale i to, zda je nabíjecí kabel jistě připojen. U stolního počítače a monitoru nejen to, zda se obrazovka rozsvítí, ale i to, zda kabel není zachycen nohou stolu nebo výstavou. U zařízení, u kterých vás zajímá teplo, ověříte také, že okolo vstupního otvoru není nic umístěno. Kontrola okolí zdroje se řeší také v [kontrole zdroje a zásuvek](/sns-affiliate-loop/cs/2026/12/09/iteration-083-home-office-power/).
 
 ## Kontrola komunikace a nástrojů
 
@@ -37,11 +37,11 @@ Dále komunikace. Nejen to, zda je připojeno, ale i to, zda se hlavní nástroj
 
 ## Příprava dokumentů a pracovního místa
 
-Také ověříte, zda jsou dokumenty používané v práci v stavu, kdy je můžete hned otevřít. Sdílené složky a soubory v cloudu, pokud určíte jeden způsob otevírání podle data nebo názvu případu, nikoliv podle vlastního jména, zkrátí se čas hledání. Na stole necháte jen to, co dnes použijete, zbytek z předchozího dne uklidíte. Polohu obrazovky, výšku židle, osvětlení místnosti nastavíte jednou při zahájení práce. V kombinaci s triky rozvržení z [článku o uspořádání pracovního stolu](/cs/2026/12/09/iteration-087-home-office-desk-organization/) se zpevní každodenní příprava.
+Také ověříte, zda jsou dokumenty používané v práci v stavu, kdy je můžete hned otevřít. Sdílené složky a soubory v cloudu, pokud určíte jeden způsob otevírání podle data nebo názvu případu, nikoliv podle vlastního jména, zkrátí se čas hledání. Na stole necháte jen to, co dnes použijete, zbytek z předchozího dne uklidíte. Polohu obrazovky, výšku židle, osvětlení místnosti nastavíte jednou při zahájení práce. V kombinaci s triky rozvržení z [článku o uspořádání pracovního stolu](/sns-affiliate-loop/cs/2026/12/09/iteration-087-home-office-desk-organization/) se zpevní každodenní příprava.
 
 ## Jak pokračovat v kontrole
 
-Položky kontroly umisťujte na místo, kde na ně narazíte, jako papírovou poznámku nebo lepkavý poznámkový blokek na okraji obrazovky. Když se položky zvyšují, rozdělíte je na to, co se kontroluje každý den, a to, co stačí jednou za týden. Například aktualizaci softwaru ne každý den, ale jednou za týden, a jako každodenní položky necháte jen základní kontrolu zdroje a komunikace. U položek, u kterých byla anomálie, když si krátce poznamenáte příčinu a opatření toho dne, urychlí se oddělení při opakování stejné potíže. [Seznam kontroly pracovního prostředí](/cs/2026/12/09/iteration-067-home-desk-checklist/) lze také používat jako kontrolu při nastavování.
+Položky kontroly umisťujte na místo, kde na ně narazíte, jako papírovou poznámku nebo lepkavý poznámkový blokek na okraji obrazovky. Když se položky zvyšují, rozdělíte je na to, co se kontroluje každý den, a to, co stačí jednou za týden. Například aktualizaci softwaru ne každý den, ale jednou za týden, a jako každodenní položky necháte jen základní kontrolu zdroje a komunikace. U položek, u kterých byla anomálie, když si krátce poznamenáte příčinu a opatření toho dne, urychlí se oddělení při opakování stejné potíže. [Seznam kontroly pracovního prostředí](/sns-affiliate-loop/cs/2026/12/09/iteration-067-home-desk-checklist/) lze také používat jako kontrolu při nastavování.
 
 ## Shrnutí
 

@@ -39,7 +39,7 @@ Bij het opdracht geven voor productie controleert men van tevoren de opleveringe
 
 Voor publicatie controleert men contactgegevens, gebroken links, weergavebreuk, smartphone-weergave, en na publicatie stelt men informatie-update en onderhoud vast. Ook bij zelfproductie controleert men rechtentekening en gebruiksrechten, en kopieert men geen teksten, afbeeldingen, materialen zonder machtiging.
 
-Een verwant artikel is [facturen en facturatiesysteem](/sns-affiliate-loop/nl/2026/12/09/iteration-071-invoice-practice/) en [websiteproductie en aantrekkelijke pagina's voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-141-home-office-hp/), die u ook kunt controleren.
+Een verwant artikel is [facturen en facturatiesysteem](/sns-affiliate-loop/nl/2026/12/09/iteration-071-invoice-practice/) en [websiteproductie en aantrekkelijke pagina's voor thuiswerk](/sns-affiliate-loop/nl/2026/12/10/iteration-141-home-office-hp/), die u ook kunt controleren.
 
 ## Samenvatting
 
@@ -51,5 +51,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Consumentenagentschap "Wet op de specifieke handelstransacties": [pagina](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (gecontroleerd: 2026-12-09)
-- Autoriteit Persoonsgegevens "Wet bescherming persoonsgegevens etc.": [pagina](https://www.ppc.go.jp/personalinfo/) (gecontroleerd: 2026-12-09)
+- Consumentenagentschap "Wet op de specifieke handelstransacties": [pagina](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (gecontroleerd op: 2026-12-09)
+- Autoriteit Persoonsgegevens "Wet bescherming persoonsgegevens etc.": [pagina](https://www.ppc.go.jp/personalinfo/) (gecontroleerd op: 2026-12-09)

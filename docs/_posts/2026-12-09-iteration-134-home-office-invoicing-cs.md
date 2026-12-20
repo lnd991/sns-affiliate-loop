@@ -23,7 +23,7 @@ Když roste počet obchodů pro podnikatele, vystavování faktur a potvrzován�
 
 ## Způsoby správy plateb
 
-- **Plán plateb**: Spravujte plán plateb a plánujte peněžní tok ([finanční plánování podnikatele](/cs/2026/12/09/iteration-120-home-office-finance/) může být také užitečné).
+- **Plán plateb**: Spravujte plán plateb a plánujte peněžní tok ([finanční plánování podnikatele](/sns-affiliate-loop/cs/2026/12/09/iteration-120-home-office-finance/) může být také užitečné).
 - **Volba způsobu platby**: Zvolte způsob platby s ohledem na poplatky a časování.
 - **Potvrzení platby**: Potvrďte platbu a včas vyřešte neuhrazené částky.
 
@@ -56,7 +56,7 @@ Pokud platba po termínu nebyla potvrzena, kontaktujte s následujícími prvky.
 - Před odesláním zkontrolujte, zda nejsou v platebních údajích na naší straně chyby.
 - Uložte datum kontaktu do tabulky správy a určete čas další kontroly.
 
-Souvisejícím článkem je [Fakturační systém a náklady pro domácí práce — daňové body ke kontrole](/cs/2026/12/09/iteration-133-home-office-invoice/), který lze také zkontrolovat.
+Souvisejícím článkem je [Fakturační systém a náklady pro domácí práce — daňové body ke kontrole](/sns-affiliate-loop/cs/2026/12/09/iteration-133-home-office-invoice/), který lze také zkontrolovat.
 
 ## Shrnutí
 

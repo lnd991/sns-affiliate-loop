@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "蟆丞梛遨ｺ豌玲ｸ・ｵ・ｩ溘・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺榊ｴ謇縺ｨ謇句・繧後・遒ｺ隱・"
-description: "蟆丞梛遨ｺ豌玲ｸ・ｵ・ｩ溘ｒ蟆主・縺吶ｋ蜑阪↓縲∫ｽｮ縺榊ｴ謇縲∵焔蜈･繧後・譁ｹ豕輔・崕貅舌・蜿悶ｊ譁ｹ縲√ヵ繧｣繝ｫ繧ｿ繝ｼ縺ｮ謇ｱ縺・√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrola před zavedením malého čističe vzduchu — ověření místa umístění a způsobu údržby"
+description: "Při zvažování zavedení malého čističe vzduchu kolem stolu je před výběrem důležité ověřit místo umístění a způsob údržby. Jako související kontroly se podívejte na kontrolu před zavedením stolního zvlhčovače a na uspořádání stolu při práci z domova."
 category: desk
-translation_key: air-purifier-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: air-purifier-checklist
 image: /assets/img/post-231.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
@@ -13,28 +13,34 @@ lang: cs
 permalink: /cs/2026/12/11/air-purifier-checklist/
 ---
 
-[translation pending: cs]
+Při zvažování zavedení malého čističe vzduchu kolem stolu je před výběrem důležité ověřit místo umístění a způsob údržby. Jako související kontroly se podívejte na [kontrolu před zavedením stolního zvlhčovače](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) a na [uspořádání stolu při práci z domova](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
 
+## Položky kontroly před zavedením
 
-繝・せ繧ｯ縺ｾ繧上ｊ縺ｧ蟆丞梛遨ｺ豌玲ｸ・ｵ・ｩ溘・蟆主・繧呈､懆ｨ弱☆繧句ｴ蜷医・∈縺ｶ蜑阪↓鄂ｮ縺榊ｴ謇縺ｨ謇句・繧後・譁ｹ豕輔ｒ遒ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶る未騾｣縺吶ｋ遒ｺ隱阪→縺励※縲ー蜊謎ｸ雁刈貉ｿ蝎ｨ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)縺ｨ[蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｮ繝・せ繧ｯ謨ｴ逅・(/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Před zavedením ověřte následující položky.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Položka kontroly | Co ověřit |
 | --- | --- |
-| 鄂ｮ縺榊ｴ謇 | 繝・せ繧ｯ荳翫〒譛ｬ菴薙ｒ鄂ｮ縺丞ｴ謇繧呈｡亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 謇句・繧後・譁ｹ豕・| 譛ｬ菴薙・謇句・繧後ｒ陦後≧鬆ｻ蠎ｦ縺ｨ譁ｹ豕輔ｒ譯亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 髮ｻ貅舌・蜿悶ｊ譁ｹ | 髮ｻ貅舌ｒ蜿悶ｋ菴咲ｽｮ縺ｨ謗･邯壽婿豕輔ｒ譯亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ謇ｱ縺・| 繝輔ぅ繝ｫ繧ｿ繝ｼ縺ｮ莠､謠帶凾譛溘→謇ｱ縺・婿繧呈｡亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 繧ｱ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠ | 繧ｱ繝ｼ繝悶Ν繧貞ｼ輔￥邨瑚ｷｯ縺ｨ蜿守ｴ肴婿豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Místo umístění | Bylo ověřeno v návodu místo pro hlavní jednotku na stole |
+| Způsob údržby | Byla ověřena v návodu frekvence a metoda údržby hlavní jednotky |
+| Způsob připojení napájení | Byla ověřena v návodu pozice napájení a způsob připojení |
+| Zacházení s filtrem | Byla ověřena v návodu doba výměny filtru a způsob zacházení |
+| Vedení kabelů | Je známa trasa tažení kabelu a způsob uložení |
+| Podmínky ceny | Je znám způsob zobrazení ceny a skutečná celková částka platby |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∫ｽｮ縺・◆蝣ｴ謇縺ｧ驍ｪ鬲斐↓縺ｪ繧峨↑縺・°縺ｨ縲∵焔蜈･繧後ｒ陦後≧謇矩・ｒ遒ｺ隱阪＠縺ｾ縺吶らｽｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・菴咲ｽｮ繧定ｪｿ謨ｴ縺励∵焔蜈･繧後・謇矩・′蛻・°繧翫↓縺上＞蝣ｴ蜷医・譯亥・繧定ｦ狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓鄂ｮ縺榊ｴ謇縲∵焔蜈･繧後・譁ｹ豕輔・崕貅舌・蜿悶ｊ譁ｹ縲√ヵ繧｣繝ｫ繧ｿ繝ｼ縺ｮ謇ｱ縺・√こ繝ｼ繝悶Ν縺ｮ蜿悶ｊ蝗槭＠縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・鄂ｮ縺・◆蝣ｴ謇縺ｧ驍ｪ鬲斐↓縺ｪ繧峨↑縺・°縺ｨ縲∵焔蜈･繧後ｒ陦後≧謇矩・ｒ遒ｺ隱阪☆繧・- 鄂ｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・菴咲ｽｮ繧定ｪｿ謨ｴ縺励∵焔蜈･繧後・謇矩・′蛻・°繧翫↓縺上＞蝣ｴ蜷医・譯亥・繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Kontrola po zavedení
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Po zavedení ověřte, zda umístěné místo nepřekáží, a postup údržby. Pokud umístění nesedí, upravte pozici; pokud je postup údržby nesrozumitelný, přehodnoťte návod.
+
+## Shrnutí
+
+- Před zavedením ověřit místo umístění, způsob údržby, připojení napájení, zacházení s filtrem, vedení kabelů, podmínky ceny
+- Po zavedení ověřit, zda umístění nepřekáží, a postup údržby
+- Pokud umístění nesedí, upravit pozici; pokud je postup údržby nesrozumitelný, přehodnotit návod
+
+Tento článek obsahuje affiliate reklamu.
+
+## Zdroje
+
+- Úřad pro ochranu spotřebitele „Zákon o prémiových nabídkách a reprezentaci apod.“: [stránka](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (zkontrolováno: 2026-12-11)
+- Ministerstvo zdravotnictví, práce a sociálních věcí „Pokyny pro vhodné zavedení a provádění teleworku a pro jeho podporu“: [stránka](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (zkontrolováno: 2026-12-11)

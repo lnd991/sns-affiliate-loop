@@ -39,7 +39,7 @@ Apabila memerintahkan pembuatan, semak terlebih dahulu output (bilangan halaman,
 
 Sebelum penerbitan, semak hubungi, pautan putus, paparan rosak, paparan telefon pintar, dan selepas penerbitan tetapkan kemas kini maklumat dan penyelenggaraan. Apabila buat sendiri juga, semak tanda hak dan keizinan guna, dan jangan menyalin teks, imej, bahan tanpa keizinan.
 
-Artikel berkaitan ialah [invois dan sistem invois](/sns-affiliate-loop/ms/2026/12/09/iteration-071-invoice-practice/) dan [pembuatan laman web dan halaman tarikan untuk sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-141-home-office-hp/) yang juga boleh disemak.
+Artikel berkaitan ialah [invois dan sistem invois](/sns-affiliate-loop/ms/2026/12/09/iteration-071-invoice-practice/) dan [pembuatan laman web dan halaman tarikan untuk sampingan](/sns-affiliate-loop/ms/2026/12/10/iteration-141-home-office-hp/) yang juga boleh disemak.
 
 ## Ringkasan
 
@@ -51,5 +51,5 @@ Artikel ini mengandungi iklan afiliat.
 
 ## Rujukan
 
-- Agensi Pengguna "Akta Transaksi Komersial Tertentu": [halaman](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (disemak: 2026-12-09)
-- Jawatankuasa Perlindungan Data Peribadi "Akta Perlindungan Data Peribadi dll.": [halaman](https://www.ppc.go.jp/personalinfo/) (disemak: 2026-12-09)
+- Agensi Pengguna "Akta Transaksi Komersial Tertentu": [halaman](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (semak pada: 2026-12-09)
+- Jawatankuasa Perlindungan Data Peribadi "Akta Perlindungan Data Peribadi dll.": [halaman](https://www.ppc.go.jp/personalinfo/) (semak pada: 2026-12-09)

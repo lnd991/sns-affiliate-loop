@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺剰ｳ・侭縺ｨ隗貞ｺｦ縺ｮ遒ｺ隱・"
-description: "繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨ｒ蟆主・縺吶ｋ蜑阪↓縲∫ｽｮ縺剰ｳ・侭縺ｮ螟ｧ縺阪＆縲∫ｽｮ縺榊ｴ謇縲∬ｧ貞ｺｦ隱ｿ謨ｴ縺ｮ譁ｹ豕輔∝ｮ牙ｮ壽ｧ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Controle vóór invoering van een boekenstandaard — controle van te plaatsen materialen en hoek"
+description: "Vóór invoering van een boekenstandaard ordenen we de controleprocedure van de grootte van te plaatsen materialen, opslagplaats op het bureau, hoekregeling, stabiliteit, pagina'sbehandeling en prijsvoorwaarden."
 category: desk
-translation_key: book-stand-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: book-stand-checklist
 image: /assets/img/post-196.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
@@ -13,29 +13,34 @@ lang: nl
 permalink: /nl/2026/12/11/book-stand-checklist/
 ---
 
-[translation pending: nl]
+Wanneer u werkt met open boeken en materialen, kunt u overwegen een boekenstandaard in te voeren. Vóór de keuze is het belangrijk de grootte van te plaatsen materialen en de opslagplaats op het bureau te controleren. Raadpleeg voor plaatsing rond het scherm de [controle vóór invoering van smartphonestandaard](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), en voor de aanpak van leren de [leergewoonten voor thuiswerk en bijwerk](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/).
 
+## Controlepunten vóór invoering
 
-譖ｸ邀阪ｄ雉・侭繧帝幕縺・※菴懈･ｭ縺吶ｋ蝣ｴ蜷医√ヶ繝・け繧ｹ繧ｿ繝ｳ繝峨・蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∫ｽｮ縺剰ｳ・侭縺ｮ螟ｧ縺阪＆縺ｨ繝・せ繧ｯ荳翫・鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶ら判髱｢縺ｾ繧上ｊ縺ｮ鄂ｮ縺肴婿縺ｯ[繧ｹ繝槭・繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)縲∝ｭｦ鄙偵・騾ｲ繧∵婿縺ｯ[蝨ｨ螳・Ρ繝ｼ繧ｯ縺ｨ蜑ｯ讌ｭ縺ｮ蟄ｦ鄙堤ｿ呈・](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Vóór invoering controleert u de volgende punten.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Controlepunt | Wat te controleren |
 | --- | --- |
-| 鄂ｮ縺剰ｳ・侭 | 鄂ｮ縺乗嶌邀阪ｄ雉・侭縺ｮ螟ｧ縺阪＆縺ｨ蜴壹∩縺悟・縺九ｋ縺・|
-| 鄂ｮ縺榊ｴ謇 | 繝・せ繧ｯ荳翫〒繝悶ャ繧ｯ繧ｹ繧ｿ繝ｳ繝峨ｒ鄂ｮ縺代ｋ蝣ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 隗貞ｺｦ隱ｿ謨ｴ | 雉・侭縺ｮ隗貞ｺｦ繧定ｪｿ謨ｴ縺ｧ縺阪ｋ譁ｹ豕輔′縺ゅｋ縺九∵｡亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 螳牙ｮ壽ｧ | 雉・侭繧定ｼ峨○縺溘→縺阪↓蛟偵ｌ縺ｫ縺上＞鄂ｮ縺肴婿縺ｫ縺ｪ縺｣縺ｦ縺・ｋ縺・|
-| 繝壹・繧ｸ縺ｮ謇ｱ縺・| 雉・侭繧帝幕縺・◆縺ｾ縺ｾ繝壹・繧ｸ繧偵ａ縺上ｌ繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Te plaatsen materialen | Zijn de grootte en dikte van te plaatsen boeken en materialen bekend |
+| Opslagplaats | Is er op het bureau een plaats gereserveerd voor de boekenstandaard |
+| Hoekregeling | Is uit de handleiding gecontroleerd of er een methode is om de hoek van materialen te regelen |
+| Stabiliteit | Is de plaatsing zodanig dat hij niet gemakkelijk omvalt als materialen geplaatst worden |
+| Pagina'sbehandeling | Kunnen pagina's omgeslagen worden met open materialen |
+| Prijsvoorwaarden | Zijn de weergavemethode van de prijs en het werkelijke totaalbedrag bekend |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∝ｮ滄圀縺ｫ雉・侭繧堤ｽｮ縺・※縲∬ｧ貞ｺｦ縺ｨ螳牙ｮ壽ｧ繧堤｢ｺ隱阪＠縺ｾ縺吶ょ偵ｌ繧・☆縺・ｴ蜷医・縲∫ｽｮ縺榊ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶ゅ・繝ｼ繧ｸ縺後ａ縺上ｊ縺ｫ縺上＞蝣ｴ蜷医・縲∬ｳ・侭縺ｮ鄂ｮ縺肴婿繧定ｦ狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓鄂ｮ縺剰ｳ・侭縲∫ｽｮ縺榊ｴ謇縲∬ｧ貞ｺｦ隱ｿ謨ｴ縲∝ｮ牙ｮ壽ｧ縲√・繝ｼ繧ｸ縺ｮ謇ｱ縺・∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・雉・侭繧堤ｽｮ縺・※隗貞ｺｦ縺ｨ螳牙ｮ壽ｧ繧堤｢ｺ隱阪☆繧・- 蛟偵ｌ繧・☆縺・ｴ蜷医・縲∫ｽｮ縺榊ｴ謇繧定ｪｿ謨ｴ縺吶ｋ
+## Controle na invoering
 
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Plaats na invoering werkelijk materialen en controleer de hoek en stabiliteit. Als hij gemakkelijk omvalt, stel de opslagplaats bij. Als pagina's moeilijk om te slaan zijn, herzie de plaatsing van materialen.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+## Samenvatting
+
+- Vóór invoering controleren: te plaatsen materialen, opslagplaats, hoekregeling, stabiliteit, pagina'sbehandeling, prijsvoorwaarden
+- Na invoering materialen plaatsen en hoek en stabiliteit controleren
+- Als hij gemakkelijk omvalt, de opslagplaats bijstellen
+
+Dit artikel bevat affiliate-advertenties.
+
+## Bronnen
+
+- Consumentenagentschap „Wet op premies en misleidende voorstellingen e.d.": [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (gecontroleerd op: 2026-12-11)
+- Ministerie van Gezondheid, Arbeid en Welzijn „Richtlijnen voor bevordering van geschikte invoering en uitvoering van thuiswerk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-11)

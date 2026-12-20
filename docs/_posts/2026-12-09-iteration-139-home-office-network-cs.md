@@ -18,7 +18,7 @@ Při práci z domova je porucha linky přímo přerušením práce. Protože se 
 ## Kritéria výběru linky
 
 - **Rychlost a stabilita**: zajistíte rychlost potřebnou pro videokonference a přenos souborů a klade důraz na stabilitu připojení.
-- **Změna poskytovatele/přechod**: když je současná linka nestabilní, zvažte změnu poskytovatele nebo přechod ([4 body kontroly před připojením domácího optického připojení](/cs/2026/12/09/iteration-068-home-internet-line/), [změna poskytovatele optického připojení pro práci z domova](/cs/2026/12/09/iteration-082-home-office-line-switch/) také mohou být užitečné).
+- **Změna poskytovatele/přechod**: když je současná linka nestabilní, zvažte změnu poskytovatele nebo přechod ([4 body kontroly před připojením domácího optického připojení](/sns-affiliate-loop/cs/2026/12/09/iteration-068-home-internet-line/), [změna poskytovatele optického připojení pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-082-home-office-line-switch/) také mohou být užitečné).
 - **Rozlišení drátového a bezdrátového**: pro důležitou práci drátové LAN, pro mobilní zařízení Wi-Fi.
 
 ## Úprava Wi-Fi prostředí
@@ -31,7 +31,7 @@ Při práci z domova je porucha linky přímo přerušením práce. Protože se 
 
 - **Wi-Fi heslo**: nastavíte silné heslo a pravidelně ho měníte.
 - **Hostovská síť**: oddělíte hostovské zařízení do samostatné sítě.
-- **Aktualizace firmware**: držíte firmware routeru aktuální, řešíte zranitelnosti ([síťová bezpečnost pro práci z domova](/cs/2026/12/09/iteration-116-home-office-network-security/) také mohou být užitečné).
+- **Aktualizace firmware**: držíte firmware routeru aktuální, řešíte zranitelnosti ([síťová bezpečnost pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-116-home-office-network-security/) také mohou být užitečné).
 
 ## Oddělení podle příznaků
 

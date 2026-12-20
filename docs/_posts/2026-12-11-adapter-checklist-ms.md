@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "螟画鋤繧｢繝繝励ち縺ｮ蟆主・蜑咲｢ｺ隱・窶・縺､縺ｪ縺千ｫｯ蟄舌→蟇ｾ蠢懊☆繧区ｩ溷勣縺ｮ遒ｺ隱・"
-description: "螟画鋤繧｢繝繝励ち繧貞ｰ主・縺吶ｋ蜑阪↓縲√▽縺ｪ縺千ｫｯ蟄舌・遞ｮ鬘槭∝ｯｾ蠢懊☆繧区ｩ溷勣縲∵磁邯壽婿豕輔∝､ｧ縺阪＆縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Semakan Sebelum Pelaksanaan Penyesuai Penukaran — Semakan Terminal Sambungan dan Peranti Padanan"
+description: "Sebelum melaksanakan penyesuai penukaran, kami menyusun prosedur untuk menyemak jenis terminal sambungan, peranti padanan, kaedah sambungan, saiz, kaedah penyimpanan dan syarat harga."
 category: device
 date: 2026-12-11 00:00:00 +0900
 translation_key: adapter-checklist
@@ -13,28 +13,34 @@ lang: ms
 permalink: /ms/2026/12/11/adapter-checklist/
 ---
 
-[translation pending: ms]
+Apabila menyambung komputer dan peranti pinggir, anda mungkin mempertimbangkan pelaksanaan penyesuai penukaran. Sebelum memilih, adalah penting untuk menyemak jenis terminal sambungan dan peranti padanan. Untuk semakan sambungan, rujuk juga [semakan sebelum pelaksanaan USB-C Hub](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/), dan untuk sambungan video [semakan sebelum pelaksanaan kabel HDMI](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/).
 
+## Item Semakan Sebelum Pelaksanaan
 
-繝代た繧ｳ繝ｳ繧・捉霎ｺ讖溷勣繧呈磁邯壹☆繧句ｴ蜷医∝､画鋤繧｢繝繝励ち縺ｮ蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲√▽縺ｪ縺千ｫｯ蟄舌・遞ｮ鬘槭→蟇ｾ蠢懊☆繧区ｩ溷勣繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶よ磁邯壹∪繧上ｊ縺ｮ遒ｺ隱阪・[USB-C繝上ヶ縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)縲∵丐蜒乗磁邯壹・[HDMI繧ｱ繝ｼ繝悶Ν縺ｮ蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Sebelum melaksanakan penyesuai penukaran, semak item berikut.
 
-螟画鋤繧｢繝繝励ち繧貞ｰ主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Item Semakan | Apa yang disemak |
 | --- | --- |
-| 縺､縺ｪ縺千ｫｯ蟄舌・遞ｮ鬘・| 謗･邯壼・讖溷勣縺ｨ逶ｸ謇句・縺ｮ遶ｯ蟄仙ｽ｢迥ｶ縺悟・縺九ｋ縺・|
-| 蟇ｾ蠢懊☆繧区ｩ溷勣 | 蟇ｾ蠢懈ｩ溷勣縺ｮ譯亥・縺ｧ遒ｺ隱阪＠縺溘° |
-| 謗･邯壽婿豕・| 謗･邯壽焔鬆・′譯亥・縺ｧ蛻・°繧九° |
-| 螟ｧ縺阪＆ | 讖溷勣縺ｾ繧上ｊ縺ｫ蜿弱∪繧句､ｧ縺阪＆縺悟・縺九ｋ縺・|
-| 菫晉ｮ｡譁ｹ豕・| 菴ｿ繧上↑縺・→縺阪↓菫晉ｮ｡縺吶ｋ蝣ｴ謇縺悟・縺九ｋ縺・|
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→螳滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Jenis terminal sambungan | Adakah bentuk terminal peranti sambungan dan pihak lawan diketahui |
+| Peranti padanan | Adakah disahkan dalam panduan peranti padanan |
+| Kaedah sambungan | Adakah prosedur sambungan jelas daripada panduan |
+| Saiz | Adakah saiz yang muat di sekeliling peranti diketahui |
+| Kaedah penyimpanan | Adakah tempat menyimpan semasa tidak digunakan diketahui |
+| Syarat harga | Adakah kaedah paparan harga dan jumlah bayaran sebenar diketahui |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵磁邯壼・縺ｮ遶ｯ蟄舌∈豁｣縺励￥謗･邯壹〒縺阪※縺・ｋ縺九ｒ遒ｺ隱阪＠縺ｾ縺吶よ磁邯壹＠縺ｫ縺上＞蝣ｴ蜷医・縲√▽縺ｪ縺守峩縺励※謗･邯壽婿豕輔ｒ隕狗峩縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓縲√▽縺ｪ縺千ｫｯ蟄舌・遞ｮ鬘槭∝ｯｾ蠢懊☆繧区ｩ溷勣縲∵磁邯壽婿豕輔∝､ｧ縺阪＆縲∽ｿ晉ｮ｡譁ｹ豕輔∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・縲∵磁邯壼・縺ｮ遶ｯ蟄舌∈豁｣縺励￥謗･邯壹〒縺阪※縺・ｋ縺狗｢ｺ隱阪☆繧・- 謗･邯壹＠縺ｫ縺上＞蝣ｴ蜷医・縲√▽縺ｪ縺守峩縺励※謗･邯壽婿豕輔ｒ隕狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+## Semakan Selepas Pelaksanaan
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Selepas pelaksanaan, semak sama ada sambungan ke terminal peranti sambungan dibuat dengan betul. Jika sambungan sukar, sambung semula dan semak semula kaedah sambungan.
+
+## Ringkasan
+
+- Sebelum pelaksanaan semak jenis terminal sambungan, peranti padanan, kaedah sambungan, saiz, kaedah penyimpanan dan syarat harga
+- Selepas pelaksanaan semak sama ada sambungan ke terminal peranti sambungan dibuat dengan betul
+- Jika sambungan sukar, sambung semula dan semak semula kaedah sambungan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Agensi Pengguna "Undang-Undang Hadiah dan Perwakilan dll.": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-11)
+- Kementerian Kesihatan, Buruh dan Kebajikan "Garis Panduan bagi Promosi Pelaksanaan Telework yang Sesuai": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-11)

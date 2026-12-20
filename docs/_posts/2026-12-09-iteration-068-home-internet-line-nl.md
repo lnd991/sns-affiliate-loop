@@ -46,7 +46,7 @@ Totdat de installatie van de nieuwe verbinding en de verbindingscontrole zijn vo
 - Opzegvoorwaarden van de huidige verbinding
 - LAN-specificaties van de te gebruiken computer
 
-Een verwant artikel is [overschakelen van fiber-optic provider voor thuiswerk en administratieve procedures](/nl/2026/12/09/iteration-082-home-office-line-switch/) en [informatiebeveiliging voor thuiswerk](/nl/2026/12/09/iteration-075-home-office-security/), die u ook kunt controleren.
+Een verwant artikel is [overschakelen van fiber-optic provider voor thuiswerk en administratieve procedures](/sns-affiliate-loop/nl/2026/12/09/iteration-082-home-office-line-switch/) en [informatiebeveiliging voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-075-home-office-security/), die u ook kunt controleren.
 
 ## Samenvatting
 
@@ -59,6 +59,6 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- NTT East Japan "Nieuwe aanvraag Flet's Hikari": [pagina](https://flets.com/flets-hikari/application/) (gecontroleerd: 2026-12-09)
-- NTT East Japan "Flet's Hikari Next (voor vrijstaande woningen)": [pagina](https://flets.com/flets-hikari/next/) (gecontroleerd: 2026-12-09)
-- NTT East Japan "Verbeterpunten communicatiesnelheid": [pagina](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (gecontroleerd: 2026-12-09)
+- NTT East Japan "Nieuwe aanvraag Flet's Hikari": [pagina](https://flets.com/flets-hikari/application/) (gecontroleerd op: 2026-12-09)
+- NTT East Japan "Flet's Hikari Next (voor vrijstaande woningen)": [pagina](https://flets.com/flets-hikari/next/) (gecontroleerd op: 2026-12-09)
+- NTT East Japan "Verbeterpunten communicatiesnelheid": [pagina](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (gecontroleerd op: 2026-12-09)

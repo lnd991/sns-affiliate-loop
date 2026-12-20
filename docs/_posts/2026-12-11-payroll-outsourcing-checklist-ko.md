@@ -1,112 +1,44 @@
 ---
-
-
 layout: "post"
-title: "          "
-description: "   ,     , , ,     ."
-category: "business"
-translation_key: "payroll-outsourcing-checklist"
-lang: "ko"
-permalink: "/ko/2026/12/11/payroll-outsourcing-checklist/"
+title: "급여 계산 대행 발주 절차 — 업무 범위의 확인과 진행 방법"
+description: "급여 계산 대행을 발주할 때 대상 업무의 범위, 정보 공유 방법, 요금 조건, 계약 기간, 개인정보 다루기를 확인하는 절차를 정리합니다."
+category: business
+translation_key: payroll-outsourcing-checklist
+lang: ko
+permalink: /ko/2026/12/11/payroll-outsourcing-checklist/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-173.svg"
-
-
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
 affiliate_advertiser: "EMEAO!"
 ---
 
-이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
+직원을 고용하면 급여 계산의 업무량이 늘어나는 경우가 있습니다. 외부에 맡길 때는 대상 업무의 범위와 정보 공유 방법을 먼저 확인해 두는 것이 중요합니다. 개업 준비는 [개업신고 제출 절차](/sns-affiliate-loop/ko/2026/12/11/business-opening-notification-checklist/), 경비 정리는 [프리랜서의 경비 계상과 청구 절차](/sns-affiliate-loop/ko/2026/12/09/iteration-115-home-office-freelance-business/) 글도 참고하세요.
 
-급여 대행을 도입할 때, 처리할 급여의 범위와 배치 장소를 먼저 확인해 두는 것이 중요합니다. 사업 개설 방법은 [사업 개시 신고서 제출 순서]와, 프리랜서 경비 관리는 [프리랜서의 경비 계산과 청구 수속]도 참고하세요.
+## 발주 전 확인 항목
 
-
-
-
-
-## 도입 전 확인 항목
-
-
-
-
-
-도입하기 전에, 다음 항목을 확인합니다.
-
-
-
-
+발주하기 전에 다음 항목을 확인합니다.
 
 | 확인 항목 | 확인할 내용 |
-
-
 | --- | --- |
+| 대상 업무의 범위 | 급여 계산 중 맡길 업무의 범위를 알 수 있는가 |
+| 정보 공유 방법 | 직원 정보와 근무 정보를 넘기는 방법과 시기가 정해져 있는가 |
+| 개인정보 다루기 | 개인정보의 보관 장소와 이용하는 범위를 알 수 있는가 |
+| 요금 조건 | 요금의 표시 방식과 실제 결제 총액을 알 수 있는가 |
+| 계약 기간 | 최소 계약 기간과 해지 절차를 알 수 있는가 |
+| 확인 흐름 | 계산 결과의 확인 방법과 수정 요청 방법을 알 수 있는가 |
 
+## 발주 후 확인
 
-| 처리할 급여의 범위 | 처리할 급여의 종류와 양 |
-
-
-| 배치 장소 | 두는 장소 |
-
-
-| 사용 방법 | 사용 방법 |
-
-
-| 크기 | 크기 |
-
-
-| 보관 방법 | 보관 방법 |
-
-
-| 가격 조건 | 가격의 표시 방식과 실제 결제 총액 |
-
-
-
-
-
-## 도입 후 확인
-
-
-
-
-
-도입したら, 실제로 급여 대행을 사용하여, 급여가 잘 처리되는지와 배치 장소에 드는지 확인합니다. 배치 장소가 맞지 않는 경우에는, 두는 장소를 조정합니다. 관련하는 기사로서, [사업 개시 신고서 제출 순서]와 [프리랜서의 경비 계산과 청구 수속]도 함께 확인할 수 있습니다.
-
-
-
-
+의뢰가 시작되면 정보의 인수인계가 업무 흐름에 맞는지를 확인합니다. 대상 업무의 범위가 바뀌는 경우에는 의뢰 전에 범위와 요금 조건을 확인합니다. 개인정보는 업무상 필요한 범위에서 다루고, 불필요해진 정보의 취급을 다시 봅니다.
 
 ## 정리
 
-
-
-
-
-- 도입 전에 쓸 내용의 범위와 배치 장소, 사용 방법, 크기, 보관 방법, 가격 조건을 확인한다
-
-
-- 도입 후는 실제로 급여 대행을 사용하여, 급여가 잘 처리되는지와 배치 장소에 드는지 확인한다
-
-
-- 배치 장소가 맞지 않는 경우에는, 두는 장소를 조정한다
-
-
-
-
-
-
-
-
+- 발주 전에 대상 업무의 범위, 정보 공유 방법, 개인정보 다루기, 요금 조건, 계약 기간, 확인 흐름을 확인한다
+- 업무 범위가 바뀌는 경우에는 의뢰 전에 범위와 요금 조건을 확인한다
+- 개인정보는 업무상 필요한 범위에서 다루고, 불필요해진 정보의 취급을 다시 본다
 
 ## 출처
 
-
-
-
-
-- 소비자청「景品表示法等」: [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
-
-
-- 고용노동부「재택 근무의 적절한 도입 및 실시 추진을 위한 가이드라인」: [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)
-
-
+- 일본 후생노동성 「부업·겸업」: [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (확인일: 2026-12-11)
+- 일본 소비자청(Consumer Affairs Agency) 「경품표시법 등」: [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)

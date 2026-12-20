@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "AI險倅ｺ倶ｽ懈・繝・・繝ｫ縺ｮ遒ｺ隱肴焔鬆・窶・荳区嶌縺阪・蜃ｺ蜈ｸ遒ｺ隱阪→繝輔ぃ繧ｯ繝医メ繧ｧ繝・け"
-description: "AI險倅ｺ倶ｽ懈・繝・・繝ｫ縺ｧ荳区嶌縺阪ｒ菴懊ｋ縺ｨ縺阪↓縲∝・蜈ｸ縺ｮ遒ｺ隱阪∵焚蛟､繧・崋譛牙錐隧槭・陬丈ｻ倥￠縲∬｡ｨ迴ｾ縺ｮ隕狗峩縺励ｒ陦後≧謇矩・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Kontrollförfarande för AI-artikelskrivningsverktyg — verifiering av utkastets källor och faktakontroll"
+description: "När man skapar ett utkast med AI-artikelskrivningsverktyg ordnar vi förfarandet för källverifiering, beläggning av tal och egennamn samt omprövning av formuleringar."
 category: business
-translation_key: ai-article-writing-checklist
 date: 2026-12-11 00:00:00 +0900
+translation_key: ai-article-writing-checklist
 image: /assets/img/post-161.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
@@ -13,29 +13,34 @@ lang: sv
 permalink: /sv/2026/12/11/ai-article-writing-checklist/
 ---
 
-[translation pending: sv]
+Även när man skapar ett utkast med AI-artikelskrivningsverktyg behöver en människa genomföra kontrollförfarandet före publicering. Särskilt för tal och egennamn ska man verifiera underlaget, och för formuleringar av visning och villkor ompröva om det inte finns avvikelser från det faktiska innehållet. För innehållsplanering se [sätt att bedriva innehållsmarknadsföring](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), och för kontroll av artiklar med annons [visning, innehåll och samarbetsverifiering innan affiliatereklam läggs in i en artikel](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/).
 
+## Kontrollpunkter före publicering
 
-AI險倅ｺ倶ｽ懈・繝・・繝ｫ縺ｧ荳区嶌縺阪ｒ菴懊ｋ蝣ｴ蜷医〒繧ゅ∝・髢句燕縺ｮ遒ｺ隱肴焔鬆・・莠ｺ縺瑚｡後≧蠢・ｦ√′縺ゅｊ縺ｾ縺吶ら音縺ｫ縲∵焚蛟､繧・崋譛牙錐隧槭・譬ｹ諡繧堤｢ｺ隱阪＠縲∬｡ｨ遉ｺ繧・擅莉ｶ縺ｮ陦ｨ迴ｾ縺ｯ螳滄圀縺ｮ蜀・ｮｹ縺ｨ鬟溘＞驕輔＞縺後↑縺・°繧定ｦ狗峩縺励∪縺吶ら匱菫｡蜀・ｮｹ縺ｮ莨∫判縺ｯ[繧ｳ繝ｳ繝・Φ繝・・繝ｼ繧ｱ繝・ぅ繝ｳ繧ｰ縺ｮ騾ｲ繧∵婿](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)縲∝ｺ・相繧貞性繧險倅ｺ九・遒ｺ隱阪・[繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧定ｨ倅ｺ九↓蜈･繧後ｋ蜑阪・陦ｨ遉ｺ繝ｻ蜀・ｮｹ繝ｻ謠先声遒ｺ隱江(/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蜈ｬ髢句燕縺ｮ遒ｺ隱埼・岼
+När utkastet är klart, kontrollera följande punkter.
 
-荳区嶌縺阪′縺ｧ縺阪◆繧峨∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Kontrollpunkt | Vad som kontrolleras |
 | --- | --- |
-| 蜃ｺ蜈ｸ | 荳ｻ蠑ｵ縺ｮ譬ｹ諡縺ｨ縺ｪ繧倶ｸ谺｡雉・侭縺檎｢ｺ隱阪〒縺阪∫｢ｺ隱肴律縺瑚ｨ倬鹸縺輔ｌ縺ｦ縺・ｋ縺・|
-| 謨ｰ蛟､ | 謨ｰ蛟､繧・ｵｱ險医′縲∝・蜈ｸ縺ｮ險倩ｼ峨←縺翫ｊ縺ｫ霆｢險倥＆繧後※縺・ｋ縺・|
-| 蝗ｺ譛牙錐隧・| 莨夂､ｾ蜷阪・蝠・刀蜷阪・莠ｺ迚ｩ蜷阪↑縺ｩ縺ｮ陦ｨ險倥↓隱､繧翫′縺ｪ縺・° |
-| 譚｡莉ｶ縺ｮ陦ｨ迴ｾ | 譁咎≡繝ｻ譛滄俣繝ｻ譚｡莉ｶ縺ｪ縺ｩ縺ｮ陦ｨ遉ｺ縺後∝ｮ滄圀縺ｮ蜀・ｮｹ縺ｨ鬟溘＞驕輔▲縺ｦ縺・↑縺・° |
-| 譁ｭ螳壹・陦ｨ迴ｾ | 譬ｹ諡縺ｮ縺ｪ縺・妙螳壹∝柑譫懊・菫晁ｨｼ縲・・ｽ阪・荳ｻ蠑ｵ縺悟性縺ｾ繧後※縺・↑縺・° |
-| 譁・ｫ縺ｮ謨ｴ縺域婿 | 隱ｭ縺ｿ謇九↓莨昴ｏ繧矩・ｺ上→縲・㍾隍・☆繧玖ｪｬ譏弱′縺ｪ縺・° |
+| Källa | Finns en primärkälla som underlag för påståendet tillgänglig och är verifikationsdatumet registrerat |
+| Tal | Är tal och statistik överförda som angivits i källan |
+| Egennamn | Finns inga fel i stavning av företagsnamn, produktnamn, personnamn etc. |
+| Villkorsformulering | Är visningar av pris, period, villkor etc. inte i strid med det faktiska innehållet |
+| Påståendeformulering | Finns inga obefogade påståenden, effectgarantier, rangordningsanspråk |
+| Textordning | Är ordningen tydlig för läsaren och finns inga dubbla förklaringar |
 
-## 隕狗峩縺励・騾ｲ繧∵婿
+## Tillvägagångssätt för omprövning
 
-遒ｺ隱阪・縲∽ｺ句ｮ溘・遒ｺ隱阪→譁・ｫ縺ｮ隕狗峩縺励ｒ蛻・￠縺ｾ縺吶ゅ∪縺壼・蜈ｸ縺ｨ謨ｰ蛟､繧堤・蜷医＠縲∵ｬ｡縺ｫ譚｡莉ｶ繧・妙螳壹・陦ｨ迴ｾ繧堤せ讀懊＠縺ｾ縺吶よ怙蠕後↓縲・夊ｪｭ縺励※隱ｭ縺ｿ縺ｫ縺上＞邂・園繧堤峩縺励∪縺吶り｡ｨ遉ｺ縺ｮ閠・∴譁ｹ縺ｯ豸郁ｲｻ閠・ｺ√・雉・侭繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 縺ｾ縺ｨ繧・
-- 蜈ｬ髢句燕縺ｫ蜃ｺ蜈ｸ縲∵焚蛟､縲∝崋譛牙錐隧槭∵擅莉ｶ縺ｮ陦ｨ迴ｾ縲∵妙螳壹・陦ｨ迴ｾ縲∵枚遶縺ｮ謨ｴ縺域婿繧堤｢ｺ隱阪☆繧・- 莠句ｮ溘・辣ｧ蜷医→譁・ｫ縺ｮ隕狗峩縺励ｒ蛻・￠縺ｦ陦後＞縲∵ｹ諡縺ｮ縺ｪ縺・妙螳壹ｒ谿九＆縺ｪ縺・- 蠎・相繧貞性繧險倅ｺ九・陦ｨ遉ｺ縺ｨ謠先声譚｡莉ｶ繧ゅ≠繧上○縺ｦ遒ｺ隱阪☆繧・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-## 蜿り・ｳ・侭
+Dela kontrollen i faktauträkning och textomprövning. Jämför först källor och tal, kontrollera sedan villkors- och påståendeformuleringar. Läs till sist igenom allt och rätta svårlästa delar. Se även Konsumentverkets material för tankar om visning.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+## Sammanfattning
+
+- Före publicering kontrollera källa, tal, egennamn, villkorsformulering, påståendeformulering, textordning
+- Utför faktauträkning och textomprövning åtskilt, lämna inte obefogade påståenden
+- I artiklar med annons kontrollera också visning och samarbetsvillkor
+
+Denna artikel innehåller affiliate-annonser.
+
+## Källor
+
+- Konsumentverket „Lagen om presenter och vilseledande representation etc.": [sida](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrollerad: 2026-12-11)
+- Häls-, arbets- och välfärdsdepartementet „Riktlinjer för främjande av lämplig införsel och genomförande av distansarbete": [sida](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrollerad: 2026-12-11)

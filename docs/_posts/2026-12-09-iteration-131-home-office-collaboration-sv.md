@@ -23,14 +23,14 @@ Vid hemarbete och sidolinje är fjärrsamarbete med teammedlemmar och kunder vik
 
 ## Praktik för fjärrsamarbete
 
-- **Regelbundna möten": Håll regelbundna onlinemöten, dela framsteg och utmaningar ([hur man genomför onlinemöten](/sv/2026/12/09/iteration-107-home-office-communication/) kan också vara användbart).
-- **Delning av filer och dokument": Integrera molnlagring och dokumenthantering, effektivisera fildelning ([datahantering för hemarbete](/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbart).
-- **Uppgiftshantering": Använd projekt- eller uppgiftshanteringsverktyg, visualisera uppgifter och deadlines ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbara).
+- **Regelbundna möten": Håll regelbundna onlinemöten, dela framsteg och utmaningar ([hur man genomför onlinemöten](/sns-affiliate-loop/sv/2026/12/09/iteration-107-home-office-communication/) kan också vara användbart).
+- **Delning av filer och dokument": Integrera molnlagring och dokumenthantering, effektivisera fildelning ([datahantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-126-home-office-data/) kan också vara användbart).
+- **Uppgiftshantering": Använd projekt- eller uppgiftshanteringsverktyg, visualisera uppgifter och deadlines ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbara).
 
 ## Integration av hemmiljö och teamsamarbete
 
-- **Hemmiljö och samarbete": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och teamsamarbete för att stödja samarbete.
-- **Tidshantering och samarbete": Tidshantering ([tidshantering för hemarbete](/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar) och samarbete för effektivt samarbete.
+- **Hemmiljö och samarbete": Integrera hemmiljön ([omfattande design av hemarbetsplats](/sns-affiliate-loop/sv/2026/12/09/iteration-122-home-office-environment/) kan också vara användbar) och teamsamarbete för att stödja samarbete.
+- **Tidshantering och samarbete": Tidshantering ([tidshantering för hemarbete](/sns-affiliate-loop/sv/2026/12/09/iteration-108-home-office-scheduling/) kan också vara användbar) och samarbete för effektivt samarbete.
 
 ## Sammanfattning
 

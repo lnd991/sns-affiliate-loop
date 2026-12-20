@@ -23,14 +23,14 @@ Bij thuiswerk en zij-in komsten bepalen zelfmanagement en doorzettingsvermogen h
 
 ## Zelfmanagement bij thuiswerk
 
-- **Tijdblokken**: Werk in tijdblokken, duidelijke scheiding tussen focustijd en pauzes ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn).
-- **Visualisatie van taken**: ToDo-lijst, kanbanbord voor visualisatie van voortgang ([databeheer voor thuiswerk](/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
+- **Tijdblokken**: Werk in tijdblokken, duidelijke scheiding tussen focustijd en pauzes ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn).
+- **Visualisatie van taken**: ToDo-lijst, kanbanbord voor visualisatie van voortgang ([databeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-126-home-office-data/) kan ook nuttig zijn).
 - **Evaluatie en verbetering**: Regelmatige evaluatie om verbeterpunten van zelfmanagement te identificeren.
 
 ## Integratie van thuismilieu en zelfmanagement
 
-- **Thuismilieu en zelfmanagement**: Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en zelfmanagement om zelfmanagement te ondersteunen.
-- **Stresbeheer en zelfmanagement": Integreer stresbeheer ([stresbeheer voor thuiswerk](/nl/2026/12/09/iteration-124-home-office-stress/) kan ook nuttig zijn) en zelfmanagement om geestelijke/lichamelijke gezondheid en productiviteit te verbinden.
+- **Thuismilieu en zelfmanagement**: Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en zelfmanagement om zelfmanagement te ondersteunen.
+- **Stresbeheer en zelfmanagement": Integreer stresbeheer ([stresbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-124-home-office-stress/) kan ook nuttig zijn) en zelfmanagement om geestelijke/lichamelijke gezondheid en productiviteit te verbinden.
 
 ## Samenvatting
 
@@ -44,5 +44,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-10)

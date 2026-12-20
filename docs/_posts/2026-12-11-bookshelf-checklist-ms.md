@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "譛ｬ譽壹・蟆主・蜑咲｢ｺ隱・窶・鄂ｮ縺乗悽縺ｨ鄂ｮ縺榊ｴ謇縺ｮ遒ｺ隱・"
-description: "譛ｬ譽壹ｒ蟆主・縺吶ｋ蜑阪↓縲∫ｽｮ縺乗悽縺ｮ遽・峇縲∫ｽｮ縺榊ｴ謇縲∝､ｧ縺阪＆縲∵｣壹・謨ｰ縲∫ｵ・∩遶九※譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧区焔鬆・ｒ謨ｴ逅・＠縺ｾ縺吶・"
+title: "Semakan Sebelum Pelaksanaan Rak Buku — Semakan Buku Diletakkan dan Tempat Simpanan"
+description: "Sebelum melaksanakan rak buku, kami menyusun prosedur untuk menyemak skop buku diletakkan, tempat simpanan, saiz, bilangan rak, kaedah pemasangan dan syarat harga."
 category: desk
 date: 2026-12-11 00:00:00 +0900
 translation_key: bookshelf-checklist
@@ -13,30 +13,36 @@ lang: ms
 permalink: /ms/2026/12/11/bookshelf-checklist/
 ---
 
-[translation pending: ms]
+Apabila meletakkan buku secara berkumpulan, anda mungkin mempertimbangkan pelaksanaan rak buku. Sebelum memilih, penting untuk menyemak skop buku diletakkan dan tempat simpanan. Untuk alat menegakkan buku rujuk [semakan sebelum pelaksanaan penahan buku](/sns-affiliate-loop/2026/12/11/bookend-checklist/), dan untuk simpanan dokumen berdiri [semakan sebelum pelaksanaan rak fail](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
 
+## Item Semakan Sebelum Pelaksanaan
 
-譛ｬ繧偵∪縺ｨ繧√※鄂ｮ縺丞ｴ蜷医∵悽譽壹・蟆主・繧呈､懆ｨ弱☆繧九％縺ｨ縺後≠繧翫∪縺吶る∈縺ｶ蜑阪↓縲∫ｽｮ縺乗悽縺ｮ遽・峇縺ｨ鄂ｮ縺榊ｴ謇繧堤｢ｺ隱阪＠縺ｦ縺翫￥縺薙→縺悟､ｧ蛻・〒縺吶よ悽繧堤ｫ九※繧矩％蜈ｷ縺ｯ[繝悶ャ繧ｯ繧ｨ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/bookend-checklist/)縲∵嶌鬘槭ｒ遶九※繧句庶邏阪・[繝輔ぃ繧､繝ｫ繧ｹ繧ｿ繝ｳ繝峨・蟆主・蜑咲｢ｺ隱江(/sns-affiliate-loop/2026/12/11/file-stand-checklist/)繧ょ盾閠・↓縺励※縺上□縺輔＞縲・
-## 蟆主・蜑阪・遒ｺ隱埼・岼
+Sebelum pelaksanaan, semak item berikut.
 
-蟆主・縺吶ｋ蜑阪↓縲∵ｬ｡縺ｮ鬆・岼繧堤｢ｺ隱阪＠縺ｾ縺吶・
-| 遒ｺ隱埼・岼 | 遒ｺ隱阪☆繧九％縺ｨ |
+| Item Semakan | Apa yang disemak |
 | --- | --- |
-| 鄂ｮ縺乗悽縺ｮ遽・峇 | 鄂ｮ縺乗悽縺ｮ遞ｮ鬘槭→驥上′豎ｺ縺ｾ縺｣縺ｦ縺・ｋ縺・|
-| 鄂ｮ縺榊ｴ謇 | 譛ｬ譽壹ｒ鄂ｮ縺丞ｴ謇縺檎｢ｺ菫昴〒縺阪※縺・ｋ縺・|
-| 螟ｧ縺阪＆ | 鄂ｮ縺榊ｴ謇縺ｫ蜈･繧句､ｧ縺阪＆縺九∵｡亥・縺ｧ蛻・°繧九° |
-| 譽壹・謨ｰ | 譽壹・謨ｰ縺後∵｡亥・縺ｧ蛻・°繧九° |
-| 邨・∩遶九※譁ｹ | 邨・∩遶九※繧区婿豕輔′蛻・°繧九° |
-| 譁咎≡譚｡莉ｶ | 譁咎≡縺ｮ陦ｨ遉ｺ譁ｹ豕輔→縲∝ｮ滄圀縺ｮ謾ｯ謇慕ｷ城｡阪′蛻・°繧九° |
+| Skop buku diletakkan | Adakah jenis dan jumlah buku diletakkan ditentukan |
+| Tempat simpanan | Adakah tempat meletakkan rak buku disediakan |
+| Saiz | Adakah saiz yang muat ke tempat simpanan diketahui daripada panduan |
+| Bilangan rak | Adakah bilangan rak diketahui daripada panduan |
+| Kaedah pemasangan | Adakah kaedah pemasangan diketahui |
+| Syarat harga | Adakah kaedah paparan harga dan jumlah bayaran sebenar diketahui |
 
-## 蟆主・蠕後・遒ｺ隱・
-蟆主・縺励◆繧峨∵悽繧堤ｽｮ縺・※縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°縺ｨ縲∝叙繧雁・縺励ｄ縺吶＞縺九ｒ遒ｺ隱阪＠縺ｾ縺吶ょ・繧峨↑縺・ｴ蜷医・縲∫ｽｮ縺乗悽縺ｮ遽・峇繧定ｦ狗峩縺励∪縺吶らｽｮ縺榊ｴ謇縺悟粋繧上↑縺・ｴ蜷医・縲∫ｽｮ縺丞ｴ謇繧定ｪｿ謨ｴ縺励∪縺吶・
-## 縺ｾ縺ｨ繧・
-- 蟆主・蜑阪↓譛ｬ縺ｮ遽・峇縲∫ｽｮ縺榊ｴ謇縲∝､ｧ縺阪＆縲∵｣壹・謨ｰ縲∫ｵ・∩遶九※譁ｹ縲∵侭驥第擅莉ｶ繧堤｢ｺ隱阪☆繧・- 蟆主・蠕後・譛ｬ繧堤ｽｮ縺・※縲∫ｽｮ縺榊ｴ謇縺ｫ蜈･繧九°縺ｨ縲∝叙繧雁・縺励ｄ縺吶＞縺狗｢ｺ隱阪☆繧・- 蜈･繧峨↑縺・ｴ蜷医・縲∫ｽｮ縺乗悽縺ｮ遽・峇繧定ｦ狗峩縺・
-縺薙・險倅ｺ九↓縺ｯ繧｢繝輔ぅ繝ｪ繧ｨ繧､繝亥ｺ・相繧貞性縺ｿ縺ｾ縺吶・
-縺ゅｏ縺帙※隱ｭ縺ｿ縺溘＞: [譛ｬ譽壹・霆｢蛟偵・關ｽ荳九ｒ髦ｲ縺仙燕縺ｮ遒ｺ隱・窶・鄂ｮ縺榊ｴ謇繝ｻ遨阪∩譁ｹ繝ｻ蝗ｺ螳壹・鬆・↓隕九ｋ](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+## Semakan Selepas Pelaksanaan
 
-## 蜿り・ｳ・侭
+Selepas pelaksanaan, letakkan buku dan semak sama ada muat ke tempat simpanan dan mudah dikeluarkan. Jika tidak muat, semak semula skop buku diletakkan. Jika tempat simpanan tidak sesuai, laraskan tempat meletakkan.
 
-- 豸郁ｲｻ閠・ｺ√梧勹蜩∬｡ｨ遉ｺ豕慕ｭ峨・ [繝壹・繧ｸ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (遒ｺ隱肴律: 2026-12-11)
-- 蜴夂函蜉ｴ蜒咲怐縲後ユ繝ｬ繝ｯ繝ｼ繧ｯ縺ｮ驕ｩ蛻・↑蟆主・蜿翫・螳滓命縺ｮ謗ｨ騾ｲ縺ｮ縺溘ａ縺ｮ繧ｬ繧､繝峨Λ繧､繝ｳ縲・ [繝壹・繧ｸ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (遒ｺ隱肴律: 2026-12-11)
+Turut disarankan dibaca: [Semakan sebelum mencegah terbalik dan jatuh rak buku — semakan mengikut susunan tempat letak, cara susun dan pengukuhan](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+
+## Ringkasan
+
+- Sebelum pelaksanaan semak skop buku, tempat simpanan, saiz, bilangan rak, kaedah pemasangan, syarat harga
+- Selepas pelaksanaan letakkan buku dan semak muat ke tempat dan kemudahan keluarkan
+- Jika tidak muat, semak semula skop buku diletakkan
+
+Artikel ini mengandungi iklan afiliat.
+
+## Rujukan
+
+- Agensi Pengguna "Undang-Undang Hadiah dan Perwakilan dll.": [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (semak pada: 2026-12-11)
+- Kementerian Kesihatan, Buruh dan Kebajikan "Garis Panduan bagi Promosi Pelaksanaan Telework yang Sesuai": [halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (semak pada: 2026-12-11)

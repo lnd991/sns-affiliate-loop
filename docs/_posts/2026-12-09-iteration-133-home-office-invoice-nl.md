@@ -23,8 +23,8 @@ Bij thuiswerk en zij-in komsten is het factuursysteem en de verwerking van koste
 
 ## Verwerking van kosten
 
-- **Registratie van kosten": Registreer kosten nauwkeurig en voer belastingverwerking uit ([facturatie voor freelancers thuiswerk](/nl/2026/12/09/iteration-115-home-office-freelance-business/) kan ook nuttig zijn).
-- **Financiële planning en kosten": Integreer financiële planning ([financiële planning voor zij-in komsten](/nl/2026/12/09/iteration-120-home-office-finance/) kan ook nuttig zijn) en kosten om kasstroom te beheren.
+- **Registratie van kosten": Registreer kosten nauwkeurig en voer belastingverwerking uit ([facturatie voor freelancers thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/) kan ook nuttig zijn).
+- **Financiële planning en kosten": Integreer financiële planning ([financiële planning voor zij-in komsten](/sns-affiliate-loop/nl/2026/12/09/iteration-120-home-office-finance/) kan ook nuttig zijn) en kosten om kasstroom te beheren.
 
 ## Thuiswerk en factuursysteem
 
@@ -52,5 +52,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- e-Gov wetten zoeken "Omzetbelastingwet": [pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd: 2026-12-10)
+- e-Gov wetten zoeken "Omzetbelastingwet": [pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Zij-in komsten en gezamenlijk werk": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (gecontroleerd op: 2026-12-10)

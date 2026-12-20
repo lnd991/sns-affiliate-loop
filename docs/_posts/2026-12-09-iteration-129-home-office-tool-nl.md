@@ -23,14 +23,14 @@ Bij thuiswerk en zij-in komsten kunt u productiviteit en efficiëntie verhogen d
 
 ## Manieren van gebruik van remote-tools
 
-- **Collaboratie**: Gebruik tools geschikt voor teamwerk ([communicatietools voor thuiswerk](/nl/2026/12/09/iteration-109-home-office-communication-tools/) kunnen ook nuttig zijn).
+- **Collaboratie**: Gebruik tools geschikt voor teamwerk ([communicatietools voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-109-home-office-communication-tools/) kunnen ook nuttig zijn).
 - **Bestandsdelen**: Integreer bestandsdelen en documentbeheer, stroomlijn de informatiestroom.
-- **Projectbeheer**: Gebruik projectbeheertools, visualiseer taken en voortgang ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kunnen ook nuttig zijn).
+- **Projectbeheer**: Gebruik projectbeheertools, visualiseer taken en voortgang ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kunnen ook nuttig zijn).
 
 ## Integratie van thuismilieu en tools
 
-- **Thuismilieu en tools**: Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en toolgebruik om de productiviteit te verhogen.
-- **Tijdbeheer en tools**: Tijdbeheer ([tijdbeheer voor thuiswerk](/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn) en toolgebruik om de productiviteit te verhogen.
+- **Thuismilieu en tools**: Integreer het thuismilieu ([compleet ontwerp van thuiswerkplek](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/) kan ook nuttig zijn) en toolgebruik om de productiviteit te verhogen.
+- **Tijdbeheer en tools**: Tijdbeheer ([tijdbeheer voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/) kan ook nuttig zijn) en toolgebruik om de productiviteit te verhogen.
 
 ## Samenvatting
 
@@ -44,5 +44,5 @@ Dit artikel bevat affiliate-advertenties.
 
 ## Bronnen
 
-- IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd: 2026-12-10)
-- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd: 2026-12-10)
+- IPA "Richtlijnen voor informatiebeveiliging voor MKB": [pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (gecontroleerd op: 2026-12-10)
+- Ministerie van Gezondheid, Arbeid en Welzijn "Richtlijnen voor adequate invoering en uitvoering van telework": [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (gecontroleerd op: 2026-12-10)
