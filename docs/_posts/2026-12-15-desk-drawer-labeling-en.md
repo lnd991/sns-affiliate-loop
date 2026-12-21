@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55008.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%99%E3%83%AB%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=label%20maker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

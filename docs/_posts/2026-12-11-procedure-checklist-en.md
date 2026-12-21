@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20instructions%20book&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

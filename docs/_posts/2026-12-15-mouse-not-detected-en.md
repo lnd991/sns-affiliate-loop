@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56021.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=computer%20mouse&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

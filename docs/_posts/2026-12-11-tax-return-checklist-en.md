@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=tax%20return&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

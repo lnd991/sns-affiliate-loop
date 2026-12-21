@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/string-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%BF%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=string%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

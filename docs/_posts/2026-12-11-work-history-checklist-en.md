@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/work-history-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=resume&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

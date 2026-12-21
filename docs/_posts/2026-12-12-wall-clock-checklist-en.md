@@ -9,7 +9,7 @@ permalink: /en/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=wall%20clock&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

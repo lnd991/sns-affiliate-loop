@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/thank-you-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-414.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=thank%20you%20letter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

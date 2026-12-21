@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/power-strip-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52011.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

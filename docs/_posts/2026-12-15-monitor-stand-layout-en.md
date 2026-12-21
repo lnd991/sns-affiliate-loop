@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/monitor-stand-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52213.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

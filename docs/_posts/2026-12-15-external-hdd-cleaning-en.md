@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52210.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

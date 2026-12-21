@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/desk-mat-sliding/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54015.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/display-resolution-changed/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55001.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

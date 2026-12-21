@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20hub&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -9,7 +9,7 @@ permalink: /en/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=kitchen%20timer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

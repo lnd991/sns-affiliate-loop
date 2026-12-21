@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/laptop-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56013.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20cooling%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

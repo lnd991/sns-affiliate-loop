@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=sticky%20notes&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

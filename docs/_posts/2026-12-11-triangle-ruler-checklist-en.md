@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=triangle%20ruler&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
