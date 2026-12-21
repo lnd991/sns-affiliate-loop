@@ -4,6 +4,7 @@ title: "Warga asing mendapatkan projek di rumah melalui jualan terus — Acuan e
 description: "Menjelaskan cara jualan terus untuk mendapatkan klien secara langsung tanpa komisen crowdsourcing, daripada pemilihan sasaran, acuan e-mel jualan, anggaran balasan, hingga perkara undang-undang yang perlu diberi perhatian."
 category: business
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60252.svg
 translation_key: foreigner-direct-sales
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

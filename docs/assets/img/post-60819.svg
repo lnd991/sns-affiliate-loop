@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="在宅ワークのイメージ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c16"/>
+      <stop offset="0.5" stop-color="#0f2038"/>
+      <stop offset="1" stop-color="#060810"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#3b82f6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="870" cy="330" r="380" fill="url(#glow)"/>
+
+  <g stroke="#ffffff" opacity=".10" fill="none">
+    <path d="M56 96 V56 H96"/>
+    <path d="M1104 56 H1144 V96"/>
+    <path d="M56 579 V619 H96"/>
+    <path d="M1104 619 H1144 V579"/>
+  </g>
+
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="88" y="250" fill="#7dd3fc" font-size="16" letter-spacing="5" opacity=".9">LOOP BLOG</text>
+    <rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac)"/>
+    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">在宅ワーク</text>
+    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">環境と学びのガイド</text>
+  </g>
+  <text x="76" y="628" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="900" fill="#ffffff" opacity=".06">60819</text>
+
+  <line x1="560" y1="150" x2="560" y2="525" stroke="#ffffff" opacity=".07"/>
+
+  undefined
+</svg>

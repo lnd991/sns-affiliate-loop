@@ -7,6 +7,7 @@ translation_key: foreigner-own-product-business
 lang: th
 permalink: /th/2026/12/20/foreigner-own-product-business/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60354.svg
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
 affiliate_advertiser: "【楽ピク】"

@@ -4,6 +4,7 @@ title: "Perbandingan laluan mendapatkan projek di rumah — Crowdsourcing, ejen,
 description: "Membandingkan 4 laluan mendapatkan projek di rumah dari segi komisen, kadar bayaran, tahap kesukaran dan peringkat yang sesuai. Kami juga menjelaskan gabungan yang sesuai untuk anda."
 category: business
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60332.svg
 translation_key: foreigner-job-acquisition-routes
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
