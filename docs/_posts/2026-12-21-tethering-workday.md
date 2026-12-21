@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 引っ越し直後や回線トラブル時に、テザリングは頼りになります。ただし向き不向きがあります。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="テザリングとの相性（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">テザリングとの相性（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">メール・チャット</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">文章作成</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">音声会議</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">大容量ファイル</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="84" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">1</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。回線状況により異なります。</text>
+</svg>
+
+
 ## 向く作業
 
 - メール・チャット
@@ -36,13 +58,13 @@ affiliate_advertiser: "【楽ピク】"
 
 - 事前に接続テスト
 - バッテリー・充電器
-- 大事な納期の日は有線を優先
+- <u>大事な納期の日は有線を優先</u>
 
 ## まとめ
 
 - 一時しのぎには十分
 - 大容量・長時間会議には不向き
-- 容量と電池を確認しておく
+- <u>容量と電池を確認しておく</u>
 
 ## 参考資料
 

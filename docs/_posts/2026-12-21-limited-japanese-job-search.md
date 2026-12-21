@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 日本語が完璧でなくても、在宅で働ける仕事はあります。大事なのは「日本語が弱くてもできること」を選ぶことです。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="外国人に開かれている度（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">外国人に開かれている度（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">翻訳</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">英語対応</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">母語データ整備</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">電話対応</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="84" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">1</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。職種により異なります。</text>
+</svg>
+
+
 ## 言語を活かす職種
 
 - 翻訳・通訳（母語×日本語）
@@ -46,7 +68,7 @@ affiliate_advertiser: "【楽ピク】"
 
 - 母語×日本語×英語を活かす職種を狙う
 - 見本と短い提案文で信頼を作る
-- 前払い系は断る
+- <u>前払い系は断る</u>
 
 ## 参考資料
 

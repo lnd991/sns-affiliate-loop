@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 結論から言うと、多くの在宅職は資格がなくても始められます。資格は「あれば信頼材料」程度と考え、見本作品を優先するのが現実的です。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="活かしやすい資格（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">活かしやすい資格（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">語学（JLPT・TOEIC）</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">簿記</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">4</text>
+<text x="0" y="138" font-size="13" fill="#333">IT系</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">国家資格</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="252" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">3</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。職種により異なります。</text>
+</svg>
+
+
 ## 活かしやすい資格
 
 - 語学: JLPT・TOEIC（翻訳・外国人対応）
@@ -34,13 +56,13 @@ affiliate_advertiser: "【楽ピク】"
 
 ## 資格より見本作品
 
-採用側は「資格」より「実際にできるか」を見ます。資格を取るなら、見本作品とセットにしましょう。
+<u>採用側は「資格」より「実際にできるか」を見ます</u>。資格を取るなら、見本作品とセットにしましょう。
 
 ## まとめ
 
 - 資格がなくても始められる職種が多い
 - 語学・簿記・ITは活かしやすい
-- 費用・時間・回収期間で判断する
+- <u>費用・時間・回収期間で判断する</u>
 
 ## 参考資料
 

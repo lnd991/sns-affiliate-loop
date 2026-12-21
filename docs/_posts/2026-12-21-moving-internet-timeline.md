@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 在宅ワークで一番怖いのが「引っ越しでネットが止まる期間」です。2か月前から動けばほぼ避けられます。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="準備の優先度（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">準備の優先度（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">新居の提供エリア確認</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">回線の申し込み</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">旧居の解約</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">工事日の確認</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## 2か月前
 
 - 新居の提供エリアを確認（光回線）
@@ -20,7 +42,7 @@ affiliate_advertiser: "【楽ピク】"
 ## 1か月前
 
 - 旧居の解約連絡（違約金の有無を確認）
-- 新居の回線を申し込み（工事日は早めに埋まる）
+- 新居の回線を申し込み（<u>工事日は早めに埋まる</u>）
 - 事業者変更（1Gbps系は乗り換えが早い場合もある）
 
 ## 2週間前
@@ -43,7 +65,7 @@ affiliate_advertiser: "【楽ピク】"
 
 - 2か月前から準備
 - 新居の回線は1か月前に申し込む
-- 止まる日はテザリングでしのぐ
+- <u>止まる日はテザリングでしのぐ</u>
 
 ## 参考資料
 

@@ -10,11 +10,33 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "【楽ピク】"
 ---
 
-昇降デスクは便利ですが、必須ではありません。立つ習慣だけなら、今の机のままで始められます。
+<u>昇降デスクは便利ですが、必須ではありません</u>。立つ習慣だけなら、今の机のままで始められます。
 
 ## なぜ立つのか
 
 長時間座り続けると、腰や肩への負担が増え、集中力も落ちやすくなります。1時間に1回でも立つと気分が変わります。
+
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="立つ習慣の効き目（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">立つ習慣の効き目（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">腰の負担軽減</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">肩の緊張</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">4</text>
+<text x="0" y="138" font-size="13" fill="#333">集中の切り替え</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">消費カロリー</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="168" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">2</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。効果には個人差があります。</text>
+</svg>
+
 
 ## 昇降デスクなしでできること
 

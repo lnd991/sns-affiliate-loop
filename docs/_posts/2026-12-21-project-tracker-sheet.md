@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 案件が増えると、頭の中では回らなくなります。表1枚で管理しましょう。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="管理表に必要な列（重要度・目安）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">管理表に必要な列（重要度・目安）</text>
+<text x="0" y="58" font-size="13" fill="#333">状態</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">納期</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">金額</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">5</text>
+<text x="0" y="178" font-size="13" fill="#333">入金日</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## 列の設計
 
 | 列 | 内容 |
@@ -31,7 +53,7 @@ affiliate_advertiser: "【楽ピク】"
 - 納品
 - 入金
 
-状態が一目で分かると、次にやることが見えます。
+<u>状態が一目で分かると、次にやることが見えます</u>。
 
 ## 自動集計
 
@@ -45,7 +67,7 @@ affiliate_advertiser: "【楽ピク】"
 
 ## 注意
 
-- 顧客の個人情報は入れない
+- <u>顧客の個人情報は入れない</u>
 - クラウド保存は共有範囲を確認する
 
 ## まとめ

@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 在宅は仕事と家の境目がありません。始まりと終わりを決める「スイッチ」を作りましょう。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="切り替えに効く行動（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">切り替えに効く行動（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">始業の儀式</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">終業の儀式</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">場所の固定</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">通知オフ</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## なぜ必要か
 
 - だらだら続けて疲れる
@@ -45,7 +67,7 @@ affiliate_advertiser: "【楽ピク】"
 
 ## まとめ
 
-- 朝と終業の儀式を作る
+- <u>朝と終業の儀式を作る</u>
 - 場所と道具で切り替える
 - 週末は通知を切る
 

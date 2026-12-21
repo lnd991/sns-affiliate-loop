@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 1社に頼りきると、その会社の都合で収入が止まります。少しずつ分散していきましょう。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="取引先を増やす順番（効果・目安）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">取引先を増やす順番（効果・目安）</text>
+<text x="0" y="58" font-size="13" fill="#333">紹介</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">直営業</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">4</text>
+<text x="0" y="138" font-size="13" fill="#333">エージェント</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="252" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">3</text>
+<text x="0" y="178" font-size="13" fill="#333">コミュニティ</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="168" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">2</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## なぜ危険か
 
 - 案件が止まると収入ゼロ
@@ -45,7 +67,7 @@ affiliate_advertiser: "【楽ピク】"
 
 ## まとめ
 
-- 1社8割は危険
+- <u>1社8割は危険</u>
 - 紹介→直営業→エージェントの順
 - 毎月1つ、新しいつながりを作る
 

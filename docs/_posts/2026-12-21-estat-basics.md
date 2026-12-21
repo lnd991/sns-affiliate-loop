@@ -32,6 +32,28 @@ affiliate_advertiser: "【楽ピク】"
 
 比較するときは、どちらを見ているかを意識します。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="統計を読むときの注意（重要度・目安）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">統計を読むときの注意（重要度・目安）</text>
+<text x="0" y="58" font-size="13" fill="#333">出典の記録</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">単月で判断しない</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">前年比か前月比</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">速報値の改定</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## 読むときの注意
 
 - 単月で判断しない（3か月〜年の推移）
@@ -41,13 +63,13 @@ affiliate_advertiser: "【楽ピク】"
 
 ## 在宅ワークとの関係
 
-求人の数字は、職種や地域で中身が大きく違います。全体の倍率だけでなく、自分の職種の動きも見ましょう。
+求人の数字は、職種や地域で中身が大きく違います。<u>全体の倍率だけでなく、自分の職種の動きも見ましょう</u>。
 
 ## まとめ
 
 - e-Stat で統計を検索して読む
 - 原数値・季節調整値の違いを意識
-- 単月で判断せず推移を見る
+- <u>単月で判断せず推移を見る</u>
 
 ## 参考資料
 

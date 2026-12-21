@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 動画編集は順番を間違えると挫折します。1か月で「短い動画を1本完成させる」ことを目標にしましょう。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="学ぶ順番の効果（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">学ぶ順番の効果（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">カット</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">テロップ</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">音と書き出し</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">エフェクト</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="168" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">2</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## 1週目: ソフトと基本に慣れる
 
 - CapCut・Premiere・DaVinci など1つ選ぶ
@@ -47,7 +69,7 @@ affiliate_advertiser: "【楽ピク】"
 
 ## まとめ
 
-- 1か月は「1本完成」に集中
+- <u>1か月は「1本完成」に集中</u>
 - ソフト → カット → テロップ → 音の順
 - 縦型ショートで練習する
 

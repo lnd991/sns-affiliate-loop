@@ -12,6 +12,32 @@ affiliate_advertiser: "【楽ピク】"
 
 中古PCは安く高性能ですが、確認を怠ると後悔します。特にOSのサポート期限は最初に見てください。
 
+<svg viewBox="0 0 760 282" width="100%" role="img" aria-label="中古PCで見る項目（重要度・目安）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">中古PCで見る項目（重要度・目安）</text>
+<text x="0" y="58" font-size="13" fill="#333">OSのサポート期限</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">メモリ</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">SSD</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">バッテリー</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="218" font-size="13" fill="#333">保証</text>
+<rect x="240" y="204" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="204" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="218" font-size="13" fill="#333">4</text>
+<text x="0" y="272" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## 中古のメリット
 
 - 同じ予算で性能が高い
@@ -43,7 +69,7 @@ affiliate_advertiser: "【楽ピク】"
 
 - まずOSとサポート期限を確認
 - メモリ・SSD・バッテリー・保証の4点
-- 保証がある店舗の中古が安心
+- <u>保証がある店舗の中古が安心</u>
 
 ## 参考資料
 
