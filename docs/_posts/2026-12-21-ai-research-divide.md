@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 AIは調査の「広げる」役が得意で、「確かめる」役は苦手です。役割を分けましょう。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="AIと人の分担（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">AIと人の分担（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">候補を広げる</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">要約</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">一次情報の確認</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="84" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">1</text>
+<text x="0" y="178" font-size="13" fill="#333">数字の照合</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="84" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">1</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## AIに任せる
 
 - 候補を広げる（10個出す）
@@ -36,7 +58,7 @@ AIは調査の「広げる」役が得意で、「確かめる」役は苦手で
 
 ## 注意
 
-AIは自信満々に間違えることがあります。出典を聞いても、自分で開いて確認するまでは信じないこと。
+AIは自信満々に間違えることがあります。<u>出典を聞いても、自分で開いて確認するまでは信じないこと</u>。
 
 ## まとめ
 

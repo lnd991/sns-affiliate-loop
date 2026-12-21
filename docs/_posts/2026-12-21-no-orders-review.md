@@ -12,6 +12,32 @@ affiliate_advertiser: "【楽ピク】"
 
 応募しても取れないときは、原因を1つずつ切り分けます。感覚で変えると、何が悪いか分からないまま時間が消えます。
 
+<svg viewBox="0 0 760 282" width="100%" role="img" aria-label="見直す優先度（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">見直す優先度（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">提案文</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">見本</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">職種</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">5</text>
+<text x="0" y="178" font-size="13" fill="#333">数</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="218" font-size="13" fill="#333">単価</text>
+<rect x="240" y="204" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="204" width="252" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="218" font-size="13" fill="#333">3</text>
+<text x="0" y="272" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## まず数字を見る
 
 - 応募数
@@ -19,7 +45,7 @@ affiliate_advertiser: "【楽ピク】"
 - 面談数
 - 受注数
 
-1か月分を表にしてみると、どこで止まっているかが見えます。
+<u>1か月分を表にしてみると、どこで止まっているかが見えます</u>。
 
 ## 原因の切り分け
 
@@ -47,7 +73,7 @@ affiliate_advertiser: "【楽ピク】"
 
 - 数字で止まっている場所を見る
 - 職種→提案文→見本→単価→数の順で直す
-- 一度に全部変えない
+- <u>一度に全部変えない</u>
 
 ## 参考資料
 

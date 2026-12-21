@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 見積書は「金額の連絡」ではなく、仕事の範囲を合意する書類です。作り方を整理します。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="見積書で大事な要素（重要度・目安）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">見積書で大事な要素（重要度・目安）</text>
+<text x="0" y="58" font-size="13" fill="#333">範囲の明記</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">金額</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">支払い条件</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">有効期限</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="252" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">3</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## 見積書の役割
 
 - 金額の提示
@@ -38,12 +60,12 @@ affiliate_advertiser: "【楽ピク】"
 
 - 修正回数
 - 含むもの・含まないもの（例: 撮影は含まない）
-- 追加作業は別見積もり
+- <u>追加作業は別見積もり</u>
 
 ## まとめ
 
 - 金額だけでなく範囲を書く
-- 単価は時間×バッファか成果物単位
+- <u>単価は時間×バッファか成果物単位</u>
 - 備考で追加作業の扱いを決める
 
 ## 参考資料

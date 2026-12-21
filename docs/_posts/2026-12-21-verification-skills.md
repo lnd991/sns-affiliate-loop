@@ -12,6 +12,28 @@ affiliate_advertiser: "【楽ピク】"
 
 AIが文章を出す時代は、出てきた内容を確かめる力が価値になります。練習次第で伸びるスキルです。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="検証で見る3点（重要度・目安）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">検証で見る3点（重要度・目安）</text>
+<text x="0" y="58" font-size="13" fill="#333">数字</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">出典</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">論理</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">丁寧さ</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="168" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">2</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## なぜ必要か
 
 - AIは間違えることがある
@@ -39,7 +61,7 @@ AIが文章を出す時代は、出てきた内容を確かめる力が価値に
 ## まとめ
 
 - 数字・出典・論理の3点で確かめる
-- 照合の練習を週1回
+- <u>照合の練習を週1回</u>
 - 確認できる人が信頼される
 
 ## 参考資料

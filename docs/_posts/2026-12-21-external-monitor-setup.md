@@ -12,10 +12,32 @@ affiliate_advertiser: "【楽ピク】"
 
 外付けモニター1台で作業効率は大きく変わります。設定を丁寧にやるだけで目の負担も減ります。
 
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="モニター設定の優先度（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">モニター設定の優先度（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">視線の高さ</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">ネイティブ解像度</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">5</text>
+<text x="0" y="138" font-size="13" fill="#333">文字サイズ</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">輝度</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
 ## つなぎ方
 
 - HDMI / USB-C / DisplayPort の端子を確認
-- ノートPCの画面をサブにする（メインは外付け）
+- <u>ノートPCの画面をサブにする</u>（メインは外付け）
 
 ## 配置
 
@@ -45,7 +67,7 @@ affiliate_advertiser: "【楽ピク】"
 
 - メインを外付け、正面・目線上端
 - ネイティブ解像度と文字サイズを調整
-- 1時間ごとに目を休める
+- <u>1時間ごとに目を休める</u>
 
 ## 参考資料
 
