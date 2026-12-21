@@ -318,7 +318,13 @@
       <button id="print-page" type="button">{{ ui.print }}</button>
     </nav>
 
-    {% assign others = lang_posts | where_exp: "p", "p.url != page.url" %}
+    {% comment %}Rotate from the current post so every article is surfaced by its neighbours instead of always showing the first 3 of the language.{% endcomment %}
+    {% if cur_idx < 0 %}{% assign rot_idx = 0 %}{% else %}{% assign rot_idx = cur_idx %}{% endif %}
+    {% assign rot_start = rot_idx | plus: 1 %}
+    {% assign after_count = lang_posts.size | minus: rot_start %}
+    {% assign after_posts = lang_posts | slice: rot_start, after_count %}
+    {% assign before_posts = lang_posts | slice: 0, rot_idx %}
+    {% assign others = after_posts | concat: before_posts %}
     {% assign same_cat = others | where: "category", page.category %}
     {% assign other_cat = others | where_exp: "p", "p.category != page.category" %}
     {% assign related = same_cat | concat: other_cat %}

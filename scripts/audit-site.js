@@ -97,7 +97,26 @@ for (const p of posts) {
   }
 }
 
-const orphans = posts.filter((p) => p.inbound === 0);
+const bodyOnlyOrphans = posts.filter((p) => p.inbound === 0);
+
+// Layout related nav (post.html): each page shows 3 same-language posts starting
+// after the current one (cyclic; site.posts order is newest first), same category first.
+const langGroups = new Map();
+for (const p of posts) {
+  if (!langGroups.has(p.lang)) langGroups.set(p.lang, []);
+  langGroups.get(p.lang).push(p);
+}
+for (const group of langGroups.values()) {
+  const ordered = [...group].reverse();
+  ordered.forEach((p, idx) => {
+    const rotated = [];
+    for (let k = 1; k < ordered.length; k++) rotated.push(ordered[(idx + k) % ordered.length]);
+    const sameCat = rotated.filter((q) => q.category === p.category);
+    const otherCat = rotated.filter((q) => q.category !== p.category);
+    for (const r of sameCat.concat(otherCat).slice(0, 3)) r.layoutInbound = (r.layoutInbound || 0) + 1;
+  });
+}
+const orphans = posts.filter((p) => p.inbound + (p.layoutInbound || 0) === 0);
 const jaOrphans = orphans.filter((p) => p.lang === 'ja');
 const orphansByLang = {};
 for (const p of orphans) orphansByLang[p.lang] = (orphansByLang[p.lang] || 0) + 1;
@@ -134,7 +153,7 @@ md.push('');
 md.push(`- Posts parsed: ${posts.length} (ja: ${byLang.ja || 0})`);
 md.push(`- Published locales: ${locales.join(', ')}`);
 md.push(`- Translation groups: ${groupStats.total} (missing ja: ${groupStats.missingJa.length}, incomplete translations: ${groupStats.incomplete.length})`);
-md.push(`- Orphan posts (no inbound post links): ${orphans.length} (ja: ${jaOrphans.length})`);
+md.push(`- Orphan posts (no inbound post links): ${orphans.length} (ja: ${jaOrphans.length}) — body links only: ${bodyOnlyOrphans.length}`);
 md.push(`- Orphans by language: ${Object.entries(orphansByLang).sort().map(([k, v]) => `${k} ${v}`).join(', ')}`);
 md.push(`- Broken internal links: ${broken.length}`);
 md.push('');
@@ -159,7 +178,7 @@ const json = {
   locales, translationGroups: groupStats.total,
   missingJaGroups: groupStats.missingJa,
   incompleteGroups: groupStats.incomplete,
-  orphansTotal: orphans.length, orphansJa: jaOrphans.map((p) => p.permalink),
+  orphansTotal: orphans.length, orphansBodyOnly: bodyOnlyOrphans.length, orphansJa: jaOrphans.map((p) => p.permalink),
   orphansByLang, orphansAll: orphans.map((p) => p.permalink),
   brokenLinks: broken,
 };
@@ -167,7 +186,7 @@ fs.writeFileSync(path.join(outDir, `crawl-audit-${date}.json`), JSON.stringify(j
 
 console.log(`posts: ${posts.length} (ja: ${byLang.ja || 0})`);
 console.log(`locales: ${locales.length} langs, groups: ${groupStats.total}, missingJa: ${groupStats.missingJa.length}, incomplete: ${groupStats.incomplete.length}`);
-console.log(`orphans: ${orphans.length} (ja ${jaOrphans.length}), broken internal links: ${broken.length}`);
+console.log(`orphans: ${orphans.length} (ja ${jaOrphans.length}, body-only ${bodyOnlyOrphans.length}), broken internal links: ${broken.length}`);
 console.log(`written: outputs/crawl-audit-${date}.md / .json`);
 if (process.argv.includes('--ci') && (orphans.length > 0 || broken.length > 0)) {
   console.error(`audit --ci: FAIL orphans=${orphans.length} brokenLinks=${broken.length} (see outputs/crawl-audit-${date}.md)`);
