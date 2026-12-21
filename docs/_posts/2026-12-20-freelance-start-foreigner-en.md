@@ -7,6 +7,7 @@ translation_key: foreigner-freelance-remote-start
 lang: en
 permalink: /en/2026/12/20/foreigner-freelance-remote-start/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60537.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20start%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

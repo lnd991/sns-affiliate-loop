@@ -7,6 +7,7 @@ translation_key: foreigner-remote-work-guide-overview
 lang: en
 permalink: /en/2026/12/20/foreigner-remote-work-guide-overview/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60201.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20corporate%20culture%20remote%20work&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

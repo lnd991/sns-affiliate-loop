@@ -7,6 +7,7 @@ translation_key: foreigner-remote-marketer
 lang: en
 permalink: /en/2026/12/20/foreigner-remote-marketer/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60697.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=remote%20marketer%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -7,6 +7,7 @@ translation_key: foreigner-full-remote-employee
 lang: en
 permalink: /en/2026/12/20/foreigner-full-remote-employee/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60553.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=full%20remote%20employee%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

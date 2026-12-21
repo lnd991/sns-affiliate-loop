@@ -7,6 +7,7 @@ translation_key: foreigner-direct-sales
 lang: en
 permalink: /en/2026/12/20/foreigner-direct-sales/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60153.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=direct%20sales%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

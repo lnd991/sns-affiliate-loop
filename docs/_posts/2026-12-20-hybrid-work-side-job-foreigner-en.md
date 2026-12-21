@@ -7,6 +7,7 @@ translation_key: foreigner-hybrid-side-job
 lang: en
 permalink: /en/2026/12/20/foreigner-hybrid-side-job/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60569.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=hybrid%20work%20side%20job%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

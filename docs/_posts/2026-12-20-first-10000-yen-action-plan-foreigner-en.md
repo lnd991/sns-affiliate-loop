@@ -7,6 +7,7 @@ translation_key: foreigner-first-10000-yen-plan
 lang: en
 permalink: /en/2026/12/20/foreigner-first-10000-yen-plan/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60169.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=first%2010000%20yen%20action%20plan%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

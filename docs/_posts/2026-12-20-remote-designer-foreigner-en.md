@@ -7,6 +7,7 @@ translation_key: foreigner-remote-designer
 lang: en
 permalink: /en/2026/12/20/foreigner-remote-designer/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60649.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=remote%20designer%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -7,6 +7,7 @@ translation_key: foreigner-crowdsourcing-start
 lang: en
 permalink: /en/2026/12/20/foreigner-crowdsourcing-start/
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60137.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=crowdsourcing%20start%20foreigner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

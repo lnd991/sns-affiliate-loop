@@ -4,6 +4,7 @@ title: "Untuk warga asing yang tidak serasi dengan budaya syarikat Jepun — Pil
 description: "Untuk warga asing yang tidak serasi dengan budaya senioriti, nemawashi, mesyuarat dan majlis makan minum, kami menyusun pilihan untuk memperoleh pendapatan dari rumah tanpa terikat pada organisasi. Merangkum perbandingan 4 model, langkah bermula dengan 50,000-100,000 yen sebulan, dan tip praktikal untuk mengelakkan budaya tersebut."
 category: learn
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60491.svg
 translation_key: foreigner-remote-work-guide-overview
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

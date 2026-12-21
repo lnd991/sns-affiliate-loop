@@ -4,6 +4,7 @@ title: "Mula kerja sampingan di rumah sambil kekal sebagai pekerja syarikat — 
 description: "Menjelaskan model hibrid untuk memperoleh pendapatan melalui kerja sampingan di rumah sambil mengekalkan pendapatan yang stabil. Merangkum daripada peraturan kerja sampingan, status kediaman dan cara mengurus masa, hingga projek pertama dan kriteria untuk bekerja sendiri."
 category: business
 date: 2026-12-20 00:00:00 +0900
+image: /assets/img/post-60316.svg
 translation_key: foreigner-hybrid-side-job
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
