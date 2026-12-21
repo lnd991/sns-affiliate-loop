@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52125.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20restart&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The more you want to restart reading after giving up last time, the more likely you are to overdo it at first and repeat the same failure. What restarting needs isn't summoning willpower but a design for how much to read that you can keep even on busy days. Here is how to start again from one book and 10 minutes, keep the content, and carry it into the next day. This article contains affiliate advertising (product links).

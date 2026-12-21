@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/fiber-line-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52097.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20line%20moving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The first thing that confuses people when moving is whether to "transfer the line as is" or "sign up for a new line and cancel the old one." The line connects both daily life and work, so getting the order of procedures wrong can leave you without internet right after the move. Here is the sequence from checking the service area through installation and confirming activation. This article contains affiliate advertising (product links).

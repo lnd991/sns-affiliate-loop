@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 As side-work transactions increase, matching invoices to receipts tends to be put off. Discovering an unpaid invoice only after its due date affects not only cash flow but also your relationship with the client. Here, we organize how to track receipts invoice by invoice and how to follow up when payment is late. This article contains affiliate advertising (product links).

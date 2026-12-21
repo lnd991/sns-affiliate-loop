@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 There are not a few occasions to print materials when working from home, but ink is a consumable, and forgetting to buy it brings work to a halt. Here we organize how to track how much you print, what to check when choosing ink, and how to make costs visible. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
-affiliate_advertiser: "秒速FAX Plus"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you use a fax to send and receive documents, there is a way to use an internet fax service when working from home. Before you start using it, checking how to obtain a number and how received data is handled will help keep operations stable. For document management such as invoices, see also side-job invoicing and payment management. This article contains affiliate advertising (product links).

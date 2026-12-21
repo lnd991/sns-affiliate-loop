@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you use video to introduce or explain your business, you may ask an outside party to produce it. Before ordering, it is important to decide the purpose and the materials needed, and the length and delivery date. Also refer to the steps for checking when outsourcing work and to how to carry out content marketing. This article contains affiliate advertising (product links).

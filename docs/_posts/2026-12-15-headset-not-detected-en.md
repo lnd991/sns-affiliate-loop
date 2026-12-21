@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/headset-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52004.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset%20not%20detected&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even for the same "headset isn't recognized," the likely cause differs across wired USB, USB-C, 3.5 mm, and Bluetooth. Isolating by connection type before buying a new device reveals what can be fixed. Here is the check order, mainly on Windows. This article contains affiliate advertising (product links).

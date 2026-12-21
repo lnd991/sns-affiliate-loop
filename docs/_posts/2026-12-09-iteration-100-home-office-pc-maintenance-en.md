@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you use a PC every day for working from home, dust builds up, exhaust airflow worsens, and free space decreases. Rather than waiting until a major problem occurs, checking its condition regularly can reduce interruptions to your work. Here we organize maintenance you can do routinely. This article contains affiliate advertising (product links).

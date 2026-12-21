@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/online-course-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52121.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20restart&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With online courses, watching between work and chores, it's easy to stop opening them within a few weeks. Rather than forcing yourself to start over from the beginning, the shortcut is to check where you stopped and cut the course back down to a size you can restart. Here is a step-by-step way to get going again after losing momentum. This article contains affiliate advertising (product links).

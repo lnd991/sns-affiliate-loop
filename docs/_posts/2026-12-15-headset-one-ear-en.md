@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52003.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset%20one%20ear&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When one side of your headphones has no sound, you tend to suspect a broken cable first, but a half-inserted plug or a left-right balance setting causes the same symptom. With Bluetooth, a glitch where only one channel plays has also been reported. Check in order of least effort. This article contains affiliate advertising (product links).

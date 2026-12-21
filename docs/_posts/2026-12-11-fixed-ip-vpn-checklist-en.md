@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-170.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI"
-affiliate_advertiser: "インターリンク専用VPN"
+affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When connecting remotely to equipment at home, using a fixed IP address or a dedicated VPN may be considered. Before applying, it is important to check the device you will connect to and your line combination, and how you will manage credentials. For general VPN use, see "Checks when using a VPN for working from home", and for introducing a home NAS, see "Checks before introducing a home NAS". This article contains affiliate advertising (product links).

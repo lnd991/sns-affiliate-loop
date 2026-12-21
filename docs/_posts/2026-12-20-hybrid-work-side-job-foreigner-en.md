@@ -8,8 +8,8 @@ lang: en
 permalink: /en/2026/12/20/foreigner-hybrid-side-job/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=hybrid%20work%20side%20job%20foreigner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You do not need to quit your company and go independent right away. The "hybrid" style — a remote side job while keeping the stability of being an employee — is the lowest-risk way to start for foreigners. For the overall picture of the 4 models, see [Comparing the 4 models](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-4-models/).

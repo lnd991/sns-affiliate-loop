@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Home-office expenses are judged by whether they were necessary for the work. Even so, costs at home mix living and working. Based on National Tax Agency information, here is how to treat a PC, desk, and communications costs. This article contains affiliate advertising (product links).

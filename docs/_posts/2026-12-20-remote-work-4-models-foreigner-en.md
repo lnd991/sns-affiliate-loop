@@ -8,8 +8,8 @@ lang: en
 permalink: /en/2026/12/20/foreigner-remote-work-4-models/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=remote%20work%204%20models%20foreigner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 "Earning from home without belonging to an organization" comes in 4 broad work-style models. This article compares them by initial cost, income stability and flexibility, and organizes how to choose what fits you. For the overall flow, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).

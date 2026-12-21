@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52040.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20review%20notes%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The reason a review notebook does not last is usually that you try to write too much. Fix a short template and leave only the stumbling point and the next step, and you can keep it up even on busy days. Review what you wrote once a week and feed it into your next study. This article contains affiliate advertising (product links).

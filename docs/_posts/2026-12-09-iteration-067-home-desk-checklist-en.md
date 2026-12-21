@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Unlike at a company office, you can decide your home desk setup yourself. On the other hand, nobody inspects it for you. The Ministry of Health, Labour and Welfare's "Guidelines for occupational health management in information equipment work" sets out how to arrange a computer-work environment and working methods. Before replacing a chair or desk, check your current setup in six areas. This article contains affiliate advertising (product links).

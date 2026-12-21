@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52111.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With online courses, it's easy to end up with the certificate in your email, the receipt on your card statement, and your notes in a separate app. Later, when you want to use "what you learned" to explain your work or a tax filing, scattered records cost you time just searching for them. Decide what to keep first, then organize it in the order of before the course, during the course, and after completion. This article contains affiliate advertising (product links).

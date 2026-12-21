@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When handling clients from home, records of contact and confirmation tend to remain only in your head, making it harder to notice a gap in understanding. Trust is maintained not only through polite wording, but also by what has been agreed remaining on record. Here, we organise a way to treat contact, confirmation, and records as a single flow. This article contains affiliate advertising (product links).

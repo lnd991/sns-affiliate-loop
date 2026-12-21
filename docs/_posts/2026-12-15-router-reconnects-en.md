@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/router-reconnects/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52101.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20reconnects&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When Wi-Fi drops every few minutes and reconnects, web meetings and online work stop midway. If the router's lights go out and come back on, that is a "restart"; if the lights stay on and only the device disconnects, that is a "reconnection", and the places to suspect differ. Here is the isolation procedure in order of least effort. This article contains affiliate advertising (product links).

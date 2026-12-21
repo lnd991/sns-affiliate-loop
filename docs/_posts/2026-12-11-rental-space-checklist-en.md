@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You may use a rental space as a venue for a small gathering or meeting. Before booking, checking the group size, time available, and facilities makes it easier to prepare for the day. For meeting room use, also refer to the rental office and rental meeting room pre-use checklist, and for address-related preparations, the virtual office pre-use checklist. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you stay in the same posture while working from home, tension builds up in your shoulders, neck, and lower back. You can start stretching without any special equipment, but the premise is not to push yourself when you are in pain or have an existing medical condition. Here, we organize movements you can do between periods of work. This article contains affiliate advertising (product links).

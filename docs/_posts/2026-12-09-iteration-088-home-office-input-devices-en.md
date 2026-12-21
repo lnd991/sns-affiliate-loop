@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Using a mouse and keyboard for long hours when working from home can strain your wrists if they bend and your shoulders if they hunch. It is important to adjust not only the shape of the tools but also the desk height and placement. Here are the points to check when choosing. This article contains affiliate advertising (product links).

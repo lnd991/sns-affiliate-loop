@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52166.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20mistake&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even if you didn't notice right away, you may go "huh?" on a receipt when you're compiling expenses: a blank payee name, a wrong digit in the amount, a different date, a missing registration number. But the worst thing to do is to panic and rewrite it yourself or throw it away. Here is the order for checking and fixing. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-minutes-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52173.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20safety%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI minutes take a meeting's audio or transcript as input and produce key points and To-dos in a short time. At the same time, meetings contain things you do not want out: customer names, health discussions, HR evaluations, unannounced plans. Here we organize what to check in three stages: "before handing over," "after output" and "before sharing." This article contains affiliate advertising (product links).

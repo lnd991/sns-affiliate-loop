@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/online-course-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52131.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With an online course, nothing is left in your hands the moment you finish the video. Review doesn't have to be hours of revision. A short routine you repeat is enough: recall right after watching, use it in an exercise, record it briefly, and revisit it later. This article contains affiliate advertising (product links).

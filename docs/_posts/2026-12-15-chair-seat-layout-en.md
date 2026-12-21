@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52042.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20seat%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you feel vaguely tired, your lower back rounds, or your legs go numb while sitting, the cause may be the seat rather than the backrest. The seat is the foundation of the body, so a few centimeters of shift affects the whole posture. Here are points to revisit on your current chair, in the order of height, depth, tilt, and the relation to the desk. This article contains affiliate advertising (product links).

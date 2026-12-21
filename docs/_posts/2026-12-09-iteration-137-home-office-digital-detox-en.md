@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, including side work done at home, time spent looking at a screen tends to become long. This article offers suggestions for a digital detox and for finding balance, so you can build a healthier relationship with your screen. This article contains affiliate advertising (product links).

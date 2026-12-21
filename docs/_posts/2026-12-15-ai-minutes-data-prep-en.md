@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52188.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20data%20prep&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you hand meeting audio and materials to AI minutes as is, the key points blur or content nobody said gets filled in. The quality of AI minutes depends far more on the input data than on the summarization instructions. Here we organize the data to gather before and after a meeting, and the order in which to review it before handing it over. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
-affiliate_advertiser: "SwitchBot"
+affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Smart home devices can also be built into a work-from-home environment as a way to automate lighting and appliances. Deciding the purpose and approach to settings before introducing them helps prevent unintended operation and inconvenience. For choosing lighting, see work-from-home lighting, and for organizing power, see work-from-home power management. This article contains affiliate advertising (product links).

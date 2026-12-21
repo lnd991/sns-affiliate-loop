@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, whether you choose a laptop or a desktop PC depends on the work you do. If you need mobility, a laptop suits you; if you need expandability or performance, a desktop PC suits you. This article organizes the points for deciding based on OS requirements and your work. This article contains affiliate advertising (product links).

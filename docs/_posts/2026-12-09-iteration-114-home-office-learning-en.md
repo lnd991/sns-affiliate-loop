@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Continuing to learn new skills in remote work and side work is a source of growth. However, without a habit of continuing to learn, learning often ends as a short-term effort. This article proposes how to design a continuing learning habit and pursue self-development effectively. This article contains affiliate advertising (product links).

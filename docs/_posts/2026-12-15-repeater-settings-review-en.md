@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52225.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20settings%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A repeater often keeps the settings it had when it was installed for a long time. After you replace the main router, move house, change security settings, or connect more devices, the repeater alone may still be carrying old settings. Here is the order to check when reviewing repeater settings. Item names and the information shown vary by model, so keep each maker's manual at hand as you go. This article contains affiliate advertising (product links).

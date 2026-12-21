@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, the boundaries between starting and finishing work can easily become vague. Deciding how you will start and finish your work makes it easier to switch into focus, and reduces the time spent drifting on without a clear break. Below are habits you can continue without putting strain on yourself. This article contains affiliate advertising (product links).

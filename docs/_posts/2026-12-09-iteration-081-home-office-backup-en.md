@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 To protect the data on the PC used for home-office work, this article sets out backup and system-recovery steps. Windows 11 includes backup features that are ready to use right after initial setup. Based on Microsoft's guidelines, this article covers backup settings made in advance and recovery procedures for system trouble. This article contains affiliate advertising (product links).

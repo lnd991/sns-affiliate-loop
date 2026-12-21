@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/wifi-dead-zone/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56038.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20dead%20zone&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Trying to cover a whole house with one router can leave Wi-Fi weak in the corners of rooms or at the end of hallways. Before replacing anything, check starting with the placement and obstacles. Here is how to isolate the cause, in order of least effort. This article contains affiliate advertising (product links).

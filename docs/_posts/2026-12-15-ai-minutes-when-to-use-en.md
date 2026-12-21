@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52183.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 

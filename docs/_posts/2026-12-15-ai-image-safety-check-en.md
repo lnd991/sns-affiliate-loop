@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-image-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20safety%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI image generation is convenient, but there is something to check at every stage: the assets you feed in, the instructions, the finished image, and how you handle it afterward. When making images for remote work or a side job, here is what to confirm before and after generation, organized into four parts: input, instructions, output and provenance. This article contains affiliate advertising (product links).

@@ -8,8 +8,8 @@ lang: en
 permalink: /en/2026/12/20/foreigner-remote-translator/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=remote%20translator%20foreigner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Translation is one of the few remote job types where <u>you can use your native language and Japanese at the same time</u>. Even without perfect Japanese, you can compete with native-language writing skill and specialist knowledge. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
