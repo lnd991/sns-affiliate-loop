@@ -99,7 +99,7 @@
 | トラッキングID | `loopbg-22` |
 | 形式 | 商品検索結果ページへのリンク（特定商品の推奨なし） |
 | 例 | `https://www.amazon.co.jp/s?k=...&tag=loopbg-22` |
-| 注意 | Amazon OneLink は未導入（非日本語版のリンク・タグが未整備） |
+| 注意 | Amazon OneLink は2026-12-21に米国ストア loopblog-20 をリンクして設定済み（近似一致・米国デフォルトID loopblog-20）。他国はアカウント未作成 |
 
 - 記事は「導入前チェックリスト」形式で、商品の仕様・価格・ランキング・効果を断定しない。
 - 使用URLは公開前に `ADS.md` へ記録する運用（`scripts/check-posts.js` の検査対象）。
