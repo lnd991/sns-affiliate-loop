@@ -24,7 +24,7 @@
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
+  <link rel="describedby" type="text/plain" href="{{ lang_prefix | append: '/llms.txt' | relative_url }}">
   {% comment %}head rel=prev/next は言語をまたぐため出力しない（同言語ナビは本文下で生成）{% endcomment %}
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
   <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">

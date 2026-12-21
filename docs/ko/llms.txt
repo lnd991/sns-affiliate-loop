@@ -1,0 +1,7 @@
+---
+layout: null
+lang: ko
+permalink: /ko/llms.txt
+sitemap: false
+---
+{% include llms-lang.html %}

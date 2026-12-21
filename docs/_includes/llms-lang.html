@@ -1,0 +1,37 @@
+{% assign lang_code = page.lang %}
+{% assign lang_path = lang_code | downcase %}
+{% assign loc = site.data.locales | where: "code", lang_code | first %}
+{% assign ui = site.data.ui[lang_code] | default: site.data.ui.ja %}
+{% assign lang_posts = site.posts | where: "lang", lang_code | where_exp: "post", "post.title != nil" %}
+# {{ site.title }} - {{ loc.label }}
+
+> {{ site.title }} in {{ loc.label }} ({{ lang_code }}). Articles from this site in this language, listed by category with links to each article.
+
+Base URL: {{ site.url }}{{ site.baseurl }}/{{ lang_path }}/
+Language: {{ loc.label }} ({{ lang_code }})
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+RSS: {{ lang_path | prepend: "/" | append: "/feed.xml" | absolute_url }}
+llms.txt (all languages): {{ '/llms.txt' | absolute_url }}
+{% assign latest_post = lang_posts | first %}
+{% if latest_post %}Latest article: {{ latest_post.date | date: "%Y-%m-%d" }} [{{ latest_post.title }}]({{ latest_post.url | absolute_url }})
+{% endif %}
+{% for category in site.data.editorial.categories %}
+{% unless category.legacy %}
+{% assign cat_posts = lang_posts | where: "category", category.key %}
+{% if cat_posts.size > 0 %}
+{% assign cat_label = category.label %}{% for ui_cat in ui.categories %}{% if ui_cat.key == category.key %}{% assign cat_label = ui_cat.label %}{% endif %}{% endfor %}
+## {{ cat_label }}
+
+- [{{ cat_label }}]({{ lang_path | prepend: "/" | append: "/categories/" | append: category.key | append: "/" | absolute_url }}): {{ cat_posts.size }} articles
+{% for post in cat_posts limit: 100 %}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
+{% endfor %}
+{% endif %}
+{% endunless %}
+{% endfor %}
+
+## All articles in {{ loc.label }}
+
+{% for post in lang_posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }})
+{% endfor %}
