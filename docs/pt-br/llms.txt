@@ -1,0 +1,7 @@
+---
+layout: null
+lang: pt-BR
+permalink: /pt-br/llms.txt
+sitemap: false
+---
+{% include llms-lang.html %}

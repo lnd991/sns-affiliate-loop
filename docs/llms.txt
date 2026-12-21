@@ -61,6 +61,7 @@ RSS: {{ '/feed.xml' | absolute_url }}
 ### {{ loc.label }} ({{ loc.code }})
 
 - [{{ loc.label }} home]({{ loc.code | downcase | prepend: "/" | append: "/" | absolute_url }})
+- [llms.txt]({{ loc.code | downcase | prepend: "/" | append: "/llms.txt" | absolute_url }})
 - [RSS]({{ loc.code | downcase | prepend: "/" | append: "/feed.xml" | absolute_url }})
 
 {% assign loc_posts = site.posts | where: "lang", loc.code %}
