@@ -45,6 +45,14 @@ const categories = {
     en: 'AI TOOLS', ja: 'AI活用', tagline: 'AIを使いこなす',
     bgMid: '#02141e', a1: '#06b6d4', a2: '#67e8f9',
   },
+  apps: {
+    en: 'USEFUL APPS', ja: '便利アプリ', tagline: 'アプリで効率化',
+    bgMid: '#2a1c08', a1: '#d97706', a2: '#fde68a',
+  },
+  market: {
+    en: 'MARKET DATA', ja: '市場・データ', tagline: '数字を読む',
+    bgMid: '#2a1020', a1: '#db2777', a2: '#f9a8d4',
+  },
   default: {
     en: 'LOOP BLOG', ja: '在宅ワーク', tagline: '環境と学びのガイド',
     bgMid: '#0f2038', a1: '#3b82f6', a2: '#7dd3fc',
@@ -164,6 +172,50 @@ const motifs = {
       <circle cx="670" cy="240" r="5"/>
       <circle cx="1130" cy="480" r="5"/>
       <circle cx="820" cy="580" r="5"/>
+    </g>
+  </g>`,
+
+  apps: `
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="760" y="250" width="120" height="120" rx="26"/>
+    <rect x="920" y="250" width="120" height="120" rx="26" opacity=".8"/>
+    <rect x="760" y="410" width="120" height="120" rx="26" opacity=".8"/>
+    <rect x="920" y="410" width="120" height="120" rx="26" opacity=".6"/>
+    <g stroke-width="2">
+      <path d="M790 290 H850 M790 310 H832 M790 330 H812"/>
+      <circle cx="980" cy="296" r="20"/>
+      <path d="M980 284 V298 L990 304"/>
+      <path d="M786 482 H854 M786 502 H838 M786 522 H816"/>
+      <path d="M952 442 V498 M924 470 H980"/>
+    </g>
+    <g opacity=".55" stroke-width="2" stroke-dasharray="5 9">
+      <path d="M1080 310 C1120 310 1120 250 1130 230"/>
+      <path d="M1080 470 C1120 470 1120 530 1130 550"/>
+      <path d="M700 310 C660 310 660 250 650 230"/>
+    </g>
+    <g fill="url(#ac)" stroke="none">
+      <circle cx="1130" cy="230" r="5"/>
+      <circle cx="1130" cy="550" r="5"/>
+      <circle cx="650" cy="230" r="5"/>
+    </g>
+  </g>`,
+
+  market: `
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M720 540 H1100" opacity=".7"/>
+    <path d="M720 540 V250" opacity=".7"/>
+    <rect x="760" y="420" width="46" height="120" rx="6"/>
+    <rect x="826" y="380" width="46" height="160" rx="6" opacity=".85"/>
+    <rect x="892" y="330" width="46" height="210" rx="6" opacity=".7"/>
+    <rect x="958" y="360" width="46" height="180" rx="6" opacity=".55"/>
+    <rect x="1024" y="290" width="46" height="250" rx="6" opacity=".4"/>
+    <path d="M740 460 L830 400 L900 420 L980 330 L1060 280" stroke-width="3"/>
+    <circle cx="1060" cy="280" r="8" fill="url(#ac)" stroke="none"/>
+    <g opacity=".5" stroke-width="2" stroke-dasharray="5 9">
+      <path d="M720 540 C660 540 660 560 630 560"/>
+    </g>
+    <g fill="url(#ac)" stroke="none" opacity=".75">
+      <circle cx="630" cy="560" r="5"/>
     </g>
   </g>`,
 };

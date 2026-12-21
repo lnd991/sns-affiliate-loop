@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="在宅ワークのイメージ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="便利アプリのイメージ">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#080c16"/>
-      <stop offset="0.5" stop-color="#0f2038"/>
+      <stop offset="0.5" stop-color="#2a1c08"/>
       <stop offset="1" stop-color="#060810"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop stop-color="#3b82f6" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop stop-color="#d97706" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#d97706" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#3b82f6"/>
-      <stop offset="1" stop-color="#7dd3fc"/>
+      <stop stop-color="#d97706"/>
+      <stop offset="1" stop-color="#fde68a"/>
     </linearGradient>
     <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.05"/>
@@ -29,14 +29,37 @@
   </g>
 
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
-    <text x="88" y="250" fill="#7dd3fc" font-size="16" letter-spacing="5" opacity=".9">LOOP BLOG</text>
+    <text x="88" y="250" fill="#fde68a" font-size="16" letter-spacing="5" opacity=".9">USEFUL APPS</text>
     <rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac)"/>
-    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">在宅ワーク</text>
-    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">環境と学びのガイド</text>
+    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">便利アプリ</text>
+    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">アプリで効率化</text>
   </g>
   <text x="76" y="628" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="900" fill="#ffffff" opacity=".06">60819</text>
 
   <line x1="560" y1="150" x2="560" y2="525" stroke="#ffffff" opacity=".07"/>
 
-  undefined
+  
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="760" y="250" width="120" height="120" rx="26"/>
+    <rect x="920" y="250" width="120" height="120" rx="26" opacity=".8"/>
+    <rect x="760" y="410" width="120" height="120" rx="26" opacity=".8"/>
+    <rect x="920" y="410" width="120" height="120" rx="26" opacity=".6"/>
+    <g stroke-width="2">
+      <path d="M790 290 H850 M790 310 H832 M790 330 H812"/>
+      <circle cx="980" cy="296" r="20"/>
+      <path d="M980 284 V298 L990 304"/>
+      <path d="M786 482 H854 M786 502 H838 M786 522 H816"/>
+      <path d="M952 442 V498 M924 470 H980"/>
+    </g>
+    <g opacity=".55" stroke-width="2" stroke-dasharray="5 9">
+      <path d="M1080 310 C1120 310 1120 250 1130 230"/>
+      <path d="M1080 470 C1120 470 1120 530 1130 550"/>
+      <path d="M700 310 C660 310 660 250 650 230"/>
+    </g>
+    <g fill="url(#ac)" stroke="none">
+      <circle cx="1130" cy="230" r="5"/>
+      <circle cx="1130" cy="550" r="5"/>
+      <circle cx="650" cy="230" r="5"/>
+    </g>
+  </g>
 </svg>
