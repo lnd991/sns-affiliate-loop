@@ -3,7 +3,7 @@ layout: post
 title: "วิธีเลือกเครื่องสแกนเนอร์｜6 รายการที่ต้องตรวจ ตั้งแต่แบบสองด้านถึงการเชื่อมต่อ OCR"
 description: "จัดระเบียบวิธีเลือกเครื่องสแกนเนอร์สำหรับแปลงเอกสารกระดาษเป็นข้อมูลดิจิทัล เป็น 6 รายการ เช่น การป้อนแบบสองด้าน (ADF) การเชื่อมต่อ OCR ขนาดที่รองรับ และปลายทางจัดเก็บ พร้อมอธิบายการใช้งานหลังอ่านข้อมูล"
 category: device
-translation_key: scanner-checklist
+translation_key: scanner-selection
 lang: th
 permalink: /th/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900

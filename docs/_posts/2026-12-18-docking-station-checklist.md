@@ -3,7 +3,8 @@ layout: post
 title: "ドッキングステーションの選び方｜導入前の確認6項目"
 description: "ノートPCを一差しで済ませるドッキングステーションの選び方を、出力・給電・ポート数・対応機種などの確認事項で整理します。ハブとの違いも解説します。"
 category: device
-translation_key: docking-station-checklist
+translation_key: docking-station-selection
+permalink: /2026/12/18/docking-station-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60066.svg
 affiliate: true

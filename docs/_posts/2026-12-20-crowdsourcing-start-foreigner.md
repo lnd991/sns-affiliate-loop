@@ -4,6 +4,7 @@ title: "外国人がクラウドソーシングで最初の案件を取る手順
 description: "登録からプロフィール作成、提案文の書き方、最初の案件の選び方、納品と評価、トラブル対策まで、外国人がクラウドソーシングで受注する流れを解説します。"
 category: business
 translation_key: foreigner-crowdsourcing-start
+permalink: /2026/12/20/crowdsourcing-start-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

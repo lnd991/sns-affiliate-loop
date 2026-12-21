@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/hanging-file-checklist/"
 ---
 
-행걸이 파일은 서류를 탭으로 구분해 서랍에 걸어 두는 수납입니다. 구입하기 전에 탭이 어디에 붙는지, 가지고 있는 서랍에 레일이 맞는지 확인해 두면 나중에 교체하지 않아도 됩니다. 서류를 세워 두는 방법은 [파일 박스 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/file-box-checklist/), 서랍 안을 나누는 방법은 [서랍 수납 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/drawer-organizer-checklist/) 글도 참고하세요.
+행걸이 파일은 서류를 탭으로 구분해 서랍에 걸어 두는 수납입니다. 구입하기 전에 탭이 어디에 붙는지, 가지고 있는 서랍에 레일이 맞는지 확인해 두면 나중에 교체하지 않아도 됩니다. 서류를 세워 두는 방법은 [파일 박스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-box-checklist/), 서랍 안을 나누는 방법은 [서랍 수납 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/drawer-organizer-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

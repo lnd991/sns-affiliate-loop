@@ -5,7 +5,7 @@ description: "Před zavenením boxového souboru uspořádáváme postup kontrol
 category: business
 date: 2026-12-11 00:00:00 +0900
 translation_key: box-file-checklist
-image: /assets/img/post-278.svg
+image: /assets/img/post-344.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"

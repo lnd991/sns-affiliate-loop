@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/hdmi-splitter-checklist/"
 ---
 
-화면에 출력하는 기기를 늘릴 때 HDMI 분배기 도입을 검토하는 경우가 있습니다. 고르기 전에 연결할 기기와 출력처 수를 먼저 확인해 두는 것이 중요합니다. 케이블 준비는 [HDMI 케이블 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/hdmi-cable-checklist/), 기기 전환 방법은 [KVM 스위치 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/kvm-switch-checklist/) 글도 참고하세요.
+화면에 출력하는 기기를 늘릴 때 HDMI 분배기 도입을 검토하는 경우가 있습니다. 고르기 전에 연결할 기기와 출력처 수를 먼저 확인해 두는 것이 중요합니다. 케이블 준비는 [HDMI 케이블 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/hdmi-cable-checklist/), 기기 전환 방법은 [KVM 스위치 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/kvm-switch-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

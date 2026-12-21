@@ -4,6 +4,7 @@ title: "外国人が在宅でデザイン案件を取るには｜ポートフォ
 description: "外国人が在宅でデザインの仕事を始めるための職種の種類、見本作品の作り方、案件獲得、単価アップの手順をまとめます。"
 category: learn
 translation_key: foreigner-remote-designer
+permalink: /2026/12/20/remote-designer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

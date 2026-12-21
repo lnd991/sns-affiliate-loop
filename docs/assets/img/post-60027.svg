@@ -6,7 +6,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg60027)"/>
   <circle cx="820" cy="330" r="300" fill="url(#gl60027)"/>
-  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f472b6" font-size="16" letter-spacing="5" opacity=".9">MARKET DATA</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60027)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">趣味・娯楽の物価</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">休息のコストを読む</text></g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f472b6" font-size="16" letter-spacing="5" opacity=".9">MARKET DATA</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60027)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">趣味・娯楽の物価</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">休息のコストを読む</text></g>
   <g fill="none" stroke="url(#ac60027)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx='870' cy='250' r='55'/><path d='M820 320 h100 M830 350 h80' opacity='.6'/><path d='M870 195 v-25' opacity='.8'/></g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60027</text>
 </svg>

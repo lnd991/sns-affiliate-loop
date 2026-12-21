@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/estimate-sheet-checklist/"
 ---
 
-견적서는 품목별 내역과 금액, 수신처, 그리고 유효기간을 한 장으로 전달하는 서류입니다. 기재 항목을 미리 정해 두면 내역 누락이나 기한 기재 누락을 줄일 수 있습니다. 유효기간은 발행일로부터 센 일수로 쓸지, 기한 날짜 그대로 쓸지 미리 정해 둡니다. 금액 표기 방법은 [청구서와 인보이스 제도](\/sns-affiliate-loop/ko/2026/12/09/iteration-071-invoice-practice/), 받은 서류 정리는 [영수증 파일 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/receipt-file-checklist/) 글도 참고하세요.
+견적서는 품목별 내역과 금액, 수신처, 그리고 유효기간을 한 장으로 전달하는 서류입니다. 기재 항목을 미리 정해 두면 내역 누락이나 기한 기재 누락을 줄일 수 있습니다. 유효기간은 발행일로부터 센 일수로 쓸지, 기한 날짜 그대로 쓸지 미리 정해 둡니다. 금액 표기 방법은 [청구서와 인보이스 제도](/sns-affiliate-loop/ko/2026/12/09/iteration-071-invoice-practice/), 받은 서류 정리는 [영수증 파일 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/receipt-file-checklist/) 글도 참고하세요.
 
 ## 작성 전 확인 항목
 
@@ -38,7 +38,7 @@ permalink: "/ko/2026/12/11/estimate-sheet-checklist/"
 - 보내기 전에 수신처와 기한 기재, 수량과 단가 대조, 합계 계산을 다시 확인한다
 - 기한이 지난 견적서는 재활용하지 말고 재발행 여부를 정한다
 
-함께 읽을 거리: [견적서 유효기간 전달 방법 — 기한과 조건을 서면으로 맞추기](\/sns-affiliate-loop/ko/2026/12/15/estimate-validity-period/), [견적서 발송 후 연락 확인 — 답변을 기다리는 기간과 다음 연락 정하기](\/sns-affiliate-loop/ko/2026/12/15/estimate-followup-check/)
+함께 읽을 거리: 견적서 유효기간 전달 방법 — 기한과 조건을 서면으로 맞추기, 견적서 발송 후 연락 확인 — 답변을 기다리는 기간과 다음 연락 정하기
 
 ## 출처
 

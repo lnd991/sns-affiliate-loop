@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/desk-shelf-checklist/"
 ---
 
-책상 위의 물건이 늘어나면 선반을 추가해 세로로 수납하고 싶어집니다. 책상 선반은 올려둘 물건의 무게와 설치 방법이 맞는지에 따라 책상의 사용 편의성이 달라집니다. 책상 위 수납은 [펜꽂이 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/pen-pot-checklist/), 화면 높이는 [모니터 받침대 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/monitor-riser-checklist/) 글도 참고하세요.
+책상 위의 물건이 늘어나면 선반을 추가해 세로로 수납하고 싶어집니다. 책상 선반은 올려둘 물건의 무게와 설치 방법이 맞는지에 따라 책상의 사용 편의성이 달라집니다. 책상 위 수납은 [펜꽂이 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pen-pot-checklist/), 화면 높이는 [모니터 받침대 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/monitor-riser-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

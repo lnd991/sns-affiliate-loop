@@ -4,6 +4,7 @@ title: "外国人がフルリモート正社員を目指すには｜在宅求人
 description: "外国人向けに、フルリモート正社員の探し方（求人サイト・エージェント）と、書類・面接の準備、リモートで日本企業文化とうまく距離を取るコツを解説します。"
 category: learn
 translation_key: foreigner-full-remote-employee
+permalink: /2026/12/20/full-remote-employee-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

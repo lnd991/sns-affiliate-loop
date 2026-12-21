@@ -3,7 +3,7 @@ layout: "post"
 title: "헤드셋 스탠드 고르는 방법｜수명과 책상 공간의 6가지 항목"
 description: "헤드셋을 두는 장소(스탠드)의 고르는 방법을 형태의 적합성·배선·수명에 미치는 영향 등 6가지 항목으로 정리합니다. 통화할 때마다의 취급도 개선합니다."
 category: "desk"
-translation_key: headset-stand-checklist
+translation_key: headset-stand-selection
 lang: ko
 permalink: /ko/2026/12/18/headset-stand-checklist/
 date: "2026-12-18 00:00:00 +0900"

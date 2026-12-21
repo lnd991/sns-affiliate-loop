@@ -4,6 +4,7 @@ title: "今週末から始める最初の1万円｜外国人の在宅ワーク�
 description: "土日の2日間でプロフィール作成から最初の応募5件まで進める、外国人向けの具体的な行動プラン。1万円の内訳例と1か月の目標も紹介します。"
 category: learn
 translation_key: foreigner-first-10000-yen-plan
+permalink: /2026/12/20/first-10000-yen-action-plan-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/english-app-practice-habit/"
 ---
 
-영어 회화 앱은 일 사이의 짧은 시간에 말하기 연습을 할 때 사용됩니다. 이어가기 위해서는 연습할 시간대와 복습 방법을 정해 두는 것이 중요합니다. 레슨을 받는 형식의 학습은 [온라인 영어 회화 이어가기](\/sns-affiliate-loop/ko/2026/12/11/online-english-conversation-habit/), 듣기 학습은 [오디오북으로 배우기](\/sns-affiliate-loop/ko/2026/12/11/audiobook-learning-habit/) 글도 참고하세요.
+영어 회화 앱은 일 사이의 짧은 시간에 말하기 연습을 할 때 사용됩니다. 이어가기 위해서는 연습할 시간대와 복습 방법을 정해 두는 것이 중요합니다. 레슨을 받는 형식의 학습은 [온라인 영어 회화 이어가기](/sns-affiliate-loop/ko/2026/12/11/online-english-conversation-habit/), 듣기 학습은 [오디오북으로 배우기](/sns-affiliate-loop/ko/2026/12/11/audiobook-learning-habit/) 글도 참고하세요.
 
 ## 시작 전 확인 항목
 
@@ -38,7 +38,7 @@ permalink: "/ko/2026/12/11/english-app-practice-habit/"
 - 연습 후에는 다룬 화제와 마음에 걸린 표현을 기록하고 다음 화제 선정에 활용한다
 - 연습 시간은 업무 흐름에 맞춰 무리 없는 시간대로 다시 배치한다
 
-함께 읽을 거리: [학습 시간 기록 방법 확인 — 이어가기 위한 최소 기록](\/sns-affiliate-loop/ko/2026/12/15/learn-study-time-recording/), [말하기 연습을 녹음해 다시 들을 때의 확인](\/sns-affiliate-loop/ko/2026/12/15/learn-speaking-recording-review/)
+함께 읽을 거리: [학습 시간 기록 방법 확인 — 이어가기 위한 최소 기록](/sns-affiliate-loop/ko/2026/12/15/learn-study-time-recording/), 말하기 연습을 녹음해 다시 들을 때의 확인
 
 ## 출처
 

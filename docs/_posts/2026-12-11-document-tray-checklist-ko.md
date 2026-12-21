@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/document-tray-checklist/"
 ---
 
-서류 트레이는 단마다 서류를 나눠 둘 수 있으므로, 둘 서류의 종류와 양을 미리 적어 두면 단수를 정하기 쉬워집니다. 한 단에 무엇을 둘지 정한 뒤 깊이와 미끄럼 방지 유무를 대조해 가며 고릅니다. 수납 장소 후보는 [서랍 수납 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/drawer-organizer-checklist/), 책상 위에 둘 경우는 [책상용 트레이 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/desk-tray-checklist/)도 함께 확인하세요.
+서류 트레이는 단마다 서류를 나눠 둘 수 있으므로, 둘 서류의 종류와 양을 미리 적어 두면 단수를 정하기 쉬워집니다. 한 단에 무엇을 둘지 정한 뒤 깊이와 미끄럼 방지 유무를 대조해 가며 고릅니다. 수납 장소 후보는 [서랍 수납 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/drawer-organizer-checklist/), 책상 위에 둘 경우는 [책상용 트레이 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-tray-checklist/)도 함께 확인하세요.
 
 ## 도입 전 확인 항목
 

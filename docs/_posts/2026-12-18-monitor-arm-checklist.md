@@ -3,7 +3,8 @@ layout: post
 title: "モニターアームの選び方｜耐荷重とデスクの確認6項目"
 description: "モニターアームの選び方を、耐荷重・VESA規格・デスクの厚み・配線など6項目で整理します。在宅ワークの姿勢とスペースの改善も解説します。"
 category: device
-translation_key: monitor-arm-checklist
+translation_key: monitor-arm-selection
+permalink: /2026/12/18/monitor-arm-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60067.svg
 affiliate: true

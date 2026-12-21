@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/document-case-checklist/"
 ---
 
-서류를 모아서 보관할 때 서류 케이스 도입을 검토하는 경우가 있습니다. 고르기 전에 넣을 서류의 범위와 크기를 확인해 두는 것이 중요합니다. 서류 세로 수납은 [파일 스탠드 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/), 불필요한 서류 처리는 [파쇄기 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/shredder-checklist/) 글도 참고하세요.
+서류를 모아서 보관할 때 서류 케이스 도입을 검토하는 경우가 있습니다. 고르기 전에 넣을 서류의 범위와 크기를 확인해 두는 것이 중요합니다. 서류 세로 수납은 [파일 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/), 불필요한 서류 처리는 [파쇄기 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/shredder-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

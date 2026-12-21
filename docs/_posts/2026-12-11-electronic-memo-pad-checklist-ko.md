@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/electronic-memo-pad-checklist/"
 ---
 
-전자 메모패드 도입을 검토하는 경우, 고르기 전에 쓰는 공간과 지우는 방법을 확인해 두는 것이 중요합니다. 책상 위에서 쓰는 방법은 [책상용 화이트보드 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/desk-whiteboard-checklist/), 큰 화면에서의 작업은 [태블릿 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/tablet-checklist/) 글도 참고하세요. 보관 장소와 크기도 함께 확인해 두면 고르기 쉬워집니다.
+전자 메모패드 도입을 검토하는 경우, 고르기 전에 쓰는 공간과 지우는 방법을 확인해 두는 것이 중요합니다. 책상 위에서 쓰는 방법은 [책상용 화이트보드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-whiteboard-checklist/), 큰 화면에서의 작업은 [태블릿 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-checklist/) 글도 참고하세요. 보관 장소와 크기도 함께 확인해 두면 고르기 쉬워집니다.
 
 ## 도입 전 확인 항목
 

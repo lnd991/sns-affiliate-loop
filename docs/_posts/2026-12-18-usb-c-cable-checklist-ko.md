@@ -3,7 +3,7 @@ layout: "post"
 title: "USB-C 케이블 규격 구별 방법｜충전·데이터·영상의 확인"
 description: "같은 모양의 USB-C 케이블로 할 수 있는 일이 다른 이유를 충전 와트 수·데이터 규격·영상 출력·E마크 등 6개 항목으로 정리합니다. 규격 표기 읽는 법도 설명합니다."
 category: device
-translation_key: usb-c-cable-checklist
+translation_key: usb-c-cable-selection
 lang: ko
 permalink: /ko/2026/12/18/usb-c-cable-checklist/
 date: "2026-12-18 00:00:00 +0900"

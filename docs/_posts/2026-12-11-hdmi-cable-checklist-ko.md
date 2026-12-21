@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/hdmi-cable-checklist/"
 ---
 
-기기와 디스플레이를 연결할 때 HDMI 케이블의 단자 종류와 길이가 사용 편의성에 영향을 줍니다. 고르기 전에 연결할 기기와 두는 장소의 거리를 확인해 두는 것이 중요합니다. 다른 케이블은 [USB-C 케이블 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/usb-c-cable-checklist/), 연결 환경 확인은 [USB-C 허브 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/usb-c-hub-checklist/) 글도 참고하세요.
+기기와 디스플레이를 연결할 때 HDMI 케이블의 단자 종류와 길이가 사용 편의성에 영향을 줍니다. 고르기 전에 연결할 기기와 두는 장소의 거리를 확인해 두는 것이 중요합니다. 다른 케이블은 USB-C 케이블 도입 전 확인, 연결 환경 확인은 [USB-C 허브 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/usb-c-hub-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

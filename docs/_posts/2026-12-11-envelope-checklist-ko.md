@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/envelope-checklist/"
 ---
 
-봉투를 고를 때는 보낼 서류가 제대로 들어가는지 미리 확인해 두면 봉한 뒤에 다시 넣는 일을 피할 수 있습니다. 넣고 싶은 서류의 종류와 매수를 적어 두고, 접지 않고 넣을지 접어서 넣을지 정한 뒤 봉투의 치수와 대조합니다. 서류를 묶는 방법은 [클리어 파일 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/clear-file-checklist/), 서류를 세워 보관하는 방법은 [서류 케이스 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/document-case-checklist/) 글도 참고하세요.
+봉투를 고를 때는 보낼 서류가 제대로 들어가는지 미리 확인해 두면 봉한 뒤에 다시 넣는 일을 피할 수 있습니다. 넣고 싶은 서류의 종류와 매수를 적어 두고, 접지 않고 넣을지 접어서 넣을지 정한 뒤 봉투의 치수와 대조합니다. 서류를 묶는 방법은 [클리어 파일 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/clear-file-checklist/), 서류를 세워 보관하는 방법은 [서류 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/document-case-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ permalink: "/ko/2026/12/11/envelope-checklist/"
 
 봉하기 전에 서류의 모서리가 접히지 않았는지, 접착 여백이 삐져나오지 않았는지 확인합니다. 봉한 뒤에는 창이 달린 경우 수신처가 창 위치에서 어긋나지 않았는지 확인합니다. 잘못 썼을 때는 다음 분은 수신처 위치를 먼저 정한 뒤 기입합니다.
 
-관련 글로 [고무도장 도입 전 확인 — 받침대 잡는 법과 손질 점검](\/sns-affiliate-loop/ko/2026/12/11/rubber-stamp-checklist/), [서류 월렛 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/12/document-wallet-checklist/), [클라우드 PBX 도입 전 확인 — 번호와 내선 확인 절차](\/sns-affiliate-loop/ko/2026/12/11/cloud-pbx-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [고무도장 도입 전 확인 — 받침대 잡는 법과 손질 점검](/sns-affiliate-loop/ko/2026/12/11/rubber-stamp-checklist/), 서류 월렛 도입 전 확인, [클라우드 PBX 도입 전 확인 — 번호와 내선 확인 절차](/sns-affiliate-loop/ko/2026/12/11/cloud-pbx-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

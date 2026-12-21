@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/external-dvd-drive-checklist/"
 ---
 
-외장 DVD 드라이브 도입을 검토하는 경우, 읽을 디스크의 종류와 연결 방법을 사전에 확인해 두는 것이 중요합니다. 연결 관련 준비는 [USB 메모리 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/usb-memory-checklist/), 판독 관련 정리는 [SD 카드 리더 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/sd-card-reader-checklist/) 글도 참고하세요.
+외장 DVD 드라이브 도입을 검토하는 경우, 읽을 디스크의 종류와 연결 방법을 사전에 확인해 두는 것이 중요합니다. 연결 관련 준비는 [USB 메모리 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/usb-memory-checklist/), 판독 관련 정리는 [SD 카드 리더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/sd-card-reader-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

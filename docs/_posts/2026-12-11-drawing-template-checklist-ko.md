@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/drawing-template-checklist/"
 ---
 
-도형 템플릿은 원·삼각형·사각형 등의 구멍에 필기구를 넣고 가장자리를 따라 윤곽을 그리는 도구입니다. 그리고 싶은 도형을 미리 적어 두고, 사용하는 펜의 축이 구멍을 통과하는지, 구멍이 너무 커서 선이 흔들리지 않는지 종이 위에서 시험해 두면 고르기 쉬워집니다. 직선과 각도를 재는 도구는 [삼각자 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/triangle-ruler-checklist/)과 [각도기 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/protractor-checklist/) 글도 참고하세요.
+도형 템플릿은 원·삼각형·사각형 등의 구멍에 필기구를 넣고 가장자리를 따라 윤곽을 그리는 도구입니다. 그리고 싶은 도형을 미리 적어 두고, 사용하는 펜의 축이 구멍을 통과하는지, 구멍이 너무 커서 선이 흔들리지 않는지 종이 위에서 시험해 두면 고르기 쉬워집니다. 직선과 각도를 재는 도구는 [삼각자 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/triangle-ruler-checklist/)과 [각도기 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/protractor-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/earphone-checklist/"
 ---
 
-온라인 회의나 영상 시청으로 소리를 들을 때 이어폰은 귀에 맞는지에 따라 장시간 사용감이 달라집니다. 착용 편의성과 단자 형태를 미리 확인하면 고르기 쉬워집니다. 머리에 쓰는 형식은 [헤드폰 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/headphone-checklist/), 책상에서 소리를 내는 방법은 [PC 스피커 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/pc-speaker-checklist/) 글도 참고하세요.
+온라인 회의나 영상 시청으로 소리를 들을 때 이어폰은 귀에 맞는지에 따라 장시간 사용감이 달라집니다. 착용 편의성과 단자 형태를 미리 확인하면 고르기 쉬워집니다. 머리에 쓰는 형식은 [헤드폰 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/headphone-checklist/), 책상에서 소리를 내는 방법은 [PC 스피커 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pc-speaker-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

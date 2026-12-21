@@ -6,7 +6,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg60016)"/>
   <circle cx="820" cy="330" r="300" fill="url(#gl60016)"/>
-  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f59e0b" font-size="16" letter-spacing="5" opacity=".9">USEFUL APPS</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60016)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">画像圧縮の選び方</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">画質と容量のバランス</text></g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f59e0b" font-size="16" letter-spacing="5" opacity=".9">USEFUL APPS</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60016)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">画像圧縮の選び方</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">画質と容量のバランス</text></g>
   <g fill="none" stroke="url(#ac60016)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x='790' y='190' width='160' height='170' rx='12'/><path d='M815 320 l35 -45 25 25 30 -40 25 40' opacity='.8'/><circle cx='905' cy='235' r='14'/></g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60016</text>
 </svg>

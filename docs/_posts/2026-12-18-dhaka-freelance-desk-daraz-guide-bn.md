@@ -7,7 +7,7 @@ translation_key: dhaka-freelance-desk-daraz-guide
 lang: bn
 permalink: /bn/2026/12/18/dhaka-freelance-desk-daraz-guide/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067b.svg
 affiliate: true
 affiliate_link: "https://www.daraz.com.bd/"
 affiliate_advertiser: "Daraz Bangladesh"

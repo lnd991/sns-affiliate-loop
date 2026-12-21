@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/greeting-letter-checklist/"
 ---
 
-인사장은 계절의 인사말과 상대방에 대한 존중을 짧은 문면에 담아 보내는 서류입니다. 쓰기 시작하기 전에 무엇을 쓸지, 언제 보낼지 정해 두면 문면과 시기가 맞아떨어집니다. 문면 구성은 [감사장 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/thank-you-letter-checklist/), 안내의 요소는 [안내장 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/notice-letter-checklist/) 글도 참고하세요.
+인사장은 계절의 인사말과 상대방에 대한 존중을 짧은 문면에 담아 보내는 서류입니다. 쓰기 시작하기 전에 무엇을 쓸지, 언제 보낼지 정해 두면 문면과 시기가 맞아떨어집니다. 문면 구성은 [감사장 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/thank-you-letter-checklist/), 안내의 요소는 [안내장 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/notice-letter-checklist/) 글도 참고하세요.
 
 ## 작성 전 확인 항목
 

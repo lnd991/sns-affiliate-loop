@@ -3,7 +3,7 @@ layout: post
 title: "掃描器的選擇方式｜雙面與OCR串接的6項確認"
 description: "以雙面送紙（ADF）、OCR串接、支援尺寸、儲存位置等6項目，整理將紙本文件數位化的掃描器選擇方式。也解說讀取後的運用。"
 category: device
-translation_key: scanner-checklist
+translation_key: scanner-selection
 lang: zh-TW
 permalink: /zh-tw/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
