@@ -211,3 +211,30 @@
 ### 進捗
 - 2026-12-20 21:00 時点: **日本語記事21本を作成済み**（docs/_posts/2026-12-20-*・各記事グラフ＋下線＋太字付き・check-postsエラー0・合計約5万字）。統合ガイド本体＋4モデル＋職種カタログ＋職種6本＋獲得ルート4本＋文化回避テンプレ＋ビザ税保険＋行動プラン
 - 記事21本はローカルにコミット済み（82b1af200）。push（公開）はユーザー指示待ち
+
+## SEO / GSC インデックス登録状況（2026-12-21）
+
+- 優先順位（ユーザー指示 2026-12-21）: 日本語最優先 → 英語 → その他。新しく増えたカテゴリがあればそのカテゴリを優先する。
+- 2026-12-21に11件実施（クオータ上限）: /en/categories/business/, /en/categories/ai/, /categories/（日本語カテゴリ一覧）, /ru/categories/ai/, /id/categories/ai/, /it/categories/ai/, /am/categories/ai/, /zh-cn/categories/desk/, /zh-cn/categories/device/, /zh-cn/categories/network/, /zh-cn/categories/learn/
+- 全11件「インデックス登録をリクエスト済み」を確認
+- 日本語カテゴリ8件＋カテゴリ一覧は完了。英語カテゴリ6件（全件）も完了。`ai`カテゴリの外国語ページ5件（en/ru/id/it/am）も全件完了。
+- 新しいカテゴリキーの追加はなし（editorial.yml は従来の8カテゴリのまま）
+- 残り対象: 外国語カテゴリ63件（/zh-cn/categories/business/ の1件＋hi・es・ar・fr・pt-br・de・ur・bn各5件＋ru・id・it・am各5件＋tr・ko各1件）
+- 次回リセット: 日本時間夕方17時頃（1日約11件）
+
+## SEO / 検索エンジン登録状況（2026-12-21 追加）
+
+- **IndexNow送信済み（2026-12-21）**: `scripts/indexnow.js` で最新サイトマップ **15,338 URL** を送信し、2バッチとも HTTP 200 成功（対象は Bing/Yandex/Naver/Seznam 等。Googleは対象外）。ワークフロー `.github/workflows/indexnow.yml` の毎週月曜自動送信設定あり。
+- **Naver Search Advisor**: 登録済みを確認。登録サイト `https://lnd991.github.io`、サイトマップ `sns-affiliate-loop/sitemap.xml`（＝`https://lnd991.github.io/sns-affiliate-loop/sitemap.xml`）登録日 2026-12-12 04:17:58。再登録不要（中身は自動更新される）。
+- **Bing Webmaster Tools**: 設定済みを確認（登録サイト `lnd991.github.io/sns-affiliate-loop`）。旧メモ `seo-index-prep/README.md` の「未設定」記述はその後の登録で上書きされた。初回サイトマップ送信は 2026-12-11（Success、発見3.3K URL）で古かったため、2026-12-21に最新サイトマップを再送信し「successfully submitted for processing」成功。発見URL数はBingの再クロール後に更新される。
+- **Google**: GSCプロパティ登録済み。サイトマップは従来どおり登録・手動申請を継続。
+- **Yandex Webmaster**: 設定済みを確認（アカウント `lnd991@gmail.com`、登録サイト `https://lnd991.github.io`、2026-12-15のクロール履歴あり）。ただしSitemap files一覧にサイトマップが無かったため、2026-12-21に最新サイトマップ `https://lnd991.github.io/sns-affiliate-loop/sitemap.xml` を追加し、Processing queue入りを確認（Yandex側のツール不具合で完了後も一覧に残る・再送信不要との注意書きあり）。
+- **未登録の主要エンジン**: Baidu（zh-CN圏）のみ。中国のアカウント・電話番号認証と中国からの到達性の問題があり最後。
+- その他の言語圏はGoogle主力またはBing/Yandex等のインデックス借用エンジンのため個別登録不要。言語ごとに登録するのではなく、エンジンごとにサイトを1回登録すれば全言語が対象。
+
+## 2026-12-21 セッション追記（情報収集・蓄積）
+
+- **情報収集の方針（常時）**: 記事作成などの前に外部情報を常に収集し、精査したうえで質の高い情報を蓄積する。蓄積先は本リポジトリの `research/`。各セッションは作業前に `research/` を確認し、得た知見を追記する。
+- **note「在宅ワーク」調査を蓄積**: 2026-12-21に note.com 検索「在宅ワーク」（人気順）から12記事を精査し、要点を自分の言葉で要約して `research/note-在宅ワーク-20261221.md` に保存。記事ネタ候補9件・出典URL付き。
+- **盗作防止ルール**: 外部サイトの文章はコピーせず、要点をアレンジする。引用時は出典URLと範囲を明記（AGENTS.md 2026-12-21）。
+- **参考にしてほしい**: 記事作成・調査を行うセッションは、まず `research/` の蓄積（`note-在宅ワーク-20261221.md`、`ライティング・デザインパターン-20261221.md`）を読んでから作業すること。数値・制度は公的資料（厚労省・国税庁・日本年金機構など）で裏取りする。
