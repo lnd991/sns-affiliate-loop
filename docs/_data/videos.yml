@@ -1,0 +1,352 @@
+# 記事 → YouTube動画の対応（youtube-workflow/PRODUCTION_LOG.md から自動生成）
+# key: docs/_posts のファイル名（日付+slug、拡張子なし）
+# long: 通常動画 / short: ショート動画
+
+"2026-12-09-iteration-066-used-pc-windows11":
+  long: "https://youtu.be/2dhzzBt7tds"
+  short: "https://youtu.be/13GCC5QV8zY"
+"2026-12-09-iteration-067-home-desk-checklist":
+  long: "https://youtu.be/eYgiSGJuvdM"
+  short: "https://youtu.be/YQAXEkRm5RM"
+"2026-12-09-iteration-068-home-internet-line":
+  long: "https://youtu.be/8CLI0YlDZhU"
+  short: "https://youtu.be/0VwL4GP0W6Y"
+"2026-12-09-iteration-069-video-school-checklist":
+  long: "https://youtu.be/RobG8KCZIJ8"
+  short: "https://youtu.be/-OH8oQmU1jQ"
+"2026-12-09-iteration-070-home-office-expenses":
+  long: "https://youtu.be/d4igYLeRnTs"
+  short: "https://youtu.be/HuuHvpvBz24"
+"2026-12-09-iteration-071-invoice-practice":
+  long: "https://youtu.be/ySqTi-28jaI"
+  short: "https://youtu.be/MMokDGLLsP0"
+"2026-12-09-iteration-072-telework-work-hours":
+  long: "https://youtu.be/k7nYfrrh-o4"
+  short: "https://youtu.be/2a09dvSAN6g"
+"2026-12-09-iteration-073-home-wifi-security":
+  long: "https://youtu.be/OVyOwTDpqfE"
+  short: "https://youtu.be/KlS9jFQmHaA"
+"2026-12-09-iteration-074-video-edit-pc":
+  long: "https://youtu.be/PkLNjVleLiw"
+  short: "https://youtu.be/P-z0HOeo_9A"
+"2026-12-09-iteration-075-home-office-security":
+  long: "https://youtu.be/Om60ChxWSIU"
+  short: "https://youtu.be/X74xXb_Yz5A"
+"2026-12-09-iteration-076-home-office-fraud":
+  long: "https://youtu.be/-_aKIRflDg"
+  short: "https://youtu.be/9618g8BgRFY"
+"2026-12-09-iteration-077-home-office-chair":
+  long: "https://youtu.be/XEI9kSuraB8"
+  short: "https://youtu.be/WxsxWfBYA9Q"
+"2026-12-09-iteration-078-home-office-pc-choice":
+  long: "https://youtu.be/TNsiWVdW_fY"
+  short: "https://youtu.be/6O-U8ZqyGDY"
+"2026-12-09-iteration-079-home-office-pc-maintenance":
+  long: "https://youtu.be/0jLNj-6kR8M"
+  short: "https://youtu.be/x-BQVz1IdJ0"
+"2026-12-09-iteration-080-home-office-website-checklist":
+  long: "https://youtu.be/auFW9chBnzI"
+  short: "https://youtu.be/6uE8RB_UIHg"
+"2026-12-09-iteration-081-home-office-backup":
+  long: "https://youtu.be/MYP_Riico1M"
+  short: "https://youtu.be/XtRtuuKBB2c"
+"2026-12-09-iteration-082-home-office-line-switch":
+  long: "https://youtu.be/ld7ONoxow90"
+  short: "https://youtu.be/klMkkVRiufU"
+"2026-12-09-iteration-083-home-office-power":
+  long: "https://youtu.be/x5oYhD6WGYI"
+  short: "https://youtu.be/W5PEmVcx0aE"
+"2026-12-09-iteration-085-home-office-cable-management":
+  long: "https://youtu.be/JatTCFIKoSo"
+  short: "https://youtu.be/QUPwdkpygcc"
+"2026-12-09-iteration-086-home-office-monitor-arm":
+  long: "https://youtu.be/ROizKCm60SI"
+  short: "https://youtu.be/osxVgiUCVVc"
+"2026-12-09-iteration-087-home-office-desk-organization":
+  long: "https://youtu.be/PykcC4bU0Wo"
+  short: "https://youtu.be/ewo0SoihOLM"
+"2026-12-09-iteration-088-home-office-input-devices":
+  long: "https://youtu.be/YW0Cd0xfPZo"
+  short: "https://youtu.be/gsjh1Ac81RQ"
+"2026-12-09-iteration-089-home-office-lighting":
+  long: "https://youtu.be/4jvcyh6f6OM"
+  short: "https://youtu.be/GGYXmqR2rlE"
+"2026-12-09-iteration-090-standing-desk-converter":
+  long: "https://youtu.be/eJ-7OV0A15I"
+  short: "https://youtu.be/ZXM2RaqkZPk"
+"2026-12-09-iteration-091-home-office-chair":
+  long: "https://youtu.be/Y5Hk5JX2az8"
+  short: "https://youtu.be/KsvCtAWgJdU"
+"2026-12-09-iteration-092-home-office-webcam":
+  long: "https://youtu.be/q290VLFojnc"
+  short: "https://youtu.be/9yw9RMp9qo0"
+"2026-12-09-iteration-093-home-office-wrist-rest":
+  long: "https://youtu.be/-HCMHibwKWI"
+  short: "https://youtu.be/mtKBcawEfyE"
+"2026-12-09-iteration-097-home-office-privacy-filter":
+  long: "https://youtu.be/KzlB9uMNZL8"
+  short: "https://youtu.be/Wczmh1gFORE"
+"2026-12-09-iteration-098-home-office-headset":
+  long: "https://youtu.be/emA69iZu4u0"
+  short: "https://youtu.be/cDS1sZSSkFM"
+"2026-12-09-iteration-099-home-office-blue-light":
+  long: "https://youtu.be/9UuiGJs26E8"
+  short: "https://youtu.be/PtZnI-pstUo"
+"2026-12-09-iteration-101-home-office-plants":
+  long: "https://youtu.be/UQg3Pomrn-o"
+  short: "https://youtu.be/uuLwMesZGss"
+"2026-12-09-iteration-102-home-office-stretch":
+  long: "https://youtu.be/TQl0pFsSpa4"
+  short: "https://youtu.be/1y3ATPYJGXw"
+"2026-12-09-iteration-103-home-office-drawer-organization":
+  long: "https://youtu.be/BP_b5cV0p9w"
+  short: "https://youtu.be/Mx5i2JxAYGM"
+"2026-12-09-iteration-104-home-office-productivity":
+  long: "https://youtu.be/Ss0ageOIQS0"
+  short: "https://youtu.be/H6P0d5Y5pis"
+"2026-12-09-iteration-105-home-office-peripherals":
+  long: "https://youtu.be/nyAAIepTYIU"
+  short: "https://youtu.be/qMaXGrnhoN8"
+"2026-12-09-iteration-106-home-office-posture":
+  long: "https://youtu.be/sV6BnUMOWWQ"
+  short: "https://youtu.be/0YvsUyNYkEA"
+"2026-12-09-iteration-107-home-office-communication":
+  long: "https://youtu.be/gWlMDlhvyns"
+  short: "https://youtu.be/gmJoOePFlz0"
+"2026-12-09-iteration-108-home-office-scheduling":
+  long: "https://youtu.be/9YrmzauOH4M"
+  short: "https://youtu.be/JlMmG6E34Lk"
+"2026-12-09-iteration-109-home-office-communication-tools":
+  long: "https://youtu.be/PskkN67XUlM"
+  short: "https://youtu.be/EDxk7uzoEWo"
+"2026-12-09-iteration-110-home-office-workstation-assessment":
+  long: "https://youtu.be/eIjm9Ux9sf8"
+  short: "https://youtu.be/2srC5DxvTVg"
+"2026-12-09-iteration-112-home-office-ergonomics-accessories":
+  long: "https://youtu.be/ph2H3AWeYZ4"
+  short: "https://youtu.be/BGneJjkM34M"
+"2026-12-11-ai-article-writing-checklist":
+  long: "https://youtu.be/hT0v-R3QYTE"
+  short: "https://youtu.be/MVM9yYIGTXw"
+"2026-12-11-audiobook-learning-habit":
+  long: "https://youtu.be/SXMLb-Crjhk"
+  short: "https://youtu.be/aOmjLUWta1I"
+"2026-12-11-cloud-storage-sharing-checklist":
+  long: "https://youtu.be/2XrxFY2znrw"
+  short: "https://youtu.be/yeSDXLZ_O90"
+"2026-12-11-desk-light-checklist":
+  long: "https://youtu.be/h_fSK5AlgHU"
+  short: "https://youtu.be/IUETzs8UtoA"
+"2026-12-11-desk-mat-checklist":
+  long: "https://youtu.be/TS8NYpr-3dk"
+  short: "https://youtu.be/vGDfsfd6hvE"
+"2026-12-11-earphone-checklist":
+  long: "https://youtu.be/leoQ8temvC8"
+  short: "https://youtu.be/ETzd00k9cok"
+"2026-12-11-external-ssd-checklist":
+  long: "https://youtu.be/1K9IRuJVTvw"
+  short: "https://youtu.be/m95QGMWRw_A"
+"2026-12-11-keyboard-checklist":
+  long: "https://youtu.be/hf4kckO6ckA"
+  short: "https://youtu.be/huHvAT6zBwE"
+"2026-12-11-mesh-wifi-checklist":
+  long: "https://youtu.be/4kCKpBL9DZ8"
+  short: "https://youtu.be/jV1ydgxgGcE"
+"2026-12-11-monitor-light-bar-checklist":
+  long: "https://youtu.be/ld5exc9AprU"
+  short: "https://youtu.be/jYaa623RB9Y"
+"2026-12-11-proofreading-writing-checklist":
+  long: "https://youtu.be/o-_OMtn0V7c"
+  short: "https://youtu.be/l3f0saND2ds"
+"2026-12-11-wireless-keyboard-checklist":
+  long: "https://youtu.be/NVHY1pBQ0Hw"
+  short: "https://youtu.be/PXPrgOFZIUI"
+"2026-12-12-ai-prompt-basics-checklist":
+  long: "https://youtu.be/8XKvt3cuTJo"
+  short: "https://youtu.be/jKeH_AuHJ5c"
+"2026-12-13-ai-fact-checking-checklist":
+  long: "https://youtu.be/QNUtm2Muwnc"
+  short: "https://youtu.be/QDrifv-i5bM"
+"2026-12-13-ai-prompt-library-checklist":
+  long: "https://youtu.be/BGE5WOkwhyo"
+  short: "https://youtu.be/A85cp8ugMXQ"
+"2026-12-13-ai-writing-revision-checklist":
+  long: "https://youtu.be/aIpaIFe41T0"
+  short: "https://youtu.be/poPlEd5nlWM"
+"2026-12-15-ai-chat-safety-check":
+  long: "https://youtu.be/sn8AJMP5618"
+  short: "https://youtu.be/vzNYcfOlr34"
+"2026-12-15-ai-source-verification-habit":
+  long: "https://youtu.be/QO5KxPlN-NA"
+  short: "https://youtu.be/yBENW61pAZU"
+"2026-12-15-online-course-keep-going":
+  long: "https://youtu.be/krH9jx-6eEQ"
+  short: "https://youtu.be/-ITmPUPNOhk"
+"2026-12-15-online-english-keep-going":
+  long: "https://youtu.be/hp9o4YfcnvU"
+  short: "https://youtu.be/YA4pudriZbM"
+"2026-12-15-wifi-slow-at-night":
+  long: "https://youtu.be/m5RGEC5h2Ig"
+  short: "https://youtu.be/pt92KCdM4PA"
+"2026-12-15-wifi-slow-speed":
+  long: "https://youtu.be/VzN0wi9lLzE"
+  short: "https://youtu.be/4TIwvMqwPCw"
+"2026-12-16-focus-apps-checklist":
+  long: "https://youtu.be/MItaAx0uFBU"
+  short: "https://youtu.be/e0gb0cRkQDU"
+"2026-12-16-free-cloud-storage-checklist":
+  long: "https://youtu.be/Krq6SouwFk4"
+  short: "https://youtu.be/-TI7qjhGLeM"
+"2026-12-16-household-budget-environment-investment":
+  long: "https://youtu.be/mwPLwvkadxM"
+  short: "https://youtu.be/8St7aFOy8fk"
+"2026-12-16-internet-usage-telework-foundation":
+  long: "https://youtu.be/juIouIC4h4w"
+  short: "https://youtu.be/dMER3KkE_ow"
+"2026-12-16-jellyfin-home-server-checklist":
+  long: "https://youtu.be/HZ3jEf-uL9k"
+  short: "https://youtu.be/CLQLenid1F0"
+"2026-12-16-job-market-timing-side-business":
+  long: "https://youtu.be/RGsFKVqMUIA"
+  short: "https://youtu.be/tTDEC9w9K2c"
+"2026-12-16-meeting-transcription-apps-checklist":
+  long: "https://youtu.be/T_hlHziN-xk"
+  short: "https://youtu.be/84WdDbvi4v4"
+"2026-12-16-nonregular-employment-wfh-data":
+  long: "https://youtu.be/ONUeBGjB4wk"
+  short: "https://youtu.be/bCaS_kZjvoA"
+"2026-12-16-screen-recording-free-tools-checklist":
+  long: "https://youtu.be/DrK_VkWK86g"
+  short: "https://youtu.be/aLfZ4npS_to"
+"2026-12-16-task-management-app-checklist":
+  long: "https://youtu.be/RjactMhStY8"
+  short: "https://youtu.be/W7U_27DyPMc"
+"2026-12-16-video-design-free-apps-checklist":
+  long: "https://youtu.be/QAGxPJvrz8I"
+  short: "https://youtu.be/LyWnLgPRmOE"
+"2026-12-16-wage-price-environment-investment-timing":
+  long: "https://youtu.be/ykeCDlWqS0U"
+  short: "https://youtu.be/Ge8XO98d3BU"
+"2026-12-16-wfh-market-report-2026":
+  long: "https://youtu.be/0BTFGa03l0c"
+  short: "https://youtu.be/E6T3Mll_8ss"
+"2026-12-17-age-wage-curve-data":
+  long: "https://youtu.be/rnwwaZRcsSk"
+  short: "https://youtu.be/UzWZDXvuwSc"
+"2026-12-17-annual-holidays-data":
+  long: "https://youtu.be/KmkICYdLVLI"
+  short: "https://youtu.be/UPiQDt1u89k"
+"2026-12-17-average-salary-data-minkan-survey":
+  long: "https://youtu.be/B0-JHDS4ZWc"
+  short: "https://youtu.be/fYHnmJerqSE"
+"2026-12-17-calendar-booking-app-checklist":
+  long: "https://youtu.be/LchL72j1CsY"
+  short: "https://youtu.be/uT3QBKJepBc"
+"2026-12-17-childcare-leave-ratio-data":
+  long: "https://youtu.be/FUl5M05amso"
+  short: "https://youtu.be/F1q_VB_k-Yo"
+"2026-12-17-cpi-digital-cost-data":
+  long: "https://youtu.be/drsrQgHxJFc"
+  short: "https://youtu.be/n8_iRySWWcY"
+"2026-12-17-crowdsourcing-first-step-checklist":
+  long: "https://youtu.be/iEZwjUBdZSA"
+"2026-12-17-elderly-household-data":
+  long: "https://youtu.be/YvrVNaCRTpw"
+  short: "https://youtu.be/hdkoX86V8Z0"
+"2026-12-17-etax-home-filing-data":
+  long: "https://youtu.be/U_-CCycq9D8"
+  short: "https://youtu.be/-6fK1tAqhyE"
+"2026-12-17-expense-record-app-checklist":
+  long: "https://youtu.be/SPo4ARvBRk0"
+  short: "https://youtu.be/S2k8Cf-lfH4"
+"2026-12-17-firm-size-wage-data":
+  long: "https://youtu.be/hKPTso86NfI"
+  short: "https://youtu.be/mCftZ_Axk30"
+"2026-12-17-food-price-cpi-breakdown":
+  long: "https://youtu.be/wrznOk_NzOU"
+  short: "https://youtu.be/_g5-8DtNXis"
+"2026-12-17-gender-wage-gap-data":
+  long: "https://youtu.be/xOlw30DdtzY"
+  short: "https://youtu.be/NkgKIosFYZk"
+"2026-12-17-health-awareness-data":
+  long: "https://youtu.be/fVrqX-FXWUQ"
+  short: "https://youtu.be/J4HsiGQmxd0"
+"2026-12-17-household-assets-income-survey":
+  long: "https://youtu.be/kBhUfSGERwo"
+  short: "https://youtu.be/UZTDdSp6CV0"
+"2026-12-17-household-income-survey-2026":
+  long: "https://youtu.be/6zubW4AgnmQ"
+  short: "https://youtu.be/wO9akrtKVzQ"
+"2026-12-17-industry-vacancy-data":
+  long: "https://youtu.be/tlajcCickM4"
+  short: "https://youtu.be/sHuxkc3ULqg"
+"2026-12-17-job-entry-exit-rate-data":
+  long: "https://youtu.be/S8joShLD0e8"
+  short: "https://youtu.be/rEwMcy_xfwg"
+"2026-12-17-job-vacancy-region-data":
+  long: "https://youtu.be/gGBZh6HNfj8"
+  short: "https://youtu.be/AN5cWGpTHeM"
+"2026-12-17-large-file-transfer-checklist":
+  long: "https://youtu.be/7RgCLlvPtuA"
+  short: "https://youtu.be/pAxXSurH6fg"
+"2026-12-17-new-graduate-turnover-data":
+  long: "https://youtu.be/4J0VcauVTh0"
+  short: "https://youtu.be/nmZo7YQABVU"
+"2026-12-17-nursing-care-work-balance-data":
+  long: "https://youtu.be/n6PkjFfIEe4"
+  short: "https://youtu.be/Eae581EkeGU"
+"2026-12-17-ocr-scan-app-checklist":
+  long: "https://youtu.be/XWLQRWayhpA"
+  short: "https://youtu.be/kxJflxlRbw8"
+"2026-12-17-paid-leave-usage-data":
+  long: "https://youtu.be/QgvQkMOlrig"
+  short: "https://youtu.be/jh-kFcl4b58"
+"2026-12-17-password-manager-free-checklist":
+  long: "https://youtu.be/6RcH6LyC0IM"
+  short: "https://youtu.be/4SqSQl7ZG5k"
+"2026-12-17-poverty-rate-data":
+  long: "https://youtu.be/_4jM7IhOQ7o"
+  short: "https://youtu.be/auaMaHAy6J8"
+"2026-12-17-savings-debt-household-data":
+  long: "https://youtu.be/UN-o4_oePRg"
+  short: "https://youtu.be/heZa_xkapyQ"
+"2026-12-17-self-employment-structure-labor-data":
+  long: "https://youtu.be/fCzEEGgn5Mw"
+  short: "https://youtu.be/3QVhyNEsXuA"
+"2026-12-17-single-household-data":
+  long: "https://youtu.be/k9rCFoZS__g"
+"2026-12-17-smartphone-internet-usage-data":
+  long: "https://youtu.be/lZ2Ct3mJgNs"
+"2026-12-17-smartphone-keyboard-accessory-checklist":
+  long: "https://youtu.be/Lyk9wTTTLZU"
+"2026-12-17-smartphone-learning-checklist":
+  long: "https://youtu.be/Ti7NDJymOS0"
+"2026-12-17-smartphone-portfolio-checklist":
+  long: "https://youtu.be/drLdX-0GoWs"
+"2026-12-17-smartphone-side-job-tax-checklist":
+  long: "https://youtu.be/t-GB3tkGRpY"
+"2026-12-17-smartphone-side-job-types-checklist":
+  long: "https://youtu.be/pvrFvhze1lE"
+"2026-12-17-smartphone-work-communication-checklist":
+  long: "https://youtu.be/tkOcxy9nrok"
+"2026-12-17-smartphone-work-setup-apps-checklist":
+  long: "https://youtu.be/Zc-_AUR5_zw"
+"2026-12-17-startup-closure-rate-data":
+  long: "https://youtu.be/UafJixHGndY"
+  short: "https://youtu.be/_jhUWX7UQYo"
+"2026-12-17-survey-monitoring-app-checklist":
+  long: "https://youtu.be/Sj8HgXYqPW4"
+"2026-12-17-telework-population-rate-2026":
+  long: "https://youtu.be/LWQbL1ynvzA"
+  short: "https://youtu.be/W6x-LbriMao"
+"2026-12-17-time-tracker-app-checklist":
+  long: "https://youtu.be/exB_QC6L0ro"
+  short: "https://youtu.be/rTcvr7fhoIw"
+"2026-12-17-unemployment-long-term-data":
+  long: "https://youtu.be/UqCDx3aMvr4"
+  short: "https://youtu.be/cVE2nn26iEY"
+"2026-12-17-voice-operator-work-checklist":
+  long: "https://youtu.be/o3R_r5hq_HY"
+"2026-12-17-work-automation-tools-checklist":
+  long: "https://youtu.be/Xakt_oJoBVg"
+  short: "https://youtu.be/oCwWyOSqdfE"

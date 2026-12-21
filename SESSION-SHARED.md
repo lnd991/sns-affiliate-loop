@@ -239,6 +239,34 @@
 - **盗作防止ルール**: 外部サイトの文章はコピーせず、要点をアレンジする。引用時は出典URLと範囲を明記（AGENTS.md 2026-12-21）。
 - **参考にしてほしい**: 記事作成・調査を行うセッションは、まず `research/` の蓄積（`note-在宅ワーク-20261221.md`、`ライティング・デザインパターン-20261221.md`）を読んでから作業すること。数値・制度は公的資料（厚労省・国税庁・日本年金機構など）で裏取りする。
 
+## 2026-12-21 Amazon Creators API 設定（Loop Blog）
+
+- Amazon アソシエイトで Creators API アプリ「LoopBlog」（アプリケーションID: `lnd-22.loopblog`）を作成済み（2026-12-21T09:58Z・ストアID lnd-22）。
+- 認証情報ID: `amzn1.application-oa2-client.c7113e15ad65427aa80ecfc344717579`（バージョン3.3・ACTIVE）。クライアントシークレットはこのIDとは別で、ダッシュボードでしか確認できない。
+- PA API へのアクセス資格: 承認済みクリエイターアカウント＋**過去30日間の対象売上10件以上**。資格確認・アクセス付与には最大48時間かかることがある（「アソシエイトは対象外です」エラーが続く場合は資格未達）。
+- プロジェクトの `.env` には Amazon/Creators API のキーは未配置（2026-12-21確認）。利用する際はクライアントID・シークレットを `.env` に置く（チャットに貼らない）。
+- 関連メモ: `research/amazon-動的広告-20261221.md`
+
+## 2026-12-21 動画アップロード（Loop Blog YouTube）
+
+- Remotion × three.js で制作した動画2本を Loop Blog チャンネル（UCkozCGxJ4StE4i7aso8ua-Q）に公開済み:
+  - 在宅ワークを始める前に知っておきたい3つのこと（52秒・16:9）: https://youtu.be/Ry4k6c7rucw
+  - 静かな在宅勤務｜墨と紙のエッセイ（41秒・1080×1920・Shorts）: https://youtu.be/zSmC71WyPcU
+  - LOOP // RUN｜在宅ワークのヒントを、速く、かっこよく（16秒・16:9）: https://youtu.be/p1Zc7rg5lUQ
+  - LOOP // RUN｜在宅ワークのヒントを、速く（16秒・1080×1920・Shorts）: https://youtu.be/W6EhspE7PlY
+- 制作元: `C:\Users\chi\Downloads\remotion-three-demo`（Remotion プロジェクト。`src/ArticleJP.tsx` / `ArticleInk.tsx` / `InkShort.tsx`）
+- アップロード手段: `blog-videos\youtube-upload\upload_to_youtube.py`（OpenMontage venv、認証情報は `~/.config/openmontage-youtube`）
+- 知見: 日本語メタデータを argv で渡すと文字化けする → `metadata/metadata.json`（UTF-8）＋ `--export-dir` で渡す
+- 知見: ブラウザの Dark Reader 拡張がページを強制ダーク化する → HTML に `<meta name="darkreader-lock">` を入れると回避できる
+
+## 2026-12-22 記事→YouTube動画リンク
+
+- `docs/_data/videos.yml` に記事と動画の対応 **120件** を蓄積（`youtube-workflow/PRODUCTION_LOG.md`＋チャンネル動画一覧から自動生成）。生成スクリプト: `C:\Users\chi\Downloads\remotion-three-demo\build-videos-yml.js`
+- `post.html` の記事ヘッダー直後に「▶ この記事の動画を見る」「ショート」リンクを表示（対応がある記事のみ。レイアウトは全言語共通だが、対応データは日本語記事120件のみ）
+- フッターに YouTube チャンネルリンクを追加（post/category/index/about）
+- チャンネル動画一覧の取得: `blog-videos\youtube-upload\fetch_channel_uploads.py`（254本を取得、`yt-uploads-20261222.json` に保存）
+- すべて未コミット・未プッシュ
+
 ## 2026-12-21 広告情報の更新（A8掲載URL提出・外国語リンク配置の確定値）
 
 - 再集計: 2026-12-21 JST（並行作業で変動するため提出前に再確認）。詳細は `ADS.md`「現在の状況（2026-12-21 JST 再集計）」と `STATE.md`。

@@ -172,6 +172,17 @@
         <span class="meta-reading">{{ minutes }} {{ ui.reading_suffix }}</span>
       </div>
 
+      {% assign video_key = page.name | remove: ".md" %}
+      {% assign article_video = site.data.videos[video_key] %}
+      {% if article_video %}
+      <p class="video-link">
+        <a href="{{ article_video.long | default: article_video.short }}" target="_blank" rel="noopener">▶ {{ ui.video_link | default: "YouTube" }}</a>
+        {% if article_video.long and article_video.short %}
+        <a class="video-link-short" href="{{ article_video.short }}" target="_blank" rel="noopener">{{ ui.video_short | default: "Short" }}</a>
+        {% endif %}
+      </p>
+      {% endif %}
+
       {% if page.image %}
       <img class="hero-img" src="{{ page.image | relative_url }}?v=20261211" alt="" width="720" height="405" fetchpriority="high">
       {% endif %}
@@ -360,6 +371,7 @@
         <a href="{{ lang_prefix | append: '/search.html' | relative_url }}">{{ ui.nav_search }}</a>
         <a href="{{ lang_prefix | append: '/about.html' | relative_url }}">{{ ui.nav_about }}</a>
         <a href="{{ lang_prefix | append: '/privacy.html' | relative_url }}">{{ ui.nav_privacy }}</a>
+        <a href="https://www.youtube.com/channel/UCkozCGxJ4StE4i7aso8ua-Q" target="_blank" rel="noopener">YouTube</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       </nav>
     </div>
