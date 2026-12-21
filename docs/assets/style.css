@@ -820,6 +820,38 @@ article.post .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 28p
 .meta-reading {
   font-size: 0.85rem;
 }
+.video-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0 0;
+  font-size: 0.85rem;
+}
+.video-link a {
+  display: inline-block;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--accent);
+  padding: 5px 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.video-link a:hover {
+  background: var(--accent);
+  color: var(--card);
+}
+.video-link .video-link-short {
+  border-color: var(--line);
+  color: var(--muted);
+  font-weight: 400;
+}
+.video-link .video-link-short:hover {
+  border-color: var(--accent);
+  background: var(--card);
+  color: var(--accent);
+}
 .breadcrumb {
   display: flex;
   gap: 10px;
