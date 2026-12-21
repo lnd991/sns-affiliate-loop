@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ebooks are a handy way to learn in between work when working from home. However, if you only read and stop there, little sticks in memory and time simply passes. Here, we organize how to choose books and keep notes so that your learning remains in your work. This article contains affiliate advertising (product links).

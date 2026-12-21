@@ -8,8 +8,8 @@ lang: en
 permalink: /en/2026/12/20/foreigner-visa-tax-insurance/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=visa%20tax%20insurance%20foreigner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Once you start earning from remote work, three things always come up: visa, taxes and insurance. <u>If you grasp only the minimum line at the start, you will not panic later</u>. This article is general information; for individual decisions, consult a professional. For the freelance flow, go to [How to start freelancing](/sns-affiliate-loop/en/2026/12/20/foreigner-freelance-remote-start/).

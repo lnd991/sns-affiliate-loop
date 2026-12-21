@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you sell goods, storing and shipping them from home can become a burden. If you are considering using a logistics warehouse, it is important to check the goods you will store, the inbound and outbound flow, and the contract terms beforehand. For setting up a shop, see online shop setup procedures, and for address-related preparations, see checking a virtual office before using it. This article contains affiliate advertising (product links).

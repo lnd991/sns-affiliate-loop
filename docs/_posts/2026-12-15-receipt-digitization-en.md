@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Keeping receipts digitally makes them easier to find and makes preparing your tax return easier too. But it's not simply "photograph and save": under the Electronic Books Preservation Act, the storage method differs between paper receipts and receipts received electronically. For people handling expense documents in home offices or side jobs, here is the flow from sorting to file organization. This article contains affiliate advertising (product links).

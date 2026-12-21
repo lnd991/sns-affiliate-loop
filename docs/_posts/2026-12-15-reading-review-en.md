@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/reading-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When people hear "reviewing your reading," they tend to picture writing a long report. But keeping long records in a busy life is hard, and the writing itself becomes the goal. What matters is turning what you read into your own knowledge and action. Here is how to cycle quickly through four steps: recall, leave one line, use, and revisit. This article contains affiliate advertising (product links).

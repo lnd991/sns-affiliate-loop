@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Setting up your work environment once is not the end. If your chair seat no longer feels comfortable, you add a monitor, or your clothing changes with the season, settings that once fit may no longer do so. Here, we organize what to check when reviewing your setup regularly. This article contains affiliate advertising (product links).

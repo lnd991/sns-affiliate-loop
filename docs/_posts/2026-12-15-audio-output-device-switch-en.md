@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/audio-output-device-switch/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54006.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=audio%20output%20device%20switch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You think you're listening on a headset but sound comes from the monitor speakers, or it switches during a meeting. Most of the time it isn't a failure: the default output device changed, or a different device is selected in the app. Let's check in order. This article contains affiliate advertising (product links).

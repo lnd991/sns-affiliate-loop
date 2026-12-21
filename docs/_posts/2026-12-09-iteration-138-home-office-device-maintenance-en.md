@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-138-home-office-device-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home for telework or side work, devices such as PCs and peripherals form the basis of the work. This article suggests how to think about device selection and maintenance, and building a set of tools you can use for a long time. This article contains affiliate advertising (product links).

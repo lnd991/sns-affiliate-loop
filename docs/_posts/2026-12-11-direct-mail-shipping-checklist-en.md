@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When sending invitation letters and similar items in bulk, you may outsource the shipping work. Before placing an order, it is important to decide the type of mail pieces, how address data will be handled, and the shipping timing. For invitations by email, see the checks before using mail delivery, and for storing and shipping products, see [the checks before using a logistics warehouse](/sns-affiliate-loop/en/2026/12/11/logistics-warehouse-checklist/). This article contains affiliate advertising (product links).

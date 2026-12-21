@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, you use tools for contact, meetings, file sharing, and progress management. There are many convenient tools, but if you introduce them without a clear purpose, communication scatters across multiple places. Here we organize the points to check for each purpose. This article contains affiliate advertising (product links).

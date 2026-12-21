@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20data%20prep&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When AI translation comes out unnatural, the cause is often not the translated side but the source text you handed over. Just shortening and tidying the source, settling terminology, and preserving the position of symbols makes checking the translation easier. Here is a procedure for preparing text before AI translation. This article contains affiliate advertising (product links).

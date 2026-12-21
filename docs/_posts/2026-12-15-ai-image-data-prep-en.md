@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52187.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20data%20prep&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI image generation is not just about handing over a prompt. More and more, you feed in assets you already have: editing an existing photo, or combining reference images of a person or product. When asset names and formats are inconsistent, you lose track of which image plays which role, and redos multiply. Here is a procedure for organizing data into four parts before you pass it in: "purpose and output, asset roles, format and size, rights and records." This article contains affiliate advertising (product links).

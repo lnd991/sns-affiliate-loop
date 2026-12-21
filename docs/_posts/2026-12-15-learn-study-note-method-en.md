@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56023.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20study%20note%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A study notebook matters more for being able to recall things later than for being neatly copied. Copying the board or the material verbatim increases how much you read without showing whether you understood. Narrowing the purpose and key points and restating them briefly in your own words raises the efficiency of review. This article contains affiliate advertising (product links).

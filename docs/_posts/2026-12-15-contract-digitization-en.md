@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/contract-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52162.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Digitizing contracts actually mixes several separate jobs: signing electronically, scanning paper contracts, and storing data you received. Each needs different checks, so for people who handle contracts while working from home or on a side job, this article walks through them in order, including organizing what you receive. This article contains affiliate advertising (product links).

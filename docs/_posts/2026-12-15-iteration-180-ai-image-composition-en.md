@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51036.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20composition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When AI image generation gives you "the subject is not where I expected" or "it gets lost in the background", the cause is not necessarily the model's limits. What official documentation consistently recommends is to write the composition not as mood words but as concrete information: subject, placement, ratio, viewpoint. For people who use images at work or in documents, here is the order in which to specify them. This article contains affiliate advertising (product links).

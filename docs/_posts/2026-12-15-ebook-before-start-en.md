@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ebook-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52236.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20before%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ebooks are easy to start: install an app, buy a book, and read. But if you don't decide things beforehand, you run into troubles like not being able to read on another device, charges continuing without meaning to, or notes you can't find. Here we organize what to check before you start reading and before you sign up. This article contains affiliate advertising (product links).

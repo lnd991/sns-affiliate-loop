@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, cables for your PC, monitor, printer, speakers, and other devices tend to pile up and clutter your desk and the floor around it. Tangled cables not only look messy, but also collect dust more easily and can trip you up. This article organizes a reasonable approach to tidying cables. This article contains affiliate advertising (product links).

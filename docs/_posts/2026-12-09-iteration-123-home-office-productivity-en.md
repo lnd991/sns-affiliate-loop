@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home or doing side work, designing the work itself is important if you want to balance productivity and quality. This article suggests ways to improve productivity and quality when working from home. This article contains affiliate advertising (product links).

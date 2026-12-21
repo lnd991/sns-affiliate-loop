@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
-affiliate_advertiser: "LanCul"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An English conversation app is used when you want to practice speaking for a short time between work tasks. To keep going, it is important to decide when you will practice and how you will review. For lesson-style learning, see tips for keeping up online English conversation, and for learning by listening, see [tips for learning with audiobooks](/sns-affiliate-loop/en/2026/12/11/audiobook-learning-habit/). This article contains affiliate advertising (product links).

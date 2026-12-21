@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52184.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI translation is handy as a "just translate it" tool, but the accuracy required differs greatly by use. If you are only reading an overseas article, some awkwardness does not matter. For an email to a customer, a contract, or a public notice, however, one misreading becomes an incident. Here we split the purpose of translation into three (read, communicate, keep) and organize what to leave to AI and what a person should check. This article contains affiliate advertising (product links).

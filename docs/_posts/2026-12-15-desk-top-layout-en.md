@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-top-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52041.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 What goes on the desktop is easily decided by "does it fit". But even the same tools change the viewing angle, how far your arms reach, and how much top is left over depending on where they go, and that affects your posture while working. Here we organize the steps to review the desktop layout in the order: monitor, keyboard and mouse, depth, the edge and height of the top, and cabling. The reference distances and angles draw on the US Occupational Safety and Health Administration (OSHA) computer workstation material. The Ministry of Health, Labour and Welfare's telework guidelines also include a checklist for checking your home work environment, so compare with that too. This article contains affiliate advertising (product links).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, a connection problem can stop work directly. Because video meetings and file sharing are central, "not dropping out" and "being able to check settings yourself" matter more than maximum speed when choosing a connection. This article sets out how to choose a connection and how to isolate problems when symptoms appear. This article contains affiliate advertising (product links).

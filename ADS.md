@@ -6,13 +6,13 @@
 
 ### 実測した掲載状況（2026-12-21）
 
-- 記事: **14,422本**（日本語 2,247本・外国語 12,175本。`docs/_posts` の front matter で `lang` 未指定または `ja` を日本語、それ以外を外国語として集計。`lang: "ko"` のような引用符付き値も ko に含めた）。
-- `affiliate_link` 付き: 日本語 **2,247/2,247本**、外国語 **12,155/12,175本**（未設定は th の2026-12-15記事20本のみ。並行セッションの作業中ファイルの可能性があるため要確認）。
-- 広告主は **82種**。上位は Amazon 4,934、楽天市場 1,653、オフィスコム 1,285、弥生シリーズ 1,150、CJ School 869、Catchy 794、BSP Design まるなげHP 518、PC WRAP 512、楽ピク 410、Daraz Bangladesh 299、京東 (JD.com) 299、Comu 238、e☆イヤホン 194、オンスク.JP 159、とくとくBB光 mini 103、Value AI Writer 93、GMOとくとくBB 62、いつでも書店 61、EMEAO! 51、一括.jp 45、Yahoo!ショッピング 41、クリエイターズジャパン 41。
+- 記事: **14,507本**（日本語 2,247本・外国語 12,260本。`docs/_posts` の front matter で `lang` 未指定または `ja` を日本語、それ以外を外国語として集計。`lang: "ko"` のような引用符付き値も ko に含めた）。
+- `affiliate_link` 付き: 日本語 **2,247/2,247本**、外国語 **12,240/12,260本**（未設定は th の2026-12-15記事20本のみ。並行セッションの作業中ファイルの可能性があるため要確認）。
+- 広告主は **81種**。上位は Amazon 5,159、楽天市場 1,648、オフィスコム 1,273、弥生シリーズ 1,140、CJ School 858、Catchy 794、BSP Design まるなげHP 494、PC WRAP 487、楽ピク 474、Daraz Bangladesh 299、京東 (JD.com) 299、Comu 238、e☆イヤホン 182、オンスク.JP 153、とくとくBB光 mini 98、Value AI Writer 81、いつでも書店 52、GMOとくとくBB 48、EMEAO! 48、一括.jp 42、Yahoo!ショッピング 41、クリエイターズジャパン 41。
 - Daraz Bangladesh（bn 299本）・京東 JD.com（zh-CN 299本）はトラッキングパラメータのないホームページ直リンクで、アフィリエイト収益として計上しない（2026-12-18 の確認を維持）。
 - A8掲載URL提出: Catchy **645/794本**（残149本）、Comu **193/238本**（残45本）。2026-12-20にA8管理画面で各グループを提出し、「広告掲載URLの提出が完了しました」を確認した分。残余はURLリストの再生成（ファイル名の言語サフィックス頼みではなく front matter / permalink から生成）と追加提出が必要。
 - 即モバ（s00000027692001）: 掲載 **6本**。ja `2026-12-12-mobile-tethering-checklist`・`2026-12-12-tethering-work-checklist`・`2026-12-15-mobile-data-usage-check` と、その翻訳 am/pt-BR/tr 各1本。2026-12-20に外国語記事から即モバリンク1,022本を削除したが、この3本の翻訳は日本向けSIMサービスのため要見直し。
-- 日本語市場向けサービス（オフィスコム・弥生シリーズ・CJ School・PC WRAP・BSP Design 等）が外国語記事にも多数配置されている（オフィスコム 外国語1,258、弥生 1,047、CJ School 863、BSP Design 490、PC WRAP 485）。読者適合性の見直しは未完了。
+- 日本語市場向けサービス（オフィスコム・弥生シリーズ・CJ School・PC WRAP・BSP Design 等）が外国語記事にも多数配置されている（オフィスコム 外国語1,246、弥生 1,037、CJ School 852、BSP Design 466、PC WRAP 460）。英語記事は2026-12-21にAmazon検索リンクへ差し替え済み。読者適合性の見直しは他言語で未完了。
 - 2026-12-20 の是正: 外国語記事から即モバを1,022本削除し、Catchy（device 794本）・Comu（network 238本）を配置。Catchy/Comu は A8 提携完了（Catchy s00000023655001・有料プラン購入30%、Comu s00000027862001・購入10%）。Catchy のクリックURLは `https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M`、Comu は `https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP`。
 
 ### 実測した掲載状況（2026-12-15時点・履歴）
@@ -2520,3 +2520,223 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
   - https://www.amazon.co.jp/s?k=work%20instructions%20book&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=work%20manual&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=writing%20board&tag=loopbg-22
+
+## 2026-12-21 英語記事の日本向け広告225本をAmazon検索リンクへ差し替え
+
+- 背景: OneLink（米国ストア loopblog-20）設定に伴い、英語記事で日本市場向けA8プログラム（PC WRAP・BSP Design・オフィスコム・弥生シリーズ・CJ School・GMOとくとくBB・楽天市場ほか）だった `affiliate_link` 225本を Amazon 検索リンク（`amazon.co.jp`・タグ `loopbg-22`）へ1記事1リンクで差し替えた。`affiliate_advertiser` は "Amazon" に変更。キーワードは記事スラッグ由来の英語語（一部を手動調整）。
+- 新規に使用したURL（215件・一意）:
+  - https://www.amazon.co.jp/s?k=agent%20service%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20chat%20free%20tier&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20chat%20when%20to%20use&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20composition&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20data%20prep&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20find%20errors&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20free%20tier&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20generation%20safety&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20safety%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20verify%20output&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image%20when%20to%20use&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20minutes%20data%20prep&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20minutes%20free%20tier&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20minutes%20safety%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20minutes%20when%20to%20use&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20prompt%20basics&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20data%20prep&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20find%20errors&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20free%20tier&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20review%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20safety%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20verify%20output&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20translation%20when%20to%20use&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=audio%20output%20device%20switch&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=audiobook%20before%20start&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=avoid%20corporate%20culture%20templates%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=bluetooth%20audio%20delay&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=bookshelf%20layout&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=bookshelf%20load%20limit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=bookshelf%20long%20life&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=bookshelf%20tip%20prevention&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=business%20new%20year%20card%20printing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=business%20reissue%20invoice&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=chair%20armrest%20adjust&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=chair%20seat%20layout&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=chair%20squeak&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=chair&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=client&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=communication&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=contract%20digitization&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=contract%20renewal%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=crowdsourcing%20start%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20drawer%20stuck&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20organizer&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20top%20layout&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=device%20bsod%20record&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=device%20headset%20mic%20not%20used&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=device%20maintenance&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=direct%20sales%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=dns%20not%20resolving&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=dns%20settings%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=drawer%20organization&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ebook%20before%20start&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ebook%20keep%20going&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ebook%20record&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=english%20keep%20going&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=english%20record&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=english%20restart&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=english%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=environment&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ergonomics%20accessories&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=estimate%20mistake&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=exam%20restart&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=fiber%20line%20moving&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=finance&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=first%2010000%20yen%20action%20plan%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=focus&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=foreigner%20corporate%20culture%20remote%20work&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=freelance%20start%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=full%20remote%20employee%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=headset%20before%20reset&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=headset%20connection%20drops&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=headset%20not%20detected&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=headset%20one%20ear&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=headset&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=hybrid%20work%20side%20job%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=internet%20contract%20renewal%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=invoice%20mistake&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=invoice%20trouble&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=job%20acquisition%20routes%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=learn%20course%20finish%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=learn%20review%20notes%20method&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=learn%20study%20note%20method&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=learn%20study%20time%20recording&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=learning&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=mesh%20device%20settings%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=microphone%20before%20reset&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=microphone%20not%20detected&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=mobile%20data%20usage%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=monitor%20arm&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=note%20before%20start&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20course%20keep%20going&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20course%20record&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20course%20restart&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20course%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=own%20product%20business%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=payment%20reminder%20call&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=plants&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=posture&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=quality&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=reading%20before%20start&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=reading%20keep%20going&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=reading%20record&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=reading%20restart&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=reading%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=receipt%20digitization&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=receipt%20mistake&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=receipt%20trouble&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=referral%20community%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20admin%20support%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20designer%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20engineer%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20job%20catalog%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20marketer%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20translator%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20work%204%20models%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=remote%20writer%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=repeater%20outage%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=repeater%20placement&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=repeater%20settings%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=research&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=router%20moving&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=router%20outage%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=router%20reconnects&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=router%20settings%20review&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=speaker%20hum%20noise&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=standing%20desk%20converter&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=storage%20rack%20load%20limit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=stress&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=visa%20tax%20insurance%20foreigner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=vpn%20for%20remote%20work&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=web%20meeting%20audio%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=webcam&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wifi%205ghz%20invisible&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wifi%20dead%20zone&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wifi%20slow%20at%20night&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wrist%20rest&tag=loopbg-22

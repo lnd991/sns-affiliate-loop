@@ -9,8 +9,8 @@ permalink: /en/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 For publishing information about a side job, narrowing down "whose problem, and which concern, you are answering" rather than the volume of publishing is what makes it sustainable. If the theme is vague, searching for a topic each time becomes tiring. Here we organize how to pick publishing themes from records of your actual work and turn them into an update plan that is sustainable. This article contains affiliate advertising (product links).

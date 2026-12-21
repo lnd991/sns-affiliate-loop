@@ -8,8 +8,8 @@ lang: en
 permalink: /en/2026/12/20/foreigner-full-remote-employee/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=full%20remote%20employee%20foreigner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A fully remote full-time job is a way of working that combines stable income with working from home. This article covers, for foreigners, how to find remote openings through interview preparation. For a comparison with other work styles, see the [4-model comparison article](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-4-models/).

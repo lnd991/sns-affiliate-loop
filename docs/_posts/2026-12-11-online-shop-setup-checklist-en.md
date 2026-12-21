@@ -9,8 +9,8 @@ permalink: /en/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you sell products as a side job, opening an online shop requires not only registering products, but also preparing payment, delivery, and inquiry handling. Organising the items to check before opening can help prevent trouble after sales begin. For acquiring a domain, see also the side-job website domain registration procedure, and for contracting a server, see also the rental server contract pre-check procedure for a side-job website. This article contains affiliate advertising (product links).
