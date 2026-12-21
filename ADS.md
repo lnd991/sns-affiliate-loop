@@ -1,10 +1,21 @@
 # A8広告素材の棚卸し
 
-## 現在の状況（2026-12-15 JST 再集計）
+## 現在の状況（2026-12-21 JST 再集計）
 
-**2026-12-13時点の実測値。並行作業で記事・広告が増減するため、公開・提出の前に front matter を再集計する。** 本節が現在の状態。以下の日付付き各節は追加・変更時点の履歴であり、旧節内の「現在」「未決定」「件数」は当時の記録として読む。過去の「公開134本」「376本」等は当時の値。
+**2026-12-21時点の実測値。並行作業で記事・広告が増減するため、公開・提出の前に front matter を再集計する。** 本節が現在の状態。以下の日付付き各節は追加・変更時点の履歴であり、旧節内の「現在」「未決定」「件数」は当時の記録として読む。
 
-### 実測した掲載状況
+### 実測した掲載状況（2026-12-21）
+
+- 記事: **14,422本**（日本語 2,247本・外国語 12,175本。`docs/_posts` の front matter で `lang` 未指定または `ja` を日本語、それ以外を外国語として集計。`lang: "ko"` のような引用符付き値も ko に含めた）。
+- `affiliate_link` 付き: 日本語 **2,247/2,247本**、外国語 **12,155/12,175本**（未設定は th の2026-12-15記事20本のみ。並行セッションの作業中ファイルの可能性があるため要確認）。
+- 広告主は **82種**。上位は Amazon 4,934、楽天市場 1,653、オフィスコム 1,285、弥生シリーズ 1,150、CJ School 869、Catchy 794、BSP Design まるなげHP 518、PC WRAP 512、楽ピク 410、Daraz Bangladesh 299、京東 (JD.com) 299、Comu 238、e☆イヤホン 194、オンスク.JP 159、とくとくBB光 mini 103、Value AI Writer 93、GMOとくとくBB 62、いつでも書店 61、EMEAO! 51、一括.jp 45、Yahoo!ショッピング 41、クリエイターズジャパン 41。
+- Daraz Bangladesh（bn 299本）・京東 JD.com（zh-CN 299本）はトラッキングパラメータのないホームページ直リンクで、アフィリエイト収益として計上しない（2026-12-18 の確認を維持）。
+- A8掲載URL提出: Catchy **645/794本**（残149本）、Comu **193/238本**（残45本）。2026-12-20にA8管理画面で各グループを提出し、「広告掲載URLの提出が完了しました」を確認した分。残余はURLリストの再生成（ファイル名の言語サフィックス頼みではなく front matter / permalink から生成）と追加提出が必要。
+- 即モバ（s00000027692001）: 掲載 **6本**。ja `2026-12-12-mobile-tethering-checklist`・`2026-12-12-tethering-work-checklist`・`2026-12-15-mobile-data-usage-check` と、その翻訳 am/pt-BR/tr 各1本。2026-12-20に外国語記事から即モバリンク1,022本を削除したが、この3本の翻訳は日本向けSIMサービスのため要見直し。
+- 日本語市場向けサービス（オフィスコム・弥生シリーズ・CJ School・PC WRAP・BSP Design 等）が外国語記事にも多数配置されている（オフィスコム 外国語1,258、弥生 1,047、CJ School 863、BSP Design 490、PC WRAP 485）。読者適合性の見直しは未完了。
+- 2026-12-20 の是正: 外国語記事から即モバを1,022本削除し、Catchy（device 794本）・Comu（network 238本）を配置。Catchy/Comu は A8 提携完了（Catchy s00000023655001・有料プラン購入30%、Comu s00000027862001・購入10%）。Catchy のクリックURLは `https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M`、Comu は `https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP`。
+
+### 実測した掲載状況（2026-12-15時点・履歴）
 
 - 日本語記事: **1,582本**（`docs/_posts` の `lang` が未指定または `ja`。英語・アムハラ語等の翻訳記事は `lang` 付きなので含めない）。測定後も並行セッションが記事を追加しているため、再確認時には増えている場合がある。現在の主カテゴリは desk / device / network / learn / business / ai。
 - `affiliate_link` 付き日本語記事: **2,029本**（2026-12-17時点。追跡済み日本語記事2,029本すべて。2026-12-17に広告なし1,013本へ一斉追加。内訳: Amazon 929、楽天市場 713、A8.net 355、Yahoo!ショッピング 32）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
@@ -1134,8 +1145,8 @@
   - AI CONNECT（s00000025233001）
   - AI Agent Camp（s00000027444001）
 - 2026-12-20 提携完了を確認して外国語記事 device/network カテゴリに配置（1記事1枠）:
-  - Catchy（s00000023655001）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M → 外国語記事 device カテゴリ 794本
-  - Comu（s00000027862001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP → 外国語記事 network カテゴリ 238本
+  - Catchy（s00000023655001）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M → 外国語記事 device カテゴリ 794本（A8掲載URL提出 645本・残149本）
+  - Comu（s00000027862001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP → 外国語記事 network カテゴリ 238本（A8掲載URL提出 193本・残45本）
 - 2026-12-13 提携完了を確認して記事CTAを配置した（1記事1枠）:
   - Notta（s00000024524001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM → `2026-12-13-ai-meeting-minutes-checklist`
   - ロリポップ！AIホームページ（s00000000404029）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E → `2026-12-13-ai-portfolio-building-checklist`
