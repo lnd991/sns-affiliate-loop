@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/glue-stick-checklist/"
 ---
 
-종이를 붙일 때 글루스틱 도입을 검토하는 경우가 있습니다. 고르기 전에 붙일 물건의 범위와 보관 장소를 확인해 두는 것이 중요합니다. 붙여서 표시하는 방법은 [마스킹테이프 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/masking-tape-checklist/), 붙이는 메모 방법은 [포스트잇 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/sticky-notes-checklist/) 글도 참고하세요.
+종이를 붙일 때 글루스틱 도입을 검토하는 경우가 있습니다. 고르기 전에 붙일 물건의 범위와 보관 장소를 확인해 두는 것이 중요합니다. 붙여서 표시하는 방법은 [마스킹테이프 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/masking-tape-checklist/), 붙이는 메모 방법은 [포스트잇 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/sticky-notes-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

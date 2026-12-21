@@ -3,7 +3,8 @@ layout: post
 title: "USB-Cケーブルの規格の見分け方｜充電・データ・映像の確認"
 description: "同じ形のUSB-Cケーブルで出来ることが違う理由を、充電ワット数・データ規格・映像出力・Eマークなど6項目で整理します。規格表記の読み方も解説します。"
 category: device
-translation_key: usb-c-cable-checklist
+translation_key: usb-c-cable-selection
+permalink: /2026/12/18/usb-c-cable-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60068.svg
 affiliate: true

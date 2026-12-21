@@ -3,7 +3,7 @@ layout: "post"
 title: "UPS(무정전 전원 장치) 고르는 방법｜용량과 예상 시간의 확인"
 description: "정전으로부터 일과 장비를 지키는 UPS 고르는 방법을 용량(VA/W)·예상 백업 시간·연결 장비·알림 등 6개 항목으로 정리합니다. 재택근무에서의 설치 시 주의점도 설명합니다."
 category: device
-translation_key: ups-checklist
+translation_key: ups-selection
 lang: ko
 permalink: /ko/2026/12/18/ups-checklist/
 date: "2026-12-18 00:00:00 +0900"

@@ -4,6 +4,7 @@ title: "外国人の在宅ワーク｜ビザ・税金・保険の最低ライン
 description: "在宅で働く外国人が最初に押さえるべき在留資格の範囲、確定申告、国民健康保険・国民年金、インボイス制度のポイントをまとめます。"
 category: business
 translation_key: foreigner-visa-tax-insurance
+permalink: /2026/12/20/visa-tax-insurance-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

@@ -3,7 +3,7 @@ layout: post
 title: "स्क्यानर कसरी छान्ने — दुवैतर्फी फिड र OCR जडानका 6 जाँच बुँदा"
 description: "कागजी कागजात डेटा बनाउने स्क्यानर कसरी छान्ने भन्ने कुरा, दुवैतर्फी फिड (ADF), OCR जडान, समर्थित आकार, राख्ने ठाउँ आदि 6 बुँदामा यहाँ सङ्गठित गरिएको छ। पढेपछिको प्रयोग पनि व्याख्या गरिएको छ।"
 category: device
-translation_key: scanner-checklist
+translation_key: scanner-selection
 lang: ne
 permalink: /ne/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900

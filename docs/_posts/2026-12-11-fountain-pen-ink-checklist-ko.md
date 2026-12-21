@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/fountain-pen-ink-checklist/"
 ---
 
-만년필 잉크를 고를 때는 먼저 사용할 잉크의 범위와 병에서 어떻게 보충할지 확인해 두면 안심할 수 있습니다. 펜촉을 씻는 절차와 보관 방식도 함께 정해 둡니다. 교체 심의 생각은 [볼펜 교체 심 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/ballpoint-refill-checklist/), 잉크 보충 방법은 [인주 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/seal-ink-checklist/) 글도 참고하세요.
+만년필 잉크를 고를 때는 먼저 사용할 잉크의 범위와 병에서 어떻게 보충할지 확인해 두면 안심할 수 있습니다. 펜촉을 씻는 절차와 보관 방식도 함께 정해 둡니다. 교체 심의 생각은 [볼펜 교체 심 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/ballpoint-refill-checklist/), 잉크 보충 방법은 [인주 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/seal-ink-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ permalink: "/ko/2026/12/11/fountain-pen-ink-checklist/"
 
 보충한 뒤에는 먼저 시험 삼아 써 보고 번짐이나 스미드가 없는지 확인합니다. 색은 흰 종이에 짧은 선을 그어 견본과 나란히 두고 생각했던 색에 가까운지 확인합니다. 필기감이 무거울 때는 물로 가볍게 씻은 뒤 잘 말리고 다시 보충합니다.
 
-관련 글로 [제도펜 도입 전 확인 — 선 굵기와 잉크 보충](\/sns-affiliate-loop/ko/2026/12/11/drafting-pen-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [제도펜 도입 전 확인 — 선 굵기와 잉크 보충](/sns-affiliate-loop/ko/2026/12/11/drafting-pen-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

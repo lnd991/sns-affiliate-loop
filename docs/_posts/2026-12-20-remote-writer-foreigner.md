@@ -4,6 +4,7 @@ title: "外国人が日本語でライティングはできる？｜在宅ライ
 description: "日本語ネイティブでなくても在宅でライティング案件を取る方法を解説。翻訳ライティング、英語記事、リサーチなど母語を活かす職種と単価の目安をまとめます。"
 category: learn
 translation_key: foreigner-remote-writer
+permalink: /2026/12/20/remote-writer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

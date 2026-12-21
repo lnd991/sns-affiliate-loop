@@ -4,6 +4,7 @@ title: "自前商品・自作サービスで稼ぐ｜外国人の在宅ビジネ
 description: "外国人が在宅で自前商品や自作サービスを作って販売するための入門。商品の種類、小さく作る手順、販売先、税務と在留資格の注意点をまとめます。"
 category: business
 translation_key: foreigner-own-product-business
+permalink: /2026/12/20/own-product-business-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

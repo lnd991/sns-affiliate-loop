@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/file-box-checklist/"
 ---
 
-서류를 세워서 책상 옆에 수납할 때 파일 박스 도입을 검토하는 경우가 있습니다. 고르기 전에 세워 둘 서류의 범위와 박스의 깊이를 확인해 두는 것이 중요합니다. 서류를 나누는 방법은 [클리어 파일 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/clear-file-checklist/), 서류를 세워 읽는 방법은 [파일 스탠드 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/) 글도 참고하세요.
+서류를 세워서 책상 옆에 수납할 때 파일 박스 도입을 검토하는 경우가 있습니다. 고르기 전에 세워 둘 서류의 범위와 박스의 깊이를 확인해 두는 것이 중요합니다. 서류를 나누는 방법은 [클리어 파일 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/clear-file-checklist/), 서류를 세워 읽는 방법은 [파일 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ permalink: "/ko/2026/12/11/file-box-checklist/"
 
 도입한 뒤에는 서류를 세워 놓고 넘어지지 않고 수납되는지, 꺼내기 쉬운지 확인합니다. 넘어지기 쉬운 경우에는 넣을 서류의 양을 조정합니다. 꺼내기 어려운 경우에는 분할 사용 방법을 다시 검토합니다.
 
-관련 글로 [박스 파일 도입 전 확인 — 조립 방법과 보관 장소 점검](\/sns-affiliate-loop/ko/2026/12/11/box-file-checklist/), [파이프식 파일 도입 전 확인 — 파이프 여닫이와 보관 장소 점검](\/sns-affiliate-loop/ko/2026/12/11/pipe-file-checklist/), [색인 스티커 도입 전 확인 — 붙이는 순서와 높이 점검](\/sns-affiliate-loop/ko/2026/12/11/tack-index-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [박스 파일 도입 전 확인 — 조립 방법과 보관 장소 점검](/sns-affiliate-loop/ko/2026/12/11/box-file-checklist/), [파이프식 파일 도입 전 확인 — 파이프 여닫이와 보관 장소 점검](/sns-affiliate-loop/ko/2026/12/11/pipe-file-checklist/), [색인 스티커 도입 전 확인 — 붙이는 순서와 높이 점검](/sns-affiliate-loop/ko/2026/12/11/tack-index-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

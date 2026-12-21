@@ -46,7 +46,7 @@ permalink: "/ko/2026/12/11/freelance-work-ordering-checklist/"
 - 의뢰문에는 조건을 간결하게 쓰고 표시와 실제 조건이 어긋나지 않는지 확인한다
 - 진행 중에는 구간마다 확인하고 추가 작업은 비용과 납기에의 영향을 확인한 뒤 의뢰한다
 
-함께 읽을 거리: [납기가 늦어질 것 같을 때의 연락 — 미리 알리고 선택지를 내는 절차](\/sns-affiliate-loop/ko/2026/12/15/iteration-176-business-delay-contact/)、[소비세(부가세)를 청구할 때의 표기 — 세율별 구분과 미단수 처리 정리](\/sns-affiliate-loop/ko/2026/12/15/iteration-174-business-consumption-tax-billing/)、[일을 거절할 때의 전달 방법 — 결론·이유·대안·감사 순으로 쓰기](\/sns-affiliate-loop/ko/2026/12/15/iteration-170-business-decline-work/)
+함께 읽을 거리: 납기가 늦어질 것 같을 때의 연락 — 미리 알리고 선택지를 내는 절차、소비세(부가세)를 청구할 때의 표기 — 세율별 구분과 미단수 처리 정리、일을 거절할 때의 전달 방법 — 결론·이유·대안·감사 순으로 쓰기
 
 ## 출처
 

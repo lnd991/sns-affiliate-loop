@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/hole-punch-checklist/"
 ---
 
-서류를 파일에 묶기 위해 구멍을 뚫는 장면이 있습니다. 펀치는 구멍 위치와 뚫는 매수가 서류에 맞는지에 따라 깨끗하게 뚫리는지가 달라집니다. 묶는 도구는 [링 파일 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/ring-file-checklist/), 구멍 뚫린 서류를 모으는 방법은 [바인더 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/binder-checklist/) 글도 참고하세요.
+서류를 파일에 묶기 위해 구멍을 뚫는 장면이 있습니다. 펀치는 구멍 위치와 뚫는 매수가 서류에 맞는지에 따라 깨끗하게 뚫리는지가 달라집니다. 묶는 도구는 [링 파일 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/ring-file-checklist/), 구멍 뚫린 서류를 모으는 방법은 [바인더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/binder-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

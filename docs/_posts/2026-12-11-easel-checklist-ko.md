@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/easel-checklist/"
 ---
 
-자료를 세워서 보여 주고 싶을 때 이젤이 있으면 손으로 들지 않아도 됩니다. 올릴 물건의 크기와 설치할 장소의 넓이가 맞는지가 고르기의 분기점이 됩니다. 세워서 읽는 방법은 [북스탠드 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/), 표시 방법은 [명찰대 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/name-card-stand-checklist/) 글도 참고하세요.
+자료를 세워서 보여 주고 싶을 때 이젤이 있으면 손으로 들지 않아도 됩니다. 올릴 물건의 크기와 설치할 장소의 넓이가 맞는지가 고르기의 분기점이 됩니다. 세워서 읽는 방법은 [북스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/), 표시 방법은 [명찰대 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/name-card-stand-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

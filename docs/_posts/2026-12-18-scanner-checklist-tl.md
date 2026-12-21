@@ -3,7 +3,7 @@ layout: post
 title: "Paraan ng Pagpili ng Scanner|6 na Aytem na Titingnan sa Duplex at Pagsasama ng OCR"
 description: "Iniaayos sa 6 na aytem — duplex feeding (ADF), pagsasama ng OCR, suportadong laki, lugar ng pag-iimbak, at iba pa — ang paraan ng pagpili ng scanner na nagdidigital ng mga dokumentong papel. Ipapaliwanag din ang operasyon pagkatapos mag-scan."
 category: device
-translation_key: scanner-checklist
+translation_key: scanner-selection
 lang: tl
 permalink: /tl/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900

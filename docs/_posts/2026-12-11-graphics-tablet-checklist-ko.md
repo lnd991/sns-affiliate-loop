@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/graphics-tablet-checklist/"
 ---
 
-그림 그리기 작업이나 문자 입력 작업에서 태블릿을 사용할 경우, 먼저 대응 기기와 연결 방법을 확인해 두는 것이 중요합니다. 사용할 기기에 맞춰 고르기 전에 [태블릿 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/tablet-checklist/)과 [스타일러스펜 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/stylus-pen-checklist/)도 함께 확인하세요.
+그림 그리기 작업이나 문자 입력 작업에서 태블릿을 사용할 경우, 먼저 대응 기기와 연결 방법을 확인해 두는 것이 중요합니다. 사용할 기기에 맞춰 고르기 전에 [태블릿 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-checklist/)과 [스타일러스펜 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/stylus-pen-checklist/)도 함께 확인하세요.
 
 ## 도입 전 확인 항목
 

@@ -6,7 +6,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg60047)"/>
   <circle cx="820" cy="330" r="300" fill="url(#gl60047)"/>
-  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f472b6" font-size="16" letter-spacing="5" opacity=".9">MARKET DATA</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60047)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">産業別の離職率</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">宿泊・飲食61.6%</text></g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#f472b6" font-size="16" letter-spacing="5" opacity=".9">MARKET DATA</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60047)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">産業別の離職率</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">宿泊・飲食61.6%</text></g>
   <g fill="none" stroke="url(#ac60047)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d='M790 220 h180 v130 h-180 z' opacity='.0'/><rect x='790' y='250' width='50' height='100' opacity='.9'/><rect x='855' y='270' width='50' height='80' opacity='.7'/><rect x='920' y='300' width='50' height='50' opacity='.5'/></g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60047</text>
 </svg>

@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/expense-sheet-checklist/"
 ---
 
-대금을 대신 지불한 비용을 정산할 때 금액의 근거가 갖춰져 있는지에 따라 반려 횟수가 달라집니다. 경비 정산서는 영수증 붙이는 방법과 합계 확인을 미리 정해 두면 쓰기 쉬워집니다. 영수증 보관은 [영수증 파일 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/receipt-file-checklist/), 출장 기록은 [출장 보고서 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/business-trip-report-checklist/) 글도 참고하세요.
+대금을 대신 지불한 비용을 정산할 때 금액의 근거가 갖춰져 있는지에 따라 반려 횟수가 달라집니다. 경비 정산서는 영수증 붙이는 방법과 합계 확인을 미리 정해 두면 쓰기 쉬워집니다. 영수증 보관은 [영수증 파일 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/receipt-file-checklist/), 출장 기록은 [출장 보고서 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/business-trip-report-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

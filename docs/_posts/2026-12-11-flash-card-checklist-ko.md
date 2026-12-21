@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/flash-card-checklist/"
 ---
 
-학습에 암기 카드 도입을 검토하는 경우, 고르기 전에 외울 범위와 보관 방법을 확인해 두는 것이 중요합니다. 외울 범위에 맞춰 크기와 휴대 방법도 함께 확인하세요. 찾아보는 방법으로는 [전자사전 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/electronic-dictionary-checklist/)과 [책상용 화이트보드 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/desk-whiteboard-checklist/) 글도 참고하세요.
+학습에 암기 카드 도입을 검토하는 경우, 고르기 전에 외울 범위와 보관 방법을 확인해 두는 것이 중요합니다. 외울 범위에 맞춰 크기와 휴대 방법도 함께 확인하세요. 찾아보는 방법으로는 [전자사전 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/electronic-dictionary-checklist/)과 [책상용 화이트보드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-whiteboard-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -38,7 +38,7 @@ permalink: "/ko/2026/12/11/flash-card-checklist/"
 - 도입 후에는 외울 범위에 맞게 사용할 수 있는지와 보관 장소에 들어가는지 확인한다
 - 사용이 불편하면 사용 방법과 보관 방법을 다시 검토한다
 
-함께 읽을 거리: [자격시험 당일 지참물과 흐름 확인 — 응시 안내로 전날 준비하기](\/sns-affiliate-loop/ko/2026/12/15/learn-qualification-exam-day/)
+함께 읽을 거리: 자격시험 당일 지참물과 흐름 확인 — 응시 안내로 전날 준비하기
 
 ## 출처
 

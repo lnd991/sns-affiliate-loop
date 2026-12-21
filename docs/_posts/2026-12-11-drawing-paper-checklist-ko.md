@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/drawing-paper-checklist/"
 ---
 
-화지는 그릴 내용과 사용하는 화재에 따라 필요한 두께가 달라지므로, 무엇을 그릴지 미리 정해 두면 고르기 쉬워집니다. 종이 두께는 겹쳐 칠하기나 지우개 사용에도 영향을 주므로, 시험 삼아 그려 본 뒤 필요한 양을 정하면 안심할 수 있습니다. 종이의 비침이나 베끼기는 [트레이싱 페이퍼 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/tracing-paper-checklist/), 색 구분이나 표시 붙이기는 [형광펜 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/highlighter-checklist/) 글도 참고하세요.
+화지는 그릴 내용과 사용하는 화재에 따라 필요한 두께가 달라지므로, 무엇을 그릴지 미리 정해 두면 고르기 쉬워집니다. 종이 두께는 겹쳐 칠하기나 지우개 사용에도 영향을 주므로, 시험 삼아 그려 본 뒤 필요한 양을 정하면 안심할 수 있습니다. 종이의 비침이나 베끼기는 [트레이싱 페이퍼 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tracing-paper-checklist/), 색 구분이나 표시 붙이기는 [형광펜 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/highlighter-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

@@ -3,7 +3,7 @@ layout: "post"
 title: "스캐너 고르는 방법｜양면과 OCR 연동 확인 6항목"
 description: "종이 서류를 데이터화하는 스캐너 고르는 방법을 양면 급지(ADF), OCR 연동, 대응 크기, 저장 위치 등 6항목으로 정리합니다. 읽어 들인 뒤의 운용도 함께 설명합니다."
 category: "device"
-translation_key: scanner-checklist
+translation_key: scanner-selection
 lang: ko
 permalink: /ko/2026/12/18/scanner-checklist/
 date: "2026-12-18 00:00:00 +0900"

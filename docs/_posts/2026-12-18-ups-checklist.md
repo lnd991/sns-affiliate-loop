@@ -3,7 +3,8 @@ layout: post
 title: "UPS（無停電電源装置）の選び方｜容量と想定時間の確認"
 description: "停電から仕事と機材を守るUPSの選び方を、容量（VA/W）・想定バックアップ時間・接続機器・通知など6項目で整理します。在宅ワークでの設置の注意も解説します。"
 category: device
-translation_key: ups-checklist
+translation_key: ups-selection
+permalink: /2026/12/18/ups-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60069.svg
 affiliate: true

@@ -7,7 +7,7 @@ translation_key: mainland-china-remote-work-jd-office-guide
 lang: zh-CN
 permalink: /zh-cn/2026/12/18/mainland-china-remote-work-jd-office-guide/
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-067.svg
+image: /assets/img/post-067c.svg
 affiliate: true
 affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"

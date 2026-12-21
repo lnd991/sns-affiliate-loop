@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/gadget-pouch-checklist/"
 ---
 
-가젯 파우치를 고를 때는 외관보다 먼저 넣을 소물건과 칸막이가 맞는지 확인합니다. 이어폰, 충전 케이블, 변환 어댑터 등 휴대할 물건의 수와 형태가 정해져 있으면 칸막이 수와 포켓 배치를 좁히기 쉬워집니다. 케이블을 묶으려면 [케이블 타이 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/cable-tie-checklist/), 충전용 예비를 휴대하려면 [보조배터리 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/mobile-battery-checklist/) 글도 참고하세요.
+가젯 파우치를 고를 때는 외관보다 먼저 넣을 소물건과 칸막이가 맞는지 확인합니다. 이어폰, 충전 케이블, 변환 어댑터 등 휴대할 물건의 수와 형태가 정해져 있으면 칸막이 수와 포켓 배치를 좁히기 쉬워집니다. 케이블을 묶으려면 [케이블 타이 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/cable-tie-checklist/), 충전용 예비를 휴대하려면 [보조배터리 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/mobile-battery-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

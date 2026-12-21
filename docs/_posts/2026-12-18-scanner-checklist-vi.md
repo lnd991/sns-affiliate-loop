@@ -3,7 +3,7 @@ layout: post
 title: "Cách chọn máy quét — 6 mục kiểm tra về nạp hai mặt và tích hợp OCR"
 description: "Sắp xếp cách chọn máy quét để chuyển tài liệu giấy thành dữ liệu theo 6 mục như nạp hai mặt (ADF), tích hợp OCR, kích thước hỗ trợ, nơi lưu trữ. Cũng giải thích cách vận hành sau khi quét."
 category: device
-translation_key: scanner-checklist
+translation_key: scanner-selection
 lang: vi
 permalink: /vi/2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900

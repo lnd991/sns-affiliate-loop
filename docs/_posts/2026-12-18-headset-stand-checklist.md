@@ -3,7 +3,8 @@ layout: post
 title: "ヘッドセットスタンドの選び方｜寿命と机の空間の6項目"
 description: "ヘッドセットの置き場所（スタンド）の選び方を、形の整合・配線・寿命への影響など6項目で整理します。通話のたびの取り回しも改善します。"
 category: desk
-translation_key: headset-stand-checklist
+translation_key: headset-stand-selection
+permalink: /2026/12/18/headset-stand-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60098.svg
 affiliate: true

@@ -3,7 +3,8 @@ layout: post
 title: "ファイル暗号化の選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "仕事のファイルを安全に送るためのパスワード付き圧縮と暗号化の選び方を、強度・受け渡し・復元の判断軸で整理します。パスワードの伝え方も解説します。"
 category: apps
-translation_key: file-encryption-checklist
+translation_key: file-encryption-selection
+permalink: /2026/12/18/file-encryption-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60004.svg
 affiliate: true

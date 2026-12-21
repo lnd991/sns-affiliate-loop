@@ -3,7 +3,7 @@ layout: post
 title: "Antes de comprar o suporte de headset — confira a posição e o cabo"
 description: "Passos para confirmar a faixa de headsets a serem pendurados, o local de guarda, a posição de penduração, o encaminhamento do cabo, o tamanho e as condições de preço antes de comprar um suporte de headset."
 category: desk
-translation_key: headset-stand-checklist
+translation_key: headset-stand-selection
 lang: pt-BR
 permalink: /pt-br/2026/12/18/headset-stand-checklist/
 date: 2026-12-18 00:00:00 +0900

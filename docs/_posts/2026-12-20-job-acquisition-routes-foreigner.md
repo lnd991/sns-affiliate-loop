@@ -4,6 +4,7 @@ title: "在宅案件の獲得ルート比較｜クラウドソーシング・エ
 description: "在宅案件を取る4つのルートを、手数料・単価・難しさ・向いている段階で比較。自分に合う組み合わせ方も解説します。"
 category: business
 translation_key: foreigner-job-acquisition-routes
+permalink: /2026/12/20/job-acquisition-routes-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

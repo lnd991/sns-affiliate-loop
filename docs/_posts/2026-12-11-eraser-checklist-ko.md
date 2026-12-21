@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/eraser-checklist/"
 ---
 
-글자나 선을 고칠 때 지우개 도입을 검토하는 경우가 있습니다. 고르기 전에 고칠 내용의 범위와 보관 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [노트 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/notebook-checklist/)과 [형광펜 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/highlighter-checklist/) 글도 참고하세요.
+글자나 선을 고칠 때 지우개 도입을 검토하는 경우가 있습니다. 고르기 전에 고칠 내용의 범위와 보관 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [노트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/notebook-checklist/)과 [형광펜 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/highlighter-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

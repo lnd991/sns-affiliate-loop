@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/direct-mail-shipping-checklist/"
 ---
 
-안내장 등을 모아서 보낼 때 발송 업무를 외부에 의뢰하는 경우가 있습니다. 발주하기 전에 발송물의 종류와 수신자 데이터 처리, 발송 시기를 정해 두는 것이 중요합니다. 메일 안내는 [메일 배송 이용 전 확인](\/sns-affiliate-loop/ko/2026/12/11/mail-delivery-checklist/), 상품 보관과 발송은 [물류창고 이용 전 확인](\/sns-affiliate-loop/ko/2026/12/11/logistics-warehouse-checklist/) 글도 참고하세요.
+안내장 등을 모아서 보낼 때 발송 업무를 외부에 의뢰하는 경우가 있습니다. 발주하기 전에 발송물의 종류와 수신자 데이터 처리, 발송 시기를 정해 두는 것이 중요합니다. 메일 안내는 [메일 배송 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/mail-delivery-checklist/), 상품 보관과 발송은 [물류창고 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/logistics-warehouse-checklist/) 글도 참고하세요.
 
 ## 발주 전 확인 항목
 

@@ -5,7 +5,7 @@ description: "IPv6（IPoE）接続の意味を、速度・混雑回避・対応�
 category: network
 translation_key: ipv6-checklist
 date: 2026-12-18 00:00:00 +0900
-image: /assets/img/post-60084.svg
+image: /assets/img/post-60084b.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
 affiliate_advertiser: "フレッツ光"

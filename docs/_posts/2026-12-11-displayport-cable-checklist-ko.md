@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/displayport-cable-checklist/"
 ---
 
-모니터와 PC를 연결할 때 단자 형태가 맞는지에 따라 화면이 나오는지가 결정됩니다. DisplayPort 케이블은 단자 형태와 케이블 길이가 설치 장소에 맞는지 미리 확인해 두면 안심할 수 있습니다. 다른 단자의 케이블은 [HDMI 케이블 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/hdmi-cable-checklist/), 오래된 모니터는 [VGA 케이블 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/vga-cable-checklist/) 글도 참고하세요.
+모니터와 PC를 연결할 때 단자 형태가 맞는지에 따라 화면이 나오는지가 결정됩니다. DisplayPort 케이블은 단자 형태와 케이블 길이가 설치 장소에 맞는지 미리 확인해 두면 안심할 수 있습니다. 다른 단자의 케이블은 [HDMI 케이블 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/hdmi-cable-checklist/), 오래된 모니터는 [VGA 케이블 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/vga-cable-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

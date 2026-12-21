@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/headphone-stand-checklist/"
 ---
 
-책상에서 헤드폰을 사용할 때 헤드폰 스탠드 도입을 검토하는 경우가 있습니다. 고르기 전에 보관 장소와 크기를 확인해 두는 것이 중요합니다. 헤드폰 취급은 재택근무의 헤드셋 고르기 글, 책상 주변 기기는 [PC 스피커 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/pc-speaker-checklist/) 글도 참고하세요.
+책상에서 헤드폰을 사용할 때 헤드폰 스탠드 도입을 검토하는 경우가 있습니다. 고르기 전에 보관 장소와 크기를 확인해 두는 것이 중요합니다. 헤드폰 취급은 재택근무의 헤드셋 고르기 글, 책상 주변 기기는 [PC 스피커 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pc-speaker-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ permalink: "/ko/2026/12/11/headphone-stand-checklist/"
 
 도입한 뒤에는 보관 장소에 둘 수 있는지, 케이블이 방해가 되지 않는지 확인합니다. 크기가 맞지 않는 경우에는 두는 위치를 다시 검토합니다. 수납 장소가 없는 경우에는 보관 장소를 조정합니다.
 
-관련 글로 [책상용 거울 도입 전 확인 — 보관 장소와 크기 점검](\/sns-affiliate-loop/ko/2026/12/11/desk-mirror-checklist/), [트랙패드 도입 전 확인 — 보관 장소와 조작 범위 점검](\/sns-affiliate-loop/ko/2026/12/11/trackpad-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [책상용 거울 도입 전 확인 — 보관 장소와 크기 점검](/sns-affiliate-loop/ko/2026/12/11/desk-mirror-checklist/), [트랙패드 도입 전 확인 — 보관 장소와 조작 범위 점검](/sns-affiliate-loop/ko/2026/12/11/trackpad-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

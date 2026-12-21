@@ -3,7 +3,8 @@ layout: post
 title: "カレンダー共有の選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "家族やチームと予定を共有するカレンダーの選び方を、公開範囲・入力の手間・通知の判断軸で整理します。共有が続く運用の作り方も解説します。"
 category: apps
-translation_key: shared-calendar-checklist
+translation_key: shared-calendar-selection
+permalink: /2026/12/18/shared-calendar-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60007.svg
 affiliate: true

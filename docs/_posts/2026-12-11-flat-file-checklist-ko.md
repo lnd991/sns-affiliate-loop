@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/flat-file-checklist/"
 ---
 
-서류를 두꺼운 묶음 그대로 보관한다면 플랫 파일의 고정 도구와 표지 경도를 미리 확인해 두면 고르기 쉬워집니다. 평평한 고정 도구는 서류를 겹친 상태로 끼우는 형태이므로, 묶을 서류의 두께와 범위를 정한 뒤 맞는 것을 찾습니다. 관련 확인은 [바인더 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/binder-checklist/)과 [클리어 북 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/clear-book-checklist/)에도 정리되어 있습니다.
+서류를 두꺼운 묶음 그대로 보관한다면 플랫 파일의 고정 도구와 표지 경도를 미리 확인해 두면 고르기 쉬워집니다. 평평한 고정 도구는 서류를 겹친 상태로 끼우는 형태이므로, 묶을 서류의 두께와 범위를 정한 뒤 맞는 것을 찾습니다. 관련 확인은 [바인더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/binder-checklist/)과 [클리어 북 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/clear-book-checklist/)에도 정리되어 있습니다.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ permalink: "/ko/2026/12/11/flat-file-checklist/"
 
 고정 도구를 닫은 뒤에는 등을 들어 올렸을 때 서류가 흘러내리지 않는지 확인합니다. 표지가 휘는 것 같으면 묶는 매수를 나눠 등 폭에 무리가 없는지 다시 검토합니다. 선반에 세운 상태에서 등 표기를 읽을 수 있는지도 확인해 두면 나중에 찾기 쉬워집니다.
 
-관련 글로 [레터 파일 도입 전 확인 — 넣을 서류와 칸막이 점검](\/sns-affiliate-loop/ko/2026/12/11/letter-file-checklist/), [끈 묶음식 파일 도입 전 확인 — 묶는 끈과 넣고 빼기 점검](\/sns-affiliate-loop/ko/2026/12/11/string-file-checklist/), [포켓 파일 도입 전 확인 — 포켓 수와 꺼내는 방법 점검](\/sns-affiliate-loop/ko/2026/12/11/pocket-file-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [레터 파일 도입 전 확인 — 넣을 서류와 칸막이 점검](/sns-affiliate-loop/ko/2026/12/11/letter-file-checklist/), [끈 묶음식 파일 도입 전 확인 — 묶는 끈과 넣고 빼기 점검](/sns-affiliate-loop/ko/2026/12/11/string-file-checklist/), [포켓 파일 도입 전 확인 — 포켓 수와 꺼내는 방법 점검](/sns-affiliate-loop/ko/2026/12/11/pocket-file-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

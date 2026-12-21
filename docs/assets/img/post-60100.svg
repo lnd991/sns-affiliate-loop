@@ -6,7 +6,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg60100)"/>
   <circle cx="820" cy="330" r="300" fill="url(#gl60100)"/>
-  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#60a5fa" font-size="16" letter-spacing="5" opacity=".9">AI AT WORK</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60100)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AIの壁打ち</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">均一な答えを避ける</text></g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#60a5fa" font-size="16" letter-spacing="5" opacity=".9">AI AT WORK</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60100)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AIの壁打ち</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">均一な答えを避ける</text></g>
   <g fill="none" stroke="url(#ac60100)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx='830' cy='250' r='40'/><circle cx='920' cy='250' r='40' opacity='.6'/><path d='M870 250 h10' opacity='.8'/><path d='M800 330 h150' opacity='.5'/></g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60100</text>
 </svg>

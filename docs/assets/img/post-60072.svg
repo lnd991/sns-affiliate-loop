@@ -6,7 +6,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg60072)"/>
   <circle cx="820" cy="330" r="300" fill="url(#gl60072)"/>
-  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#a78bfa" font-size="16" letter-spacing="5" opacity=".9">DEVICES</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60072)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">マルチモニター設計</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">配置と配線</text></g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#a78bfa" font-size="16" letter-spacing="5" opacity=".9">DEVICES</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60072)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">マルチモニター設計</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">配置と配線</text></g>
   <g fill="none" stroke="url(#ac60072)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x='780' y='190' width='120' height='90' rx='8'/><rect x='910' y='190' width='120' height='90' rx='8' opacity='.7'/><path d='M790 330 h260' opacity='.5'/><path d='M840 300 v30 M970 300 v30' opacity='.5'/></g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60072</text>
 </svg>

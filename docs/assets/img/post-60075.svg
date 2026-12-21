@@ -6,7 +6,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg60075)"/>
   <circle cx="820" cy="330" r="300" fill="url(#gl60075)"/>
-  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#a78bfa" font-size="16" letter-spacing="5" opacity=".9">DEVICES</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60075)"/><text x="84" y="352" fill="#ffffff" font-size="58" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">モニターの色設定</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">明るさと色温度</text></g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="88" y="250" fill="#a78bfa" font-size="16" letter-spacing="5" opacity=".9">DEVICES</text><rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac60075)"/><text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">モニターの色設定</text><text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">明るさと色温度</text></g>
   <g fill="none" stroke="url(#ac60075)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x='780' y='190' width='180' height='120' rx='10'/><path d='M810 260 a35 35 0 0 1 60 -18' opacity='.8'/><circle cx='890' cy='255' r='12'/><path d='M790 330 h180' opacity='.5'/></g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">60075</text>
 </svg>

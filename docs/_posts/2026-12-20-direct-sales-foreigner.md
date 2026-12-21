@@ -4,6 +4,7 @@ title: "外国人が直営業で在宅案件を取る｜メール営業の型と
 description: "クラウドソーシングの手数料を避けて直接クライアントを開拓する直営業のやり方を、ターゲット選び、営業メールの型、返信の目安、法令の注意点まで解説します。"
 category: business
 translation_key: foreigner-direct-sales
+permalink: /2026/12/20/direct-sales-foreigner/
 date: 2026-12-20 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"

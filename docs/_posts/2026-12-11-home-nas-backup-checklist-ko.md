@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/home-nas-backup-checklist/"
 ---
 
-자택 NAS는 백업 데이터를 동일 네트워크 위에 두는 저장 장소로 검토됩니다. 도입 전에 저장할 데이터의 범위와 다른 저장 장소와의 역할 분담을 정해 두면 복구 수단을 확보하기 쉬워집니다. 백업의 기본은 [재택근무의 PC 백업과 복구](\/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/), 클라우드 쪽 저장은 [재택근무의 파일 공유](\/sns-affiliate-loop/ko/2026/12/11/cloud-storage-sharing-checklist/) 글도 참고하세요.
+자택 NAS는 백업 데이터를 동일 네트워크 위에 두는 저장 장소로 검토됩니다. 도입 전에 저장할 데이터의 범위와 다른 저장 장소와의 역할 분담을 정해 두면 복구 수단을 확보하기 쉬워집니다. 백업의 기본은 [재택근무의 PC 백업과 복구](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/), 클라우드 쪽 저장은 [재택근무의 파일 공유](/sns-affiliate-loop/ko/2026/12/11/cloud-storage-sharing-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

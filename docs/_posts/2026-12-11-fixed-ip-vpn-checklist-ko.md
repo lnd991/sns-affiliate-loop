@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/fixed-ip-vpn-checklist/"
 ---
 
-자택 기기에 원격으로 접속할 때 고정 IP나 전용 VPN 이용이 검토됩니다. 신청하기 전에 접속 대상 기기와 회선의 조합, 인증 정보 관리 방법을 확인해 두는 것이 중요합니다. 일반 VPN 확인은 [재택근무 VPN 이용 시 확인 절차](\/sns-affiliate-loop/ko/2026/12/11/vpn-for-remote-work-checklist/), 자택 NAS 도입은 [자택 NAS 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/home-nas-backup-checklist/) 글도 참고하세요.
+자택 기기에 원격으로 접속할 때 고정 IP나 전용 VPN 이용이 검토됩니다. 신청하기 전에 접속 대상 기기와 회선의 조합, 인증 정보 관리 방법을 확인해 두는 것이 중요합니다. 일반 VPN 확인은 [재택근무 VPN 이용 시 확인 절차](/sns-affiliate-loop/ko/2026/12/11/vpn-for-remote-work-checklist/), 자택 NAS 도입은 [자택 NAS 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/home-nas-backup-checklist/) 글도 참고하세요.
 
 ## 이용 전 확인 항목
 

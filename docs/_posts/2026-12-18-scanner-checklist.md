@@ -3,7 +3,8 @@ layout: post
 title: "スキャナーの選び方｜両面とOCR連携の確認6項目"
 description: "紙の書類をデータ化するスキャナーの選び方を、両面送り（ADF）・OCR連携・対応サイズ・保存先など6項目で整理します。読み取り後の運用も解説します。"
 category: device
-translation_key: scanner-checklist
+translation_key: scanner-selection
+permalink: /2026/12/18/scanner-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60071.svg
 affiliate: true

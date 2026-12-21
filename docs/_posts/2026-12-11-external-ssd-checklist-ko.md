@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/external-ssd-checklist/"
 ---
 
-작업 데이터의 저장 장소를 마련할 때 외장 SSD 도입을 검토하는 경우가 있습니다. 고르기 전에 연결 단자와 저장할 데이터의 범위를 확인해 두는 것이 중요합니다. 백업 절차는 [PC 백업과 복구](\/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/), 네트워크 저장 장소는 [자택 NAS 도입 전 확인](\/sns-affiliate-loop/ko/2026/12/11/home-nas-backup-checklist/) 글도 참고하세요.
+작업 데이터의 저장 장소를 마련할 때 외장 SSD 도입을 검토하는 경우가 있습니다. 고르기 전에 연결 단자와 저장할 데이터의 범위를 확인해 두는 것이 중요합니다. 백업 절차는 [PC 백업과 복구](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/), 네트워크 저장 장소는 [자택 NAS 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/home-nas-backup-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
