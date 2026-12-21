@@ -1,0 +1,76 @@
+---
+layout: post
+title: "確定申告でよくある失敗｜初心者が見落とすポイント"
+description: "フリーランスや副業の確定申告でよくある失敗をまとめます。期限・経費・控除・保存の落とし穴と対策を解説します。"
+category: business
+translation_key: tax-return-common-mistakes
+date: 2026-12-21 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "【楽ピク】"
+---
+
+確定申告は1年に1回なので、毎回初心者に戻りがちです。よくある失敗を先に知っておくと安全です。
+
+<svg viewBox="0 0 760 242" width="100%" role="img" aria-label="失敗しやすい点（目安・5段階）">
+<text x="0" y="20" font-size="16" font-weight="bold" fill="#111">失敗しやすい点（目安・5段階）</text>
+<text x="0" y="58" font-size="13" fill="#333">期限</text>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="58" font-size="13" fill="#333">5</text>
+<text x="0" y="98" font-size="13" fill="#333">経費の漏れ</text>
+<rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="84" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="98" font-size="13" fill="#333">4</text>
+<text x="0" y="138" font-size="13" fill="#333">控除の漏れ</text>
+<rect x="240" y="124" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="124" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="138" font-size="13" fill="#333">4</text>
+<text x="0" y="178" font-size="13" fill="#333">保存の不備</text>
+<rect x="240" y="164" width="420" height="18" rx="4" fill="#eef2f7"/>
+<rect x="240" y="164" width="336" height="18" rx="4" fill="#2563eb"/>
+<text x="668" y="178" font-size="13" fill="#333">4</text>
+<text x="0" y="232" font-size="12" fill="#666">※ 独自の目安。</text>
+</svg>
+
+
+## 期限を過ぎる
+
+- 申告期間は例年2月16日〜3月15日
+- <u>無申告加算税や延滞税がかかることがある</u>
+- 期限に間に合わないときは早めに税務署へ相談
+
+## 経費の漏れ・過剰
+
+- 漏れ: 通信費・家賃の按分・少額の消耗品
+- 過剰: 私的な支出を混ぜる → 修正のリスク
+
+## 控除の漏れ
+
+- 医療費控除
+- ふるさと納税（ワンストップ特例を使いすぎると申告が必要）
+- iDeCo・小規模企業共済の掛金
+- 寄付金控除
+
+## 保存の不備
+
+- 領収書がない
+- 帳簿と合わない
+- クレジットカード明細だけに頼る
+
+## 分からないとき
+
+- 国税庁のページとチャット相談
+- 税務署の相談
+- 有料の税理士
+
+## まとめ
+
+- 期限・経費・控除・保存の4つを確認する
+- 迷ったら税務署か税理士に相談する
+- <u>普段の記帳が最大の対策</u>
+
+## 参考資料
+
+- 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-21）
+- 中小企業庁: [中小企業庁](https://www.chusho.meti.go.jp/)（確認日: 2026-12-21）
