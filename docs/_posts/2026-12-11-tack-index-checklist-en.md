@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/tack-index-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-335.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=index%20tabs&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

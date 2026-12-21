@@ -9,7 +9,7 @@ image: /assets/img/post-432.svg
 lang: en
 permalink: /en/2026/12/11/ringi-checklist/
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=ringi%20approval%20document&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

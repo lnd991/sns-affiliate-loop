@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53010.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20charger&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

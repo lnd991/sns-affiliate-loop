@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=weekly%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

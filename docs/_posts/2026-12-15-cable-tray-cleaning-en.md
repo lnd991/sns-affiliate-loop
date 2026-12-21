@@ -9,7 +9,7 @@ permalink: /en/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52048.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

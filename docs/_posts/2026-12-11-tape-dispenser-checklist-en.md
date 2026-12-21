@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/tape-dispenser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-289.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%BC%E3%83%97%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=tape%20dispenser&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

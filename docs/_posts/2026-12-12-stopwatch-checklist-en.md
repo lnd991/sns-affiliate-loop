@@ -9,7 +9,7 @@ permalink: /en/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=stopwatch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -2442,3 +2442,81 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
   - https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F
   - https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F
   - https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F
+
+## 2026-12-21 英語記事のAmazon検索リンクを英語キーワードへ最適化
+
+- 背景: Amazon OneLink（米国ストア loopblog-20 をリンク）の設定に伴い、英語記事（`docs/_posts/*-en.md`）の Amazon 検索リンク84本（73URL・一意）のキーワードを日本語から英語へ変更した。タグは `loopbg-22` のまま、ドメインは `amazon.co.jp` を維持（米国読者は OneLink で amazon.com にリダイレクトされる）。
+- 新規に使用したURL（73件・一意）:
+  - https://www.amazon.co.jp/s?k=UPS%20battery%20backup&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=USB%20extension%20cable&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=USB-C%20cable&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=USB-C%20charger&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=USB-C%20hub&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=VGA%20cable&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=Wi-Fi%20repeater&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=affiliate%20marketing&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=business%20report%20book&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=cable%20management%20box&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=cable%20tray&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=colored%20pencils&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=computer%20mouse&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20humidifier&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=desk%20mat&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=floor%20cushion&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=handheld%20cleaner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=hourglass&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=hygrometer%20thermometer&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=index%20tabs&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=keyboard%20tray&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=kitchen%20scale&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=kitchen%20timer&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=label%20maker&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=laptop%20battery&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=laptop%20cooling%20stand&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=mobile%20battery&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=monitor%20arm&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=monitor%20stand%20organizer&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=monitor%20stand&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=monitor&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=printer%20stand&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=projector&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=proposal%20template&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=resume&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ringi%20approval%20document&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=sales%20report&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=scanner&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=sketchbook&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=staple%20remover&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=stapler&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=sticky%20notes&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=stopwatch&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=string%20file&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=stylus%20pen&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=switching%20hub&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=tablet%20case&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=tablet%20stand&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=tablet&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=tape%20dispenser&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=tax%20return&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=thank%20you%20letter&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=tracing%20paper&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=trackball%20mouse&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=triangle%20ruler&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=under%20desk%20storage&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=utility%20knife&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wall%20clock&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=webcam%20cover&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=webcam%20light&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=weekly%20report&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=whiteboard%20eraser&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=whiteboard%20marker&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wireless%20LAN%20adapter&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wireless%20charger&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wireless%20pointer&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=wood%20glue&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=work%20instructions%20book&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=work%20manual&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=writing%20board&tag=loopbg-22

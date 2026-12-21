@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%8B%E6%95%B7%E3%81%8D&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=writing%20board&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

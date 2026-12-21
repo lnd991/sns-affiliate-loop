@@ -9,7 +9,7 @@ permalink: /en/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=kitchen%20scale&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

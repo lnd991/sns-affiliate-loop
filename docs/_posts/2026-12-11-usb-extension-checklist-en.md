@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/usb-extension-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-397.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%BB%B6%E9%95%B7%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%20extension%20cable&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

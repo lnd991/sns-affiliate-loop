@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%A9%9F&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20LAN%20adapter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

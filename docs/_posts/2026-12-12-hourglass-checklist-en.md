@@ -9,7 +9,7 @@ permalink: /en/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=hourglass&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

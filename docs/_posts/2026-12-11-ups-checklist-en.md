@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=UPS%20battery%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
