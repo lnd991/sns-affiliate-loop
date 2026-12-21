@@ -1,0 +1,1680 @@
+﻿node : 1278 problem(s) found.
+発生場所 行:1 文字:35
++ ... :\Users\chi\Downloads\loop"; node scripts/check-posts.js 2>&1 | Out-F ...
++                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (1278 problem(s) found.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+- .md: mojibake residue detected (encoding corruption)
+- .md: missing title
+- .md: missing description
+- .md: missing date
+- .md: missing category
+- .md: missing "## 蜿り・ｳ・侭" section
+- 2026-12-09-iteration-066-used-pc-windows11-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-066-used-pc-windows11-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-074-
+video-edit-pc/
+- 2026-12-09-iteration-066-used-pc-windows11-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-079-
+home-office-pc-maintenance/
+- 2026-12-09-iteration-066-used-pc-windows11-cs.md: reference line lacks a checked date: https://www.microsoft.com/ja-j
+p/windows/windows-11-specifications)
+- 2026-12-09-iteration-066-used-pc-windows11-cs.md: reference line lacks a checked date: https://www.microsoft.com/ja-j
+p/windows/end-of-support)
+- 2026-12-09-iteration-066-used-pc-windows11-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-074-
+video-edit-pc/
+- 2026-12-09-iteration-066-used-pc-windows11-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-079-
+home-office-pc-maintenance/
+- 2026-12-09-iteration-066-used-pc-windows11-he.md: reference line lacks a checked date: https://www.microsoft.com/ja-j
+p/windows/windows-11-specifications)
+- 2026-12-09-iteration-066-used-pc-windows11-he.md: reference line lacks a checked date: https://www.microsoft.com/ja-j
+p/windows/end-of-support)
+- 2026-12-09-iteration-066-used-pc-windows11-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-074-
+video-edit-pc/
+- 2026-12-09-iteration-066-used-pc-windows11-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-079-
+home-office-pc-maintenance/
+- 2026-12-09-iteration-066-used-pc-windows11-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-074-
+video-edit-pc/
+- 2026-12-09-iteration-066-used-pc-windows11-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-079-
+home-office-pc-maintenance/
+- 2026-12-09-iteration-066-used-pc-windows11-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-074-
+video-edit-pc/
+- 2026-12-09-iteration-066-used-pc-windows11-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-079-
+home-office-pc-maintenance/
+- 2026-12-09-iteration-066-used-pc-windows11-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-074-
+video-edit-pc/
+- 2026-12-09-iteration-066-used-pc-windows11-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-079-
+home-office-pc-maintenance/
+- 2026-12-09-iteration-067-home-desk-checklist-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-067-home-desk-checklist-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-07
+7-home-office-chair/
+- 2026-12-09-iteration-067-home-desk-checklist-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-11
+7-home-office-focus/
+- 2026-12-09-iteration-067-home-desk-checklist-cs.md: reference line lacks a checked date: https://www.mhlw.go.jp/conte
+nt/000679170.pdf)
+- 2026-12-09-iteration-067-home-desk-checklist-cs.md: reference line lacks a checked date: https://www.mhlw.go.jp/stf/s
+eisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html)
+- 2026-12-09-iteration-067-home-desk-checklist-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-07
+7-home-office-chair/
+- 2026-12-09-iteration-067-home-desk-checklist-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-11
+7-home-office-focus/
+- 2026-12-09-iteration-067-home-desk-checklist-he.md: reference line lacks a checked date: https://www.mhlw.go.jp/conte
+nt/000679170.pdf)
+- 2026-12-09-iteration-067-home-desk-checklist-he.md: reference line lacks a checked date: https://www.mhlw.go.jp/stf/s
+eisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/anzen/index.html)
+- 2026-12-09-iteration-067-home-desk-checklist-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-07
+7-home-office-chair/
+- 2026-12-09-iteration-067-home-desk-checklist-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-11
+7-home-office-focus/
+- 2026-12-09-iteration-067-home-desk-checklist-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-07
+7-home-office-chair/
+- 2026-12-09-iteration-067-home-desk-checklist-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-11
+7-home-office-focus/
+- 2026-12-09-iteration-067-home-desk-checklist-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-07
+7-home-office-chair/
+- 2026-12-09-iteration-067-home-desk-checklist-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-11
+7-home-office-focus/
+- 2026-12-09-iteration-067-home-desk-checklist-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-07
+7-home-office-chair/
+- 2026-12-09-iteration-067-home-desk-checklist-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-11
+7-home-office-focus/
+- 2026-12-09-iteration-068-home-internet-line-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-068-home-internet-line-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-082
+-home-office-line-switch/
+- 2026-12-09-iteration-068-home-internet-line-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-068-home-internet-line-cs.md: reference line lacks a checked date: https://flets.com/flets-hikar
+i/application/)
+- 2026-12-09-iteration-068-home-internet-line-cs.md: reference line lacks a checked date: https://flets.com/flets-hikar
+i/next/)
+- 2026-12-09-iteration-068-home-internet-line-cs.md: reference line lacks a checked date: https://web113.ntt-east.co.jp
+/selfcheck/internet/speed.html)
+- 2026-12-09-iteration-068-home-internet-line-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-082
+-home-office-line-switch/
+- 2026-12-09-iteration-068-home-internet-line-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-068-home-internet-line-he.md: reference line lacks a checked date: https://flets.com/flets-hikar
+i/application/)
+- 2026-12-09-iteration-068-home-internet-line-he.md: reference line lacks a checked date: https://flets.com/flets-hikar
+i/next/)
+- 2026-12-09-iteration-068-home-internet-line-he.md: reference line lacks a checked date: https://web113.ntt-east.co.jp
+/selfcheck/internet/speed.html)
+- 2026-12-09-iteration-068-home-internet-line-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-082
+-home-office-line-switch/
+- 2026-12-09-iteration-068-home-internet-line-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-068-home-internet-line-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-082
+-home-office-line-switch/
+- 2026-12-09-iteration-068-home-internet-line-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-068-home-internet-line-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-082
+-home-office-line-switch/
+- 2026-12-09-iteration-068-home-internet-line-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-068-home-internet-line-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-082
+-home-office-line-switch/
+- 2026-12-09-iteration-068-home-internet-line-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-070-home-office-expenses-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-070-home-office-expenses-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-0
+71-invoice-practice/
+- 2026-12-09-iteration-070-home-office-expenses-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-0
+72-telework-work-hours/
+- 2026-12-09-iteration-070-home-office-expenses-cs.md: reference line lacks a checked date: https://www.nta.go.jp/taxes
+/shiraberu/taxanswer/shotoku/2210.htm)
+- 2026-12-09-iteration-070-home-office-expenses-cs.md: reference line lacks a checked date: https://www.nta.go.jp/taxes
+/shiraberu/taxanswer/shotoku/2100.htm)
+- 2026-12-09-iteration-070-home-office-expenses-cs.md: reference line lacks a checked date: https://www.nta.go.jp/taxes
+/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)
+- 2026-12-09-iteration-070-home-office-expenses-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-0
+71-invoice-practice/
+- 2026-12-09-iteration-070-home-office-expenses-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-0
+72-telework-work-hours/
+- 2026-12-09-iteration-070-home-office-expenses-he.md: reference line lacks a checked date: https://www.nta.go.jp/taxes
+/shiraberu/taxanswer/shotoku/2210.htm)
+- 2026-12-09-iteration-070-home-office-expenses-he.md: reference line lacks a checked date: https://www.nta.go.jp/taxes
+/shiraberu/taxanswer/shotoku/2100.htm)
+- 2026-12-09-iteration-070-home-office-expenses-he.md: reference line lacks a checked date: https://www.nta.go.jp/taxes
+/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)
+- 2026-12-09-iteration-070-home-office-expenses-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-0
+71-invoice-practice/
+- 2026-12-09-iteration-070-home-office-expenses-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-0
+72-telework-work-hours/
+- 2026-12-09-iteration-070-home-office-expenses-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-0
+71-invoice-practice/
+- 2026-12-09-iteration-070-home-office-expenses-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-0
+72-telework-work-hours/
+- 2026-12-09-iteration-070-home-office-expenses-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-0
+71-invoice-practice/
+- 2026-12-09-iteration-070-home-office-expenses-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-0
+72-telework-work-hours/
+- 2026-12-09-iteration-070-home-office-expenses-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-0
+71-invoice-practice/
+- 2026-12-09-iteration-070-home-office-expenses-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-0
+72-telework-work-hours/
+- 2026-12-09-iteration-071-invoice-practice-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-071-invoice-practice-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-080-h
+ome-office-website-checklist/
+- 2026-12-09-iteration-071-invoice-practice-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-071-invoice-practice-cs.md: reference line lacks a checked date: https://www.nta.go.jp/taxes/shi
+raberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)
+- 2026-12-09-iteration-071-invoice-practice-cs.md: reference line lacks a checked date: https://www.nta.go.jp/taxes/tet
+suzuki/shinsei/annai/shinkoku/annai/04.htm)
+- 2026-12-09-iteration-071-invoice-practice-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-080-h
+ome-office-website-checklist/
+- 2026-12-09-iteration-071-invoice-practice-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-071-invoice-practice-he.md: reference line lacks a checked date: https://www.nta.go.jp/taxes/shi
+raberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)
+- 2026-12-09-iteration-071-invoice-practice-he.md: reference line lacks a checked date: https://www.nta.go.jp/taxes/tet
+suzuki/shinsei/annai/shinkoku/annai/04.htm)
+- 2026-12-09-iteration-071-invoice-practice-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-080-h
+ome-office-website-checklist/
+- 2026-12-09-iteration-071-invoice-practice-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-071-invoice-practice-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-080-h
+ome-office-website-checklist/
+- 2026-12-09-iteration-071-invoice-practice-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-071-invoice-practice-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-080-h
+ome-office-website-checklist/
+- 2026-12-09-iteration-071-invoice-practice-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-071-invoice-practice-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-080-h
+ome-office-website-checklist/
+- 2026-12-09-iteration-071-invoice-practice-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-072-telework-work-hours-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-072-telework-work-hours-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-07
+0-home-office-expenses/
+- 2026-12-09-iteration-072-telework-work-hours-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-08
+0-home-office-website-checklist/
+- 2026-12-09-iteration-072-telework-work-hours-cs.md: reference line lacks a checked date: https://www.mhlw.go.jp/stf/s
+eisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
+- 2026-12-09-iteration-072-telework-work-hours-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-07
+0-home-office-expenses/
+- 2026-12-09-iteration-072-telework-work-hours-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-08
+0-home-office-website-checklist/
+- 2026-12-09-iteration-072-telework-work-hours-he.md: reference line lacks a checked date: https://www.mhlw.go.jp/stf/s
+eisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
+- 2026-12-09-iteration-072-telework-work-hours-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-07
+0-home-office-expenses/
+- 2026-12-09-iteration-072-telework-work-hours-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-08
+0-home-office-website-checklist/
+- 2026-12-09-iteration-072-telework-work-hours-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-07
+0-home-office-expenses/
+- 2026-12-09-iteration-072-telework-work-hours-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-08
+0-home-office-website-checklist/
+- 2026-12-09-iteration-072-telework-work-hours-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-07
+0-home-office-expenses/
+- 2026-12-09-iteration-072-telework-work-hours-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-08
+0-home-office-website-checklist/
+- 2026-12-09-iteration-072-telework-work-hours-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-07
+0-home-office-expenses/
+- 2026-12-09-iteration-072-telework-work-hours-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-08
+0-home-office-website-checklist/
+- 2026-12-09-iteration-073-home-wifi-security-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-073-home-wifi-security-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-073-home-wifi-security-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-076
+-home-office-fraud/
+- 2026-12-09-iteration-073-home-wifi-security-cs.md: reference line lacks a checked date: https://www.soumu.go.jp/main_
+sosiki/cybersecurity/wi-fi/)
+- 2026-12-09-iteration-073-home-wifi-security-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-073-home-wifi-security-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-076
+-home-office-fraud/
+- 2026-12-09-iteration-073-home-wifi-security-he.md: reference line lacks a checked date: https://www.soumu.go.jp/main_
+sosiki/cybersecurity/wi-fi/)
+- 2026-12-09-iteration-073-home-wifi-security-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-073-home-wifi-security-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-076
+-home-office-fraud/
+- 2026-12-09-iteration-073-home-wifi-security-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-073-home-wifi-security-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-076
+-home-office-fraud/
+- 2026-12-09-iteration-073-home-wifi-security-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-073-home-wifi-security-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-076
+-home-office-fraud/
+- 2026-12-09-iteration-073-home-wifi-security-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-075
+-home-office-security/
+- 2026-12-09-iteration-073-home-wifi-security-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-076
+-home-office-fraud/
+- 2026-12-09-iteration-074-video-edit-pc-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-074-video-edit-pc-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-079-home
+-office-pc-maintenance/
+- 2026-12-09-iteration-074-video-edit-pc-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-066-used
+-pc-windows11/
+- 2026-12-09-iteration-074-video-edit-pc-cs.md: reference line lacks a checked date: https://www.microsoft.com/ja-jp/wi
+ndows/windows-11-specifications)
+- 2026-12-09-iteration-074-video-edit-pc-cs.md: reference line lacks a checked date: https://www.microsoft.com/ja-jp/wi
+ndows/end-of-support)
+- 2026-12-09-iteration-074-video-edit-pc-cs.md: reference line lacks a checked date: https://www.blackmagicdesign.com/p
+roducts/davinciresolve/techspecs)
+- 2026-12-09-iteration-074-video-edit-pc-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-079-home
+-office-pc-maintenance/
+- 2026-12-09-iteration-074-video-edit-pc-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-066-used
+-pc-windows11/
+- 2026-12-09-iteration-074-video-edit-pc-he.md: reference line lacks a checked date: https://www.microsoft.com/ja-jp/wi
+ndows/windows-11-specifications)
+- 2026-12-09-iteration-074-video-edit-pc-he.md: reference line lacks a checked date: https://www.microsoft.com/ja-jp/wi
+ndows/end-of-support)
+- 2026-12-09-iteration-074-video-edit-pc-he.md: reference line lacks a checked date: https://www.blackmagicdesign.com/p
+roducts/davinciresolve/techspecs)
+- 2026-12-09-iteration-074-video-edit-pc-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-079-home
+-office-pc-maintenance/
+- 2026-12-09-iteration-074-video-edit-pc-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-066-used
+-pc-windows11/
+- 2026-12-09-iteration-074-video-edit-pc-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-079-home
+-office-pc-maintenance/
+- 2026-12-09-iteration-074-video-edit-pc-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-066-used
+-pc-windows11/
+- 2026-12-09-iteration-074-video-edit-pc-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-079-home
+-office-pc-maintenance/
+- 2026-12-09-iteration-074-video-edit-pc-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-066-used
+-pc-windows11/
+- 2026-12-09-iteration-074-video-edit-pc-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-079-home
+-office-pc-maintenance/
+- 2026-12-09-iteration-074-video-edit-pc-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-066-used
+-pc-windows11/
+- 2026-12-09-iteration-075-home-office-security-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-075-home-office-security-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-0
+76-home-office-fraud/
+- 2026-12-09-iteration-075-home-office-security-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-0
+73-home-wifi-security/
+- 2026-12-09-iteration-075-home-office-security-cs.md: reference line lacks a checked date: https://www.soumu.go.jp/mai
+n_sosiki/cybersecurity/kokumin/)
+- 2026-12-09-iteration-075-home-office-security-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-0
+76-home-office-fraud/
+- 2026-12-09-iteration-075-home-office-security-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-0
+73-home-wifi-security/
+- 2026-12-09-iteration-075-home-office-security-he.md: reference line lacks a checked date: https://www.soumu.go.jp/mai
+n_sosiki/cybersecurity/kokumin/)
+- 2026-12-09-iteration-075-home-office-security-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-0
+76-home-office-fraud/
+- 2026-12-09-iteration-075-home-office-security-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-0
+73-home-wifi-security/
+- 2026-12-09-iteration-075-home-office-security-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-0
+76-home-office-fraud/
+- 2026-12-09-iteration-075-home-office-security-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-0
+73-home-wifi-security/
+- 2026-12-09-iteration-075-home-office-security-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-0
+76-home-office-fraud/
+- 2026-12-09-iteration-075-home-office-security-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-0
+73-home-wifi-security/
+- 2026-12-09-iteration-075-home-office-security-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-0
+76-home-office-fraud/
+- 2026-12-09-iteration-075-home-office-security-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-0
+73-home-wifi-security/
+- 2026-12-09-iteration-076-home-office-fraud-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-076-home-office-fraud-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-076-home-office-fraud-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-073-
+home-wifi-security/
+- 2026-12-09-iteration-076-home-office-fraud-cs.md: reference line lacks a checked date: https://www.soumu.go.jp/main_s
+osiki/cybersecurity/kokumin/)
+- 2026-12-09-iteration-076-home-office-fraud-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-076-home-office-fraud-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-073-
+home-wifi-security/
+- 2026-12-09-iteration-076-home-office-fraud-he.md: reference line lacks a checked date: https://www.soumu.go.jp/main_s
+osiki/cybersecurity/kokumin/)
+- 2026-12-09-iteration-076-home-office-fraud-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-076-home-office-fraud-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-073-
+home-wifi-security/
+- 2026-12-09-iteration-076-home-office-fraud-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-076-home-office-fraud-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-073-
+home-wifi-security/
+- 2026-12-09-iteration-076-home-office-fraud-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-076-home-office-fraud-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-073-
+home-wifi-security/
+- 2026-12-09-iteration-076-home-office-fraud-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-076-home-office-fraud-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-073-
+home-wifi-security/
+- 2026-12-09-iteration-077-home-office-chair-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-077-home-office-chair-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-067-
+home-desk-checklist/
+- 2026-12-09-iteration-077-home-office-chair-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-101-
+home-office-plants/
+- 2026-12-09-iteration-077-home-office-chair-cs.md: reference line lacks a checked date: https://www.mhlw.go.jp/content
+/000679170.pdf)
+- 2026-12-09-iteration-077-home-office-chair-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-067-
+home-desk-checklist/
+- 2026-12-09-iteration-077-home-office-chair-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-101-
+home-office-plants/
+- 2026-12-09-iteration-077-home-office-chair-he.md: reference line lacks a checked date: https://www.mhlw.go.jp/content
+/000679170.pdf)
+- 2026-12-09-iteration-077-home-office-chair-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-067-
+home-desk-checklist/
+- 2026-12-09-iteration-077-home-office-chair-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-101-
+home-office-plants/
+- 2026-12-09-iteration-077-home-office-chair-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-067-
+home-desk-checklist/
+- 2026-12-09-iteration-077-home-office-chair-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-101-
+home-office-plants/
+- 2026-12-09-iteration-077-home-office-chair-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-067-
+home-desk-checklist/
+- 2026-12-09-iteration-077-home-office-chair-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-101-
+home-office-plants/
+- 2026-12-09-iteration-077-home-office-chair-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-067-
+home-desk-checklist/
+- 2026-12-09-iteration-077-home-office-chair-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-101-
+home-office-plants/
+- 2026-12-09-iteration-078-home-office-pc-choice-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-078-home-office-pc-choice-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-
+079-home-office-pc-maintenance/
+- 2026-12-09-iteration-078-home-office-pc-choice-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/iteration-
+088-home-office-input-devices/
+- 2026-12-09-iteration-078-home-office-pc-choice-cs.md: reference line lacks a checked date: https://www.microsoft.com/
+ja-jp/windows/windows-11-specifications)
+- 2026-12-09-iteration-078-home-office-pc-choice-cs.md: reference line lacks a checked date: https://www.microsoft.com/
+ja-jp/windows/end-of-support)
+- 2026-12-09-iteration-078-home-office-pc-choice-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-
+079-home-office-pc-maintenance/
+- 2026-12-09-iteration-078-home-office-pc-choice-he.md: internal link missing baseurl prefix: /he/2026/12/09/iteration-
+088-home-office-input-devices/
+- 2026-12-09-iteration-078-home-office-pc-choice-he.md: reference line lacks a checked date: https://www.microsoft.com/
+ja-jp/windows/windows-11-specifications)
+- 2026-12-09-iteration-078-home-office-pc-choice-he.md: reference line lacks a checked date: https://www.microsoft.com/
+ja-jp/windows/end-of-support)
+- 2026-12-09-iteration-078-home-office-pc-choice-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-
+079-home-office-pc-maintenance/
+- 2026-12-09-iteration-078-home-office-pc-choice-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-
+088-home-office-input-devices/
+- 2026-12-09-iteration-078-home-office-pc-choice-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-
+079-home-office-pc-maintenance/
+- 2026-12-09-iteration-078-home-office-pc-choice-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-
+088-home-office-input-devices/
+- 2026-12-09-iteration-078-home-office-pc-choice-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-
+079-home-office-pc-maintenance/
+- 2026-12-09-iteration-078-home-office-pc-choice-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-
+088-home-office-input-devices/
+- 2026-12-09-iteration-078-home-office-pc-choice-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+079-home-office-pc-maintenance/
+- 2026-12-09-iteration-078-home-office-pc-choice-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+088-home-office-input-devices/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/itera
+tion-081-home-office-backup/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/itera
+tion-074-video-edit-pc/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/itera
+tion-078-home-office-pc-choice/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/itera
+tion-100-home-office-pc-maintenance/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: reference line lacks a checked date: https://www.microsoft
+.com/ja-jp/windows/windows-11-specifications)
+- 2026-12-09-iteration-079-home-office-pc-maintenance-cs.md: reference line lacks a checked date: https://www.microsoft
+.com/ja-jp/windows/end-of-support)
+- 2026-12-09-iteration-079-home-office-pc-maintenance-he.md: internal link missing baseurl prefix: /he/2026/12/09/itera
+tion-081-home-office-backup/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-he.md: internal link missing baseurl prefix: /he/2026/12/09/itera
+tion-074-video-edit-pc/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-he.md: internal link missing baseurl prefix: /he/2026/12/09/itera
+tion-078-home-office-pc-choice/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-he.md: internal link missing baseurl prefix: /he/2026/12/09/itera
+tion-100-home-office-pc-maintenance/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-he.md: reference line lacks a checked date: https://www.microsoft
+.com/ja-jp/windows/windows-11-specifications)
+- 2026-12-09-iteration-079-home-office-pc-maintenance-he.md: reference line lacks a checked date: https://www.microsoft
+.com/ja-jp/windows/end-of-support)
+- 2026-12-09-iteration-079-home-office-pc-maintenance-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/itera
+tion-081-home-office-backup/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/itera
+tion-074-video-edit-pc/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/itera
+tion-078-home-office-pc-choice/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/itera
+tion-100-home-office-pc-maintenance/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/itera
+tion-081-home-office-backup/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/itera
+tion-074-video-edit-pc/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/itera
+tion-078-home-office-pc-choice/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/itera
+tion-100-home-office-pc-maintenance/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/itera
+tion-081-home-office-backup/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/itera
+tion-074-video-edit-pc/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/itera
+tion-078-home-office-pc-choice/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/itera
+tion-100-home-office-pc-maintenance/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/itera
+tion-081-home-office-backup/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/itera
+tion-074-video-edit-pc/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/itera
+tion-078-home-office-pc-choice/
+- 2026-12-09-iteration-079-home-office-pc-maintenance-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/itera
+tion-100-home-office-pc-maintenance/
+- 2026-12-09-iteration-080-home-office-website-checklist-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-080-home-office-website-checklist-cs.md: internal link missing baseurl prefix: /cs/2026/12/09/it
+eration-071-invoice-practice/
+- 2026-12-09-iteration-080-home-office-website-checklist-cs.md: broken internal link (missing baseurl prefix?): /cs/202
+6/12/09/iteration-141-home-office-hp/
+- 2026-12-09-iteration-080-home-office-website-checklist-cs.md: reference line lacks a checked date: https://www.caa.go
+.jp/policies/policy/consumer_transaction/specified_commercial_transactions/)
+- 2026-12-09-iteration-080-home-office-website-checklist-cs.md: reference line lacks a checked date: https://www.ppc.go
+.jp/personalinfo/)
+- 2026-12-09-iteration-080-home-office-website-checklist-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/it
+eration-071-invoice-practice/
+- 2026-12-09-iteration-080-home-office-website-checklist-ms.md: broken internal link (missing baseurl prefix?): /ms/202
+6/12/09/iteration-141-home-office-hp/
+- 2026-12-09-iteration-080-home-office-website-checklist-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/it
+eration-071-invoice-practice/
+- 2026-12-09-iteration-080-home-office-website-checklist-nl.md: broken internal link (missing baseurl prefix?): /nl/202
+6/12/09/iteration-141-home-office-hp/
+- 2026-12-09-iteration-080-home-office-website-checklist-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/it
+eration-071-invoice-practice/
+- 2026-12-09-iteration-080-home-office-website-checklist-sv.md: broken internal link (missing baseurl prefix?): /sv/202
+6/12/09/iteration-141-home-office-hp/
+- 2026-12-09-iteration-080-home-office-website-checklist-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/it
+eration-071-invoice-practice/
+- 2026-12-09-iteration-080-home-office-website-checklist-uk.md: broken internal link (missing baseurl prefix?): /uk/202
+6/12/09/iteration-141-home-office-hp/
+- 2026-12-09-iteration-081-home-office-backup-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-079
+-home-office-pc-maintenance/
+- 2026-12-09-iteration-081-home-office-backup-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-103
+-home-office-drawer-organization/
+- 2026-12-09-iteration-081-home-office-backup-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-079
+-home-office-pc-maintenance/
+- 2026-12-09-iteration-081-home-office-backup-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-103
+-home-office-drawer-organization/
+- 2026-12-09-iteration-081-home-office-backup-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-079
+-home-office-pc-maintenance/
+- 2026-12-09-iteration-081-home-office-backup-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-103
+-home-office-drawer-organization/
+- 2026-12-09-iteration-082-home-office-line-switch-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteratio
+n-083-home-office-power/
+- 2026-12-09-iteration-082-home-office-line-switch-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteratio
+n-075-home-office-security/
+- 2026-12-09-iteration-082-home-office-line-switch-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteratio
+n-083-home-office-power/
+- 2026-12-09-iteration-082-home-office-line-switch-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteratio
+n-075-home-office-security/
+- 2026-12-09-iteration-082-home-office-line-switch-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteratio
+n-083-home-office-power/
+- 2026-12-09-iteration-082-home-office-line-switch-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteratio
+n-075-home-office-security/
+- 2026-12-09-iteration-082-home-office-line-switch-uk.md: broken internal link: /sns-affiliate-loop/uk/2026/12/13/inter
+net-contract-penalty-checklist/
+- 2026-12-09-iteration-083-home-office-power-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-082-
+home-office-line-switch/
+- 2026-12-09-iteration-083-home-office-power-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-083-home-office-power-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-082-
+home-office-line-switch/
+- 2026-12-09-iteration-083-home-office-power-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-083-home-office-power-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-082-
+home-office-line-switch/
+- 2026-12-09-iteration-083-home-office-power-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-075-
+home-office-security/
+- 2026-12-09-iteration-085-home-office-cable-management-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/ite
+ration-105-home-office-peripherals/
+- 2026-12-09-iteration-085-home-office-cable-management-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/ite
+ration-083-home-office-power/
+- 2026-12-09-iteration-085-home-office-cable-management-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/ite
+ration-105-home-office-peripherals/
+- 2026-12-09-iteration-085-home-office-cable-management-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/ite
+ration-083-home-office-power/
+- 2026-12-09-iteration-085-home-office-cable-management-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/ite
+ration-105-home-office-peripherals/
+- 2026-12-09-iteration-085-home-office-cable-management-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/ite
+ration-083-home-office-power/
+- 2026-12-09-iteration-086-home-office-monitor-arm-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteratio
+n-085-home-office-cable-management/
+- 2026-12-09-iteration-086-home-office-monitor-arm-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteratio
+n-091-home-office-chair/
+- 2026-12-09-iteration-086-home-office-monitor-arm-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteratio
+n-085-home-office-cable-management/
+- 2026-12-09-iteration-086-home-office-monitor-arm-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteratio
+n-091-home-office-chair/
+- 2026-12-09-iteration-086-home-office-monitor-arm-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteratio
+n-085-home-office-cable-management/
+- 2026-12-09-iteration-086-home-office-monitor-arm-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteratio
+n-091-home-office-chair/
+- 2026-12-09-iteration-087-home-office-desk-organization-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/it
+eration-103-home-office-drawer-organization/
+- 2026-12-09-iteration-087-home-office-desk-organization-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/it
+eration-105-home-office-peripherals/
+- 2026-12-09-iteration-087-home-office-desk-organization-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/it
+eration-091-home-office-chair/
+- 2026-12-09-iteration-087-home-office-desk-organization-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/it
+eration-103-home-office-drawer-organization/
+- 2026-12-09-iteration-087-home-office-desk-organization-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/it
+eration-105-home-office-peripherals/
+- 2026-12-09-iteration-087-home-office-desk-organization-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/it
+eration-091-home-office-chair/
+- 2026-12-09-iteration-087-home-office-desk-organization-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/it
+eration-103-home-office-drawer-organization/
+- 2026-12-09-iteration-087-home-office-desk-organization-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/it
+eration-105-home-office-peripherals/
+- 2026-12-09-iteration-087-home-office-desk-organization-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/it
+eration-091-home-office-chair/
+- 2026-12-09-iteration-088-home-office-input-devices-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iterat
+ion-093-home-office-wrist-rest/
+- 2026-12-09-iteration-088-home-office-input-devices-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iterat
+ion-106-home-office-posture/
+- 2026-12-09-iteration-088-home-office-input-devices-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iterat
+ion-093-home-office-wrist-rest/
+- 2026-12-09-iteration-088-home-office-input-devices-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iterat
+ion-106-home-office-posture/
+- 2026-12-09-iteration-088-home-office-input-devices-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iterat
+ion-093-home-office-wrist-rest/
+- 2026-12-09-iteration-088-home-office-input-devices-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iterat
+ion-106-home-office-posture/
+- 2026-12-09-iteration-089-home-office-lighting-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-0
+99-home-office-blue-light/
+- 2026-12-09-iteration-089-home-office-lighting-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-1
+06-home-office-posture/
+- 2026-12-09-iteration-089-home-office-lighting-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-0
+91-home-office-chair/
+- 2026-12-09-iteration-089-home-office-lighting-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-0
+99-home-office-blue-light/
+- 2026-12-09-iteration-089-home-office-lighting-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-1
+06-home-office-posture/
+- 2026-12-09-iteration-089-home-office-lighting-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-0
+91-home-office-chair/
+- 2026-12-09-iteration-089-home-office-lighting-sv.md: broken internal link (missing baseurl prefix?): /sv/2026/12/09/i
+teration-099-home-office-blue-light/
+- 2026-12-09-iteration-089-home-office-lighting-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-1
+06-home-office-posture/
+- 2026-12-09-iteration-089-home-office-lighting-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-0
+91-home-office-chair/
+- 2026-12-09-iteration-090-standing-desk-converter-ms.md: affiliate_link is not recorded in ADS.md: https://px.a8.net/s
+vt/ejp?a8mat=4BIGBC+DXB04Y+5ZMCH
+- 2026-12-09-iteration-090-standing-desk-converter-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteratio
+n-106-home-office-posture/
+- 2026-12-09-iteration-090-standing-desk-converter-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteratio
+n-102-home-office-stretch/
+- 2026-12-09-iteration-090-standing-desk-converter-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteratio
+n-106-home-office-posture/
+- 2026-12-09-iteration-090-standing-desk-converter-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteratio
+n-102-home-office-stretch/
+- 2026-12-09-iteration-090-standing-desk-converter-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteratio
+n-106-home-office-posture/
+- 2026-12-09-iteration-090-standing-desk-converter-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteratio
+n-102-home-office-stretch/
+- 2026-12-09-iteration-091-home-office-chair-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-085-
+home-office-cable-management/
+- 2026-12-09-iteration-091-home-office-chair-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-085-
+home-office-cable-management/
+- 2026-12-09-iteration-091-home-office-chair-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-085-
+home-office-cable-management/
+- 2026-12-09-iteration-092-home-office-webcam-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-092-home-office-webcam-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-092-home-office-webcam-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-092-home-office-webcam-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-098
+-home-office-headset/
+- 2026-12-09-iteration-092-home-office-webcam-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-138
+-home-office-device-maintenance/
+- 2026-12-09-iteration-092-home-office-webcam-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-098
+-home-office-headset/
+- 2026-12-09-iteration-092-home-office-webcam-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-138
+-home-office-device-maintenance/
+- 2026-12-09-iteration-092-home-office-webcam-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-098
+-home-office-headset/
+- 2026-12-09-iteration-092-home-office-webcam-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-138
+-home-office-device-maintenance/
+- 2026-12-09-iteration-093-home-office-wrist-rest-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-093-home-office-wrist-rest-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-093-home-office-wrist-rest-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-093-home-office-wrist-rest-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-093-home-office-wrist-rest-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-093-home-office-wrist-rest-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration
+-088-home-office-input-devices/
+- 2026-12-09-iteration-093-home-office-wrist-rest-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-093-home-office-wrist-rest-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration
+-088-home-office-input-devices/
+- 2026-12-09-iteration-093-home-office-wrist-rest-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-093-home-office-wrist-rest-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration
+-088-home-office-input-devices/
+- 2026-12-09-iteration-093-home-office-wrist-rest-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-097-home-office-privacy-filter-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-097-home-office-privacy-filter-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-097-home-office-privacy-filter-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-097-home-office-privacy-filter-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-097-home-office-privacy-filter-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-098-home-office-headset-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-098-home-office-headset-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-098-home-office-headset-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-098-home-office-headset-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-098-home-office-headset-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-098-home-office-headset-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-10
+5-home-office-peripherals/
+- 2026-12-09-iteration-098-home-office-headset-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration-10
+7-home-office-communication/
+- 2026-12-09-iteration-098-home-office-headset-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-10
+5-home-office-peripherals/
+- 2026-12-09-iteration-098-home-office-headset-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration-10
+7-home-office-communication/
+- 2026-12-09-iteration-098-home-office-headset-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-10
+5-home-office-peripherals/
+- 2026-12-09-iteration-098-home-office-headset-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration-10
+7-home-office-communication/
+- 2026-12-09-iteration-098-home-office-headset-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-10
+5-home-office-peripherals/
+- 2026-12-09-iteration-098-home-office-headset-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-10
+7-home-office-communication/
+- 2026-12-09-iteration-099-home-office-blue-light-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-099-home-office-blue-light-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-099-home-office-blue-light-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-099-home-office-blue-light-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-099-home-office-blue-light-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-099-home-office-blue-light-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration
+-089-home-office-lighting/
+- 2026-12-09-iteration-099-home-office-blue-light-ms.md: internal link missing baseurl prefix: /ms/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-099-home-office-blue-light-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration
+-089-home-office-lighting/
+- 2026-12-09-iteration-099-home-office-blue-light-nl.md: internal link missing baseurl prefix: /nl/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-099-home-office-blue-light-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration
+-089-home-office-lighting/
+- 2026-12-09-iteration-099-home-office-blue-light-sv.md: internal link missing baseurl prefix: /sv/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-099-home-office-blue-light-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration
+-089-home-office-lighting/
+- 2026-12-09-iteration-099-home-office-blue-light-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration
+-106-home-office-posture/
+- 2026-12-09-iteration-100-home-office-pc-maintenance-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-100-home-office-pc-maintenance-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-100-home-office-pc-maintenance-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-100-home-office-pc-maintenance-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-100-home-office-pc-maintenance-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-101-home-office-plants-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-101-home-office-plants-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-101-home-office-plants-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-101-home-office-plants-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-101-home-office-plants-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-102-home-office-stretch-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-102-home-office-stretch-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-102-home-office-stretch-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-102-home-office-stretch-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-102-home-office-stretch-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-103-home-office-drawer-organization-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-103-home-office-drawer-organization-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-103-home-office-drawer-organization-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-103-home-office-drawer-organization-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-103-home-office-drawer-organization-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-103-home-office-drawer-organization-uk.md: broken internal link: /sns-affiliate-loop/uk/2026/12/
+09/iteration-126-home-office-data/
+- 2026-12-09-iteration-104-home-office-productivity-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-104-home-office-productivity-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-104-home-office-productivity-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-104-home-office-productivity-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-104-home-office-productivity-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-105-home-office-peripherals-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-105-home-office-peripherals-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-105-home-office-peripherals-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-105-home-office-peripherals-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-105-home-office-peripherals-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-106-home-office-posture-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-106-home-office-posture-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-106-home-office-posture-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-106-home-office-posture-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-106-home-office-posture-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-107-home-office-communication-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-107-home-office-communication-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-107-home-office-communication-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-107-home-office-communication-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-107-home-office-communication-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-108-home-office-scheduling-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-108-home-office-scheduling-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-108-home-office-scheduling-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-108-home-office-scheduling-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-108-home-office-scheduling-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-109-home-office-communication-tools-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-109-home-office-communication-tools-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-109-home-office-communication-tools-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-109-home-office-communication-tools-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-109-home-office-communication-tools-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-109-home-office-communication-tools-uk.md: broken internal link: /sns-affiliate-loop/uk/2026/12/
+09/iteration-129-home-office-tool/
+- 2026-12-09-iteration-109-home-office-communication-tools-uk.md: broken internal link: /sns-affiliate-loop/uk/2026/12/
+12/focus-bgm-white-noise/
+- 2026-12-09-iteration-110-home-office-workstation-assessment-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-110-home-office-workstation-assessment-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-110-home-office-workstation-assessment-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-110-home-office-workstation-assessment-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-110-home-office-workstation-assessment-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-110-home-office-workstation-assessment-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-110-home-office-workstation-assessment-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-112-home-office-ergonomics-accessories-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-113-home-office-work-life-balance-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-113-home-office-work-life-balance-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-113-home-office-work-life-balance-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-113-home-office-work-life-balance-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-113-home-office-work-life-balance-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-113-home-office-work-life-balance-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-113-home-office-work-life-balance-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-113-home-office-work-life-balance-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-113-home-office-work-life-balance-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-113-home-office-work-life-balance-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-114-home-office-learning-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-114-home-office-learning-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-114-home-office-learning-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-114-home-office-learning-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-114-home-office-learning-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-114-home-office-learning-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-114-home-office-learning-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-114-home-office-learning-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-114-home-office-learning-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-114-home-office-learning-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-114-home-office-learning-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-114-home-office-learning-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-115-home-office-freelance-business-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-115-home-office-freelance-business-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-115-home-office-freelance-business-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-115-home-office-freelance-business-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-115-home-office-freelance-business-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-115-home-office-freelance-business-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-115-home-office-freelance-business-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-115-home-office-freelance-business-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-115-home-office-freelance-business-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-115-home-office-freelance-business-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-115-home-office-freelance-business-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-115-home-office-freelance-business-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-116-home-office-network-security-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-116-home-office-network-security-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-116-home-office-network-security-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-116-home-office-network-security-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-116-home-office-network-security-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-116-home-office-network-security-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-116-home-office-network-security-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-116-home-office-network-security-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-116-home-office-network-security-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-116-home-office-network-security-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-116-home-office-network-security-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-116-home-office-network-security-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-117-home-office-focus-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-117-home-office-focus-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-117-home-office-focus-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-117-home-office-focus-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-117-home-office-focus-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-117-home-office-focus-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-117-home-office-focus-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-117-home-office-focus-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-117-home-office-focus-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-117-home-office-focus-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-117-home-office-focus-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-117-home-office-focus-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-117-home-office-focus-uk.md: broken internal link: /sns-affiliate-loop/uk/2026/12/16/focus-apps-
+checklist/
+- 2026-12-09-iteration-117-home-office-focus-uk.md: broken internal link: /sns-affiliate-loop/uk/2026/12/16/focus-apps-
+checklist/
+- 2026-12-09-iteration-118-home-office-side-business-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-118-home-office-side-business-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-118-home-office-side-business-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-118-home-office-side-business-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-118-home-office-side-business-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-118-home-office-side-business-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-118-home-office-side-business-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-118-home-office-side-business-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-118-home-office-side-business-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-118-home-office-side-business-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-118-home-office-side-business-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-118-home-office-side-business-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-119-home-office-research-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-119-home-office-research-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-119-home-office-research-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-119-home-office-research-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-119-home-office-research-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-119-home-office-research-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-119-home-office-research-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-119-home-office-research-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-119-home-office-research-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-119-home-office-research-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-119-home-office-research-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-119-home-office-research-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+14-home-office-learning/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+18-home-office-side-business/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+17-home-office-focus/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+13-home-office-work-life-balance/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+12-home-office-ergonomics-accessories/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+17-home-office-focus/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+13-home-office-work-life-balance/
+- 2026-12-09-iteration-119-home-office-research-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-1
+18-home-office-side-business/
+- 2026-12-09-iteration-120-home-office-finance-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-120-home-office-finance-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-120-home-office-finance-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-120-home-office-finance-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-120-home-office-finance-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-120-home-office-finance-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-120-home-office-finance-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-120-home-office-finance-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-120-home-office-finance-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-09-iteration-121-home-office-knowledge-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-121-home-office-knowledge-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-121-home-office-knowledge-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-121-home-office-knowledge-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-121-home-office-knowledge-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-121-home-office-knowledge-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-121-home-office-knowledge-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-121-home-office-knowledge-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-121-home-office-knowledge-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-121-home-office-knowledge-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-121-home-office-knowledge-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-121-home-office-knowledge-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-121-home-office-knowledge-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+120-home-office-finance/
+- 2026-12-09-iteration-122-home-office-environment-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-122-home-office-environment-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-122-home-office-environment-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-122-home-office-environment-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-122-home-office-environment-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-122-home-office-environment-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-122-home-office-environment-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-122-home-office-environment-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-122-home-office-environment-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-122-home-office-environment-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-122-home-office-environment-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-122-home-office-environment-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-117-home-office-focus/
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-113-home-office-work-life-balance/
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-105-home-office-peripherals/
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-112-home-office-ergonomics-accessories/
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-117-home-office-focus/
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-113-home-office-work-life-balance/
+- 2026-12-09-iteration-122-home-office-environment-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteratio
+n-121-home-office-knowledge/
+- 2026-12-09-iteration-123-home-office-productivity-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-123-home-office-productivity-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-123-home-office-productivity-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-123-home-office-productivity-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-123-home-office-productivity-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-123-home-office-productivity-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-123-home-office-productivity-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-123-home-office-productivity-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-123-home-office-productivity-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-123-home-office-productivity-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-123-home-office-productivity-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-123-home-office-productivity-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-108-home-office-scheduling/
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-121-home-office-knowledge/
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-117-home-office-focus/
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-122-home-office-environment/
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-108-home-office-scheduling/
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-122-home-office-environment/
+- 2026-12-09-iteration-123-home-office-productivity-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterati
+on-121-home-office-knowledge/
+- 2026-12-09-iteration-124-home-office-stress-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-124-home-office-stress-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-124-home-office-stress-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-124-home-office-stress-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-124-home-office-stress-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-124-home-office-stress-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-124-home-office-stress-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-124-home-office-stress-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-124-home-office-stress-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-124-home-office-stress-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-124-home-office-stress-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-124-home-office-stress-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-124-home-office-stress-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-102
+-home-office-stretch/
+- 2026-12-09-iteration-124-home-office-stress-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-113
+-home-office-work-life-balance/
+- 2026-12-09-iteration-124-home-office-stress-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-122
+-home-office-environment/
+- 2026-12-09-iteration-124-home-office-stress-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-123
+-home-office-productivity/
+- 2026-12-09-iteration-124-home-office-stress-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-136
+-home-office-motivation/
+- 2026-12-09-iteration-124-home-office-stress-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/12/09/ite
+ration-125-home-office-quality/
+- 2026-12-09-iteration-125-home-office-quality-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-125-home-office-quality-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-125-home-office-quality-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-125-home-office-quality-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-125-home-office-quality-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-125-home-office-quality-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-125-home-office-quality-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-125-home-office-quality-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-125-home-office-quality-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-125-home-office-quality-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-125-home-office-quality-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-125-home-office-quality-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-125-home-office-quality-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-12
+3-home-office-productivity/
+- 2026-12-09-iteration-125-home-office-quality-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-12
+2-home-office-environment/
+- 2026-12-09-iteration-125-home-office-quality-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-10
+8-home-office-scheduling/
+- 2026-12-09-iteration-126-home-office-data-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-126-home-office-data-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-126-home-office-data-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-126-home-office-data-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-126-home-office-data-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-126-home-office-data-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-126-home-office-data-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-126-home-office-data-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-126-home-office-data-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-126-home-office-data-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-126-home-office-data-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-126-home-office-data-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-126-home-office-data-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-116-h
+ome-office-network-security/
+- 2026-12-09-iteration-126-home-office-data-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-121-h
+ome-office-knowledge/
+- 2026-12-09-iteration-126-home-office-data-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-115-h
+ome-office-freelance-business/
+- 2026-12-09-iteration-126-home-office-data-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-120-h
+ome-office-finance/
+- 2026-12-09-iteration-126-home-office-data-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-123-h
+ome-office-productivity/
+- 2026-12-09-iteration-126-home-office-data-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-122-h
+ome-office-environment/
+- 2026-12-09-iteration-126-home-office-data-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/12/09/itera
+tion-125-home-office-quality/
+- 2026-12-09-iteration-126-home-office-data-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/12/12/focus
+-notifications/
+- 2026-12-09-iteration-127-home-office-client-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-127-home-office-client-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-127-home-office-client-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-127-home-office-client-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-127-home-office-client-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-127-home-office-client-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-127-home-office-client-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-127-home-office-client-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-127-home-office-client-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-127-home-office-client-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-127-home-office-client-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-127-home-office-client-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-127-home-office-client-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-119
+-home-office-research/
+- 2026-12-09-iteration-127-home-office-client-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-122
+-home-office-environment/
+- 2026-12-09-iteration-127-home-office-client-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-108
+-home-office-scheduling/
+- 2026-12-09-iteration-128-home-office-marketing-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-128-home-office-marketing-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-128-home-office-marketing-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-128-home-office-marketing-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-128-home-office-marketing-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-128-home-office-marketing-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-128-home-office-marketing-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-128-home-office-marketing-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-128-home-office-marketing-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-128-home-office-marketing-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-128-home-office-marketing-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-128-home-office-marketing-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-128-home-office-marketing-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/12/09/
+iteration-127-home-office-client/
+- 2026-12-09-iteration-128-home-office-marketing-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+119-home-office-research/
+- 2026-12-09-iteration-128-home-office-marketing-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+122-home-office-environment/
+- 2026-12-09-iteration-128-home-office-marketing-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+108-home-office-scheduling/
+- 2026-12-09-iteration-129-home-office-tool-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-129-home-office-tool-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-129-home-office-tool-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-129-home-office-tool-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-129-home-office-tool-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-129-home-office-tool-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-129-home-office-tool-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-129-home-office-tool-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-129-home-office-tool-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-129-home-office-tool-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-129-home-office-tool-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-129-home-office-tool-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-129-home-office-tool-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-109-h
+ome-office-communication-tools/
+- 2026-12-09-iteration-129-home-office-tool-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-108-h
+ome-office-scheduling/
+- 2026-12-09-iteration-129-home-office-tool-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-122-h
+ome-office-environment/
+- 2026-12-09-iteration-129-home-office-tool-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-108-h
+ome-office-scheduling/
+- 2026-12-09-iteration-130-home-office-self-management-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-130-home-office-self-management-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-130-home-office-self-management-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-130-home-office-self-management-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-130-home-office-self-management-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-130-home-office-self-management-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-130-home-office-self-management-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-130-home-office-self-management-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iter
+ation-108-home-office-scheduling/
+- 2026-12-09-iteration-130-home-office-self-management-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/
+12/09/iteration-126-home-office-data/
+- 2026-12-09-iteration-130-home-office-self-management-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iter
+ation-122-home-office-environment/
+- 2026-12-09-iteration-130-home-office-self-management-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/
+12/09/iteration-124-home-office-stress/
+- 2026-12-09-iteration-131-home-office-collaboration-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-131-home-office-collaboration-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-131-home-office-collaboration-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-131-home-office-collaboration-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-131-home-office-collaboration-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-131-home-office-collaboration-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-131-home-office-collaboration-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-131-home-office-collaboration-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-131-home-office-collaboration-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-131-home-office-collaboration-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-131-home-office-collaboration-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-131-home-office-collaboration-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-131-home-office-collaboration-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterat
+ion-107-home-office-communication/
+- 2026-12-09-iteration-131-home-office-collaboration-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/12
+/09/iteration-126-home-office-data/
+- 2026-12-09-iteration-131-home-office-collaboration-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterat
+ion-108-home-office-scheduling/
+- 2026-12-09-iteration-131-home-office-collaboration-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterat
+ion-122-home-office-environment/
+- 2026-12-09-iteration-131-home-office-collaboration-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iterat
+ion-108-home-office-scheduling/
+- 2026-12-09-iteration-132-home-office-content-marketing-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-132-home-office-content-marketing-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-132-home-office-content-marketing-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-132-home-office-content-marketing-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-132-home-office-content-marketing-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-132-home-office-content-marketing-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-132-home-office-content-marketing-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-132-home-office-content-marketing-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-132-home-office-content-marketing-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-132-home-office-content-marketing-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-132-home-office-content-marketing-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-132-home-office-content-marketing-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-132-home-office-content-marketing-uk.md: broken internal link (missing baseurl prefix?): /uk/202
+6/12/09/iteration-128-home-office-marketing/
+- 2026-12-09-iteration-132-home-office-content-marketing-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/it
+eration-122-home-office-environment/
+- 2026-12-09-iteration-132-home-office-content-marketing-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/it
+eration-108-home-office-scheduling/
+- 2026-12-09-iteration-133-home-office-invoice-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-11
+5-home-office-freelance-business/
+- 2026-12-09-iteration-133-home-office-invoice-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-12
+0-home-office-finance/
+- 2026-12-09-iteration-134-home-office-invoicing-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iteration-
+120-home-office-finance/
+- 2026-12-09-iteration-134-home-office-invoicing-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/12/09/
+iteration-133-home-office-invoice/
+- 2026-12-09-iteration-135-home-office-security-policy-uk.md: broken internal link (missing baseurl prefix?): /uk/2026/
+12/09/iteration-126-home-office-data/
+- 2026-12-09-iteration-135-home-office-security-policy-uk.md: internal link missing baseurl prefix: /uk/2026/12/09/iter
+ation-116-home-office-network-security/
+- 2026-12-09-iteration-136-home-office-motivation-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-136-home-office-motivation-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-136-home-office-motivation-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-136-home-office-motivation-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-136-home-office-motivation-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-136-home-office-motivation-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-136-home-office-motivation-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-136-home-office-motivation-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-136-home-office-motivation-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-136-home-office-motivation-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-136-home-office-motivation-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-136-home-office-motivation-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-136-home-office-motivation-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-136-home-office-motivation-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-136-home-office-motivation-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-09-iteration-137-home-office-digital-detox-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-137-home-office-digital-detox-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-137-home-office-digital-detox-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-137-home-office-digital-detox-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-137-home-office-digital-detox-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-137-home-office-digital-detox-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-137-home-office-digital-detox-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-137-home-office-digital-detox-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-137-home-office-digital-detox-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-137-home-office-digital-detox-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-137-home-office-digital-detox-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-137-home-office-digital-detox-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-137-home-office-digital-detox-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-137-home-office-digital-detox-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-137-home-office-digital-detox-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-09-iteration-138-home-office-device-maintenance-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-138-home-office-device-maintenance-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-138-home-office-device-maintenance-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-138-home-office-device-maintenance-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-138-home-office-device-maintenance-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-138-home-office-device-maintenance-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-138-home-office-device-maintenance-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-138-home-office-device-maintenance-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-138-home-office-device-maintenance-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-138-home-office-device-maintenance-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-138-home-office-device-maintenance-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-138-home-office-device-maintenance-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-138-home-office-device-maintenance-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-138-home-office-device-maintenance-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-138-home-office-device-maintenance-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-09-iteration-139-home-office-network-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-139-home-office-network-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-139-home-office-network-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-139-home-office-network-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-139-home-office-network-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-139-home-office-network-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-139-home-office-network-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-139-home-office-network-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-139-home-office-network-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-139-home-office-network-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-139-home-office-network-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-139-home-office-network-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-139-home-office-network-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-139-home-office-network-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-139-home-office-network-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-09-iteration-140-home-office-learning-plan-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-140-home-office-learning-plan-cs.md: missing "## Zdroje" section
+- 2026-12-09-iteration-140-home-office-learning-plan-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-140-home-office-learning-plan-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-140-home-office-learning-plan-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-09-iteration-140-home-office-learning-plan-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-140-home-office-learning-plan-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-140-home-office-learning-plan-ms.md: missing "## Rujukan" section
+- 2026-12-09-iteration-140-home-office-learning-plan-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-140-home-office-learning-plan-nl.md: missing "## Bronnen" section
+- 2026-12-09-iteration-140-home-office-learning-plan-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-140-home-office-learning-plan-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-09-iteration-140-home-office-learning-plan-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-09-iteration-140-home-office-learning-plan-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-09-iteration-140-home-office-learning-plan-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-10-iteration-142-affiliate-advertising-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-adapter-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-adapter-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-adapter-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-adapter-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-adapter-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-adapter-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-adapter-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-adapter-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-adapter-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-adapter-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-adapter-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-adapter-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-adapter-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-adapter-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-adapter-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-ai-article-writing-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ai-article-writing-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-ai-article-writing-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ai-article-writing-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ai-article-writing-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-ai-article-writing-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ai-article-writing-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ai-article-writing-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-ai-article-writing-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ai-article-writing-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-ai-article-writing-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ai-article-writing-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-ai-article-writing-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ai-article-writing-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ai-article-writing-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-air-duster-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-duster-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-air-duster-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-duster-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-air-duster-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-air-duster-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-duster-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-air-duster-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-air-duster-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-duster-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-air-duster-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-duster-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-air-duster-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-duster-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-air-duster-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-air-purifier-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-purifier-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-air-purifier-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-purifier-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-air-purifier-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-air-purifier-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-purifier-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-air-purifier-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-air-purifier-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-purifier-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-air-purifier-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-purifier-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-air-purifier-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-air-purifier-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-air-purifier-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-app-development-ordering-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-app-development-ordering-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-app-development-ordering-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-app-development-ordering-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-app-development-ordering-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-app-development-ordering-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-app-development-ordering-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-app-development-ordering-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-app-development-ordering-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-app-development-ordering-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-app-development-ordering-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-app-development-ordering-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-app-development-ordering-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-app-development-ordering-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-app-development-ordering-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-audio-interface-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audio-interface-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-audio-interface-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audio-interface-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-audio-interface-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-audio-interface-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audio-interface-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-audio-interface-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-audio-interface-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audio-interface-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-audio-interface-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audio-interface-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-audio-interface-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audio-interface-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-audio-interface-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-audiobook-learning-habit-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audiobook-learning-habit-cs.md: missing "## Zdroje" section
+- 2026-12-11-audiobook-learning-habit-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audiobook-learning-habit-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-audiobook-learning-habit-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-audiobook-learning-habit-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audiobook-learning-habit-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-audiobook-learning-habit-ms.md: missing "## Rujukan" section
+- 2026-12-11-audiobook-learning-habit-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audiobook-learning-habit-nl.md: missing "## Bronnen" section
+- 2026-12-11-audiobook-learning-habit-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audiobook-learning-habit-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-audiobook-learning-habit-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-audiobook-learning-habit-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-audiobook-learning-habit-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-awl-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-awl-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-awl-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-awl-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-awl-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-awl-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-awl-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-awl-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-awl-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-awl-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-awl-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-awl-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-awl-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-awl-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-awl-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-ballpoint-pen-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-pen-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-ballpoint-pen-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-pen-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ballpoint-pen-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-ballpoint-pen-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-pen-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ballpoint-pen-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-ballpoint-pen-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-pen-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-ballpoint-pen-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-pen-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-ballpoint-pen-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-pen-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ballpoint-pen-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-ballpoint-refill-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-refill-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-ballpoint-refill-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-refill-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ballpoint-refill-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-ballpoint-refill-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-refill-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ballpoint-refill-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-ballpoint-refill-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-refill-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-ballpoint-refill-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-refill-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-ballpoint-refill-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-ballpoint-refill-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-ballpoint-refill-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-binder-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-binder-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-binder-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-binder-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-binder-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-binder-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-binder-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-binder-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-binder-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-binder-clip-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-clip-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-binder-clip-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-clip-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-binder-clip-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-binder-clip-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-clip-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-binder-clip-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-binder-clip-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-clip-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-binder-clip-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-clip-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-binder-clip-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-binder-clip-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-binder-clip-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-book-cover-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-cover-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-book-cover-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-cover-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-cover-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-book-cover-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-cover-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-cover-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-book-cover-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-cover-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-book-cover-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-cover-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-book-cover-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-cover-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-cover-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-book-light-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-light-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-book-light-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-light-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-light-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-book-light-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-light-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-light-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-book-light-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-light-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-book-light-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-light-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-book-light-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-light-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-light-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-book-stand-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-stand-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-book-stand-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-stand-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-stand-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-book-stand-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-stand-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-stand-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-book-stand-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-stand-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-book-stand-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-stand-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-book-stand-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-book-stand-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-book-stand-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-bookend-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookend-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-bookend-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookend-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookend-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-bookend-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookend-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookend-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-bookend-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookend-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-bookend-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookend-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-bookend-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookend-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookend-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-bookmark-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookmark-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-bookmark-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookmark-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookmark-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-bookmark-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookmark-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookmark-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-bookmark-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookmark-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-bookmark-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookmark-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-bookmark-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookmark-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookmark-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-bookshelf-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookshelf-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-bookshelf-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookshelf-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookshelf-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-bookshelf-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookshelf-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookshelf-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-bookshelf-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookshelf-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-bookshelf-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookshelf-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-bookshelf-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-bookshelf-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-bookshelf-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-box-file-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-box-file-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-box-file-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-box-file-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-box-file-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-box-file-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-box-file-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-box-file-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-box-file-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-box-file-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-box-file-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-box-file-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-box-file-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-box-file-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-box-file-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-business-card-case-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-case-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-business-card-case-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-case-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-case-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-business-card-case-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-case-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-case-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-business-card-case-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-case-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-business-card-case-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-case-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-business-card-case-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-case-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-case-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-business-card-folder-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-folder-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-business-card-folder-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-folder-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-folder-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-business-card-folder-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-folder-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-folder-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-business-card-folder-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-folder-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-business-card-folder-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-folder-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-business-card-folder-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-folder-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-folder-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-business-card-ordering-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-ordering-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-business-card-ordering-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-ordering-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-ordering-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-business-card-ordering-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-ordering-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-ordering-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-business-card-ordering-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-ordering-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-business-card-ordering-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-ordering-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-business-card-ordering-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-card-ordering-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-card-ordering-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-business-new-year-card-printing-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-new-year-card-printing-cs.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-new-year-card-printing-cs.md: missing "## Zdroje" section
+- 2026-12-11-business-new-year-card-printing-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-new-year-card-printing-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-new-year-card-printing-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-business-new-year-card-printing-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-new-year-card-printing-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-new-year-card-printing-ms.md: missing "## Rujukan" section
+- 2026-12-11-business-new-year-card-printing-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-new-year-card-printing-nl.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-new-year-card-printing-nl.md: missing "## Bronnen" section
+- 2026-12-11-business-new-year-card-printing-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-new-year-card-printing-sv.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-new-year-card-printing-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-business-new-year-card-printing-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-new-year-card-printing-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-new-year-card-printing-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-business-opening-notification-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-opening-notification-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-business-opening-notification-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-opening-notification-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-opening-notification-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-business-opening-notification-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-opening-notification-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-opening-notification-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-business-opening-notification-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-opening-notification-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-business-opening-notification-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-opening-notification-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-business-opening-notification-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-opening-notification-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-opening-notification-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-business-trip-report-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-trip-report-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-business-trip-report-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-trip-report-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-trip-report-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-business-trip-report-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-trip-report-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-trip-report-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-business-trip-report-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-trip-report-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-business-trip-report-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-trip-report-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-business-trip-report-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-business-trip-report-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-business-trip-report-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-cable-box-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-box-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-cable-box-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-box-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-box-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-cable-box-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-box-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-box-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-cable-box-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-box-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-cable-box-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-box-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-cable-box-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-box-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-box-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-cable-clip-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-clip-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-cable-clip-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-clip-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-clip-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-cable-clip-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-clip-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-clip-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-cable-clip-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-clip-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-cable-clip-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-clip-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-cable-clip-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-clip-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-clip-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-cable-cover-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-cover-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-cable-cover-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-cover-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-cover-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-cable-cover-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-cover-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-cover-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-cable-cover-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-cover-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-cable-cover-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-cover-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-cable-cover-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-cover-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-cover-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-cable-holder-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-holder-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-cable-holder-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-holder-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-holder-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-cable-holder-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-holder-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-holder-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-cable-holder-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-holder-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-cable-holder-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-holder-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-cable-holder-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-holder-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-holder-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
+- 2026-12-11-cable-tie-checklist-cs.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-tie-checklist-cs.md: missing "## Zdroje" section
+- 2026-12-11-cable-tie-checklist-he.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-tie-checklist-he.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-tie-checklist-he.md: missing "## ﾗ槞ｧﾗ勉ｨﾗ勉ｪ" section
+- 2026-12-11-cable-tie-checklist-ms.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-tie-checklist-ms.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-tie-checklist-ms.md: missing "## Rujukan" section
+- 2026-12-11-cable-tie-checklist-nl.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-tie-checklist-nl.md: missing "## Bronnen" section
+- 2026-12-11-cable-tie-checklist-sv.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-tie-checklist-sv.md: missing "## Kﾃ､llor" section
+- 2026-12-11-cable-tie-checklist-uk.md: mojibake residue detected (encoding corruption)
+- 2026-12-11-cable-tie-checklist-uk.md: affiliate_link without an in-article ad disclosure
+- 2026-12-11-cable-tie-checklist-uk.md: missing "## ﾐ頒ｶﾐｵﾑﾐｵﾐｻﾐｰ" section
