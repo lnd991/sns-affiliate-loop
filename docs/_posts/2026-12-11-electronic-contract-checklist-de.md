@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie im Homeoffice mit Kunden arbeiten, entsteht Aufwand beim Versenden und Austauschen von Verträgen. Auch bei elektronischen Verträgen ist es wichtig, vor dem Abschluss die abgestimmten Inhalte mit der Gegenseite, die Methode der Identitätsprüfung und die Aufbewahrung danach zu klären. Zur Kundenbetreuung lesen Sie auch den Artikel über Kundenbetreuung im Homeoffice, und zur Abrechnung die Unterlagen über Kostenabrechnung und Rechnungsstellung für Freelancer. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

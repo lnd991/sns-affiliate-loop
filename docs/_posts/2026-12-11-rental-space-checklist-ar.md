@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 قد تُستخدم المساحة المستأجرة مكانًا لتجمع صغير أو اجتماع. والتحقق من عدد الأشخاص ومدة الاستخدام والمرافق قبل الحجز يسهّل الاستعداد في اليوم نفسه. راجع أيضًا التحقق قبل استخدام المكاتب المستأجرة وقاعات الاجتماعات المستأجرة للاجتماعات، والتحقق قبل استخدام المكتب الافتراضي للاستعدادات المتعلقة بالعنوان. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20bsod%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ብሉ ስክሪን፣ Windows በአገልግሎት ውስጥ በደህና መንቀሳቀስ ማስተላለፍ ሳይችል የወሰነውን ሥራ የሚያቆመው «ባግ ቼክ (የማቆም ኮድ ስህተት)» ስክሪን ነው። አብዛኛው በእንደገና ማስጀመር ወደ መደበኛ ሥራ ይመለሳል፤ ግን ተመሳሳይ የማቆም ኮድ ተደጋግሞ ሲታይ፣ ምክንያቱን ለመጥበብ ማስቀመጫ ይጠቅማል። እዚህ ላይ፣ ስክሪኑ ከወጣ በኋላ በፍጥነት ማቆየት የሚፈልጉትን መረጃ እና የማስቀመጫ ቦታውን · የመጠቀሚያ ዘዴውን እናደራጃለን።

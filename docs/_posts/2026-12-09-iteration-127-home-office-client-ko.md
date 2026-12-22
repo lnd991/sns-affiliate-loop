@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택에서 클라이언트 대응을 하면 연락이나 확인의 기록이 머릿속에만 남아 인식의 어긋남을 알아차리기 어려워집니다. 신뢰는 정중한 말투뿐 아니라 "합의한 것이 기록에 남아 있는 것"으로 유지됩니다. 여기서는 연락·확인·기록을 하나의 흐름으로 정돈하는 방법을 정리합니다.

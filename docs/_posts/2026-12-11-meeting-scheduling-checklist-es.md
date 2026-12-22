@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: "bookrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el teletrabajo, programar reuniones con clientes y personas relacionadas puede llevar tiempo. Si decide de antemano cómo proponer fechas y horas candidatas y el procedimiento de confirmación, podrá reducir el número de intercambios. Para organizar el día, véase también [Gestión del tiempo en el teletrabajo: cómo organizar el día y asegurar la concentración](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Este artículo contiene publicidad de afiliación (enlaces a productos).

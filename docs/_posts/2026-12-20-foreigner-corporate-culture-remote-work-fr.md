@@ -9,8 +9,8 @@ permalink: /fr/2026/12/20/foreigner-corporate-culture-remote-work/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60204.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20work%20guide%20overview&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si vous travaillez dans une entreprise japonaise et ressentez que « la culture ne me correspond pas », ce n'est <u>pas un problème de compétence</u>. L'ancienneté, le consensus préalable, la profusion de réunions, les soirées d'entreprise… ce sont des coutumes propres aux entreprises japonaises, des <u>« règles implicites » qui demandent du temps à être apprises</u> pour un étranger. Plutôt que de continuer à forcer l'adaptation, choisir de gagner sa vie en télétravail sans appartenir à une organisation est une option réaliste.

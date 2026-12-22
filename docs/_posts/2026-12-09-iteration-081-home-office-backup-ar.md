@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ننظّم هنا إجراءات النسخ الاحتياطي واستعادة النظام لحماية بيانات الكمبيوتر المستخدم في العمل عن بُعد. يتضمن Windows 11 ميزة نسخ احتياطي يمكن استخدامها مباشرة بعد الإعداد الأولي. وبناءً على إرشادات Microsoft، ننظّم إعدادات النسخ الاحتياطي المسبقة وإجراءات الاستعادة عند حدوث عطل في النظام. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

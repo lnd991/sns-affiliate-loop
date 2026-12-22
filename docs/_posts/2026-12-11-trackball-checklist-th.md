@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=trackball&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากกำลังพิจารณานำแทร็กบอลมาใช้กับคอมพิวเตอร์ สิ่งสำคัญคือตรวจสอบที่วางและวิธีเชื่อมต่อก่อนเลือก อ่านเพิ่มเติมได้จากบทความการตรวจสอบก่อนใช้ตัวชี้ไร้สายและบทความการตรวจสอบก่อนใช้ไมโครโฟนพีซี ให้ตรวจสอบรายการตามพื้นที่บนโต๊ะและสภาพการเชื่อมต่อของคุณ

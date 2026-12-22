@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nelle riunioni online del lavoro da casa, il modo in cui il messaggio arriva cambia a seconda di quanto la voce è chiara all'ascolto. Anche i rumori di fondo tipici di casa, come il rumore del condizionatore, il traffico o le voci dei familiari, sono da evitare. Qui organizziamo come scegliere un auricolare con microfono e cosa verificare prima di una riunione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

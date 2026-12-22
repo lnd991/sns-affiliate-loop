@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Per un piccolo incontro o una riunione può capitare di usare uno spazio in affitto. Prima di prenotare, verificare il numero di persone, gli orari e le attrezzature rende più semplice prepararsi il giorno stesso. Per l'uso di una sala riunioni consulta anche le verifiche prima di usare un [ufficio in affitto e una sala riunioni](/sns-affiliate-loop/it/2026/12/11/rental-office-meeting-checklist/), e per i preparativi legati all'indirizzo le verifiche prima di usare un ufficio virtuale. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

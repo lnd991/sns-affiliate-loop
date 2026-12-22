@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20sheet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเบิกค่าใช้จ่ายที่สำรองจ่ายไป จำนวนครั้งที่เอกสารถูกส่งคืนจะขึ้นอยู่กับว่าหลักฐานของจำนวนเงินครบหรือไม่ หากกำหนดวิธีติดใบเสร็จและการตรวจยอดรวมไว้ล่วงหน้า ใบเบิกค่าใช้จ่ายจะเขียนง่ายขึ้น การเก็บใบเสร็จอ่านเพิ่มเติมได้ในหัวข้อ "การตรวจสอบก่อนซื้อแฟ้มใบเสร็จ" และบันทึกการเดินทางในหัวข้อ "การตรวจสอบก่อนจัดทำรายงานการเดินทางธุรกิจ"

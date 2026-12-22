@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al atender a clientes desde casa, los registros de la comunicación y las confirmaciones quedan solo en la cabeza y es difícil detectar discrepancias en la comprensión. La confianza se mantiene no solo con un lenguaje cortés, sino también porque «lo acordado queda registrado». Aquí se organiza un método para ordenar la comunicación, la confirmación y el registro como un único flujo. Este artículo contiene publicidad de afiliación (enlaces a productos).

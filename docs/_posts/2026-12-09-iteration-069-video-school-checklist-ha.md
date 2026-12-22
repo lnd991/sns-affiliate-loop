@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hanyoyin koyon sarrafa bidiyo suna da yawa: koyon kai, littattafai, darussa na kan layi, makarantu, da sauransu. A darussa, soke yarjejeniya bayan nema da mayar da kuɗi kan haifar da matsala, don haka kafin danna maɓallin nema, a ƙayyade abubuwan da za a tabbatar. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

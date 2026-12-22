@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O PBX em nuvem é usado como um mecanismo que permite usar o número do telefone comercial independentemente do local. Antes de introduzi-lo, é importante confirmar os números a usar, o alcance dos ramais e o fluxo de chamadas recebidas e feitas. Para saber como receber ligações, consulte também o procedimento de uso do desvio de chamadas; para o registro do atendimento ao cliente, consulte também o atendimento a clientes em trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).

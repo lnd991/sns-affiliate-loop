@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: business-new-year-card-printing
 image: /assets/img/post-147.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
-affiliate_advertiser: "A8.net"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: nl
 permalink: /nl/2026/12/11/business-new-year-card-printing/
 ---

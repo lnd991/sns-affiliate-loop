@@ -9,8 +9,8 @@ permalink: /de/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die physische Umgebung weg, wie sie im Büro vorhanden war. Umso wichtiger wird die eigene Steuerung der Konzentration. Wir schlagen eine Umgebung und Gewohnheiten vor, mit denen Sie die Konzentration erhöhen und Multitasking vermeiden. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

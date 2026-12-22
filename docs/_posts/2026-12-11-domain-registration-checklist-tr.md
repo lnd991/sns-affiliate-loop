@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
-affiliate_advertiser: "お名前.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Yan iş veya bireysel işletme için bir web siteniz olduğunda, alan adına erken bir aşamada karar vermeniz gerekir. Edinmek kendi başına basittir, ancak yayımlanan kayıt bilgilerinin kapsamını veya yenileme süresini yanlış yönetmek sonraki işlerde ek yüke neden olabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilecek adımları düzenliyoruz. 

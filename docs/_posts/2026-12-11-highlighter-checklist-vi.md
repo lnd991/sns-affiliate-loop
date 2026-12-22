@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=highlighter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi đánh dấu tài liệu hay vở ghi, bạn có thể cân nhắc dùng bút dạ quang. Trước khi chọn, điều quan trọng là xác nhận phạm vi đánh dấu và nơi đặt. Các nội dung kiểm tra liên quan có thể tham khảo thêm ở bài kiểm tra trước khi dùng vở ghi và bài kiểm tra trước khi dùng giấy nhớ.

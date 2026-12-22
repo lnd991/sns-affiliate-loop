@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si va a vender productos con un trabajo secundario, para abrir una tienda en línea no solo necesita registrar los productos, sino también preparar el pago, el envío y la atención de consultas. Si organiza los puntos a comprobar antes de abrirla, podrá evitar problemas después de empezar a vender. Consulte también [Servidor de alquiler para un sitio web de un trabajo secundario — procedimiento de comprobación antes de contratarlo](/sns-affiliate-loop/es/2026/12/11/rental-server-contract-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

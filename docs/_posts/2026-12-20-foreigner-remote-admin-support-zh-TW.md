@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/20/remote-admin-support-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60390.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20admin%20support&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 行政支援是在家也有大量需求的工作。雖然有需要日語的場面，但資料輸入、資料製作等，<u>外國人也容易開始的業務很多</u>。職種的整體請參閱[在家職種目錄](/sns-affiliate-loop/zh-tw/2026/12/20/remote-job-catalog-foreigner/)。

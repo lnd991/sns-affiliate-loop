@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat mulai bekerja sebagai pemilik usaha perorangan, diperlukan persiapan pemberitahuan yang menyertai pembukaan usaha. Jika Anda memeriksa item yang akan dicantumkan, tujuan pengajuan, dan cara menyimpan salinan sebelum mengajukan, prosedurnya akan lebih mudah dijalankan. Untuk cara memulai pekerjaan sampingan di rumah, lihat juga memulai pekerjaan sampingan di rumah; untuk penataan seputar penagihan, lihat juga pencatatan biaya dan prosedur penagihan freelance. Artikel ini berisi iklan afiliasi (tautan produk).

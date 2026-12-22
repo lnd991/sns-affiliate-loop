@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-pen-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-527.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pen%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ketika ingin pena bisa segera diambil di atas meja, holder pena menjadi kandidat. Dengan menuliskan jumlah dan panjang pena yang ingin dimasukkan serta tempat penempatan sebelum membeli, Anda dapat mengurangi kesalahpahaman seperti "tidak muat" atau "jatuh" setelah tiba. Artikel ini berisi iklan afiliasi (tautan produk). Jika alat tulis disimpan berdiri dalam-dalam lihat [Pemeriksaan sebelum memakai pot pena](/sns-affiliate-loop/id/2026/12/11/pen-pot-checklist/), untuk penataan benda kecil di meja lihat [Pemeriksaan sebelum memakai baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/), dan untuk membedakan dengan baki datar lihat [Pemeriksaan sebelum memakai baki meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/).

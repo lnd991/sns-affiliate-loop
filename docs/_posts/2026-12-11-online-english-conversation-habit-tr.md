@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
  Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders zaman aralığını ve hazırlık adımlarını önceden belirlemek, işin akışını bozmadan öğrenmeyi sürdürmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrasında kontrol edilecek maddeleri sıralıyoruz. Çalışma süresini nasıl düzenleyeceğiniz için evden çalışma öğrenme planı yazısına, okuma ve not alma alışkanlıkları için de e-kitaplarla öğrenmeyi sürdürme yöntemi yazısına göz atabilirsiniz.

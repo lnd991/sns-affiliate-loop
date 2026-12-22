@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/estimate-followup-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-680.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20followup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 

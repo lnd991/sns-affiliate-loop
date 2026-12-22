@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-webcam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1259.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20webcam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Menempatkan webcam di bawah penyangga monitor memungkinkan pengambilan gambar pada ketinggian yang lebih dekat ke layar dibanding meletakkannya langsung di meja, dan ruang di depan keyboard juga menjadi lega. Namun, jika dimensi dalam rak atau sudutnya tidak sesuai, lensa dapat tertutup panel depan, atau wajah dapat terlihat dari bawah. Jika Anda menuliskan ukuran aktual kamera dan dudukan sebelum membeli lalu mencocokkannya, Anda dapat mengurangi pengerjaan ulang setelah pemasangan. Cara memilih dudukan yang menaikkan layar itu sendiri ada di pemeriksaan sebelum memasang dudukan monitor, cara memilih kamera ada di pemeriksaan sebelum memilih webcam, dan cara memasang kamera dijelaskan di pemeriksaan sebelum memasang mount/stand webcam, sehingga membaca semuanya bersama akan membantu memahami perbedaan perannya. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /am/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 የሥራ ስልክ ቁጥሮችን ከቦታ ቦታ ሳይለይ ለመጠቀም እንደ ስልት ክላውድ PBX ያገለግላል። ከመግጠምዎ በፊት የሚጠቀሙባቸውን ቁጥሮችና የውስጥ መስመር ክልል፣ የጩኸትና የጥሪ ፍሰትን ማረጋገጥ አስፈላጊ ነው። ስልክ ስለመቀበል የመላላኪያ ስልክ አጠቃቀም ሂደትን፣ ስለ ደንበኛ ግንኙነት መዝገብ ደግሞ የቤት ሥራ የደንበኛ ግንኙነትን ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

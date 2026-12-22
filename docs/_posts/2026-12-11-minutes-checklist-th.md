@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/minutes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=minutes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อการประชุมจบลง การบันทึกสิ่งที่ตกลงกันไว้เป็นถ้อยคำช่วยให้ตรวจสอบย้อนหลังได้ง่าย รายงานการประชุมจะมีประโยชน์หรือไม่ขึ้นอยู่กับว่าผู้อ่านสามารถเข้าใจข้อตกลงและสิ่งที่ต้องทำต่อไปได้หรือไม่ การเตรียมการประชุม ดูได้ที่การตรวจสอบก่อนใช้สมุดโน้ต และการจัดระเบียบบันทึกที่เขียนไว้ ดูได้ที่การตรวจสอบก่อนใช้ดัชนีคั่น ประกอบด้วย

@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder%20call&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o prazo passa e o pagamento nao e confirmado, da vontade de ligar na hora, mas sem preparo a conversa tende a avancar num desentendimento, como "eu ja devo ter pago". Antes da ligacao, conferir na ordem fatura, situacao de recebimento, contatos e pontos a comunicar permite uma ligacao curta e baseada em fatos.

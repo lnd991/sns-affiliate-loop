@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=daily%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 การบันทึกสั้น ๆ ตอนท้ายวันช่วยให้วางแผนงานเช้าวันถัดไปได้ง่ายขึ้น รายงานประจำวันจะทำได้ต่อเนื่องหากกำหนดไว้ล่วงหน้าว่าจะเขียนอะไรในช่วงเวลาใด และจะยกอะไรไปทำต่อ วิธีสรุปเป็นรายสัปดาห์อธิบายในบทความเกี่ยวกับการนำรายงานประจำสัปดาห์มาใช้ และการบันทึกการประชุมอยู่ในบทความเกี่ยวกับการนำรายงานการประชุมมาใช้

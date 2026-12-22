@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Облачная АТС (cloud PBX) используется как механизм, позволяющий пользоваться номерами рабочих телефонов независимо от места. Перед внедрением важно проверить используемые номера, диапазон добавочных и схему входящих и исходящих вызовов. О том, как принимать звонки, см. также [Порядок использования переадресации звонков — как принимать рабочие звонки и что проверить](/sns-affiliate-loop/ru/2026/12/11/phone-forwarding-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 สำหรับงานที่บ้าน ปัญหาของอินเทอร์เน็ตหมายถึงงานหยุดชะงักทันที เพราะต้องประชุมทางวิดีโอและแชร์ไฟล์เป็นหลัก เกณฑ์การเลือกจึงไม่ใช่ความเร็วสูงสุด แต่เป็นเรื่องของ "ไม่ขาดหาย" และ "ตรวจสอบการตั้งค่าด้วยตนเองได้" ที่นี่จะสรุปวิธีเลือกอินเทอร์เน็ตและขั้นตอนแยกสาเหตุเมื่อเกิดปัญหา

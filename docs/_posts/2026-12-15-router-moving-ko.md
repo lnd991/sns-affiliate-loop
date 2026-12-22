@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/router-moving/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52096.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMO 톡톡BB"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20moving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 이사에서는 회선과 라우터의 다루기를 먼저 정하면 당일이 편해집니다. 회선은 "이전·신규·해지"로 나뉘고, 라우터는 대여인지 자가인지에 따라 준비가 달라집니다. 확인부터 재연결까지의 순서를 정리합니다.

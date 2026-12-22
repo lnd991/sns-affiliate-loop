@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pour apprendre entre deux tâches en télétravail, les livres électroniques sont pratiques. Toutefois, si vous vous contentez de lire, le contenu reste difficilement en mémoire et le temps passe sans résultat. Ici, nous présentons, du choix des livres à la prise de notes, une utilisation qui fait profiter le travail de vos apprentissages. Cet article contient de la publicité d'affiliation (liens produits).

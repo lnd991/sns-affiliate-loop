@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nel lavoro da casa aumentano i cavi di PC, monitor, stampanti, diffusori e così via, e la scrivania o lo spazio ai piedi tendono a diventare disordinati. I cavi aggrovigliati non solo rovinano l'aspetto, ma favoriscono l'accumulo di polvere e possono causare inciampi. Qui riassumiamo un approccio per organizzare i cavi in modo ragionevole. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

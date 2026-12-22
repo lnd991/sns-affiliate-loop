@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/payment-reminder-call/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder%20call&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ödeme süresi geçtiği hâlde ödeme doğrulanamıyorsa hemen telefon etmek istersiniz ama hazırlıksız çağrıda "kesin ödedim" türü bir uyuşmazlık hâlinde konuşma ilerler. Telefondan önce fatura, ödeme durumu, iletişim bilgileri ve söylenecek ana noktaları sırayla kontrol ederseniz olgulara dayalı kısa bir çağrı yapabilirsiniz.

@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=wrist%20rest&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al teclear durante mucho tiempo teletrabajando, las muñecas y los antebrazos soportan una carga. La alfombrilla de escritorio y el reposamuñecas son utensilios que apoyan las muñecas o reducen los arañazos y el deslizamiento sobre la superficie del escritorio. Sin embargo, si se usan mal, también pueden aumentar la carga. Aquí se organizan la elección y el uso. Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-170.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องเชื่อมต่ออุปกรณ์ที่บ้านจากระยะไกล อาจพิจารณาใช้ IP คงที่หรือ VPN เฉพาะ ก่อนสมัคร ควรยืนยันอุปกรณ์ปลายทาง การใช้ร่วมกับสายสัญญาณ และวิธีจัดการข้อมูลรับรองให้ดี การตรวจสอบ VPN ทั่วไปอ่านเพิ่มเติมได้ในหัวข้อ "ขั้นตอนตรวจสอบเมื่อใช้ VPN ในการทำงานที่บ้าน" และการติดตั้ง NAS ที่บ้านในหัวข้อ "การตรวจสอบก่อนซื้อ NAS สำหรับบ้าน"

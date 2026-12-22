@@ -9,8 +9,8 @@ permalink: /ur/2026/12/20/full-remote-employee-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60563.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20full%20remote%20employee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 مکمل ریموٹ فل ٹائم ملازمت، آمدنی کے استحکام اور گھر سے کام دونوں کو یکجا کر سکنے والا طریقہ ہے۔ اس مضمون میں غیر ملکیوں کے لیے گھر بیٹھے نوکریوں کی تلاش سے انٹرویو کی تیاری تک جمع کیا گیا ہے۔ دوسرے طریقوں کے ساتھ موازنہ [4 ماڈلز کے موازنہ مضمون](/sns-affiliate-loop/ur/2026/12/20/remote-work-4-models-foreigner/) میں دیکھیں۔

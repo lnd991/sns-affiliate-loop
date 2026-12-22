@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/bookshelf-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52212.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A estante de livros não é só mobília para guardar livros. No quarto de trabalho em casa, é a mesa de apoio de materiais e também a parede às costas de quem fica no desk. Deixar tudo empilhado como sempre deixa livros necessários em altura inacessível e níveis pesados concentrados em cima, com risco de queda. Antes de comprar mais, revise o conteúdo e o lugar da estante atual na ordem: alcance, peso e passagem.

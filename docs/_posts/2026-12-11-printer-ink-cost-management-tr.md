@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken belge yazdırma durumları az değildir, ancak mürekkep bir sarf malzemesidir ve satın alınması unutulursa iş durur. Burada ne kadar baskı yaptığınızı takip etmeyi, mürekkep seçerken neleri kontrol edeceğinizi ve maliyetleri nasıl görünür hale getireceğinizi düzenliyoruz.

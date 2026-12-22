@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/reading-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quanto mais se tenta escrever impressoes longas sobre a leitura, menos se consegue manter o registro. Se depois de terminar voce nao consegue lembrar "o que estava escrito" e acaba abrindo o mesmo livro do inicio, o que falta nao e um resumo detalhado, e sim uma pista curta para o seu eu do futuro. Aqui organizamos o procedimento para deixar, sem esforco, uma folha de anotacoes por livro, em formato utilizavel depois.

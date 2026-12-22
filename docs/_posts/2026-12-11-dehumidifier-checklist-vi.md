@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/dehumidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-271.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=dehumidifier&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi muốn giảm độ ẩm trong phòng, bạn có thể cân nhắc mua máy hút ẩm. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách xử lý bồn nước. Về thiết bị làm tăng độ ẩm, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về thiết bị liên quan đến không khí, hãy xem thêm bài trước khi mua máy lọc không khí cỡ nhỏ.

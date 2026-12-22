@@ -9,8 +9,8 @@ permalink: /vi/2026/12/20/foreigner-remote-job-catalog/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60437.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20job%20catalog&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hiểu rằng ít nghề kiếm được tiền tại nhà là sai. Thực tế rất đa dạng, từ việc ít dùng tiếng Nhật đến việc biến kỹ năng ngôn ngữ thành vũ khí. Trước hết hãy xem danh sách 12 nghề và đối chiếu với điểm mạnh của mình. Toàn bộ hướng dẫn tại [đây](/sns-affiliate-loop/vi/2026/12/20/foreigner-remote-work-guide-overview/).

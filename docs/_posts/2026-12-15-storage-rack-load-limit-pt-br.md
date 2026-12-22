@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/storage-rack-load-limit/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52061.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=storage%20rack%20load%20limit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao escolher a estante por "quanto ela suporta" em vez de "quantas prateleiras tem", a inseguranca depois de instalar diminui. Notar a flexao depois de colocar equipamentos e livros e tarde demais; leia a indicacao de capacidade de carga antes de colocar. Aqui organizamos como ler a indicacao e os passos de confirmacao antes da instalacao.

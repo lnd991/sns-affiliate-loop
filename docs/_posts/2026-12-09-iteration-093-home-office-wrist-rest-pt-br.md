@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=wrist%20rest&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Digitar por longos períodos no trabalho em casa sobrecarrega o pulso e o antebraço. O tapete de mesa e o apoio de pulso são ferramentas que sustentam o pulso e ajudam a evitar arranhões e escorregamento na superfície da mesa. No entanto, se usados de forma incorreta, também podem aumentar a sobrecarga. Aqui organizamos como escolher e como usar. Este artigo contém anúncios de afiliados (links de produtos).

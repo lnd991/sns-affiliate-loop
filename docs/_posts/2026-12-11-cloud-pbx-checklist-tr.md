@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bulut PBX, iş telefonu numarasını konumdan bağımsız kullanmanın bir yolu olarak kullanılabilir. Kullanmaya başlamadan önce kullanacağınız numarayı, dahili numara kapsamını ve çağrı yapma ve alma akışını doğrulamak önemlidir. Çağrı yönlendirme adımları ve müşteri görüşmelerini evden yürütme konularına da bakabilirsiniz.

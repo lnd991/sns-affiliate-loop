@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52019.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=evening%20room%20lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o sol se põe no fim da tarde, o quarto que de dia não dava problema de repente parece escuro. Ao melhorar a iluminação, em vez de clarear o quarto inteiro de uma vez, arrumar a partir da luz nas mãos evita esforço.

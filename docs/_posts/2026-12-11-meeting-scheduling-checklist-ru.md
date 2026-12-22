@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: "bookrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При удалённой работе согласование дат встреч с клиентами и заинтересованными лицами иногда занимает много времени. Если заранее определить, как предлагать варианты даты и времени и в каком порядке их проверять, можно сократить число обменов сообщениями. О планировании дня см. также [Управление временем при работе из дома — как построить день и обеспечить концентрацию](/sns-affiliate-loop/ru/2026/12/09/iteration-108-home-office-scheduling/), а о записи общения с клиентами — [Работа с клиентами при удалённой работе — переписка и записи, которые сохраняют доверие](/sns-affiliate-loop/ru/2026/12/09/iteration-127-home-office-client/). В этой статье есть партнёрская реклама (ссылки на товары).

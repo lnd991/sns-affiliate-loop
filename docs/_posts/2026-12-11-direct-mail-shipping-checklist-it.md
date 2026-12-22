@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche [Verifiche prima di usare un magazzino logistico: stoccaggio e spedizione](/sns-affiliate-loop/it/2026/12/11/logistics-warehouse-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

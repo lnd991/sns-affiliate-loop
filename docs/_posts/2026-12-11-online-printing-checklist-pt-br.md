@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando se encomenda material impresso, como panfletos, às vezes se utiliza uma gráfica online. Antes de fazer o pedido, é importante preparar os dados do original e definir como conferir o resultado final. Para a impressão de cartões de Ano-Novo, veja também o procedimento de conferência para a impressão de cartões de Ano-Novo corporativos; para pedidos de cartões de visita, veja também o procedimento de pedido de cartões de visita corporativos. Este artigo contém anúncios de afiliados (links de produtos).

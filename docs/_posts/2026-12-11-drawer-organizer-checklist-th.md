@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/drawer-organizer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=drawer%20organizer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการแยกของชิ้นเล็กภายในลิ้นชัก อาจพิจารณานำที่จัดเก็บลิ้นชักมาใช้ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบประเภทของชิ้นเล็กที่จะใส่และสถานที่วางไว้ล่วงหน้า วิธีวางของชิ้นเล็กดูได้จากบทความการตรวจสอบก่อนใช้ถาดสำหรับโต๊ะทำงาน และการจัดเก็บเครื่องเขียนดูได้จากบทความการตรวจสอบก่อนใช้กระเป๋าดินสอ

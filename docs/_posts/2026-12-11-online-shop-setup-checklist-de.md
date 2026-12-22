@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie als Nebentätigkeit Produkte verkaufen, erfordert die Eröffnung eines Online-Shops nicht nur die Produktregistrierung, sondern auch Vorbereitungen für Zahlung, Versand und die Bearbeitung von Anfragen. Wenn Sie die Prüfpunkte vor der Eröffnung vorab ordnen, lassen sich Probleme nach dem Verkaufsstart vermeiden. Für die Domain-Registrierung lesen Sie die Anleitung zur Domain-Registrierung für die Nebenverdienst-Website, für den Serververtrag die [Prüfschritte vor dem Abschluss eines Miet-Serververtrags für die Nebenverdienst-Website](/sns-affiliate-loop/de/2026/12/11/rental-server-contract-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/secure-disposal-for-remote-work/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-455.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=secure%20disposal%20for%20remote%20work&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Uzaktan çalışma bilgisi; bilgisayar değiştirilirken, iş bitirilirken, istifa/taşınma/cihaz iadesi sırasında veya hesap kapatılırken elden çıkarılan bir duruma gelir. Dosyayı yalnızca görünmez yapmak, çöp kutusuna atmak veya fabrika ayarlarına döndürmek, her zaman kurtarılamaz hale getirmez. Kurumun kurallarına ve cihaz/hizmetin resmi açıklamalarına göre imha edin. 

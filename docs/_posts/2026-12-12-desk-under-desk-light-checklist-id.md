@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-under-desk-light-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-973.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLED%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under%20desk%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lampu bawah meja adalah lampu kecil yang dipasang di bagian bawah permukaan meja atau rak untuk menerangi tangan, kaki, dan area sekitar keyboard. Berbeda dari jenis yang diletakkan di atas meja, tempat pemasangannya ditentukan oleh struktur meja. Karena itu, sebelum membeli, memulai pemeriksaan dari "di mana dan bagaimana lampu dipasang" daripada "seberapa terang" akan mengurangi kemungkinan gagal. Untuk pemasangan di bawah meja, lihat Pemeriksaan sebelum memasang dudukan bawah meja; untuk lampu yang menjepit tepi permukaan meja, lihat [Pemeriksaan sebelum menggunakan lampu meja model penjepit](/sns-affiliate-loop/id/2026/12/12/desk-lamp-clamp-checklist/); untuk memilih lampu meja secara keseluruhan, lihat juga [Pemeriksaan sebelum menggunakan lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서는 회선의 고장이 그대로 일의 중단으로 이어집니다. 동영상 회의와 파일 공유가 중심이 되기 때문에 최고 속도보다 "끊기지 않는 것"과 "설정을 스스로 확인할 수 있는 것"이 선정의 축이 됩니다. 여기서는 회선의 고르는 법과 증상이 나왔을 때의 분리 절차를 정리합니다.

@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Na produção de conteúdo de um trabalho paralelo, mais do que o volume publicado, focar em «para quem e qual dúvida responder» ajuda a manter a continuidade. Se o tema for vago, você se cansa a cada vez que precisa buscar assunto. Aqui organizamos como extrair temas de publicação a partir de registros do dia a dia de trabalho e transformá-los em um plano de atualizações sem sobrecarga. Este artigo contém anúncios de afiliados (links de produtos).

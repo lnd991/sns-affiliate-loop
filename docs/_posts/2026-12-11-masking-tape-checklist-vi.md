@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=masking%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi cần cố định tạm ghi chú hay giấy tờ, bạn có thể cân nhắc dùng băng dính masking. Trước khi chọn, điều quan trọng là kiểm tra vị trí dán và kích thước. Các mục kiểm tra liên quan có thể tham khảo thêm ở bài kiểm tra trước khi mua giấy ghi chú và bài kiểm tra trước khi mua sổ tay.

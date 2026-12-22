@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ملازمین کو ملازمت پر رکھنے کی صورت میں، تنخواہ کے حساب کتاب کے کام کی مقدار بڑھ سکتی ہے۔ بیرون سے کام کرانے کی صورت میں، ہدف کاروبار کا دائرہ اور معلومات کے اشتراک کا طریقہ پہلے تصدیق کر لینا اہم ہے۔ کاروبار کے آغاز کی تیاری کے لیے [کاروبار کے آغاز کی اطلاع جمع کرانے کا طریقہ](/sns-affiliate-loop/ur/2026/12/11/business-opening-notification-checklist/)، اخراجات کے معاملات کی ترتیب کے لیے فری لانس کے اخراجات کا اندراج اور بل جمع کرانے کا طریقہ کار بھی دیکھیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

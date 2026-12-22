@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-card-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9002.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%2590%258D%25E5%2588%25BA%25E5%2585%25A5%25E3%2582%258C%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20card%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bagian bawah penyangga monitor adalah celah untuk menaruh keyboard dan barang kecil. Jika tempat kartu nama disimpan di sini, kartu nama yang diterima atau yang akan diberikan bisa ada di dekat tangan dan meja menjadi rapi. Namun, jika tinggi tempatnya tidak pas, tempat itu akan terbentur bagian bawah permukaan atas, dan jika sudutnya terlalu datar, kartu nama akan meluncur jatuh. Kartu nama juga kertas yang berisi nama dan kontak, jadi tentukan tempatnya dengan mempertimbangkan keterlihatannya. Sebelum membeli, ukur dimensi tempat kartu nama, kartu nama, monitor, dan meja, lalu cocokkan dengan spesifikasi produk agar lebih sedikit kesalahan setelah barang tiba. Dasar penyangga layar ada di pemeriksaan sebelum memasang stand monitor; cara menyimpan barang kecil di bawahnya ada di pemeriksaan sebelum memasang penyangga monitor dengan tempat pena di bawahnya; penyimpanan kartu nama ada di [pemeriksaan sebelum memasang kotak kartu nama](/sns-affiliate-loop/id/2026/12/11/business-card-case-checklist/); perapian barang kecil di meja ada di pemeriksaan sebelum memasang baki perapian meja; jika disimpan di laci, lihat [pemeriksaan sebelum memasang kotak perapian laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-organizer-box-checklist/) juga. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20manual&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 คู่มืองานไม่ได้จบแค่การทำ แต่จะได้ผลเมื่อถูกอัปเดตในมือของผู้ใช้งาน ก่อนเริ่มเขียน การกำหนดว่าบันทึกถึงขั้นตอนใด และใครจะสะท้อนการเปลี่ยนแปลงอย่างไร จะลดการแก้ไขภายหลัง วิธีรวบรวมขั้นตอนดูที่บทความการตรวจสอบก่อนทำเอกสารขั้นตอนงาน และวิธีแชร์ให้ผู้เกี่ยวข้องดูที่บทความการตรวจสอบก่อนทำบันทึกการประชุม

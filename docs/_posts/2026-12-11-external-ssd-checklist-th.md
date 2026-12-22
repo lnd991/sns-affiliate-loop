@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-197.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20ssd&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องเตรียมพื้นที่เก็บข้อมูลงาน อาจพิจารณาซื้อ SSD ภายนอก ก่อนเลือก ควรยืนยันขั้วต่อที่เชื่อมต่อและขอบเขตข้อมูลที่จะเก็บให้ดี ขั้นตอนการสำรองข้อมูลอ่านเพิ่มเติมได้ในหัวข้อ "การสำรองข้อมูล PC และการกู้คืน" และพื้นที่เก็บข้อมูลผ่านเครือข่ายในหัวข้อ "การตรวจสอบก่อนซื้อ NAS สำหรับบ้าน"

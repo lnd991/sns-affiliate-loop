@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-minutes-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52188.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20data%20prep&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se você passar o áudio e os materiais da reunião tal como estão para a ata por IA, os pontos ficam vagos ou o conteúdo não falado acaba sendo acrescentado. O resultado das atas com IA muda mais pelos dados de entrada do que pela instrução de resumo. Aqui organizamos os dados a reunir antes e depois da reunião e a ordem de revisão antes de passar.

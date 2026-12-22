@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 บางครั้งมีการใช้สำนักงานให้เช่าหรือห้องประชุมให้เช่าเป็นสถานที่นัดประชุมกับลูกค้าหรือทำงานที่ต้องใช้สมาธิ ก่อนจอง หากตรวจสอบวัตถุประสงค์และเงื่อนไขการใช้ไว้ก่อน จะช่วยป้องกันปัญหาในวันที่ใช้งานได้ วิธีดำเนินการรับมือลูกค้าดูได้จากบทความเรื่องการรับมือลูกค้าในการทำงานที่บ้าน ส่วนการจัดระเบียบบันทึกดูได้จากบทความเรื่องการลงค่าใช้จ่ายและการเรียกเก็บเงินของฟรีแลนซ์

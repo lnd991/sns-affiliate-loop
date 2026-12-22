@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=clipboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องหนีบเอกสารเพื่อใช้งาน อาจพิจารณาใช้คลิปบอร์ด ก่อนเลือก ควรตรวจสอบขอบเขตและขนาดของเอกสารที่จะหนีบไว้ก่อน การจัดเก็บเอกสารดูได้ที่การตรวจสอบก่อนใช้กล่องเอกสาร และวิธีเข้าเล่มเอกสารดูได้ที่การตรวจสอบก่อนใช้แฟ้มริง

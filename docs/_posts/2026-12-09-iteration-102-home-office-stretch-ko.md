@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무로 같은 자세가 이어지면 어깨, 목, 허리에 긴장이 쌓이기 쉽습니다. 스트레칭은 특별한 도구 없이도 시작할 수 있지만, 통증이 있을 때나 지병이 있을 때는 무리하지 않는 것이 전제입니다. 여기서는 작업 사이에 할 수 있는 움직임을 정리합니다.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
-affiliate_advertiser: "SwitchBot"
+affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Perangkat smart home dapat diintegrasikan ke lingkungan kerja dari rumah sebagai cara mengotomatiskan pengoperasian lampu dan peralatan rumah tangga. Dengan menentukan tujuan pemakaian dan cara pengaturan sebelum memasangnya, Anda dapat mencegah kesalahan operasi dan rasa sulit digunakan. Untuk memilih pencahayaan, lihat juga panduan pencahayaan untuk kerja dari rumah; untuk menata bagian kelistrikan, lihat juga panduan pengelolaan daya untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).

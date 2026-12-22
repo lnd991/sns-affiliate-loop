@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bahkan saat membuat draf dengan alat penulisan artikel AI, prosedur pemeriksaan sebelum publikasi tetap harus dilakukan manusia. Khususnya, periksa dasar untuk angka dan nama diri, lalu tinjau apakah ungkapan tampilan dan syarat tidak bertentangan dengan isi sebenarnya. Untuk perencanaan isi yang disampaikan, lihat juga cara menjalankan pemasaran konten; untuk pemeriksaan artikel yang memuat iklan, lihat juga pemeriksaan tampilan, isi, dan kemitraan sebelum memasukkan iklan afiliasi ke dalam artikel. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/note-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52118.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=note%20before%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ማስታወሻ ለመያዝ ትብሎ በመጀመሪያ በርካታ ደቂቃዎች እጅዎ ይቆማል። ምን ማጻፍ እንዳለብዎ የመዝለል፣ በመሣሪያ ምርጫ የመደንገግ፣ ጻፈው አንድ ጊዜም ሳይመልከት የመቆየት። እነዚህ የመንጋጋ ቦታዎች ከመጻፍ በኋላ ሳይሆን ከመጀመር በፊት የውሳኔ ነገሮችን በመቀነስ ይከላከላሉ። እዚህ ላይ፣ የትምህርት ማስታወሻ ከመጀመር በፊት የሚመረመሩ ነገሮችን እናደራጃለን።

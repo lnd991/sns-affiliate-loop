@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 في المواقع الإلكترونية للأعمال الجانبية وصفحات التعريف بالخدمات، تُستخدم نماذج الاستفسار كوسيلة للتواصل. وقبل تركيب النموذج، من المهم تحديد البنود التي تُجمع، وطريقة التعامل مع المعلومات الشخصية، وكيفية الرد بعد الإرسال. يمكنك أيضًا الرجوع إلى «ما يجب تأكيده قبل فتح موقع إلكتروني للأعمال الجانبية» للتحقق قبل فتح الموقع، و«التعامل مع العملاء في العمل عن بُعد» لتسجيل التعامل مع العملاء. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

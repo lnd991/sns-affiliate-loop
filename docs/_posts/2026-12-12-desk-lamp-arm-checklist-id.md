@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-lamp-arm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-550.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp%20arm&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Berbeda dengan jenis yang menggunakan dudukan, lengan lampu meja dipasang dengan menjepit tepi meja menggunakan klem, sehingga ketebalan dan kedalaman permukaan meja perlu diukur terlebih dahulu. Setelah lokasi pemasangan ditentukan, pastikan sejauh mana lengan dapat menjangkau tangan, layar, dan dokumen saat digerakkan. Untuk penerangan seluruh area kerja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk penerangan di sekitar layar, lihat [Pemeriksaan sebelum memasang bilah lampu monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/); dan untuk lampu yang dipasang di rak, lihat juga Pemeriksaan sebelum memasang lampu bawah rak. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hóa đơn nếu để nguyên như khi nhận sẽ không biết là của lúc nào. Trước khi gom vào bìa, nếu quyết định giữ hóa đơn nào, chia thế nào, sẽ dễ tìm về sau. Cách xử lý hóa đơn giá có thể tham khảo ở bài Hóa đơn và chế độ invoice, cách chọn hộp đựng tài liệu ở bài Kiểm tra trước khi dùng hộp đựng tài liệu.

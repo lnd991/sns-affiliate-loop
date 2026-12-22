@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если вы стремитесь получить квалификацию, важно заранее решить, на какую квалификацию ориентироваться и как распределить время на продолжение обучения. Перед записью проверьте предмет изучения, условия оплаты и порядок расторжения. О технических курсах см. также руководство по [обучению на технических курсах из дома](/sns-affiliate-loop/ru/2026/12/11/technical-course-learning-habit/), а о составлении учебного плана — руководство по учебному плану для работы из дома. В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Masanızda yeşillik olması, ekrandan uzağa baktığınızda ruh hâlinizi değiştirmeyi kolaylaştırabilir. Öte yandan yanlış yer seçimi veya sulamanın yanlış yapılması yapraklara zarar verebilir ya da toprak ve suyla masanızı kirletebilir. Burada evden çalışma masanıza bitki yerleştirmeyi nasıl düşüneceğinizi düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.

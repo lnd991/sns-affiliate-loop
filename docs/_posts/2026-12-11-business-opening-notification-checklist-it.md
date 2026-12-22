@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche [Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

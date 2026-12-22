@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken işe odaklandığınızda iş aramalarına verilen yanıtlar gecikebilir. Telefon yönlendirme kullanırsanız yönlendirme hedefini, kabul saatlerini ve mesajların nasıl kaydedileceğini önceden belirlemek, gelen aramaların kaçırılmasını önlemeye yardımcı olabilir. Evden çalışırken müşterilere nasıl yaklaşılacağı için «Evden çalışırken müşteri iletişimi», randevu planlaması için [Toplantı nasıl planlanır](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/) sayfasına göz atabilirsiniz. 

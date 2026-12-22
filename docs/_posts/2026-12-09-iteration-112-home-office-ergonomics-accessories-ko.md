@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-112-home-office-ergonomics-accessories/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ergonomics%20accessories&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 작업 환경을 정리하려 하면 다양한 도구가 눈에 들어옵니다. 다만 도구를 늘린다고 편해지는 것은 아닙니다. 먼저 높이와 위치를 조정하고, 그래도 남는 부분을 도구로 보완하는 순서가 현실적입니다. 여기서는 검토하는 순서와 확인점을 정리합니다.

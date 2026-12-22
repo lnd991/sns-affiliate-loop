@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อของบนโต๊ะเพิ่มขึ้น ก็อยากเพิ่มชั้นเพื่อเก็บให้สูงขึ้น ชั้นวางบนโต๊ะทำงานทำให้ใช้งานโต๊ะได้สะดวกต่างกันไปขึ้นอยู่กับว่าน้ำหนักของสิ่งที่จะวางและวิธีติดตั้งเข้ากันหรือไม่ การจัดเก็บบนโต๊ะอธิบายในบทความเกี่ยวกับกระบอกใส่ปากกาก่อนซื้อ และความสูงของหน้าจออยู่ในบทความเกี่ยวกับแท่นวางจอภาพก่อนซื้อ

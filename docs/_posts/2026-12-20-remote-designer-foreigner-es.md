@@ -9,8 +9,8 @@ permalink: /es/2026/12/20/remote-designer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60650.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20designer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El diseño es una ocupación desde casa en la que <u>se puede competir con las obras</u> aunque el japonés no sea perfecto. Con solo dominar las herramientas y tener obras de muestra, los extranjeros también pueden conseguir proyectos. Para la lista de ocupaciones, consulte el [catálogo de ocupaciones desde casa](/sns-affiliate-loop/es/2026/12/20/remote-job-catalog-foreigner/).

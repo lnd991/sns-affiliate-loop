@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el trabajo en casa y en las actividades paralelas realizadas desde casa, la colaboración a distancia con los miembros del equipo y los clientes es importante. Se propone un método de colaboración en equipo. Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, kabel PC, monitor, printer, speaker, dan perangkat lain bertambah sehingga meja dan area kaki mudah berantakan. Kabel yang kusut tidak hanya merusak tampilan, tetapi juga lebih mudah menumpuk debu dan dapat membuat kaki tersangkut. Di sini kami merangkum cara berpikir untuk merapikan kabel secara wajar. Artikel ini berisi iklan afiliasi (tautan produk).

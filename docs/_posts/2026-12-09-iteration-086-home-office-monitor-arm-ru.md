@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Длительная работа при удалённой работе легко ведёт к зрительной нагрузке и нарушению осанки, а это снижает эффективность труда. Установка монитор-кронштейна и эргономичная настройка рабочего места позволяют оптимизировать высоту линии взгляда и уменьшить нагрузку на плечи и шею. Здесь собраны ключевые моменты настройки, которая повышает эффективность работы. В этой статье есть партнёрская реклама (ссылки на товары).

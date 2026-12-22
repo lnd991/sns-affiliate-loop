@@ -9,8 +9,8 @@ permalink: /sw/2026/12/11/masking-film-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-423.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=masking%20film%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

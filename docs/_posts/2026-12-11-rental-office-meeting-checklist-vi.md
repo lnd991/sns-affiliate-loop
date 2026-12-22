@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Có khi dùng văn phòng cho thuê hay phòng họp cho thuê làm nơi họp với khách hàng hay tập trung làm việc. Trước khi đăng ký, xác nhận mục đích và điều kiện sử dụng sẽ phòng tránh sự cố trong ngày sử dụng. Cách tiến hành ứng phó khách hàng có thể tham khảo ở bài Ứng phó khách hàng khi làm việc tại nhà, cách sắp xếp ghi chép ở bài Hạch toán chi phí và thủ tục hóa đơn của freelancer.

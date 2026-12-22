@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando en el teletrabajo se mantiene la misma postura, la tensión tiende a acumularse en los hombros, el cuello y la zona lumbar. Los estiramientos pueden empezarse sin herramientas especiales, pero se presupone que no deben forzarse cuando hay dolor o una enfermedad preexistente. Aquí organizamos los movimientos que pueden hacerse entre sesiones de trabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).

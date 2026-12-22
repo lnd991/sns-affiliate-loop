@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/internet-contract-renewal-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55012.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20contract%20renewal%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o contrato de linha se renova e, no caso de não renovar, até quando avisar, não se decide com segurança só pela memória. Como as condições diferem por operador, não decida a referência de valor e prazo com informação alheia; confirme no seu documento de contrato e na sua página. Avance na ordem: documento, sua página, nota do prazo, e registro.

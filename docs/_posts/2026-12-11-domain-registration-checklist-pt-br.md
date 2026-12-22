@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
-affiliate_advertiser: "お名前.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando você mantém um site para trabalho paralelo ou negócio individual, a aquisição do domínio é uma decisão que precisa ser tomada cedo. A aquisição em si é simples, mas se você errar o escopo de divulgação das informações do registrante ou o controle do prazo de renovação, os procedimentos posteriores darão mais trabalho. Aqui organizamos os passos que convém confirmar no momento do registro e na administração seguinte. Este artigo contém anúncios de afiliados (links de produtos).

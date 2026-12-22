@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando en el teletrabajo se avanza el trabajo con clientes, surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/). Este artículo contiene publicidad de afiliación (enlaces a productos).

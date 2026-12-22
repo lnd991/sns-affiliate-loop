@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/power-tap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20tap&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi dùng ổ cắm điện đa năng quanh bàn làm việc, điều quan trọng là xác nhận thiết bị sẽ cắm vào và vị trí đặt trước rồi mới chọn. Nếu nắm trước loại và số lượng thiết bị cắm vào, khoảng trống ở nơi đặt, bạn sẽ dễ chọn hơn. Cách bố trí toàn bộ dây điện có thể tham khảo ở bài Nguồn điện và ổ cắm khi làm việc tại nhà, các vấn đề nguồn điện khác ở bài Kiểm tra trước khi dùng trạm điện di động.

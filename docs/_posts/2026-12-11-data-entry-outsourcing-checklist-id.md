@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ketika pekerjaan input dokumen bertambah, Anda mungkin mempertimbangkan untuk memintakannya kepada pihak luar. Sebelum memesan, penting untuk menetapkan lingkup pekerjaan yang menjadi objek, format input, dan cara pemeriksaan. Untuk cara umum alur pekerjaan outsourcing, lihat juga pemeriksaan saat mengalihdayakan pekerjaan, dan untuk pengorganisasian data, lihat juga pengelolaan data kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).

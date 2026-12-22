@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/desk-top-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52041.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Na parte de cima do tampo, é fácil decidir tudo pela pergunta "cabe ou não". Porém, mesmo com o mesmo objeto, a posição em que é colocado muda o ângulo de visão, o alcance do braço e o espaço que sobra no tampo, influenciando também a postura durante o trabalho. Aqui organizamos os passos para revisar o layout do tampo na ordem: monitor, teclado e mouse, profundidade, borda e altura do tampo, e cabeamento. As referências de distância e ângulo se baseiam no material de estações de trabalho de computador da OSHA (órgão de segurança e saúde no trabalho dos Estados Unidos). O guideline de teletrabalho do Ministério da Saúde, Trabalho e Bem-Estar do Japão também tem uma lista de verificação do ambiente de trabalho em casa, por isso compare com ela também.

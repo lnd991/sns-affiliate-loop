@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La PBX en la nube se utiliza como mecanismo que permite usar los números de teléfono del trabajo independientemente del lugar. Antes de adoptarla, es importante confirmar el número que se utilizará, el alcance de las extensiones y el flujo de llamadas entrantes y salientes. Consulte tam[Procedimiento para encargar tarjetas de visita para el trabajo — comprobar la información indicada y los datos de entrega](/sns-affiliate-loop/es/2026/12/11/business-card-ordering-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

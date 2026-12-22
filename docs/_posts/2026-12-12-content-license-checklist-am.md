@@ -9,8 +9,8 @@ image: /assets/img/post-842.svg
 lang: am
 permalink: /am/2026/12/12/content-license-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20license&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

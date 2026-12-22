@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=paper%20cutter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องตัดกระดาษให้เรียบเสมอกัน อาจพิจารณาใช้เครื่องตัดกระดาษ ก่อนเลือก สิ่งสำคัญคือตรวจสอบขอบเขตกระดาษที่จะตัดและที่วาง การจัดการเอกสารที่ไม่ใช้แล้วดูได้จากบทความการตรวจสอบก่อนใช้เครื่องทำลายเอกสาร และการเก็บเอกสารดูได้จากบทความการตรวจสอบก่อนใช้กล่องเอกสาร

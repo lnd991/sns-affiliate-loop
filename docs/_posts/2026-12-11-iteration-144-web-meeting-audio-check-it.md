@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/iteration-144-web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=web%20meeting%20audio%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando in una riunione web si ha l'impressione che si senta male, la causa può essere nel proprio ambiente audio oppure nella parte dell'interlocutore o nella connessione. Prima di sostituire le apparecchiature senza criterio, dividere la causa in 4 gruppi e verificarli in ordine aiuta a capire cosa correggere. Qui riassumiamo la procedura di individuazione da fare prima e durante la riunione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

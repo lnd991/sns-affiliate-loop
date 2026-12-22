@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nous organisons comment choisir l'alimentation électrique et les prises pour les PC, moniteurs, imprimantes et autres périphériques utilisés en télétravail, ainsi que les points de câblage sûr. Brancher des appareils dépassant la capacité d'une prise domestique comporte un risque de surchauffe et d'incendie. Nous présentons ici les connaissances de base sur la sécurité électrique et la manière de choisir un équipement de câblage adapté au bureau à domicile. Cet article contient de la publicité d'affiliation (liens produits).

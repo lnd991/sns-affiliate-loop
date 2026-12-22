@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Untuk menguasai keterampilan baru sambil menjalani kerja dari rumah atau kerja sampingan, dibutuhkan pengaturan waktu sekaligus cara agar tetap konsisten. Banyak orang sudah menetapkan tujuan belajar tetapi rencananya runtuh karena sibuk. Di sini diuraikan cara menyusun rencana belajar yang bisa berjalan tanpa memaksakan diri, serta cara mencatat dan meninjaunya. Artikel ini berisi iklan afiliasi (tautan produk).

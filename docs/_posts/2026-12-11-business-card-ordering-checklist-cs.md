@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: business-card-ordering-checklist
 image: /assets/img/post-151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
-affiliate_advertiser: "A8.net"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: cs
 permalink: /cs/2026/12/11/business-card-ordering-checklist/
 ---

@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
-affiliate_advertiser: "ココナラ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie Website-Erstellung, Design, Texte, Videoproduktion und Ähnliches auslagern, lassen sich Missverständnisse vermeiden, indem Sie Anforderungen und Bedingungen vor der Vergabe ordnen. Hier fassen wir zusammen, welche Punkte Sie bei der Vergabe prüfen und was Sie in die Anfrage schreiben sollten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

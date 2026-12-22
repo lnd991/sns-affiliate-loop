@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Le fait de rester assis longtemps en télétravail peut provoquer des douleurs lombaires, des raideurs dans les épaules et une mauvaise circulation sanguine. En choisissant une chaise de bureau adaptée et en adoptant une façon ergonomique de s'asseoir, vous pouvez alléger la charge pour le corps et améliorer votre efficacité au travail ; nous présentons ici les outils et les méthodes à cet effet. Cet article contient de la publicité d'affiliation (liens produits).
 

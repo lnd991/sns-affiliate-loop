@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=graph%20paper&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 กระดาษกราฟมีระยะช่องตารางเป็นเกณฑ์วัดขนาดของรูปและตารางโดยตรง ดังนั้นการกำหนดไว้ก่อนว่าจะเขียนอะไรด้วยความละเอียดแค่ไหนจะช่วยลดงานที่ต้องเขียนใหม่ภายหลัง เริ่มจากวัดระยะช่อง แล้วตรวจสอบด้วยร่างว่าจะเขียนเนื้อหาได้พอดีหนึ่งช่องหรือใช้กี่ช่องก่อนเลือกซื้อ จะช่วยให้อุ่นใจ การเลือกใช้กระดาษตาราง ดูได้ที่การตรวจสอบก่อนใช้สมุดโน้ต และการอ่านขนาด ดูได้ที่การตรวจสอบก่อนใช้ไม้บรรทัด

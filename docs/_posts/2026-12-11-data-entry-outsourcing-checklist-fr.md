@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Quand le travail de saisie de documents augmente, vous pouvez envisager de le confier à un prestataire externe. Avant de commander, il est important de définir l'étendue des tâches concernées, le format de saisie et la méthode de vérification. Pour la procédure générale d'externalisation, reportez-vous également à la procédure de vérification lors de l'externalisation d'un travail, et pour l'organisation des données, à la gestion des données en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 

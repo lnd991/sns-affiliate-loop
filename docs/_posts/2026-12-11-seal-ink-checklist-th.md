@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/seal-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=seal%20ink&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อประทับตราบ่อยครั้ง หมึกประทับตราจะจางลง ความสามารถในการใช้ได้นานของหมึกประทับตราขึ้นอยู่กับความสะดวกในการเติมและวิธีปิดฝา ฐานรองสำหรับการประทับตราดูได้ที่[การตรวจสอบก่อนซื้อแผ่นรองประทับตรา](/sns-affiliate-loop/th/2026/12/11/seal-mat-checklist/) และการเก็บตราดูได้ที่[การตรวจสอบก่อนซื้อกล่องเก็บตราประทับ](/sns-affiliate-loop/th/2026/12/11/seal-case-checklist/)

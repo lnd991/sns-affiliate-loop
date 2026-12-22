@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52194.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20free%20tier&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A expressão "gratuito" da tradução por IA muda completamente de conteúdo por serviço. Ferramentas de tela se limitam por caracteres mensais e funções; APIs, por franquia mensal ou limites por hora. Comparando só números, perde-se de vista diferenças de função e limite. Aqui organizamos, a partir do que se pôde conferir nas páginas oficiais, como ler o limite gratuito e conferir se basta.

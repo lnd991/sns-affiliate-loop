@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
-affiliate_advertiser: "お名前.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si apre un sito web per un'attività secondaria o un lavoro autonomo, la scelta del dominio va decisa fin dalle prime fasi. L'acquisizione in sé è semplice, ma se si sbagliano la gestione della visibilità dei dati del registrante o le scadenze di rinnovo, le pratiche successive diventano più onerose. Qui riassumiamo i passi da verificare al momento della registrazione e nella gestione successiva. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

@@ -9,8 +9,8 @@ permalink: /hi/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से काम के व्यय का निर्णय “क्या यह व्यवसाय के लिए आवश्यक था” इस आधार पर किया जाता है। फिर भी, घर के खर्चों में जीवन और काम आपस में मिले होते हैं। राष्ट्रीय कर एजेंसी की जानकारी के आधार पर, PC, डेस्क और संचार लागत के व्यवहार को व्यवस्थित किया गया है। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

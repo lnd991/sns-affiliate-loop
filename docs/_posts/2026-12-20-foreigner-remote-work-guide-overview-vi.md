@@ -9,8 +9,8 @@ permalink: /vi/2026/12/20/foreigner-remote-work-guide-overview/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60500.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20work%20guide%20overview&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cảm thấy "không hợp văn hóa" khi làm ở công ty Nhật <u>không phải vấn đề năng lực của bạn</u>. Thâm niên, dàn xếp trước, họp hành nhiều, tiệc nhậu – đó là những tập quán đặc thù của doanh nghiệp Nhật, và với người nước ngoài là <u>những "luật ngầm" mất thời gian mới học được</u>. Thay vì cố hòa nhập mãi, chọn con đường kiếm tiền tại nhà không thuộc tổ chức là một lựa chọn thực tế.

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le PBX en cloud est utilisé comme un mécanisme permettant d'utiliser les numéros de téléphone professionnels quel que soit l'endroit. Avant son introduction, il est important de vérifier le numéro à utiliser, l'étendue des postes internes et le déroulement des appels entrants et sortants. Pour la réception des appels, consultez é[Procédure d'utilisation du transfert d'appels — comment recevoir les appels professionnels et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/phone-forwarding-checklist/). Cet article contient de la publicité d'affiliation (liens produits).

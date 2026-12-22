@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/inquiry-form-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-172.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 부업 홈페이지나 업무 안내 페이지에서는 연락 수단으로 문의 폼이 사용됩니다. 폼을 설치하기 전에 수집할 항목과 개인정보의 취급, 전송 후 회신 대응을 정해 두는 것이 중요합니다. 홈페이지 개설 전 확인은 [부업으로 홈페이지를 개설하기 전에 확인할 일](/sns-affiliate-loop/ko/2026/12/09/iteration-080-home-office-website-checklist/), 고객 대응 기록은 [재택근무의 고객 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-127-home-office-client/) 글도 참고하세요.

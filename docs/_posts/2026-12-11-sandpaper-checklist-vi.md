@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/sandpaper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-382.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=sandpaper&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi chỉnh sửa góc giấy hay gỗ, nếu quyết định trước phạm vi đồ cần mài và bắt đầu từ cỡ hạt nào thì sẽ không phải băn khoăn. Hãy chọn cỡ hạt theo thứ tự từ thô đến mịn, và nếu vừa lau bụi vừa áp giấy trong quá trình làm thì công việc sẽ dễ tiếp tục hơn. Đồ lót bên dưới có thể xem bài kiểm tra trước khi dùng thảm cắt; khi kẻ đường để xác định phạm vi, có thể tham khảo [bài kiểm tra trước khi dùng thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/).

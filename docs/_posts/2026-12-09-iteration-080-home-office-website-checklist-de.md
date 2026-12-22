@@ -9,8 +9,8 @@ permalink: /de/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie im Nebenberuf oder als Einzelunternehmer eine Homepage einrichten, verringert es spätere Nacharbeit bei Erstellung und Betrieb, wenn Sie vorab klären, wofür, für wen und was Sie vermitteln wollen – nicht nur das Design. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

@@ -9,8 +9,8 @@ permalink: /vi/2026/12/20/foreigner-full-remote-employee/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60309.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20full%20remote%20employee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nhân viên chính thức làm từ xa hoàn toàn là cách làm việc vừa ổn định thu nhập vừa làm tại nhà. Bài này dành cho người nước ngoài, tóm tắt từ cách tìm việc tại nhà đến chuẩn bị phỏng vấn. So sánh với các cách làm việc khác, xem [bài so sánh 4 mô hình](/sns-affiliate-loop/vi/2026/12/20/foreigner-remote-work-4-models/).

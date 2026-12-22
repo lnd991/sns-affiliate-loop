@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากต้องพิมพ์เป็นเวลานาน ความเหนื่อยจะต่างกันไปขึ้นอยู่กับว่าผังปุ่มเข้ากับนิ้วหรือไม่ คีย์บอร์ดจะเลือกง่ายขึ้นหากกำหนดผังและระยะห่างปุ่มไว้ก่อน วิธีเลือกแบบไร้สายดูได้ในบทความการตรวจสอบคีย์บอร์ดไร้สายก่อนซื้อ และการรองรับข้อมือดูได้ในบทความแผ่นรองโต๊ะและที่พักข้อมือ

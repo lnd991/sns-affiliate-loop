@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=displayport%20cable&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเชื่อมต่อจอภาพกับพีซี การที่ภาพจะแสดงได้หรือไม่ขึ้นอยู่กับว่ารูปทรงขั้วต่อตรงกันหรือไม่ สำหรับสาย DisplayPort การตรวจสอบล่วงหน้าว่ารูปทรงขั้วต่อและความยาวสายเหมาะกับสถานที่ติดตั้งจะช่วยให้สบายใจได้ สายที่มีขั้วต่อต่างชนิดกันดูได้จากบทความการตรวจสอบก่อนใช้สาย HDMI และจอภาพรุ่นเก่าดูได้จากบทความการตรวจสอบก่อนใช้สาย VGA

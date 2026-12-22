@@ -9,8 +9,8 @@ permalink: /hi/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से काम के बीच में ऑनलाइन अंग्रेज़ी बातचीत जारी रखते समय, पाठ के समय और तैयारी की प्रक्रिया तय कर लेने से कार्य के प्रवाह को बिगाड़े बिना सीखना जारी रखना आसान हो जाता है। यहाँ पाठ से पहले, पाठ के दौरान और पाठ के बाद पुष्टि की जाने वाली वस्तुओं को व्यवस्थित किया गया है। सीखने के समय की व्यवस्था कैसे करें, इसके लिए घर से काम की अध्ययन योजना, और पढ़ने व नोट्स लेने की आदत के लिए ई-बुक से सीखना जारी रखने के उपाय भी संदर्भ के रूप में देखें। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

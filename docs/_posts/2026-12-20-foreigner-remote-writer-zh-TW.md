@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/20/remote-writer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60517.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20writer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 不必認為「用日語寫文章只有母語者才做得到」。外國寫手有翻譯、英語文章、調查研究等工作，<u>能以母語或語言背景為武器</u>。職種一覽請參閱[在家職種目錄](/sns-affiliate-loop/zh-tw/2026/12/20/remote-job-catalog-foreigner/)。

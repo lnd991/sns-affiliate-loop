@@ -9,8 +9,8 @@ permalink: /fr/2026/12/20/visa-tax-insurance-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60763.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20visa%20tax%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dès qu'on commence à gagner de l'argent en télétravail, trois sujets surgissent inévitablement : le visa, les impôts et l'assurance. <u>Si vous maîtrisez d'abord le minimum, pas de panique plus tard</u>. Cet article est une information générale ; pour les décisions individuelles, consultez un spécialiste. Pour le parcours freelance, voir [cette page](/sns-affiliate-loop/fr/2026/12/20/freelance-start-foreigner/).

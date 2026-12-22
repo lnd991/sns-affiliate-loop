@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/chair-squeak/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52015.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20squeak&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando a cadeira range a cada vez que se senta, incomoda até no meio de uma reunião silenciosa. A maioria dos rangidos vem de folga nos parafusos ou atrito entre peças. Antes de trocar, confira a partir do aperto.

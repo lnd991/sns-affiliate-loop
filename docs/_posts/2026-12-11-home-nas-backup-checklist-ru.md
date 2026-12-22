@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
-affiliate_advertiser: "UGREEN NAS"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Домашний NAS рассматривается как хранилище для резервных копий в пределах одной сети. Если до покупки определить объём сохраняемых данных и разделение ролей между хранилищами, будет проще обеспечить средства восстановления. Об основах резервного копирования см. резервное копирование и восстановление ПК при работе из дома, о хранении в облаке — обмен файлами при работе из дома. В этой статье есть партнёрская реклама (ссылки на товары).

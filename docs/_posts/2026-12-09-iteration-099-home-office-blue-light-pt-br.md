@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 No trabalho em casa, o tempo em frente à tela aumenta e a fadiga ou o ressecamento dos olhos se tornam mais comuns. Óculos com corte de luz azul são uma opção, mas a distância até a tela e a forma de fazer pausas muitas vezes têm mais influência. Aqui organizamos métodos que você consegue manter sem esforço excessivo. Este artigo contém anúncios de afiliados (links de produtos).

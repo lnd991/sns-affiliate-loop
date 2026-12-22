@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bireysel işletme sahibi olarak çalışmaya başlıyorsanız, işletme açılışına eşlik eden bildirimleri hazırlamanız gerekir. Sunmadan önce doldurulacak maddeleri, bunların nereye sunulacağını ve kopyanızı nasıl saklayacağınızı kontrol etmek prosedürü ilerletmeyi kolaylaştırır. Evde yan işe başlama yöntemi için Evde Yan İşe Başlama, faturalandırmayı düzenlemek için Serbest Çalışanların Gider Muhasebesi ve Fatura Prosedürleri yazılarına da bakabilirsiniz.

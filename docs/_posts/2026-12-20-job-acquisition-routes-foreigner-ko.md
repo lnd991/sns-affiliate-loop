@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-job-acquisition-routes/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60591.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20job%20acquisition%20routes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 프로젝트 따는 방법은 4가지로 나뉩니다. 각각 장점이 다르므로, <u>단계에 따라 조합하는 것이 정답입니다</u>. 가이드 전체는 [여기](/sns-affiliate-loop/ko/2026/12/20/foreigner-remote-work-guide-overview/)를 참고하세요.

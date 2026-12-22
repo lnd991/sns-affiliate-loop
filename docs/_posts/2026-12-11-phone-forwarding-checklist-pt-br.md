@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando você se concentra no trabalho em home office, a resposta às ligações comerciais pode ficar para depois. Ao usar o desvio de chamadas, definir antes o destino do desvio, o horário de atendimento e o método de registro dos recados ajuda a evitar falhas no atendimento telefônico. Para saber como conduzir o atendimento ao cliente, consulte também o atendimento a clientes em trabalho remoto; para ajustar datas, consulte também o procedimento de agendamento de reuniões. Este artigo contém anúncios de afiliados (links de produtos).

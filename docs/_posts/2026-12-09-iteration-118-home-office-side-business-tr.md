@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
-affiliate_advertiser: "クラウディア"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Pek çok kişi evden çalışma veya yan iş yoluyla gelir elde eder, ancak yan işe sıfırdan başlıyorsanız hazırlık ve ortam kurulumu önemlidir. Bu makale, evden yan iş başlatmaya yönelik ilk adımı ve başlangıç hazırlığının temellerini önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 

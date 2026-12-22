@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-cable-tube-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50013-desk-monitor-riser-cable-tube-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20tube&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если пропустить кабельную трубку под подставку для монитора, на столе останется меньше проводов, а при уборке всё можно будет сдвинуть одним движением. Однако у трубки фиксированный внутренний диаметр, и потом добавить кабель сложнее, к тому же под подставкой легко скапливается тепло. Если перед покупкой измерить кабели, трубку, подставку и стол, а также их вес, можно избежать переделок после доставки. О том, как выбирать подставку, читайте в [материале «Подставка для монитора: что проверить перед покупкой»](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/); чем трубка отличается от рукава — в [«Кабельный рукав: что проверить перед покупкой»](/sns-affiliate-loop/ru/2026/12/12/cable-sleeve-checklist/); тип, поддерживающий экран, разобран в статье «Мониторная стойка: что проверить перед покупкой»; об организации проводки — в [«Набор для управления кабелями: что проверить перед покупкой»](/sns-affiliate-loop/ru/2026/12/12/desk-cable-management-kit-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

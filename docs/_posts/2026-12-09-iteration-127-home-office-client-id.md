@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat menangani klien dari rumah, catatan komunikasi dan konfirmasi sering hanya tersimpan di kepala, sehingga selisih pemahaman sulit disadari. Kepercayaan terjaga bukan hanya karena pilihan kata yang sopan, tetapi karena "hal yang telah disepakati tetap tercatat". Di sini, kami mengatur cara menata komunikasi, konfirmasi, dan pencatatan sebagai satu alur. Artikel ini berisi iklan afiliasi (tautan produk).

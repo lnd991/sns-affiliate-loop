@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=finance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업으로 수입을 얻고 있는 경우, 수지 관리와 자금 계획은 사업을 지키기 위해 중요합니다. 부업의 경제적 기반을 확립하고 지속 가능한 경영을 목표로 하기 위한 방법을 제안합니다.

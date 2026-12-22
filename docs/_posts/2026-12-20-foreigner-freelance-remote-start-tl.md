@@ -9,8 +9,8 @@ permalink: /tl/2026/12/20/foreigner-freelance-remote-start/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60291.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20freelance%20remote%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ang freelancer ay ang pinakamadaling maintindihang pagpipilian para kumita sa bahay nang hindi umaayon sa kultura ng kumpanyang Hapon. Pero para sa mga dayuhan, may isang bagay na natatangi sa Japan na dapat kumpirmahin: ang estado ng paninirahan. Sa artikulong ito, sunod-sunod na binubuod ang daloy mula sa pagiging independiyente hanggang sa unang proyekto at final tax return.

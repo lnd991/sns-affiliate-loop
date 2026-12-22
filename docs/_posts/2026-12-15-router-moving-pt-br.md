@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52096.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20moving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Na mudanca, decidir antes como tratar a linha e o roteador facilita o dia da mudanca. A linha se divide em "transferencia, novo contrato ou cancelamento", e a preparacao do roteador muda conforme ele seja alugado ou proprio. A seguir, organize a sequencia da confirmacao ate a reconexao.

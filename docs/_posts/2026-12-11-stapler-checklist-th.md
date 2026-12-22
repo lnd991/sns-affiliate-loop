@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=stapler&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องรวมเอกสารหลายแผ่นเข้าด้วยกัน อาจพิจารณาซื้อเครื่องเย็บกระดาษ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบขอบเขตเอกสารที่จะเย็บและที่วางไว้ล่วงหน้า สำหรับวิธีเย็บเล่มเอกสาร ดูบทความการตรวจสอบก่อนซื้อแฟ้มเอกสาร และสำหรับวิธีจัดเตรียมเอกสาร ดูบทความการตรวจสอบก่อนซื้อเครื่องตัดกระดาษ ประกอบด้วย

@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ضمنی کام کی ویب سائٹ یا کام کی رہنمائی کے صفحے میں، رابطے کے ذریعے کے طور پر رابطہ فارم استعمال ہوتا ہے۔ فارم لگانے سے پہلے جمع کرنے والی شقیں اور ذاتی معلومات کا طریقہ، بھیجنے کے بعد جواب کا طریقہ طے کر لینا اہم ہے۔ ویب سائٹ کھولنے سے پہلے تصدیق کے لیے ضمنی کام کے لیے HP کھولنے سے پہلے تصدیق کرنی چاہیے اور گاہک سے رابطے کے ریکارڈ کے لیے گھر سے کام میں گاہک سے ہم آہنگی بھی دیکھیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

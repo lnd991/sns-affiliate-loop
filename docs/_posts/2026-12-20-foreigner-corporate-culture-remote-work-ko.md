@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-remote-work-guide-overview/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60208.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20work%20guide%20overview&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 일본 회사에서 일하면서 "문화가 맞지 않는다"고 느끼는 것은 당신의 <u>능력의 문제가 아닙니다</u>. 연공서열, 네마와시(사전 조율), 회의의 많음, 회식――이것들은 일본 기업에 특유의 관습으로, 외국인에게는 <u>배우기까지 시간이 걸리는 '암묵의 룰'</u>입니다. 무리하게 맞추기보다, 조직에 속하지 않고 재택으로 버는 길을 선택하는 것은 현실적인 선택지 중 하나입니다.

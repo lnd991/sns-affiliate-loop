@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 PBX cloud digunakan sebagai sistem yang memungkinkan nomor telepon kerja dipakai di mana saja. Sebelum memasangnya, penting untuk memeriksa nomor yang digunakan, cakupan ekstensi, serta alur panggilan masuk dan keluar. Untuk cara menerima telepon, lihat juga prosedur penggunaan penerusan panggilan; untuk catatan penanganan pelanggan, lihat juga cara menangani klien saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).

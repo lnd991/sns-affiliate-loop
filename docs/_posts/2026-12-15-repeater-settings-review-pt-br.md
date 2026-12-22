@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52225.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20settings%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O repetidor Wi-Fi tende a ser usado por muito tempo com as configuracoes da epoca da instalacao. Com a troca do aparelho principal, mudanca de endereco, alteracao de configuracoes de seguranca ou aumento dos terminais conectados, pode acontecer de so o repetidor continuar com configuracoes antigas. Aqui organizamos a ordem de verificacao ao revisar as configuracoes do repetidor. Como os nomes de itens e as informacoes exibidas variam por modelo, siga com o manual de cada fabricante em maos.

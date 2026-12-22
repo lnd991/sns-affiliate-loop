@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=mechanical%20pencil&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องเขียนตัวอักษรหรือภาพวาดขนาดเล็ก อาจพิจารณานำดินสอกดมาใช้ ก่อนเลือก สิ่งสำคัญคือตรวจสอบขนาดไส้ที่รองรับและปริมาณไส้ที่ป้อนต่อการกดหนึ่งครั้งไว้ล่วงหน้า ดินสอธรรมดาดูได้ที่การตรวจสอบก่อนใช้ดินสอ และการเตรียมพื้นที่เขียนดูได้ที่การตรวจสอบก่อนใช้สมุดโน้ต ประกอบด้วย

@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el teletrabajo, la comunicación, las reuniones, el uso compartido de archivos y la gestión del progreso se realizan con herramientas. Hay muchas herramientas útiles, pero si se introducen sin un objetivo claro, la comunicación se dispersa en varios lugares. Aquí se resumen los puntos que conviene comprobar según el objetivo. Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat berbagi file untuk bekerja dari rumah, memeriksa cakupan berbagi dan pengaturan izin penyimpanan cloud membantu mencegah berbagi yang tidak perlu dan publikasi yang keliru. Di sini kami merangkum hal-hal yang perlu diperiksa sebelum digunakan serta langkah pemeriksaan saat operasional. Artikel ini berisi iklan afiliasi (tautan produk).

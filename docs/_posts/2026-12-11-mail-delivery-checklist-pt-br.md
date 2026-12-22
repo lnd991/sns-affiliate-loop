@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 No trabalho remoto ou na divulgação de um negócio paralelo, você pode enviar avisos a leitores e clientes por e-mail. Antes de usar um serviço de envio de e-mails, é importante confirmar a origem da lista de destinatários, como o consentimento foi obtido e o procedimento de descadastro. Para planejar o conteúdo, veja também como conduzir o marketing de conteúdo; para registrar o atendimento a clientes, veja também o atendimento a clientes no trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=document%20case&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการเก็บเอกสารไว้ด้วยกัน อาจพิจารณานำกล่องเอกสารมาใช้ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบประเภทและขนาดของเอกสารที่จะใส่ไว้ล่วงหน้า การจัดเก็บเอกสารแบบตั้งแนวตั้งดูได้จากบทความการตรวจสอบก่อนใช้ที่ตั้งแฟ้ม และการจัดการเอกสารที่ไม่จำเป็นดูได้จากบทความการตรวจสอบก่อนใช้เครื่องทำลายเอกสาร

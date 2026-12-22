@@ -9,8 +9,8 @@ permalink: /th/2026/12/12/hdmi-to-vga-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-804.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20to%20vga&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการส่งภาพจากแล็ปท็อปหรือเดสก์ท็อปที่มีแต่พอร์ต HDMI ไปยังจอภาพหรือโปรเจกเตอร์เก่าที่มีเพียงพอร์ต VGA จะใช้อะแดปเตอร์แปลง HDMI→VGA เนื่องจาก HDMI ส่งภาพและเสียงแบบดิจิทัล ส่วน VGA ส่งเฉพาะภาพแบบอนาล็อก จึงไม่ใช่แค่สายที่เปลี่ยนรูปร่าง แต่ต้องเป็นอะแดปเตอร์ที่มีชิปแปลงสัญญาณ ความแตกต่างจากผลิตภัณฑ์ทิศทางกลับกันสรุปไว้ในการตรวจสอบก่อนซื้ออะแดปเตอร์แปลง VGA→HDMI การแยกแยะพอร์ตฝั่งจอภาพสรุปไว้ในการตรวจสอบก่อนเลือกพอร์ตเชื่อมต่อของจอภาพ ส่วนสายฝั่ง HDMI ดูได้จากการตรวจสอบก่อนซื้อสาย HDMI

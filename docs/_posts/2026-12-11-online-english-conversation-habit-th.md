@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเรียนภาษาอังกฤษออนไลน์ต่อเนื่องระหว่างงานที่บ้าน การกำหนดช่วงเวลาเรียนและขั้นตอนการเตรียมตัวไว้ล่วงหน้าจะช่วยให้เรียนได้ต่อเนื่องโดยไม่ทำลายจังหวะงาน บทความนี้สรุปสิ่งที่ต้องตรวจสอบก่อนเรียน ระหว่างเรียน และหลังเรียน วิธีจัดเวลาเรียนดูได้จากบทความแผนการเรียนรู้สำหรับงานที่บ้าน และนิสัยการอ่านกับจดบันทึกดูได้จากบทความวิธีเรียนด้วยหนังสืออิเล็กทรอนิกส์อย่างต่อเนื่อง

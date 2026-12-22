@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Makbuzları veri olarak saklamak, aramayı da gelir vergisi beyanı hazırlığını da kolaylaştırır. Ancak «çekip saklamak yeterli» demek değildir; kâğıt makbuz ile elektronik olarak alınan makbuzda, Elektronik Defter Saklama Yasası'na göre saklama yöntemi farklılaşır. Evden çalışma ve yan işte gider belgeleriyle uğraşanlar için, ayırmadan dosya düzenine kadar olan akışı düzenliyoruz.

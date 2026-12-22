@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken ekrana uzun süre bakarsınız; bu da göz yorgunluğunu ve kuruluğu artırır. Mavi ışık filtreli gözlükler bir seçenektir, ama ekrandan mesafe ve mola verme biçimi daha önemli olabilir. Bu makale, kendinizi zorlamadan sürdürebileceğiniz yöntemleri düzenler. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.

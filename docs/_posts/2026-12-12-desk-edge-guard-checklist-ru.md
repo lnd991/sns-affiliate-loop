@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-edge-guard-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-554.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A8%25E3%2583%2583%25E3%2582%25B8%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20edge%20guard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда угол стола бьёт по руке или запястью, можно наклеить защиту края. Правда, толщина столешницы и скругление углов у разных столов разные, и если наклеить неподходящую, она будет отходить или оставит след при снятии. Перед наклейкой измерьте свою столешницу. Если хотите привести в порядок поверхность столешницы, см. [Проверку перед покупкой коврика для стола](/sns-affiliate-loop/ru/2026/12/11/desk-mat-checklist/), о положении запястий — Проверку перед покупкой подставки для запястий под клавиатуру, о креплении под столешницей — Проверку перед покупкой крепления под столом. В этой статье есть партнёрская реклама (ссылки на товары).

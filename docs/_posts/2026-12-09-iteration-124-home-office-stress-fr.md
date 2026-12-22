@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le travail à domicile en télétravail et en activité secondaire peut présenter des facteurs de stress différents de ceux du bureau. Le travail prolongé sur écran, le sentiment de solitude, un sens excessif des responsabilités et les facteurs environnementaux rendent nécessaires une gestion permettant de prévenir le stress et les troubles physiques et mentaux, ainsi qu'une amélioration du bien-être. Cet article contient de la publicité d'affiliation (liens produits).

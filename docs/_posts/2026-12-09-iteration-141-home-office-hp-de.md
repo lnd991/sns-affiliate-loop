@@ -9,8 +9,8 @@ permalink: /de/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Im Nebenjob von zu Hause wird die Website zur Informationsbasis. Hier fassen wir den Ablauf zusammen: erst Zweck und Zielgruppe festlegen, dann die Struktur planen und nach der Veröffentlichung überprüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

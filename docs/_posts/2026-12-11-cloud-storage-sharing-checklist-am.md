@@ -9,8 +9,8 @@ permalink: /am/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ሥራ ፋይሎችን ሲያጋሩ የክላውድ ማከማቻውን የማጋራት ክልልና የፈቃድ ቅንብሮች አስቀድመው ማረጋገጥ አላስፈላጊ ማጋራትንና የተሳሳተ ህዝባዊ መደረግን ለመከላከል ይረዳል። እዚህ ከመጠቀም በፊት የሚረጋገጡ ነገሮችንና በሥራ ላይ ያለ የማረጋገጫ እርምጃዎችን እናቀርባለን። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-agent-service/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60111.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20agent%20service&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 에이전트를 이용하면 혼자서는 찾기 어려운 프로젝트나 외국인 채용에 이해가 있는 기업을 만날 수 있습니다. 루트 전체의 비교는 [여기](/sns-affiliate-loop/ko/2026/12/20/foreigner-job-acquisition-routes/)를 참고하세요.

@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-image-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52182.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A geração de imagens por IA é uma ferramenta conveniente para preparar capas de blog e ilustrações de materiais em pouco tempo. Mas nem toda imagem pode ser delegada à IA. Diagramas que explicam procedimentos, aparência de equipamentos e explicações de telas confundem o leitor com um único erro. Aqui organizamos, pelo tipo de informação que a imagem deve comunicar, como escolher entre geração por IA, diagrama, foto e captura de tela ao preparar imagens no trabalho remoto ou no freela.

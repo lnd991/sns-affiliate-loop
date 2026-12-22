@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/business-new-year-card-printing/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-147.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
-affiliate_advertiser: "Rakpo"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 업무용 연하장은 연말의 바쁜 시기에 몰아서 준비하게 됩니다. 인쇄를 외주하는 경우 데이터의 실수나 납기 확인 누락이 그대로 수신처에 주는 인상에 영향을 줍니다. 여기서는 외주하기 전에 수신인·문구·매수·납기를 확인하는 절차를 정리합니다.

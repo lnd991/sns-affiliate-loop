@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: "bookrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, mengatur jadwal rapat dengan klien dan pihak terkait bisa memakan waktu. Dengan menetapkan cara mengusulkan tanggal dan waktu serta prosedur pemeriksaan, Anda dapat mengurangi jumlah bolak-balik pesan. Untuk menyusun hari kerja, lihat juga manajemen waktu kerja dari rumah; untuk mencatat penanganan klien, lihat juga respons klien saat kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).

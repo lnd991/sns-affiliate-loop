@@ -8,8 +8,8 @@ image: /assets/img/post-543.svg
 translation_key: home-office-air-quality-checklist
 lang: tl
 permalink: "/tl/2026/12/12/home-office-air-quality-checklist/affiliate: true"
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=air%20quality&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

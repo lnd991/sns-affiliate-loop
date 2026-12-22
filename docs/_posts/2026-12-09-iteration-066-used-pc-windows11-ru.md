@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Даже у б/у ПК одной и той же модели срок пригодности к работе зависит от состояния ОС и статуса поддержки. Прежде чем решать только по цене, проверьте срок поддержки ОС и требования Windows 11. В этой статье есть партнёрская реклама (ссылки на товары).

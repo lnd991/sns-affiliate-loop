@@ -9,8 +9,8 @@ lang: vi
 permalink: /vi/2026/12/15/audiobook-before-start/
 image: /assets/img/post-52237.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20before%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

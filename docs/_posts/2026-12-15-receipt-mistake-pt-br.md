@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52166.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20mistake&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O problema do recibo nem sempre aparece na hora do recebimento; pode surgir na fase de organizar despesas: "olha so...". Nome em branco, digito do valor errado, data de outro dia, numero de registro ausente. Porem, a pior reacao e se apressar e alterar por conta propria, ou jogar fora. Aqui organizamos a ordem de verificacao e correcao.

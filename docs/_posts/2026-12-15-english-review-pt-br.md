@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/english-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52133.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A retrospectiva do estudo de inglês não tem como objetivo encher bonito o caderno. Ela serve para registrar o que fez, distinguir o motivo de não ter conseguido e decidir uma coisa a testar na próxima semana. Aqui organizamos os passos de uma retrospectiva que continua em pouco tempo, na ordem: registro, separação, próximo movimento, e confirmação mensal da posição atual.

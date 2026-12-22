@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При работе из дома, поскольку нет границы между поездкой на работу и уходом с неё, распределение времени остаётся на вас. Если запланировать слишком много или, наоборот, ничего не решить, концентрация не сохранится. Здесь мы упорядочим, как построить день и как уменьшить помехи концентрации. В этой статье есть партнёрская реклама (ссылки на товары).

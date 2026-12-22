@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/receipt-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52147.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20trouble&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Problemas com recibos aparecem mais na epoca de organizar despesas ou antes da declaracao de imposto do que logo apos o recebimento. Falta o nome, o valor nao bate, o mesmo recibo foi contabilizado duas vezes, chegou eletronico mas nao se sabe como guardar. O lugar a verificar e a correcao mudam por sintoma; primeiro separe o tipo e depois aja.

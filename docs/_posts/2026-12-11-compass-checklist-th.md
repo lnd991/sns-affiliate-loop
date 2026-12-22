@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=compass&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องวาดวงกลม อาจพิจารณาใช้วงเวียน ก่อนเลือก ควรตรวจสอบขนาดวงกลมที่ต้องการวาดและสถานที่ใช้งานไว้ก่อน การตรวจสอบที่เกี่ยวข้องดูได้ที่การตรวจสอบก่อนใช้ไม้บรรทัดและการตรวจสอบก่อนใช้ดินสอกด

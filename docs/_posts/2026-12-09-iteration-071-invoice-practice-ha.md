@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lokacin da mai zaman kansa ya fara bayarwa da karɓar takardar neman kuɗi, lokacin ne da za a tabbatar da yadda ake bi da tsarin Invoice. Daga 1 ga Oktoba 2023 tsarin Invoice na harajin sayarwa ya fara. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

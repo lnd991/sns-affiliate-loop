@@ -9,8 +9,8 @@ permalink: /de/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wer im Homeoffice arbeitet, hat bei langem Sitzen ein Risiko für Rückenschmerzen und eine schlechte Haltung. Anders als im Büro gibt es keine Einrichtungsverwaltung, die Möbel bereitstellt, daher müssen Sie den Stuhl selbst auswählen und einstellen. Hier fassen wir die Prüfung und Einstellung des Stuhls anhand der Leitlinie des Japanischen Ministeriums für Gesundheit, Arbeit und Soziales zur Arbeitshygiene bei der Arbeit an Informationsgeräten zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

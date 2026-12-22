@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/headset-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52017.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset%20before%20reset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O headset não conecta, só um lado sai som, o microfone não é reconhecido na reunião. Nessas horas, a primeira tentação é inicializar. Porém, ao inicializar, o registro do emparelhamento e as configurações ajustadas ao som se apagam e o retrabalho custa. Se a causa é bateria fraca ou configuração do PC, o sintoma não muda nem inicializando. Com base na informação oficial, organizamos a ordem do que confirmar antes de inicializar.

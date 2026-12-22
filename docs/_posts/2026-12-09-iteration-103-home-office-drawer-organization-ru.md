@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=drawer%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 На то, насколько просторным остаётся стол, влияет то, как используются ящики. Если прятать туда всё подряд, нужное не найти, а если завести слишком много мест хранения, время на поиски, наоборот, вырастет. Здесь мы разберём порядок наведения порядка в ящиках и правила, как его поддерживать. В этой статье есть партнёрская реклама (ссылки на товары).

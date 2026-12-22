@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام کرتے ہوئے کام پر توجہ ہو تو دفتری کالز کا جواب دینا بعد میں رہ جاتا ہے۔ کال فارورڈنگ استعمال کرنے کی صورت میں، فارورڈنگ کی منزل، وصولی کے اوقات اور پیغام ریکارڈ کرنے کا طریقہ پہلے سے طے کر لینے سے کال سے نمٹنے میں کوتاہی سے بچا جا سکتا ہے۔ گاہک سے نمٹنے کا طریقہ گھر سے کام کے لیے گاہک سے نمٹنا میں، اور شیڈول کی ہم آہنگی کے لیے [شیڈول کے طریقہ کار](/sns-affiliate-loop/ur/2026/12/11/meeting-scheduling-checklist/) بھی دیکھیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

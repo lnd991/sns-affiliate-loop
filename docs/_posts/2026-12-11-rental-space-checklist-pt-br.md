@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Em alguns casos, usa-se um espaço para aluguel como local para pequenas reuniões ou encontros. Se você confirmar antes da reserva o número de pessoas, o horário de uso e os equipamentos, a preparação do dia fica mais fácil. Para o uso de salas de reunião, consulte também a confirmação antes de usar escritório de aluguel e sala de reunião para aluguel; para a preparação em torno do endereço, consulte também a confirmação antes de usar escritório virtual. Este artigo contém anúncios de afiliados (links de produtos).

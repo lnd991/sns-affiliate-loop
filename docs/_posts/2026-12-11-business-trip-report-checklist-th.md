@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20trip%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อกลับจากการเดินทาง ให้เทียบตารางกำหนดการเดินทางกับค่าใช้จ่ายที่มีอยู่ เตรียมให้พร้อมอธิบายสถานที่ที่ไป วันที่ และจำนวนเงินที่ใช้ รายงานจะตรวจสอบได้ง่ายขึ้นหากการบันทึกการเดินทางและบันทึกค่าใช้จ่ายเรียงตามลำดับเดียวกัน การสรุปค่าเดินทางดูได้จากบทความการตรวจสอบก่อนซื้อแบบฟอร์มเบิกค่าใช้จ่าย และการจัดใบเสร็จดูได้จากบทความการตรวจสอบก่อนซื้อแฟ้มใบเสร็จ

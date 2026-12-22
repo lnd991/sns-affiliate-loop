@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=correction%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องลบตัวอักษรที่เขียนผิด เทปแก้คำผิดมีจุดเด่นที่แก้ได้โดยไม่ต้องรอให้แห้ง ความยากง่ายในการล้นออกนอกบริเวณจะแตกต่างกันไปตามความเข้ากันของความกว้างเทปกับบริเวณที่แก้ วิธีแก้ด้วยน้ำยาดูได้ที่ [ตรวจสอบก่อนใช้น้ำยาลบคำผิด](/sns-affiliate-loop/th/2026/12/11/correction-fluid-checklist/) และเครื่องเขียนที่ใช้ดูได้ที่การตรวจสอบก่อนใช้ปากกาลูกลื่น

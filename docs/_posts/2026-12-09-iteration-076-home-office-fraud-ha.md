@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Idan ana aiki a gida, ana amfani da na'urori da sadarwar gida don sarrafa bayanan aiki. Saboda haka, yin matakan kariya daga zamba ta phishing da ke kwaikwayon imel ko shafukan yanar gizo yana da muhimmanci. A "Shafin tsaron yanar gizo na jama'a" da Ma'aikatar Harkokin Cikin Gida da Sadarwa ta Japan ta wallafa, an nuna matakan kariya daga zamba ta phishing da hare-haren da aka yi niyya. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

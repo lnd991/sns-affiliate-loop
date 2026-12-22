@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/vga-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=vga%20cable&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเชื่อมต่อจอภาพหรือโปรเจกเตอร์รุ่นเก่า อาจต้องใช้ขั้วต่อ VGA การที่ขั้วต่อยึดด้วยสกรูได้หรือไม่ช่วยป้องกันสายหลุดหรือภาพหายได้ สายขั้วต่อแบบอื่นดูได้จากบทความการตรวจสอบก่อนใช้สาย DisplayPort HDMI ดูได้จากบทความการตรวจสอบก่อนใช้สาย HDMI

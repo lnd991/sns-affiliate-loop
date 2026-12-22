@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie Anschreiben und ähnliche Sendungen gebündelt versenden möchten, kann es sinnvoll sein, den Versand extern zu beauftragen. Vor der Bestellung ist es wichtig, die Art der Sendungen, den Umgang mit den Adressdaten und den Versandzeitpunkt festzulegen. Für Hinweise per E-Mail lesen Sie auch die Checks vor der Nutzung des E-Mail-Versands, und für Lagerung und Versand von Waren die Checks vor der Nutzung eines Logistiklagers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

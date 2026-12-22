@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika bekerja dari rumah, pilihan antara laptop dan PC desktop bergantung pada jenis pekerjaan. Jika mengutamakan mobilitas, laptop lebih cocok; jika mengutamakan kemampuan ekspansi dan performa, PC desktop lebih tepat. Berikut kami rangkum poin-poin pertimbangan berdasarkan persyaratan OS dan jenis pekerjaan. Artikel ini berisi iklan afiliasi (tautan produk).

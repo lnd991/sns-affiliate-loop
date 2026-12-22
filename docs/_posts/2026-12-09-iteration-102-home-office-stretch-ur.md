@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام کے دوران ایک ہی انداز میں بیٹھے رہنے سے کندھوں، گردن اور کمر میں تناؤ جمع ہو جاتا ہے۔ اسٹریچنگ کسی خاص سامان کے بغیر بھی شروع کی جا سکتی ہے، لیکن اگر درد ہو یا کوئی پرانی بیماری ہو تو زبردستی نہ کرنا لازمی ہے۔ یہاں کام کے درمیان کیے جا سکنے والے حرکات ترتیب دیے گئے ہیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

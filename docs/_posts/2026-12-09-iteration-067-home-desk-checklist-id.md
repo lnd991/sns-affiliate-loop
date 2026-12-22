@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Berbeda dengan kantor perusahaan, lingkungan meja kerja di rumah dapat Anda tentukan sendiri. Namun sebaliknya, tidak ada yang memeriksanya untuk Anda. «Panduan pengelolaan higiene kerja dalam pekerjaan dengan peralatan informasi» dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang menunjukkan cara berpikir untuk menata lingkungan dan cara kerja saat bekerja dengan komputer. Sebelum mengganti kursi atau meja, periksa lingkungan yang ada sekarang melalui 6 poin. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/cloud-storage-sharing-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-154.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택 근무에서 파일을 공유할 때 클라우드 스토리지의 공유 범위와 권한 설정을 확인해 두면 불필요한 공유나 잘못된 공개를 막을 수 있습니다. 여기서는 이용 전에 확인할 항목과 운용 중 확인 절차를 정리합니다.

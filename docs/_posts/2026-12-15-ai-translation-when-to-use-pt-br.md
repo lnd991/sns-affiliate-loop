@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52184.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tradução por IA é prática como ferramenta de "traduzir por traduzir", mas a exatidão exigida muda muito pelo uso. Ler artigos do exterior, alguma estranheza não importa. Já em e-mails para clientes, contratos e avisos públicos, uma única troca vira acidente. Aqui dividimos o objetivo da tradução em "ler, comunicar, guardar" e organizamos o que delegar à IA e o que a pessoa confere.

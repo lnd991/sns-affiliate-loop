@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20hub&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อพอร์ตของแล็ปท็อปมีน้อย อาจพิจารณาใช้ฮับ USB-C เพื่อเพิ่มจุดเชื่อมต่อ สิ่งสำคัญคือตรวจสอบอุปกรณ์ที่จะเชื่อมต่อ ขั้วต่อที่จำเป็น และวิธีจ่ายไฟก่อนนำมาใช้ การทบทวนที่วางดูได้จากบทความการตรวจสอบก่อนใช้ขาตั้งแล็ปท็อป การตรวจสอบอุปกรณ์ต่อพ่วงโดยรวมดูได้จากบทความอุปกรณ์ต่อพ่วงสำหรับการทำงานที่บ้าน

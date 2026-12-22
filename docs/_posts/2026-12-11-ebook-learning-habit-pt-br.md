@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Para aprender nos intervalos do trabalho em casa, os e-books são práticos. No entanto, se a leitura termina em si mesma, é difícil reter o conteúdo e o tempo passa sem proveito. Aqui organizamos, da escolha do livro ao registro das anotações, formas de usar o aprendizado para que ele permaneça no trabalho. Este artigo contém anúncios de afiliados (links de produtos).

@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao trabalhar em casa, longas horas sentado trazem risco de dor lombar e de postura desalinhada. Diferente de um escritório, onde há um administrador de instalações responsável pelos equipamentos, aqui o próprio usuário precisa escolher e configurar a cadeira. A seguir, organizamos a verificação e a configuração da cadeira com base nas diretrizes de gestão da saúde ocupacional em trabalhos com equipamentos de informação do Ministério da Saúde, Trabalho e Bem-Estar do Japão. Este artigo contém anúncios de afiliados (links de produtos).

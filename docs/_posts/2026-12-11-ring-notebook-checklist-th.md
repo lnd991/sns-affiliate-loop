@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/ring-notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-332.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ring%20notebook&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการเปิดหน้ากระดาษให้เรียบเพื่อเขียน สมุดริงจะใช้งานได้สะดวก ความสบายในการเขียนขึ้นอยู่กับว่าตำแหน่งห่วงและขนาดกระดาษเข้ากันหรือไม่ วิธีเลือกสมุดดูได้ที่การตรวจสอบก่อนซื้อสมุดโน้ต และสมุดที่เปลี่ยนหน้าได้ดูได้ที่การตรวจสอบก่อนซื้อกระดาษแบบถอดหน้าได้

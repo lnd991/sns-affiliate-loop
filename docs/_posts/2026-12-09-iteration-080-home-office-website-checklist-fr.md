@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous créez un site web pour une activité complémentaire ou une activité indépendante, si vous organisez d'abord, au-delà du design, les raisons pour lesquelles vous le créez, à qui il s'adresse et ce qu'il doit transmettre, vous pouvez réduire les prises de retard dans la création et l'exploitation. Cet article contient de la publicité d'affiliation (liens produits).

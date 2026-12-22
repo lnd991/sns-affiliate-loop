@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cover%20letter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อส่งเอกสาร การมีจดหมายนำส่งช่วยให้เห็นได้ทันทีว่าส่งอะไรไป หากตรวจก่อนว่าผู้รับและสิ่งที่แนบมาตรงกัน จะช่วยลดความเข้าใจผิดหลังส่งได้ วิธีห่อเอกสารดูได้ที่การตรวจสอบก่อนใช้ซองจดหมาย และการจัดระเบียบเอกสารก่อนส่งดูได้ที่การตรวจสอบก่อนใช้แฟ้มใส

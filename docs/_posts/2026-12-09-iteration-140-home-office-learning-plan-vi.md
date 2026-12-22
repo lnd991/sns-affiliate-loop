@@ -9,8 +9,8 @@ permalink: /vi/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 

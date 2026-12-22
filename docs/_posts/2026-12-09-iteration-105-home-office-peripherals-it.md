@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Mouse, tastiera, unità esterne, fotocamera: quando aumentano le periferiche aumentano anche i cavi. Con un hub USB si possono raggruppare i collegamenti, ma se si sceglie male si verificano inconvenienti come la mancanza di velocità o l'impossibilità di ricaricare. Qui organizziamo la procedura di riordino e i punti da verificare per l'hub. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 

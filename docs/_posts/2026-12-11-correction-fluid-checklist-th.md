@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=correction%20fluid&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องทาทับตัวอักษรที่เขียนผิด น้ำยาลบคำผิดเหมาะกับบริเวณแคบ ๆ หากกำหนดวิธีทาและวิธีทำให้แห้งไว้ก่อน จะช่วยให้เขียนทับแล้วไม่เลอะง่าย วิธีแก้ด้วยเทปดูได้ที่ [ตรวจสอบก่อนใช้เทปแก้คำผิด](/sns-affiliate-loop/th/2026/12/11/correction-tape-checklist/) และเครื่องเขียนที่ใช้ดูได้ที่การตรวจสอบก่อนใช้ปากกาลูกลื่น

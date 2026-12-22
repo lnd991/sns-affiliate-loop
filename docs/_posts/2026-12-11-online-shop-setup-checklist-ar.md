@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 عند بيع منتجات كعمل إضافي، لا يقتصر افتتاح متجر إلكتروني على تسجيل المنتجات، بل يتطلب أيضًا الاستعداد للدفع والشحن والرد على الاستفسارات. وترتيب بنود التحقق قبل الافتتاح يساعد على منع المشكلات بعد بدء البيع. بخصوص الحصول على النطاق، راجع خطوات الحصول على النطاق لموقع العمل الإضافي؛ وبخصوص التعاقد على الخادم، راجع أيضًا [خطوات التحقق قبل التعاقد على خادم مستأجر لموقع العمل الإضافي](/sns-affiliate-loop/ar/2026/12/11/rental-server-contract-checklist/). تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการปิดกล้องหลังการสนทนา อาจพิจารณาใช้ที่ปิดเว็บแคม ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบวิธีติดตั้งและวิธีเปิดปิด การตรวจสอบรอบ ๆ กล้องดูเพิ่มเติมได้ที่บทความเว็บแคมในการทำงานที่บ้าน และการจัดการข้อมูลดูที่บทความมาตรการความปลอดภัยสารสนเทศในการทำงานที่บ้าน

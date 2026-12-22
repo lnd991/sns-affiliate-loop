@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/home-network-rack-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-713.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20rack&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah dan router, hub, NAS, dan sebagainya bertambah, perangkat berserakan di lantai atau rak dan kabel mudah kusut. Jika perangkat yang akan disimpan dan tempat penempatannya belum ditentukan sebelum merangkum semuanya di rak, akan muncul masalah kedalaman yang kurang, panas yang terperangkap, atau stopkontak yang tidak cukup. Pertama, [Pemeriksaan sebelum menyusun diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/) membantu menuliskan hubungan koneksi; Daftar periksa sebelum mengganti router dan Cara memilih switch jaringan (hub) membantu memastikan rencana penambahan perangkat, sehingga ukuran dan daya lebih mudah diperkirakan. Artikel ini berisi iklan afiliasi (tautan produk).

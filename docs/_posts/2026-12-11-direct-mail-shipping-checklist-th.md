@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องส่งจดหมายแจ้งข่าวสารหรือเอกสารลักษณะเดียวกันเป็นจำนวนมาก อาจมอบหมายงานส่งให้บริษัทภายนอกดำเนินการ ก่อนสั่งซื้อ สิ่งสำคัญคือต้องตัดสินใจเรื่องประเภทของสิ่งที่จะส่ง วิธีจัดการข้อมูลผู้รับ และกำหนดการส่งไว้ล่วงหน้า การแจ้งข่าวทางอีเมลดูได้จากบทความการตรวจสอบก่อนใช้บริการส่งอีเมล และการจัดเก็บและจัดส่งสินค้าดูได้จากบทความการตรวจสอบก่อนใช้คลังสินค้าโลจิสติกส์

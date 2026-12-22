@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/exam-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52124.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=exam%20restart&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O estudo para prova de certificação, quando se somam trabalho, condição de saúde e uma nota que não cresce como esperado, quando você percebe já parou. Depois de parar, se decidir "recomeçar do início", costuma travar no mesmo alcance de novo. Neste artigo, ao retomar o estudo depois de desistir, organizamos os passos na ordem: separar o motivo, conferir a informação oficial e voltar de um passo curto.

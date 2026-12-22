@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dans la diffusion en télétravail ou en activité secondaire, il peut arriver que vous adressiez des informations à vos lecteurs ou clients par courriel. Avant d'utiliser la distribution de courriels, il est important de vérifier au préalable l'origine de la liste de destinataires et la façon d'obtenir le consentement, ainsi que la procédure de désinscription. Pour la planification de la diffusion, consultez aussi « [Marketing de contenu pour une activité complémentaire à domicile — structurer la diffusion d'informations](/sns-affiliate-loop/fr/2026/12/09/iteration-132-home-office-content-marketing/) », et pour le suivi de la relation client, « [Relation client en télétravail — communication et enregistrement pour préserver la confiance](/sns-affiliate-loop/fr/2026/12/09/iteration-127-home-office-client/) ». Cet article contient de la publicité d'affiliation (liens produits).

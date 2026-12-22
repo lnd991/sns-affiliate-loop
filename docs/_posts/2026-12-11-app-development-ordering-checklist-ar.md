@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 قد تُوكَل إلى جهة خارجية مهمة تطوير تطبيق كوسيلة للتعريف بالأعمال أو المشاريع الجانبية. وقبل إصدار الطلب، من المهم تنظيم الوظائف المطلوبة وبيئة الاستخدام ونطاق الصيانة. يمكنك أيضًا الاطلاع على «إجراءات التحقق عند إسناد العمل إلى الخارج» لطريقة التعامل مع الإسناد الخارجي عمومًا، وعلى «التحقق قبل التعاقد على خادم مستأجر لموقع الأعمال الجانبية» بخصوص التعاقد على الخادم. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un livre audio est une méthode pour écouter le contenu d'un livre pendant les temps de déplacement ou entre les tâches. Pour ne pas vous contenter de l'écouter, décider du temps d'écoute et de la méthode de prise de notes facilite l'utilisation du contenu dans le travail. Pour l'habitude de lecture sur papier ou en livre électronique, consultez aussi [Poursuivre ses apprentissages avec les livres électroniques — lecture et notes en télétravail](/sns-affiliate-loop/fr/2026/12/11/ebook-learning-habit/). Cet article contient de la publicité d'affiliation (liens produits).

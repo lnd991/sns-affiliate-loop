@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/red-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-370.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=red%20sheet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Trong tài liệu học, có khi từ cần nhớ được viết bằng chữ đỏ rồi chồng tấm giấy đỏ lên để che. Trước khi dùng, xác nhận phạm vi muốn che và kích thước tấm có hợp với tài liệu trong tay sẽ dễ chọn hơn. Cơ chế che chữ có thể tham khảo ở bài Kiểm tra trước khi dùng thẻ từ vựng, cách đánh dấu bằng màu ở bài Kiểm tra trước khi dùng bút dạ quang.

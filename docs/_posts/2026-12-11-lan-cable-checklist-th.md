@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=lan%20cable&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเชื่อมต่ออุปกรณ์ด้วยสาย ความยาวของสาย LAN และเส้นทางเดินสายมีผลต่อความสะดวกในการใช้งาน ก่อนเลือก ควรตรวจสอบระยะห่างระหว่างอุปกรณ์ที่เชื่อมต่อกับสถานที่วางไว้ล่วงหน้า การตรวจสอบเรื่องอินเทอร์เน็ตอธิบายไว้ในบทความเกี่ยวกับการเลือกอินเทอร์เน็ตและ Wi-Fi สำหรับการทำงานที่บ้าน ส่วนสายอื่นๆ อธิบายไว้ในบทความเกี่ยวกับสาย USB-C ก่อนซื้อ

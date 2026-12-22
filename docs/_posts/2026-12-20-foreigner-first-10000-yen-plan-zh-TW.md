@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/20/first-10000-yen-action-plan-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60278.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20first%2010000%20yen%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 最初的目標不是「月收入10萬日圓」，而是**最初的1萬日圓**。只要交付1件小案件，接下來就更容易接到。本文是為了在這個週末的2天內開始行動的計畫。整體概要請參閱[指南](/sns-affiliate-loop/zh-tw/2026/12/20/foreigner-corporate-culture-remote-work/)。

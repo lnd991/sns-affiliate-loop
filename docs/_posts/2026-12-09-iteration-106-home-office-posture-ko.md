@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서 어깨 결림이나 허리통증이 계속될 때, 원인이 책상과 의자 높이의 조합에 있는 경우가 있습니다. 도구를 새로 사기 전에 의자 높이, 책상 높이, 모니터 위치, 손목의 두는 방법을 차례로 확인합니다.

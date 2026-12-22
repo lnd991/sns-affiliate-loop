@@ -9,8 +9,8 @@ image: /assets/img/post-483.svg
 lang: id
 permalink: /id/2026/12/12/invoice-number-management-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20number%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Saat Anda mulai menerbitkan banyak faktur, nomornya bisa ganda atau bolong sehingga konfirmasi pembayaran merepotkan. Jika cara pemberian nomor ditentukan sejak awal, Anda akan lebih mudah menelusuri nanti "ini pembayaran untuk faktur yang mana". Untuk cara menulis faktur, lihat pemeriksaan faktur dan sistem invoice, dan untuk penyimpanan lihat pemeriksaan sebelum menyimpan kontrak. Artikel ini berisi iklan afiliasi (tautan produk).
 

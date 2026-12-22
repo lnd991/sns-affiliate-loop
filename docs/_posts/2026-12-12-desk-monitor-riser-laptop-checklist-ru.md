@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-laptop-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50090-desk-monitor-riser-laptop-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20laptop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если поставить ноутбук под подставку для монитора, экран приблизится к уровню глаз, а на столе станет просторнее. Но если купить, не измерив размеры и зазоры, бывают промахи: крышка ноутбука не открывается, вентиляция перекрыта, кабель зажат. Об основах подставки см. [Проверка перед покупкой подставки для монитора](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), о типе для экрана — «Проверка перед покупкой подставки для монитора», о проводах внизу — «Проверка перед покупкой кабельного лотка для монитора», о размещении ноутбука — [Проверка перед покупкой подставки для ноутбука](/sns-affiliate-loop/ru/2026/12/11/laptop-stand-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

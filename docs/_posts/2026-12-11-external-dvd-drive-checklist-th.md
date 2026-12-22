@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20dvd%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อพิจารณาซื้อไดรฟ์ DVD ภายนอก ควรยืนยันประเภทแผ่นที่จะอ่านและวิธีเชื่อมต่อล่วงหน้าให้ดี การเตรียมเรื่องการเชื่อมต่ออ่านเพิ่มเติมได้ในหัวข้อ "การตรวจสอบก่อนซื้อ USB แฟลชไดรฟ์" และการจัดการด้านการอ่านในหัวข้อ "การตรวจสอบก่อนซื้อเครื่องอ่านการ์ด SD"

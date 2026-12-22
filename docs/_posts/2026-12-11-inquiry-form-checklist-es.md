@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En una página web de actividad secundaria o una página de presentación de servicios, se utiliza un formulario de consulta como medio de contacto. Antes de instalar el formulario, es importante decidir los campos que se recogen, el tratamiento de la información personal y la respuesta tras el envío. Consulte también [Antes de abrir una página web para una actividad secundaria: lista de comprobación para crear un sitio web](/sns-affiliate-loop/es/2026/12/09/iteration-080-home-office-website-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

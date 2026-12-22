@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=greeting%20letter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 จดหมายทักทายเป็นเอกสารที่รวมถ้อยคำตามฤดูกาลและความนับถือต่อผู้รับไว้ในข้อความสั้น ๆ แล้วส่งออกไป หากกำหนดก่อนเริ่มเขียนว่าจะเขียนอะไรและจะส่งเมื่อใด ข้อความและช่วงเวลาจะสอดคล้องกัน การเรียบเรียงข้อความ ดูได้ที่การตรวจสอบก่อนเขียนจดหมายขอบคุณ และองค์ประกอบของจดหมายแจ้ง ดูได้ที่การตรวจสอบก่อนเขียนจดหมายแจ้ง

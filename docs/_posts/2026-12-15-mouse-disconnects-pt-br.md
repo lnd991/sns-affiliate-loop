@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/mouse-disconnects/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56026.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20disconnects&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o mouse para de repente ou o cursor salta muito, o primeiro suspeito e a conexao. Pilha gasta, distancia ate o receptor e queda de Bluetooth sao causas frequentes, e o defeito do proprio mouse e avaliado por ultimo. Confira da causa que exige menos esforco para a que exige mais.

@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=rubber%20stamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi phải đóng mãi một dấu giống nhau lên tài liệu, có con dấu cao su sẽ giảm công sức. Mức dễ đóng thay đổi tùy vào cách cầm cán và việc bổ sung mực có dễ không. Nền để đóng dấu có thể tham khảo [bài kiểm tra trước khi dùng thảm đóng dấu](/sns-affiliate-loop/vi/2026/12/11/seal-mat-checklist/), cách xử lý mực có thể xem [bài kiểm tra trước khi dùng mực dấu](/sns-affiliate-loop/vi/2026/12/11/seal-ink-checklist/).

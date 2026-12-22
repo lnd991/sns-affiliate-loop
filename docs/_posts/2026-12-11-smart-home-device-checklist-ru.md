@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
-affiliate_advertiser: "SwitchBot"
+affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Умные устройства для дома можно встроить и в рабочую среду на дому как средство автоматизации управления освещением и бытовой техникой. Если заранее определить назначение и подход к настройкам, можно избежать ошибочного срабатывания и неудобства в использовании. О выборе освещения см. также руководство по освещению для работы из дома, а об организации питания — руководство по управлению питанием для работы из дома. В этой статье есть партнёрская реклама (ссылки на товары).

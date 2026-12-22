@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 마우스, 키보드, 외장 드라이브, 카메라 등 주변기기가 늘면 케이블도 늘어납니다. USB 허브를 쓰면 연결을 모을 수 있지만, 고르는 법을 잘못하면 속도가 나오지 않거나 충전이 되지 않는 등의 불편이 생깁니다. 여기서는 정리 순서와 허브의 확인점을 정리합니다.

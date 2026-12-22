@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 부업에서 거래가 늘면 청구서의 발행과 입금 확인의 대응지우기가 뒤로 미루어지기 쉽습니다. 기일이 지난 뒤에 알아차리는 미입금은 자금 흐름뿐 아니라 거래처와의 관계에도 영향을 줍니다. 여기서는 청구서별로 입금을 추적하는 방법과 미입금 시 연락의 흐름을 정리합니다.

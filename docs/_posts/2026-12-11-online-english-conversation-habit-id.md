@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah, jika Anda menentukan waktu belajar dan prosedur persiapannya, Anda akan lebih mudah melanjutkan belajar tanpa mengganggu alur pekerjaan. Di sini, kami merangkum item yang perlu diperiksa sebelum, selama, dan setelah belajar. Untuk menyusun waktu belajar, silakan merujuk juga ke rencana belajar untuk kerja dari rumah, dan untuk kebiasaan membaca dan mencatat, silakan lihat juga cara melanjutkan belajar dengan buku elektronik. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Per acquisire nuove competenze continuando il lavoro da casa e le attività secondarie servono sia il tempo a disposizione sia un modo per continuare. Anche chi stabilisce obiettivi di apprendimento non di rado vede il piano crollare a causa degli impegni. Qui organizziamo come impostare un piano di apprendimento sostenibile e come registrarlo e rivederlo. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

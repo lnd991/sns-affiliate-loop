@@ -9,8 +9,8 @@ permalink: /bn/2026/12/20/remote-engineer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60663.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20engineer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ইঞ্জিনিয়ার হলো জাপানি নিখুঁত না হলেও সামর্থ্যে মূল্যায়ন পাওয়া সহজ এবং ঘরে বসে করার কাজ বেশি এমন পেশা। এই নিবন্ধে বিদেশিরা সবচেয়ে ছোট পথে প্রথম কাজে পৌঁছানোর জন্য শেখার ক্রম ও কর্ম সাজানো হয়েছে। পেশার তালিকা [ঘরে বসে কাজের পেশা ক্যাটালগ](/sns-affiliate-loop/bn/2026/12/20/remote-job-catalog-foreigner/) দেখুন।

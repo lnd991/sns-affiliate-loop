@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/monitor-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56014.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20before%20reset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o monitor vai mal, voce pode pensar que "redefinir as configuracoes resolve". Porem, a redefinicao nao e uma operacao para desfazer: e uma operacao que substitui pelos valores de fabrica. Brilho, cor, troca de entrada e ate as configuracoes para jogos mudam de uma vez. Se a causa do sintoma estiver em outro lugar, so aumenta o trabalho de reconfigurar. Aqui organizamos as confirmacoes que vale fazer antes do reset.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si vendono prodotti come seconda attività, l'apertura di un negozio online richiede non solo la registrazione dei prodotti, ma anche la preparazione di pagamenti, spedizioni e gestione delle richieste. Organizzare in anticipo i punti da verificare permette di prevenire problemi dopo l'inizio delle vendite. Per l'acquisizione del dominio consulta anche la procedura per ottenere il dominio del sito web per il lavoro da casa, e per il contratto del server la [procedura di verifica prima del contratto di server in affitto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

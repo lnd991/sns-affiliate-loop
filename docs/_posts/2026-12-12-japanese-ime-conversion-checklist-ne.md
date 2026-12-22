@@ -9,8 +9,8 @@ permalink: /ne/2026/12/12/japanese-ime-conversion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=japanese%20ime%20conversion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

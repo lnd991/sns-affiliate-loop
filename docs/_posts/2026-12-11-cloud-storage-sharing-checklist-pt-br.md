@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao compartilhar arquivos no home office, confirmar previamente o escopo de compartilhamento e as configurações de permissão do armazenamento em nuvem ajuda a evitar compartilhamentos desnecessários e publicações indevidas. Aqui organizamos os itens a confirmar antes do uso e o procedimento de verificação durante a operação. Este artigo contém anúncios de afiliados (links de produtos).

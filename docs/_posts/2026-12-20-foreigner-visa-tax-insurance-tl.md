@@ -9,8 +9,8 @@ permalink: /tl/2026/12/20/foreigner-visa-tax-insurance/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60530.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20visa%20tax%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kapag nagsimula kang kumita sa work-from-home, tiyak na lalabas ang 3: visa, buwis, at insurance. <u>Kung matututunan agad ang minimum na linya, hindi ka magpapanic mamaya</u>. Ang artikulong ito ay pangkalahatang impormasyon; kumpirmahin sa eksperto ang indibidwal na pagpapasya. Para sa daloy ng freelancer, pumunta [dito](/sns-affiliate-loop/tl/2026/12/20/foreigner-freelance-remote-start/).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/whiteboard-eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-323.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=whiteboard%20eraser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากลบตัวอักษรบนกระดานแล้วยังเหลือรอยจาง จะทำให้อ่านสิ่งที่เขียนครั้งถัดไปได้ยาก ประสิทธิภาพของแปรงลบขึ้นอยู่กับว่าวัสดุหน้าลบและรูปทรงด้ามจับเข้ากันหรือไม่ การเตรียมกระดานดูที่บทความการตรวจสอบก่อนซื้อไวท์บอร์ดสำหรับโต๊ะทำงาน และอุปกรณ์เขียนดูที่[การตรวจสอบก่อนซื้อปากกาไวท์บอร์ด](/sns-affiliate-loop/th/2026/12/11/whiteboard-marker-checklist/)

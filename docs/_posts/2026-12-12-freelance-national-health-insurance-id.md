@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/freelance-national-health-insurance/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-459.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20health%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Artikel ini berisi iklan afiliasi (tautan produk).

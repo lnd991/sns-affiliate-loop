@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=japanese%20dictionary&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเจอคันจิที่อ่านไม่ออกหรือคำที่ความหมายกำกวม พจนานุกรมภาษาญี่ปุ่นแบบเล่มช่วยให้ค้นได้ด้วยมือไล่ตามหน้า หากเขียนคำที่ต้องการค้นออกมาก่อนและตัดสินใจว่าจะเปิดจากลำดับเสียงคานะหรือจากหมวดส่วนประกอบคันจิ จะไม่ลังเลตอนเลือก หากต้องการใช้งานคล้ายกันแบบพกพา ดูในบทความการตรวจสอบพจนานุกรมดิจิทัลก่อนซื้อ และหากต้องการเครื่องหมายช่วยหาคำ ดูใน[การตรวจสอบแท็บดัชนีก่อนซื้อ](/sns-affiliate-loop/th/2026/12/11/index-tab-checklist/)

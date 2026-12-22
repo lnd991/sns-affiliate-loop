@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando os negócios paralelos aumentam, a emissão de faturas e a conciliação com a confirmação de recebimento costumam ficar para depois. Um recebimento atrasado percebido tarde demais afeta não só o fluxo de caixa, mas também a relação com o cliente. Aqui organizamos como acompanhar o recebimento de cada fatura e o fluxo de contato quando o pagamento não chega. Este artigo contém anúncios de afiliados (links de produtos).

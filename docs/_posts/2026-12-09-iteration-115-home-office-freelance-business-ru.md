@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Для фрилансера, который получает доход от работы из дома или подработки, учёт расходов и выставление счетов — важная практика, защищающая бизнес. Правильный учёт расходов и отлаженный поток счетов предотвращают проблемы с налоговой и путаницу в ведении дела. Вот практические советы по управлению расходами и выставлению счетов при работе из дома. В этой статье есть партнёрская реклама (ссылки на товары).

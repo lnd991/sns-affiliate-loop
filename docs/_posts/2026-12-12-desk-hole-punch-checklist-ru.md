@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-hole-punch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-723.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20hole%20punch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда подшиваете счета и договоры в папку, отверстия на краю бумаги делает дырокол на 2 отверстия. Его можно купить и в канцелярском магазине, и в интернете, но это инструмент, с которым легко возникают несоответствия: расстояние между отверстиями не подходит к вашей папке, толстая стопка не пробивается, а без направляющей всё съезжает каждый раз. Если перед покупкой выложить на стол папку, в которую будете подшивать, и бумагу, которую нужно пробить, ошибок при выборе станет меньше.

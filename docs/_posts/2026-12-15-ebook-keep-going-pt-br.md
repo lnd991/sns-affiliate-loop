@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ebook-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52232.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20keep%20going&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Com e-books, comprar é fácil, mas ao começar a ler a leitura costuma parar por pequenos tropeços como "não sei onde continuou", "as letras ficam difíceis de ver" ou "a posição é diferente em outro dispositivo". Mesmo sem uma marca de papel, organizar as configurações do aplicativo e os registros facilita continuar. Aqui organizamos a ordem da revisão.

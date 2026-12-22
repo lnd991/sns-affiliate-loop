@@ -9,8 +9,8 @@ permalink: /tl/2026/12/20/foreigner-own-product-business/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60355.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20own%20product%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ang sariling produkto at serbisyo ay ang paraan ng trabahong pinakamalayo sa kultura ng kumpanyang Hapon. Hindi ka umaayon sa kumpanya o client; direktang ibinebenta mo ang halagang ikaw mismo ang gumawa. Sa artikulong ito, binubuod ang mga batayan para makapagsimula ang dayuhan sa bahay. Para sa kabuuang larawan ng mga paraan ng trabaho, tingnan ang [kumpletong gabay sa work-from-home](/sns-affiliate-loop/tl/2026/12/20/foreigner-remote-work-guide-overview/).

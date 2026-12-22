@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/hdmi-matrix-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-817.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FHDMI%25E5%2588%2587%25E6%259B%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20matrix%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tek bir monitöre birden fazla cihaz bağlayıp görüntülenecek cihazı değiştirmek istediğinizde HDMI matris, giriş ve çıkışları birleştirerek atama yapabilir. Anahtar birden fazla girişi tek bir çıkışta toplarken, matrisin çıkışı da birden fazla olduğundan monitör ve projektöre aynı anda görüntü aktarılabilir. Yalnızca uç sayısına göre seçim yapılırsa HDCP nedeniyle ekranın kararması, sesin alınamaması, gücün yetersiz gelmesi gibi uyumsuzluklar ortaya çıkar. Monitör tarafının ucunu satın almadan önce monitör bağlantı ucunun seçimi yazısında, kabloyu [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/), girişlerin toplanmasını [satın almadan önce HDMI anahtarı seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-switch-selection-checklist/) yazısında inceleyebilirsiniz.

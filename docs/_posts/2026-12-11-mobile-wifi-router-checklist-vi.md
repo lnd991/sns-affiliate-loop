@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/mobile-wifi-router-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi cần kết nối Internet ở ngoài hoặc khi di chuyển, bạn có thể cân nhắc dùng router Wi-Fi di động. Trước khi chọn, điều quan trọng là kiểm tra nội dung hợp đồng và nơi sử dụng. Về sạc thiết bị mang theo, có thể tham khảo bài [Kiểm tra trước khi mua pin sạc dự phòng](/sns-affiliate-loop/vi/2026/12/11/mobile-battery-checklist/); về thiết bị có màn hình, bài kiểm tra trước khi mua máy tính bảng.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-scissors-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-753.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%25AF%25E3%2581%2595%25E3%2581%25BF%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20scissors%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Gunting adalah alat yang sering dipakai saat bekerja di meja, tetapi jika dibiarkan begitu saja, bilahnya menyentuh meja atau dokumen dan Anda makin repot mencarinya setiap kali. Wadah gunting adalah alat untuk menyimpan bilah dengan terlindungi di tempat tetap, tetapi jika ukuran atau tempatnya tidak cocok, akan muncul keluhan seperti "tidak muat", "jatuh", atau "malah sulit diambil". Menentukan secara konkret gunting yang ingin disimpan dan tempat meletakkannya sebelum membeli adalah jalan pintas untuk mengurangi kesalahan memilih.

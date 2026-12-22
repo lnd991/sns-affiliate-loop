@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En télétravail, les informations client ou le contenu des discussions affichés à l'écran peuvent être visibles par votre famille ou des visiteurs. Un filtre de confidentialité est un outil qui rend l'écran visible de face mais difficile à voir de biais. Toutefois, le filtre seul ne suffit pas à empêcher les fuites d'informations. Cet article présente les critères de choix et d'autres mesures. Cet article contient de la publicité d'affiliation (liens produits).

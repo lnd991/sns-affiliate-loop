@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
-affiliate_advertiser: "シンレンタルサーバー"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al abrir un sitio web de un trabajo secundario, conviene comprobar, junto con la adquisición del dominio, las condiciones del contrato del servidor de alquiler donde se instalará. Los puntos de comprobación del propio sitio web están resumidos en qué comprobar antes de abrir un sitio web con un trabajo secundario, y el procedimiento de adquisición del dominio está resumido en adquisición del dominio para un sitio web de un trabajo secundario. Este artículo contiene publicidad de afiliación (enlaces a productos).

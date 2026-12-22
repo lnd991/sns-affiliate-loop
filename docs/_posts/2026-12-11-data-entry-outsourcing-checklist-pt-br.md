@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o trabalho de digitação de documentos aumenta, você pode considerar solicitá-lo a um serviço externo. Antes de fazer o pedido, é importante definir o escopo do trabalho, o formato de entrada e o método de verificação. Para uma visão geral de como conduzir a terceirização, consulte também os passos de verificação ao terceirizar um trabalho; para organizar os dados, consulte também a gestão de dados em trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).

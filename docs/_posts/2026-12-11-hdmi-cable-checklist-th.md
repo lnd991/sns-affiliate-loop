@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20cable&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเชื่อมต่ออุปกรณ์กับจอภาพ ชนิดขั้วต่อและความยาวของสาย HDMI มีผลต่อความสะดวกในการใช้ ก่อนเลือก ควรตรวจสอบอุปกรณ์ที่เชื่อมต่อและระยะห่างของตำแหน่งวางไว้ก่อนเป็นสำคัญ สายอื่น ๆ ดูได้ที่การตรวจสอบก่อนใช้สาย USB-C และการตรวจสอบสภาพแวดล้อมการเชื่อมต่อ ดูได้ที่การตรวจสอบก่อนใช้ฮับ USB-C

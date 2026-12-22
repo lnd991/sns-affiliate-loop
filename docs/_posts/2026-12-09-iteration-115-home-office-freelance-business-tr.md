@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Evden çalışma veya yan işten gelir elde eden serbest çalışanlar için gider kaydı ve fatura işlemleri, işletmeyi koruyan önemli pratik görevlerdir. Uygun gider kaydı ve akıcı bir fatura akışı, vergi sorunlarını ve işletmenin yürütülmesindeki karışıklığı önler. Bu makale, evden çalışırken gider yönetimi ve fatura işlemleri için pratik adımlar önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 

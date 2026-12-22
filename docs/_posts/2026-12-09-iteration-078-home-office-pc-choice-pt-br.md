@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao trabalhar em casa, a escolha entre notebook e desktop depende do conteúdo do trabalho. Se você busca mobilidade, o notebook é mais adequado; se busca expansibilidade ou desempenho, o desktop. Aqui organizamos os pontos de decisão conforme os requisitos do sistema operacional e o conteúdo do trabalho. Este artigo contém anúncios de afiliados (links de produtos).

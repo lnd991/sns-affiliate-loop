@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/data-entry-outsourcing-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-175.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 자료 입력 작업이 늘어나면 외부에 의뢰하는 것을 검토하는 경우가 있습니다. 발주하기 전에 대상 업무의 범위와 입력 형식, 확인 방법을 정해 두는 것이 중요합니다. 외주 전반의 진행 방법은 [업무 외주 시 확인 절차](/sns-affiliate-loop/ko/2026/12/11/freelance-work-ordering-checklist/) 글도 참고하세요.

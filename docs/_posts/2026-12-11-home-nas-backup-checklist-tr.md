@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
-affiliate_advertiser: "UGREEN NAS"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
  Ev NAS'ı, yedekleme verilerini aynı ağ üzerinde tutmak için bir hedef olarak değerlendirilir. Kullanmaya başlamadan önce, kaydedilecek verinin kapsamını ve diğer hedeflerle rollerin nasıl ayrılacağını belirlemek, kurtarma yolunu güvenceye almayı kolaylaştırır. Yedeklemenin temelleri için evde çalışma PC yedekleme ve kurtarma sayfasına, bulut tarafındaki depolama için evde çalışma dosya paylaşımı sayfasına da göz atabilirsiniz.

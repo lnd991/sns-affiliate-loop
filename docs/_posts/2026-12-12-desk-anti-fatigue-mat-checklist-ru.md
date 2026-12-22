@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-anti-fatigue-mat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti%20fatigue%20mat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При стоячей работе или долгой работе за столом, когда беспокоят ноги, под стол иногда стелют мягкий коврик. Но слишком толстый коврик нарушает соотношение высоты со столом, а скользкий съезжает во время работы. Перед покупкой запишите свою рабочую позу и то, что находится у вас под ногами. О том, как закрепить привычку работать стоя, читайте в материале «Проверка перед началом: как завести привычку стоячей работы», о рабочей поверхности стола — в материале [«Проверка перед покупкой коврика для стола»](/sns-affiliate-loop/ru/2026/12/11/desk-mat-checklist/), об опоре для ног — в материале «Проверка перед покупкой подставки для ног». В этой статье есть партнёрская реклама (ссылки на товары).

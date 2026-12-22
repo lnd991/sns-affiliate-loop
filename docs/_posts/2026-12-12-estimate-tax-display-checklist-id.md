@@ -9,8 +9,8 @@ image: /assets/img/post-658.svg
 lang: id
 permalink: /id/2026/12/12/estimate-tax-display-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20tax%20display&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Artikel ini berisi iklan afiliasi (tautan produk).

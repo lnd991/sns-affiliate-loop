@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-document-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20document%20tray&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Пространство под подставкой для монитора - удобная ниша для лотка с документами. Экран остаётся поднятым, а ждущая обработки почта и счета собираются под рукой. Но если высота лотка окажется меньше толщины бумаг плюс запаса для пальцев или подставка начнёт шататься под весом документов, всё пойдёт не так. Перед покупкой измерьте лоток, документы, монитор и стол. Основы подставки описаны в материале «Что проверить перед установкой стойки для монитора», о выборе самого лотка - в материале [«Что проверить перед установкой лотка для документов»](/sns-affiliate-loop/ru/2026/12/11/document-tray-checklist/), об организации проводки - в материале «Что проверить перед установкой кабельного лотка для монитора». В этой статье есть партнёрская реклама (ссылки на товары).

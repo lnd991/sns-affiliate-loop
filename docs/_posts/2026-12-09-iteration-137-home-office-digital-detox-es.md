@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el trabajo desde casa, incluido el trabajo secundario, el tiempo dedicado a mirar pantallas tiende a prolongarse. Se propone una desintoxicación digital y un equilibrio adecuado para ordenar una relación saludable con las pantallas. Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 عند التعامل مع العملاء في العمل عن بُعد، قد تبقى سجلات التواصل والتأكيد في الذهن وحده، فيصعب ملاحظة اختلاف الفهم. لا تُحفظ الثقة باختيار الكلمات المهذبة وحدها، بل ببقاء «ما تم الاتفاق عليه» موثّقًا في السجل. ننظّم هنا طريقة ترتيب التواصل والتأكيد والتسجيل كسلسلة واحدة. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

@@ -9,8 +9,8 @@ permalink: /hi/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 वीडियो संपादन के लिए उपयोग किए जाने वाले PC पर, संपादन सॉफ़्टवेयर की संचालन आवश्यकताओं की पुष्टि करके ख़रीदने का निर्णय करना आवश्यक है। यहाँ OS के समर्थन की स्थिति और संपादन सॉफ़्टवेयर की सिस्टम आवश्यकताओं की पुष्टि करने के दृष्टिकोण से व्यवस्थित किया गया है। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

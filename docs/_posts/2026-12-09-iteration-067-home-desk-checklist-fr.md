@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Contrairement au bureau de l'entreprise, l'environnement de bureau à domicile se choisit soi-même. En revanche, personne ne le vérifie à votre place. Les « directives pour la gestion de l'hygiène du travail sur les postes informatiques » du Ministère japonais de la Santé, du Travail et des Affaires sociales présentent la manière de penser pour aménager l'environnement et la méthode de travail sur ordinateur. Avant de remplacer votre chaise ou votre bureau, vérifiez votre environnement actuel selon ces 6 points. Cet article contient de la publicité d'affiliation (liens produits).

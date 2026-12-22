@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/tape-dispenser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-289.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=tape%20dispenser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อใช้เทปเป็นประจำ อาจพิจารณาซื้อที่ตัดเทป ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบขอบเขตเทปที่จะใช้และที่วางไว้ล่วงหน้า สำหรับอุปกรณ์รวมเอกสาร ดูบทความการตรวจสอบก่อนซื้อแฟ้มเอกสาร และสำหรับอุปกรณ์แปะโน้ต ดูที่[การตรวจสอบก่อนซื้อกระดาษโน้ตแปะ](/sns-affiliate-loop/th/2026/12/11/sticky-notes-checklist/) ประกอบด้วย

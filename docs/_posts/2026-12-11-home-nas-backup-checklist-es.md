@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
-affiliate_advertiser: "UGREEN NAS"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un NAS doméstico se considera como destino de almacenamiento para colocar los datos de copia de seguridad en la misma red. Si antes de introducirlo determina el alcance de los datos que va a guardar y la división de funciones con otros destinos de almacenamiento, será más fácil garantizar un medio de recuperación. En cuanto a los fundamentos de la copia de seguridad, consulte también la copia de seguridad y recuperación del PC para el trabajo desde casa y, en cuanto al almacenamiento en la nube, consulte también [Compartición de archivos para el trabajo desde casa](/sns-affiliate-loop/es/2026/12/11/cloud-storage-sharing-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

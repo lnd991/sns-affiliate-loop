@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 

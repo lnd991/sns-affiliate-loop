@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el teletrabajo, el ordenador, el monitor, la papelería y los documentos tienden a extenderse sobre el escritorio. Cuando el espacio de trabajo se estrecha, aumenta el tiempo buscando documentos y también es más fácil perder la concentración. Aquí organizamos un método para ordenar el escritorio tomando como criterio la frecuencia de uso. Este artículo contiene publicidad de afiliación (enlaces a productos).

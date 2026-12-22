@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/mesh-device-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52226.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20device%20settings%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O Wi-Fi mesh é a estrutura em que vários aparelhos funcionam como uma rede. Ao aumentar os nós, ao mudar o lugar em mudança ou rearranjo, ao atualizar o firmware, as configurações, sem você notar, deixam de combinar com a casa atual. O objetivo da revisão não é inicializar tudo, e sim manter o estado atual e consertar um a um as configurações que não funcionam e as perigosas.

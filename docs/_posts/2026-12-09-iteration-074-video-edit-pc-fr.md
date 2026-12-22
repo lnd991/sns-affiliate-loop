@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pour un PC destiné au montage vidéo, il faut vérifier la configuration requise du logiciel de montage avant de décider d'un achat. Voici comment l'organiser du point de vue de l'état de prise en charge du système d'exploitation et des spécifications officielles du logiciel de montage. Cet article contient de la publicité d'affiliation (liens produits).

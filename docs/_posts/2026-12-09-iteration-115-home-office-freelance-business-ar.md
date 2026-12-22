@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 بالنسبة إلى المستقل الذي يحقق دخلًا من العمل من المنزل أو العمل الجانبي، فإن تسجيل المصروفات وإجراءات الفوترة من الأعمال المهمة التي تحمي المشروع. فتسجيل المصروفات على نحو سليم وسير الفوترة بسلاسة يمنعان المشكلات الضريبية والارتباك في إدارة المشروع. نقترح هنا ممارسات إدارة المصروفات وإجراءات الفوترة في العمل من المنزل. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
-affiliate_advertiser: "ココナラ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando você terceiriza a criação de sites, design, redação, produção de vídeo etc., organizar os requisitos e as condições antes de fazer a solicitação ajuda a evitar divergências de entendimento. Aqui, organizamos os itens a confirmar no momento da solicitação e o que deve ser escrito no texto do pedido. Este artigo contém anúncios de afiliados (links de produtos).

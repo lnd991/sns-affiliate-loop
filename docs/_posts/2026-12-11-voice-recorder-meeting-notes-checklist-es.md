@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando registre el contenido de una reunión web, si decide de antemano cómo tomar notas y cómo tratar el registro, resultará más fácil comprobar el contenido después. Asimismo, consulte también [Comprobación del audio en reuniones web: procedimiento para aislar la causa de la dificultad para oír con claridad](/sns-affiliate-loop/es/2026/12/11/iteration-144-web-meeting-audio-check/). Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
-affiliate_advertiser: "秒速FAX Plus"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если для отправки и получения документов используется факс, при работе из дома можно воспользоваться интернет-факсом. Если перед началом использования проверить способ получения номера и обращение с принятыми данными, работа станет стабильнее. По управлению документами, например счетами, см. также [Счета и управление оплатой в подработке — как стабилизировать процесс до поступления денег](/sns-affiliate-loop/ru/2026/12/09/iteration-134-home-office-invoicing/). В этой статье есть партнёрская реклама (ссылки на товары).

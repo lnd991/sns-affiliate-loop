@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si vous employez du personnel, le volume de travail lié au calcul de la paie peut augmenter. Si vous envisagez de confier cette tâche à un prestataire externe, il est important de vérifier au préalable l'étendue des tâches concernées et la méthode de partage des informations. Pour la préparation de l'ouverture d'une activité, consultez également [Procédure de dépôt de la notification d'ouverture d'entreprise](/sns-affiliate-loop/fr/2026/12/11/business-opening-notification-checklist/) et, pour l'organisation des dépenses, Freelance : comptabilisation des dépenses et procédures de facturation. Cet article contient de la publicité d'affiliation (liens produits).

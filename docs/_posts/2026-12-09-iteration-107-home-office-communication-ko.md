@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 온라인 회의에서는 표정이나 간격의 잡는 방식이 대면과 달라, 목소리가 잘 들리지 않거나 말할 타이밍을 알기 어렵다는 문제가 생깁니다. 기재나 도구의 설정에 더해 진행 방법의 고민이 필요합니다. 여기서는 준비부터 회의 후 후속 조치까지를 정리합니다.

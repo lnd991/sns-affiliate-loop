@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cushion%20envelope&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อส่งของแตกหักง่ายหรือของที่มีความหนา ตรวจก่อนว่าซองสามารถห่อและปกป้องสิ่งที่ใส่ได้หรือไม่ก็จะอุ่นใจ ซองกันกระแทกนั้นความสะดวกในการใช้จะแตกต่างกันไปตามความเข้ากันของขนาดสิ่งที่ใส่ ความหนาของวัสดุกันกระแทก และวิธีปิดผนึก ซองจดหมายทั่วไปดูได้ที่การตรวจสอบก่อนใช้ซองจดหมาย และการจัดเก็บเอกสารดูได้ที่การตรวจสอบก่อนใช้กล่องเอกสาร

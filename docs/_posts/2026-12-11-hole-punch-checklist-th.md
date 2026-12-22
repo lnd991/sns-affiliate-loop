@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=hole%20punch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องเจาะรูเอกสารเพื่อเข้าแฟ้ม ที่เจาะกระดาษจะเจาะได้เรียบร้อยหรือไม่ ขึ้นอยู่กับว่าตำแหน่งรูและจำนวนแผ่นที่เจาะตรงกับเอกสารหรือไม่ อุปกรณ์สำหรับเข้าเล่มดูได้ในบทความการตรวจสอบแฟ้มริงก่อนซื้อ และวิธีรวมเอกสารที่เจาะรูแล้วดูได้ในบทความการตรวจสอบแฟ้มเข้าเล่มก่อนซื้อ

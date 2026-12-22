@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/client-contract-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-589.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Договор — это соглашение, которое фиксирует объём работы и финансовые условия так, чтобы их можно было проверить позже. Если начать только со сметы, устной просьбы или переписки в чате, после сдачи работы мнения могут разойтись в вопросе «а это входило в стоимость?». О подписании договора и хранении копии см. [Перед хранением договора](/sns-affiliate-loop/ru/2026/12/11/contract-checklist/), о дополнительных заказах после начала работы — [Проверка перед оформлением сметы](/sns-affiliate-loop/ru/2026/12/11/estimate-sheet-checklist/), а об удержании налога из вознаграждения — статью «Удержание налога у фрилансеров и при подработке». В этой статье есть партнёрская реклама (ссылки на товары).

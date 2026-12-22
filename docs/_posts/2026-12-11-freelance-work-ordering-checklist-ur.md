@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
-affiliate_advertiser: "ココナラ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ویب سائٹ کی تیاری، ڈیزائن، لکھائی، ویڈیو کی تیاری وغیرہ آؤٹ سورس کرتے وقت آرڈر دینے سے پہلے تقاضے اور شرائط مرتب کر لینا سمجھنے کے فرق کو روکنے میں مدد کرتا ہے۔ یہاں وہ چیزیں دی گئی ہیں جن کی آرڈر دیتے وقت تصدیق کرنی ہوتی ہے، اور جو درخواست کے متن میں لکھنی چاہئیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

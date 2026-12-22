@@ -9,8 +9,8 @@ permalink: /it/2026/12/20/hybrid-work-side-job-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60574.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20hybrid%20side%20job&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Non serve licenziarti all'improvviso per diventare indipendente. L'«ibrido», che fa un lavoro secondario da casa mantenendo la stabilità del dipendente, è per gli stranieri il modo di iniziare con il rischio più basso. Per il quadro complessivo dei 4 modelli, consulta [questa pagina](/sns-affiliate-loop/it/2026/12/20/remote-work-4-models-foreigner/).

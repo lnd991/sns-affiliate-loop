@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если вы начинаете работать как индивидуальный предприниматель, нужна подготовка уведомлений, связанных с открытием бизнеса. Если заранее проверить поля для заполнения, место подачи и способ хранения копии, процедура пройдёт проще. Материалы «Как начать подработку из дома» и «Учёт расходов и процедуры выставления счетов у фрилансера» тоже могут быть полезны. В этой статье есть партнёрская реклама (ссылки на товары).

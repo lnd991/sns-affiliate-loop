@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=box%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อรวมเอกสารใส่กล่องและเก็บบนชั้น จะกินพื้นที่น้อยกว่าวางราบ ความสะดวกในการใช้กล่องแฟ้มเอกสารขึ้นอยู่กับว่าขนาดเมื่อประกอบแล้วพอดีกับที่วางหรือไม่ วิธีเก็บแบบตั้งตรงดูได้จากบทความการตรวจสอบก่อนซื้อกล่องแฟ้ม และวิธีเย็บเอกสารดูได้จาก[การตรวจสอบก่อนซื้อแฟ้มเข้าเล่ม](/sns-affiliate-loop/th/2026/12/11/binder-checklist/)

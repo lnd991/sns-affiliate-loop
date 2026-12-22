@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/iteration-175-business-reissue-invoice/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51031.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20reissue%20invoice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando chega o contato "perdi a fatura do mês passado, gostaria da reemissão", se refizer com o mesmo conteúdo e enviar como está, pode ser base de lançamento duplo na conferência do pagamento e no tratamento do imposto. A reemissão é um trabalho de cotejar a fatura original e o pedido e registrar para que a mesma cobrança não seja tratada duas vezes. Organizamos a ordem desde receber o pedido até o envio.

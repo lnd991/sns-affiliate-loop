@@ -9,8 +9,8 @@ permalink: /hi/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 वीडियो संपादन सीखने के तरीके विविध हैं, जैसे स्वयं अध्ययन, पुस्तकें, ऑनलाइन पाठ्यक्रम और स्कूल। पाठ्यक्रमों में आवेदन के बाद अनुबंध समाप्त करने या धनवापसी को लेकर परेशानी होने की आशंका अधिक होती है, इसलिए आवेदन बटन दबाने से पहले पुष्टि करने वाले बिंदु तय कर लें। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

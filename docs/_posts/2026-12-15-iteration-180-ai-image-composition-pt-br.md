@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/iteration-180-ai-image-composition/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51036.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20composition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando na geração de imagens com IA você sente "o protagonista não está no lugar que pensei" ou "fica enterrado no fundo", a causa nem sempre é só o limite do modelo. O que os documentos oficiais recomendam em comum é escrever a composição não como palavras de atmosfera, mas separada em informação concreta: protagonista, posição, proporção e ponto de vista. Para quem usa imagens no trabalho e na produção de materiais, organizamos a ordem da especificação.

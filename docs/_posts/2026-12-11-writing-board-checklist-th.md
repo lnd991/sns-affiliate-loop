@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/writing-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=writing%20board&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเขียนโดยเปิดสมุดไว้ หากมีพื้นแข็งด้านล่าง แรงกดจะส่งผ่านได้ง่ายขึ้น แผ่นรองเขียนให้ความรู้สึกในการเขียนต่างกันขึ้นอยู่กับว่าขนาดและความแข็งเข้ากับกระดาษที่เขียนหรือไม่ วิธีเลือกกระดาษดูที่บทความการตรวจสอบก่อนซื้อสมุดโน้ต และอุปกรณ์เขียนดูที่บทความการตรวจสอบก่อนซื้อปากกาลูกลื่น

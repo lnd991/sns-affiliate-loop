@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao atender clientes em home office, os registros de contatos e confirmações ficam só na cabeça, e fica mais difícil perceber divergências de entendimento. A confiança se mantém não apenas com uma linguagem cuidadosa, mas com o fato de que o que foi combinado fica registrado. Aqui organizamos como estruturar contato, confirmação e registro como um único fluxo. Este artigo contém anúncios de afiliados (links de produtos).

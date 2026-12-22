@@ -9,8 +9,8 @@ permalink: /am/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ሥራና በጎን ሥራ በሚሠሩበት ጊዜ የኢንቮይስ ሥርዓትና የወጪ አያያዝ ወሳኝ ናቸው። የግብር ማረጋገጫ ጉዳዮችን እናቀርባለን። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

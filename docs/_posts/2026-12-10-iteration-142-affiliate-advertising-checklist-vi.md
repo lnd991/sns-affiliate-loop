@@ -9,8 +9,8 @@ permalink: /vi/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=affiliate%20advertising&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Với quảng cáo tiếp thị liên kết, điều quan trọng là giữ trạng thái để người đọc có thể tự nguyện và hợp lý lựa chọn. Cần tách riêng: bài viết có quảng cáo, phạm vi đã kiểm chứng sự thật, căn cứ của khuyến nghị, và các điều kiện chưa xác nhận. Ở đây, chúng tôi không khuyến nghị sản phẩm hay dịch vụ cụ thể mà sắp xếp thứ tự xác nhận trước khi công bố. Nếu bản thân bài viết này cũng hiển thị quảng cáo, hãy đọc tách biệt quảng cáo đó với các đánh giá của bài viết.

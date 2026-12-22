@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
-affiliate_advertiser: "シンレンタルサーバー"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 سائیڈ بزنس کی ہوم پیج بناتے وقت ڈومین حاصل کرنے کے ساتھ ساتھ میزبانی کے لیے رینٹل سرور کے معاہدے کی شرائط کی تصدیق کر لیں۔ ہوم پیج سے متعلق تصدیق کے نکات سائیڈ بزنس میں ہوم پیج کھولنے سے پہلے تصدیق کرنے کی چیزیں، اور ڈومین حاصل کرنے کا طریقہ کار سائیڈ بزنس ہوم پیج کا ڈومین حاصل کرنا میں درج ہیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

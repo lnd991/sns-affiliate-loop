@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/learn-study-note-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56023.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20study%20note%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 የትምህርት ማስታወሻ ውብ ከመቅዳት ይልቅ፣ ኋላ የሚያስታውስ ቅርጸት ማቆየት ወሳኝ ነው። የሰሌዳ ጽሑፍን ወይም ሰነዶችን እንዳለ በመቅዳት፣ የሚነበብ መጠን ቢጨምርም ግንዛቤ መኖሩን አይታወቅም። ዓላማንና ዋና ዋና ነገሮችን በመጠበቅ፣ በራስ ቃል በአጭር እንደገና የመሰብሰብ ልማድ የማስተካከያ ብቃትን ያሳድጋል።

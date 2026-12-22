@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=proposal&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เอกสารข้อเสนอคือเอกสารที่สื่อสารภายในจำนวนหน้าที่จำกัดว่าจะเข้าใจปัญหาของอีกฝ่ายอย่างไรและจะแก้ด้วยข้อเสนอใด ก่อนเริ่มเขียน หากกำหนดว่าจะใส่อะไรและเรียงลำดับอย่างไร จะทำให้ข้อเสนอสอดคล้องกับหลักฐาน วิธีตรวจสอบหัวข้อที่ขาดหายดูได้จากการตรวจสอบก่อนใช้ใบเสนอราคา ส่วนการอ่านทวนหลังเขียนดูได้จาก[การตรวจสอบก่อนใช้รายงาน](/sns-affiliate-loop/th/2026/12/11/report-checklist/)

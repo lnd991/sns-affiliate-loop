@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52208.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=projector%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando poeira se acumula na lente ou na entrada de ar do projetor, a imagem fica embacada e o corpo aquece mais facil. Por outro lado, a lente e delicada e um modo errado de limpar risca. Nas orientacoes dos fabricantes tambem ha indicacao por modelo do que usar e o que evitar. Antes de limpar por conta propria, confira os passos do manual. A verificacao do lugar de instalacao e das ligacoes esta resumida na [verificacao antes de introduzir o projetor](/sns-affiliate-loop/pt-br/2026/12/11/projector-checklist/).

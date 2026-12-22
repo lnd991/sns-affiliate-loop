@@ -8,8 +8,8 @@ image: /assets/img/post-1306.svg
 translation_key: ai-prompt-basics-checklist
 lang: tl
 permalink: "/tl/2026/12/12/ai-prompt-basics-checklist/affiliate: true"
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt%20basics&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

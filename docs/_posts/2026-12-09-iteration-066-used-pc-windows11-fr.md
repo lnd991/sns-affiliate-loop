@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pour un même modèle de PC d'occasion, la durée d'utilisation possible varie selon l'état du système d'exploitation et la situation du support. Avant de décider sur le seul prix, vérifiez le délai du système d'exploitation et les exigences de Windows 11. Cet article contient de la publicité d'affiliation (liens produits).

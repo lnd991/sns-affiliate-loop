@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat menjalankan pekerjaan dengan klien secara remote, muncul kerumitan dalam mengirim dan bertukar dokumen kontrak. Saat menggunakan kontrak elektronik pun, penting untuk memastikan sebelum penandatanganan: isi kesepakatan dengan pihak lain, cara verifikasi identitas, dan cara penyimpanan setelah penandatanganan. Untuk cara menangani klien, lihat juga artikel tentang menangani klien saat bekerja dari rumah; untuk penataan seputar penagihan, lihat juga artikel tentang pencatatan biaya dan prosedur penagihan freelancer. Artikel ini berisi iklan afiliasi (tautan produk).

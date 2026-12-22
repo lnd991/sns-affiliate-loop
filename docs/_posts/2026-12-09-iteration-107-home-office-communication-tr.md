@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Online toplantılarda yüz ifadeleri ve duraklamalar yüz yüze toplantılardan farklıdır; sesin zor duyulması ve ne zaman konuşulacağının bilinmemesi gibi sorunlar ortaya çıkar. Ekipman ve araçların kurulmasına ek olarak toplantının nasıl yürütüleceğine dair fikirler gerekir. Burada toplantı öncesi hazırlıktan toplantı sonrası takibe kadar düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 

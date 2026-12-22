@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
-affiliate_advertiser: "Karigoバーチャルオフィス"
+affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si lavora da casa, può capitare di esitare a comunicare il proprio indirizzo di casa ai clienti. L'ufficio virtuale si usa per l'intestazione dell'indirizzo e la ricezione della posta, ma prima di sottoscrivere un contratto è importante verificare l'ambito di utilizzo. Per l'uso delle sale riunioni consulta anche [Controlli prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

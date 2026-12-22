@@ -9,8 +9,8 @@ permalink: /th/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=floor%20cushion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 การนั่งทำงานเป็นเวลานาน แค่ความสูงของที่นั่งต่างกันเล็กน้อยก็เปลี่ยนความรู้สึกที่เอวและเข่าได้ การเพิ่มเบาะรองนั่งหนึ่งแผ่นจะทำให้ที่นั่งสูงขึ้น จึงควรดูก่อนว่าความสูงเข้ากับโต๊ะอย่างไร หากต้องการจัดตำแหน่งเท้า ดูการตรวจสอบก่อนซื้อที่วางเท้า และที่รองแขน ดูแผ่นรองโต๊ะและที่รองข้อมือ ประกอบด้วย

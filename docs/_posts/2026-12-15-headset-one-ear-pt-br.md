@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/headset-one-ear/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52003.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset%20one%20ear&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando só um lado do fone não se ouve, é fácil suspeitar primeiro do rompimento do cabo, mas o encaixe parcial do plugue e a configuração de equilíbrio entre os lados dão o mesmo sintoma. No Bluetooth, também há registros de defeito em que só um canal é reproduzido. Confirme na ordem de menor esforço.

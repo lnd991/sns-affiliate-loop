@@ -9,8 +9,8 @@ permalink: /ha/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Rubutun aiki, idan an yi masa sake dubawa da gyara bayan an gama rubuta shi, za a iya hana kuskure da wahalar karantawa. Ko rubutun aikin yada labarai ne ko kuma wasiƙa ga abokin ciniki, ana iya amfani da tsarin dubawa ɗaya. Don tsara abubuwan da za a yada, duba Hanyar aiwatar da tallan abun ciki; don mu'amala da abokin ciniki, duba Mu'amala da abokin ciniki a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

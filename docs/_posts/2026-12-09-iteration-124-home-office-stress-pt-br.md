@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 No trabalho em casa, seja no home office ou no trabalho remoto de um segundo emprego, os fatores de estresse podem ser diferentes dos de um escritório. O trabalho prolongado diante da tela, a solidão, o excesso de senso de responsabilidade e fatores ambientais tornam necessários a gestão e o aumento do bem-estar para prevenir estresse e problemas físicos e mentais. Este artigo contém anúncios de afiliados (links de produtos).

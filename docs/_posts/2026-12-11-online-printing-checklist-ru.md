@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда заказывают печатную продукцию, например листовки, иногда пользуются интернет-печатью. Перед заказом важно решить, как подготовить макет и как проверить готовый результат. О печати новогодних открыток см. также [Порядок заказа визитных карточек для работы — проверьте данные и файл для печати](/sns-affiliate-loop/ru/2026/12/11/business-card-ordering-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อให้ AI ประมวลผลการบันทึกเสียงหรือข้อความถอดความการประชุม จะได้ร่างบันทึกในเวลาอันสั้น แต่หากบันทึกเสียงโดยไม่ได้รับความยินยอม หรือแชร์ข้อผิดพลาดจากการถอดความโดยตรง อาจต้องเสียเวลาแก้ไขภายหลังหรือกลายเป็นสาเหตุของการรั่วไหลของข้อมูล กำหนดให้ AI มีหน้าที่สร้างร่าง และให้ฝ่ายมนุษย์ตรวจสอบ 6 ข้อต่อไปนี้

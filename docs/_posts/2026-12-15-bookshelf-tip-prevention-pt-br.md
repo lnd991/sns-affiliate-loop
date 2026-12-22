@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/bookshelf-tip-prevention/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54018.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20tip%20prevention&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A estante de livros é alta e pesada de conteúdo, e o efeito de uma queda é grande. Pequenas balanças diárias e o hábito de concentrar livros pesados em cima também iniciam a queda. Confira na ordem: lugar, empilhamento, necessidade de fixação e inspeção após terremoto. A própria execução da fixação pressupõe respeitar a estrutura do prédio e as instruções do fabricante.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/ipv6-connection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-743.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=ipv%206%20connection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 

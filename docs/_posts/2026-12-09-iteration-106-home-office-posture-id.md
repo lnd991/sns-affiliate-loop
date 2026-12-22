@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat nyeri bahu dan pinggang terus berlanjut selama bekerja dari rumah, penyebabnya kadang ada pada kombinasi tinggi meja dan kursi. Sebelum mengganti peralatan, periksa secara berurutan tinggi kursi, tinggi meja, posisi monitor, dan cara meletakkan pergelangan tangan. Artikel ini berisi iklan afiliasi (tautan produk).

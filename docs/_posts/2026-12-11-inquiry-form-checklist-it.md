@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nelle pagine web di un lavoro secondario o nelle pagine di presentazione delle attività, il modulo di contatto è usato come mezzo di comunicazione. Prima di installare il modulo è importante decidere le voci da raccogliere, il trattamento dei dati personali e come rispondere dopo l'invio. Per le verifiche prima dell'apertura di un sito web consulta anche [Cosa verificare prima di aprire un sito web per un lavoro secondario: checklist per la realizzazione del sito](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

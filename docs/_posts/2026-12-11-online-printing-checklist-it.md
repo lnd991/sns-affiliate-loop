@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si ordinano stampe come volantini, a volte si usa la stampa online. Prima di ordinare è importante decidere come preparare i dati del manoscritto e come verificare il risultato finito. Per la stampa dei biglietti di auguri di fine anno consulta anche [Procedura per ordinare i biglietti da visita di lavoro — verificare le informazioni e i dati di stampa](/sns-affiliate-loop/it/2026/12/11/business-card-ordering-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

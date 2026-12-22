@@ -9,8 +9,8 @@ image: /assets/img/post-933.svg
 lang: id
 permalink: /id/2026/12/12/freelance-client-retainer-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20client%20retainer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Kontrak penasihat atau kontrak berkelanjutan bulanan berbeda dari proyek sekali jadi karena hubungan berlangsung berbulan-bulan. Jika cakupan dan batas tidak ditentukan di awal, permintaan akan sedikit demi sedikit bertambah sehingga jam kerja membengkak dan imbalan tidak lagi sepadan. Syarat pekerjaan sekali jadi dirangkum di Daftar periksa sebelum kontrak untuk pekerja lepas, konfirmasi pembayaran di Syarat pembayaran dan konfirmasi penerimaan, dan estimasi waktu di [Pemeriksaan awal rencana jam kerja](/sns-affiliate-loop/id/2026/12/12/freelance-capacity-planning-checklist/).
 

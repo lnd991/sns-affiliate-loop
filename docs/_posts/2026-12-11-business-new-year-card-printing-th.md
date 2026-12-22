@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 โปสการ์ดอวยพรปีใหม่สำหรับงานมักต้องเตรียมกันหมดในช่วงปลายปีที่วุ่นวาย เมื่อจ้างพิมพ์ภายนอก ข้อผิดพลาดในข้อมูลหรือการมองข้ามกำหนดส่งย่อมส่งผลต่อภาพลักษณ์ที่มีต่อผู้รับโดยตรง บทความนี้จึงรวบรวมขั้นตอนการตรวจสอบที่อยู่ผู้รับ ข้อความ จำนวน และกำหนดส่งก่อนจ้างพิมพ์

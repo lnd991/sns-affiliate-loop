@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/reading-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pensando em revisao de leitura, e facil imaginar escrever longas impressions. Mas manter registros longos em dias corridos e dificil, e escrever acaba virando o objetivo em si. O importante e transformar o conteudo lido em conhecimento e acao proprios. Aqui organizamos como girar em curto as quatro etapas "lembrar, registrar em uma linha, usar e rever".

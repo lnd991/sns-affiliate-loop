@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ring%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nếu bạn thường tham khảo tài liệu khi vẫn mở chúng ra, kiểu kẹp bằng vòng sẽ phù hợp hơn. Với bìa kẹp vòng, mức dễ lật trang phụ thuộc vào việc đường kính vòng và vị trí đục lỗ có khớp với tài liệu không. Cách lưu tài liệu trước khi đục lỗ có thể xem bài kiểm tra trước khi dùng bìa đựng tài liệu; cách kẹp tài liệu có thể tham khảo bài kiểm tra trước khi dùng bìa kẹp tài liệu.

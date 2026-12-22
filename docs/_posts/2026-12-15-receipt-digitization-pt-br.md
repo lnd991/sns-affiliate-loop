@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Guardar recibos em dados facilita tanto a busca quanto a preparacao da declaracao de imposto. Mas nao e uma questao de "so fotografar e guardar": recibos de papel e recibos recebidos eletronicamente tem formas de guarda distintas segundo a Lei de Conservacao de Livros Contabeis Eletronicos do Japao. Para quem trata documentos de despesas em trabalho remoto ou atividade paralela, este artigo organiza o fluxo da classificacao ate a organizacao de arquivos.

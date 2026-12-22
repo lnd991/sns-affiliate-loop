@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20pointer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nếu pointer mất kết nối hay hết pin giữa chừng, công việc dễ bị dừng. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và cách sạc. Về kiểm tra quanh cuộc họp trực tuyến, hãy tham khảo bài «Kiểm tra âm thanh cuộc họp trực tuyến»; về cài đặt camera, hãy xem bài «Webcam khi làm việc tại nhà».

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
  Yan iş web sitelerinde ve iş tanıtım sayfalarında iletişim formu bir iletişim aracı olarak kullanılır. Formu kurmadan önce, hangi alanların toplanacağını, kişisel verilerin nasıl işleneceğini ve gönderim sonrası nasıl yanıt verileceğini önceden belirlemek önemlidir. Web sitesi açmadan önceki kontroller için «Yan iş için web sitesi açmadan önce kontrol edilecekler» sayfasına, müşteri iletişiminin kaydı için «Uzaktan çalışmada müşteri iletişimi» sayfasına da göz atabilirsiniz.

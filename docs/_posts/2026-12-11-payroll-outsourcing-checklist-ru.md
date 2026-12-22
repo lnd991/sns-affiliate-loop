@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При найме сотрудников объём работы по расчёту зарплаты может расти. Если вы поручаете её внешней организации, важно заранее уточнить объём работ и способ обмена информацией. О подготовке к открытию бизнеса см. также в [руководстве по порядку подачи уведомления об открытии бизнеса](/sns-affiliate-loop/ru/2026/12/11/business-opening-notification-checklist/), а об учёте расходов — в материале о постановке расходов на учёт и оформлении счетов фрилансером. В этой статье есть партнёрская реклама (ссылки на товары).

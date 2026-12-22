@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если вы используете видео для рассказа о бизнесе или объяснений, производство нередко заказывают на стороне. Перед заказом важно определить цель, необходимые материалы, хронометраж и сроки. Об общем порядке работы с подрядчиками см. также [Порядок проверки при заказе работы на стороне — согласуйте требования, сроки и условия правок](/sns-affiliate-loop/ru/2026/12/11/freelance-work-ordering-checklist/), а о планировании публикаций — [Контент-маркетинг для подработки на дому — как выстроить публикации](/sns-affiliate-loop/ru/2026/12/09/iteration-132-home-office-content-marketing/). В этой статье есть партнёрская реклама (ссылки на товары).

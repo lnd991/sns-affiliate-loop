@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
-affiliate_advertiser: "JTEX"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда вы учитесь на технических или дистанционных курсах в перерывах между работой из дома, заранее проверенные срок обучения и порядок работы с материалами помогают не останавливаться на полпути. Здесь собраны пункты для проверки перед началом обучения и способ вести записи, чтобы продолжать. О том, как организовать время учёбы, см. также [План обучения при работе из дома — как продолжать расти в навыках](/sns-affiliate-loop/ru/2026/12/09/iteration-140-home-office-learning-plan/). В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서는 출근과 퇴근의 구분이 모호해지기 쉽습니다. 작업의 시작 방법과 끝내는 방법을 정해 두면 집중으로의 전환이 쉬워지고, 늘어지는 시간을 줄일 수 있습니다. 여기서는 무리하지 않고 계속할 수 있는 습관을 정리합니다.

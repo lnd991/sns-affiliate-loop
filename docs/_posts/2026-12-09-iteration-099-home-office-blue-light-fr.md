@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En télétravail, le temps passé à regarder un écran s'allonge, ce qui rend la fatigue et la sécheresse oculaires plus probables. Les lunettes anti-lumière bleue sont une option, mais la distance par rapport à l'écran et la façon de prendre des pauses peuvent aussi avoir un impact plus important. Nous présentons ici des méthodes que l'on peut poursuivre sans forcer. Cet article contient de la publicité d'affiliation (liens produits).

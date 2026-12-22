@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/receipt-trouble/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52147.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "야요이 시리즈"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20trouble&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 영수증의 문제는 받은 직후보다 경비를 정리하는 시기나 확정신고 전에 발견되는 경우가 많습니다. 수취인이 없다, 금액이 맞지 않다, 같은 영수증을 이중으로 계상했다, 전자로 받았는데 보관 방법을 모르겠다. 증상에 따라 확인할 장소도 고치는 방법도 다르므로, 먼저 종류를 나눈 뒤에 움직입니다.

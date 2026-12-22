@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/receipt-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52166.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20mistake&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ደረሰኝ ሲቀበሉት ወዲያውኑ ላይታይዎት ይችላል፣ ነገር ግን ወጪዎችን በማሰባሰብ ጊዜ «ወይ?» የሚል ሊሆን ይችላል። የተባሪ ስም ባዶ ነው፣ የመጠኑ ቁጥር ተለዋዋጭ ነው፣ ቀኑ ሌላ ቀን ነው፣ የምዝገባ ቁጥር አይታይም—— ነገር ግን በፍጥነት እራስዎ መቀየር ወይም መጣል በጣም የመጥፎ ምላሽ ነው። እዚህ የማረጋገጥና የማስተካከል ቅደም ተከተልን እናደባለቃለን።

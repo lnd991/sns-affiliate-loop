@@ -9,8 +9,8 @@ permalink: /it/2026/12/20/remote-designer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60654.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20designer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il design è una professione da casa dove puoi <u>gareggiare con le opere anche senza un giapponese perfetto</u>. Con l'uso degli strumenti e dei lavori d'esempio, anche gli stranieri possono ottenere incarichi. Per l'elenco delle professioni, consulta il [catalogo delle professioni da casa](/sns-affiliate-loop/it/2026/12/20/remote-job-catalog-foreigner/).

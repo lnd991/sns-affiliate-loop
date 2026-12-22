@@ -9,8 +9,8 @@ permalink: /hi/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 फ़्रीलांस इनवॉइस जारी करने और प्राप्त करने लगने पर, इनवॉइस प्रणाली के प्रति प्रतिक्रिया की पुष्टि करने का समय आता है। 1 अक्टूबर 2023 से उपभोग कर की इनवॉइस प्रणाली शुरू हुई। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

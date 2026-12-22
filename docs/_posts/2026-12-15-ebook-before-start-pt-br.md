@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ebook-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52236.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20before%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Com e-books, basta instalar o aplicativo e comprar o livro para ler logo. Porém, se não decidir antes de começar, aparecem dificuldades como não conseguir ler em outro dispositivo, continuar pagando sem querer ou não encontrar as anotações. Aqui organizamos os itens que vale confirmar antes de começar a ler e antes de assinar.

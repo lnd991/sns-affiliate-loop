@@ -9,8 +9,8 @@ permalink: /ha/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Idan ana neman samun cancanta, yana da muhimmanci ka fara yanke shawarar wane cancanta za a yi karatu da kuma yadda za a ware lokacin ci gaba da karatu. Kafin yin rajista, ka tabbatar da abin karatu, sharuɗɗan farashi, da hanyar soke rajista. Don kwasa-kwasan fasaha, duba Karatun kwasa-kwasan fasaha a gida; don tsara shirin karatu, duba Shirin karatu a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

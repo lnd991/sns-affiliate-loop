@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Con il diffondersi del lavoro da casa, l'ambiente di rete domestico diventa la base del lavoro. Con adeguate misure di sicurezza e l'uso della VPN si costruisce un ambiente di accesso remoto sicuro e si proteggono i dati di lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

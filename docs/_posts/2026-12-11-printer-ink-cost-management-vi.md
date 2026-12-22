@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi làm việc tại nhà, bạn không ít lần phải in tài liệu, nhưng mực là vật tư tiêu hao, quên mua là công việc bị dừng. Ở đây, chúng tôi sắp xếp cách nắm khối lượng in, các mục cần kiểm tra khi chọn mực và thứ tự để nhìn rõ chi phí.

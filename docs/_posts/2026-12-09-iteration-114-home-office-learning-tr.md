@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büyüme kaynağıdır. Ancak öğrenmeye devam etme alışkanlığı olmadan öğrenme çoğu zaman kısa süreli bir çabayla son bulur. Bu makale, sürekli bir öğrenme alışkanlığının nasıl tasarlanacağı ve kişisel gelişimin nasıl etkili şekilde sürdürüleceği önerilerini sunar. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 

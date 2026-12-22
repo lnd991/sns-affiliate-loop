@@ -9,8 +9,8 @@ permalink: /am/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ለሥራ ፒሲ ሲጠቀሙ፣ የኦኤስና የሶፍትዌር ማዘመን እንደ የደኅንነት እርምጃ አስፈላጊ ነው። በተለይ የWindows 10 ድጋፍ ካበቃ በኋላ፣ ወደ Windows 11 መሸጋገርና ማዘመኛዎችን ማረጋገጥ ያስፈልጋል። እዚህ በMicrosoft የድጋፍ ሁኔታና የማዘመን ፖሊሲ መሠረት በቤት ውስጥ ሥራ የፒሲ ማዘመኛ እርምጃዎችን ያብራራል። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

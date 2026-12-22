@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-file-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-654.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20file%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika tagihan kertas, kontrak, dan materi yang sedang dikerjakan menumpuk di atas meja, waktu mencari dan tenaga merapikan bertambah. Pemegang dokumen adalah alat untuk mengumpulkan dokumen di satu tempat dengan cara menegakkan dan merangkum atau membagi ke sekat, tetapi setelah dibeli kita cenderung menemui "tidak muat", "sulit keluar-masuk", atau "tidak ada tempat meletakkannya". Menuliskan jumlah dan bentuk dokumen yang akan disimpan sebelum membeli mengurangi kesalahan memilih.

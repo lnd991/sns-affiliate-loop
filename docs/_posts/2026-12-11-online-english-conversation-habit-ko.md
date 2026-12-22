@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/online-english-conversation-habit/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-152.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무 틈새에 온라인 영어회화를 이어갈 때는 수강 시간대와 준비 절차를 정해 두면 업무 흐름을 무너뜨리지 않고 학습을 이어가기 쉬워집니다. 여기서는 수강 전·수강 중·수강 후에 확인할 항목을 정리합니다. 학습 시간의 구성 방법은 [재택근무의 학습 플랜](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/), 독서와 메모의 습관은 [전자책으로 배움을 이어가는 노하우](/sns-affiliate-loop/ko/2026/12/11/ebook-learning-habit/) 글도 참고하세요.

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=drawing%20template&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เทมเพลตเขียนแบบเป็นเครื่องมือที่สอดเครื่องเขียนผ่านช่องรูปวงกลม สามเหลี่ยม สี่เหลี่ยม ฯลฯ แล้วลอกรูปทรงตามขอบ การเขียนรูปทรงที่ต้องการออกมาก่อนและลองบนกระดาษว่าด้ามปากกาที่ใช้สอดผ่านช่องได้หรือไม่ และช่องใหญ่เกินไปจนเส้นสั่นหรือไม่ จะช่วยให้เลือกได้ง่ายขึ้น เครื่องมือวัดเส้นตรงและมุมดูได้จากบทความการตรวจสอบก่อนใช้ไม้ฉากสามเหลี่ยมและบทความการตรวจสอบก่อนใช้ไม้วัดมุม

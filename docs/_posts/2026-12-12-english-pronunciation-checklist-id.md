@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/english-pronunciation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-607.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20pronunciation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Meski ingin berlatih pelafalan bahasa Inggris, jika hanya meniru bunyi tanpa tahu apa yang harus diperbaiki lebih dulu, sulit memastikan apakah sudah ada kemajuan. Jika sebelum mulai memperjelas tujuan dan bunyi yang sulit, serta menentukan cara mencatat latihan, perubahan bisa diperiksa meski waktunya singkat. Jika dikombinasikan dengan latihan menyimak, lihat [Pemeriksaan sebelum memulai shadowing bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-shadowing-checklist/); jika ingin memperbaiki sambil berbicara dengan orang, [Kiat melanjutkan percakapan bahasa Inggris daring](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/); dan untuk kebiasaan latihan harian, [Kiat melanjutkan latihan dengan aplikasi bahasa Inggris](/sns-affiliate-loop/id/2026/12/11/english-app-practice-habit/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).

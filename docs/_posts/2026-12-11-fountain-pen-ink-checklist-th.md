@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=fountain%20pen%20ink&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเลือกหมึกสำหรับปากกาหมึกซึม การตรวจสอบขอบเขตหมึกที่จะใช้และวิธีเติมจากขวดไว้ก่อนจะช่วยให้อุ่นใจ ควรกำหนดขั้นตอนการล้างหัวปากกาและวิธีเก็บรักษาไว้ด้วย แนวคิดเรื่องไส้เปลี่ยน ดูได้ที่การตรวจสอบก่อนใช้ไส้ปากกาลูกลื่น และวิธีเติมหมึก ดูได้ที่การตรวจสอบก่อนใช้หมึกประทับตรา

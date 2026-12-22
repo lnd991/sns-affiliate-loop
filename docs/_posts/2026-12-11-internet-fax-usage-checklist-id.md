@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
-affiliate_advertiser: "秒速FAX Plus"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat menggunakan FAX untuk mengirim dan menerima dokumen, bekerja dari rumah dapat memanfaatkan FAX internet. Sebelum mulai menggunakan, memastikan cara memperoleh nomor dan penanganan data yang diterima akan membuat operasional lebih stabil. Untuk pengelolaan dokumen seperti faktur, lihat juga pengelolaan faktur dan pembayaran untuk pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).

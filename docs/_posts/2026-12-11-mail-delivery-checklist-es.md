@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En la comunicación del trabajo en casa o de actividades secundarias, puede que envíe información a lectores o clientes por correo electrónico. Antes de utilizar el envío de correos, es importante comprobar la procedencia de la lista de destinatarios y cómo obtener el consentimiento, así como el procedimiento de baja. Consulte también [Atención al cliente en el teletrabajo: comunicación y registro para mantener la confianza](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/). Este artículo contiene publicidad de afiliación (enlaces a productos).

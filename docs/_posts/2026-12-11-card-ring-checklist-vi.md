@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=card%20ring&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi gom thẻ mang theo bên mình, cách xâu thẻ vào khoen để gom lại là một phương án. Trước khi mua, hãy xác nhận kích thước lỗ trên thẻ cần gom có khớp với đường kính khoen không. Nếu cất kẹp giấy hay đồ nhỏ thì cách gom khác đi: có thể tham khảo bài [Kiểm tra trước khi dùng hộp kẹp giấy](/sns-affiliate-loop/vi/2026/12/11/clip-case-checklist/), còn nếu kẹp bó giấy thì ở bài Kiểm tra trước khi dùng kẹp bướm.

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=book%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องเปิดหนังสือหรือเอกสารเพื่อทำงาน อาจพิจารณาซื้อที่ตั้งหนังสือ ก่อนเลือก ควรตรวจสอบขนาดของเอกสารที่จะวางและที่วางบนโต๊ะให้ดี วิธีจัดวางรอบจอภาพดูได้จากบทความการตรวจสอบก่อนซื้อที่วางสมาร์ทโฟน และวิธีจัดการการเรียนรู้ดูได้จากบทความนิสัยการเรียนรู้สำหรับการทำงานที่บ้านและงานเสริม

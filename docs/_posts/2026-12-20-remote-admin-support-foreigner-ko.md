@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-remote-admin-support/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60639.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20admin%20support&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 사무 지원은 재택에서도 수요가 많은 일입니다. 일본어가 요구되는 장면도 있지만, 데이터 입력이나 자료 작성 등 <u>외국인도 시작하기 쉬운 업무도 많이 있습니다</u>. 직종의 전체 그림은 [재택 직종 카탈로그](/sns-affiliate-loop/ko/2026/12/20/foreigner-remote-job-catalog/)를 참고하세요.

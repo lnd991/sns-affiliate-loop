@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/desk-drawer-labeling/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55008.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawer%20labeling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Abrir a gaveta e procurar conteúdo faz você querer etiquetas. Mas colar a etiqueta com o conteúdo bagunçado aumenta palavras vagas como "objetos pequenos" e "outros", e no fim não se acha nada. A ordem importa: tirar e classificar o conteúdo antes, decidir as palavras e só depois colar.

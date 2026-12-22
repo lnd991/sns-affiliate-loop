@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-092-home-office-webcam/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nas videochamadas do trabalho em casa, a forma como o rosto aparece e a clareza do áudio influenciam a impressão profissional. Propomos um ambiente de videochamada que causa boa impressão no interlocutor, por meio da escolha da webcam e da organização da qualidade do som e do ambiente de luz. Este artigo contém anúncios de afiliados (links de produtos).

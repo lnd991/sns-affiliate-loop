@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie zwischen der Heimarbeit beim Online-Englischunterricht dranbleiben möchten, fällt es leichter, den Lernfluss ohne Störung der Arbeit aufrechtzuerhalten, wenn Sie das Zeitfenster für den Unterricht und die Vorbereitungsschritte vorab festlegen. Hier fassen wir die Punkte zusammen, die Sie vor, während und nach dem Unterricht prüfen. Zur Gestaltung der Lernzeit siehe auch Lernplan für die Heimarbeit, und zu Lese- und Notizgewohnheiten auch mit E-Books kontinuierlich lernen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

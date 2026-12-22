@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При работе из дома и подработке важны система счетов-фактур (инвойсов) и порядок учёта расходов. Ниже собраны вопросы, которые стоит уточнить по налогам. В этой статье есть партнёрская реклама (ссылки на товары).

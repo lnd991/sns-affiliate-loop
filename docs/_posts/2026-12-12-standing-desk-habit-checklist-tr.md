@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/standing-desk-habit-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-603.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2598%2587%25E9%2599%258D%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ayakta çalışma süresini artırmak istediğinizde, hemen yüksek bir masa satın almadan önce boyunuza uygun yüksekliği ve geçiş zamanlamasını belirlemek devam ettirmeyi kolaylaştırır. Yükseklik ayarlı masaya geçiş için [yükseklik ayarlı masa dönüştürücüsü kullanımından önce denetim](/sns-affiliate-loop/tr/2026/12/12/standing-desk-converter-checklist/), ayak desteği için ayak dayama seçiminin kullanım öncesi denetimi, ekran yüksekliği için monitör yüksekliği ayarının kullanım öncesi denetimi de faydalı olur.

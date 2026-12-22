@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/push-pin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-309.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=push%20pin&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi ghim giấy hay thẻ, có lúc bạn sẽ cân nhắc dùng đinh ghim. Trước khi chọn, điều quan trọng là xác nhận vật cần ghim và vị trí đặt. Các kiểm tra liên quan có thể tham khảo ở bài Kiểm tra trước khi dùng bảng trắng để bàn và bài Kiểm tra trước khi dùng giấy ghi chú.

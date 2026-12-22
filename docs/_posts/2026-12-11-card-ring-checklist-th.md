@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=card%20ring&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อรวมบัตรหลายใบพกพา วิธีร้อยห่วงบัตรแล้วรวมไว้เป็นทางเลือกหนึ่ง ก่อนซื้อ ควรตรวจสอบว่าขนาดรูของบัตรที่จะรวมเข้ากับเส้นผ่านศูนย์กลางของห่วงหรือไม่ หากต้องการเก็บคลิปหรือของชิ้นเล็ก ดูได้ที่[การตรวจสอบก่อนใช้กล่องคลิป](/sns-affiliate-loop/th/2026/12/11/clip-case-checklist/) และหากต้องการหนีบกระดาษเป็นปึก วิธีรวมจะต่างออกไปที่ การตรวจสอบก่อนใช้คลิปหนีบกระดาษแบบดับเบิล

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/iteration-149-device-headset-mic-not-used/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51005.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20headset%20mic%20not%20used&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kulaklığı taktığınızda sesiniz karşıya gitmiyorsa, neden mutlaka bozuk cihaz değildir. Çoğu zaman başka bir mikrofon seçilidir, izin verilmemiştir veya susturma açıktır. En az zahmetten başlayarak sırayla kontrol ederiz.

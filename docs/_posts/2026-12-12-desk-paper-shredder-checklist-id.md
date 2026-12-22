@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-paper-shredder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-711.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paper%20shredder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sebaiknya hindari membuang langsung kertas yang memuat data pribadi atau isi transaksi seperti kuitansi, surat jalan, dan salinan faktur. Jika ada mesin penghancur kertas, Anda dapat memotongnya di dekat meja sebelum dibuang. Namun, jika cara pemotongan atau lebar mulutnya tidak cocok, mesin bisa berhenti di tengah jalan atau kertas yang ingin dimasukkan tidak masuk. Artikel ini berisi iklan afiliasi (tautan produk). Untuk merapikan kuitansi yang menumpuk lihat Pemeriksaan sebelum memakai pengelolaan kuitansi freelance, untuk tempat membuang potongan lihat Pemeriksaan sebelum memakai tempat sampah meja, dan untuk tempat meletakkan dokumen lihat [Pemeriksaan sebelum memakai baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/).

@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/12/japanese-ime-conversion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 sponsor_unit: "eqhaffiliate: true"
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=japanese%20ime%20conversion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 日本語入力の速さは、タイピングだけでなく「変換して、直して、確定する」回数で決まります。誤変換を減らし、よく使う言葉を登録すると、同じ文章でも打鍵数とストレスが変わります。

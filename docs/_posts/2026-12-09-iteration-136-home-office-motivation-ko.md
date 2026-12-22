@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업에서의 재택 작업에서는 동기 유지와 지속이 성과를 좌우합니다. 사무실과 달리 자기 관리가 모두 자신의 책임이 되기 때문에 동기 유지의 구조를 정돈하는 것이 중요합니다.

@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Para los autónomos que obtienen ingresos trabajando desde casa o como actividad secundaria, la contabilización de gastos y los procedimientos de facturación son prácticas esenciales para proteger su actividad. Una contabilización adecuada de los gastos y un flujo de facturación fluido evitan problemas fiscales y desorden en la gestión de la actividad. Se propone la práctica de la gestión de gastos y los procedimientos de facturación en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).

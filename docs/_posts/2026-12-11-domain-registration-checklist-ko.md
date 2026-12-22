@@ -7,8 +7,8 @@ translation_key: "domain-registration-checklist"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-145.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
-affiliate_advertiser: "お名前.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: "ko"
 permalink: "/ko/2026/12/11/domain-registration-checklist/"
 ---

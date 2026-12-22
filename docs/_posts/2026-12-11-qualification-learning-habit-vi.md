@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi hướng đến lấy chứng chỉ, điều quan trọng là quyết định trước chứng chỉ nào là đối tượng và cách sắp thời gian để tiếp tục học. Trước khi đăng ký, hãy xác nhận đối tượng học, điều kiện giá và thủ tục hủy. Khóa học kỹ thuật có thể tham khảo ở bài Học khóa kỹ thuật tại nhà, cách lập kế hoạch học ở bài Kế hoạch học khi làm việc tại nhà.

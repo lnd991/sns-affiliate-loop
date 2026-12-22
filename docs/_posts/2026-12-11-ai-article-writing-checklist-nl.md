@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: ai-article-writing-checklist
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: nl
 permalink: /nl/2026/12/11/ai-article-writing-checklist/
 ---

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/rubber-stamp-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=rubber%20stamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องประทับตราเดิมซ้ำ ๆ บนเอกสาร การมีตรายางจะช่วยลดแรงและเวลา ความง่ายในการประทับขึ้นอยู่กับว่าถือฐานได้ถนัดและเติมหมึกได้ง่ายหรือไม่ ฐานรองสำหรับการประทับตราดูได้ที่[การตรวจสอบก่อนซื้อแผ่นรองประทับตรา](/sns-affiliate-loop/th/2026/12/11/seal-mat-checklist/) และวิธีจัดการหมึกดูได้ที่[การตรวจสอบก่อนซื้อหมึกประทับตรา](/sns-affiliate-loop/th/2026/12/11/seal-ink-checklist/)

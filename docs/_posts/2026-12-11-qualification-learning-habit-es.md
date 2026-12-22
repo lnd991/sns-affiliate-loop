@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si busca obtener una certificación, es importante decidir primero qué certificación va a estudiar y cómo va a distribuir el tiempo de estudio. Antes de inscribirse, compruebe el objetivo de estudio, las condiciones de precio y el procedimiento de cancelación. Para los cursos técnicos, consulte también [el aprendizaje de un curso técnico desde casa](/sns-affiliate-loop/es/2026/12/11/technical-course-learning-habit/); para elaborar un plan de estudio, consulte también el plan de aprendizaje para trabajar desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).

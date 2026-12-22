@@ -9,8 +9,8 @@ permalink: /tl/2026/12/20/foreigner-job-acquisition-routes/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60339.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20job%20acquisition%20routes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Apat ang paraan ng pagkuha ng proyekto. Iba-iba ang bentahe ng bawat isa, kaya <u>ang tamang sagot ay pagsamahin ayon sa yugto</u>. Para sa buong gabay, tingnan [dito](/sns-affiliate-loop/tl/2026/12/20/foreigner-remote-work-guide-overview/).

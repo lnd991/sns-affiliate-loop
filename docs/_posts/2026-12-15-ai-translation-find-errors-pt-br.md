@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-find-errors/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52199.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20find%20errors&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tradução por IA muitas vezes devolve texto natural em gramática. Porém, ler com naturalidade e comunicar corretamente o sentido do original são coisas distintas. Os erros entram silenciosamente: o sentido se inverte, a condição some, o número muda. Aqui organizamos o procedimento de encontrar e classificar, não relendo a tradução igualmente do início ao fim, mas na ordem dos lugares onde erros surgem.

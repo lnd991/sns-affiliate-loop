@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/repeater-settings-review/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52225.svg"
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "라쿠텐 시장"
+affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20settings%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 중계기(리피터)는 설치할 때의 설정 그대로 오래 쓰이기 쉽습니다. 본체 교체, 이사, 보안 설정 변경, 연결 단말 증가가 있으면 중계기만 옛 설정을 끌고 가는 경우가 있습니다. 여기서는 중계기의 설정을 다시 볼 때 확인하는 순서를 정리합니다. 화면의 항목명이나 표시되는 정보는 기종에 따라 다르므로 각사의 매뉴얼을 곁에 두고 진행하세요.

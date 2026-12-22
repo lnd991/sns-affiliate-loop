@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/receipt-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากเก็บใบเสร็จรับเงินไว้เฉย ๆ จะไม่รู้ว่าเป็นของช่วงเวลาใด ก่อนรวบรวมลงแฟ้ม หากกำหนดไว้ก่อนว่าจะเก็บใบเสร็จใดและจะแยกอย่างไร จะค้นหาง่ายขึ้นในภายหลัง การจัดการใบแจ้งหนี้ดูได้จากบทความเรื่องใบแจ้งหนี้และระบบอินวอยซ์ ส่วนวิธีเลือกกล่องแฟ้มเอกสารดูได้จากการตรวจสอบก่อนซื้อกล่องแฟ้มเอกสาร

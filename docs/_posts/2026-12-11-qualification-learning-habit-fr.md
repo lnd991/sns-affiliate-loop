@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si vous visez une qualification, il est important de décider d'abord quelle qualification viser et comment organiser le temps consacré à l'étude. Avant de vous inscrire, vérifiez le sujet d'étude, les conditions de prix et la procédure de résiliation. Pour les cours techniques à domicile, consultez [l'apprentissage par cours technique à domicile](/sns-affiliate-loop/fr/2026/12/11/technical-course-learning-habit/), et pour l'élaboration d'un plan d'étude, consultez également [Plan d'apprentissage pour le télétravail — comment organiser la montée en compétences dans la durée](/sns-affiliate-loop/fr/2026/12/09/iteration-140-home-office-learning-plan/). Cet article contient de la publicité d'affiliation (liens produits).

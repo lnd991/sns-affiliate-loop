@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무나 부업을 계속하면서 새로운 스킬을 몸에 익히려면 시간의 확보와 계속하는 방법 양쪽이 필요합니다. 학습의 목표를 세워도 바쁨으로 계획이 무너지는 사람이 적지 않습니다. 여기서는 무리 없이 계속되는 학습 계획 세우는 법과 기록해서 다시 보는 방법을 정리합니다.

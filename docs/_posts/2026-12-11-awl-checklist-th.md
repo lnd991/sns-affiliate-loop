@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=awl&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เหล็กเจาะรูใช้เมื่อต้องการเจาะรูเล็ก ๆ ในกระดาษหรือทำรอยพับ ความสมดุลระหว่างความแหลมของปลายกับวิธีจับมีผลต่อความแม่นยำในการเจาะตำแหน่งที่ต้องการ เครื่องมือเจาะกระดาษ ดูบทความการตรวจสอบก่อนซื้อเครื่องเจาะกระดาษ และเครื่องมือตัด ดูบทความการตรวจสอบก่อนซื้อมีดคัตเตอร์ ประกอบด้วย

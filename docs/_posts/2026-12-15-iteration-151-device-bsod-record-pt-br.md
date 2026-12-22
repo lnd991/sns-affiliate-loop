@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/iteration-151-device-bsod-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20bsod%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tela azul é a tela de "bug check (erro de código de parada)" em que o Windows para o processamento quando julga que não pode continuar operando com segurança. Na maioria, a reinicialização volta às operações normais, mas se repetir com o mesmo código de parada, ajudam os registros para estreitar a causa. Aqui organizamos a informação que vale guardar logo após a tela aparecer e o lugar e o uso dessa guarda.

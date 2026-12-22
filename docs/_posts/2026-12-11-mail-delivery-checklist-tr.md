@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Uzaktan çalışma veya yan iş için yayın yaparken okuyuculara veya müşterilere duyuruları e-posta ile iletebilirsiniz. E-posta gönderimini kullanmadan önce alıcı listenizi nasıl elde ettiğinizi ve onayı nasıl aldığınızı, abonelikten çıkma prosedürünü kontrol etmek önemlidir. Yayın planlamanız için İçerik pazarlaması nasıl yürütülür, müşteri yazışmalarını kaydetmek için de Uzaktan çalışmada müşteri iletişimi yazılarına göz atabilirsiniz.

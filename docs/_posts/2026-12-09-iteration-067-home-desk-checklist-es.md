@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A diferencia de la oficina de la empresa, en casa usted mismo decide el entorno de su escritorio. Por otra parte, nadie lo revisa por usted. La «Guía para la gestión de la higiene laboral en el trabajo con equipos informáticos» del Ministerio de Salud, Trabajo y Bienestar de Japón muestra cómo organizar el entorno y el método de trabajo con el ordenador. Antes de sustituir la silla o el escritorio, compruebe su entorno actual en 6 puntos. Este artículo contiene publicidad de afiliación (enlaces a productos).

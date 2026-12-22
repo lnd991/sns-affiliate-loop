@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/online-printing-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-180.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 전단지 등 인쇄물을 발주하는 경우, 네트 인쇄를 이용하는 경우가 있습니다. 주문하기 전에 원고 데이터의 준비와 완성물의 확인 방법을 정해 두는 것이 중요합니다. 연하장 인쇄는 [업무용 연하장 인쇄의 확인 절차](/sns-affiliate-loop/ko/2026/12/11/business-new-year-card-printing/), 명함 발주는 [업무용 명함의 발주 절차](/sns-affiliate-loop/ko/2026/12/11/business-card-ordering-checklist/) 글도 참고하세요.

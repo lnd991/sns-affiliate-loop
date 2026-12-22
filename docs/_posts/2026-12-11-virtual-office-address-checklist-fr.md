@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
-affiliate_advertiser: "Karigoバーチャルオフィス"
+affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque l'on travaille depuis son domicile, on peut hésiter à indiquer son adresse personnelle comme adresse professionnelle. Un bureau virtuel sert à indiquer une adresse et à recevoir le courrier, mais il est important de vérifier, avant de souscrire, ce qui peut être utilisé. Pour l'utilisation d'une salle de réunion, consultez également [la vérification avant utilisation d'un bureau locatif et d'une salle de réunion louée](/sns-affiliate-loop/fr/2026/12/11/rental-office-meeting-checklist/), et pour le suivi de la relation avec les clients, la relation avec les clients en télétravail. Cet article contient de la publicité d'affiliation (liens produits).

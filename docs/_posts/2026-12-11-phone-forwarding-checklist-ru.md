@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда при удалённой работе вы сосредоточены на задаче, ответ на рабочий звонок может отойти на второй план. Если вы используете переадресацию звонков, заранее определив, куда перенаправлять, часы приёма и способ записи сообщений, вы сможете не пропустить звонки. О том, как вести работу с клиентами, см. также [Работа с клиентами при удалённой работе — переписка и записи, которые сохраняют доверие](/sns-affiliate-loop/ru/2026/12/09/iteration-127-home-office-client/), а о согласовании дат — [Как согласовать дату встречи — как предлагать варианты и что проверить](/sns-affiliate-loop/ru/2026/12/11/meeting-scheduling-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

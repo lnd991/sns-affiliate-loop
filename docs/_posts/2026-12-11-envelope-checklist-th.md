@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=envelope&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเลือกซองจดหมาย การยืนยันล่วงหน้าว่าเอกสารที่จะส่งใส่ได้พอดีจะช่วยไม่ให้ต้องนำออกมาใส่ใหม่หลังปิดซอง ให้เขียนรายการประเภทและจำนวนเอกสารที่ต้องการใส่ ตัดสินใจว่าจะใส่แบบไม่พับหรือพับก่อน แล้วเทียบกับขนาดของซอง วิธีรวบรวมเอกสารอ่านเพิ่มเติมได้ในหัวข้อ "การตรวจสอบก่อนซื้อแฟ้มใส" และวิธีเก็บเอกสารแบบตั้งขึ้นในหัวข้อ "การตรวจสอบก่อนซื้อกล่องเอกสาร"

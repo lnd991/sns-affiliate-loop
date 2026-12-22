@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Come strumento di comunicazione per un lavoro secondario o un'attività, può capitare di commissionare lo sviluppo di un'app a un soggetto esterno. Prima di ordinarlo, è importante organizzare le funzioni necessarie, l'ambiente di utilizzo e l'ambito della manutenzione. Per l'approccio generale all'esternalizzazione consulta anche [Server in affitto per il sito web del lavoro secondario — procedura da verificare prima del contratto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

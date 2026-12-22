@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องแยกเอกสารพกพา อาจพิจารณาใช้แฟ้มใส ก่อนเลือก สิ่งสำคัญคือตรวจสอบขนาดเอกสารที่จะใส่และจำนวนซอง วิธีเข้าเล่มเอกสารดูได้ที่บทความ การตรวจสอบก่อนใช้แฟ้มเข้าเล่ม และวิธีเก็บเอกสารแบบตั้งขึ้นดูได้ที่บทความ การตรวจสอบก่อนใช้ที่ตั้งแฟ้ม

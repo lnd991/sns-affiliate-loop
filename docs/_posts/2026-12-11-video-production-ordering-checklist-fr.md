@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Si vous utilisez la vidéo pour présenter ou expliquer votre activité, vous pouvez parfois faire appel à un prestataire externe pour la production. Avant de commander, il est important de décider de l'objectif, des éléments nécessaires, ainsi que de la durée et du délai. Pour la procédure générale d'externalisation, reportez-vous également à la procédure de vérification lorsque vous externalisez un travail, et pour la planification de la communication, à la procédure de marketing de contenu. Cet article contient de la publicité d'affiliation (liens produits).
 

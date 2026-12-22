@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Em reuniões online, as expressões faciais e o uso das pausas são diferentes do presencial, e surgem problemas como voz difícil de ouvir ou não saber a hora de falar. Além da configuração dos equipamentos e ferramentas, é preciso planejar como conduzir. Aqui organizamos desde a preparação até o acompanhamento depois da reunião. Este artigo contém anúncios de afiliados (links de produtos).

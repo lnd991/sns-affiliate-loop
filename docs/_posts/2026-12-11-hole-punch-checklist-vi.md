@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=hole%20punch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi kẹp tài liệu vào bìa hồ sơ, có những lúc cần đục lỗ. Với dụng cụ đục lỗ, tài liệu có được đục đẹp hay không phụ thuộc vào việc vị trí lỗ và số tờ đục có phù hợp với tài liệu không. Dụng cụ kẹp tài liệu có thể tham khảo ở bài kiểm tra trước khi dùng bìa kẹp vòng, cách gom tài liệu đã đục lỗ ở bài kiểm tra trước khi dùng bìa kẹp tài liệu.

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
-affiliate_advertiser: "SwitchBot"
+affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Akıllı ev cihazları, aydınlatma ve cihazları otomatikleştirmenin bir yolu olarak evden çalışma ortamına da entegre edilebilir. Edinmeden önce amacı ve ayarlara yaklaşımı belirlemek, istenmeyen çalışmayı ve rahatsızlığı önlemeye yardımcı olur. Aydınlatma seçimi için evden çalışma aydınlatması yazısına, güç düzeni için de evden çalışma güç yönetimi yazısına bakabilirsiniz.
