@@ -160,7 +160,7 @@
 - 次回リセット: 日本時間夕方17時頃（1日約11件）
 - プロパティ: https://lnd991.github.io/sns-affiliate-loop/（メインサイト、分割不要）
 
-## 【復元】2026-12-20 セッション追記（動画テスト制作・新パイプライン・リポジトリ調査）
+## 【復元】2026-12-20 セッション追記（動画テスト制作・リポジトリ調査）
 
 ※翻訳セッション（17:36の上書きで一時消えたため、git HEAD `e79aec6a6` から復元。16:40 JST時点の記録）
 
@@ -171,12 +171,7 @@
      - `loop/GPT-6.3-Astra-open-source-repos.md` — 19リポジトリ（motion-design-skill/Motion/Remotion Skills/Blender/Three.js/GSAP/Manim/Lottie/librosa/WhisperX 等、anatomy-reveal のURL要確認）
      - `loop/GPT-6.3-Astra-video-repair-tools.md` — 11ツール（LosslessCut/Subtitle Edit/Audacity/Whisper/Video2X/PySceneDetect/HandBrake/Audio Studio MCP 等）
   2. **Stickman Video Director 調査**: `doorlessai/stickman-video-director`（12.6k★）を `loop/stickman-video-director\` にクローン済み。中身は AIエージェント向けスキル定義（SKILL.md）で単体実行不可。OpenCodeでの試作は中止（ユーザー指示）。ディレクトリは残置。
-  3. **まったく新しい動画パイプラインを構築・検証**（`blog-videos/scripts/make_1min_video_new.py`）:
-     - Remotion/Node.js不要。**Python + Edge TTS + Pillow(PIL) + FFmpeg + librosa** で直接動画合成（1920×1080・30fps・48kHzステレオAAC）。
-     - **OpenMontage venv に librosa を新規インストール済み**（BGMビート検出・音ハメ用）。
-     - 新パイプラインで1分動画6本制作（awl / ballpoint-pen / binder の各checklist × cute/cool、いずれもテスト用・非公開）。出力先: `OpenMontage/projects/blog-videos/<slug>/<slug>_final.mp4`
-  4. **技術知見（他セッション参照）**:
-     - FFmpeg subtitlesフィルタは Windows ドライブレター（`C:`等）をプロトコル誤認して動かない → 字幕はPIL描画側で対応（SRTは生成済み、バーンインは未実装）。
+  3. **技術知見（他セッション参照）**:
      - PowerShellは `&&` 不可・cp932コンソール出力で日本語が文字化け（ファイル自体はUTF-8で正しく保存される）・長いコマンドは `cmd /c <batファイル>` 経由が確実。
      - **SESSION-SHARED.md は並行セッション同時編集で追記が上書きされることがある**（実際に1回消えた）→ 作業後に自セッションの追記が残っているか確認すること。
   5. **日本語記事 優先読み込みインデックス TOP1000 を作成**（ユーザー指示）:
