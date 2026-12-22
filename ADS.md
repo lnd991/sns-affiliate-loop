@@ -3068,3 +3068,9 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
   - https://www.amazon.co.jp/s?k=learning%20flashcard%20review%20schedule&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=learning%20flashcard%20self%20explanation&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=learning%20flashcard%20sharing&tag=loopbg-22
+
+## 2026-12-22 もしもアフィリエイトのメディア審査通過
+
+- ユーザー報告により、もしもアフィリエイトのメディア審査が通過したことを確認した（2026-12-22）。
+- 従来「審査中」だったメディア登録（a_id=5987843）が有効になった可能性がある。ただし2026-12-20に a_id=5987843 の広告リンクが「無効な広告リンク」と実ブラウザで確認され、既存のもしも経由URLは楽天アフィリエイト直リンク（hb.afl.rakuten.co.jp）へ置換済みのため、記事リンクの再変更はしない。
+- 今後もしも経由のプログラム（楽天市場・Yahoo!ショッピング等）を新規に使う場合は、管理画面で提携状況を確認し、1記事1リンクの規則と A8 と同じ記録（本ファイルへの追記・掲載URL管理）を守る。
