@@ -39,7 +39,7 @@ First check the recipients. Confirm the company name, the person's name and the 
 
 ## Keep the body short and tailored
 
-Adjust the formality and length to the recipient: client, boss, customer. If you use a template as is, check for leftover placeholders to replace, such as their company name, what you worked on this year, and how to reach you next year. Make thanks concrete, and don't add next year's plans or numbers you haven't promised. For individual messages, tailoring just that one sentence to the person is enough. Even if you want to write more, narrowing to two points, this year's thanks and how to reach you next year, makes it easier to reread. For someone you barely know, a greeting and your contact details convey enough without adding business matters.
+Adjust the formality and length to the recipient: client, boss, customer. If you use a template as is, check for leftover blanks to fill in, such as their company name, what you worked on this year, and how to reach you next year. Make thanks concrete, and don't add next year's plans or numbers you haven't promised. For individual messages, tailoring just that one sentence to the person is enough. Even if you want to write more, narrowing to two points, this year's thanks and how to reach you next year, makes it easier to reread. For someone you barely know, a greeting and your contact details convey enough without adding business matters.
 
 ## Write the holiday period dates accurately
 
