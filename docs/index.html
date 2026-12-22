@@ -132,6 +132,12 @@ layout: null
 
     <p class="topic-index-link"><a href="{{ '/categories/' | relative_url }}">カテゴリー一覧を見る →</a></p>
 
+    {% assign ja_per_page = site.paginate | default: 12 %}
+    {% assign ja_total_pages = ja_posts.size | divided_by: ja_per_page %}
+    {% assign ja_remainder = ja_posts.size | modulo: ja_per_page %}
+    {% if ja_remainder > 0 %}{% assign ja_total_pages = ja_total_pages | plus: 1 %}{% endif %}
+    {% if ja_total_pages < 1 %}{% assign ja_total_pages = 1 %}{% endif %}
+
     <ul class="post-list fade-in" id="topic-posts">
       {% if paginator.page == 1 or paginator.page == nil %}
       {% comment %}トップは各カテゴリの最新記事を1件ずつ表示する。{% endcomment %}
@@ -142,9 +148,9 @@ layout: null
       {% endunless %}
       {% endfor %}
       {% else %}
-      {% comment %}2ページ目以降は日本語記事のアーカイブを表示する。{% endcomment %}
-      {% for post in paginator.posts %}
-      {% if post.lang != 'ja' %}{% continue %}{% endif %}
+      {% comment %}2ページ目以降は日本語記事のアーカイブを表示する。paginator は全言語が対象（約1400ページ）で、言語で絞ると空ページが生じるため、日本語記事から直接範囲を指定する。{% endcomment %}
+      {% assign page_offset = paginator.page | minus: 1 | times: ja_per_page %}
+      {% for post in ja_posts offset: page_offset limit: ja_per_page %}
       {% include post-card.html post=post %}
       {% endfor %}
       {% endif %}
@@ -166,16 +172,22 @@ layout: null
       {% endcase %}
     </aside>
 
-    {% if paginator.total_pages > 1 %}
+    {% if ja_total_pages > 1 and paginator.page <= ja_total_pages %}
     <nav class="pagination" aria-label="記事ページ">
-      {% if paginator.previous_page %}
-      <a class="pagination-prev" href="{{ paginator.previous_page_path | relative_url }}" rel="prev">← 前のページ</a>
+      {% assign total_pages = ja_total_pages %}
+      {% assign current_page = paginator.page %}
+      {% assign prev_page = current_page | minus: 1 %}
+      {% assign next_page = current_page | plus: 1 %}
+      {% if prev_page >= 1 %}
+      {% if prev_page == 1 %}
+      <a class="pagination-prev" href="{{ site.baseurl }}/" rel="prev">← 前のページ</a>
+      {% else %}
+      <a class="pagination-prev" href="{{ site.baseurl }}/page{{ prev_page }}/" rel="prev">← 前のページ</a>
+      {% endif %}
       {% else %}
       <span class="pagination-disabled">← 前のページ</span>
       {% endif %}
       <span class="pagination-pages">
-        {% assign total_pages = paginator.total_pages %}
-        {% assign current_page = paginator.page %}
         {% assign window_start = current_page | minus: 2 %}
         {% if window_start < 1 %}{% assign window_start = 1 %}{% endif %}
         {% assign window_end = current_page | plus: 2 %}
@@ -199,8 +211,8 @@ layout: null
         <a class="page-num" href="{{ site.baseurl }}/page{{ total_pages }}/">{{ total_pages }}</a>
         {% endif %}
       </span>
-      {% if paginator.next_page %}
-      <a class="pagination-next" href="{{ paginator.next_page_path | relative_url }}" rel="next">次のページ →</a>
+      {% if next_page <= total_pages %}
+      <a class="pagination-next" href="{{ site.baseurl }}/page{{ next_page }}/" rel="next">次のページ →</a>
       {% else %}
       <span class="pagination-disabled">次のページ →</span>
       {% endif %}
