@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 عند مشاركة الملفات في العمل عن بُعد، فإن تأكيد نطاق المشاركة وإعدادات الأذونات في التخزين السحابي مسبقًا يساعد على منع المشاركة غير الضرورية أو النشر الخاطئ. فيما يلي العناصر التي تُؤكَّد قبل الاستخدام، وخطوات التأكيد أثناء التشغيل. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

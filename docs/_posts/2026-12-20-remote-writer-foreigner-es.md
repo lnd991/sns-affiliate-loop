@@ -9,8 +9,8 @@ permalink: /es/2026/12/20/remote-writer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60746.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20writer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 No hace falta pensar que «escribir artículos en japonés solo está al alcance de los nativos». Los redactores extranjeros tienen trabajos donde <u>pueden usar como arma su idioma nativo o su contexto lingüístico</u>: traducción, artículos en inglés, investigación, etc. Para la lista de ocupaciones, consulte el [catálogo de ocupaciones desde casa](/sns-affiliate-loop/es/2026/12/20/remote-job-catalog-foreigner/).

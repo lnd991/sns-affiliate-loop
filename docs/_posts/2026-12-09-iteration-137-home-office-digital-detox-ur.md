@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام اور ضمنی کام میں گھر پر کام کے دوران اسکرین دیکھنے کا وقت طویل ہوتا جاتا ہے۔ ڈیجیٹل ڈیٹاکس اور توازن پیدا کرنے کا مشورہ دیا گیا ہے اور اسکرین کے ساتھ صحت مند تعلق کو منظم کیا گیا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

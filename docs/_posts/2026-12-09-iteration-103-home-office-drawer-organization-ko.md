@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=drawer%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 책상 위를 넓게 유지하려면 서랍의 사용 방법이 영향을 줍니다. 아무거나 넣어 두면 필요한 것을 찾지 못하고, 반대로 수납을 너무 늘리면 오히려 찾는 시간이 길어집니다. 여기서는 서랍을 정리하는 순서와 유지하기 위한 규칙을 정리합니다.

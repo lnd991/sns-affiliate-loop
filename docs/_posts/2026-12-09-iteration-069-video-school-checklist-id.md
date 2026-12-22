@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ada berbagai cara untuk belajar editing video: belajar sendiri, buku, kursus daring, sekolah, dan lain-lain. Karena kursus mudah menimbulkan masalah terkait pembatalan atau pengembalian dana setelah pendaftaran, sebaiknya tentukan dulu hal-hal yang perlu diperiksa sebelum menekan tombol daftar. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/receipt-digitization/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52161.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "야요이 시리즈"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 영수증을 데이터로 남기면 찾기도 확정신고 준비도 편해집니다. 다만 "촬영해서 저장하면 된다"는 이야기가 아니며, 종이 영수증과 전자로 받은 영수증은 전자장부보존법상 보관 방법이 나뉩니다. 재택이나 부업에서 경비 서류를 다루는 사람을 위해 분류부터 파일 정리까지의 흐름을 정리합니다.

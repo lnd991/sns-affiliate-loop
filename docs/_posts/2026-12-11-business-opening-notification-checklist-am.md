@@ -9,8 +9,8 @@ permalink: /am/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ለግል ሥራ ፈጣሪ ሆነው ሥራ ሲጀምሩ፣ ከንግድ መክፈቻ ጋር ተያያዥ የሆነ ማሳወቂያ ዝግጅት ያስፈልጋል። ከማቅረብ በፊት የሚጻፉ ነገሮችን፣ የማቅረቢያ ቦታንና የቅጂ ዞባ ዘዴን ካረጋገጡ፣ ሂደቱን ማስቀጠል ይቀላል። ከቤት ሆነው የጎን ሥራ ስለሚጀምሩበት ዘዴ ከቤት ሆነው የጎን ሥራ መጀመር፣ ስለ ደረሰኝ አያያዝ የፍሪላንስ ወጪ ማስመዝገብና የደረሰኝ ሂደትንም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

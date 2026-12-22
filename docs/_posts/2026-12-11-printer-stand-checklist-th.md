@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการจัดพื้นที่วางเครื่องพิมพ์ อาจพิจารณาซื้อแท่นวางเครื่องพิมพ์ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบขนาดเครื่องพิมพ์ที่จะวางและตำแหน่งวางไว้ก่อน การจัดการเอกสารที่ไม่จำเป็นดูได้จากการตรวจสอบก่อนซื้อเครื่องทำลายเอกสาร ส่วนการเก็บเอกสารดูได้จากการตรวจสอบก่อนซื้อกล่องเก็บเอกสาร

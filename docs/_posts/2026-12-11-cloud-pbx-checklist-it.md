@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il centralino PBX cloud è usato come sistema che permette di utilizzare i numeri di telefono aziendali indipendentemente dal luogo. Prima di introdurlo, è importante verificare i numeri utilizzati, l'intervallo degli interni e il flusso di chiamate in entrata e in uscita. Per il modo di ricevere le chiamate consulta anche [Guida alla gestione del rumore nel lavoro da casa 窶・l'ordine per chiamate, registrazioni e lavoro concentrato](/sns-affiliate-loop/it/2026/12/12/home-office-noise-control/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

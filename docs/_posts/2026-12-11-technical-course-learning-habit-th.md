@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเรียนคอร์สเทคนิคหรือคอร์สทางไกลระหว่างพักจากงานที่บ้าน การตรวจสอบช่วงเวลาเรียนและวิธีดำเนินการกับวัสดุการสอนไว้ล่วงหน้าจะช่วยให้ไม่หยุดกลางทาง บทความนี้สรุปรายการที่ต้องตรวจก่อนเรียนและวิธีบันทึกเมื่อเรียนต่อ สำหรับการจัดเวลาเรียน ดูบทความแผนการเรียนสำหรับการทำงานที่บ้าน ประกอบด้วย

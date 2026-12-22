@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/microphone-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52005.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=microphone%20not%20detected&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Mesmo dizendo "o microfone não é reconhecido", o lugar a ver muda entre: nem aparece na lista, aparece mas o medidor não se move, ou só um aplicativo não funciona. Antes de trocar de aparelho, separando na ordem conexão, permissões do Windows, aplicativo e driver, acha-se o ponto que se conserta. Organizamos seguindo o suporte oficial da Microsoft e do Google.

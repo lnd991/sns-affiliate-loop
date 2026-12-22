@@ -9,8 +9,8 @@ permalink: /pl/2026/12/20/foreigner-hybrid-side-job/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60319.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20hybrid%20side%20job&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nie musisz od razu rzucać pracy i usamodzielniać się. Model „hybrydowy” – praca dodatkowa z domu przy zachowaniu stabilności etatu – to dla cudzoziemców sposób rozpoczęcia z najniższym ryzykiem. Pełny obraz 4 modeli znajdziesz [tutaj](/sns-affiliate-loop/pl/2026/12/20/foreigner-remote-work-4-models/).

@@ -9,8 +9,8 @@ permalink: /hi/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से काम के बीच में सीखने के लिए ई-पुस्तक सुविधाजनक है। हालांकि, केवल पढ़कर समाप्त कर देने से वह स्मृति में कठिनाई से रहती है और समय ही बीत जाता है। यहाँ पुस्तक चुनने की विधि से लेकर नोट रखने की विधि तक, सीखने को कार्य में बचाए रखने के उपयोग को व्यवस्थित किया गया है। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

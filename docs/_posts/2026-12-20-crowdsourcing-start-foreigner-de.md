@@ -9,8 +9,8 @@ permalink: /de/2026/12/20/foreigner-crowdsourcing-start/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60136.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20crowdsourcing%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Crowdsourcing ist ein leichter Einstieg, um auch ohne Referenzen den ersten Auftrag zu bekommen. Dieser Artikel fasst den Weg von der Registrierung bis zum Aufbau der Bewertungen zusammen. Einen Vergleich der Wege zur Auftragsgewinnung finden Sie [hier](/sns-affiliate-loop/de/2026/12/20/foreigner-job-acquisition-routes/).

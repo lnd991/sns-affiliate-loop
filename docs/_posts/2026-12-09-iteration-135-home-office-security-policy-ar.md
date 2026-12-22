@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند العمل من المنزل، تزداد المواقف التي تتولى فيها إدارة الأجهزة والبيانات والحسابات بنفسك. فيما يلي تنظيم للقواعد التي يُستحسن تحديدها بالترتيب: حماية المعلومات، وإدارة الوصول، والاستجابة للحوادث. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

@@ -9,8 +9,8 @@ lang: vi
 permalink: /vi/2026/12/15/iteration-175-business-reissue-invoice/
 image: /assets/img/post-51031.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20reissue%20invoice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

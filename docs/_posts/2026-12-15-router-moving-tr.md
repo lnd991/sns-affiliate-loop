@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/router-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52096.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20moving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Taşınmada hat ile yönlendiricinin nasıl ele alınacağını önce karar verirseniz günü kolay geçer. Hat «devir, yeni, iptal» olarak ayrılır, yönlendiricinin hazırlığı kiralık mı kendi cihazınız mı olduğuna göre değişir. Kontrolden yeniden bağlanmaya kadar sırayla düzenliyoruz.

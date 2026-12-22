@@ -9,8 +9,8 @@ permalink: /ha/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Littattafan sauti hanya ce da ake jin abin da ke cikin littafi a lokacin tafiya ko a tsakanin ayyuka. Don kada ka bar shi a saurare kawai, idan ka yanke lokacin saurare da yadda ake rubuta bayanai, zai fi sauƙi ka yi amfani da abin da ka koya a aikinka. Don al'adar karatu ta takarda ko na littattafan lantarki, duba Dabarun Ci Gaba da Koyo da Littattafan Lantarki; don shirin koyo kuma, duba Shirin Koyon Aikin Gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

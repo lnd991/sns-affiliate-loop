@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/payroll-outsourcing-checklist/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-173.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 직원을 고용하면 급여 계산의 업무량이 늘어나는 경우가 있습니다. 외부에 맡길 때는 대상 업무의 범위와 정보 공유 방법을 먼저 확인해 두는 것이 중요합니다. 개업 준비는 [개업신고 제출 절차](/sns-affiliate-loop/ko/2026/12/11/business-opening-notification-checklist/), 경비 정리는 [프리랜서의 경비 계상과 청구 절차](/sns-affiliate-loop/ko/2026/12/09/iteration-115-home-office-freelance-business/) 글도 참고하세요.

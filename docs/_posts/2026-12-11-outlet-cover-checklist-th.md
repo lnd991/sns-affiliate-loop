@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/outlet-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-425.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=outlet%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ในบ้านที่มีเด็กหรือสัตว์เลี้ยง มักอยากปิดเต้ารับที่ไม่ได้ใช้ ฝาครอบปลั๊กไฟเลือกง่ายขึ้นหากตรวจสอบรูปร่างของช่องที่จะปิดและความสะดวกในการเปิดปิดก่อน การจัดระเบียบรอบแหล่งจ่ายไฟดูได้จากบทความการตรวจสอบก่อนใช้รางปลั๊ก และการจัดสายไฟดูได้จากบทความการตรวจสอบก่อนใช้รางเก็บสายไฟ

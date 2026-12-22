@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 오디오북은 이동 시간이나 작업의 틈에 책의 내용을 듣는 방법입니다. 듣는 것만으로 끝내지 않기 위해 듣는 시간과 메모 취하는 방법을 정해 두면 내용을 일에 살리기 쉬워집니다. 종이나 전자책의 독서 습관은 [전자책으로 배움을 계속하는 고민](/sns-affiliate-loop/ko/2026/12/11/ebook-learning-habit/), 학습 계획은 [재택근무의 학습 플랜](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/)도 참고하세요.

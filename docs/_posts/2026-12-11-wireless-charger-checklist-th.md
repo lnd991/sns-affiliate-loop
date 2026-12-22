@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20charger&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการจัดสภาพแวดล้อมที่ชาร์จสมาร์ทโฟนได้เพียงวางลงไป การตรวจสอบอุปกรณ์ที่รองรับและที่วางจึงสำคัญ ก่อนซื้อ ให้ตรวจสอบอุปกรณ์ที่จะชาร์จและวิธีรับไฟ การชาร์จด้วยสายดูที่บทความการตรวจสอบก่อนซื้อที่ชาร์จ USB-C และการชาร์จสำหรับออกนอกบ้านดูที่บทความการตรวจสอบก่อนซื้อพาวเวอร์แบงก์

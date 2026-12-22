@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao começar a trabalhar como empresário individual, é necessário preparar as notificações relacionadas à abertura do negócio. Se, antes de apresentar, você confirmar os itens a preencher, o destino de apresentação e a forma de guardar o comprovante, o procedimento tende a correr melhor. Para saber como começar um trabalho paralelo em casa, consulte também como começar um trabalho paralelo em home office; para organizar a parte de cobranças, consulte também lançamento de despesas e procedimentos de cobrança para freelancers. Este artigo contém anúncios de afiliados (links de produtos).

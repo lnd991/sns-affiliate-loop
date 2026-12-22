@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/business-opening-notification-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-171.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 개인사업자로 일을 시작하는 경우 개업에 따른 신고 준비가 필요합니다. 제출하기 전에 기재할 항목과 제출처, 부본 보관 방법을 확인해 두면 절차를 진행하기 쉬워집니다. 재택 부업 시작 방법과 청구 관련 정리는 아래 관련 글도 참고하세요.

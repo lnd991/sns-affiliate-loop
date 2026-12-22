@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/security-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-277.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากกำลังพิจารณากล้องวงจรปิด สิ่งสำคัญคือต้องตรวจที่ติดตั้งและวิธีเชื่อมต่อก่อนเลือก สำหรับเว็บแคมภายในบ้าน ดูได้ที่การตรวจสอบก่อนซื้อฝาครอบเว็บแคม และกล้องที่ใช้ในงานดูได้ที่เว็บแคมสำหรับงานที่บ้าน

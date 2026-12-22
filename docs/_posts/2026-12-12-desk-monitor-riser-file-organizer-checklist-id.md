@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-file-organizer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9004.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20file%20organizer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Menaruh organizer file di celah bawah penyangga monitor memungkinkan menaikkan layar sekaligus mengumpulkan dokumen di dekat tangan. Namun jika bagian bawah penyangga hanya dinilai dari "muat atau tidak", setiap kali menyimpan atau mengambil dokumen penyangga harus diangkat, atau dokumen yang berat membuat penyangga miring. Sebelum membeli, ukur dokumen dan organizer yang ingin disimpan, lalu cocokkan dengan spesifikasi penyangga. Dasar penyangga itu sendiri ada di [Pemeriksaan sebelum memakai penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/), penataan dokumen ada di Pemeriksaan sebelum memakai baki dokumen, dan cara memilih folder ada di [Pemeriksaan sebelum memakai folder dokumen](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/) yang juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La difusión de información para una actividad secundaria continúa más fácilmente cuando, más que por la cantidad de publicaciones, se define «a quién y qué problema se responde». Cuando el tema es vago, buscar ideas para cada publicación resulta agotador. Aquí se organiza un método para recoger temas de difusión a partir de los registros de la práctica laboral y convertirlos en un plan de actualización sin forzarse. Este artículo contiene publicidad de afiliación (enlaces a productos).

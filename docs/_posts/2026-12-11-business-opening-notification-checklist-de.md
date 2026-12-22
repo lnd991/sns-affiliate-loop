@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie als Einzelunternehmer eine Tätigkeit beginnen, ist die Vorbereitung der Anzeige anlässlich der Geschäftseröffnung erforderlich. Wenn Sie vor der Einreichung die anzugebenden Punkte, die Einreichungsstelle und die Aufbewahrung des Belegs prüfen, lässt sich das Verfahren leichter durchführen. Zum Start eines Nebengewerbes von zu Hause aus lesen Sie auch „Nebengewerbe von zu Hause aus starten“, und zur Organisation von Rechnungen „Kostenverbuchung und Rechnungsstellung als Freelancer“. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

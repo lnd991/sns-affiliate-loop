@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Idan ana aiki a gida, zama na dogon lokaci na iya haifar da haɗarin ciwon kafaɗa da kuma karkatar matsayi. Ba kamar ofis ba, babu mai kula da kayan aiki da zai tanade shi, don haka mai amfani da kansa ne zai zaɓi kujera da saita ta. Anan, bisa jagorar Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a kan kula da lafiyar ma'aikata a ayyukan na'urorin sadarwa, an tsara tabbatarwa da saitin kujera. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

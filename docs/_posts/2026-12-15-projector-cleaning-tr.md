@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/projector-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52208.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=projector%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Projektörde merceğe ve hava girişine toz yapışırsa görüntü bulanıklaşır, gövdede ısı birikmeye eğilimlidir. Öte yandan mercek hassastır; yanlış silinirse çizik oluşur. Üretici açıklamalarında da kullanılacaklar ve kaçınılacaklar modele göre gösterilir. Alışkanlıkla temizlemeden önce kılavuzun adımlarını kontrol edin. Yerleşim ve bağlantı kontrolünü projektör kurulum öncesi kontrol yazısında topladık.

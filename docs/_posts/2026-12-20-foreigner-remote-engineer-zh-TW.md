@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/20/remote-engineer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60422.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20engineer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 工程師是即使日語不完美，也較容易以實力被評價、在家案件很多的職種。本文彙整外國人以最短時間到達第一個案件的學習順序與行動。職種一覽請參閱[在家職種目錄](/sns-affiliate-loop/zh-tw/2026/12/20/remote-job-catalog-foreigner/)。

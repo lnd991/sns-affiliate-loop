@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ba kamar ofishin kamfani ba, wurin aikin tebur a gida ka ne kake tsai da shi. Amma babu wanda zai duba shi. Jagorar Ma'aikatar Lafiya, Aiki da Jin Daɗin Jama'a ta Japan kan "Kula da lafiyar ma'aikata a ayyukan na'urorin sadarwa" tana nuna yadda za a tsara muhalli da hanyoyin aiki da kwamfuta. Kafin ka sayi sabuwar kujera ko tebur, ka duba wurin da kake da shi yanzu a abubuwa 6. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

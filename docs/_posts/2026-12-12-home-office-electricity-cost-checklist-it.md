@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/home-office-electricity-cost-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-849.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AF%2580%25E9%259B%25BB%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=electricity%20cost&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Nel lavoro da casa si riducono gli spostamenti, ma si usano a lungo PC, monitor, illuminazione e climatizzazione, quindi la bolletta tende a salire. Qui riassumiamo l'ordine con cui rivedere i costi registrando i numeri, invece di risparmiare a sensazione. Non è un articolo per sopportare il caldo o il freddo: è una lista di controllo per ridurre gli sprechi mantenendo sicurezza e comfort.
 

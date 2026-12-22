@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Для небольших встреч и совещаний иногда арендуют помещение. Если заранее проверить количество участников, время использования и оборудование, подготовка в день встречи пройдёт легче. Об использовании переговорных комнат см. также [Перед использованием виртуального офиса — проверка адреса и пересылки почты](/sns-affiliate-loop/ru/2026/12/11/virtual-office-address-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

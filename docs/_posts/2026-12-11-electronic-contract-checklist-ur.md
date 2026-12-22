@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام کرتے ہوئے گاہک کے ساتھ کام چلانے پر کنٹریکٹ بھیجنے اور تبادلے کی مشقت پیش آتی ہے۔ الیکٹرانک کنٹریکٹ استعمال کرتے وقت بھی، معاہدے سے پہلے دوسرے فریق کے ساتھ رضامندی کا مواد، شناخت کی تصدیق کا طریقہ اور معاہدے کے بعد حفاظت کا طریقہ تصدیق کر لینا اہم ہے۔ گاہک کے ساتھ معاملات کرنے کا طریقہ گھر سے کام میں گاہک سے رابطہ، اور بلوں سے متعلق ترتیب فری لانسر کے اخراجات اور بل کے طریقہ کار میں دیکھا جا سکتا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

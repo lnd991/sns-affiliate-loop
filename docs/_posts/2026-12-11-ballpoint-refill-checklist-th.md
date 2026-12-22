@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/ballpoint-refill-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ballpoint%20refill&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเขียนต่อเนื่องจนหมึกจาง อาจเปลี่ยนเพียงไส้โดยไม่ต้องเปลี่ยนตัวปากกา ไส้จะใส่ได้พอดีหรือไม่ขึ้นอยู่กับรุ่นของตัวปากกาและความยาวของไส้ที่ตรงกัน วิธีเลือกตัวปากกา ดูบทความ[การตรวจสอบก่อนซื้อปากกาลูกลื่น](/sns-affiliate-loop/th/2026/12/11/ballpoint-pen-checklist/) และการเติมหมึก ดูบทความการตรวจสอบก่อนซื้อหมึกปากกาหมึกซึม ประกอบด้วย

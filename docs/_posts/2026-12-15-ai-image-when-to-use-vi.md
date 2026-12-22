@@ -9,8 +9,8 @@ lang: vi
 permalink: /vi/2026/12/15/ai-image-when-to-use/
 image: /assets/img/post-52182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

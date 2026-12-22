@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/reading-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52125.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20restart&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 "Okumaya dönmek istiyorum ama geçen sefer yarıda bıraktım" diyen kişiler en başta fazla zorlanıp aynı hatayı yineler. Yeniden başlama için gereken okuma isteğini zorlamak değil, yoğun günde bile sürdürülebilecek okuma miktarı tasarımıdır. Burada tek kitap, 10 dakikadan yeniden okuyup içeriği saklayarak sonraki güne bağlama adımlarını düzenliyoruz.

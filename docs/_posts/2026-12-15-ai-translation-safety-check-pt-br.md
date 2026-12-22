@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52174.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20safety%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tradução por IA traduz rápido colando o original, mas usar sem conferir "o que entrou", "o que saiu" e "com que base fica" leva a vazamentos e acidentes por tradução errada. Aqui organizamos as conferências de segurança na ordem: antes de colar, após traduzir e antes de compartilhar.

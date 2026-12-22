@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-charger-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1272.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20charger&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Menjadikan bagian bawah penyangga monitor sebagai tempat pengisi daya membuat meja lebih luas. Namun, "sudah muat" saja tidak cukup. Pengisi daya menghasilkan panas, kabel bisa tertekuk, dan berat monitor membebani penyangga. Sebelum membeli, ukur pengisi daya yang Anda miliki, monitor, dan meja, lalu cocokkan dengan spesifikasi produk agar lebih sedikit perbaikan ulang setelah barang tiba. Untuk cara memilih penyangga, lihat [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk tipe yang menopang layar, lihat pemeriksaan sebelum memasang stand monitor; untuk cara memilih pengisi daya, lihat pemeriksaan sebelum memasang pengisi daya nirkabel meja; untuk cara mengukur daya, lihat pemeriksaan sebelum memasang pengukur daya USB-C. Artikel ini berisi iklan afiliasi (tautan produk).

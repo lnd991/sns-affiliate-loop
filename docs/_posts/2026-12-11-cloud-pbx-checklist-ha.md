@@ -9,8 +9,8 @@ permalink: /ha/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ana amfani da Cloud PBX a matsayin tsarin da ke ba da damar yin amfani da lambar wayar aiki a kowane wuri. Kafin shigarwa, yana da muhimmanci a tabbatar da lambar da za a yi amfani da ita, iyakar kari, da yadda kira ke shigowa da fita. Don yadda ake karɓar waya, duba Hanyar amfani da wayar juyawa, kuma don rubuta ma'amala da abokan ciniki, duba Ma'amala da abokan ciniki a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

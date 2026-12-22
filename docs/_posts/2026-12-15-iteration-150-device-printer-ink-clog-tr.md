@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/iteration-150-device-printer-ink-clog/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51006.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20printer%20ink%20clog&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken belge yazdırmaya çalıştığınızda harfler soluk çıkıyor, renk gelmiyor ya da sayfa boş geliyorsa, yazıcının arızası çoğu zaman baskıdan hemen önce fark edilir. Burada evde kullanılan mürekkep püskürtmeli yazıcıyı esas alarak, yeni yazıcıya geçmeden veya tamir ettirmeden önce kendiniz kontrol edebileceğiniz sırayı düzenliyoruz. Lazer yazıcılar mürekkep yerine toner kullandığı için kontrol edilecek yerlerin farklı olduğuna dikkat edin.

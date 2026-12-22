@@ -9,8 +9,8 @@ permalink: /am/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ሲሠሩ፣ ረዘም ላለ ጊዜ መቀመጥ የወገብ ህመምና የአቀማመጥ መዛባት አደጋ ያስከትላል። ከቢሮ በተለየ የመሣሪያ አስተዳዳሪ ስለሌለ ተጠቃሚው ራሱ ወንበሩን መምረጥና ማዋቀር ይኖርበታል። እዚህ የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «በመረጃ መሣሪያ ሥራ ወቅት ለሠራተኛ ጤንነት የሚያስፈልግ መመሪያ» መሠረት የወንበር ማረጋገጫና ቅንብርን እናጠቃልላለን። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

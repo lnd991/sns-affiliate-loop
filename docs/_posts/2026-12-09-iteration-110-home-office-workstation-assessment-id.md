@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lingkungan kerja bukanlah sesuatu yang selesai sekali dirapikan. Ketika kenyamanan duduk kursi berubah, monitor ditambah, atau pakaian berubah karena musim, pengaturan yang tadinya cocok menjadi tidak cocok. Di sini, saya rangkum item pemeriksaan saat memeriksa secara berkala. Artikel ini berisi iklan afiliasi (tautan produk).

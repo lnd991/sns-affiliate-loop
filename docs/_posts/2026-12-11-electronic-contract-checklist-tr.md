@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden müşterilerle çalışırken sözleşmeleri göndermek ve karşılıklı değiştirmek zahmetli olabilir. Elektronik sözleşme kullanırken, karşı tarafla üzerinde anlaşılan içeriği, kimlik doğrulama yöntemini ve sözleşme sonrasında belgelerin nasıl saklanacağını sonuçlandırmadan önce teyit etmek de önemlidir. Müşteri yazışmalarını ele alma yöntemi için evden çalışmada müşteri iletişimine, faturalandırmayı düzenleme için serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz.

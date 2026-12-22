@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Mouse, keyboard, drive eksternal, kamera, dan sebagainya — semakin banyak periferal, semakin banyak pula kabel. USB hub dapat menyatukan koneksi, tetapi jika salah memilih, akan muncul ketidaknyamanan seperti kecepatan yang tidak maksimal atau perangkat yang tidak bisa diisi daya. Di sini, kami mengatur langkah merapikan serta hal-hal yang perlu diperiksa pada hub. Artikel ini berisi iklan afiliasi (tautan produk).

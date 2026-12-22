@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/receipt-mistake/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52166.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "야요이 시리즈"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20mistake&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 영수증은 받은 직후에는 눈치채지 못해도 경비를 정리하는 단계에서 "어라?"가 되는 경우가 있습니다. 수취인이 공란, 금액 자릿수가 다름, 날짜가 다른 날, 등록번호를 찾을 수 없음——. 하지만 당황해서 스스로 고쳐 쓰거나 버리는 것이 가장 나쁜 대응입니다. 여기서는 확인과 고치는 방법의 순서를 정리합니다.

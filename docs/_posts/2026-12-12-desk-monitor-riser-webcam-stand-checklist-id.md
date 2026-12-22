@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-webcam-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50161-desk-monitor-riser-webcam-stand-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20webcam%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Menempatkan stand webcam di bawah penyangga monitor membuat permukaan meja lebih luas. Namun, jika tinggi dudukan kurang, kamera akan melihat wajah dari bawah, dan tepi depan dudukan bisa masuk ke sudut pandang sehingga separuh bawah wajah tertutup. Untuk memeriksa dudukan yang menaikkan layar, lihat pemeriksaan sebelum memasang dudukan monitor; untuk sisi kamera, pemeriksaan sebelum memasang stand webcam; dan untuk kabel, pemeriksaan sebelum memasang baki kabel monitor juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).

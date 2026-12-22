@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=microphone%20arm&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องวางไมโครโฟนบนโต๊ะ อาจพิจารณานำแขนจับไมโครโฟนมาใช้ ก่อนเลือก สิ่งสำคัญคือตรวจสอบตำแหน่งติดตั้งและไมโครโฟนที่รองรับไว้ล่วงหน้า การตรวจสอบตัวไมโครโฟน ดูได้ที่การตรวจสอบก่อนใช้ไมโครโฟนสำหรับพีซี และการตรวจสอบเสียงโดยรวม ดูได้ที่การตรวจสอบเสียงสำหรับการประชุมออนไลน์ ประกอบด้วย

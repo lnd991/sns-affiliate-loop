@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloth%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เทปผ้าที่ใช้ปิดกล่องกระดาษลูกฟูกหรือติดสายไฟที่วางบนพื้นชั่วคราว หากกำหนดชนิดพื้นผิวที่จะติดและกำหนดก่อนว่าจะตัดด้วยมือหรือตัดด้วยอุปกรณ์ จะช่วยลดการติดซ้ำ เทปที่ทำจากผ้าเป็นวัสดุฐานสามารถฉีกด้วยมือได้ แต่รอยตัดมักเฉียง จึงควรกำหนดทิศทางและความยาวที่จะตัดก่อนใช้งาน ก่อนห่อพัสดุดูได้ที่การตรวจสอบก่อนใช้กระดาษคราฟต์ และภาชนะตอนส่งดูได้ที่การตรวจสอบก่อนใช้ซองจดหมาย

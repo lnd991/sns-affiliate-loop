@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/proofreading-writing-checklist/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-162.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "문현(文賢)"
+affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 업무용 글은 다 쓴 뒤에 퇴고와 교정을 거쳐 오류와 읽기 어려움을 막을 수 있습니다. 발신 업무의 글에서도 고객에게 보내는 연락에서도 같은 확인 흐름을 쓸 수 있습니다. 발신 내용의 기획은 [콘텐츠 마케팅의 진행 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-132-home-office-content-marketing/), 고객 대응은 [재택근무의 고객 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-127-home-office-client/) 글도 참고하세요.

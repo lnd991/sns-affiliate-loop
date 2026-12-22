@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O marketing e a captação de clientes no trabalho feito em casa, dentro do trabalho remoto e do negócio paralelo, são essenciais para o crescimento do negócio paralelo. Propomos formas de ampliar o negócio paralelo começado em casa. Este artigo contém anúncios de afiliados (links de produtos).

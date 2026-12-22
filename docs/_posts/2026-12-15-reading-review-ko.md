@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/reading-review/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52135.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "언제나 서점"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 독서의 회고라고 하면 긴 감상문을 쓰는 것부터 떠올리기 쉽습니다. 하지만 바쁜 일상 속에서 긴 기록을 계속하기는 어렵고, 쓰는 것 자체가 목적이 되어 버립니다. 중요한 것은 읽은 내용을 자신의 지식이나 행동으로 바꾸는 것입니다. 여기서는 "떠올리기·한 줄 남기기·쓰기·돌아보기"의 네 가지를 짧게 돌리는 방법을 정리합니다.

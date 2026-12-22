@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-cable-tie-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9043.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20tie&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если провести кабели под мониторной подставкой, можно спрятать провода питания и видеокабели со стола. Стяжки дешёвые и держат надёжно, но после затяжки их нельзя ослабить, пока не разрежешь, а при чрезмерной затяжке можно повредить кабель. В узком месте под подставкой заранее проверьте размеры стяжек, отверстия подставки и число кабелей в связке, чтобы реже переделывать всё после доставки. О том, как выбрать подставку, читайте в [«Проверке перед покупкой мониторной подставки»](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), о типе, который держит экран, — в «Проверке перед покупкой мониторной стойки», о стяжках отдельно — в [«Проверке перед покупкой стяжек для кабелей»](/sns-affiliate-loop/ru/2026/12/12/cable-ties-checklist/), а об организации проводов — в [«Проверке перед покупкой набора для управления проводами»](/sns-affiliate-loop/ru/2026/12/12/desk-cable-management-kit-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

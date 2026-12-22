@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=finance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند الحصول على دخل من العمل من المنزل أو العمل الجانبي، فإن إدارة الإيرادات والمصروفات والتخطيط المالي مهمة للحفاظ على المشروع. نقترح هنا طرقًا لتأكيد الأساس الاقتصادي للعمل الجانبي والسعي إلى إدارة مستدامة. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

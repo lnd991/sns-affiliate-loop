@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 На онлайн-встречах при работе из дома то, насколько разборчиво слышно голос, определяет, как вас воспримут. Хочется избежать и фоновых звуков, характерных для дома: шума кондиционера, звуков транспорта, разговоров домочадцев. Здесь мы разберём выбор гарнитуры и что проверить перед встречей. В этой статье есть партнёрская реклама (ссылки на товары).

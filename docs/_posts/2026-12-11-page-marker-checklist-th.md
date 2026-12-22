@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=page%20marker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ที่คั่นหน้าแบบเหน็บเป็นเครื่องมือสำหรับเหน็บบาง ๆ ที่หน้าที่ต้องการในหนังสือหรือเอกสารเพื่อทำเครื่องหมาย ก่อนใช้ หากกำหนดว่าจะเหน็บหน้าไหนและจะเก็บอย่างไรเมื่อไม่ใช้งาน จะช่วยลดความสับสน เครื่องมือทำเครื่องหมายกระดาษแบบเดียวกันดูได้จากบทความการตรวจสอบก่อนใช้ที่คั่นหนังสือและบทความการตรวจสอบก่อนใช้กระดาษโน้ต

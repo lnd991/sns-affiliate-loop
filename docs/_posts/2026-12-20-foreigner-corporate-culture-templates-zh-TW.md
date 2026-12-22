@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/20/avoid-corporate-culture-templates-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60230.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20corporate%20culture%20templates&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 日本企業文化的壓力，<u>只要先決定契約與聯絡的「格式」，就能大幅減少</u>。<u>本文為一般性資訊，並非法律建議</u>。高額、複雜的契約請諮詢專業人士。整體概要請參閱[指南](/sns-affiliate-loop/zh-tw/2026/12/20/foreigner-corporate-culture-remote-work/)。

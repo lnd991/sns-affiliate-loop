@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/cable-box-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52217.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20box%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A caixa de cabos organiza a fiação e arruma a aparência, mas também é lugar onde a poeira se acumula. Especialmente ao redor do filtro de linha e dos plugues, poeira com umidade pode causar fogo. Aqui organizamos o procedimento de tirar o conteúdo com segurança, limpar, inspecionar e recolocar.

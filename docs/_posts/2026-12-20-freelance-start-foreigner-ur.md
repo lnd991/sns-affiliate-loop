@@ -9,8 +9,8 @@ permalink: /ur/2026/12/20/freelance-start-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60547.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20freelance%20remote%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 فری لانس، جاپانی کمپنی ثقافت کے مطابق ڈھلے بغیر گھر بیٹھے کمائی کا سب سے واضح اختیار ہے۔ لیکن غیر ملکی کے لیے رہائش کی حیثیت جاپانی منفرد تصدیق کا معاملہ ہے۔ اس مضمون میں آزادی سے پہلے منصوبہ، ٹیکس واپسی تک کا عمل باری باری جمع کیا گیا ہے۔

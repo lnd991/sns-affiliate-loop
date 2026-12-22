@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عندما تستمر الوضعية نفسها أثناء العمل عن بُعد، يسهل تراكم التوتر في الكتفين والرقبة والخصر. يمكن البدء في تمارين الإطالة دون أدوات خاصة، لكن عند وجود ألم أو مرض مزمن فمن المفترض ألا تُجهد نفسك. نوضح هنا حركات يمكن القيام بها بين الأعمال. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

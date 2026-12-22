@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-crowdsourcing-start/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60143.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20crowdsourcing%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 크라우드소싱은 실적이 없어도 첫 프로젝트를 따기 쉬운 입구입니다. 이 글에서는 등록부터 평가를 쌓을 때까지의 흐름을 정리합니다. 프로젝트 획득 루트의 비교는 [여기](/sns-affiliate-loop/ko/2026/12/20/foreigner-job-acquisition-routes/)를 참고하세요.

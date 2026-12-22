@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=thermo%20hygrometer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องตรวจอุณหภูมิห้องและความชื้น อาจพิจารณาซื้อเทอร์โมไฮโกรมิเตอร์ (เครื่องวัดอุณหภูมิและความชื้น) ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบที่วางและวิธีอ่านค่าที่แสดงไว้ล่วงหน้า สำหรับเครื่องใช้ไฟฟ้าที่เกี่ยวกับความชื้น ดูบทความการตรวจสอบก่อนซื้อเครื่องเพิ่มความชื้นแบบตั้งโต๊ะ และสำหรับเครื่องใช้ไฟฟ้าที่เกี่ยวกับอากาศ ดูบทความการตรวจสอบก่อนซื้อเครื่องฟอกอากาศขนาดเล็ก ประกอบด้วย

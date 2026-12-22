@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 کام کا ماحول ایک بار درست کرنے سے مکمل نہیں ہوتا۔ کرسی کے بیٹھنے کا انداز بدل جائے، مانیٹر بڑھا دیا جائے، یا موسم کے ساتھ لباس بدل جائے تو جو ترتیبات پہلے موزوں تھیں وہ اب موزوں نہیں رہتیں۔ یہاں باقاعدہ معائنے کے وقت جانچ کی جانے والی چیزوں کی فہرست دی گئی ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

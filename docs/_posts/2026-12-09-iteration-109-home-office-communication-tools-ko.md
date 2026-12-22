@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서는 연락, 회의, 파일 공유, 진행 관리를 도구로 합니다. 편리한 도구는 많지만, 목적이 모호한 채 도입하면 연락이 여러 장소에 흩어집니다. 여기서는 목적별로 확인하고 싶은 점을 정리합니다.

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда вы делитесь файлами при работе из дома, проверка круга общего доступа и прав в облачном хранилище помогает избежать лишнего доступа и ошибочной публикации. Ниже приведены пункты для проверки перед началом использования и порядок проверки в процессе работы. В этой статье есть партнёрская реклама (ссылки на товары).

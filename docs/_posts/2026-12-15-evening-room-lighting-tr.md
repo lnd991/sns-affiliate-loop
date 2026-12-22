@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/evening-room-lighting/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52019.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=evening%20room%20lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

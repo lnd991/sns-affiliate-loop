@@ -9,8 +9,8 @@ permalink: /th/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=sketchbook&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อสรุปสิ่งที่เรียนด้วยภาพ การมีสมุดที่จดสะสมไว้ในเล่มเดียวได้โดยไม่ต้องกังวลลำดับจะทำให้จัดระเบียบง่ายขึ้น สมุดสเก็ตช์ให้ความรู้สึกตอนเขียนต่างกันตามความเข้ากันของวัสดุวาดกับความหนากระดาษ จึงควรกำหนดไว้ล่วงหน้า อุปกรณ์รองใต้กระดาษ ดู[การตรวจสอบก่อนซื้อแผ่นรองเขียน](/sns-affiliate-loop/th/2026/12/11/writing-board-checklist/) อุปกรณ์ยึดกระดาษที่เขียนค้างไว้ ดูการตรวจสอบก่อนซื้อคลิปบอร์ด ประกอบ

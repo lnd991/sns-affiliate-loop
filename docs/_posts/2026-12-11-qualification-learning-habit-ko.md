@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/qualification-learning-habit/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-182.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "온스쿨.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 자격 취득을 목표로 할 때는 어느 자격을 대상으로 할지와, 학습을 계속할 시간의 배치를 먼저 정하는 것이 중요합니다. 신청하기 전에 학습 대상과 요금 조건, 해지 절차를 확인해 둡니다. 기술 계열 강좌는 [재택 기술 강좌 학습](/sns-affiliate-loop/ko/2026/12/11/technical-course-learning-habit/), 학습 계획 구성은 [재택근무의 학습 플랜](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/) 글도 참고하세요.

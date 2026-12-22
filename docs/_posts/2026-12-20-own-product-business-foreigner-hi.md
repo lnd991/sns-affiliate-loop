@@ -9,8 +9,8 @@ permalink: /hi/2026/12/20/own-product-business-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60604.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20own%20product%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 खुद का माल·खुद बनाई सेवा, जापानी कंपनी संस्कृति से सबसे दूरी रख सकने वाली कार्य शैली। कंपनी या क्लाइंट फिट होना नहीं, खुद बनाई मूल्य सीधे बेचें। यह लेख, विदेशी घर से शुरू करने के मूल बातें संकलित। कार्य शैली की पूरी तस्वीर [घर से काम पूर्ण गाइड](/sns-affiliate-loop/hi/2026/12/20/foreigner-corporate-culture-remote-work/) देखें।

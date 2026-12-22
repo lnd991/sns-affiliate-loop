@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업에서 다루는 정보나 지식은 시간과 함께 축적되는 중요한 자산이 됩니다. 체계적인 정보 관리와 지식 관리로 학습·업무·창조성을 높이는 환경을 구축합니다.

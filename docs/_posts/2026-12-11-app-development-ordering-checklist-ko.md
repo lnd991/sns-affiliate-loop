@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 부업이나 사업의 안내 수단으로 앱의 개발을 외부에 의뢰하는 경우가 있습니다. 발주하기 전에 필요한 기능과 이용 환경, 유지보수의 범위를 정리해 두는 것이 중요합니다. 외주 전반의 진행 방법은 [일을 외주할 때의 확인 절차](/sns-affiliate-loop/ko/2026/12/11/freelance-work-ordering-checklist/), 서버의 계약은 [부업 HP의 렌탈 서버 계약 전의 확인 절차](/sns-affiliate-loop/ko/2026/12/11/rental-server-contract-checklist/)도 참고하세요.

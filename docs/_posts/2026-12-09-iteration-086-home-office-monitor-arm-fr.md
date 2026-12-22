@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Un travail prolongé à domicile favorise la fatigue visuelle et une mauvaise posture, ce qui peut réduire l'efficacité du travail. L'installation d'un bras de moniteur et un réglage ergonomique autour du bureau permettent d'optimiser la hauteur du regard et de réduire la charge sur les épaules et le cou. Vous trouverez ici les points à régler pour une installation qui améliore l'efficacité du travail. Cet article contient de la publicité d'affiliation (liens produits).
 

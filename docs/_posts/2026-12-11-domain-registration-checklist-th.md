@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อมีเว็บไซต์สำหรับงานเสริมหรือธุรกิจส่วนตัว จำเป็นต้องตัดสินใจเรื่องการจดโดเมนตั้งแต่เนิ่น ๆ แม้การจดเองจะไม่ยาก แต่หากขอบเขตการเปิดเผยข้อมูลผู้ลงทะเบียนหรือการจัดการวันหมดอายุต่ออายุผิดพลาด ก็อาจต้องเสียเวลาแก้ไขภายหลัง บทความนี้สรุปขั้นตอนที่ควรตรวจสอบตอนลงทะเบียนและหลังลงทะเบียน

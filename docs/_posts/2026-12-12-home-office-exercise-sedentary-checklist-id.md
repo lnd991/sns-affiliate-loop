@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/home-office-exercise-sedentary-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-850.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A8%25E3%2582%25AC%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=exercise%20sedentary&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bekerja dari rumah mengurangi perjalanan dan mobilitas, sehingga merupakan cara kerja yang mudah menurunkan jumlah langkah sehari. «Panduan Aktivitas Fisik dan Olahraga untuk Kesehatan 2023» dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang menganjurkan bagi orang dewasa: melakukan aktivitas fisik 3 METs atau lebih selama minimal 23 MET-jam per minggu (setara 60 menit atau lebih per hari, kira-kira 8.000 langkah atau lebih), dan latihan kekuatan otot 2 sampai 3 hari per minggu. Di sini kami merangkum berurutan hal yang mudah dilakukan di sela pekerjaan meja. Artikel ini berisi iklan afiliasi (tautan produk).

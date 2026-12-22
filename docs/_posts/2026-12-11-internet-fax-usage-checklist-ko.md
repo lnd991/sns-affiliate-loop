@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/internet-fax-usage-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-156.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
-affiliate_advertiser: "秒速FAX Plus"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 서류를 주고받을 때 팩스를 사용하는 경우, 재택근무에서는 인터넷 팩스를 이용하는 방법이 있습니다. 사용을 시작하기 전에 번호 발급 방법과 수신 데이터의 취급을 확인해 두면 운영이 안정됩니다. 청구서 등의 서류 관리는 [부업의 청구서와 지급 관리](/sns-affiliate-loop/ko/2026/12/09/iteration-134-home-office-invoicing/) 글도 참고하세요.

@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/reading-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=reading%20keep%20going&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

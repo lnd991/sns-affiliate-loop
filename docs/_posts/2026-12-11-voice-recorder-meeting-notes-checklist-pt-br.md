@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao registrar o conteúdo de uma reunião online, definir previamente como anotar e como tratar o registro facilita a conferência do conteúdo depois. Para o procedimento de verificação do áudio, veja também a verificação de áudio em reuniões online. Este artigo contém anúncios de afiliados (links de produtos).

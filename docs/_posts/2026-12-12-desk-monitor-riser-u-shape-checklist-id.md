@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-u-shape-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1134.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20u%20shape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Penyangga monitor berbentuk U memiliki ruang kosong di antara kedua kakinya, sehingga mudah menyimpan keyboard atau laptop di bawahnya. Namun, beratnya cenderung terkumpul di tengah permukaan atas, dan kedua kaki berada dekat tepi permukaan atas, sehingga jika dibeli tanpa mengukur dimensi, dapat menyebabkan bagian yang menonjol atau melengkung. Pertama-tama, tuliskan di kertas lebar dan kedalaman permukaan meja, dimensi kaki atau alas monitor, serta berat benda yang akan diletakkan. Dasar untuk dudukan yang menopang layar adalah pemeriksaan sebelum memasang dudukan monitor; cara mengukur dudukan yang diletakkan di sudut ada di [Pemeriksaan sebelum memasang penyangga monitor untuk sudut](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-corner-checklist/); dan cara mempertimbangkan berat ada di [Pemeriksaan kapasitas beban permukaan meja](/sns-affiliate-loop/id/2026/12/12/desk-load-capacity-checklist/) yang juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).

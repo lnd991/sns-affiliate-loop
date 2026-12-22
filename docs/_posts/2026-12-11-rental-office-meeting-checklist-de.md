@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
-affiliate_advertiser: "Regus"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Für Besprechungen mit Kunden oder konzentrierte Arbeit kann es vorkommen, dass Sie ein Mietbüro oder einen Mietkonferenzraum nutzen. Wenn Sie vor der Buchung Zweck und Nutzungsbedingungen prüfen, können Sie Probleme am Nutzungstag vermeiden. Zur Vorgehensweise bei der Kundenbetreuung lesen Sie auch den Artikel über Kundenbetreuung bei Heimarbeit, zur Organisation von Aufzeichnungen den Artikel über Kostenerfassung und Rechnungsstellung für Freiberufler. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

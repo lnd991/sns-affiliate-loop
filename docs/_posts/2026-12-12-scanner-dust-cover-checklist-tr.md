@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/scanner-dust-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-545.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=scanner%20dust%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tarayıcı kullanılmadığı zamanlarda da toz toplar. Özellikle cam yüzeyde ve kâğıt besleme tepsisinin oluğunda toz birikirse okuma çizgilerine ve kâğıt sıkışmasına yol açabilir. Toz kapağı gövdeyi örten bir araçtır, ancak tepsilerin şeklini veya havalandırma deliklerini kapatırsa kullanımı zorlaştırır. Takmadan önce kendi modelinizin şeklini ve yerleşimini yazılı olarak belirleyin. Tarayıcı gövdesinin seçimi için [tarayıcı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/), toz temizliği için [hava fırlatıcısı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/) ve diğer cihazların örtülmesi için monitör toz kapağı kullanımdan önce denetimi makalelerine de bakabilirsiniz. 

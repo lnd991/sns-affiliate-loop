@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=cutting%20mat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อตัดกระดาษ การมีแผ่นรองจะช่วยให้อุ่นใจว่าโต๊ะไม่เป็นรอย แผ่นรองตัดนั้นความสะดวกในการใช้จะแตกต่างกันไปตามความเข้ากันของตำแหน่งมาตราวัดกับขนาดงานของตนเอง อุปกรณ์ตัดดูได้ที่การตรวจสอบก่อนใช้คัตเตอร์ และอุปกรณ์ลากเส้นดูได้ที่การตรวจสอบก่อนใช้ไม้บรรทัด

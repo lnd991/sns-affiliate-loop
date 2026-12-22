@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В работе из дома и на подработке иногда нужно доносить информацию до читателей и клиентов по электронной почте. Перед началом рассылки важно проверить, откуда взят список получателей и как получено согласие, а также процедуру отказа от рассылки. По планированию контента см. также материал [Контент-маркетинг для подработки на дому — как выстроить публикации](/sns-affiliate-loop/ru/2026/12/09/iteration-132-home-office-content-marketing/), а по записям общения с клиентами — материал [Работа с клиентами при удалённой работе — переписка и записи, которые сохраняют доверие](/sns-affiliate-loop/ru/2026/12/09/iteration-127-home-office-client/). В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn die Eingabearbeit für Unterlagen zunimmt, kann eine Vergabe an einen externen Dienstleister erwogen werden. Vor der Beauftragung ist es wichtig, den Umfang der zu bearbeitenden Aufgaben, das Eingabeformat und die Prüfmethode festzulegen. Zum allgemeinen Vorgehen bei der Vergabe lesen Sie auch die Prüfschritte beim Auslagern von Arbeit, und zur Datenorganisation den Artikel über Datenmanagement bei Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

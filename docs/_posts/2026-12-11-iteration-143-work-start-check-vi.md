@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi làm việc tại nhà, những sự cố nhỏ trước khi bắt đầu công việc có thể làm dừng công việc buổi sáng. Tiếp xúc kém của dây nguồn, đường truyền không ổn định, không tìm thấy tài liệu lẽ ra phải mở. Những việc này nếu để sau giờ làm mới kiểm tra thì mất thời gian, nên chỉ cần vài phút trước giờ làm, kiểm tra theo thứ tự sẽ giúp phân định nhanh hơn. Ở đây, chúng tôi tóm tắt cách xây dựng buổi kiểm tra trước giờ làm hoàn thành trong 5 phút mỗi ngày.

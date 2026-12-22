@@ -13,8 +13,8 @@ image: "/assets/img/post-50170-ai-ai-tool-terms-review-checklist.svg"
 
 
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%9B%8D%E5%85%89%E3%83%9A%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20ai%20tool%20terms%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.

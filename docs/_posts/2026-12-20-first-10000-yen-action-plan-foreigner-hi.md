@@ -9,8 +9,8 @@ permalink: /hi/2026/12/20/first-10000-yen-action-plan-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60172.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20first%2010000%20yen%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 पहला लक्ष्य "महीने के 100,000 येन" नहीं, **पहले 10,000 येन**। 1 छोटे प्रोजेक्ट की डिलीवरी कर दें, तो अगला और आसान हो जाता है। यह लेख, इस सप्ताहांत के 2 दिनों में हिलना शुरू करने की योजना। पूरी तस्वीर [गाइड](/sns-affiliate-loop/hi/2026/12/20/foreigner-corporate-culture-remote-work/) में।

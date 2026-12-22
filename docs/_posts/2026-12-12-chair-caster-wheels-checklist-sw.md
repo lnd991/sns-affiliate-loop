@@ -9,8 +9,8 @@ permalink: /sw/2026/12/12/chair-caster-wheels-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-610.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20caster%20wheels&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

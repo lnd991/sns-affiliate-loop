@@ -9,8 +9,8 @@ permalink: /ha/2026/12/13/exam-score-weighting-study-priority-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1241.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=exam%20score%20weighting%20study%20priority&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

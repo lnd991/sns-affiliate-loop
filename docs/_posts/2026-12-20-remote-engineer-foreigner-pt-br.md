@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/20/remote-engineer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60672.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20engineer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O engenheiro é avaliado pela habilidade mesmo sem japonês perfeito, e é uma função com muitos projetos remotos. Este artigo resume a ordem de estudo e as ações para estrangeiros chegarem ao primeiro projeto pelo caminho mais curto. Para a lista de funções, veja o [catálogo de funções remotas](/sns-affiliate-loop/pt-br/2026/12/20/remote-job-catalog-foreigner/).

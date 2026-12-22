@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда при работе из дома вы подолгу смотрите на монитор, усталость глаз зависит от яркости и направления освещения. И слишком яркий, и слишком тусклый свет создают нагрузку, поэтому освещение настраивают под характер работы и время суток. Здесь мы разберём основные принципы освещения рабочего стола. В этой статье есть партнёрская реклама (ссылки на товары).

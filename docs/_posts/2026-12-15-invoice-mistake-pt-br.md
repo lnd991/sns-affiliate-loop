@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/invoice-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20mistake&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Depois de enviar a fatura, ao perceber um dígito errado do valor ou um erro no destinatário, dá vontade de refazer com o mesmo conteúdo e reenviar. Porém, se enviar uma fatura nova antes de o cliente terminar a conferência do pagamento, o pagamento pode vir dobrado. No Q&A da Agência Tributária do Japão também está indicado, incluindo a emissão e a guarda da versão corrigida, o tratamento quando há erro nos itens da fatura. Aqui organizamos a ordem desde o momento em que percebe até terminar de emitir a versão corrigida.

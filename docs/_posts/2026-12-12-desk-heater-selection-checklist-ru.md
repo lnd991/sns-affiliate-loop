@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-heater-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-618.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2593%25E4%25B8%258A%25E3%2583%2592%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20heater%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Зимой при работе из дома, когда мёрзнут ноги или руки, внимание рассеивается. Настольный обогреватель, даже небольшой, потребляет много электроэнергии, поэтому если заранее проверить питание и место вокруг стола, меньше будет проблем в духе «не хватает розеток» и «некуда поставить». Об условиях вокруг стола см. также [проверку перед покупкой настольного вентилятора](/sns-affiliate-loop/ru/2026/12/12/desk-fan-selection-checklist/) и [проверку перед покупкой настольной лампы](/sns-affiliate-loop/ru/2026/12/11/desk-light-checklist/), а о принципах питания — [Электропитание и розетки для работы из дома](/sns-affiliate-loop/ru/2026/12/09/iteration-083-home-office-power/). В этой статье есть партнёрская реклама (ссылки на товары).

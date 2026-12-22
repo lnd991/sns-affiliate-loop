@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=ruler&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องวัดสิ่งของ อาจพิจารณาซื้อไม้บรรทัด ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบขอบเขตสิ่งที่วัดและที่วางไว้ก่อน การตรวจสอบที่เกี่ยวข้องดูได้ที่การตรวจสอบก่อนซื้อเครื่องตัดกระดาษและสมุดโน้ต

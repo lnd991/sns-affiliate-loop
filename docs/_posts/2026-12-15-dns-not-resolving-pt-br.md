@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/dns-not-resolving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52012.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=dns%20not%20resolving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Aparece a mensagem "servidor não encontrado", mas o Wi-Fi em si está conectado. Nesse caso, o suspeito é o DNS, responsável pela resolução de nomes. Ao separar a causa pela questão de se a conexão funciona por endereço IP, o local do problema fica visível.

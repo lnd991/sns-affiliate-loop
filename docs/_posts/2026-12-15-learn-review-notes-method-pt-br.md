@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/learn-review-notes-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52040.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20review%20notes%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A causa de o caderno de retrospectiva não continuar quase sempre é "tentar escrever longo". Fixando um modelo curto e deixando só o ponto em que travou e o próximo passo, continua até nos dias ocupados. O que escreveu é revisto uma vez por semana e refletido no próximo estudo.

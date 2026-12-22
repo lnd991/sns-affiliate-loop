@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Yan iş dahil evden çalışma, ofiste çalışmaktan farklı stres faktörleri içerebilir. Uzun süre ekran başında çalışma, yalnızlık, aşırı sorumluluk duygusu ve çevresel faktörlerin hepsi etkili olabilir; bu nedenle stresi ve beden ile ruh sağlığınıza zarar gelmesini önlemek için stres yönetimi ve iyi olma halinin iyileştirilmesi gerekir. 

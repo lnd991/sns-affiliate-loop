@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=pen%20pot&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากใช้เครื่องเขียนแบบตั้งบนโต๊ะ กระปุกใส่ปากกาก็เป็นตัวเลือกหนึ่ง ก่อนซื้อ ควรตรวจสอบประเภทเครื่องเขียนที่จะใส่และตำแหน่งวาง สำหรับการเก็บเครื่องเขียนแบบเดียวกัน หากต้องการพกพาเป็นชุด ดูได้จาก[การตรวจสอบก่อนซื้อกล่องดินสอ](/sns-affiliate-loop/th/2026/12/11/pen-case-checklist/) และหากต้องการตั้งแบบตื้น ๆ ดูได้จาก[การตรวจสอบก่อนซื้อที่ใส่ปากกา](/sns-affiliate-loop/th/2026/12/11/pen-holder-checklist/) ซึ่งการใช้งานต่างกัน

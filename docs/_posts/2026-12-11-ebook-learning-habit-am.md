@@ -9,8 +9,8 @@ permalink: /am/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ሥራ መካከል ለመማር ኤሌክትሮኒክ መጽሐፍ ቀላል ነው። ሆኖም ማንበብ ብቻ አድርገው ካበቁ በትውስታ ላይቀመጥና ጊዜው ብቻ ያልፋል። እዚህ ከመጽሐፍ ምርጫ እስከ ማስታወሻ አያያዝ ድረስ፣ ትምህርቱ በሥራ ላይ እንዲቀመጥ የሚያግዙ አጠቃቀሞችን እናብራራለን። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

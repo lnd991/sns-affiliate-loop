@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tallafin da yawa da karfin girma da mutum ke shaida a gida da kasuwancin kanna, lokacin na ɗaye zai tuntuɓe. Tsari da koyarwar tallafin da yawa da karfin girma za su iya tambayoda abubuwa da yawa da za a iya tsara.

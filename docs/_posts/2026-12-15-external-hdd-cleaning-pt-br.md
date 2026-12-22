@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/external-hdd-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52210.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A4%96%E4%BB%98%E3%81%91HDD%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hdd%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O HDD externo é um aparelho que se usa por muito tempo como destino de backup e de vídeos. Mesmo que o objetivo seja só tirar a poeira da superfície, limpar com o aparelho ligado ou esfregar forte com álcool pode acelerar o desgaste. Aqui organizamos, seguindo os manuais dos fabricantes, a ordem para cuidar só da parte externa com segurança.

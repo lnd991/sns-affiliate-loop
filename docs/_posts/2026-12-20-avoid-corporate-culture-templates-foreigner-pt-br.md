@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/20/avoid-corporate-culture-templates-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60128.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20corporate%20culture%20templates&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O estresse com a cultura corporativa japonesa <u>pode ser muito reduzido apenas decidindo os "modelos" de contrato e comunicação</u>. <u>Este artigo é uma informação geral e não é aconselhamento jurídico</u>. Para contratos caros e complexos, consulte um especialista. Para a visão geral, veja o [guia](/sns-affiliate-loop/pt-br/2026/12/20/foreigner-corporate-culture-remote-work/).

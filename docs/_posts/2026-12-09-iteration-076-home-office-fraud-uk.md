@@ -5,8 +5,8 @@ description: "При роботі вдома необхідно протидія
 category: network
 translation_key: iteration-076-home-office-fraud
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
 lang: uk

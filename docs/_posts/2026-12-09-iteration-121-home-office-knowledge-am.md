@@ -9,8 +9,8 @@ permalink: /am/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ሥራና በተጨማሪ ሥራ የሚካሄዱ መረጃዎችና ዕውቀቶች ከጊዜ ጋር እየተከማቹ የሚሄዱ ጠቃሚ ሀብቶች ናቸው። ሥርዓታዊ የመረጃ አስተዳደርና የዕውቀት አስተዳደር በመጠቀም ትምህርትን፣ ሥራንና የፈጠራ ችሎታን የሚያሳድግ አካባቢ ይገነባል። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

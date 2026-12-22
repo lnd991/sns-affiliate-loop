@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
-affiliate_advertiser: "名刺通販ドットコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В рабочих визитных карточках ошибка в данных или недочёт в файле для печати приводят к переделке. Если заранее определить пункты проверки перед заказом, проще управлять корректурой и сроками. Порядок заказа печатной продукции также рассмотрен в материале «Порядок проверки при заказе новогодних открыток для работы». В этой статье есть партнёрская реклама (ссылки на товары).

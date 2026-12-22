@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام کے درمیان سیکھنے کے لیے ای بکس آسان ہے۔ تاہم، صرف پڑھ کر رہ جانے سے بات یاد کم رہتی ہے اور صرف وقت گزرتا ہے۔ یہاں کتاب کے انتخاب سے لے کر نوٹس محفوظ کرنے تک، ایسے طریقوں کا خاکہ ہے جن سے سیکھی ہوئی بات کام میں باقی رہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

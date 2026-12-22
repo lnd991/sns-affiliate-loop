@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pour protéger les données du PC utilisé en télétravail, nous organisons les procédures de sauvegarde et de restauration du système. Windows 11 dispose de fonctions de sauvegarde utilisables dès la configuration initiale. Ici, nous organisons, d'après les directives de Microsoft, la configuration de sauvegarde préalable et les procédures de restauration en cas de problème système. Cet article contient de la publicité d'affiliation (liens produits).

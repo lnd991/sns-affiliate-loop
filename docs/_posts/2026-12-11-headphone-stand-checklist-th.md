@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/headphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=headphone%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อใช้หูฟังที่โต๊ะทำงาน อาจพิจารณานำที่วางหูฟังมาใช้ ก่อนเลือก ควรตรวจสอบตำแหน่งวางและขนาดไว้ก่อนเป็นสำคัญ การใช้งานหูฟัง ดูได้ที่การเลือกชุดหูฟังสำหรับทำงานที่บ้าน และอุปกรณ์รอบโต๊ะทำงาน ดูได้ที่การตรวจสอบก่อนใช้ลำโพงคอมพิวเตอร์

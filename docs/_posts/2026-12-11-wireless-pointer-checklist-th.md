@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20pointer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากตัวชี้หลุดการเชื่อมต่อระหว่างใช้งานหรือไฟเหลือน้อย งานจะหยุดง่าย ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบวิธีเชื่อมต่อและวิธีชาร์จ การตรวจสอบรอบ ๆ การประชุมออนไลน์ดูที่บทความตรวจสอบเสียงการประชุมออนไลน์ และการตั้งค่ากล้องดูที่บทความเว็บแคมในการทำงานที่บ้าน

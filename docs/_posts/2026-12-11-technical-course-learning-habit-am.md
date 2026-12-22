@@ -9,8 +9,8 @@ permalink: /am/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
-affiliate_advertiser: "JTEX"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ሥራ መካከል ቴክኒክ ኮርስ ወይም የርቀት ትምህርት ኮርስ ሲማሩ የትምህርት ጊዜውንና የማስተማሪያ ቁሳቁሶችን አስቀድመው ማረጋገጥ በመንገድ ላይ ከመቆም ይከላከላል። እዚህ ላይ ከመመዝገብ በፊት የሚረጋገጡ ነገሮችንና ሲቀጥሉ የመዝገብ ዘዴን እናብራራለን። የመማሪያ ጊዜን እንዴት ማዋቀር እንደሚቻል የቤት ሥራ የመማሪያ እቅድንም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

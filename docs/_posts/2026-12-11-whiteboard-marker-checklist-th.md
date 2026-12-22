@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/whiteboard-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-322.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=whiteboard%20marker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อมีสิ่งที่ต้องเขียนบนไวท์บอร์ดมากขึ้น อาจพิจารณาซื้อปากกา ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบว่าจะเขียนอะไรและจะลบอย่างไร การเตรียมกระดานดูที่บทความการตรวจสอบก่อนซื้อไวท์บอร์ดสำหรับโต๊ะทำงาน และการจัดการลายที่ลบไม่ออกดูที่บทความการตรวจสอบก่อนซื้อปากกาเคมี

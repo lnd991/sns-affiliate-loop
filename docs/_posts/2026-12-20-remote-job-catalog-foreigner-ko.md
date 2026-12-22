@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-remote-job-catalog/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60687.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20job%20catalog&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택으로 벌 수 있는 직종은 많지 않다는 것은 오해입니다. 실제로는 일본어를 별로 쓰지 않는 일부터, 언어 스킬을 무기로 할 수 있는 일까지 폭이 있습니다. 먼저 12직종을 목록화하고, 자신의 강점과 비교해보세요. 가이드 전체는 [여기](/sns-affiliate-loop/ko/2026/12/20/foreigner-remote-work-guide-overview/)입니다.

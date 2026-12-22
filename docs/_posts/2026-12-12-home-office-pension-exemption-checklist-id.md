@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/home-office-pension-exemption-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-856.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pension%20exemption&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Artikel ini berisi iklan afiliasi (tautan produk).

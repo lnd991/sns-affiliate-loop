@@ -9,8 +9,8 @@ permalink: /th/2026/12/20/foreigner-remote-work-guide-overview/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60497.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20work%20guide%20overview&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 การรู้สึกว่า «วัฒนธรรมนี้ไม่เข้ากับเรา» ตอนทำงานในบริษัทญี่ปุ่น <u>ไม่ใช่ปัญหาความสามารถของคุณ</u> การเลื่อนขั้นตามอายุงาน การขอความเห็นชอบล่วงหน้า การประชุมที่มาก และวงเหล้า ล้วนเป็นธรรมเนียมเฉพาะของบริษัทญี่ปุ่น และสำหรับชาวต่างชาติคือ<u> «กฎโดยปริยาย» ที่ต้องใช้เวลาเรียน</u> การเลือกหารายได้จากที่บ้านโดยไม่อยู่ในองค์กรจึงเป็นหนึ่งในทางเลือกที่สมจริง แทนที่จะฝืนปรับตัวต่อไป

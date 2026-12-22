@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, duduk dalam waktu lama berisiko menimbulkan nyeri pinggang dan postur yang buruk. Berbeda dengan kantor, tidak ada pengelola fasilitas yang menyiapkan kursi, sehingga Anda sendiri perlu memilih dan menyetelnya. Di sini, kami merangkum pemeriksaan dan penyetelan kursi berdasarkan pedoman higiene kerja untuk pekerjaan dengan perangkat informasi dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el trabajo desde casa y en los trabajos secundarios realizados desde casa, el mantenimiento de la motivación y la continuidad determinan los resultados. A diferencia de la oficina, como la autogestión es responsabilidad propia en su totalidad, es importante establecer mecanismos para mantener la motivación. Este artículo contiene publicidad de afiliación (enlaces a productos).

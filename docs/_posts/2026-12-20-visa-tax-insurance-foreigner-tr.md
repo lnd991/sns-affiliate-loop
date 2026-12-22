@@ -9,8 +9,8 @@ permalink: /tr/2026/12/20/visa-tax-insurance-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60770.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20visa%20tax%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışmaya başladığınızda vize, vergi ve sigorta üçlüsü mutlaka karşınıza çıkar. <u>En başta sadece minimum çizgiyi bilirseniz sonradan telaş olmazsınız</u>. Bu yazı genel bilgi içindir, bireysel karar için uzmana danışın. Freelance akışı için [buraya](/sns-affiliate-loop/tr/2026/12/20/freelance-start-foreigner/) göz atın.

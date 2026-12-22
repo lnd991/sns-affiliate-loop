@@ -9,8 +9,8 @@ permalink: /ha/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Idan kana son yin oda don kayan bugu kamar takardun tallata, za ka iya amfani da buga ta yanar gizo. Kafin ka yi oda, yana da muhimmanci ka yanke yadda za ka shirya bayanan asalin rubutu da kuma yadda za ka duba sakamakon ƙarshe. Don buga katunan sabuwar shekara, duba matakan duba buga katunan sabuwar shekara don aiki, kuma don yin oda na katunan kasuwanci, duba matakan yin oda na katunan kasuwanci don aiki. Wannan labarin ya ƙumshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

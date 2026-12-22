@@ -9,8 +9,8 @@ permalink: /ha/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: "弥生のかんたん開業届"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Idan za ka fara aiki a matsayin mai cin gashin kansa, ana buƙatar shirye-shiryen sanarwar da ta shafi fara kasuwanci. Kafin gabatarwa, idan ka duba abubuwan da za a rubuta, wurin gabatarwa, da hanyar ajiyar kwafi, zai fi sauƙi ci gaba da aikin. Don yadda ake fara aikin ƙari a gida, duba Fara Aikin Ƙari a Gida; don tsara abin da ya shafi lissafin kuɗi kuma, duba Ƙididdigar Kuɗin Aiki da Matakan Lissafin Kuɗi na Mai Aiki Kyauta. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

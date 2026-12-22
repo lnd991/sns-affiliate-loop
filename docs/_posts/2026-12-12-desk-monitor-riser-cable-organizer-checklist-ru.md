@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-cable-organizer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1312.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20organizer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если использовать место под мониторной подставкой для короба с проводами, можно собрать удлинитель и адаптеры со стола и привести вид в порядок. Но «влезло» — ещё не всё. В короб входят и выходят кабели, адаптеры нагреваются, а вес монитора приходится на подставку. Заранее измерив имеющийся короб, монитор и стол и сверив их с данными товара, вы реже будете переделывать всё после доставки. О том, как выбрать подставку, читайте в [«Проверке перед покупкой мониторной подставки»](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), о типе, который держит экран, — в «Проверке перед покупкой мониторной стойки», о том, как собрать провода, — в [«Проверке перед покупкой набора для управления проводами»](/sns-affiliate-loop/ru/2026/12/12/desk-cable-management-kit-checklist/), а о выборе самого короба — в [«Проверке перед покупкой настольного короба для проводов»](/sns-affiliate-loop/ru/2026/12/12/desk-cable-box-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

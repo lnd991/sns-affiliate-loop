@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/logistics-warehouse-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-177.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 상품을 판매하는 사업에서는 집에서의 보관이나 발송이 부담이 되는 경우가 있습니다. 물류 창고 이용을 검토하는 경우에는 보관할 상품과 입출고 흐름, 계약 조건을 확인해 두는 것이 중요합니다. 스토어 개설은 [네트 상점 개설의 확인 절차](/sns-affiliate-loop/ko/2026/12/11/online-shop-setup-checklist/), 주소 준비는 [버추얼 오피스 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/virtual-office-address-checklist/) 글도 참고하세요.

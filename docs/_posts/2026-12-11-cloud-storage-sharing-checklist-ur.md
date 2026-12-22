@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام میں فائل شیئر کرتے وقت کلاؤڈ اسٹوریج کی شیئرنگ کے دائرے اور اجازتوں کی ترتیب کی تصدیق کر لینے سے غیر ضروری شیئرنگ یا غلط طریقے سے عوامی ہونے سے بچا جا سکتا ہے۔ یہاں استعمال سے پہلے تصدیق کی جانے والی چیزوں اور استعمال کے دوران کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

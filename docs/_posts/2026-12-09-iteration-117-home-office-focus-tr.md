@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel ortam kısıtlarını ortadan kaldırdı. Bunun yerine kendi konsantrasyonunuzu yönetmek daha önemli hale geldi. Bu makale, konsantrasyonu artıran ve çoklu işlemi önleyen bir ortam ve alışkanlıklar oluşturma yollarını önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
 

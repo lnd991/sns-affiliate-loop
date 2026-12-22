@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-hybrid-side-job/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60575.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20hybrid%20side%20job&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 갑자기 회사를 그만두고 독립할 필요는 없습니다. 회사원의 안정을 남기면서 재택으로 부업하는 '하이브리드'는 외국인에게 가장 리스크가 낮은 시작 방법입니다. 4가지 모델의 전체 그림은 [여기](/sns-affiliate-loop/ko/2026/12/20/foreigner-remote-work-4-models/)를 참고하세요.

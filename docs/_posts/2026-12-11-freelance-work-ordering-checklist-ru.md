@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
-affiliate_advertiser: "ココナラ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда вы заказываете на стороне создание сайтов, дизайн, написание текстов, видеопроизводство и т. п., предварительная проработка требований и условий помогает избежать расхождений в понимании. Здесь собраны пункты для проверки при заказе и то, что стоит записать в текст заявки. В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
-affiliate_advertiser: "名刺通販ドットコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartvizitlerde basılacak bilgilerde hata veya baskıya hazır verilerde eksiklik varsa yeniden basılması gerekir. Siparişten önce nelerin kontrol edileceğini belirlemek, prova ve teslim tarihi yönetimini kolaylaştırır. Basılı ürünlerin sipariş prosedürü [İş yılbaşı kartı baskısı kontrol adımları](/sns-affiliate-loop/tr/2026/12/11/business-new-year-card-printing/) yazısında da ele alınmaktadır.

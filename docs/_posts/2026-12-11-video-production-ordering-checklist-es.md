@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si utiliza vídeos para presentar o explicar su actividad, es posible que encargue la producción a un proveedor externo. Antes de encargarlo, es importante decidir el objetivo y los materiales necesarios, la duración y el plazo de entrega. En cuanto al procedimiento general de subcontratación, consulte t[Procedimiento para encargar la externalización del cálculo de nómina: comprobación del alcance del trabajo y cómo proceder](/sns-affiliate-loop/es/2026/12/11/payroll-outsourcing-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

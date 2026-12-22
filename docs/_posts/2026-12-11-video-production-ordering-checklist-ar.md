@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند استخدام الفيديو في إرشادات أو شرح الأعمال، قد تطلب إنتاجه من جهة خارجية. ومن المهم قبل الطلب تحديد الهدف والمواد اللازمة وطول الفيديو وموعد التسليم. وللاطلاع على الطريقة العامة للتعاقد الخارجي، يُرجى الرجوع أيضًا إلى خطوات التأكيد عند إسناد العمل إلى جهة خارجية، ولتخطيط النشر إلى كيفية تنفيذ تسويق المحتوى. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

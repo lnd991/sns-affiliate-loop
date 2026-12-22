@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/webcam-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-362.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Trước khi chọn đèn webcam, nếu bạn viết ra phạm vi muốn chiếu sáng đến đâu và gắn lên camera hay màn hình như thế nào thì việc kiểm tra sẽ thuận hơn. Vị trí khuôn mặt thay đổi tùy tư thế ngồi, nên đừng cố định mà hãy xem thử có thể thử nghiệm khi đang ngồi thật không. Về kiểm tra phần gắn, hãy tham khảo bài [Kiểm tra trước khi dùng nắp che webcam](/sns-affiliate-loop/vi/2026/12/11/webcam-cover-checklist/); về đèn quanh màn hình, hãy xem bài «Kiểm tra trước khi dùng thanh đèn màn hình».

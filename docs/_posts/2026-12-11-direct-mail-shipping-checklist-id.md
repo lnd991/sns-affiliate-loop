@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat mengirim pemberitahuan atau surat serupa secara massal, pekerjaan pengiriman terkadang diserahkan ke pihak eksternal. Sebelum memesan, penting untuk menentukan jenis kiriman, penanganan data tujuan, dan waktu pengiriman. Untuk pemberitahuan melalui email, lihat juga pemeriksaan sebelum menggunakan pengiriman email; untuk penyimpanan dan pengiriman barang, lihat juga pemeriksaan sebelum menggunakan gudang logistik. Artikel ini berisi iklan afiliasi (tautan produk).

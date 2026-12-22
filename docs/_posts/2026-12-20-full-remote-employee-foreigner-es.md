@@ -9,8 +9,8 @@ permalink: /es/2026/12/20/full-remote-employee-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60554.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20full%20remote%20employee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ser empleado a tiempo completo totalmente en remoto es una forma de trabajo que permite compaginar ingresos estables y teletrabajo. En este artículo se resume, orientado a extranjeros, desde cómo buscar ofertas de trabajo en casa hasta la preparación de la entrevista. Para la comparación con otras formas de trabajo, consulte el [artículo comparativo de los 4 modelos](/sns-affiliate-loop/es/2026/12/20/remote-work-4-models-foreigner/).

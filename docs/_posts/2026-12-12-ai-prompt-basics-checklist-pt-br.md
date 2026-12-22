@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt%20basics&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando a instrução à IA não funciona, a causa costuma ser a «falta de informação passada» mais do que a capacidade da IA. Se você conferir os 6 pontos a seguir, de cima para baixo, antes de apertar o botão de envio, reduz as refações.

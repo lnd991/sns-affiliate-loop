@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao conduzir o trabalho com clientes no home office, surgem tarefas de envio e troca de contratos. Mesmo ao usar contratos eletrônicos, é importante confirmar antes da assinatura o conteúdo acordado com a outra parte, o método de verificação de identidade e a forma de guarda após a celebração. Para saber como conduzir o atendimento ao cliente, consulte também o artigo sobre atendimento a clientes no home office; para a organização da parte de faturamento, consulte também o artigo sobre contabilização de despesas e procedimento de faturamento para freelancers. Este artigo contém anúncios de afiliados (links de produtos).

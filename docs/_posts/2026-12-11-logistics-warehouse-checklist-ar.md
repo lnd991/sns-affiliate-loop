@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 في الأعمال التي تبيع المنتجات، قد يصبح التخزين والشحن في المنزل عبئًا. وعند التفكير في استخدام مستودع لوجستي، من المهم التحقق من المنتجات التي ستُخزَّن ومسار إدخال المخزون وإخراجه وشروط العقد. أما بشأن فتح متجر، فراجع إجراءات التحقق عند إنشاء متجر إلكتروني، وبشأن تجهيز العنوان، فراجع التحقق قبل استخدام المكتب الافتراضي. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

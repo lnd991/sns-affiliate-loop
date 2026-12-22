@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Textos de trabalho podem ser revisados e corrigidos depois de escritos, o que evita erros e trechos difíceis de ler. O mesmo fluxo de verificação vale tanto para textos de divulgação quanto para a comunicação com clientes. Para o planejamento do conteúdo da comunicação, veja também como conduzir o marketing de conteúdo; para o atendimento ao cliente, veja também atendimento a clientes no trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).

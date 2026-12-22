@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=case%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อพกพาเอกสาร บางครั้งต้องการเลือกสิ่งที่ปิดได้เพื่อไม่ให้เนื้อหาข้างในกระจัดกระจาย แฟ้มกล่องเอกสารนั้นใช้งานสะดวกหรือไม่ขึ้นอยู่กับว่าชนิดของตัวล็อกและมีฉากกั้นภายในหรือไม่เข้ากันหรือเปล่า วิธีรวมเอกสารบาง ๆ ดูได้ที่[การตรวจสอบก่อนใช้ซองใสเอกสาร](/sns-affiliate-loop/th/2026/12/11/clear-holder-checklist/) และวิธีเก็บจำนวนมากดูได้ที่การตรวจสอบก่อนใช้กล่องเอกสาร

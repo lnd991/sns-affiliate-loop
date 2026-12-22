@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام میں استعمال ہونے والے پی سی، مانیٹر، پرنٹر وغیرہ پیریفرل کی بجلی اور ساکٹ کا انتخاب، اور محفوظ وائرنگ کے نکات ترتیب دیے گئے ہیں۔ گھریلو ساکٹ کی گنجائش سے زیادہ آلات لگانے سے حد سے زیادہ گرمی اور آگ کا خطرہ ہوتا ہے۔ یہاں برقی حفاظت کی بنیادی معلومات اور گھر کے دفتر کے لیے موزوں وائرنگ آلات کے انتخاب کا طریقہ پیش کیا گیا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

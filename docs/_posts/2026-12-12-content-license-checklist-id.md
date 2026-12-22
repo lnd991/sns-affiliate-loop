@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/content-license-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-842.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20license&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Gambar dan teks mudah didapat dari hasil pencarian atau halaman distribusi. Namun, «bisa dilihat» atau «bisa diunduh» berbeda dengan «bisa dipakai di materi atau situs sendiri». Dengan membuka syarat dan lisensi dari sumber distribusi sebelum dipakai, serta memastikan syarat penggunaan, pengolahan, dan kredit, penggantian atau permintaan maaf setelah publikasi dapat dikurangi. Jika materi dipakai untuk video atau thumbnail, lihat Daftar periksa sebelum membuat thumbnail video; untuk pekerjaan yang menerima materi dari klien, [Daftar periksa sebelum kontrak untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).

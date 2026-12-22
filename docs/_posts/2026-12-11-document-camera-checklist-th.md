@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=document%20camera&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการฉายเอกสารหรือสิ่งของขึ้นหน้าจอ อาจพิจารณานำกล้องถ่ายเอกสารมาใช้ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบสถานที่วางและวิธีเชื่อมต่อไว้ล่วงหน้า วิธีเลือกอุปกรณ์ที่จะเชื่อมต่อดูได้จากบทความเว็บแคมสำหรับการทำงานที่บ้าน และการเตรียมพร้อมสำหรับอ่านเอกสารดูได้จากบทความการตรวจสอบก่อนใช้เครื่องสแกนเนอร์

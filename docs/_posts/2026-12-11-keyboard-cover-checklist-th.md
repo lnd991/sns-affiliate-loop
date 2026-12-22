@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องคลุมคีย์บอร์ดเวลาที่ไม่ใช้งาน อาจพิจารณาซื้อฝาครอบคีย์บอร์ด ก่อนเลือก สิ่งสำคัญคือตรวจขนาดและวิธีติดตั้งให้ดี วิธีเลือกอุปกรณ์อินพุตดูได้ในบทความเมาส์และคีย์บอร์ดของการทำงานที่บ้าน และการจัดวางบนโต๊ะดูได้ในบทความการจัดระเบียบโต๊ะของการทำงานที่บ้าน

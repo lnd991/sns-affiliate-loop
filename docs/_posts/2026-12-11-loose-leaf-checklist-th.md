@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/loose-leaf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=loose%20leaf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อใช้สมุดแบบสลับหน้าได้ จะเปลี่ยนลำดับหรือเขียนใหม่ได้ง่ายขึ้น สำหรับกระดาษลูสลีฟ ความสบายในการพลิกหน้าขึ้นอยู่กับว่าระยะห่างรูตรงกับที่เย็บหรือไม่ การเลือกสมุดทั้งเล่มอธิบายไว้ในบทความเกี่ยวกับสมุดโน้ตก่อนซื้อ และปากกาสำหรับเขียนอธิบายไว้ในบทความเกี่ยวกับปากกาลูกลื่นก่อนซื้อ

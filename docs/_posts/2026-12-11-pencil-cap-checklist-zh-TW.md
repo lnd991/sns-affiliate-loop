@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
 sponsor_unit: "eqhaffiliate: true"
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=pencil%20cap&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

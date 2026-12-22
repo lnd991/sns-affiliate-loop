@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20repeater&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi xem lại phạm vi phủ sóng không dây ở nhà hay nơi làm việc, bạn có thể cân nhắc dùng bộ lặp Wi-Fi. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và thiết bị sẽ kết nối. Đồng thời hãy tham khảo thêm bài «Kiểm tra trước khi dùng Wi-Fi dạng lưới (mesh)» và bài «Kiểm tra trước khi dùng router Wi-Fi di động».

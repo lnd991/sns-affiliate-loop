@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/iteration-144-web-meeting-audio-check/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-144.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=web%20meeting%20audio%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 화상회의에서 "잘 안 들린다"고 느꼈을 때 원인은 자신의 음성 환경에 있는 경우와 상대방 쪽이나 회선에 있는 경우가 있습니다. 무작정 기기를 바꾸기 전에 원인을 4가지로 나눠 순서대로 확인하면 고쳐야 할 부분이 보입니다. 여기서는 회의 전과 회의 중에 할 수 있는 원인 분리 절차를 정리합니다.

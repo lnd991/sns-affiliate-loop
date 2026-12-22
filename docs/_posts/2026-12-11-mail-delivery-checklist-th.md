@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 การทำงานที่บ้านและงานเสริมอาจต้องส่งคำแนะนำถึงผู้อ่านหรือลูกค้าทางอีเมล ก่อนใช้บริการส่งอีเมล สิ่งสำคัญคือต้องตรวจสอบแหล่งที่มาของรายชื่อผู้รับ วิธีขอความยินยอม และขั้นตอนการยกเลิกรับไว้ล่วงหน้า การวางแผนเนื้อหาที่จะเผยแพร่ ดูบทความวิธีดำเนินการตลาดเนื้อหา และการบันทึกการตอบลูกค้า ดูบทความการรับมือลูกค้าสำหรับงานที่บ้าน ประกอบด้วย

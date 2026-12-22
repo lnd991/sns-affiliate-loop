@@ -9,8 +9,8 @@ permalink: /th/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=affiliate%20advertising&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 โฆษณาพันธมิตรควรทำให้ผู้อ่านอยู่ในสภาพที่เลือกได้ด้วยตนเองและอย่างมีเหตุผล สิ่งสำคัญคือต้องแยกให้ชัดว่าบทความมีโฆษณา ส่วนใดที่ยืนยันข้อเท็จจริงได้แล้ว เหตุผลของคำแนะนำ และเงื่อนไขที่ยังไม่ได้ตรวจสอบ ที่นี่จะไม่แนะนำสินค้าหรือบริการใดเป็นการเฉพาะ แต่จะสรุปลำดับการตรวจสอบก่อนเผยแพร่ หากบทความนี้เองก็มีโฆษณาแสดงอยู่ โปรดแยกการพิจารณาโฆษณาออกจากบทความ

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20cooling%20pad&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อใช้แล็ปท็อปเป็นเวลานาน อาจพิจารณานำแท่นระบายความร้อนมาใช้ ก่อนเลือก ควรตรวจสอบตำแหน่งช่องระบายอากาศของแล็ปท็อปและสถานที่วางไว้ล่วงหน้า การตรวจสอบความสูงและวิธีวางอธิบายไว้ใน[ขาตั้งแล็ปท็อปก่อนซื้อ](/sns-affiliate-loop/th/2026/12/11/laptop-stand-checklist/) และฐานของสถานที่วางอธิบายไว้ในบทความเกี่ยวกับแผ่นรองโต๊ะก่อนซื้อ

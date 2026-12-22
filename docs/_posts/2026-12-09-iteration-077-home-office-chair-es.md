@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al trabajar desde casa, si se permanece sentado durante períodos prolongados aumenta el riesgo de dolor lumbar y de alteración de la postura. A diferencia de la oficina, no hay un responsable de la gestión de las instalaciones que la prepare, por lo que la propia persona usuaria debe elegir y configurar la silla. A partir de la Guía del Ministerio de Salud, Trabajo y Bienestar de Japón para la higiene laboral en el trabajo con equipos de información, se organizan la comprobación y la configuración de la silla. Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무의 정착으로 집의 네트워크 환경이 일의 기반이 됩니다. 적절한 보안 대책과 VPN의 활용으로 업무 데이터의 보호와 안전한 리모트 접속 환경을 구축합니다.

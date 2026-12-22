@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/keyboard-tray-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52214.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20tray%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Digitando com o teclado direto no tampo, pode aparecer o desconforto de o ombro subir, o pulso dobrar para trás e o mouse ficar longe. A bandeja de teclado é um dos meios de ajuste para esses casos, mas não resolve só por instalar; se a altura ou a largura não combinam, nasce outro esforço. Aqui, com base no material de estações de trabalho de computador da OSHA (órgão de segurança e saúde no trabalho dos Estados Unidos), organizamos os passos para confirmar na ordem: altura, ângulo, largura, interferência e espaço dos pés.

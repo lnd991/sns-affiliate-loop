@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-image-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52187.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20data%20prep&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A geração de imagens por IA não recebe apenas um prompt. Situações como editar fotos existentes ou combinar imagens de referência de pessoas e produtos, usando material que você tem em mãos, aumentaram. Se nomes e formatos do material estiverem bagunçados, não se sabe qual imagem tem qual papel e as refazimentos aumentam. Aqui reunimos o procedimento de organizar os dados antes de passar, divididos em quatro grupos: "uso e saída, papel do material, formato e tamanho, direitos e registro".

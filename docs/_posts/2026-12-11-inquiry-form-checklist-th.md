@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ในเว็บไซต์งานเสริมหรือหน้าแนะนำงาน แบบฟอร์มสอบถามถูกใช้เป็นช่องทางติดต่อ ก่อนติดตั้งแบบฟอร์ม สิ่งสำคัญคือกำหนดรายการที่จะเก็บ วิธีจัดการข้อมูลส่วนบุคคล และการตอบกลับหลังได้รับข้อความ การตรวจสอบก่อนเปิดเว็บไซต์ดูได้ในบทความสิ่งที่ต้องตรวจก่อนเปิดเว็บไซต์สำหรับงานเสริม และการบันทึกการตอบลูกค้าดูได้ในบทความการรับมือลูกค้าของการทำงานที่บ้าน

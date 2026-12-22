@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-cable-box-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-481.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20cable%20box&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда удлинитель и адаптеры разбросаны по столу, уборка и замена кабелей отнимают время. Коробка для кабелей упорядочивает внешний вид, но если набить её, не думая об отводе тепла и удобстве доступа, тепло скапливается, а кабели трудно вытянуть. Об упорядочивании кабелей читайте в материале [«Проверка перед покупкой держателя для кабелей»](/sns-affiliate-loop/ru/2026/12/11/cable-holder-checklist/), об обеспечении питания — в материале [«Проверка перед покупкой удлинителя с розетками»](/sns-affiliate-loop/ru/2026/12/11/power-tap-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

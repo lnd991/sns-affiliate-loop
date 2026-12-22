@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao usar um PC de trabalho em casa, manter o sistema operacional e os softwares atualizados é importante como medida de segurança. Em especial após o fim do suporte do Windows 10, é necessária a migração para o Windows 11 e a verificação de atualizações. Aqui organizamos o procedimento de atualização do PC no home office com base na situação de suporte e na política de atualizações da Microsoft. Este artigo contém anúncios de afiliados (links de produtos).

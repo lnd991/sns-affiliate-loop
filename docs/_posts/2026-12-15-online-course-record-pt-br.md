@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52111.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nos cursos online, e comum o certificado ficar no e-mail, o recibo na fatura do cartao e as anotacoes em outro aplicativo. Quando depois voce precisa usar "o que estudou" para explicar no trabalho ou na declaracao, se os registros estiverem espalhados, so achar tudo leva tempo. Decida antes o que guardar e organize na ordem: antes, durante e apos a conclusao.

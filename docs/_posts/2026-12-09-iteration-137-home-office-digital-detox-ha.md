@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A aikin gida da aikin ƙari na zama a gida, lokacin kallon allo yakan yi tsawo. Anan za mu ba da shawarar tsarkakewa daga dijital da yadda ake daidaitawa, don daidaita dangantaka mai lafiya da allo. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

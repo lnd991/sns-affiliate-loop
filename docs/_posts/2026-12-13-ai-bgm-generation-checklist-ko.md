@@ -13,8 +13,8 @@ image: "/assets/img/post-9090.svg"
 
 
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20bgm%20generation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.

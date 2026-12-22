@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업에서의 재택 작업은 사무실에 비해 스트레스 요인이 다른 경우가 있습니다. 장시간의 화면 작업, 고독감, 과도한 책임감, 환경 요인 등으로부터 스트레스나 심신의 불조를 막기 위한 관리와 웰니스 향상이 필요합니다.

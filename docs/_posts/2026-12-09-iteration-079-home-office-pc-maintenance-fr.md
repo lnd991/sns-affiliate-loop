@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Lorsque vous utilisez un PC professionnel en télétravail, les mises à jour du système d'exploitation et des logiciels sont importantes pour la sécurité. Surtout après la fin du support de Windows 10, vous devrez migrer vers Windows 11 et vérifier les mises à jour. Cet article organise, à partir de l'état du support Microsoft et de la politique de mise à jour, la procédure de mise à jour du PC en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 

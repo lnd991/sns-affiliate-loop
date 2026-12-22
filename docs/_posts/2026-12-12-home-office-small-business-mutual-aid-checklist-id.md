@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/home-office-small-business-mutual-aid-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-859.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E5%85%B1%E6%B8%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=small%20business%20mutual%20aid&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Artikel ini berisi iklan afiliasi (tautan produk).

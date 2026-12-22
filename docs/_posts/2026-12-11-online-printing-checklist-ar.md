@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند طلب مطبوعات مثل المنشورات، قد تُستخدم الطباعة عبر الإنترنت. ومن المهم قبل الطلب تحديد تجهيز بيانات المخطوطة وطريقة تأكيد التشطيب. يُرجى الرجوع أيضًا إلى إجراءات تأكيد طباعة بطاقات السنة الجديدة اليابانية للعمل وإجراءات طلب بطاقات الأعمال للعمل. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

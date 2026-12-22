@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ter um pouco de verde na mesa ajuda a mudar o ânimo quando você desvia o olhar da tela. Por outro lado, se o local de colocação ou o controle da rega estiverem errados, as folhas podem se danificar, e a terra ou a água podem sujar a mesa. Aqui organizamos como pensar ao colocar plantas na mesa de trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).

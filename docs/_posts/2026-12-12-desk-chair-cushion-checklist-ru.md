@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-chair-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-977.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20chair%20cushion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда вы долго сидите на стуле, сиденье может оказаться жёстким и причинять боль, а может, наоборот, слишком проминаться и портить осанку. В таком случае задумываются о подушке для кресла, но если жёсткость или толщина не подходят к вашему сиденью, сидеть становится только неудобнее. Перед покупкой измерьте состояние текущего сиденья и высоту, на которой вы сидите. О нагрузке на поясницу см. [«Что проверить перед покупкой поясничной поддержки для кресла»](/sns-affiliate-loop/ru/2026/12/12/chair-lumbar-support-checklist/), о нагрузке на локти — [«Что проверить перед покупкой накладок на подлокотники кресла»](/sns-affiliate-loop/ru/2026/12/12/chair-armrest-pad-checklist/), а о высоте под ногами — «Как выбрать подставку для ног: что проверить перед покупкой». В этой статье есть партнёрская реклама (ссылки на товары).

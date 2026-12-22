@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При использовании рабочего ПК дома обновление ОС и программного обеспечения важно как мера безопасности. Особенно после окончания поддержки Windows 10 необходим переход на Windows 11 и проверка обновлений. Ниже порядок обновления ПК при работе из дома приведён на основе статуса поддержки и политики обновлений Microsoft. В этой статье есть партнёрская реклама (ссылки на товары).

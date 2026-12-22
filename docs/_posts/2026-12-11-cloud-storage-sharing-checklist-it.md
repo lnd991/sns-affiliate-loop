@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si condividono file lavorando da casa, verificare in anticipo l'ambito di condivisione e le impostazioni dei permessi del cloud storage aiuta a evitare condivisioni superflue o pubblicazioni errate. Qui riassumiamo gli elementi da verificare prima dell'uso e la procedura di controllo durante l'operatività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

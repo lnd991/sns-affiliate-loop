@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sesli kitap, yolculuk sırasında veya görevler arasında bir kitabın içeriğini dinleme yöntemidir. Hiçbir şey aklınızda kalmadan yalnızca dinlemeyi bitirmemek için ne zaman dinleyeceğinizi ve nasıl not alacağınızı önceden belirlemek, içeriği işinize uygulamanızı kolaylaştırır. Kâğıt ve elektronik kitap okuma alışkanlıkları için e-kitaplarla öğrenmeye devam etme ipuçlarına, çalışma planı için evden çalışma öğrenim planına bakabilirsiniz.

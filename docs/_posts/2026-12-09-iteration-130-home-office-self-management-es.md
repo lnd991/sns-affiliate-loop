@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el trabajo desde casa como teletrabajo o actividad secundaria, la autogestión y la capacidad de continuidad determinan los resultados. A diferencia de la oficina, como la autogestión recae por completo en responsabilidad propia, es importante establecer un sistema de autogestión. Este artículo contiene publicidad de afiliación (enlaces a productos).

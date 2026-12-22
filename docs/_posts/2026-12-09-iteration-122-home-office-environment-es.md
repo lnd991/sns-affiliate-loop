@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el teletrabajo y el trabajo secundario, tratar de lograr al mismo tiempo concentración y creatividad en un único lugar muestra la importancia del diseño del entorno. Diseñar de forma integral el entorno de trabajo en casa permite aumentar la productividad y la creatividad. Este artículo contiene publicidad de afiliación (enlaces a productos).

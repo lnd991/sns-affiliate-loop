@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/storage-rack-load-limit/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52061.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "오피스닷컴"
+affiliate_link: "https://www.amazon.co.jp/s?k=storage%20rack%20load%20limit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 수납 랙은 "몇 단인가"보다 "얼마나 떠받칠 수 있는가"로 고르면 놓은 뒤의 불안이 줄어듭니다. 기기나 책을 올린 뒤에 휘어짐을 눈치채면 늦으므로, 올리기 전에 내하중 표기를 읽읍시다. 여기서는 표기의 읽는 방법과 설치 전 확인 절차를 정리합니다.

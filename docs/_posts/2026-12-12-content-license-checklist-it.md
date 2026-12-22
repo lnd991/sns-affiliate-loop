@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/content-license-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-842.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20license&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 

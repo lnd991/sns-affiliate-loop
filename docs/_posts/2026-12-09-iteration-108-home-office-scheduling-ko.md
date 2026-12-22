@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서는 출퇴근의 구분이 없는 만큼 시간의 사용이 스스로에게 맡겨집니다. 예정을 너무 채워도, 반대로 아무것도 정하지 않아도 집중은 이어지지 않습니다. 여기서는 하루의 짜는 방법과 집중을 방해하는 요인의 줄이는 방법을 정리합니다.

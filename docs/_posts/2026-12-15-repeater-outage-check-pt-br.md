@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/repeater-outage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52223.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20outage%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o repetidor colocado para estender o Wi-Fi pela casa comeca a falhar, fica tentando suspeitar do aparelho principal e da linha. Mas o repetidor e apenas um salto entre o aparelho principal e o terminal. O caminho mais curto e isolar na ordem: esta conectado ao repetidor, esta recebendo o sinal do aparelho principal, ou o problema esta na linha.

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업으로 수입을 얻는 프리랜서에게 경비 계상과 청구 절차는 사업을 지키는 중요한 실무입니다. 적절한 경비 계상과 원활한 청구 흐름은 세무상의 문제나 사업 운영상의 혼란을 막습니다. 재택근무에서의 경비 관리와 청구 절차의 실무를 제안합니다.

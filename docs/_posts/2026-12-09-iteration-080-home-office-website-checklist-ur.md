@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 سائیڈ بزنس یا انفرادی کاروبار میں ہوم پیج کھولنے کی صورت میں، صرف ڈیزائن ہی نہیں بلکہ یہ بھی پہلے طے کریں کہ کس مقصد کے لیے، کس کو، کیا بتانا ہے، اس سے بنانے اور چلانے میں بعد میں کی جانے والی ٹھیک ٹھاک کمی ہو سکتی ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

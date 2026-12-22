@@ -9,8 +9,8 @@ permalink: /de/2026/12/20/foreigner-remote-job-catalog/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60680.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20job%20catalog&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 „Es gibt kaum Berufe, mit denen man von zu Hause verdienen kann" – das ist ein Irrtum. Tatsächlich reicht die Spanne von Jobs mit wenig Japanisch bis zu Jobs, in denen Sprachkenntnisse zur Waffe werden. Zuerst 12 Berufe auflisten und mit den eigenen Stärken vergleichen. Den gesamten Leitfaden finden Sie [hier](/sns-affiliate-loop/de/2026/12/20/foreigner-remote-work-guide-overview/).

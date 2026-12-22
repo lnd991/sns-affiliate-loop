@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Аудиокниги — это способ слушать содержание книг во время поездок или в перерывах между делами. Чтобы прослушивание не заканчивалось просто прослушиванием, заранее определите время для слушания и способ ведения заметок — так содержание легче применить в работе. О привычке читать бумажные и электронные книги см. также [Как продолжать учиться с электронными книгами — чтение и заметки при работе из дома](/sns-affiliate-loop/ru/2026/12/11/ebook-learning-habit/), а о плане обучения — [План обучения при работе из дома — как продолжать расти в навыках](/sns-affiliate-loop/ru/2026/12/09/iteration-140-home-office-learning-plan/). В этой статье есть партнёрская реклама (ссылки на товары).

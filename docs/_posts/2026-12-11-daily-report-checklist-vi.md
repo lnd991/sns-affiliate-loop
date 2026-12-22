@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=daily%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ghi lại một bản ngắn gọn vào cuối ngày giúp bạn dễ sắp xếp công việc cho sáng hôm sau. Nhật báo công việc sẽ duy trì được lâu nếu bạn quyết định trước ghi điều gì ở thời điểm nào và giữ lại những gì cho ngày mai. Về cách tổng hợp theo tuần, hãy xem bài kiểm tra trước khi áp dụng báo cáo tuần; về ghi chép cuộc họp, hãy xem thêm bài kiểm tra trước khi áp dụng biên bản họp.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pada situs web untuk pekerjaan sampingan atau halaman informasi pekerjaan, formulir kontak digunakan sebagai sarana komunikasi. Sebelum memasang formulir, penting untuk menetapkan kolom yang dikumpulkan, penanganan informasi pribadi, dan respons setelah pengiriman. Untuk pemeriksaan sebelum membuka situs web, lihat juga hal yang perlu diperiksa sebelum membuka situs web untuk pekerjaan sampingan; untuk mencatat penanganan klien, lihat juga respons klien saat kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).

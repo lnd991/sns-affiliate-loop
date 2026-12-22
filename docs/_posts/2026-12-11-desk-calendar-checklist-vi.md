@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi cần xem ngày tháng ở bàn làm việc, bạn có thể cân nhắc mua lịch để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và độ lớn của phần hiển thị. Về thiết bị xem giờ, hãy xem [Trước khi mua đồng hồ để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-clock-checklist/); về sắp xếp quanh bàn làm việc, hãy xem thêm bài sắp xếp bàn làm việc khi làm việc tại nhà.

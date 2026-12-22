@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-data-prep/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52189.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20data%20prep&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o resultado da tradução por IA fica estranho, a causa frequentemente não está só na tradução, mas no original passado. Só arrumar o original em textos curtos, definir os termos e respeitar a posição dos símbolos já facilita conferir a tradução. Reunimos o procedimento de organização antes de passar à tradução por IA.

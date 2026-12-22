@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 작업 환경은 한 번 정리하면 끝이 아닙니다. 의자의 앉는 느낌이 바뀌거나, 모니터를 늘리거나, 계절로 옷차림이 바뀌면 맞던 설정이 맞지 않게 됩니다. 여기서는 정기적으로 점검할 때의 확인 항목을 정리합니다.

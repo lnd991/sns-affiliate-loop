@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
-affiliate_advertiser: "クラウディア"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무나 부업으로 수입을 얻는 사람도 많지만, 부업을 새로 시작하는 경우 준비와 환경 만들기가 중요합니다. 재택에서 부업을 시작하기 위한 첫걸음과 개업 준비의 기본을 제안합니다.

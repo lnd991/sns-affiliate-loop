@@ -9,8 +9,8 @@ permalink: /fa/2026/12/20/foreigner-remote-work-guide-overview/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60203.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20work%20guide%20overview&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 اینکه در شرکت ژاپنی کار می‌کنید و احساس می‌کنید «فرهنگ سازگار نیست»، <u>مشکل توانایی شما نیست</u>. ارشدیت بر اساس سابقه، مذاکره مقدماتی (نِماواشی)، جلسات زیاد، مهمانی‌های نوشیدن ― این‌ها رسوم خاص شرکت‌های ژاپنی هستند و برای خارجی‌ها <u>«قواعد نانوشته‌ای» هستند که یادگیریشان زمان می‌برد</u>. به‌جای اینکه به‌زور دائماً هماهنگ شوید، انتخاب مسیر کسب درآمد از خانه بدون تعلق به سازمان یکی از گزینه‌های واقع‌بینانه است.

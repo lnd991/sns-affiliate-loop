@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=procedure&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากต้องทำงานเดิมซ้ำหลายครั้ง การบันทึกไว้เป็นคู่มือขั้นตอนการทำงานจะช่วยให้ได้ผลลัพธ์เดิมซ้ำได้ง่ายแม้ผู้รับผิดชอบเปลี่ยนไป ก่อนเริ่มเขียน หากกำหนดไว้ก่อนว่าจะเขียนงานใดถึงงานใดเป็นขั้นตอนเดียว และจะแทรกจังหวะตรวจสอบไว้ตรงไหน จะช่วยลดความยุ่งยากในการแก้ไขภายหลัง การจัดระเบียบบันทึกประจำวันดูได้จากการตรวจสอบก่อนใช้รายงานประจำวัน และการเรียบเรียงลำดับการสื่อสารดูได้จาก[การตรวจสอบก่อนใช้รายงาน](/sns-affiliate-loop/th/2026/12/11/report-checklist/)

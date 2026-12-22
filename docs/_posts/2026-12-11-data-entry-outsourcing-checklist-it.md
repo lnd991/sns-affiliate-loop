@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando il lavoro di inserimento dei documenti aumenta, può capitare di valutare di affidarlo a un fornitore esterno. Prima di ordinare è importante decidere l'ambito delle attività, il formato di inserimento e il metodo di controllo. Per come procedere in generale con l'esternalizzazione consulta anche [Procedura di isolamento quando la linea è lenta nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-network-slow-troubleshooting/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

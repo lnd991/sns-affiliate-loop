@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi muốn che bàn phím lúc không dùng, bạn có thể cân nhắc dùng nắp bọc bàn phím. Trước khi chọn, điều quan trọng là xác nhận kích thước và cách gắn. Cách chọn thiết bị nhập có ở bài chuột và bàn phím khi làm việc tại nhà, cách bố trí trên bàn có ở bài sắp xếp bàn làm việc khi làm việc tại nhà.

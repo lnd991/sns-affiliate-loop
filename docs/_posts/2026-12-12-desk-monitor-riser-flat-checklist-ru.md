@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-flat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1153.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20flat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Плоская подставка под монитор - это ровная полка, которая немного поднимает экран и позволяет убрать под неё клавиатуру и мелочи. У многих моделей низкие ножки, и их просто ставят на стол, но тонкая полка прогибается под нагрузкой в центре, а сдвинутая к краю становится неустойчивой. Если перед покупкой сверить площадь стола, вес вещей, уровень глаз сидя и устойчивость подставки с фактическими измерениями, после установки придётся меньше переделывать. О подъёме экрана см. [«Что проверить перед установкой подставки под монитор»](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), о весе и питании вокруг стола - [«Контрольный список по допустимой нагрузке и питанию рабочего места»](/sns-affiliate-loop/ru/2026/12/12/desk-load-capacity-checklist/), а о выборе подставки под экран - «Что проверить перед установкой стойки для монитора». В этой статье есть партнёрская реклама (ссылки на товары).

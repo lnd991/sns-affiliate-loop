@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/smartphone-charging-slow/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53010.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%85%85%E9%9B%BB%E5%99%A8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=smartphone%20charging%20slow&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando a carga demora mais do que antes, podem estar envolvidos a combinacao de cabo e carregador, a fonte de alimentacao e a temperatura do aparelho. Antes de comprar um carregador novo, mude a combinacao que voce tem a mao e compare.

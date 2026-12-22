@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Idan ana amfani da PC na aiki a gida, sabuntawar OS da manhaja yana da muhimmanci a matsayin matakin tsaro. Musamman bayan ƙarshen tallafin Windows 10, ana buƙatar ƙaura zuwa Windows 11 da kuma duba sabuntawa. Anan, bisa yanayin tallafi da manufar sabuntawa ta Microsoft, an tsara tsarin sabunta PC a aikin gida. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

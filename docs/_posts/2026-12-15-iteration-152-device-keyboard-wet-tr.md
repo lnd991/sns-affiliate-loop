@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/iteration-152-device-keyboard-wet/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51008.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20keyboard%20wet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Masada içecek dökülüp klavyeye geldiğinde önce bezle silmek gelir içimizden. Oysa ilk yapılması gereken, silmekten çok elektriği kesmektir. Apple, sıvı algılandığında sistemin hemen kapatılması ve tüm güç kaynaklarından ayrılması gerektiğini bildirir. Burada döküldüğü andan tekrar kullanıma kadar olan adımları düzenliyoruz.

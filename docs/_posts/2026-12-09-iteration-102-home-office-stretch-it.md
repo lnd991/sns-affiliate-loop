@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Quando la stessa postura continua durante il lavoro da casa, le tensioni tendono ad accumularsi su spalle, collo e schiena. Lo stretching si può iniziare anche senza attrezzatura speciale, ma se si ha dolore o una patologia di base il presupposto è non forzare. Qui organizziamo i movimenti che si possono fare durante le pause del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 

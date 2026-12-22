@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
 sponsor_unit: "fhvaffiliate: true"
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

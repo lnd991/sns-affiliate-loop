@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무의 정착으로 일과 프라이빗의 경계선이 모호해지기 쉽습니다. 책상을 일하는 장소로 고정하는 것뿐 아니라, 가족과 보내는 방법이나 시간의 사용을 정돈함으로써 일의 집중력을 유지하면서 가족과의 관계도 좋게 유지하는 환경을 구축합니다.

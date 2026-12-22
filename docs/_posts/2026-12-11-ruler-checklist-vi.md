@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=ruler&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi đo đồ vật, bạn có thể cân nhắc dùng thước kẻ. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần đo và nơi đặt. Việc kiểm tra liên quan có thể tham khảo thêm bài kiểm tra trước khi dùng máy cắt giấy và bài kiểm tra trước khi dùng sổ tay.

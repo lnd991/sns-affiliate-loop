@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/repeater-settings-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52225.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20settings%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tekrarlayıcı (repeater), kurulduğu andaki ayarıyla uzun süre kullanılmaya bırakılır. Ana cihazın değişmesi, taşınma, güvenlik ayarının değişmesi ve bağlanan uç cihazların çoğalması olduğunda yalnızca tekrarlayıcı eski ayarı sürükliyor olabilir. Burada tekrarlayıcının ayarını gözden geçirirken kontrol edilecek sırayı düzenliyoruz. Ekrandaki madde adları ve gösterilen bilgiler modele göre değişir; her şirketin kılavuzunu yanınızda tutarak ilerleyin.

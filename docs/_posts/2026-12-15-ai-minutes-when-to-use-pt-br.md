@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-minutes-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52183.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Usar IA para criar registros de reuniões permite rascunhar em pouco tempo, da transcrição ao resumo e à extração de tarefas. Mas não é o caso de delegar todas as reuniões. Conforme o consentimento das falas, a confidencialidade e a exatidão exigida do registro, há reuniões adequadas e inadequadas. Aqui organizamos os eixos de decisão e a divisão de papéis.

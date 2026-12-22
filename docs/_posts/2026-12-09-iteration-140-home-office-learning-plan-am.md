@@ -9,8 +9,8 @@ permalink: /am/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ሥራ ወይም በተጨማሪ ሥራ እየተሠሩ አዲስ ክህሎት ለመቀስቀስ ጊዜ ማግኘትም ሆነ መቀጠል ሁለቱም ያስፈልጋሉ። የመማሪያ ግብ ቢያወጡም በሥራ መበዛት እቅዳቸው የሚፈርስ ሰዎች ብዙ አይደሉም። እዚህ ላይ ያለ መግፋት የሚቀጥል የመማሪያ እቅድ እንዴት እንደሚዘጋጅና በመመዝገብ እንደሚገመገም እናብራራለን። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tradução por IA cria rascunhos de documentos e e-mails em pouco tempo, mas deixa falhas de sentido, oscilações de termos e expressões não naturais. Em documentos para parceiros ou textos para publicar, definir a ordem de conferência antes de usar reduz omissões. Para a escolha da ferramenta, veja também o guia de escolha de ferramentas de escrita com IA; para o manuseio de informações sigilosas, veja também o checklist para usar chat de IA com segurança.

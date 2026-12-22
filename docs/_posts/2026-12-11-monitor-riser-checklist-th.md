@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20riser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องปรับความสูงของตำแหน่งวางจอภาพ อาจพิจารณานำชั้นวางจอภาพมาใช้ ก่อนเลือก สิ่งสำคัญคือตรวจสอบความสูงและตำแหน่งวางไว้ล่วงหน้า การจัดวางรอบหน้าจอ ดูได้ที่บทความแขนจับจอภาพและสรีรศาสตร์รอบโต๊ะทำงานสำหรับงานที่บ้าน และวิธีวางแล็ปท็อป ดูได้ที่การตรวจสอบก่อนใช้ขาตั้งแล็ปท็อป ประกอบด้วย

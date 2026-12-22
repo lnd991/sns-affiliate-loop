@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI 기사 작성 도구로 초고를 만드는 경우에도 공개 전의 확인 절차는 사람이 해야 합니다. 특히 수치나 고유명사는 근거를 확인하고, 표시나 조건의 표현은 실제 내용과 어긋나지 않는지 다시 봅니다. 발신 내용의 기획은 [콘텐츠 마케팅의 진행 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-132-home-office-content-marketing/), 광고를 포함하는 기사의 확인은 [애필리에이트 광고를 기사에 넣기 전의 표시·내용·제휴 확인](/sns-affiliate-loop/ko/2026/12/10/iteration-142-affiliate-advertising-checklist/)도 참고하세요.

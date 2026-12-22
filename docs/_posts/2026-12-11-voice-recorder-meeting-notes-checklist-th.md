@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อบันทึกเนื้อหาการประชุมออนไลน์ การกำหนดวิธีจดบันทึกและวิธีจัดการบันทึกไว้ล่วงหน้าจะทำให้ตรวจสอบเนื้อหาย้อนหลังได้ง่ายขึ้น ขั้นตอนตรวจสอบเสียงดูเพิ่มเติมได้ที่บทความตรวจสอบเสียงการประชุมออนไลน์

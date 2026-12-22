@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20lan%20adapter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการเชื่อมต่อเดสก์ท็อปหรือโน้ตบุ๊กเก่าเข้ากับเครือข่ายไร้สาย อะแดปเตอร์ LAN ไร้สายช่วยให้เชื่อมต่อได้โดยไม่เพิ่มสายไฟ ใช้อะแดปเตอร์ได้หรือไม่ขึ้นอยู่กับว่ามาตรฐานที่รองรับและช่องเสียบเข้ากับอุปกรณ์หรือไม่ การตั้งค่าฝั่งเราเตอร์ดูที่บทความการตรวจสอบก่อนซื้อเราเตอร์ Wi-Fi พกพา และการจัดระเบียบสายดูที่บทความการตรวจสอบก่อนซื้อสาย LAN

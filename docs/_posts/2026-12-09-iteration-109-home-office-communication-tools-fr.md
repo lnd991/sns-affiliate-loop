@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En télétravail, les échanges, les réunions, le partage de fichiers et le suivi de l'avancement se font au moyen d'outils. Il existe de nombreux outils pratiques, mais si l'objectif reste flou au moment de l'introduction, les échanges se dispersent en plusieurs endroits. Voici les points à vérifier selon l'objectif. Cet article contient de la publicité d'affiliation (liens produits).

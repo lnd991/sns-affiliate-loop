@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда вы записываете содержимое веб-конференции, заранее определённый порядок ведения заметок и обращения с записью облегчает последующую проверку материала. О том, как проверить звук, см. также [Проверка звука в веб-конференции — как определить причину плохой слышимости](/sns-affiliate-loop/ru/2026/12/11/iteration-144-web-meeting-audio-check/). В этой статье есть партнёрская реклама (ссылки на товары).

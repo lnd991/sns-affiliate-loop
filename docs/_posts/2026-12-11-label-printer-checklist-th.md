@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=label%20printer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องทำป้ายเพื่อจัดระเบียบ อาจพิจารณาซื้อเครื่องพิมพ์ป้าย ก่อนเลือก สิ่งสำคัญคือตรวจสิ่งที่จะพิมพ์และชนิดเทปให้ดี การจัดบริเวณโต๊ะดูได้ในบทความการจัดระเบียบโต๊ะของการทำงานที่บ้าน และการจัดกระดาษดูได้ในบทความการตรวจสอบเครื่องทำลายเอกสารก่อนซื้อ

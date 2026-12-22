@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=scissors&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องตัดกระดาษหรือเทป อาจพิจารณาซื้อกรรไกร ก่อนเลือก สิ่งสำคัญคือต้องตรวจขอบเขตสิ่งที่จะตัดและที่วางไว้ก่อน วิธีตัดทีละมาก ๆ ดูได้ที่การตรวจสอบก่อนซื้อเครื่องตัดกระดาษ และวิธีตัดเทปดูได้ที่การตรวจสอบก่อนซื้อที่ตัดเทป

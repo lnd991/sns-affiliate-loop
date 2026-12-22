@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/mobile-battery-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56001.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20battery%20replacement%20timing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A troca do power bank e decidida pelo estado do aparelho e pelas mudancas no carregamento, nao pelos anos de uso. O Ministerio da Economia, Comercio e Industria do Japao alerta que, se a bateria for danificada por impacto forte ou alta temperatura, pode haver aquecimento e inicio de fogo, e pede que, ao sentir calor anormal durante o carregamento ou o uso, voce desligue imediatamente e interrompa a carga. Aqui, comecamos pelos sinais de troca imediata.

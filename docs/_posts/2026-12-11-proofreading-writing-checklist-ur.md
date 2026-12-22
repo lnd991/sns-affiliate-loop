@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 دفتری تحریر کو مکمل کرنے کے بعد تدوین اور تصحیح کرنے سے غلطیاں اور دشواریِ مطالعہ کم ہو سکتی ہے۔ یہی تصدیقی عمل ابلاغی تحریر میں بھی اور گاہک سے رابطے میں بھی استعمال کیا جا سکتا ہے۔ ابلاغی مواد کی منصوبہ بندی کے لیے مواد کی مارکیٹنگ کے طریقۂ کار، اور گاہک سے نمٹنے کے لیے گھر سے کام میں گاہک سے رابطہ بھی دیکھیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

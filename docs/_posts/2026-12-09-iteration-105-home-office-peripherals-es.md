@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando aumentan los periféricos, como el ratón, el teclado, las unidades externas y la cámara, también aumentan los cables. Con un concentrador USB puede reunir las conexiones, pero si lo elige mal pueden surgir inconvenientes como que no alcance la velocidad esperada o que no pueda cargar. Aquí se resumen el procedimiento de organización y los puntos a comprobar del concentrador. Este artículo contiene publicidad de afiliación (enlaces a productos).

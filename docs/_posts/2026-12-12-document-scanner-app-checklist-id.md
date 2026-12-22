@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/document-scanner-app-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-482.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=document%20scanner%20app&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat mendigitalkan dokumen kerja dengan ponsel atau komputer, jika aplikasi dipilih hanya karena mudah, Anda bisa kesulitan nanti soal format penyimpanan atau tujuan berbagi. Aplikasi pemindai dokumen bukan sekadar alat memindai, tetapi alat yang menentukan alur simpan, cari, bagikan, dan hapus. Jika Anda menuliskan lebih dulu dokumen yang ditangani dan siapa penerimanya, fitur yang dibutuhkan lebih mudah dipersempit. Artikel ini berisi iklan afiliasi (tautan produk).

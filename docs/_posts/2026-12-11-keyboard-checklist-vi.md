@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nếu nhập chữ lâu dài, cách bố trí phím có hợp ngón tay hay không sẽ thay đổi mức mỏi. Với bàn phím, nếu quyết định trước bố cục và khoảng cách phím, bạn sẽ dễ chọn hơn. Cách chọn bàn phím không dây có ở bài kiểm tra trước khi dùng bàn phím không dây, phần đỡ cổ tay có ở bài thảm lót bàn và gối đỡ cổ tay.

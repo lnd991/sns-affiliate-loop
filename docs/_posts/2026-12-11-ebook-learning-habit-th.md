@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หนังสืออิเล็กทรอนิกส์สะดวกสำหรับการเรียนรู้ในช่วงว่างจากการทำงานที่บ้าน แต่หากอ่านจบแล้วจบเลย ก็มักจำได้ไม่นานและเวลาเพียงล่วงเลยไป บทความนี้รวบรวมวิธีใช้ตั้งแต่การเลือกหนังสือจนถึงการเก็บโน้ต เพื่อให้สิ่งที่เรียนรู้เหลืออยู่กับงานจริง

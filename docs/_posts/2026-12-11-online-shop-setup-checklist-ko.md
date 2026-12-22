@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/online-shop-setup-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-169.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 부업으로 상품을 판매하는 경우, 네트 상점 개설에는 상품 등록뿐 아니라 결제, 배송, 문의 대응의 준비도 필요합니다. 개설하기 전에 확인 항목을 정리해 두면 판매 시작 후의 문제를 막을 수 있습니다. 도메인 발급은 [부업 홈페이지의 도메인 발급 절차](/sns-affiliate-loop/ko/2026/12/11/domain-registration-checklist/), 서버 계약은 [부업 홈페이지의 렌탈 서버 계약 전 확인 절차](/sns-affiliate-loop/ko/2026/12/11/rental-server-contract-checklist/) 글도 참고하세요.

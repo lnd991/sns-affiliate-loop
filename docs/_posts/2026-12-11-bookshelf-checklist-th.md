@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องวางหนังสือหลายเล่มรวมกัน อาจพิจารณาซื้อชั้นหนังสือ ก่อนเลือก ควรตรวจสอบขอบเขตของหนังสือที่จะวางและที่วางให้ดี อุปกรณ์สำหรับตั้งหนังสือดูได้จาก[การตรวจสอบก่อนซื้อที่กั้นหนังสือ](/sns-affiliate-loop/th/2026/12/11/bookend-checklist/) และการเก็บเอกสารแบบตั้งตรงดูได้จากบทความการตรวจสอบก่อนซื้อที่ตั้งแฟ้ม

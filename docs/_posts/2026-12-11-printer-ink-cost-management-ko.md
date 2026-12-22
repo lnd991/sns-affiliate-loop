@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/printer-ink-cost-management/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-148.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "잉크 혁명.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서 자료를 인쇄할 기회가 적지 않지만, 잉크는 소모품이며 사 두는 것을 잊으면 작업이 멈춥니다. 여기서는 인쇄량을 파악하고, 잉크를 고를 때의 확인 항목과, 비용을 가시화하는 절차를 정리합니다.

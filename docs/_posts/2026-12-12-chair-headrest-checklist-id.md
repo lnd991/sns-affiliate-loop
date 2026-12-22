@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/chair-headrest-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-625.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20headrest&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat duduk lama di kursi untuk bekerja dari rumah, leher dan bagian belakang kepala bisa lelah sehingga Anda mempertimbangkan sandaran kepala. Namun, karena sandaran kepala dipasang pada sandaran punggung, jika bentuk atau ukurannya tidak cocok, sandaran tidak dapat dipasang atau justru mendorong kepala saat duduk. Sebelum membeli, ukur sandaran punggung kursi Anda dan periksa posisi kepala dalam posisi duduk. Untuk memilih kursi itu sendiri, lihat juga [kursi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk penopang pinggang, lihat juga [pemeriksaan sebelum memakai penyangga pinggang kursi](/sns-affiliate-loop/id/2026/12/12/chair-lumbar-support-checklist/); untuk ketinggian kaki, lihat juga pemeriksaan sebelum memilih sandaran kaki. Artikel ini berisi iklan afiliasi (tautan produk).

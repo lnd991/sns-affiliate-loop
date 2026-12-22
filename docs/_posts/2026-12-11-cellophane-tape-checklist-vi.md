@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=cellophane%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi giữ mép giấy hoặc dán tạm đồ vật, bạn có thể cân nhắc dùng băng dính trong. Trước khi chọn, điều quan trọng là kiểm tra chiều rộng băng và phạm vi bề mặt cần dán. Dụng cụ cắt có thể tham khảo ở bài Kiểm tra trước khi dùng máy cắt băng dính, cách dán ở bài Kiểm tra trước khi dùng băng dính hai mặt.

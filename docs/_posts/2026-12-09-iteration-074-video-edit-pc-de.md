@@ -9,8 +9,8 @@ permalink: /de/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei einem PC für die Videobearbeitung sollten Sie den Kauf erst entscheiden, nachdem Sie die Systemanforderungen der Bearbeitungssoftware geprüft haben. Hier fassen wir es aus der Perspektive zusammen, den Support-Status des Betriebssystems und die Systemanforderungen der Bearbeitungssoftware zu prüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

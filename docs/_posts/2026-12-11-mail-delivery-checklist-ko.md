@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/mail-delivery-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-168.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무나 부업의 발신에서는 독자나 고객에게 안내를 메일로 전달하는 경우가 있습니다. 메일 발송을 이용하기 전에 수신자 리스트의 입수 경로와 동의를 얻는 방법, 수신 거부 절차를 확인해 두는 것이 중요합니다. 발신 기획은 [콘텐츠 마케팅의 진행 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-132-home-office-content-marketing/), 고객 대응 기록은 [재택근무의 고객 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-127-home-office-client/) 글도 참고하세요.

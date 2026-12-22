@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-chat-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52191.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20chat%20free%20tier&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A expressão "gratuito" dos chats de IA não significa que todas as funções sejam ilimitadas. O chat básico é amplamente utilizável, mas geração de imagens, voz, anexo de arquivos e pesquisa podem ter limites de quantidade. Aqui organizamos, com base no que dá para conferir nas páginas oficiais dos três principais serviços, como ler o limite gratuito e o que fazer ao bater no limite.

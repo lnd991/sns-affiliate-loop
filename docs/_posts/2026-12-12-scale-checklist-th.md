@@ -9,8 +9,8 @@ permalink: /th/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=scale&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 หากชั่งน้ำหนักเอกสารหรือพัสดุก่อนส่ง จะลดภาระในการเติมแสตมป์หรือค่าส่งทีละหลายรอบ เพราะความสะดวกของเครื่องชั่งขึ้นอยู่กับว่าช่วงน้ำหนักและหน่วยที่แสดงตรงกับสิ่งที่จะชั่งหรือไม่ จึงควรจดไว้ก่อนว่าจะชั่งอะไร วิธีรวบรวมเอกสาร ดูการตรวจสอบก่อนซื้อซองจดหมาย และวิธีส่งของแตกหักง่าย ดูการตรวจสอบก่อนซื้อซองกันกระแทก ประกอบ

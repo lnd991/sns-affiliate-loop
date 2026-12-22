@@ -9,8 +9,8 @@ permalink: /bn/2026/12/20/own-product-business-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60599.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20own%20product%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 নিজস্ব পণ্য, নিজের তৈরি সেবা হলো জাপানি প্রতিষ্ঠানের সংস্কৃতি থেকে সবচেয়ে বেশি দূরত্ব রাখা যায় এমন কাজের পদ্ধতি। প্রতিষ্ঠান বা ক্লায়েন্টের সঙ্গে মানিয়ে চলার বদলে নিজের তৈরি মূল্য সরাসরি বিক্রি করেন। এই নিবন্ধে বিদেশিরা ঘরে বসে শুরু করার মূল বিষয় সাজানো হয়েছে। কাজের পদ্ধতির সামগ্রিক চিত্র [ঘরে বসে কাজের পূর্ণ গাইড](/sns-affiliate-loop/bn/2026/12/20/foreigner-corporate-culture-remote-work/) দেখুন।

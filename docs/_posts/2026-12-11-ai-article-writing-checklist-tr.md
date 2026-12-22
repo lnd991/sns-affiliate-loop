@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Taslak yapay zekâ makale yazma aracıyla hazırlansa bile, yayın öncesi kontrolleri bir kişinin yapması gerekir. Özellikle sayıların ve özel adların dayanağını doğrulayın; gösterim ve koşullarla ilgili ifadelerin gerçek bilgilerle örtüşüp örtüşmediğini gözden geçirin. Ne yayınlayacağınızı planlamak için içerik pazarlamasını nasıl yürüteceğinize, reklam içeren makaleler için de bir makaleye satış ortaklığı reklamı eklemeden önce gösterim, içerik ve ortaklık koşullarını kontrol etmeye bakabilirsiniz.

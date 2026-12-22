@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택의 부업에서는 HP가 정보의 발신 거점이 됩니다. 여기서는 목적과 대상을 정한 뒤 구성을 생각하고, 공개 후에 다시 보기까지의 흐름을 정리합니다.

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=charging%20station&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการชาร์จอุปกรณ์หลายเครื่องพร้อมกัน อาจพิจารณานำสถานีชาร์จมาใช้ ก่อนเลือก สิ่งสำคัญคือตรวจสอบอุปกรณ์ที่จะชาร์จและตำแหน่งวาง การชาร์จด้วยสายดูได้ที่บทความ การตรวจสอบก่อนใช้ที่ชาร์จ USB-C และการชาร์จแบบวางบนแท่นดูได้ที่บทความ การตรวจสอบก่อนใช้อุปกรณ์ชาร์จแบบไร้สาย

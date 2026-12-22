@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/cable-tray-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52048.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20tray%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A bandeja de cabos sob o desk esconde a fiação e arruma os pés. Porém, tampa e sulcos acumulam poeira, e com o filtro de linha e os plugues dentro, poeira mais umidade pode levar a acidentes inesperados. A NITE (organização de avaliação de produtos) mostra o fenômeno de tracking em vídeo recriado: a corrente passa entre as lâminas pela pelugem e a umidade ao redor do plugue, repetindo descargas, carbonizando e conduzindo até o fogo. A limpeza não é só aparência: é também oportunidade de conferir a segurança elétrica.

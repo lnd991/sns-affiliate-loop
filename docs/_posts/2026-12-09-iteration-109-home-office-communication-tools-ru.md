@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При работе из дома связь, встречи, обмен файлами и управление ходом работы ведутся через инструменты. Удобных инструментов много, но если внедрять их с размытой целью, переписка расползается по нескольким местам. Здесь собраны пункты, которые стоит проверить по каждой задаче. В этой статье есть партнёрская реклама (ссылки на товары).

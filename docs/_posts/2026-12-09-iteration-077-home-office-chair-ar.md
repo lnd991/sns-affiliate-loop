@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 عند العمل من المنزل، قد يزيد الجلوس الطويل من خطر آلام أسفل الظهر واضطراب الوضعية. وعلى خلاف المكتب، لا يوفر مدير المرافق الكرسي، لذا يحتاج المستخدم نفسه إلى اختياره وإعداده. وهنا ننظم التحقق من الكرسي وإعداده بناءً على إرشادات وزارة الصحة والعمل والرفاه اليابانية لإدارة الصحة المهنية في الأعمال باستخدام أجهزة المعلومات. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

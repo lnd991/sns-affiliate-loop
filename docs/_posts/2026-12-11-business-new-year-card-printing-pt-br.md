@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
-affiliate_advertiser: "Rakpo"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Os cartões de Ano-Novo para o trabalho costumam ser preparados de uma vez, no período atribulado do fim do ano. Quando a impressão é terceirizada, erros nos dados ou prazos ignorados afetam diretamente a impressão causada ao destinatário. Aqui organizamos o procedimento de conferir endereços, texto, quantidade e prazo antes de terceirizar. Este artigo contém anúncios de afiliados (links de produtos).

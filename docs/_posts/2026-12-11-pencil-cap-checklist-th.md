@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pencil%20cap&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อใส่ดินสอที่เหลาแล้วลงกล่องดินสอ ไส้ดินสออาจหักหรือเลอะได้ ความแน่นของปลอกดินสอจะเปลี่ยนตามว่าเข้ากับความหนาของดินสอหรือไม่ วิธีเลือกดินสอดูได้จาก[การตรวจสอบก่อนซื้อดินสอ](/sns-affiliate-loop/th/2026/12/11/pencil-checklist/) และอุปกรณ์เหลาดูได้จาก[การตรวจสอบก่อนซื้อกบเหลาดินสอ](/sns-affiliate-loop/th/2026/12/11/pencil-sharpener-checklist/)

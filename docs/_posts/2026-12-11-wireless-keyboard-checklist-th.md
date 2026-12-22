@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20keyboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อไม่ต้องการเดินสายเคเบิลของคีย์บอร์ด อาจพิจารณาซื้อคีย์บอร์ดไร้สาย ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบวิธีเชื่อมต่อและที่วาง การปรับตำแหน่งวางดูที่บทความการตรวจสอบก่อนซื้อถาดคีย์บอร์ด และการปกป้องคีย์บอร์ดดูที่บทความการตรวจสอบก่อนซื้อผ้าคลุมคีย์บอร์ด

@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si lavora da casa, la scelta tra PC portatile e desktop dipende dal tipo di attività. Se si cerca mobilità è adatto il portatile, se si cercano espandibilità e prestazioni è adatto il desktop. Qui riassumiamo i punti di decisione in base ai requisiti del sistema operativo e alle attività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

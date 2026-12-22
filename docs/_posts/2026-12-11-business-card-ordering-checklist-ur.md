@@ -9,8 +9,8 @@ permalink: /ur/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
-affiliate_advertiser: "名刺通販ドットコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 کام کے لیے بزنس کارڈ میں درج معلومات کی غلطی یا جمع کردہ ڈیٹا کی خامی کی صورت میں دوبارہ چھاپنا پڑ سکتا ہے۔ آرڈر سے پہلے تصدیق کی جانے والی اشیاء پہلے سے طے کر لینے سے پروف اور ترسیل کی مدت کا انتظام آسان ہو جاتا ہے۔ مطبوعہ اشیاء کے آرڈر کا طریقہ [کام کے لیے نئے سال کے کارڈ کی چھپائی کی تصدیق کا طریقہ](/sns-affiliate-loop/ur/2026/12/11/business-new-year-card-printing/) میں بھی بیان کیا گیا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

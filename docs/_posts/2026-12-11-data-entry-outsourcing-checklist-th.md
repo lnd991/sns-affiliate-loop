@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่องานกรอกข้อมูลเพิ่มมากขึ้น อาจพิจารณาให้ผู้ให้บริการภายนอกรับงานแทน ก่อนสั่งจ้าง สิ่งสำคัญคือต้องกำหนดขอบเขตงาน รูปแบบการกรอกข้อมูล และวิธีตรวจสอบไว้ล่วงหน้า วิธีดำเนินการจ้างงานภายนอกทั่วไปอธิบายในบทความเกี่ยวกับขั้นตอนการตรวจสอบเมื่อจ้างงานภายนอก และการจัดระเบียบข้อมูลอยู่ในบทความเกี่ยวกับการจัดการข้อมูลสำหรับการทำงานที่บ้าน

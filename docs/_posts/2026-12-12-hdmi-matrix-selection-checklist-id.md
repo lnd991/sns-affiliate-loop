@@ -9,8 +9,8 @@ image: /assets/img/post-817.svg
 lang: id
 permalink: /id/2026/12/12/hdmi-matrix-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FHDMI%25E5%2588%2587%25E6%259B%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20matrix%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Saat ingin menghubungkan beberapa perangkat ke satu monitor dan berganti perangkat yang ditampilkan, matriks HDMI dapat mengombinasikan input dan output lalu menetapkannya. Berbeda dengan switch yang menyatukan beberapa input menjadi satu output, matriks juga memiliki beberapa output sehingga dapat menyalurkan gambar ke monitor dan proyektor sekaligus. Jika memilih hanya dari jumlah port, akan muncul ketidakcocokan seperti layar menjadi hitam karena HDCP, audio tidak dapat diambil, atau daya tidak cukup. Untuk port di sisi monitor, lihat Pemeriksaan sebelum memilih port koneksi monitor; untuk kabel, lihat Pemeriksaan sebelum memilih kabel HDMI; dan untuk cara menggabungkan input, lihat Pemeriksaan sebelum memilih switch HDMI.
 

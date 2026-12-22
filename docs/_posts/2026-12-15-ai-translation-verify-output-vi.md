@@ -9,8 +9,8 @@ lang: vi
 permalink: /vi/2026/12/15/ai-translation-verify-output/
 image: /assets/img/post-52179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

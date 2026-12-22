@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A aikin ƙari a gida, HP na zama cibiyar isar da bayanai. A nan za mu tsara yadda ake fara da yanke manufa da masu sauraro, sannan a yi tunanin tsarin, har zuwa sake dubawa bayan bugawa. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

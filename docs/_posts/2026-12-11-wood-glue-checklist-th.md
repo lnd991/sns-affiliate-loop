@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/wood-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-383.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=wood%20glue&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อประกบแผ่นไม้หรือไม้เหลี่ยม การตัดสินใจล่วงหน้าว่าจะติดอะไรและทาที่ไหนอย่างไรจะทำให้งานไม่คลาดเคลื่อน การตรวจขอบเขตที่ทาและวิธีกดยึดดูที่บทความการตรวจสอบก่อนซื้อกาวแท่ง และวิธีตรึงตำแหน่งก่อนติดดูที่บทความการตรวจสอบก่อนซื้อเทปสองหน้า กาวมีผลต่อผลงานขึ้นอยู่กับขั้นตอนตั้งแต่ทาจนถึงยึด จึงดูรวมถึงเวลาแห้งและการดูแลเครื่องมือ

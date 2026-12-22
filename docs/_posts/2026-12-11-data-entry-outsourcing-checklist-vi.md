@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi khối lượng nhập liệu tài liệu tăng lên, bạn có thể cân nhắc nhờ bên ngoài thực hiện. Trước khi đặt hàng, điều quan trọng là xác định phạm vi công việc, định dạng đầu vào và cách kiểm tra. Về quy trình chung khi thuê ngoài, hãy xem bài các bước kiểm tra khi thuê ngoài công việc; về sắp xếp dữ liệu, hãy xem thêm bài quản lý dữ liệu khi làm việc tại nhà.

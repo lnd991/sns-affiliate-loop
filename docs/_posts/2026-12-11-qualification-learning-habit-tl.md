@@ -9,8 +9,8 @@ permalink: /tl/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 

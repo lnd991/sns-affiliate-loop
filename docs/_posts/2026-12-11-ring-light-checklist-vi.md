@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ring%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi chuẩn bị quay chụp hay phát trực tuyến, bạn có thể cân nhắc dùng đèn vòng. Trước khi chọn, điều quan trọng là xác nhận trước nơi đặt và cách điều chỉnh độ sáng. Việc chuẩn bị camera có thể xem bài về webcam khi làm việc tại nhà; cách cố định có thể tham khảo bài kiểm tra trước khi dùng chân máy ảnh cho điện thoại.

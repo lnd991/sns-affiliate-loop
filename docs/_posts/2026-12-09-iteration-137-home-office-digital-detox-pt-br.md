@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 No trabalho em casa, seja no home office ou em atividades paralelas, o tempo diante da tela tende a aumentar. Propomos um detox digital e formas de equilibrar as coisas, para organizar uma relação saudável com a tela. Este artigo contém anúncios de afiliados (links de produtos).

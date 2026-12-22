@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, karena tidak ada pembatas seperti berangkat dan pulang kerja, penggunaan waktu sepenuhnya diserahkan kepada diri sendiri. Fokus tidak akan bertahan baik jika jadwal terlalu padat maupun jika tidak ada yang ditetapkan sama sekali. Di sini saya merangkum cara menyusun satu hari dan cara mengurangi hal yang mengganggu fokus. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -7,8 +7,8 @@ translation_key: iteration-140-home-office-learning-plan
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: he
 permalink: /he/2026/12/09/iteration-140-home-office-learning-plan/
 ---

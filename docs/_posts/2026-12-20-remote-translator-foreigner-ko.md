@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-remote-translator/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60719.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20translator&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 번역은 <u>모국어와 일본어를 동시에 살릴 수 있는 몇 안 되는 재택 직종입니다</u>. 일본어가 완벽하지 않아도, 모국어의 글쓰기 힘과 전문 지식이 있으면 싸울 수 있습니다. 직종의 전체 그림은 [재택 직종 카탈로그](/sns-affiliate-loop/ko/2026/12/20/foreigner-remote-job-catalog/)를 참고하세요.

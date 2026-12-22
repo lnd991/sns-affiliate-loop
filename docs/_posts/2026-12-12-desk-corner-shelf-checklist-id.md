@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-corner-shelf-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-523.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20corner%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sudut meja mudah ditumpuki dokumen dan barang kecil, tetapi juga tempat yang lebih sulit dipakai daripada bagian tengah permukaan meja. Rak sudut adalah alat untuk menambah penyimpanan vertikal dengan mendirikan rak di sudut itu, tetapi jika salah memperkirakan ukuran dan berat, permukaan meja jadi sempit atau raknya miring. Jika memikirkan penyimpanan meja secara keseluruhan, lihat [Pemeriksaan sebelum memasang rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/), untuk memilah barang kecil Pemeriksaan sebelum memasang nampan penata meja, untuk menaikkan layar Pemeriksaan sebelum memasang penambah laptop. Di sini dijelaskan berurutan 6 butir yang ingin Anda tuliskan di kertas sebelum membeli. Artikel ini berisi iklan afiliasi (tautan produk).

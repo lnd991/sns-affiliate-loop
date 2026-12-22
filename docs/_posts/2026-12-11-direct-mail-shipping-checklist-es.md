@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte t[Comprobaciones antes de utilizar un almacén logístico: almacenamiento y envíos](/sns-affiliate-loop/es/2026/12/11/logistics-warehouse-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

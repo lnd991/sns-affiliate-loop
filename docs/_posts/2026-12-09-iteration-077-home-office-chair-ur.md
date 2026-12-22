@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام کرتے وقت، دیر تک بیٹھے رہنے سے کمر درد اور جسمانی وضع میں بگاڑ کا خطرہ رہتا ہے۔ دفتر کے برعکس یہاں سہولتوں کا انتظام کرنے والا کوئی نہیں ہوتا، اس لیے صارف کو خود کرسی منتخب کرنی اور ترتیب دینی پڑتی ہے۔ یہاں جاپان کی وزارت صحت، محنت اور فلاح و بہبود کے «معلوماتی آلات سے کام میں پیشہ ورانہ صحت کے لیے رہنما خطوط» کی بنیاد پر کرسی کی جانچ اور ترتیب کا خلاصہ دیا گیا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

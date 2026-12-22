@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=footrest&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อทำงานที่โต๊ะเป็นเวลานาน อาจพิจารณานำที่วางเท้ามาใช้เพื่อจัดตำแหน่งวางเท้าให้เรียบร้อย ก่อนวาง ควรตรวจสอบความสูงของเก้าอี้ การวางเท้า และวิธีปรับมุมไว้ก่อนเป็นสำคัญ สำหรับการเลือกเก้าอี้ ดูได้ที่เก้าอี้สำหรับทำงานที่บ้าน และการทบทวนท่านั่ง ดูได้ที่ท่านั่งสำหรับทำงานที่บ้าน

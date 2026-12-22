@@ -9,8 +9,8 @@ permalink: /hi/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से काम या साइड काम से जुड़े प्रकाशन में, पाठकों या ग्राहकों को जानकारी ईमेल द्वारा भेजी जा सकती है। ईमेल वितरण का उपयोग करने से पहले वितरण सूची प्राप्त करने का तरीका और सहमति लेने का तरीका तथा वितरण रोकने की प्रक्रिया की पुष्टि करना महत्वपूर्ण है। प्रकाशन की योजना के लिए सामग्री मार्केटिंग की प्रगति विधि, और ग्राहक सहायता के अभिलेख के लिए घर से काम में ग्राहक सहायता का भी संदर्भ लें। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

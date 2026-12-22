@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무로의 이행에 따라 사무실에 있었을 때 같은 물리적 환경에 의한 집중력의 억제가 사라졌습니다. 그러나 그만큼 스스로에 의한 집중력의 컨트롤이 더 중요해집니다. 집중력을 높이고 멀티태스킹을 막기 위한 환경 만들기와 습관을 제안합니다.

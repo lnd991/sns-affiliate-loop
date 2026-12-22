@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/receipt-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ደረሰኞችን በመረጃ መልክ ማስቀመጥ መፈለግንም የተመዘገበ ገቢዎችን ማዘጋጀትንም ቀላል ያደርጋል። ነገር ግን «ፎቶ ወስዶ ማስቀመጥ ብቻ በቂ ነው» የሚል ሳይሆን፣ የወረቀት ደረሰኞችና በኤሌክትሮኒክ የተቀበሉ ደረሰኞች በኤሌክትሮኒክ መጽሐፍተ ሕሳብ ሕግ (የጃፓን) ላይ የሚለያይ የማስቀመጥ ዘዴ ይኖራቸዋል። በቤት ውስጥ ሥራም በተጨማሪ ሥራም የወጪ ሰነዶችን የሚያከናውኑ ሰዎች ላይ እንደ ማደጋገጥ ከፋይል ማደራጀት ድረስ ያለውን ፍሰት እናደባለቃለን።

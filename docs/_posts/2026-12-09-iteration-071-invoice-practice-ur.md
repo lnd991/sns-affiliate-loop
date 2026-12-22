@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 فری لانسر جب انوائس جاری اور وصول کرنے لگتے ہیں تو انوائس نظام سے نمٹنے کی تصدیق کا وقت آ جاتا ہے۔ 1 اکتوبر 2023 سے سیلز ٹیکس کا انوائس نظام شروع ہوا۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

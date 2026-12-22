@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous travaillez à domicile et que vous êtes concentré sur votre tâche, il peut arriver que la réponse aux appels professionnels passe après. Si vous utilisez le transfert d'appels, décider au préalable de la destination du transfert, des heures de réception et de la méthode d'enregistrement des messages permet d'éviter les oublis dans le traitement des appels. Pour la gestion des clients, reportez-vous aussi à la prise en charge des clients en télétravail, et pour l'ajustement des plannings, à [comment organiser les ajustements de planning](/sns-affiliate-loop/fr/2026/12/11/meeting-scheduling-checklist/). Cet article contient de la publicité d'affiliation (liens produits).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเริ่มทำงานเป็นผู้ประกอบธุรกิจส่วนตัว จำเป็นต้องเตรียมการยื่นแจ้งที่เกี่ยวข้องกับการเปิดกิจการ หากตรวจสอบรายการที่จะกรอก หน่วยงานที่ยื่น และวิธีเก็บสำเนาก่อนยื่น จะทำให้ดำเนินการได้ง่ายขึ้น วิธีเริ่มงานเสริมที่บ้านดูได้จากบทความการเริ่มงานเสริมที่บ้าน และการจัดการเรื่องการออกใบแจ้งหนี้ดูได้จากบทความการบันทึกค่าใช้จ่ายและการออกใบแจ้งหนี้ของฟรีแลนซ์

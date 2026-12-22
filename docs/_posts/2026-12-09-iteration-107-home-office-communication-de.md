@@ -9,8 +9,8 @@ permalink: /de/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei Online-Besprechungen unterscheiden sich Mimik und das Aushandeln von Gesprächspausen von einem Treffen in Präsenz; so entstehen Probleme wie schlechte Verständlichkeit oder unklare Momente zum Sprechen. Neben den Einstellungen von Geräten und Werkzeugen braucht es auch eine überlegte Gesprächsführung. Hier fassen wir von der Vorbereitung bis zur Nachbereitung zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

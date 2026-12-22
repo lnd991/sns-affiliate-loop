@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=foot%20warmer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องทำงานที่โต๊ะในช่วงฤดูที่อากาศหนาว อาจพิจารณานำเครื่องทำความร้อนที่เท้ามาใช้ ก่อนเลือก ควรตรวจสอบตำแหน่งวางและวิธีต่อแหล่งจ่ายไฟไว้ก่อนเป็นสำคัญ สำหรับการวางเท้า ดูได้ที่ [การตรวจสอบก่อนใช้ที่วางเท้า](/sns-affiliate-loop/th/2026/12/11/footrest-checklist/) ส่วนอุปกรณ์รอบโต๊ะทำงาน ดูได้ที่การตรวจสอบก่อนใช้เครื่องเพิ่มความชื้นบนโต๊ะทำงาน

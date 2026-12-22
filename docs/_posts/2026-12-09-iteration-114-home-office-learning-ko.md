@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무나 부업에서 새로운 스킬을 계속 배우는 것은 성장의 원천이 됩니다. 그러나 학습을 계속하는 습관이 없으면 단기적인 학습으로 끝나는 경우가 많습니다. 지속적인 학습 습관을 설계하고, 자기계발을 효과적으로 진행하는 방법을 제안합니다.

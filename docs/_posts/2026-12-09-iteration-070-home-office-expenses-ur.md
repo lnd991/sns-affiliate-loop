@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام کے اخراجات کا فیصلہ اس بات سے ہوتا ہے کہ «کیا یہ کاروبار کے لیے ضروری تھے»۔ پھر بھی، گھر کے اخراجات میں زندگی اور کام مل جاتے ہیں۔ جاپان کے قومی ٹیکس ادارے کی معلومات کی بنیاد پر، پی سی، ڈیسک اور مواصلاتی اخراجات کے ساتھ سلوک کو ترتیب دیا گیا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evde iş bilgisayarı kullandığınızda işletim sistemi ve yazılım güncellemeleri bir güvenlik önlemi olarak önemlidir. Özellikle Windows 10 desteği sona erdikten sonra Windows 11'e geçmeniz ve güncellemeleri kontrol etmeniz gerekir. Bu yazı, Microsoft'un destek durumu ve güncelleme politikasına dayanarak evden çalışma için kullanılan bilgisayarın güncellenme adımlarını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.

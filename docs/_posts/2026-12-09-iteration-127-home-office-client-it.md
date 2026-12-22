@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si gestiscono i clienti da casa, le registrazioni delle comunicazioni e delle conferme restano solo nella propria testa e diventa difficile accorgersi dei malintesi. La fiducia si mantiene non solo con un linguaggio cortese, ma con «il fatto che ciò che è stato concordato resti registrato». Qui organizziamo il metodo per strutturare comunicazione, conferme e registrazioni come un unico flusso. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

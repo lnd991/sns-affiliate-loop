@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=triangle%20ruler&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อวาดรูปทรง การขีดเส้นตรงมุมฉากหรือเส้นขนานให้ตรงขึ้นอยู่กับการทาบเครื่องมือ ฉากสามเหลี่ยมมีความสะดวกในการใช้งานแตกต่างกันไปตามว่าอ่านมาตราวัดได้หรือไม่และมุมของสองชิ้นที่ใช้คู่กันตรงกันหรือไม่ เครื่องมือวัดเส้นตรงดูได้จากบทความการตรวจสอบก่อนใช้ไม้บรรทัด เครื่องมือวัดมุมดูได้จากบทความการตรวจสอบก่อนใช้ไม้โปรแทรกเตอร์

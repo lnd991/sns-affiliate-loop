@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/meeting-scheduling-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-165.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: "bookrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서는 고객이나 관계자와의 회의 일정 조정에 시간이 걸리는 경우가 있습니다. 후보 일시의 제시 방법과 확인 절차를 정해 두면 주고받는 횟수를 줄일 수 있습니다. 하루 구성은 [재택근무의 시간 관리](/sns-affiliate-loop/ko/2026/12/09/iteration-108-home-office-scheduling/), 고객 대응 기록은 [재택근무의 고객 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-127-home-office-client/) 글도 참고하세요.

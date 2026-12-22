@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: "KANBEI SIGN"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 

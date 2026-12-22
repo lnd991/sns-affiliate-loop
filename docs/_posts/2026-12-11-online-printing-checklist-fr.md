@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous commandez des documents imprimés tels que des prospectus, vous pouvez utiliser l'impression en ligne. Avant de passer commande, il est important de décider comment préparer les données d'impression et comment vérifier la finition. Pour l'impression des cartes de vœux du Nouvel An, consultez également [Commande de l'envoi de direct mail — vérification des envois et procédure](/sns-affiliate-loop/fr/2026/12/11/direct-mail-shipping-checklist/). Cet article contient de la publicité d'affiliation (liens produits).

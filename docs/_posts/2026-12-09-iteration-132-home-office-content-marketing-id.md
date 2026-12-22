@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Penyampaian informasi untuk pekerjaan sampingan lebih mudah dilanjutkan jika Anda mempersempit "untuk siapa dan masalah apa yang dijawab" daripada mengejar banyaknya konten. Jika temanya kabur, Anda akan lelah mencari ide setiap kali. Di sini kami merangkum cara memetik tema dari catatan pekerjaan nyata dan menuangkannya ke rencana pembaruan yang wajar. Artikel ini berisi iklan afiliasi (tautan produk).

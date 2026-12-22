@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/glue-stick-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=glue%20stick&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องติดกระดาษเข้าด้วยกัน อาจพิจารณานำกาวแท่งมาใช้ ก่อนเลือก ควรตรวจสอบขอบเขตของสิ่งที่จะติดและตำแหน่งวางไว้ก่อนเป็นสำคัญ วิธีติดแล้วทำเครื่องหมาย ดูได้ที่การตรวจสอบก่อนใช้เทปมาสกิ้ง และวิธีจดบันทึกแบบติด ดูได้ที่การตรวจสอบก่อนใช้กระดาษโน้ตแบบมีกาว

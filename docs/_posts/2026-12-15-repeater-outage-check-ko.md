@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/repeater-outage-check/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-52223.svg"
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "라쿠텐 시장"
+affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20outage%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 집 안의 Wi-Fi를 늘리기 위해 둔 중계기가 불일 때 본체도 회선도 의심하고 싶어집니다. 하지만 중계기는 "본체와 단말 사이"에 끼어 있는 1홉일 뿐입니다. 분리는 중계기에 연결되어 있는지, 본체에서 전파를 받고 있는지, 회선 쪽인지의 순서로 진행하면 지름길입니다.

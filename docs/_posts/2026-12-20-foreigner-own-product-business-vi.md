@@ -9,8 +9,8 @@ permalink: /vi/2026/12/20/foreigner-own-product-business/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60357.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20own%20product%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sản phẩm và dịch vụ tự làm là cách làm việc giữ được khoảng cách xa nhất với văn hóa doanh nghiệp Nhật. Không phải thích nghi với công ty hay khách hàng, mà bán trực tiếp giá trị mình tạo ra. Bài này tóm tắt cơ bản để người nước ngoài bắt đầu tại nhà. Toàn cảnh các cách làm việc, xem [hướng dẫn đầy đủ về làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/20/foreigner-remote-work-guide-overview/).

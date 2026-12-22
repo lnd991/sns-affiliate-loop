@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=staple%20remover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เครื่องถอนลวดเย็บนั้นรูปทรงหัวและวิธีจับที่เหมาะสมจะเปลี่ยนไปตามความหนาและจำนวนของลวดที่จะถอน ดังนั้นหากเขียนลวดที่ต้องการถอนไว้ก่อนจะเลือกได้ง่ายขึ้น นับลวดที่เหลืออยู่ในเอกสาร ดูว่าลวดเสียบลึกหรือโค้งงอหรือไม่ แล้วจึงตรวจว่าจับด้ามได้ถนัดหรือไม่ การจัดการหลังถอนลวด ดูที่[การตรวจสอบก่อนซื้อเครื่องเย็บกระดาษ](/sns-affiliate-loop/th/2026/12/11/stapler-checklist/) และวิธีเย็บใหม่ ดูที่บทความการตรวจสอบก่อนซื้อแฟ้มเอกสาร

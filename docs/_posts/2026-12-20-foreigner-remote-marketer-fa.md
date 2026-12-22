@@ -9,8 +9,8 @@ permalink: /fa/2026/12/20/foreigner-remote-marketer/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60441.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20marketer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 بازاریابی حرفه‌ای دورکاری است که در آن بیش از ژاپنی، «توان دنبال‌کردن اعداد» و «توان برنامه‌ریزی» سنجیده می‌شود. <u>دیوار زبانی نسبتاً کوتاه است و برای خارجی‌ها هم درگاه دارد</u>. برای تصویر کلی مشاغل، [فهرست مشاغل دورکاری](/sns-affiliate-loop/fa/2026/12/20/foreigner-remote-job-catalog/) را ببینید.

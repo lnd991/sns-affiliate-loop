@@ -9,8 +9,8 @@ image: /assets/img/post-913.svg
 lang: id
 permalink: /id/2026/12/12/keyboard-keycap-puller-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2597%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20keycap%20puller&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Saat melepas keycap untuk membersihkan atau mengganti skema warna tombol, alat pertama yang dibutuhkan adalah penarik keycap. Penarik adalah alat untuk menjepit dan mencabut keycap, tetapi perbedaan bentuk sakelar yang didukung dan cara menjepitnya memengaruhi tombol mana yang bisa dipakai dan seberapa mudah tergores. Sebelum membeli, pastikan di buku petunjuk apakah satu tombol keyboard Anda boleh dilepas dan apa yang perlu diperhatikan saat melepasnya. Untuk membersihkan keyboard, lihat juga Pemeriksaan sebelum membeli kit pembersih keyboard; untuk debu di sela-sela, lihat [Pemeriksaan sebelum membeli kuas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-brush-checklist/); untuk memilih sakelar, lihat Pemeriksaan sebelum memilih sakelar keyboard. Artikel ini berisi iklan afiliasi (tautan produk).
 

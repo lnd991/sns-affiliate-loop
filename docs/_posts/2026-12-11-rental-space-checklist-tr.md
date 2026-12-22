@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
-affiliate_advertiser: "インスタベース"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Küçük bir buluşma veya toplantı için mekân olarak kiralık alan kullanabilirsiniz. Rezervasyondan önce katılımcı sayısını, kullanılabilir süreyi ve olanakları kontrol etmek, güne hazırlanmayı kolaylaştırır. Toplantı odası kullanımı için «Kiralık ofis ve toplantı odasını kullanmadan önce kontrol listesi», adresle ilgili hazırlıklar için «Sanal ofisi kullanmadan önce kontrol listesi» yazılarına da bakabilirsiniz.

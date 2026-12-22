@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: "Plaud"
+affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si registra il contenuto di una riunione online, decidere in anticipo come prendere appunti e come gestire le registrazioni facilita la verifica successiva dei contenuti. Per la procedura di verifica dell'audio consulta anche [Controllo dell'audio nelle riunioni web — come individuare la causa di un ascolto difficoltoso](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

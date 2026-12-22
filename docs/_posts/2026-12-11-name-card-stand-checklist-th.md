@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/name-card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=name%20card%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ที่วางป้ายชื่อเป็นแบบใส่ป้ายเข้าไปแล้วตั้งขึ้น การวัดความหนาและขนาดของป้ายที่จะใส่ไว้ล่วงหน้าจะช่วยให้เลือกง่ายขึ้น ตรวจสอบว่าช่องเสียบมีความกว้างเหลือพอหรือไม่ และมุมที่อ่านได้จากตำแหน่งที่นั่ง เทียบกับคำแนะนำของสินค้า การเก็บนามบัตรดูได้จากบทความการตรวจสอบก่อนใช้แฟ้มนามบัตร และที่วางการ์ดดูได้จากบทความการตรวจสอบก่อนใช้ที่วางการ์ด

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/home-office-meals-snacks-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-467.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%25AD%2598%25E5%25AE%25B9%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=meals%20snacks&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, kita sendiri yang menentukan porsi dan waktu makan. Di sini kami merangkumnya dengan fokus pada jumlah yang dimakan, camilan, air, kebersihan meja, dan waktu persiapan. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
-affiliate_advertiser: "シンレンタルサーバー"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند إنشاء موقع ويب للعمل الإضافي، تُتحقق إلى جانب الحصول على النطاق من شروط التعاقد للخادم المستأجر الذي سيُستضاف عليه الموقع. أما عناصر التحقق الخاصة بالموقع نفسه فهي موضّحة في ما يجب التحقق منه قبل إنشاء موقع للعمل الإضافي، وخطوات الحصول على النطاق موضّحة في الحصول على نطاق موقع العمل الإضافي. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

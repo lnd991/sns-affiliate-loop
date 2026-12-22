@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao contratar funcionários, o volume de trabalho de folha de pagamento pode aumentar. Se for solicitar o serviço a uma empresa externa, é importante confirmar antes o escopo das tarefas e a forma de compartilhamento de informações. Para a preparação da abertura do negócio, consulte também o [procedimento de envio da notificação de abertura](/sns-affiliate-loop/pt-br/2026/12/11/business-opening-notification-checklist/); para a organização das despesas, consulte também o guia sobre registro de despesas e procedimento de faturamento para autônomos. Este artigo contém anúncios de afiliados (links de produtos).

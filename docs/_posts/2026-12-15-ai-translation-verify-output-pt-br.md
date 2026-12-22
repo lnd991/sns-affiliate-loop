@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52179.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tradução por IA pode parecer natural e ainda inverter o sentido ou deixar escapar um número. Ao contrário, uma escrita um pouco simples basta se o leitor entende e age corretamente. Então, em vez de "parece boa?", defina antes o critério de aprovação por uso, classifique e conte os erros e crie uma forma de comparar sempre pelo mesmo procedimento.

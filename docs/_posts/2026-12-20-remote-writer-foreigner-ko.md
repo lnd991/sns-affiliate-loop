@@ -9,8 +9,8 @@ permalink: /ko/2026/12/20/foreigner-remote-writer/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60751.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20writer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 "일본어로 기사를 쓰는 것은 원어민만 가능하다"고 생각할 필요가 없습니다. 외국인 라이터에게는 번역·영어 기사·리서치 등 <u>모국어나 언어 배경을 무기로 할 수 있는</u> 일이 있습니다. 직종 목록은 [재택 직종 카탈로그](/sns-affiliate-loop/ko/2026/12/20/foreigner-remote-job-catalog/)를 참고하세요.

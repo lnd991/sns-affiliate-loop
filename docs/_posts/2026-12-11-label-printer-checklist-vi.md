@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=label%20printer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi tạo nhãn để sắp xếp, bạn có thể cân nhắc dùng máy in nhãn. Trước khi chọn, điều quan trọng là xác nhận vật cần in và loại băng in. Sắp xếp quanh bàn làm việc có ở bài sắp xếp bàn làm việc khi làm việc tại nhà, sắp xếp giấy tờ có ở bài kiểm tra trước khi dùng máy hủy giấy.

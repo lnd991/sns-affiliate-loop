@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/home-network-slow-troubleshooting/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-463.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY"
-affiliate_advertiser: "SoftBank Air"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20slow%20troubleshooting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 

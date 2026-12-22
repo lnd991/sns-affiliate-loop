@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20trash%20bin&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการรวบรวมขยะรอบโต๊ะทำงาน อาจพิจารณานำถังขยะสำหรับโต๊ะทำงานมาใช้ ก่อนเลือก สิ่งสำคัญคือตรวจสอบขนาดและสถานที่วางไว้ล่วงหน้า การจัดวางบนโต๊ะอธิบายในบทความเกี่ยวกับการจัดระเบียบโต๊ะทำงานสำหรับการทำงานที่บ้าน และการจัดการกระดาษอยู่ในบทความเกี่ยวกับเครื่องทำลายเอกสารก่อนซื้อ

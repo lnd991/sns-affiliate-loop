@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/magnet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-321.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=magnet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อใช้แม่เหล็กยึดกระดาษหรือของชิ้นเล็ก การตรวจสอบทั้งสิ่งที่ยึดและพื้นผิวที่แปะไว้ก่อนจะช่วยให้เลือกได้ง่ายขึ้น ควรดูว่าสิ่งที่ต้องการยึดเป็นวัสดุที่แม่เหล็กดูดติดหรือไม่ และพื้นผิวที่แปะเป็นโลหะหรือไม่ การตรวจสอบที่เกี่ยวข้องอธิบายไว้ในบทความเกี่ยวกับหมุดกดกระดาษก่อนซื้อและบทความเกี่ยวกับไวท์บอร์ดสำหรับโต๊ะทำงานก่อนซื้อ

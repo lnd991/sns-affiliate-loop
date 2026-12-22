@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=mechanical%20pencil&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi viết chữ nhỏ hay vẽ hình, bạn có thể cân nhắc dùng bút chì kim. Trước khi chọn, điều quan trọng là kiểm tra độ dày ngòi tương ứng và lượng ngòi ra mỗi lần bấm. Với bút chì thường, có thể tham khảo bài kiểm tra trước khi mua bút chì; về chuẩn bị nơi viết, bài kiểm tra trước khi mua sổ tay.

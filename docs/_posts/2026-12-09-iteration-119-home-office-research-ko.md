@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=research&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업을 시작하는 경우 정보 수집과 시장 조사가 성공의 열쇠가 됩니다. 집에서 시작하는 부업을 지탱하기 위한 조사 방법과 정보를 활용한 의사 결정의 프로세스를 제안합니다.

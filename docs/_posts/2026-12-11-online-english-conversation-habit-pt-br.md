@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao manter aulas de conversação em inglês online nos intervalos do trabalho em casa, definir o horário das aulas e a rotina de preparação ajuda a continuar estudando sem atrapalhar o fluxo de trabalho. Aqui organizamos os itens a confirmar antes, durante e depois da aula. Para montar o tempo de estudo, veja o guia de plano de estudo para trabalho em casa; para o hábito de leitura e anotações, consulte também o guia de como continuar aprendendo com livros digitais. Este artigo contém anúncios de afiliados (links de produtos).

@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si lavora da casa, aumentano le occasioni in cui si gestiscono da soli dispositivi, dati e account. Qui riassumiamo le regole da definire, nell'ordine di protezione delle informazioni, gestione degli accessi e risposta agli incidenti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

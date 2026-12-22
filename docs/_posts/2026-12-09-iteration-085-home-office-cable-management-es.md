@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el teletrabajo, aumentan los cables del PC, el monitor, la impresora, los altavoces, etc., y es fácil que el escritorio y la zona de los pies se desordenen. Unos cables enredados no solo afectan al aspecto, sino que también acumulan polvo con más facilidad y pueden provocar tropiezos. Aquí organizamos una forma de pensar para ordenar los cables dentro de lo razonable. Este artículo contiene publicidad de afiliación (enlaces a productos).

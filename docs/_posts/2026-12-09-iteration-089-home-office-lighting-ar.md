@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند النظر إلى الشاشة لفترات طويلة أثناء العمل من المنزل، يتغيّر مقدار إجهاد العين حسب سطوع الإضاءة واتجاهها. فالإضاءة الشديدة أو الخافتة جدًا كلتاهما تشكّل عبئًا، لذا نضبطها وفق طبيعة العمل والوقت من اليوم. وفيما يلي ننظّم الأفكار الأساسية حول إضاءة المكتب. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

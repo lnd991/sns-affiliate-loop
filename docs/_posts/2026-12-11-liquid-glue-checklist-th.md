@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=liquid%20glue&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 สำหรับกาวน้ำ หากกำหนดพื้นที่และปริมาณที่ทาด้วยแปรงไว้ก่อน จะช่วยลดการเลอะออกนอกพื้นที่และการแห้งไม่สม่ำเสมอ ให้ตรวจสอบวัสดุและขนาดของสิ่งที่ติด แล้วทาทีละน้อยโดยไม่ขยายพื้นที่ทามากเกินไป เมื่อใช้ภาชนะที่มีแปรงทา การอ่านบทความเกี่ยวกับกาวแท่งก่อนซื้อ และสำหรับการต่อแผ่นไม้ บทความเกี่ยวกับกาวติดไม้ก่อนซื้อ ควบคู่กันจะช่วยให้เห็นความแตกต่างของวิธีทาได้ชัดเจนขึ้น

@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/iteration-143-work-start-check/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-143.svg"
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무에서는 일을 시작하기 전의 사소한 고장이 오전 작업을 멈추게 할 수 있습니다. 전원 케이블의 접촉 불량, 회선의 불안정함, 열어야 할 자료를 찾지 못하는 일. 이런 것들은 일이 끝난 뒤에 몰아서 조사하면 시간이 걸리므로, 업무 시작 전 몇 분 동안 순서대로 확인해 두면 원인 분리가 빨라집니다. 여기서는 매일 5분에 끝내는 업무 시작 전 체크의 구성 방법을 정리합니다.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dalam pekerjaan dari rumah untuk kerja jarak jauh maupun sampingan, data pekerjaan cenderung bertambah. Dengan pengelolaan data yang sistematis, efisiensi dan kualitas pekerjaan dapat dijaga. Artikel ini berisi iklan afiliasi (tautan produk).

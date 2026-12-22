@@ -9,8 +9,8 @@ permalink: /am/2026/12/15/online-course-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52111.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 የመስመር ላይ ኮርስ ማጠናቀቂያ ሰርተፍኬት በኢሜይል፣ ደረስ ማረጋገጫ በካርድ ዝርዝር፣ ማስታወሻ በሌላ መተግበሪያ ሆኖ ይወድቃል። ኋላ «ምን ተማሩ» በሠራተኛ ወይም በሪፖርት ማብራሪያ ሲጠቀሙ ማስቀመጫ ተበተኖ ሲኖር ማግኘት ጊዜ ይወስዳል። የሚቆዩ ነገሮችን ቀድሞ ወስነው፣ ከመቀበል በፊት · በተቀባይነት ወቅት · ከማጠናቀቅ በኋላ በቅደም ተከተል ይደራጃሉ።

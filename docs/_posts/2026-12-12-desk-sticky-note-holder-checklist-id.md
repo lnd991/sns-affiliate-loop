@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-sticky-note-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-695.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20sticky%20note%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Catatan tempel berguna untuk meninggalkan urusan yang tidak ingin dilupakan atau memo telepon di tempat yang mudah terlihat. Namun, jika dibiarkan berserakan di atas meja, satu lembar sulit ditemukan saat dibutuhkan, dan ujungnya bisa terlipat atau kotor. Pemegang catatan tempel adalah alat untuk mengumpulkan catatan dan mengeluarkannya satu per satu saat diperlukan. Sebelum membeli, jika Anda memutuskan berapa banyak lembar, di mana meletakkannya, dan bagaimana mengambilnya, Anda tidak akan mudah merasa "sulit dipakai" setelah menempatkannya. Untuk merapikan benda kecil di meja, lihat [Pemeriksaan sebelum menggunakan baki pengatur meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); untuk memvisualisasikan jadwal, lihat [Pemeriksaan sebelum menggunakan papan kalender](/sns-affiliate-loop/id/2026/12/12/desk-calendar-board-checklist/); dan untuk melindungi permukaan kerja, lihat [Pemeriksaan sebelum menggunakan alas meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).

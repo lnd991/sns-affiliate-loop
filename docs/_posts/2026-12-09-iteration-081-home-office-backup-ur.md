@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام میں استعمال ہونے والے کمپیوٹر کا ڈیٹا محفوظ رکھنے کے لیے بیک اپ اور سسٹم بحالی کے مراحل ترتیب دیے گئے ہیں۔ ونڈوز 11 میں ایسی بیک اپ خصوصیات موجود ہیں جو ابتدائی ترتیب کے بعد فوراً استعمال کی جا سکتی ہیں۔ یہاں مائیکروسافٹ کے رہنما خطوط کی بنیاد پر، پہلے سے بیک اپ کی ترتیب اور سسٹم کے مسائل کے وقت بحالی کے مراحل کا خاکہ دیا گیا ہے۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

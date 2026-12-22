@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=sticky%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อจะซื้อกระดาษโน้ตแปะ ก่อนเลือก สิ่งสำคัญคือต้องตรวจสอบที่แปะและขนาดไว้ล่วงหน้า หากคิดจำนวนแผ่นที่ต้องใช้และวิธีเก็บรักษาให้เหมาะกับที่แปะและขนาดไปพร้อมกัน จะใช้งานได้สะดวกหลังซื้อ ดูเพิ่มเติมได้ที่บทความการตรวจสอบก่อนซื้อไวท์บอร์ดสำหรับโต๊ะทำงานและบทความการตรวจสอบก่อนซื้อสมุดโน้ต ประกอบด้วย

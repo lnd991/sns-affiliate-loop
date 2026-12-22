@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=eraser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องแก้ไขตัวอักษรหรือเส้น อาจพิจารณาซื้อยางลบ ก่อนเลือก ควรยืนยันขอบเขตสิ่งที่จะแก้และจุดวางให้ดี การตรวจสอบที่เกี่ยวข้องอ่านเพิ่มเติมได้ในหัวข้อ "การตรวจสอบก่อนซื้อสมุดโน้ต" และ "การตรวจสอบก่อนซื้อปากกาเน้นข้อความ"

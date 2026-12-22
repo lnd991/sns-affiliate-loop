@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-shelf-riser-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-519.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf%20riser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dengan menumpuk rak di atas meja, penyimpanan bertambah di bawah monitor atau printer dan luas permukaan meja dapat digunakan lebih efektif. Namun, jika ketinggian atau daya dukung tidak cocok, benda yang diletakkan bisa miring atau papan rak melengkung. Untuk penambah rak, putuskan dulu "apa yang akan diletakkan", lalu ukur dimensi dan beratnya sebelum memilih agar kesalahan berkurang. Untuk cara memilih rak itu sendiri, lihat [Pemeriksaan sebelum menggunakan rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); untuk ketinggian monitor, lihat [Pemeriksaan sebelum menggunakan dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); dan untuk penyimpanan benda kecil, lihat [Pemeriksaan sebelum menggunakan baki penyimpanan meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).

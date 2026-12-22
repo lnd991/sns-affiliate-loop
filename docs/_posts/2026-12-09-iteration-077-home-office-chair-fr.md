@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous travaillez à domicile, une position assise prolongée comporte un risque de douleurs lombaires et de dégradation de la posture. Contrairement au bureau, aucun gestionnaire d'équipement ne fournit la chaise : vous devez donc choisir et régler vous-même votre chaise. Cet article présente la vérification et le réglage de la chaise à partir des lignes directrices pour l'hygiène du travail lors des travaux sur équipements d'information du Ministère japonais de la Santé, du Travail et des Affaires sociales. Cet article contient de la publicité d'affiliation (liens produits).

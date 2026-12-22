@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/resume-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-400.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=resume&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi chuẩn bị hồ sơ ứng tuyển, nếu thiếu mục trong sơ yếu lý lịch thì thường chỉ nhận ra sau khi đã nộp. Nếu quyết định trước các mục cần viết và cách xử lý ảnh, bạn sẽ ít phải viết lại hơn. Với loại giấy tờ ghi chi tiết quá trình làm việc, hãy tham khảo thêm bài kiểm tra trước khi chuẩn bị bản mô tả quá trình công tác; với việc lưu trữ hồ sơ ứng tuyển, bài kiểm tra trước khi dùng bìa hồ sơ trong suốt.

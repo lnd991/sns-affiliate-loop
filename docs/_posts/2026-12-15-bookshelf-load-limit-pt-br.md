@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/bookshelf-load-limit/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52221.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20load%20limit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A estante costuma ser escolhida por "quantos livros cabem", mas o que as prateleiras sustentam não é o número de volumes, é o peso. Encher sem ver a capacidade leva à curvatura das prateleiras, deslocamento do fundo e queda. Organizamos a ordem do que conferir antes de carregar.

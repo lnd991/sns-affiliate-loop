@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: "formrun"
+affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Em sites de atividades paralelas e páginas de apresentação de serviços, o formulário de contato é usado como meio de comunicação. Antes de instalar o formulário, é importante definir os campos coletados, o tratamento de dados pessoais e a resposta após o envio. Para verificações antes de abrir um site, veja também o guia de verificações antes de abrir um site para atividades paralelas; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).

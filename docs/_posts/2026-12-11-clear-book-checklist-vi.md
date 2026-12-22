@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20book&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sổ bìa trong suốt đóng nhiều túi vào một cuốn nên có thể chia giấy tờ ngay trong đó, thuận tiện khi mang nhiều giấy tờ theo. Nếu xác nhận trước phạm vi giấy tờ cần đựng có khớp với số túi không thì sau này không phải thay lại. Cách chia từng tờ giấy có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng bìa hồ sơ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/), cách dựng đứng giấy tờ ở bài Kiểm tra trước khi dùng hộp hồ sơ.

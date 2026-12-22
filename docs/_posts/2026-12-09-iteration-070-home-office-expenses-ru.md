@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Расходы при работе из дома определяются по критерию «было ли это необходимо для работы». При этом затраты на жильё смешиваются: в них есть и бытовая, и рабочая часть. На основе информации Национального налогового управления Японии разберём, как учитывать ПК, стол и расходы на связь. В этой статье есть партнёрская реклама (ссылки на товары).

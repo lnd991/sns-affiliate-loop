@@ -9,8 +9,8 @@ permalink: /ur/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 گھر سے کام یا ضمنی کام میں نئی مہارتیں سیکھتے رہنا ترقی کا سرچشمہ بنتا ہے۔ تاہم اگر سیکھنے کی عادت نہ ہو تو زیادہ تر معاملات میں یہ قلیل مدتی سیکھنے تک محدود رہ جاتا ہے۔ ہم مسلسل سیکھنے کی عادت کو ڈیزائن کرنے اور اپنی ذات کو مؤثر طریقے سے بہتر بنانے کے طریقے تجویز کرتے ہیں۔ اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔

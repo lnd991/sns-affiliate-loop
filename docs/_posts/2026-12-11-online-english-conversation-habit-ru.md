@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: "レアジョブ英会話"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если продолжать онлайн-уроки английского в перерывах между работой из дома, определённое время занятий и порядок подготовки помогают учиться, не нарушая рабочий ритм. Здесь собраны пункты, которые стоит проверять до, во время и после урока. Как выстроить время для учёбы, см. план обучения при работе из дома; о привычке читать и вести заметки — как продолжать учиться с электронными книгами. В этой статье есть партнёрская реклама (ссылки на товары).

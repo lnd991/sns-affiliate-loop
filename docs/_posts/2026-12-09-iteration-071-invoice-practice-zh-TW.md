@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/09/invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
 sponsor_unit: "easyfactor300affiliate: true"
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 
 ---
 請求書の記載事項とインボイス制度の関係を整理します。インボイス制度開始に伴い、請求書のあり方も確認が必要です。

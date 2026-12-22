@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택에서 일하면 단말·데이터·계정의 관리를 스스로 맡는 상황이 늘어납니다. 여기서는 정보의 보호, 접근 관리, 인시던트 대응의 순서로 정해 두고 싶은 규칙을 정리합니다.

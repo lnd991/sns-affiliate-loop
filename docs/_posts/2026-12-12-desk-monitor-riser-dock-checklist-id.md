@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-dock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1178.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20dock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dudukan monitor dengan dock adalah produk yang menggabungkan fungsi dudukan untuk meletakkan monitor dengan fungsi docking station. Di satu sisi bisa merapikan kabel di atas meja, tetapi jika jumlah port atau kemampuan pengisian dayanya kurang untuk PC dan periferal Anda, Anda akan menambah adaptor konverter setelah membelinya. Cara berpikir dasar untuk menaikkan layar ada di Pemeriksaan sebelum memasang stand monitor; untuk memilih dock secara tersendiri, lihat Pemeriksaan sebelum memilih docking station; untuk tipe yang menampung laptop, lihat juga [Pemeriksaan sebelum memasang hub stand laptop meja](/sns-affiliate-loop/id/2026/12/12/desk-laptop-hub-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).

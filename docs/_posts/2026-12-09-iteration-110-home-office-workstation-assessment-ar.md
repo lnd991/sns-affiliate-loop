@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 بيئة العمل لا تنتهي بترتيبها مرة واحدة. فحين تتغير راحة الجلوس على الكرسي، أو تُضاف شاشة، أو يتغير اللباس بحسب الفصل، تصبح الإعدادات التي كانت مناسبة غير مناسبة. ننظّم هنا بنود التأكيد عند الفحص المنتظم. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

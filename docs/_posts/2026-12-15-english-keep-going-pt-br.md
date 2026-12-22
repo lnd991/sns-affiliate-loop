@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/english-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52108.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20keep%20going&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O estudo de inglês não continuar nem sempre vem da falta de força de vontade. Muitas vezes a causa está no lado da estrutura: a quantidade de cada vez é grande demais, você decide toda vez o que vai fazer, não registra o que conseguiu. Aqui organizamos truques para transformar pouco tempo em hábito e continuar ajustando pelos registros.

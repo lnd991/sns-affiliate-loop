@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업에서 하나의 장소에서 집중과 창조의 병행을 도모하는 것은 환경 설계의 중요성을 보여줍니다. 재택 작업 환경을 총합적으로 설계함으로써 생산성과 창조성을 높일 수 있습니다.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/chair-lumbar-support-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-586.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2585%25B0%25E5%25BD%2593%25E3%2581%25A6%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20lumbar%20support&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja sambil duduk di kursi dan merasa pinggang mudah membungkuk, Anda mungkin mempertimbangkan penyangga pinggang. Namun, jika tinggi atau kekerasannya tidak cocok dengan kursi dan postur Anda, duduk justru menjadi tidak nyaman. Sebelum membeli, ukur dan periksa bentuk sandaran punggung serta posisi pinggang saat duduk. Untuk memilih kursi itu sendiri, lihat juga [kursi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk beban pergelangan tangan, lihat juga pemeriksaan sebelum memakai sandaran pergelangan tangan untuk keyboard; untuk ketinggian kaki, lihat juga [pemeriksaan sebelum memakai sandaran kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).

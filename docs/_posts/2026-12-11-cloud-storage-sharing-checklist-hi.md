@@ -9,8 +9,8 @@ permalink: /hi/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से काम करते समय फ़ाइलें साझा करते समय, क्लाउड स्टोरेज के साझा करने के दायरे और अनुमति सेटिंग्स की पुष्टि कर लेने से अनावश्यक साझा करने या गलत सार्वजनिकीकरण को रोका जा सकता है। यहाँ उपयोग से पहले पुष्टि की जाने वाली वस्तुओं और संचालन के दौरान की पुष्टि प्रक्रिया को व्यवस्थित किया गया है। इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।

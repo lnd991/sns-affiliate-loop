@@ -9,8 +9,8 @@ permalink: /zh-tw/2026/12/20/remote-job-catalog-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60438.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20job%20catalog&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 「在家能賺錢的職種不多」是一種誤解。實際上，從不太使用日語的工作，到能以語言能力為武器的工作，範圍很廣。先瀏覽12職種，再與自己的強項對照吧。整體指南請參閱[這裡](/sns-affiliate-loop/zh-tw/2026/12/20/foreigner-corporate-culture-remote-work/)。

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/project-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=project%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเอกสารเพิ่มขึ้นตามแต่ละงาน มักจะไม่รู้ว่าอะไรอยู่ที่ไหน ความสะดวกในการจัดระเบียบแฟ้มโครงการขึ้นอยู่กับว่าจำนวนแผ่นกั้นและวิธีพกพาเหมาะสมหรือไม่ วิธีรวบรวมเอกสารเพื่อขนย้ายดูได้จากการตรวจสอบก่อนซื้อแฟ้มเคส ส่วนวิธีแยกเก็บดูได้จากการตรวจสอบก่อนซื้อคลียร์บุ๊ก

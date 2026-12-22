@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi tổng hợp ngắn kết quả đã tìm hiểu để truyền đạt, cấu trúc báo cáo rõ ràng sẽ giúp người đọc không bối rối. Nếu quyết định trước đặt kết luận trước hay căn cứ sau, bạn sẽ dễ viết hơn. Ghi chép họp có thể tham khảo ở bài Kiểm tra trước khi dùng biên bản họp, hình thức đề xuất ở bài [Kiểm tra trước khi viết đề xuất](/sns-affiliate-loop/vi/2026/12/11/proposal-checklist/).

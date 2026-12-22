@@ -9,8 +9,8 @@ image: /assets/img/post-629.svg
 lang: id
 permalink: /id/2026/12/12/invoice-discount-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20discount&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Saat memasukkan diskon atau penyesuaian ke faktur, menambahkan satu baris jumlah saja tidak cukup. Pastikan penerima dapat menelusuri dalam satu lembar mengapa harganya diturunkan, apakah dikurangkan dari nilai sebelum atau sesudah pajak, dan jumlah mana di penawaran yang bersangkutan. Untuk dasar faktur, lihat juga daftar periksa sebelum menerbitkan faktur; selisih dengan penawaran lihat daftar periksa sebelum revisi penawaran; dan untuk kolom diskon lihat pemeriksaan sebelum memperkenalkan templat penawaran. Artikel ini berisi iklan afiliasi (tautan produk).
 

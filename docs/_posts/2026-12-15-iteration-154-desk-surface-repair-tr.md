@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/iteration-154-desk-surface-repair/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51010.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20surface%20repair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışma masası her gün kullanıldığı için hasar birikir. Üst tabladaki hasarlar yalnızca görüntüyü bozmakla kalmaz; kıymıkların ele batması, soyulmanın genişlemesi gibi gerçek zararlara da yol açabilir. Öte yandan her şeyi kusursuzca eski hâline getirmeye çalışmak yüzeyi daha da bozabilir. Burada hasar türlerini ayırt edip kendiniz yapabileceklerinizle üreticiye danışmanız gerekenleri ayırma adımlarını düzenliyoruz.

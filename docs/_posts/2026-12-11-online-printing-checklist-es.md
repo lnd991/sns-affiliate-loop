@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al pedir materiales impresos como folletos, puede utilizarse la impresión en línea. Antes de hacer el pedido, es importante decidir la preparación de los datos del original y el método para comprobar el acabado. Consulte también [Procedimiento de comprobación para imprimir tarjetas de Año Nuevo laborales — preparar las direcciones, el texto y el plazo antes de externalizar](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Este artículo contiene publicidad de afiliación (enlaces a productos).

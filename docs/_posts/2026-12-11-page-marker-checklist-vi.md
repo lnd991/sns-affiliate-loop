@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=page%20marker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 

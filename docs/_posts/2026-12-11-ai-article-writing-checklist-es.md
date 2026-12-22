@@ -9,8 +9,8 @@ permalink: /es/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Aunque cree un borrador con una herramienta de creación de artículos con IA, el procedimiento de comprobación antes de la publicación debe realizarlo una persona. En especial, debe confirmar la base de las cifras y los nombres propios, y revisar que las expresiones sobre indicaciones y condiciones no contradigan el contenido real. Para la planificación del contenido publicado, consulte Cómo promover el marketing de contenidos, y para la comprobación de artículos con publicidad, consulte también [Comprobaciones de indicación, contenido y afiliación antes de incluir publicidad de afiliación en un artículo](/sns-affiliate-loop/es/2026/12/10/iteration-142-affiliate-advertising-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).

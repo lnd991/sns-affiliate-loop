@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการพกเอกสารที่แจกมาโดยตรง การมีซองใสเอกสารช่วยให้เอกสารไม่กระจัดกระจาย เพราะรวมหลายแผ่นไว้ด้วยกัน ความหนาและการมีตัวล็อกจึงมีผลต่อความสะดวกในการใช้ วิธีแยกทีละแผ่นดูได้ที่[การตรวจสอบก่อนใช้แฟ้มใส](/sns-affiliate-loop/th/2026/12/11/clear-file-checklist/) และวิธีพกเอกสารโดยไม่ให้หนาเกินไปดูได้ที่ การตรวจสอบก่อนใช้กล่องเอกสาร

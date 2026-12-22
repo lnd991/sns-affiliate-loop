@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда нужно отправить приглашения и другие материалы сразу многим адресатам, отправку иногда поручают внешней компании. Перед заказом важно определить тип отправлений, порядок работы с данными адресатов и сроки отправки. Об уведомлении по электронной почте см. также статью [Проверка перед использованием электронных договоров — как вести договорную работу и что проверить](/sns-affiliate-loop/ru/2026/12/11/electronic-contract-checklist/), о хранении и отправке товаров — [Проверка перед использованием логистического склада — как организовать хранение и отправку](/sns-affiliate-loop/ru/2026/12/11/logistics-warehouse-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

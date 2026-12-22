@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56021.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20not%20detected&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Fare tepki vermiyorsa neden farenin kendisi olmayabilir. Güç beslemesi, USB bağlantı noktası, hub, pil, eşleştirme, sürücüden herhangi birinde takılmış olabilir. Burada Microsoft destek bilgilerine dayanarak zahmeti az olandan başlayarak kontrol adımlarını düzenliyoruz.

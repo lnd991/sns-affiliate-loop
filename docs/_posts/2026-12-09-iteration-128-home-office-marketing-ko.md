@@ -9,8 +9,8 @@ permalink: /ko/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무·부업에서의 재택 작업에서의 마케팅과 집객은 부업의 성장에 불가결합니다. 집에서 시작하는 부업을 넓히기 위한 방법을 제안합니다.

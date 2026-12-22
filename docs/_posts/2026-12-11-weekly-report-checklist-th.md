@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=weekly%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อทบทวนงานของหนึ่งสัปดาห์ จะเห็นว่าสัปดาห์หน้าควรให้ความสำคัญกับอะไร รายงานประจำสัปดาห์ใช้เวลเขียนนานแค่ไหนขึ้นอยู่กับว่ากำหนดวิธีรวบรวมตัวเลขไว้หรือไม่ บันทึกประจำวันดูที่บทความการตรวจสอบก่อนทำรายงานประจำวัน และการแชร์บันทึกที่สรุปแล้วดูที่บทความการตรวจสอบก่อนทำรายงาน

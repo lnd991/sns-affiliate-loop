@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ups&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องการให้อุปกรณ์ไม่หยุดทำงานแม้ไฟดับ อาจพิจารณานำ UPS มาใช้ สิ่งสำคัญคือตรวจสอบอุปกรณ์ที่จะเชื่อมต่อและที่วางก่อนเลือก การตรวจสอบเรื่องแหล่งจ่ายไฟทั่วไปดูได้จากบทความแหล่งจ่ายไฟและปลั๊กสำหรับการทำงานที่บ้าน การวางแหล่งจ่ายไฟแบบอื่นดูได้จากบทความการตรวจสอบก่อนใช้แบตเตอรี่สำรองพกพา

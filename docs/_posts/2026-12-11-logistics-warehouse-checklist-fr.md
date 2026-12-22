@@ -9,8 +9,8 @@ permalink: /fr/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dans une activité de vente de produits, le stockage et l'expédition à domicile peuvent devenir une charge. Si vous envisagez d'utiliser un entrepôt logistique, il est important de vérifier à l'avance les produits à stocker, le flux d'entrée et de sortie et les conditions du contrat. Pour l'ouverture d'une boutique, consultez aussi [Procédure de vérification avant l'ouverture d'une boutique en ligne — points à vérifier avant de commencer à vendre des produits](/sns-affiliate-loop/fr/2026/12/11/online-shop-setup-checklist/). Cet article contient de la publicité d'affiliation (liens produits).

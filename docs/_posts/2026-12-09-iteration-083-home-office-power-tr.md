@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bu yazı, evden çalışmada kullanılan bilgisayar, monitör, yazıcı ve diğer çevre birimleri için elektrik ve priz seçimini ve güvenli kablolamanın önemli noktalarını düzenler. Ev prizinin kapasitesini aşan cihaz bağlamak, aşırı ısınma ve yangın riski oluşturur. İşte elektrik güvenliğinin temelleri ve ev ofisine uygun kablolama cihazı seçimi. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.

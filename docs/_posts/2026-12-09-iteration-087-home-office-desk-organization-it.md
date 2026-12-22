@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nel lavoro da casa è facile che PC, monitor, cancelleria e documenti si accumulino sulla scrivania. Quando lo spazio di lavoro si restringe, aumenta il tempo passato a cercare i documenti e la concentrazione cala più facilmente. Qui riassumiamo come organizzare la scrivania in base alla frequenza d'uso. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

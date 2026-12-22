@@ -9,8 +9,8 @@ permalink: /am/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: "一括.jp"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ማስታወቂያ ደብዳቤ ወይም መሰል ጽሑፎችን በአንድ ላይ ሲልኩ፣ የመላኪያ ስራውን ለውጭ አካል ሊያዝዙ ይችላሉ። ከማዘዝዎ በፊት የሚላኩ እቃዎችን ዓይነትና የአድራሻ ውሂብ አያያዝ፣ የመላኪያ ጊዜን መወሰን አስፈላጊ ነው። በኢሜይል የሚደረግ ማስታወቂያ «የኢሜይል መላኪያ ከመጠቀም በፊት ማረጋገጫ»፣ የምርት ማከማቻና መላኪያ «የሎጂስቲክስ መጋዘን ከመጠቀም በፊት ማረጋገጫ» ላይም ተመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

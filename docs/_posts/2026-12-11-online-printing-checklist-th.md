@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อสั่งพิมพ์ใบปลิวหรือสิ่งพิมพ์อื่น อาจใช้บริการพิมพ์ออนไลน์ ก่อนสั่ง สิ่งสำคัญคือการเตรียมไฟล์ต้นฉบับและกำหนดวิธีตรวจสอบผลลัพธ์ การพิมพ์การ์ดปีใหม่ดูได้จากบทความขั้นตอนตรวจสอบการพิมพ์การ์ดปีใหม่สำหรับงาน และการสั่งนามบัตรดูได้จากบทความขั้นตอนการสั่งนามบัตรสำหรับงาน

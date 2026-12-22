@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/cleaning-cloth-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20cloth&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat mengelap sidik jari dan debu di layar, kain apa pun yang ada di dekat kita belum tentu cocok. Kain yang membawa kotoran keras dapat menggores layar saat digosok, dan deterjen yang tidak cocok bisa membuat lapisan permukaan berubah warna. Pertama-tama, periksa buku petunjuk baik dari benda yang akan dilap maupun dari kainnya. Untuk menghilangkan debu, lihat juga [Pemeriksaan sebelum memakai air duster](/sns-affiliate-loop/id/2026/12/11/air-duster-checklist/); untuk perawatan di sekitar keyboard, [Pemeriksaan sebelum memakai keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-checklist/); dan untuk tampilan layar, Pemeriksaan sebelum menyetel warna monitor. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: "/ko/2026/12/11/cloud-pbx-checklist/"
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-190.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 업무 전화의 번호를 장소를 가리지 않고 사용할 수 있는 체계로 클라우드 PBX가 활용됩니다. 도입하기 전에 사용할 번호와 내선의 범위, 착발신 흐름을 확인해 두는 것이 중요합니다. 전화 수신 방법은 [착신 전환 이용 절차](/sns-affiliate-loop/ko/2026/12/11/phone-forwarding-checklist/) 글도 참고하세요.

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken, yan iş dahil, motivasyonu korumak ve devam etmek sonuçlarınızı büyük ölçüde etkiler. Ofisten farklı olarak kendi yönetiminizin tamamı sizin sorumluluğunuzdadır; bu nedenle motivasyonu sürdürecek düzenler kurmak önemlidir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.

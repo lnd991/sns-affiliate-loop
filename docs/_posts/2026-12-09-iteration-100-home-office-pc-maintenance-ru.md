@@ -9,8 +9,8 @@ permalink: /ru/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда ПК используется каждый день для работы из дома, в нём копится пыль, ухудшается вытяжка и уменьшается свободное место. Если проверять состояние регулярно, а не ждать серьёзной поломки, можно реже прерывать работу. Здесь мы разберём обслуживание, которое можно делать повседневно. В этой статье есть партнёрская реклама (ссылки на товары).

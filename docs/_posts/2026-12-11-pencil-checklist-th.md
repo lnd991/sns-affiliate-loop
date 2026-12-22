@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=pencil&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อเขียนร่างหรือจดบันทึก อาจพิจารณาซื้อดินสอ ก่อนเลือก ควรตรวจสอบขอบเขตของสิ่งที่จะเขียนและตำแหน่งวางไว้ก่อน การเตรียมที่เขียนดูได้จากบทความการตรวจสอบก่อนซื้อสมุดโน้ต และอุปกรณ์ทำเครื่องหมายดูได้จากบทความการตรวจสอบก่อนซื้อปากกาเน้นข้อความ

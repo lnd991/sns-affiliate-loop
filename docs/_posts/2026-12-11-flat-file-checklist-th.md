@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=flat%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ถ้าจะเก็บเอกสารเป็นปึกหนา ๆ การดูก่อนว่าตัวเข้าห่วงแบบแบนและความแข็งของปกเป็นอย่างไรจะช่วยให้เลือกได้ง่าย เพราะตัวเข้าห่วงแบบแบนเป็นการหนีบเอกสารที่ซ้อนกันไว้ จึงควรกำหนดความหนาและขอบเขตเอกสารก่อน แล้วค่อยหาแบบที่ตรงกัน การตรวจสอบที่เกี่ยวข้องสรุปไว้ในหัวข้อ "การตรวจสอบก่อนซื้อแฟ้มเข้าเล่ม" และ "การตรวจสอบก่อนซื้อสมุดปกใส" ด้วย

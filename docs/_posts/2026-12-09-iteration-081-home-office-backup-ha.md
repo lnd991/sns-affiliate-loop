@@ -9,8 +9,8 @@ permalink: /ha/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Don kare bayanan PC da ake amfani da su a aikin gida, an tsara tsarin backup da dawo da tsarin kwamfuta. A Windows 11 akwai aikin backup da ake iya amfani da shi nan take da saitin farko. Anan, bisa jagorar Microsoft, an tsara saitin backup tun da farko da kuma tsarin dawo da tsari idan matsala ta faru. Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-fan-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-598.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2593%25E4%25B8%258A%25E6%2589%2587%25E9%25A2%25A8%25E6%25A9%259F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда работаешь летом или в комнате с отоплением, чаще хочется направить поток воздуха на руки. У настольного вентилятора, даже небольшого, удобство сильно зависит от силы потока, шума и питания. Если до покупки проверить ширину стола и положение розеток, меньше вероятность получить «некуда поставить» и «шум мешает» после доставки. Об освещении стола см. [Проверку перед покупкой лампы для стола](/sns-affiliate-loop/ru/2026/12/11/desk-light-checklist/), о тепле ноутбука — Проверку перед покупкой вентилятора на подставке для ноутбука, о защите поверхности стола — [Проверку перед покупкой коврика для стола](/sns-affiliate-loop/ru/2026/12/11/desk-mat-checklist/). В этой статье есть партнёрская реклама (ссылки на товары).

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
-affiliate_advertiser: "Regus"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Для встреч с клиентами или места сосредоточенной работы иногда используют арендованный офис или переговорную комнату в аренду. Если до бронирования проверить назначение и условия использования, можно избежать проблем в день использования. О том, как вести работу с клиентами, см. также [Работа с клиентами при удалённой работе — переписка и записи, которые сохраняют доверие](/sns-affiliate-loop/ru/2026/12/09/iteration-127-home-office-client/), об организации записей — [Учёт расходов и выставление счетов у фрилансера — как защитить доход](/sns-affiliate-loop/ru/2026/12/09/iteration-115-home-office-freelance-business/). В этой статье есть партнёрская реклама (ссылки на товары).

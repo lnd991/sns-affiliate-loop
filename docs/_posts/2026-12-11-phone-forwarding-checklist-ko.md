@@ -9,8 +9,8 @@ permalink: /ko/2026/12/11/phone-forwarding-checklist/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-167.svg"
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
-affiliate_advertiser: "Toones"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택근무로 작업에 집중하고 있으면 업무 전화 응답이 뒤로 밀리는 경우가 있습니다. 착신 전환 전화를 이용할 때는 전환 대상과 접수 시간, 전언 기록 방법을 먼저 정해 두면 전화 대응 누락을 막을 수 있습니다. 고객 대응 진행 방법은 [재택근무의 클라이언트 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-127-home-office-client/), 일정 조정은 [일정 조정의 진행 방법](/sns-affiliate-loop/ko/2026/12/11/meeting-scheduling-checklist/) 글도 참고하세요.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-tape-dispenser-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-746.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2586%25E3%2583%25BC%25E3%2583%2597%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tape%20dispenser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Menyegel amplop, menempelkan dokumen, menutup kardus untuk pengembalian. Pekerjaan memotong dan menempel selotip memang singkat satu per satu, tetapi tangan berhenti setiap kali mencari gunting. Pemotong selotip adalah alat untuk menarik dan memotong selotip dengan satu tangan, tetapi setelah dibeli sering muncul masalah: "selotip yang saya punya tidak muat", "terlalu ringan sehingga bergeser di atas meja", atau "mata pisaunya tumpul sehingga ujungnya bergerigi". Sebelum membeli, menuliskan selotip yang dipakai dan tempat peletakannya akan mengurangi kemungkinan salah pilih. Artikel ini berisi iklan afiliasi (tautan produk).

@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=oil%20marker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 เมื่อต้องทำเครื่องหมายบนเอกสารหรืออุปกรณ์ อาจพิจารณาซื้อปากกามาร์กเกอร์น้ำมัน ก่อนเลือก สิ่งสำคัญคือตรวจสอบขอบเขตของสิ่งที่จะทำเครื่องหมายและที่เก็บ การตรวจสอบที่เกี่ยวข้องดูได้จากบทความการตรวจสอบก่อนใช้ปากกาเน้นข้อความและบทความการตรวจสอบก่อนใช้ปากกาลูกลื่น

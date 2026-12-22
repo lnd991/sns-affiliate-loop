@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-dock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1178.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20dock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Подставка под монитор со встроенной док-станцией объединяет подставку под экран и функции док-станции. Она помогает убрать кабели со стола, но если числа портов и мощности питания не хватает для вашего ПК и периферии, после покупки придётся докупать переходники. Основы поднятия экрана описаны в руководстве по проверке перед покупкой подставки для монитора, о выборе одной док-станции рассказывает руководство по проверке перед покупкой док-станции, а для варианта под ноутбук пригодится [руководство по проверке перед покупкой хаба-подставки для ноутбука](/sns-affiliate-loop/ru/2026/12/12/desk-laptop-hub-stand-checklist/).

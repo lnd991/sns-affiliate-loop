@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
-affiliate_advertiser: "JTEX"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao estudar cursos técnicos ou cursos a distância nos intervalos do trabalho em casa, confirmar de antemão o período de estudo e como avançar no material didático ajuda a não parar no meio. Aqui organizamos os itens a confirmar antes de se inscrever e o método de registro para continuar. Para organizar o tempo de estudo, consulte também o plano de estudo para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Broşür gibi basılı ürünler sipariş ederken online baskı kullanabilirsiniz. Sipariş vermeden önce orijinal verileri nasıl hazırlayacağınızı ve bitmiş ürünü nasıl kontrol edeceğinizi belirlemek önemlidir. Yeni yıl kartı baskısı için iş amaçlı yeni yıl kartı baskısı kontrol adımlarına, kartvizit için kartvizit sipariş adımlarına bakabilirsiniz.

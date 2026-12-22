@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/chair-seat-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52042.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20seat%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando sentar na cadeira deixa "um cansaço vago", "a lombar arredonda" ou "a perna dorme", a causa pode estar mais na posição do assento que no respaldo. O assento é a base do corpo: poucos centímetros de desvio afetam a postura inteira. Aqui organizamos, na ordem altura, profundidade, inclinação e relação com o desk, os pontos revisáveis na cadeira que você já tem.

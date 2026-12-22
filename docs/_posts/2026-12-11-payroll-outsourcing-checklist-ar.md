@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 عند توظيف موظفين، قد يزداد حجم عمل حساب الرواتب. وعند الطلب من جهة خارجية، من المهم تأكيد نطاق الأعمال المستهدفة وطريقة مشاركة المعلومات مسبقًا. للاطلاع على تحضيرات بدء النشاط التجاري، راجع [إجراءات تقديم إشعار بدء النشاط التجاري](/sns-affiliate-loop/ar/2026/12/11/business-opening-notification-checklist/)، ولتنظيم النفقات، يمكنك أيضًا الاطلاع على تنظيم المصاريف وإجراءات الفواتير للمستقلين. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

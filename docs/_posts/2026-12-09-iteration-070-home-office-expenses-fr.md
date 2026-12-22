@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Les dépenses du télétravail se jugent selon qu'elles étaient « nécessaires à l'activité ». Toutefois, les frais du domicile mélangent vie quotidienne et travail. À partir des informations de l'Agence nationale des impôts du Japon, organisez le traitement d'un PC, d'un bureau et de frais de communication. Cet article contient de la publicité d'affiliation (liens produits).

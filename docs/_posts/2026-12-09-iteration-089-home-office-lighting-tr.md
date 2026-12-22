@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken uzun süre monitöre baktığınızda, aydınlatmanın parlaklığı ve yönü göz yorgunluğunu değiştirir. Çok parlak veya çok karanlık ortamlar gözlerinize yük bindirir; bu nedenle aydınlatmayı yaptığınız işe ve günün saatine göre ayarlayın. Bu yazı, masa aydınlatmasının temel mantığını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.

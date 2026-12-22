@@ -9,8 +9,8 @@ permalink: /tr/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken dosya paylaşırken bulut depolamanın paylaşım kapsamını ve izin ayarlarını kontrol etmek, gereksiz paylaşımı ve yanlışlıkla ifşa edilen içeriği önlemeye yardımcı olur. Burada kullanmadan önce kontrol edilecek maddeleri ve kullanım sırasındaki gözden geçirme adımlarını açıklıyoruz.

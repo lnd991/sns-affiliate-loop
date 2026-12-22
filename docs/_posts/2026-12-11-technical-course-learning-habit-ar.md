@@ -9,8 +9,8 @@ permalink: /ar/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
-affiliate_advertiser: "JTEX"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 عند التعلّم في دورة تقنية أو دورة مراسلة في أوقات الفراغ خلال العمل من المنزل، فإن تأكيد فترة الحضور وطريقة التقدّم في المواد مسبقاً يقلّل من احتمال التوقف في منتصف الطريق. ننظّم هنا العناصر التي يجب التحقق منها قبل الالتحاق، وطريقة التسجيل أثناء المواصلة. يمكنك أيضاً مراجعة «خطة التعلّم أثناء العمل من المنزل» لتنظيم وقت الدراسة. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 

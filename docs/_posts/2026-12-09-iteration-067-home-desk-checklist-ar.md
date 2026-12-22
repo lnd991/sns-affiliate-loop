@@ -9,8 +9,8 @@ permalink: /ar/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 على خلاف مكتب الشركة، يمكنك أن تحدد بيئة المكتب في منزلك بنفسك. لكن في المقابل، لا أحد يفحصها لك. توضح إرشادات وزارة الصحة والعمل والرفاه اليابانية «إرشادات إدارة الصحة المهنية في أعمال أجهزة المعلومات» طريقة التفكير في تهيئة بيئة عمل الحاسوب وطريقة العمل. قبل شراء كرسي أو مكتب جديد، نتحقق من ستة بنود في البيئة الحالية. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).

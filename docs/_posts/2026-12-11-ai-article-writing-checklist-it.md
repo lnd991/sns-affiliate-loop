@@ -9,8 +9,8 @@ permalink: /it/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Anche quando si crea una bozza con uno strumento di scrittura di articoli basato sull'IA, la procedura di verifica prima della pubblicazione deve essere svolta da una persona. In particolare, per i numeri e i nomi propri è necessario controllare le fonti, e per le espressioni relative a indicazioni e condizioni bisogna verificare che non ci siano discrepanze con il contenuto reale. Per la pianificazione dei contenuti da pubblicare consulta anche [Prima di inserire pubblicità di affiliazione in un articolo: indicazioni, contenuti e verifiche di affiliazione](/sns-affiliate-loop/it/2026/12/10/iteration-142-affiliate-advertising-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).

@@ -9,8 +9,8 @@ permalink: /vi/2026/12/20/foreigner-freelance-remote-start/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60293.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20freelance%20remote%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Freelancer là lựa chọn dễ hiểu nhất để kiếm tiền tại nhà mà không phải hòa mình vào văn hóa doanh nghiệp Nhật. Tuy nhiên, người nước ngoài có một việc cần xác nhận riêng của Nhật: tư cách lưu trú. Bài này tóm tắt theo thứ tự quy trình từ khi độc lập, dự án đầu tiên đến khai thuế.

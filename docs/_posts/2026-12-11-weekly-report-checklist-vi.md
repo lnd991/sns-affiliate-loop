@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/weekly-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=weekly%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nhìn lại công việc một tuần, bạn sẽ thấy tuần tới nên ưu tiên điều gì. Với báo cáo tuần, thời gian viết dài hay ngắn phụ thuộc vào việc cách thu thập số liệu đã được quyết định chưa. Về ghi chép hằng ngày, hãy tham khảo bài «Kiểm tra trước khi áp dụng nhật báo công việc»; về chia sẻ bản ghi đã tổng hợp, hãy xem bài «Kiểm tra trước khi áp dụng báo cáo».

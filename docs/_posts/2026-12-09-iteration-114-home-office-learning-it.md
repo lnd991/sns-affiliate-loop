@@ -9,8 +9,8 @@ permalink: /it/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Continuare ad apprendere nuove competenze lavorando da casa o svolgendo attività secondarie è una fonte di crescita. Tuttavia, senza l'abitudine di continuare a imparare, spesso ci si ferma a un apprendimento di breve periodo. Ecco come progettare un'abitudine di apprendimento continuo e portare avanti in modo efficace la propria crescita personale. Questo articolo contiene pubblicità di affiliazione (link a prodotti).

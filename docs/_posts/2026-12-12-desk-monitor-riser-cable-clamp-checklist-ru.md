@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/desk-monitor-riser-cable-clamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50038-desk-monitor-riser-cable-clamp-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20clamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если закрепить кабельный зажим под подставкой для монитора, кабели питания и видео удаётся зафиксировать на расстоянии от столешницы, так что проще и убираться, и менять подключения. Зажим держит надёжнее клипсы, но при неподходящем раскрыве губок подставку не зажать, а при чрезмерной затяжке кабель сдавливается. До покупки проверьте размеры, толщину закрепляемых кабелей, клей или винты, допустимую нагрузку, размеры и цену. О выборе подставки читайте в статье [Что проверить перед покупкой подставки для монитора](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), если крепите клипсой — в статье «Что проверить перед покупкой подставки для монитора с кабельными клипсами снизу», а о типе, поддерживающем экран, — в статье «Что проверить перед покупкой подставки-стенда для монитора». В этой статье есть партнёрская реклама (ссылки на товары).

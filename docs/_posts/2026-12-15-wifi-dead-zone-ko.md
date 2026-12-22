@@ -9,8 +9,8 @@ permalink: /ko/2026/12/15/wifi-dead-zone/
 date: "2026-12-15 00:00:00 +0900"
 image: "/assets/img/post-56038.svg"
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "라쿠텐 시장"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20dead%20zone&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 1대의 라우터로 집 전체를 감당하려 하면 방의 구석이나 복도 끝에서 Wi-Fi가 약해질 수 있습니다. 바꾸기 전에 설치 장소와 장애물의 재검토부터 순서대로 확인합니다. 원인의 분리 방법을 부담이 적은 순서로 정리했습니다.

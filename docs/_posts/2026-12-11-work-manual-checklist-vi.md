@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20manual&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sổ tay nghiệp vụ không phải làm xong là hết; nó chỉ có ích khi được cập nhật ngay trong tay người sử dụng. Nếu quyết định trước sẽ đưa quy trình nào và ai phản ánh thay đổi ra sao thì sẽ giảm việc sửa về sau. Về cách liệt kê quy trình, hãy tham khảo bài «Kiểm tra trước khi làm tài liệu quy trình»; về cách chia sẻ với những người liên quan, hãy xem bài «Kiểm tra trước khi làm biên bản họp».

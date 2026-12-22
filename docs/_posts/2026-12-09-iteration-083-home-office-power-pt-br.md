@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Organizo como escolher fontes de energia e tomadas para PC, monitor, impressora e outros periféricos usados no trabalho em casa, além de pontos para um cabeamento seguro. Conectar equipamentos que excedem a capacidade de uma tomada residencial traz risco de superaquecimento e incêndio. Aqui apresento noções básicas de segurança elétrica e como escolher equipamentos de cabeamento adequados a um escritório em casa. Este artigo contém anúncios de afiliados (links de produtos).

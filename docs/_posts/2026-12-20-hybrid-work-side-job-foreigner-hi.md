@@ -9,8 +9,8 @@ permalink: /hi/2026/12/20/hybrid-work-side-job-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60572.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20hybrid%20side%20job&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 अचानक कंपनी छोड़कर स्वतंत्र होना ज़रूरी नहीं। कंपनी कर्मचारी की स्थिरता बचाते हुए घर से उपव्यवसाय करने वाला "हाइब्रिड", विदेशियों के लिए सबसे कम जोखिम वाली शुरुआत। 4 मॉडल की पूरी तस्वीर [यहाँ](/sns-affiliate-loop/hi/2026/12/20/remote-work-4-models-foreigner/) देखें।

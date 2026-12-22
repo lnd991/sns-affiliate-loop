@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Para adquirir nuevas habilidades mientras se continúa con el teletrabajo o un trabajo secundario, hacen falta tanto asegurar el tiempo como cómo mantener el hábito. Aunque se fijen los objetivos de aprendizaje, no son pocas las personas a las que el plan se les desmorona por la ocupación. Aquí se organiza cómo elaborar un plan de aprendizaje que se pueda mantener sin forzarse y cómo registrarlo y revisarlo. Este artículo contiene publicidad de afiliación (enlaces a productos).

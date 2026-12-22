@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/mouse-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56021.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20not%20detected&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando o mouse nao responde, a causa nao esta necessariamente no proprio mouse. Muitas vezes o problema esta parado em um destes pontos: alimentacao, porta USB, hub, pilhas, pareamento ou driver. Aqui, com base nas informacoes de suporte da Microsoft, organizamos a ordem de verificacao, comecando pelo que da menos trabalho.

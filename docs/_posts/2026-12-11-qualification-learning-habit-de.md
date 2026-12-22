@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie eine Qualifikation anstreben, ist es wichtig, zuerst zu entscheiden, welche Qualifikation Sie zum Ziel nehmen und wie Sie die Zeit für das Weiterlernen einplanen. Vor der Anmeldung prüfen Sie das Lernziel, die Preisbedingungen und das Vorgehen bei der Kündigung. Zu technischen Kursen lesen Sie auch das [Lernen für technische Kurse von zu Hause](/sns-affiliate-loop/de/2026/12/11/technical-course-learning-habit/), und zur Erstellung eines Lernplans den Lernplan für Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).

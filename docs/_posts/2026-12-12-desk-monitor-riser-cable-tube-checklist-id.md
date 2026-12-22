@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/desk-monitor-riser-cable-tube-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50013-desk-monitor-riser-cable-tube-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20tube&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Meneruskan tabung kabel di bawah penyangga monitor mengurangi kabel yang terlihat di atas meja dan memudahkan Anda memindahkannya sekaligus saat membersihkan. Namun, karena diameter dalam tabung sudah tetap, menambah kabel nanti akan sulit, dan area bawah penyangga mudah menahan panas. Sebelum membeli, ukur kabel yang akan diikat, tabung, penyangga, serta dimensi dan berat meja; langkah ini mengurangi pekerjaan ulang setelah barang tiba. Untuk cara memilih penyangga, lihat [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk perbedaannya dengan selongsong kabel, lihat [pemeriksaan sebelum memasang selongsong kabel](/sns-affiliate-loop/id/2026/12/12/cable-sleeve-checklist/); untuk tipe yang menopang layar, lihat pemeriksaan sebelum memasang stand monitor; untuk merapikan kabel, lihat [pemeriksaan sebelum memasang kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/) juga. Artikel ini berisi iklan afiliasi (tautan produk).

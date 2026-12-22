@@ -9,8 +9,8 @@ permalink: /vi/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi dùng FAX để gửi/nhận tài liệu, khi làm việc tại nhà có thể dùng FAX Internet. Nếu xác nhận cách lấy số và cách xử lý dữ liệu nhận trước khi bắt đầu dùng, việc vận hành sẽ ổn định hơn. Quản lý tài liệu như hóa đơn có thể tham khảo ở bài hóa đơn và quản lý thanh toán cho công việc phụ.

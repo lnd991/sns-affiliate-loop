@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_link: "https://www.amazon.co.jp/s?k=finance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando obtiene ingresos con el teletrabajo y un trabajo secundario, la gestión de ingresos y gastos y la planificación de fondos son importantes para proteger el negocio. Proponemos un método para establecer la base económica del trabajo secundario y aspirar a una gestión sostenible. Este artículo contiene publicidad de afiliación (enlaces a productos).

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışmayı veya yan işi sürdürürken yeni bir beceri öğrenmek için hem zaman ayırmak hem de devam etme yöntemi gerekir. Pek çok kişi öğrenme hedefi koyar ama işler yoğunlaştığında planları dağılır. Burada, kendinizi aşırı zorlamadan sürdürülebilir bir öğrenme planının nasıl yapılacağını, nasıl kaydedileceğini ve gözden geçirileceğini düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.

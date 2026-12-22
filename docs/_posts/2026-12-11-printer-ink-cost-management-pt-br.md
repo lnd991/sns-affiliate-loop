@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao trabalhar em casa, imprimir documentos não é raro, mas a tinta é um consumível: se você esquecer de comprar, o trabalho para. Aqui organizamos como acompanhar o volume de impressão, os itens a verificar ao escolher a tinta e o procedimento para visualizar os custos. Este artigo contém anúncios de afiliados (links de produtos).

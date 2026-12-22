@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: "e☆イヤホン"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En las reuniones en línea del teletrabajo, la claridad de la voz cambia la forma en que se transmite el mensaje. También conviene evitar los ruidos de fondo propios del hogar, como el aire acondicionado, el tráfico o las voces de la familia. Aquí organizamos cómo elegir unos auriculares con micrófono y qué comprobar antes de la reunión. Este artículo contiene publicidad de afiliación (enlaces a productos).

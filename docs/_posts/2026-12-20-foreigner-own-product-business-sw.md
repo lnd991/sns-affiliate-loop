@@ -9,8 +9,8 @@ permalink: /sw/2026/12/20/foreigner-own-product-business/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60353.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20own%20product%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bidhaa zako na huduma zako ni mtindo wa kazi unaoweza kuwa mbali zaidi na utamaduni wa makampuni ya Japani. Badala ya kujirekebisha kwa kampuni au mteja, unauza moja kwa moja thamani uliyoiumba mwenyewe. Makala hii inaeleza misingi kwa wageni kuanza nyumbani. Kwa picha kamili ya mitindo ya kazi, tazama [mwongozo kamili wa kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/20/foreigner-remote-work-guide-overview/).

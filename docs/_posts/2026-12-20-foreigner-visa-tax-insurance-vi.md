@@ -9,8 +9,8 @@ permalink: /vi/2026/12/20/foreigner-visa-tax-insurance/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60532.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20visa%20tax%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Khi bắt đầu kiếm tiền tại nhà, ba thứ visa, thuế, bảo hiểm nhất định sẽ xuất hiện. <u>Chỉ cần nắm mức tối thiểu từ đầu là sau này không cuống</u>. Bài này là thông tin chung, quyết định riêng từng trường hợp hãy xác nhận với chuyên gia. Quy trình làm freelancer, xem tại [đây](/sns-affiliate-loop/vi/2026/12/20/foreigner-freelance-remote-start/).

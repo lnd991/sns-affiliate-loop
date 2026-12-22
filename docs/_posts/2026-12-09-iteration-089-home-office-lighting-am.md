@@ -9,8 +9,8 @@ permalink: /am/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 በቤት ውስጥ ሥራ ሲሠሩ ለረጅም ጊዜ ማያ ገጽን ሲያዩ በመብራቱ ብርሃን መጠንና አቅጣጫ ምክንያት የዓይን ድካም ይለያያል። በጣም ብሩህ ወይም በጣም ጨለማ ቢሆን ሸክም ስለሚሆን፣ ከሥራው ዓይነትና ከጊዜው ጋር አስተካክለው ያስተካክሉት። እዚህ የዴስክ መብራት መሠረታዊ አስተሳሰቦችን እናቀርባለን። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።

@@ -9,8 +9,8 @@ permalink: /es/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
-affiliate_advertiser: "クラウディア"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hay muchas personas que obtienen ingresos con el teletrabajo o trabajos secundarios, pero, al empezar un trabajo secundario nuevo, la preparación y la creación del entorno son importantes. Se propone el primer paso para empezar un trabajo secundario desde casa y los fundamentos de la preparación para iniciar un negocio. Este artículo contiene publicidad de afiliación (enlaces a productos).

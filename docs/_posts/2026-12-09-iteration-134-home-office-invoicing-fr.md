@@ -9,8 +9,8 @@ permalink: /fr/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque les transactions augmentent dans le cadre d'une activité complémentaire, le rapprochement entre l'émission des factures et la confirmation des paiements a tendance à être reporté. Un non-paiement découvert après l'échéance affecte non seulement la trésorerie, mais également la relation avec le client. Nous présentons ici comment suivre les paiements facture par facture ainsi que la démarche à suivre en cas de non-paiement. Cet article contient de la publicité d'affiliation (liens produits).

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/15/iteration-161-network-provider-outage/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51017.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=network%20provider%20outage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Evden çalışırken internet bağlanmadığında, önce nedenin kendi cihazınızda mı yoksa dışarıdaki bir arızada mı olduğunu ayırmak istersiniz. Neden yönlendirici, hat operatörü veya sağlayıcı gibi farklı katmanlara ayrılabildiği için kontrol sırasını ve resmî bilgilerin nasıl okunacağını düzenliyoruz.

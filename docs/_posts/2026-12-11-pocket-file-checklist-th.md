@@ -9,8 +9,8 @@ permalink: /th/2026/12/11/pocket-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-350.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=pocket%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 แฟ้มซองเป็นอุปกรณ์ที่ใส่เอกสารทีละแผ่นในแต่ละช่อง เพื่อให้หยิบแผ่นที่ต้องการออกมาได้ทันที ก่อนซื้อ หากตรวจสอบว่าจำนวนช่องเพียงพอกับจำนวนเอกสารที่ต้องการแยก และเอกสารออกมาในทิศทางใด จะไม่สับสนเมื่อเริ่มใช้งาน วิธีรวมเอกสารเข้าเล่มดูได้จากบทความการตรวจสอบก่อนซื้อสมุดเคลียร์ และวิธีแยกทีละแผ่นเพื่อพกพาดูได้จากบทความการตรวจสอบก่อนซื้อแฟ้มเคลียร์

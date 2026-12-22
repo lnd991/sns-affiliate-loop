@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/ai-translation-review-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52032.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20review%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tradução por IA cria pré-traduções rápidas, mas em contratos e avisos os desvios de termos e as trocas de sujeito permanecem tal como estão. Não julgue pela fluência: coloque lado a lado com o original e confira se o sentido não se inverteu e se os termos estão uniformes. Comparar em frases curtas facilita notar os erros.
