@@ -26,7 +26,7 @@ When selling products or services by mail order, disclosures such as the busines
 ## 2. Decide what information is safe to give AI
 
 - Don't include names, addresses, phone numbers or bank accounts
-- Replace company names and contact details with "Company A" or "a placeholder contact"
+- Replace company names and contact details with "Company A" or a fictional contact
 - Check that your data isn't used for training
 - For details, see the checklist for using AI chat safely
 
