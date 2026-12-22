@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
 translation_key: ai-translation-review-checklist
 lang: tl
-permalink: "/tl/2026/12/12/ai-translation-review-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/ai-translation-review-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20review&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

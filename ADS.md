@@ -10,7 +10,7 @@
 - `affiliate_link` 付き: 日本語 **2,267/2,267本**、外国語 **12,990/12,990本**（未設定0。2026-12-22に th の20本へ追加した）。
 - 広告主は **68種**。上位は Amazon 12,368、Catchy 794、楽天市場 731、Daraz Bangladesh 299、京東 (JD.com) 299、Comu 238、楽ピク 115、弥生シリーズ 103、クリエイターズジャパン 40、Value AI Writer 35、Yahoo!ショッピング 32、BSP Design まるなげHP 28、PC WRAP 27、オフィスコム 27、いつでも書店 18、GMOとくとくBB 15、フレッツ光 11、CJ School 6、EMEAO! 6、とくとくBB光 mini 5、インク革命.com 5、一括.jp 3、即モバ 3。
 - Daraz Bangladesh（bn 299本）・京東 JD.com（zh-CN 299本）はトラッキングパラメータのないホームページ直リンクで、アフィリエイト収益として計上しない（2026-12-18 の確認を維持）。
-- A8掲載URL提出: Catchy **645/794本**（残149本）、Comu **193/238本**（残45本）。2026-12-20にA8管理画面で各グループを提出し、「広告掲載URLの提出が完了しました」を確認した分。残余はURLリストの再生成（ファイル名の言語サフィックス頼みではなく front matter / permalink から生成）と追加提出が必要。
+- A8掲載URL提出: Catchy **794/794本**、Comu **238/238本**（2026-12-22にCSV一括アップロードで全URLを提出。管理画面の提出済み件数は Catchy 881件・Comu 256件で、現行記事に存在しない旧URLを含む）。2026-12-20のテキストエリア提出分（Catchy 645・Comu 193）も含め、現行記事の全URLは提出済み。
 - 即モバ（s00000027692001）: 掲載 **3本**（ja `2026-12-12-mobile-tethering-checklist`・`2026-12-12-tethering-work-checklist`・`2026-12-15-mobile-data-usage-check`）。2026-12-20に外国語記事から即モバリンク1,022本を削除し、2026-12-22に残存した翻訳3本（am/pt-BR/tr）も Wi-Fi ルーターの Amazon 検索リンクへ差し替えた。
 - 日本語市場向けサービスの外国語記事への配置: 2026-12-22 の一括差し替え後は **0本**（日本語・英語以外の外国語記事6,707本の日本向けA8・楽天等を Amazon 検索リンクへ差し替え）。外国語で残る非Amazonは Catchy（device）・Comu（network）・Daraz・JD.com のみ。日本語記事は従来どおり日本向けプログラムを掲載。
 - 2026-12-20 の是正: 外国語記事から即モバを1,022本削除し、Catchy（device 794本）・Comu（network 238本）を配置。Catchy/Comu は A8 提携完了（Catchy s00000023655001・有料プラン購入30%、Comu s00000027862001・購入10%）。Catchy のクリックURLは `https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M`、Comu は `https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP`。
@@ -1145,8 +1145,8 @@
   - AI CONNECT（s00000025233001）
   - AI Agent Camp（s00000027444001）
 - 2026-12-20 提携完了を確認して外国語記事 device/network カテゴリに配置（1記事1枠）:
-  - Catchy（s00000023655001）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M → 外国語記事 device カテゴリ 794本（A8掲載URL提出 645本・残149本）
-  - Comu（s00000027862001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP → 外国語記事 network カテゴリ 238本（A8掲載URL提出 193本・残45本）
+  - Catchy（s00000023655001）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M → 外国語記事 device カテゴリ 794本（A8掲載URL提出 794本・2026-12-22完了）
+  - Comu（s00000027862001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP → 外国語記事 network カテゴリ 238本（A8掲載URL提出 238本・2026-12-22完了）
 - 2026-12-13 提携完了を確認して記事CTAを配置した（1記事1枠）:
   - Notta（s00000024524001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM → `2026-12-13-ai-meeting-minutes-checklist`
   - ロリポップ！AIホームページ（s00000000404029）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E → `2026-12-13-ai-portfolio-building-checklist`

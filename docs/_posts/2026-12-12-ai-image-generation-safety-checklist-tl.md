@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
 translation_key: ai-image-generation-safety-checklist
 lang: tl
-permalink: "/tl/2026/12/12/ai-image-generation-safety-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/ai-image-generation-safety-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20generation%20safety&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

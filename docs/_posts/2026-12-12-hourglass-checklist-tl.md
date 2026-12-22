@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 translation_key: hourglass-checklist
 lang: tl
-permalink: "/tl/2026/12/12/hourglass-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/hourglass-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=hourglass&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

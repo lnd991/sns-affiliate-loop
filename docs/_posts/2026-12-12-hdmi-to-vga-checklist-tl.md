@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-804.svg
 translation_key: hdmi-to-vga-checklist
 lang: tl
-permalink: "/tl/2026/12/12/hdmi-to-vga-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/hdmi-to-vga-checklist/"
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
 affiliate_advertiser: "Catchy"

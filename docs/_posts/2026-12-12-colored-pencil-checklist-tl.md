@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
 translation_key: colored-pencil-checklist
 lang: tl
-permalink: "/tl/2026/12/12/colored-pencil-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/colored-pencil-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=colored%20pencil&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
