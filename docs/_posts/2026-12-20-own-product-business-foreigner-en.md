@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=own%20product%20business%20foreign
 affiliate_advertiser: "Amazon"
 ---
 
-Your own products and services are the work style with the most distance from Japanese corporate culture. Instead of conforming to a company or client, you sell the value you made yourself, directly. This article summarizes the basics for a foreigner starting from home. For the overall picture of work styles, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
+Your own products and services are the work style with the most distance from Japanese corporate culture. Instead of conforming to a company or client, you sell the value you made yourself, directly. This article summarizes the basics for a foreigner starting from home. For the overall picture of work styles, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
 
 ## Types of own products
 

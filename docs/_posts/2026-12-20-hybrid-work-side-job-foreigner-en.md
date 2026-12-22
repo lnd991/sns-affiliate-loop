@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=hybrid%20work%20side%20job%20forei
 affiliate_advertiser: "Amazon"
 ---
 
-You do not need to quit your company and go independent right away. The "hybrid" style — a remote side job while keeping the stability of being an employee — is the lowest-risk way to start for foreigners. For the overall picture of the 4 models, see [Comparing the 4 models](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-4-models/).
+You do not need to quit your company and go independent right away. The "hybrid" style — a remote side job while keeping the stability of being an employee — is the lowest-risk way to start for foreigners. For the overall picture of the 4 models, see [Comparing the 4 models](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-4-models/). This article contains affiliate advertising (product links).
 
 ## Benefits of the hybrid style
 

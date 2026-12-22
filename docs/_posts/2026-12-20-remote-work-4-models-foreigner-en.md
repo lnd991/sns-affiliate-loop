@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20work%204%20models%20forei
 affiliate_advertiser: "Amazon"
 ---
 
-"Earning from home without belonging to an organization" comes in 4 broad work-style models. This article compares them by initial cost, income stability and flexibility, and organizes how to choose what fits you. For the overall flow, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
+"Earning from home without belonging to an organization" comes in 4 broad work-style models. This article compares them by initial cost, income stability and flexibility, and organizes how to choose what fits you. For the overall flow, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
 
 ## Quick comparison
 

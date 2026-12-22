@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20marketer%20foreigner&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Marketing is a remote job type where "the ability to follow numbers" and "planning ability" matter more than Japanese language skill. <u>The language barrier is relatively low, and the door is open to foreigners</u>. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
+Marketing is a remote job type where "the ability to follow numbers" and "planning ability" matter more than Japanese language skill. <u>The language barrier is relatively low, and the door is open to foreigners</u>. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/). This article contains affiliate advertising (product links).
 
 ## Types of remote marketing
 

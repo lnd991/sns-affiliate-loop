@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=referral%20community%20foreigner&t
 affiliate_advertiser: "Amazon"
 ---
 
-Referrals are projects that come to people whose results and character are recognized. Their appeal is high rates and little sales effort. For a comparison of routes, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/).
+Referrals are projects that come to people whose results and character are recognized. Their appeal is high rates and little sales effort. For a comparison of routes, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/). This article contains affiliate advertising (product links).
 
 ## How referrals work
 

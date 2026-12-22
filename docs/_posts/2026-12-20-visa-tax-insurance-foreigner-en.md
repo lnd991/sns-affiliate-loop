@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=visa%20tax%20insurance%20foreigner
 affiliate_advertiser: "Amazon"
 ---
 
-Once you start earning from remote work, three things always come up: visa, taxes and insurance. <u>If you grasp only the minimum line at the start, you will not panic later</u>. This article is general information; for individual decisions, consult a professional. For the freelance flow, go to [How to start freelancing](/sns-affiliate-loop/en/2026/12/20/foreigner-freelance-remote-start/).
+Once you start earning from remote work, three things always come up: visa, taxes and insurance. <u>If you grasp only the minimum line at the start, you will not panic later</u>. This article is general information; for individual decisions, consult a professional. For the freelance flow, go to [How to start freelancing](/sns-affiliate-loop/en/2026/12/20/foreigner-freelance-remote-start/). This article contains affiliate advertising (product links).
 
 ## 1. Residence status (visa)
 

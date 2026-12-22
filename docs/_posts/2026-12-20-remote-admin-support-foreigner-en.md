@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20admin%20support%20foreign
 affiliate_advertiser: "Amazon"
 ---
 
-Admin support is a job with plenty of remote demand. Although Japanese is needed in some situations, many tasks such as data entry and document preparation are <u>easy for foreigners to start</u>. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
+Admin support is a job with plenty of remote demand. Although Japanese is needed in some situations, many tasks such as data entry and document preparation are <u>easy for foreigners to start</u>. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/). This article contains affiliate advertising (product links).
 
 ## Main tasks
 
