@@ -19,6 +19,7 @@
 - **BGMの `src`** は `public/` 直下の `bgm-*.wav`（サブフォルダに入れると MediaError）
 - **レンダリング**: `npx remotion render ExplainerVertical <out> --props=<json> --gl=angle --hardware-acceleration if-possible --overwrite`（1本ずつ）。出力は `OpenMontage\projects\blog-videos\<slug>\<slug>_final.mp4`
 - **アップロード順**: YouTube → TikTok → Instagram（TT/IGは実ブラウザ）。投稿したら在庫から除外
+- **縦型は3分以内**: YouTubeのショート上限。超過すると通常動画扱いになるため、`build_guide_batch.py` は180秒超で警告し、マニフェストに `over_short_limit: true` を記録する（2026-12-23追加）
 - 記事は**新しい順**に動画化する（2026-12-23 ユーザー指示）
 
 
