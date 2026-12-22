@@ -1,0 +1,42 @@
+skip_to_content: דלג לתוכן
+nav_articles: מאמרים
+nav_search: חיפוש מאמרים
+nav_guide: מדריך
+nav_about: אודות
+nav_privacy: מדיניות פרטיות
+article_label: מאמר
+summary_label: עיקרי הדברים
+toc_label: תוכן העניינים
+toc_aria: תוכן העניינים
+reading_suffix: דקות קריאה
+references_anchor: מקורות
+ad_label: פרסומת
+ad_promotion: "צפו בפרטים של המוצר או השירות המפורסם"
+ad_details: למידע נוסף
+share_label: שתפו מאמר זה
+copy_link: העתיקו קישור
+copied: הועתק
+print: הדפסה
+prev_article: המאמר הקודם
+next_article: המאמר הבא
+related_title: מאמרים קשורים
+back_to_list: חזרה לרשימת המאמרים
+footer_menu_aria: תפריט כותרת תחתונה
+back_to_top_aria: חזרה למעלה
+language_suggestion: אתם צופים בדף זה בעברית.
+language_switch_label: החלפת שפה
+categories:
+  - key: desk
+    label: סביבת שולחן
+  - key: device
+    label: מחשבים ומכשירים
+  - key: network
+    label: חיבוריות
+  - key: learn
+    label: למידה
+  - key: business
+    label: יסודות עסקיים
+  - key: ai
+    label: כלי AI
+  - key: market
+    label: שוק ונתונים

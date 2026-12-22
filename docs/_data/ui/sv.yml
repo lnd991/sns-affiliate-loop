@@ -1,0 +1,42 @@
+skip_to_content: Hoppa till innehållet
+nav_articles: Artiklar
+nav_search: Sök artiklar
+nav_guide: Guide
+nav_about: Om
+nav_privacy: Integritetspolicy
+article_label: Artikel
+summary_label: Huvudpunkter
+toc_label: Innehåll
+toc_aria: Innehåll
+reading_suffix: min läsning
+references_anchor: Källor
+ad_label: Annons
+ad_promotion: "Se detaljer om den annonserade produkten eller tjänsten"
+ad_details: Läs mer
+share_label: Dela den här artikeln
+copy_link: Kopiera länk
+copied: Kopierat
+print: Skriv ut
+prev_article: Föregående artikel
+next_article: Nästa artikel
+related_title: Relaterade artiklar
+back_to_list: Tillbaka till artikelistan
+footer_menu_aria: Sidfotsmeny
+back_to_top_aria: Tillbaka till toppen
+language_suggestion: Du visar den här sidan på svenska.
+language_switch_label: Byt språk
+categories:
+  - key: desk
+    label: Skrivbordsinredning
+  - key: device
+    label: Dator & enheter
+  - key: network
+    label: Anslutning
+  - key: learn
+    label: Lärande
+  - key: business
+    label: Företagsgrunder
+  - key: ai
+    label: AI-verktyg
+  - key: market
+    label: Marknad & data

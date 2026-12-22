@@ -1,0 +1,72 @@
+---
+layout: null
+title: Om och redaktionell policy
+lang: sv
+permalink: /sv/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Om och redaktionell policy | {{ site.title }}</title>
+  <meta name="description" content="Om Loop Blog, dess redaktionella policy och verifiering, och hur annonser hanteras.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Om och redaktionell policy | {{ site.title }}">
+  <meta property="og:description" content="Om Loop Blog, dess redaktionella policy och verifiering, och hur annonser hanteras.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/sv/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/sv/guide.html' | relative_url }}">Guide</a><a href="{{ '/sv/search.html' | relative_url }}">Sök artiklar</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Om och redaktionell policy</h1>
+    </div>
+
+    <h2>Om den här webbplatsen</h2>
+    <p>Loop Blog publicerar praktiska, forskningsbaserade guider för personer som arbetar hemifrån eller driver en sidoverksamhet, och för nybörjare: skrivbordsinredning, datorer och anslutning, lärande och det praktiska med frilansarbete. Operatörens namn och adress publiceras inte. För frågor, använd GitHub Issues i arkivet enligt beskrivningen i <a href="{{ '/sv/privacy.html' | relative_url }}">Integritetspolicy</a> (Issues är offentliga, så publicera inte personlig information där).</p>
+
+    <h2>Redaktionell policy och verifiering</h2>
+    <ul>
+      <li>Fakta kontrolleras mot primärkällor såsom offentliga institutioner, och varje artikel listar sina källänkar och datum då de kontrollerades</li>
+      <li>Overifierade specifikationer, priser, lager, rankningar och garantier, samt användningintryck som inte faktiskt testats, anges inte som fakta</li>
+      <li>Innehåll och annonser hålls separerade och annonser är tydligt märkta</li>
+      <li>När ett fel hittas korrigeras det efter kontroll av källorna</li>
+    </ul>
+
+    <h2>Språk</h2>
+    <p>Japanska är webbplatsens originalspråk och ligger i roten. Utgåvor på svenska publiceras gradvis, med ytterligare språk i ordning efter antalet talande bland de stora G20-länderna. Se språkregistret i det här arkivet (docs/_data/locales.yml) för den planerade ordningen. Endast språk med publicerat innehåll visas i språkväxlaren.</p>
+
+    <h2>Annonsering</h2>
+    <p>Den här webbplatsen kan innehålla affiliate-annonslänkar (såsom A8.net) och mätpixlar för annonser. Program listas först efter kontroll av deras status, villkor och erforderliga upplysningar, och listade webbadresser lämnas till annonsören. Klickmätning (GA4 affiliate_click) visar endast åtgärder på webbplatsen; det betyder inte att ett köp eller en registrering har skett. Resultat bekräftas separat i varje affiliatenätverkspanel. Se <a href="{{ '/sv/privacy.html' | relative_url }}">Integritetspolicy</a> för detaljer. Japanska affiliate-enheter visas inte på icke-japanska sidor.</p>
+
+    <p class="back"><a href="{{ '/sv/' | relative_url }}">← Tillbaka till artikelistan</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Sidfotsmeny">
+        <a href="{{ '/sv/' | relative_url }}">Articles</a>
+        <a href="{{ '/sv/guide.html' | relative_url }}">Guide</a>
+        <a href="{{ '/sv/search.html' | relative_url }}">Sök artiklar</a>
+        <a href="{{ '/sv/about.html' | relative_url }}">Om</a>
+        <a href="{{ '/sv/privacy.html' | relative_url }}">Integritetspolicy</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

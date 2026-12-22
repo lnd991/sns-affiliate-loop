@@ -1,0 +1,72 @@
+---
+layout: null
+title: Over en redactiebeleid
+lang: nl
+permalink: /nl/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Over en redactiebeleid | {{ site.title }}</title>
+  <meta name="description" content="Over Loop Blog, het redactie- en verificatiebeleid en hoe advertenties worden behandeld.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:title" content="Over en redactiebeleid | {{ site.title }}">
+  <meta property="og:description" content="Over Loop Blog, het redactie- en verificatiebeleid en hoe advertenties worden behandeld.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Ga naar inhoud</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/nl/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/nl/guide.html' | relative_url }}">Gids</a><a href="{{ '/nl/search.html' | relative_url }}">Artikelen zoeken</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Over en redactiebeleid</h1>
+    </div>
+
+    <h2>Over deze site</h2>
+    <p>Loop Blog publiceert praktische, op onderzoek gebaseerde gidsen voor mensen die thuiswerken of een bijverdienste runnen, en voor beginners: bureau-inrichting, pc’s en connectiviteit, leren en de praktische kant van freelancen. De naam en het adres van de beheerder worden niet gepubliceerd. Gebruik voor vragen de GitHub Issues van de repository zoals beschreven in het <a href="{{ '/nl/privacy.html' | relative_url }}">Privacybeleid</a> (Issues zijn openbaar, dus post er geen persoonlijke gegevens).</p>
+
+    <h2>Redactie- en verificatiebeleid</h2>
+    <ul>
+      <li>Feiten worden gecontroleerd aan de hand van primaire bronnen zoals publieke instellingen, en elk artikel vermeldt de bronlinks en de datum waarop ze zijn gecontroleerd</li>
+      <li>Niet-geverifieerde specificaties, prijzen, voorraad, ranglijsten en garanties, en gebruikservaringen die niet echt zijn getest, worden niet als feit gepresenteerd</li>
+      <li>Inhoud en advertenties zijn gescheiden en advertenties zijn duidelijk gemarkeerd</li>
+      <li>Wanneer een fout wordt gevonden, wordt deze na controle van de bronnen gecorrigeerd</li>
+    </ul>
+
+    <h2>Talen</h2>
+    <p>Japans is de oorspronkelijke taal van deze site en staat in de root. Nederlandstalige edities worden geleidelijk gepubliceerd, met verdere talen in volgorde van sprekersaantal onder de belangrijkste G20-landen. Zie het taalregister in deze repository (docs/_data/locales.yml) voor de geplande volgorde. Alleen talen met gepubliceerde inhoud verschijnen in de taalwisselaar.</p>
+
+    <h2>Advertenties</h2>
+    <p>Deze site kan affiliate-advertentielinks (zoals A8.net) en meetpixels voor advertenties bevatten. Programma’s worden pas vermeld na controle van hun status, voorwaarden en vereiste vermeldingen, en de vermelde URL’s worden aan de adverteerder aangeleverd. Klikmeting (GA4 affiliate_click) toont alleen acties op de site; het betekent niet dat er een aankoop of aanmelding heeft plaatsgevonden. Resultaten worden apart bevestigd in het dashboard van elk affilienetwerk. Zie het <a href="{{ '/nl/privacy.html' | relative_url }}">Privacybeleid</a> voor details. Japanse affiliate-units worden niet getoond op niet-Japanse pagina’s.</p>
+
+    <p class="back"><a href="{{ '/nl/' | relative_url }}">← Terug naar artikelenlijst</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Voettekstmenu">
+        <a href="{{ '/nl/' | relative_url }}">Articles</a>
+        <a href="{{ '/nl/guide.html' | relative_url }}">Gids</a>
+        <a href="{{ '/nl/search.html' | relative_url }}">Artikelen zoeken</a>
+        <a href="{{ '/nl/about.html' | relative_url }}">Over</a>
+        <a href="{{ '/nl/privacy.html' | relative_url }}">Privacybeleid</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

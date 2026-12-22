@@ -1,0 +1,42 @@
+skip_to_content: Перейти до змісту
+nav_articles: Статті
+nav_search: Пошук статей
+nav_guide: Посібник
+nav_about: Про сайт
+nav_privacy: Політика конфіденційності
+article_label: Стаття
+summary_label: Ключові моменти
+toc_label: Зміст
+toc_aria: Зміст
+reading_suffix: хв читання
+references_anchor: Джерела
+ad_label: Реклама
+ad_promotion: "Дивіться докладніше про рекламований товар або послугу"
+ad_details: Дізнатися більше
+share_label: Поділитися статтею
+copy_link: Копіювати посилання
+copied: Скопійовано
+print: Друк
+prev_article: Попередня стаття
+next_article: Наступна стаття
+related_title: Пов’язані статті
+back_to_list: Назад до списку статей
+footer_menu_aria: Меню внизу сторінки
+back_to_top_aria: Назад угору
+language_suggestion: Ви переглядаєте цю сторінку українською.
+language_switch_label: Змінити мову
+categories:
+  - key: desk
+    label: Робоче місце
+  - key: device
+    label: ПК і пристрої
+  - key: network
+    label: Звязок
+  - key: learn
+    label: Навчання
+  - key: business
+    label: Основи бізнесу
+  - key: ai
+    label: Інструменти ШІ
+  - key: market
+    label: Ринок і дані

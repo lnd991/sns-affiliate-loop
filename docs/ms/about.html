@@ -1,0 +1,72 @@
+---
+layout: null
+title: Tentang dan dasar editorial
+lang: ms
+permalink: /ms/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ms" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Tentang dan dasar editorial | {{ site.title }}</title>
+  <meta name="description" content="Tentang Loop Blog, dasar editorial dan pengesahannya, serta cara iklan dikendalikan.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ms_MY">
+  <meta property="og:title" content="Tentang dan dasar editorial | {{ site.title }}">
+  <meta property="og:description" content="Tentang Loop Blog, dasar editorial dan pengesahannya, serta cara iklan dikendalikan.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Langkau ke kandungan</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ms/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/ms/guide.html' | relative_url }}">Panduan</a><a href="{{ '/ms/search.html' | relative_url }}">Cari artikel</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Tentang dan dasar editorial</h1>
+    </div>
+
+    <h2>Tentang tapak ini</h2>
+    <p>Loop Blog menerbitkan panduan praktikal berasaskan penyelidikan untuk mereka yang bekerja dari rumah atau menjalankan perniagaan sampingan, serta mereka yang baru bermula: persediaan meja, PC dan ketersambungan, pembelajaran, dan aspek praktikal kerja bebas. Nama dan alamat pengendali tidak diterbitkan. Untuk pertanyaan, sila gunakan GitHub Issues seperti yang diterangkan dalam <a href="{{ '/ms/privacy.html' | relative_url }}">Dasar Privasi</a> (Issues adalah awam, jadi sila tidak menyiarkan maklumat peribadi di sana).</p>
+
+    <h2>Dasar editorial dan pengesahan</h2>
+    <ul>
+      <li>Fakta disemak berdasarkan sumber utama seperti institusi awam, dan setiap artikel menyenaraikan pautan sumbernya serta tarikh semakan</li>
+      <li>Spesifikasi, harga, stok, kedudukan dan jaminan yang tidak disahkan, serta tanggapan penggunaan yang sebenarnya tidak diuji, tidak dinyatakan sebagai fakta</li>
+      <li>Kandungan dan iklan dipisahkan dan iklan dilabel dengan jelas</li>
+      <li>Apabila kesilapan ditemui, ia dibetulkan selepas menyemak sumber</li>
+    </ul>
+
+    <h2>Bahasa</h2>
+    <p>Bahasa Jepun ialah bahasa asal tapak ini dan berada di akar tapak. Edisi Bahasa Melayu diterbitkan secara beransur-ansur, dengan bahasa lain menyusuli mengikut jumlah penutur dalam kalangan negara G20 utama. Lihat senarai bahasa yang dirancang dalam repositori ini (docs/_data/locales.yml). Hanya bahasa dengan kandungan yang diterbitkan muncul dalam penukar bahasa.</p>
+
+    <h2>Pengiklanan</h2>
+    <p>Tapak ini mungkin mengandungi pautan iklan gabungan (seperti A8.net) dan piksel pengukuran iklan. Program hanya disenaraikan selepas menyemak status gabungan, terma dan pendedahan yang diperlukan, dan URL penyenaraian diserahkan kepada pengiklan. Pengukuran klik (GA4 affiliate_click) hanya menunjukkan tindakan di tapak; ia tidak bermakna pembelian atau pendaftaran berlaku. Hasil disahkan secara berasingan dalam papan pemuka setiap rangkaian gabungan. Lihat <a href="{{ '/ms/privacy.html' | relative_url }}">Dasar Privasi</a> untuk butiran. Unit gabungan Jepun tidak dipaparkan pada halaman bukan Jepun.</p>
+
+    <p class="back"><a href="{{ '/ms/' | relative_url }}">← Kembali ke senarai artikel</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu kaki">
+        <a href="{{ '/ms/' | relative_url }}">Articles</a>
+        <a href="{{ '/ms/guide.html' | relative_url }}">Panduan</a>
+        <a href="{{ '/ms/search.html' | relative_url }}">Cari artikel</a>
+        <a href="{{ '/ms/about.html' | relative_url }}">Tentang</a>
+        <a href="{{ '/ms/privacy.html' | relative_url }}">Dasar Privasi</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

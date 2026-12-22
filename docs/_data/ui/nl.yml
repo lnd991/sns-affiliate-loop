@@ -1,0 +1,42 @@
+skip_to_content: Ga naar inhoud
+nav_articles: Artikelen
+nav_search: Artikelen zoeken
+nav_guide: Gids
+nav_about: Over
+nav_privacy: Privacybeleid
+article_label: Artikel
+summary_label: Kernpunten
+toc_label: Inhoudsopgave
+toc_aria: Inhoudsopgave
+reading_suffix: min lezen
+references_anchor: Bronnen
+ad_label: Advertentie
+ad_promotion: "Bekijk details van het geadverteerde product of de dienst"
+ad_details: Meer informatie
+share_label: Deel dit artikel
+copy_link: Kopieer link
+copied: Gekopieerd
+print: Afdrukken
+prev_article: Vorig artikel
+next_article: Volgend artikel
+related_title: Gerelateerde artikelen
+back_to_list: Terug naar artikelenlijst
+footer_menu_aria: Voettekstmenu
+back_to_top_aria: Terug naar boven
+language_suggestion: U bekijkt deze pagina in het Nederlands.
+language_switch_label: Taal wisselen
+categories:
+  - key: desk
+    label: Bureau-inrichting
+  - key: device
+    label: PC & apparaten
+  - key: network
+    label: Connectiviteit
+  - key: learn
+    label: Leren
+  - key: business
+    label: Zakelijke basis
+  - key: ai
+    label: AI-tools
+  - key: market
+    label: Markt & data
