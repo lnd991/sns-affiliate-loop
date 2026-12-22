@@ -1,0 +1,301 @@
+---
+layout: null
+lang: ms
+permalink: /ms/
+---
+
+<!DOCTYPE html>
+<html lang="ms" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>{{ site.title }} (Bahasa Melayu)</title>
+  <meta name="description" content="Panduan praktikal dalam Bahasa Melayu tentang persediaan ruang kerja di rumah, peralatan meja, ketersambungan, pembelajaran dan asas kerja bebas.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ms_MY">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ site.title }} (Bahasa Melayu)">
+  <meta property="og:description" content="Panduan praktikal dalam Bahasa Melayu tentang persediaan ruang kerja di rumah, peralatan meja, ketersambungan, pembelajaran dan asas kerja bebas.">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.title }} (Bahasa Melayu)">
+  <meta name="twitter:description" content="Panduan praktikal dalam Bahasa Melayu tentang persediaan ruang kerja di rumah, peralatan meja, ketersambungan, pembelajaran dan asas kerja bebas.">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include hreflang-home.html %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": {{ page.url | absolute_url | append: '#website' | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "alternateName": "Loop Blog",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "inLanguage": "ms-MY",
+    "description": "Panduan praktikal dalam Bahasa Melayu tentang persediaan ruang kerja di rumah, peralatan meja, ketersambungan, pembelajaran dan asas kerja bebas.",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://lnd991.github.io/sns-affiliate-loop/#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Langkau ke kandungan</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ms/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav>
+        <a href="{{ '/search.html' | relative_url }}">Cari artikel</a>
+        <a href="{{ '/privacy.html' | relative_url }}">Dasar Privasi</a>
+        {% include lang-switch.html %}
+      </nav>
+    </div>
+  </header>
+
+  {% assign ms_posts = site.posts | where: "lang", "ms" %}
+  <main id="main">
+    <div class="hero fade-in">
+      <div class="hero-deco" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <path d="M60 110a44 44 0 1 1 22 38" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+          <path d="M52 88v26h26" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>{{ site.title }} (Bahasa Melayu)</h1>
+      <p>Edisi Bahasa Melayu untuk panduan terpilih tentang persediaan ruang kerja di rumah, peralatan meja, ketersambungan, pembelajaran dan sisi praktikal kerja bebas.</p>
+      <div class="site-stats" aria-label="Statistik tapak">
+        <div><strong>{{ ms_posts | size }}</strong><span>Artikel dalam Bahasa Melayu</span></div>
+        <div><strong>{{ site.data.ui.en.categories | size }}</strong><span>Kategori</span></div>
+        <div><strong>{% if ms_posts.first %}{{ ms_posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>Dikemas kini</span></div>
+      </div>
+      </div>
+
+    {% assign lang_top_per_page = site.paginate | default: 12 %}
+    {% assign lang_top_total_pages = ms_posts.size | divided_by: lang_top_per_page %}
+    {% assign lang_top_remainder = ms_posts.size | modulo: lang_top_per_page %}
+    {% if lang_top_remainder > 0 %}{% assign lang_top_total_pages = lang_top_total_pages | plus: 1 %}{% endif %}
+    {% if lang_top_total_pages < 1 %}{% assign lang_top_total_pages = 1 %}{% endif %}
+
+<ul class="post-list fade-in" id="topic-posts">
+      {% for post in ms_posts %}
+            {% assign topic = post.category | default: site.data.editorial.default_category %}
+      {% assign post_minutes = post.content | strip_html | size | divided_by: 1000 | plus: 1 %}
+      {% assign topic_label = topic %}
+      {% for category in site.data.ui.en.categories %}
+        {% if category.key == topic %}{% assign topic_label = category.label %}{% break %}{% endif %}
+      {% endfor %}
+      <li class="post-card category-{{ topic }}">
+        <a href="{{ post.url | relative_url }}">
+          {% if post.image %}
+          <img class="thumb" src="{{ post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
+          {% endif %}
+          <div class="body">
+            <span class="card-cat">{{ topic_label }}</span>
+            <h2>{{ post.title }}</h2>
+            <div class="card-meta">
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+              <span aria-hidden="true">·</span>
+              <span>{{ post_minutes }} minit bacaan</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% if lang_top_total_pages > 1 %}
+    <nav class="pagination" id="lang-pagination" aria-label="Articles">
+      <a class="pagination-prev pagination-disabled" id="lang-page-prev" href="{{ page.url | relative_url }}" rel="prev" aria-disabled="true">← Prev</a>
+      <span class="pagination-pages" id="lang-page-numbers">
+        {% assign lang_window_end = lang_top_total_pages %}
+        {% assign lang_window_cap = 3 %}
+        {% if lang_window_end > lang_window_cap %}{% assign lang_window_end = lang_window_cap %}{% endif %}
+        {% for page_num in (1..lang_window_end) %}
+        {% if page_num == 1 %}
+        <span class="page-num current" aria-current="page">{{ page_num }}</span>
+        {% else %}
+        <a class="page-num" href="{{ page.url | relative_url }}?page={{ page_num }}">{{ page_num }}</a>
+        {% endif %}
+        {% endfor %}
+        {% if lang_window_end < lang_top_total_pages %}
+        {% assign lang_last_gap_check = lang_top_total_pages | minus: 1 %}
+        {% if lang_window_end < lang_last_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        <a class="page-num" href="{{ page.url | relative_url }}?page={{ lang_top_total_pages }}">{{ lang_top_total_pages }}</a>
+        {% endif %}
+      </span>
+      <span class="visually-hidden" id="lang-page-status" aria-live="polite"></span>
+      <a class="pagination-next" id="lang-page-next" href="{{ page.url | relative_url }}?page=2" rel="next">Next →</a>
+    </nav>
+    {% endif %}
+    <script>
+    (function () {
+      var perPage = {{ lang_top_per_page }};
+      var pageBase = {{ page.url | relative_url | jsonify }};
+      var list = document.getElementById('topic-posts');
+      var nav = document.getElementById('lang-pagination');
+      if (!list) return;
+      var items = Array.prototype.filter.call(list.children, function (el) { return el.tagName === 'LI'; });
+      var totalPages = Math.max(1, Math.ceil(items.length / perPage));
+      if (!nav || totalPages <= 1) return;
+      var prevEl = document.getElementById('lang-page-prev');
+      var nextEl = document.getElementById('lang-page-next');
+      var numbersEl = document.getElementById('lang-page-numbers');
+      var statusEl = document.getElementById('lang-page-status');
+      function clampPage(p) {
+        if (isNaN(p) || p < 1) return 1;
+        return Math.min(p, totalPages);
+      }
+      function pageFromUrl() {
+        var value = parseInt(new URLSearchParams(window.location.search).get('page'), 10);
+        return clampPage(value);
+      }
+      function urlFor(p) {
+        return p <= 1 ? pageBase : pageBase + '?page=' + p;
+      }
+      function setNavState(el, currentPage, isPrev) {
+        if (!el) return;
+        var disabled = isPrev ? currentPage <= 1 : currentPage >= totalPages;
+        var target = isPrev ? currentPage - 1 : currentPage + 1;
+        el.classList.toggle('pagination-disabled', disabled);
+        if (disabled) {
+          el.setAttribute('aria-disabled', 'true');
+          el.setAttribute('tabindex', '-1');
+          el.removeAttribute('href');
+        } else {
+          el.removeAttribute('aria-disabled');
+          el.removeAttribute('tabindex');
+          el.href = urlFor(target);
+        }
+      }
+      function renderNumbers(page) {
+        if (!numbersEl) return;
+        while (numbersEl.firstChild) numbersEl.removeChild(numbersEl.firstChild);
+        var windowStart = Math.max(1, page - 2);
+        var windowEnd = Math.min(totalPages, page + 2);
+        function addLink(num, label) {
+          var a = document.createElement('a');
+          a.className = 'page-num';
+          a.href = urlFor(num);
+          a.textContent = label;
+          a.dataset.page = num;
+          numbersEl.appendChild(a);
+        }
+        function addCurrent(num) {
+          var s = document.createElement('span');
+          s.className = 'page-num current';
+          s.setAttribute('aria-current', 'page');
+          s.textContent = num;
+          numbersEl.appendChild(s);
+        }
+        function addEllipsis() {
+          var s = document.createElement('span');
+          s.className = 'page-ellipsis';
+          s.setAttribute('aria-hidden', 'true');
+          s.textContent = '…';
+          numbersEl.appendChild(s);
+        }
+        if (windowStart > 1) {
+          addLink(1, '1');
+          if (windowStart > 2) addEllipsis();
+        }
+        for (var n = windowStart; n <= windowEnd; n++) {
+          if (n === page) addCurrent(n);
+          else addLink(n, n);
+        }
+        if (windowEnd < totalPages) {
+          if (windowEnd < totalPages - 1) addEllipsis();
+          addLink(totalPages, totalPages);
+        }
+      }
+      function render(page, push) {
+        page = clampPage(page);
+        var start = (page - 1) * perPage;
+        var end = start + perPage;
+        items.forEach(function (item, i) {
+          item.style.display = (i >= start && i < end) ? '' : 'none';
+        });
+        setNavState(prevEl, page, true);
+        setNavState(nextEl, page, false);
+        if (statusEl) {
+          statusEl.textContent = 'Page ' + page + ' / ' + totalPages + ' (' + items.length + ' articles)';
+        }
+        renderNumbers(page);
+        if (push) {
+          var url = urlFor(page);
+          if (window.location.pathname + window.location.search !== url) {
+            window.history.pushState({ langPage: page }, '', url);
+          }
+        }
+        return page;
+      }
+      function go(page) {
+        var current = render(page, true);
+        list.focus({ preventScroll: true });
+        list.scrollIntoView({ block: 'start' });
+        return current;
+      }
+      nav.addEventListener('click', function (event) {
+        var target = event.target;
+        var anchor = null;
+        while (target && target !== nav) {
+          if (target.tagName === 'A') { anchor = target; break; }
+          target = target.parentNode;
+        }
+        if (!anchor) return;
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (anchor.getAttribute('aria-disabled') === 'true') { event.preventDefault(); return; }
+        var page;
+        if (anchor === prevEl) page = pageFromUrl() - 1;
+        else if (anchor === nextEl) page = pageFromUrl() + 1;
+        else if (anchor.dataset && anchor.dataset.page) page = parseInt(anchor.dataset.page, 10);
+        else return;
+        event.preventDefault();
+        go(page);
+      });
+      window.addEventListener('popstate', function () { render(pageFromUrl(), false); });
+      render(pageFromUrl(), false);
+    }());
+    </script>
+
+
+    <section class="guide-banner fade-in" aria-labelledby="guide-banner-title">
+      <h2 id="guide-banner-title">Panduan persediaan ruang kerja di rumah</h2>
+      <p>Artikel Bahasa Melayu dikumpulkan mengikut topik supaya anda mudah mencari yang relevan dengan persediaan anda.</p>
+      <a class="button-link" href="{{ '/guide.html' | relative_url }}">Lihat panduan</a>
+    </section>
+
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu kaki">
+        <a href="{{ '/ms/' | relative_url }}">Artikel</a>
+        <a href="{{ '/guide.html' | relative_url }}">Panduan</a>
+        <a href="{{ '/search.html' | relative_url }}">Cari artikel</a>
+        <a href="{{ '/about.html' | relative_url }}">Tentang</a>
+        <a href="{{ '/privacy.html' | relative_url }}">Dasar Privasi</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
