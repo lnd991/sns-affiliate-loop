@@ -1,7 +1,26 @@
 # セッション共有メモ（SESSION-SHARED）
 
 ## 更新日時
-2026-12-21 00:46:00 +09:00
+2026-12-23 02:50:00 +09:00
+
+## 動画生成ルール（共通・必読 / 2026-12-23 記録）
+
+動画を作るセッションは必ずこのルールに従うこと。別セッションで作った動画のデザインが微妙に違う事故があったため共有する。
+
+- **正本パイプライン**: OpenMontage Remotion の `ExplainerVertical`（簡易パイプラインは使わない）。スクリプトは `C:\Users\chi\Downloads\blog-videos\scripts\`:
+  - `build_guide_batch.py` … 動画仕様（short_spec / long_spec / build_video）
+  - `build_missing_videos.py` … 動画が無い記事の追記生成（既存マニフェスト保持）
+  - `render_queue.py` / `render_all.ps1` … 5本ずつ連続レンダリング
+- **マニフェスト** `guide_render_manifest.json` は**追記で管理**（上書きしない）。既存動画は再生成しない
+- **キャラクター**: マスコット23種（動物20＋ロボット・人間・AI）。1動画2体まで・大きめ（scale 1.42）。喜怒哀楽・振り向き・まばたきの動きあり
+- **背景**: 1動画1枚（動画ごとに変える）。**BGM**も動画ごとにバリエーション
+- **字幕**: 元記事テキストのまま（切り詰めない・誤字脱字のみ修正）。自然な文節で改行
+- **レイアウト**: 頭上吹き出し＋字幕は少し上（bottomOffset 720〜760）
+- **BGMの `src`** は `public/` 直下の `bgm-*.wav`（サブフォルダに入れると MediaError）
+- **レンダリング**: `npx remotion render ExplainerVertical <out> --props=<json> --gl=angle --hardware-acceleration if-possible --overwrite`（1本ずつ）。出力は `OpenMontage\projects\blog-videos\<slug>\<slug>_final.mp4`
+- **アップロード順**: YouTube → TikTok → Instagram（TT/IGは実ブラウザ）。投稿したら在庫から除外
+- 記事は**新しい順**に動画化する（2026-12-23 ユーザー指示）
+
 
 ## en パリティ完全化 完遂（2026-12-21 00:46・W1〜W3担当セッション）
 
@@ -289,3 +308,21 @@
 - check-posts: **サイト全体 0 エラー**（14,422記事）
 - コミット: `397e3a130`（翻訳分）、`bb1a95b5f`（並行セッション変更統合）・push済み
 - 修正した並行事故: check-posts.js bn refHeading Unicode 破損修正、bn 重複 `## Souza` 見出し整理、ar 内部リンク permalink 不一致修正、pt-BR baseurl 欠落リンク修正、ur 参照検証日付追加
+
+## SEO / GSC インデックス登録状況（2026-12-23）
+
+- 2026-12-23にGSC URL検査からインデックス登録リクエストを11件実施（クオータ上限に到達。途中タブが閉じたが送信自体はカウントされており漏れなし）
+- 対象: /zh-cn/categories/business/、/hi/categories/ 全5件（desk/device/network/learn/business）、/es/categories/ 全5件（desk/device/network/learn/business）
+- 全件「インデックス登録をリクエスト済み」を確認
+- 優先順位: 日本語 → 英語 → 新カテゴリ優先（2026-12-21指示）。日本語・英語カテゴリおよび `ai` カテゴリ外国語5件は完了済み
+- 残り対象: 外国語カテゴリ52件（ar・fr・pt-br・ru・id・de・it・ur・bn・am各5件＋tr・ko各1件）
+- 次回リセット: 日本時間夕方17時頃（1日約11件）。次回は /ar/categories/desk/ から
+
+## SEO / GSC 優先順位変更（2026-12-23・ユーザー指示）
+
+- **今後のインデックス登録は推し活サイト（oshi-katsu-guide）を優先する**（2026-12-23指示）。Loop Blog残り52件は推し活の後。
+- 推し活サイト: `https://lnd991.github.io/oshi-katsu-guide/`（リポジトリ `C:\Users\chi\Downloads\oshi-katsu-guide`、全76 URL＝トップ＋トピック5件（ticket/live/goods/record/budget）＋記事70件）
+- GSCプロパティを新規作成し、HTMLファイル方式（`google44c74d66b418b0bc.html` をリポジトリ直下に追加・コミット `9cad88a`・push済み）で所有権確認完了
+- サイトマップ `sitemap.xml` を送信済み（送信直後は「取得できませんでした」0件表示＝初回未取得、定期処理で更新される）
+- 2026-12-23の残りクオータでトップページのリクエストを試行したが「割り当て量を超えています」＝**クオータはプロパティではなくアカウント単位**。推し活分のリクエストは次回リセット（本日17時頃）から開始する
+- 推し活の登録順序: トップ → トピック5件 → 記事70件（サイトマップ順）
