@@ -126,7 +126,14 @@ permalink: /am/
       {% endfor %}
     </nav>
 
-    <ul class="post-list fade-in" id="topic-posts">
+    
+    {% assign lang_top_per_page = site.paginate | default: 12 %}
+    {% assign lang_top_total_pages = am_posts.size | divided_by: lang_top_per_page %}
+    {% assign lang_top_remainder = am_posts.size | modulo: lang_top_per_page %}
+    {% if lang_top_remainder > 0 %}{% assign lang_top_total_pages = lang_top_total_pages | plus: 1 %}{% endif %}
+    {% if lang_top_total_pages < 1 %}{% assign lang_top_total_pages = 1 %}{% endif %}
+
+<ul class="post-list fade-in" id="topic-posts">
       {% for post in am_posts %}
             {% assign topic = post.category | default: site.data.editorial.default_category %}
       {% assign post_minutes = post.content | strip_html | size | divided_by: 800 | plus: 1 %}
@@ -152,6 +159,160 @@ permalink: /am/
       </li>
       {% endfor %}
     </ul>
+    {% if lang_top_total_pages > 1 %}
+    <nav class="pagination" id="lang-pagination" aria-label="Articles">
+      <a class="pagination-prev pagination-disabled" id="lang-page-prev" href="{{ page.url | relative_url }}" rel="prev" aria-disabled="true">← Prev</a>
+      <span class="pagination-pages" id="lang-page-numbers">
+        {% assign lang_window_end = lang_top_total_pages %}
+        {% assign lang_window_cap = 3 %}
+        {% if lang_window_end > lang_window_cap %}{% assign lang_window_end = lang_window_cap %}{% endif %}
+        {% for page_num in (1..lang_window_end) %}
+        {% if page_num == 1 %}
+        <span class="page-num current" aria-current="page">{{ page_num }}</span>
+        {% else %}
+        <a class="page-num" href="{{ page.url | relative_url }}?page={{ page_num }}">{{ page_num }}</a>
+        {% endif %}
+        {% endfor %}
+        {% if lang_window_end < lang_top_total_pages %}
+        {% assign lang_last_gap_check = lang_top_total_pages | minus: 1 %}
+        {% if lang_window_end < lang_last_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        <a class="page-num" href="{{ page.url | relative_url }}?page={{ lang_top_total_pages }}">{{ lang_top_total_pages }}</a>
+        {% endif %}
+      </span>
+      <span class="visually-hidden" id="lang-page-status" aria-live="polite"></span>
+      <a class="pagination-next" id="lang-page-next" href="{{ page.url | relative_url }}?page=2" rel="next">Next →</a>
+    </nav>
+    {% endif %}
+    <script>
+    (function () {
+      var perPage = {{ lang_top_per_page }};
+      var pageBase = {{ page.url | relative_url | jsonify }};
+      var list = document.getElementById('topic-posts');
+      var nav = document.getElementById('lang-pagination');
+      if (!list) return;
+      var items = Array.prototype.filter.call(list.children, function (el) { return el.tagName === 'LI'; });
+      var totalPages = Math.max(1, Math.ceil(items.length / perPage));
+      if (!nav || totalPages <= 1) return;
+      var prevEl = document.getElementById('lang-page-prev');
+      var nextEl = document.getElementById('lang-page-next');
+      var numbersEl = document.getElementById('lang-page-numbers');
+      var statusEl = document.getElementById('lang-page-status');
+      function clampPage(p) {
+        if (isNaN(p) || p < 1) return 1;
+        return Math.min(p, totalPages);
+      }
+      function pageFromUrl() {
+        var value = parseInt(new URLSearchParams(window.location.search).get('page'), 10);
+        return clampPage(value);
+      }
+      function urlFor(p) {
+        return p <= 1 ? pageBase : pageBase + '?page=' + p;
+      }
+      function setNavState(el, currentPage, isPrev) {
+        if (!el) return;
+        var disabled = isPrev ? currentPage <= 1 : currentPage >= totalPages;
+        var target = isPrev ? currentPage - 1 : currentPage + 1;
+        el.classList.toggle('pagination-disabled', disabled);
+        if (disabled) {
+          el.setAttribute('aria-disabled', 'true');
+          el.setAttribute('tabindex', '-1');
+          el.removeAttribute('href');
+        } else {
+          el.removeAttribute('aria-disabled');
+          el.removeAttribute('tabindex');
+          el.href = urlFor(target);
+        }
+      }
+      function renderNumbers(page) {
+        if (!numbersEl) return;
+        while (numbersEl.firstChild) numbersEl.removeChild(numbersEl.firstChild);
+        var windowStart = Math.max(1, page - 2);
+        var windowEnd = Math.min(totalPages, page + 2);
+        function addLink(num, label) {
+          var a = document.createElement('a');
+          a.className = 'page-num';
+          a.href = urlFor(num);
+          a.textContent = label;
+          a.dataset.page = num;
+          numbersEl.appendChild(a);
+        }
+        function addCurrent(num) {
+          var s = document.createElement('span');
+          s.className = 'page-num current';
+          s.setAttribute('aria-current', 'page');
+          s.textContent = num;
+          numbersEl.appendChild(s);
+        }
+        function addEllipsis() {
+          var s = document.createElement('span');
+          s.className = 'page-ellipsis';
+          s.setAttribute('aria-hidden', 'true');
+          s.textContent = '…';
+          numbersEl.appendChild(s);
+        }
+        if (windowStart > 1) {
+          addLink(1, '1');
+          if (windowStart > 2) addEllipsis();
+        }
+        for (var n = windowStart; n <= windowEnd; n++) {
+          if (n === page) addCurrent(n);
+          else addLink(n, n);
+        }
+        if (windowEnd < totalPages) {
+          if (windowEnd < totalPages - 1) addEllipsis();
+          addLink(totalPages, totalPages);
+        }
+      }
+      function render(page, push) {
+        page = clampPage(page);
+        var start = (page - 1) * perPage;
+        var end = start + perPage;
+        items.forEach(function (item, i) {
+          item.style.display = (i >= start && i < end) ? '' : 'none';
+        });
+        setNavState(prevEl, page, true);
+        setNavState(nextEl, page, false);
+        if (statusEl) {
+          statusEl.textContent = 'Page ' + page + ' / ' + totalPages + ' (' + items.length + ' articles)';
+        }
+        renderNumbers(page);
+        if (push) {
+          var url = urlFor(page);
+          if (window.location.pathname + window.location.search !== url) {
+            window.history.pushState({ langPage: page }, '', url);
+          }
+        }
+        return page;
+      }
+      function go(page) {
+        var current = render(page, true);
+        list.focus({ preventScroll: true });
+        list.scrollIntoView({ block: 'start' });
+        return current;
+      }
+      nav.addEventListener('click', function (event) {
+        var target = event.target;
+        var anchor = null;
+        while (target && target !== nav) {
+          if (target.tagName === 'A') { anchor = target; break; }
+          target = target.parentNode;
+        }
+        if (!anchor) return;
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (anchor.getAttribute('aria-disabled') === 'true') { event.preventDefault(); return; }
+        var page;
+        if (anchor === prevEl) page = pageFromUrl() - 1;
+        else if (anchor === nextEl) page = pageFromUrl() + 1;
+        else if (anchor.dataset && anchor.dataset.page) page = parseInt(anchor.dataset.page, 10);
+        else return;
+        event.preventDefault();
+        go(page);
+      });
+      window.addEventListener('popstate', function () { render(pageFromUrl(), false); });
+      render(pageFromUrl(), false);
+    }());
+    </script>
+
 
     <section class="guide-banner fade-in" aria-labelledby="guide-banner-title">
       <h2 id="guide-banner-title">ከቤት የሥራ ቦታ ማዘጋጀት መመሪያ</h2>
