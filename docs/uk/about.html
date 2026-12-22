@@ -1,0 +1,72 @@
+---
+layout: null
+title: Про сайт і редакційна політика
+lang: uk
+permalink: /uk/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="uk" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Про сайт і редакційна політика | {{ site.title }}</title>
+  <meta name="description" content="Про Loop Blog, його редакційну політику та порядок перевірки, а також обробку реклами.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Про сайт і редакційна політика | {{ site.title }}">
+  <meta property="og:description" content="Про Loop Blog, його редакційну політику та порядок перевірки, а також обробку реклами.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/uk/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/uk/guide.html' | relative_url }}">Посібник</a><a href="{{ '/uk/search.html' | relative_url }}">Пошук статей</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Про сайт і редакційна політика</h1>
+    </div>
+
+    <h2>Про цей сайт</h2>
+    <p>Loop Blog публікує практичні посібники на основі перевірених джерел для тих, хто працює з дому, веде побічний бізнес або тільки починає: облаштування робочого місця, комп’ютери та звязок, навчання і практичні аспекти фрілансу. Ім’я та адреса оператора не публікуються. Для звернень використовуйте GitHub Issues репозиторію, як описано в <a href="{{ '/uk/privacy.html' | relative_url }}">Політика конфіденційності</a> (Issues є публічними, тому не публікуйте там персональні дані).</p>
+
+    <h2>Редакційна політика та перевірка</h2>
+    <ul>
+      <li>Факти перевіряються за первинними джерелами, такими як державні установи, і кожна стаття містить посилання на джерела та дату їх перевірки</li>
+      <li>Неперевірені характеристики, ціни, наявність, рейтинги та гарантії, а також враження від використання, які насправді не тестувалися, не подаються як факти</li>
+      <li>Матеріали та реклама розділені, а реклама чітко позначена</li>
+      <li>У разі виявлення помилки вона виправляється після перевірки джерел</li>
+    </ul>
+
+    <h2>Мови</h2>
+    <p>Японська є оригінальною мовою сайту та розташована в корені сайту. Видання українською публікуються поступово, а подальші мови додаються в порядку чисельності носіїв серед основних країн G20. Запланований порядок дивіться в реєстрі мов цього репозиторію (docs/_data/locales.yml). У перемикачі мов зявляються лише мови з опублікованим вмістом.</p>
+
+    <h2>Реклама</h2>
+    <p>Цей сайт може містити партнерські рекламні посилання (наприклад, A8.net) і пікселі вимірювання реклами. Програми додаються лише після перевірки їхнього статусу, умов і необхідних розкриттів, а URL розміщення подаються рекламодавцю. Вимірювання кліків (GA4 affiliate_click) показує лише дії на сайті та не означає покупку чи реєстрацію. Результати підтверджуються окремо в панелі кожної партнерської мережі. Детальніше див. <a href="{{ '/uk/privacy.html' | relative_url }}">Політика конфіденційності</a>. Партнерські блоки японських програм не показуються на не-японських сторінках.</p>
+
+    <p class="back"><a href="{{ '/uk/' | relative_url }}">← Назад до списку статей</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Меню внизу сторінки">
+        <a href="{{ '/uk/' | relative_url }}">Articles</a>
+        <a href="{{ '/uk/guide.html' | relative_url }}">Посібник</a>
+        <a href="{{ '/uk/search.html' | relative_url }}">Пошук статей</a>
+        <a href="{{ '/uk/about.html' | relative_url }}">Про сайт</a>
+        <a href="{{ '/uk/privacy.html' | relative_url }}">Політика конфіденційності</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

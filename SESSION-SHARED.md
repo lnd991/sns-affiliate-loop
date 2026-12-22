@@ -285,7 +285,8 @@
 
 - 日本語トップ: `jekyll-paginate` は全言語対象で約1400ページ化し空ページが発生していたため、`docs/index.html` を日本語記事数基準の総ページ数＋範囲表示に変更（コミット `ff0af3cfa`・push済み）
 - 外国語トップ25言語: 全件表示だったものを、カテゴリーページと同じJSページ送り（12件/ページ、言語別総ページ数）に変更（コミット `948a47537`・push済み）
-- uk/ms/nl/sv/he/cs の6言語はトップ自体が無かったため、en版を基に新規作成（ページ設定込み）。search/guide/about/privacy/カテゴリーページと ui yml は未作成のため、リンクは日本語版へ接続
+- uk/ms/nl/sv/he/cs の6言語はトップ自体が無かったため、en版を基に新規作成（ページ設定込み）（コミット `eb94ed36f`・push済み）
+- 上記6言語の残りページ類も作成済み（コミット `eb94ed36f` の後続）: search.html / search.json / guide.html / about.html / privacy.html / feed.xml / categories 6種 / `_data/ui/<lang>.yml`。トップ内のリンクも各言語版へ接続済み
 
 ## 2026-12-21 広告情報の更新（A8掲載URL提出・外国語リンク配置の確定値）
 

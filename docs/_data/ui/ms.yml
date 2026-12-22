@@ -1,0 +1,42 @@
+skip_to_content: Langkau ke kandungan
+nav_articles: Artikel
+nav_search: Cari artikel
+nav_guide: Panduan
+nav_about: Tentang
+nav_privacy: Dasar Privasi
+article_label: Artikel
+summary_label: Perkara utama
+toc_label: Kandungan
+toc_aria: Kandungan
+reading_suffix: minit bacaan
+references_anchor: Rujukan
+ad_label: Iklan
+ad_promotion: "Lihat butiran produk atau perkhidmatan yang diiklankan"
+ad_details: Ketahui lebih lanjut
+share_label: Kongsi artikel ini
+copy_link: Salin pautan
+copied: Disalin
+print: Cetak
+prev_article: Artikel sebelumnya
+next_article: Artikel seterusnya
+related_title: Artikel berkaitan
+back_to_list: Kembali ke senarai artikel
+footer_menu_aria: Menu kaki
+back_to_top_aria: Kembali ke atas
+language_suggestion: Anda sedang melihat halaman ini dalam Bahasa Melayu.
+language_switch_label: Tukar bahasa
+categories:
+  - key: desk
+    label: Persediaan meja
+  - key: device
+    label: PC & peranti
+  - key: network
+    label: Ketersambungan
+  - key: learn
+    label: Pembelajaran
+  - key: business
+    label: Asas perniagaan
+  - key: ai
+    label: Alat AI
+  - key: market
+    label: Pasaran & Data

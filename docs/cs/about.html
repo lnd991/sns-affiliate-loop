@@ -1,0 +1,72 @@
+---
+layout: null
+title: O nás a redakční politika
+lang: cs
+permalink: /cs/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>O nás a redakční politika | {{ site.title }}</title>
+  <meta name="description" content="O Loop Blog, jeho redakční politice a ověřování a o tom, jak se zachází s reklamou.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:title" content="O nás a redakční politika | {{ site.title }}">
+  <meta property="og:description" content="O Loop Blog, jeho redakční politice a ověřování a o tom, jak se zachází s reklamou.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/cs/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/cs/guide.html' | relative_url }}">Průvodce</a><a href="{{ '/cs/search.html' | relative_url }}">Hledat články</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>O nás a redakční politika</h1>
+    </div>
+
+    <h2>O tomto webu</h2>
+    <p>Loop Blog publikuje praktické průvodce založené na výzkumu pro lidi, kteří pracují z domova nebo mají vedlejší činnost, a pro začátečníky: nastavení pracovního stolu, počítače a připojení, učení a praktické stránky freelancingu. Jméno a adresa provozovatele nejsou zveřejněny. Pro dotazy prosím použijte GitHub Issues repozitáře podle popisu v <a href="{{ '/cs/privacy.html' | relative_url }}">Zásady ochrany osobních údajů</a> (Issues jsou veřejné, proto tam prosím nezveřejňujte osobní údaje).</p>
+
+    <h2>Redakční politika a ověřování</h2>
+    <ul>
+      <li>Fakta se ověřují vůči primárním zdrojům, jako jsou veřejné instituce, a každý článek uvádí své zdroje a datum jejich kontroly</li>
+      <li>Neověřené specifikace, ceny, sklady, žebříčky a záruky, stejně jako dojmy z používání, které nebyly skutečně testovány, se neuvádějí jako fakta</li>
+      <li>Obsah a reklama jsou odděleny a reklama je jasně označena</li>
+      <li>Když se najde chyba, je po kontrole zdrojů opravena</li>
+    </ul>
+
+    <h2>Jazyky</h2>
+    <p>Japonština je původním jazykem tohoto webu a je v jeho kořeni. České edice jsou publikovány postupně, další jazyky následují v pořadí podle počtu mluvčích mezi hlavními zeměmi G20. Plánované pořadí viz registr jazyků v tomto repozitáři (docs/_data/locales.yml). V přepínači jazyků se zobrazují pouze jazyky s publikovaným obsahem.</p>
+
+    <h2>Reklama</h2>
+    <p>Tento web může obsahovat affiliate reklamní odkazy (například A8.net) a měřicí pixely reklamy. Programy jsou uvedeny až po kontrole jejich stavu, podmínek a požadovaných zveřejnění a uvedené adresy URL jsou předloženy inzerentovi. Měření kliků (GA4 affiliate_click) ukazuje pouze akce na webu; neznamená to, že došlo k nákupu nebo registraci. Výsledky se potvrzují samostatně v řídicím panelu každé affiliate sítě. Podrobnosti viz <a href="{{ '/cs/privacy.html' | relative_url }}">Zásady ochrany osobních údajů</a>. Japonské affiliate jednotky se nezobrazují na nejaponských stránkách.</p>
+
+    <p class="back"><a href="{{ '/cs/' | relative_url }}">← Zpět na seznam článků</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Zápatí">
+        <a href="{{ '/cs/' | relative_url }}">Articles</a>
+        <a href="{{ '/cs/guide.html' | relative_url }}">Průvodce</a>
+        <a href="{{ '/cs/search.html' | relative_url }}">Hledat články</a>
+        <a href="{{ '/cs/about.html' | relative_url }}">O nás</a>
+        <a href="{{ '/cs/privacy.html' | relative_url }}">Zásady ochrany osobních údajů</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+skip_to_content: Přeskočit na obsah
+nav_articles: Články
+nav_search: Hledat články
+nav_guide: Průvodce
+nav_about: O nás
+nav_privacy: Zásady ochrany osobních údajů
+article_label: Článek
+summary_label: Klíčové body
+toc_label: Obsah
+toc_aria: Obsah
+reading_suffix: min čtení
+references_anchor: Zdroje
+ad_label: Reklama
+ad_promotion: "Zobrazit podrobnosti o propagovaném produktu nebo službě"
+ad_details: Další informace
+share_label: Sdílet tento článek
+copy_link: Kopírovat odkaz
+copied: Zkopírováno
+print: Tisk
+prev_article: Předchozí článek
+next_article: Následující článek
+related_title: Související články
+back_to_list: Zpět na seznam článků
+footer_menu_aria: Zápatí
+back_to_top_aria: Zpět nahoru
+language_suggestion: Prohlížíte si tuto stránku v češtině.
+language_switch_label: Změnit jazyk
+categories:
+  - key: desk
+    label: Pracovní stůl
+  - key: device
+    label: PC a zařízení
+  - key: network
+    label: Připojení
+  - key: learn
+    label: Učení
+  - key: business
+    label: Základy podnikání
+  - key: ai
+    label: AI nástroje
+  - key: market
+    label: Trh a data
