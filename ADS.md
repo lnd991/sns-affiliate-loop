@@ -3452,3 +3452,17 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
   - https://www.amazon.co.jp/s?k=wireless%20keyboard&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=wireless%20lan%20adapter&tag=loopbg-22
   - https://www.amazon.co.jp/s?k=work%20history&tag=loopbg-22
+
+## 2026-12-23 DMMアフィリエイトの初回配置（DMMブックス商品リンク）
+
+- DMMアフィリエイトAPI（商品情報API）で DMMブックス の一般書籍を取得し、テーマの合う日本語記事 22本に1記事1リンクで配置した（既存リンクからの差し替え。`affiliate_advertiser` は "DMMブックス"）。
+- 配置先: 読書系（bookmark・book-cover・ebook-learning-habit）、学習系（qualification・technical-course・accountability・ai-exam-prediction）、ノート系（notebook・notebook-cover・ring-notebook）、暗記カード系（flashcard・ai-flashcard-audio・ai-flashcard-basic）、耳学習（audiobook-learning-habit）、仕事術系（proofreading-writing・blue-return-bookkeeping・client-meeting-notes・keyboard-shortcut-learning）、AI系（ai-concept-explanation・ai-debate-partner・ai-error-analysis・ai-meeting-notes）。
+- API利用登録（2026-12-23）により API 用アフィリエイトID `chi-kun-990`〜`chi-kun-999` が発行された（通常の chi-kun-002 は API 不可）。API ID は公開リポジトリに置かず、リンク生成時のみ使用する。
+- 使用URL（7件・一意）:
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6258457%2Fk239aoubs00826%2F&af_id=chi-kun-990&ch=api
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F4198147%2Fk256adstw01978%2F&af_id=chi-kun-990&ch=api
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api
+  - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api

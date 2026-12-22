@@ -7,8 +7,8 @@ translation_key: technical-course-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
-affiliate_advertiser: "JTEX"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 在宅ワークの合間に技術講座や通信講座で学ぶときは、受講期間や教材の進め方をあらかじめ確認しておくと、途中で止まりにくくなります。ここでは、受講前に確認する項目と、続けるときの記録方法を整理します。学習時間の組み立て方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。

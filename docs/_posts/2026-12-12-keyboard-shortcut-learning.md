@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-861.svg
 translation_key: keyboard-shortcut-learning
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 ショートカットキーは、一覧を丸暗記しようとすると続きません。毎日の作業で何度も繰り返す操作から、1つずつ覚えるのが現実的です。ここでは、在宅ワークのデスク作業を例に、選び方、練習の順番、早見表の作り方、OSやアプリによる違いの確認までをまとめます。

@@ -7,8 +7,8 @@ translation_key: ebook-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 在宅ワークの合間の学習には、電子書籍が手軽です。ただし、読むだけで終わると記憶に残りにくく、時間だけが過ぎてしまいます。ここでは、本の選び方からメモの残し方まで、学びが仕事に残る使い方を整理します。

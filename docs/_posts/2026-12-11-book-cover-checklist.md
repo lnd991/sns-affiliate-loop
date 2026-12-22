@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: book-cover-checklist
 image: /assets/img/post-416.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 持ち歩く本の表紙を守りたいとき、ブックカバーがあると傷みにくくなります。包む本の大きさとカバーの寸法が合っているかで、付けやすさが変わります。本を立てて読む方法は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)、読む場所を印す方法は[ページマーカーの導入前確認](/sns-affiliate-loop/2026/12/11/page-marker-checklist/)も参考にしてください。
