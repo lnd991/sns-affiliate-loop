@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
 translation_key: ai-prompt-basics-checklist
 lang: tl
-permalink: "/tl/2026/12/12/ai-prompt-basics-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/ai-prompt-basics-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt%20basics&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

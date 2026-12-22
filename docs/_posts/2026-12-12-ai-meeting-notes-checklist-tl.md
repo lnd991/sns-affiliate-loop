@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
 translation_key: ai-meeting-notes-checklist
 lang: tl
-permalink: "/tl/2026/12/12/ai-meeting-notes-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/ai-meeting-notes-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20meeting%20notes&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

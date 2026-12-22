@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 translation_key: japanese-ime-conversion-checklist
 lang: tl
-permalink: "/tl/2026/12/12/japanese-ime-conversion-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/japanese-ime-conversion-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=japanese%20ime%20conversion&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

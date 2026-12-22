@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
 translation_key: floor-cushion-checklist
 lang: tl
-permalink: "/tl/2026/12/12/floor-cushion-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/floor-cushion-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=floor%20cushion&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

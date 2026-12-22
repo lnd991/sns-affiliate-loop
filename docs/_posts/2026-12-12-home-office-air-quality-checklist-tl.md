@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-543.svg
 translation_key: home-office-air-quality-checklist
 lang: tl
-permalink: "/tl/2026/12/12/home-office-air-quality-checklist/affiliate: true"
+permalink: "/tl/2026/12/12/home-office-air-quality-checklist/"
 affiliate_link: "https://www.amazon.co.jp/s?k=air%20quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
