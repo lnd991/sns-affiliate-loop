@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=crowdsourcing%20start%20foreigner&
 affiliate_advertiser: "Amazon"
 ---
 
-Crowdsourcing is an easy entry point for landing a first project even with no track record. This article organizes the flow from registration to building up ratings. For a comparison of routes for getting projects, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/).
+Crowdsourcing is an easy entry point for landing a first project even with no track record. This article organizes the flow from registration to building up ratings. For a comparison of routes for getting projects, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/). This article contains affiliate advertising (product links).
 
 ## Overall flow
 

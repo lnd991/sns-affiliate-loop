@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20translator%20foreigner&ta
 affiliate_advertiser: "Amazon"
 ---
 
-Translation is one of the few remote job types where <u>you can use your native language and Japanese at the same time</u>. Even without perfect Japanese, you can compete with native-language writing skill and specialist knowledge. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
+Translation is one of the few remote job types where <u>you can use your native language and Japanese at the same time</u>. Even without perfect Japanese, you can compete with native-language writing skill and specialist knowledge. For the overall picture of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/). This article contains affiliate advertising (product links).
 
 ## Types of translation
 
