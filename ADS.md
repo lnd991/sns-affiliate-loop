@@ -3087,3 +3087,34 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
 - 2026-12-15記録の「DMMアフィリエイトも申請中」は本承認で解消。ただし実際の掲載には管理画面で広告リンク素材を発行し、記事テーマに合うものを1記事1リンクで配置する必要がある（未実施）。
 - DMM提供の注意事項: 景品表示法（ステルスマーケティング告示）に則り、媒体には「広告」「宣伝」「プロモーション」「PR」等の表記が必要。当サイトは UI `ad_promotion` と CTA で広告であることを表示しており、この方針に沿う。優良誤認・有利誤認となる表示をしない。
 - DMMは日本市場向けサービス（動画・電子書籍・ゲーム等）のため、外国語記事への配置は避け、日本語記事を中心に検討する。
+
+## 2026-12-22 全体広告レビューの追加リンク登録
+
+- th 未設定20本のAmazon検索リンクと、即モバ残存3本の差し替え（Wi-Fiルーター検索）で使用:
+  - https://www.amazon.co.jp/s?k=ai%20translation&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=audiobook&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=bookshelf&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=chair%20armrest&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=chair%20cushion&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=invoice&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=ai%20image&tag=loopbg-22
+
+## 2026-12-22 全体広告レビュー（再集計と見直し）
+
+- 対象: `docs/_posts` 全15,257本（日本語2,267・外国語12,990）。front matter の `affiliate_link` / `affiliate_advertiser` を集計。
+- リンク種別: 日本語は Amazon 1,008・楽天市場846・A8 381・Yahoo!ショッピング32。外国語は A8 6,181・Amazon 4,630→4,653（本レビューの追加後）・楽天市場1,552・Daraz 299・JD.com 299・Yahoo! 9。リンクなしは 20（th）→0（本レビューで追加）。
+- 外国語記事に残る日本市場向けサービス（2026-12-22時点）: オフィスコム1,246、弥生シリーズ1,037、楽天市場917、CJ School 852、楽ピク630、BSP Design 466、PC WRAP 460、e☆イヤホン180、オンスク.JP 152、とくとくBB光 mini 93、ほか小口多数。
+- Daraz Bangladesh（bn 299）・京東 JD.com（zh-CN 299）はトラッキングなしの直リンクで収益ゼロ（現地読者導線として維持）。
+- もしもアフィリエイトのメディア審査は通過済み（2026-12-22）。現在もしも経由リンクは0本（既存分は楽天直リンクへ置換済み）。
+
+### 今回修正したもの
+- th の広告未設定20本に Amazon 検索リンク（英語キーワード）を追加し、`affiliate_advertiser: "Amazon"` を設定。
+- 即モバの残存3本（mobile-data-usage-check の am/pt-BR/tr 翻訳）を Wi-Fi ルーターの Amazon 検索リンクへ差し替え。即モバは日本語記事3本のみに。
+- 追加した Amazon 検索URL 11種（うち新規7種）を本ファイルに登録。
+
+### 推奨する次の見直し（優先順）
+1. **外国語記事の日本市場向けサービス（約4,400本）の段階的な Amazon 差し替え**: OneLink（米国 loopblog-20）が有効なため、外国語読者でも成果が取れるのは Amazon が中心。device/network は Catchy・Comu を維持し、それ以外のカテゴリから Amazon へ寄せる。
+2. **Catchy・Comu のA8掲載URLの残り提出**: Catchy 149本・Comu 45本（URLリストは front matter/permalink から再生成すること）。
+3. **Daraz/JD.com**: 収益化設定ができるまで非収益の現地導線として扱う（収益予測に入れない）。
+4. **英語記事の開示文の一貫性**: en 1,000本中978本に英語開示文があり22本にない。方針（本文に残すかUIのみにするか）を統一する。
+5. **A8・Amazon 以外の新規提携**: UQ mobile・J:COMモバイル・ahamo・イオシス・Back Market は未承認。承認後に記事へ展開。

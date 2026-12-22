@@ -9,8 +9,8 @@ permalink: /pt-br/2026/12/15/mobile-data-usage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55011.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Para saber se o consumo de dados do smartphone aumentou, e possivel confirmar pela indicacao do aparelho, e nao pela impressao. Porem, como a contagem do aparelho e a da operadora medem de forma diferente, e preciso comparar as duas. Confira na ordem: total, periodo, por aplicativo e indicacao da operadora.
