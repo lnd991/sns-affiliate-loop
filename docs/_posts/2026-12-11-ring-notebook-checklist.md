@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-332.svg
 translation_key: ring-notebook-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0C32G33NM/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 ページを平らに開いて書きたいとき、リングノートが使いやすくなります。リングの位置と紙の大きさが合っているかで、書き心地が変わります。ノートの選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、差し替えられるノートは[ルーズリーフの導入前確認](/sns-affiliate-loop/2026/12/11/loose-leaf-checklist/)も参考にしてください。

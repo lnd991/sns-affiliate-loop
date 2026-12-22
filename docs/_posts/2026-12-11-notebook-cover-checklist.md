@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-419.svg
 translation_key: notebook-cover-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 ノートを複数冊まとめて持ち歩くと、表紙や中紙がかばんの中で傷みやすくなります。ノートカバーは、収納する冊数と留め具の種類が合っているかで、出し入れのしやすさが決まります。ノート本体の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、持ち運びの工夫は[ノートPCバッグの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/)も参考にしてください。

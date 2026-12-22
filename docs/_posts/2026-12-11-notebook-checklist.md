@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: notebook-checklist
 image: /assets/img/post-279.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 紙に書いて整理する場合、ノートの導入を検討することがあります。選ぶ前に、書く内容の範囲と大きさを確認しておくことが大切です。電子機器で書く方法は[電子メモパッドの導入前確認](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

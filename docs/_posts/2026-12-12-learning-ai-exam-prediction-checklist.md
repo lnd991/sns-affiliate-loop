@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1276.svg
 translation_key: learning-ai-exam-prediction-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%81%8E%E5%8E%BB%E5%95%8F&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 AIは過去問の傾向を短時間で整理できますが、実際の試験問題を知っているわけではありません。出てきた予想は「当てるため」ではなく「自分の弱点を見つけるための仮説」として使うのが安全です。試験対策全体の進め方は[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)、自分の得意・苦手の整理は[スキルを自己評価するときの確認](/sns-affiliate-loop/2026/12/12/learning-skill-assessment-checklist/)、AI学習ツール全般の使い分けは[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。

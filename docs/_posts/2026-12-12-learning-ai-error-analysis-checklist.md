@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1293.svg
 translation_key: learning-ai-error-analysis-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 AIは間違いの原因を、もっともらしく整理してくれます。ただし渡す情報が足りないと「ケアレスミス」のような当たり障りのない答えに寄りがちです。分析を頼む前に、[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)で記録の形を整え、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の「丸投げにしない」姿勢を思い出してください。思い込みが原因のこともあるので、[フラッシュカード学習のよくある誤解を整理する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-misconception-checklist/)のように、自分の理解も疑っておきます。

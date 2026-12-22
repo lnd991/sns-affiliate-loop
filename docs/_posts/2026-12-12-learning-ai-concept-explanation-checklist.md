@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1274.svg
 translation_key: learning-ai-concept-explanation-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 AIは概念の説明を、長所も短所も同じ形で返してくれます。読みやすく筋の通った説明でも、細部が違っていたり、用語を別の言い方に置き換えただけだったりします。説明を受ける前に、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)と[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)の「説明し直す」手順を組み合わせると、読むだけで終わりにくくなります。

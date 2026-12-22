@@ -7,8 +7,8 @@ translation_key: qualification-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
-affiliate_advertiser: "オンスク.JP"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 資格取得を目指す場合、どの資格を対象にするかと、学習を続ける時間の置き方を先に決めることが大切です。申し込む前に、学習対象と料金条件、解約の手順を確認しておきます。技術系の講座は[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)、学習計画の組み立ては[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。

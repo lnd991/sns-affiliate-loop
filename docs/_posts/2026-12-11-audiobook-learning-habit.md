@@ -7,8 +7,8 @@ translation_key: audiobook-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
-affiliate_advertiser: "Audible"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F4198147%2Fk256adstw01978%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 オーディオブックは、移動時間や作業の合間に本の内容を聴く方法です。聴くだけで終わらせないために、聴く時間とメモの取り方を決めておくと、内容を仕事に活かしやすくなります。紙や電子書籍の読書習慣は[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)、学習計画は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。

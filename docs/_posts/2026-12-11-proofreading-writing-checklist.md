@@ -7,8 +7,8 @@ translation_key: proofreading-writing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 仕事の文章は、書き上げた後に推敲と校正を行うことで、誤りや読みにくさを防ぐことができます。発信業務の文章でも、顧客への連絡でも、同じ確認の流れが使えます。発信内容の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)、顧客対応は[在宅ワークの顧客対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
