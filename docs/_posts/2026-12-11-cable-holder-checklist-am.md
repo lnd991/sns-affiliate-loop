@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - ከመግጠም በኋላ ኬብሎችን አቁውና እንደማይንቀሳቀሱና ማንሳት እንደሚቻል ያረጋግጡ
 - ቢንቀሳቀሱ የማቆያ ቦታውን ያስተካክሉ
 
-ተዛማጅ ጽሑፎች: [የኬብል ትሪ ከመግጠም በፊት ማረጋገጫ — የመገጣጠም ዘዴና የሚያልፉ ኬብሎች ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cable-tray-checklist/), [የመውጫ ሽፋን ከመግጠም በፊት ማረጋገጫ — የሚሸፈኑት መውጫዎችና የመክፈት/መዝጋት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/outlet-cover-checklist/)
+ተዛማጅ ጽሑፎች: [የኬብል ትሪ ከመግጠም በፊት ማረጋገጫ — የመገጣጠም ዘዴና የሚያልፉ ኬብሎች ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cable-tray-checklist/), [የመውጫ ሽፋን ከመግጠም በፊት ማረጋገጫ — የሚሸፈኑት መውጫዎችና የመክፈት/መዝጋት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/outlet-cover-checklist/), [የማውስ ባንጂ ከመጠቀም በፊት ማረጋገጫ — የሚይዘው ኬብልና የማስቀመጫ ቦታ ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/mouse-bungee-checklist/) የሚሉትንም ማየት ይችላሉ።
 
 ## ምንጮች
 

@@ -67,9 +67,9 @@ Chrome የምልክት ማስቀመጫ፣ የመግቢያ ቁልፍ፣ ኤክስ
 
 ## ምንጮች
 
-- የGoogle Chrome እርዳታ «በርካታ ፕሮፋይሎችን በመጠቀም Chrome ማስተዳደር»: [ገጽ](https://support.google.com/chrome/answer/2364824?hl=ja) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የGoogle Chrome እርዳታ «በሁሉም መሣሪያዎች ላይ አንድ ዓይነት የምልክት ማስቀመጫ፣ የመግቢያ ቁልፍና ሌሎች ቅንብሮች መጠቀም»: [ገጽ](https://support.google.com/chrome/answer/165139?hl=ja) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የGoogle Chrome እርዳታ «የChrome የምልክት ማስቀመጫዎችንና ቅንብሮችን ማስገባት»: [ገጽ](https://support.google.com/chrome/answer/96816?hl=ja) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የGoogle Chrome እርዳታ «በGoogle የመግቢያ ቁልፍ አስተዳዳሪ የመግቢያ ቁልፎችንና ፓስኪዎችን ማስገባት ወይም ማውጣት»: [ገጽ](https://support.google.com/chrome/answer/13068232?hl=ja) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የMicrosoft Edge ድጋፍ «Sign in to sync Microsoft Edge across devices»: [ገጽ](https://support.microsoft.com/en-us/edge/sign-in-to-sync-microsoft-edge-across-devices) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የMozilla ድጋፍ «የፕሮፋይል አስተዳዳሪና በመጠቀም የFirefox ፕሮፋይሎችን መፍጠር ወይም መሰረዝ»: [ገጽ](https://support.mozilla.org/ja/kb/profile-manager-create-remove-switch-firefox-profiles) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
+- የGoogle Chrome እርዳታ «በርካታ ፕሮፋይሎችን በመጠቀም Chrome ማስተዳደር»: [ገጽ](https://support.google.com/chrome/answer/2364824?hl=ja) (የተረጋገጠበት ቀን: 2026-12-12)
+- የGoogle Chrome እርዳታ «በሁሉም መሣሪያዎች ላይ አንድ ዓይነት የምልክት ማስቀመጫ፣ የመግቢያ ቁልፍና ሌሎች ቅንብሮች መጠቀም»: [ገጽ](https://support.google.com/chrome/answer/165139?hl=ja) (የተረጋገጠበት ቀን: 2026-12-12)
+- የGoogle Chrome እርዳታ «የChrome የምልክት ማስቀመጫዎችንና ቅንብሮችን ማስገባት»: [ገጽ](https://support.google.com/chrome/answer/96816?hl=ja) (የተረጋገጠበት ቀን: 2026-12-12)
+- የGoogle Chrome እርዳታ «በGoogle የመግቢያ ቁልፍ አስተዳዳሪ የመግቢያ ቁልፎችንና ፓስኪዎችን ማስገባት ወይም ማውጣት»: [ገጽ](https://support.google.com/chrome/answer/13068232?hl=ja) (የተረጋገጠበት ቀን: 2026-12-12)
+- የMicrosoft Edge ድጋፍ «Sign in to sync Microsoft Edge across devices»: [ገጽ](https://support.microsoft.com/en-us/edge/sign-in-to-sync-microsoft-edge-across-devices) (የተረጋገጠበት ቀን: 2026-12-12)
+- የMozilla ድጋፍ «የፕሮፋይል አስተዳዳሪና በመጠቀም የFirefox ፕሮፋይሎችን መፍጠር ወይም መሰረዝ»: [ገጽ](https://support.mozilla.org/ja/kb/profile-manager-create-remove-switch-firefox-profiles) (የተረጋገጠበት ቀን: 2026-12-12)

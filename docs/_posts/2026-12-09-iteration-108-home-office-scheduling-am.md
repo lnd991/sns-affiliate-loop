@@ -38,11 +38,13 @@ affiliate_advertiser: "Amazon"
 - በጆሮ ማዳመጫ ወይም በሄድሴት የዙሪያውን ድምፅ መቀነስ
 - ብድር-ግብይት ሲመጣ በማስታወሻ ጽፈው በክፍለ ጊዜው መጨረሻ ላይ መያዝ
 
-ለዴስክ ማደራጃ [የዴስክ ማደራጃ ጽሑፍ]፣ እረፍት ለመውሰድ [የመለመም ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-102-home-office-stretch/)ንም ያማክሩ።
+ለዴስክ ማደራጃ [የዴስክ ማደራጃ ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-087-home-office-desk-organization/)፣ እረፍት ለመውሰድ [የመለመም ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-102-home-office-stretch/)ንም ያማክሩ።
 
 ## በመመዝገብ መገምገም
 
 ለአንድ ሳምንት የሥራ ይዘትና ጊዜን በቀላሉ ይመዝግቡ። በመርሐግብርና በትክክለኛው መካከል ያለው ልዩነት፣ የብድር-ግብይት ቁጥር፣ ትኩረት የተሰጠበት የጊዜ ክፍለ ጊዜ ሲታዩ የሚቀጥለውን ሳምንት አደረጃጀት ማስተካከል ይችላሉ። መመዝገብ ራሱ ዓላማ እንዳይሆን፣ ሸክሙ ከባድ ከሆነ ንጥሎችን ይቀንሱ።
+
+ተዛማጅ ጽሑፎች፦ [የቤት ሥራ ልማድ — የመጀመሪያና የማጠናቀቂያ ሂደት](/sns-affiliate-loop/am/2026/12/09/iteration-104-home-office-productivity/), [በቤት ሥራ የኮምፒውተር ጥገና — አቧራ፣ ሙቀትና ነጻ ቦታን ማስተዳደር](/sns-affiliate-loop/am/2026/12/09/iteration-100-home-office-pc-maintenance/) የሚሉትንም ማየት ይችላሉ።
 
 ## ማጠቃለያ
 

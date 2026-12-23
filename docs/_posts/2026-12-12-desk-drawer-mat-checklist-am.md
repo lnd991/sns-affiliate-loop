@@ -41,5 +41,5 @@ affiliate_advertiser: "Amazon"
 - ሲደርስ ወዲያውኑ ሳትዘረጉ፣ መጠን፣ የተቆረጠው ጠርዝ፣ ሽታና የመዘጋት ሁኔታን ካረጋገጡ በኋላ ይጠቀሙ
 ## ምንጮች
 
-- የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ተገቢውን የቴሌወርክ አፈጻጸምና ትግበራ ለማራመድ የቀረበ መመሪያ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
+- የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-12)
+- የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ተገቢውን የቴሌወርክ አፈጻጸምና ትግበራ ለማራመድ የቀረበ መመሪያ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (የተረጋገጠበት ቀን: 2026-12-12)

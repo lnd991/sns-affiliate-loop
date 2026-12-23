@@ -47,7 +47,7 @@ affiliate_advertiser: "Amazon"
 4. ያወጡትን ደረሰኝ ቅጂ ያስቀምጡ፣ የተቀበሉትን ደረሰኝም አብረው ያስቀምጡ
 5. ቅናሹ መደረግ አለመደረጉና ልዩ መተግበሪያው መኖሩን በየግብይቱ ዓይነት በጃፓን ብሔራዊ የግብር ኤጀንሲ መረጃ ያረጋግጡ
 
-ተዛማጅ መረጃ፣ [የጎን ሥራ ድረ-ገጽ ከመክፈትዎ በፊት ማረጋገጥ ያለባቸው](/sns-affiliate-loop/am/2026/12/09/iteration-080-home-office-website-checklist/) እና ገለልተኛ ሠራተኛ ወጪን መመዝገብና ደረሰኝ ሂደት ይመልከቱ።
+ተዛማጅ መረጃ፣ [የጎን ሥራ ድረ-ገጽ ከመክፈትዎ በፊት ማረጋገጥ ያለባቸው](/sns-affiliate-loop/am/2026/12/09/iteration-080-home-office-website-checklist/) እና [ገለልተኛ ሠራተኛ ወጪን መመዝገብና ደረሰኝ ሂደት](/sns-affiliate-loop/am/2026/12/09/iteration-115-home-office-freelance-business/) ይመልከቱ።
 
 ## ማጠቃለያ
 
