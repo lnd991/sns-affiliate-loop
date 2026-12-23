@@ -19,7 +19,7 @@ Quality management is important for home-based work, including telework and side
 
 - **Setting quality standards**: Define the quality standards for the work clearly, and define expected outcomes. Quality standards vary according to the nature of the work or service.
 - **Quality checks**: Establish checklists and processes for verifying the quality of the work. Carry out quality checks according to the stage of the work.
-- **Feedback loop**: Feed back quality check results and reflect them in improvements (see also home-office productivity and quality).
+- **Feedback loop**: Feed back quality check results and reflect them in improvements (see also [home-office productivity and quality](/sns-affiliate-loop/en/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Quality management for home-based work
 
@@ -29,8 +29,8 @@ Quality management is important for home-based work, including telework and side
 
 ## Home environment and quality management
 
-- **Environment and quality**: Integrate the home environment (see also comprehensive design of the home-office work environment) with quality management to prepare an environment that assures quality.
-- **Time and quality**: Integrate time management (see also home-office time management) with quality management so that quality is assured without overwork.
+- **Environment and quality**: Integrate the home environment (see also [comprehensive design of the home-office work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) with quality management to prepare an environment that assures quality.
+- **Time and quality**: Integrate time management (see also [home-office time management](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with quality management so that quality is assured without overwork.
 
 ## Summary
 

@@ -17,7 +17,7 @@ Ebooks are a handy way to learn in between work when working from home. However,
 
 ## Choosing books
 
-First, decide on one theme that connects directly to your current work. Check the table of contents to see whether it covers the range you want to know and whether it is a length you can finish, then choose. Separating periods when you read popular topics broadly from periods when you read to solve one practical problem makes it easier to choose books. For the learning plan itself, see working from home learning plans.
+First, decide on one theme that connects directly to your current work. Check the table of contents to see whether it covers the range you want to know and whether it is a length you can finish, then choose. Separating periods when you read popular topics broadly from periods when you read to solve one practical problem makes it easier to choose books. For the learning plan itself, see [working from home learning plans](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Keeping notes
 
@@ -43,7 +43,7 @@ The terms shown vary by provider, so check what is stated on the sign-up screen 
 
 ## Making reading a habit
 
-Put your reading time somewhere you can build into your daily flow, such as a break between work tasks or travel time. For how to make time to start learning, see working from home and side-work learning habits. Reviewing by whether you were able to use your notes in your work, rather than by how many books you finished, improves your book selection over time.
+Put your reading time somewhere you can build into your daily flow, such as a break between work tasks or travel time. For how to make time to start learning, see [working from home and side-work learning habits](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/). Reviewing by whether you were able to use your notes in your work, rather than by how many books you finished, improves your book selection over time.
 
 ## Summary
 

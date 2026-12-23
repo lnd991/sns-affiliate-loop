@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When cutting paper, having a cutting surface gives peace of mind that your desk won't get scratched. With a cutting mat, ease of use changes depending on whether the scale positions match the size of your work. For cutting tools, see also the utility knife before-you-buy checklist, and for drawing lines, the ruler before-you-buy checklist. This article contains affiliate advertising (product links).
+When cutting paper, having a cutting surface gives peace of mind that your desk won't get scratched. With a cutting mat, ease of use changes depending on whether the scale positions match the size of your work. For cutting tools, see also the [utility knife before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/utility-knife-checklist/), and for drawing lines, the [ruler before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -9,12 +9,12 @@ permalink: /en/2026/12/11/staple-remover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=staple%20remover&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%97%E3%83%AB%E3%83%AA%E3%83%A0%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-With a staple remover, the tip shape and grip you need change depending on the thickness and number of staples you'll remove, so writing down the staples you want to remove first makes it easier to choose. Count the staples left in the documents, look at whether they are pushed in deep or bent, and then check whether you can grip the handle without strain. For handling staples after removal, see [Stapler before you buy](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), and for rebinding, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+With a staple remover, the tip shape and grip you need change depending on the thickness and number of staples you'll remove, so writing down the staples you want to remove first makes it easier to choose. Count the staples left in the documents, look at whether they are pushed in deep or bent, and then check whether you can grip the handle without strain. For handling staples after removal, see [Stapler before you buy](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), and for rebinding, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). 
 
 ## Checks before you start
 

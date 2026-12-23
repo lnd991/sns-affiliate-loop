@@ -9,11 +9,11 @@ permalink: /en/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=sticky%20notes&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When bringing in sticky notes, it is important to check where you will stick them and what size before choosing. If you also think ahead about the number you need and how you will store them, matching the place and size, they will be easier to use after you get them. For related ideas, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and Notebook before you buy as well. This article contains affiliate advertising (product links).
+When bringing in sticky notes, it is important to check where you will stick them and what size before choosing. If you also think ahead about the number you need and how you will store them, matching the place and size, they will be easier to use after you get them. For related ideas, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -31,6 +31,8 @@ Before buying, check the following points.
 ## After you buy
 
 Once you have them, check the place you stick them and the size. If they do not fit the place, adjust where you stick them. If you are running low, check the quantity.
+
+Related articles: [Before you buy a red sheet](/sns-affiliate-loop/en/2026/12/11/red-sheet-checklist/), [Planner before you buy](/sns-affiliate-loop/en/2026/12/11/planner-checklist/), [Colored pencils before you buy](/sns-affiliate-loop/en/2026/12/12/colored-pencil-checklist/), [Drawing template before you buy](/sns-affiliate-loop/en/2026/12/11/drawing-template-checklist/), [Hourglass before you buy](/sns-affiliate-loop/en/2026/12/12/hourglass-checklist/), and [Storyboard pre-purchase check for videos](/sns-affiliate-loop/en/2026/12/12/video-editing-storyboard-checklist/) are also worth checking.
 
 ## Summary
 

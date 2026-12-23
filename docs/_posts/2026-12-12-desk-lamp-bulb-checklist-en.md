@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=LED%E9%9B%BB%E7%90%83&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When replacing a desk light bulb, the first things to check are the base type and whether your current light supports dimming. Even if the shape matches, putting a non-dimmable bulb in a dimmable light can cause flicker or too-dim lighting. For choosing the light itself, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for light under the monitor, the under-monitor light pre-purchase check; and for how you look in web meetings, the web meeting lighting pre-purchase check. This article contains affiliate advertising (product links).
+When replacing a desk light bulb, the first things to check are the base type and whether your current light supports dimming. Even if the shape matches, putting a non-dimmable bulb in a dimmable light can cause flicker or too-dim lighting. For choosing the light itself, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for light under the monitor, [the under-monitor light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/monitor-riser-light-checklist/); and for how you look in web meetings, [the web meeting lighting pre-purchase check](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

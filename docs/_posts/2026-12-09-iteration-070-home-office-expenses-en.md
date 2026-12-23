@@ -29,7 +29,7 @@ Items with a usable period of less than one year, or with an acquisition cost of
 
 ## 4. PCs and desks of 100,000 yen or more
 
-For depreciable assets costing 100,000 yen or more but less than 200,000 yen, one third of the total acquisition cost can, under certain requirements, be included as a necessary expense spread over three years (No. 2100). In addition, blue-return filers who meet certain requirements have a special measure for depreciable assets costing 100,000 yen or more but less than 400,000 yen acquired between 1 April, Heisei 18 (2006), and 31 March, Reiwa 11 (2029), under which the acquisition cost can be included as that year's necessary expense up to an annual limit of 3,000,000 yen (No. 2100). For assets acquired before 31 March, Reiwa 8 (2026), the range is 100,000 yen or more but less than 300,000 yen.
+For depreciable assets costing 100,000 yen or more but less than 200,000 yen, one third of the total acquisition cost can, under certain requirements, be included as a necessary expense spread over three years (No. 2100). In addition, blue-return filers who meet certain requirements have a special measure for depreciable assets costing 100,000 yen or more but less than 400,000 yen acquired between 1 April, Heisei 18 (2006), and 31 March, Reiwa 11 (2029), under which the acquisition cost can be included as that year's necessary expense up to an annual limit of 3,000,000 yen (No. 2100). For assets acquired on or before 31 March, Reiwa 8 (2026), the range is 100,000 yen or more but less than 300,000 yen.
 
 Whether a PC, desk, or chair falls under which treatment depends on the acquisition cost, acquisition date, and filing method. If the judgment is unclear, check with the tax office or a tax accountant.
 

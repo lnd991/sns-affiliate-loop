@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Putting a cable winder under your monitor riser lets you stow excess wiring without slack. But a winder cannot be chosen on "does it fit" alone. The drum has a limit on how much it can hold, some mounting methods drag the riser every time you pull, and the monitor's weight also rests on the riser. Before buying, measuring the cables you want to wind, the riser, and the monitor and matching them against the product listing helps you avoid redoing the job after delivery. This article contains affiliate advertising (product links).
 
-For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a receptacle for wiring, see the pre-purchase checks for a monitor cable tray; for bundling methods, see the pre-purchase checks for a cable sleeve; and for a type that holds the screen, see the pre-purchase checks for a monitor stand.
+For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a receptacle for wiring, see [the pre-purchase checks for a monitor cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); for bundling methods, see [the pre-purchase checks for a cable sleeve](/sns-affiliate-loop/en/2026/12/12/cable-sleeve-checklist/); and for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## Checks before you buy
 

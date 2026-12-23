@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to divide the area around your desk, you may consider a desk partition. Before choosing one, it is important to check the placement and size. For dividing up your work area, see also home office focus, and for arrangement on the desk, see also home office desk organization. This article contains affiliate advertising (product links).
+If you want to divide the area around your desk, you may consider a desk partition. Before choosing one, it is important to check the placement and size. For dividing up your work area, see also [home office focus](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/), and for arrangement on the desk, see also [home office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

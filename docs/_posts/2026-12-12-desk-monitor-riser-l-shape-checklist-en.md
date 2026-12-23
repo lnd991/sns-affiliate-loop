@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20l%20shape
 affiliate_advertiser: "Amazon"
 ---
 
-An L-shaped monitor riser spreads its surface in two directions along a desk corner, which makes it easy to put a monitor and keyboard on it at the same time or to split small items left and right. On the other hand, it sags easily when weight is on only one side, and if the corner shape doesn't match, you get gaps or interference with the wall. The basics of putting a screen on a riser are in Checking a monitor stand before you buy, measuring for a corner setup in Checking a corner monitor riser before you buy, and choosing a wide riser in Checking a wide monitor riser before you buy. This article contains affiliate advertising (product links).
+An L-shaped monitor riser spreads its surface in two directions along a desk corner, which makes it easy to put a monitor and keyboard on it at the same time or to split small items left and right. On the other hand, it sags easily when weight is on only one side, and if the corner shape doesn't match, you get gaps or interference with the wall. The basics of putting a screen on a riser are in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), measuring for a corner setup in [Checking a corner monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-corner-checklist/), and choosing a wide riser in [Checking a wide monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wide-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

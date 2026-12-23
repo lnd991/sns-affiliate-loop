@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20g
 affiliate_advertiser: "Amazon"
 ---
 
-Routing a cable guide under a monitor riser lets you run power, video, and USB wiring along a set path and keeps the desk tidy. But if you choose a guide only by "will it fit," you may not be able to add cables later, or plugs may jam at the base. Measuring your cables, monitor, and desk before buying and matching them against the product listing reduces rework after delivery. For how to choose a riser that supports the screen, see the guide for monitor stands; for the difference from tray types, the guide for monitor cable trays; and if you bundle cables before routing, the guide for cable sleeves is also worth a look. This article contains affiliate advertising (product links).
+Routing a cable guide under a monitor riser lets you run power, video, and USB wiring along a set path and keeps the desk tidy. But if you choose a guide only by "will it fit," you may not be able to add cables later, or plugs may jam at the base. Measuring your cables, monitor, and desk before buying and matching them against the product listing reduces rework after delivery. For how to choose a riser that supports the screen, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the difference from tray types, [the guide for monitor cable trays](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and if you bundle cables before routing, [the guide for cable sleeves](/sns-affiliate-loop/en/2026/12/12/cable-sleeve-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -60,7 +60,7 @@ Compare the total including shipping, tax, accessories, and separately sold exte
 - Can you reach the cables you want to swap?
 - Does the screen height match your eye level?
 
-As related articles, you can also check the guides for monitor risers that fit a [cable holder](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-holder-checklist/), cable sleeve, or cable tray underneath.
+As related articles, you can also check the guides for monitor risers that fit a [cable holder](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-holder-checklist/), [cable sleeve](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-sleeve-checklist/), or [cable tray](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-tray-checklist/) underneath.
 
 ## Summary
 

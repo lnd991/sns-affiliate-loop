@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20magnifier&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-When the text on the screen is small and hard to read, a monitor magnifier is one option. It is a tool that places a lens in front of the screen to make the display look larger, but the higher the magnification, the narrower the visible area. It is safer to write out the dimensions and the kind of work you do before choosing. For screen position, also see the check guide for monitor height adjustment; for reflections, the guide for monitor sun shades; and for the stand, the guide for monitor stands. This article contains affiliate advertising (product links).
+When the text on the screen is small and hard to read, a monitor magnifier is one option. It is a tool that places a lens in front of the screen to make the display look larger, but the higher the magnification, the narrower the visible area. It is safer to write out the dimensions and the kind of work you do before choosing. For screen position, also see [the check guide for monitor height adjustment](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/); for reflections, [the guide for monitor sun shades](/sns-affiliate-loop/en/2026/12/12/desk-monitor-sun-shade-checklist/); and for the stand, [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

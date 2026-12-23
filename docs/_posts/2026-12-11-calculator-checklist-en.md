@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In amount-checking work, you may use a calculator. Before choosing one, it is important to check the key layout and how easy the display is to read. For document-related checks, see Invoices and the invoice system; for desk placement, see also Home-office desk organization. This article contains affiliate advertising (product links).
+In amount-checking work, you may use a calculator. Before choosing one, it is important to check the key layout and how easy the display is to read. For document-related checks, see [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/); for desk placement, see also [Home-office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

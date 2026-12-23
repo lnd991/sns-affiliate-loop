@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20flat&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A flat monitor riser is a flat board that raises the screen slightly and lets you put a keyboard or small items underneath. Many have low legs and simply sit on the desk, but a thin board sags when weight is in the middle and becomes unstable when pushed to an edge. Before buying, matching your desk space, the weight of what you'll put on it, your seated eye line, and how easily it slides against measurements saves you from redoing the setup. Raising the screen is covered in [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), weight and power around the desk in Checking desk load capacity and power, and choosing a screen stand in Checking a monitor stand before you buy. This article contains affiliate advertising (product links).
+A flat monitor riser is a flat board that raises the screen slightly and lets you put a keyboard or small items underneath. Many have low legs and simply sit on the desk, but a thin board sags when weight is in the middle and becomes unstable when pushed to an edge. Before buying, matching your desk space, the weight of what you'll put on it, your seated eye line, and how easily it slides against measurements saves you from redoing the setup. Raising the screen is covered in [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), weight and power around the desk in [Checking desk load capacity and power](/sns-affiliate-loop/en/2026/12/12/desk-load-capacity-checklist/), and choosing a screen stand in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -34,7 +34,7 @@ For footprint, besides the riser not overhanging the desk, check that the monito
 
 When it arrives, before loading the monitor, set the riser on the desk and press the four corners to check for wobble. Next, put the monitor in the center and see whether stability changes compared with pushing it to an edge. After a few days of use, check whether the center of the board is warped, the non-slip has shifted, or the screws have loosened. If you see sag or damage, move heavy things to the edge or add shims to spread the load.
 
-As a related article, you can also check Checking a thick monitor riser before you buy.
+As a related article, you can also check [Checking a thick monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-thick-checklist/).
 
 ## Summary
 

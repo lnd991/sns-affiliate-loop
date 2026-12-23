@@ -47,7 +47,7 @@ On the router's settings screen, check in the following order.
 
 When using public Wi-Fi, prioritize checking the access point and HTTPS communication, and also review turning off file-sharing functions.
 
-See also home-office information security measures and home-office anti-phishing measures.
+See also [information security measures for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/) and [anti-phishing measures for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-076-home-office-fraud/).
 
 ## Summary
 

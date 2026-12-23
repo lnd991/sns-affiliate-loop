@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20headphone
 affiliate_advertiser: "Amazon"
 ---
 
-Using the space under a monitor riser for your headphones frees up the desk and lets you keep the cable with them while they hang. But if the inner height, leg positions, or stand shape don't match, the headphones hit something or the cable gets pinched. Measuring the headphones, stand, monitor, and desk before buying and matching them to the listings saves rework after delivery. The screen riser itself is in Checking a monitor stand before you buy, the headphone side in [Checking a headphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/headphone-stand-checklist/), and the wiring below in Checking a monitor cable tray before you buy. This article contains affiliate advertising (product links).
+Using the space under a monitor riser for your headphones frees up the desk and lets you keep the cable with them while they hang. But if the inner height, leg positions, or stand shape don't match, the headphones hit something or the cable gets pinched. Measuring the headphones, stand, monitor, and desk before buying and matching them to the listings saves rework after delivery. The screen riser itself is in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), the headphone side in [Checking a headphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/headphone-stand-checklist/), and the wiring below in [Checking a monitor cable tray before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

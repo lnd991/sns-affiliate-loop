@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20low&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-A low-profile monitor riser sits close to the desktop, for when you want to raise the screen just a little or stow a keyboard underneath. Being low, it tends to have a stable center of gravity, but the space underneath is limited, so if you do not measure the height of what you want to put there first, it may not fit after you buy. For thinking about raising the screen, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for flat-board risers, the flat monitor riser checklist; and for choosing a stand that supports the screen, the monitor stand buying checklist. This article contains affiliate advertising (product links).
+A low-profile monitor riser sits close to the desktop, for when you want to raise the screen just a little or stow a keyboard underneath. Being low, it tends to have a stable center of gravity, but the space underneath is limited, so if you do not measure the height of what you want to put there first, it may not fit after you buy. For thinking about raising the screen, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for flat-board risers, [the flat monitor riser checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-flat-checklist/); and for choosing a stand that supports the screen, [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

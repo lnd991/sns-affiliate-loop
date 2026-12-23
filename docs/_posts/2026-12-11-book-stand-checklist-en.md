@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working with a book or documents open, you may consider adding a book stand. Before choosing one, check the size of the documents you will place and where it will go on your desk. For placement around the screen, see the smartphone stand checklist, and for how to proceed with learning, see the article on learning habits for home office work and side jobs. This article contains affiliate advertising (product links).
+When working with a book or documents open, you may consider adding a book stand. Before choosing one, check the size of the documents you will place and where it will go on your desk. For placement around the screen, see [the smartphone stand checklist](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for how to proceed with learning, see [the article on learning habits for home office work and side jobs](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

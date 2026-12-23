@@ -36,7 +36,7 @@ In online meetings, facial expressions and pauses differ from face-to-face meeti
 - **Share**: Send materials to the participants, and put them in a shared drive if necessary.
 - **Set the next date**: If necessary, decide the date on the spot and put it in the calendar.
 
-For the audio environment of meetings, see the article on headsets; for choosing the tools you will use, see also the article on communication tools.
+For the audio environment of meetings, see [the article on headsets](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/); for choosing the tools you will use, see also [the article on communication tools](/sns-affiliate-loop/en/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Summary
 

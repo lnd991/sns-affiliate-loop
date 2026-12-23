@@ -23,14 +23,14 @@ For work from home, including side work, using remote-work tools can raise produ
 
 ## Ways to use remote-work tools
 
-- **Collaboration**: Use tools suited to collaborating with your team (see also: remote-work communication tools).
+- **Collaboration**: Use tools suited to collaborating with your team (see also: [remote-work communication tools](/sns-affiliate-loop/en/2026/12/09/iteration-109-home-office-communication-tools/)).
 - **File sharing**: Integrate file sharing and document management to keep information flowing smoothly.
-- **Project management**: Use project-management tools to make tasks and progress visible (see also: time management for working from home).
+- **Project management**: Use project-management tools to make tasks and progress visible (see also: [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integrating your home environment and tools
 
-- **Home environment and tools**: Integrate your home environment (see also: designing your overall remote-work environment) and tool use to raise productivity.
-- **Time management and tools**: Integrate time management (see also: time management for working from home) and tool use to raise productivity.
+- **Home environment and tools**: Integrate your home environment (see also: [designing your overall remote-work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) and tool use to raise productivity.
+- **Time management and tools**: Integrate time management (see also: [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) and tool use to raise productivity.
 
 ## Summary
 

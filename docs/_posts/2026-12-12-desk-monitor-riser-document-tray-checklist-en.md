@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20document%
 affiliate_advertiser: "Amazon"
 ---
 
-The space under a monitor riser is a handy slot for a document tray. You can keep mail and invoices waiting to be processed together within reach while the screen stays raised. But the tray's height plus the thickness of the paper plus room for your fingers can add up to too much, or the weight of the documents can make the riser wobble. Before buying, measure the tray, the documents, the monitor, and the desk. The basics of the riser are in Checking a monitor stand before you buy; for choosing a tray alone, see [Checking a document tray before you buy](/sns-affiliate-loop/en/2026/12/11/document-tray-checklist/); and for cable tidying, see Checking a monitor cable tray before you buy. This article contains affiliate advertising (product links).
+The space under a monitor riser is a handy slot for a document tray. You can keep mail and invoices waiting to be processed together within reach while the screen stays raised. But the tray's height plus the thickness of the paper plus room for your fingers can add up to too much, or the weight of the documents can make the riser wobble. Before buying, measure the tray, the documents, the monitor, and the desk. The basics of the riser are in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing a tray alone, see [Checking a document tray before you buy](/sns-affiliate-loop/en/2026/12/11/document-tray-checklist/); and for cable tidying, see [Checking a monitor cable tray before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -52,7 +52,7 @@ Raising the screen with a riser makes you more likely to look up. Check that the
 
 Compare not just the riser's price but the total with the tray, extra tiers or dividers, and shipping. First check whether the tray is included or sold separately, and read the return terms and warranty. Prices change by season, so note the listing at the time of purchase.
 
-As related articles, you can also check Checking a monitor riser that fits a paper tray underneath before you buy, Checking a monitor riser that fits an organizer tray underneath before you buy, and Checking a monitor riser that fits a printer underneath before you buy.
+As related articles, you can also check [Checking a monitor riser that fits a paper tray underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-paper-tray-checklist/), [Checking a monitor riser that fits an organizer tray underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-organizer-checklist/), and [Checking a monitor riser that fits a printer underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-printer-checklist/).
 
 ## Summary
 

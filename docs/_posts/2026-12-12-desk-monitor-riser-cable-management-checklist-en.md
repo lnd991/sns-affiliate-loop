@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20m
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor riser that lets cables pass through the back or underneath reduces the wiring visible on the desk and makes cleaning and swapping easier. But even if it says "can store cables," the number and thickness that fit, how they are fastened, and how much weight it can bear differ by product. Measuring your cables, monitor, and desk before buying and matching them against the product listing reduces rework after delivery. For types that support the screen, see the guide for monitor stands; for adding a wiring tray underneath, the guide for monitor cable trays; and for better bundling, the guide for cable sleeves is also worth a look. This article contains affiliate advertising (product links).
+A monitor riser that lets cables pass through the back or underneath reduces the wiring visible on the desk and makes cleaning and swapping easier. But even if it says "can store cables," the number and thickness that fit, how they are fastened, and how much weight it can bear differ by product. Measuring your cables, monitor, and desk before buying and matching them against the product listing reduces rework after delivery. For types that support the screen, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for adding a wiring tray underneath, [the guide for monitor cable trays](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and for better bundling, [the guide for cable sleeves](/sns-affiliate-loop/en/2026/12/12/cable-sleeve-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## Decide first
 

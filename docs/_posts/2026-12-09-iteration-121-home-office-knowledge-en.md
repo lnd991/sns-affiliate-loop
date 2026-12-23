@@ -23,14 +23,14 @@ Information and knowledge handled in working from home and a side job become an 
 
 ## Methods of knowledge management
 
-- **Learning notes**: Record what you learn as notes or documents, and accumulate it as knowledge. Keep the material covered in the learning-habit article as a record.
+- **Learning notes**: Record what you learn as notes or documents, and accumulate it as knowledge. Keep the material covered in [the learning-habit article](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/) as a record.
 - **Sharing insights**: Share what you have learned and insights from work with a team or community, so that they can be reused and lead to new ideas.
 - **Systematizing**: Organize knowledge systematically and put it in a reusable form. Use it as checklists and templates.
 
 ## Working from home and knowledge management
 
-- **Focused environment**: Knowledge management combined with work in a focused environment (see also the article on concentration when working from home) allows for deep processing.
-- **Time management**: Secure time for knowledge management, and balance it with a main job and a side job (see also the article on side-job income and expenses and financial planning).
+- **Focused environment**: Knowledge management combined with work in a focused environment (see also the article on [concentration when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/)) allows for deep processing.
+- **Time management**: Secure time for knowledge management, and balance it with a main job and a side job (see also the article on [side-job income and expenses and financial planning](/sns-affiliate-loop/en/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Summary
 

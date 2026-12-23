@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/proposal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=proposal%20template&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

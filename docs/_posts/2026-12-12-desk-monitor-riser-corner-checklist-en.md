@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20corner&ta
 affiliate_advertiser: "Amazon"
 ---
 
-The corner of a desk gives you a wide working area in front, but it is also a place where the stand's underside easily comes close to the wall or the edge of the top plate. A corner monitor riser is a tool that, shaped to the corner, raises the screen slightly and creates space for a keyboard or small items underneath. But if you buy without measuring, it can cause overhang or wobble. For the basics of putting the screen on a stand, see the pre-purchase checks for a monitor stand; for choosing a wooden riser, see the pre-purchase checks for a wooden monitor riser; and for corner storage, see the pre-purchase checks for a desk corner shelf. This article contains affiliate advertising (product links).
+The corner of a desk gives you a wide working area in front, but it is also a place where the stand's underside easily comes close to the wall or the edge of the top plate. A corner monitor riser is a tool that, shaped to the corner, raises the screen slightly and creates space for a keyboard or small items underneath. But if you buy without measuring, it can cause overhang or wobble. For the basics of putting the screen on a stand, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing a wooden riser, see [the pre-purchase checks for a wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); and for corner storage, see [the pre-purchase checks for a desk corner shelf](/sns-affiliate-loop/en/2026/12/12/desk-corner-shelf-checklist/). This article contains affiliate advertising (product links).
 
 ## Checks before you buy
 

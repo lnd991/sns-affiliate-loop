@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20chair%20cushion&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-If you sit in a chair for a long time, the seat may be so hard that your bottom hurts, or it may sink in too much and ruin your posture. That is when you consider a chair cushion, but if the hardness or thickness does not match your seat, it can actually make sitting less comfortable. Before buying, measure the current state of your seat and the height you reach when seated. For lower back strain, the pre-purchase check for a chair lumbar support is also useful, as is the pre-purchase check for chair armrest pads for elbow strain, and the pre-purchase check for choosing a footrest for foot height. This article contains affiliate advertising (product links).
+If you sit in a chair for a long time, the seat may be so hard that your bottom hurts, or it may sink in too much and ruin your posture. That is when you consider a chair cushion, but if the hardness or thickness does not match your seat, it can actually make sitting less comfortable. Before buying, measure the current state of your seat and the height you reach when seated. For lower back strain, [the pre-purchase check for a chair lumbar support](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/) is also useful, as is [the pre-purchase check for chair armrest pads](/sns-affiliate-loop/en/2026/12/12/chair-armrest-pad-checklist/) for elbow strain, and [the pre-purchase check for choosing a footrest](/sns-affiliate-loop/en/2026/12/12/footrest-selection-checklist/) for foot height. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -38,7 +38,7 @@ For price, compare not just the product price but shipping, cover, and whether r
 
 When it arrives, first put it on the seat and see whether it shifts when you sit deeply in the chair. Adjust the chair height and check that your feet rest naturally on the floor or a footrest. For long use, stand up every hour and check for pain or numbness in your bottom or thighs, and whether it is stuffy. If it does not suit you, adjust by changing the thickness or the cover; if pain or numbness continues, do not force yourself to keep using it, but consult a specialist or reconsider the seat surface and height of the chair itself.
 
-As a related article, the pre-purchase check for a mouse wrist rest is also worth a look.
+As a related article, [the pre-purchase check for a mouse wrist rest](/sns-affiliate-loop/en/2026/12/12/wrist-rest-checklist/) is also worth a look.
 
 ## Summary
 

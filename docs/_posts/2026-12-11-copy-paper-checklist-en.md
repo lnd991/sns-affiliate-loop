@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Paper used for printing and notes is easier to choose when you have decided what you will use it for. With copy paper, whether the thickness matches the situation you use it in changes how likely show-through and jams are. For checking the device you print with, the printer check before buying and, for choosing paper to write on, the notebook check before buying are also worth a look. This article contains affiliate advertising (product links).
+Paper used for printing and notes is easier to choose when you have decided what you will use it for. With copy paper, whether the thickness matches the situation you use it in changes how likely show-through and jams are. For checking the device you print with, the [printer check before buying](/sns-affiliate-loop/en/2026/12/11/printer-checklist/) and, for choosing paper to write on, the [notebook check before buying](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/) are also worth a look. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

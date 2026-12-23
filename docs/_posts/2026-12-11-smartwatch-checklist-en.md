@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-Being able to check the time and notifications on your wrist reduces how often you switch screens while working. With a smartwatch, how easy it is to keep using depends on whether the screen size and charging method fit your life. For a clock on your desk, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for reviewing your work environment, see [Posture when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/). This English edition does not carry the Japanese edition's affiliate link.
+Being able to check the time and notifications on your wrist reduces how often you switch screens while working. With a smartwatch, how easy it is to keep using depends on whether the screen size and charging method fit your life. For a clock on your desk, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for reviewing your work environment, see [Posture when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/). 
 
 ## Checks before you start
 

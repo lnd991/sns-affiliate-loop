@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=stylus%20pen&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

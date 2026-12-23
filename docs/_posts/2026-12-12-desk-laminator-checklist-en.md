@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Laminating documents and cards in film makes it easier to protect them from water and dirt, and is handy when you reuse procedures or internal notices. However, if the supported size or film thickness doesn't match, the laminator can jam the paper or leave bubbles or warping in the finish. Before buying, writing down the size and number of items you want to laminate reduces mistakes.
 
-First, gather all the documents you want to laminate on the desk, sort them by size (A4, B5, postcard, business card, ID photo), then count the thickness and number of each. For organizing documents on the desk, see the desk organizer tray pre-purchase check; for storing finished documents, [the file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and for where to place the laminator and basic checks, [the laminator pre-purchase check](/sns-affiliate-loop/en/2026/12/11/laminator-checklist/). This article contains affiliate advertising (product links).
+First, gather all the documents you want to laminate on the desk, sort them by size (A4, B5, postcard, business card, ID photo), then count the thickness and number of each. For organizing documents on the desk, see [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); for storing finished documents, [the file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and for where to place the laminator and basic checks, [the laminator pre-purchase check](/sns-affiliate-loop/en/2026/12/11/laminator-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

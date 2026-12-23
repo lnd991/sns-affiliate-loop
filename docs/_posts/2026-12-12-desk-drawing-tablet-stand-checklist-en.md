@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawing%20tablet%20stand&ta
 affiliate_advertiser: "Amazon"
 ---
 
-When you use a pen display (drawing tablet) at your desk, leaving it flat tends to make you lean forward. Before considering a stand that holds the screen upright, organizing what to check for your model and desk setup reduces mismatches after it arrives. For the basics of propping up a tablet, see the tablet stand pre-purchase check (/en/2026/12/11/tablet-stand-checklist/); for the idea of raising a PC screen, the laptop stand pre-purchase check (/en/2026/12/11/laptop-stand-checklist/); and for desktop placement, the desk tablet holder pre-purchase check. This article contains affiliate advertising (product links).
+When you use a pen display (drawing tablet) at your desk, leaving it flat tends to make you lean forward. Before considering a stand that holds the screen upright, organizing what to check for your model and desk setup reduces mismatches after it arrives. For the basics of propping up a tablet, see [the tablet stand pre-purchase check](/sns-affiliate-loop/en/2026/12/11/tablet-stand-checklist/); for the idea of raising a PC screen, [the laptop stand pre-purchase check](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); and for desktop placement, [the desk tablet holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-tablet-holder-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -38,7 +38,7 @@ Cable routing changes depending on where the power, video, and pen ports are on 
 
 When it arrives, put it on a level desk and check that it does not wobble with nothing on it. Next, place the pen display on it, change the angle, and find a position where it does not tip even when you press lightly with the pen. Plug in each cable and check that the connectors are not bent and that the cables do not catch on the edge of the desk. Use it for a while and check that the back does not get too hot and that the screen does not shake while drawing; if needed, consider lowering the angle a little or switching to one with a wider contact area.
 
-As a related article, the notebook stand pre-purchase check is also worth a look.
+As a related article, [the notebook stand pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-notebook-stand-checklist/) is also worth a look.
 
 ## Summary
 

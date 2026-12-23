@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock%20selection&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-While working from home, if you only look at the PC screen, it becomes harder to notice time passing. Many people put a clock on the desk to know when to wrap up work or take a break. But since it is something you see every day, if the size or placement does not fit, it can get in the way of concentration. For choosing a desk light, see the desk light pre-purchase check; for small item storage, the desk organizer tray pre-purchase check; and if you want to check the basics of a desktop clock, the desktop clock pre-purchase check (/en/2026/12/11/desk-clock-checklist/) summarizes placement and display. This article contains affiliate advertising (product links).
+While working from home, if you only look at the PC screen, it becomes harder to notice time passing. Many people put a clock on the desk to know when to wrap up work or take a break. But since it is something you see every day, if the size or placement does not fit, it can get in the way of concentration. For choosing a desk light, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for small item storage, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and if you want to check the basics of a desktop clock, [the desktop clock pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/) summarizes placement and display. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

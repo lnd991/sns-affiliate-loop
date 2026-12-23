@@ -38,6 +38,8 @@ Once introduced, place books and check whether the shelf fits the spot and wheth
 - After introducing, place books and check whether it fits the spot and whether books are easy to take out
 - If it does not fit, review the scope of books to place
 
+Also worth reading: [Checking before preventing a bookshelf from tipping or falling — placement, stacking, and fixing, in that order](/sns-affiliate-loop/en/2026/12/15/bookshelf-tip-prevention/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

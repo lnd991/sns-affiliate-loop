@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to show documents or objects on screen, you may consider a document camera. Before choosing one, it is important to check where you will place it and how you will connect it. For choosing devices to connect, see the home-office webcam guide; for preparing to read documents, see the [scanner before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/). This article contains affiliate advertising (product links).
+When you want to show documents or objects on screen, you may consider a document camera. Before choosing one, it is important to check where you will place it and how you will connect it. For choosing devices to connect, see the [home-office webcam guide](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/); for preparing to read documents, see the [scanner before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -39,7 +39,7 @@ Move equipment you do not use into a drawer or another storage space. Leave only
 - Keep power cables and data cables as far apart as you can
 - Bundle surplus cable loosely and secure it
 
-For details on cabling, see the article on cable organization, and for checking power connections, see also the article on power and outlets.
+For details on cabling, see [the article on cable organization](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/), and for checking power connections, see also [the article on power and outlets](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/).
 
 ## Summary
 

@@ -28,7 +28,7 @@ Before you start using it, check the following items.
 | Backup | Whether the respective roles of files in the cloud and backup on your device have been decided |
 | Handling at the end of a contract | Whether you know the procedure for taking out or deleting data when the contract ends |
 
-For device-side backup, see working from home PC backup and recovery, and for overall data management, also see working from home data management.
+For device-side backup, see [working from home PC backup and recovery](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/), and for overall data management, also see [working from home data management](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/).
 
 ## Checking during operation
 
@@ -39,6 +39,8 @@ Once operation has begun, review the sharing settings when the people you share 
 - Before use, check the sharing scope, permissions, disclosure settings, storage location, the division of roles with backup, and handling at the end of a contract
 - When the people you share with or the person in charge changes, review the settings and decide the scope of sharing according to the type of information
 - Use files in the cloud together with backup on your device, and keep a means of recovery available
+
+Related articles: [Moving files between your phone and PC — choosing between USB, cloud, and nearby sharing](/sns-affiliate-loop/en/2026/12/15/iteration-153-device-smartphone-pc-transfer/)
 
 ## References
 

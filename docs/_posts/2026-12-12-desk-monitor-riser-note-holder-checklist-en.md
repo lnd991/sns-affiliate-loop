@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20note%20ho
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a note holder under the monitor riser lets you stand phone memos and to-dos near the screen and clears the desk. But the space underneath is dark and heat collects there, so notes can become hard to read or the holder can get knocked and tilt. Before buying, measure your notes, monitor, and desk and compare with the product listing. The monitor stand and sticky note holder buying checklists are also helpful. This article contains affiliate advertising (product links).
+Putting a note holder under the monitor riser lets you stand phone memos and to-dos near the screen and clears the desk. But the space underneath is dark and heat collects there, so notes can become hard to read or the holder can get knocked and tilt. Before buying, measure your notes, monitor, and desk and compare with the product listing. The [monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/) and [sticky note holder](/sns-affiliate-loop/en/2026/12/12/desk-sticky-note-holder-checklist/) buying checklists are also helpful. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

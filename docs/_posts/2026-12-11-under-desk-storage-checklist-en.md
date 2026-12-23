@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/under-desk-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=under%20desk%20storage&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 Under the desk is a place where the chair seat, your knees, and opening and closing drawers easily overlap. Before placing storage, measuring how much space there is inside the legs and how far a drawer comes out toward you will keep you from hesitating over where to put it. For organizing inside drawers, see also [Drawer organizer before you buy](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/); for bundling cables, see [Cable tray before you buy](/sns-affiliate-loop/en/2026/12/11/cable-tray-checklist/).
@@ -37,7 +37,7 @@ Once installed, open and close the drawers while sitting in the chair and see wh
 - After installing, open and close the drawers while seated and see whether they hit your knees or toes
 - If they do, change the storage's position or height to move it outside the legs
 
-Related articles: Checking before fixing a wobbly desk — looking at the contact points between legs and floor in order
+Related articles: [Checking before fixing a wobbly desk — looking at the contact points between legs and floor in order](/sns-affiliate-loop/en/2026/12/15/desk-wobble-fix/)
 
 This article contains affiliate advertising.
 

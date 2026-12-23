@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Routing cables under your monitor riser tidies the desktop. Hook-and-loop (touch fastener) cable wrap can be opened and closed repeatedly and suits places where you add or remove wiring. But if the width and length do not match it will not hold, and if you wrap too tightly you can damage cables. Measuring the opening under the riser and the bundle thickness beforehand helps you avoid redoing the job after delivery. This article contains affiliate advertising (product links).
 
-For choosing a riser, see the pre-purchase checks for a monitor stand; for cable ties on their own, see the pre-purchase checks for cable ties; and for tidying wiring, see the pre-purchase checks for a cable management kit.
+For choosing a riser, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for cable ties on their own, see [the pre-purchase checks for cable ties](/sns-affiliate-loop/en/2026/12/12/cable-ties-checklist/); and for tidying wiring, see [the pre-purchase checks for a cable management kit](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).
 
 ## Checks before you buy
 

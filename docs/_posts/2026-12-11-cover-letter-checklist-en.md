@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you send documents, a cover letter makes it clear at a glance what you sent. Confirming first that the recipient and the enclosures match reduces mix-ups after sending. For how to wrap documents, see the envelope before you buy, and for organizing documents before sending, see also the [clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). This article contains affiliate advertising (product links).
+When you send documents, a cover letter makes it clear at a glance what you sent. Confirming first that the recipient and the enclosures match reduces mix-ups after sending. For how to wrap documents, see the [envelope before you buy](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/), and for organizing documents before sending, see also the [clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before writing
 
@@ -38,7 +38,7 @@ Once written, count the enclosures and compare them with the list. Read the reci
 - Before sending, compare the number of enclosures and the recipient against the envelope
 - If it is urgent, add a short sentence about the matter
 
-Related articles: [Before writing a daily report — end-of-day notes and how to record carryovers](/sns-affiliate-loop/en/2026/12/11/daily-report-checklist/)
+Related articles: [Ringi approval document before you buy — checking approvers and attachments](/sns-affiliate-loop/en/2026/12/11/ringi-checklist/), [Before writing a daily report — end-of-day notes and how to record carryovers](/sns-affiliate-loop/en/2026/12/11/daily-report-checklist/)
 
 ## References
 

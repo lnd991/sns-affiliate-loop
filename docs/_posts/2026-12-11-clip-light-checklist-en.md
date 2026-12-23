@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to light only a book or your hands, a clip light takes up no space. It is easier to use if you first check whether the thickness of the place you clip it to and the area it lights are a good match. For lighting the whole desk, see Desk light before you buy; for lighting around the screen, see [Monitor light bar before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/). This article contains affiliate advertising (product links).
+When you want to light only a book or your hands, a clip light takes up no space. It is easier to use if you first check whether the thickness of the place you clip it to and the area it lights are a good match. For lighting the whole desk, see [Desk light before you buy](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for lighting around the screen, see [Monitor light bar before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

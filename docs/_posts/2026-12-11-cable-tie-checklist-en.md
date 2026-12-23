@@ -38,7 +38,7 @@ Once you have them, bundle the cables and check whether they can be fixed withou
 - After introducing, bundle the cables and check whether they can be fixed without over-tightening and whether they fit in the place you set
 - If you tighten too much, review the tightening strength
 
-Related articles: [Before you buy cable clips — checking the mounting surface and the cables you route](/sns-affiliate-loop/en/2026/12/11/cable-clip-checklist/), [Before you buy a cable cover — checking the cables you route and the mounting surface](/sns-affiliate-loop/en/2026/12/11/cable-cover-checklist/), [Before you buy card rings — checking the cards you bundle and the diameter](/sns-affiliate-loop/en/2026/12/11/card-ring-checklist/)
+Related articles: [Before you buy a mouse bungee — checking the cable to secure and where to place it](/sns-affiliate-loop/en/2026/12/11/mouse-bungee-checklist/), [Before you buy card rings — checking the cards you bundle and the diameter](/sns-affiliate-loop/en/2026/12/11/card-ring-checklist/)
 
 ## References
 

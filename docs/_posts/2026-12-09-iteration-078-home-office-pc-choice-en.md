@@ -39,7 +39,7 @@ Before choosing a model, write out your work.
 3. Either way, check that OS support status and operating requirements are met
 4. Check warranty and return terms before deciding to buy
 
-Related reading: [PC updates and maintenance for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and mouse and keyboard for working from home.
+Related reading: [PC updates and maintenance for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and [mouse and keyboard for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Summary
 

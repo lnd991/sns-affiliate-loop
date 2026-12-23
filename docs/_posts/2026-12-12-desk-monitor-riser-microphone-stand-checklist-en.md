@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-The space under a monitor riser is a gap for stowing a keyboard and small items. Putting a mic stand there brings the mic to your mouth without using the desktop. But the height underneath is limited, the stand's arm easily hits the top board or legs as you move it, and while recording the mic picks up vibration transmitted through the riser. For the basics of a riser that raises the screen, see the monitor stand buying checklist; for choosing the stand itself, the mic stand buying checklist; and for cabling underneath, the monitor cable tray checklist. This article contains affiliate advertising (product links).
+The space under a monitor riser is a gap for stowing a keyboard and small items. Putting a mic stand there brings the mic to your mouth without using the desktop. But the height underneath is limited, the stand's arm easily hits the top board or legs as you move it, and while recording the mic picks up vibration transmitted through the riser. For the basics of a riser that raises the screen, see [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing the stand itself, [the mic stand buying checklist](/sns-affiliate-loop/en/2026/12/12/mic-stand-checklist/); and for cabling underneath, [the monitor cable tray checklist](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/). This article contains affiliate advertising (product links).
 
 Before buying, note your measurements for the monitor, mic, and stand, and compare them with the riser's specs. Checking the following six items in order will reduce the chance of finding it will not fit after delivery.
 
@@ -62,7 +62,7 @@ Compare prices by adding to the unit price shipping, a clamp plate, vibration in
 
 Fix the stand with nothing attached and check for wobble or flexing of the top board. Load the mic and move the arm slowly, looking for interference or spots where it drops suddenly. While recording, tap the desk lightly to test vibration, and if you put heat-generating devices underneath, use it for a while and feel the temperature by hand. Do not put anything heavier than the stated load capacity on it, and keep the manual and warranty.
 
-Related articles: the monitor riser for a webcam stand underneath, the monitor riser for a phone stand underneath, and the monitor riser for a headphone stand underneath are also worth a look.
+Related articles: [the monitor riser for a webcam stand underneath](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-webcam-stand-checklist/), [the monitor riser for a phone stand underneath](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-phone-stand-checklist/), and [the monitor riser for a headphone stand underneath](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-headphone-stand-checklist/) are also worth a look.
 
 ## Summary
 

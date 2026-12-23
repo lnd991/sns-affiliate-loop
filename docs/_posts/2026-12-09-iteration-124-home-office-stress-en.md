@@ -30,12 +30,12 @@ Working from home, including as a side job, can involve different stress factors
 ## Environment and wellbeing
 
 - **Environmental comfort**: Recognize that your working environment affects your wellbeing, including lighting, noise, and temperature. Ensure a comfortable environment.
-- **Securing private space**: When working from home, private space can easily run short. Secure space for rest (see also work-life balance when working from home).
+- **Securing private space**: When working from home, private space can easily run short. Secure space for rest (see also [work-life balance when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Bringing your home environment and stress management together
 
-- **Environment and stress**: Bring your home environment (see also comprehensive design of the working environment when working from home) and stress management together, and ensure an environment that reduces stress.
-- **Work and wellbeing**: Bring work design (see also productivity and quality when working from home) and wellbeing together, and balance productivity and health.
+- **Environment and stress**: Bring your home environment (see also [comprehensive design of the working environment when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) and stress management together, and ensure an environment that reduces stress.
+- **Work and wellbeing**: Bring work design (see also [productivity and quality when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-123-home-office-productivity/)) and wellbeing together, and balance productivity and health.
 
 ## Summary
 
@@ -44,6 +44,8 @@ Working from home, including as a side job, can involve different stress factors
 - Secure your working environment and private space
 - Bring your environment and work design together
 - Keep productivity, quality, and wellbeing in balance
+
+As related articles, you can also check [Staying motivated when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-136-home-office-motivation/) and [Home-office quality management](/sns-affiliate-loop/en/2026/12/09/iteration-125-home-office-quality/).
 
 ## References
 

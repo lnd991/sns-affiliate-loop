@@ -38,7 +38,7 @@ A standing desk converter is a device you place on your existing desk to change 
 - On a slippery floor, make sure the device does not move
 - If you feel dizzy or in pain, sit down and rest right away
 
-The effects of standing work vary between individuals. It is fine to sit for more of the time according to how you feel. Relatedly, please also refer to desk height and posture and [stretching](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
+The effects of standing work vary between individuals. It is fine to sit for more of the time according to how you feel. Relatedly, please also refer to [desk height and posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/) and [stretching](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Checks before setting up
 

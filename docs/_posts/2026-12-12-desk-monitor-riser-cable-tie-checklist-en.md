@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Routing cables under your monitor riser hides power and video cables from the desktop. Cable ties are cheap and hold firmly, but once tightened they cannot be loosened until cut, and over-tightening can damage cables. In a tight space like under a riser, checking the tie dimensions, the riser's openings, and how many cables you will bundle beforehand helps avoid redoing the job after delivery. This article contains affiliate advertising (product links).
 
-For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see the pre-purchase checks for a monitor stand; for cable ties on their own, see the pre-purchase checks for cable ties; and for tidying wiring, see the pre-purchase checks for a cable management kit.
+For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for cable ties on their own, see [the pre-purchase checks for cable ties](/sns-affiliate-loop/en/2026/12/12/cable-ties-checklist/); and for tidying wiring, see [the pre-purchase checks for a cable management kit](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).
 
 ## Checks before you buy
 

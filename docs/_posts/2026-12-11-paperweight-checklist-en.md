@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-When you want to hold papers in place so they do not move, you may consider a paperweight. Before choosing one, it is important to check the range of papers it will hold and where it will go. For ways to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/); for ways to organize documents, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you want to hold papers in place so they do not move, you may consider a paperweight. Before choosing one, it is important to check the range of papers it will hold and where it will go. For ways to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/); for ways to organize documents, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/). 
 
 ## What to check before buying
 

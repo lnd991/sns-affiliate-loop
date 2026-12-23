@@ -24,12 +24,12 @@ When handling clients from home, records of contact and confirmation tend to rem
 ## Client communication when working from home
 
 - **Regular reports**: Give regular progress reports to maintain the relationship with the client.
-- **Collecting feedback**: Collect feedback from the client and reflect it in improvements (see also information gathering and market research for side work).
+- **Collecting feedback**: Collect feedback from the client and reflect it in improvements (see also [information gathering and market research for side work](/sns-affiliate-loop/en/2026/12/09/iteration-119-home-office-research/)).
 - **Handling problems**: If a problem occurs, respond quickly and sincerely.
 
 ## Integrating client handling with the home environment
 
-- **Home environment and handling**: Integrate your home environment (see also the overall design of the working environment for remote work) with client communication to build a relationship of trust.
+- **Home environment and handling**: Integrate your home environment (see also [the overall design of the working environment for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) with client communication to build a relationship of trust.
 - **Time management and handling**: Integrate time management (see also [time management for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with client handling to keep a balance.
 
 ## A record table for contact

@@ -29,14 +29,14 @@ When starting work-from-home or side work, gathering information and researching
 
 ## Integrating research and learning
 
-- **A cycle of learning and research**: Reflect issues and needs identified through research in your learning themes, and learn the skills you need (see also learning habits for work from home and side work).
-- **Practice and feedback**: Based on your research and plans, carry out small practical steps (tests), obtain feedback, and update the plan (see also starting a side job from home).
+- **A cycle of learning and research**: Reflect issues and needs identified through research in your learning themes, and learn the skills you need (see also [learning habits for work from home and side work](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/)).
+- **Practice and feedback**: Based on your research and plans, carry out small practical steps (tests), obtain feedback, and update the plan (see also [starting a side job from home](/sns-affiliate-loop/en/2026/12/09/iteration-118-home-office-side-business/)).
 - **Continuing research**: Continue gathering information and researching in line with changes in the market and in needs.
 
 ## The home environment and research
 
-- **An environment for research**: Set up an environment for concentration (see also concentration for work from home) and secure an environment in which you can focus on research and learning.
-- **Time management**: Plan and secure time for research and learning, and balance it with your main job and side job (see also work-life balance for work from home).
+- **An environment for research**: Set up an environment for concentration (see also [concentration for work from home](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/)) and secure an environment in which you can focus on research and learning.
+- **Time management**: Plan and secure time for research and learning, and balance it with your main job and side job (see also [work-life balance for work from home](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Summary
 
@@ -44,7 +44,7 @@ When starting work-from-home or side work, gathering information and researching
 - Set the research purpose, identify sources, and organize the data
 - Reflect research results in learning themes, and update the plan through practice and feedback
 - Respond to market changes through continuing research and learning
-- Combine your home environment ([ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/), concentration for work from home) and time management ([work-life balance for work from home](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/); starting a side job from home) and put them into practice
+- Combine your home environment ([ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [concentration for work from home](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/)) and time management ([work-life balance for work from home](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/); [starting a side job from home](/sns-affiliate-loop/en/2026/12/09/iteration-118-home-office-side-business/)) and put them into practice
 
 ## References
 

@@ -44,7 +44,9 @@ During the day, you can use natural light from a window, but direct light on the
 
 Even if you arrange the lighting well, long stretches of continuous work still lead to tiredness. Taking a break to look into the distance for about 20 seconds every 20 minutes makes it easier to switch off eye tension. It is also important to be conscious of not letting your blinking decrease. If eye tiredness or pain persists, do not judge by the lighting alone — consult a medical institution.
 
-For related reading, please also refer to Blue light and eye care and Desk height and posture.
+For related reading, please also refer to [Blue light and eye care](/sns-affiliate-loop/en/2026/12/09/iteration-099-home-office-blue-light/) and [Desk height and posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
+
+As a related article, you can also check [Home-office desk chair and ergonomics](/sns-affiliate-loop/en/2026/12/09/iteration-091-home-office-chair/).
 
 ## Summary
 

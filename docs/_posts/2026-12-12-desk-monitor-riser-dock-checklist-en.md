@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20dock&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor riser with a dock combines a stand for your monitor with docking-station features. It can tidy the cables on your desk, but if its ports or power delivery fall short for your PC and peripherals, you'll end up adding adapters after the purchase. The basics of raising the screen are in Checking a monitor stand before you buy; for choosing a dock alone, see Checking a docking station selection before you buy; and for the type that holds a laptop, see Checking a laptop-stand hub before you buy. This article contains affiliate advertising (product links).
+A monitor riser with a dock combines a stand for your monitor with docking-station features. It can tidy the cables on your desk, but if its ports or power delivery fall short for your PC and peripherals, you'll end up adding adapters after the purchase. The basics of raising the screen are in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing a dock alone, see [Checking a docking station selection before you buy](/sns-affiliate-loop/en/2026/12/12/docking-station-selection-checklist/); and for the type that holds a laptop, see [Checking a laptop-stand hub before you buy](/sns-affiliate-loop/en/2026/12/12/desk-laptop-hub-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -34,7 +34,7 @@ For ports, write out the devices you normally use - not just video output but US
 
 When it arrives, first place it on the desk without turning it on, and press front, back, left, and right to check that the top and bottom don't wobble. Next, load the monitor and PC and check whether the total weight has margin and the vents aren't blocked. Once you turn it on, check one by one: whether the video shows correctly, whether the laptop charges while receiving power, and whether all USB devices are recognized. If it runs hot, keep the space under the riser clear and ensure airflow as the manual's setup conditions require.
 
-As a related article, you can also check Checking a monitor riser with shelves before you buy.
+As a related article, you can also check [Checking a monitor riser with shelves before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-shelf-checklist/).
 
 ## Summary
 

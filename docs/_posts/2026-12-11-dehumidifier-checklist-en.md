@@ -38,6 +38,8 @@ Once you have set it up, place it where it will go and check that it can run and
 - After setting it up, place it where it will go and check that it can run and that the tank can be handled
 - If it is hard to handle, adjust the placement
 
+Related articles: [Awl before you buy — checking when you use it and how to handle the tip](/sns-affiliate-loop/en/2026/12/11/awl-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

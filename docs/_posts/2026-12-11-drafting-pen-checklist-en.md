@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A drafting pen is a tool for drawing lines of different weights, so first write down which widths you need, from thin to thick lines. Many are refilled with ink for long use, so confirming the type and the refilling steps means you won't panic if a line fades midway. For the base for drawing straight lines, see Ruler: the basics of drafting. When drawing parallel lines, reading Triangle ruler: parallel lines as well makes it easier to decide on widths. This article contains affiliate advertising (product links).
+A drafting pen is a tool for drawing lines of different weights, so first write down which widths you need, from thin to thick lines. Many are refilled with ink for long use, so confirming the type and the refilling steps means you won't panic if a line fades midway. For the base for drawing straight lines, see [Ruler: the basics of drafting](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/). When drawing parallel lines, reading [Triangle ruler: parallel lines](/sns-affiliate-loop/en/2026/12/11/triangle-ruler-checklist/) as well makes it easier to decide on widths. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

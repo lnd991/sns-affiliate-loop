@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-When you manage your schedule, you may consider a planner. Before choosing one, it is important to check what you will write and the size. For checking dates, see [Desk calendar before you buy](/sns-affiliate-loop/en/2026/12/11/desk-calendar-checklist/); for checking the paper you write on, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you manage your schedule, you may consider a planner. Before choosing one, it is important to check what you will write and the size. For checking dates, see [Desk calendar before you buy](/sns-affiliate-loop/en/2026/12/11/desk-calendar-checklist/); for checking the paper you write on, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/). 
 
 ## What to check before buying
 

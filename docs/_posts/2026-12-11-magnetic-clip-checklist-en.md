@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-Magnetic clips hold documents or small items and stick to metal surfaces. Before choosing one, it is easier if you check the thickness of what you will hold and whether the surface is metal. For holding things with magnets alone, see [Magnets before you buy](/sns-affiliate-loop/en/2026/12/11/magnet-checklist/), and for simply clipping, [Binder clips before you buy](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+Magnetic clips hold documents or small items and stick to metal surfaces. Before choosing one, it is easier if you check the thickness of what you will hold and whether the surface is metal. For holding things with magnets alone, see [Magnets before you buy](/sns-affiliate-loop/en/2026/12/11/magnet-checklist/), and for simply clipping, [Binder clips before you buy](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/). 
 
 ## Before you buy: what to check
 

@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=stapler&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
@@ -31,6 +31,8 @@ Before buying, check the following points.
 ## After you buy
 
 Once you have the stapler, fasten documents and check whether the stapling position is right and whether it fits in the storage place. If the position is off, reconsider how you use it. If it does not fit in the storage place, adjust where you put it.
+
+As related articles, see also [Paperweight before you buy](/sns-affiliate-loop/en/2026/12/11/paperweight-checklist/) and [Paper clips before you buy](/sns-affiliate-loop/en/2026/12/11/paper-clip-checklist/).
 
 ## Summary
 

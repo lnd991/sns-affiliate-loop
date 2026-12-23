@@ -49,6 +49,8 @@ Moving to working from home has removed the physical environmental restraints on
 
 Related articles: [Staying motivated when working from home — systems to keep your drive up](/sns-affiliate-loop/en/2026/12/09/iteration-136-home-office-motivation/)
 
+The procedure for choosing timer or blocker apps can also be found in [how to choose apps that protect your focus](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-10)

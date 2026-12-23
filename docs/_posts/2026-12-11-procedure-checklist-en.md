@@ -9,12 +9,12 @@ permalink: /en/2026/12/11/procedure-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=work%20instructions%20book&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-If you repeat the same work many times, writing it down as a procedure document makes it easier to reproduce the same result even when the person in charge changes. Before you start writing, deciding how much of the work to cover as one procedure and where to put checkpoints reduces the effort of fixing it later. For organizing daily records, see [Daily report before you buy](/sns-affiliate-loop/en/2026/12/11/daily-report-checklist/); for structuring what you report, see [Report before you buy](/sns-affiliate-loop/en/2026/12/11/report-checklist/) as well. This English edition does not carry the Japanese edition's affiliate link.
+If you repeat the same work many times, writing it down as a procedure document makes it easier to reproduce the same result even when the person in charge changes. Before you start writing, deciding how much of the work to cover as one procedure and where to put checkpoints reduces the effort of fixing it later. For organizing daily records, see [Daily report before you buy](/sns-affiliate-loop/en/2026/12/11/daily-report-checklist/); for structuring what you report, see [Report before you buy](/sns-affiliate-loop/en/2026/12/11/report-checklist/) as well. 
 
 ## What to check before writing
 

@@ -9,12 +9,12 @@ permalink: /en/2026/12/11/wireless-lan-adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20LAN%20adapter&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%A9%9F&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-When you want to connect a desktop PC or an older laptop wirelessly, a wireless LAN adapter lets you connect without adding more cabling. Whether an adapter is usable depends on whether its supported standards and where it plugs in match your device. For settings on the router side, see [Mobile Wi-Fi router before you buy](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/); for organizing cabling, see [LAN cable before you buy](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you want to connect a desktop PC or an older laptop wirelessly, a wireless LAN adapter lets you connect without adding more cabling. Whether an adapter is usable depends on whether its supported standards and where it plugs in match your device. For settings on the router side, see [Mobile Wi-Fi router before you buy](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/); for organizing cabling, see [LAN cable before you buy](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/). 
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Stowing the keyboard under the riser and putting an external monitor on top gives you two screens on the desk. Whether you use the laptop closed or open as a second screen changes the space and cabling you need, so decide on dimensions and placement before buying. For the basics of mounting a screen on a riser, see the monitor stand buying checklist; for placing the laptop, the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); and for positioning the screen, the monitor height adjustment checklist. This article contains affiliate advertising (product links).
+Stowing the keyboard under the riser and putting an external monitor on top gives you two screens on the desk. Whether you use the laptop closed or open as a second screen changes the space and cabling you need, so decide on dimensions and placement before buying. For the basics of mounting a screen on a riser, see the [monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for placing the laptop, the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); and for positioning the screen, the [monitor height adjustment checklist](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

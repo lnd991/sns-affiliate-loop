@@ -24,13 +24,13 @@ Marketing and attracting customers while working at home in home work and side j
 ## Ways to attract customers
 
 - **Online customer attraction**: Consider attracting customers online, through a website, blog, social media, advertising, and so on. Online customer attraction is achievable while working at home.
-- **Referrals and networks**: Use referrals and networks to attract customers on the basis of trust (see also Client relations for home work).
-- **Content marketing**: Provide useful information and build brand recognition and trust (see also Gathering information and researching the market for a side job).
+- **Referrals and networks**: Use referrals and networks to attract customers on the basis of trust (see also [Client relations for home work](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/)).
+- **Content marketing**: Provide useful information and build brand recognition and trust (see also [Gathering information and researching the market for a side job](/sns-affiliate-loop/en/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integrating marketing with the home environment
 
-- **Home environment and marketing**: Integrate marketing with your home environment (see also Comprehensive design of the work environment for home work) to support your marketing activities.
-- **Time management and marketing**: Integrate time management (see also Time management for home work) with marketing to carry out sustainable marketing activities.
+- **Home environment and marketing**: Integrate marketing with your home environment (see also [Comprehensive design of the work environment for home work](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) to support your marketing activities.
+- **Time management and marketing**: Integrate time management (see also [Time management for home work](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with marketing to carry out sustainable marketing activities.
 
 ## Summary
 

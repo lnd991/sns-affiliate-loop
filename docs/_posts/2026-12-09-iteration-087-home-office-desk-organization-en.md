@@ -50,6 +50,8 @@ Rather than buying storage tools first, measure the size of what you will store 
 
 Rather than trying to tidy perfectly, prioritize keeping the desk in a state where you can start work easily.
 
+As a related article, you can also check [Home-office desk chair and ergonomics](/sns-affiliate-loop/en/2026/12/09/iteration-091-home-office-chair/).
+
 ## Summary
 
 - Sort items on the desk into used every day, used occasionally, and rarely used

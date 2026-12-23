@@ -18,12 +18,12 @@ If you earn income from working from home or a side job, income and expense mana
 ## Basics of income and expense management
 
 - **Tracking revenue**: Track your side-job revenue regularly and grasp patterns in sales and earnings. Track not only sales but also the balance of income and expenses (income minus expenses).
-- **Tracking expenses**: Track expenses related to your side job (equipment, communications costs, advertising costs, business expenses, and so on) (see also Freelance expense recording and invoicing procedures).
+- **Tracking expenses**: Track expenses related to your side job (equipment, communications costs, advertising costs, business expenses, and so on) (see also [Freelance expense recording and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Calculating the balance**: Calculate monthly and annual income and expenses to grasp profitability and cash flow.
 
 ## Funding plans
 
-- **Estimating initial investment**: Plan a steady reserve for the initial investment needed to start your side job (equipment, setting up your environment, and so on) (see also [Organizing peripherals and choosing a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/) and Ergonomic accessories).
+- **Estimating initial investment**: Plan a steady reserve for the initial investment needed to start your side job (equipment, setting up your environment, and so on) (see also [Organizing peripherals and choosing a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/) and [Ergonomic accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Carrying funds forward**: Plan how to carry your side-job earnings forward as funds (side-job investment, living expenses, and savings).
 - **Saving and expense management**: Manage your side-job expenses and reduce unnecessary spending.
 
@@ -35,7 +35,7 @@ If you earn income from working from home or a side job, income and expense mana
 
 ## Tax, legal affairs, and finance
 
-- **Tax considerations**: Record your side-job revenue and expenses appropriately and handle the tax treatment (see also Freelance expense recording and invoicing procedures).
+- **Tax considerations**: Record your side-job revenue and expenses appropriately and handle the tax treatment (see also [Freelance expense recording and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Working with specialists**: Work with accounting, tax, and legal specialists and receive advice on financial and tax matters.
 
 ## Summary

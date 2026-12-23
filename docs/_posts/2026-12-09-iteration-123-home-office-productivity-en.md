@@ -23,7 +23,7 @@ When working from home or doing side work, designing the work itself is importan
 
 ## Improving productivity
 
-- **An environment for concentration**: Set up an environment for concentration and achieve deep focus (see also concentration when working from home and comprehensive design of a home working environment).
+- **An environment for concentration**: Set up an environment for concentration and achieve deep focus (see also [concentration when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/) and [comprehensive design of a home working environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)).
 - **Time management**: Use techniques such as the Pomodoro technique and time blocking to raise productivity (see also [Time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Eliminating unnecessary work**: Eliminate unnecessary meetings, checks, and procedures, and spend time on essential work.
 
@@ -35,7 +35,7 @@ When working from home or doing side work, designing the work itself is importan
 
 ## Integrating with your home environment
 
-- **Environment and work design**: Integrate your home environment (see also comprehensive design of a home working environment) with your work design to balance productivity and quality.
+- **Environment and work design**: Integrate your home environment (see also [comprehensive design of a home working environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) with your work design to balance productivity and quality.
 - **Information and knowledge**: Manage the knowledge gained through work as information (see also [Information and knowledge management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/)) and use it for reuse and improvement.
 
 ## Summary

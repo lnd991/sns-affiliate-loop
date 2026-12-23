@@ -47,7 +47,7 @@ Combining a desk mat and a wrist rest can make the height too high. Check your w
 - If the mouse slips too much on the desk mat, use a mouse pad as well
 - Wash the cover regularly and wipe off dust
 
-See also Choosing a mouse and keyboard and Desk height and posture.
+See also [Choosing a mouse and keyboard](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/) and [Desk height and posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Summary
 

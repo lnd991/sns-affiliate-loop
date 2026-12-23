@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20bamboo&ta
 affiliate_advertiser: "Amazon"
 ---
 
-A bamboo monitor riser is suited to raising the screen a little and creating space for a keyboard or small items underneath. Bamboo has straight grain and many products are made of laminated boards, but thickness and surface treatment differ by product, so choosing by looks alone can lead to wobble once loaded or difficulty in caring for it. For how to choose a riser that supports the screen, see the guide for monitor stands; for the difference from a wooden riser, see the guide for wooden monitor risers; and for how to think about height, the [monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A bamboo monitor riser is suited to raising the screen a little and creating space for a keyboard or small items underneath. Bamboo has straight grain and many products are made of laminated boards, but thickness and surface treatment differ by product, so choosing by looks alone can lead to wobble once loaded or difficulty in caring for it. For how to choose a riser that supports the screen, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the difference from a wooden riser, see [the guide for wooden monitor risers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); and for how to think about height, the [monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -34,7 +34,7 @@ For size, measure the width and depth of the monitor's base and see whether it o
 
 When it arrives, first check the top and legs for warping, splinters, or chips. Before placing the monitor, check that the legs do not wobble on a flat desk, and that the non-slip adheres to the surface. After placing it, check that the riser does not move or tilt when you change the screen angle. Bamboo is susceptible to humidity, so avoid places prone to condensation and direct sunlight, and wipe and dry it right away if it gets wet. Do not place anything exceeding the stated load capacity, and keep the manual and warranty information.
 
-As related articles, you can also check the guides for leather-look monitor risers, silicone monitor risers, and plastic monitor risers.
+As related articles, you can also check the guides for [leather-look monitor risers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-leather-checklist/), [silicone monitor risers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-silicone-checklist/), and [plastic monitor risers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-plastic-checklist/).
 
 ## Summary
 

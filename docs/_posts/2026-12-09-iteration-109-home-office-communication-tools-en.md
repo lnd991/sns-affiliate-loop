@@ -49,6 +49,8 @@ When working from home, you use tools for contact, meetings, file sharing, and p
 
 For how to run meetings, see the [online meeting article](/sns-affiliate-loop/en/2026/12/09/iteration-107-home-office-communication/), and for the audio environment, see the [headset article](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/).
 
+As related articles, you can also check [remote tool use for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-129-home-office-tool/) and [choosing focus BGM and white noise for home work](/sns-affiliate-loop/en/2026/12/12/focus-bgm-white-noise/).
+
 ## Summary
 
 - Choose meeting, chat, and progress management tools separately, by purpose

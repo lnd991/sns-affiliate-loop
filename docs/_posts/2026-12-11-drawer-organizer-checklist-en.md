@@ -38,6 +38,8 @@ Once you have it, put the small items in and check whether they are easy to take
 - After buying, put the small items in and check whether they are easy to take out and whether it fits in the drawer
 - If they are hard to take out, reconsider the range of items you store
 
+Related articles: [Letter case before you buy — checking the mail you store and where it goes](/sns-affiliate-loop/en/2026/12/11/letter-case-checklist/), [Under-monitor storage before you buy — checking the items you store and the height](/sns-affiliate-loop/en/2026/12/11/under-monitor-storage-checklist/), [Under-desk storage before you buy — checking clearance with the legs and how drawers pull out](/sns-affiliate-loop/en/2026/12/11/under-desk-storage-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

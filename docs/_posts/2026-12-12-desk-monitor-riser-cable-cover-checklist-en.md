@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20c
 affiliate_advertiser: "Amazon"
 ---
 
-Placing a cable cover under a monitor riser hides dangling wiring and keeps it out of the way of your feet and cleaning. But it is not enough for the cover to "fit under the riser." Most covers are threaded from the end, connectors are thicker than the cable itself, and AC adapters generate heat. Measuring the cables you will bundle, the cover, the riser, and the desk before buying reduces re-threading after delivery. For how to choose a riser, see the [monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for types that support the screen, the guide for monitor stands; for types that only bundle, the guide for cable sleeves; and for trays, the guide for monitor cable trays. This article contains affiliate advertising (product links).
+Placing a cable cover under a monitor riser hides dangling wiring and keeps it out of the way of your feet and cleaning. But it is not enough for the cover to "fit under the riser." Most covers are threaded from the end, connectors are thicker than the cable itself, and AC adapters generate heat. Measuring the cables you will bundle, the cover, the riser, and the desk before buying reduces re-threading after delivery. For how to choose a riser, see the [monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for types that support the screen, [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for types that only bundle, [the guide for cable sleeves](/sns-affiliate-loop/en/2026/12/12/cable-sleeve-checklist/); and for trays, [the guide for monitor cable trays](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -60,7 +60,7 @@ Covers are sometimes sold by length or by the piece. Compare the total of the pr
 
 Once installed, check whether the lid closes, whether the cables are being pulled, and whether heat is trapped near the adapters. Also check the riser's wobble and the screen height.
 
-As related articles, you can also check the guides for monitor risers that fit a cable tube, cable sleeve, cable tray, [cable label](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-label-checklist/), cable route, and cable wrap tape (hook-and-loop) underneath.
+As related articles, you can also check the guides for [monitor risers that fit a cable tube](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-tube-checklist/), [cable sleeve](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-sleeve-checklist/), [cable tray](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-tray-checklist/), [cable label](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-label-checklist/), [cable route](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-route-checklist/), and [cable wrap tape (hook-and-loop)](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-wrap-checklist/) underneath.
 
 ## Summary
 

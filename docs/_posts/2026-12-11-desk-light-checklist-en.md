@@ -38,6 +38,8 @@ Once set up, check through actual work whether the light reaches your hands and 
 - After setup, confirm the light reaches your hands and materials and that dimming and color temperature are easy to operate
 - If the cable catches, tidy up its routing before use
 
+Related articles: [Clip light before you buy — checking where it clips and what it lights](/sns-affiliate-loop/en/2026/12/11/clip-light-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

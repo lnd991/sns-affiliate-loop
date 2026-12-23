@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When correcting letters or lines, you may consider getting an eraser. Before choosing one, it is important to check the scope of what you will correct and where you will keep it. For related checks, see Notebook before you buy and Highlighter before you buy as well. This article contains affiliate advertising (product links).
+When correcting letters or lines, you may consider getting an eraser. Before choosing one, it is important to check the scope of what you will correct and where you will keep it. For related checks, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/) and [Highlighter before you buy](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

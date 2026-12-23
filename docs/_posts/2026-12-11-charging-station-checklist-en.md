@@ -38,7 +38,7 @@ After introducing it, check that the devices to charge can be placed on it and t
 - After installation, check that the devices to charge can be placed on it and that charging starts
 - If placement does not suit, adjust its position
 
-Related articles: [Home NAS before you buy — checking it as a backup destination](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/), [Audio interface before you buy: checking input jacks and placement](/sns-affiliate-loop/en/2026/12/11/audio-interface-checklist/), [Web meeting notes and recording — steps to check before using a voice recorder](/sns-affiliate-loop/en/2026/12/11/voice-recorder-meeting-notes-checklist/)
+Related articles: [Keyboard switch lube station before you buy](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-lube-station-checklist/), [Revisiting your workstation — regularly inspecting your work environment](/sns-affiliate-loop/en/2026/12/09/iteration-110-home-office-workstation-assessment/), [Home NAS before you buy — checking it as a backup destination](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/), [Audio interface before you buy: checking input jacks and placement](/sns-affiliate-loop/en/2026/12/11/audio-interface-checklist/), [Web meeting notes and recording — steps to check before using a voice recorder](/sns-affiliate-loop/en/2026/12/11/voice-recorder-meeting-notes-checklist/)
 
 ## References
 

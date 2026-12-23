@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20l
 affiliate_advertiser: "Amazon"
 ---
 
-The space under a monitor riser is handy for gathering power strips, AC adapters, and leftover cables. Labels there save you from tracing cables every time you swap one. But under the riser it is dark, cables move, and adapters generate heat. Measuring the cables and riser before buying labels and matching them against the product listing reduces re-sticking after delivery. For how to choose a riser, see the [monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for choosing labels alone, the guide for cable labels; and for organizing wiring, the guide for desk cable management kits is also worth a look. This article contains affiliate advertising (product links).
+The space under a monitor riser is handy for gathering power strips, AC adapters, and leftover cables. Labels there save you from tracing cables every time you swap one. But under the riser it is dark, cables move, and adapters generate heat. Measuring the cables and riser before buying labels and matching them against the product listing reduces re-sticking after delivery. For how to choose a riser, see the [monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for choosing labels alone, [the guide for cable labels](/sns-affiliate-loop/en/2026/12/12/cable-label-checklist/); and for organizing wiring, [the guide for desk cable management kits](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -52,7 +52,7 @@ Measure whether the riser's width and depth overhang the desk top. If the spacin
 
 Labels are often sold by the sheet, and risers may have separately sold accessories. Compare the total of labels and riser, shipping, tax, extra fasteners and lights, and check return terms as well. If you work out the number needed by multiplying the number of cables by two ends, you can avoid buying more later.
 
-As related articles, you can also check the guides for monitor risers that fit a [cable anchor](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-anchor-checklist/) or [cable organizer box](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-organizer-checklist/) underneath, and a cable winder.
+As related articles, you can also check the guides for monitor risers that fit a [cable anchor](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-anchor-checklist/) or [cable organizer box](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-organizer-checklist/) underneath, and [a cable winder](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-winder-checklist/).
 
 ## Summary
 

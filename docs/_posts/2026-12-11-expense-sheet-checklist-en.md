@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you are reimbursed for expenses you paid out of pocket, whether the basis for the amounts is in order changes how many times the report is sent back. An expense report is easier to write if you decide in advance how to attach receipts and how to check the total. For storing receipts, see also the receipt file pre-send checklist, and for recording business trips, [the business trip report pre-send checklist](/sns-affiliate-loop/en/2026/12/11/business-trip-report-checklist/). This article contains affiliate advertising (product links).
+When you are reimbursed for expenses you paid out of pocket, whether the basis for the amounts is in order changes how many times the report is sent back. An expense report is easier to write if you decide in advance how to attach receipts and how to check the total. For storing receipts, see also [the receipt file pre-send checklist](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/), and for recording business trips, [the business trip report pre-send checklist](/sns-affiliate-loop/en/2026/12/11/business-trip-report-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you start: what to check
 

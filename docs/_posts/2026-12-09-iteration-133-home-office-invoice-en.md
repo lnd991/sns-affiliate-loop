@@ -23,8 +23,8 @@ When working from home on a side job, the invoice system and the treatment of ex
 
 ## Treatment of expenses
 
-- **Recording expenses**: Record expenses accurately and apply proper tax treatment (see also "Expense claims and invoicing procedures for freelancers").
-- **Financial planning and expenses**: Integrate financial planning (see also "Income and expense management and financial planning for side work") with expenses to manage cash flow.
+- **Recording expenses**: Record expenses accurately and apply proper tax treatment (see also [Expense claims and invoicing procedures for freelancers](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/)).
+- **Financial planning and expenses**: Integrate financial planning (see also [Income and expense management and financial planning for side work](/sns-affiliate-loop/en/2026/12/09/iteration-120-home-office-finance/)) with expenses to manage cash flow.
 
 ## Working from home and the invoice system
 

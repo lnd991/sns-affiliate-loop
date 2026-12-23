@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G1HNTS8D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When cables fall off the edge of your desk, holding them with cable clips makes routing easier. Checking first whether the material of the mounting surface and the thickness of the cables you route are compatible makes failure less likely. For bundling cables, see the [cable tie check before buying](/sns-affiliate-loop/en/2026/12/11/cable-tie-checklist/); for wiring under the desk, the cable tray check before buying is also helpful. This article contains affiliate advertising (product links).
+When cables fall off the edge of your desk, holding them with cable clips makes routing easier. Checking first whether the material of the mounting surface and the thickness of the cables you route are compatible makes failure less likely. For bundling cables, see the [cable tie check before buying](/sns-affiliate-loop/en/2026/12/11/cable-tie-checklist/); for wiring under the desk, [the cable tray check before buying](/sns-affiliate-loop/en/2026/12/11/cable-tray-checklist/) is also helpful. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

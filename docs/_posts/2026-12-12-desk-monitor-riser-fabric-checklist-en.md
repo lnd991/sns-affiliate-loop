@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20fabric&ta
 affiliate_advertiser: "Amazon"
 ---
 
-A fabric-covered monitor riser feels softer than wood or metal ones and is worth considering when you want a calmer look on the desk. On the other hand, fabric absorbs dust and drink spills easily, and if the seams and edge finishing are rough, fraying can appear over time. Since it holds a monitor, don't choose by looks alone - check size and load capacity first. Screen height adjustment is in Checking a monitor stand before you buy, material differences in Checking a wooden monitor riser before you buy, and if you want more storage, see [Checking a monitor riser with a drawer before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/). This article contains affiliate advertising (product links).
+A fabric-covered monitor riser feels softer than wood or metal ones and is worth considering when you want a calmer look on the desk. On the other hand, fabric absorbs dust and drink spills easily, and if the seams and edge finishing are rough, fraying can appear over time. Since it holds a monitor, don't choose by looks alone - check size and load capacity first. Screen height adjustment is in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), material differences in [Checking a wooden monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/), and if you want more storage, see [Checking a monitor riser with a drawer before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

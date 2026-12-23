@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Routing a cable path under your monitor riser lets you hide power, video, and USB cables behind the desk and keeps the desktop clear. But it is not enough that the cables "went through." A route has corners, plugs are thicker than the cable jacket, and cables get damaged when bent. Before buying, measure your existing cables, monitor, and desk, and match them against the product listing to avoid redoing the job after delivery. This article contains affiliate advertising (product links).
 
-For the stand that holds the screen, see the pre-purchase checks for a monitor stand; for how this differs from a tray type, see the pre-purchase checks for a monitor cable tray; and if you prefer bundling cables before routing them, see the pre-purchase checks for a cable sleeve.
+For the stand that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for how this differs from a tray type, see [the pre-purchase checks for a monitor cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and if you prefer bundling cables before routing them, see [the pre-purchase checks for a cable sleeve](/sns-affiliate-loop/en/2026/12/12/cable-sleeve-checklist/).
 
 ## Checks before you buy
 

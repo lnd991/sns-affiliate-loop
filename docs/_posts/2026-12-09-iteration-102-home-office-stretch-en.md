@@ -42,7 +42,7 @@ When you stay in the same posture while working from home, tension builds up in 
 - If you feel dizzy or unsteady, sit down and rest
 - If symptoms persist, do not judge on your own; consult a medical institution
 
-To reconsider long periods of sitting itself, see also the articles on standing desk converters and on desk height and posture.
+To reconsider long periods of sitting itself, see also the articles on [standing desk converters](/sns-affiliate-loop/en/2026/12/09/iteration-090-standing-desk-converter/) and [desk height and posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Summary
 

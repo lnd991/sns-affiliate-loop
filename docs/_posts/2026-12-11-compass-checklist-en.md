@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When drawing circles, you may consider getting a compass. Before choosing one, it is important to check the size of the circles you want to draw and where you will use it. For related checks, the ruler check before buying and the [mechanical pencil check before buying](/sns-affiliate-loop/en/2026/12/11/mechanical-pencil-checklist/) are also worth a look. This article contains affiliate advertising (product links).
+When drawing circles, you may consider getting a compass. Before choosing one, it is important to check the size of the circles you want to draw and where you will use it. For related checks, the [ruler check before buying](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/) and the [mechanical pencil check before buying](/sns-affiliate-loop/en/2026/12/11/mechanical-pencil-checklist/) are also worth a look. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

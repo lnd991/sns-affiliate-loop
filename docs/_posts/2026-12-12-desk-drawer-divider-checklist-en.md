@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When pens, clips, cables, and sticky notes mix in a drawer, you stop each time you look for what you want. A divider tray is a tool that creates fixed places by splitting small items into compartments, but if the size does not fit, it floats at the back of the drawer, or it hits the drawer edge or body and the drawer will not close. Measuring the inner dimensions of the drawer and what you want to put in it before buying reduces these failures. This article contains affiliate advertising (product links).
 
-If you want to rethink storage for the whole drawer, see the drawer organizer pre-purchase check (/en/2026/12/11/drawer-organizer-checklist/); if you also want to organize small items on the desk, the desk organizer tray pre-purchase check; if you are considering a tray for the desk top, the desk tray pre-purchase check (/en/2026/12/11/desk-tray-checklist/).
+If you want to rethink storage for the whole drawer, see [the drawer organizer pre-purchase check](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/); if you also want to organize small items on the desk, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); if you are considering a tray for the desk top, [the desk tray pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/).
 
 ## What to check before buying
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20desk%20la
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a desk lamp under a monitor riser lets you light your hands while keeping the front of the top surface clear. But if you choose by looks alone, assuming it will fit, you can run into failures: the lamp head hits the top board, the cord gets pulled every time you move the arm, or light reflects on the screen. For choosing the riser itself, see [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the lamp alone, see Checking a desk lamp arm before you buy; and for tidying cables, see Checking a monitor cable tray before you buy. This article contains affiliate advertising (product links).
+Putting a desk lamp under a monitor riser lets you light your hands while keeping the front of the top surface clear. But if you choose by looks alone, assuming it will fit, you can run into failures: the lamp head hits the top board, the cord gets pulled every time you move the arm, or light reflects on the screen. For choosing the riser itself, see [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the lamp alone, see [Checking a desk lamp arm before you buy](/sns-affiliate-loop/en/2026/12/12/desk-lamp-arm-checklist/); and for tidying cables, see [Checking a monitor cable tray before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -49,7 +49,7 @@ A lamp under the riser lights the area just in front of the screen, which is exa
 
 Add up the monitor body and stand, the lamp, and any speakers or small items on top, and compare the total with the load capacity. Read the instructions, because the meaning changes depending on whether the figure is for the whole riser or per shelf. If you put the lamp on a lower shelf, check whether that shelf has its own rating. Weight on one side is uneven, so place things near the center and keep the monitor legs and the lamp base from overlapping.
 
-For footprint, measure not only the riser's width and depth but the height of the lower opening, the position of the legs, and the clearance for sliding the keyboard in and out. If you raise the screen with a stand rather than a riser, see Checking a monitor stand before you buy as well.
+For footprint, measure not only the riser's width and depth but the height of the lower opening, the position of the legs, and the clearance for sliding the keyboard in and out. If you raise the screen with a stand rather than a riser, see [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/) as well.
 
 ## Price
 

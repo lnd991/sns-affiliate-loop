@@ -30,7 +30,9 @@ Long hours of work from home tend to increase visual strain and disrupt posture,
 
 ## Working with cable management
 
-- When you introduce a monitor arm, cables can slide more easily, so fix them with a cable tray or clips. Combining this with the methods covered in the article on cable organisation helps keep your desk environment tidy.
+- When you introduce a monitor arm, cables can slide more easily, so fix them with a cable tray or clips. Combining this with the methods covered in [the article on cable organisation](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/) helps keep your desk environment tidy.
+
+As a related article, you can also check [Home-office desk chair and ergonomics](/sns-affiliate-loop/en/2026/12/09/iteration-091-home-office-chair/).
 
 ## Summary
 

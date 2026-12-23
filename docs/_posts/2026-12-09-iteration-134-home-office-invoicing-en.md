@@ -63,6 +63,8 @@ If payment cannot be confirmed after the due date, include the following when yo
 - Combine the payment schedule with cash planning
 - Monitor unpaid invoices and respond early to keep the collection cycle stable
 
+As a related article, you can also check [The invoice system and expenses for side work](/sns-affiliate-loop/en/2026/12/09/iteration-133-home-office-invoice/).
+
 ## References
 
 - e-Gov Law Search "Consumption Tax Act": [Page](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (checked: 2026-12-10)

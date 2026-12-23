@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20keyboard&
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor riser that fits a keyboard underneath raises the screen while giving you more work surface, but there are failures too: the keyboard doesn't fit, or the riser shakes with every keystroke. Measuring your keyboard, monitor, and desk before buying and matching them to the listing saves rework after delivery. The basics of screen height are in Checking a monitor stand before you buy, and if you care about ports and power, see [Checking a monitor riser with a dock before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-dock-checklist/); for a wide monitor, see Checking a wide-monitor riser before you buy. This article contains affiliate advertising (product links).
+A monitor riser that fits a keyboard underneath raises the screen while giving you more work surface, but there are failures too: the keyboard doesn't fit, or the riser shakes with every keystroke. Measuring your keyboard, monitor, and desk before buying and matching them to the listing saves rework after delivery. The basics of screen height are in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and if you care about ports and power, see [Checking a monitor riser with a dock before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-dock-checklist/); for a wide monitor, see [Checking a wide-monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wide-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

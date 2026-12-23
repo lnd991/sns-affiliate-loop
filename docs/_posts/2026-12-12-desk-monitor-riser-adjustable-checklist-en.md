@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20adjustabl
 affiliate_advertiser: "Amazon"
 ---
 
-A height-adjustable monitor riser makes it easier to match the screen position to your posture, but if the adjustment range or load capacity does not fit, it can become hard to use after purchase. First measure your eye level and your desk dimensions; for how to think about screen height adjustment, see the monitor height adjustment check points, and for the basics of choosing a riser, see the guide for monitor stands. If you are undecided between this and a riser with a drawer, reading the guide for monitor risers with drawers together will help you sort out the difference in use. This article contains affiliate advertising (product links).
+A height-adjustable monitor riser makes it easier to match the screen position to your posture, but if the adjustment range or load capacity does not fit, it can become hard to use after purchase. First measure your eye level and your desk dimensions; for how to think about screen height adjustment, see [the monitor height adjustment check points](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/), and for the basics of choosing a riser, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). If you are undecided between this and a riser with a drawer, reading [the guide for monitor risers with drawers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/) together will help you sort out the difference in use. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

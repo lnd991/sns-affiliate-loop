@@ -29,7 +29,7 @@ To learn new skills while continuing home-based work or side work, you need both
 
 ## Setting up your learning environment
 
-- **A place to concentrate**: Secure a dedicated space for learning and create an environment where you can focus (see also Home-office environment design).
+- **A place to concentrate**: Secure a dedicated space for learning and create an environment where you can focus (see also [Home-office environment design](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)).
 - **Devices and tools**: Prepare the devices and software you need for learning (see also [Device selection and care for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-138-home-office-device-maintenance/)).
 - **Recording and review**: Record and organize what you learn so you can look back on it later (see also [Information and knowledge management for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/), [Data management for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/)).
 
