@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Left in place, a printer collects dust on its top and paper output slot. A dust cover is a tool that covers the body, but one that doesn't fit the model can cause paper jams, and covering the vents traps heat. First organize placement and connection with [Printer checks](/sns-affiliate-loop/en/2026/12/11/printer-checklist/), and decide the range you want to cover with reference to [Keyboard dust cover checks](/sns-affiliate-loop/en/2026/12/12/keyboard-dust-cover-checklist/) and the monitor dust cover checks, and it becomes easier to choose.
+Left in place, a printer collects dust on its top and paper output slot. A dust cover is a tool that covers the body, but one that doesn't fit the model can cause paper jams, and covering the vents traps heat. First organize placement and connection with [Printer checks](/sns-affiliate-loop/en/2026/12/11/printer-checklist/), and decide the range you want to cover with reference to [Keyboard dust cover checks](/sns-affiliate-loop/en/2026/12/12/keyboard-dust-cover-checklist/) and the [monitor dust cover checks](/sns-affiliate-loop/en/2026/12/12/monitor-dust-cover-checklist/), and it becomes easier to choose.
 
 ## Checks before you buy
 

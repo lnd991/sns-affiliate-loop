@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20error%20log&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Even if you jot down mistakes, if you can't tell later why you made them, you'll repeat the same stumbling blocks. An error log isn't for blaming mistakes; it's a record for finding causes and turning them into the next practice. Before you start, deciding what to keep, how to classify, and when to review makes the log lead to action. For review intervals, see also the pre-start check for retrieval practice; for a habit of reflection, the pre-start check for a learning reflection journal; and for reviewing at milestones, the pre-start check for reviewing learning milestones. This article contains affiliate advertising (product links).
+Even if you jot down mistakes, if you can't tell later why you made them, you'll repeat the same stumbling blocks. An error log isn't for blaming mistakes; it's a record for finding causes and turning them into the next practice. Before you start, deciding what to keep, how to classify, and when to review makes the log lead to action. For review intervals, see also [the pre-start check for retrieval practice](/sns-affiliate-loop/en/2026/12/12/learning-retrieval-practice-checklist/); for a habit of reflection, [the pre-start check for a learning reflection journal](/sns-affiliate-loop/en/2026/12/12/learning-reflection-journal-checklist/); and for reviewing at milestones, [the pre-start check for reviewing learning milestones](/sns-affiliate-loop/en/2026/12/12/learning-milestone-review-checklist/). This article contains affiliate advertising (product links).
 
 An error log can be a notebook or a spreadsheet. What matters is that when you review it, it's shaped so you can decide what to do next. Start with a number of fields you can keep for a week.
 
@@ -38,7 +38,7 @@ Look at improvement by counts, not by mood. For example, if "misreading" was 5 l
 
 Fix a review day, once a week for example, and choose just one thing to try next at that time. In busy periods, reduce the fields rather than stopping; if you keep just the date and the part you got wrong, you can add the classification later.
 
-As related articles, you can also check the pre-start check for group study, the pre-start check for learning by keeping a record of teaching others, and [the pre-start check for brainstorming learning topics](/sns-affiliate-loop/en/2026/12/12/learning-brainstorming-checklist/).
+As related articles, you can also check [the pre-start check for group study](/sns-affiliate-loop/en/2026/12/12/learning-group-study-checklist/), [the pre-start check for learning by keeping a record of teaching others](/sns-affiliate-loop/en/2026/12/12/learning-teaching-log-checklist/), and [the pre-start check for brainstorming learning topics](/sns-affiliate-loop/en/2026/12/12/learning-brainstorming-checklist/).
 
 ## Summary
 

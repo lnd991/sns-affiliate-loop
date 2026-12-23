@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20suspen
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI and your flashcards grow by dozens in a short time. That also makes it easier for cards you keep failing and cards whose content is outdated to get mixed in. Suspending itself takes a few clicks, but without a recorded reason, weeks later even you won't know why you suspended it. For the basics of suspending, see [what to check when deciding which flashcards to suspend with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-suspend-checklist/); for problem cards, what to check before dealing with leeches; and for running reviews, the checklist before starting a flashcard review schedule. This article contains affiliate advertising (product links).
+Ask AI and your flashcards grow by dozens in a short time. That also makes it easier for cards you keep failing and cards whose content is outdated to get mixed in. Suspending itself takes a few clicks, but without a recorded reason, weeks later even you won't know why you suspended it. For the basics of suspending, see [what to check when deciding which flashcards to suspend with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-suspend-checklist/); for problem cards, [what to check before dealing with leeches](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-leech-checklist/); and for running reviews, [the checklist before starting a flashcard review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/). This article contains affiliate advertising (product links).
 
 ## What suspension is
 

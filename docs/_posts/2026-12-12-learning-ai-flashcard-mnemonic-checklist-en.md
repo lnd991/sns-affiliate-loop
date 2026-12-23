@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mnemon
 affiliate_advertiser: "Amazon"
 ---
 
-Give AI terms and meanings and it produces several puns or scenes, so it suits drafting mnemonic cards. But even when they look fluent and easy to remember, they may not connect to the original information, or only the mnemonic stays and the answer doesn't come out. First get the basics of making them by hand from the checklist before making flashcards that use mnemonics, and shorten the units to memorize with the checklist before starting mnemonics, so your instructions to AI become concrete. For using AI study assistants overall, see also what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Give AI terms and meanings and it produces several puns or scenes, so it suits drafting mnemonic cards. But even when they look fluent and easy to remember, they may not connect to the original information, or only the mnemonic stays and the answer doesn't come out. First get the basics of making them by hand from the [checklist before making flashcards that use mnemonics](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-mnemonic-checklist/), and shorten the units to memorize with the [checklist before starting mnemonics](/sns-affiliate-loop/en/2026/12/12/learning-mnemonic-checklist/), so your instructions to AI become concrete. For using AI study assistants overall, see also [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Checklist before making
 
@@ -52,12 +52,12 @@ AI's mnemonics sometimes mix in settings or numbers not in the source. Before ad
 
 ## Shorten
 
-Each card carries one question and one mnemonic. Putting the mnemonic, the answer, and supplements all on the back means you read them before recalling. Move supplements to another card or a note, and trim the mnemonic to a length you can say in one go. Telling AI a length like "within 10 words" or "one sentence" saves you trimming later.
+Each card carries one question and one mnemonic. Putting the mnemonic, the answer, and supplements all on the back means you read them before recalling. Move supplements to another card or a note, and trim the mnemonic to a length you can say in one go. Telling AI a length like "within 10 characters" or "one sentence" saves you trimming later.
 
 ## Recap
 Check made cards after a few days by whether you can say the answer from the mnemonic without looking. For cards you couldn't, don't just reread them: record where you got stuck, split into "the mnemonic doesn't come out", "the mnemonic comes but the answer doesn't", "it blends with another card". Having AI remake only the mnemonics you stumbled on, rather than producing many options at once, is the trick that keeps review light.
 
-Related articles you can also check: [the checklist for making interleaved-practice flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-interleave-checklist/), the checklist for remaking flashcards with AI, and the checklist for making card templates with AI.
+Related articles you can also check: [the checklist for making interleaved-practice flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-interleave-checklist/), [the checklist for remaking flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-rebuild-checklist/), and [the checklist for making card templates with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-template-checklist/).
 
 ## Summary
 

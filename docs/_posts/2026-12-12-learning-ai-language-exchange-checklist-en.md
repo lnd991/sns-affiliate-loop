@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20language%20exchang
 affiliate_advertiser: "Amazon"
 ---
 
-With AI as your conversation partner, you can talk as many times as you like without worrying about the other person's schedule. But if your instructions stay vague, you end with a conversation that "sort of got through" and no idea what you gained. For getting used to English sounds, the pre-start check for starting English shadowing; for listening and repeating, the pre-start check for listen-and-repeat learning; and for the overall approach to studying, combining with [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) makes it easier to turn conversation into notes and review. This article contains affiliate advertising (product links).
+With AI as your conversation partner, you can talk as many times as you like without worrying about the other person's schedule. But if your instructions stay vague, you end with a conversation that "sort of got through" and no idea what you gained. For getting used to English sounds, [the pre-start check for starting English shadowing](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/); for listening and repeating, [the pre-start check for listen-and-repeat learning](/sns-affiliate-loop/en/2026/12/12/learning-listen-and-repeat-checklist/); and for the overall approach to studying, combining with [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) makes it easier to turn conversation into notes and review. This article contains affiliate advertising (product links).
 
 Before starting the conversation, deciding the following six points lets you practice the same way every time and compare changes more easily.
 
@@ -50,7 +50,7 @@ Write down expressions you couldn't use during the conversation, corrected sente
 
 The next day, say them out loud without looking at your notes. If you can't, go back to the original conversation and check. A week later, redo the same situation from the start and compare whether you spoke with fewer stops than before. If the same mistakes repeat, change the level or situation setup and try again.
 
-As a related article, the check items for using AI as a debate partner is also worth a look.
+As a related article, [the check items for using AI as a debate partner](/sns-affiliate-loop/en/2026/12/12/learning-ai-debate-partner-checklist/) are also worth a look.
 
 ## Summary
 

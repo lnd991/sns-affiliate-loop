@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20rack&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When routers, hubs, NAS drives, and more increase while you work from home, devices scatter on the floor and shelves and cables tangle easily. If you don't decide which devices to store and where before consolidating them in a rack, you run into insufficient depth, trapped heat, and too few outlets. First write out the connections with [checks before drawing your home network diagram](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), and check your expansion plans with the router replacement checklist and the network switch (hub) selection guide, and it becomes easier to estimate size and power. This article contains affiliate advertising (product links).
+When routers, hubs, NAS drives, and more increase while you work from home, devices scatter on the floor and shelves and cables tangle easily. If you don't decide which devices to store and where before consolidating them in a rack, you run into insufficient depth, trapped heat, and too few outlets. First write out the connections with [checks before drawing your home network diagram](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), and check your expansion plans with [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/) and [the network switch (hub) selection guide](/sns-affiliate-loop/en/2026/12/12/network-switch-selection-checklist/), and it becomes easier to estimate size and power. This article contains affiliate advertising (product links).
 
 ## Checks before you start
 

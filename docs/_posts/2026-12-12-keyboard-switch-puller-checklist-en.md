@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-The switch puller is the tool that pulls switches out of the PCB when you replace them or remove them for lubrication. It is often used after the keycap puller checklist to remove keycaps; for opening switches also read [the switch opener checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-opener-checklist/), and for choosing replacement switches [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/) will connect the workflow. This article contains affiliate advertising (product links).
+The switch puller is the tool that pulls switches out of the PCB when you replace them or remove them for lubrication. It is often used after removing keycaps with [the keycap puller checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-keycap-puller-checklist/); for opening switches also read [the switch opener checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-opener-checklist/), and for choosing replacement switches [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/) will connect the workflow. This article contains affiliate advertising (product links).
 
 Switch pullers commonly grip the top and bottom of the switch with prongs and pull straight up. However, switches soldered directly to the PCB cannot be removed, so first check whether your keyboard supports switch replacement. Here we look at the items to write down before buying.
 
@@ -42,7 +42,7 @@ For tools, the puller alone may not be enough. Prepare a tray for removed switch
 
 When it arrives, first try it on an unused key or a switch at the edge. Place the prongs on the sides of the switch, pull slowly straight up, and check after removal whether the pins are bent. Also check the socket for scratches or widening in a bright place. Insert it back and type, confirm there is no catching or missed input, then expand the work to all the switches you are replacing. If it doesn't fit, check the return or exchange deadline before removing all of them.
 
-Related articles: the keyboard PCB cleaner checklist (ingredients, effect on the PCB, switches and connectors, usage, ventilation, and price) and the mouse switch replacement checklist are also worth checking.
+Related articles: [the keyboard PCB cleaner checklist (ingredients, effect on the PCB, switches and connectors, usage, ventilation, and price)](/sns-affiliate-loop/en/2026/12/12/keyboard-pcb-cleaner-checklist/) and [the mouse switch replacement checklist](/sns-affiliate-loop/en/2026/12/12/mouse-switch-replacement-checklist/) are also worth checking.
 
 ## Summary
 

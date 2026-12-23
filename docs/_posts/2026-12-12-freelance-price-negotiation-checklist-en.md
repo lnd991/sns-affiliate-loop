@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20price%20negotiation&ta
 affiliate_advertiser: "Amazon"
 ---
 
-Price negotiation looks like it starts the moment you say a number, but the real preparation happens before. If you accept a discount with a vague floor, you suffer later in work volume, and without prepared reasoning you get pushed over by a simple "a little cheaper?". For how to set rates, see the pre-start check for rate calculation; for how to write a quoted price, see the pre-start check for quote templates; for rereading terms, see the pre-contract checklist. This article contains affiliate advertising (product links).
+Price negotiation looks like it starts the moment you say a number, but the real preparation happens before. If you accept a discount with a vague floor, you suffer later in work volume, and without prepared reasoning you get pushed over by a simple "a little cheaper?". For how to set rates, see [the pre-start check for rate calculation](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/); for how to write a quoted price, see [the pre-start check for quote templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/); for rereading terms, see [the pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/). This article contains affiliate advertising (product links).
 
 First, decide the floor at which you can take this project. Add up hours, expenses, taxes, and expected revisions, and write one amount below which you will decline. You don't need to show the floor, but if it isn't a number, you will drift past it in the flow of the conversation.
 
@@ -44,7 +44,7 @@ Before negotiating, check the following six items one by one and write them in a
 
 After agreeing, cross-check that the same amount and terms appear in the estimate, contract, and invoice. Creating an invoice at the old amount means explaining the difference later. If a previous amount appears on the next request, check the agreed start date before correcting it. Recording the reason and when to approach again for refused projects saves repeating the same explanation.
 
-Related articles: you may also want to check Payment reminder messages for freelancers: what to check before sending, and Confirming contracts for spec changes and extra requests as a freelancer.
+Related articles: you may also want to check [Payment reminder messages for freelancers: what to check before sending](/sns-affiliate-loop/en/2026/12/12/freelance-invoice-reminder-template-checklist/), and [Confirming contracts for spec changes and extra requests as a freelancer](/sns-affiliate-loop/en/2026/12/12/freelance-scope-change-checklist/).
 
 ## Summary
 

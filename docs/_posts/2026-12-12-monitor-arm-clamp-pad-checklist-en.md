@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor arm clamp grips the edge of the desktop firmly from above and below. When the metal contact surface sits directly on the desk it can leave tightening marks or peel the finish, so some people put a pad in between. But a pad's thinness affects how thick a desk can be clamped and how well it grips. For choosing the arm itself see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for a rigid plate that spreads the load the clamp reinforcement plate checklist, and for a mount that goes through a hole the grommet mount checklist.
+A monitor arm clamp grips the edge of the desktop firmly from above and below. When the metal contact surface sits directly on the desk it can leave tightening marks or peel the finish, so some people put a pad in between. But a pad's thinness affects how thick a desk can be clamped and how well it grips. For choosing the arm itself see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for a rigid plate that spreads the load the [clamp reinforcement plate checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-plate-checklist/), and for a mount that goes through a hole the [grommet mount checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-grommet-checklist/).
 
 A reinforcement plate is a rigid board for spreading the load, while a pad is a soft layer between the desktop and the clamp to prevent scratches and slipping. Their roles differ, so if you use both stacked, mind the total thickness.
 

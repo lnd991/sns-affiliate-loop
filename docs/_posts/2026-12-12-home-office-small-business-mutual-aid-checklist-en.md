@@ -40,8 +40,8 @@ Small Business Mutual Aid is a savings-based retirement benefit system for manag
 
 - The full contribution is deductible from income as the "Small Business Mutual Aid contribution deduction"
 - Contributions paid in advance within one year are also deductible
-- Contributions cannot be counted as a business loss or necessary expense (the household-expense allocation checklist)
-- Keep records of the deduction together with your tax return preparation (preparing your tax return, bookkeeping for the blue return)
+- Contributions cannot be counted as a business loss or necessary expense ([the household-expense allocation checklist](/sns-affiliate-loop/en/2026/12/12/freelance-expense-allocation-checklist/))
+- Keep records of the deduction together with your tax return preparation ([preparing your tax return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/), [bookkeeping for the blue return](/sns-affiliate-loop/en/2026/12/12/blue-return-bookkeeping-checklist/))
 
 ## 5. Know how benefits are received
 
@@ -55,7 +55,7 @@ Small Business Mutual Aid is a savings-based retirement benefit system for manag
 - You can borrow business funds within the range of your contributions
 - Besides ordinary loans, there are types such as emergency business stability, injury or disaster, and starting or changing a business
 - Check the interest rate, repayment period, and whether same-day loans are available
-- If you borrow, separate your household and business books so contributions and repayments do not get mixed up (preparing a business bank account)
+- If you borrow, separate your household and business books so contributions and repayments do not get mixed up ([preparing a business bank account](/sns-affiliate-loop/en/2026/12/12/freelance-business-bank-account/))
 
 ## 7. Organize records and documents
 

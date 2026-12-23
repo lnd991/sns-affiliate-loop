@@ -63,7 +63,7 @@ With rent of 100,000 yen and 25% business-use area, the expense is 25,000 yen. I
 - Mixing allocated expenses with expenses deducted in full.
 - Leaving receipts under your personal name or addressed personally.
 
-Related articles you can also check: the freelancer's checklist before starting a project, the freelancer's checklist for the added pension (additional insurance premium), and the freelancer's checklist for special enrollment in workers' accident insurance.
+Related articles you can also check: [the freelancer's checklist before starting a project](/sns-affiliate-loop/en/2026/12/12/freelance-project-kickoff-checklist/), [the freelancer's checklist for the added pension (additional insurance premium)](/sns-affiliate-loop/en/2026/12/12/home-office-fixed-sum-pension-addon-checklist/), and [the freelancer's checklist for special enrollment in workers' accident insurance](/sns-affiliate-loop/en/2026/12/12/home-office-workers-comp-freelance-checklist/).
 
 ## Summary
 

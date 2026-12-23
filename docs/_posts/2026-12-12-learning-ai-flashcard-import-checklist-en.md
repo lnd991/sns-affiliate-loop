@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20import
 affiliate_advertiser: "Amazon"
 ---
 
-When you have AI make flashcards, it returns the list of questions and answers as conversational prose or a Markdown table. If you paste that into an app as it is, headings and explanations become a card, or columns drift in the middle of an answer. Get the general cautions from the checklist before starting a flashcard import, and the import and export options from how to choose a flashcard app, so you know what to decide. This article contains affiliate advertising (product links).
+When you have AI make flashcards, it returns the list of questions and answers as conversational prose or a Markdown table. If you paste that into an app as it is, headings and explanations become a card, or columns drift in the middle of an answer. Get the general cautions from [the checklist before starting a flashcard import](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-import-checklist/), and the import and export options from [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), so you know what to decide. This article contains affiliate advertising (product links).
 
 ## Decide the export format
 

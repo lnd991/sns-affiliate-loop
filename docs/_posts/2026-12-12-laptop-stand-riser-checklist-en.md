@@ -46,7 +46,7 @@ Next, put the laptop on, press lightly, and check that the fixing parts haven't 
 - Measure the height while sitting in the chair you actually use, and check that the adjustment range has margin
 - When it arrives, assemble it as the manual says, and check wobble, screen height, cables, and exhaust
 
-Also worth reading: Checking laptop stand height adjustment: aligning screen, keyboard, and external devices in that order
+Also worth reading: [Checking laptop stand height adjustment: aligning screen, keyboard, and external devices in that order](/sns-affiliate-loop/en/2026/12/15/laptop-stand-height/)
 
 ## References
 

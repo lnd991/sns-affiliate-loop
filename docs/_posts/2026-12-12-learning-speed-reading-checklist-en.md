@@ -46,7 +46,7 @@ Once the kind of material where comprehension drops is clear, return that kind t
 
 Records with only time and pages show only speed. Adding one line each for the key points you kept and the parts you could not explain tells you what to read slowly next time.
 
-As related articles, you can also check [what to check before starting deliberate practice](/sns-affiliate-loop/en/2026/12/12/learning-deliberate-practice-checklist/), [what to check before starting group study](/sns-affiliate-loop/en/2026/12/12/learning-group-study-checklist/), and what to check before making a study playlist.
+As related articles, you can also check [what to check before starting deliberate practice](/sns-affiliate-loop/en/2026/12/12/learning-deliberate-practice-checklist/), [what to check before starting group study](/sns-affiliate-loop/en/2026/12/12/learning-group-study-checklist/), and [what to check before making a study playlist](/sns-affiliate-loop/en/2026/12/12/learning-study-playlist-checklist/).
 
 ## Summary
 

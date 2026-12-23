@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
 ---
 
-When you have just become a freelancer, it is easy to leave receipts in one box and go through them all right before tax filing. As the number grows, so does the effort of remembering which receipt backs which expense. Before you start managing them, estimating how many you receive per month and deciding the flow for storing and recording makes things far easier later. For organizing expenses, see [Expense sheet checks](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/); for the overall tax filing plan, see the tax filing preparation checks; and for sales documents, see [Invoice issuance checklist for freelancers](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/).
+When you have just become a freelancer, it is easy to leave receipts in one box and go through them all right before tax filing. As the number grows, so does the effort of remembering which receipt backs which expense. Before you start managing them, estimating how many you receive per month and deciding the flow for storing and recording makes things far easier later. For organizing expenses, see [Expense sheet checks](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/); for the overall tax filing plan, see the [tax filing preparation checks](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/); and for sales documents, see [Invoice issuance checklist for freelancers](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/).
 
 ## Checks before you start
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Image occlusion cards hide part of a diagram or photo and ask for the name or position of the hidden part. They suit content where words alone are hard to map, like organ names on an anatomy diagram, place names on a map, or ports on a device. However, if you hide the wrong thing, the answer can be guessed, or the clues can be too few to answer. Before you start, check how to handle images with the [image flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), how to narrow blanks with the cloze card checklist, and the one-question-per-card principle with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/); you will save rework later. This article contains affiliate advertising (product links).
+Image occlusion cards hide part of a diagram or photo and ask for the name or position of the hidden part. They suit content where words alone are hard to map, like organ names on an anatomy diagram, place names on a map, or ports on a device. However, if you hide the wrong thing, the answer can be guessed, or the clues can be too few to answer. Before you start, check how to handle images with the [image flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), how to narrow blanks with [the cloze card checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/), and the one-question-per-card principle with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/); you will save rework later. This article contains affiliate advertising (product links).
 
 ## What to check before you start
 
@@ -42,7 +42,7 @@ Check readability on the actual display screen. Small text blurs easily on a pho
 
 After using a few, look back on whether you could answer from the hidden part and whether surrounding clues made it too easy. For cards that are too easy, widen what is hidden; for cards that are too hard, reduce to one spot or leave a hint line. If you feel there are multiple answers, write alternatives on the back or rewrite the name so there is one answer. Also check that the source notes for images remain, and set the next review day.
 
-Related articles: the AI image occlusion card checklist and the progressive hint card checklist are also worth checking.
+Related articles: [the AI image occlusion card checklist](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/) and [the progressive hint card checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-progressive-hint-checklist/) are also worth checking.
 
 ## Summary
 

@@ -40,7 +40,7 @@ Privacy also depends on what you write on the cards. If you put work notes, peop
 
 Once configured, fix one card in the test deck, open another device, and wait for the change. Next, review on a device with the connection off, and check whether the records increase after reconnecting. Fix the same card separately on both devices and look at the conflict display once, so you will not panic later. Finally, confirm that the exported backup opens in a spreadsheet.
 
-As a related article, you can also check the checklist for before you start tagging flashcards.
+As a related article, you can also check [the checklist for before you start tagging flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-tagging-checklist/).
 
 ## Summary
 

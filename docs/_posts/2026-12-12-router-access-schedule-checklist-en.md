@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When limiting children's screen time at home or restricting only certain devices at night, opening the settings screen right away tends to leave it vague which devices to block and from when to when. Deciding the purpose and targets first makes checking and lifting the settings much easier later. For basic admin screen operation, see the router admin settings checklist; for safety settings for the whole home, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); and for separating a guest network, see the guest Wi-Fi setup checklist.
+When limiting children's screen time at home or restricting only certain devices at night, opening the settings screen right away tends to leave it vague which devices to block and from when to when. Deciding the purpose and targets first makes checking and lifting the settings much easier later. For basic admin screen operation, see the [router admin settings checklist](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for safety settings for the whole home, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); and for separating a guest network, see the [guest Wi-Fi setup checklist](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/).
 
 Names differ by model, such as "kids time", "parental controls" or "access restrictions", so read the items below as they appear in your manual and screens.
 

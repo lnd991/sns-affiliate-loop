@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Monitor dirt comes in many forms: dust, fingerprints, sebum. A cleaning kit does several jobs at once, but its contents do not necessarily suit your screen. First check the manual for whether the screen may be wiped and what liquids are safe. For screen cleaning liquid see the screen cleaner checklist, for choosing cloths the [cleaning cloth checklist](/sns-affiliate-loop/en/2026/12/12/cleaning-cloth-checklist/), and for dealing with dust first the [air duster checklist](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/).
+Monitor dirt comes in many forms: dust, fingerprints, sebum. A cleaning kit does several jobs at once, but its contents do not necessarily suit your screen. First check the manual for whether the screen may be wiped and what liquids are safe. For screen cleaning liquid see the [screen cleaner checklist](/sns-affiliate-loop/en/2026/12/12/screen-cleaner-checklist/), for choosing cloths the [cleaning cloth checklist](/sns-affiliate-loop/en/2026/12/12/cleaning-cloth-checklist/), and for dealing with dust first the [air duster checklist](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/).
 
 ## What to check before adoption
 
@@ -42,7 +42,7 @@ For storage, the basics are to avoid direct sunlight and high temperatures, clos
 
 When it arrives, first try it on an inconspicuous edge. With the power off, wipe just a little, finish with a dry cloth, then turn the power on and check for unevenness, rings, discoloration, or liquid pooled at the edges. Wash or replace the included cloth after use, and check the remaining liquid and that the lid closes. If anything is wrong, consult the manufacturer's guidance.
 
-Related article: the monitor wet wipes checklist.
+Related article: the [monitor wet wipes checklist](/sns-affiliate-loop/en/2026/12/12/monitor-wipes-checklist/).
 
 ## Summary
 

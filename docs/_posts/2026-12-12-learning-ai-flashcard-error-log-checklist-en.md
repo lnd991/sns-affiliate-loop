@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20error%
 affiliate_advertiser: "Amazon"
 ---
 
-If you turn a question you missed straight into a card, you only memorize "the answer is this", and you stumble at the same point next time. When you ask AI to build cards from an error log, the starting point is to hand over not just what you got wrong but why you got it wrong. For the shape of the record, see the checklist before starting a learning error log; for how to run reviews, see the checklist before starting a flashcard review schedule; and for how to phrase requests, see what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+If you turn a question you missed straight into a card, you only memorize "the answer is this", and you stumble at the same point next time. When you ask AI to build cards from an error log, the starting point is to hand over not just what you got wrong but why you got it wrong. For the shape of the record, see [the checklist before starting a learning error log](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/); for how to run reviews, see [the checklist before starting a flashcard review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/); and for how to phrase requests, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Checklist
 
@@ -40,7 +40,7 @@ Before using cards AI made, check the answers against your textbook or official 
 
 ## Don't skew practice toward weaknesses
 
-If you keep drilling only weak cards, your score may rise in the short term, but what you can already do drops out. Divide each study session into three tiers - weak, average, strong - keep weak items at about 30-50%, and mix in problems you already handle. Also, don't classify an item as weak after one chance mistake; prioritize causes that repeated two or more times.
+If you keep drilling only weak cards, your score may rise in the short term, but what you can already do drops out. Divide each study session into three tiers - weak, average, strong - keep weak items at about 30-50%, and mix in problems you already handle. Also, don't classify an item as weak after one chance mistake; prioritize causes that recurred two or more times.
 
 ## Recap
 Three days and one week after making the cards, redo the same or similar problems. If the same mistake reappears, treat it as a sign that the cause classification was too shallow: add the new wrong answer to the log and hand it to AI again. If you record the number of recurrences, you can judge effectiveness by "mistakes decreased" rather than "cards increased".

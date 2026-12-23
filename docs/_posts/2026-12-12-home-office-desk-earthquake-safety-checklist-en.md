@@ -39,7 +39,7 @@ When you work from home, you spend a lot of time around your desk. During an ear
 - Put heavy equipment such as printers and speakers low
 - Put laptops and tablets where they won't fall
 - Bundle cables so they don't tangle around your feet ([organizing cables when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/))
-- Check the power strip's rating against the total of connected devices (desk power strip capacity checks)
+- Check the power strip's rating against the total of connected devices ([desk power strip capacity checks](/sns-affiliate-loop/en/2026/12/12/desk-power-strip-capacity-checklist/))
 
 ## 4. Keep supplies within reach
 

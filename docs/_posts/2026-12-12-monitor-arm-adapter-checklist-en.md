@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When the spacing of your monitor arm plate and the screw holes on the back of your screen do not match, a VESA adapter goes in between. It looks like it only converts hole spacing, but its thickness and shape also affect which way you can rotate the screen, how cables escape, and how the screws engage. First decide the arm's load capacity and mounting method with the monitor arm checklist; if you will carry a laptop, read the laptop tray checklist too, and to protect the desktop from scratches the clamp pad checklist - reading them together makes it easier to sort out what to buy in what order.
+When the spacing of your monitor arm plate and the screw holes on the back of your screen do not match, a VESA adapter goes in between. It looks like it only converts hole spacing, but its thickness and shape also affect which way you can rotate the screen, how cables escape, and how the screws engage. First decide the arm's load capacity and mounting method with the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/); if you will carry a laptop, read the [laptop tray checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-laptop-tray-checklist/) too, and to protect the desktop from scratches the [clamp pad checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-pad-checklist/) - reading them together makes it easier to sort out what to buy in what order.
 
 ## What to check before adoption
 

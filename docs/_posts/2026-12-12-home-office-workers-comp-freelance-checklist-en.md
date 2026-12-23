@@ -72,7 +72,7 @@ Freelancers are not employees, so they are not automatically covered by workers'
 - Check contract terms so long hours or unreasonable orders do not continue
 - For dangerous work, check the risks in advance and decline if necessary
 - If you work alone for long periods, decide your work location, means of contact, and emergency contacts
-- Understand the difference from health insurance (checking National Health Insurance)
+- Understand the difference from health insurance ([checking National Health Insurance](/sns-affiliate-loop/en/2026/12/12/freelance-national-health-insurance/))
 - The system and who is covered are revised, so check the latest official information
 
 ## Summary

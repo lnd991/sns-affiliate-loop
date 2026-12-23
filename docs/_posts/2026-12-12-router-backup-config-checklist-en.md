@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Exporting your router settings once can pay off months later. As a baseline, save the current state before changing anything, to prepare for moving, replacing equipment or a failed firmware update. For basic admin screen settings, see [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for update steps, see the router firmware update checklist; and for address design, see [Home network IP address planning checklist](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).
+Exporting your router settings once can pay off months later. As a baseline, save the current state before changing anything, to prepare for moving, replacing equipment or a failed firmware update. For basic admin screen settings, see [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for update steps, see the [router firmware update checklist](/sns-affiliate-loop/en/2026/12/12/router-firmware-update-checklist/); and for address design, see [Home network IP address planning checklist](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).
 
 ## Checks before you start
 

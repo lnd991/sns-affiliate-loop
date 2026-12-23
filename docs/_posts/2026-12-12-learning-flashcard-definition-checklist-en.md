@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When memorizing the definitions of terms, if you write the explanation too long you can't tell what the key point is even after flipping the card. If you write it too short, you can't distinguish similar terms and end up just rote-memorizing the answer. Definition cards are used in a back-and-forth where you see the term and recall the explanation, so it matters to decide "what do I want to be able to answer with one card" before making them.
 
-Before you start, get the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), check how to keep context with the cloze card checklist, and decide review spacing with the quiz-style review checklist; you will save rework later. This article contains affiliate advertising (product links).
+Before you start, get the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), check how to keep context with [the cloze card checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/), and decide review spacing with [the quiz-style review checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/); you will save rework later. This article contains affiliate advertising (product links).
 
 ## What to check before you start
 

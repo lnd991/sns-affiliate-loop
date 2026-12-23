@@ -53,7 +53,7 @@ You can also check your work environment with the worker checklist in the Minist
 - Write the post-opening expiry date.
 - Aim to chop, heat and plate within 5 minutes, and cut vegetables the day before.
 - Using a [kitchen timer](/sns-affiliate-loop/en/2026/12/12/kitchen-timer-checklist/) to time prep and eating keeps you from grazing.
-- For ventilation, see arranging ventilation and room temperature.
+- For ventilation, see [arranging ventilation and room temperature](/sns-affiliate-loop/en/2026/12/12/home-office-ventilation-temperature-checklist/).
 
 ## Summary
 

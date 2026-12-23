@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Progressive hints, which give clues a little at a time when the answer won't come, are a run-up to saying the answer yourself all the way. Giving all the hints at once, or showing information close to the answer from the start, stops it being recall practice. Before you start, getting the blank-and-context balance from the cloze card pre-start check, the review interval from the quiz method checklist, and the one-question-per-card basics from the flashcard creation checklist means you won't have to redesign the stages later. This article contains affiliate advertising (product links).
+Progressive hints, which give clues a little at a time when the answer won't come, are a run-up to saying the answer yourself all the way. Giving all the hints at once, or showing information close to the answer from the start, stops it being recall practice. Before you start, getting the blank-and-context balance from the [cloze card pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-fill-in-blank-checklist/), the review interval from the [quiz method checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/), and the one-question-per-card basics from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/) means you won't have to redesign the stages later. This article contains affiliate advertising (product links).
 
 ## Checks before you start
 

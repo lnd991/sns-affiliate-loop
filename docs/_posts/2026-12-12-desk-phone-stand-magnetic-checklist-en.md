@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 If you use your phone on the desk for notifications or your calendar, a magnetic stand that holds it simply by placing it down is convenient. That said, how well the magnetic attachment works depends on the phone's weight and the case material. If you choose based only on the fact that it sticks, it may slide down when tilted or block the charging port.
 
-Reviewing how you normally place the phone before you start keeps your judgment consistent. For desk layout, the thinking on angle and stability from [the desk phone stand pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-phone-stand-checklist/) applies as-is. If you want charging as well, read [the phone charging stand pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-phone-charger-stand-checklist/), and if you're torn between this and just-place-it-down charging, the desk wireless charger pre-purchase check too. This article contains affiliate advertising (product links).
+Reviewing how you normally place the phone before you start keeps your judgment consistent. For desk layout, the thinking on angle and stability from [the desk phone stand pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-phone-stand-checklist/) applies as-is. If you want charging as well, read [the phone charging stand pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-phone-charger-stand-checklist/), and if you're torn between this and just-place-it-down charging, [the desk wireless charger pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-wireless-charger-checklist/) too. This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

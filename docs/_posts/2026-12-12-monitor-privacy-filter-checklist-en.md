@@ -36,7 +36,7 @@ For size, look at the aspect ratio, not just the diagonal inches. At the same in
 
 Once the filter is on, check that the screen is easy to read from the front and that text does not blur. If it feels dark, adjust the monitor's brightness. Also check from an angle that the person next to you cannot read the content. For adhesive types, look for bubbles and lifting edges. Check, following the instructions, that removal will not leave marks on the screen.
 
-Related articles: the pop filter checklist and [Monitor privacy filter - how to choose one to prevent prying eyes](/sns-affiliate-loop/en/2026/12/09/iteration-097-home-office-privacy-filter/).
+Related articles: the [pop filter checklist](/sns-affiliate-loop/en/2026/12/12/pop-filter-checklist/) and [Monitor privacy filter - how to choose one to prevent prying eyes](/sns-affiliate-loop/en/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Summary
 

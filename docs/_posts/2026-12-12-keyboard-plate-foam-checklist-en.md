@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AC%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Plate foam is a thin cushioning sheet placed between the key switches and the PCB to reduce resonance and change the feel of each keypress. It is a small part, but if its size or thickness does not fit, the case may not close or the keys may catch. Start with [the keyboard buying checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/) for the basics of your keyboard, see [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/) for differences between switches, and the keyboard case checklist for carrying it around. This article contains affiliate advertising (product links).
+Plate foam is a thin cushioning sheet placed between the key switches and the PCB to reduce resonance and change the feel of each keypress. It is a small part, but if its size or thickness does not fit, the case may not close or the keys may catch. Start with [the keyboard buying checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/) for the basics of your keyboard, see [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/) for differences between switches, and [the keyboard case checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-case-checklist/) for carrying it around. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20spaced
 affiliate_advertiser: "Amazon"
 ---
 
-Hand AI the material and it makes flashcards in bulk and even proposes review intervals. But those intervals aren't based on your accuracy; they're just general rules of thumb. The basics of spaced repetition are collected in the checklist before starting spaced review, and how to build a review schedule in the checklist before starting a flashcard review schedule. For the basics of working with an AI study assistant, see also what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Hand AI the material and it makes flashcards in bulk and even proposes review intervals. But those intervals aren't based on your accuracy; they're just general rules of thumb. The basics of spaced repetition are collected in [the checklist before starting spaced review](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/), and how to build a review schedule in [the checklist before starting a flashcard review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/). For the basics of working with an AI study assistant, see also [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 Here we focus on the situation of putting AI-made cards into spaced repetition, and check six points to decide before starting.
 

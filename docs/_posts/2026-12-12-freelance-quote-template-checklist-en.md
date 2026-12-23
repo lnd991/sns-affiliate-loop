@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20quote%20template&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-A quote template is not something you just pick and finish; you need to check first that its items and notation fit your work. In particular, how consumption tax and discounts are shown directly affects how the total is read, so cross-check the calculation once before you start using it. For the basics of items to write, see the pre-start check for estimate sheets; for tax handling, see Invoices and the invoice system; for rereading terms, see the pre-storage check for contracts. This article contains affiliate advertising (product links).
+A quote template is not something you just pick and finish; you need to check first that its items and notation fit your work. In particular, how consumption tax and discounts are shown directly affects how the total is read, so cross-check the calculation once before you start using it. For the basics of items to write, see [the pre-start check for estimate sheets](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/); for tax handling, see [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/); for rereading terms, see [the pre-storage check for contracts](/sns-affiliate-loop/en/2026/12/11/contract-checklist/). This article contains affiliate advertising (product links).
 
 When choosing a template, decide "what this one sheet conveys" before looks: the per-item breakdown, the tax breakdown, where discounts go, the validity period, and who you send it to and how. Keeping what you decided in a memo makes it easy to restore the original form when you later add or remove items.
 

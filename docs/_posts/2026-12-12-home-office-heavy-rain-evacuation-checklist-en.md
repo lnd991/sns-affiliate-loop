@@ -65,7 +65,7 @@ If evacuating is dangerous, move to an upper floor or a room away from cliffs an
 - Check your means of contact (smartphone, mobile Wi-Fi)
 - Tell clients early that work may be delayed or that you may become unreachable
 - Keep monitors and PCs away from windows so you can move them higher if flooding occurs
-- For work priorities during a power outage, see disaster and blackout preparation
+- For work priorities during a power outage, see [disaster and blackout preparation](/sns-affiliate-loop/en/2026/12/12/home-office-disaster-blackout-checklist/)
 
 ## 7. What to bring when evacuating
 
@@ -74,7 +74,7 @@ If evacuating is dangerous, move to an upper floor or a room away from cliffs an
 - Regular medicine, first-aid supplies
 - Cash, ID, insurance card
 - Flashlight, slippers
-- If you have pets: food, water, cage, medicine (pets and working from home)
+- If you have pets: food, water, cage, medicine ([pets and working from home](/sns-affiliate-loop/en/2026/12/12/home-office-pet-desk-environment-checklist/))
 
 ## 8. Keeping in touch after evacuating
 
@@ -88,7 +88,7 @@ If evacuating is dangerous, move to an upper floor or a room away from cliffs an
 - Close the curtains and prepare for flying debris
 - Move balcony items indoors
 - Check for leaks
-- After shaking or a blackout, check whether furniture has tipped over (earthquake safety checklist)
+- After shaking or a blackout, check whether furniture has tipped over ([earthquake safety checklist](/sns-affiliate-loop/en/2026/12/12/home-office-desk-earthquake-safety-checklist/))
 
 ## Summary
 

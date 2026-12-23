@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20image%
 affiliate_advertiser: "Amazon"
 ---
 
-Image-occlusion cards hide part of a figure or photo and ask for the name or position of the hidden part. With AI, even preparing the base figure, drafting labels, and listing candidates to hide get faster. But AI-produced images and text often look right while the count or direction is wrong. If you memorize them as they are, you memorize the wrong shape. Before you start, get the basics of hiding from the checklist before making image-occlusion cards, decide what information the figure should carry in the checklist before making flashcard diagrams, and build the habit of verifying output from what to check before using an AI study assistant for learning, so you have fewer cards to remake. This article contains affiliate advertising (product links).
+Image-occlusion cards hide part of a figure or photo and ask for the name or position of the hidden part. With AI, even preparing the base figure, drafting labels, and listing candidates to hide get faster. But AI-produced images and text often look right while the count or direction is wrong. If you memorize them as they are, you memorize the wrong shape. Before you start, get the basics of hiding from [the checklist before making image-occlusion cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-occlusion-checklist/), decide what information the figure should carry in [the checklist before making flashcard diagrams](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-diagram-checklist/), and build the habit of verifying output from [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), so you have fewer cards to remake. This article contains affiliate advertising (product links).
 
 ## Checklist before and after making
 
@@ -55,7 +55,7 @@ Once you have a few, actually use them in review. For cards you can answer insta
 
 After about a week, separate cards you keep missing, cards that are too easy, and cards where image and answer don't line up, and fix them. Also check that the source notes for each image are still there, and set the next review date so you don't forget them after making them.
 
-Related article you can also check: what to check when making AI image-occlusion cards.
+Related article you can also check: [what to check when making AI image-occlusion cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-occlusion-checklist/).
 
 ## Summary
 

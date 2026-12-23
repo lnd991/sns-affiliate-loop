@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20router&ta
 affiliate_advertiser: "Amazon"
 ---
 
-The space under a monitor riser looks like an easy spot for a router or ONU (optical network unit), but it tends to be an enclosed space. Failures like not fitting, trapped heat, or bent cables can be largely avoided by measuring beforehand and knowing how to read the labels. For the basics of the riser, see the pre-purchase checks for a monitor riser; for where to place the router, checking where to put your home Wi-Fi router; for wiring below, the pre-purchase checks for a monitor cable tray; and for the riser that carries the screen, see also the pre-purchase checks for a monitor stand. This article contains affiliate advertising (product links).
+The space under a monitor riser looks like an easy spot for a router or ONU (optical network unit), but it tends to be an enclosed space. Failures like not fitting, trapped heat, or bent cables can be largely avoided by measuring beforehand and knowing how to read the labels. For the basics of the riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for where to place the router, [checking where to put your home Wi-Fi router](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); for wiring below, [the pre-purchase checks for a monitor cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and for the riser that carries the screen, see also [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

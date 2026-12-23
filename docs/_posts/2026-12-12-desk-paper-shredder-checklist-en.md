@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paper%20shredder&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-You want to avoid throwing away paper with personal information or transaction details on it, such as receipts, shipping slips, and invoice copies. With a shredder, you can shred it by your desk before discarding. But if the cut style or feed width doesn't match, it stops midway or the paper you want to feed won't go in. For organizing accumulated receipts, see the guide for freelance receipt management; for where to dispose of shreddings, see the guide for desk waste bins; for where to keep documents, the [desk organizer tray before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+You want to avoid throwing away paper with personal information or transaction details on it, such as receipts, shipping slips, and invoice copies. With a shredder, you can shred it by your desk before discarding. But if the cut style or feed width doesn't match, it stops midway or the paper you want to feed won't go in. For organizing accumulated receipts, see [the guide for freelance receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/); for where to dispose of shreddings, see [the guide for desk waste bins](/sns-affiliate-loop/en/2026/12/12/desk-waste-bin-checklist/); for where to keep documents, the [desk organizer tray before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 First write down the types and number of sheets you want to shred in a week; that sets a guide for size and continuous run time.
 

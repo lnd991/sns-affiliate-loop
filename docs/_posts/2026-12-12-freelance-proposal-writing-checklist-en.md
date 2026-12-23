@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20proposal%20writing&tag
 affiliate_advertiser: "Amazon"
 ---
 
-A proposal is a document that conveys in one piece how you understand the client's problem and what you can change, and how far. Readers judge it not only on its content but against your estimate and contract terms. Reading it together with the pre-start check for estimate sheets (for the basis of amounts), the pre-start check for quote templates (for formatting), and the pre-contract checklist (for terms after starting) helps reduce gaps. This article contains affiliate advertising (product links).
+A proposal is a document that conveys in one piece how you understand the client's problem and what you can change, and how far. Readers judge it not only on its content but against your estimate and contract terms. Reading it together with [the pre-start check for estimate sheets](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/) (for the basis of amounts), [the pre-start check for quote templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/) (for formatting), and [the pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/) (for terms after starting) helps reduce gaps. This article contains affiliate advertising (product links).
 
 Before writing, try writing in one line the client, the purpose, the reader, and the conclusion of the proposal. Until that line is settled, adding more sections makes it less clear.
 

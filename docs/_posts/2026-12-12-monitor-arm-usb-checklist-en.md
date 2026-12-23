@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-USB ports on a monitor arm's base or near the screen let you gather your keyboard, mouse and charging cables without putting a hub on the desk. If you decide by the number of ports alone, though, you run into mismatches: devices that will not charge, slow transfers, or cables pulled every time you move the arm. Whether you can reach the ports after installation is also hard to tell before buying. First decide the screen weight and mounting with the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), and for the USB side read the USB hub on the back of the monitor checklist and the USB hub selection checklist as well, then write out the devices you want to connect before narrowing candidates.
+USB ports on a monitor arm's base or near the screen let you gather your keyboard, mouse and charging cables without putting a hub on the desk. If you decide by the number of ports alone, though, you run into mismatches: devices that will not charge, slow transfers, or cables pulled every time you move the arm. Whether you can reach the ports after installation is also hard to tell before buying. First decide the screen weight and mounting with the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), and for the USB side read the [USB hub on the back of the monitor checklist](/sns-affiliate-loop/en/2026/12/12/monitor-usb-hub-checklist/) and the [USB hub selection checklist](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/) as well, then write out the devices you want to connect before narrowing candidates.
 
 ## What to check before adoption
 

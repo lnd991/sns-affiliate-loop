@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20deck%2
 affiliate_advertiser: "Amazon"
 ---
 
-Give AI your material and you have dozens of cards in no time. But if you hand them out as they are, they may contain your own or third parties' information, the source may be gone, or the format may not open in the other person's app. The basics of sharing are in the six items to check before sharing flashcards, and how to divide decks is covered in the pre-start check for organizing flashcard decks. For an attitude of checking AI's output, the AI study assistant check is also worth a look. Here we check specifically for the situation of handing over a deck made with AI. This article contains affiliate advertising (product links).
+Give AI your material and you have dozens of cards in no time. But if you hand them out as they are, they may contain your own or third parties' information, the source may be gone, or the format may not open in the other person's app. The basics of sharing are in [Six checks before sharing your flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-sharing-checklist/), and how to divide decks is covered in [What to check before you start organizing your flashcard decks](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/). For an attitude of checking AI's output, [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) is also worth a look. Here we check specifically for the situation of handing over a deck made with AI. This article contains affiliate advertising (product links).
 
 ## Check items
 
@@ -30,7 +30,7 @@ Give AI your material and you have dozens of cards in no time. But if you hand t
 
 First decide whether it is "just for them to look at" or "to grow together." Read-only leaves the other person's deck unchanged; editable mixes both sides' changes. Decide whether to include study history first too. According to the official documentation, when exporting an Anki deck (.apkg), setting it not to include scheduling information lets you hand it over in a "clean" state with review history, marks, and leech tags removed. On the other hand, exporting the whole collection (.colpkg) replaces existing cards on import, so it needs care as something to hand to someone else.
 
-Material you give AI tends to contain names, email addresses, school names, client names, and internal file locations. Go through not only the front and back of cards but deck names, tags, images, the extra field of notes, and the deck description. If you turned screenshots into image cards, check notifications and account names caught at the edges too. For how to think about handling personal information, the Personal Information Protection Commission's guidelines are a useful reference.
+Material you give AI tends to contain names, email addresses, school names, client names, and internal file locations. Go through not only the front and back of cards but deck names, tags, images, the extra field of notes, and the deck description. If you turned screenshots into image cards, check notifications and account names caught at the edges too. For how to think about handling personal information, the guidelines from the [Personal Information Protection Commission](https://www.ppc.go.jp/) are a useful reference.
 
 ## Keep sources and authors and unify the format
 

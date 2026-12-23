@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=docking%20station%20selection&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-When you connect a monitor, keyboard, wired LAN, and external storage to a laptop for remote work, cables multiply and plugging and unplugging becomes a hassle. A docking station is a device that can consolidate these connections and tidy your desk, but if you choose based only on the number of ports, you get mismatches like a connected monitor that doesn't display, insufficient charging, or slow transfers. Before buying, write out all the devices you want to connect and decide what to prioritize on the laptop side. For the basics of USB connections, see the pre-purchase check for choosing a USB hub; for connector shapes, see [the USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); and for choosing around the display, see the pre-purchase check for choosing an external monitor. This article contains affiliate advertising (product links).
+When you connect a monitor, keyboard, wired LAN, and external storage to a laptop for remote work, cables multiply and plugging and unplugging becomes a hassle. A docking station is a device that can consolidate these connections and tidy your desk, but if you choose based only on the number of ports, you get mismatches like a connected monitor that doesn't display, insufficient charging, or slow transfers. Before buying, write out all the devices you want to connect and decide what to prioritize on the laptop side. For the basics of USB connections, see [the pre-purchase check for choosing a USB hub](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for connector shapes, see [the USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); and for choosing around the display, see [the pre-purchase check for choosing an external monitor](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 
@@ -32,7 +32,7 @@ When you find a candidate, write the following six items in a note and match the
 
 When it arrives, first open the accessories and manual and connect the laptop and docking station as instructed. Connecting the monitor, wired LAN, and USB devices one at a time rather than all at once makes it easier to isolate where a problem occurs. Also watch whether the laptop's charging indicator increases and whether the unit gets too hot over long use. Keep the box, receipt, and warranty information in case of trouble.
 
-Related articles: you can also check the pre-purchase check for a keyboard switch lube station and [the workstation review article](/sns-affiliate-loop/en/2026/12/09/iteration-110-home-office-workstation-assessment/) on periodically inspecting your work environment.
+Related articles: you can also check [the pre-purchase check for a keyboard switch lube station](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-lube-station-checklist/) and [the workstation review article](/sns-affiliate-loop/en/2026/12/09/iteration-110-home-office-workstation-assessment/) on periodically inspecting your work environment.
 
 ## Summary
 

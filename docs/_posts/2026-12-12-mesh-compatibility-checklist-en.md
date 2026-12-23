@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Mesh Wi-Fi works by combining a main unit with satellite units, so when you add devices later it is important not to assume that anything from the same manufacturer will work. Where to place satellites is covered in the checklist for placing mesh Wi-Fi satellites, how to connect the main unit and satellites in the mesh Wi-Fi backhaul checklist, and choosing the router itself in the checklist before replacing your home Wi-Fi router. Here we focus on situations where you combine multiple devices.
+Mesh Wi-Fi works by combining a main unit with satellite units, so when you add devices later it is important not to assume that anything from the same manufacturer will work. Where to place satellites is covered in the [checklist for placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/), how to connect the main unit and satellites in the [mesh Wi-Fi backhaul checklist](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-backhaul-checklist/), and choosing the router itself in the [checklist before replacing your home Wi-Fi router](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/). Here we focus on situations where you combine multiple devices.
 
 ## What to check before adoption
 

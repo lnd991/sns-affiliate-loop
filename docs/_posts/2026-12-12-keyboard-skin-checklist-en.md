@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A cover that drapes thin silicone over the keyboard is an option when you want to keep out dust or spills. However, since it is molded to the shape of the keys, even a slight mismatch in layout or dimensions with your keyboard makes keys hard to press or edges lift. Before buying, write down your keyboard's model name and layout. For a cover you put on only when not in use, see [the keyboard cover checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for cleaning gaps, the keyboard cleaning kit checklist; and for blowing dust away, [the air duster checklist](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/). This article contains affiliate advertising (product links).
+A cover that drapes thin silicone over the keyboard is an option when you want to keep out dust or spills. However, since it is molded to the shape of the keys, even a slight mismatch in layout or dimensions with your keyboard makes keys hard to press or edges lift. Before buying, write down your keyboard's model name and layout. For a cover you put on only when not in use, see [the keyboard cover checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for cleaning gaps, [the keyboard cleaning kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/); and for blowing dust away, [the air duster checklist](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

@@ -37,12 +37,12 @@ For rate plans, the conditions that benefit you change with your daily schedule.
 
 - Turn off unused devices together at the power strip
 - Group peripherals that are easy to forget off, such as PC, monitor, speakers, and printer, on the same strip
-- Check the power strip's rated capacity against the total power consumption of connected devices (power strip capacity checks)
-- Don't use strips in dusty or wet places ([power strip safety checks](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/), power strip covers)
+- Check the power strip's rated capacity against the total power consumption of connected devices ([power strip capacity checks](/sns-affiliate-loop/en/2026/12/12/desk-power-strip-capacity-checklist/))
+- Don't use strips in dusty or wet places ([power strip safety checks](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/), [power strip covers](/sns-affiliate-loop/en/2026/12/12/power-strip-cover-checklist/))
 
 ## 4. PC and monitor
 
-- Use sleep settings when not working, and don't leave only the screen on (PC sleep settings)
+- Use sleep settings when not working, and don't leave only the screen on ([PC sleep settings](/sns-affiliate-loop/en/2026/12/12/pc-sleep-settings-checklist/))
 - Lower the monitor brightness to match the room
 - Unplug unused external drives and chargers
 - Don't obstruct heat dissipation on laptops, and check the charging state occasionally
@@ -60,21 +60,21 @@ If you want to prioritize power protection for the PC, see also the article on [
 - Use a target temperature that doesn't over-cool in summer or over-heat in winter
 - Clean the filters, and keep things away from around the outdoor unit
 - Use an electric fan or circulator together and adjust by feel
-- For heating, think about combining whole-room heating with local heating such as your feet (desk heater selection)
-- Don't endure heat or cold and ruin your health (heat measures and hydration)
+- For heating, think about combining whole-room heating with local heating such as your feet ([desk heater selection](/sns-affiliate-loop/en/2026/12/12/desk-heater-selection-checklist/))
+- Don't endure heat or cold and ruin your health ([heat measures and hydration](/sns-affiliate-loop/en/2026/12/12/home-office-heat-hydration-checklist/))
 
 Household power consumption is dominated by air conditioning, refrigerators, and lighting depending on the season. The effects of saving power are easiest to see by looking at these three first ([Agency for Natural Resources and Energy: Energy Saving Portal](https://www.enecho.meti.go.jp/category/saving_and_new/saving/)).
 
 ## 7. Other appliances
 
 - Don't overstuff the refrigerator; check the temperature setting
-- Keep the air purifier's filter in good condition and review run time as needed (choosing an air purifier)
+- Keep the air purifier's filter in good condition and review run time as needed ([choosing an air purifier](/sns-affiliate-loop/en/2026/12/12/desk-air-purifier-checklist/))
 - Batch laundry and drying, and be mindful of dryer run time
 - List appliances that are left on just to keep warm, such as thermal pots and coffee makers
 
 ## 8. Relationship with freelance expenses
 
-- Record the portion of electricity used for business separately using the idea of household-expense allocation (allocation checklist)
+- Record the portion of electricity used for business separately using the idea of household-expense allocation ([allocation checklist](/sns-affiliate-loop/en/2026/12/12/freelance-expense-allocation-checklist/))
 - Decide the allocation ratio on grounds you can explain: floor area, working hours, device usage hours
 - Keep meter reading slips and allocation calculation notes together
 

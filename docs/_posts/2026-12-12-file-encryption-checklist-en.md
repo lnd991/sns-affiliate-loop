@@ -33,7 +33,7 @@ For cloud storage, check not only encryption at rest but the scope, permissions,
 
 ### 5. Sending to a client
 
-Send the encrypted file by email or cloud, and pass the password by another channel such as phone, chat, or SMS. The basic rule is never to put the file and password in the same email. Match the recipient's name, company, and email address, and set an expiry on links. Ask the recipient to confirm they could open it, and to delete any unneeded copies. The procedure for handling customer information is collected in the notes for handling customer and personal data when working from home.
+Send the encrypted file by email or cloud, and pass the password by another channel such as phone, chat, or SMS. The basic rule is never to put the file and password in the same email. Match the recipient's name, company, and email address, and set an expiry on links. Ask the recipient to confirm they could open it, and to delete any unneeded copies. The procedure for handling customer information is collected in [the notes for handling customer and personal data when working from home](/sns-affiliate-loop/en/2026/12/12/private-customer-data-handling-checklist/).
 
 ### 6. What encryption doesn't protect
 
@@ -41,7 +41,7 @@ Encryption makes a powered-off device or a stolen disk harder to read. It does n
 
 ### 7. Before disposal or resale
 
-Back up the data you need, sign out of your accounts, and then reset and dispose of it following the maker's or OS's official steps. Even if it is encrypted, don't sell it as-is; go through the steps to erase the data. For the full flow, see the notes on secure disposal and unsharing for remote work.
+Back up the data you need, sign out of your accounts, and then reset and dispose of it following the maker's or OS's official steps. Even if it is encrypted, don't sell it as-is; go through the steps to erase the data. For the full flow, see [the notes on secure disposal and unsharing for remote work](/sns-affiliate-loop/en/2026/12/12/secure-disposal-for-remote-work/).
 
 ## Summary
 

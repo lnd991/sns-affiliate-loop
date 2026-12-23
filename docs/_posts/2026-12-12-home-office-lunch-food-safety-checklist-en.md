@@ -82,7 +82,7 @@ Use these three to go through the following items.
 
 - For food that spoiled when the fridge stopped in a blackout, throw it out if you're unsure
 - When you can't use water or heat, prioritize ready-to-eat preserved food
-- For detailed preparation, see disaster and blackout preparation
+- For detailed preparation, see [disaster and blackout preparation](/sns-affiliate-loop/en/2026/12/12/home-office-disaster-blackout-checklist/)
 
 ## 10. If you get sick
 

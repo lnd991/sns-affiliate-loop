@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Sealing envelopes, sticking documents together, closing return boxes. Each cut-and-stick task is short, but your hands stop every time you hunt for scissors. A dispenser lets you pull out and cut tape with one hand, but after buying you often find that your tape doesn't fit, that it's too light and slides across the desk, or that the cutter is dull and leaves ragged edges. Writing out the tape you use and where you'll put the dispenser before buying reduces the chance of choosing wrong. This article contains affiliate advertising (product links).
 
-First, take out all the tape you have and measure its width and the size of the core hole. Even on the same desk, for gathering small items see the pre-purchase check for a desk organizer tray; for standing documents up, see the pre-purchase check for a document holder; and for fastening paper, see [the stapler checklist](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/). Think of a dispenser in terms of the tape standard and where it will sit, since its job is cutting and sticking tape.
+First, take out all the tape you have and measure its width and the size of the core hole. Even on the same desk, for gathering small items see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); for standing documents up, see [the pre-purchase check for a document holder](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and for fastening paper, see [the stapler checklist](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/). Think of a dispenser in terms of the tape standard and where it will sit, since its job is cutting and sticking tape.
 
 ## What to check before you buy
 

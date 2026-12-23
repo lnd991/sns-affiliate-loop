@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-After long use of a mouse while working from home, the feet on the bottom wear down and movement feels heavy - or, conversely, too slippery. Replacing skates is work with tiny parts, so deciding "what to check" before buying reduces the "it does not fit" failure on arrival. For choosing the mouse itself see the [mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), for the surface underneath the mousepad selection checklist, and for wireless models the wireless mouse selection checklist.
+After long use of a mouse while working from home, the feet on the bottom wear down and movement feels heavy - or, conversely, too slippery. Replacing skates is work with tiny parts, so deciding "what to check" before buying reduces the "it does not fit" failure on arrival. For choosing the mouse itself see the [mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), for the surface underneath the [mousepad selection checklist](/sns-affiliate-loop/en/2026/12/12/mousepad-selection-checklist/), and for wireless models the [wireless mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/wireless-mouse-selection-checklist/).
 
 ## What to check before adoption
 
@@ -30,7 +30,7 @@ Before buying replacement skates, check the following items in order.
 
 For shape, even the same mouse has different numbers and arrangement of feet by model. Even if the product page lists supported models, check it against your mouse's model number. Because a different thickness changes the distance between the sensor and the mousepad and can affect response, also check the stated thickness.
 
-For material, even when it says "PTFE," the blend and hardness descriptions differ by product. Read the product page and reviews, and understand whether it glides more or stops more than the original. Preferred glide also depends on the work: for fine operations, ease of stopping; for moving over wide areas, lightness. Think about it in combination with your current mousepad, and if needed go back to the mousepad selection checklist.
+For material, even when it says "PTFE," the blend and hardness descriptions differ by product. Read the product page and reviews, and understand whether it glides more or stops more than the original. Preferred glide also depends on the work: for fine operations, ease of stopping; for moving over wide areas, lightness. Think about it in combination with your current mousepad, and if needed go back to the [mousepad selection checklist](/sns-affiliate-loop/en/2026/12/12/mousepad-selection-checklist/).
 
 For application, sticking it in the wrong position makes redoing it difficult. Check whether it has guides or can be reapplied, and decide the steps for wiping the bottom clean before sticking. For removal, the common method is to warm it lightly with a hair dryer, then lift the edge with a plastic spatula. Pulling hard with a metal tool can damage the bottom, so do not use too much force. Wipe off leftover adhesive with a cloth dampened with alcohol and let it dry completely before applying the new skates.
 

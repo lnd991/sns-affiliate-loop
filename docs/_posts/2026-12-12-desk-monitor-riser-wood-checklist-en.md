@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20wood&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A wooden monitor riser is good for raising the screen a little and making space for a keyboard or small items underneath. Wood varies from product to product in board thickness and surface finish, and since it is a riser you put a monitor on, choosing by looks alone can lead to wobble or worries about weight. For screen height adjustment, see the guide for monitor stands; for shelving on the desk, the [desk shelf before you buy](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/) is also worth a look; for a riser with drawers, see the guide for monitor risers with drawers. This article contains affiliate advertising (product links).
+A wooden monitor riser is good for raising the screen a little and making space for a keyboard or small items underneath. Wood varies from product to product in board thickness and surface finish, and since it is a riser you put a monitor on, choosing by looks alone can lead to wobble or worries about weight. For screen height adjustment, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for shelving on the desk, the [desk shelf before you buy](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/) is also worth a look; for a riser with drawers, see [the guide for monitor risers with drawers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -34,7 +34,7 @@ For size, measure the width and depth of the monitor's legs and see whether they
 
 When it arrives, first check the top board and legs for warping or chips. Before putting the monitor on, confirm the legs don't wobble on a flat desk and that the non-slip pads sit flush. After placing it, check that the riser doesn't move or tilt when you change the screen angle. Depending on the wood finish, an odor may linger for a while, so leave it in a well-ventilated place. Don't put anything exceeding the stated load capacity on it, and keep the manual and warranty information.
 
-Related articles such as a bamboo monitor riser before you buy, an aluminum monitor riser before you buy, and a mini monitor riser before you buy are also available for reference.
+Related articles such as [a bamboo monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-bamboo-checklist/), [an aluminum monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-aluminum-checklist/), and [a mini monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-mini-checklist/) are also available for reference.
 
 ## Summary
 

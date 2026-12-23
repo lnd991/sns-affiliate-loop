@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20interl
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make flashcards mixing these two units" and you get a lot of cards in a short time. But interleaving is not just lining up different units. It is practice in mixing similar, easily confused things and deciding each time "which one applies here". If you mix without deciding the purpose, AI happily produces questions with too many cues or blocks grouped by unit. For the idea behind interleaving, see the checklist before starting interleaving; for mixing formats, see the checklist before starting to use a mixed deck; and for how to verify AI's answers, see what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Ask AI to "make flashcards mixing these two units" and you get a lot of cards in a short time. But interleaving is not just lining up different units. It is practice in mixing similar, easily confused things and deciding each time "which one applies here". If you mix without deciding the purpose, AI happily produces questions with too many cues or blocks grouped by unit. For the idea behind interleaving, see the [checklist before starting interleaving](/sns-affiliate-loop/en/2026/12/12/learning-interleaving-checklist/); for mixing formats, see the [checklist before starting to use a mixed deck](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-mixed-deck-checklist/); and for how to verify AI's answers, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Checklist
 

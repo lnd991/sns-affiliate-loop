@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20orderi
 affiliate_advertiser: "Amazon"
 ---
 
-Hand AI a procedure document or a chronology, and it quickly makes flashcards that ask about order. But if you use the finished questions as-is, some have more than one answer, some turn into memorizing numbers alone, and similar sequences get mixed together. Getting the basics of order cards from what to check before making flashcards for memorizing order, and how to split procedures from what to check before making flashcards for memorizing steps and processes, will make your instructions to AI more specific. For the order in which to verify AI's answers, see also what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Hand AI a procedure document or a chronology, and it quickly makes flashcards that ask about order. But if you use the finished questions as-is, some have more than one answer, some turn into memorizing numbers alone, and similar sequences get mixed together. Getting the basics of order cards from [what to check before making flashcards for memorizing order](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-ordering-checklist/), and how to split procedures from [what to check before making flashcards for memorizing steps and processes](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-process-sequence-checklist/), will make your instructions to AI more specific. For the order in which to verify AI's answers, see also [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## What to decide before making the cards
 
@@ -52,7 +52,7 @@ Review two ways: with the cards face down, write the whole procedure on blank pa
 - Compare sentence by sentence with the original and don't mix unverified content into what you memorize
 - Mix easily reversed pairs to check the distinction, and review by writing on blank paper and reordering
 
-Also worth reading: what to check when deciding the order to read a textbook.
+Also worth reading: [what to check when deciding the order to read a textbook](/sns-affiliate-loop/en/2026/12/15/textbook-reading-order-check/).
 
 ## References
 

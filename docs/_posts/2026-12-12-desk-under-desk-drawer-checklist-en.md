@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under%20desk%20drawer&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-An under-desk drawer is a way to store pens, notebooks, and small devices under the desktop and keep your work surface broad. If you install one and then find that the drawer hits the desktop or that the desktop sags under the weight, you'll need to move it or repair the holes. Before installing, write down where you'll put it and what you want to store. For mounting under the desk in general, see the pre-purchase check for under-desk mounts; for storage on the desktop, see the pre-purchase check for a desk organizer tray; and for choosing shelving, see [the desk shelf checklist](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/). This article contains affiliate advertising (product links).
+An under-desk drawer is a way to store pens, notebooks, and small devices under the desktop and keep your work surface broad. If you install one and then find that the drawer hits the desktop or that the desktop sags under the weight, you'll need to move it or repair the holes. Before installing, write down where you'll put it and what you want to store. For mounting under the desk in general, see [the pre-purchase check for under-desk mounts](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/); for storage on the desktop, see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and for choosing shelving, see [the desk shelf checklist](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 
@@ -40,7 +40,7 @@ For the drawer glide, open and close it in the store if possible. See whether it
 
 After installing, open and close the empty drawer several times to check for catching or tilting in the runners. Once you load it, check the desktop's flex and whether it hits your knees or thighs when you pull the chair in. Retighten the screws after a few days of use, and if the drawer doesn't close naturally, review the runner tilt and whether the desk is level.
 
-Related articles: you can also check the pre-purchase check for a monitor riser with drawer, [the under-desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-under-desk-organizer-checklist/), and the pre-purchase check for a drawer liner.
+Related articles: you can also check [the pre-purchase check for a monitor riser with drawer](/sns-affiliate-loop/en/2026/12/12/monitor-riser-drawer-checklist/), [the under-desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-under-desk-organizer-checklist/), and [the pre-purchase check for a drawer liner](/sns-affiliate-loop/en/2026/12/12/desk-drawer-liner-checklist/).
 
 ## Summary
 

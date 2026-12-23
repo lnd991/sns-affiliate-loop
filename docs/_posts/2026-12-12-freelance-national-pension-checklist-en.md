@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20pension&tag
 affiliate_advertiser: "Amazon"
 ---
 
-When you leave a company and become a freelancer or focus on side work, you need to switch your National Pension as well as your health insurance. The systems and counters are separate, so don't complete only one. Health insurance is covered in the National Health Insurance for freelancers article; here we look at the Category 1 pension procedure and how to check premiums. This article contains affiliate advertising (product links).
+When you leave a company and become a freelancer or focus on side work, you need to switch your National Pension as well as your health insurance. The systems and counters are separate, so don't complete only one. Health insurance is covered in [the National Health Insurance for freelancers](/sns-affiliate-loop/en/2026/12/12/freelance-national-health-insurance/) article; here we look at the Category 1 pension procedure and how to check premiums. This article contains affiliate advertising (product links).
 
 ## Enrollment procedure for Category 1 insured persons
 

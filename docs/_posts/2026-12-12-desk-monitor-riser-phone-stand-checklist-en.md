@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20phone%20s
 affiliate_advertiser: "Amazon"
 ---
 
-The space under a monitor riser is handy for a smartphone, but it rarely has much height or depth to spare, so once you add a stand the screen often ends up tilted too far up or the charging cable gets bent. First decide whether your goal is to see notifications and your calendar, to keep a standby screen for video meetings, or to place the phone while charging, and then choose a stand and riser combination that suits that use. For how to think about screen height, see the pre-purchase checks for a monitor stand; for choosing a stand on its own, the pre-purchase checks for a desk phone stand; and if you want to use it while charging, see also the pre-purchase checks for a phone charging stand. This article contains affiliate advertising (product links).
+The space under a monitor riser is handy for a smartphone, but it rarely has much height or depth to spare, so once you add a stand the screen often ends up tilted too far up or the charging cable gets bent. First decide whether your goal is to see notifications and your calendar, to keep a standby screen for video meetings, or to place the phone while charging, and then choose a stand and riser combination that suits that use. For how to think about screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing a stand on its own, [the pre-purchase checks for a desk phone stand](/sns-affiliate-loop/en/2026/12/12/desk-phone-stand-checklist/); and if you want to use it while charging, see also [the pre-purchase checks for a phone charging stand](/sns-affiliate-loop/en/2026/12/12/desk-phone-charger-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 
@@ -34,7 +34,7 @@ For dimensions, a ruler on the real thing is more reliable than catalogue figure
 
 When it arrives, before putting the monitor on, place the riser on the desk and press the four corners to check for wobble. Put the stand underneath, put the phone on it with the case on, and check how easy it is to take in and out and whether the base of the charging cable is bent sharply. Charge it for about 30 minutes and check that the phone and charger aren't too hot and that no temperature warning appears on the screen. If you feel heat, take the phone out from under the riser, move it somewhere with good airflow, let it cool, and then continue charging. Also check that you can read notifications while seated and that there is no glare, and after a few days check the anti-slip pads for shifting, the screws for loosening, and the cables for sagging.
 
-Related articles: the pre-purchase checks for a monitor riser that holds a microphone stand, the pre-purchase checks for a monitor riser that holds a webcam stand, and the pre-purchase checks for a monitor riser that holds a headphone stand are also worth a look.
+Related articles: [the pre-purchase checks for a monitor riser that holds a microphone stand](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-microphone-stand-checklist/), [the pre-purchase checks for a monitor riser that holds a webcam stand](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-webcam-stand-checklist/), and [the pre-purchase checks for a monitor riser that holds a headphone stand](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-headphone-stand-checklist/) are also worth a look.
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20summar
 affiliate_advertiser: "Amazon"
 ---
 
-Just hand AI your handwritten or app notes, and flashcards appear in surprisingly little time. But reviewing the finished cards as-is copies the notes' omissions and misstatements into the cards, and only fragments of low learning value multiply. On top of the basics covered in what to check when making flashcards with AI, here we focus on the "making them from notes" situation and organize how to pass notes and how to verify. This article contains affiliate advertising (product links).
+Just hand AI your handwritten or app notes, and flashcards appear in surprisingly little time. But reviewing the finished cards as-is copies the notes' omissions and misstatements into the cards, and only fragments of low learning value multiply. On top of the basics covered in [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/), here we focus on the "making them from notes" situation and organize how to pass notes and how to verify. This article contains affiliate advertising (product links).
 
 | Item to check | What to confirm |
 | --- | --- |
@@ -26,7 +26,7 @@ Just hand AI your handwritten or app notes, and flashcards appear in surprisingl
 
 ## Pass the notes as they are
 
-AI can only make cards from what you pass it. If you snip only the key points, the premises and exceptions of definitions drop out. Pass notes section by section and add "don't add anything that isn't written in these notes". Remove customer names, addresses, and confidential memos, and check whether your input is set to be used for training. If you're unsure about note-taking itself, tidying the format first with how to take notes for online learning makes things more stable.
+AI can only make cards from what you pass it. If you snip only the key points, the premises and exceptions of definitions drop out. Pass notes section by section and add "don't add anything that isn't written in these notes". Remove customer names, addresses, and confidential memos, and check whether your input is set to be used for training. If you're unsure about note-taking itself, tidying the format first with [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/) makes things more stable.
 
 ## Preserve headings and structure
 
@@ -42,7 +42,7 @@ For each finished card, go from the answer side back to the notes and check line
 
 ## Don't copy the notes' errors
 
-Your notes are written by you, so misunderstandings and mishearings are mixed in. AI doesn't doubt what it's given, and turns even mistakes into well-formed cards. Check doubtful cards against the material or official pages, and if you find no basis, delete them or set them aside as "unverified". Keeping them unchecked means repeating a wrong answer until you're sure of it. The basics of working with AI are gathered in what to check before using an AI study assistant for learning.
+Your notes are written by you, so misunderstandings and mishearings are mixed in. AI doesn't doubt what it's given, and turns even mistakes into well-formed cards. Check doubtful cards against the material or official pages, and if you find no basis, delete them or set them aside as "unverified". Keeping them unchecked means repeating a wrong answer until you're sure of it. The basics of working with AI are gathered in [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Recap
 After a few days of use, fix duplicate cards asking the same thing, cards with answers that are too long, and cards you keep missing. If you rewrite the notes, don't rebuild while leaving the old cards; decide which ones to use. Counting added and removed cards now and then helps you notice whether you have too many.

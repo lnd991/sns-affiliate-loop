@@ -81,7 +81,7 @@ When searching company names, watch for spelling variations (with or without "In
 - For important mail, only move it and leave it unread
 - Start with narrow conditions and test for a week
 
-Related reading: Email search and folder organization tips: using labels and search conditions differently
+Related reading: [Email search and folder organization tips: using labels and search conditions differently](/sns-affiliate-loop/en/2026/12/15/email-folder-organization/)
 
 ## References
 

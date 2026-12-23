@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A concept card gathers, on one card, what a concept is (the definition), what features it has, examples that fit and examples that do not, and how it differs from nearby concepts. AI drafts these quickly, but if you memorize them as they are, definitions and features get mixed, or similar concepts merge onto one card. Before you start, organize how concepts connect with the pre-start check for concept-map learning, get how to write definitions from the flashcard definition check, and set the premise "do not swallow answers whole" from the AI study assistant check, and you can divide what to leave to AI from what to fix yourself. This article contains affiliate advertising (product links).
+A concept card gathers, on one card, what a concept is (the definition), what features it has, examples that fit and examples that do not, and how it differs from nearby concepts. AI drafts these quickly, but if you memorize them as they are, definitions and features get mixed, or similar concepts merge onto one card. Before you start, organizing how concepts connect with [How to start learning with concept maps: a pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-concept-map-checklist/), getting how to write definitions from [Before you make definition flashcards: what to check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-definition-checklist/), and setting the premise "do not swallow answers whole" from [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) will help you divide what to leave to AI from what to fix yourself. This article contains affiliate advertising (product links).
 
 ## Check items before making
 
@@ -50,7 +50,7 @@ For each card, have it quote the sentences that ground the definition and featur
 
 Once you start using them, self-grade by whether you could say the definition and features without looking at the answer. Cards that do not come out may have too large a concept or too vague a definition. Narrow to one condition and split the card, and keep features short as bullets. When you keep getting related concepts wrong in a row, open the two cards side by side and add the differences one line at a time. Once a month, review outdated explanations and unused cards, and either update or delete them.
 
-Related articles: the check items for making definition cards with AI, the check items for making comparison cards with AI, and the check items for making example-sentence cards with AI are also worth a look.
+Related articles: [Check items for making definition cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-definition-checklist/), [Check items for making comparison cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-comparison-checklist/), and [What to check when AI makes example-sentence cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-sentence-checklist/) are also worth a look.
 
 ## Summary
 

@@ -29,7 +29,7 @@ For tax matters as a freelancer or side jobber, concentrating only on filing sea
 
 ## February–March: income tax return
 
-In principle, the income tax return runs from February 16 to March 15 of the following year (Income Tax Act, Article 120). Before filing, total your income and expenses month by month, and gather deduction certificates and withholding summaries. If you are claiming a refund, you need your account details too. For details on preparing, see the check before preparing your tax return, and for settling withholding tax, see withholding tax for freelancers and side jobs.
+In principle, the income tax return runs from February 16 to March 15 of the following year (Income Tax Act, Article 120). Before filing, total your income and expenses month by month, and gather deduction certificates and withholding summaries. If you are claiming a refund, you need your account details too. For details on preparing, see [the check before preparing your tax return](/sns-affiliate-loop/en/2026/12/11/tax-return-checklist/), and for settling withholding tax, see [withholding tax for freelancers and side jobs](/sns-affiliate-loop/en/2026/12/12/freelance-withholding-tax/).
 
 ## July and November: estimated tax payments
 
@@ -37,7 +37,7 @@ If your income tax for the previous year is above a certain amount, you are subj
 
 ## From June: resident tax
 
-Individual resident tax is levied by the municipality where you live as of January 1, based on the previous year's income. Employees have it collected from their salary by special collection from June through May of the next year; everyone else pays it four times a year by ordinary collection using a tax notice (Tokyo Metropolitan Taxation Office). Paying resident tax is separate from filing your income tax return, so when the notice arrives, copy the installment deadlines into your calendar. For details, see resident tax for side jobs and freelancers.
+Individual resident tax is levied by the municipality where you live as of January 1, based on the previous year's income. Employees have it collected from their salary by special collection from June through May of the next year; everyone else pays it four times a year by ordinary collection using a tax notice (Tokyo Metropolitan Taxation Office). Paying resident tax is separate from filing your income tax return, so when the notice arrives, copy the installment deadlines into your calendar. For details, see [resident tax for side jobs and freelancers](/sns-affiliate-loop/en/2026/12/12/freelance-resident-tax-payment/).
 
 ## Consumption tax and invoices
 
@@ -63,7 +63,7 @@ The withholding tax deducted from fees is income tax paid in advance by the paye
 - Manage consumption tax and invoices separately from income tax
 - Reconcile withholding tax and payment statements every month and in January
 
-For how filing actually works (e-Tax and the spread of filing from home), see Reading the spread of home filing from tax return data; for market data on business openings and closures, see Business opening and closure rate data.
+For how filing actually works (e-Tax and the spread of filing from home), see [Reading the spread of home filing from tax return data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/); for market data on business openings and closures, see [Business opening and closure rate data](/sns-affiliate-loop/en/2026/12/17/startup-closure-rate-data/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20exam&t
 affiliate_advertiser: "Amazon"
 ---
 
-AI can produce a large number of Q&A or multiple-choice items in a short time, but it also mixes in content outside the exam scope and wrong answers that only look plausible. It is safest to use it on the assumption that you will check every card, rather than stopping when it is done. For question shapes, see the checklist before making flashcards with better question forms; for AI study tools in general, see what to check before using an AI study assistant for learning; and for planning exam prep overall, see the checklist before starting exam preparation. This article contains affiliate advertising (product links).
+AI can produce a large number of Q&A or multiple-choice items in a short time, but it also mixes in content outside the exam scope and wrong answers that only look plausible. It is safest to use it on the assumption that you will check every card, rather than stopping when it is done. For question shapes, see [the checklist before making flashcards with better question forms](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-question-checklist/); for AI study tools in general, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for planning exam prep overall, see [the checklist before starting exam preparation](/sns-affiliate-loop/en/2026/12/12/learning-exam-strategy-checklist/). This article contains affiliate advertising (product links).
 
 ## Checklist
 
@@ -49,7 +49,7 @@ Real exams mix term recall, understanding, calculation, case judgment, and more.
 ## Recap
 After solving, fix or discard cards you hesitated on, cards that can be read more than one way, cards with multiple correct answers, and cards that disagree with their explanation. Merge duplicates, and leave one line of "why I got it wrong" on missed cards before trying again. When the scope table or materials are revised, update old cards. Decide a revision day in advance so you don't accumulate cards you only made.
 
-Related articles you can also check: [the checklist for making mnemonic cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-mnemonic-checklist/), the checklist for making cards from notes with AI, and the checklist for making mock exams with AI.
+Related articles you can also check: [the checklist for making mnemonic cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-mnemonic-checklist/), [the checklist for making cards from notes with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/), and [the checklist for making mock exams with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-mock-exam-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20concept%20explanat
 affiliate_advertiser: "Amazon"
 ---
 
-AI returns explanations of concepts in the same shape whether they are good or bad. Even a readable, coherent explanation can get details wrong, or simply reword the terms. Before asking for an explanation, get the basics of working with AI from the checklist on using an AI study assistant for learning, then combine it with the "re-explain" steps in the elaboration rehearsal checklist and the Feynman technique checklist so you are less likely to stop at just reading. This article contains affiliate advertising (product links).
+AI returns explanations of concepts in the same shape whether they are good or bad. Even a readable, coherent explanation can get details wrong, or simply reword the terms. Before asking for an explanation, get the basics of working with AI from the [checklist on using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), then combine it with the "re-explain" steps in the [elaboration rehearsal checklist](/sns-affiliate-loop/en/2026/12/12/learning-elaboration-checklist/) and the [Feynman technique checklist](/sns-affiliate-loop/en/2026/12/12/learning-feynman-technique-checklist/) so you are less likely to stop at just reading. This article contains affiliate advertising (product links).
 
 This article breaks the process into six check items, from having AI explain one concept to checking for yourself whether you understood it.
 

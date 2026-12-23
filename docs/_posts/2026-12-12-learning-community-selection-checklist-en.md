@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-A learning community can be a lifeline when you get stuck studying alone. That said, the atmosphere and rules are hard to judge until you've joined. Writing out what you want to check before joining makes it less likely you'll later feel "this isn't what I expected". If you learn with an app, see also how to choose a learning app; if you learn through courses, see how to choose an online course; and for keeping up with certification study, see how to approach certification learning. This article contains affiliate advertising (product links).
+A learning community can be a lifeline when you get stuck studying alone. That said, the atmosphere and rules are hard to judge until you've joined. Writing out what you want to check before joining makes it less likely you'll later feel "this isn't what I expected". If you learn with an app, see also [how to choose a learning app](/sns-affiliate-loop/en/2026/12/12/learning-app-selection-checklist/); if you learn through courses, see [how to choose an online course](/sns-affiliate-loop/en/2026/12/12/online-course-selection-checklist/); and for keeping up with certification study, see [how to approach certification learning](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/). This article contains affiliate advertising (product links).
 
 ## Before you start: what to check
 
@@ -53,7 +53,7 @@ Right after joining, confirm the following.
 
 For the first one or two weeks, just observe, and reflect on whether your questions got answered and whether the tone of the exchanges suits you. If it doesn't feel right, contact the organizers before the deadline and finish the procedure.
 
-As a related article, you can also check how to find and join a community so you don't feel isolated working from home.
+As a related article, you can also check [how to find and join a community so you don't feel isolated working from home](/sns-affiliate-loop/en/2026/12/12/remote-work-community-checklist/).
 
 ## Summary
 

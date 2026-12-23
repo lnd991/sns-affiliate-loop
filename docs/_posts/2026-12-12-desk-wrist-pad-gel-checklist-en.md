@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20wrist%20pad%20gel&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-When you use a keyboard and mouse for long hours, you tend to hold your wrists floating above the desk. A gel wrist pad is a small cushion that supports your wrists softly, but if the height or firmness doesn't fit, your wrist bends backward or your arm is lifted instead. Before buying, reading the pre-purchase check for a keyboard palm rest for the keyboard side, the pre-purchase check for a mouse wrist rest for the mouse side, and [the desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) for the base around your desk makes it easier to sort out what your own work setup needs. This article contains affiliate advertising (product links).
+When you use a keyboard and mouse for long hours, you tend to hold your wrists floating above the desk. A gel wrist pad is a small cushion that supports your wrists softly, but if the height or firmness doesn't fit, your wrist bends backward or your arm is lifted instead. Before buying, reading [the pre-purchase check for a keyboard palm rest](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/) for the keyboard side, [the pre-purchase check for a mouse wrist rest](/sns-affiliate-loop/en/2026/12/12/wrist-rest-mouse-checklist/) for the mouse side, and [the desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) for the base around your desk makes it easier to sort out what your own work setup needs. This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

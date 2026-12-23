@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Hand AI a chapter or some material and a draft summary card takes seconds. But even a readable summary can be missing an important sentence, or an explanation not in the original can blend in naturally. Since you will look at the card again and again, getting the basics of working with AI from what to check before using an AI study assistant for learning, and combining it with how to narrow down key points from what to check before making summary cards and what to check before introducing summary-writing practice, will make the judgment easier. This article contains affiliate advertising (product links).
+Hand AI a chapter or some material and a draft summary card takes seconds. But even a readable summary can be missing an important sentence, or an explanation not in the original can blend in naturally. Since you will look at the card again and again, getting the basics of working with AI from [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), and combining it with how to narrow down key points from [what to check before making summary cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-summary-checklist/) and [what to check before introducing summary-writing practice](/sns-affiliate-loop/en/2026/12/12/learning-summary-writing-checklist/), will make the judgment easier. This article contains affiliate advertising (product links).
 
 This article breaks making a single summary card into six checkpoints.
 
@@ -63,7 +63,7 @@ On the card, write the date made and the next review date. Decide criteria for f
 
 Days later, test whether you can explain the content from the card alone. If you can't, split the card or go back to the original text. When the source material's edition changes, make it anew rather than deleting the old card.
 
-Related articles: [the checklist for making cards from notes with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/), the checklist for making exam-prep cards with AI, and the checklist for making mnemonic cards with AI are also worth a look.
+Related articles: [the checklist for making cards from notes with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/), [the checklist for making exam-prep cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-exam-checklist/), and [the checklist for making mnemonic cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-mnemonic-checklist/) are also worth a look.
 
 ## Summary
 

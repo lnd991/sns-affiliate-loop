@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20subcontracting&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Subcontracting lets you hand off work you cannot handle yourself, but if instructions stay vague, misunderstandings arise over deliverable standards and payment terms. Before ordering, write down what, to whom, for how much, and by when you are asking, and make sure both sides can see the same content. For the contract overall, also see the freelancer's pre-contract checklist; when handing over confidential information, the pre-introduction check for NDAs; and for compensation and payment, the checklist for payment terms and payment confirmation. This article contains affiliate advertising (product links).
+Subcontracting lets you hand off work you cannot handle yourself, but if instructions stay vague, misunderstandings arise over deliverable standards and payment terms. Before ordering, write down what, to whom, for how much, and by when you are asking, and make sure both sides can see the same content. For the contract overall, also see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); when handing over confidential information, [the pre-introduction check for NDAs](/sns-affiliate-loop/en/2026/12/12/freelance-nda-checklist/); and for compensation and payment, [the checklist for payment terms and payment confirmation](/sns-affiliate-loop/en/2026/12/12/freelance-payment-terms-checklist/). This article contains affiliate advertising (product links).
 
 ## Items to confirm before starting
 
@@ -44,7 +44,7 @@ For deliverables, decide acceptance criteria before receiving them. Summarize th
 
 Once you have ordered, review the documents to make sure the estimate, contract, and email agreement say the same thing. When you receive deliverables, check them against the acceptance criteria and keep the result in email. When invoicing, reconcile the contract amount, invoice, and payment record, and if the payment date has passed, ask the other party about their plan. As exchanges increase, records scatter, so create a folder per project and keep the estimate, contract, deliverables, invoice, and payment receipt in the same place.
 
-Related articles you can also check: the checklist before a freelancer starts NISA, the rights check before using images, fonts, and text, and the pre-check for advisory and ongoing contracts.
+Related articles you can also check: [the checklist before a freelancer starts NISA](/sns-affiliate-loop/en/2026/12/12/home-office-nisa-start-checklist/), [the rights check before using images, fonts, and text](/sns-affiliate-loop/en/2026/12/12/content-license-checklist/), and [the pre-check for advisory and ongoing contracts](/sns-affiliate-loop/en/2026/12/12/freelance-client-retainer-checklist/).
 
 ## Summary
 

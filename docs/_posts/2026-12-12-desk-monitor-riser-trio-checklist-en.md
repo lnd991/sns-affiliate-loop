@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20trio&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Combining three monitors on one riser makes it easier to align the bottom edges of the screens and frees up space on the desk. But choosing with one or two monitors in mind leads to problems: the top sinks under the combined weight, the width of three monitors overhangs the top, or only the center screen is at the wrong height. The basics are to weigh your three monitors and measure their feet, then compare with the product's stated figures. For the basics of a riser, see the pre-purchase check for monitor risers; for how to think about a wide riser, see the pre-purchase check for monitor risers for wide monitors; and if you will line them up with arms, see the pre-purchase check for running two monitor arms as well. This article contains affiliate advertising (product links).
+Combining three monitors on one riser makes it easier to align the bottom edges of the screens and frees up space on the desk. But choosing with one or two monitors in mind leads to problems: the top sinks under the combined weight, the width of three monitors overhangs the top, or only the center screen is at the wrong height. The basics are to weigh your three monitors and measure their feet, then compare with the product's stated figures. For the basics of a riser, see [the pre-purchase check for monitor risers](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for how to think about a wide riser, see [the pre-purchase check for monitor risers for wide monitors](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wide-checklist/); and if you will line them up with arms, see [the pre-purchase check for running two monitor arms](/sns-affiliate-loop/en/2026/12/12/monitor-arm-double-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -40,7 +40,7 @@ For non-slip, check that it is on both the top surface and under the legs. With 
 
 When it arrives, first check the top for warping, chips, and how the corners are finished. Place it on a flat desk, confirm the legs do not wobble, then put the monitors on one at a time, center first, then left, then right. After all three are on, hold a ruler against the top to check center sinking, and see whether the riser shifts when you change the screen angles. If there is creaking or tilting, do not load it further and check the manual and support. Do not place anything that exceeds the stated load capacity, and keep the warranty information and a record of the assembly.
 
-A related article you can also check is the pre-purchase check for a riser for game consoles and devices.
+A related article you can also check is [the pre-purchase check for a riser for game consoles and devices](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-console-checklist/).
 
 ## Summary
 

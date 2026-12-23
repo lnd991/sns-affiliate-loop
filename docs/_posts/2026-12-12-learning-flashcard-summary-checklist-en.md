@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-A summary card condenses the content of a chapter or section onto one card. Used alongside individual term cards, it makes the flow of review easier to grasp, but if you pack in too many key points it becomes a card you just read, and stops being recall practice. Before making them, confirm the basics of one question per card in [what to check before creating flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), how to choose key points in what to check before starting summary writing, and the timing of review in what to check before reviewing study notes, and the items in this article will connect.
+A summary card condenses the content of a chapter or section onto one card. Used alongside individual term cards, it makes the flow of review easier to grasp, but if you pack in too many key points it becomes a card you just read, and stops being recall practice. Before making them, confirm the basics of one question per card in [what to check before creating flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), how to choose key points in [what to check before starting summary writing](/sns-affiliate-loop/en/2026/12/12/learning-summary-writing-checklist/), and the timing of review in [what to check before reviewing study notes](/sns-affiliate-loop/en/2026/12/12/learning-note-review-checklist/), and the items in this article will connect.
 
 ## What to check before you start
 

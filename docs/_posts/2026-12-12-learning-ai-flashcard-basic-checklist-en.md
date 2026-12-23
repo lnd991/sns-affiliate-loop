@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Give AI your material and it quickly makes basic cards with a question on the front and an answer on the back. But if you memorize them as they are, you may get several questions on one card, answers that are too long, or explanations that are not in the source. Getting the one-question-per-card principle from the checklist before making flashcards, and how to narrow the source material from the checklist for making flashcards with AI, reduces how many you have to fix later. For an attitude of doubting AI's answers, see the AI study assistant checklist. This article contains affiliate advertising (product links).
+Give AI your material and it quickly makes basic cards with a question on the front and an answer on the back. But if you memorize them as they are, you may get several questions on one card, answers that are too long, or explanations that are not in the source. Before you start, getting the one-question-per-card principle from [What to check before you start making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/) and learning how to narrow the source material from [What to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/) will reduce how many cards you have to fix later. For an attitude of doubting AI's answers, see also [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Check items
 
@@ -47,9 +47,10 @@ Instruct AI: "Make cards only from what is written in this document, and if some
 
 ## Keep notation consistent
 
-Unify across the whole deck: kanji versus kana for the same term, full-width versus half-width, and how units and symbols are written. When you answer by typing, variation in notation becomes a wrong answer as is. Making a list of how terms are written speeds up checking.
+Unify across the whole deck: kanji versus kana for the same term, full-width versus half-width, and how units and symbols are written. When you answer by typing, variation in notation counts as a wrong answer. Making a list of how terms are written speeds up checking.
 
 ## Recap
+
 When you have finished, read from the back to the front as well. A card whose question cannot be determined from the back has a vague question, and a card that suggests another question from the back has too much information. Once you start using them, sort out cards you got wrong, cards you stall on every time, and cards that are too easy, and decide for each whether to make the question smaller, shorten the answer, or delete it.
 
 ## Summary

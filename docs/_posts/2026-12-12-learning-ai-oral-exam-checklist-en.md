@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20oral%20exam&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-An oral exam tests not whether you know the answer but whether you can talk about what was asked, coherently, in a short time. If AI asks the questions, you can repeat alone, but without handing over the range you get shallow questions from the whole material, and without timing you don't build the real pace. For designing the practice, what to check before starting exam prep for oral/interview-style exams; for the basics of working with AI, [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for practice in recalling answers, the check items before starting self-testing (recall and verify review) are good to check together so the exchange doesn't end as a one-off. This article contains affiliate advertising (product links).
+An oral exam tests not whether you know the answer but whether you can talk about what was asked, coherently, in a short time. If AI asks the questions, you can repeat alone, but without handing over the range you get shallow questions from the whole material, and without timing you don't build the real pace. For designing the practice, [what to check before starting exam prep for oral/interview-style exams](/sns-affiliate-loop/en/2026/12/12/learning-oral-exam-checklist/); for the basics of working with AI, [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for practice in recalling answers, [the check items before starting self-testing (recall and verify review)](/sns-affiliate-loop/en/2026/12/12/learning-self-testing-checklist/) are good to check together so the exchange doesn't end as a one-off. This article contains affiliate advertising (product links).
 
 ## Check items
 
@@ -52,7 +52,7 @@ Line up the recording and the comments, listen again, and pick one question wher
 - Keep answers as audio or a transcript, and get comments with specified viewpoints
 - Narrow the question to fix from the comments to one, answer again, and compare with last time
 
-Also worth reading: what to check when solving past questions with time allocation.
+Also worth reading: [what to check when solving past questions with time allocation](/sns-affiliate-loop/en/2026/12/15/past-exam-timing-practice/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make reverse cards too" and it quickly mass-produces cards that just swap the front and back of existing ones. But even if the swap leaves multiple answers or a question too long to recall, it outputs them as-is. Before you start, getting the basic flow from what to check when making flashcards with AI and the question shape from what to check before making one-question-per-card cards will reduce the number you have to fix later. This article contains affiliate advertising (product links).
+Ask AI to "make reverse cards too" and it quickly mass-produces cards that just swap the front and back of existing ones. But even if the swap leaves multiple answers or a question too long to recall, it outputs them as-is. Before you start, getting the basic flow from [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/) and the question shape from [what to check before making one-question-per-card cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-question-checklist/) will reduce the number you have to fix later. This article contains affiliate advertising (product links).
 
 ## Checklist
 
@@ -36,7 +36,7 @@ On the other hand, content like the following breaks easily when reversed, so ke
 - Cards that ask from cause to result (the reverse is a different question asking "why")
 - Explanation-type cards whose answer is a sentence or more
 
-A card with a short front and a long back becomes, when reversed, a question that asks you to recall a long answer word for word. Compare first with what to check for definition cards, and judge whether the reverse direction is really needed.
+A card with a short front and a long back becomes, when reversed, a question that asks you to recall a long answer word for word. Compare first with [what to check for definition cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-definition-checklist/), and judge whether the reverse direction is really needed.
 
 ## Decide whether to go both ways
 
@@ -64,12 +64,12 @@ Once you know it isn't symmetric, don't make the reverse card; instead rewrite i
 
 When you ask AI for reverse cards, front-back, cloze, and definition cards can end up asking the same content with only the question count growing. Before making them, show AI the existing cards in the deck and instruct it not to create cards for the same concept.
 
-Manage both-direction cards as one pair: if you delete one, tidy the other too, and no duplicates are left behind. Also see what to check when making cloze cards, and keep separate the roles of front-back cards (meaning) and cloze cards (usage in a sentence), which makes duplication easier to spot.
+Manage both-direction cards as one pair: if you delete one, tidy the other too, and no duplicates are left behind. Also see [what to check when making cloze cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-cloze-checklist/), and keep separate the roles of front-back cards (meaning) and cloze cards (usage in a sentence), which makes duplication easier to spot.
 
 ## Recap
 After making them, check separately whether you can answer seeing only the front, and seeing only the back. A card you keep failing only in reverse is a sign that front and back aren't symmetric. Add a hint, go back to one direction, or delete the card.
 
-Not taking AI's answers at face value applies here too, as covered in what to check before using an AI study assistant for learning. If you decide the timing of regular reviews with what to check for review schedules, you won't leave a growing pile of reverse cards unattended.
+Not taking AI's answers at face value applies here too, as covered in [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). If you decide the timing of regular reviews with [what to check for review schedules](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/), you won't leave a growing pile of reverse cards unattended.
 
 ## Summary
 

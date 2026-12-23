@@ -28,7 +28,7 @@ If a client suddenly goes bankrupt and you can't collect receivables, freelancer
 - You can increase or decrease them after signing up
 - Because they count as an expense, you can secure funds while keeping your tax burden down
 - If you are thinking of cancelling, decide after also looking at the conditions for the cancellation allowance described below
-- Draw contributions from a business account and manage them separately from your household budget (preparing a business bank account)
+- Draw contributions from a business account and manage them separately from your household budget ([preparing a business bank account](/sns-affiliate-loop/en/2026/12/12/freelance-business-bank-account/))
 
 ## 3. Confirm the borrowing conditions
 
@@ -69,13 +69,13 @@ Some bankruptcies, such as owners absconding, are not covered, so confirm actual
 ## 7. Organize tax and records
 
 - Keep contribution statements, the contract, and notices of the cancellation allowance
-- Record contributions as a necessary expense in your books (blue-return bookkeeping)
-- Manage them together with your tax return documents (preparing your tax return)
+- Record contributions as a necessary expense in your books ([blue-return bookkeeping](/sns-affiliate-loop/en/2026/12/12/blue-return-bookkeeping-checklist/))
+- Manage them together with your tax return documents ([preparing your tax return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/))
 - If you borrow, record the repayment plan and interest separately
 
 ## 8. Know the difference from the Small Business Mutual Aid
 
-- The Small Business Mutual Aid centers on mutual aid payments at retirement or closure (small business mutual aid checklist)
+- The Small Business Mutual Aid centers on mutual aid payments at retirement or closure ([small business mutual aid checklist](/sns-affiliate-loop/en/2026/12/12/home-office-small-business-mutual-aid-checklist/))
 - The Business Safety Mutual Aid centers on borrowing to prepare for a client's bankruptcy
 - Check how the two differ in how contributions are treated for expenses and income deductions
 - Combine them within a range that doesn't strain your household budget

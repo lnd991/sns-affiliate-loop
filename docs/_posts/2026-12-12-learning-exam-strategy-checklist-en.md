@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20exam%20strategy&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-With exam prep, if you start thinking about how to proceed only after gathering materials, you tend to freeze, overwhelmed by the sheer scope. Deciding up front what to cover and how to handle mistakes reduces the time you spend hesitating in each study session. For choosing the qualification itself, see [how to approach certification learning](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/); for setting aside study time, the pre-start check for planning a study schedule; and for checking what you've memorized, the pre-start check for quiz-style review. This article contains affiliate advertising (product links).
+With exam prep, if you start thinking about how to proceed only after gathering materials, you tend to freeze, overwhelmed by the sheer scope. Deciding up front what to cover and how to handle mistakes reduces the time you spend hesitating in each study session. For choosing the qualification itself, see [how to approach certification learning](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/); for setting aside study time, [the pre-start check for planning a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/); and for checking what you've memorized, [the pre-start check for quiz-style review](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you start: what to check
 
@@ -44,7 +44,7 @@ As the exam approaches, don't start new materials; increase time spent redoing t
 - For past papers, record separately running out of time, hesitating, and confidently wrong answers, not just the score
 - In the final stretch, don't add scope; switch to redoing mistakes and adjusting your daily rhythm
 
-Also worth reading: Before you start an online course.
+Also worth reading: [Before you start an online course](/sns-affiliate-loop/en/2026/12/15/online-course-before-start/).
 
 ## References
 

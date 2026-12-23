@@ -59,13 +59,13 @@ The following people can also enroll.
 
 - The National Pension desk at your city, town, or village office
 - A nearby pension office
-- Before applying, check your number of contribution months in your pension record (National Pension checklist)
+- Before applying, check your number of contribution months in your pension record ([National Pension checklist](/sns-affiliate-loop/en/2026/12/12/freelance-national-pension-checklist/))
 
 ## 7. What you cannot do while enrolled
 
 - You cannot apply for exemption or deferment of National Pension premiums
 - You cannot apply for the student payment special exception
-- If you want to use exemption or deferment, think about which comes first (exemption and deferment checklist)
+- If you want to use exemption or deferment, think about which comes first ([exemption and deferment checklist](/sns-affiliate-loop/en/2026/12/12/home-office-pension-exemption-checklist/))
 
 ## 8. Think about the effect on your pension amount
 

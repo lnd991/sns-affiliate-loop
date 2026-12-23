@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Raising the center of the keyboard or tilting each side outward can change the orientation of your wrists. A tenting stand is the base that creates that angle, but if the size or stability doesn't fit, it shifts with every keystroke or becomes harder to type on instead. For wrist support see [the keyboard palm rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), for small angle adjustments the keyboard feet checklist, and for changing height [the keyboard stand checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-stand-checklist/). This article contains affiliate advertising (product links).
+Raising the center of the keyboard or tilting each side outward can change the orientation of your wrists. A tenting stand is the base that creates that angle, but if the size or stability doesn't fit, it shifts with every keystroke or becomes harder to type on instead. For wrist support see [the keyboard palm rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), for small angle adjustments [the keyboard feet checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-feet-checklist/), and for changing height [the keyboard stand checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-stand-checklist/). This article contains affiliate advertising (product links).
 
 First, measure your keyboard's width, depth, thickness, and weight. Depending on whether it is split or one piece, you may need two stands or just one. Measuring the desk depth and where you put the palm rest also helps you avoid the failure of finding nowhere to place it after it arrives.
 

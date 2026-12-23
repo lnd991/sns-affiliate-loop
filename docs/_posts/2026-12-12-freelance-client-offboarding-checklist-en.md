@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20client%20offboarding&t
 affiliate_advertiser: "Amazon"
 ---
 
-An engagement isn't over when you send the deliverable. Tidying up the final deliverables, the remaining invoices, borrowed accounts, and the next contact all at once saves you from having to chase them later. Proceed while cross-checking the terms at contract time against the freelancer's pre-contract checklist, the items before invoicing against the checklist before issuing an invoice, and the record of exchanges against meeting notes with the client. This article contains affiliate advertising (product links).
+An engagement isn't over when you send the deliverable. Tidying up the final deliverables, the remaining invoices, borrowed accounts, and the next contact all at once saves you from having to chase them later. Proceed while cross-checking the terms at contract time against [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/), the items before invoicing against [the checklist before issuing an invoice](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/), and the record of exchanges against [meeting notes with the client](/sns-affiliate-loop/en/2026/12/12/client-meeting-notes-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before the engagement ends
 

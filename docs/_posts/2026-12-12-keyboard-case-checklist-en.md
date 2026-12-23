@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you carry a keyboard around, putting it bare in a bag lets things hit the keys and the corners get scratched. A case protects it, but if the size doesn't fit it won't go in, or it moves inside and adds stress instead. For choosing the keyboard itself, see [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/); for differences between layouts, [Before choosing a keyboard layout](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/). For ideas on gathering other tools like laptop stands, see Before buying a storage bag for a laptop stand. This article contains affiliate advertising (product links).
+When you carry a keyboard around, putting it bare in a bag lets things hit the keys and the corners get scratched. A case protects it, but if the size doesn't fit it won't go in, or it moves inside and adds stress instead. For choosing the keyboard itself, see [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/); for differences between layouts, [Before choosing a keyboard layout](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/). For ideas on gathering other tools like laptop stands, see [Before buying a storage bag for a laptop stand](/sns-affiliate-loop/en/2026/12/12/laptop-stand-storage-bag-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

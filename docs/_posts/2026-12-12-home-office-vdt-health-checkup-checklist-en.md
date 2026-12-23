@@ -61,9 +61,9 @@ The guidelines also say for telework that employers should work to protect worke
 
 ## 6. What to do if you have symptoms
 
-- Eye fatigue, blurring, or pain continues (eye strain while working from home)
-- Strong stiffness or pain in the neck or shoulders (neck and shoulder care)
-- Pain or numbness in the fingers or wrists (wrist strain from keyboard use)
+- Eye fatigue, blurring, or pain continues ([eye strain while working from home](/sns-affiliate-loop/en/2026/12/12/home-office-eye-strain-checklist/))
+- Strong stiffness or pain in the neck or shoulders ([neck and shoulder care](/sns-affiliate-loop/en/2026/12/12/home-office-neck-shoulder-care-checklist/))
+- Pain or numbness in the fingers or wrists ([wrist strain from keyboard use](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/))
 - Headache, insomnia, or low mood
 
 If symptoms continue, reduce your work hours and consult a medical institution.
@@ -72,7 +72,7 @@ If symptoms continue, reduce your work hours and consult a medical institution.
 
 - Make one hour or less one cycle, with a 10 to 15 minute break from work
 - Take one or two short breaks within each cycle too
-- Keep the screen at least 40 cm from your eyes and align the top of the screen with eye height (checking screen distance)
+- Keep the screen at least 40 cm from your eyes and align the top of the screen with eye height ([checking screen distance](/sns-affiliate-loop/en/2026/12/12/screen-distance-checklist/))
 - Sit deeply in the chair and put both feet flat on the floor ([checking your working posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/))
 - Aim for 300 lux or more of illumination on the desk, and prevent glare
 - Do not stay in the same posture for a long time; stand up now and then ([the home desk environment](/sns-affiliate-loop/en/2026/12/09/iteration-067-home-desk-checklist/))

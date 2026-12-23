@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Being able to import flashcards from another app or spreadsheet saves rebuilding them by hand. But if the source data is malformed, questions and answers may merge into one card or characters may be garbled, taking time to fix later. Before importing, confirm how to import and export with the flashcard app selection guide, check the one-question-per-card principle with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and decide the destination with the [deck organization checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/); the work won't drift. This article contains affiliate advertising (product links).
+Being able to import flashcards from another app or spreadsheet saves rebuilding them by hand. But if the source data is malformed, questions and answers may merge into one card or characters may be garbled, taking time to fix later. Before importing, confirm how to import and export with [the flashcard app selection guide](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), check the one-question-per-card principle with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and decide the destination with the [deck organization checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/); the work won't drift. This article contains affiliate advertising (product links).
 
 First, open the source file and look at the first few lines and last few lines side by side. In a spreadsheet, check that row one is a header and cards start at row two. Also compare whether the columns are "question, answer" or "answer, question" against the app's documentation. If blank rows or totals rows are imported as they are, empty cards increase, so remove them here.
 
@@ -36,7 +36,7 @@ Encoding can sometimes be fixed just by saving again in the spreadsheet. If the 
 
 Right after importing, open a few cards at the beginning, middle, and end, and check the question-answer pairing, line breaks, tags, and garbled characters. Also count whether the number of cards matches the source. After searching for the same question and confirming duplicates haven't increased, run one study session with a few cards and check whether review spacing and tags are as expected. If something is broken, fix the source data, test with a small amount, and then re-import everything. Finally, test once that you can restore from the copy; the next import will go more calmly too.
 
-Related articles: citation management for report writing is also worth checking.
+Related articles: [citation management for report writing](/sns-affiliate-loop/en/2026/12/12/citation-manager/) is also worth checking.
 
 ## Summary
 

@@ -42,7 +42,7 @@ When it arrives, first spin the fan without the laptop on it and check for abnor
 - Don't decide by the airflow number alone; check whether the airflow direction matches the intake and exhaust positions
 - After purchase, check vibration, noise, blocked vents, and temperature changes, and if it doesn't fit, review the position or power source
 
-Also worth reading: PC fan noise: checking load and airflow first
+Also worth reading: [PC fan noise: checking load and airflow first](/sns-affiliate-loop/en/2026/12/15/pc-fan-noise/)
 
 ## References
 

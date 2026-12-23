@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Being able to put the monitor's own stand under a monitor riser lets you raise the screen while hiding the base. However, the stand's base is wider and deeper than it looks, and it can interfere with the riser's legs or make the top sag. Matching measured values for the stand and desk against the riser's inner dimensions before buying helps reduce rework after installation. For choosing a riser to place the screen on, see the pre-purchase check for monitor stands; for fixing the monitor with an arm, see the pre-purchase check for monitor arms; and for adapters when VESA holes do not match, see the pre-purchase check for monitor arm VESA adapters as well. This article contains affiliate advertising (product links).
+Being able to put the monitor's own stand under a monitor riser lets you raise the screen while hiding the base. However, the stand's base is wider and deeper than it looks, and it can interfere with the riser's legs or make the top sag. Matching measured values for the stand and desk against the riser's inner dimensions before buying helps reduce rework after installation. For choosing a riser to place the screen on, see [the pre-purchase check for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for fixing the monitor with an arm, see [the pre-purchase check for monitor arms](/sns-affiliate-loop/en/2026/12/18/monitor-arm-checklist/); and for adapters when VESA holes do not match, see [the pre-purchase check for monitor arm VESA adapters](/sns-affiliate-loop/en/2026/12/12/monitor-arm-adapter-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -58,7 +58,7 @@ Add shipping to the body price and compare totals depending on whether the neede
 3. Cross-check the total weight and load capacity, and the screw diameter and length, against the manual
 4. Compare the total including shipping and the return conditions
 
-Related articles you can also check: the pre-purchase checklist for a monitor riser that fits a laptop stand underneath, the pre-purchase checklist for using a monitor riser together with a laptop, and the checklist for reducing monitor glare.
+Related articles you can also check: [the pre-purchase checklist for a monitor riser that fits a laptop stand underneath](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-laptop-stand-checklist/), [the pre-purchase checklist for using a monitor riser together with a laptop](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-laptop-combo-checklist/), and [the checklist for reducing monitor glare](/sns-affiliate-loop/en/2026/12/13/monitor-glare-reduction-checklist/).
 
 ## Summary
 

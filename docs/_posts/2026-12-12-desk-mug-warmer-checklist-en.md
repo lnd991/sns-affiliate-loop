@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%82%A6%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-In cold seasons or during long hours of working from home, a warm drink is a good cue to take a short break. A desk mug warmer is a small appliance, but if the cup's material or base shape doesn't match, it won't warm properly, or spilled drink can get into the device, so checking before buying matters. For the environment around your desk, the guide for choosing a desk heater, the [desk mat before you buy](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/), and for organizing small items, the [desk organizer before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) are also worth consulting. This article contains affiliate advertising (product links).
+In cold seasons or during long hours of working from home, a warm drink is a good cue to take a short break. A desk mug warmer is a small appliance, but if the cup's material or base shape doesn't match, it won't warm properly, or spilled drink can get into the device, so checking before buying matters. For the environment around your desk, [the guide for choosing a desk heater](/sns-affiliate-loop/en/2026/12/12/desk-heater-selection-checklist/), the [desk mat before you buy](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/), and for organizing small items, the [desk organizer before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) are also worth consulting. This article contains affiliate advertising (product links).
 
 First, put the mug or cup you usually use on the desk and measure the base diameter and material. Product pages often state the compatible cup materials and size range, so compare them with your cup.
 

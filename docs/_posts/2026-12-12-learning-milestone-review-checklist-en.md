@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Study goes on for a long time, and without deciding checkpoints, you lose track of how far you have come and what to do next. If you decide a milestone not just by deadline but also by "what being able to do counts as achieving it", your judgment will not waver at each review. For making plans, see what to check before building a study schedule; for making review a habit, see what to check before starting study reflection; and for keeping records, see what to check before starting a study reflection journal.
+Study goes on for a long time, and without deciding checkpoints, you lose track of how far you have come and what to do next. If you decide a milestone not just by deadline but also by "what being able to do counts as achieving it", your judgment will not waver at each review. For making plans, see [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/); for making review a habit, see [what to check before starting study reflection](/sns-affiliate-loop/en/2026/12/12/learning-mindset-checklist/); and for keeping records, see [what to check before starting a study reflection journal](/sns-affiliate-loop/en/2026/12/12/learning-reflection-journal-checklist/).
 
 Combining small checkpoints that finish in one or two weeks with large ones of one to three months makes them easier to handle. For example, "finish chapter 1 of the material" is a small checkpoint, and "complete one assignment all the way" is a large one. Do not line up many at the start; limiting yourself to three at a time makes clear what you are reviewing.
 

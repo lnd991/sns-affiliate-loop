@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-If you open key switches to lubricate them, add films, or swap springs, you need a tool to separate the top and bottom housings. Prying with your fingers or a thin screwdriver can break the prongs or scratch the housing, so using a switch opener is the basic approach. For planning the whole job see the keyboard lubricant kit checklist; if you are inserting films also read [the switch film checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-film-checklist/), and if you are replacing springs [the switch springs checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-springs-checklist/) to organize the tools you need. This article contains affiliate advertising (product links).
+If you open key switches to lubricate them, add films, or swap springs, you need a tool to separate the top and bottom housings. Prying with your fingers or a thin screwdriver can break the prongs or scratch the housing, so using a switch opener is the basic approach. For planning the whole job see [the keyboard lubricant kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-lubricant-kit-checklist/); if you are inserting films also read [the switch film checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-film-checklist/), and if you are replacing springs [the switch springs checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-springs-checklist/) to organize the tools you need. This article contains affiliate advertising (product links).
 
 Here we organize the items to write down before buying a switch opener.
 
@@ -40,7 +40,7 @@ For price, look at shipping in addition to the product price, whether accessorie
 
 When it arrives, first open one unused switch. Check that the prongs aren't chipped after opening, that the top housing has no scratches or white marks, and that there is no lift when closed. If your keyboard is hot-swappable, insert it into the PCB and type, comparing catching or odd feelings before and after opening. If it doesn't fit, check the return or exchange deadline before opening all your switches.
 
-Related articles: the keyboard PCB cleaner checklist (ingredients, effect on the PCB, switches and connectors, usage, ventilation, and price) and the mouse switch replacement checklist are also worth checking.
+Related articles: [the keyboard PCB cleaner checklist (ingredients, effect on the PCB, switches and connectors, usage, ventilation, and price)](/sns-affiliate-loop/en/2026/12/12/keyboard-pcb-cleaner-checklist/) and [the mouse switch replacement checklist](/sns-affiliate-loop/en/2026/12/12/mouse-switch-replacement-checklist/) are also worth checking.
 
 ## Summary
 

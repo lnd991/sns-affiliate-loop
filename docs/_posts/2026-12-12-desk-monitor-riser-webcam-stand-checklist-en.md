@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20webcam%20
 affiliate_advertiser: "Amazon"
 ---
 
-Placing a webcam stand under a monitor riser frees up more of your desktop. But if the riser isn't tall enough, the camera ends up looking up at your face, and the front edge of the riser can enter the frame and hide the lower half of your face. For checking a stand that raises the screen, see the guide for monitor stands; for the camera side, see the guide for webcam stands; for cabling, the guide for monitor cable trays is also worth a look. This article contains affiliate advertising (product links).
+Placing a webcam stand under a monitor riser frees up more of your desktop. But if the riser isn't tall enough, the camera ends up looking up at your face, and the front edge of the riser can enter the frame and hide the lower half of your face. For checking a stand that raises the screen, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the camera side, see [the guide for webcam stands](/sns-affiliate-loop/en/2026/12/12/webcam-stand-checklist/); for cabling, [the guide for monitor cable trays](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 Before buying, compare the measured dimensions of your monitor, stand, camera, and cables with the riser's specifications.
 

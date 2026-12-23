@@ -40,7 +40,7 @@ Once numbering begins, open the list at month end and look for skipped numbers a
 - Never reuse numbers, and decide how corrections are handled
 - At month end, check for skipped and duplicate numbers, record payment dates, and back up
 
-Also worth reading: how to send invoices and manage copies (pre-send checks and storage steps)
+Also worth reading: [how to send invoices and manage copies (pre-send checks and storage steps)](/sns-affiliate-loop/en/2026/12/15/invoice-sending-and-filing/)
 
 ## References
 

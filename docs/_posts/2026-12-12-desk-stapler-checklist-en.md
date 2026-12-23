@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When putting together invoices, contracts, or documents you'll mail, a stapler binds several sheets of paper. You can find them at stationery stores or online, but it's also a tool prone to mismatches: the staples you bought don't fit the body, thick bundles won't bind, or you choose a staple-free type and then find you can't remove the binding. Before buying, laying out the documents you want to bind and the staples you use on your desk helps reduce the chance of choosing wrong.
 
-First, sort the documents you'll bind by type and count the sheets in the thickest bundle. If you'll organize a storage place for bound documents beforehand, see the desk file holder pre-purchase check; if you'll punch holes and put things in a file, the [hole punch pre-purchase check](/sns-affiliate-loop/en/2026/12/11/hole-punch-checklist/); and for where to keep staples and clips, the desk organizer tray pre-purchase check. This article contains affiliate advertising (product links).
+First, sort the documents you'll bind by type and count the sheets in the thickest bundle. If you'll organize a storage place for bound documents beforehand, see [the desk file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); if you'll punch holes and put things in a file, [the hole punch pre-purchase check](/sns-affiliate-loop/en/2026/12/11/hole-punch-checklist/); and for where to keep staples and clips, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

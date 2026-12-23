@@ -28,13 +28,13 @@ The first ones to learn are operations you use many times a day. Candidates incl
 | Find in document or page | Ctrl+F | Command-F |
 | Switch apps | Alt+Tab | Command-Tab |
 
-On Windows, Alt+Tab switches between open windows, while Command-Tab on Mac switches between apps. To switch between windows of the same app on Mac, use Command-` . The table shows typical examples, so check the actual keys in the official list for your environment.
+On Windows, Alt+Tab switches between open windows, while Command-Tab on Mac switches between apps. To switch between windows of the same app on Mac, use Command-`. The table shows typical examples, so check the actual keys in the official list for your environment.
 
 ## Practice one at a time
 
 If you try five at once, you lose track of what you've learned. Decide on one per week, and use only that operation consciously. Repeating a short task about ten times helps your fingers remember the motion.
 
-Even if you make a mistake, you can undo it if you have the undo key (Ctrl+Z / Command-Z). During practice, it is reassuring to learn these two as a pair. For tips on keeping learning going, see the learning review methods article.
+Even if you make a mistake, you can undo it if you have the undo key (Ctrl+Z / Command-Z). During practice, it is reassuring to learn these two as a pair. For tips on keeping learning going, see [how to keep learning through review](/sns-affiliate-loop/en/2026/12/12/learning-mindset-checklist/).
 
 ## Make a small cheat sheet
 
@@ -52,7 +52,7 @@ If you change keys to your liking from the start, you lose sight of the standard
 
 Even on the same OS, apps sometimes assign keys on their own. Apple's official page also says shortcuts differ by app, and what works in one app may not in another. When you connect a Windows keyboard to a Mac, Alt maps to Option and Ctrl or the Windows key maps to Command (Apple). On a Japanese keyboard, key legends and symbol positions differ from the English layout, so it is less confusing to learn keys by the names shown in menus rather than by the characters.
 
-For learning the shortcuts of a specific app such as video editing all together, see the video editing shortcut checklist.
+For learning the shortcuts of a specific app such as video editing all together, see [the video editing shortcut checklist](/sns-affiliate-loop/en/2026/12/12/video-editing-shortcut-checklist/).
 
 ## When not to use them
 

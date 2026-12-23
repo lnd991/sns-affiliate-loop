@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to improve your typing posture, you may consider a keyboard stand. It can add an angle or change the height, but if it doesn't match the size or weight of your keyboard, it can cause wobbling or slipping. For wrist support see [the palm rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), for angle the keyboard feet checklist, and for under the desk [the keyboard tray checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/). This article contains affiliate advertising (product links).
+When you want to improve your typing posture, you may consider a keyboard stand. It can add an angle or change the height, but if it doesn't match the size or weight of your keyboard, it can cause wobbling or slipping. For wrist support see [the palm rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), for angle [the keyboard feet checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-feet-checklist/), and for under the desk [the keyboard tray checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/). This article contains affiliate advertising (product links).
 
 First, measure your keyboard's width, depth, thickness, and weight. Even if a compatible size is listed, it is safer to add room for the cable to the actual dimensions and also measure your desk's depth.
 
@@ -36,7 +36,7 @@ For size, look not only at whether it fits but also at whether there is enough d
 
 When it arrives, first assemble it without the keyboard and check for wobble. Then put the keyboard on it and confirm it doesn't slide when lightly pushed and doesn't shake when typing. After changing the angle, also check that your wrists aren't bending back too much and your shoulders aren't rising. If it doesn't fit, adjust within the manual's range, and if pain or numbness occurs, stop using it and review your chair height too.
 
-Related articles: [the keyboard tenting stand checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-tenting-stand-checklist/), the keyboard mounting plate checklist, and the microphone windscreen checklist.
+Related articles: [the keyboard tenting stand checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-tenting-stand-checklist/), [the keyboard mounting plate checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-mounting-plate-checklist/), and [the microphone windscreen checklist](/sns-affiliate-loop/en/2026/12/12/webcam-mic-windscreen-checklist/).
 
 ## Summary
 

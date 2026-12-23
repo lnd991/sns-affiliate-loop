@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20time%20tracking&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Time tracking does not last just by pressing a timer. Decide in advance what counts as one entry, which project it belongs to, and what you will use the accumulated numbers for, and you can avoid ending the month with a total and no use for it. For thinking about rates from time, see the pre-introduction check for rate calculation; for reflecting hours in invoices, the checklist before issuing invoices; and for how to make estimates, the pre-introduction check for estimate templates. This article contains affiliate advertising (product links).
+Time tracking does not last just by pressing a timer. Decide in advance what counts as one entry, which project it belongs to, and what you will use the accumulated numbers for, and you can avoid ending the month with a total and no use for it. For thinking about rates from time, see [the pre-introduction check for rate calculation](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/); for reflecting hours in invoices, [the checklist before issuing invoices](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/); and for how to make estimates, [the pre-introduction check for estimate templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/). This article contains affiliate advertising (product links).
 
 First, decide one purpose for tracking. Whether it is the basis for your rate, improving estimate accuracy, keeping a record for billing, or understanding your working hours changes how detailed it needs to be. If there are multiple purposes, focus on one for the first month and add items later; that lasts longer.
 

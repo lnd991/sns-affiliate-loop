@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20slim&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A slim monitor riser has a thin top and a space-saving footprint underneath. Because of that, the structure that carries the weight and the contact area with the desk are limited, so choosing one on looks alone can lead to wobble or sag. Measuring your desk and monitor before buying helps reduce rework after it arrives. For how to raise the screen by placing it on a riser, see the pre-purchase check for monitor stands; for wooden risers, see the pre-purchase check for wooden monitor risers; and for how to decide screen height, see the monitor height adjustment check as well. This article contains affiliate advertising (product links).
+A slim monitor riser has a thin top and a space-saving footprint underneath. Because of that, the structure that carries the weight and the contact area with the desk are limited, so choosing one on looks alone can lead to wobble or sag. Measuring your desk and monitor before buying helps reduce rework after it arrives. For how to raise the screen by placing it on a riser, see [the pre-purchase check for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for wooden risers, see [the pre-purchase check for wooden monitor risers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); and for how to decide screen height, see [the monitor height adjustment check](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

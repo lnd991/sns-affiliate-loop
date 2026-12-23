@@ -46,7 +46,7 @@ For details, see [desk lighting](/sns-affiliate-loop/en/2026/12/09/iteration-089
 
 - When your eyes feel dry, blink consciously.
 - Follow the dosage and instructions for eye drops, and don't just use them more often to mask the problem.
-- If the room feels dry, adjust humidification and ventilation. Change the water and clean the humidifier as the manual says. Room temperature and humidity are covered in the ventilation and room temperature checklist.
+- If the room feels dry, adjust humidification and ventilation. Change the water and clean the humidifier as the manual says. Room temperature and humidity are covered in [the ventilation and room temperature checklist](/sns-affiliate-loop/en/2026/12/12/home-office-ventilation-temperature-checklist/).
 - Review how long you wear contact lenses, and if discomfort continues, see an eye doctor.
 
 Whether it is dry eye is something an eye doctor decides. Don't keep self-treating with over-the-counter drops; see a doctor once.

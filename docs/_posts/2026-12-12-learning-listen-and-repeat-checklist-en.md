@@ -44,7 +44,7 @@ Repeating the same segment easily makes you feel "I got it", so decide in advanc
 
 Look back at the records every week. If you keep getting stuck on the same word, shorten the segment or slow down the speed; if it is too easy, increase the length. On busy days, halve the segment but keep the same steps so you can return smoothly.
 
-As related articles, you can also check what to check before setting up a study environment, what to check before learning through pattern recognition, and what to check for handling a lapse in focus during study.
+As related articles, you can also check [what to check before setting up a study environment](/sns-affiliate-loop/en/2026/12/12/learning-study-environment-checklist/), [what to check before learning through pattern recognition](/sns-affiliate-loop/en/2026/12/12/learning-pattern-recognition-checklist/), and [what to check for handling a lapse in focus during study](/sns-affiliate-loop/en/2026/12/12/learning-mind-wandering-checklist/).
 
 ## Summary
 

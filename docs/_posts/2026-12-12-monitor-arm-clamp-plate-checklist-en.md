@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor arm clamp grips the desktop from above and below. If the desktop is thin, hollow, or has a soft surface, the clamping force concentrates on one point, denting the desktop or shifting the clamp. A clamp reinforcement plate goes in between. But adding a plate increases the effective thickness and can put the clamp jaw out of reach, so match dimensions before buying. For choosing the arm see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for comparing with a freestanding style the monitor stand checklist, and for organizing devices mounted under the desk the under-desk mount checklist.
+A monitor arm clamp grips the desktop from above and below. If the desktop is thin, hollow, or has a soft surface, the clamping force concentrates on one point, denting the desktop or shifting the clamp. A clamp reinforcement plate goes in between. But adding a plate increases the effective thickness and can put the clamp jaw out of reach, so match dimensions before buying. For choosing the arm see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for comparing with a freestanding style the [monitor stand checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and for organizing devices mounted under the desk the [under-desk mount checklist](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/).
 
 ## What to check before adoption
 

@@ -36,7 +36,7 @@ Materials include cloth, mesh and metal, and care differs by product. Check in t
 
 Once installed, first record your voice and compare whether breathy sounds like "pa", "ba" and "pu" are gentler than before. The effect weakens if the filter is too close to your mouth or too far, so change the position little by little and record to check. Also check that the filter isn't touching the microphone and that it doesn't interfere with the cable when you move the arm.
 
-Related articles: Webcam ND filter checks; and [Foot massager checks](/sns-affiliate-loop/en/2026/12/12/foot-massager-checklist/) are also worth reviewing.
+Related articles: [Webcam ND filter checks](/sns-affiliate-loop/en/2026/12/12/webcam-neutral-density-filter-checklist/), and [Foot massager checks](/sns-affiliate-loop/en/2026/12/12/foot-massager-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Losing focus while studying is something that almost always happens. The problem is less the lapse itself than not having decided what to do after it. Without return steps in mind, the flow of closing the textbook and picking up your smartphone simply continues. If you first set up the boundary between work and rest with what to check before starting Pomodoro-style study, and how to spend breaks with what to check before taking study breaks, it becomes easier to judge. If procrastination continues, see also what to check before starting anti-procrastination measures.
+Losing focus while studying is something that almost always happens. The problem is less the lapse itself than not having decided what to do after it. Without return steps in mind, the flow of closing the textbook and picking up your smartphone simply continues. If you first set up the boundary between work and rest with [what to check before starting Pomodoro-style study](/sns-affiliate-loop/en/2026/12/12/learning-pomodoro-checklist/), and how to spend breaks with [what to check before taking study breaks](/sns-affiliate-loop/en/2026/12/12/learning-study-break-checklist/), it becomes easier to judge. If procrastination continues, see also [what to check before starting anti-procrastination measures](/sns-affiliate-loop/en/2026/12/12/learning-procrastination-checklist/).
 
 Handling it is easier to organize if you split it into six parts: notice, return, park it, reduce, tell apart, and record. First write them out in a form you can run for a week.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20shelf&tag
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor riser with shelves raises the screen a little while giving you shelves for speakers, small items, or a laptop. It holds more than a single-tier riser, but each shelf has its own dimensions and load capacity. If you don't decide what you want to put on it first, you get the "it doesn't fit" or "it was too heavy" surprise after delivery. If you only want to adjust screen height, see the pre-purchase checks for a monitor riser; for wiring under the desk, the pre-purchase checks for a monitor cable tray; and for how to think about the height of the screen, see also the pre-purchase checks for a monitor stand. This article contains affiliate advertising (product links).
+A monitor riser with shelves raises the screen a little while giving you shelves for speakers, small items, or a laptop. It holds more than a single-tier riser, but each shelf has its own dimensions and load capacity. If you don't decide what you want to put on it first, you get the "it doesn't fit" or "it was too heavy" surprise after delivery. If you only want to adjust screen height, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for wiring under the desk, [the pre-purchase checks for a monitor cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and for how to think about the height of the screen, see also [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 
@@ -44,7 +44,7 @@ For price, don't compare just the listed price; check the total including shippi
 
 When it arrives, before putting anything on it, check for wobble and levelness when empty. After putting the monitor on, check the screws for looseness, the shelf boards for flexing, and the cables for tension. Also check that you haven't put heavy things on the top tier and that the riser doesn't move when you take things in and out of the shelves. Bundle cables with enough slack to move the screen and keep them from dangling at your feet.
 
-Related articles: the pre-purchase checks for a monitor riser with a fan, the pre-purchase checks for a wooden monitor riser with a drawer, and the pre-purchase checks for a monitor riser with cable management are also worth a look.
+Related articles: [the pre-purchase checks for a monitor riser with a fan](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-fan-checklist/), [the pre-purchase checks for a wooden monitor riser with a drawer](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-drawer-checklist/), and [the pre-purchase checks for a monitor riser with cable management](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-cable-management-checklist/) are also worth a look.
 
 ## Summary
 

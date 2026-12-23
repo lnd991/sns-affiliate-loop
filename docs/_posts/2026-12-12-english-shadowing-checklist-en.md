@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20shadowing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Shadowing is practicing by speaking slightly behind English audio as it plays. Starting without deciding the purpose and method turns it into vaguely following the sound, and makes it hard to tell whether you're improving. To combine with conversation lessons, see [tips for keeping up online English conversation](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/); for an overall study plan, [how to approach qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/); and for keeping a practice record, how to take notes for online learning is also worth a look. This article contains affiliate advertising (product links).
+Shadowing is practicing by speaking slightly behind English audio as it plays. Starting without deciding the purpose and method turns it into vaguely following the sound, and makes it hard to tell whether you're improving. To combine with conversation lessons, see [tips for keeping up online English conversation](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/); for an overall study plan, [how to approach qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/); and for keeping a practice record, [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before starting
 

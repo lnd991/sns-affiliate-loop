@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-With two monitor arms you can arrange screens freely - side by side, one in portrait, and so on. But choosing as if for one can cause problems: sagging under the weight of two, ranges of motion colliding, or the desktop flexing. For choosing a single arm see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for mounting methods the grommet mount checklist, and for the screens the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
+With two monitor arms you can arrange screens freely - side by side, one in portrait, and so on. But choosing as if for one can cause problems: sagging under the weight of two, ranges of motion colliding, or the desktop flexing. For choosing a single arm see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for mounting methods the [grommet mount checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-grommet-checklist/), and for the screens the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
 
 ## What to check before adoption
 

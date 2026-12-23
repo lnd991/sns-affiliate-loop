@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20essay&
 affiliate_advertiser: "Amazon"
 ---
 
-Short-answer and essay questions don't have a single correct answer like multiple-choice ones. Because the score changes with what you write and how far you go, deciding the scope and criteria first matters for the quality of your answer even when you have AI draft or grade it. The basics before using AI for study are covered in what to check before using an AI study assistant for learning, and how to make Q&A cards is covered in the checklist for making flashcards with AI. Here we focus on written answers and check the following six points in order. This article contains affiliate advertising (product links).
+Short-answer and essay questions don't have a single correct answer like multiple-choice ones. Because the score changes with what you write and how far you go, deciding the scope and criteria first matters for the quality of your answer even when you have AI draft or grade it. The basics before using AI for study are covered in [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), and how to make Q&A cards is covered in [the checklist for making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/). Here we focus on written answers and check the following six points in order. This article contains affiliate advertising (product links).
 
 | Item | What to check |
 | --- | --- |
@@ -34,7 +34,7 @@ Before asking AI to produce an answer, list yourself the elements your answer sh
 
 ## Compare the model answer with your own
 
-Don't read the model answer whole and stop at "nice". Make a table by element and line up, one row at a time, what the model has and yours lacks, what differs in order or in where the conclusion sits, and what differs in term usage. Once you see the differences, don't copy the model's sentences; rewrite in your own words. This comparison also connects to how to compare a summary with the original in the checklist for using AI to help with reading comprehension.
+Don't read the model answer whole and stop at "nice". Make a table by element and line up, one row at a time, what the model has and yours lacks, what differs in order or in where the conclusion sits, and what differs in term usage. Once you see the differences, don't copy the model's sentences; rewrite in your own words. This comparison also connects to how to compare a summary with the original in [the checklist for using AI to help with reading comprehension](/sns-affiliate-loop/en/2026/12/12/learning-ai-reading-comprehension-checklist/).
 
 ## Don't take AI grading at face value
 
@@ -45,7 +45,7 @@ AI scores move with wording or with how you ask, even for the same answer. It al
 For gaps found in comparison and grading, add only the missing elements. Adding sentences as they come to mind fills the word count but blurs the point. After adding one, ask yourself which element this sentence corresponds to, and cut it if you can't explain. When there is a length limit, trimming duplicate expressions before adding lets you stay within it without losing content.
 
 ## Recap
-At the end, close AI and reread your answer without looking at anything. Check from the top: does it answer the question, is the conclusion first, do the reasons connect to the conclusion, are the terms right, is there any contradiction, is the length within range. Reading aloud helps you notice meaningless transitions and weak assertions. If an oral format is also coming up, reading the checklist before starting preparation for oral exams and interviews connects directly to practicing speaking with evidence.
+At the end, close AI and reread your answer without looking at anything. Check from the top: does it answer the question, is the conclusion first, do the reasons connect to the conclusion, are the terms right, is there any contradiction, is the length within range. Reading aloud helps you notice meaningless transitions and weak assertions. If an oral format is also coming up, reading [the checklist before starting preparation for oral exams and interviews](/sns-affiliate-loop/en/2026/12/12/learning-oral-exam-checklist/) connects directly to practicing speaking with evidence.
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Fingerprints and dust on a monitor can be hard to remove with a dry cloth alone. Wet wipes are convenient, but if their ingredients do not suit the screen's surface treatment, they can cause discoloration or uneven patches. First check the manual for what may be used on your screen. For screen cleaning liquid see the screen cleaner checklist, for choosing cloths the [cleaning cloth checklist](/sns-affiliate-loop/en/2026/12/12/cleaning-cloth-checklist/), and if you want a complete set the [monitor cleaning kit checklist](/sns-affiliate-loop/en/2026/12/12/monitor-cleaning-kit-checklist/).
+Fingerprints and dust on a monitor can be hard to remove with a dry cloth alone. Wet wipes are convenient, but if their ingredients do not suit the screen's surface treatment, they can cause discoloration or uneven patches. First check the manual for what may be used on your screen. For screen cleaning liquid see the [screen cleaner checklist](/sns-affiliate-loop/en/2026/12/12/screen-cleaner-checklist/), for choosing cloths the [cleaning cloth checklist](/sns-affiliate-loop/en/2026/12/12/cleaning-cloth-checklist/), and if you want a complete set the [monitor cleaning kit checklist](/sns-affiliate-loop/en/2026/12/12/monitor-cleaning-kit-checklist/).
 
 ## What to check before adoption
 

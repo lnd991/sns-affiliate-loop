@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-The advantage of flashcards with diagrams is that you can recall relationships between terms or the flow of a procedure at a glance. On the other hand, a diagram with too many elements uses up review time just deciphering it. Before you start, balance drawing effort against effect with the [drawing flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-drawing-checklist/), check the readability of the diagram itself with the visual aids checklist, and decide how images and text divide roles with the [image flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/); you will save rework later. This article contains affiliate advertising (product links).
+The advantage of flashcards with diagrams is that you can recall relationships between terms or the flow of a procedure at a glance. On the other hand, a diagram with too many elements uses up review time just deciphering it. Before you start, balance drawing effort against effect with the [drawing flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-drawing-checklist/), check the readability of the diagram itself with [the visual aids checklist](/sns-affiliate-loop/en/2026/12/12/learning-visual-aids-checklist/), and decide how images and text divide roles with the [image flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/); you will save rework later. This article contains affiliate advertising (product links).
 
 ## What to check before you start
 

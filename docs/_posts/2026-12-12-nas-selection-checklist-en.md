@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-As work-from-home data grows, leaving it all on one PC feels risky. A NAS (network-attached storage) lets several devices at home use the same storage, so it can serve as a place for backups and sharing. Start by writing out what you will store and who will use it from where, then narrow candidates. For thinking about backup destinations see the [home NAS backup checklist](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/), for how devices connect the [home network diagram checklist](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), and for drives on their own the PC backup drive checklist.
+As work-from-home data grows, leaving it all on one PC feels risky. A NAS (network-attached storage) lets several devices at home use the same storage, so it can serve as a place for backups and sharing. Start by writing out what you will store and who will use it from where, then narrow candidates. For thinking about backup destinations see the [home NAS backup checklist](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/), for how devices connect the [home network diagram checklist](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), and for drives on their own the [PC backup drive checklist](/sns-affiliate-loop/en/2026/12/12/pc-backup-drive-checklist/).
 
 ## What to check before adoption
 
