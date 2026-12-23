@@ -329,3 +329,18 @@
 - サイトマップ `sitemap.xml` を送信済み（送信直後は「取得できませんでした」0件表示＝初回未取得、定期処理で更新される）
 - 2026-12-23の残りクオータでトップページのリクエストを試行したが「割り当て量を超えています」＝**クオータはプロパティではなくアカウント単位**。推し活分のリクエストは次回リセット（本日17時頃）から開始する
 - 推し活の登録順序: トップ → トピック5件 → 記事70件（サイトマップ順）
+
+## 2026-12-23 動画制作の正規パイプライン（重要・全セッション共通）
+
+- 動画は OpenMontage の正規パイプラインで作る。コンポジションは **ExplainerVertical**（`OpenMontage\remotion-composer\src\Root.tsx` id="ExplainerVertical"、1080×1920・30fps）。**横型 Explainer（1920×1080）で作ると不合格**（2026-12-23 ユーザー指摘）。
+- 仕様（`blog-videos\scripts\build_guide_batch.py`）:
+  - ナレーション: Edge TTS（ショート Nanami +8% / ロング Keita +2%）
+  - BGM: 手続き生成（`variation.music_track`）
+  - 字幕: キャプション焼き込み（vertical スタイル・`captionProps`）
+  - キャラクター: シーンごとに presenter overlay（ANIMALS 20種から slug ハッシュで選定、左右交互配置、scale 1.42、口パクは envelope 同期）
+  - props: `themeConfig` + `cuts` + `overlays` + `captions` + `audio`
+  - 間隔: GAP 0.5秒 / TAIL 1.2秒
+- レンダー: `npx remotion render ExplainerVertical <出力.mp4> --props=<props.json>`（remotion-composer 内。`render_queue.py` が一括実行）
+- 関連スクリプト: `build_guide_batch.py`・`render_queue.py`・`build_guide_short_1.py`・`variation.py`・`gen_videos_from_articles.py`
+- 独自の横型 Remotion 実験（LongArticle）は 2026-12-23 に不採用・削除済み。
+- 2026-12-23 時点: 動画は作成せず（ユーザー指示で中止）。
