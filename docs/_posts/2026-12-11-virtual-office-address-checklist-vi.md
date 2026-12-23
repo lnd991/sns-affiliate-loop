@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi làm việc tại nhà, đôi khi bạn ngại hướng dẫn địa chỉ nhà mình cho đối tác. Văn phòng ảo được dùng để ghi địa chỉ hay nhận thư từ, nhưng trước khi đăng ký, điều quan trọng là xác nhận phạm vi sử dụng được. Về sử dụng phòng họp, hãy tham khảo bài kiểm tra trước khi dùng văn phòng cho thuê và phòng họp cho thuê; về ghi nhận hỗ trợ khách hàng, bài hỗ trợ khách hàng khi làm việc tại nhà.
+Khi làm việc tại nhà, đôi khi bạn ngại hướng dẫn địa chỉ nhà mình cho đối tác. Văn phòng ảo được dùng để ghi địa chỉ hay nhận thư từ, nhưng trước khi đăng ký, điều quan trọng là xác nhận phạm vi sử dụng được. Về sử dụng phòng họp, hãy tham khảo [bài kiểm tra trước khi dùng văn phòng cho thuê và phòng họp cho thuê](/sns-affiliate-loop/vi/2026/12/11/rental-office-meeting-checklist/); về ghi nhận hỗ trợ khách hàng, [bài hỗ trợ khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/).
 
 ## Những điểm cần kiểm tra trước khi sử dụng
 

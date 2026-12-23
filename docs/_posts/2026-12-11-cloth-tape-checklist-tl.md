@@ -33,7 +33,7 @@ Bago bumili, pagpasyahan nang sunud-sunod ang mga sumusunod na aytem.
 
 Pagkatapos idikit, pindutin ng daliri ang dulo at tingnan kung hindi ito umaangat. Kapag pinutol sa kamay, tiyakin kung hindi tapik ang gilid ng pagputol; kung tapik, palitan ang direksyon ng pagpupunit sa susunod. Kapag aalisin, hilahin nang dahan-dahan at mababa ang anggulo upang hindi masira ang ibabaw.
 
-Bilang mga kaugnay na artikulo, maaari ring tiyakin ang mga kailangang tingnan bago gumamit ng masking film tape, ang mga kailangang tingnan bago gumamit ng cellophane tape, ang mga kailangang tingnan bago gumamit ng liquid glue, at ang mga kailangang tingnan bago gumamit ng awl.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Masking Film Tape — Mga Kailangang Tingnan Bago Bumili: Ibabaw na Didikitan at Tagal ng Dikit](/sns-affiliate-loop/tl/2026/12/11/masking-film-tape-checklist/), [Cellophane Tape — Mga Kailangang Tingnan Bago Gumamit: mga Bagay na Ididikit at ang Ibabaw na Dudukitan](/sns-affiliate-loop/tl/2026/12/11/cellophane-tape-checklist/), [Liquid Glue — Mga Kailangang Tingnan Bago Bumili: Saklaw ng Paghahid at Paraan ng Pagpapatuyo](/sns-affiliate-loop/tl/2026/12/11/liquid-glue-checklist/), at [Awl — Mga Kailangang Tingnan Bago Bumili: mga Sitwasyon ng Paggamit at Pag-handle sa Dulo](/sns-affiliate-loop/tl/2026/12/11/awl-checklist/).
 
 ## Buod
 

@@ -33,7 +33,7 @@ Bago sumulat, tiyakin ang mga sumusunod.
 
 Kapag natapos nang isulat, bilangin ang mga nakalakip na bagay at itugma sa talaan. Pagtugmain ang address at pangalan ng tatanggap sa envelope. Kung minamadali, magdagdag ng maikling pangungusap na nagpapahiwatig ng pakay bago ipadala.
 
-Bilang kaugnay na artikulo, maaari ring tiyakin ang mga kailangang tingnan bago gumamit ng ringi-sho (dokumento ng panloob na pag-aproba) — pagsusuri sa mga tagapagtibay at mga nakalakip na materyales.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Ringi-sho (Dokumento ng Aprobasyon) — Mga Kailangang Tingnan Bago Isulat: Approver at mga Nakalakip na Dokumento](/sns-affiliate-loop/tl/2026/12/11/ringi-checklist/).
 
 ## Buod
 

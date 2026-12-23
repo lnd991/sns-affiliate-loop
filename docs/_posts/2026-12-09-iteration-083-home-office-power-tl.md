@@ -39,7 +39,7 @@ Iniaayos ang paraan ng pagpili ng suplay ng kuryente at saksakan para sa PC, mon
 - **Kapag bumagsak ang circuit breaker**: Alisin lahat ng kagamitang maaaring sanhi mula sa saksakan, i-reset nang isang beses, at tiyakin ang load habang isahang kinokonekta ang mga kagamitan.
 - **Amoy o deformasyon mula sa saksakan**: Alisin agad ang kagamitan mula sa saksakan at ipasuri sa lisensyadong elektrisyen. Ang sariling pagkukumpuni ay mapanganib.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang pagpalit ng fiber optic line at mga prosesong pampapapelesya sa work-from-home, at ang pagsasaayos ng mga cable sa work-from-home.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Paglipat ng Fiber Line at mga Prosesong Pampagawa sa Work-from-Home — Checklist sa Pagpapalit ng Provider](/sns-affiliate-loop/tl/2026/12/09/home-office-line-switch/) at [Pag-aayos ng mga Cable sa Work-from-Home — Mga Tip para Mapanatiling Ligtas ang Ibabaw ng Lamesa at ang Paa](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/).
 
 ## Buod
 

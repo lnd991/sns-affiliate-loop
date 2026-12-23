@@ -39,7 +39,7 @@ Hindi masasabi nang may katiyakan na pumipigil ang blue light cut sa pagkapagod 
 - Gawing anggulong hindi direktang nagsasalamin sa screen ang ilaw ng desk light
 - Huwag labis na didilimin ang silid; paliitin ang pagkakaiba ng liwanag at dilim sa screen
 
-Tungkol sa kaisipan sa ilaw, tingnan ang [artikulo tungkol sa desk lighting](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/); tungkol sa postura at taas ng screen, tingnan din ang taas ng desk at postura.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Lighting para sa Work-from-Home — Liwanag at Lokasyon na Mabuti sa Mata](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/) at [Taas ng Desk at Posisyon sa Pag-upo — Mga Pagsasaayos na Nagbabawas ng Bigat sa Balikat, Baywang, at Pulso](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 
 ## Mga kailangang pansinin
 

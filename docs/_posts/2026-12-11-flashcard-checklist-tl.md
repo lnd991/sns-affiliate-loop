@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos, i-flip ang mga card at tingnan kung nababalik ang pagkakasunod ayon sa pagkakatali. Kung mahirap ibalik, isunod muna ang mga card bago itali upang matiyak ang pagkakasunod. Kung masikip ang pagsusulat, bawasan ang dami ng isusulat sa bawat card.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang [Memorization Card — Mga Kailangang Tingnan Bago Bumili: Saklaw na Tandaan at Paraan ng Pag-iimbak](/sns-affiliate-loop/tl/2026/12/11/flash-card-checklist/) at ang "Japanese Dictionary — Mga Kailangang Tingnan Bago Bumili: Mga Salitang Hahanapin at Paraan ng Paghahanap".
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Memorization Card — Mga Kailangang Tingnan Bago Bumili: Saklaw na Tandaan at Paraan ng Pag-iimbak](/sns-affiliate-loop/tl/2026/12/11/flash-card-checklist/) at [Japanese Dictionary — Mga Kailangang Tingnan Bago Bumili: mga Salitang Hahanapin at Paraan ng Paghahanap](/sns-affiliate-loop/tl/2026/12/11/japanese-dictionary-checklist/).
 
 ## Buod
 

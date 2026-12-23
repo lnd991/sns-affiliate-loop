@@ -47,7 +47,7 @@ Huwag munang kanselahin ang kasalukuyang linya hanggang matapos ang pagbubukas a
 - Mga kondisyon ng pagkansela ng kasalukuyang linya
 - LAN standard ng PC na gagamitin
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang pagpalit ng fiber optic line at mga prosesong pampapapelesya sa work-from-home, at ang [mga kontra-hakbang sa seguridad ng impormasyon sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-security/).
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Paglipat ng Fiber Line at mga Prosesong Pampagawa sa Work-from-Home — Checklist sa Pagpapalit ng Provider](/sns-affiliate-loop/tl/2026/12/09/home-office-line-switch/) at [Mga Kontra-hakbang sa Seguridad ng Impormasyon sa Work-from-Home — Pinakamababang mga Hakbang na Dapat Pagtaglayin](/sns-affiliate-loop/tl/2026/12/09/home-office-security/).
 
 ## Buod
 

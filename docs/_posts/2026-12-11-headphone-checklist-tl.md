@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, ikonekta ang kagamitan at tiyakin kung may lumalabas na tunog at kung maisusuot ito. Kung hindi makakonekta, balikan ang mga katugmang kagamitan at ang paraan ng koneksyon. Kung hindi angkop ang lugar ng pag-iimbak, ayusin ang lugar ng paglalagyan.
 
-Bilang kaugnay na artikulo, maaari ring sabay-saburing tingnan ang mga kailangang tingnan bago bumili ng conversion adapter — mga terminal na ikakabit at mga katugmang kagamitan, ang [mga kailangang tingnan bago bumili ng graphics tablet — mga katugmang kagamitan at paraan ng koneksyon](/sns-affiliate-loop/tl/2026/12/11/graphics-tablet-checklist/), at ang [mga kailangang tingnan bago bumili ng HDMI splitter — mga kagamitang ikokonekta at mga destinasyon ng output](/sns-affiliate-loop/tl/2026/12/11/hdmi-splitter-checklist/).
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Conversion Adapter — Mga Kailangang Tingnan Bago Bumili: Terminal na Ikakabit at mga Katugmang Kagamitan](/sns-affiliate-loop/tl/2026/12/11/adapter-checklist/), [Graphics Tablet — Mga Kailangang Tingnan Bago Gumamit: mga Katugmang Kagamitan at Paraan ng Koneksyon](/sns-affiliate-loop/tl/2026/12/11/graphics-tablet-checklist/), at [HDMI Splitter — Mga Kailangang Tingnan Bago Gumamit: mga Kagamitang Ikokonekta at mga Destinasyon ng Output](/sns-affiliate-loop/tl/2026/12/11/hdmi-splitter-checklist/).
 
 ## Buod
 

@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, magsulat sa aktwal at tingnan kung madaling isulat at kung kasya ito sa lugar ng paglalagay. Kung mahirap isulat, suriin muli ang saklaw ng isusulat. Kung hindi tugma ang lugar ng paglalagay, ayusin ang paglalagyan.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng ring notebook, compass, drawing paper, at curve ruler — mga bagay tungkol sa pagsusulat at pagguhit.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Ring Notebook — Mga Kailangang Tingnan Bago Gumamit: Nilalamang Isusulat at Paraan ng Pagbukas](/sns-affiliate-loop/tl/2026/12/11/ring-notebook-checklist/), [Compass — Mga Kailangang Tingnan Bago Gumamit: Bubuuing Bilog at Lugar ng Paglalagay](/sns-affiliate-loop/tl/2026/12/11/compass-checklist/), [Drawing Paper — Mga Kailangang Tingnan Bago Bumili: Ano ang Iguguhit at Kapal ng Papel](/sns-affiliate-loop/tl/2026/12/11/drawing-paper-checklist/), at [Curve Ruler — Mga Kailangang Tingnan Bago Gumamit: Paraan ng Pagdidikit at Pag-aalaga](/sns-affiliate-loop/tl/2026/12/11/curve-ruler-checklist/).
 
 ## Buod
 

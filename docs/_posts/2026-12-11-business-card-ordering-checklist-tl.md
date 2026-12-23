@@ -39,7 +39,7 @@ Kapag gumagawa ng data na isusumite, tiyakin ang mga sumusunod. Sa mga titik at 
 
 Kapag ipinapakita ang data para sa proof, tiyakin ang pagbaybay ng pangalan, paraan ng pakikipag-ugnayan, at kagawaran isa-isang titik bago ilimbag. Kapag kinakailangan ang pagwawasto, ipaalam nang maaga sa saklaw na hindi makakaapekto sa deadline ng paghahatid. Sa natanggap na business card, gamitin pagkatapos tiyakin ang nakasulat na impormasyon at ang resulta. Ang mga paraan ng pakikipag-ugnayan at iba pang nakasulat sa business card ay maaaring kabilang sa personal na impormasyon, kaya mag-ingat sa paghawak sa pag-iimbak at pagtatapon. Para sa kaisipan sa personal na impormasyon, makatutulong din ang mga dokumento ng Personal Information Protection Commission ng Japan.
 
-Bilang mga kaugnay na artikulo, maaari ring tiyakin ang mga hakbang sa pag-order ng online printing — paghahanda ng data ng orihinal at mga bagay na titingnan, at ang mga hakbang sa pag-order ng data entry outsourcing — pagsusuri sa saklaw ng gawain at paraan ng pagsasagawa.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Online Printing — Mga Hakbang sa Pag-order: Paghahanda ng Data ng Orihinal at Mga Bagay na Titingnan](/sns-affiliate-loop/tl/2026/12/11/online-printing-checklist/) at [Data Entry Outsourcing — Mga Hakbang sa Pag-order: Pagsusuri sa Saklaw ng Gawain at Paraan ng Pagsasagawa](/sns-affiliate-loop/tl/2026/12/11/data-entry-outsourcing-checklist/).
 
 ## Buod
 

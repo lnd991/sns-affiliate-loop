@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "椅墊選購前確認 — 尺寸與地板材質的檢查"
-description: "選購椅墊前，整理尺寸、地板材質、椅子移動、擺放位置與價格條件の確認步驟。"
+description: "選購椅墊前，整理尺寸、地板材質、椅子移動、擺放位置與價格條件的確認步驟。"
 category: desk
 translation_key: chair-mat-checklist
 lang: zh-TW

@@ -27,7 +27,7 @@ Una, itakda ang mga sumusunod.
 | Kapaligiran | Makakakuha ba ng tahimik na lugar at matatag na kapaligiran ng komunikasyon |
 | Kagamitan | Tiyakin ba ang paggana ng microphone at speaker (o headset) |
 
-Para sa paraan ng pagsusuri ng audio, maaari ring tingnan ang pagsusuri ng audio sa web meeting.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pagsusuri sa Tunog sa Web Meeting — Mga Hakbang sa Pagtukoy ng Dahilan ng Mahirap Marinig](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/).
 
 ## Pagsusuri habang naka-session
 

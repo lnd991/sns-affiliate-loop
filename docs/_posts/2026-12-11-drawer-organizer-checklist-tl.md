@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos bumili, ilagay ang mga maliliit na bagay at tingnan kung madaling kunin at kung kasya ito sa drawer. Kung mahirap kunin, balikan ang saklaw ng mga maliliit na bagay na ilalagay. Kung hindi tugma ang laki, ayusin ang lugar kung saan ilalagay.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng letter case — mga sulat na ilalagay at lugar ng paglalagay, ang mga kailangang tingnan bago bumili ng under-monitor storage — mga maliliit na bagay na ilalagay at taas, at ang mga kailangang tingnan bago bumili ng under-desk storage — pagkakaabala sa mga paa at paraan ng paghila.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Letter Case — Mga Kailangang Tingnan Bago Bumili: mga Koreong Ilalagay at Lugar ng Paglalagay](/sns-affiliate-loop/tl/2026/12/11/letter-case-checklist/), [Under-Monitor Storage — Mga Kailangang Tingnan Bago Gumamit: Mga Maliliit na Bagay na Ilalagay at Taas](/sns-affiliate-loop/tl/2026/12/11/under-monitor-storage-checklist/), at [Under-Desk Storage — Mga Kailangang Tingnan Bago Gumamit: Paghadlang sa Mga Binti at Paraan ng Paglabas ng Drawer](/sns-affiliate-loop/tl/2026/12/11/under-desk-storage-checklist/).
 
 ## Buod
 

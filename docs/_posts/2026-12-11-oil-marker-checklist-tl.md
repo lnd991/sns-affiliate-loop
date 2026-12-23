@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Para sa paglalagay ng marka sa mga dokumento o kasangkapan, maaaring isaalang-alang ang paggamit ng oil-based marker. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na bibigyan ng marka at ang lugar ng paglalagyan. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng highlighter at ng ballpoint pen.
+Para sa paglalagay ng marka sa mga dokumento o kasangkapan, maaaring isaalang-alang ang paggamit ng oil-based marker. Bago pumili, mahalagang tiyakin ang saklaw ng mga bagay na bibigyan ng marka at ang lugar ng paglalagyan. Para sa mga kaugnay na pagsusuri, makatutulong ang [mga kailangang tingnan bago gumamit ng highlighter](/sns-affiliate-loop/tl/2026/12/11/highlighter-checklist/) at ng [ballpoint pen](/sns-affiliate-loop/tl/2026/12/11/ballpoint-pen-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

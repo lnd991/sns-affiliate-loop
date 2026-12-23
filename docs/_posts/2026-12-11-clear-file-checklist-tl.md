@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, ipasok ang mga dokumento at tingnan kung madaling magpasok at maglabas at kung madaling mahanap gamit ang label. Kung mahirap ipasok, balikan kung tugma ang laki ng mga dokumento sa pocket. Kung mahirap mahanap, ayusin ang paraan ng paglagay ng label.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago gumamit ng pocket file, ang mga kailangang tingnan bago gumamit ng letter file, at ang mga kailangang tingnan bago gumamit ng hanging file.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pocket File — Mga Kailangang Tingnan Bago Gumamit: Bilang ng Poket at Paraan ng Pagkuha](/sns-affiliate-loop/tl/2026/12/11/pocket-file-checklist/), [Letter File — Mga Kailangang Tingnan Bago Bumili: mga Dokumentong Ilalagay at mga Divider](/sns-affiliate-loop/tl/2026/12/11/letter-file-checklist/), at [Hanging File — Mga Kailangang Tingnan Bago Bumili: Posisyon ng Tab at Pagkatugma sa Drawer](/sns-affiliate-loop/tl/2026/12/11/hanging-file-checklist/).
 
 ## Buod
 

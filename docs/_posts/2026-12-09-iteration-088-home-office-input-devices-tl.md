@@ -41,7 +41,7 @@ Ang split keyboard at mga ergonomikong hugis ay maaaring tumagal bago masanayan.
 - Ang wrist rest ay dapat sumuporta hanggang sa hindi mataas ang pulso, at hindi ito dapat dikdikan nang mariin.
 - Ilagay ang mouse sa mismong tabi ng keyboard, sa posisyong nagagamit ito habang nakabukas ang balikat.
 
-Ang paraan ng pagpili ng wrist rest ay tinatalakay nang detalyado sa [artikulo tungkol sa desk mat at wrist rest](/sns-affiliate-loop/tl/2026/12/09/home-office-wrist-rest/), at ang taas ng desk at postura naman sa artikulo tungkol sa taas ng desk at postura.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Mat at Wrist Rest — Paraan ng Pagpili ng mga Kagamitang Sumusuporta sa Pulso](/sns-affiliate-loop/tl/2026/12/09/home-office-wrist-rest/) at [Taas ng Desk at Posisyon sa Pag-upo — Mga Pagsasaayos na Nagbabawas ng Bigat sa Balikat, Baywang, at Pulso](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 
 ## Pagrepaso sa mga setting
 

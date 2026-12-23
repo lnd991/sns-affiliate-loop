@@ -51,7 +51,7 @@ Kapag hindi bumili muna ng mga gamit sa pag-iimbak kundi sumukat muna ng laki ng
 
 Huwag piliting maging perpekto ang pagkakaayos; unahin ang pagpapanatili ng kalagayang madaling simulan ang trabaho.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang desk chair at ergonomics sa work-from-home — ginhawa sa pag-upo at pag-iingat sa katawan.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Chair at Ergonomics para sa Work-from-Home — Ginhawa sa Pag-upo at Pag-aalaga sa Katawan](/sns-affiliate-loop/tl/2026/12/09/iteration-091-home-office-chair/).
 
 ## Buod
 

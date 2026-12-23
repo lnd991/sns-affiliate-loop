@@ -45,7 +45,7 @@ Sa araw, magagamit ang likas na liwanag mula sa bintana, ngunit kapag diretso tu
 
 Kahit naayos ang ilaw, ang matagal at tuloy-tuloy na gawain ay humahantong sa pagkapagod. Kung maglalagay ng pahinga na tumitingin sa malayo nang humigit-kumulang 20 segundo tuwing 20 minuto, mas madaling mapalitan ang tensyon ng mata. Mahalaga ring kamuhing isipan ang hindi pagbawas ng pagkurap. Kung nagpapatuloy ang pagkapagod o pananakit ng mata, huwag magpasya sa ilaw lamang; kumonsulta sa pasilidad medikal.
 
-Bilang kaugnay na paksa, tingnan din ang [blue light at pangangalaga ng mata](/sns-affiliate-loop/tl/2026/12/09/home-office-blue-light/) at ang taas ng desk at postura.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pagkapagod ng Mata sa Work-from-Home — Blue Light Cut at Paraan ng Pagtingin sa Screen](/sns-affiliate-loop/tl/2026/12/09/home-office-blue-light/) at [Taas ng Desk at Posisyon sa Pag-upo — Mga Pagsasaayos na Nagbabawas ng Bigat sa Balikat, Baywang, at Pulso](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 
 Bilang kaugnay na artikulo, maaari ring sabayang tingnan ang [desk chair at ergonomics para sa work-from-home — ginhawa sa pag-upo at pag-aalaga sa katawan](/sns-affiliate-loop/tl/2026/12/09/iteration-091-home-office-chair/).
 

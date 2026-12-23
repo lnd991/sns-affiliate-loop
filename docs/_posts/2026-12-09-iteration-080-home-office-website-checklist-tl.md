@@ -40,7 +40,7 @@ Kung ipagkakatiwala ang paggawa, kumpirmahin nang maaga ang mga produkto (bilang
 
 Bago ilathala, kumpirmahin ang contact, ang mga patay na link, ang sira ng pagpapakita, at ang pagpapakita sa smartphone; pagkatapos ilathala, itakda ang pag-update ng impormasyon at ang pagpapanatili. Kahit sariling gagawin, kumpirmahin ang palatandaan ng karapatan at ang awtoridad ng paggamit, at huwag muling i-publish ang mga teksto, larawan, at materyales na walang awtoridad.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang [invoice at invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/) at ang pagbuo at paghila ng mamimili na pahina ng HP para sa side job.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Invoice at ang Invoice System — Checklist sa Aktwal na Gawain ng mga Freelancer](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/) at [Paggawa ng Website at Pahina ng Pag-akit ng mga Bisita para sa Side Job — Paraan ng Pagbuo ng Pangunahing Lugar ng Pagpapadala ng Impormasyon](/sns-affiliate-loop/tl/2026/12/09/home-office-hp/).
 
 ## Buod
 

@@ -70,13 +70,13 @@ Ngoài input, nếu trộn 1 output như đọc thành tiếng・viết thì d�
 
 Thời gian, thay vì gom vào ngày có hứng, hãy đặt 10 phút vào cùng khung giờ mỗi ngày. Gắn ngay sau một thói quen đã có thì khó quên hơn.
 
-Vì ngày bận, cũng quyết "nơi quay lại" là "tối thiểu đến đây". Một trong ba: giải 1 câu, nghe 1 phút âm thanh, kiểm tra 3 từ vựng. Nghỉ 1 ngày thì hôm sau chỉ làm nửa, tránh để trống 2 ngày liền. Khi muốn biến kỹ năng nghe thành thói quen, hãy tham khảo bài kiểm tra trước khi bắt đầu thói quen nghe tiếng Anh, còn khi muốn tiếp tục luyện nói bằng ứng dụng hãy tham khảo bài luyện nói bằng ứng dụng hội thoại tiếng Anh.
+Vì ngày bận, cũng quyết "nơi quay lại" là "tối thiểu đến đây". Một trong ba: giải 1 câu, nghe 1 phút âm thanh, kiểm tra 3 từ vựng. Nghỉ 1 ngày thì hôm sau chỉ làm nửa, tránh để trống 2 ngày liền. Khi muốn biến kỹ năng nghe thành thói quen, hãy tham khảo bài kiểm tra trước khi bắt đầu thói quen nghe tiếng Anh, còn khi muốn tiếp tục luyện nói bằng ứng dụng hãy tham khảo [bài luyện nói bằng ứng dụng hội thoại tiếng Anh](/sns-affiliate-loop/vi/2026/12/11/english-app-practice-habit/).
 
 ## Bản ghi ngắn, chỉ điều chỉnh mỗi tuần một lần
 
 Ghi chỉ: ngày, việc đã làm, 1 điều làm được, 1 chỗ vấp, 1 việc làm tiếp. Cố viết dài thì không bền nên 1 dòng là đủ.
 
-Mỗi tuần một lần nhìn lại, chỉ đổi 1 trong các điều sau. Tăng lượng, đổi tài liệu, đổi khung giờ. Thu hẹp còn 1 thì sau này đánh giá được điều gì có tác dụng. Nếu đang học khóa trực tuyến, trình tự của bài tái khởi động sau khi bỏ dở khóa học trực tuyến cũng dùng được theo cùng cách.
+Mỗi tuần một lần nhìn lại, chỉ đổi 1 trong các điều sau. Tăng lượng, đổi tài liệu, đổi khung giờ. Thu hẹp còn 1 thì sau này đánh giá được điều gì có tác dụng. Nếu đang học khóa trực tuyến, trình tự của [bài tái khởi động sau khi bỏ dở khóa học trực tuyến](/sns-affiliate-loop/vi/2026/12/15/online-course-restart/) cũng dùng được theo cùng cách.
 
 ## Dùng bài thi・chứng chỉ như điểm qua đường
 
@@ -92,7 +92,7 @@ Hiệp hội Kiểm tra tiếng Anh Nhật Bản hướng dẫn nhiều kỳ thi
 - Bản ghi để 1 dòng, mỗi tuần một lần chỉ điều chỉnh 1 trong lượng・tài liệu・khung giờ
 - Dùng kỳ thi như điểm qua đường, quyết hạn rồi mới đăng ký
 
-Đọc thêm: Tái khởi động sau khi bỏ dở đọc sách — đọc lại từ 1 quyển・10 phút.
+Đọc thêm: [Tái khởi động sau khi bỏ dở đọc sách — đọc lại từ 1 quyển・10 phút](/sns-affiliate-loop/vi/2026/12/15/reading-restart/).
 
 ## Tài liệu tham khảo
 

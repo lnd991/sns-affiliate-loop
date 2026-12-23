@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, ilagay sa napiling lugar at tiyakin kung nagkakakonekta ito sa kagamitang gagamitin. Kung hadlang ang kable, ayusin ang lagayan ng mga kable. Pagkatapos gamitin, ibalik ito sa lugar ng pag-iimbak.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng security camera, document camera, projector, trackball, ring light, at external DVD drive — mga bagay tungkol sa lugar ng paglalagay at paraan ng pagkonekta.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Security Camera — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagay at Paraan ng Koneksyon](/sns-affiliate-loop/tl/2026/12/11/security-camera-checklist/), [Document Camera — Mga Kailangang Tingnan Bago Bumili: Lugar ng Paglalagay at Paraan ng Pagkonekta](/sns-affiliate-loop/tl/2026/12/11/document-camera-checklist/), [Projector — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagay at Paraan ng Pagkonekta](/sns-affiliate-loop/tl/2026/12/11/projector-checklist/), [Trackball — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagyan at Paraan ng Koneksyon](/sns-affiliate-loop/tl/2026/12/11/trackball-checklist/), [Ring Light — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagay at Paraan ng Pag-adjust ng Liwanag](/sns-affiliate-loop/tl/2026/12/11/ring-light-checklist/), at [External DVD Drive — Mga Kailangang Tingnan Bago Gumamit: Uri ng Disk na Babasahin at Paraan ng Koneksyon](/sns-affiliate-loop/tl/2026/12/11/external-dvd-drive-checklist/).
 
 ## Buod
 

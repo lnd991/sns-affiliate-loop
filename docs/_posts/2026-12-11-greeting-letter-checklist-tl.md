@@ -23,7 +23,7 @@ Bago harapin ang stationery, isulat ang mga sumusunod na anim na aytem at pagpap
 | Bagay na titingnan | Ano ang dapat tiyakin |
 | --- | --- |
 | Saklaw ng mga isusulat | Piliin ang mga panahong angkop na salita tulad ng pagbati ayon sa panahon, mga balita sa sariling kalagayan, pangunahing paksa, at pananalita sa pagtatapos, at pagpapasyahan ang mga talatang lalaktawan ayon sa ugnayan sa tatanggap |
-| Paraan ng pagsulat ng pangalan ng tatanggap | Tiyakin ang pagkakasunod ng pangalan ng kompanya, departamento, katungkulan, at buong pangalan; piliin ang paggalang na panawagan (様／御中) ayon kung para sa indibidwal o korporasyon; at pagsamahin ito sa sobre at sa teksto |
+| Paraan ng pagsulat ng pangalan ng tatanggap | Tiyakin ang pagkakasunod ng pangalan ng kompanya, departamento, katungkulan, at buong pangalan; piliin ang paggalang na panawagan (Sama para sa indibidwal, Onchū para sa korporasyon); at pagsamahin ito sa sobre at sa teksto |
 | Panahon ng pagpapadala | Dahil hindi natural ang pagbati ayon sa panahon kapag lumampas na ang panahon nito, ikumpara ang gabay sa panahon at ang siksikang panahon ng tatanggap, at ihanda rin ang isang pangungusap na idi-dugtong kung mahuhuli |
 | Kung lilimbag o hindi | Pagpapasyahan kung isusulat sa kamay o lilimbag, ang posisyon ng pangalan ng nagpadala at petsa, ang kulay ng stationery at panulat, at kung ang pangalan ng tatanggap lamang ang isusulat sa kamay |
 | Paraan ng pagpapadala | Itugma sa kaugalian ng tatanggap kung ipapadala sa koreo, postcard, o email, at kung may mga kakalakip, gumawa ng listahan ng mga ito |

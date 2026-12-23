@@ -40,11 +40,11 @@ Kệ sách dễ chọn theo "chứa được bao nhiêu cuốn", nhưng vách t�
 
 ## Tìm chỉ số tải trọng
 
-Trước hết xác nhận kiểu máy kệ sách. Kiểu máy còn lại trên nhãn sau vách tầng hay vách sau, hoặc chứng từ mua. Biết kiểu máy thì tra tải trọng của sản phẩm đó ở hướng dẫn hay bảng thông số. Quan trọng là không áp con số của sản phẩm khác có hình dạng giống. Nếu không thấy chỉ số, đừng tự phán đoán từ chất liệu hay kích thước mà hỏi hỗ trợ nhà sản xuất. Kệ sách cũ hay được tặng thường không có chứng từ, xử lý đặc biệt cẩn thận. Trục so sánh trước khi mua được tổng hợp trong bài Xác nhận trước khi đưa kệ sách vào sử dụng.
+Trước hết xác nhận kiểu máy kệ sách. Kiểu máy còn lại trên nhãn sau vách tầng hay vách sau, hoặc chứng từ mua. Biết kiểu máy thì tra tải trọng của sản phẩm đó ở hướng dẫn hay bảng thông số. Quan trọng là không áp con số của sản phẩm khác có hình dạng giống. Nếu không thấy chỉ số, đừng tự phán đoán từ chất liệu hay kích thước mà hỏi hỗ trợ nhà sản xuất. Kệ sách cũ hay được tặng thường không có chứng từ, xử lý đặc biệt cẩn thận. Trục so sánh trước khi mua được tổng hợp trong bài [Xác nhận trước khi đưa kệ sách vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/bookshelf-checklist/).
 
 ## Đọc tách tải trọng tổng và mỗi vách tầng
 
-Tải trọng không nhất thiết là một con số. Thông tin sản phẩm rack tải trọng cao của Sanwa Supply được hướng dẫn "mỗi vách tầng 50kg, tải trọng tổng 200kg (khi dùng chung bánh xe, chân chỉnh)". Giới hạn mỗi vách tầng và giới hạn cả kệ là con số khác. Đừng quyết là "giới hạn 1 tầng × số tầng là ổn", xác nhận cả tổng lượng. Nếu con số đổi theo điều kiện, đọc đến điều kiện đó. Cũng có khi mặt trên hay ngăn kéo có giới hạn riêng. Cách đọc với rack chứa tham khảo thêm Xác nhận tải trọng rack chứa.
+Tải trọng không nhất thiết là một con số. Thông tin sản phẩm rack tải trọng cao của Sanwa Supply được hướng dẫn "mỗi vách tầng 50kg, tải trọng tổng 200kg (khi dùng chung bánh xe, chân chỉnh)". Giới hạn mỗi vách tầng và giới hạn cả kệ là con số khác. Đừng quyết là "giới hạn 1 tầng × số tầng là ổn", xác nhận cả tổng lượng. Nếu con số đổi theo điều kiện, đọc đến điều kiện đó. Cũng có khi mặt trên hay ngăn kéo có giới hạn riêng. Cách đọc với rack chứa tham khảo thêm [Xác nhận tải trọng rack chứa](/sns-affiliate-loop/vi/2026/12/15/storage-rack-load-limit/).
 
 ## Ước lượng độ nặng sách đặt lên theo từng tầng
 

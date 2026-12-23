@@ -18,7 +18,7 @@ affiliate_advertiser: "Amazon"
 
 ## 確認外包的前提
 
-首先，釐清發包工作的目的與成果物。關於首頁的製作與改善，可參考副業的 HP 製作前應確認的事項；關於內容企劃，可參考內容行銷的進行方式。接案一方的做法則在副業的開始方式中說明。
+首先，釐清發包工作的目的與成果物。關於首頁的製作與改善，可參考[副業的 HP 製作前應確認的事項](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-141-home-office-hp/)；關於內容企劃，可參考[內容行銷的進行方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-132-home-office-content-marketing/)。接案一方的做法則在[副業的開始方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-118-home-office-side-business/)中說明。
 
 ## 發包前整理的項目
 
@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 ## 進行中的確認
 
-製作開始後，在每個階段確認成果物，並在期限內傳達是否需要修改。若發生追加作業，先確認對費用與交期的影響再委託。交易與紀錄的整理可參考自由工作者的費用列報與請款手續。
+製作開始後，在每個階段確認成果物，並在期限內傳達是否需要修改。若發生追加作業，先確認對費用與交期的影響再委託。交易與紀錄的整理可參考[自由工作者的費用列報與請款手續](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)。
 
 ## 總結
 

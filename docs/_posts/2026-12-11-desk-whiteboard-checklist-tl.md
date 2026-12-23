@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, tiyakin kung pumapasok ito sa lugar ng paglalagay at kung angkop ang posisyon sa pagsusulat. Kung nakakabalakid, ayusin ang lugar ng paglalagay. Kung mahirap sumulat, balikan ang anggulo ng pagkakalagay.
 
-Bilang kaugnay na artikulo, maaari ring tiyakin ang mga kailangang tingnan bago gumamit ng whiteboard eraser — pagtiyak sa bahaging pambura at sa pag-aalaga.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pagsusuri Bago Gumamit ng Whiteboard Eraser — Pagkumpirma sa Pampunasing Bahagi at Pag-aalaga](/sns-affiliate-loop/tl/2026/12/11/whiteboard-eraser-checklist/).
 
 ## Buod
 

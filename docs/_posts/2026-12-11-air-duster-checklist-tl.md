@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, punasan kung may natirang dumi sa paligid. Kung bumabalik ang alikabok, mag-vacuum nang bahagya bago bumuga. Kapag natanggal ang nozzle, isaksak muli ito bago gamitin.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng awl — mga sitwasyong gagamitan nito at pag-handle sa dulo nito.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Awl — Mga Kailangang Tingnan Bago Bumili: mga Sitwasyon ng Paggamit at Pag-handle sa Dulo](/sns-affiliate-loop/tl/2026/12/11/awl-checklist/).
 
 ## Buod
 

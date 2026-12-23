@@ -41,7 +41,7 @@ Ang filter ay epektibo sa tingin mula sa malayong upuan, ngunit may limitasyon k
 - Kapag labis na itinaas ang liwanag ng screen, mas nagiging madali ang pagsisipyat
 - Maaaring mahirapang magsara ang laptop na PC dahil sa kapal ng filter
 
-Tungkol sa lokasyon ng screen at ilaw, tingnan ang [artikulo tungkol sa desk lighting](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/); tungkol naman sa mga hakbang sa panig ng network, tingnan din ang artikulo tungkol sa seguridad ng Wi-Fi.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Lighting para sa Work-from-Home — Liwanag at Lokasyon na Mabuti sa Mata](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/) at [Pagse-set up ng Seguridad ng Home Wi-Fi — 5 na Punto ng Kontra-hakbang](/sns-affiliate-loop/tl/2026/12/09/home-wifi-security/).
 
 ## Buod
 

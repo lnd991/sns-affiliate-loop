@@ -38,7 +38,7 @@ Ang trabaho sa bahay sa work-from-home o side job ay maaaring magkaroon ng iba p
 - **Kapaligiran at stress**: Isama ang kapaligiran sa bahay (tingnan din ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)) at ang pamamahala ng stress at tiyakin ang kapaligiran upang mabawasan ang stress.
 - **Trabaho at kagalingan**: Isama ang disenyo ng trabaho (tingnan din ang [produktibidad at kalidad sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-123-home-office-productivity/)) at ang kagalingan at panatilihin ang balanse ng produktibidad at kalusugan.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang pagpapanatili ng motibasyon sa work-from-home at ang [pamamahala ng kalidad sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-quality/).
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pagpapanatili ng Motivation sa Work-from-Home — Mekanismo ng Pagpapanatili ng Sigla](/sns-affiliate-loop/tl/2026/12/09/home-office-motivation/) at [Pamamahala ng Kalidad sa Work-from-Home — Pamantayan at Beripikasyon sa Pangangalaga ng mga Resulta](/sns-affiliate-loop/tl/2026/12/09/home-office-quality/).
 
 ## Buod
 

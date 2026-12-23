@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, i-ipit ang mga dokumento at tiyakin kung madali ang pagsasama-sama at kung kasya ito sa lugar ng paglalagyan. Kung mahirap isama, balikan ang saklaw ng mga dokumentong isasama. Kung mahirap alisin, balikan ang paraan ng pag-alis.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng paper clip — mga dokumentong isasama at lugar ng paglalagyan, at ang mga kailangang tingnan bago bumili ng paperweight — mga dokumentong pagsasapin at lugar ng paglalagyan.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Paper Clip — Mga Kailangang Tingnan Bago Bumili: Mga Dokumentong Bubundahin at Lugar ng Paglalagay](/sns-affiliate-loop/tl/2026/12/11/paper-clip-checklist/) at [Paperweight — Mga Kailangang Tingnan Bago Bumili: Dokumentong Pipigilin at Lugar ng Paglalagay](/sns-affiliate-loop/tl/2026/12/11/paperweight-checklist/).
 
 ## Buod
 

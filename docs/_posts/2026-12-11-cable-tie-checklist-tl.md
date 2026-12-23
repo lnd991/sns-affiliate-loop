@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, buklurin ang mga cable at tingnan kung nakakabit nang hindi labis na mahigpit at kung kasya sa lugar ng paglalagay. Kung labis ang higpit, balikan ang lakas ng pagkakatali. Kung sobra ang haba, ayusin ang puwesto ng pagputol.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago gumamit ng mouse bungee at ang [mga kailangang tingnan bago gumamit ng card ring](/sns-affiliate-loop/tl/2026/12/11/card-ring-checklist/).
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Mouse Bungee — Mga Kailangang Tingnan Bago Bumili: Kable na Ibibihin at Lugar ng Paglalagyan](/sns-affiliate-loop/tl/2026/12/11/mouse-bungee-checklist/) at [Card Ring — Mga Kailangang Tingnan Bago Bumili: mga Card na Bubuklurin at ang Diametro](/sns-affiliate-loop/tl/2026/12/11/card-ring-checklist/).
 
 ## Buod
 

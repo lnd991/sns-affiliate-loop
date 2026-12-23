@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, tiyakin kung kaya itong ilagay sa lugar ng paglalagyan at kung hindi abala ang cable. Kung hindi tugma ang laki, balikan ang posisyon ng paglalagyan. Kung walang lugar ng pag-iimbak, ayusin ang lugar ng paglalagyan.
 
-Bilang kaugnay na artikulo, maaari ring sabay-saburing tingnan ang mga kailangang tingnan bago bumili ng desk mirror — lugar ng paglalagyan at laki, at ang mga kailangang tingnan bago bumili ng trackpad — lugar ng paglalagyan at saklaw ng pagpapatakbo.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Mirror — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagay at Laki](/sns-affiliate-loop/tl/2026/12/11/desk-mirror-checklist/) at [Trackpad — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagyan at Saklaw ng Paggalaw](/sns-affiliate-loop/tl/2026/12/11/trackpad-checklist/).
 
 ## Buod
 
