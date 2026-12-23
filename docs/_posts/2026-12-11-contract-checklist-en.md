@@ -38,6 +38,8 @@ After storing it, put a label with the other party's name and the contract date 
 - Once stored, record the place with a label and a register, and open it to confirm the appendices are in the same set
 - Keep paper and electronic copies under the same name, and decide which is the original
 
+Related articles: [Checking how long to keep receipts and how to organize them — keeping them by type](/sns-affiliate-loop/en/2026/12/15/receipt-retention-period/), [How to keep a work log — turning daily records into something you can use later](/sns-affiliate-loop/en/2026/12/15/work-record-diary/), [How to store paper receipts — organizing by date and checking retention periods](/sns-affiliate-loop/en/2026/12/15/receipt-paper-storage/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

@@ -36,7 +36,9 @@ To keep the impact on your work small, proceed in the following order.
 3. Prepare recovery means such as a repair drive in case problems occur
 4. If you are using an OS whose support is ending soon, check the requirements of the migration destination first
 
-As related reading, please also refer to Home-office PC backup and recovery and Checking the PC requirements for video editing.
+For related reading, see also [Home-office PC backup and recovery](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/) and [Checking the PC requirements for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/).
+
+As related articles, you can also check [Laptop or desktop PC for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-078-home-office-pc-choice/) and [Home-office PC maintenance](/sns-affiliate-loop/en/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Summary
 

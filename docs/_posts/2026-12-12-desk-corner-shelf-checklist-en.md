@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20corner%20shelf&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-The corner of a desk is a place where documents and small items pile up easily, yet it is harder to use than the center of the desk top. A corner shelf is a tool that adds vertical storage by putting a shelf in that corner, but if you misjudge the size and weight, the desk top gets narrower or the whole shelf tilts. If you are thinking about desktop storage as a whole, see the desk shelf pre-purchase check; for sorting small items, the desk organizer tray pre-purchase check; and for raising the screen, the laptop riser pre-purchase check. Here we explain, in order, the six items you should write down on paper before buying. This article contains affiliate advertising (product links).
+The corner of a desk is a place where documents and small items pile up easily, yet it is harder to use than the center of the desk top. A corner shelf is a tool that adds vertical storage by putting a shelf in that corner, but if you misjudge the size and weight, the desk top gets narrower or the whole shelf tilts. If you are thinking about desktop storage as a whole, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for sorting small items, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and for raising the screen, [the laptop riser pre-purchase check](/sns-affiliate-loop/en/2026/12/12/laptop-riser-checklist/). Here we explain, in order, the six items you should write down on paper before buying. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

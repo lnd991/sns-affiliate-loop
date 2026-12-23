@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp%20clamp&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A clamp-on desk light doesn't take up desktop space like a base-type light, but instead clamps to the edge of the desktop. So checking before buying is less about "is it bright" and more about "can it attach to my desk" if you want to avoid mistakes. For choosing desk lights overall, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for replacing bulbs, [choosing a desk light bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/); and for light around the screen, the monitor light bar placement check. This article contains affiliate advertising (product links).
+A clamp-on desk light doesn't take up desktop space like a base-type light, but instead clamps to the edge of the desktop. So checking before buying is less about "is it bright" and more about "can it attach to my desk" if you want to avoid mistakes. For choosing desk lights overall, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for replacing bulbs, [choosing a desk light bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/); and for light around the screen, [the monitor light bar placement check](/sns-affiliate-loop/en/2026/12/12/monitor-light-bar-placement-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -32,7 +32,7 @@ First, measure the desktop thickness with a ruler and look for drawers or reinfo
 
 Once attached, first clamp the desktop fully tightened and check that it doesn't wobble when pressed lightly by hand. Next move the joints slowly up, down, left, and right, and see whether it is too stiff (the desk moves) or too loose (the head drops). Turn on the light and check that no shadow falls on the reading position or where documents go, and that the glare doesn't reach your eyes. Tightening can loosen over long use, so retighten the clamp every few days and check for scratches or compression marks on the clamped part.
 
-Related articles you can also check: [magnetic desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-lamp-magnetic-checklist/) and desk light safety check — looking in order at the cord, heat, lamp, and years of use.
+Related articles you can also check: [magnetic desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-lamp-magnetic-checklist/) and [desk light safety check — looking in order at the cord, heat, lamp, and years of use](/sns-affiliate-loop/en/2026/12/15/desk-light-safety-check/).
 
 ## Summary
 

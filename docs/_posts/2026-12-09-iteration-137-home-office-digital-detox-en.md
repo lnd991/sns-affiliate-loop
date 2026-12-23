@@ -25,7 +25,7 @@ When working from home, including side work done at home, time spent looking at 
 
 - **The 20-20-20 rule**: Every 20 minutes, look at something 20 feet (about 6 metres) away for 20 seconds to reduce eye strain.
 - **Blue-light measures**: At night, use blue-light reduction features or colour-temperature adjustment to reduce the impact on sleep.
-- **Posture and breaks**: Avoid sitting for long periods, and stand up and stretch regularly (see also home-office stress management).
+- **Posture and breaks**: Avoid sitting for long periods, and stand up and stretch regularly (see also [home-office stress management](/sns-affiliate-loop/en/2026/12/09/iteration-124-home-office-stress/)).
 
 ## Making the most of offline activities
 

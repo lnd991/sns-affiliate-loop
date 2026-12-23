@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Even when you draft with an AI article-writing tool, a person still needs to carry out the pre-publication checks. In particular, confirm the basis for numbers and proper nouns, and review whether wording about displays and conditions matches the actual details. For planning what to publish, see also how to proceed with content marketing, and for articles that include advertising, see also checking display, content, and partnership terms before adding affiliate advertising to an article. This article contains affiliate advertising (product links).
+Even when you draft with an AI article-writing tool, a person still needs to carry out the pre-publication checks. In particular, confirm the basis for numbers and proper nouns, and review whether wording about displays and conditions matches the actual details. For planning what to publish, see also [how to proceed with content marketing](/sns-affiliate-loop/en/2026/12/09/iteration-132-home-office-content-marketing/), and for articles that include advertising, see also [checking display, content, and partnership terms before adding affiliate advertising to an article](/sns-affiliate-loop/en/2026/12/10/iteration-142-affiliate-advertising-checklist/). This article contains affiliate advertising (product links).
 
 ## Before publishing: what to check
 

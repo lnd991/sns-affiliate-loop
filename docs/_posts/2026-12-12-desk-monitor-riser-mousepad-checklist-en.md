@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20mousepad&
 affiliate_advertiser: "Amazon"
 ---
 
-Using the space under the monitor riser as a place to use the mouse makes the desk feel bigger. But if the gap is not tall enough, the mouse hits the underside of the top board, and if it is not deep enough, the pad overhangs. Before buying, note your mouse pad, mouse, and monitor measurements and check them against the product page specs. For deciding the riser height, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for choosing the pad itself, the mouse pad selection checklist; and for the riser that holds the screen, the monitor stand buying checklist. This article contains affiliate advertising (product links).
+Using the space under the monitor riser as a place to use the mouse makes the desk feel bigger. But if the gap is not tall enough, the mouse hits the underside of the top board, and if it is not deep enough, the pad overhangs. Before buying, note your mouse pad, mouse, and monitor measurements and check them against the product page specs. For deciding the riser height, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for choosing the pad itself, [the mouse pad selection checklist](/sns-affiliate-loop/en/2026/12/12/mousepad-selection-checklist/); and for the riser that holds the screen, [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -29,7 +29,7 @@ When working from home, including as a side job, remote collaboration with team 
 
 ## Integrating your home environment with team collaboration
 
-- **Home environment and collaboration**: Integrate your home environment (see also Comprehensive design of the work environment when working from home) with team collaboration to support working together.
+- **Home environment and collaboration**: Integrate your home environment (see also [Comprehensive design of the work environment when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) with team collaboration to support working together.
 - **Time management and collaboration**: Integrate time management (see also [Time management when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with collaboration to enable efficient collaboration.
 
 ## Summary

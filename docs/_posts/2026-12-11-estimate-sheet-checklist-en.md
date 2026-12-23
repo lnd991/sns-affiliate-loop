@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also the invoice and invoice system check, and for organizing received documents, the receipt file pre-send checklist. This article contains affiliate advertising (product links).
+An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also [the invoice and invoice system check](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/), and for organizing received documents, [the receipt file pre-send checklist](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you write: what to check
 
@@ -37,6 +37,8 @@ Reread the recipient's company name and honorific, and check whether the date an
 - Before writing, check in one list the scope of items, the breakdown of amounts, the validity period, the addressee, the sending method, and pricing terms
 - Before sending, review the addressee and deadline entries, the matching of quantities and unit prices, and the total calculation
 - Do not reuse an estimate sheet past its deadline; decide whether to reissue it
+
+Related articles: [How to communicate an estimate's validity period — putting the deadline and terms in writing](/sns-affiliate-loop/en/2026/12/15/estimate-validity-period/), [Following up after sending an estimate — deciding how long to wait and when to make the next contact](/sns-affiliate-loop/en/2026/12/15/estimate-followup-check/)
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Keeping documents together in a box on a shelf takes up less space than laying them flat. How easy a box file is to use depends on whether its assembled dimensions fit the storage place. For a way to store documents upright, see the file box check before buying, and for a way to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This article contains affiliate advertising (product links).
+Keeping documents together in a box on a shelf takes up less space than laying them flat. How easy a box file is to use depends on whether its assembled dimensions fit the storage place. For a way to store documents upright, see [the file box check before buying](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/), and for a way to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -37,6 +37,8 @@ After assembling it, check whether the bottom floats and whether the sides bulge
 - Before buying, check the scope of documents, assembly method, size, storage place, removal method, and pricing terms
 - After installation, check whether the bottom floats and whether the sides bulge too much
 - If it bulges, reduce the amount you put in, or add another box and split the documents
+
+Also worth reading: [Naming work files and checking where to save them — settling on names you can find later](/sns-affiliate-loop/en/2026/12/15/work-file-naming/)
 
 ## References
 

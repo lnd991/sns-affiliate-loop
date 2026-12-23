@@ -32,7 +32,7 @@ Long hours sitting while working from home can cause lower back pain, stiff shou
 ## Combining it with your desk environment
 
 - **Desk height**: Check whether the chair's adjustment range matches the desk height. If you are considering using it with a standing desk, check that the lifting mechanism moves up and down smoothly.
-- **Cable management**: To stop the chair's casters catching on cables, secure the cables using the method described in the cable management article.
+- **Cable management**: To stop the chair's casters catching on cables, secure the cables using the method described in [the cable management article](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/).
 - **Gap between armrests and desk**: Check the width of the armrests and the desk depth to make sure enough workspace can be secured.
 
 ## Summary

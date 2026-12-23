@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti%20slip%20pad&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-A non-slip pad is a small item that goes between the desktop and whatever you put on it to stop things sliding. Even though it looks like a simple stick-on, how well the adhesive works and how much residue it leaves when removed depend on the desktop material. Before buying, being clear about where you will stick it and why makes it easier to choose. For the difference from a mat that covers the whole desk, see also [Before buying a desk mat](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for covering a wider area, Before buying a desk pad; and for an example of using one under a clamp, Before buying a clamp pad for a monitor arm. This article contains affiliate advertising (product links).
+A non-slip pad is a small item that goes between the desktop and whatever you put on it to stop things sliding. Even though it looks like a simple stick-on, how well the adhesive works and how much residue it leaves when removed depend on the desktop material. Before buying, being clear about where you will stick it and why makes it easier to choose. For the difference from a mat that covers the whole desk, see also [Before buying a desk mat](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for covering a wider area, [Before buying a desk pad](/sns-affiliate-loop/en/2026/12/12/desk-pad-checklist/); and for an example of using one under a clamp, [Before buying a clamp pad for a monitor arm](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-pad-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

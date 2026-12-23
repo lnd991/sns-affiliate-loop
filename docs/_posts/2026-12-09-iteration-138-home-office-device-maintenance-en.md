@@ -18,19 +18,19 @@ When working from home for telework or side work, devices such as PCs and periph
 ## Criteria for selecting devices
 
 - **Selecting for your purpose**: Identify the specifications you need to match your home work (office work, video editing, programming, and so on).
-- **Using used and reused products**: To keep costs down while ensuring quality, also consider used PCs and reused products (see also "Before using a used PC for work").
+- **Using used and reused products**: To keep costs down while ensuring quality, also consider used PCs and reused products (see also "[Before using a used PC for work](/sns-affiliate-loop/en/2026/12/09/iteration-066-used-pc-windows11/)").
 - **Expandability and repairability**: Check whether memory and storage can be expanded, and whether repair parts are easy to obtain.
 
 ## Maintenance and extending service life
 
 - **Regular cleaning**: Regularly clean dust from your keyboard, mouse, monitor, and inside your PC.
 - **Software updates**: Keep your OS and applications up to date to maintain security and performance.
-- **Backups**: Back up important data regularly to reduce the risk when something fails (see also "Home-office PC backup and recovery").
+- **Backups**: Back up important data regularly to reduce the risk when something fails (see also "[Home-office PC backup and recovery](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/)").
 
 ## Working with peripherals
 
-- **Monitors and peripherals**: Set up peripherals that directly affect your work efficiency, such as monitor arms, keyboards, and mice (see also "Home-office monitor arms and desk ergonomics", ["Organizing peripherals and choosing a USB hub"](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/)).
-- **Cable management**: Organize cables so they are not pulled out or damaged by accident (see also "Home-office cable organization").
+- **Monitors and peripherals**: Set up peripherals that directly affect your work efficiency, such as monitor arms, keyboards, and mice (see also "[Home-office monitor arms and desk ergonomics](/sns-affiliate-loop/en/2026/12/09/iteration-086-home-office-monitor-arm/)", ["Organizing peripherals and choosing a USB hub"](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Cable management**: Organize cables so they are not pulled out or damaged by accident (see also "[Home-office cable organization](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/)").
 - **Power management**: Make power management thorough, such as turning off devices you do not need.
 
 ## Summary

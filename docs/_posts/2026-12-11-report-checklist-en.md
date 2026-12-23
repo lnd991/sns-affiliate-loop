@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-405.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=business%20report%20book&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-A pipe file works by inserting documents and then closing the pipe to hold them together, so it is easier to choose if you first check how easily it opens and closes and where you will keep it. Whether the pipe closes all the way without stopping, and whether the holes in the documents line up with the metal fittings, are things to check before buying. Related checks are collected in [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) and [Flat file before you buy](/sns-affiliate-loop/en/2026/12/11/flat-file-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+A pipe file works by inserting documents and then closing the pipe to hold them together, so it is easier to choose if you first check how easily it opens and closes and where you will keep it. Whether the pipe closes all the way without stopping, and whether the holes in the documents line up with the metal fittings, are things to check before buying. Related checks are collected in [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) and [Flat file before you buy](/sns-affiliate-loop/en/2026/12/11/flat-file-checklist/). 
 
 ## What to check before buying
 

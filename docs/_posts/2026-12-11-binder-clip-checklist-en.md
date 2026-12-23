@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When bundling documents together, you may consider binder clips. Before choosing, it is important to check the scope of documents to bundle and where you will keep them. For storing clips, see the clip case check before buying, and for a way to fasten documents, see the stapler check before buying. This article contains affiliate advertising (product links).
+When bundling documents together, you may consider binder clips. Before choosing, it is important to check the scope of documents to bundle and where you will keep them. For storing clips, see [the clip case check before buying](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/), and for a way to fasten documents, see [the stapler check before buying](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -38,7 +38,7 @@ After getting the binder clips, clip documents and check whether they are easy t
 - After installation, clip documents and check whether they are easy to bundle and whether they fit in the storage place
 - If they are hard to bundle, reconsider the scope of documents to bundle
 
-Related articles: [Stapler before you buy — checking the documents to fasten and where to keep it](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), [Paper clips before you buy — checking the documents you'll bundle and where you'll keep them](/sns-affiliate-loop/en/2026/12/11/paper-clip-checklist/)
+Related articles: [Stapler before you buy — checking the documents to fasten and where to keep it](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), [Paper clips before you buy — checking the documents you'll bundle and where you'll keep them](/sns-affiliate-loop/en/2026/12/11/paper-clip-checklist/), [Paperweight before you buy — checking the documents it holds down and where to keep it](/sns-affiliate-loop/en/2026/12/11/paperweight-checklist/)
 
 ## References
 

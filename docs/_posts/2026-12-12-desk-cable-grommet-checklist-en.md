@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you route monitor and power strip cables from the top of your desk to the underside, a grommet with a hole keeps the wiring tidy. However, once you drill the hole, you cannot undo it if you find the grommet does not fit. It helps to first write down the wiring above and below the desk and decide which cables will pass through and where the hole should go. For other ways to organize cables, see the pre-purchase check for a desk cable box and the pre-purchase check for a desk cable management kit (/en/2026/12/12/desk-cable-management-kit-checklist/). For fixing small items, the cable holder pre-purchase check (/en/2026/12/11/cable-holder-checklist/) is also useful. This article contains affiliate advertising (product links).
+When you route monitor and power strip cables from the top of your desk to the underside, a grommet with a hole keeps the wiring tidy. However, once you drill the hole, you cannot undo it if you find the grommet does not fit. It helps to first write down the wiring above and below the desk and decide which cables will pass through and where the hole should go. For other ways to organize cables, see [the pre-purchase check for a desk cable box](/sns-affiliate-loop/en/2026/12/12/desk-cable-box-checklist/) and [the pre-purchase check for a desk cable management kit](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/). For fixing small items, [the cable holder pre-purchase check](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/) is also useful. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

@@ -38,6 +38,8 @@ Once introduced, put documents in and check whether they are easy to take in and
 - After introducing, put documents in and check whether they are easy to take in and out and easy to find by heading
 - If they are hard to find, adjust how you add headings
 
+Related articles: [Pocket file before you buy — checking the number of pockets and how to take documents out](/sns-affiliate-loop/en/2026/12/11/pocket-file-checklist/), [Letter file before you buy — checking the documents to insert and the dividers](/sns-affiliate-loop/en/2026/12/11/letter-file-checklist/), [Hanging file before you buy — checking tab positions and drawer combinations](/sns-affiliate-loop/en/2026/12/11/hanging-file-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

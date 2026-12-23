@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When working from home, you may leave your seat with documents, small items, or external media still in a drawer. A drawer lock is a tool for lightly protecting that storage. But if you find out after buying that the board is too thin to fix, that the key will not turn, or that the drawer will not close, dealing with it after drilling a hole is hard. First decide which drawer you will attach it to and measure its dimensions and structure before choosing. This article contains affiliate advertising (product links).
 
-Before organizing the desktop, see the desk organizer tray pre-purchase check; if you want more storage, the desk shelf pre-purchase check; for mounting under the desk top, the under-desk mount pre-purchase check.
+Before organizing the desktop, see [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); if you want more storage, [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for mounting under the desk top, [the under-desk mount pre-purchase check](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/).
 
 ## What to check before buying
 

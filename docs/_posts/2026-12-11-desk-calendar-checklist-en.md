@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you check the date at your desk, you may consider introducing a desk calendar. Before choosing one, it is important to check the placement and the size of the display. For devices to check the time, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for organizing around your desk, see home-office desk organization. This article contains affiliate advertising (product links).
+If you check the date at your desk, you may consider introducing a desk calendar. Before choosing one, it is important to check the placement and the size of the display. For devices to check the time, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for organizing around your desk, see [home-office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

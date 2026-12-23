@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-With liquid glue, deciding the area and amount to apply with the brush in advance helps reduce squeeze-out and uneven drying. Check the material and size of what you are gluing, and apply a little at a time without spreading the coated surface too wide. When using a container with a brush, it also helps to read [Glue stick before you buy](/sns-affiliate-loop/en/2026/12/11/glue-stick-checklist/), and for joining wooden boards, Wood glue before you buy, so you can see how the application differs. This English edition does not carry the Japanese edition's affiliate link.
+With liquid glue, deciding the area and amount to apply with the brush in advance helps reduce squeeze-out and uneven drying. Check the material and size of what you are gluing, and apply a little at a time without spreading the coated surface too wide. When using a container with a brush, it also helps to read [Glue stick before you buy](/sns-affiliate-loop/en/2026/12/11/glue-stick-checklist/), and for joining wooden boards, Wood glue before you buy, so you can see how the application differs. 
 
 ## Before you buy: what to check
 

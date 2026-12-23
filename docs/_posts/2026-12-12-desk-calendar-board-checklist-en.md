@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar%20board&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Keeping your schedule and deadlines somewhere in view saves you from opening your planner and makes it easier to avoid forgetting things. A calendar board is a tool for writing down and erasing the month's plans, but if the size or mounting method does not fit, it can take up your desk space or be hard to write on. For organizing small items, see the pre-purchase check for a desk organizer tray; for recording plans, the pre-purchase check for choosing a note app; for protecting your work surface, the desk mat pre-purchase check (/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
+Keeping your schedule and deadlines somewhere in view saves you from opening your planner and makes it easier to avoid forgetting things. A calendar board is a tool for writing down and erasing the month's plans, but if the size or mounting method does not fit, it can take up your desk space or be hard to write on. For organizing small items, see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); for recording plans, [the pre-purchase check for choosing a note app](/sns-affiliate-loop/en/2026/12/12/note-app-selection-checklist/); for protecting your work surface, [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
 
 Before buying, decide how many plans you want to write and how much space you have to put it in, and choosing becomes easier.
 

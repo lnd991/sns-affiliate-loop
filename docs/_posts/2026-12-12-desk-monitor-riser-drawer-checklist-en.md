@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20drawer&ta
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor riser with a built-in drawer raises the screen slightly while keeping pens, notes, and other small items within reach. But since the monitor sits on top, choosing by looks alone can lead to a mismatch in weight or size. Height adjustment of the screen is covered in Checking a monitor stand before you buy, desk tidying in Checking a desk organizer tray before you buy, and combining with shelves in Checking a desk shelf before you buy. This article contains affiliate advertising (product links).
+A monitor riser with a built-in drawer raises the screen slightly while keeping pens, notes, and other small items within reach. But since the monitor sits on top, choosing by looks alone can lead to a mismatch in weight or size. Height adjustment of the screen is covered in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), desk tidying in [Checking a desk organizer tray before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/), and combining with shelves in [Checking a desk shelf before you buy](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

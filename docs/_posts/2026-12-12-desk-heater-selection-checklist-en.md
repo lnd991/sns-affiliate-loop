@@ -42,7 +42,7 @@ For price, don't compare only the unit price: record shipping, accessories, and 
 
 When it arrives, check the rated power consumption and supported power source on the nameplate and in the manual, and see whether the plug is loose. Also test that tip-over shutoff, the thermostat, and the timer work as described. If there is any strange smell, deformation, or excessive heat during operation, stop using it and consult the retailer or manufacturer. Unplug other devices on the same outlet once so you can use it with power to spare.
 
-Related articles you can also check: [desk laminator before you buy — supported sizes, film thickness, warm-up time, continuous use, finish, price](/sns-affiliate-loop/en/2026/12/12/desk-laminator-checklist/) and desk stapler before you buy (staple standard, sheets stapled, lightness, differences from staple-free type, consumable availability, price).
+Related articles you can also check: [desk laminator before you buy — supported sizes, film thickness, warm-up time, continuous use, finish, price](/sns-affiliate-loop/en/2026/12/12/desk-laminator-checklist/) and [desk stapler before you buy (staple standard, sheets stapled, lightness, differences from staple-free type, consumable availability, price)](/sns-affiliate-loop/en/2026/12/12/desk-stapler-checklist/).
 
 ## Summary
 

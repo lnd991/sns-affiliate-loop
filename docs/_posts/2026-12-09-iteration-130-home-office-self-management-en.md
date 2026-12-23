@@ -23,14 +23,14 @@ When working from home, including as a side job, self-management and the ability
 
 ## Self-management when working from home
 
-- **Time blocking**: Block out your working time and clearly separate focused time and break time (see also Home-office time management).
-- **Making tasks visible**: Visualize tasks with a to-do list, kanban board, or similar tool to grasp progress (see also Home-office data management).
+- **Time blocking**: Block out your working time and clearly separate focused time and break time (see also [Home-office time management](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Making tasks visible**: Visualize tasks with a to-do list, kanban board, or similar tool to grasp progress (see also [Home-office data management](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/)).
 - **Review and improvement**: Regularly review your work and identify points to improve in your self-management.
 
 ## Integrating the home environment and self-management
 
-- **Home environment and self-management**: Integrate your home environment (see also Comprehensive design of the home-office work environment) with self-management to support self-management.
-- **Stress management and self-management**: Integrate stress management (see also Home-office stress management) with self-management to balance mental and physical health with productivity.
+- **Home environment and self-management**: Integrate your home environment (see also [Comprehensive design of the home-office work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) with self-management to support self-management.
+- **Stress management and self-management**: Integrate stress management (see also [Home-office stress management](/sns-affiliate-loop/en/2026/12/09/iteration-124-home-office-stress/)) with self-management to balance mental and physical health with productivity.
 
 ## Summary
 

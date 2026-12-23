@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When writing in notebooks or on documents, you may consider getting a ballpoint pen. Before choosing one, it is important to check the scope of what you will write and where you will keep it. For preparing a place to write, see Notebook before you buy; for storing writing tools, see Pen case before you buy. This article contains affiliate advertising (product links).
+When writing in notebooks or on documents, you may consider getting a ballpoint pen. Before choosing one, it is important to check the scope of what you will write and where you will keep it. For preparing a place to write, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); for storing writing tools, see [Pen case before you buy](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -37,6 +37,8 @@ Once you have it, write with it and check whether it is comfortable to write wit
 - Before buying, check the scope of what you write, where to keep it, how to replace the refill, size, storage, and pricing terms
 - After buying, write with it and check whether it is comfortable to write with and whether it fits where you keep it
 - If it is hard to write with, review the scope of what you will write
+
+As a related article, you can also check [Drafting pen before you buy — line thickness and refilling ink](/sns-affiliate-loop/en/2026/12/11/drafting-pen-checklist/).
 
 ## References
 

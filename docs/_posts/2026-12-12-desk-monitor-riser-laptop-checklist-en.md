@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20laptop&ta
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a laptop under a monitor riser brings the screen closer to eye level and frees up the desk. But if you buy without measuring sizes and gaps, you may find the laptop lid cannot open, the vents are blocked, or the cables are pinched. For the basics of risers, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for placing the laptop, the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); and for the screen-supporting monitor stand and the cable tray underneath, those checklists are worth reading as well. This article contains affiliate advertising (product links).
+Putting a laptop under a monitor riser brings the screen closer to eye level and frees up the desk. But if you buy without measuring sizes and gaps, you may find the laptop lid cannot open, the vents are blocked, or the cables are pinched. For the basics of risers, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for placing the laptop, the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); and for the screen-supporting [monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/) and the [cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/) underneath, those checklists are worth reading as well. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

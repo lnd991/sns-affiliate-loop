@@ -29,7 +29,7 @@ For publishing information about a side job, narrowing down "whose problem, and 
 
 ## Integrating the home environment with content marketing
 
-- **Home environment and publishing**: Integrate the home environment (see also the overall design of the working-from-home environment) with content marketing to support publishing.
+- **Home environment and publishing**: Integrate the home environment (see also [the overall design of the working-from-home environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/)) with content marketing to support publishing.
 - **Time management and publishing**: Integrate time management (see also [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with publishing to achieve sustainable publishing activity.
 
 ## Building themes and updates

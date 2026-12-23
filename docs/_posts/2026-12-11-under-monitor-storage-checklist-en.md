@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/under-monitor-storage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-426.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20stand%20organizer&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 Gathering small items in the gap under the monitor lets you use more of the space in front of the desktop. First, measure the height of the items you want to put there and the height from the bottom edge of the monitor to the desktop. For thinking about height, see also [Monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for tidying what is in front of you, see [Desk tray before you buy](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/).

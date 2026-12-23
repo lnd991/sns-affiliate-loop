@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you send fragile or thick items, it helps to check first whether the envelope can wrap and protect the contents. With a cushion envelope, ease of use depends on whether the size of what you put in, the thickness of the padding, and the way you seal it all fit together. For envelopes in general, see the envelope before-you-buy checklist; for storing documents, see the [document case before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This article contains affiliate advertising (product links).
+When you send fragile or thick items, it helps to check first whether the envelope can wrap and protect the contents. With a cushion envelope, ease of use depends on whether the size of what you put in, the thickness of the padding, and the way you seal it all fit together. For envelopes in general, see the [envelope before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/); for storing documents, see the [document case before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

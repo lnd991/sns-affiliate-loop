@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When your desk wiring gets messy, you may want to buy a cable management kit with a few zip ties and clips. However, kit contents vary a lot between products, and a kit may include many items that do not suit your wiring. Before buying, write down the types and number of cables you want to bundle and where you will fix them, and you can narrow down what you need. For storage under the desk, see the pre-purchase check for a desk cable box; for fixing cables, the cable holder pre-purchase check (/en/2026/12/11/cable-holder-checklist/); for sticking things to walls or desk tops, the cable clip pre-purchase check (/en/2026/12/11/cable-clip-checklist/). This article contains affiliate advertising (product links).
+When your desk wiring gets messy, you may want to buy a cable management kit with a few zip ties and clips. However, kit contents vary a lot between products, and a kit may include many items that do not suit your wiring. Before buying, write down the types and number of cables you want to bundle and where you will fix them, and you can narrow down what you need. For storage under the desk, see [the pre-purchase check for a desk cable box](/sns-affiliate-loop/en/2026/12/12/desk-cable-box-checklist/); for fixing cables, [the cable holder pre-purchase check](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); for sticking things to walls or desk tops, [the cable clip pre-purchase check](/sns-affiliate-loop/en/2026/12/11/cable-clip-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

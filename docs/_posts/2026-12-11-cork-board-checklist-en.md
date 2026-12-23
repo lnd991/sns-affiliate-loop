@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Putting notes and schedules up on the wall increases how often they catch your eye. With a cork board, whether the weight of what you pin up matches the type of pushpin changes how comfortable it is to use. For choosing pushpins, the pushpin check before buying and, for ideas on the notes you stick up, the [sticky notes check before buying](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/) are also worth a look. This article contains affiliate advertising (product links).
+Putting notes and schedules up on the wall increases how often they catch your eye. With a cork board, whether the weight of what you pin up matches the type of pushpin changes how comfortable it is to use. For choosing pushpins, the [pushpin check before buying](/sns-affiliate-loop/en/2026/12/11/push-pin-checklist/) and, for ideas on the notes you stick up, the [sticky notes check before buying](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/) are also worth a look. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

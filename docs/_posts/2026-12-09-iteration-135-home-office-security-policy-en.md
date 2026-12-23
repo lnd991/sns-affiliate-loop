@@ -23,8 +23,8 @@ When you work from home, you more often have to manage devices, data, and accoun
 
 ## Security when working from home
 
-- **Data protection**: Properly protect the data handled when working from home and prevent leakage (see also Home-office data management).
-- **Network security**: Ensure network security (see also Home-office network security) and carry out safe communication.
+- **Data protection**: Properly protect the data handled when working from home and prevent leakage (see also [Home-office data management](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/)).
+- **Network security**: Ensure network security (see also [Home-office network security](/sns-affiliate-loop/en/2026/12/09/iteration-116-home-office-network-security/)) and carry out safe communication.
 - **Device security**: Ensure the security of the devices you use, and carry out virus protection and updates.
 
 ## Compliance and regulations

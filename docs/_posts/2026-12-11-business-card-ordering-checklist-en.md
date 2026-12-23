@@ -28,7 +28,7 @@ Before ordering, check the following items.
 | Quantity and delivery date | Whether the quantity is what you need, and the delivery date is calculated back from when you will start using them |
 | Print-ready data format | Whether you have confirmed the data format and submission method specified by the printer |
 
-Aligning how you present your domain and contact details with the content covered in Getting a domain for a side-job website allows you to keep your information consistent.
+Aligning how you present your domain and contact details with the content covered in [Getting a domain for a side-job website](/sns-affiliate-loop/en/2026/12/11/domain-registration-checklist/) allows you to keep your information consistent.
 
 ## Checking print-ready data
 
@@ -45,6 +45,8 @@ If proof data is displayed, check the presentation of your name, contact details
 - When proofing, check the presentation of contact details and so on character by character, and after receipt confirm the printed information and finish
 
 Related articles: [Proofreading and editing work writing — checking points for putting work writing in order](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/)
+
+As related articles, you can also check [Ordering online printing — preparing and checking your manuscript data](/sns-affiliate-loop/en/2026/12/11/online-printing-checklist/) and [Ordering data-entry outsourcing — checking the scope of work and how it proceeds](/sns-affiliate-loop/en/2026/12/11/data-entry-outsourcing-checklist/).
 
 ## References
 

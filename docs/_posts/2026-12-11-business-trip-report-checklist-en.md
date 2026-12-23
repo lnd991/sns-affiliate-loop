@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-After you return from a business trip, line up your itinerary with the expenses you have on hand so you can explain where you went, on what dates, and how much you spent. A report is easier for the reader to check when the travel record and the spending record can be followed in the same order. For tallying travel costs, see also the expense sheet before you buy, and for organizing receipts, see also the receipt file before you buy. This article contains affiliate advertising (product links).
+After you return from a business trip, line up your itinerary with the expenses you have on hand so you can explain where you went, on what dates, and how much you spent. A report is easier for the reader to check when the travel record and the spending record can be followed in the same order. For tallying travel costs, see also [the expense sheet before you buy](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/), and for organizing receipts, see also [the receipt file before you buy](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before writing
 
@@ -37,6 +37,8 @@ Once it is written, go through each day of the itinerary from the top and confir
 - Before writing, match the scope, itinerary, expenses, receipts, recipient, and cost terms against the itinerary
 - Before submitting, reread whether each day's travel and spending correspond, and the explanation for amounts without receipts
 - Confirm the recipient's format and the approval order before sending
+
+Also worth reading: [When a quote does not match — realigning the terms before offering a discount](/sns-affiliate-loop/en/2026/12/15/iteration-169-business-quote-mismatch/)
 
 ## References
 

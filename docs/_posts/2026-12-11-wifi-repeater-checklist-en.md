@@ -9,12 +9,12 @@ permalink: /en/2026/12/11/wifi-repeater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20repeater&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-When reviewing the range of wireless communication at home or at work, you may consider getting a Wi-Fi repeater. Before choosing, it is important to check where you will place it and which devices you will connect. For comparison, also see [Mesh Wi-Fi before you buy](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/) and [Mobile Wi-Fi router before you buy](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When reviewing the range of wireless communication at home or at work, you may consider getting a Wi-Fi repeater. Before choosing, it is important to check where you will place it and which devices you will connect. For comparison, also see [Mesh Wi-Fi before you buy](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/) and [Mobile Wi-Fi router before you buy](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/). 
 
 ## Before you buy: what to check
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Putting a laptop cooling pad under your monitor riser lets you keep the screen high while securing a place to blow air on the laptop's underside. But "it fit under the stand" is not enough. Coolers are surprisingly thick and deep, fans need intake and exhaust paths, and the monitor's weight rests on the top plate. Before buying, measuring your cooler, laptop, monitor, and desk dimensions and matching them against the product listing helps you avoid repositioning after delivery. This article contains affiliate advertising (product links).
 
-For the basics of a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see the pre-purchase checks for a monitor stand; and for cooling on the laptop side, see the cooling efficiency checks for a laptop stand and the pre-purchase checks for a laptop ventilation stand.
+For the basics of a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); and for cooling on the laptop side, see [the cooling efficiency checks for a laptop stand](/sns-affiliate-loop/en/2026/12/12/laptop-stand-cooling-checklist/) and [the pre-purchase checks for a laptop ventilation stand](/sns-affiliate-loop/en/2026/12/12/laptop-vent-stand-checklist/).
 
 ## Decide first
 
@@ -57,7 +57,7 @@ Compare not just the listed product price but the total payable including shippi
 - Adapters and cables are not hot and not kinked at the base
 - The screen height matches your eye level
 
-Related articles you can check as well: the pre-purchase check for a monitor riser that holds a laptop underneath, and the pre-purchase check for a monitor riser's ventilation.
+Related articles you can check as well: [the pre-purchase check for a monitor riser that holds a laptop underneath](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-laptop-checklist/), and [the pre-purchase check for a monitor riser's ventilation](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-ventilation-checklist/).
 
 ## Summary
 

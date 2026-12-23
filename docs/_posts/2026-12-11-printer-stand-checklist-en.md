@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=printer%20stand&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/tracing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=tracing%20paper&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 The size of tracing paper you need depends on what you are tracing: drawings or text underneath. Before you start using it, measuring the area you will trace and the paper size reduces failures such as running out partway or going off the edge. For estimating how much you will trace, see also [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); for tools for drawing lines, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/).

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A mini monitor riser is a small riser for raising the monitor just a little or putting a keyboard or small items under the screen. If your desk is shallow, the riser's base may overhang or the monitor's stand may not fit on it. Measuring the monitor and desk dimensions and the weight of what you will put on it before buying will reduce the chance of finding it will not fit after delivery. For the basic idea of raising the screen, see the monitor stand buying checklist; for differences between materials, the wooden monitor riser checklist and the stackable monitor riser checklist are also helpful. This article contains affiliate advertising (product links).
+A mini monitor riser is a small riser for raising the monitor just a little or putting a keyboard or small items under the screen. If your desk is shallow, the riser's base may overhang or the monitor's stand may not fit on it. Measuring the monitor and desk dimensions and the weight of what you will put on it before buying will reduce the chance of finding it will not fit after delivery. For the basic idea of raising the screen, see [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for differences between materials, [the wooden monitor riser checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/) and [the stackable monitor riser checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-stackable-checklist/) are also helpful. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -34,7 +34,7 @@ For size, compare not only the width of the monitor stand but also its depth wit
 
 When it arrives, first put it on the desk empty and push it front, back, left, and right to check for wobble. Then put the monitor on and check that the anti-slip on the top and bottom works and the screen does not tilt. If the height does not suit you, adjusting the chair or monitor angle first is more stable than adding something under the riser. For types where cables run underneath, also check that they are not pinched.
 
-Related articles: the portable monitor riser checklist, the monitor magnifier checklist, and the document camera checklist are also worth a look.
+Related articles: [the portable monitor riser checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-portable-checklist/), [the monitor magnifier checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-magnifier-checklist/), and [the document camera checklist](/sns-affiliate-loop/en/2026/12/12/desk-document-camera-checklist/) are also worth a look.
 
 ## Summary
 

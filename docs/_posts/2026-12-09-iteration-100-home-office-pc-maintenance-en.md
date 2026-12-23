@@ -28,7 +28,7 @@ If you use a PC every day for working from home, dust builds up, exhaust airflow
 - **Free space**: Organize temporary files and unused apps. If free space is extremely low, updates and work can be disrupted.
 - **Startup apps**: Use Task Manager to check apps that start automatically, and disable unnecessary ones.
 - **Antivirus**: Keep definitions up to date and scan regularly. Scanning may slow the PC down.
-- **Backup**: Save important files to an external drive or the cloud. For backups, see also the backup article.
+- **Backup**: Save important files to an external drive or the cloud. For backups, see also [the backup article](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/).
 
 ## Heat and power notes
 

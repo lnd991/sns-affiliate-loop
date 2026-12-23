@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Gathering game consoles, speakers, chargers, and other devices on the desk keeps cables from tangling and makes cleaning easier. But if you buy a stand assuming it "will hold them," you can end up with devices that are too heavy or a stand that is too shallow. For height adjustment around the monitor, see the pre-purchase checks for a monitor stand; for wooden risers, see the pre-purchase checks for a wooden monitor riser; and for organizing small items, see the pre-purchase checks for a desk organizer tray. This article contains affiliate advertising (product links).
+Gathering game consoles, speakers, chargers, and other devices on the desk keeps cables from tangling and makes cleaning easier. But if you buy a stand assuming it "will hold them," you can end up with devices that are too heavy or a stand that is too shallow. For height adjustment around the monitor, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for wooden risers, see [the pre-purchase checks for a wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); and for organizing small items, see [the pre-purchase checks for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). This article contains affiliate advertising (product links).
 
 First, put every device you want to place on the stand out on the desk, and measure and note the weight and dimensions of each one. If you will put the console itself plus its AC adapter, controllers, external HDD, and speakers on it, think in terms of the total.
 

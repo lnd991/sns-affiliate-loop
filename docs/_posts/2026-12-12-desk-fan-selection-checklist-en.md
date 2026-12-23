@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan%20selection&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Working in summer or in a heated room, you often want a breeze at your hands. Even a small desk fan varies a lot in usability depending on the strength of the airflow, the noise, and how it is powered. Before buying, checking your desktop space and the position of your outlets reduces surprises after delivery, such as "it doesn't fit" or "the noise bothers me." For desk lighting, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for laptop heat, the laptop stand fan pre-purchase check; and for protecting the desk surface, [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
+Working in summer or in a heated room, you often want a breeze at your hands. Even a small desk fan varies a lot in usability depending on the strength of the airflow, the noise, and how it is powered. Before buying, checking your desktop space and the position of your outlets reduces surprises after delivery, such as "it doesn't fit" or "the noise bothers me." For desk lighting, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for laptop heat, [the laptop stand fan pre-purchase check](/sns-affiliate-loop/en/2026/12/12/laptop-stand-fan-checklist/); and for protecting the desk surface, [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -34,7 +34,7 @@ Judge each item within what is stated on the product page or in the manual. If n
 
 When it arrives, plug it in first, switch between low, medium, and high, and check how the airflow changes. For models with a rotating base, check the oscillation range and whether it hits documents or cups. If the operating noise bothers you, moving it from the desk to the floor or a side stand changes the distance and how it sounds. Before cleaning the blades, turn the power off, follow the manual, and be careful not to lose removed parts. If the cable is too short, check the rating and the shape of the plug before using an extension.
 
-Related articles you can also check: [two-hole punch for the desk before you buy — hole diameter and spacing, sheets per punch, supported sizes, guide, paper scrap handling, price](/sns-affiliate-loop/en/2026/12/12/desk-hole-punch-checklist/) and electric pencil sharpener before you buy (lead diameter, sharpening settings, noise, scrap capacity, power, price).
+Related articles you can also check: [two-hole punch for the desk before you buy — hole diameter and spacing, sheets per punch, supported sizes, guide, paper scrap handling, price](/sns-affiliate-loop/en/2026/12/12/desk-hole-punch-checklist/) and [electric pencil sharpener before you buy (lead diameter, sharpening settings, noise, scrap capacity, power, price)](/sns-affiliate-loop/en/2026/12/12/desk-pencil-sharpener-checklist/).
 
 ## Summary
 

@@ -38,7 +38,7 @@ Setting up your work environment once is not the end. If your chair seat no long
 - You are not typing for long periods with your wrists held up
 - Cables are not tangled around your feet
 
-For how to use a wrist rest, see the article on wrist rests, and for monitor position, see the article on monitor arms.
+For how to use a wrist rest, see [the article on wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/), and for monitor position, see [the article on monitor arms](/sns-affiliate-loop/en/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## How often to check
 

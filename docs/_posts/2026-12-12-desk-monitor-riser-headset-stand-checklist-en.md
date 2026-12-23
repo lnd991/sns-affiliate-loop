@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-The space under a monitor riser is a convenient place for a headset stand. But "it fits" isn't enough. The stand will hold a headset, a charging cable will come with it, and the monitor's heat may escape downward. Before buying, measure the stand, headset, monitor, and desk, and match them to the listings. Choosing a riser is covered in [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), screen support in Checking a monitor stand before you buy, headset choice in Checking how to choose a headset before you buy, and top-board hooks in Checking a desk headphone hanger before you buy. This article contains affiliate advertising (product links).
+The space under a monitor riser is a convenient place for a headset stand. But "it fits" isn't enough. The stand will hold a headset, a charging cable will come with it, and the monitor's heat may escape downward. Before buying, measure the stand, headset, monitor, and desk, and match them to the listings. Choosing a riser is covered in [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), screen support in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), headset choice in [Checking how to choose a headset before you buy](/sns-affiliate-loop/en/2026/12/12/headset-selection-checklist/), and top-board hooks in [Checking a desk headphone hanger before you buy](/sns-affiliate-loop/en/2026/12/12/desk-headphone-hanger-checklist/). This article contains affiliate advertising (product links).
 
 ## Decide first
 
@@ -60,7 +60,7 @@ Compare the total of the unit price plus shipping, the stand, the charging cable
 - Whether the charger or adapter is getting hot
 - Whether the stand's base hits the legs or reinforcement bar
 
-As related articles, you can also check [Checking a monitor riser that fits a headset hook underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-headset-hook-checklist/), [Checking a monitor riser that fits a headphone stand underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-headphone-stand-checklist/), and Checking a monitor riser that fits a microphone stand underneath before you buy.
+As related articles, you can also check [Checking a monitor riser that fits a headset hook underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-headset-hook-checklist/), [Checking a monitor riser that fits a headphone stand underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-headphone-stand-checklist/), and [Checking a monitor riser that fits a microphone stand underneath before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-microphone-stand-checklist/).
 
 ## Summary
 

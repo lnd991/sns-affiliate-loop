@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-A pocket file is a tool that keeps one document in each pocket so you can quickly take out the one you need. Before buying, check whether the number of pockets is enough for the documents you want to separate and which way the documents come out, so you will not be confused once you start using it. For binding documents together, see [Clear book before you buy](/sns-affiliate-loop/en/2026/12/11/clear-book-checklist/); for carrying sheets separately, see [Clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+A pocket file is a tool that keeps one document in each pocket so you can quickly take out the one you need. Before buying, check whether the number of pockets is enough for the documents you want to separate and which way the documents come out, so you will not be confused once you start using it. For binding documents together, see [Clear book before you buy](/sns-affiliate-loop/en/2026/12/11/clear-book-checklist/); for carrying sheets separately, see [Clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). 
 
 ## What to check before buying
 

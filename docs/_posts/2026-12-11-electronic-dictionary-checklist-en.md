@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When looking up words for learning or work, you may consider buying an electronic dictionary. Before choosing one, it is important to check the range of words you look up and where you will place it. For how to proceed with learning, see Telework and side-work learning habits, and for how to set up the environment where you place things, see also the [book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This article contains affiliate advertising (product links).
+When looking up words for learning or work, you may consider buying an electronic dictionary. Before choosing one, it is important to check the range of words you look up and where you will place it. For how to proceed with learning, see [Telework and side-work learning habits](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/), and for how to set up the environment where you place things, see also the [book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

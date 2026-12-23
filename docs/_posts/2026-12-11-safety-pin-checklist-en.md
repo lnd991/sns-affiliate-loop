@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).
 
-You may be considering safety pins to fasten documents or small items. Before choosing, it is important to check the scope of what you'll fasten and where you'll keep them. For related checks, see [Before you buy push pins: what you pin and where you put them](/sns-affiliate-loop/en/2026/12/11/push-pin-checklist/) and [Masking tape before you buy: checking where you'll stick it and the size](/sns-affiliate-loop/en/2026/12/11/masking-tape-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+You may be considering safety pins to fasten documents or small items. Before choosing, it is important to check the scope of what you'll fasten and where you'll keep them. For related checks, see [Before you buy push pins: what you pin and where you put them](/sns-affiliate-loop/en/2026/12/11/push-pin-checklist/) and [Masking tape before you buy: checking where you'll stick it and the size](/sns-affiliate-loop/en/2026/12/11/masking-tape-checklist/). 
 
 ## Checks before you start
 

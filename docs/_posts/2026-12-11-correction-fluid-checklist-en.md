@@ -38,6 +38,8 @@ Apply it, let it dry, and see whether the characters show through and whether wr
 - Apply and dry it, then see whether the characters show through and whether they bleed
 - If it shows through, apply thin layers
 
+Related articles: [Curve ruler before you buy — how to place it and care for it](/sns-affiliate-loop/en/2026/12/11/curve-ruler-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

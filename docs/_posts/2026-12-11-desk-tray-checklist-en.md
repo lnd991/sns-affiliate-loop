@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to keep small items together on your desk, you may consider a desk tray. Before choosing one, it is important to check the range of items you will put on it and where you will place it. For desk placement, see home-office desk organization, and for storing writing implements, see [checking a pen holder before you buy](/sns-affiliate-loop/en/2026/12/11/pen-holder-checklist/). This article contains affiliate advertising (product links).
+If you want to keep small items together on your desk, you may consider a desk tray. Before choosing one, it is important to check the range of items you will put on it and where you will place it. For desk placement, see [home-office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/), and for storing writing implements, see [checking a pen holder before you buy](/sns-affiliate-loop/en/2026/12/11/pen-holder-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

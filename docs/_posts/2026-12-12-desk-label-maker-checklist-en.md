@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Labeling desk drawers, document files, and cable or small-item storage reduces searching time and makes it harder to hesitate about where things go back. A label maker is a tool that prints text on tape and sticks it on, but after buying you often find that "the tape width I want isn't available," "it won't connect to my phone or PC," or "the battery dies quickly." Before buying, writing down what you will label reduces mistakes.
 
-First, take out the things you want to label, and count the places and the length of text. If you are gathering small desk items, see the desk organizer tray pre-purchase check; if you are sorting documents, [the desk file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and if you are labeling receipts or expense documents, the freelance receipt management pre-purchase check. This article contains affiliate advertising (product links).
+First, take out the things you want to label, and count the places and the length of text. If you are gathering small desk items, see [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); if you are sorting documents, [the desk file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and if you are labeling receipts or expense documents, [the freelance receipt management pre-purchase check](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -38,7 +38,7 @@ Label durability is decided by the surface and storage environment. For places n
 
 When it arrives, test-print with the included tape and check three points: whether the text is legible without fading, whether the margins and cut position are easy to use, and whether it doesn't peel off the surface. Wiping dust and oil from the surface before sticking helps it stay. It lifts more easily on curved or rough surfaces than on flat ones, so cut it shorter, stick it, and press the edges. For battery-powered models, keep spares, and remove the batteries when not using it for a long time. Store tape away from direct sunlight and separate it by width so you don't hesitate next time.
 
-Related articles you can also check: [label printer before you buy — checking what you print and the tape](/sns-affiliate-loop/en/2026/12/11/label-printer-checklist/), desk air quality monitor pre-purchase check, desk tape dispenser pre-purchase check, desk privacy panel pre-purchase check, and [desk laminator before you buy — supported sizes, film thickness, warm-up time, continuous use, finish, price](/sns-affiliate-loop/en/2026/12/12/desk-laminator-checklist/).
+Related articles you can also check: [label printer before you buy — checking what you print and the tape](/sns-affiliate-loop/en/2026/12/11/label-printer-checklist/), [desk air quality monitor pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-air-quality-monitor-checklist/), [desk tape dispenser pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-tape-dispenser-checklist/), [desk privacy panel pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-privacy-panel-checklist/), and [desk laminator before you buy — supported sizes, film thickness, warm-up time, continuous use, finish, price](/sns-affiliate-loop/en/2026/12/12/desk-laminator-checklist/).
 
 ## Summary
 

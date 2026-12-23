@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Putting an external monitor on the riser with a laptop and stand underneath gives you more desk space and an extra screen. But "it fit under the riser" is not enough. The stand is angled, the laptop produces heat, and the monitor's weight rests on the top board. Before buying, measure your stand, laptop, monitor, and desk, and compare them with the product listing; that will save you from rearranging everything after delivery. For the basics of screen height, see the monitor stand buying checklist; for adjusting stand height, the laptop stand riser parts checklist; and if you care about cooling, the laptop ventilation stand checklist. This article contains affiliate advertising (product links).
+Putting an external monitor on the riser with a laptop and stand underneath gives you more desk space and an extra screen. But "it fit under the riser" is not enough. The stand is angled, the laptop produces heat, and the monitor's weight rests on the top board. Before buying, measure your stand, laptop, monitor, and desk, and compare them with the product listing; that will save you from rearranging everything after delivery. For the basics of screen height, see [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for adjusting stand height, [the laptop stand riser parts checklist](/sns-affiliate-loop/en/2026/12/12/laptop-stand-riser-checklist/); and if you care about cooling, [the laptop ventilation stand checklist](/sns-affiliate-loop/en/2026/12/12/laptop-vent-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -38,7 +38,7 @@ Ventilation is hard to judge by eye. Check in the manual where the laptop draws 
 
 When it arrives, place the riser on the desk before loading anything and press it gently front, back, left, and right to check for wobble. Then put only the monitor on, check for tilt or slipping, and add the laptop and stand little by little. If in use the laptop fan keeps running or the bottom feels hot, remove things from under the riser or change the ventilation direction. If the screen is too high or too low, adjust the chair height before stacking risers.
 
-Related articles: the monitor riser for a monitor stand underneath checklist and the [monitor riser for a laptop underneath checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-laptop-checklist/) are also worth a look.
+Related articles: [the monitor riser for a monitor stand underneath checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-stand-mount-checklist/) and the [monitor riser for a laptop underneath checklist](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-laptop-checklist/) are also worth a look.
 
 ## Summary
 

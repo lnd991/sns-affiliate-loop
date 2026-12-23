@@ -38,6 +38,8 @@ Before sealing, check that the corners of the documents are not bent and that th
 - Before sealing, check whether the documents are bent and whether the glue margin is sufficient
 - For windowed envelopes, check the addressee position, and after a mistake, decide the position first next time
 
+Related articles: [Rubber stamp before you buy — holding the base and caring for it](/sns-affiliate-loop/en/2026/12/11/rubber-stamp-checklist/), [Document wallet before you buy](/sns-affiliate-loop/en/2026/12/12/document-wallet-checklist/), [Cloud PBX before you buy — checking numbers and extensions](/sns-affiliate-loop/en/2026/12/11/cloud-pbx-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

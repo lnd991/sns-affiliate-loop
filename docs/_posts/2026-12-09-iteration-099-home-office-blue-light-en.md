@@ -38,7 +38,7 @@ It cannot be asserted that blue-light cutting prevents eye strain. Do not over-r
 - Angle the desk light so its light does not shine directly onto the screen
 - Do not make the room too dark, and keep the brightness difference from the screen small
 
-For thinking about lighting, see the [desk lighting article](/sns-affiliate-loop/en/2026/12/09/iteration-089-home-office-lighting/); for posture and screen height, see also desk height and posture.
+For thinking about lighting, see the [desk lighting article](/sns-affiliate-loop/en/2026/12/09/iteration-089-home-office-lighting/); for posture and screen height, see also [desk height and posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Points to watch out for
 

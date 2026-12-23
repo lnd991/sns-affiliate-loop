@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Inside a drawer, pens, clips, sticky notes, cables, scissors, and so on mix easily, and you stop each time you look for what you want. An organizer box is a tool that creates fixed places by splitting the drawer into compartments. However, if the outer dimensions do not fit, it catches at the front, or the lid or dividers hit and the drawer will not close. Measuring the drawer's inner dimensions and what you want to put in before buying reduces the mismatch of finding out it does not fit after it arrives. This article contains affiliate advertising (product links).
 
-If you want to rethink storage for the whole drawer first, see the drawer organizer pre-purchase check (/en/2026/12/11/drawer-organizer-checklist/); if the bottom slipping or scratches bother you, the drawer mat pre-purchase check (/en/2026/12/12/desk-drawer-mat-checklist/); if you also want to organize small items on the desk, the desk organizer tray pre-purchase check. Here we lay out the order of checks on the assumption that you will combine several boxes.
+If you want to rethink storage for the whole drawer first, see [the drawer organizer pre-purchase check](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/); if the bottom slipping or scratches bother you, [the drawer mat pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-drawer-mat-checklist/); if you also want to organize small items on the desk, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). Here we lay out the order of checks on the assumption that you will combine several boxes.
 
 ## What to check before buying
 

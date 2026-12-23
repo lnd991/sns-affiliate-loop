@@ -39,13 +39,15 @@ If you commission production, confirm in advance the deliverables (number of pag
 
 Before publication, check contact details, broken links, display problems, and smartphone display, and after publication decide how information will be updated and maintained. Even if you produce the site yourself, check rights notices and usage rights, and do not reprint text, images, or materials for which you do not have permission.
 
-Relatedly, please also refer to Invoices and the invoice system and [creating a website for a side job and customer-acquisition pages](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/).
+Relatedly, please also refer to [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/) and [creating a website for a side job and customer-acquisition pages](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/).
 
 ## Summary
 
 - Decide the purpose, audience, and structure first
 - Check the accuracy of business information and sales conditions, and the labeling requirements
 - Check personal information collection and the privacy policy, maintenance, and rights notices and usage rights
+
+Also worth reading: [What to check before renewing a contract](/sns-affiliate-loop/en/2026/12/15/contract-renewal-check/), [What to check when preparing a payment confirmation message](/sns-affiliate-loop/en/2026/12/15/payment-confirmation-email/)
 
 ## References
 

@@ -59,6 +59,8 @@ To maintain and improve communication quality when working from home, this artic
 
 For related reading, please also see [Power and outlets when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/) and [Information security measures when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/).
 
+As a related article, you can also check [the checklist for cancellation penalties and fees when switching lines](/sns-affiliate-loop/en/2026/12/13/internet-contract-penalty-checklist/).
+
 ## Summary
 
 - Before switching, confirm the contract details and cancellation procedures in documents

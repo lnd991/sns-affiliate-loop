@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot%20hammock&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-A foot hammock that lets you rest your feet while sitting is an option when the floor doesn't fit your feet. However, most attach to the desktop with straps or metal fittings, so before buying you need to check whether it will work with your desk and chair. If you want to sort out your foot space first, see [the footrest pre-purchase check](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); in the cold season, [the foot warmer pre-purchase check](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/); and for mounting under the desktop in general, the under-desk mount pre-purchase check. This article contains affiliate advertising (product links).
+A foot hammock that lets you rest your feet while sitting is an option when the floor doesn't fit your feet. However, most attach to the desktop with straps or metal fittings, so before buying you need to check whether it will work with your desk and chair. If you want to sort out your foot space first, see [the footrest pre-purchase check](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); in the cold season, [the foot warmer pre-purchase check](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/); and for mounting under the desktop in general, [the under-desk mount pre-purchase check](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

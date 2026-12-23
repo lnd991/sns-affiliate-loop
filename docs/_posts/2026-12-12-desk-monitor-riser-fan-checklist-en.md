@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor riser with fans holds the screen up high while housing a laptop underneath and blowing air at its bottom. If the airflow misses the target or the load capacity is too low, a heat measure can turn into another problem. Screen height and mounting are covered in Checking a monitor stand before you buy, and aiming a fan at a laptop is organized in Checking a laptop-stand fan before you buy, so reading both makes the difference in roles clear. This article contains affiliate advertising (product links).
+A monitor riser with fans holds the screen up high while housing a laptop underneath and blowing air at its bottom. If the airflow misses the target or the load capacity is too low, a heat measure can turn into another problem. Screen height and mounting are covered in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and aiming a fan at a laptop is organized in [Checking a laptop-stand fan before you buy](/sns-affiliate-loop/en/2026/12/12/laptop-stand-fan-checklist/), so reading both makes the difference in roles clear. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

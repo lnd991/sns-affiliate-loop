@@ -38,6 +38,8 @@ After introducing it, secure the cables and check that they do not shift and tha
 - After introducing it, secure the cables and check that they do not shift and that they can be removed
 - If they shift, adjust the location of the securing
 
+Related articles: [Mouse bungee before you buy — checking the cable to secure and where to place it](/sns-affiliate-loop/en/2026/12/11/mouse-bungee-checklist/), [Outlet cover before you buy — checking the sockets to cover and opening/closing](/sns-affiliate-loop/en/2026/12/11/outlet-cover-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

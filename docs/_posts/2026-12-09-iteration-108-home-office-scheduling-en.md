@@ -38,7 +38,7 @@ For dividing up your time, options include working for 25 minutes and resting fo
 - Use earphones or a headset to dampen surrounding sounds
 - If someone interrupts you, note it down for now and deal with it at a boundary
 
-For desk organization, see the article on desk organization, and for how to take breaks, see the [stretching article](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
+For desk organization, see [the article on desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/), and for how to take breaks, see the [stretching article](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Recording and reviewing
 
@@ -51,7 +51,7 @@ For one week, briefly record what you worked on and for how long. Seeing the gap
 - Reduce interruptions through notifications, your desk, and sharing with family
 - Record for one week, and review your structure from the gap between plan and actual progress
 
-Related articles: [PC backup and recovery for home-office work — protect your data and prepare for sudden trouble](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/)
+Related articles: [Working habits when working from home — routines for starting and finishing work](/sns-affiliate-loop/en/2026/12/09/iteration-104-home-office-productivity/), [PC maintenance for working from home — managing dust, heat, and free space](/sns-affiliate-loop/en/2026/12/09/iteration-100-home-office-pc-maintenance/)
 
 ## References
 

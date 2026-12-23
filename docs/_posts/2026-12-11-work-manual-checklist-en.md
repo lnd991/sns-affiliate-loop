@@ -9,7 +9,7 @@ permalink: /en/2026/12/11/work-manual-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=work%20manual&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A5%AD%E5%8B%99%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 This article contains affiliate advertising (product links).

@@ -17,7 +17,7 @@ When freelancers start issuing and receiving invoices, it is time to confirm how
 
 ## Why an invoice becomes necessary
 
-When you claim an input tax credit for consumption tax on sales or expenses, you calculate the tax by subtracting the consumption tax you paid on purchases from the consumption tax you received on sales. A condition of this credit is that invoices such as invoices or receipts are kept. Without an invoice, the input tax credit generally cannot be claimed. If you use the simplified taxation system or the 2% or 3% special measures, you may in some cases be able to claim the credit without an invoice.
+When you claim an input tax credit for consumption tax on sales or expenses, you calculate the tax by subtracting the consumption tax you paid on purchases from the consumption tax you received on sales. A condition of this credit is that invoice documents, such as bills and receipts, are kept. Without an invoice, the input tax credit generally cannot be claimed. If you use the simplified taxation system or the 2% or 3% special measures, you may in some cases be able to claim the credit without an invoice.
 
 ## Entries required on an invoice
 
@@ -47,7 +47,7 @@ Before issuing and before keeping, check in the following order.
 4. Keep a copy of each invoice you issue, and also keep the invoices you receive
 5. For whether a credit is available and whether special measures apply, check the National Tax Agency's information for each form of transaction
 
-As related reading, see also [what to check before opening a website for side work](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/) and the article on freelancers' expense recording and invoice procedures.
+As related reading, see also [what to check before opening a website for side work](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/) and [freelancers' expense recording and invoice procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Summary
 

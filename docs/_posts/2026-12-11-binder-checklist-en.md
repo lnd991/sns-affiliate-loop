@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to bind documents together for storage, you may consider a binder. Before choosing one, check what documents it will hold and its size. For document storage, see the document case check before buying, and for upright document storage, see the file stand check before buying. This article contains affiliate advertising (product links).
+If you want to bind documents together for storage, you may consider a binder. Before choosing one, check what documents it will hold and its size. For document storage, see [the document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/), and for upright document storage, see [the file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 
@@ -37,6 +37,8 @@ After getting the binder, bind documents in it and check whether it opens and cl
 - Before buying, check the scope of documents, size, binding method, storage place, removal method, and pricing terms
 - After installation, bind documents in it and check whether it opens and closes properly and whether it fits in its storage place
 - If it does not fit, reconsider the scope of documents to bind
+
+As a related article, you can also check [Setting up a calendar to share schedules with family and team](/sns-affiliate-loop/en/2026/12/12/shared-calendar-checklist/).
 
 ## References
 
