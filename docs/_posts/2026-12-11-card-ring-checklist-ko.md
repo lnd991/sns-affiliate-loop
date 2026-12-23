@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-카드를 묶어서 휴대할 때는 카드 링에 통과시켜 정리하는 방법이 후보가 됩니다. 사기 전에 정리하려는 카드의 구멍 크기와 링의 지름이 맞는지 확인해 두세요. 클립이나 소품을 수납하려면 [클립 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/clip-case-checklist/)과 종이 묶음을 끼우는 바인더 클립은 정리 방식이 다릅니다.
+카드를 묶어서 휴대할 때는 카드 링에 통과시켜 정리하는 방법이 후보가 됩니다. 사기 전에 정리하려는 카드의 구멍 크기와 링의 지름이 맞는지 확인해 두세요. 클립이나 소품을 수납하려면 [클립 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/clip-case-checklist/), 종이 묶음을 끼우려면 [바인더 클립 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/binder-clip-checklist/) 등 정리 방식이 다릅니다.
 
 ## 도입 전 확인 항목
 

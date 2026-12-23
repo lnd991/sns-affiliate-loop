@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/laptop-port-cover-checklist/
 ---
 
-Penutup port adalah komponen yang mencegah debu dan kotoran masuk ke colokan USB, HDMI, atau daya yang tidak dipakai, sekaligus mengurangi goresan kecil dan tersangkut saat dibawa. Namun produk ini juga mudah menimbulkan masalah: bentuk tidak cocok, mudah lepas, atau menimpa lubang pembuangan. Sebelum membeli, tuliskan sekali port PC Anda dan perjelas apa yang ingin ditutup. Untuk merapikan PC dengan banyak port, [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk perlindungan saat dibawa, pemeriksaan sleeve laptop dan [pemeriksaan sebelum memakai penutup pelindung laptop](/sns-affiliate-loop/id/2026/12/12/laptop-cover-checklist/) juga bisa menjadi referensi.
+Penutup port adalah komponen yang mencegah debu dan kotoran masuk ke colokan USB, HDMI, atau daya yang tidak dipakai, sekaligus mengurangi goresan kecil dan tersangkut saat dibawa. Namun produk ini juga mudah menimbulkan masalah: bentuk tidak cocok, mudah lepas, atau menimpa lubang pembuangan. Sebelum membeli, tuliskan sekali port PC Anda dan perjelas apa yang ingin ditutup. Untuk merapikan PC dengan banyak port, [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk perlindungan saat dibawa, [pemeriksaan sleeve laptop](/sns-affiliate-loop/id/2026/12/12/laptop-sleeve-checklist/) dan [pemeriksaan sebelum memakai penutup pelindung laptop](/sns-affiliate-loop/id/2026/12/12/laptop-cover-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan sebelum pemakaian
 

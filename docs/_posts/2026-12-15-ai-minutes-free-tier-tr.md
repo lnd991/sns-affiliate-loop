@@ -59,7 +59,7 @@ Google Meet'in yardımında toplantı kaydının Business Standard gibi kapsanan
 
 - Önce kısa şirket içi toplantıda deneyip tek seferlik süreyi ve doğruluğu sağlayın
 - Ayda kalan süreyi not edin; uzun toplantıyı ön ve arka yarım diye bölerek işleyin
-- Özeti gerektiren toplantılarla sınırlayın; hafif işleri ücretsiz kotası geniş araçlara aktarın (yapay zekâ sohbetinin ücretsiz kotasını anlamak)
+- Özeti gerektiren toplantılarla sınırlayın; hafif işleri ücretsiz kotası geniş araçlara aktarın ([yapay zekâ sohbetinin ücretsiz kotasını anlamak](/sns-affiliate-loop/tr/2026/12/15/ai-chat-free-tier/))
 - Dosya eklemesi sayıya bağlı hizmetlerde aynı sesi tekrar yüklemeyin
 - Transkripsiyonu bırakmadan önce katılımcı onayı ile saklama süresini belirleyin ([yapay zekâ toplantı tutanağına verilecek verilerin düzenlenmesi](/sns-affiliate-loop/tr/2026/12/15/ai-minutes-data-prep/))
 

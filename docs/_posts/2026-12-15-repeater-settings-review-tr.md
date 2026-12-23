@@ -69,7 +69,7 @@ Güncelleme yapınca ayarların sıfırlanması, bazı işlevlerin değişmesi g
 - Ana cihazla sinyal gücüne bakıp önce yerleşim yerini düzeltir
 - Mesh ile birlikte kullanım, üreticinin bağlantı doğrulama bilgisi ve sınırlamalarıyla modele göre kontrol edilir
 
-Birlikte okunabilecekler: Mesh Wi-Fi cihazlarının ayarını gözden geçirmek — düğüm yerleşiminden dolaşım (roaming) öncesine kadar denetlemek
+Birlikte okunabilecekler: [Mesh Wi-Fi cihazlarının ayarını gözden geçirmek — düğüm yerleşiminden dolaşım (roaming) öncesine kadar denetlemek](/sns-affiliate-loop/tr/2026/12/15/mesh-device-settings-review/)
 
 ## Kaynaklar
 

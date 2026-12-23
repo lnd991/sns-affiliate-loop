@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Buku bening bisa membagi dokumen dalam satu buku berisi banyak kantong, sehingga praktis saat dokumen yang dibawa banyak. Sebelum membeli, memastikan cakupan dokumen yang dimasukkan sesuai jumlah kantong akan menghindari penggantian di kemudian hari. Untuk cara memisahkan dokumen satu per satu, lihat [pemeriksaan sebelum memakai map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/); untuk menyimpan dokumen secara tegak, pemeriksaan sebelum memakai kotak berkas juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Buku bening bisa membagi dokumen dalam satu buku berisi banyak kantong, sehingga praktis saat dokumen yang dibawa banyak. Sebelum membeli, memastikan cakupan dokumen yang dimasukkan sesuai jumlah kantong akan menghindari penggantian di kemudian hari. Untuk cara memisahkan dokumen satu per satu, lihat [pemeriksaan sebelum memakai map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/); untuk menyimpan dokumen secara tegak, [pemeriksaan sebelum memakai kotak berkas](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

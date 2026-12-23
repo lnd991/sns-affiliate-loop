@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-도장을 찍을 때 스탬프 패드의 도입을 검토하는 경우가 있습니다. 고르기 전에 쓰는 인장의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [호치키스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/stapler-checklist/)과 바인더 도입 전 확인 글에서도 참고할 수 있습니다.
+도장을 찍을 때 스탬프 패드의 도입을 검토하는 경우가 있습니다. 고르기 전에 쓰는 인장의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [호치키스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/stapler-checklist/)과 [바인더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/binder-checklist/) 글에서도 참고할 수 있습니다.
 
 ## 도입 전 확인 항목
 

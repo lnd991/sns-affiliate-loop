@@ -66,7 +66,7 @@ Sebelum menyerahkan, buka setiap tautan di daftar pustaka, dan pastikan judul, p
 | Gaya | Cocok dengan format yang ditentukan tujuan pengajuan |
 | Tautan | Semua dapat dibuka dan isinya serta tanggal aksesnya sesuai |
 
-Penataan daftar pustaka dapat mengurangi kelalaian sebelum menyerahkan jika digabungkan dengan aturan penyimpanan pada merapikan dokumen PDF pekerjaan, serta pemeriksaan akhir pada [langkah menyunting dan mengoreksi tulisan](/sns-affiliate-loop/id/2026/12/11/proofreading-writing-checklist/).
+Penataan daftar pustaka dapat mengurangi kelalaian sebelum menyerahkan jika digabungkan dengan aturan penyimpanan pada [merapikan dokumen PDF pekerjaan](/sns-affiliate-loop/id/2026/12/12/pdf-file-organization/), serta pemeriksaan akhir pada [langkah menyunting dan mengoreksi tulisan](/sns-affiliate-loop/id/2026/12/11/proofreading-writing-checklist/).
 
 ## Referensi
 

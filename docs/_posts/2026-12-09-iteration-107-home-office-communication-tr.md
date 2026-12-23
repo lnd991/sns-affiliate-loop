@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Online toplantılarda yüz ifadeleri ve duraklamalar yüz yüze toplantılardan farklıdır; sesin zor duyulması ve ne zaman konuşulacağının bilinmemesi gibi sorunlar ortaya çıkar. Ekipman ve araçların kurulmasına ek olarak toplantının nasıl yürütüleceğine dair fikirler gerekir. Burada toplantı öncesi hazırlıktan toplantı sonrası takibe kadar düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Online toplantılarda yüz ifadeleri ve duraklamalar yüz yüze toplantılardan farklıdır; sesin zor duyulması ve ne zaman konuşulacağının bilinmemesi gibi sorunlar ortaya çıkar. Ekipman ve araçların kurulmasına ek olarak toplantının nasıl yürütüleceğine dair fikirler gerekir. Burada toplantı öncesi hazırlıktan toplantı sonrası takibe kadar düzenlenmiştir.
 
 ## Toplantı öncesi hazırlık
 
@@ -35,7 +35,7 @@ Online toplantılarda yüz ifadeleri ve duraklamalar yüz yüze toplantılardan 
 - **Paylaşın**: Materyalleri katılımcılara gönderin ve gerekirse ortak bir sürücüye koyun.
 - **Bir sonraki tarihi belirleyin**: Gerekirse tarihi orada belirleyin ve takvime ekleyin.
 
-Toplantıların ses ortamı için kulaklık makalesine, kullanacağınız araçların seçimi için iletişim araçları makalesine de bakabilirsiniz.
+Toplantıların ses ortamı için [kulaklık makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/), kullanacağınız araçların seçimi için [iletişim araçları makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-109-home-office-communication-tools/) de bakabilirsiniz.
 
 ## Özet
 

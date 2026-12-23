@@ -38,7 +38,7 @@ permalink: "/ko/2026/12/11/english-app-practice-habit/"
 - 연습 후에는 다룬 화제와 마음에 걸린 표현을 기록하고 다음 화제 선정에 활용한다
 - 연습 시간은 업무 흐름에 맞춰 무리 없는 시간대로 다시 배치한다
 
-함께 읽을 거리: [학습 시간 기록 방법 확인 — 이어가기 위한 최소 기록](/sns-affiliate-loop/ko/2026/12/15/learn-study-time-recording/), 말하기 연습을 녹음해 다시 들을 때의 확인
+함께 읽을 거리: [학습 시간 기록 방법 확인 — 이어가기 위한 최소 기록](/sns-affiliate-loop/ko/2026/12/15/learn-study-time-recording/), [말하기 연습을 녹음해 다시 들을 때의 확인](/sns-affiliate-loop/2026/12/15/learn-speaking-recording-review/)
 
 ## 출처
 

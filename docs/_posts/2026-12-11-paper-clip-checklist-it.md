@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si devono tenere insieme fascicoli sottili di documenti, può essere utile valutare l'acquisto di graffette (paper clip). Prima di sceglierle è importante verificare il tipo di forma e il numero di fogli da fermare. Per le clip più grandi consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Quando si devono tenere insieme fascicoli sottili di documenti, può essere utile valutare l'acquisto di graffette (paper clip). Prima di sceglierle è importante verificare il tipo di forma e il numero di fogli da fermare. Per le clip più grandi consulta anche [Controlli prima di acquistare delle clip a molla](/sns-affiliate-loop/it/2026/12/11/binder-clip-checklist/); per conservarle, [Verifica prima di acquistare un portamolle](/sns-affiliate-loop/it/2026/12/11/clip-case-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

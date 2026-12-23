@@ -17,7 +17,7 @@ Mıknatıslı panoda önce neyi tutturacağınıza karar vermek, ihtiyacınız o
 
 ## Satın almadan önce: kontrol edilecekler
 
-Satın almadan önce, koyacağınız gerçek yerde aşağıdaki altı maddeyi kontrol edin.
+Satın almadan önce, koyacağınız gerçek yerde aşağıdaki 6 maddeyi kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan monitor dengan PC, apakah gambar muncul bergantung pada kecocokan bentuk konektornya. Untuk kabel DisplayPort, akan lebih tenang jika Anda memastikan terlebih dahulu bahwa bentuk konektor dan panjang kabel cocok dengan lokasi pemasangan. Untuk kabel dengan konektor lain, lihat juga [pemeriksaan sebelum memasang kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/), dan untuk monitor lama, pemeriksaan sebelum memasang kabel VGA. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menghubungkan monitor dengan PC, apakah gambar muncul bergantung pada kecocokan bentuk konektornya. Untuk kabel DisplayPort, akan lebih tenang jika Anda memastikan terlebih dahulu bahwa bentuk konektor dan panjang kabel cocok dengan lokasi pemasangan. Untuk kabel dengan konektor lain, lihat juga [pemeriksaan sebelum memasang kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/), dan untuk monitor lama, [pemeriksaan sebelum memasang kabel VGA](/sns-affiliate-loop/id/2026/12/11/vga-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

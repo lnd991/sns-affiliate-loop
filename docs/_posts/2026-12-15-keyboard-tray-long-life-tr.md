@@ -48,7 +48,7 @@ Bilek dayama ile tepsinin kenarı el kiriyle tozun kolay biriktiği yerdir. Önc
 
 ## Üzerine konanlarla kabloyu gözden geçirin
 
-Tepsiye klavye ile fare, zaman zaman belge konur ama sürekli konanlar artırılmaz. Ağırlık artınca çekmece rayıyla açı ayarı yayına yük biner. Kablo, tepsi hareket ederken çekilmeyecek uzunluk ve yolda bulunur, çıkma önleyici kullanın. Fare altlığı ya da bilek dayamanın kalınlığı artarsa tablayla aralık daralır, parmak sıkışması kolaylaşır noktasına da dikkat edilir. Tepsinin seçimi hâlâ kararsızsa klavye tepsisinin takılma öncesi kontrolü yazısında takılma yeri ile yüksekliğin kontrol maddeleri düzenlenmiştir.
+Tepsiye klavye ile fare, zaman zaman belge konur ama sürekli konanlar artırılmaz. Ağırlık artınca çekmece rayıyla açı ayarı yayına yük biner. Kablo, tepsi hareket ederken çekilmeyecek uzunluk ve yolda bulunur, çıkma önleyici kullanın. Fare altlığı ya da bilek dayamanın kalınlığı artarsa tablayla aralık daralır, parmak sıkışması kolaylaşır noktasına da dikkat edilir. Tepsinin seçimi hâlâ kararsızsa [klavye tepsisinin takılma öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/keyboard-tray-checklist/) yazısında takılma yeri ile yüksekliğin kontrol maddeleri düzenlenmiştir.
 
 ## Kontrol maddeleri ile gözden geçirme ölçüsü
 
@@ -60,7 +60,7 @@ Tepsiye klavye ile fare, zaman zaman belge konur ama sürekli konanlar artırıl
 | Ray · çekmece | Ağırlık, sallanma | Üzerine konanları fazla artırmayın |
 | Kablo | Çekilme, sıkışma | Hareket etsede boşluk kalan uzunluk yapın |
 
-Ayar yapsanız da sallanma ile kendiliğinden düşme sürüyorsa parçanın ömrü düşünülür. Kılavuz ya da üreticinin desteğine model numarasını aktarıp danışın, garanti karşılığını kontrol ettikten sonra değiştirin. Çalışma ortamının tümü evden çalışma masa ortamını düzenleme kontrol listesiyle kontrol edilir.
+Ayar yapsanız da sallanma ile kendiliğinden düşme sürüyorsa parçanın ömrü düşünülür. Kılavuz ya da üreticinin desteğine model numarasını aktarıp danışın, garanti karşılığını kontrol ettikten sonra değiştirin. Çalışma ortamının tümü [evden çalışma masa ortamını düzenleme kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/)yle kontrol edilir.
 
 ## Özet
 
@@ -69,7 +69,7 @@ Ayar yapsanız da sallanma ile kendiliğinden düşme sürüyorsa parçanın öm
 - Kirde kuru silmeden başlayın, deterjanı ya da suyu doğrudan dökmeyin
 - Ayarla düzelmeyen sallanma ile düşmede üreticiye danıştıktan sonra değiştirin
 
-Birlikte okunabilecekler: Kitap rafının uzun süre kullanım bakımı — toz · nem · ağırlık · gevşekliği sırayla kontrol etmek
+Birlikte okunabilecekler: [Kitap rafının uzun süre kullanım bakımı — toz · nem · ağırlık · gevşekliği sırayla kontrol etmek](/sns-affiliate-loop/tr/2026/12/15/bookshelf-long-life/)
 
 ## Kaynaklar
 

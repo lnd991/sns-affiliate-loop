@@ -36,7 +36,7 @@ Kitaplık bir kez yerine konduğunda yıllarca olduğu gibi kullanılan bir mobi
 
 ## Önce malzemeyi ve özellikleri doğrulayın
 
-Öncelikle kılavuzdan veya özellik tablosundan rafın, arka panelin ve çerçevenin malzemesini ve yüzey işlemini doğrulayın. Ahşapta bile masif, kontrplak ve yonga levhanın suya karşı zayıflığı farklıdır. Yüzey kaplama veya boyalıysa kullanılabilecek temizleyici türü de değişir. Sanwa Supply de mobilyanın malzeme ve boya özelliklerini ürün bilgisinde açıklar. Bilinmiyorsa model numarasını not edip üreticiye sorun. Satın alma öncesi kontrol maddelerini kitaplık edinim öncesi kontrolü yazısında topladım.
+Öncelikle kılavuzdan veya özellik tablosundan rafın, arka panelin ve çerçevenin malzemesini ve yüzey işlemini doğrulayın. Ahşapta bile masif, kontrplak ve yonga levhanın suya karşı zayıflığı farklıdır. Yüzey kaplama veya boyalıysa kullanılabilecek temizleyici türü de değişir. Sanwa Supply de mobilyanın malzeme ve boya özelliklerini ürün bilgisinde açıklar. Bilinmiyorsa model numarasını not edip üreticiye sorun. Satın alma öncesi kontrol maddelerini [kitaplık edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/) yazısında topladım.
 
 ## Tozu kuru silmeyle başlayın
 

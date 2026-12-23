@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi raccogliere i piccoli oggetti sulla scrivania, può valere la pena valutare l'introduzione di un vassoio da scrivania. Prima di scegliere è importante verificare l'ambito degli oggetti da appoggiare e il punto in cui collocarlo. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per riporre gli strumenti di scrittura i [controlli prima dell'acquisto di un portapenne](/sns-affiliate-loop/it/2026/12/11/pen-holder-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se vuoi raccogliere i piccoli oggetti sulla scrivania, può valere la pena valutare l'introduzione di un vassoio da scrivania. Prima di scegliere è importante verificare l'ambito degli oggetti da appoggiare e il punto in cui collocarlo. Per la disposizione sulla scrivania consulta anche l'articolo su [Organizzare la scrivania nel lavoro da casa — contenimento e disposizione per mantenere libera la superficie](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/), e per riporre gli strumenti di scrittura i [controlli prima dell'acquisto di un portapenne](/sns-affiliate-loop/it/2026/12/11/pen-holder-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

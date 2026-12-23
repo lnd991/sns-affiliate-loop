@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-PBX cloud digunakan sebagai sistem yang memungkinkan nomor telepon kerja dipakai di mana saja. Sebelum memasangnya, penting untuk memeriksa nomor yang digunakan, cakupan ekstensi, serta alur panggilan masuk dan keluar. Untuk cara menerima telepon, lihat juga prosedur penggunaan penerusan panggilan; untuk catatan penanganan pelanggan, lihat juga cara menangani klien saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+PBX cloud digunakan sebagai sistem yang memungkinkan nomor telepon kerja dipakai di mana saja. Sebelum memasangnya, penting untuk memeriksa nomor yang digunakan, cakupan ekstensi, serta alur panggilan masuk dan keluar. Untuk cara menerima telepon, lihat juga [prosedur penggunaan penerusan panggilan](/sns-affiliate-loop/id/2026/12/11/phone-forwarding-checklist/); untuk catatan penanganan pelanggan, lihat juga [cara menangani klien saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipasang
 

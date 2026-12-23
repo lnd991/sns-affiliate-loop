@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Analogi membantu menghafal istilah abstrak dengan menggantinya dengan pengalaman yang akrab. Namun, analogi menukar kemudahan pemahaman dengan hilangnya detail, jadi sebelum dimasukkan ke flashcard, Anda perlu menentukan «apa yang disampaikan dan apa yang tidak». Cara melanjutkan latihan penjelasan bisa dirapikan dalam [hal yang perlu diperiksa sebelum memulai elaborative rehearsal](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/), dan pemahaman mekanisme dalam hal yang perlu diperiksa sebelum memulai model mental. Jika ingin menggabungkannya dengan cara menghafal lewat cerita, gagasan memakai cerita pada flashcard juga dapat menjadi referensi.
+Analogi membantu menghafal istilah abstrak dengan menggantinya dengan pengalaman yang akrab. Namun, analogi menukar kemudahan pemahaman dengan hilangnya detail, jadi sebelum dimasukkan ke flashcard, Anda perlu menentukan «apa yang disampaikan dan apa yang tidak». Cara melanjutkan latihan penjelasan bisa dirapikan dalam [hal yang perlu diperiksa sebelum memulai elaborative rehearsal](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/), dan pemahaman mekanisme dalam [hal yang perlu diperiksa sebelum memulai model mental](/sns-affiliate-loop/id/2026/12/12/learning-mental-model-checklist/). Jika ingin menggabungkannya dengan cara menghafal lewat cerita, gagasan memakai cerita pada flashcard juga dapat menjadi referensi.
 
 Untuk analogi, pertama pilih satu istilah yang tidak dipahami, lalu ucapkan «apa fungsinya» dan «dipakai dalam situasi apa». Berikutnya cari hal akrab yang fungsinya sama, lalu tulis singkat «A seperti B». Terakhir tambahkan satu perbedaan antara istilah asli dan analoginya. Usaha kecil ini mencegah analogi melenceng.
 
@@ -48,7 +48,7 @@ Sebelum mulai, periksa item berikut secara berurutan.
 - Apakah analogi yang sama tidak tercampur dengan istilah lain
 - Apakah analogi masih terasa pas meskipun dikerjakan ulang beberapa hari kemudian
 
-Sebagai artikel terkait, hal yang perlu diperiksa sebelum membuat flashcard tipe diagram alir juga dapat diperiksa bersama.
+Sebagai artikel terkait, [hal yang perlu diperiksa sebelum membuat flashcard tipe diagram alir](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-flowchart-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

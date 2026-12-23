@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si usa una tavoletta grafica (pen tablet) sulla scrivania, tenendo il corpo piatto la postura per disegnare tende a essere curva in avanti. Prima di valutare un supporto che rialza lo schermo, chiarire cosa verificare con il proprio modello e l'ambiente della scrivania riduce gli errori dopo l'arrivo. Le basi dei supporti per tablet sono nei [controlli prima di introdurre un supporto per tablet](/sns-affiliate-loop/it/2026/12/11/tablet-stand-checklist/), il criterio per alzare lo schermo del PC nei [controlli prima di introdurre un supporto per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/) e il posizionamento sulla scrivania nei controlli prima di introdurre un supporto per tablet da scrivania. 
+Quando si usa una tavoletta grafica (pen tablet) sulla scrivania, tenendo il corpo piatto la postura per disegnare tende a essere curva in avanti. Prima di valutare un supporto che rialza lo schermo, chiarire cosa verificare con il proprio modello e l'ambiente della scrivania riduce gli errori dopo l'arrivo. Le basi dei supporti per tablet sono nei [controlli prima di introdurre un supporto per tablet](/sns-affiliate-loop/it/2026/12/11/tablet-stand-checklist/), il criterio per alzare lo schermo del PC nei [controlli prima di introdurre un supporto per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/) e il posizionamento sulla scrivania [nei controlli prima di introdurre un supporto per tablet da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-tablet-holder-checklist/).
 
 ## Punti da verificare prima dell'introduzione
 
@@ -39,7 +39,7 @@ I cavi cambiano a seconda di dove si trovano le porte di alimentazione, video e 
 
 Quando arriva, mettilo su una scrivania piana e verifica che non oscilli senza nulla sopra. Poi appoggia la tavoletta grafica e, cambiando l'angolo, cerca la posizione in cui non cade anche premendo leggermente con la penna. Inserisci i cavi e controlla che la base non si pieghi e che i cavi non si impiglino nel bordo della scrivania. Dopo un po' d'uso verifica anche che il retro non diventi troppo caldo e che lo schermo non oscilli mentre disegni; se serve, valuta di abbassare un po' l'angolo o di passare a un modello con una superficie d'appoggio più ampia.
 
-Come articolo correlato, puoi consultare anche i controlli prima di introdurre un supporto per quaderno.
+Come articolo correlato, puoi consultare anche [i controlli prima di introdurre un supporto per quaderno](/sns-affiliate-loop/it/2026/12/12/desk-notebook-stand-checklist/).
 
 ## Riepilogo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Saat mengirim pengingat kepada pihak yang terlambat membayar, memulai dengan kata-kata yang keras bisa mempersulit komunikasi setelahnya. Letakkan dahulu salinan faktur dan isi kontrak di tangan, susun fakta yang perlu disampaikan, lalu buat draft pesannya. Untuk cara menagih, lihat juga pemeriksaan sebelum memperkenalkan penagihan pembayaran; untuk penanganan saat pembayaran terlambat, lihat pemeriksaan denda keterlambatan; dan untuk format email, lihat pemeriksaan sebelum memperkenalkan template email bisnis.
+Saat mengirim pengingat kepada pihak yang terlambat membayar, memulai dengan kata-kata yang keras bisa mempersulit komunikasi setelahnya. Letakkan dahulu salinan faktur dan isi kontrak di tangan, susun fakta yang perlu disampaikan, lalu buat draft pesannya. Untuk cara menagih, lihat juga [pemeriksaan sebelum memperkenalkan penagihan pembayaran](/sns-affiliate-loop/id/2026/12/12/payment-reminder-checklist/); untuk penanganan saat pembayaran terlambat, lihat [pemeriksaan denda keterlambatan](/sns-affiliate-loop/id/2026/12/12/invoice-late-fee-checklist/); dan untuk format email, lihat [pemeriksaan sebelum memperkenalkan template email bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/).
 
 Pengingat lebih menekankan ketepatan informasi daripada kerasnya penagihan. Apakah lawan bicara hanya lupa karena sibuk, atau proses pembayarannya berhenti, akan mengubah isi balasan. Jika sebelum mengirim Anda bisa menyatakan dalam satu kalimat "apa yang ingin disampaikan dan apa yang ingin dilakukan", pesan pun bisa lebih ringkas.
 

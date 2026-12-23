@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Selamlama mektubu, mevsimlik ifadeleri ve muhataba duyulan saygıyı kısa bir mesajla ileten bir belgedir. Yazmaya başlamadan önce neyi yazacağınızı ve ne zaman göndereceğinizi belirlemek, ifadelerin ve zamanlamanın uyumlu olmasına yardımcı olur. İfadeleri nasıl bir araya getireceğiniz için teşekkür mektubu göndermeden önce kontrol listesine, duyuru unsurları için duyuru mektubu göndermeden önce kontrol listesine de bakabilirsiniz.
+Selamlama mektubu, mevsimlik ifadeleri ve muhataba duyulan saygıyı kısa bir mesajla ileten bir belgedir. Yazmaya başlamadan önce neyi yazacağınızı ve ne zaman göndereceğinizi belirlemek, ifadelerin ve zamanlamanın uyumlu olmasına yardımcı olur. İfadeleri nasıl bir araya getireceğiniz için [teşekkür mektubu göndermeden önce kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/thank-you-letter-checklist/), duyuru unsurları için [duyuru mektubu göndermeden önce kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/notice-letter-checklist/) de bakabilirsiniz.
 
 ## Yazmadan önceki kontrol maddeleri
 
@@ -37,8 +37,6 @@ Postalamadan önce, tarih ve mevsimsel selamın gerçekten göndereceğiniz gün
 - Yazmadan önce içeriğin kapsamını, muhatabın yazılışını, gönderim zamanını, baskı olup olmayacağını, gönderim yöntemini ve fiyat koşullarını tek bir listede kontrol edin
 - Göndermeden önce tarih ve mevsimsel ifadeleri, metindeki ve zarf üzerindeki muhatabı, ekleri eşleştirin
 - Mevsimsel zamanı kaçırmamak için önce gönderim gününü belirleyin, sonra ifadeleri tamamlayın
-
-İlgili yazılar: [Tahmin formu göndermeden önce: yazılacak maddeler ve geçerlilik süresi](/sns-affiliate-loop/tr/2026/12/11/estimate-sheet-checklist/), [Ön yazı göndermeden önce: ekler ve muhatap kontrolü](/sns-affiliate-loop/tr/2026/12/11/cover-letter-checklist/), [Masraf raporu vermeden önce: fiş ekleme ve toplam kontrolü](/sns-affiliate-loop/tr/2026/12/11/expense-sheet-checklist/)
 
 ## Kaynaklar
 

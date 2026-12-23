@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Yazdıkça mürekkep soluklaştığında gövdeyi değiştirmeden yalnızca yedek ucu değiştirme yöntemi vardır. Bir yedek ucun düzgün oturup oturmaması gövdenin modeli ile uç uzunluğunun uyumuna bağlıdır. Gövde seçimi için [tükenmez kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/); mürekkep doldurma için dolma kalem mürekkebi satın almadan önceki kontrole bakabilirsiniz.
+Yazdıkça mürekkep soluklaştığında gövdeyi değiştirmeden yalnızca yedek ucu değiştirme yöntemi vardır. Bir yedek ucun düzgün oturup oturmaması gövdenin modeli ile uç uzunluğunun uyumuna bağlıdır. Gövde seçimi için [tükenmez kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) yazısına; mürekkep doldurma için [dolma kalem mürekkebi satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/fountain-pen-ink-checklist/) yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 

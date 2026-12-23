@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel lavoro da casa, quando aumentano router, hub e NAS, i dispositivi si spargono sul pavimento o sugli scaffali e i cavi si aggrovigliano facilmente. Se prima di riunirli in un rack non si decidono i dispositivi da ospitare e la loro collocazione, si rischia di avere profondità insufficiente, calore che si accumula o prese elettriche in numero insufficiente. Per prima cosa elenca le connessioni con [Verifica prima di creare lo schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/) e controlla i piani di espansione con la checklist preliminare alla sostituzione del router e la guida alla scelta dello switch di rete (hub): così sarà più facile stimare dimensioni e alimentazione.
+Nel lavoro da casa, quando aumentano router, hub e NAS, i dispositivi si spargono sul pavimento o sugli scaffali e i cavi si aggrovigliano facilmente. Se prima di riunirli in un rack non si decidono i dispositivi da ospitare e la loro collocazione, si rischia di avere profondità insufficiente, calore che si accumula o prese elettriche in numero insufficiente. Per prima cosa elenca le connessioni con [Verifica prima di creare lo schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/) e controlla i piani di espansione con la [checklist preliminare alla sostituzione del router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/) e la [guida alla scelta dello switch di rete (hub)](/sns-affiliate-loop/it/2026/12/12/network-switch-selection-checklist/): così sarà più facile stimare dimensioni e alimentazione.
 
 ## Elementi da verificare prima dell'introduzione
 

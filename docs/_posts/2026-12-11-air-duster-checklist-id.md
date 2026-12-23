@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Debu yang menumpuk di celah keyboard atau lubang ventilasi kadang sulit diangkat hanya dengan mengelap. Pada air duster, jika area yang akan disemprot dan arah nosel ditentukan lebih dulu, debu lebih sulit menyebar ke sekitar. Untuk penanganan keyboard, lihat juga [pemeriksaan sebelum membeli pelindung keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-cover-checklist/); untuk membersihkan area meja, lihat juga pemeriksaan sebelum membeli pembersih monitor. Artikel ini berisi iklan afiliasi (tautan produk).
+Debu yang menumpuk di celah keyboard atau lubang ventilasi kadang sulit diangkat hanya dengan mengelap. Pada air duster, jika area yang akan disemprot dan arah nosel ditentukan lebih dulu, debu lebih sulit menyebar ke sekitar. Untuk penanganan keyboard, lihat juga [pemeriksaan sebelum membeli pelindung keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-cover-checklist/); untuk membersihkan area meja, lihat juga [pemeriksaan sebelum membeli pembersih monitor](/sns-affiliate-loop/id/2026/12/11/monitor-cleaner-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

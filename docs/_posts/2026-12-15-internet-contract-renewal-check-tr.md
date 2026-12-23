@@ -66,9 +66,9 @@ Yenileme dönemi belli olunca sürdürme kararına malzeme hazırlayın. Şimdik
 - Yenilenmeyecek durumundaki iletişim yöntemiyle süresini not edip takvime girin
 - Koşulun belirsiz kaldığı noktaları operatöre sorun, yanıtı kayıtta bırakın
 
-Hat seçiminin temeli evin internet hattı yazısına, ev içindeki ağın tüm gözden geçirilmesi ev ofisinin ağı yazısına da bakılır.
+Hat seçiminin temeli [evin internet hattı](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/) yazısına, ev içindeki ağın tüm gözden geçirilmesi [ev ofisinin ağı](/sns-affiliate-loop/tr/2026/12/09/iteration-139-home-office-network/) yazısına da bakılır.
 
-Birlikte okunabilecekler: Akıllı telefonun veri trafiğini kontrol ettiğinizde — cihazın gösterimi ve uygulama bazlı dağılımdan görmek
+Birlikte okunabilecekler: [Akıllı telefonun veri trafiğini kontrol ettiğinizde — cihazın gösterimi ve uygulama bazlı dağılımdan görmek](/sns-affiliate-loop/tr/2026/12/15/mobile-data-usage-check/)
 
 ## Kaynaklar
 

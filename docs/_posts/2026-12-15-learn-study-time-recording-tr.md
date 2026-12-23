@@ -62,7 +62,7 @@ Hafta sonunda o haftanın toplamını ve konu başına dağılımını çıkarı
 - Toplama ve gözden geçirmeyi haftada 1 kez yapın, gelecek haftanın plan ayarında kullanın
 - Sürmezse kaydı azaltın, doğruluktan önce sürekliliğe öncelik verin
 
-Öğrenmeye başlama için evden çalışmada öğrenmeye başlamak, plan kurma için evden çalışmada öğrenme planı yazılarından da yararlanın.
+Öğrenmeye başlama için [evden çalışmada öğrenmeye başlamak](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/), plan kurma için [evden çalışmada öğrenme planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/) yazılarından da yararlanın.
 
 ## Kaynaklar
 

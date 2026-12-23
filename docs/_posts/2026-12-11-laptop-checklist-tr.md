@@ -38,8 +38,6 @@ Elinize ulaştığında önce makineyi tartıp her gün taşımayı beklediğini
 - Aldıktan sonra makineyi tartıp kullanacağınız cihazları bağlantı noktalarına bağlayarak eksik dönüştürücü olup olmadığını kontrol edin
 - Şarj cihazını taşıma gün sayınıza göre hazırlayın
 
-İlgili yazılar: [Dizüstü bilgisayar çantası almadan önce kontrol — sığan boyut ve taşıma şekli](/sns-affiliate-loop/tr/2026/12/11/laptop-bag-checklist/)
-
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Eşya ve Hizmet Kalite Gösterimi Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

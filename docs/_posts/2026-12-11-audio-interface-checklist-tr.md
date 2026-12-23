@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ses arabirimi satın almadan önce, önce neyi bağlayacağınızı yazın. Mikrofonlar ve enstrümanlar giriş jaklarına, hoparlörler ve kulaklıklar çıkış jaklarına gidecek şekilde düşünerek doğru biçimde yeterli jakınız olup olmadığını kontrol etmek seçimi kolaylaştırır. Mikrofon temelleri için [PC mikrofonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısına; kulakla kontrol için kulaklık satın almadan önceki kontrole de bakabilirsiniz.
+Ses arabirimi satın almadan önce, önce neyi bağlayacağınızı yazın. Mikrofonlar ve enstrümanlar giriş jaklarına, hoparlörler ve kulaklıklar çıkış jaklarına gidecek şekilde düşünerek doğru biçimde yeterli jakınız olup olmadığını kontrol etmek seçimi kolaylaştırır. Mikrofon temelleri için [PC mikrofonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısına; kulakla kontrol için [kulaklık satın almadan önceki kontrole](/sns-affiliate-loop/tr/2026/12/11/earphone-checklist/) de bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -30,7 +30,7 @@ Bir tane satın almadan önce aşağıdaki noktaları kontrol edin.
 
 ## Kullanımdan sonraki kontrol
 
-Bağladıktan sonra mikrofonları veya enstrümanları giriş jaklarına tek tek bağlayın ve düğmeyi (gain) yukarı aşağı hareket ettirdiğinizde ses seviyesinin değişip değişmediğini kontrol edin. Hoparlör ve kulaklık arasında geçiş yapın ve çıkış hedefinin doğru değiştiğini doğrulayın. Güç için, USB güçle çalışıyorsa bağlı cihazdaki portun kararlı olup olmadığını; güç adaptörüyle çalışıyorsa priz konumunu kontrol edin.
+Bağladıktan sonra mikrofonları veya enstrümanları giriş jaklarına her seferinde 1 tane olacak şekilde bağlayın ve düğmeyi (gain) yukarı aşağı hareket ettirdiğinizde ses seviyesinin değişip değişmediğini kontrol edin. Hoparlör ve kulaklık arasında geçiş yapın ve çıkış hedefinin doğru değiştiğini doğrulayın. Güç için, USB güçle çalışıyorsa bağlı cihazdaki portun kararlı olup olmadığını; güç adaptörüyle çalışıyorsa priz konumunu kontrol edin.
 
 ## Özet
 

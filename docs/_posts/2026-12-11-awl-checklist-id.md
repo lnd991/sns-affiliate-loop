@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membuat lubang kecil di kertas atau menandai garis lipatan, penusuk kertas bisa digunakan. Keseimbangan antara ketipisan ujung dan cara memegangnya memengaruhi kemudahan mengarahkannya ke posisi yang dituju. Untuk alat pembuat lubang, lihat juga pemeriksaan sebelum membeli pelubang kertas; untuk alat pemotong, lihat juga pemeriksaan sebelum membeli pisau cutter. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membuat lubang kecil di kertas atau menandai garis lipatan, penusuk kertas bisa digunakan. Keseimbangan antara ketipisan ujung dan cara memegangnya memengaruhi kemudahan mengarahkannya ke posisi yang dituju. Untuk alat pembuat lubang, lihat juga [pemeriksaan sebelum membeli pelubang kertas](/sns-affiliate-loop/id/2026/12/11/hole-punch-checklist/); untuk alat pemotong, lihat juga [pemeriksaan sebelum membeli pisau cutter](/sns-affiliate-loop/id/2026/12/11/utility-knife-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

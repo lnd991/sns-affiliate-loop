@@ -22,7 +22,7 @@ Saat bekerja dari rumah, tidak ada orang yang memeriksa lingkungan kerja kita. K
 - [ ] Tidak menunduk dan membungkuk hanya untuk melihat ke bawah
 - [ ] Laptop ditinggikan layarnya dengan keyboard eksternal dan penyangga
 
-Jika layar terlalu rendah, waktu mencondongkan leher ke depan bertambah. Panduan juga menetapkan jarak 40 cm atau lebih, dengan tepi atas pada tinggi mata. Jika kurang, tinggikan dengan item pemeriksaan penyesuaian tinggi monitor.
+Jika layar terlalu rendah, waktu mencondongkan leher ke depan bertambah. Panduan juga menetapkan jarak 40 cm atau lebih, dengan tepi atas pada tinggi mata. Jika kurang, tinggikan dengan [item pemeriksaan penyesuaian tinggi monitor](/sns-affiliate-loop/id/2026/12/12/monitor-height-adjustment-checklist/).
 
 ## 2. Posisi kursi, siku, dan bahu
 
@@ -41,7 +41,7 @@ Jika bahu terangkat, tenaga dari leher ke bahu terus tegang. Tentukan kursi lebi
 - [ ] Menggunakan keyboard dan mouse yang dapat digerakkan sesuai kebutuhan sendiri
 - [ ] Tidak mengoperasikan dengan pergelangan tangan terangkat untuk waktu lama
 
-Panduan menyebutkan bahwa keyboard dan mouse yang dapat digerakkan membantu mencegah kaku bahu. Jika mouse terlalu jauh, bahu tetap terbuka dan menegang; jika keyboard miring, hanya satu sisi bahu yang terangkat. Untuk pergelangan tangan, lihat item pemeriksaan penopang pergelangan tangan untuk keyboard.
+Panduan menyebutkan bahwa keyboard dan mouse yang dapat digerakkan membantu mencegah kaku bahu. Jika mouse terlalu jauh, bahu tetap terbuka dan menegang; jika keyboard miring, hanya satu sisi bahu yang terangkat. Untuk pergelangan tangan, lihat [item pemeriksaan penopang pergelangan tangan untuk keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/).
 
 ## 4. Istirahat berkala dan gerakan ringan
 

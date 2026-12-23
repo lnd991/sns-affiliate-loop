@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il portamatita è uno strumento in cui si inserisce una matita diventata corta, per usarla recuperando lunghezza. Prima dell'uso, verificare se lo spessore e la lunghezza delle matite da inserire sono adatti e se si adatta alla mano quando lo si impugna aiuta a ridurre il gioco durante l'uso. Per la scelta della matita stessa consulta anche [Controlli prima di acquistare un cappuccio per matita — dimensioni e tenuta](/sns-affiliate-loop/it/2026/12/11/pencil-cap-checklist/). 
+Il portamatita è uno strumento in cui si inserisce una matita diventata corta, per usarla recuperando lunghezza. Prima dell'uso, verificare se lo spessore e la lunghezza delle matite da inserire sono adatti e se si adatta alla mano quando lo si impugna aiuta a ridurre il gioco durante l'uso. Per la scelta della matita stessa consulta anche [Controlli prima di acquistare matite](/sns-affiliate-loop/it/2026/12/11/pencil-checklist/), e per proteggerne la punta [Controlli prima di acquistare un cappuccio per matita](/sns-affiliate-loop/it/2026/12/11/pencil-cap-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

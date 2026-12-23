@@ -13,13 +13,13 @@ affiliate_link: "https://www.amazon.co.jp/s?k=quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kalite yönetimi, uzaktan çalışma ve yan iş dahil evden yapılan işler için önemlidir. Bu makale, bu işlerin sonuçlarını korumaya yönelik kalite yönetimi yöntemleri önerir. 
+Kalite yönetimi, uzaktan çalışma ve yan iş dahil evden yapılan işler için önemlidir. Bu makale, bu işlerin sonuçlarını korumaya yönelik kalite yönetimi yöntemleri önerir.
 
 ## Kalite yönetiminin temel ilkeleri
 
 - **Kalite standartlarını belirleme**: İş için kalite standartlarını açıkça tanımlayın ve beklenen sonuçları belirleyin. Kalite standartları, işin veya hizmetin niteliğine göre değişir.
 - **Kalite kontrolleri**: İşin kalitesini doğrulamak için kontrol listeleri ve süreçler oluşturun. Kalite kontrollerini işin aşamasına göre yürütün.
-- **Geri bildirim döngüsü**: Kalite kontrol sonuçlarını geri bildirin ve iyileştirmelere yansıtın (evden çalışmada verimlilik ve kaliteye de bakabilirsiniz).
+- **Geri bildirim döngüsü**: Kalite kontrol sonuçlarını geri bildirin ve iyileştirmelere yansıtın (bkz. [evden çalışmada verimlilik ve kalite](/sns-affiliate-loop/tr/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Evden yapılan işler için kalite yönetimi
 
@@ -29,8 +29,8 @@ Kalite yönetimi, uzaktan çalışma ve yan iş dahil evden yapılan işler içi
 
 ## Ev ortamı ve kalite yönetimi
 
-- **Ortam ve kalite**: Kaliteyi güvence altına alan bir ortam hazırlamak için ev ortamını (evden çalışma ortamının bütünsel tasarımına da bakabilirsiniz) kalite yönetimiyle bütünleştirin.
-- **Zaman ve kalite**: Aşırı çalışmadan kalitenin güvence altına alınması için zaman yönetimini (evden çalışmada zaman yönetimine de bakabilirsiniz) kalite yönetimiyle bütünleştirin.
+- **Ortam ve kalite**: Kaliteyi güvence altına alan bir ortam hazırlamak için ev ortamını (bkz. [evden çalışma ortamının bütünsel tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)) kalite yönetimiyle bütünleştirin.
+- **Zaman ve kalite**: Aşırı çalışmadan kalitenin güvence altına alınması için zaman yönetimini (bkz. [evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)) kalite yönetimiyle bütünleştirin.
 
 ## Özet
 
@@ -39,8 +39,6 @@ Kalite yönetimi, uzaktan çalışma ve yan iş dahil evden yapılan işler içi
 - İş sürecini tasarlayın ve sonuçları doğrulayın
 - Ortam ve zamanla bütünleştirerek kaliteyi güvence altına alın
 - Sürekli iyileştirmeyle kaliteyi geliştirin
-
-İlgili yazılar: [Evden çalışmada işe başlama kontrolü — güç, iletişim ve malzemeler beş dakikada](/sns-affiliate-loop/tr/2026/12/11/iteration-143-work-start-check/), [Evden çalışmada güvenlik politikası — cihazlar, veriler ve hesaplar için kurallar](/sns-affiliate-loop/tr/2026/12/09/iteration-135-home-office-security-policy/), [Yan işte fatura ve ödeme yönetimi — makbuzları daha güvenilir hale getirme](/sns-affiliate-loop/tr/2026/12/09/iteration-134-home-office-invoicing/)
 
 ## Kaynaklar
 

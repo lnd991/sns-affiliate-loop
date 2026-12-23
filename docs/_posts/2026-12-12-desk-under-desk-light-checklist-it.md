@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La luce sotto la scrivania è una piccola illuminazione da montare sotto il piano o sotto una mensola, per illuminare le mani, i piedi e la zona della tastiera. A differenza dei modelli da appoggiare sul piano, il punto di installazione dipende dalla struttura della scrivania: prima dell'acquisto conviene quindi partire da «dove e come si fissa» più che da «quanto è luminosa», e si sbaglia meno. Per il montaggio sotto la scrivania consulta anche [Controlli prima di acquistare una lampada da scrivania a morsetto](/sns-affiliate-loop/it/2026/12/12/desk-lamp-clamp-checklist/).
+La luce sotto la scrivania è una piccola illuminazione da montare sotto il piano o sotto una mensola, per illuminare le mani, i piedi e la zona della tastiera. A differenza dei modelli da appoggiare sul piano, il punto di installazione dipende dalla struttura della scrivania: prima dell'acquisto conviene quindi partire da «dove e come si fissa» più che da «quanto è luminosa», e si sbaglia meno. Per il montaggio sotto la scrivania consulta anche i [controlli prima di introdurre un supporto sotto scrivania](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/), per la lampada a morsetto [Controlli prima di acquistare una lampada da scrivania a morsetto](/sns-affiliate-loop/it/2026/12/12/desk-lamp-clamp-checklist/) e per scegliere l'illuminazione da scrivania nel complesso i [controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 

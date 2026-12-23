@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda mempertimbangkan memasang lampu baca, penting untuk memeriksa tempat pemasangan dan pengaturan kecerahan sebelum memilih. Sesuaikan dengan posisi meletakkan buku, dan lihat juga [pemeriksaan sebelum memasang penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Untuk cara memikirkan pencahayaan seluruh meja, lihat juga panduan pencahayaan meja kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika Anda mempertimbangkan memasang lampu baca, penting untuk memeriksa tempat pemasangan dan pengaturan kecerahan sebelum memilih. Sesuaikan dengan posisi meletakkan buku, dan lihat juga [pemeriksaan sebelum memasang penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Untuk cara memikirkan pencahayaan seluruh meja, lihat juga [panduan pencahayaan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 
@@ -31,6 +31,8 @@ Sebelum memasang, periksa hal-hal berikut.
 ## Pemeriksaan setelah pemasangan
 
 Setelah dipasang, periksa apakah tempat pemasangannya stabil. Periksa cara mengatur kecerahan, dan jika sulit melihat, sesuaikan arah atau tempat meletakkannya. Jika kabel tersangkut, tinjau kembali cara melewatkannya.
+
+Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum memasang lampu jepit — tempat menjepit dan area yang disinari](/sns-affiliate-loop/id/2026/12/11/clip-light-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Lo studio di gruppo ha il vantaggio di potersi spiegare a vicenda i punti in cui ci si blocca da soli. Però, se si inizia con scopo e modalità di svolgimento vaghi, il tempo passa solo tra chiacchiere e coordinamento delle date, oppure si divide tra chi parla e chi ascolta e basta. Scrivendo prima i punti da verificare, è più difficile che in seguito si pensi «non era come immaginavo». Se sei nella fase di ricerca di un gruppo, fai riferimento a come scegliere una comunità di apprendimento, se volete mostrarvi a vicenda lavori e compiti a punti da verificare prima di iniziare la revisione tra pari nello studio, e per creare un sistema per continuare a punti da verificare prima di creare un sistema per continuare a studiare.
+Lo studio di gruppo ha il vantaggio di potersi spiegare a vicenda i punti in cui ci si blocca da soli. Però, se si inizia con scopo e modalità di svolgimento vaghi, il tempo passa solo tra chiacchiere e coordinamento delle date, oppure si divide tra chi parla e chi ascolta e basta. Scrivendo prima i punti da verificare, è più difficile che in seguito si pensi «non era come immaginavo». Se sei nella fase di ricerca di un gruppo, fai riferimento a [come scegliere una comunità di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-community-selection-checklist/), se volete mostrarvi a vicenda lavori e compiti a [punti da verificare prima di iniziare la revisione tra pari nello studio](/sns-affiliate-loop/it/2026/12/12/learning-peer-review-checklist/), e per creare un sistema per continuare a [punti da verificare prima di creare un sistema per continuare a studiare](/sns-affiliate-loop/it/2026/12/12/learning-accountability-checklist/).
 
 ## Punti da verificare prima di iniziare
 
@@ -45,6 +45,8 @@ Alla fine del primo incontro si riflette per 5 minuti: ci si è avvicinati allo 
 - Prima di iniziare si scrivono e si condividono sei punti: scopo, numero, ruoli, modalità, registrazioni e come lasciare
 - Lo scopo si formula in modo verificabile, i ruoli ruotano, le registrazioni si limitano a decisioni, compiti e responsabili
 - I primi incontri sono rodaggio: se non va si cambia modalità, e quando si esce si passano le consegne
+
+Da leggere anche: [Punti da verificare prima di iniziare un piano di studio: allineare scopo, punto di partenza, materiali e tempo](/sns-affiliate-loop/2026/12/15/study-plan-before-start/)
 
 ## Fonti
 

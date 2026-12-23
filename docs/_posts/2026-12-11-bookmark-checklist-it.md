@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se vuoi tenere traccia di dove sei arrivato nella lettura, può essere utile valutare l'acquisto di un segnalibro. Prima della scelta è importante controllare a quali libri lo applicherai e dove lo terrai. Per preparare il luogo in cui scrivi consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
+Se vuoi tenere traccia di dove sei arrivato nella lettura, può essere utile valutare l'acquisto di un segnalibro. Prima della scelta è importante controllare a quali libri lo applicherai e dove lo terrai. Per preparare il luogo in cui scrivi consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), per leggere con il libro in verticale [Controlli prima di acquistare un supporto per libri — verificare i materiali da appoggiare e l'angolo](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

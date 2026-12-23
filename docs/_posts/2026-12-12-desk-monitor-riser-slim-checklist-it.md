@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il supporto per monitor sottile ha un piano esile e occupa poco spazio alla base. Di conseguenza la struttura che regge il peso e la superficie di appoggio sono limitate, e scegliendolo solo per l'aspetto possono comparire oscillamenti o flessioni. Misurare scrivania e monitor prima dell'acquisto riduce i rifacimenti alla consegna. Per il metodo di alzare lo schermo appoggiandolo su un supporto consulta «Verifiche prima dell'acquisto di un supporto per monitor»; per i supporti in legno «Verifiche prima dell'acquisto di un rialzo per monitor in legno»; per come decidere l'altezza dello schermo «Verifiche sulla regolazione dell'altezza del monitor».
+Il supporto per monitor sottile ha un piano esile e occupa poco spazio alla base. Di conseguenza la struttura che regge il peso e la superficie di appoggio sono limitate, e scegliendolo solo per l'aspetto possono comparire oscillamenti o flessioni. Misurare scrivania e monitor prima dell'acquisto riduce i rifacimenti alla consegna. Per il metodo di alzare lo schermo appoggiandolo su un supporto consulta [Verifiche prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per i supporti in legno [Verifiche prima dell'acquisto di un rialzo per monitor in legno](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/); per come decidere l'altezza dello schermo [Verifiche sulla regolazione dell'altezza del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-height-adjustment-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

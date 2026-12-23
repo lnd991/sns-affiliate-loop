@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Le analogie aiutano a memorizzare sostituendo un termine astratto con un'esperienza familiare. Tuttavia l'analogia, in cambio della chiarezza, perde dettagli, quindi prima di metterla su una flashcard è necessario decidere «cosa comunica e cosa non comunica». Come procedere nell'esercizio di spiegazione si organizza con [i punti da verificare prima di iniziare la rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/), e la comprensione del meccanismo con i punti da verificare prima di iniziare un modello mentale. Se la si vuole combinare con il metodo di memorizzare con una storia, anche l'idea di usare storie nelle flashcard è un buon riferimento.
+Le analogie aiutano a memorizzare sostituendo un termine astratto con un'esperienza familiare. Tuttavia l'analogia, in cambio della chiarezza, perde dettagli, quindi prima di metterla su una flashcard è necessario decidere «cosa comunica e cosa non comunica». Come procedere nell'esercizio di spiegazione si organizza con [i punti da verificare prima di iniziare la rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/), e la comprensione del meccanismo con i [punti da verificare prima di iniziare un modello mentale](/sns-affiliate-loop/it/2026/12/12/learning-mental-model-checklist/). Se la si vuole combinare con il metodo di memorizzare con una storia, anche l'idea di usare storie nelle flashcard è un buon riferimento.
 
 L'analogia si costruisce così: prima si sceglie un termine che non si capisce e si verbalizza «cosa fa» e «in quale situazione si usa». Poi si cerca qualcosa di familiare con la stessa funzione e si scrive breve «A è come B». Infine si aggiunge una differenza tra il termine originale e l'analogia. Questo passaggio in più evita che l'analogia vada oltre.
 
@@ -48,7 +48,7 @@ Prima di iniziare, si verificano in ordine i punti seguenti.
 - La stessa analogia non si è mescolata con un altro termine?
 - Anche rifacendole dopo qualche giorno, l'analogia calza?
 
-Tra gli articoli correlati si possono consultare anche i punti da verificare prima di creare flashcard a diagramma di flusso.
+Tra gli articoli correlati si possono consultare anche [i punti da verificare prima di creare flashcard a diagramma di flusso](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-flowchart-checklist/).
 
 ## Riepilogo
 

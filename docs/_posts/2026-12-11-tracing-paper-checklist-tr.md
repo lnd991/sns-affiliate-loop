@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kopya kâğıdında gereken boyut, alttaki şekli veya yazıyı kopyalama amacına göre değişir. Kullanmaya başlamadan önce kopyalanacak kapsamı ve kâğıt boyutunu ölçerseniz yarı yolda yetmemek veya taşmak gibi hataları azaltabilirsiniz. Kopyalanacak miktarın keşfi için defter hazırlama öncesi kontrol listesine, çizgi çekme aracı için cetvel hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Kopya kâğıdında gereken boyut, alttaki şekli veya yazıyı kopyalama amacına göre değişir. Kullanmaya başlamadan önce kopyalanacak kapsamı ve kâğıt boyutunu ölçerseniz yarı yolda yetmemek veya taşmak gibi hataları azaltabilirsiniz. Kopyalanacak miktarın keşfi için [defter hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), çizgi çekme aracı için [cetvel hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

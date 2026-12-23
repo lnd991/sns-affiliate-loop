@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20webcam%20
 affiliate_advertiser: "Amazon"
 ---
 
-Menempatkan stand webcam di bawah penyangga monitor membuat permukaan meja lebih luas. Namun, jika tinggi dudukan kurang, kamera akan melihat wajah dari bawah, dan tepi depan dudukan bisa masuk ke sudut pandang sehingga separuh bawah wajah tertutup. Untuk memeriksa dudukan yang menaikkan layar, lihat pemeriksaan sebelum memasang dudukan monitor; untuk sisi kamera, pemeriksaan sebelum memasang stand webcam; dan untuk kabel, pemeriksaan sebelum memasang baki kabel monitor juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Menempatkan stand webcam di bawah penyangga monitor membuat permukaan meja lebih luas. Namun, jika tinggi dudukan kurang, kamera akan melihat wajah dari bawah, dan tepi depan dudukan bisa masuk ke sudut pandang sehingga separuh bawah wajah tertutup. Untuk memeriksa dudukan yang menaikkan layar, lihat [pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk sisi kamera, pemeriksaan sebelum memasang stand webcam; dan untuk kabel, [pemeriksaan sebelum memasang baki kabel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-cable-tray-checklist/) juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Sebelum membeli, cocokkan ukuran aktual monitor, stand, kamera, dan kabel dengan spesifikasi dudukan.
 

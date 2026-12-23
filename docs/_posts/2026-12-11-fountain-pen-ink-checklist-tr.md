@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dolma kalem mürekkebi seçerken önce kullanacağınız mürekkebin kapsamını ve şişeden nasıl dolduracağınızı kontrol etmek içinize siner. Ucu temizleme işlemini ve mürekkebi nasıl saklayacağınızı da aynı anda belirleyin. Yedek uç fikirleri için [tükenmez kalem yedek ucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-refill-checklist/) yazısına, mürekkep takviyesi için mühür mürekkebi satın almadan önce yazısına da bakabilirsiniz.
+Dolma kalem mürekkebi seçerken önce kullanacağınız mürekkebin kapsamını ve şişeden nasıl dolduracağınızı kontrol etmek içinize siner. Ucu temizleme işlemini ve mürekkebi nasıl saklayacağınızı da aynı anda belirleyin. Yedek uç fikirleri için [tükenmez kalem yedek ucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/ballpoint-refill-checklist/) yazısına, mürekkep takviyesi için [mühür mürekkebi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/seal-ink-checklist/) yazısına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -31,6 +31,8 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 ## Kullanımdan sonraki kontrol
 
 Doldurduktan sonra önce deneme yazısı yapın ve atlanan çizgiler veya dağılma olup olmadığını kontrol edin. Renk için beyaz kâğıda kısa bir çizgi çizin, örnekle yan yana koyun ve beklediğiniz renge yakın olup olmadığını kontrol edin. Yazmak ağır geliyorsa suyla hafifçe durulayın, iyice kurutun ve yeniden doldurun.
+
+İlgili yazılar: [Teknik çizim kalemi satın almadan önce kontrol — çizgi kalınlığı ve mürekkep doldurma](/sns-affiliate-loop/tr/2026/12/11/drafting-pen-checklist/) da incelenebilir.
 
 ## Özet
 

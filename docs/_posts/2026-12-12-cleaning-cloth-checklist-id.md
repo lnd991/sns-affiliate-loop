@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20cloth&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengelap sidik jari dan debu di layar, kain apa pun yang ada di dekat kita belum tentu cocok. Kain yang membawa kotoran keras dapat menggores layar saat digosok, dan deterjen yang tidak cocok bisa membuat lapisan permukaan berubah warna. Pertama-tama, periksa buku petunjuk baik dari benda yang akan dilap maupun dari kainnya. Untuk menghilangkan debu, lihat juga [Pemeriksaan sebelum memakai air duster](/sns-affiliate-loop/id/2026/12/11/air-duster-checklist/); untuk perawatan di sekitar keyboard, [Pemeriksaan sebelum memakai keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-checklist/); dan untuk tampilan layar, Pemeriksaan sebelum menyetel warna monitor. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengelap sidik jari dan debu di layar, kain apa pun yang ada di dekat kita belum tentu cocok. Kain yang membawa kotoran keras dapat menggores layar saat digosok, dan deterjen yang tidak cocok bisa membuat lapisan permukaan berubah warna. Pertama-tama, periksa buku petunjuk baik dari benda yang akan dilap maupun dari kainnya. Untuk menghilangkan debu, lihat juga [Pemeriksaan sebelum memakai air duster](/sns-affiliate-loop/id/2026/12/11/air-duster-checklist/); untuk perawatan di sekitar keyboard, [Pemeriksaan sebelum memakai keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-checklist/); dan untuk tampilan layar, [pemeriksaan sebelum menyetel warna monitor](/sns-affiliate-loop/id/2026/12/12/monitor-calibration-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 
@@ -44,7 +44,7 @@ Setelah mengelap, periksa kembali layar di tempat terang dan pastikan tidak ada 
 - Pisahkan kain menurut penggunaan, jangan menuang cairan langsung ke layar, basakan sedikit ke kain, dan elap dari tepi
 - Setelah mengelap, periksa garis, goresan, dan genangan cairan di tepi, lalu cuci atau ganti kainnya
 
-Artikel terkait: [Pemeriksaan sebelum memakai aplikasi pemindai dokumen](/sns-affiliate-loop/id/2026/12/12/document-scanner-app-checklist/), [Cara memilih docking station: pemeriksaan sebelum membeli](/sns-affiliate-loop/id/2026/12/12/docking-station-selection-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/2026/12/12/foot-massager-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/2026/12/12/foot-massager-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai aplikasi pemindai dokumen](/sns-affiliate-loop/id/2026/12/12/document-scanner-app-checklist/), [Cara memilih docking station: pemeriksaan sebelum membeli](/sns-affiliate-loop/id/2026/12/12/docking-station-selection-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/id/2026/12/12/foot-massager-checklist/)
 
 ## Referensi
 

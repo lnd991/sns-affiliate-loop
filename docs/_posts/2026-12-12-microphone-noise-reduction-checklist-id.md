@@ -44,7 +44,7 @@ Samakan sample rate OS, aplikasi, dan antarmuka. Dengan 48 kHz, frekuensi hingga
 
 ### 5. Jarak, sudut, dan fiksasi
 
-RØDE menjelaskan cara menempatkan mikrofon 5–10 cm dari mulut dan menurunkan gain sebesar itu. Mikrofon directional diarahkan ke mulut. Pola cardioid lebih tahan terhadap suara sekitar dibanding omni, dan mendekatkan mikrofon menimbulkan efek proksimitas yang menambah bass. Karena getaran meja juga tertangkap, gunakan lengan dan shock mount, lalu pasang di permukaan yang berbeda dari keyboard. Untuk bodi mikrofon, lihat juga pemeriksaan sebelum memakai mikrofon untuk kerja dari rumah; untuk lengan, lihat juga [pemeriksaan sebelum memilih lengan mikrofon](/sns-affiliate-loop/id/2026/12/12/microphone-arm-selection-checklist/).
+RØDE menjelaskan cara menempatkan mikrofon 5–10 cm dari mulut dan menurunkan gain sebesar itu. Mikrofon directional diarahkan ke mulut. Pola cardioid lebih tahan terhadap suara sekitar dibanding omni, dan mendekatkan mikrofon menimbulkan efek proksimitas yang menambah bass. Karena getaran meja juga tertangkap, gunakan lengan dan shock mount, lalu pasang di permukaan yang berbeda dari keyboard. Untuk bodi mikrofon, lihat juga [pemeriksaan sebelum memakai mikrofon untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/12/microphone-selection-checklist/); untuk lengan, lihat juga [pemeriksaan sebelum memilih lengan mikrofon](/sns-affiliate-loop/id/2026/12/12/microphone-arm-selection-checklist/).
 
 ### 6. Pemrosesan perangkat lunak paling akhir
 

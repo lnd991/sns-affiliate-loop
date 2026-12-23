@@ -52,8 +52,8 @@ Lingkungan kerja juga dapat diperiksa dengan daftar periksa untuk pekerja dalam 
 - Beli lebih banyak makanan kaleng dan bahan kering yang tahan lama, dan lebih sedikit makanan segar.
 - Tulis tanggal kedaluwarsa setelah dibuka.
 - Targetkan «potong, panaskan, sajikan» dalam 5 menit, dan potong sayuran sehari sebelumnya.
-- Membatasi waktu persiapan dan makan dengan timer dapur dapat mencegah makan berlarut-larut.
-- Untuk ventilasi, jadikan acuan cara mengatur ventilasi dan suhu ruangan.
+- Membatasi waktu persiapan dan makan dengan [timer dapur](/sns-affiliate-loop/id/2026/12/12/kitchen-timer-checklist/) dapat mencegah makan berlarut-larut.
+- Untuk ventilasi, jadikan acuan [cara mengatur ventilasi dan suhu ruangan](/sns-affiliate-loop/id/2026/12/12/home-office-ventilation-temperature-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando lo spazio libero del portatile diminuisce, si manifesta con aggiornamenti falliti o un funzionamento lento. Però, cancellando cartelle d'istinto, si possono perdere anche dati di lavoro e impostazioni. La pulizia parte dal capire «cosa occupa spazio», e prima di cancellare si verificano backup e come ripristinare. Per la cura quotidiana di calore e ventola vedi anche [Controllo di calore e ventole del portatile](/sns-affiliate-loop/it/2026/12/12/laptop-overheating-maintenance/); per come proteggere i dati, Cosa verificare prima di scegliere un disco per il backup; per riordinare dove salvare, Come scegliere un servizio di archiviazione online.
+Quando lo spazio libero del portatile diminuisce, si manifesta con aggiornamenti falliti o un funzionamento lento. Però, cancellando cartelle d'istinto, si possono perdere anche dati di lavoro e impostazioni. La pulizia parte dal capire «cosa occupa spazio», e prima di cancellare si verificano backup e come ripristinare. Per la cura quotidiana di calore e ventola vedi anche [Controllo di calore e ventole del portatile](/sns-affiliate-loop/it/2026/12/12/laptop-overheating-maintenance/); per come proteggere i dati, [Cosa verificare prima di scegliere un disco per il backup](/sns-affiliate-loop/it/2026/12/12/pc-backup-drive-checklist/); per riordinare dove salvare, [Come scegliere un servizio di archiviazione online](/sns-affiliate-loop/it/2026/12/12/online-storage-selection-checklist/).
 
 ## Voci da verificare prima di iniziare
 

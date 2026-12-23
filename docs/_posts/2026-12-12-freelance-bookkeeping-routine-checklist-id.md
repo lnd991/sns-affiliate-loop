@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Penyebab pembukuan tidak bertahan lama sering kali bukan motivasi, melainkan "hal yang belum ditetapkan". Di mana menaruh kuitansi, kapan melakukan apa, apa yang dilihat saat ragu soal akun. Jika ini ditentukan lebih dulu, waktu berhenti setiap kali akan berkurang. Untuk penanganan bukti, lihat pemeriksaan sebelum mengelola kuitansi wiraswasta; untuk penilaian akun, pemeriksaan sebelum mengelompokkan biaya wiraswasta; untuk penyimpanan data, [daftar periksa penyimpanan elektronik menurut Undang-Undang Pembukuan Elektronik](/sns-affiliate-loop/id/2026/12/12/electronic-bookkeeping-storage-checklist/).
+Penyebab pembukuan tidak bertahan lama sering kali bukan motivasi, melainkan "hal yang belum ditetapkan". Di mana menaruh kuitansi, kapan melakukan apa, apa yang dilihat saat ragu soal akun. Jika ini ditentukan lebih dulu, waktu berhenti setiap kali akan berkurang. Untuk penanganan bukti, lihat pemeriksaan sebelum mengelola kuitansi wiraswasta; untuk penilaian akun, [pemeriksaan sebelum mengelompokkan biaya wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-expense-categorization-checklist/); untuk penyimpanan data, [daftar periksa penyimpanan elektronik menurut Undang-Undang Pembukuan Elektronik](/sns-affiliate-loop/id/2026/12/12/electronic-bookkeeping-storage-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 
@@ -40,7 +40,7 @@ Ragu soal akun itu pasti terjadi. Buat daftar awal pengeluaran yang sering membi
 
 Pada akhir bulan, cocokkan jumlah dan total entri dengan mutasi bank/kartu, lalu cari yang terlewat atau tercatat ganda. Jika pembayaran ke penerima yang sama dengan jumlah sama berulang, bedakan apakah itu langganan atau duplikasi. Setelah penutupan, hitung berapa bukti yang belum diproses dan terbawa ke bulan berikutnya; jika banyak, tinjau frekuensi dan waktu kerja. Lakukan cadangan sebulan sekali dan pastikan dengan benar-benar membuka serta memulihkan satu file dari tempat penyimpanan. Jika mengubah cara mencatat, catat tanggal dan alasannya.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa daftar periksa sebelum mengirim proposal wiraswasta dan pemeriksaan sebelum mengumpulkan calon klien wiraswasta.
+Sebagai artikel terkait, Anda juga dapat memeriksa [daftar periksa sebelum mengirim proposal wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-proposal-writing-checklist/) dan [pemeriksaan sebelum mengumpulkan calon klien wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-lead-generation-checklist/).
 
 ## Ringkasan
 

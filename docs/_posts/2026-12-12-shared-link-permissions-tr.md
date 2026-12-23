@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SatÄ±cÄ±yla dosya paylaÅŸÄ±lÄ±rken izin ayarÄ±"
+title: "Satıcıyla dosya paylaşılırken izin ayarı"
 description: "Müşteri ile dosya paylaşılmadan önce, karşı taraf başına izin, bağlantı kapsamı, süresi, klasörün mirası, sahibin aktarılması, proje bitiminde kaldırma ve bağlantı sızdığında alınacak adımlar düzenlenir. Google Drive ve OneDrive resmi yardımıyla onaylanır."
 category: business
 translation_key: shared-link-permissions
@@ -15,13 +15,13 @@ affiliate_advertiser: "Amazon"
 
 Müşteriye belge verilirken, bağlantı gönderilmeden önce karşı taraf, kapsam, süre ve kaldırma yöntemi 4 nokta belirlenir. 
 
-## Ä°zinler karÅŸÄ± taraf baÅŸÄ±na en az olarak belirlenir
+## İzinler karşı taraf başına en az olarak belirlenir
 
 Google Drive 'görüntüleyici', 'görüntüleyici (yorum yapabilir)', 'düzenleyici', OneDrive ise 'görebilir', 'inceleyebilir', 'düzenleyebilir', 'indirilemez' seçenekleri sunar. Teslim edilenler görüntüleyici, düzeltme talebi yorum yapabilir, ortak çalışma gereken kişi yalnızca düzenleyici yapılır. Düzenleme izni yeniden paylaşma veya silmeyi içerebileceği için, büyük sayıda kişiye verilmez.
 
 | Karşı taraf | İzin örneği | Dikkat edilmesi gerekenler |
 | --- | --- | --- |
-| Müşteri sorumlusu | Görüntüleyici | İndirme izin veya izni ayrı olarak denetlenir |
+| Müşteri sorumlusu | Görüntüleyici | İndirme izni ayrı olarak denetlenir |
 | Düzeltme talep eden | Görüntüleyici (yorum yapabilir) | Düzenleme verilmez |
 | Ortak çalışan | Düzenleyici | Yeniden paylaşma olup olmadığı denetlenir |
 
@@ -37,7 +37,7 @@ Google Drive'ın süresi iş veya okul hesabı için 1 yıl içinde, klasörde y
 
 Klasör paylaşılırsa, içindeki dosyalara da izin miras olarak geçer. Google Drive'da, üst klasörden daha düşük bir izin dosyaya verilemez. Proje başına klasörler ayrılır ve kısıtlanmak istenen dosya başka bir klasöre taşınır. OneDrive'da da, üst klasör paylaşımının etkisini engelleyen bir ayar vardır.
 
-## Sahibin aktarÄ±lmasÄ±
+## Sahibin aktarılması
 
 Görevlendirilmiş kişi değişimi veya işten ayrılma sırasında, dosyanın sahibi aktarılır. Google Drive'da paylaşım menüsünden 'sahipliği devret' seçeneği kullanılır. Klasör taşınsa da içindeki dosyaların sahibi değişmediği için, dosya başına denetlenir. İş hesabında, devredilen kişi aynı kuruluşun kullanıcısıyla sınırlıdır.
 
@@ -45,24 +45,24 @@ Görevlendirilmiş kişi değişimi veya işten ayrılma sırasında, dosyanın 
 
 - Giriş yapılmamış durumda, gizli pencere üzerinden bağlantı açılır ve neyin göründüğü denetlenir.
 - Müşteriyle aynı izne sahip başka bir hesap (test için) üzerinden açılır ve görünen kapsam, yorum veya düzenleme imkanı denetlenir.
-- Testte verilen izin hemen geri alÄ±nÄ±r.
-- 'diÄŸer baÄŸlantÄ±' veya eski paylaÅŸÄ±mÄ±n kalmadÄ±ÄŸÄ± eriÅŸim listesinde denetlenir.
+- Testte verilen izin hemen geri alınır.
+- 'diğer bağlantı' veya eski paylaşımın kalmadığı erişim listesinde denetlenir.
 
 ## Proje bitiminde çıkartılır
 
 Bağlantıyı devre dışı bırakmanın yanı sıra, ismi girilen kişinin izni ve eklenen bağlantı da silinir. OneDrive'da, doğrudan izin, grup, klasör veya bağlantı arasında en yüksek izin önceliklidir, bu yüzden bir ayarı düşürmek başka bir bağlantının düzenleme izni verebileceği anlamına gelir. Google Drive'da da 'erişim iznini kaldır' ile tek tek çıkarılır. Karşı tarafın kaldırması da onaylanır.
 
-## BaÄŸlantÄ± sÄ±zdÄ±ÄŸÄ±nda
+## Bağlantı sızdığında
 
-1. Hemen baÄŸlantÄ± kapsamÄ± 'kÄ±sÄ±tlanmÄ±ÅŸ' veya 'sadece eklenen kullanÄ±cÄ±lar' olarak deÄŸiÅŸtirilir.
+1. Hemen bağlantı kapsamı 'kısıtlanmış' veya 'sadece eklenen kullanıcılar' olarak değiştirilir.
 2. Eklenen bağlantı silinir ve gerekirse OneDrive'ın normal bağlantısı devre dışı bırakılır (yeni bir URL'ye dönüşür).
 3. Paylaşım sırasında olan kişi listesi açılır ve tanınmayan kişi veya dışarıdaki kullanıcı olup olmadığı denetlenir.
 4. İndirilen kopya veya yönlendirme olasılığı denetlenir.
-5. Müşteri bilgisi için, yönetici, müşteri veya kişisel verileri korumak sorumlusu bilgilendirilir ve kişisel veri korumaya kanonu commission tarafından bildirim gerekliliği denetlenir.
+5. Müşteri bilgisi söz konusuysa yöneticiye, müşteriye ve kişisel veri koruma sorumlusuna bildirin; kişisel veri koruma komisyonunun belgelerinden bildirim gerekip gerekmediğini kontrol edin.
 
 Bağlantı silindiğinde, indirilen kopya silinmez. Verilen bilgi kaydedilir ve gerekirse müşteri ile iletişime geçilip kimlik bilgileri değiştirilir.
 
-Genel paylaşım öncesi denetim için 'gizli dosyanın dış paylaşımından önce denetimi' ve bulut depolama seçimi için 'bulut depolamada dosya paylaşılmadan önce denetimi' makalelerine de bakabilirsiniz.
+Genel paylaşım öncesi denetim için [gizli dosyanın dış paylaşımından önce denetimi](/sns-affiliate-loop/tr/2026/12/12/secure-file-sharing-for-remote-work/) ve bulut depolama seçimi için [bulut depolamada dosya paylaşılmadan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/cloud-storage-sharing-checklist/) makalelerine de bakabilirsiniz.
 
 ## Kaynaklar
 

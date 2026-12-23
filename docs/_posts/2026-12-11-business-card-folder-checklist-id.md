@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kartu nama yang diterima dari mitra bisnis sebaiknya dirapikan agar mudah dicari nanti. Saat memilih map kartu nama, selain memastikan ukuran kartu muat dan jumlah laci cukup, menentukan urutan menambah kartu akan memudahkan. Untuk cara mengambil kartu nama dengan cepat, lihat juga [pemeriksaan sebelum membeli kotak kartu nama](/sns-affiliate-loop/id/2026/12/11/business-card-case-checklist/); untuk menyimpan kartu bersama dokumen, lihat juga pemeriksaan sebelum membeli clear file. Artikel ini berisi iklan afiliasi (tautan produk).
+Kartu nama yang diterima dari mitra bisnis sebaiknya dirapikan agar mudah dicari nanti. Saat memilih map kartu nama, selain memastikan ukuran kartu muat dan jumlah laci cukup, menentukan urutan menambah kartu akan memudahkan. Untuk cara mengambil kartu nama dengan cepat, lihat juga [pemeriksaan sebelum membeli kotak kartu nama](/sns-affiliate-loop/id/2026/12/11/business-card-case-checklist/); untuk menyimpan kartu bersama dokumen, lihat juga [pemeriksaan sebelum membeli clear file](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

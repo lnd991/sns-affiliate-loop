@@ -36,7 +36,7 @@ affiliate_advertiser: "Amazon"
 
 ## Amacı ve "dinleme zamanını" belirleyin
 
-Sesli kitap, gözü kullanmadan yalnızca kulakla içeriği izleyebileceğiniz bir yöntemdir. İşe gidiş, ev işi, yürüyüş gibi ellerin boş olmadığı zamanlarla iyi uyum sağlar; tersine belge okurken dinlemek içeriğin kaçmasına yol açar. Önce "hangi zamanda dinleyeceğinizi" tek bir zaman olarak belirleyin ve bir seferi 10-20 dakikaya bölün. Amaç belirsizken kitap sayısını artırmak yalnızca dinleyip bırakmakla sonuçlanır. Okumayla kullanım ayrımı için okumaya başlamadan önceki kontrol yazısı da yararlı olur.
+Sesli kitap, gözü kullanmadan yalnızca kulakla içeriği izleyebileceğiniz bir yöntemdir. İşe gidiş, ev işi, yürüyüş gibi ellerin boş olmadığı zamanlarla iyi uyum sağlar; tersine belge okurken dinlemek içeriğin kaçmasına yol açar. Önce "hangi zamanda dinleyeceğinizi" tek bir zaman olarak belirleyin ve bir seferi 10-20 dakikaya bölün. Amaç belirsizken kitap sayısını artırmak yalnızca dinleyip bırakmakla sonuçlanır. Okumayla kullanım ayrımı için [okumaya başlamadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/15/reading-before-start/) yazısı da yararlı olur.
 
 | Kontrol maddesi | Bakılacak yer | Önceden belirlecek şey |
 | --- | --- | --- |
@@ -56,11 +56,11 @@ Sonraki adımda kullanacağınız cihazı ve uygulamayı kontrol edin. Akıllı 
 
 ## Kulaklığı ve ses düzeyini ayarlayın
 
-Kulaklığın veya başlığın bağlantı yöntemini (kablolu mu Bluetooth mu), şarjı ve kulakta oturma hissini kontrol edin. Uzun süre dinlerken ses düzeyini en yüksek değere çıkarmayın; çevredeki seslerin duyulduğu düzeyde tutun. Dünya Sağlık Örgütü (WHO) yüksek sese maruz kalmayı işitme kaybının etkenlerinden biri sayar ve bir milyardan fazla genç yetişkinin güvenli olmayan dinleme alışkanlığıyla kalıcı ama önlenebilir işitme kaybı riskinde olduğunu belirtir. Her saat birkaç dakika dinlenmek, uyumadan önce zamanlayıcı kullanmak gibi sınırlar belirleyin. Kulaklık seçiminde kulaklık edinim öncesi kontrolü yazısı da yararlı olur.
+Kulaklığın veya başlığın bağlantı yöntemini (kablolu mu Bluetooth mu), şarjı ve kulakta oturma hissini kontrol edin. Uzun süre dinlerken ses düzeyini en yüksek değere çıkarmayın; çevredeki seslerin duyulduğu düzeyde tutun. Dünya Sağlık Örgütü (WHO) yüksek sese maruz kalmayı işitme kaybının etkenlerinden biri sayar ve bir milyardan fazla genç yetişkinin güvenli olmayan dinleme alışkanlığıyla kalıcı ama önlenebilir işitme kaybı riskinde olduğunu belirtir. Her saat birkaç dakika dinlenmek, uyumadan önce zamanlayıcı kullanmak gibi sınırlar belirleyin. Kulaklık seçiminde [kulaklık edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/headphone-checklist/) yazısı da yararlı olur.
 
 ## Not bırakma yöntemini ve paylaşım sınırını belirleyin
 
-Yalnızca dinlemek içeriği bırakmaz. Bölüm sonunda "işe yarayacak şeyi" tek satırlık not almak, ilgendiğiniz yeri yer imine eklemek, gerektiğinde kâğıt kitaptan kontrol etmek gibi yöntemleri önceden belirleyin. Notu uzatmaktan çok, sonra dönüp işte kullanabileceğiniz biçime getirin. Dinleme yöntemi ve not ayrıntılarını sesli kitapla öğrenme düzeni yazısında topladım.
+Yalnızca dinlemek içeriği bırakmaz. Bölüm sonunda "işe yarayacak şeyi" tek satırlık not almak, ilgendiğiniz yeri yer imine eklemek, gerektiğinde kâğıt kitaptan kontrol etmek gibi yöntemleri önceden belirleyin. Notu uzatmaktan çok, sonra dönüp işte kullanabileceğiniz biçime getirin. Dinleme yöntemi ve not ayrıntılarını [sesli kitapla öğrenme düzeni](/sns-affiliate-loop/tr/2026/12/11/audiobook-learning-habit/) yazısında topladım.
 
 Dinlenen sesin nasıl ele alınacağını da kontrol edin. Kendiniz dinleyip not almak özel kullanım kapsamındadır; ancak ses kaynağını kopyalayıp dağıtmak veya dökümünü yayımlamak başka bir konudur. Alıntı yaparken de kaynağı yazın ve sınırı aşmayın. Kararsız kaldığınızda temel bilgileri Japonya Kültür İşleri Ajansı'nın telif hakkı önlemleri genel bilgi sayfasından kontrol edin.
 

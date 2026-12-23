@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Kartu yang tetap salah meski diulang berkali-kali disebut «leech»; kartu ini menyedot waktu ulangan dan memperberat tempo belajar keseluruhan. AI bisa cepat membuat draf penulisan ulang pertanyaan atau pemecahan, tetapi kadang mengembalikan kalimat yang rapi padahal maknanya salah tangkap. Sebelum menyerahkan ke AI, pahami penanganan leech di "Pemeriksaan sebelum menangani leech (kartu sulit) flashcard", cara menjalankan ulangan di "Daftar periksa sebelum memulai jadwal ulangan flashcard", dan cara meminta ke AI di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka batas antara bagian yang Anda perbaiki sendiri dan yang diserahkan menjadi jelas.
+Kartu yang tetap salah meski diulang berkali-kali disebut «leech»; kartu ini menyedot waktu ulangan dan memperberat tempo belajar keseluruhan. AI bisa cepat membuat draf penulisan ulang pertanyaan atau pemecahan, tetapi kadang mengembalikan kalimat yang rapi padahal maknanya salah tangkap. Sebelum menyerahkan ke AI, pahami penanganan leech di [Pemeriksaan sebelum menangani leech (kartu sulit) flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/), cara menjalankan ulangan di [Daftar periksa sebelum memulai jadwal ulangan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/), dan cara meminta ke AI di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka batas antara bagian yang Anda perbaiki sendiri dan yang diserahkan menjadi jelas.
 
 ## Hal yang dicek sebelum memperbaiki
 
@@ -44,7 +44,7 @@ Buat pertanyaan pendek, jawaban satu, dan tambahkan contoh konkret atau situasi 
 
 ## Keputusan membuang isi
 
-Kartu yang termasuk salah satu dari berikut lebih baik diputuskan untuk dibuang atau diistirahatkan daripada diperbaiki: fakta usang, penjelasan salah, sumber tidak bisa dipastikan, sudah tidak diperlukan untuk tujuan sekarang, tidak ada situasi pemakaian meski dihafal. Jika hanya waktunya belum tiba, hentikan sementara; jika isinya salah atau tidak perlu, hapus. Kartu yang dibuat dengan susah payah pun, jika tidak kunjung melekat meski diperbaiki berkali-kali, lepaskan saja. Isi yang dihapus ditinggalkan satu baris di catatan agar bisa dikembalikan nanti.
+Kartu yang termasuk salah satu dari lima hal berikut lebih baik diputuskan untuk dibuang atau diistirahatkan daripada diperbaiki: fakta usang, penjelasan salah, sumber tidak bisa dipastikan, sudah tidak diperlukan untuk tujuan sekarang, tidak ada situasi pemakaian meski dihafal. Jika hanya waktunya belum tiba, hentikan sementara; jika isinya salah atau tidak perlu, hapus. Kartu yang dibuat dengan susah payah pun, jika tidak kunjung melekat meski diperbaiki berkali-kali, lepaskan saja. Isi yang dihapus ditinggalkan satu baris di catatan agar bisa dikembalikan nanti.
 
 ## Tinjauan ulang
 

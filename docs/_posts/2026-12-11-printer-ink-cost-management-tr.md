@@ -38,7 +38,9 @@ Kalan mürekkep göstergesi yalnızca bir tahmindir ve gerçekte yazdırabilece�
 
 ## Maliyetleri kaydetmek
 
-Mürekkep maliyetlerini görünür hale getirmek için satın alınan ayı ve tutarı kaydedin. Bunları sayfa sayılarınızla birlikte tutmak, aylık baskı maliyetiniz için bir tahmin verir. Çevre birimlerini genel olarak düzenlemek için "Çevre birimlerini düzenleme ve USB hub nasıl seçilir" yazısına da bakabilirsiniz.
+Mürekkep maliyetlerini görünür hale getirmek için satın alınan ayı ve tutarı kaydedin. Bunları sayfa sayılarınızla birlikte tutmak, aylık baskı maliyetiniz için bir tahmin verir. Çevre birimlerini genel olarak düzenlemek için [Çevre birimlerini düzenleme ve USB hub nasıl seçilir](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) yazısına da bakabilirsiniz.
+
+İlgili yazılar: [Evden çalışma için bilgisayar bakımı — toz, ısı ve boş alan yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-100-home-office-pc-maintenance/), [Evden çalışırken çalışma alışkanlıkları — işe başlama ve bitirme rutinleri](/sns-affiliate-loop/tr/2026/12/09/iteration-104-home-office-productivity/) birlikte incelenebilir.
 
 ## Özet
 

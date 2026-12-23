@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Perangkat smart home dapat diintegrasikan ke lingkungan kerja dari rumah sebagai cara mengotomatiskan pengoperasian lampu dan peralatan rumah tangga. Dengan menentukan tujuan pemakaian dan cara pengaturan sebelum memasangnya, Anda dapat mencegah kesalahan operasi dan rasa sulit digunakan. Untuk memilih pencahayaan, lihat juga panduan pencahayaan untuk kerja dari rumah; untuk menata bagian kelistrikan, lihat juga panduan pengelolaan daya untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Perangkat smart home dapat diintegrasikan ke lingkungan kerja dari rumah sebagai cara mengotomatiskan pengoperasian lampu dan peralatan rumah tangga. Dengan menentukan tujuan pemakaian dan cara pengaturan sebelum memasangnya, Anda dapat mencegah kesalahan operasi dan rasa sulit digunakan. Untuk memilih pencahayaan, lihat juga [pencahayaan untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/); untuk menata bagian kelistrikan, lihat juga [pengelolaan daya untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum pemasangan
 

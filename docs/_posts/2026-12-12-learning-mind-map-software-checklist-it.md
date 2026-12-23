@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-La mappa mentale è un metodo per ramificare parole da un tema e lasciare su un foglio l'espansione dei pensieri. Molti software si possono provare gratis, perciò scegliendoli solo dall'aspetto capita di accorgersi dopo aver iniziato che «con troppi nodi non si trova più nulla», «non si apre su un altro dispositivo», «non si riesce a esportare». Se si decide prima cosa registrare e su quali dispositivi usarlo, il criterio di scelta non vacilla. Per le basi di come costruire una mappa fai riferimento a verifiche prima di iniziare a organizzare lo studio con le mappe concettuali, per dove mettere bozze e appunti anche a come scegliere un'app per appunti.
+La mappa mentale è un metodo per ramificare parole da un tema e lasciare su un foglio l'espansione dei pensieri. Molti software si possono provare gratis, perciò scegliendoli solo dall'aspetto capita di accorgersi dopo aver iniziato che «con troppi nodi non si trova più nulla», «non si apre su un altro dispositivo», «non si riesce a esportare». Se si decide prima cosa registrare e su quali dispositivi usarlo, il criterio di scelta non vacilla. Per le basi di come costruire una mappa fai riferimento a [verifiche prima di iniziare a organizzare lo studio con le mappe concettuali](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), per dove mettere bozze e appunti anche a [come scegliere un'app per appunti](/sns-affiliate-loop/it/2026/12/12/note-app-selection-checklist/).
 
 ## Punti da verificare prima di iniziare
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ruang di bawah penopang monitor praktis untuk meletakkan dudukan headset. Namun, sekadar «muat» tidak cukup. Di dudukan akan ada headset, kabel pengisian, dan panas monitor yang bisa mengalir ke bawah. Sebelum membeli, ukur dimensi dudukan, headset, monitor, dan meja, lalu cocokkan dengan keterangan produk. Untuk memilih penopang, lihat [Pemeriksaan sebelum memasang penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk tipe yang menopang layar, lihat Pemeriksaan sebelum memasang stand monitor; untuk memilih headset, lihat Pemeriksaan sebelum memilih headset; untuk pengait di permukaan meja, lihat [Pemeriksaan sebelum memasang gantungan headphone meja](/sns-affiliate-loop/id/2026/12/12/desk-headphone-hanger-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Ruang di bawah penopang monitor praktis untuk meletakkan dudukan headset. Namun, sekadar «muat» tidak cukup. Di dudukan akan ada headset, kabel pengisian, dan panas monitor yang bisa mengalir ke bawah. Sebelum membeli, ukur dimensi dudukan, headset, monitor, dan meja, lalu cocokkan dengan keterangan produk. Untuk memilih penopang, lihat [Pemeriksaan sebelum memasang penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk tipe yang menopang layar, lihat [Pemeriksaan sebelum memasang stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk memilih headset, lihat [Pemeriksaan sebelum memilih headset](/sns-affiliate-loop/id/2026/12/12/headset-selection-checklist/); untuk pengait di permukaan meja, lihat [Pemeriksaan sebelum memasang gantungan headphone meja](/sns-affiliate-loop/id/2026/12/12/desk-headphone-hanger-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Yang ditentukan lebih dulu
 
@@ -48,6 +48,10 @@ Tentukan arah keluarnya kabel pengisian dari penopang, lalu lewatkan melalui cel
 
 Periksa apakah lebar dan kedalaman penopang muat di permukaan meja dan mampu menopang kaki monitor. Tinggi di bawah penopang perlu kelonggaran dari total dudukan dan headset. Tinggi layar berpatokan pada garis pandang saat duduk; jika terlalu tinggi, leher akan mendongak. Rujuk juga panduan kerja jarak jauh Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan. Jika meja sempit, tangan bisa terbentur layar saat mengambil headset, jadi ukur juga ruang kosong di depan.
 
+## Biaya
+
+Bandingkan harga total: harga unit ditambah ongkir, dudukan, kabel pengisian, dan bila perlu hub USB atau kabel ekstensi. Ada tidaknya port USB atau lubang jalur kabel mengubah jumlah komponen yang harus dibeli terpisah. Periksa juga syarat pengembalian dan garansi.
+
 ## Pemeriksaan setelah pemasangan
 
 - Saat monitor diletakkan, apakah penopang tidak goyang meski ditekan
@@ -56,7 +60,7 @@ Periksa apakah lebar dan kedalaman penopang muat di permukaan meja dan mampu men
 - Apakah pengisi daya atau adaptor tidak panas berlebihan
 - Apakah alas dudukan tidak terbentur kaki atau palang penguat
 
-Sebagai artikel terkait, Anda juga bisa melihat [Pemeriksaan sebelum memakai penopang monitor dengan pengait headset di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headset-hook-checklist/), [Pemeriksaan sebelum memakai penopang monitor dengan dudukan headphone di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headphone-stand-checklist/), dan Pemeriksaan sebelum memakai penopang monitor dengan dudukan mikrofon di bawahnya.
+Sebagai artikel terkait, Anda juga bisa melihat [Pemeriksaan sebelum memakai penopang monitor dengan pengait headset di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headset-hook-checklist/), [Pemeriksaan sebelum memakai penopang monitor dengan dudukan headphone di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headphone-stand-checklist/), dan [Pemeriksaan sebelum memakai penopang monitor dengan dudukan mikrofon di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-microphone-stand-checklist/).
 
 ## Ringkasan
 

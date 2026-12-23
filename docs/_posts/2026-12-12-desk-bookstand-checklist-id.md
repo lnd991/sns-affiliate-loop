@@ -17,7 +17,7 @@ Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat bekerja di meja sambil melihat buku, membiarkannya terbuka datar membuat pandangan turun dan tangan perlu menahan halaman. Penopang buku mengurangi kerumitan itu, tetapi jika sudut atau ukurannya tidak cocok, buku bisa roboh atau meja menjadi sempit. Sebelum membeli, tentukan secara konkret buku yang akan dipakai dan tempat meletakkannya.
 
-Untuk penyimpanan di atas meja, [Pemeriksaan sebelum memakai rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) dan Pemeriksaan sebelum memakai baki organizer meja juga bisa menjadi acuan. Untuk postur saat melihat layar, pertimbangkan bersama Pemeriksaan sebelum menyetel tinggi monitor agar ketinggian seluruh pekerjaan menjadi selaras.
+Untuk penyimpanan di atas meja, [Pemeriksaan sebelum memakai rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) dan [Pemeriksaan sebelum memakai baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/) juga bisa menjadi acuan. Untuk postur saat melihat layar, pertimbangkan bersama [Pemeriksaan sebelum menyesuaikan ketinggian monitor](/sns-affiliate-loop/id/2026/12/12/monitor-height-adjustment-checklist/) agar ketinggian seluruh pekerjaan menjadi selaras.
 
 ## Hal yang diperiksa sebelum penggunaan
 

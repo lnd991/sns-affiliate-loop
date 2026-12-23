@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La lettera di saluto è un documento che raccoglie in poche righe parole stagionali e rispetto verso il destinatario. Se decidi prima cosa scrivere e quando inviarla, testo e periodo si accordano. Per comporre il testo consulta anche [Controlli prima di scrivere una lettera di ringraziamento — contenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/). 
+La lettera di saluto è un documento che raccoglie in poche righe parole stagionali e rispetto verso il destinatario. Se decidi prima cosa scrivere e quando inviarla, testo e periodo si accordano. Per comporre il testo consulta anche [Controlli prima di scrivere una lettera di ringraziamento — contenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/); per gli elementi di un avviso, [Controlli prima di scrivere un avviso: data, orario e destinatario delle risposte](/sns-affiliate-loop/it/2026/12/11/notice-letter-checklist/).
 
 ## Voci da verificare prima della stesura
 

@@ -38,7 +38,7 @@ Quando le carte che non si capiscono continuano, non si prosegue la memorizzazio
 
 Per la conservazione, si mettono numero della carta o parola chiave nel nome del file, e si tiene un backup anche in un altro posto. Decidendo se mettere cronologia e audio nella stessa app o copiarli anche in una cartella locale, è più facile spostare le carte anche cambiando app. Le registrazioni non più necessarie si cancellano e si riordinano dopo averle riascoltate.
 
-Tra gli articoli correlati si possono consultare anche i controlli prima di creare flashcard che combinano immagini e parole e i controlli prima di creare flashcard che usano l'auto-spiegazione.
+Tra gli articoli correlati si possono consultare anche [i controlli prima di creare flashcard che combinano immagini e parole](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-picture-word-checklist/) e [i controlli prima di creare flashcard che usano l'auto-spiegazione](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-self-explanation-checklist/).
 
 ## Riepilogo
 

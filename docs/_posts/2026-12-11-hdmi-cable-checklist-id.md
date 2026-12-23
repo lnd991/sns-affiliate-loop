@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan perangkat dengan layar, jenis konektor dan panjang kabel HDMI memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang dihubungkan dan tempat meletakkannya. Untuk kabel lain, lihat juga [pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/); untuk memeriksa lingkungan koneksi, lihat juga pemeriksaan sebelum memakai hub USB-C. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menghubungkan perangkat dengan layar, jenis konektor dan panjang kabel HDMI memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang dihubungkan dan tempat meletakkannya. Untuk kabel lain, lihat juga [pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/); untuk memeriksa lingkungan koneksi, lihat juga [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

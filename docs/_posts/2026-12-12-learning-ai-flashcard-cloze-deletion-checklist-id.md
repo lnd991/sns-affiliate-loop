@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-AI langsung mengerjakan tugas mengubah sebagian kalimat yang Anda berikan menjadi kartu isian. Namun, jika cara membuat rumpangnya salah, jawaban justru bisa terlalu mudah ditebak dari konteks, atau sebaliknya petunjuknya kurang sehingga tidak bisa dijawab. Sebelum mulai membuat, kuasai dasar-dasarnya di "Hal yang perlu dicek sebelum mulai membuat kartu isian", dan bacalah bersama "Hal yang perlu dicek sebelum membuat flashcard dengan AI" serta "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda periksa sendiri menjadi jelas.
+AI langsung mengerjakan tugas mengubah sebagian kalimat yang Anda berikan menjadi kartu isian. Namun, jika cara membuat rumpangnya salah, jawaban justru bisa terlalu mudah ditebak dari konteks, atau sebaliknya petunjuknya kurang sehingga tidak bisa dijawab. Sebelum mulai membuat, kuasai dasar-dasarnya di [Hal yang perlu dicek sebelum mulai membuat kartu isian](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/), dan bacalah bersama [Hal yang perlu dicek sebelum membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/) serta [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda periksa sendiri menjadi jelas.
 
 ## Tentukan kapan isian dipakai
 
@@ -29,7 +29,7 @@ Isian (cloze deletion) adalah format yang menyembunyikan sebagian kalimat dan me
 
 ## Pastikan jawaban unik
 
-Ucapkan dengan suara keras untuk memastikan tidak ada kata lain yang bisa masuk ke rumpang yang sama. Jika ada beberapa kata yang mungkin, tambahkan kata keterangan atau tulis ulang kalimatnya untuk mempersempit jawaban. Nama diri・angka・okurigana・lebar penuh-setengah mudah berubah penulisannya, jadi tentukan satu penulisan jawaban dan tulis bentuk yang sama di sisi belakang. Penilaiannya empat tingkat: "lagi・sulit・benar・mudah", sehingga variasi penulisan berujung pada "lagi" atau "sulit". Menulis ulang kalimat agar jawabannya satu lebih mudah nanti daripada menambahkan jawaban alternatif di sisi belakang.
+Ucapkan dengan suara keras untuk memastikan tidak ada kata lain yang bisa masuk ke rumpang yang sama. Jika ada beberapa kata yang mungkin, tambahkan kata keterangan atau tulis ulang kalimatnya untuk mempersempit jawaban. Nama diri, angka, okurigana, dan lebar penuh-setengah mudah berubah penulisannya, jadi tentukan satu penulisan jawaban dan tulis bentuk yang sama di sisi belakang. Penilaiannya empat tingkat: "lagi, sulit, benar, mudah", sehingga variasi penulisan berujung pada "lagi" atau "sulit". Menulis ulang kalimat agar jawabannya satu lebih mudah nanti daripada menambahkan jawaban alternatif di sisi belakang.
 
 ## Cocokkan dengan kalimat sebelum dan sesudah
 
@@ -42,7 +42,7 @@ Setelah dipakai beberapa hari, catat apakah kartu bisa dijawab hanya dengan meli
 ## Ringkasan
 
 - Pisahkan makna ke kartu bolak-balik, dan penggunaan dalam kalimat ke kartu isian
-- Rumpang 1〜2 tempat per kartu. Jika beberapa disembunyikan dengan nomor sama, pastikan jawabannya tidak saling bisa ditebak
+- Rumpang 1–2 tempat per kartu. Jika beberapa disembunyikan dengan nomor sama, pastikan jawabannya tidak saling bisa ditebak
 - Pertahankan konteks sebelum-sesudah, dan pastikan jawaban unik termasuk penulisannya
 - Kembalikan rumpang lalu cocokkan dengan kalimat asli; perbaiki kalimat dan rumpang berdasarkan kesulitan setelah dipakai
 

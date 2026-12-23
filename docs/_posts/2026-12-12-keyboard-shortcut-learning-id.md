@@ -34,7 +34,7 @@ Alt+Tab di Windows mengganti jendela yang terbuka, sedangkan Command-Tab di Mac 
 
 Jika mencoba 5 sekaligus, Anda akan lupa mana yang sudah dikuasai. Tetapkan satu per minggu, dan gunakan hanya operasi itu secara sadar. Mengulang tugas pendek sekitar 10 kali memudahkan jari mengingat gerakannya.
 
-Jika gagal, Anda bisa mengulang dengan tombol urungkan (Ctrl+Z / Command-Z). Selama latihan, hafalkan keduanya sebagai pasangan agar tenang. Untuk tips melanjutkan belajar, cara tetap melanjutkan belajar lewat refleksi juga bisa menjadi referensi.
+Jika gagal, Anda bisa mengulang dengan tombol urungkan (Ctrl+Z / Command-Z). Selama latihan, hafalkan keduanya sebagai pasangan agar tenang. Untuk tips melanjutkan belajar, [cara tetap melanjutkan belajar lewat refleksi](/sns-affiliate-loop/id/2026/12/12/learning-mindset-checklist/) juga bisa menjadi referensi.
 
 ## Buat daftar ringkas kecil
 

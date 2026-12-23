@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
- Uzaktan çalışmada, işe başlamadan önceki küçük bir arıza sabah çalışmanızı durdurabilir. Gevşek bir güç kablosu, kararsız bir bağlantı, açılması gereken ama bulunamayan bir belge. İş başladıktan sonra bunları araştırmak zaman alır; bu nedenle başlamadan önceki birkaç dakikada sırayla kontrol etmek sorun gidermeyi hızlandırır. Bu makale, günde beş dakikada tamamlanabilecek bir iş öncesi kontrolü sunar.
+ Uzaktan çalışmada, işe başlamadan önceki küçük bir arıza sabah çalışmanızı durdurabilir. Gevşek bir güç kablosu, kararsız bir bağlantı, açılması gereken ama bulunamayan bir belge. İş başladıktan sonra bunları araştırmak zaman alır; bu nedenle başlamadan önceki birkaç dakikada sırayla kontrol etmek sorun gidermeyi hızlandırır. Bu makale, günde 5 dakikada tamamlanabilecek bir iş öncesi kontrolü sunar.
 
 ## İş öncesi kontrolün beş maddesi
 
@@ -41,15 +41,13 @@ Sonra iletişimi kontrol edin. Bağlantının yanı sıra e-posta veya sohbet gi
 
 ## Kontrolü sürdürme ipuçları
 
-Kontrol maddelerini görünür bir yere, örneğin ekranın yanındaki kağıt nota veya yapışkan nota sabitleyin. Liste büyüdükçe, her gün kontrol edilecekler ve haftada bir kontrolün yeterli olduğu maddeler olarak ayırın. Örneğin yazılım güncellemelerini her gün yerine haftada bir kontrole taşıyın, temel güç ve iletişim kontrolünü günlük maddelerde tutun. Anormal olan bir madde için aynı gün nedenini ve müdahaleyi kısaca not alın; aynı arıza tekrarlarsa sorun giderme daha hızlı yapılır. [Masa ortamı kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) de kurulum sırasında kontrol olarak birlikte kullanılabilir.
+Kontrol maddelerini görünür bir yere, örneğin ekranın yanındaki kağıt nota veya yapışkan nota sabitleyin. Liste büyüdükçe, her gün kontrol edilecekler ve haftada 1 kez kontrolün yeterli olduğu maddeler olarak ayırın. Örneğin yazılım güncellemelerini her gün yerine haftada 1 kez kontrole taşıyın, temel güç ve iletişim kontrolünü günlük maddelerde tutun. Anormal olan bir madde için aynı gün nedenini ve müdahaleyi kısaca not alın; aynı arıza tekrarlarsa sorun giderme daha hızlı yapılır. [Masa ortamı kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) de kurulum sırasında kontrol olarak birlikte kullanılabilir.
 
 ## Özet
 
 - İş öncesi kontrol «güç, iletişim, giriş cihazları, malzeme, duruş ve aydınlatma» olmak üzere beş maddeden her seferinde aynı sırayla yapılır
 - Bir sorun varsa her madde için önceden bir sonraki adım belirleyin: yeniden bağlanmak veya geçiş yapmak gibi
 - Maddeleri günlük kontroller ve haftalık kontroller olarak ayırın ve kontrol listesini görünür bir yere sabitleyin
-
-İlgili makaleler: [Evden çalışmada kalite yönetimi – çıktıları korumak için standartlar ve kontroller](/sns-affiliate-loop/tr/2026/12/09/iteration-125-home-office-quality/), [Uzaktan çalışmada müşteri iletişimi – temas ve kayıtlarla güveni korumak](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/), [Yan iş için fatura sistemi ve giderler – kontrol edilecek vergi noktaları](/sns-affiliate-loop/tr/2026/12/09/iteration-133-home-office-invoice/)
 
 ## Kaynaklar
 

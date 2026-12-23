@@ -54,7 +54,7 @@ Condividere un unico account del sistema operativo e credere di aver separato tu
 
 ## Prepararsi prima di eliminare
 
-Eliminando un profilo Chrome, segnalibri, cronologia e password vengono cancellati dal PC. Esporta prima i segnalibri in HTML e le password seguendo la procedura ufficiale, e controlla anche la destinazione della sincronizzazione. In Firefox [Dominio per il sito web dell'attività secondaria: procedura di verifica di registrazione e rinnovo](/sns-affiliate-loop/it/2026/12/11/domain-registration-checklist/) conserva i dati, mentre «Elimina tutti i file» non è reversibile. Quando restituisci il dispositivo, co[Gestione dei dati nel lavoro da casa — organizzare conservazione, condivisione e smaltimento](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/).
+Eliminando un profilo Chrome, segnalibri, cronologia e password vengono cancellati dal PC. Esporta prima i segnalibri in HTML e le password seguendo la procedura ufficiale, e controlla anche la destinazione della sincronizzazione. In Firefox, con «Elimina solo la registrazione» i dati restano, mentre «Elimina tutti i file» non è reversibile. Quando restituisci il dispositivo, consulta anche [Gestione dei dati nel lavoro da casa — organizzare conservazione, condivisione e smaltimento](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/).
 
 Tra gli articoli correlati puoi vedere anche [Separare il numero di telefono per il lavoro: come scegliere una seconda linea, un numero 050 o un dispositivo dedicato](/sns-affiliate-loop/it/2026/12/12/business-phone-number/).
 

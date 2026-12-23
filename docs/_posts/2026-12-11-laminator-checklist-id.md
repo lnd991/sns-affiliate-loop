@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda ingin membungkus dokumen dengan film, Anda mungkin mempertimbangkan membeli laminator. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dilaminasi dan tempat meletakkannya. Untuk penyimpanan dokumen, lihat [konfirmasi sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk persiapan kartu nama untuk pekerjaan, lihat juga prosedur pemesanan kartu nama untuk pekerjaan. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika Anda ingin membungkus dokumen dengan film, Anda mungkin mempertimbangkan membeli laminator. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dilaminasi dan tempat meletakkannya. Untuk penyimpanan dokumen, lihat [konfirmasi sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk persiapan kartu nama untuk pekerjaan, lihat juga [prosedur pemesanan kartu nama untuk pekerjaan](/sns-affiliate-loop/id/2026/12/11/business-card-ordering-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

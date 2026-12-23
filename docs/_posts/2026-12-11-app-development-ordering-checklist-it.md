@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Come strumento di comunicazione per un lavoro secondario o un'attività, può capitare di commissionare lo sviluppo di un'app a un soggetto esterno. Prima di ordinarlo, è importante organizzare le funzioni necessarie, l'ambiente di utilizzo e l'ambito della manutenzione. Per l'approccio generale all'esternalizzazione consulta anche [Server in affitto per il sito web del lavoro secondario — procedura da verificare prima del contratto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Come strumento di comunicazione per un lavoro secondario o un'attività, può capitare di commissionare lo sviluppo di un'app a un soggetto esterno. Prima di ordinarlo, è importante organizzare le funzioni necessarie, l'ambiente di utilizzo e l'ambito della manutenzione. Per l'approccio generale all'esternalizzazione consulta anche [Procedura di verifica prima di esternalizzare un lavoro: definire requisiti, scadenze e condizioni di revisione](/sns-affiliate-loop/it/2026/12/11/freelance-work-ordering-checklist/) e, per il contratto del server, [Server in affitto per il sito web del lavoro secondario — procedura da verificare prima del contratto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'ordine
 

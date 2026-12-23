@@ -40,7 +40,7 @@ Jika ditetapkan dalam urutan berikut sebelum penerapan, operasionalnya akan lebi
 3. Tetapkan cara peringatan jika kerja pada hari libur, kerja larut malam, atau kerja di luar jam yang ditentukan terus berlanjut
 4. Siapkan sekaligus mekanisme untuk mencegah kerja berlebihan, seperti interval antarwaktu kerja dan batas atas lembur
 
-Terkait hal ini, silakan merujuk juga ke biaya kerja dari rumah dan [hal yang perlu diperiksa sebelum membuka situs web untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-080-home-office-website-checklist/).
+Terkait hal ini, silakan merujuk juga ke [biaya kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-070-home-office-expenses/) dan [hal yang perlu diperiksa sebelum membuka situs web untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-080-home-office-website-checklist/).
 
 ## Ringkasan
 

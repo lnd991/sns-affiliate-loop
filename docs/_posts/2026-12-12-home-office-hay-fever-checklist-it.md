@@ -29,7 +29,7 @@ Nel lavoro da casa si può sistemare da soli l'ambiente di lavoro, ma nella stag
 
 - Ho spolverato i pollini dai vestiti e dai capelli davanti all'ingresso.
 - Mi sono cambiato subito e ho lavato il viso che aveva toccato l'aria esterna.
-- Si ritiene che la mascherina riduca a circa 1/3〜1/6 i pollini inalati, ma va saputo che non è una protezione completa.
+- Si ritiene che la mascherina riduca a circa da 1/3 a 1/6 i pollini inalati, ma va saputo che non è una protezione completa.
 - Ho scelto abiti che trattengono meno i pollini, come cappello e occhiali.
 
 ### Cura di naso e occhi

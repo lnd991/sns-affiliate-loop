@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora da casa, può capitare di esitare a comunicare il proprio indirizzo di casa ai clienti. L'ufficio virtuale si usa per l'intestazione dell'indirizzo e la ricezione della posta, ma prima di sottoscrivere un contratto è importante verificare l'ambito di utilizzo. Per l'uso delle sale riunioni consulta anche [Controlli prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, può capitare di esitare a comunicare il proprio indirizzo di casa ai clienti. L'ufficio virtuale si usa per l'intestazione dell'indirizzo e la ricezione della posta, ma prima di sottoscrivere un contratto è importante verificare l'ambito di utilizzo. Per l'uso delle sale riunioni consulta anche i [controlli prima di usare uffici in affitto e sale riunioni](/sns-affiliate-loop/it/2026/12/11/rental-office-meeting-checklist/), e per la gestione dei clienti la [gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso
 

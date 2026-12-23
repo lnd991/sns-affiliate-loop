@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Spesso il motivo per cui la contabilità non dura a lungo non è la motivazione, ma «le cose non decise». Dove mettere le ricevute, quando fare cosa, cosa guardare quando si è indecisi sulla voce. Decidere prima queste cose riduce il tempo passato a fermarsi ogni volta. Per il trattamento dei giustificativi vedi i controlli prima di gestire le ricevute da libero professionista, per la scelta delle voci i controlli prima di suddividere le spese da libero professionista, per la conservazione dei dati la [checklist per la conservazione elettronica secondo la legge sulla conservazione elettronica dei libri contabili](/sns-affiliate-loop/it/2026/12/12/electronic-bookkeeping-storage-checklist/).
+Spesso il motivo per cui la contabilità non dura a lungo non è la motivazione, ma «le cose non decise». Dove mettere le ricevute, quando fare cosa, cosa guardare quando si è indecisi sulla voce. Decidere prima queste cose riduce il tempo passato a fermarsi ogni volta. Per il trattamento dei giustificativi vedi [i controlli prima di gestire le ricevute da libero professionista](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/), per la scelta delle voci [i controlli prima di suddividere le spese da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-expense-categorization-checklist/), per la conservazione dei dati la [checklist per la conservazione elettronica secondo la legge sulla conservazione elettronica dei libri contabili](/sns-affiliate-loop/it/2026/12/12/electronic-bookkeeping-storage-checklist/).
 
 ## Punti da verificare prima dell'uso
 
@@ -39,7 +39,7 @@ Su qualche voce ci si confonde sempre. Elenca all'inizio le spese che creano pi�
 
 A fine mese confronta il numero e il totale delle registrazioni con gli estratti conto della banca e delle carte, cercando voci mancanti o doppie. Quando lo stesso importo verso lo stesso fornitore si ripete, distingui se è un acquisto ricorrente o un duplicato. Finita la chiusura, conta quanti giustificativi non elaborati sono passati al mese successivo e, se sono molti, rivedi frequenza e tempo di lavoro. Il backup va fatto una volta al mese, verificando fino a poter aprire davvero un file dalla destinazione di salvataggio e ripristinarlo. Quando cambi metodo di registrazione, annota in una nota il giorno e il motivo.
 
-Tra gli articoli correlati puoi consultare anche la lista di controlli prima di inviare una proposta da libero professionista e i controlli prima di raccogliere potenziali clienti da libero professionista.
+Tra gli articoli correlati puoi consultare anche [la lista di controlli prima di inviare una proposta da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-proposal-writing-checklist/) e [i controlli prima di raccogliere potenziali clienti da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-lead-generation-checklist/).
 
 ## Riepilogo
 

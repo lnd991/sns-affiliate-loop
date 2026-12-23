@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Web kamerası ışığı seçmeden önce nereye kadar aydınlatmak istediğinizi ve ışığı kameraya ya da monitöre nasıl takacağınızı yazıya dökmeniz kontrolü ilerletir. Yüzün konumu oturma şekline göre değiştiği için sabit bir varsayımla değil, gerçekten oturmuş halde deneyip deneyemeyeceğinize bakın. Takma çevresinin kontrolü için [web kamerası kapağı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/webcam-cover-checklist/), ekran çevresinin aydınlatması için monitör ışık çubuğu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Web kamerası ışığı seçmeden önce nereye kadar aydınlatmak istediğinizi ve ışığı kameraya ya da monitöre nasıl takacağınızı yazıya dökmeniz kontrolü ilerletir. Yüzün konumu oturma şekline göre değiştiği için sabit bir varsayımla değil, gerçekten oturmuş halde deneyip deneyemeyeceğinize bakın. Takma çevresinin kontrolü için [web kamerası kapağı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/webcam-cover-checklist/), ekran çevresinin aydınlatması için [monitör ışık çubuğu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/monitor-light-bar-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

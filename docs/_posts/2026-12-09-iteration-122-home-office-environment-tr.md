@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Uzaktan çalışmada ve yan işte, odaklanma ile yaratıcılığı tek bir yerde dengelemek ortam tasarımının önemini gösterir. Ev çalışma ortamınızı bütün olarak tasarlamak verimliliği ve yaratıcılığı artırabilir. 
+Uzaktan çalışmada ve yan işte, odaklanma ile yaratıcılığı tek bir yerde dengelemek ortam tasarımının önemini gösterir. Ev çalışma ortamınızı bütün olarak tasarlamak verimliliği ve yaratıcılığı artırabilir.
 
 ## Ortam tasarımının temel ilkeleri
 

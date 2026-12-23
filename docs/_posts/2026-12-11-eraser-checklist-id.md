@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengoreksi tulisan atau garis, Anda mungkin mempertimbangkan membeli penghapus. Sebelum memilih, penting untuk memastikan cakupan bagian yang dikoreksi dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga panduan buku catatan dan panduan penanda stabilo. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengoreksi tulisan atau garis, Anda mungkin mempertimbangkan membeli penghapus. Sebelum memilih, penting untuk memastikan cakupan bagian yang dikoreksi dan tempat penyimpanannya. Untuk pemeriksaan terkait, lihat juga panduan [buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/) dan panduan [penanda stabilo](/sns-affiliate-loop/id/2026/12/11/highlighter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

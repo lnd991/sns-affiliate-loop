@@ -69,7 +69,7 @@ Sürücüyü güncellediğinizde de düzelmiyorsa Aygıt Yöneticisi'nde ses cih
 - Bluetooth'ta yeniden eşleştirme, uygulamanın mikrofon izni ile giriş hedefini kontrol edin
 - Hangi PC'de de algılanmıyorsa cihaz tarafını şüphelenip üreticiye sorun
 
-Headset seçimi için evden çalışma için headset seçimi, USB bağlantının ayırt edilmesi USB cihaz algılanmadığında yazısına, toplantı öncesi ses kontrolü web toplantısının ses kontrolü yazısına da bakılır.
+Headset seçimi için [evden çalışma için headset seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/), USB bağlantının ayırt edilmesi [USB cihaz algılanmadığında](/sns-affiliate-loop/tr/2026/12/15/usb-device-not-recognized/) yazısına, toplantı öncesi ses kontrolü [web toplantısının ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazısına da bakılır.
 
 ## Kaynaklar
 

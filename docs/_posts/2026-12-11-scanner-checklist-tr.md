@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri elektronik veri olarak işlemek istediğinizde tarayıcı düşünebilirsiniz. Seçmeden önce bağlantı yöntemini ve yerleşimi kontrol etmek önemlidir. İşlediğiniz verileri saklamak için «Bilgisayar yedekleme ve kurtarma», bağlantı çevresindeki ekipman için USB-C hub almadan önce kontrol yazısına da bakabilirsiniz.
+Belgeleri elektronik veri olarak işlemek istediğinizde tarayıcı düşünebilirsiniz. Seçmeden önce bağlantı yöntemini ve yerleşimi kontrol etmek önemlidir. İşlediğiniz verileri saklamak için [Bilgisayar yedekleme ve kurtarma](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/), bağlantı çevresindeki ekipman için [USB-C hub almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kurduktan sonra bağlantı yöntemini ve yerleşimi kontrol edin ve taramak iste
 - Satın almadan önce bağlantı yöntemini, yerleşimi, güç kaynağını, taranacak belgelerin boyutunu, kablo düzenini ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra konumunda bağlanabildiğini ve yerleştirilebildiğini doğrulayın
 - Bağlantı veya yerleşim uygun değilse düzeni ve kablo güzergâhını yeniden değerlendirin
-
-İlgili yazılar: [Projektör almadan önce kontrol — yerleşim ve bağlantı yöntemi](/sns-affiliate-loop/tr/2026/12/11/projector-checklist/), [Taşınabilir monitör almadan önce kontrol — bağlantı ve yerleşim](/sns-affiliate-loop/tr/2026/12/11/portable-monitor-checklist/), Trackball almadan önce kontrol — yerleşim ve bağlantı yöntemi
 
 ## Kaynaklar
 

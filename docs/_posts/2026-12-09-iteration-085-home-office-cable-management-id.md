@@ -49,7 +49,7 @@ Jika menentukan posisi pemasangan sebelum membeli, Anda dapat mengurangi alat ya
 - Jangan menutup lubang pembuangan udara perangkat yang menghasilkan panas
 - Bersihkan debu secara berkala dan periksa apakah ada kerusakan selubung atau panas berlebih
 
-Jika merasa ada yang tidak normal pada pengkabelan, jangan membongkarnya sendiri; pertimbangkan mengganti perangkat atau stopkontak ekstensi. Terkait hal ini, silakan lihat juga [artikel periferal](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/), serta pemeriksaan daya dan stopkontak.
+Jika merasa ada yang tidak normal pada pengkabelan, jangan membongkarnya sendiri; pertimbangkan mengganti perangkat atau stopkontak ekstensi. Terkait hal ini, silakan lihat juga [artikel periferal](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/), serta [pemeriksaan daya dan stopkontak](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/).
 
 ## Ringkasan
 

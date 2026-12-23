@@ -17,11 +17,11 @@ E-kitap, evden çalışırken iş aralarında öğrenmek için pratik bir yönte
 
 ## Kitap seçimi
 
-Önce mevcut işinizle doğrudan bağlantılı tek bir tema belirleyin. İçindekiler bölümüne bakarak bilmek istediğiniz aralığı kapsayıp kapsamadığını ve bitirebileceğiniz bir uzunlukta olup olmadığını kontrol edin, sonra seçin. Popüler konuları geniş çapta okuduğunuz dönemlerle tek bir pratik sorunu çözmek için okuduğunuz dönemleri ayırmak kitap seçimini kolaylaştırır. Öğrenme planının kendisi için evden çalışma öğrenim planına bakabilirsiniz.
+Önce mevcut işinizle doğrudan bağlantılı 1 tema belirleyin. İçindekiler bölümüne bakarak bilmek istediğiniz aralığı kapsayıp kapsamadığını ve bitirebileceğiniz bir uzunlukta olup olmadığını kontrol edin, sonra seçin. Popüler konuları geniş çapta okuduğunuz dönemlerle tek bir pratik sorunu çözmek için okuduğunuz dönemleri ayırmak kitap seçimini kolaylaştırır. Öğrenme planının kendisi için [evden çalışma öğrenim planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/) yazısına bakabilirsiniz.
 
 ## Not tutma
 
-Okuduklarınızı aşağıdaki üç maddede tutmak, sonrasında kullanılabilir olmasını sağlar.
+Okuduklarınızı aşağıdaki 3 maddede tutmak, sonrasında kullanılabilir olmasını sağlar.
 
 | Madde | Ne kaydedilecek |
 | --- | --- |
@@ -43,12 +43,12 @@ Gösterilen koşullar sağlayıcıya göre değişebileceğinden, kayıt ekranı
 
 ## Okumayı alışkanlık haline getirme
 
-Okuma zamanınızı iş görevleri arasındaki mola veya yolculuk süresi gibi günlük akışınıza yerleştirebileceğiniz bir yere koyun. Öğrenmeye başlamak için zaman yaratma yöntemi için evden çalışma ve yan iş öğrenme alışkanlıklarına bakabilirsiniz. Kaç kitap bitirdiğinize göre değil, notlarınızı işinizde kullanıp kullanamadığınıza göre gözden geçirmek, kitap seçiminizi zamanla iyileştirir.
+Okuma zamanınızı iş görevleri arasındaki mola veya yolculuk süresi gibi günlük akışınıza yerleştirebileceğiniz bir yere koyun. Öğrenmeye başlamak için zaman yaratma yöntemi için [evden çalışma ve yan iş öğrenme alışkanlıkları](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/) yazısına bakabilirsiniz. Kaç kitap bitirdiğinize göre değil, notlarınızı işinizde kullanıp kullanamadığınıza göre gözden geçirmek, kitap seçiminizi zamanla iyileştirir.
 
 ## Özet
 
 - Mevcut işinizle doğrudan bağlantılı tek bir temaya daraltarak ve içindekilerden kapsamı ve uzunluğu kontrol ederek kitap seçin
-- Notları üç maddede tutun: ana fikir, işinize nasıl uygulanacağı ve sırada neyi kontrol edeceğiniz
+- Notları 3 maddede tutun: ana fikir, işinize nasıl uygulanacağı ve sırada neyi kontrol edeceğiniz
 - Aboneliğe kaydolmadan önce ücretsiz süreyi, otomatik yenilemeyi ve iptal koşullarını kontrol edin
 
 ## Kaynaklar

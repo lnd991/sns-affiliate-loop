@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Jika colokan listrik dapat diletakkan di bawah dudukan monitor, stopkontak dan kabel yang berserakan di atas meja dapat dikumpulkan di satu tempat. Namun, bagian dalam dudukan lebih sempit dari yang dibayangkan, dan tergantung ketebalan colokan serta arah lubangnya, colokan bisa tidak muat atau kabel terjepit. Karena perangkat yang menghasilkan panas akan dimasukkan ke ruang yang hampir tertutup, sebaiknya tidak memilih tempat penyimpanan hanya berdasarkan tampilan. Artikel ini berisi iklan afiliasi (tautan produk).
 
-Dasar dudukan yang menopang layar ada di Pemeriksaan sebelum memasang dudukan monitor; untuk keamanan colokan itu sendiri, lihat Pemeriksaan sebelum memasang penutup colokan listrik; untuk merapikan kabel, [Pemeriksaan sebelum memasang kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/) juga dapat menjadi acuan.
+Dasar dudukan yang menopang layar ada di [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk keamanan colokan itu sendiri, lihat [Pemeriksaan sebelum memasang penutup colokan listrik](/sns-affiliate-loop/id/2026/12/12/power-strip-cover-checklist/); untuk merapikan kabel, [Pemeriksaan sebelum memasang kit manajemen kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/) juga dapat menjadi acuan.
 
 ## Poin pemeriksaan sebelum pemasangan
 

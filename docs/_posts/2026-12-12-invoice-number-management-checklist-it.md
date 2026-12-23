@@ -41,7 +41,7 @@ Una volta avviata la numerazione, a fine mese si apre l'elenco e si verificano n
 - I numeri non si riutilizzano e si decide in anticipo come trattare le correzioni
 - A fine mese si verificano numeri mancanti e duplicati, si registra la data di pagamento e si esegue il backup
 
-Letture consigliate: «Come inviare una fattura e gestire la copia — controlli prima dell'invio e procedura di conservazione».
+Letture consigliate: [Come inviare una fattura e gestire la copia — controlli prima dell'invio e procedura di conservazione](/sns-affiliate-loop/2026/12/15/invoice-sending-and-filing/).
 
 ## Fonti
 

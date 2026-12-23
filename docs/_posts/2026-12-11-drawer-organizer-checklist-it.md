@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si separano piccoli oggetti dentro un cassetto, può capitare di valutare l'acquisto di un organizzatore da cassetto. Prima di scegliere è importante verificare l'ampiezza dei piccoli oggetti da riporre e il luogo di appoggio. Per il metodo di disporre i piccoli oggetti consulta anche [i controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/); per riporre gli strumenti di scrittura, anche i controlli prima di acquistare un astuccio per penne. 
+Quando si separano piccoli oggetti dentro un cassetto, può capitare di valutare l'acquisto di un organizzatore da cassetto. Prima di scegliere è importante verificare l'ampiezza dei piccoli oggetti da riporre e il luogo di appoggio. Per il metodo di disporre i piccoli oggetti consulta anche [i controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/); per riporre gli strumenti di scrittura, anche i [controlli prima di acquistare un astuccio per penne](/sns-affiliate-loop/it/2026/12/11/pen-case-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima dell'acquisto verifica le seguenti voci.
 
 Dopo averlo acquistato, inserisci i piccoli oggetti e verifica se è facile estrarli e se entra nel cassetto. Se è difficile estrarli, rivedi l'ampiezza dei piccoli oggetti da riporre. Se le dimensioni non sono adatte, regola il posto in cui li inserisci.
 
-Come articoli correlati, puoi consultare anche i controlli prima di acquistare un portacorrispondenza — verificare la posta da inserire e il luogo di appoggio, i controlli prima di acquistare un contenitore sotto il monitor — verificare i piccoli oggetti e l'altezza, e i controlli prima di acquistare un contenitore sotto la scrivania — verificare l'interferenza con le gambe e il modo di estrarlo.
+Come articoli correlati, puoi consultare anche i [controlli prima di acquistare un portacorrispondenza (letter case) — verificare posta e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/letter-case-checklist/), i [controlli prima di acquistare un contenitore sotto il monitor — verificare i piccoli oggetti e l'altezza](/sns-affiliate-loop/it/2026/12/11/under-monitor-storage-checklist/), e i [controlli prima di acquistare un contenitore sotto la scrivania — verificare l'interferenza con le gambe e il modo di estrarlo](/sns-affiliate-loop/it/2026/12/11/under-desk-storage-checklist/).
 
 ## Riepilogo
 

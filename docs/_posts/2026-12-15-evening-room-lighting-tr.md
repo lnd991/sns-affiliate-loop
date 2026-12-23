@@ -66,7 +66,7 @@ Aydınlatmanın konumuna göre el altına kendi gölgeniz düşebilir. Lambayı 
 - Akşamları ekran parlaklığını da düşürüp göz kamaşmasını azaltın
 - Aydınlatma armatürünü değiştirmeden önce konumu ve gölgenin düşme biçimini gözden geçirin
 
-Odanın tüm ortamı için evden çalışma ortamının kurulması, duruşla ilişkisi için evden çalışma duruşu yazılarına da göz atabilirsiniz.
+Odanın tüm ortamı için [evden çalışma ortamının kurulması](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/), duruşla ilişkisi için [evden çalışma duruşu](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazılarına da göz atabilirsiniz.
 
 ## Kaynaklar
 

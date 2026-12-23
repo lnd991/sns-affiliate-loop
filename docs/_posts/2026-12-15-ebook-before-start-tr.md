@@ -36,7 +36,7 @@ E-kitapta uygulamayı kurup kitabı aldıktan hemen sonra okunur. Ancak başlama
 
 ## Neyi okuyacağınızı tek bir kitaba indirin
 
-E-kitaba başlama amacını 1 satırda belirleyin. İşte kullanılacak bilgi, adımların kontrolü, ilgi duyulan alanın özeti gibi içerik ne olabilir; ama baştan birçok kitap almadan önce 1 kitaba indirirseniz seçmesi kolaylaşır. Seçtiğiniz kitapta içindekiler bölümüne ve ücretsiz örnek bulunup bulunmadığına bakın, bilmek istediğiniz alanın içeride olup olmadığını, bitirilebilir uzunlukta olup olmadığını kontrol edin. Okuma amacının ve zamanın belirlenme biçimi okumaya başlamadan önce kontrolde toplanmıştır.
+E-kitaba başlama amacını 1 satırda belirleyin. İşte kullanılacak bilgi, adımların kontrolü, ilgi duyulan alanın özeti gibi içerik ne olabilir; ama baştan birçok kitap almadan önce 1 kitaba indirirseniz seçmesi kolaylaşır. Seçtiğiniz kitapta içindekiler bölümüne ve ücretsiz örnek bulunup bulunmadığına bakın, bilmek istediğiniz alanın içeride olup olmadığını, bitirilebilir uzunlukta olup olmadığını kontrol edin. Okuma amacının ve zamanın belirlenme biçimi [okumaya başlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/15/reading-before-start/)de toplanmıştır.
 
 ## Cihazı ve uygulamayı önce belirleyin
 
@@ -57,11 +57,11 @@ Kitap çoğu kez hesaba bağlanarak saklandığı için kullanılacak hesabı ba
 
 ## Abonelikte başvuru ekranını okuyun
 
-Sınırsız okuma hizmetini kullanacaksanız başvurmadan önce koşulları okuyun. Ücretsiz denemenin süresi ve bitiminden sonraki ücreti, otomatik yenilenmenin varlığı, iptal yöntemi, sınırsız okuma kapsamında olup olmadığı kontrol edilir. Japonya Tüketici İşleri Ajansı'nın (Consumer Affairs Agency) işlem önlemleri sayfasında da dönemsel satın almanın sorunlarına dikkat ile son onay ekranının ekran görüntüsünün saklanması istenir. Başvuru ekranının gösterimini saklayıp ücretsiz sürenin bitiş gününü takvime yazarsanız istemsiz ücretlendirme önlenir. Sınırsız okuma hizmetiyle öğrenme biçimi e-kitapta öğrenmeyi sürdürme inceliği yazısından da yararlanır.
+Sınırsız okuma hizmetini kullanacaksanız başvurmadan önce koşulları okuyun. Ücretsiz denemenin süresi ve bitiminden sonraki ücreti, otomatik yenilenmenin varlığı, iptal yöntemi, sınırsız okuma kapsamında olup olmadığı kontrol edilir. Japonya Tüketici İşleri Ajansı'nın (Consumer Affairs Agency) işlem önlemleri sayfasında da dönemsel satın almanın sorunlarına dikkat ile son onay ekranının ekran görüntüsünün saklanması istenir. Başvuru ekranının gösterimini saklayıp ücretsiz sürenin bitiş gününü takvime yazarsanız istemsiz ücretlendirme önlenir. Sınırsız okuma hizmetiyle öğrenme biçimi [e-kitapta öğrenmeyi sürdürme inceliği](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/) yazısından da yararlanır.
 
 ## Not ve vurgunun kalma biçimini deneyin
 
-E-kitapta çektiğiniz çizgi ve not çoğu kez uygulamanın içinde kalır, başka uygulamaya taşınamayabilir. Başlamadan önce vurgunun renk ayrımı, notun dışa aktarılması, alıntının alanını deneyin. Bıraktığınız notun okuduktan sonra tek bir yerde toplama yöntemini belirleyin. Toplama biçimi öğrenme notunun tutulma kontrolünden yararlanır.
+E-kitapta çektiğiniz çizgi ve not çoğu kez uygulamanın içinde kalır, başka uygulamaya taşınamayabilir. Başlamadan önce vurgunun renk ayrımı, notun dışa aktarılması, alıntının alanını deneyin. Bıraktığınız notun okuduktan sonra tek bir yerde toplama yöntemini belirleyin. Toplama biçimi [öğrenme notunun tutulma kontrolü](/sns-affiliate-loop/tr/2026/12/15/learn-study-note-method/)nden yararlanır.
 
 ## Alınan kitabın ele alınışı ve telif hakkını kontrol edin
 

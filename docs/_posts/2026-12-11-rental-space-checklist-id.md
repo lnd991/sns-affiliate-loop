@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Untuk pertemuan kecil atau rapat, terkadang digunakan ruang sewa. Jika jumlah orang, waktu penggunaan, dan fasilitas diperiksa sebelum memesan, persiapan pada hari itu akan lebih mudah. Untuk penggunaan ruang rapat, pemeriksaan sebelum menggunakan ruang kantor sewa dan ruang rapat sewa; untuk persiapan seputar alamat, pemeriksaan sebelum menggunakan kantor virtual juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Untuk pertemuan kecil atau rapat, terkadang digunakan ruang sewa. Jika jumlah orang, waktu penggunaan, dan fasilitas diperiksa sebelum memesan, persiapan pada hari itu akan lebih mudah. Untuk penggunaan ruang rapat, [pemeriksaan sebelum menggunakan ruang kantor sewa dan ruang rapat sewa](/sns-affiliate-loop/id/2026/12/11/rental-office-meeting-checklist/); untuk persiapan seputar alamat, [pemeriksaan sebelum menggunakan kantor virtual](/sns-affiliate-loop/id/2026/12/11/virtual-office-address-checklist/) juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum penggunaan
 

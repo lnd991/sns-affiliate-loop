@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Ci sono procedure vicine da memorizzare: configurazioni, creazione di fatture, esportazione di video. Se si passa all'IA il manuale, crea subito schede che chiedono l'ordine, ma se si memorizza così com'è il risultato diventa una memorizzazione inutilizzabile nel lavoro reale. Prima, se si fissa come dividere i passaggi in Punti da verificare prima di creare flashcard per memorizzare procedure e processi e gli indizi dell'ordine in [Voci da verificare quando si creano flashcard per memorizzare l'ordine con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-ordering-checklist/), le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'ordine di verifica delle risposte dell'IA.
+Ci sono procedure vicine da memorizzare: configurazioni, creazione di fatture, esportazione di video. Se si passa all'IA il manuale, crea subito schede che chiedono l'ordine, ma se si memorizza così com'è il risultato diventa una memorizzazione inutilizzabile nel lavoro reale. Prima, se si fissa come dividere i passaggi in [Punti da verificare prima di creare flashcard per memorizzare procedure e processi](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-process-sequence-checklist/) e gli indizi dell'ordine in [Punti da verificare prima di creare flashcard per memorizzare l'ordine](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-ordering-checklist/), le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'ordine di verifica delle risposte dell'IA.
 
 ## Cose da decidere prima della creazione
 
@@ -44,7 +44,7 @@ Le procedure hanno percorsi che non vanno dritti. Passaggi saltati a seconda del
 
 La revisione si fa in due modi: coprendo le schede e scrivendo l'intera procedura su un foglio bianco, oppure riordinando le schede. Nel riordino, provando a scambiare di proposito due schede e a vedere se ci si accorge dell'errore, si verifica la comprensione dell'ordine. Si annotano i passaggi mancanti e i punti di blocco e si riflettono nella creazione successiva. Se dopo qualche giorno si riproduce senza guardare nulla e si correggono solo le parti che non si erano dette, non ci si dimentica di averle create.
 
-Come articoli correlati si possono consultare anche [Voci da verificare quando si creano flashcard per memorizzare l'ordine con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-ordering-checklist/), [Voci da verificare quando si creano flashcard in stile manoscritto con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-handwriting-checklist/) e Voci da verificare quando si creano flashcard in formato tabella con l'IA.
+Come articoli correlati si possono consultare anche [Voci da verificare quando si creano flashcard per memorizzare l'ordine con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-ordering-checklist/), [Voci da verificare quando si creano flashcard in stile manoscritto con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-handwriting-checklist/) e [Voci da verificare quando si creano flashcard in formato tabella con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-table-checklist/).
 
 ## Riepilogo
 

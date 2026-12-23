@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-AI langsung mengerjakan pekerjaan mengambil huruf awal istilah, atau merangkumnya menjadi cerita pendek atau jembatan keledai. Namun, jika jembatan keledai yang dihasilkan langsung dihafal, bisa menyimpang dari isi asli, rangkaian bunyinya sulit dihafal, atau tetap tersisa meski maknanya tidak masuk akal. Sebelum mulai membuat, kuasai dasar membuat jembatan keledai di "Daftar periksa sebelum memulai mnemonik", dan kombinasikan dengan "Hal yang perlu dicek untuk istana memori" serta "Hal yang perlu dicek untuk asisten belajar AI", maka pekerjaan memperbaiki nanti berkurang.
+AI langsung mengerjakan pekerjaan mengambil huruf awal istilah, atau merangkumnya menjadi cerita pendek atau jembatan keledai. Namun, jika jembatan keledai yang dihasilkan langsung dihafal, bisa menyimpang dari isi asli, rangkaian bunyinya sulit dihafal, atau tetap tersisa meski maknanya tidak masuk akal. Sebelum mulai membuat, kuasai dasar membuat jembatan keledai di [Daftar periksa sebelum memulai mnemonik](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), dan kombinasikan dengan [Hal yang perlu dicek untuk istana memori](/sns-affiliate-loop/id/2026/12/12/learning-mind-palace-checklist/) serta [Hal yang perlu dicek untuk asisten belajar AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka pekerjaan memperbaiki nanti berkurang.
 
 ## Hal yang dicek sebelum dan sesudah dibuat
 

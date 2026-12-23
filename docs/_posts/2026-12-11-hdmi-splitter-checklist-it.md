@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se si vogliono aumentare i dispositivi che inviano il segnale allo schermo, può capitare di valutare l'introduzione di un distributore HDMI. Prima della scelta è importante verificare in anticipo i dispositivi da collegare e il numero di uscite. Per la preparazione dei cavi fai riferimento anche ai controlli prima dell'acquisto di un cavo HDMI, e per il metodo di commutazione dei dispositivi ai controlli prima dell'acquisto di uno switch KVM. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se si vogliono aumentare i dispositivi che inviano il segnale allo schermo, può capitare di valutare l'introduzione di un distributore HDMI. Prima della scelta è importante verificare in anticipo i dispositivi da collegare e il numero di uscite. Per la preparazione dei cavi fai riferimento anche ai [controlli prima di introdurre un cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/), e per il metodo di commutazione dei dispositivi ai [controlli prima di installare uno switch KVM](/sns-affiliate-loop/it/2026/12/11/kvm-switch-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

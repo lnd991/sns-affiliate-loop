@@ -42,7 +42,7 @@ Untuk harga, jangan membandingkan hanya dari harga unit; catat ongkos kirim, aks
 
 Setelah barang tiba, pastikan daya konsumsi nominal dan sumber listrik yang sesuai pada pelat nama unit dan manual, serta periksa apakah colokan tidak longgar. Uji juga apakah mati otomatis saat jatuh, termostat, dan timer bekerja sesuai prosedur. Jika saat beroperasi ada bau aneh, deformasi, atau panas berlebihan, hentikan penggunaan dan konsultasikan dengan toko atau pabrikan. Lepaskan juga perangkat lain dari stopkontak yang sama untuk sementara, dan gunakan dalam kondisi daya yang masih longgar.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memakai laminator untuk meja — ukuran yang didukung, ketebalan film, waktu pemanasan, penggunaan terus-menerus, hasil akhir, harga](/sns-affiliate-loop/id/2026/12/12/desk-laminator-checklist/) dan Pemeriksaan sebelum memakai stapler untuk meja — standar staples, jumlah lembar, ringan, perbedaan dengan tipe tanpa staples, ketersediaan habis pakai, harga.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memakai laminator untuk meja — ukuran yang didukung, ketebalan film, waktu pemanasan, penggunaan terus-menerus, hasil akhir, harga](/sns-affiliate-loop/id/2026/12/12/desk-laminator-checklist/) dan [Pemeriksaan sebelum memakai stapler untuk meja — standar staples, jumlah lembar, ringan, perbedaan dengan tipe tanpa staples, ketersediaan habis pakai, harga](/sns-affiliate-loop/id/2026/12/12/desk-stapler-checklist/).
 
 ## Ringkasan
 

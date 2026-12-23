@@ -36,7 +36,7 @@ Al contrario, i seguenti contenuti si rompono facilmente se invertiti, quindi si
 - Schede che chiedono dalla causa all'effetto (l'inversa diventa un'altra scheda che chiede «perché»)
 - Schede esplicative in cui la risposta è una frase o più
 
-Le schede con fronte breve e retro lungo, invertite, diventano domande in cui si deve ricordare parola per parola una lunga risposta. Prima confronta con Voci da verificare per le schede di definizione e decidi se la direzione inversa serve davvero.
+Le schede con fronte breve e retro lungo, invertite, diventano domande in cui si deve ricordare parola per parola una lunga risposta. Prima confronta con [Voci da verificare per le schede di definizione](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-definition-checklist/) e decidi se la direzione inversa serve davvero.
 
 ## Decidere se farle bidirezionali
 

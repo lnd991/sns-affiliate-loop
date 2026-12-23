@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le flashcard create da soli, se passate a compagni di studio o famiglia, risparmiano a vicenda il lavoro di rifarle. Però il modo di condividerle varia da app ad app, e se si consegnano senza decidere la portata e la gestione degli aggiornamenti, il mazzo dell'altra persona cambia da solo o si perdono i dati originali. Prima di consegnarle, se verifichi le funzioni di condivisione ed esportazione in come scegliere l'app per flashcard, e il modo di dividere i mazzi nei punti da verificare prima di iniziare a ordinare il mazzo di flashcard, l'unità da consegnare diventa chiara. Qui di seguito si riassumono i punti da verificare, divisi tra prima e dopo la consegna.
+Le flashcard create da soli, se passate a compagni di studio o famiglia, risparmiano a vicenda il lavoro di rifarle. Però il modo di condividerle varia da app ad app, e se si consegnano senza decidere la portata e la gestione degli aggiornamenti, il mazzo dell'altra persona cambia da solo o si perdono i dati originali. Prima di consegnarle, se verifichi le funzioni di condivisione ed esportazione in [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), e il modo di dividere i mazzi nei [punti da verificare prima di iniziare a ordinare il mazzo di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/), l'unità da consegnare diventa chiara. Qui di seguito si riassumono i punti da verificare, divisi tra prima e dopo la consegna.
 
 ## Punti da verificare prima di iniziare
 

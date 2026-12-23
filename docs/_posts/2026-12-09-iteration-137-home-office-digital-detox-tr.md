@@ -13,11 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken, evde yapılan yan işler dahil, ekrana bakarak geçirilen süre uzama eğilimindedir. Bu makale, ekranla daha sağlıklı bir ilişki kurabilmeniz için dijital detoks ve denge bulma önerileri sunar. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Evden çalışırken, evde yapılan yan işler dahil, ekrana bakarak geçirilen süre uzama eğilimindedir. Bu makale, ekranla daha sağlıklı bir ilişki kurabilmeniz için dijital detoks ve denge bulma önerileri sunar.
 
 ## Dijital detoksun temelleri
 
-- **Ekran süresini takip etmek**: Her gün ekrana ne kadar baktığınızı kaydedin ve bilinçsiz telefon ile bilgisayar kullanımını azaltın.
+- **Ekran süresini takip etmek**: 1 günde ekrana ne kadar baktığınızı kaydedin ve bilinçsiz telefon ile bilgisayar kullanımını azaltın.
 - **Çevrimdışı zaman yaratmak**: Yemek sırasında veya yatmadan önce gibi zamanlarda cihazlardan uzak zaman dilimlerini bilinçli olarak ayırın.
 - **Bildirimleri düzenlemek**: Gereksiz bildirimleri kapatın ve odaklanmanızı bölmeyen bir ortam oluşturun.
 
@@ -25,7 +25,7 @@ Evden çalışırken, evde yapılan yan işler dahil, ekrana bakarak geçirilen 
 
 - **20-20-20 kuralı**: Her 20 dakikada bir, 20 fit (yaklaşık 6 metre) uzaklıktaki bir şeye 20 saniye bakarak göz yorgunluğunu azaltın.
 - **Mavi ışık önlemleri**: Geceleri mavi ışık azaltma özelliklerini veya renk sıcaklığı ayarını kullanarak uyku üzerindeki etkiyi azaltın.
-- **Duruş ve molalar**: Uzun süre oturmaktan kaçının, düzenli olarak ayağa kalkıp gerinin (bkz. ayrıca evden çalışmada stres yönetimi).
+- **Duruş ve molalar**: Uzun süre oturmaktan kaçının, düzenli olarak ayağa kalkıp gerinin (bkz. ayrıca [evden çalışmada stres yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-124-home-office-stress/)).
 
 ## Çevrimdışı etkinliklerden en iyi şekilde yararlanmak
 
@@ -40,8 +40,6 @@ Evden çalışırken, evde yapılan yan işler dahil, ekrana bakarak geçirilen 
 - 20-20-20 kuralına uyun ve duruşunuza dikkat edin
 - Analog hobilerden ve yüz yüze zamandan daha fazla yararlanın
 - Uyku ortamınızı düzenleyin ve dijital cihazlarla denge bulun
-
-İlgili makaleler: [Uzaktan çalışma ortamınızı bütüncül tasarlamak — odaklanma ve yaratıcılığı dengeleyen bir yer](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/), [Evden çalışma için uzaktan araçlar — amaca göre seçim ve kalıcı kullanım](/sns-affiliate-loop/tr/2026/12/09/iteration-129-home-office-tool/)
 
 ## Kaynaklar
 

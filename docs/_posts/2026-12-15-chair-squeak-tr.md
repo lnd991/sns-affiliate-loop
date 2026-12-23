@@ -66,9 +66,9 @@ Yeniden sıkılmasına rağmen ses kalıyorsa ahşabın ahşaba veya metalin met
 - Tekerleğin sarılmayı alıp kökteki gevşemeyi düzeltin
 - Düzelmiyorsa parçaların sürtünmesinden kuşkulanıp üreticiye sorun
 
-Sandalye ile duruş ilişkisinde evden çalışmada duruş, odanın bütün ortamında evden çalışmada ortam kurulumu yazıları da yararlı olur.
+Sandalye ile duruş ilişkisinde [evden çalışmada duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/), odanın bütün ortamında [evden çalışmada ortam kurulumu](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/) yazıları da yararlı olur.
 
-Birlikte okunabilecekler: Masa nemlendiricisinden buhar çıkmadığında kontrol — güç, su çevresi ve filtre sırayla görmek, Çekmece içine etiket takarken kontrol — içeriğin sınıflandırılması ve takma konumdan görmek, Saksı bitkisini yeniden dikerken kontrol — kök sıkışması, dönem, saksı ve topraktan görmek
+Birlikte okunabilecekler: [Masa nemlendiricisinden buhar çıkmadığında kontrol — güç, su çevresi ve filtre sırayla görmek](/sns-affiliate-loop/tr/2026/12/15/desk-humidifier-no-mist/), [Çekmece içine etiket takarken kontrol — içeriğin sınıflandırılması ve takma konumdan görmek](/sns-affiliate-loop/tr/2026/12/15/desk-drawer-labeling/), Saksı bitkisini yeniden dikerken kontrol — kök sıkışması, dönem, saksı ve topraktan görmek
 
 ## Kaynaklar
 

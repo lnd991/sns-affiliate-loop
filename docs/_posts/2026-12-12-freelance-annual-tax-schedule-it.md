@@ -30,7 +30,7 @@ Le incombenze fiscali di liberi professionisti e di chi ha un lavoro extra, se c
 
 ## Febbraio-marzo: la dichiarazione dei redditi
 
-La dichiarazione dell'imposta sul reddito va, in linea di principio, dal 16 febbraio al 15 marzo dell'anno successivo (art. 120 della Legge sull'imposta sul reddito). Prima di dichiarare, conteggia entrate e spese mese per mese e prepara i certificati delle detrazioni e il riepilogo delle ritenute. Se devi ricevere un rimborso servono anche i dati del conto. Per i dettagli della preparazione vedi la [verifica della preparazione della dichiarazione dei redditi](/sns-affiliate-loop/it/2026/12/11/tax-return-checklist/); per il conguaglio delle ritenute vedi il testo sul conguaglio delle ritenute per liberi professionisti e lavoro extra.
+La dichiarazione dell'imposta sul reddito va, in linea di principio, dal 16 febbraio al 15 marzo dell'anno successivo (art. 120 della Legge sull'imposta sul reddito). Prima di dichiarare, conteggia entrate e spese mese per mese e prepara i certificati delle detrazioni e il riepilogo delle ritenute. Se devi ricevere un rimborso servono anche i dati del conto. Per i dettagli della preparazione vedi la [verifica della preparazione della dichiarazione dei redditi](/sns-affiliate-loop/it/2026/12/11/tax-return-checklist/); per il conguaglio delle ritenute vedi il testo sul [conguaglio delle ritenute per liberi professionisti e lavoro extra](/sns-affiliate-loop/it/2026/12/12/freelance-withholding-tax/).
 
 ## Luglio e novembre: gli acconti d'imposta
 
@@ -38,7 +38,7 @@ Se l'imposta sul reddito dell'anno precedente supera una certa soglia, l'anno su
 
 ## Da giugno: l'imposta locale
 
-L'imposta locale sul reddito delle persone fisiche è applicata dal comune di residenza al 1° gennaio, sulla base del reddito dell'anno precedente. I dipendenti la pagano con la trattenuta in busta paga da giugno a maggio dell'anno successivo; gli altri la pagano in quattro rate l'anno tramite avviso, con il sistema del pagamento diretto (Ufficio delle entrate del Governo Metropolitano di Tokyo). Anche se hai dichiarato i redditi, il pagamento dell'imposta locale è separato: quando arriva l'avviso, trascrivi le scadenze per rata nel calendario. Per i dettagli vedi il testo sull'imposta locale per lavoro extra e liberi professionisti.
+L'imposta locale sul reddito delle persone fisiche è applicata dal comune di residenza al 1° gennaio, sulla base del reddito dell'anno precedente. I dipendenti la pagano con la trattenuta in busta paga da giugno a maggio dell'anno successivo; gli altri la pagano in quattro rate l'anno tramite avviso, con il sistema del pagamento diretto (Ufficio delle entrate del Governo Metropolitano di Tokyo). Anche se hai dichiarato i redditi, il pagamento dell'imposta locale è separato: quando arriva l'avviso, trascrivi le scadenze per rata nel calendario. Per i dettagli vedi il testo sull'[imposta locale per lavoro extra e liberi professionisti](/sns-affiliate-loop/it/2026/12/12/freelance-resident-tax-payment/).
 
 ## IVA e invoice
 
@@ -63,6 +63,8 @@ La ritenuta trattenuta sui compensi è un'imposta sul reddito anticipata che ver
 - Per l'imposta locale sapere che inizia a giugno e si paga in quattro rate l'anno
 - Gestire IVA e invoice separatamente dall'imposta sul reddito
 - Confrontare ritenute e certificazioni dei pagamenti ogni mese e a gennaio
+
+Come si dichiara in pratica (e-Tax e la diffusione della dichiarazione da casa) è riassunto in [la diffusione della dichiarazione da casa letta dai dati sulla dichiarazione dei redditi](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/), mentre i dati di mercato su aperture e chiusure di attività in [dati su tasso di apertura e chiusura](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/).
 
 ## Fonti
 

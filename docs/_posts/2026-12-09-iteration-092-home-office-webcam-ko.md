@@ -35,7 +35,7 @@ affiliate_advertiser: "Catchy"
 - **링 라이트의 활용**: 웹캠 주위에 링 라이트를 부착하면 균일한 광량으로 얼굴 전체를 비출 수 있습니다. 밝기 조절 기능이 있으면 시간대에 맞춘 조절이 가능합니다.
 - **배경의 밝기**: 얼굴보다 배경을 어둡게 하면 얼굴이 부각되어 상대에게 전하기 쉬워집니다. 간접 조명이나 커튼으로 조절합니다.
 
-관련하여 [재택근무의 헤드셋 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/)와 재택근무의 기기 선정과 손질도 참고하세요.
+관련하여 [재택근무의 헤드셋 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/)와 [재택근무의 기기 선정과 손질](/sns-affiliate-loop/ko/2026/12/09/iteration-138-home-office-device-maintenance/)도 참고하세요.
 
 ## 정리
 

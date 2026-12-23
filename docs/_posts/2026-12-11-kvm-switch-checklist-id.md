@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan pemasangan sakelar KVM, penting untuk memeriksa perangkat yang akan dihubungkan dan cara beralih sebelum memilih. Untuk cara menghubungkan periferal, lihat juga panduan USB-C hub; untuk cara menghubungkan ke layar, lihat juga panduan kabel HDMI. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mempertimbangkan pemasangan sakelar KVM, penting untuk memeriksa perangkat yang akan dihubungkan dan cara beralih sebelum memilih. Untuk cara menghubungkan periferal, lihat juga [pemeriksaan sebelum membeli USB-C hub](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk cara menghubungkan ke layar, lihat juga [pemeriksaan sebelum membeli kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Masa ısıtıcısında, seçmeden önce nereye konulacağını ve gücün nasıl sağlanacağını kararlaştırmak, geldikten sonra kurulumda zorluk yaşamamanızı sağlar. Ayaklarınız için ayrılacak alanı ve prizin konumunu ölçün, ayrıca ürün bilgilerinde sıcaklık ayarlarını ve zamanlayıcının nasıl çalıştığını kontrol edin. Ayaklarınızı koyma biçiminizi ayarlamak isterseniz [Ayak desteği satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/footrest-checklist/) yazısına, ayaklarınızı ısıtma yollarını karşılaştırmak isterseniz [Ayak ısıtıcısı satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/foot-warmer-checklist/) yazısına bakın.
+Masa ısıtıcısında, seçmeden önce nereye konulacağını ve gücün nasıl sağlanacağını kararlaştırmak, geldikten sonra kurulumda zorluk yaşamamanızı sağlar. Ayaklarınız için ayrılacak alanı ve prizin konumunu ölçün, ayrıca ürün bilgilerinde sıcaklık ayarlarını ve zamanlayıcının nasıl çalıştığını kontrol edin. Ayaklarınızı koyma biçiminizi ayarlamak isterseniz [Ayak desteği satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/footrest-checklist/) yazısına, ayaklarınızı ısıtma yollarını karşılaştırmak isterseniz [Ayak ısıtıcısı satın almadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/foot-warmer-checklist/) yazısına bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kullanmaya başladığınızda en düşük sıcaklık ayarında deneyin ve ayakl
 - Satın almadan önce yerleşimi, güç kaynağını, sıcaklık ayarlarını, zamanlayıcıyı, bakımı ve fiyat koşullarını kontrol edin
 - Kullanmaya başladığınızda önce daha düşük bir sıcaklık deneyin ve kontrol paneli göstergesi ile zamanlayıcıyı izleyin
 - Kablo takılıyorsa önce yerleşimi ve kablolamayı düzeltin
-
-İlgili yazılar: [Bardak ısıtıcısı satın almadan önce — yerleşim ve güç](/sns-affiliate-loop/tr/2026/12/11/cup-warmer-checklist/), [Masa üstü vantilatör satın almadan önce — yerleşim ve hava akışı yönü](/sns-affiliate-loop/tr/2026/12/11/desk-fan-checklist/), [Masa lambası satın almadan önce — aydınlatılan alan ve yerleşim](/sns-affiliate-loop/tr/2026/12/11/desk-light-checklist/)
 
 ## Kaynaklar
 

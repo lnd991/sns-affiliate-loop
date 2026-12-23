@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-I monitor wide sono più larghi e i piedi sono distanziati ai lati, perciò con un rialzo monitor normale possono sporgere dai bordi del piano o abbassarsi solo al centro. Prima di appoggiare lo schermo sul rialzo, la regola è misurare le dimensioni del proprio monitor e della scrivania e confrontarle con le indicazioni del prodotto. La regolazione dell'altezza dello schermo è nella verifica prima di introdurre un supporto monitor, la scelta del monitor stesso nella verifica prima di introdurre la scelta di un monitor esterno, e per il rialzo in legno consulta anche [Verifiche prima di introdurre un rialzo per monitor con ventole](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-fan-checklist/).
+I monitor wide sono più larghi e i piedi sono distanziati ai lati, perciò con un rialzo monitor normale possono sporgere dai bordi del piano o abbassarsi solo al centro. Prima di appoggiare lo schermo sul rialzo, la regola è misurare le dimensioni del proprio monitor e della scrivania e confrontarle con le indicazioni del prodotto. La regolazione dell'altezza dello schermo è nella [verifica prima di introdurre un supporto monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), la scelta del monitor stesso nella [verifica prima di introdurre la scelta di un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/), e per il rialzo in legno consulta anche [Verifiche prima di introdurre un rialzo monitor in legno](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

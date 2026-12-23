@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La carta da disegno cambia lo spessore necessario a seconda di ciò che si disegna e dei materiali usati, quindi decidere in anticipo che cosa disegnare rende più facile la scelta. Poiché lo spessore del foglio influisce anche sulle velature e sull'uso della gomma, è rassicurante fare una prova e poi decidere la quantità necessaria. Per la trasparenza del foglio e il modo di ricalcare consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+La carta da disegno cambia lo spessore necessario a seconda di ciò che si disegna e dei materiali usati, quindi decidere in anticipo che cosa disegnare rende più facile la scelta. Poiché lo spessore del foglio influisce anche sulle velature e sull'uso della gomma, è rassicurante fare una prova e poi decidere la quantità necessaria. Per la trasparenza del foglio e il modo di ricalcare consulta anche [Controlli prima di introdurre la carta da lucido — area da ricalcare e dimensioni del foglio](/sns-affiliate-loop/it/2026/12/11/tracing-paper-checklist/), per colorare e segnare [Controlli prima di acquistare un evidenziatore — ambito delle marcature e luogo di appoggio](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

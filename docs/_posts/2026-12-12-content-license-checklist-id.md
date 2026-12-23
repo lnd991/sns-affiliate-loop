@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=content%20license&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Gambar dan teks mudah didapat dari hasil pencarian atau halaman distribusi. Namun, «bisa dilihat» atau «bisa diunduh» berbeda dengan «bisa dipakai di materi atau situs sendiri». Dengan membuka syarat dan lisensi dari sumber distribusi sebelum dipakai, serta memastikan syarat penggunaan, pengolahan, dan kredit, penggantian atau permintaan maaf setelah publikasi dapat dikurangi. Jika materi dipakai untuk video atau thumbnail, lihat Daftar periksa sebelum membuat thumbnail video; untuk pekerjaan yang menerima materi dari klien, [Daftar periksa sebelum kontrak untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Gambar dan teks mudah didapat dari hasil pencarian atau halaman distribusi. Namun, «bisa dilihat» atau «bisa diunduh» berbeda dengan «bisa dipakai di materi atau situs sendiri». Dengan membuka syarat dan lisensi dari sumber distribusi sebelum dipakai, serta memastikan syarat penggunaan, pengolahan, dan kredit, penggantian atau permintaan maaf setelah publikasi dapat dikurangi. Jika materi dipakai untuk video atau thumbnail, lihat [daftar periksa sebelum membuat thumbnail video](/sns-affiliate-loop/2026/12/12/video-editing-thumbnail-checklist/); untuk pekerjaan yang menerima materi dari klien, [Daftar periksa sebelum kontrak untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 
@@ -68,7 +68,7 @@ Yang ditulis di sini adalah informasi umum, bukan nasihat hukum. Penerapan hukum
 - Pisahkan «bisa dilihat» dan «bisa dipakai», lalu periksa kredit, penggunaan komersial, pengolahan, distribusi ulang, dan jangka waktu
 - Untuk penggunaan yang tidak ada di syarat, tanyakan secara tertulis kepada pemegang hak; jika ragu, konsultasikan dengan ahli
 
-Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/), [Daftar periksa sebelum menayangkan testimoni klien bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-client-testimonial-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/), [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/), [Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan](/sns-affiliate-loop/2026/12/12/freelance-client-retainer-checklist/)
+Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/), [Daftar periksa sebelum menayangkan testimoni klien bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-client-testimonial-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/), [Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan](/sns-affiliate-loop/2026/12/12/freelance-client-retainer-checklist/)
 
 ## Referensi
 

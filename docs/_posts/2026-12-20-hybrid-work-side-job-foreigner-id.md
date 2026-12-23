@@ -5,7 +5,7 @@ description: "Menjelaskan model hibrida yang menghasilkan lewat kerja sampingan 
 category: business
 translation_key: foreigner-hybrid-side-job
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60573.svg
+image: /assets/img/post-60581.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20hybrid%20side%20job&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

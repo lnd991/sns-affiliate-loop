@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büyüme kaynağıdır. Ancak öğrenmeye devam etme alışkanlığı olmadan öğrenme çoğu zaman kısa süreli bir çabayla son bulur. Bu makale, sürekli bir öğrenme alışkanlığının nasıl tasarlanacağı ve kişisel gelişimin nasıl etkili şekilde sürdürüleceği önerilerini sunar. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büyüme kaynağıdır. Ancak öğrenmeye devam etme alışkanlığı olmadan öğrenme çoğu zaman kısa süreli bir çabayla son bulur. Bu makale, sürekli bir öğrenme alışkanlığının nasıl tasarlanacağı ve kişisel gelişimin nasıl etkili şekilde sürdürüleceği önerilerini sunar.
 
 ## Öğrenme hedefleri ve yol haritası
 
@@ -23,7 +23,7 @@ Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büy�
 ## Öğrenme alışkanlığının tasarlanması
 
 - **Düzenli çalışma zamanı ayırma**: Her gün ve hafta sabit saatlerde öğrenmeye zaman ayırın. Uzaktan çalışmada konsantrasyon için bir masa ortamı kurun (bkz. [ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) ve öğrenme için zaman bloğu ayırın.
-- **Küçük bir alışkanlıkla başlama**: Günde 15 dakika gibi başlaması kolay bir miktarla başlayın ve sürdürülebilir bir alışkanlığa dönüştürün. Motivasyona güvenmek yerine alışkanlık olarak devam ettirmek önemlidir.
+- **Küçük bir alışkanlıkla başlama**: Günde 1 kez 15 dakika gibi başlaması kolay bir miktarla başlayın ve sürdürülebilir bir alışkanlığa dönüştürün. Motivasyona güvenmek yerine alışkanlık olarak devam ettirmek önemlidir.
 - **Öğrenme ortamı hazırlama**: Öğrenme için özel bir alan ve araçlar düzenleyin (bkz. [ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) ve öğrenmeye konsantre olabileceğiniz bir ortamı koruyun.
 - **Gözden geçirme ve kayıt**: Öğrendiklerinizi ve ilerlemenizi kaydedin ve düzenli olarak gözden geçirin. Bu, alışkanlık oluşturma düzeneği olarak etkilidir.
 
@@ -47,8 +47,6 @@ Uzaktan çalışma ve yan işte yeni beceriler öğrenmeye devam etmek bir büy�
 - Aktif okuma ve pratik projelerle bilgiyi kalıcı hale getirin
 - Gözden geçirme ve kayıtla öğrenmeye devam etmeyi destekleyen bir düzenek kurun
 - Öğrenmeyi dinlenme ve işle dengeleyerek sürdürülebilir bir alışkanlık yapın
-
-İlgili makaleler: [Evden çalışma öğrenme planı — beceri geliştirmeye devam etmek için rutin oluşturma](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/)
 
 ## Kaynaklar
 

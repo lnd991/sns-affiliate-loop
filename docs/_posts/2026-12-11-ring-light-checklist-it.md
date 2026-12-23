@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nella preparazione di riprese e trasmissioni si può valutare l'introduzione di una ring light. Prima della scelta è importante verificare il posizionamento e il metodo di regolazione della luminosità. Per la preparazione della fotocamera consulta anche [Controlli prima di introdurre un supporto di ricarica per smartphone](/sns-affiliate-loop/it/2026/12/12/desk-phone-charger-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nella preparazione di riprese e trasmissioni si può valutare l'introduzione di una ring light. Prima della scelta è importante verificare il posizionamento e il metodo di regolazione della luminosità. Per la preparazione della fotocamera consulta anche [Webcam e videoconferenze per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/) e, per il fissaggio, i [controlli prima di introdurre un treppiede per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-tripod-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

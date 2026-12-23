@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Personel çalıştırmaya başladığınızda bordro işi artabilir. Bu işi dışarıya verirseniz, kapsanan iş kapsamını ve bilgilerin nasıl paylaşılacağını önceden teyit etmek önemlidir. İş açma hazırlıkları için [İş açılış bildirimi sunum prosedürü](/sns-affiliate-loop/tr/2026/12/11/business-opening-notification-checklist/), giderlerin düzenlenmesi için serbest çalışan gider kaydı ve faturalandırma prosedürüne bakabilirsiniz.
+Personel çalıştırmaya başladığınızda bordro işi artabilir. Bu işi dışarıya verirseniz, kapsanan iş kapsamını ve bilgilerin nasıl paylaşılacağını önceden teyit etmek önemlidir. İş açma hazırlıkları için [İş açılış bildirimi sunum prosedürü](/sns-affiliate-loop/tr/2026/12/11/business-opening-notification-checklist/), giderlerin düzenlenmesi için [serbest çalışan gider kaydı ve faturalandırma prosedürüne](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/) bakabilirsiniz.
 
 ## Sipariş öncesi: kontrol edilecek maddeler
 
@@ -37,8 +37,6 @@ Dış kaynak başladıktan sonra bilgi devrinin iş akışına uygun olup olmad�
 - Sipariş vermeden önce kapsanan iş kapsamını, bilgilerin nasıl paylaşılacağını, kişisel bilgilerin işlenmesini, fiyat koşullarını, sözleşme süresini ve onay akışını kontrol edin
 - İş kapsamı değişirse değişiklik talebinde bulunmadan önce kapsamı ve fiyat koşullarını teyit edin
 - Kişisel bilgileri yalnızca iş için gerekli olduğu ölçüde işleyin ve artık gerekli olmayan bilgilerin nasıl ele alındığını gözden geçirin
-
-İlgili makaleler: [İş dışarıya verilmeden önce nasıl kontrol edilir — gereksinimlerin, teslim tarihlerinin ve revizyon koşullarının netleştirilmesi](/sns-affiliate-loop/tr/2026/12/11/freelance-work-ordering-checklist/), [AI makale yazma araçları: kaynakların kontrolü ve taslağın doğrulanması](/sns-affiliate-loop/tr/2026/12/11/ai-article-writing-checklist/)
 
 ## Kaynaklar
 

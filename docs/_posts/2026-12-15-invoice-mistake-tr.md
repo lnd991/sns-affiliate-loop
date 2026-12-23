@@ -64,7 +64,7 @@ Japonya Ulusal Vergi Ajansı'nın soru-cevabında (Soru 33) düzeltilmiş uygun 
 1. Hatalı maddeyi düzeltip yazılı maddelerin tümünü yeniden yazan fatura düzenlemek
 2. İlk faturayla bağını açık gösterip düzeltilen maddeleri belirten belge düzenlemek
 
-Tutarı ya da vergi oranını düzeltirken 1, yalnızca adres yazımı değişirken 2 kullanılır. Her iki durumda da satıcı düzeltilmiş sürümü alıcıya vermek zorundadır. Fatura ile uygun fatura (invoice) sisteminin temeli fatura ile uygun fatura sistemi yazısına da bakılır.
+Tutarı ya da vergi oranını düzeltirken 1, yalnızca adres yazımı değişirken 2 kullanılır. Her iki durumda da satıcı düzeltilmiş sürümü alıcıya vermek zorundadır. Fatura ile uygun fatura (invoice) sisteminin temeli [fatura ile uygun fatura sistemi](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/) yazısına da bakılır.
 
 ## İlk faturayla bağını açık gösterin
 
@@ -86,7 +86,7 @@ Alan taraf prensipte faturayı kendisi düzeltemez. Satıcıdan düzeltilmiş s�
 - İlk faturanın kopyası ile düzeltilmiş sürümü birlikte saklayın
 - Alan taraf verilmeyi ister ya da onaylanmış satın alma ayrıntı belgesiyle karşılık verir
 
-Birlikte okunabilecekler: Teklif belgesindeki hatayı fark ettiğinizde — gönderimden sonra düzeltmeyi iletme adımı, Faturanın sorun karşılığı — ödenmeme · hatalı hedef · çifte faturayı ayırt etme adımı
+Birlikte okunabilecekler: [Teklif belgesindeki hatayı fark ettiğinizde — gönderimden sonra düzeltmeyi iletme adımı](/sns-affiliate-loop/tr/2026/12/15/estimate-mistake/), [Faturanın sorun karşılığı — ödenmeme · hatalı hedef · çifte faturayı ayırt etme adımı](/sns-affiliate-loop/tr/2026/12/15/invoice-trouble/)
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si inizia a studiare, se si pensa a «quando studiare» dopo aver preparato i materiali, spesso il calendario non combacia e ci si ferma a metà. Se prima si decide la cornice del programma, anche nelle settimane piene è chiaro cosa dare priorità. Per come procedere nello studio stesso fai riferimento a [come procedere nello studio per le certificazioni](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/), per un esempio di piano di montaggio video a cosa verificare nel piano di studio del montaggio video, e per come conservare ciò che si è imparato a come prendere appunti nello studio online.
+Quando si inizia a studiare, se si pensa a «quando studiare» dopo aver preparato i materiali, spesso il calendario non combacia e ci si ferma a metà. Se prima si decide la cornice del programma, anche nelle settimane piene è chiaro cosa dare priorità. Per come procedere nello studio stesso fai riferimento a [come procedere nello studio per le certificazioni](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/), per un esempio di piano di montaggio video a [cosa verificare nel piano di studio del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/), e per come conservare ciò che si è imparato a [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/).
 
 Il piano si costruisce calcolando a ritroso dall'obiettivo per decidere il periodo, e regolando in base al tempo realmente disponibile. Per esempio, con l'obiettivo «sostenere l'esame tra 3 mesi», si contano le settimane rimanenti e si calcola l'ambito necessario in una settimana. Sottraendo poi i giorni di riserva, il piano si rompe difficilmente anche se capitano impegni improvvisi. Non serve una tabella perfetta dall'inizio: basta scrivere il programma di una settimana e correggerlo mentre si riflette.
 
@@ -46,3 +46,4 @@ Le registrazioni bastano in tre voci: giorno di studio, tempo e ambito avanzato.
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni dei premi e sull'etichettatura corretta»: [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
 - Ministero della Salute, del Lavoro e del Welfare «Linee guida per la promozione dell'introduzione e dell'attuazione corretta del telelavoro»: [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+2)

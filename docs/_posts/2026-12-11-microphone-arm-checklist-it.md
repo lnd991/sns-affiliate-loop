@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se appoggi il microfono sulla scrivania, può capitare di valutare l'introduzione di un braccio per microfono. Prima della scelta è importante verificare il punto di installazione e i microfoni compatibili. Per i controlli sul microfono stesso consulta anche i [controlli prima dell'acquisto di un microfono per PC](/sns-affiliate-loop/it/2026/12/11/pc-microphone-checklist/), e per la verifica complessiva dell'audio l'articolo sul controllo audio per le riunioni web. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se appoggi il microfono sulla scrivania, può capitare di valutare l'introduzione di un braccio per microfono. Prima della scelta è importante verificare il punto di installazione e i microfoni compatibili. Per i controlli sul microfono stesso consulta anche i [controlli prima dell'acquisto di un microfono per PC](/sns-affiliate-loop/it/2026/12/11/pc-microphone-checklist/), e per la verifica complessiva dell'audio [Controllo dell'audio nelle riunioni web](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

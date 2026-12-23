@@ -23,14 +23,14 @@ Dalam bekerja dari rumah, baik untuk pekerjaan kantor maupun pekerjaan sampingan
 
 ## Praktik kolaborasi jarak jauh
 
-- **Rapat berkala**: Adakan rapat online berkala untuk membagikan kemajuan dan kendala (lihat juga cara menjalankan rapat online).
+- **Rapat berkala**: Adakan rapat online berkala untuk membagikan kemajuan dan kendala (lihat juga [cara menjalankan rapat online](/sns-affiliate-loop/id/2026/12/09/iteration-107-home-office-communication/)).
 - **Berbagi file dan dokumen**: Satukan penyimpanan cloud dan pengelolaan dokumen agar berbagi file lancar (lihat juga [pengelolaan data kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/)).
-- **Manajemen tugas**: Manfaatkan alat manajemen proyek dan manajemen tugas untuk memvisualisasikan tugas dan tenggat (lihat juga manajemen waktu kerja dari rumah).
+- **Manajemen tugas**: Manfaatkan alat manajemen proyek dan manajemen tugas untuk memvisualisasikan tugas dan tenggat (lihat juga [manajemen waktu kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integrasi lingkungan kerja dari rumah dengan kolaborasi tim
 
-- **Lingkungan kerja dari rumah dan kolaborasi**: Integrasikan lingkungan kerja dari rumah (lihat juga desain menyeluruh lingkungan kerja dari rumah) dengan kolaborasi tim untuk mendukung kerja sama.
-- **Manajemen waktu dan kolaborasi**: Integrasikan manajemen waktu (lihat juga manajemen waktu kerja dari rumah) dengan kolaborasi untuk mewujudkan kerja sama yang efisien.
+- **Lingkungan kerja dari rumah dan kolaborasi**: Integrasikan lingkungan kerja dari rumah (lihat juga [desain menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan kolaborasi tim untuk mendukung kerja sama.
+- **Manajemen waktu dan kolaborasi**: Integrasikan manajemen waktu (lihat juga [manajemen waktu kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan kolaborasi untuk mewujudkan kerja sama yang efisien.
 
 ## Ringkasan
 

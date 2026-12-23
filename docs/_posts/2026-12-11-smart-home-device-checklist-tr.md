@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Akıllı ev cihazları, aydınlatma ve cihazları otomatikleştirmenin bir yolu olarak evden çalışma ortamına da entegre edilebilir. Edinmeden önce amacı ve ayarlara yaklaşımı belirlemek, istenmeyen çalışmayı ve rahatsızlığı önlemeye yardımcı olur. Aydınlatma seçimi için evden çalışma aydınlatması yazısına, güç düzeni için de evden çalışma güç yönetimi yazısına bakabilirsiniz.
+Akıllı ev cihazları, aydınlatma ve cihazları otomatikleştirmenin bir yolu olarak evden çalışma ortamına da entegre edilebilir. Edinmeden önce amacı ve ayarlara yaklaşımı belirlemek, istenmeyen çalışmayı ve rahatsızlığı önlemeye yardımcı olur. Aydınlatma seçimi için [evden çalışma aydınlatması](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/) yazısına, güç düzeni için de [evden çalışma güç yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

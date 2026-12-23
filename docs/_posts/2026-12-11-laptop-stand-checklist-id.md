@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan laptop di meja, posisi layar berubah tergantung cara meletakkannya. Sebelum memasang penyangga, penting untuk memeriksa jenis cara meletakkan, tinggi, dan kelancaran pembuangan panas. Untuk penataan pencahayaan, lihat juga pencahayaan kerja dari rumah; untuk menyusun keseluruhan lingkungan kerja, lihat juga perancangan menyeluruh lingkungan kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menggunakan laptop di meja, posisi layar berubah tergantung cara meletakkannya. Sebelum memasang penyangga, penting untuk memeriksa jenis cara meletakkan, tinggi, dan kelancaran pembuangan panas. Untuk penataan pencahayaan, lihat juga [pencahayaan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/); untuk menyusun keseluruhan lingkungan kerja, lihat juga [perancangan menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

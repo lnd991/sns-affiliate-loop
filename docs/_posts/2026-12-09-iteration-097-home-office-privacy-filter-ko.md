@@ -41,7 +41,7 @@ affiliate_advertiser: "Catchy"
 - 화면의 밝기를 지나치게 올리면 엿보이기 쉬워진다
 - 필터의 두께로 노트북이 닫기 어려워지는 경우가 있다
 
-화면의 배치나 조명에 대해서는 [책상 조명 글](/sns-affiliate-loop/ko/2026/12/09/iteration-089-home-office-lighting/)에서, 네트워크 면의 대책은 Wi-Fi 보안 글도 참고하세요.
+화면의 배치나 조명에 대해서는 [책상 조명 글](/sns-affiliate-loop/ko/2026/12/09/iteration-089-home-office-lighting/)에서, 네트워크 면의 대책은 [Wi-Fi 보안 글](/sns-affiliate-loop/ko/2026/12/09/iteration-073-home-wifi-security/)도 참고하세요.
 
 ## 정리
 

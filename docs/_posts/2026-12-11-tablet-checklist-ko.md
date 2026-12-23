@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-열람이나 입력을 태블릿으로 하는 경우 도입을 검토하는 경우가 있습니다. 고르기 전에 크기와 연결 방법을 확인해 두는 것이 중요합니다. 두는 방법은 [태블릿 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-stand-checklist/) 글에서, 작은 기기의 두는 방법은 스마트폰 스탠드 도입 전 확인 글에서도 참고할 수 있습니다.
+열람이나 입력을 태블릿으로 하는 경우 도입을 검토하는 경우가 있습니다. 고르기 전에 크기와 연결 방법을 확인해 두는 것이 중요합니다. 두는 방법은 [태블릿 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-stand-checklist/) 글에서, 작은 기기의 두는 방법은 [스마트폰 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/smartphone-stand-checklist/) 글에서도 참고할 수 있습니다.
 
 ## 도입 전 확인 항목
 

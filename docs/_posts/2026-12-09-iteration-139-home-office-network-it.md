@@ -18,7 +18,7 @@ Nel lavoro da casa, un problema alla linea significa direttamente un'interruzion
 ## Criteri per scegliere la linea
 
 - **Velocità e stabilità**: assicurare la velocità necessaria per videoconferenze e trasferimento file, dando importanza alla stabilità della connessione.
-- **Cambio di operatore o passaggio a un altro**: se la linea attuale è instabile, valutare il cambio di operatore o il passaggio a un'altra linea (vedi anche i [quattro punti da verificare prima di sottoscrivere la fibra ottica di casa](/sns-affiliate-loop/it/2026/12/09/iteration-068-home-internet-line/) e il passaggio della fibra ottica per il lavoro da casa e le pratiche burocratiche).
+- **Cambio di operatore o passaggio a un altro**: se la linea attuale è instabile, valutare il cambio di operatore o il passaggio a un'altra linea (vedi anche i [quattro punti da verificare prima di sottoscrivere la fibra ottica di casa](/sns-affiliate-loop/it/2026/12/09/iteration-068-home-internet-line/) e il [passaggio della fibra ottica per il lavoro da casa e le pratiche burocratiche](/sns-affiliate-loop/it/2026/12/09/iteration-082-home-office-line-switch/)).
 - **Uso distinto di cavo e wireless**: usare la LAN via cavo per le attività importanti e il Wi-Fi per i dispositivi mobili.
 
 ## Preparazione dell'ambiente Wi-Fi

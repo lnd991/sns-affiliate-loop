@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20converter&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ayakta çalışma masası dönüştürücüsü, mevcut masanızın üzerine koyarak yüksekliğini değiştiren bir cihazdır. Yeni bir masa satın almadan oturma ve ayakta çalışma arasında geçiş yapmanızı sağlar, ancak amacı uzun süre ayakta kalmak değildir. Burada, nasıl seçileceğini ve ikisi arasında geçiş yaparken dikkat edilecek noktaları düzenliyoruz. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Ayakta çalışma masası dönüştürücüsü, mevcut masanızın üzerine koyarak yüksekliğini değiştiren bir cihazdır. Yeni bir masa satın almadan oturma ve ayakta çalışma arasında geçiş yapmanızı sağlar, ancak amacı uzun süre ayakta kalmak değildir. Burada, nasıl seçileceğini ve ikisi arasında geçiş yaparken dikkat edilecek noktaları düzenliyoruz.
 
 ## Nasıl seçilir
 
@@ -38,7 +38,7 @@ Ayakta çalışma masası dönüştürücüsü, mevcut masanızın üzerine koya
 - Kaygan zeminlerde cihazın hareket etmediğinden emin olun
 - Baş dönmesi veya ağrı hissederseniz hemen oturun ve dinlenin
 
-Ayakta çalışmanın etkileri kişiden kişiye değişir. Kendinizi nasıl hissettiğinize göre zamanın çoğunda oturmanız sorun değildir. İlgili olarak masa yüksekliği ve duruş ile [germe (stretching)](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) yazılarına da bakabilirsiniz.
+Ayakta çalışmanın etkileri kişiden kişiye değişir. Kendinizi nasıl hissettiğinize göre zamanın çoğunda oturmanız sorun değildir. İlgili olarak [masa yüksekliği ve duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) ile [germe (stretching)](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) yazılarına da bakabilirsiniz.
 
 ## Kurulum öncesi kontroller
 

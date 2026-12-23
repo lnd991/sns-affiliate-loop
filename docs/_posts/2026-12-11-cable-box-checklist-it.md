@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se vuoi raccogliere i cavi intorno alla scrivania, può essere utile valutare l'acquisto di una scatola per cavi. Prima della scelta è importante controllare quali e quanti cavi conterrà e dove la metterai. Per fissare i cavi consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
+Se vuoi raccogliere i cavi intorno alla scrivania, può essere utile valutare l'acquisto di una scatola per cavi. Prima della scelta è importante controllare quali e quanti cavi conterrà e dove la metterai. Per fissare i cavi consulta anche [Controlli prima di acquistare un portacavi — verificare i cavi da fissare e le posizioni](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/), per l'alimentazione [Verifiche prima di introdurre una ciabatta elettrica (presa multipla) — controllo dei dispositivi da collegare e del luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

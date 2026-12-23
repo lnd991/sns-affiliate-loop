@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Se si passa all'IA un manuale di procedura o una cronologia, crea subito flashcard che chiedono l'ordine. Tuttavia, se si usano così come sono le domande ottenute, ci sono due o più risposte, si memorizzano solo i numeri, o si mescolano ordini simili. Prima, se si fissano le basi delle schede di ordine in Punti da verificare prima di creare flashcard per memorizzare l'ordine e come scomporre le procedure in Punti da verificare prima di creare flashcard per memorizzare procedure e processi, le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'ordine di verifica delle risposte dell'IA.
+Se si passa all'IA un manuale di procedura o una cronologia, crea subito flashcard che chiedono l'ordine. Tuttavia, se si usano così come sono le domande ottenute, ci sono due o più risposte, si memorizzano solo i numeri, o si mescolano ordini simili. Prima, se si fissano le basi delle schede di ordine in [Punti da verificare prima di creare flashcard per memorizzare l'ordine](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-ordering-checklist/) e come scomporre le procedure in [Punti da verificare prima di creare flashcard per memorizzare procedure e processi](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-process-sequence-checklist/), le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'ordine di verifica delle risposte dell'IA.
 
 ## Cose da decidere prima della creazione
 
@@ -52,7 +52,7 @@ La revisione si fa in due modi: coprendo le schede e scrivendo l'intera procedur
 - Confrontare una frase alla volta con il materiale originale e non mescolare il contenuto non verificato con ciò che va memorizzato
 - Mescolare le coppie che si invertono facilmente per verificarne la distinzione, e rivedere scrivendo su foglio bianco o riordinando
 
-Da leggere anche: Verifiche quando si decide l'ordine di lettura di un libro di testo.
+Da leggere anche: [Verifiche quando si decide l'ordine di lettura di un libro di testo](/sns-affiliate-loop/2026/12/15/textbook-reading-order-check/).
 
 ## Fonti
 

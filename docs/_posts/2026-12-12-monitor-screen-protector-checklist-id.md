@@ -32,7 +32,7 @@ Sebelum membeli, periksa poin berikut secara berurutan.
 
 Setelah tiba, sebelum membuka kemasan periksa nomor model, jumlah, dan aksesorinya. Memastikan pembersih, pengangkat debu, dan kartu pendorong gelembung lengkap akan memudahkan pekerjaan menempel selesai sekali jalan. Sebelum menempel, hilangkan debu di layar, lalu dorong gelembung dari tepi ke arah tengah. Kalau gelembung tersisa, jangan digosok paksa; periksa di buku petunjuk apakah bisa dilepas dulu lalu ditempel ulang. Setelah ditempel, pastikan tidak ada pergeseran ukuran atau tepi yang terangkat, dan cocokkan hal yang mengganggu dengan syarat pengembalian toko tempat membeli.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai pop filter dan [filter privasi monitor — cara memilih untuk mencegah intipan layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/).
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai pop filter](/sns-affiliate-loop/id/2026/12/12/pop-filter-checklist/) dan [filter privasi monitor — cara memilih untuk mencegah intipan layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Ringkasan
 

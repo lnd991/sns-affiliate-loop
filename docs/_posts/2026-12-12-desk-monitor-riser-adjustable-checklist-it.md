@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Un supporto monitor regolabile in altezza permette di adattare la posizione dello schermo alla propria postura, ma se l'intervallo di regolazione o la portata non sono adatti, diventa scomodo da usare dopo l'acquisto. Prima misurate l'altezza dei vostri occhi e le dimensioni della scrivania: per il modo di impostare la regolazione dell'altezza dello schermo consultate «Punti da verificare per la regolazione dell'altezza del monitor», per le basi nella scelta del supporto «Controlli prima di introdurre un supporto monitor». Se siete indecisi con un supporto dotato di cassetto, leggete anche «Controlli prima di introdurre un cassetto con supporto monitor» per chiarire le differenze d'uso. 
+Un supporto monitor regolabile in altezza permette di adattare la posizione dello schermo alla propria postura, ma se l'intervallo di regolazione o la portata non sono adatti, diventa scomodo da usare dopo l'acquisto. Prima misurate l'altezza dei vostri occhi e le dimensioni della scrivania: per il modo di impostare la regolazione dell'altezza dello schermo consultate [«Punti da verificare per la regolazione dell'altezza del monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-height-adjustment-checklist/), per le basi nella scelta del supporto [«Controlli prima di introdurre un supporto monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/). Se siete indecisi con un supporto dotato di cassetto, leggete anche [«Controlli prima di introdurre un cassetto con supporto monitor»](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-drawer-checklist/) per chiarire le differenze d'uso.
 
 ## Punti da verificare prima dell'acquisto
 

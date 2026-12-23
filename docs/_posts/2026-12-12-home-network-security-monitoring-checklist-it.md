@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel monitoraggio della rete di casa è più importante decidere prima «cosa considerare normale» che procurarsi dispositivi costosi. Senza un criterio, a ogni notifica il giudizio oscilla e alla fine si smette di guardarle. Per prima cosa elenca i dispositivi attualmente connessi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e registra lo stato attuale delle impostazioni con la checklist di verifica prima di iniziare il controllo di sicurezza del Wi-Fi di casa: avrai una base su cui confrontare. Per come conservare i log consulta anche [Verifica preliminare del portadocumenti](/sns-affiliate-loop/it/2026/12/12/document-wallet-checklist/).
+Nel monitoraggio della rete di casa è più importante decidere prima «cosa considerare normale» che procurarsi dispositivi costosi. Senza un criterio, a ogni notifica il giudizio oscilla e alla fine si smette di guardarle. Per prima cosa elenca i dispositivi attualmente connessi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e registra lo stato attuale delle impostazioni con la [checklist di verifica prima di iniziare il controllo di sicurezza del Wi-Fi di casa](/sns-affiliate-loop/2026/12/12/wifi-security-audit-checklist/): avrai una base su cui confrontare. Per come conservare i log consulta anche la [verifica preliminare del controllo dei log del router](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/).
 
 ## Elementi da verificare prima dell'introduzione
 
@@ -57,7 +57,7 @@ Poiché il ripristino o il riavvio possono cancellare i log, registra sempre pri
 
 Nei log restano nomi dei terminali, MAC address, destinazioni e a volte gli orari di utilizzo della famiglia. Proteggi la destinazione con una password, non incollarla in link condivisi o sui social, e condividi in famiglia la decisione del periodo di conservazione e della cancellazione dei dati vecchi. Se si mescolano terminali di lavoro e personali, decidi in anticipo l'ambito da guardare.
 
-Tra gli articoli correlati puoi consultare anche la checklist di verifica prima di separare i dispositivi IoT su un'altra rete.
+Tra gli articoli correlati puoi consultare anche la [checklist di verifica prima di separare i dispositivi IoT su un'altra rete](/sns-affiliate-loop/2026/12/12/wifi-iot-device-separation-checklist/).
 
 ## Riepilogo
 

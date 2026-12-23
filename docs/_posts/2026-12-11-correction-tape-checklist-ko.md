@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-잘못 쓴 글자를 지울 때 수정 테이프는 말리지 않고 고칠 수 있는 것이 특징입니다. 테이프의 폭과 고칠 범위가 맞는지에 따라 벗어나기 어려운 정도가 달라집니다. 잉크로 고치는 방법은 [수정액 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/correction-fluid-checklist/) 글도 참고하세요.
+잘못 쓴 글자를 지울 때 수정 테이프는 말리지 않고 고칠 수 있는 것이 특징입니다. 테이프의 폭과 고칠 범위가 맞는지에 따라 벗어나기 어려운 정도가 달라집니다. 잉크로 고치는 방법은 [수정액 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/correction-fluid-checklist/), 쓰는 도구는 [볼펜 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/ballpoint-pen-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20shadowing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Shadowing adalah latihan menumpuk suara sendiri sedikit terlambat mengikuti audio bahasa Inggris yang mengalir. Jika dimulai tanpa menentukan tujuan dan cara melakukannya, hasilnya hanya mengikuti bunyi tanpa arah, dan sulit diketahui apakah ada kemajuan. Jika dikombinasikan dengan kursus percakapan, lihat [Kiat melanjutkan percakapan bahasa Inggris daring](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/); untuk rencana belajar keseluruhan, [Cara menjalani belajar kualifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/); dan untuk cara menyimpan catatan latihan, lihat juga Kiat mencatat dalam belajar daring. Artikel ini berisi iklan afiliasi (tautan produk).
+Shadowing adalah latihan menumpuk suara sendiri sedikit terlambat mengikuti audio bahasa Inggris yang mengalir. Jika dimulai tanpa menentukan tujuan dan cara melakukannya, hasilnya hanya mengikuti bunyi tanpa arah, dan sulit diketahui apakah ada kemajuan. Jika dikombinasikan dengan kursus percakapan, lihat [Kiat melanjutkan percakapan bahasa Inggris daring](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/); untuk rencana belajar keseluruhan, [Cara menjalani belajar kualifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/); dan untuk cara menyimpan catatan latihan, lihat juga [Kiat mencatat dalam belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum mulai
 

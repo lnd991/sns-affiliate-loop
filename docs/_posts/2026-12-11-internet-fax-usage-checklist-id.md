@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan FAX untuk mengirim dan menerima dokumen, bekerja dari rumah dapat memanfaatkan FAX internet. Sebelum mulai menggunakan, memastikan cara memperoleh nomor dan penanganan data yang diterima akan membuat operasional lebih stabil. Untuk pengelolaan dokumen seperti faktur, lihat juga pengelolaan faktur dan pembayaran untuk pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menggunakan FAX untuk mengirim dan menerima dokumen, bekerja dari rumah dapat memanfaatkan FAX internet. Sebelum mulai menggunakan, memastikan cara memperoleh nomor dan penanganan data yang diterima akan membuat operasional lebih stabil. Untuk pengelolaan dokumen seperti faktur, lihat juga [pengelolaan faktur dan pembayaran untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-134-home-office-invoicing/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menggunakan
 
@@ -30,7 +30,7 @@ Sebelum mulai menggunakan, periksa hal-hal berikut.
 
 ## Uji operasi
 
-Setelah pengaturan selesai, lakukan uji kirim dan terima ke nomor Anda sendiri atau sejenisnya, lalu periksa apakah gambar dan teks sampai dalam keadaan terbaca. Dokumen yang diterima dirapikan dengan menentukan lokasi penyimpanannya. Untuk penataan keseluruhan data, lihat juga pengelolaan data kerja dari rumah.
+Setelah pengaturan selesai, lakukan uji kirim dan terima ke nomor Anda sendiri atau sejenisnya, lalu periksa apakah gambar dan teks sampai dalam keadaan terbaca. Dokumen yang diterima dirapikan dengan menentukan lokasi penyimpanannya. Untuk penataan keseluruhan data, lihat juga [pengelolaan data kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/).
 
 ## Ringkasan
 

@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Setelah membeli, cobalah menulis dan pastikan nyaman dipakai serta muat di tempat penempatan. Jika sulit ditulis, tinjau kembali cakupan isi tulisan. Jika tempat penempatan tidak cocok, sesuaikan tempatnya.
 
-Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum membeli buku catatan ring — isi tulisan dan cara membukanya, [pemeriksaan sebelum membeli jangka — lingkaran yang digambar dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/compass-checklist/), [pemeriksaan sebelum membeli kertas gambar — isi gambar dan ketebalan kertas](/sns-affiliate-loop/id/2026/12/11/drawing-paper-checklist/), serta [pemeriksaan sebelum membeli penggaris lengkung — cara menempelkan dan perawatan](/sns-affiliate-loop/id/2026/12/11/curve-ruler-checklist/).
+Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum membeli buku catatan ring — isi tulisan dan cara membukanya](/sns-affiliate-loop/id/2026/12/11/ring-notebook-checklist/), [pemeriksaan sebelum membeli jangka — lingkaran yang digambar dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/compass-checklist/), [pemeriksaan sebelum membeli kertas gambar — isi gambar dan ketebalan kertas](/sns-affiliate-loop/id/2026/12/11/drawing-paper-checklist/), serta [pemeriksaan sebelum membeli penggaris lengkung — cara menempelkan dan perawatan](/sns-affiliate-loop/id/2026/12/11/curve-ruler-checklist/).
 
 ## Ringkasan
 

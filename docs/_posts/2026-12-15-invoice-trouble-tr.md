@@ -47,19 +47,19 @@ Aynı «fatura sorunu» bile karşı tarafın ödeme borcunun olup olmamasına, 
 
 ## Belirtiye göre karşılık
 
-Ödeme gelmediğinde banka geçmişini faturanın tutarı · numarası · havale adı ile karşılaştırın. Şirket adı ile havale adı farklıysa ödenmiş olsa da fark edilemez; sözleşme belgesi veya sipariş belgesinin ödeme süresiyle birlikte doğrulayın. İlk iletişimde fatura numarası · tutar · ödeme süresi · havale hedefi ile «ödemeye ne zaman bakılabileceği»ni tek satırda gösteren e-posta uygundur. Hatırlatma telefonundan önce kontrol maddeleri ödeme hatırlatma telefonu yazısında toplanmıştır. Yalnızca gerçekleri ve istekleri iletirseniz sonraki yazışmaların kaydı da kolay bırakılır.
+Ödeme gelmediğinde banka geçmişini faturanın tutarı · numarası · havale adı ile karşılaştırın. Şirket adı ile havale adı farklıysa ödenmiş olsa da fark edilemez; sözleşme belgesi veya sipariş belgesinin ödeme süresiyle birlikte doğrulayın. İlk iletişimde fatura numarası · tutar · ödeme süresi · havale hedefi ile «ödemeye ne zaman bakılabileceği»ni tek satırda gösteren e-posta uygundur. Hatırlatma telefonundan önce kontrol maddeleri [ödeme hatırlatma telefonu](/sns-affiliate-loop/tr/2026/12/15/payment-reminder-call/) yazısında toplanmıştır. Yalnızca gerçekleri ve istekleri iletirseniz sonraki yazışmaların kaydı da kolay bırakılır.
 
 Ulaşmadı denilince PDF'yi yeniden gönderin, gönderim hedefinin sorumlunun adresi olduğunu kontrol edin. Postaysa takip bilgisinin kopyasını arayın. Yeniden göndermede ilk faturanın numarası ile düzenleme gününü ekleyip «aynı faturanın yeniden gönderimi» diye açık yazın. Yeni numarayla düzenlerseniz ödeme işlenmesiyle karşılaştırılamaz, karışıklık çıkar.
 
 Tutar, adres yazımı, vergi oranı hatasında düzeltilmiş sürüm düzenleyip ilk faturanın geçersiz tutulduğunu açık gösterin. Ödeme karşılaştırması bitmeden aynı içerikli fatura ek olarak gönderilirse çifte fatura olur. Düzeltilmiş sürümün verilme biçimi ile saklanması [faturadaki hatanın karşılığı](/sns-affiliate-loop/tr/2026/12/15/invoice-mistake/) yazısında düzenlenmiştir. Ödendiyse ödeme günü ile kalemleri gösterip geri ödeme mi sonraki faturayla mahsup mu olduğu görüşülür.
 
-Kayıt numarası ve vergi oranı Japonya Ulusal Vergi Ajansı'nın uygun fatura (invoice) sistemi özel sitesinden veya yayımlanan sayfasından kontrol edilir. Temel kontrol maddeleri fatura ile uygun fatura sistemi yazısında da işlenir.
+Kayıt numarası ve vergi oranı Japonya Ulusal Vergi Ajansı'nın uygun fatura (invoice) sistemi özel sitesinden veya yayımlanan sayfasından kontrol edilir. Temel kontrol maddeleri [fatura ile uygun fatura sistemi](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/) yazısında da işlenir.
 
 ## Buna rağmen ödenmediğindeki sıra
 
-- Hatırlatmanın kaydını bırakın: E-postanın gönderilip alınması, arama günü ve saati, içerik belgeli posta (内容証明) gibi teslim kaydı bırakan gönderim kopyaları saklanır.
+- Hatırlatmanın kaydını bırakın: E-postanın gönderilip alınması, arama günü ve saati, içerik belgeli posta gibi teslim kaydı bırakan gönderim kopyaları saklanır.
 - Danışılacak yeri belirleyin: Houterasu (Japonya Adli Destek Merkezi) ücretsiz hukuk danışması bilgisini ve avukat · adli kâtip masrafının karşılanması sistemini işler. Telefon danışma kanalı da vardır.
-- Mahkeme işlemini düşünün: Ödeme emri (支払督促), küçük alacak davası (少額訴訟), medeni uzlaştırma (民事調停) gibi türleri vardır. Tür ve koşullar mahkemenin bilgi sayfasından veya kanalından kontrol edilir.
+- Mahkeme işlemini düşünün: Ödeme emri, küçük alacak davası, medeni uzlaştırma gibi türleri vardır. Tür ve koşullar mahkemenin bilgi sayfasından veya kanalından kontrol edilir.
 
 Uygun yöntem tutar ile kanıtın varlığına göre değiştiğinden, işlemden önce uzmana danışın.
 
@@ -77,7 +77,7 @@ Uygun yöntem tutar ile kanıtın varlığına göre değiştiğinden, işlemden
 - Yeniden göndermede aynı fatura numarasını açık yazın, ödendiyse geri ödeme mi mahsup mu görüşün
 - Çözülmezse kayıtları hazırlayıp Houterasu veya mahkeme işlemini düşünün
 
-Birlikte okunabilecekler: Teklif belgesinin sorun karşılığı — ek masraf · sipariş kayması · sözlü anlaşmayı düzenleme adımı, Makbuzun sorun karşılığı — eksik · çifte kayıt · saklama · yeniden düzenlemeyi ayırt etme adımı, Kaynakta stopajın sorun karşılığı — ödeme gecikmesi · ödeme dönemi özel hali · tutar uyuşmazlığını ayırt etmek, Sözleşme belgesinin sorun karşılığı — ödeme gecikmesi · kapsam kayması · tek taraflı değişikliği düzenleme adımı, e-Tax'ın sorun karşılığı — giriş · gönderim · elektronik sertifika hatasını ayırt etme sırası, Muhasebe yazılımının sorun karşılığı — belirtilerin ayırt edilmesinden veri korumaya, danışmaya kadar
+Birlikte okunabilecekler: Teklif belgesinin sorun karşılığı — ek masraf · sipariş kayması · sözlü anlaşmayı düzenleme adımı, [Makbuzun sorun karşılığı — eksik · çifte kayıt · saklama · yeniden düzenlemeyi ayırt etme adımı](/sns-affiliate-loop/tr/2026/12/15/receipt-trouble/), Kaynakta stopajın sorun karşılığı — ödeme gecikmesi · ödeme dönemi özel hali · tutar uyuşmazlığını ayırt etmek, Sözleşme belgesinin sorun karşılığı — ödeme gecikmesi · kapsam kayması · tek taraflı değişikliği düzenleme adımı, e-Tax'ın sorun karşılığı — giriş · gönderim · elektronik sertifika hatasını ayırt etme sırası, Muhasebe yazılımının sorun karşılığı — belirtilerin ayırt edilmesinden veri korumaya, danışmaya kadar
 
 ## Kaynaklar
 

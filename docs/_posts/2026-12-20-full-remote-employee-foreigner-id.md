@@ -5,7 +5,7 @@ description: "Untuk warga asing, menjelaskan cara mencari karyawan tetap penuh j
 category: learn
 translation_key: foreigner-full-remote-employee
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60557.svg
+image: /assets/img/post-60565.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20full%20remote%20employee&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

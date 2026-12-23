@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-La lettura veloce si considera non solo come aumentare la velocità con cui si seguono le lettere, ma insieme a quanto contenuto si riesce a conservare. Iniziando l'esercizio con uno scopo ambiguo si tende a finire in uno stato in cui si crede di aver letto veloce ma non si sa spiegare il contenuto. Come creare pause nello studio è in [punti da verificare prima di iniziare lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/), e come conservare ciò che si è letto in come prendere appunti nello studio online. Inserire pause frequenti tra una parte e l'altra è indispensabile anche per mantenere la concentrazione.
+La lettura veloce si considera non solo come aumentare la velocità con cui si seguono le lettere, ma insieme a quanto contenuto si riesce a conservare. Iniziando l'esercizio con uno scopo ambiguo si tende a finire in uno stato in cui si crede di aver letto veloce ma non si sa spiegare il contenuto. Come creare pause nello studio è in [punti da verificare prima di iniziare lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/), e come conservare ciò che si è letto in [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/). Inserire pause frequenti tra una parte e l'altra è indispensabile anche per mantenere la concentrazione.
 
 ## Punti da verificare prima di iniziare
 
@@ -46,7 +46,7 @@ Se si chiarisce quale materiale fa calare la comprensione, quel tipo torna alla 
 
 Le registrazioni, con solo tempo e pagine, mostrano solo la velocità. Aggiungendo una riga per i punti chiave conservati e le parti che non si sono sapute spiegare, si capisce dove leggere lentamente la volta dopo.
 
-Come articoli correlati si possono verificare anche punti da verificare prima di iniziare l'esercizio deliberato, [punti da verificare prima di iniziare uno studio di gruppo](/sns-affiliate-loop/it/2026/12/12/learning-group-study-checklist/) e punti da verificare prima di creare una playlist di studio.
+Come articoli correlati si possono verificare anche [punti da verificare prima di iniziare l'esercizio deliberato](/sns-affiliate-loop/it/2026/12/12/learning-deliberate-practice-checklist/), [punti da verificare prima di iniziare uno studio di gruppo](/sns-affiliate-loop/it/2026/12/12/learning-group-study-checklist/) e [punti da verificare prima di creare una playlist di studio](/sns-affiliate-loop/it/2026/12/12/learning-study-playlist-checklist/).
 
 ## Riepilogo
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Belgelere aynı damgayı tekrar tekrar basarken kauçuk damga iş yükünü azaltır. Sapın tutuluşu ve mürekkep takviyesinin kolaylığı, basım kolaylığını değiştirir. Damganın basıldığı taban için damga matı hazırlama öncesi kontrol listesine, mürekkep kullanımı için damga mürekkebi hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Belgelere aynı damgayı tekrar tekrar basarken kauçuk damga iş yükünü azaltır. Sapın tutuluşu ve mürekkep takviyesinin kolaylığı, basım kolaylığını değiştirir. Damganın basıldığı taban için [damga matı hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/seal-mat-checklist/), mürekkep kullanımı için [damga mürekkebi hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/seal-ink-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

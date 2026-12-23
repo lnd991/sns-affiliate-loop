@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Masada saati kontrol etmek istediğinizde masa saati edinmeyi düşünebilirsiniz. Birini seçmeden önce nereye konulacağını ve görünümün ne kadar iyi görülebildiğini kontrol etmek önemlidir. Evden çalışırken masa düzeni için evden çalışma masası düzeni yazısına, not koyacak yer için [Masa beyaz tahtası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazısına bakabilirsiniz.
+Masada saati kontrol etmek istediğinizde masa saati edinmeyi düşünebilirsiniz. Birini seçmeden önce nereye konulacağını ve görünümün ne kadar iyi görülebildiğini kontrol etmek önemlidir. Evden çalışırken masa düzeni için [evden çalışma masası düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına, not koyacak yer için [Masa beyaz tahtası satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -32,13 +32,13 @@ Edinmeden önce aşağıdaki noktaları kontrol edin.
 
 Edindikten sonra oturduğunuz yerden saatin görülüp görülmediğini ve saatin doğru olup olmadığını kontrol edin. Görmek zorsa konumunu ayarlayın. Devrilmeye meyilliyse yerleşim biçimini yeniden gözden geçirin.
 
+İlgili makale olarak [duvar saati satın almadan önceki kontrol — montaj konumu ve görünümün kontrolü](/sns-affiliate-loop/tr/2026/12/12/wall-clock-checklist/) yazısına da göz atabilirsiniz.
+
 ## Özet
 
 - Edinmeden önce yerleşimi, görünümün görünürlüğünü, güç kaynağını, saat ayarını, dengesini ve fiyat koşullarını kontrol edin
 - Edindikten sonra oturduğunuz yerden saatin görülüp görülmediğini ve saatin doğru olup olmadığını kontrol edin
 - Görmek zorsa konumunu ayarlayın
-
-İlgili yazılar: Termo-higrometre satın almadan önce — yerleşim ve görünümün okunması, Duvar saati satın almadan önce — montaj konumu ve görünüm
 
 ## Kaynaklar
 

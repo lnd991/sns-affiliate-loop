@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Evden çalışma aralarında teknik kurs veya uzaktan eğitim kursuyla öğrenirken katılım süresini ve ders materyallerinin ilerleyişini önceden kontrol ederseniz yarı yolda durmak daha zor olur. Burada derse kayıt olmadan önce kontrol edilecek maddeleri ve devam ederken kayıt tutma yöntemini düzenliyoruz. Çalışma saatlerinin planlanması için evden çalışma öğrenim planı yazısına da bakabilirsiniz. 
+Evden çalışma aralarında teknik kurs veya uzaktan eğitim kursuyla öğrenirken katılım süresini ve ders materyallerinin ilerleyişini önceden kontrol ederseniz yarı yolda durmak daha zor olur. Burada derse kayıt olmadan önce kontrol edilecek maddeleri ve devam ederken kayıt tutma yöntemini düzenliyoruz. Çalışma saatlerinin planlanması için [evden çalışma öğrenim planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/) yazısına da bakabilirsiniz.
 
 ## Derse kayıt olmadan önce kontrol edilecekler
 

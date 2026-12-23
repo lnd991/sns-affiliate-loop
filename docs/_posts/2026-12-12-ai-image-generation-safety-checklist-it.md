@@ -62,7 +62,7 @@ Prima della pubblicazione si verificano: la ricerca inversa delle immagini, le a
 
 Anche dopo la pubblicazione, per essere pronti a cambiamenti dei termini o a contatti dei titolari dei diritti, conviene preparare un elenco delle immagini così da poterle sostituire o eliminare subito, conservando i registri per il periodo necessario.
 
-Decidere prima uso e diritti, evitare persone e marchi, lasciare indicazioni e registri. Controllando in questo ordine diventa chiaro l'ambito in cui l'immagine si può usare con tranquillità. Per l'organizzazione delle fotografie è utile anche la checklist per organizzare le foto.
+Decidere prima uso e diritti, evitare persone e marchi, lasciare indicazioni e registri. Controllando in questo ordine diventa chiaro l'ambito in cui l'immagine si può usare con tranquillità. Per l'organizzazione delle fotografie è utile anche la [checklist per organizzare le foto](/sns-affiliate-loop/it/2026/12/12/photo-organizing-checklist/).
 
 ## Fonti
 

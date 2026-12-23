@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se si ripete più volte la stessa operazione, lasciandola in un manuale di procedura è più facile riprodurre lo stesso risultato anche quando cambia la persona responsabile. Prima di iniziare a scrivere, decidere fino a quale operazione considerare un unico procedimento e dove inserire i momenti di controllo riduce il lavoro di correzione successiva. Per come organizzare le registrazioni quotidiane consulta anche i [controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per come costruire l'ordine con cui comunicare i controlli prima di introdurre un rapporto. 
+Se si ripete più volte la stessa operazione, lasciandola in un manuale di procedura è più facile riprodurre lo stesso risultato anche quando cambia la persona responsabile. Prima di iniziare a scrivere, decidere fino a quale operazione considerare un unico procedimento e dove inserire i momenti di controllo riduce il lavoro di correzione successiva. Per come organizzare le registrazioni quotidiane consulta anche i [controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per l'ordine con cui comunicare consulta [Controlli prima di introdurre un rapporto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
 
 ## Punti da verificare prima della redazione
 

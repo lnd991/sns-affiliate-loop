@@ -16,7 +16,7 @@ Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se sulla scrivania si spargono cancelleria, cavi, foglietti adesivi, calcolatrice e altro, aumentano il tempo per cercare e la fatica per riordinare. L'organizer caddy è un contenitore con scatole e divisori, dotato di manico, che raccoglie i piccoli oggetti e si può portare dove serve. Tuttavia, se dimensioni e scomparti non sono adatti, si finisce con «non entra», «è pesante e non si porta» o «non c'è posto». Annotando prima dell'acquisto cosa riporre e dove metterlo, si riducono gli equivoci all'arrivo.
 
-Per l'organizzazione generale del piano consulta i controlli prima di introdurre un vassoio organizer da scrivania; per i documenti cartacei, i controlli prima di introdurre un raccoglitore per documenti; per il posto fisso di chiavi e portafoglio, i controlli prima di introdurre un vassoio per piccoli oggetti. Il caddy si distingue dal vassoio perché si può spostare tutto insieme afferrando il manico: anche la facilità di spostamento è un criterio.
+Per l'organizzazione generale del piano consulta [i controlli prima di introdurre un vassoio organizer da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/); per i documenti cartacei, [i controlli prima di introdurre un raccoglitore per documenti](/sns-affiliate-loop/it/2026/12/12/desk-file-holder-checklist/); per il posto fisso di chiavi e portafoglio, [i controlli prima di introdurre un vassoio per piccoli oggetti](/sns-affiliate-loop/it/2026/12/12/desk-wallet-key-tray-checklist/). Il caddy si distingue dal vassoio perché si può spostare tutto insieme afferrando il manico: anche la facilità di spostamento è un criterio.
 
 ## Voci da verificare prima dell'introduzione
 

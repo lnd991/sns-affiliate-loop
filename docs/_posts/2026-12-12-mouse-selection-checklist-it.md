@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Nel lavoro da casa si tocca il mouse a lungo quanto la tastiera. Scegliendone uno non adatto, si usa ogni giorno con un carico su polsi e dita. Prima riordinare l'ambiente di input con [Controlli prima di acquistare una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/): leggere insieme anche Cosa verificare prima di scegliere la disposizione della tastiera e Cosa verificare prima di introdurre un poggiapolsi per tastiera aiuta a decidere in un colpo la posizione delle mani sulla scrivania.
+Nel lavoro da casa si tocca il mouse a lungo quanto la tastiera. Scegliendone uno non adatto, si usa ogni giorno con un carico su polsi e dita. Prima riordinare l'ambiente di input con [Controlli prima di acquistare una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/): leggere insieme anche [Cosa verificare prima di scegliere la disposizione della tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-layout-selection-checklist/) e [Cosa verificare prima di introdurre un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/) aiuta a decidere in un colpo la posizione delle mani sulla scrivania.
 
 Scegliendo il mouse solo per «è bello» o «costa poco», ci si accorge dell'impugnatura scomoda solo dopo l'arrivo. Prima dell'acquisto si annotano su carta o memo i seguenti sei punti e si confrontano con le specifiche del prodotto e il proprio uso.
 

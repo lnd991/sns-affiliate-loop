@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa una ciabatta elettrica (presa multipla) attorno alla scrivania, è importante verificare prima i dispositivi da collegare e il luogo di collocazione, e poi scegliere. Organizzare tipi e numero dei dispositivi da collegare e lo spazio disponibile nel luogo di collocazione rende più facile la scelta. Per il concetto generale del cablaggio consulta anche alimentazione e prese elettriche per il lavoro da casa, e per un altro tema legato all'alimentazione le [verifiche prima di introdurre un alimentatore portatile](/sns-affiliate-loop/it/2026/12/11/portable-power-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa una ciabatta elettrica (presa multipla) attorno alla scrivania, è importante verificare prima i dispositivi da collegare e il luogo di collocazione, e poi scegliere. Organizzare tipi e numero dei dispositivi da collegare e lo spazio disponibile nel luogo di collocazione rende più facile la scelta. Per il concetto generale del cablaggio consulta anche [Alimentazione e prese elettriche per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/), e per un altro tema legato all'alimentazione le [verifiche prima di introdurre un alimentatore portatile](/sns-affiliate-loop/it/2026/12/11/portable-power-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il cassetto sotto la scrivania è un modo per riporre penne, quaderni e piccoli dispositivi sotto il piano, mantenendo ampia la superficie di lavoro. Se ci si accorge solo dopo il montaggio che «il cassetto tocca il piano» o che «il peso fa flettere il piano», diventa necessario cambiare posizione o riparare i fori. Prima di installarlo, annota il punto di montaggio e gli oggetti che vuoi riporre. Per il montaggio sotto la scrivania in generale consulta anche i controlli prima di introdurre un supporto sotto scrivania, per lo spazio sul piano i controlli prima di introdurre un [vassoio organizzatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/), e per la scelta delle mensole i controlli prima di introdurre una [mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/).
+Il cassetto sotto la scrivania è un modo per riporre penne, quaderni e piccoli dispositivi sotto il piano, mantenendo ampia la superficie di lavoro. Se ci si accorge solo dopo il montaggio che «il cassetto tocca il piano» o che «il peso fa flettere il piano», diventa necessario cambiare posizione o riparare i fori. Prima di installarlo, annota il punto di montaggio e gli oggetti che vuoi riporre. Per il montaggio sotto la scrivania in generale consulta anche i [controlli prima di introdurre un supporto sotto scrivania](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/), per lo spazio sul piano i controlli prima di introdurre un [vassoio organizzatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/), e per la scelta delle mensole i controlli prima di introdurre una [mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 
@@ -41,7 +41,7 @@ Per lo scorrimento, se possibile, apri e chiudi il cassetto in negozio. Controll
 
 Dopo il montaggio, apri e chiudi più volte il cassetto vuoto e controlla che le guide non si impuntino e che non ci siano inclinazioni. Poi inserisci gli oggetti e verifica la flessione del piano e se il cassetto urta le ginocchia o le cosce quando sposti la sedia. Serra le viti dopo qualche giorno d'uso e, se il cassetto non si chiude naturalmente, ricontrolla l'inclinazione delle guide e la livella del piano.
 
-Tra gli articoli correlati puoi consultare anche i controlli prima di introdurre un cassetto con rialzo per monitor, i controlli prima di introdurre un [organizzatore sotto scrivania](/sns-affiliate-loop/it/2026/12/12/desk-under-desk-organizer-checklist/), i controlli prima di introdurre un rivestimento per cassetto.
+Tra gli articoli correlati puoi consultare anche: [Cosa verificare prima di introdurre un rialzo per monitor con cassetto](/sns-affiliate-loop/it/2026/12/12/monitor-riser-drawer-checklist/), [Verifiche prima dell'acquisto di un organizzatore sotto la scrivania](/sns-affiliate-loop/it/2026/12/12/desk-under-desk-organizer-checklist/), [Controlli prima di acquistare un rivestimento per cassetti](/sns-affiliate-loop/it/2026/12/12/desk-drawer-liner-checklist/).
 
 ## Riepilogo
 

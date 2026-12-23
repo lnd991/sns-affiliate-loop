@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Dividendo in carte i contenuti da imparare si possono rileggere nei momenti liberi. Tuttavia, se si mettono più domande su una carta o si scrive troppo lunga la risposta, non diventa un esercizio di richiamo, ma una carta che si limita a rileggere. Prima di iniziare, organizzando cosa scrivere sulle carte di carta con [i controlli prima di introdurre le schede lessicali](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/), e decidendo dove salvare con [come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), si riduce il lavoro di rifacimento. Per gli intervalli di ripasso, riferendosi alla checklist di verifica del ripasso dilazionato, si pensa anche al numero di carte da creare.
+Dividendo in carte i contenuti da imparare si possono rileggere nei momenti liberi. Tuttavia, se si mettono più domande su una carta o si scrive troppo lunga la risposta, non diventa un esercizio di richiamo, ma una carta che si limita a rileggere. Prima di iniziare, organizzando cosa scrivere sulle carte di carta con [i controlli prima di introdurre le schede lessicali](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/), e decidendo dove salvare con [come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), si riduce il lavoro di rifacimento. Per gli intervalli di ripasso, riferendosi alla [checklist di verifica del ripasso dilazionato](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/), si pensa anche al numero di carte da creare.
 
 ## Punti da verificare prima dell'adozione
 

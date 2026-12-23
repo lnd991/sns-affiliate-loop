@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/learning-ai-exam-prediction-checklist/
 ---
 
-AI bisa merapikan tren soal tahun lalu dalam waktu singkat, tetapi bukan berarti ia mengetahui soal ujian yang sebenarnya. Lebih aman memakai prediksi yang muncul bukan "untuk menebak tepat", tetapi sebagai "hipotesis untuk menemukan kelemahan sendiri". Untuk keseluruhan persiapan ujian, hal yang perlu diperiksa sebelum memulai persiapan ujian; untuk merapikan kelebihan dan kekurangan diri, pemeriksaan saat menilai kemampuan diri; untuk membedakan penggunaan alat belajar AI secara umum, hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar juga bisa menjadi referensi.
+AI bisa merapikan tren soal tahun lalu dalam waktu singkat, tetapi bukan berarti ia mengetahui soal ujian yang sebenarnya. Lebih aman memakai prediksi yang muncul bukan "untuk menebak tepat", tetapi sebagai "hipotesis untuk menemukan kelemahan sendiri". Untuk keseluruhan persiapan ujian, [hal yang perlu diperiksa sebelum memulai persiapan ujian](/sns-affiliate-loop/id/2026/12/12/learning-exam-strategy-checklist/); untuk merapikan kelebihan dan kekurangan diri, [pemeriksaan saat menilai kemampuan diri](/sns-affiliate-loop/id/2026/12/12/learning-skill-assessment-checklist/); untuk membedakan penggunaan alat belajar AI secara umum, [hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan
 

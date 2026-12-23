@@ -47,7 +47,7 @@ Per i dettagli vedi [illuminazione della scrivania](/sns-affiliate-loop/it/2026/
 
 - Quando senti secchezza, sbatti le palpebre consapevolmente.
 - Rispetta dosaggio e foglietto illustrativo dei colliri. Non mascherare il problema aumentando il numero di applicazioni.
-- Quando l'aria della stanza è secca, regola umidificazione e ventilazione. Per l'umidificatore, cambia l'acqua e pulisci secondo il manuale. Temperatura e umidità della stanza sono riassunte nella lista di controllo per ventilazione e temperatura.
+- Quando l'aria della stanza è secca, regola umidificazione e ventilazione. Per l'umidificatore, cambia l'acqua e pulisci secondo il manuale. Temperatura e umidità della stanza sono riassunte nella [lista di controllo per ventilazione e temperatura](/sns-affiliate-loop/it/2026/12/12/home-office-ventilation-temperature-checklist/).
 - Per le lenti a contatto rivedi le ore d'uso e, se il fastidio continua, consulta un oculista.
 
 È l'oculista a stabilire se si tratta di occhio secco. Non continuare a gestirlo da soli con farmaci da banco: fai una visita.

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-I modelli con cassetto integrato nel rialzo per monitor sollevano un po' lo schermo e permettono di riporre a portata di mano piccoli oggetti come penne e foglietti. Ma, trattandosi di prodotti su cui si appoggia il monitor, se si sceglie solo in base all'aspetto può succedere che peso e dimensioni non siano adatti. Per la regolazione dell'altezza dello schermo si veda Verifiche prima di introdurre un supporto per monitor; per l'ordine sulla scrivania, Verifiche prima di introdurre un vassoio organizer da scrivania; per l'abbinamento con una mensola, [Verifiche prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/). 
+I modelli con cassetto integrato nel rialzo per monitor sollevano un po' lo schermo e permettono di riporre a portata di mano piccoli oggetti come penne e foglietti. Ma, trattandosi di prodotti su cui si appoggia il monitor, se si sceglie solo in base all'aspetto può succedere che peso e dimensioni non siano adatti. Per la regolazione dell'altezza dello schermo si veda [Verifiche prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per l'ordine sulla scrivania, [Verifiche prima di introdurre un vassoio organizer da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/); per l'abbinamento con una mensola, [Verifiche prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

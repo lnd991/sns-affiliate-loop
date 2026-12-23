@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Belgeleri veya defterleri işaretlerken flörsens almayı düşünebilirsiniz. Seçmeden önce, işaretleyeceğiniz kapsamı ve nerede saklayacağınızı kontrol etmek faydalıdır. İlgili kontroller için defter seçmeden önce kontrol ve yapışkan not seçmeden önce kontrol sayfalarına bakabilirsiniz.
+Belgeleri veya defterleri işaretlerken flörsens almayı düşünebilirsiniz. Seçmeden önce, işaretleyeceğiniz kapsamı ve nerede saklayacağınızı kontrol etmek faydalıdır. İlgili kontroller için [defter seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) ve [yapışkan not seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) sayfalarına bakabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 
@@ -37,8 +37,6 @@ Elinize geçince gerçekten bir şey işaretleyin ve sakladığınız yerde raha
 - Satın almadan önce işaretleyeceğiniz kapsamı, renkleri nasıl kullanacağınızı, nerede saklayacağınızı, boyutunu, saklama yöntemini ve fiyat koşullarını kontrol edin
 - Elinize geçince gerçekten bir şey işaretleyin ve sakladığınız yerde rahat kullanılıp kullanılmadığını kontrol edin
 - İşaretlemek zorsa işaretlediğiniz kapsamı gözden geçirin
-
-İlgili makaleler: Üçgen cetvel seçmeden önce kontrol – dik açı hizalaması ve işaretler, [Dolma kalem mürekkebi seçmeden önce kontrol: nasıl doldurduğunuz ve nasıl sakladığınız](/sns-affiliate-loop/tr/2026/12/11/fountain-pen-ink-checklist/)
 
 ## Kaynaklar
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si puliscono le impronte e la polvere dello schermo, non va bene qualsiasi panno a portata di mano. Strofinando con un panno che trattiene sporco duro si graffia lo schermo, e un detergente inadatto può scolorire il rivestimento della superficie. Per prima cosa controlliamo sia il manuale dell'oggetto da pulire sia quello del panno. Per la rimozione della polvere vedi [le verifiche prima di introdurre una bomboletta d'aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/), per la cura attorno alla tastiera [le verifiche prima di introdurre una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/), e per la resa dello schermo le verifiche prima di introdurre la calibrazione del colore del monitor. 
+Quando si puliscono le impronte e la polvere dello schermo, non va bene qualsiasi panno a portata di mano. Strofinando con un panno che trattiene sporco duro si graffia lo schermo, e un detergente inadatto può scolorire il rivestimento della superficie. Per prima cosa controlliamo sia il manuale dell'oggetto da pulire sia quello del panno. Per la rimozione della polvere vedi [le verifiche prima di introdurre una bomboletta d'aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/), per la cura attorno alla tastiera [le verifiche prima di introdurre una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/), e per la resa dello schermo [le verifiche prima di introdurre la calibrazione del colore del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-calibration-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 

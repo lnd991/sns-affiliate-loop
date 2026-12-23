@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20chair%20cushion&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Duduk lama di kursi membuat dudukan yang keras terasa sakit di bokong, atau sebaliknya terlalu melesak hingga postur tubuh jadi buruk. Saat itu, bantalan kursi menjadi pertimbangan, tetapi bila kekerasan atau ketebalannya tidak cocok dengan dudukan Anda, justru jadi lebih sulit duduk. Sebelum membeli, ukur dulu kondisi dudukan sekarang dan tinggi saat Anda duduk. Untuk beban pinggang, lihat juga [Pemeriksaan sebelum memasang penopang pinggang kursi](/sns-affiliate-loop/id/2026/12/12/chair-lumbar-support-checklist/), untuk beban siku [Pemeriksaan sebelum memasang bantalan sandaran lengan kursi](/sns-affiliate-loop/id/2026/12/12/chair-armrest-pad-checklist/), dan untuk tinggi alas kaki, Pemeriksaan sebelum memilih footrest juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
+Duduk lama di kursi membuat dudukan yang keras terasa sakit di bokong, atau sebaliknya terlalu melesak hingga postur tubuh jadi buruk. Saat itu, bantalan kursi menjadi pertimbangan, tetapi bila kekerasan atau ketebalannya tidak cocok dengan dudukan Anda, justru jadi lebih sulit duduk. Sebelum membeli, ukur dulu kondisi dudukan sekarang dan tinggi saat Anda duduk. Untuk beban pinggang, lihat juga [Pemeriksaan sebelum memasang penopang pinggang kursi](/sns-affiliate-loop/id/2026/12/12/chair-lumbar-support-checklist/), untuk beban siku [Pemeriksaan sebelum memasang bantalan sandaran lengan kursi](/sns-affiliate-loop/id/2026/12/12/chair-armrest-pad-checklist/), dan untuk tinggi alas kaki, [Pemeriksaan sebelum memilih footrest](/sns-affiliate-loop/id/2026/12/12/footrest-selection-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 
@@ -38,7 +38,7 @@ Untuk harga, bandingkan bukan hanya harga produk, tetapi juga ongkir, penutup, d
 
 Setelah tiba, pertama letakkan di dudukan dan lihat apakah posisinya bergeser saat Anda duduk dalam-dalam di kursi. Sesuaikan tinggi kursi dan pastikan kaki menyentuh lantai atau footrest secara alami. Saat dipakai lama, berdirilah setiap satu jam dan periksa apakah ada nyeri atau kesemutan di bokong atau paha, dan apakah terasa gerah. Jika tidak cocok, sesuaikan dengan mengubah ketebalan atau mengganti penutup; jika nyeri atau kesemutan berlanjut, jangan dipaksakan terus dan konsultasikan kepada ahli atau tinjau kembali dudukan dan tinggi kursi itu sendiri.
 
-Sebagai artikel terkait, Pemeriksaan sebelum memasang bantalan pergelangan tangan untuk mouse juga bisa Anda periksa.
+Sebagai artikel terkait, [Pemeriksaan sebelum memakai bantalan pergelangan tangan untuk mouse](/sns-affiliate-loop/2026/12/12/wrist-rest-checklist/) juga bisa Anda periksa.
 
 ## Ringkasan
 

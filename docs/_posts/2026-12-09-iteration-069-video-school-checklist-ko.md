@@ -47,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 입회금이나 시험료 등 추가 비용이 적혀 있다
 - 성과 표현의 근거를 확인할 수 있다
 
-관련하여 부업의 정보 수집과 시장 조사, 재택근무의 정보 관리와 지식 관리도 참고하세요.
+관련하여 [부업의 정보 수집과 시장 조사](/sns-affiliate-loop/ko/2026/12/09/iteration-119-home-office-research/)와 [재택근무의 정보 관리와 지식 관리](/sns-affiliate-loop/ko/2026/12/09/iteration-121-home-office-knowledge/)도 참고하세요.
 
 ## 정리
 

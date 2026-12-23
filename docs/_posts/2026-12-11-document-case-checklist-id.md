@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan dokumen secara terpadu, Anda mungkin mempertimbangkan kotak dokumen. Sebelum memilih, penting untuk memeriksa cakupan dan ukuran dokumen yang akan dimasukkan. Untuk penyimpanan dokumen secara vertikal, lihat juga panduan tempat berkas; untuk menangani dokumen yang tidak perlu, lihat juga panduan mesin penghancur kertas. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyimpan dokumen secara terpadu, Anda mungkin mempertimbangkan kotak dokumen. Sebelum memilih, penting untuk memeriksa cakupan dan ukuran dokumen yang akan dimasukkan. Untuk penyimpanan dokumen secara vertikal, lihat juga [panduan tempat berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/); untuk menangani dokumen yang tidak perlu, lihat juga [panduan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

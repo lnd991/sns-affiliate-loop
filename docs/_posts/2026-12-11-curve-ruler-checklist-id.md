@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ada situasi menggambar dengan tangan kurva yang tidak bisa dibuat dengan garis lurus, seperti peta atau grafik. Dengan penggaris lengkung, menentukan dulu posisi penempelan sebelum menarik garis membuat sambungannya lebih halus. Untuk alat menarik garis lurus, lihat juga pemeriksaan sebelum membeli penggaris; untuk alat memastikan sudut, lihat juga pemeriksaan sebelum membeli penggaris segitiga. Artikel ini berisi iklan afiliasi (tautan produk).
+Ada situasi menggambar dengan tangan kurva yang tidak bisa dibuat dengan garis lurus, seperti peta atau grafik. Dengan penggaris lengkung, menentukan dulu posisi penempelan sebelum menarik garis membuat sambungannya lebih halus. Untuk alat menarik garis lurus, lihat juga [pemeriksaan sebelum membeli penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/); untuk alat memastikan sudut, lihat juga [pemeriksaan sebelum membeli penggaris segitiga](/sns-affiliate-loop/id/2026/12/11/triangle-ruler-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

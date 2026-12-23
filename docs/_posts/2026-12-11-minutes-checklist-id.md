@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Setelah rapat selesai, menuliskan hal-hal yang diputuskan akan memudahkan pemeriksaan di kemudian hari. Notulen berguna atau tidaknya bergantung pada apakah keputusan dan hal yang harus dilakukan berikutnya dapat terbaca. Untuk persiapan rapat, lihat pemeriksaan sebelum memakai buku catatan; untuk merapikan catatan yang ditulis, lihat [pemeriksaan sebelum memakai tab indeks](/sns-affiliate-loop/id/2026/12/11/index-tab-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Setelah rapat selesai, menuliskan hal-hal yang diputuskan akan memudahkan pemeriksaan di kemudian hari. Notulen berguna atau tidaknya bergantung pada apakah keputusan dan hal yang harus dilakukan berikutnya dapat terbaca. Untuk persiapan rapat, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk merapikan catatan yang ditulis, lihat [pemeriksaan sebelum memakai tab indeks](/sns-affiliate-loop/id/2026/12/11/index-tab-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 
@@ -32,7 +32,7 @@ Sebelum menulis, periksa item berikut.
 
 Setelah selesai menulis, periksa ulang apakah keputusan-keputusannya dapat disebutkan satu per satu. Periksa juga apakah tidak ada kesalahan pada nama peserta atau tanggal. Jika terlalu panjang, letakkan poin penting lebih dahulu, lalu tambahkan detailnya.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum menulis laporan penjualan — item yang dijumlahkan dan pemeriksaan sebelum dibagikan.
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum menulis laporan penjualan — item yang dijumlahkan dan pemeriksaan sebelum dibagikan](/sns-affiliate-loop/id/2026/12/11/sales-report-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Açıölçerde merkezi ölçmek istediğiniz açının köşesine hizalarsınız ve 0 derece ölçeğinin hangi kenara denk geldiğine göre okuma değişir. Önce ölçeceğiniz açı aralığına karar verin; çizim üzerinde yarım daire mi tam daire mi olduğunu ve iç mi dış ölçeği mi okuyacağınızı not ederseniz kafanız karışmaz. Düz çizgi çizmek için cetvel satın almadan önce kontrol; şema çizmek için kâğıt olarak [Grafik kâğıdı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/graph-paper-checklist/) yazısına bakabilirsiniz.
+Açıölçerde merkezi ölçmek istediğiniz açının köşesine hizalarsınız ve 0 derece ölçeğinin hangi kenara denk geldiğine göre okuma değişir. Önce ölçeceğiniz açı aralığına karar verin; çizim üzerinde yarım daire mi tam daire mi olduğunu ve iç mi dış ölçeği mi okuyacağınızı not ederseniz kafanız karışmaz. Düz çizgi çizmek için [cetvel satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/); şema çizmek için kâğıt olarak [Grafik kâğıdı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/graph-paper-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

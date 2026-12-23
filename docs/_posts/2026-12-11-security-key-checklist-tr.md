@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Oturum açarken kimliğinizi doğrulamanın başka bir yolunu eklemek istiyorsanız güvenlik anahtarı edinmeyi düşünebilirsiniz. Seçmeden önce, desteklediği hizmetleri ve nasıl bağlandığını kontrol etmek önemlidir. Cihazınızı korumak için [dizüstü bilgisayar kilidi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-lock-checklist/) yazısına, ekranı kontrol etmek için de web kamerası kapağı satın almadan önce kontrol yazısına bakabilirsiniz.
+Oturum açarken kimliğinizi doğrulamanın başka bir yolunu eklemek istiyorsanız güvenlik anahtarı edinmeyi düşünebilirsiniz. Seçmeden önce, desteklediği hizmetleri ve nasıl bağlandığını kontrol etmek önemlidir. Cihazınızı korumak için [dizüstü bilgisayar kilidi satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-lock-checklist/) yazısına, ekranı kontrol etmek için de [web kamerası kapağı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/webcam-cover-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kurulumdan sonra hizmete bağlanın ve doğrulama işleminin ilerleyip ilerlemed
 - Satın almadan önce desteklenen hizmetleri, bağlantı yöntemini, kullanılacak cihazı, saklama yerini, kaybolduğunda kontrol edilecekleri ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra hizmete bağlanın ve doğrulama işleminin ilerlediğini onaylayın
 - Bağlanamıyorsanız desteklenen hizmetleri ve bağlantı yöntemini yeniden gözden geçirin
-
-İlgili yazılar: [Gadget çantası satın almadan önce: taşıdığı eşyalar ve bölmeleri](/sns-affiliate-loop/tr/2026/12/11/gadget-pouch-checklist/), [Monitör gizlilik filtresi: ekranınızı başkalarının görmesini engellemek için nasıl seçilir](/sns-affiliate-loop/tr/2026/12/09/iteration-097-home-office-privacy-filter/), [Çalışma istasyonunuzu gözden geçirme: çalışma düzeninizi düzenli olarak kontrol etmek](/sns-affiliate-loop/tr/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## Kaynaklar
 

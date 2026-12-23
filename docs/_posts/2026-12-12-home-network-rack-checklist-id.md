@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20rack&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah dan router, hub, NAS, dan sebagainya bertambah, perangkat berserakan di lantai atau rak dan kabel mudah kusut. Jika perangkat yang akan disimpan dan tempat penempatannya belum ditentukan sebelum merangkum semuanya di rak, akan muncul masalah kedalaman yang kurang, panas yang terperangkap, atau stopkontak yang tidak cukup. Pertama, [Pemeriksaan sebelum menyusun diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/) membantu menuliskan hubungan koneksi; Daftar periksa sebelum mengganti router dan Cara memilih switch jaringan (hub) membantu memastikan rencana penambahan perangkat, sehingga ukuran dan daya lebih mudah diperkirakan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah dan router, hub, NAS, dan sebagainya bertambah, perangkat berserakan di lantai atau rak dan kabel mudah kusut. Jika perangkat yang akan disimpan dan tempat penempatannya belum ditentukan sebelum merangkum semuanya di rak, akan muncul masalah kedalaman yang kurang, panas yang terperangkap, atau stopkontak yang tidak cukup. Pertama, [Pemeriksaan sebelum menyusun diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/) membantu menuliskan hubungan koneksi; Daftar periksa sebelum mengganti router dan [Cara memilih switch jaringan (hub)](/sns-affiliate-loop/id/2026/12/12/network-switch-selection-checklist/) membantu memastikan rencana penambahan perangkat, sehingga ukuran dan daya lebih mudah diperkirakan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memulai
 

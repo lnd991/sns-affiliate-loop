@@ -42,7 +42,7 @@ Ayrıştırmadan önce «ne zamandan beri, hangi uç cihazda, ne yapılamıyor»
 
 ## Lambalar ve yönetim ekranıyla durumu görün
 
-Gövde lambaları genelde güç, hat tarafı, LAN ve Wi-Fi gibi bölümlere ayrılır. Renklerin ve yanıp sönmenin anlamı modele göre değişir; görünüşe bakarak arıza demeyin, kullanım kılavuzuyla karşılaştırın. Yönetim ekranında hat tarafı bağlantı durumu, IP adresinin alınması ve aygıt yazılımı sürümünü kontrol edin. Okuma biçimini, Türkçe sürümü bulunmayan yönlendirici lambalarının anlamı yazısında ayrıntılı ele alıyoruz.
+Gövde lambaları genelde güç, hat tarafı, LAN ve Wi-Fi gibi bölümlere ayrılır. Renklerin ve yanıp sönmenin anlamı modele göre değişir; görünüşe bakarak arıza demeyin, kullanım kılavuzuyla karşılaştırın. Yönetim ekranında hat tarafı bağlantı durumu, IP adresinin alınması ve aygıt yazılımı sürümünü kontrol edin. Okuma biçimini, yönlendirici lambalarının anlamı yazısında ayrıntılı ele alıyoruz.
 
 ## Hat sağlayıcı ve internet sağlayıcının arıza bilgisine bakın
 
@@ -57,7 +57,7 @@ NTT Doğu, haberleşme hizmetlerinin arıza, kesinti ve felaket duyurularını r
 
 ## Doğrudan bağlanmayla yeri daraltın
 
-Olabiliyorsa bilgisayarı yönlendiriciye değil hat uç aygıtına (ONU, modem) doğrudan bağlayıp aynı siteyi yönlendirici üzerindenkiyle karşılaştırın. TP-Link de yönlendiriciyle ve yönlendiricisiz aynı koşullarda indirmeyi karşılaştırma yöntemini açıklar. Doğrudan bağlanınca düzeliyorsa yönlendirici tarafındadır, olmuyorsa hat ya da bilgisayar tarafı kalır. Kablosuzsa kabloluyla farkına da bakın. Hız için, Türkçe sürümü bulunmayan yönlendirici hız sorunu yazısı da yararlıdır.
+Olabiliyorsa bilgisayarı yönlendiriciye değil hat uç aygıtına (ONU, modem) doğrudan bağlayıp aynı siteyi yönlendirici üzerindenkiyle karşılaştırın. TP-Link de yönlendiriciyle ve yönlendiricisiz aynı koşullarda indirmeyi karşılaştırma yöntemini açıklar. Doğrudan bağlanınca düzeliyorsa yönlendirici tarafındadır, olmuyorsa hat ya da bilgisayar tarafı kalır. Kablosuzsa kabloluyla farkına da bakın. Hız için, yönlendirici hız sorunu yazısı da yararlıdır.
 
 ## Yeniden başlatmayı ve kablolamayı birer birer kontrol edin
 
@@ -74,7 +74,7 @@ Hat tarafında arıza yok, doğrudan bağlanınca da düzelmiyor, birden çok u�
 - Sağlayıcının arıza bilgisine baktıktan sonra doğrudan bağlanmayla nedenin yeri daraltılır
 - Yeniden başlatmada birer birer sonuç doğrulanır, düzelmezse model numarası ve süreç eklenerek danışılır
 
-Birlikte okunabilecekler: Tekrarlayıcının arıza olup olmadığını anlamak — ana cihaz, tekrarlayıcı ve hat sırayla ayrılır
+Birlikte okunabilecekler: [Tekrarlayıcının arıza olup olmadığını anlamak — ana cihaz, tekrarlayıcı ve hat sırayla ayrılır](/sns-affiliate-loop/tr/2026/12/15/repeater-outage-check/)
 
 ## Kaynaklar
 

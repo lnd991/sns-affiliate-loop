@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan ponsel untuk merekam atau menyiarkan, Anda mungkin mempertimbangkan gimbal ponsel. Sebelum memilih, penting untuk memeriksa ukuran ponsel yang akan dipasang dan cara menghubungkannya. Untuk cara merekam dengan posisi tetap, lihat [pemeriksaan sebelum memperkenalkan tripod ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-tripod-checklist/); untuk lingkungan perekaman dengan komputer, lihat juga webcam untuk bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menggunakan ponsel untuk merekam atau menyiarkan, Anda mungkin mempertimbangkan gimbal ponsel. Sebelum memilih, penting untuk memeriksa ukuran ponsel yang akan dipasang dan cara menghubungkannya. Untuk cara merekam dengan posisi tetap, lihat [pemeriksaan sebelum memperkenalkan tripod ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-tripod-checklist/); untuk lingkungan perekaman dengan komputer, lihat juga [webcam untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum diperkenalkan
 

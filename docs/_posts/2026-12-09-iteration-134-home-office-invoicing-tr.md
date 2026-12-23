@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Yan iş işlemleri arttıkça fatura ile ödemenin eşleştirilmesi ertelenmeye başlar. Ödenmemiş bir faturayı ancak vadesi geçtikten sonra fark etmek, yalnızca nakit akışını değil müşteriyle ilişkinizi de etkiler. Burada, ödemeleri fatura bazında nasıl takip edeceğinizi ve ödeme geciktiğinde nasıl iletişime geçeceğinizi düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Yan iş işlemleri arttıkça fatura ile ödemenin eşleştirilmesi ertelenmeye başlar. Ödenmemiş bir faturayı ancak vadesi geçtikten sonra fark etmek, yalnızca nakit akışını değil müşteriyle ilişkinizi de etkiler. Burada, ödemeleri fatura bazında nasıl takip edeceğinizi ve ödeme geciktiğinde nasıl iletişime geçeceğinizi düzenliyoruz.
 
 ## Fatura yönetiminin temel ilkeleri
 
@@ -55,6 +55,8 @@ Vade geçtikten sonra ödeme hâlâ teyit edilemiyorsa, iletişime geçerken aş
 - Gövdede son ödeme tarihini ve tutarı açıkça belirtin
 - Göndermeden önce ödeme hesap bilgilerinin doğru olduğunu kendi tarafınızda kontrol edin
 - Onlarla iletişime geçtiğiniz tarihi yönetim tablonuza kaydedin ve tekrar ne zaman kontrol edeceğinizi belirleyin
+
+İlgili makale olarak [Yan iş için fatura sistemi ve giderler — kontrol edilmesi gereken vergi noktaları](/sns-affiliate-loop/tr/2026/12/09/iteration-133-home-office-invoice/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

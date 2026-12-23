@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando invii un avviso per un incontro o una pratica, la chiarezza di data, orario e destinatario delle risposte cambia il modo in cui chi lo riceve si comporta. Per un avviso, stabilire in anticipo l'ordine dei contenuti riduce le dimenticanze. Per il testo di ringraziamento consulta anche i controlli prima di scrivere una lettera di ringraziamento, e per il testo di accompagnamento i [controlli prima di scrivere una lettera di accompagnamento](/sns-affiliate-loop/it/2026/12/11/cover-letter-checklist/). 
+Quando invii un avviso per un incontro o una pratica, la chiarezza di data, orario e destinatario delle risposte cambia il modo in cui chi lo riceve si comporta. Per un avviso, stabilire in anticipo l'ordine dei contenuti riduce le dimenticanze. Per il testo di ringraziamento consulta anche [Controlli prima di scrivere una lettera di ringraziamento](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/), e per il testo di accompagnamento i [controlli prima di scrivere una lettera di accompagnamento](/sns-affiliate-loop/it/2026/12/11/cover-letter-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

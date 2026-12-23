@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat merapikan alat tulis di atas meja, Anda mungkin mempertimbangkan memakai tempat pena. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan ditaruh dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga panduan merapikan meja kerja dari rumah; untuk penyimpanan dokumen, lihat juga panduan sebelum memakai penyangga berkas. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat merapikan alat tulis di atas meja, Anda mungkin mempertimbangkan memakai tempat pena. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan ditaruh dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga [panduan merapikan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk penyimpanan dokumen, lihat juga [panduan sebelum memakai penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

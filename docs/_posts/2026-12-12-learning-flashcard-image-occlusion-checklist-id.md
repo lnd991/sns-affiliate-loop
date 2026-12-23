@@ -42,7 +42,7 @@ Keterbacaan dipastikan di layar yang sebenarnya dipakai. Di ponsel huruf kecil m
 
 Setelah memakai beberapa kartu, refleksikan apakah bisa dijawab dengan melihat bagian tersembunyi, atau terlalu mudah karena petunjuk di sekitarnya. Untuk kartu yang terlalu mudah, perluas rentang yang disembunyikan; untuk yang terlalu sulit, kurangi menjadi satu tempat atau sisaikan garis petunjuk. Jika merasa jawabannya lebih dari satu, tulis alternatif di belakang atau tulis ulang namanya agar jawabannya tunggal. Tinjau juga apakah memo sumber gambar tersimpan, lalu tentukan hari pengulangan berikutnya.
 
-Sebagai artikel terkait, item pemeriksaan saat membuat kartu gambar tersembunyi (image occlusion) dengan AI dan item pemeriksaan sebelum membuat kartu dengan petunjuk bertahap juga dapat diperiksa bersama.
+Sebagai artikel terkait, [item pemeriksaan saat membuat kartu gambar tersembunyi (image occlusion) dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/) dan [item pemeriksaan sebelum membuat kartu dengan petunjuk bertahap](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-progressive-hint-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

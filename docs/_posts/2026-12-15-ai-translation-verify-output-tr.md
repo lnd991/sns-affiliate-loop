@@ -36,7 +36,7 @@ Yapay zekâ çevirinin metni doğal görünse bile anlamı ters dönmüş veya b
 
 ## Önce "geçme" ölçütünü belirleyin
 
-Önce değerlendirme ölçütünü belirleyin. Kimin okuyacağı belge olduğu, yanlış giderse ne olacağı, nereye kadar hatanın kabul edileceği çeviriyi görmeden söze bağlanır. Sözleşme, sağlık ve güvenlik metninde tek önemli hata bile başarısızlık; duyuru e-postasında hafif birkaç hata kabul, gibi bir çizgi çekilir. Ölçüt sonradan belirlenirse çizgi çevirinin izlenimine göre kayar. Özgün metnin verilme yöntemi yapay zekâ çevirisini kullanmadan önce kontrol listesinde düzenlenmiştir.
+Önce değerlendirme ölçütünü belirleyin. Kimin okuyacağı belge olduğu, yanlış giderse ne olacağı, nereye kadar hatanın kabul edileceği çeviriyi görmeden söze bağlanır. Sözleşme, sağlık ve güvenlik metninde tek önemli hata bile başarısızlık; duyuru e-postasında hafif birkaç hata kabul, gibi bir çizgi çekilir. Ölçüt sonradan belirlenirse çizgi çevirinin izlenimine göre kayar. Özgün metnin verilme yöntemi [yapay zekâ çevirisini kullanmadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/ai-translation-review-checklist/)nde düzenlenmiştir.
 
 ## Hataları sınıflandırıp sayın
 
@@ -59,7 +59,7 @@ MQM'in kılavuzu, bütün metni değerlendirmenin en güvenli olduğunu ancak ma
 
 ## Karşılaştırılabilir biçimde kaydedin
 
-Tek bir değerlendirmede model adı ile sürümü, tarih, istem, terim sözlüğü veya üslup belirlemesi, özgün metin, çeviri, yargılayan kişi, her hatanın türü ile ağırlığı ve geçip geçmediği bırakılır. Terim sözlüğünü veya üslup kuralını düzelttiğinizde aynı deneme kümesiyle yeniden çevirip önceyi ve sonreyi karşılaştırırsınız. DeepL'nin API'si terim sözlüğüyle karşılığı sabitler, üslup kurallarıyla tarih, rakam ve noktalama biçimini belirleyebilir, çeviri belleğiyle onaylanmış çeviriyi yeniden kullanabilir. Ayarı değiştirdiğinizde iyiye giden bölümü ile kötüye giden bölümü ikisini de görüp kabul kararını verirsiniz. Yeniden çevirmek mi elle düzeltmek mi olduğu da hatanın türüyle ayrılır. Terim terim sözlüğüne, üslup elle düzeltmeye gider; anlam bozulan bölüm koşul değiştirilip yeniden çevrilir.
+Tek bir değerlendirmede model adı ile sürümü, tarih, istem, terim sözlüğü veya üslup belirlemesi, özgün metin, çeviri, yargılayan kişi, her hatanın türü ile ağırlığı ve geçip geçmediği bırakılır. Terim sözlüğünü veya üslup kuralını düzelttiğinizde aynı deneme kümesiyle yeniden çevirip önceyi ve sonrayı karşılaştırırsınız. DeepL'nin API'si terim sözlüğüyle karşılığı sabitler, üslup kurallarıyla tarih, rakam ve noktalama biçimini belirleyebilir, çeviri belleğiyle onaylanmış çeviriyi yeniden kullanabilir. Ayarı değiştirdiğinizde iyiye giden bölümü ile kötüye giden bölümü ikisini de görüp kabul kararını verirsiniz. Yeniden çevirmek mi elle düzeltmek mi olduğu da hatanın türüyle ayrılır. Terim terim sözlüğüne, üslup elle düzeltmeye gider; anlam bozulan bölüm koşul değiştirilip yeniden çevrilir.
 
 ## Sık görülen tuzaklar
 

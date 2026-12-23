@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lengan mikrofon adalah alat yang menstabilkan suara dan membuat meja lebih lapang. Namun, kalau berat mikrofon dan aksesorinya, ketebalan permukaan meja, dan jangkauan yang ingin digerakkan tidak cocok, lengan bisa turun atau penjepitnya tidak bisa dipasang. Untuk mikrofonnya sendiri, lihat pemeriksaan sebelum memakai mikrofon; untuk kondisi di sisi layar, lihat pemeriksaan sebelum memakai lengan monitor; dan untuk memasang kamera, lihat pemeriksaan sebelum memakai mount atau stand webcam.
+Lengan mikrofon adalah alat yang menstabilkan suara dan membuat meja lebih lapang. Namun, kalau berat mikrofon dan aksesorinya, ketebalan permukaan meja, dan jangkauan yang ingin digerakkan tidak cocok, lengan bisa turun atau penjepitnya tidak bisa dipasang. Untuk mikrofonnya sendiri, lihat [pemeriksaan sebelum memakai mikrofon](/sns-affiliate-loop/id/2026/12/12/microphone-selection-checklist/); untuk kondisi di sisi layar, lihat [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/); dan untuk memasang kamera, lihat pemeriksaan sebelum memakai mount atau stand webcam.
 
 ## Hal yang perlu diperiksa sebelum memulai
 

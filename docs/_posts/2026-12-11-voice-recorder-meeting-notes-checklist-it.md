@@ -30,7 +30,7 @@ Prima dell'uso si verificano i seguenti punti.
 
 ## Verifica dopo la riunione
 
-Al termine della riunione, estrarre dalla registrazione decisioni, responsabili e scadenze e condividerli. I risultati della trascrizione si usano solo dopo aver verificato che non ci siano errori in nomi propri o valori numerici. Per come procedere in team consulta anche la collaborazione di team nel lavoro da casa.
+Al termine della riunione, estrarre dalla registrazione decisioni, responsabili e scadenze e condividerli. I risultati della trascrizione si usano solo dopo aver verificato che non ci siano errori in nomi propri o valori numerici. Per come procedere in team consulta anche la [collaborazione di team nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-131-home-office-collaboration/).
 
 ## Riepilogo
 

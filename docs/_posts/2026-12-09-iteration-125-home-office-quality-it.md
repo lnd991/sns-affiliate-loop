@@ -19,7 +19,7 @@ Nel lavoro da casa, anche come attività secondaria, la gestione della qualità 
 
 - **Definizione dei criteri di qualità**: Chiarire i criteri di qualità del lavoro e definire le aspettative sui risultati. I criteri di qualità variano in base alla natura dell'attività o del servizio.
 - **Controllo della qualità**: Predisporre checklist e processi per verificare la qualità del lavoro. Il controllo della qualità si effettua in base alle fasi del lavoro.
-- **Ciclo di feedback**: Restituire i risultati del controllo della qualità e rifletterli nel miglioramento (vedi anche [Produttività e qualità nel lavoro da casa: progettare il lavoro per ottenere risultati](/sns-affiliate-loop/it/2026/12/09/iteration-123-home-office-productivity/).
+- **Ciclo di feedback**: Restituire i risultati del controllo della qualità e rifletterli nel miglioramento (vedi anche [Produttività e qualità nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Gestione della qualità del lavoro da casa
 
@@ -29,8 +29,8 @@ Nel lavoro da casa, anche come attività secondaria, la gestione della qualità 
 
 ## Ambiente domestico e gestione della qualità
 
-- **Ambiente e qualità**: Integrare l'ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) con la gestione della qualità e preparare un ambiente che garantisca la qualità.
-- **Tempo e qualità**: Integrare la gestione del tempo (vedi anche la gestione del tempo nel lavoro da casa) con la gestione della qualità e garantire la qualità in modo sostenibile.
+- **Ambiente e qualità**: Integrare l'ambiente di lavoro da casa (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) con la gestione della qualità e preparare un ambiente che garantisca la qualità.
+- **Tempo e qualità**: Integrare la gestione del tempo (vedi anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)) con la gestione della qualità e garantire la qualità in modo sostenibile.
 
 ## Riepilogo
 

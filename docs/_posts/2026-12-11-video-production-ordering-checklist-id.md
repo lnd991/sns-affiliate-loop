@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan video untuk pengumuman atau penjelasan bisnis, produksi kadang dipercayakan ke pihak eksternal. Sebelum memesan, penting untuk menetapkan tujuan, materi yang diperlukan, durasi, dan tenggat waktu. Untuk cara umum melakukan outsourcing, lihat juga panduan pemeriksaan saat meng-outsource pekerjaan; untuk perencanaan penyampaian, lihat juga cara menjalankan pemasaran konten. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menggunakan video untuk pengumuman atau penjelasan bisnis, produksi kadang dipercayakan ke pihak eksternal. Sebelum memesan, penting untuk menetapkan tujuan, materi yang diperlukan, durasi, dan tenggat waktu. Untuk cara umum melakukan outsourcing, lihat juga [prosedur pemeriksaan saat meng-outsource pekerjaan](/sns-affiliate-loop/id/2026/12/11/freelance-work-ordering-checklist/); untuk perencanaan penyampaian, lihat juga [cara menjalankan pemasaran konten](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memesan
 

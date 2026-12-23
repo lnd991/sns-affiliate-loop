@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memakai headphone di meja, Anda mungkin mempertimbangkan penyangga headphone. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk menangani headphone, lihat juga panduan memilih headset untuk kerja dari rumah; untuk perangkat di sekitar meja, lihat panduan [speaker PC](/sns-affiliate-loop/id/2026/12/11/pc-speaker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memakai headphone di meja, Anda mungkin mempertimbangkan penyangga headphone. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk menangani headphone, lihat juga panduan [memilih headset untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/); untuk perangkat di sekitar meja, lihat panduan [speaker PC](/sns-affiliate-loop/id/2026/12/11/pc-speaker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 
@@ -37,6 +37,8 @@ Setelah dipakai, pastikan penyangga muat di tempatnya dan kabel tidak mengganggu
 - Sebelum memakai, periksa tempat meletakkan, ukuran, keterangan kestabilan, penataan kabel, cara penyimpanan, dan ketentuan harga
 - Setelah dipakai, pastikan muat di tempatnya dan kabel tidak mengganggu
 - Jika ukurannya tidak cocok, tinjau kembali posisi meletakkannya
+
+Bacaan terkait: [Pemeriksaan sebelum memakai cermin meja — memastikan tempat meletakkan dan ukuran](/sns-affiliate-loop/id/2026/12/11/desk-mirror-checklist/), [Pemeriksaan sebelum memakai trackpad — memastikan tempat meletakkan dan area operasi](/sns-affiliate-loop/id/2026/12/11/trackpad-checklist/)
 
 ## Referensi
 

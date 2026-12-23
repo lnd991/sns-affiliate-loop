@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Mettendo dei diffusori sulla scrivania del lavoro da casa si possono ascoltare l'audio delle riunioni o la musica per lavorare senza togliere l'headset. Però se dimensioni e spazio, modo di collegare al PC e alimentazione non coincidono, all'arrivo si rifà la disposizione della scrivania. Per i dispositivi che captano da soli la voce durante le riunioni consulta [Verifica prima dell'acquisto di un headset](/sns-affiliate-loop/it/2026/12/12/headset-selection-checklist/), per i dispositivi quando parlano più persone Cosa verificare prima di introdurre uno speakerphone per riunioni online, per la disposizione sulla scrivania [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
+Mettendo dei diffusori sulla scrivania del lavoro da casa si possono ascoltare l'audio delle riunioni o la musica per lavorare senza togliere l'headset. Però se dimensioni e spazio, modo di collegare al PC e alimentazione non coincidono, all'arrivo si rifà la disposizione della scrivania. Per i dispositivi che captano da soli la voce durante le riunioni consulta [Verifica prima dell'acquisto di un headset](/sns-affiliate-loop/it/2026/12/12/headset-selection-checklist/), per i dispositivi quando parlano più persone [Cosa verificare prima di introdurre uno speakerphone per riunioni online](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/), per la disposizione sulla scrivania [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
 
 ## Punti da verificare prima di iniziare
 
@@ -36,7 +36,7 @@ Per la qualità audio si decide sia prima sia dopo l'acquisto. Se si può ascolt
 
 Per l'alimentazione cambia cosa preparare tra presa elettrica e USB. Con la presa verificare dimensioni dell'alimentatore e numero di prese, contando il margine sulla ciabatta. L'USB è più semplice da cablare ma, a seconda del volume e del dispositivo collegato, può non bastare la potenza: guardare le indicazioni di alimentazione della porta del PC e delle specifiche. Controllare anche il consumo in standby e la posizione dell'interruttore.
 
-Per la collocazione, la base è tenere i diffusori destro e sinistro alla stessa altezza rivolti verso le orecchie e un po' distanti dal muro. Per evitare le vibrazioni della scrivania si considera l'uso combinato di supporti o isolanti. Come allineare altezza e angolazione è riassunto in Cosa verificare prima di introdurre un supporto per diffusori. Si decide in anticipo anche il passaggio dove non si pestano i cavi.
+Per la collocazione, la base è tenere i diffusori destro e sinistro alla stessa altezza rivolti verso le orecchie e un po' distanti dal muro. Per evitare le vibrazioni della scrivania si considera l'uso combinato di supporti o isolanti. Come allineare altezza e angolazione è riassunto in [Cosa verificare prima di introdurre un supporto per diffusori](/sns-affiliate-loop/2026/12/12/speaker-stand-checklist/). Si decide in anticipo anche il passaggio dove non si pestano i cavi.
 
 Per il prezzo non confrontare solo il corpo: guardare il totale di spedizione, cavi necessari, amplificatore, supporti e garanzia, e verificarlo con il totale della schermata di acquisto.
 

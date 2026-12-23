@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika headset dibiarkan di meja, kabelnya cenderung kusut. Dengan dudukan, headset bisa tetap tergantung dan tempatnya pun jelas. Untuk memilih headset, lihat [panduan memilih headset untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/); untuk merapikan kabel, panduan kotak kabel juga bisa dijadikan acuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika headset dibiarkan di meja, kabelnya cenderung kusut. Dengan dudukan, headset bisa tetap tergantung dan tempatnya pun jelas. Untuk memilih headset, lihat [panduan memilih headset untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/); untuk merapikan kabel, panduan [kotak kabel](/sns-affiliate-loop/id/2026/12/11/cable-box-checklist/) juga bisa dijadikan acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

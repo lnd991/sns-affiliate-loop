@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Audiobook adalah cara mendengarkan isi buku saat bepergian atau di sela pekerjaan. Agar tidak berhenti hanya pada mendengarkan, menentukan waktu mendengar dan cara mencatat membuat isinya lebih mudah dimanfaatkan untuk pekerjaan. Untuk kebiasaan membaca buku cetak atau e-book, lihat juga cara terus belajar dengan e-book; untuk rencana belajar, lihat juga rencana belajar bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Audiobook adalah cara mendengarkan isi buku saat bepergian atau di sela pekerjaan. Agar tidak berhenti hanya pada mendengarkan, menentukan waktu mendengar dan cara mencatat membuat isinya lebih mudah dimanfaatkan untuk pekerjaan. Untuk kebiasaan membaca buku cetak atau e-book, lihat juga [cara terus belajar dengan e-book](/sns-affiliate-loop/id/2026/12/11/ebook-learning-habit/); untuk rencana belajar, lihat juga [rencana belajar bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-140-home-office-learning-plan/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mendengarkan
 

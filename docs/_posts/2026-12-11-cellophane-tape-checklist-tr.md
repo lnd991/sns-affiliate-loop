@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kağıdın kenarlarını sabitlerken veya bir şeyi geçici olarak yerine yapıştırırken şeffaf bant kullanmayı düşünebilirsiniz. Seçmeden önce bant genişliğini ve yapıştıracağınız yüzeyin kapsamını kontrol etmek önemlidir. Kesme aleti için bant kesici almadan önce kontrol yazısı da yardımcı olur; yapıştırma yöntemi için çift taraflı bant almadan önce kontrol yazısına da göz atabilirsiniz.
+Kağıdın kenarlarını sabitlerken veya bir şeyi geçici olarak yerine yapıştırırken şeffaf bant kullanmayı düşünebilirsiniz. Seçmeden önce bant genişliğini ve yapıştıracağınız yüzeyin kapsamını kontrol etmek önemlidir. Kesme aleti için [bant kesici almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/tape-dispenser-checklist/) yazısı da yardımcı olur; yapıştırma yöntemi için [çift taraflı bant almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/double-sided-tape-checklist/) yazısına da göz atabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Elinize aldıktan sonra gerçekten bir şey yapıştırıp ucun kolay bulunup bu
 - Almadan önce bant genişliğini, yapıştırılacak yüzeyin kapsamını, yapışkan yüzün kullanımını, kesme yöntemini, saklama yerini ve saklama yöntemini kontrol edin
 - Aldıktan sonra gerçekten bir şey yapıştırıp ucun kolay bulunup bulunmadığını ve yüzeye uygun olup olmadığını kontrol edin
 - Ucu bulmak zorsa kesme yöntemi kılavuzunu gözden geçirin
-
-İlgili makaleler: [Fotokopi kağıdı almadan önce kontrol — kullanım amacı ve kağıt kalınlığı](/sns-affiliate-loop/tr/2026/12/11/copy-paper-checklist/)
 
 ## Kaynaklar
 

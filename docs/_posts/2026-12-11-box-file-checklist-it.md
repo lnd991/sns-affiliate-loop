@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Raccogliere i documenti in una scatola e sistemarli sullo scaffale occupa meno spazio rispetto a tenerli piatti. Con una scatola portadocumenti la facilità d'uso cambia a seconda che le dimensioni da montata si adattino alla posizione. Per riporli in verticale consulta anche [Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
+Raccogliere i documenti in una scatola e sistemarli sullo scaffale occupa meno spazio rispetto a tenerli piatti. Con una scatola portadocumenti la facilità d'uso cambia a seconda che le dimensioni da montata si adattino alla posizione. Per riporli in verticale consulta anche [Controlli prima dell'acquisto di una scatola per documenti: fascicoli in verticale e posto](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/), per rilegare i documenti [Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

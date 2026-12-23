@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mendengarkan audio PC melalui speaker, Anda mungkin mempertimbangkan untuk memakai speaker PC. Sebelum memilih, penting untuk memastikan cara koneksi dan tempat meletakkannya. Untuk langkah pemeriksaan audio, lihat juga panduan pemeriksaan audio rapat daring; untuk penanganan headset, lihat juga panduan memilih headset untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mendengarkan audio PC melalui speaker, Anda mungkin mempertimbangkan untuk memakai speaker PC. Sebelum memilih, penting untuk memastikan cara koneksi dan tempat meletakkannya. Untuk langkah pemeriksaan audio, lihat juga [panduan pemeriksaan audio rapat daring](/sns-affiliate-loop/id/2026/12/11/iteration-144-web-meeting-audio-check/); untuk penanganan headset, lihat juga [panduan memilih headset untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

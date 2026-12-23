@@ -30,13 +30,13 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 ## Kullanmaya başladıktan sonraki kontrol
 
-Birkaç gün taktıktan sonra çok sıkıp sıkmadığına ve şarjın zahmetli hale gelip gelmediğine bakın. Çok sıkıyorsa kordonu bir delik gevşetin. Şarj zahmetliyse günün belirli bir saatini şarj için belirleyip alışkanlık haline getirin.
+Birkaç gün taktıktan sonra çok sıkıp sıkmadığına ve şarjın zahmetli hale gelip gelmediğine bakın. Çok sıkıyorsa kordonu 1 delik gevşetin. Şarj zahmetliyse günün belirli bir saatini şarj için belirleyip alışkanlık haline getirin.
 
 ## Özet
 
 - Başlamadan önce ekran boyutunu, kordonu, şarj yöntemini, bildirim ayarlarını, oturuşu ve fiyat koşullarını kontrol edin
 - Birkaç gün takın ve sıklığın ve şarj zahmetinin nasıl hissettirdiğine bakın
-- Çok sıkıyorsa kordonu bir delik gevşetin
+- Çok sıkıyorsa kordonu 1 delik gevşetin
 
 ## Kaynaklar
 

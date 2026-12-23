@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika banyak pekerjaan memasukkan angka, Anda mungkin mempertimbangkan memakai keypad angka. Sebelum memilih, penting untuk memeriksa tata letak tombol dan cara koneksinya. Untuk memeriksa jumlah uang, lihat juga [panduan sebelum memakai kalkulator](/sns-affiliate-loop/id/2026/12/11/calculator-checklist/); untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja di rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika banyak pekerjaan memasukkan angka, Anda mungkin mempertimbangkan memakai keypad angka. Sebelum memilih, penting untuk memeriksa tata letak tombol dan cara koneksinya. Untuk memeriksa jumlah uang, lihat juga [panduan sebelum memakai kalkulator](/sns-affiliate-loop/id/2026/12/11/calculator-checklist/); untuk memilih perangkat input, lihat juga [panduan mouse dan keyboard untuk kerja di rumah](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

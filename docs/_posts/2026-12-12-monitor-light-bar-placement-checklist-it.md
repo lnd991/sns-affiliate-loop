@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-La light bar è un'illuminazione da appoggiare sopra lo schermo. Come scegliere luminosità e temperatura colore è riassunto in [Controlli prima di introdurre una light bar per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/): qui vediamo in ordine spessore del monitor, interferenza con la fotocamera, direzione della luce, riflessi, stabilità del morsetto e prezzo. Per come si vede nelle riunioni online consulta anche Come sistemare l'illuminazione per le riunioni online, per la luce vicina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/).
+La light bar è un'illuminazione da appoggiare sopra lo schermo. Come scegliere luminosità e temperatura colore è riassunto in [Controlli prima di introdurre una light bar per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/): qui vediamo in ordine spessore del monitor, interferenza con la fotocamera, direzione della luce, riflessi, stabilità del morsetto e prezzo. Per come si vede nelle riunioni online consulta anche [Come sistemare l'illuminazione per le riunioni online](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/), per la luce vicina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/).
 
 ## Punti da verificare prima di iniziare
 

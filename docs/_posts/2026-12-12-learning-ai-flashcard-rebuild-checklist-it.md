@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Se si chiede all'IA di riordinare le flashcard, riscrive domande e risposte in poco tempo. Tuttavia, rifare è anche «aumentare le schede nuove». Se si eliminano le schede originali si rischia di perdere anche la cronologia di ripasso accumulata. Per le basi della creazione consulta [Voci da verificare quando si creano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/), per come chiedere all'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), per il trattamento delle schede che si sbagliano ripetutamente Verifiche prima di trattare le schede «leech» (schede difficili).
+Se si chiede all'IA di riordinare le flashcard, riscrive domande e risposte in poco tempo. Tuttavia, rifare è anche «aumentare le schede nuove». Se si eliminano le schede originali si rischia di perdere anche la cronologia di ripasso accumulata. Per le basi della creazione consulta [Voci da verificare quando si creano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/), per come chiedere all'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), per il trattamento delle schede che si sbagliano ripetutamente [Verifiche prima di trattare le schede «leech» (schede difficili)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-leech-checklist/).
 
 ## Decidere prima i criteri per rifarle
 
@@ -65,7 +65,7 @@ Dopo qualche giorno si verificano i seguenti punti.
 
 La revisione si fa una volta al mese, aprendo le statistiche e l'elenco delle schede difficili. Anche se i numeri sembrano migliorati, se rifacendo la cronologia si è interrotta e sono diventate nuove, non è necessariamente un cambiamento di capacità.
 
-Come articoli correlati si possono consultare anche Checklist di verifica quando si creano flashcard per la ripetizione dilazionata con l'IA e Checklist per registrare il motivo della «sospensione» delle flashcard create con l'IA.
+Come articoli correlati si possono consultare anche [Checklist di verifica quando si creano flashcard per la ripetizione dilazionata con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-spaced-checklist/) e [Checklist per registrare il motivo della «sospensione» delle flashcard create con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/).
 
 ## Riepilogo
 

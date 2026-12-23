@@ -34,7 +34,7 @@ I materiali sono tessuto, rete, metallo ecc., e la manutenzione varia da prodott
 
 Dopo il montaggio, prima si registra la voce e si confronta se i suoni con molto respiro («p», «b») sono diventati più miti di prima. Sia troppo vicino alla bocca sia troppo lontano il filtro funziona meno: si registra spostandolo poco alla volta per verificare. Si controlla anche che il filtro non tocchi il microfono e che muovendo il braccio non interferisca con il cavo.
 
-Come articoli correlati si possono vedere anche: Cosa verificare prima di scegliere un filtro ND per webcam e [Cosa verificare prima di scegliere un massaggiatore per i piedi](/sns-affiliate-loop/it/2026/12/12/foot-massager-checklist/).
+Come articoli correlati si possono vedere anche: [Cosa verificare prima di scegliere un filtro ND per webcam](/sns-affiliate-loop/2026/12/12/webcam-neutral-density-filter-checklist/) e [Cosa verificare prima di scegliere un massaggiatore per i piedi](/sns-affiliate-loop/it/2026/12/12/foot-massager-checklist/).
 
 ## Riepilogo
 

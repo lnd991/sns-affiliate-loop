@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Çekim veya canlı yayın hazırlığında ring ışığı kullanımı düşünülebilir. Seçmeden önce yerleştirme yerini ve parlaklığın nasıl ayarlanacağını kontrol etmek önemlidir. Kamera hazırlığı için evden çalışmada web kamerası yazısına, sabitleme yöntemi için akıllı telefon tripodü hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Çekim veya canlı yayın hazırlığında ring ışığı kullanımı düşünülebilir. Seçmeden önce yerleştirme yerini ve parlaklığın nasıl ayarlanacağını kontrol etmek önemlidir. Kamera hazırlığı için [evden çalışmada web kamerası](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/) yazısına, sabitleme yöntemi için [akıllı telefon tripodü hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/smartphone-tripod-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

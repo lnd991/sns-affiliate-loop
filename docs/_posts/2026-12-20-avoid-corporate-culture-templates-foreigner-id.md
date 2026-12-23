@@ -5,7 +5,7 @@ description: "Merangkum cara menuliskan cakupan pekerjaan, jumlah revisi, dan sy
 category: business
 translation_key: foreigner-corporate-culture-templates
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60125.svg
+image: /assets/img/post-60133.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20corporate%20culture%20templates&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

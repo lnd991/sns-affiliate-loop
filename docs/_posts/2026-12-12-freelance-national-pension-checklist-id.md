@@ -47,13 +47,13 @@ Periode pembebasan penuh tercermin dalam jumlah pensiun sebagai setengah dari sa
 
 ## Pensiun tambahan
 
-Peserta nomor 1 bisa menambahkan iuran tambahan 400 yen per bulan. Jumlah pensiun tambahan adalah 200 yen é・jumlah bulan pembayaran, dan dikatakan modal kembali jika diterima selama 2 tahun atau lebih. Berlaku mulai bulan pengajuan dan tidak bisa mundur. Tidak bisa diikuti selama pembebasan atau penundaan.
+Peserta nomor 1 bisa menambahkan iuran tambahan 400 yen per bulan. Jumlah pensiun tambahan adalah 200 yen × jumlah bulan pembayaran, dan dikatakan modal kembali jika diterima selama 2 tahun atau lebih. Berlaku mulai bulan pengajuan dan tidak bisa mundur. Tidak bisa diikuti selama pembebasan atau penundaan.
 
 ## Memeriksa di Nenkin Net
 
 Nenkin Net didaftarkan melalui integrasi portal My Number atau ID pengguna. Anda bisa memeriksa catatan pensiun, perkiraan jumlah di masa depan, dan pemberitahuan pensiun berkala versi elektronik, serta memakainya untuk membuat formulir permohonan pembebasan.
 
-Segera setelah membayar iuran, perlu waktu hingga tercermin. Perkiraannya 7窶・ hari kerja untuk autodebet, 2 hari kerja untuk Pay-easy, dan 12窶・6 hari kerja untuk pembayaran di minimarket.
+Segera setelah membayar iuran, perlu waktu hingga tercermin. Perkiraannya 7–8 hari kerja untuk autodebet, 2 hari kerja untuk Pay-easy, dan 12–16 hari kerja untuk pembayaran di minimarket.
 
 ## Titik yang mudah tersandung
 

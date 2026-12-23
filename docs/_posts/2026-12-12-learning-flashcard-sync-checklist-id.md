@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika ingin meninjau ulang kartu flash yang dibuat di ponsel juga di PC atau tablet, sinkronisasi adalah mekanisme yang praktis. Namun, jika kartu yang sama diedit di dua perangkat, atau belajar dalam keadaan koneksi terputus, data bisa tidak tersimpan seperti yang diharapkan. Sebelum mulai menggunakannya, jika Anda memastikan fungsi sinkronisasi dan ekspor dengan Cara memilih aplikasi kartu flash, serta cara membagi dek dengan Item pemeriksaan sebelum memulai penataan dek kartu flash, cakupan sinkronisasi akan menjadi jelas. Jika kartu diserahkan kepada beberapa orang, membaca juga 6 hal yang perlu diperiksa sebelum membagikan kartu flash akan membuat Anda tidak bingung dengan penanganan pembaruan.
+Ketika ingin meninjau ulang kartu flash yang dibuat di ponsel juga di PC atau tablet, sinkronisasi adalah mekanisme yang praktis. Namun, jika kartu yang sama diedit di dua perangkat, atau belajar dalam keadaan koneksi terputus, data bisa tidak tersimpan seperti yang diharapkan. Sebelum mulai menggunakannya, jika Anda memastikan fungsi sinkronisasi dan ekspor dengan [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), serta cara membagi dek dengan [Item pemeriksaan sebelum memulai penataan dek kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/), cakupan sinkronisasi akan menjadi jelas. Jika kartu diserahkan kepada beberapa orang, membaca juga [6 hal yang perlu diperiksa sebelum membagikan kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-sharing-checklist/) akan membuat Anda tidak bingung dengan penanganan pembaruan.
 
 ## Item pemeriksaan sebelum memulai
 
@@ -40,7 +40,7 @@ Privasi juga berkaitan dengan apa yang ditulis di kartu. Jika memasukkan memo pe
 
 Setelah diatur, perbaiki satu kartu pada dek uji coba, buka perangkat lain, dan tunggu tercermin. Berikutnya, tinjau ulang di perangkat yang koneksinya diputus, lalu pastikan apakah catatannya bertambah setelah tersambung. Jika Anda memperbaiki kartu yang sama secara terpisah di kedua perangkat dan melihat sekali tampilan saat konflik, Anda tidak akan panik saat menggunakannya sungguhan. Terakhir, periksa juga apakah cadangan yang diekspor dapat dibaca oleh perangkat lunak lembar kerja.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Daftar periksa sebelum memulai pemberian tag kartu flash.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Daftar periksa sebelum memulai pemberian tag kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-tagging-checklist/).
 
 ## Ringkasan
 

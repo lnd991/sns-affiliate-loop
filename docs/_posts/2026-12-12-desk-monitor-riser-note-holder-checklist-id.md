@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20note%20ho
 affiliate_advertiser: "Amazon"
 ---
 
-Meletakkan penyangga memo di bawah dudukan monitor memungkinkan Anda menegakkan memo telepon atau ToDo dekat layar, sehingga permukaan meja lebih rapi. Namun, ruang bawah dudukan gelap dan mudah menumpuk panas, sehingga memo bisa sulit dibaca atau penyangga bisa terbentur dan miring. Sebelum membeli, ukur memo, monitor, dan meja, lalu cocokkan dengan keterangan produk. Pemeriksaan sebelum memakai stand monitor dan penyangga stiker juga bisa menjadi rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Meletakkan penyangga memo di bawah dudukan monitor memungkinkan Anda menegakkan memo telepon atau ToDo dekat layar, sehingga permukaan meja lebih rapi. Namun, ruang bawah dudukan gelap dan mudah menumpuk panas, sehingga memo bisa sulit dibaca atau penyangga bisa terbentur dan miring. Sebelum membeli, ukur memo, monitor, dan meja, lalu cocokkan dengan keterangan produk. [Pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/) dan [penyangga stiker](/sns-affiliate-loop/id/2026/12/12/desk-sticky-note-holder-checklist/) juga bisa menjadi rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 

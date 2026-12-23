@@ -26,7 +26,7 @@ Basta passare così come sono appunti scritti a mano o in app e le flashcard si 
 
 ## Passare gli appunti così come sono
 
-L'IA può creare schede solo nell'ambito passato. Se si taglia e incolla solo i punti principali, si perdono le premesse delle definizioni e le eccezioni. Si passano raggruppati per sezione e si aggiunge «non aggiungere ciò che non è scritto in questi appunti». Si tolgono nomi di clienti, indirizzi, note riservate, e si verifica anche se l'impostazione prevede che il contenuto inserito sia usato per l'addestramento. Se si è incerti su come prendere appunti, è più stabile sistemare la forma con Come prendere appunti nello studio online e poi passare.
+L'IA può creare schede solo nell'ambito passato. Se si taglia e incolla solo i punti principali, si perdono le premesse delle definizioni e le eccezioni. Si passano raggruppati per sezione e si aggiunge «non aggiungere ciò che non è scritto in questi appunti». Si tolgono nomi di clienti, indirizzi, note riservate, e si verifica anche se l'impostazione prevede che il contenuto inserito sia usato per l'addestramento. Se si è incerti su come prendere appunti, è più stabile sistemare la forma con [Come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/) e poi passare.
 
 ## Mantenere titoli e struttura
 
@@ -38,7 +38,7 @@ Gli appunti non hanno tutti lo stesso peso. Si comunica separando le parti che e
 
 ## Confrontare con l'originale
 
-Le schede ottenute si verificano riga per riga tornando dagli appunti al lato della risposta. Numeri, nomi propri, espressioni negative, condizioni come «solo quando ~» sono particolarmente soggetti a cambiamenti. Se si fa lasciare come fonte il titolo o la riga originale nella scheda, si riduce il lavoro di confronto. Per come creare schede di riassunto consulta anche Checklist di verifica quando si creano schede di riassunto con l'IA.
+Le schede ottenute si verificano riga per riga tornando dagli appunti al lato della risposta. Numeri, nomi propri, espressioni negative, condizioni come «solo quando ~» sono particolarmente soggetti a cambiamenti. Se si fa lasciare come fonte il titolo o la riga originale nella scheda, si riduce il lavoro di confronto. Per come creare schede di riassunto consulta anche [Checklist di verifica quando si creano schede di riassunto con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-summary-checklist/).
 
 ## Non copiare gli errori degli appunti
 

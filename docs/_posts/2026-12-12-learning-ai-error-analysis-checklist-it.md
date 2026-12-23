@@ -13,7 +13,7 @@ affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2
 affiliate_advertiser: "DMMブックス"
 ---
 
-L'AI organizza in modo plausibile le cause degli errori. Tuttavia, se le informazioni che le passi sono insufficienti, tende a una risposta generica come «errore di distrazione». Prima di chiedere l'analisi, sistema la forma del registro con «punti da verificare prima di iniziare un registro degli errori di studio», e ricorda l'atteggiamento «non delegare tutto» di «cosa verificare prima di usare un assistente AI per lo studio». A volte la causa è un'idea sbagliata: dubita anche della tua comprensione, come in «punti da verificare prima di chiarire i fraintendimenti comuni nello studio con le flashcard».
+L'AI organizza in modo plausibile le cause degli errori. Tuttavia, se le informazioni che le passi sono insufficienti, tende a una risposta generica come «errore di distrazione». Prima di chiedere l'analisi, sistema la forma del registro con [punti da verificare prima di iniziare un registro degli errori di studio](/sns-affiliate-loop/it/2026/12/12/learning-error-log-checklist/), e ricorda l'atteggiamento «non delegare tutto» di [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/). A volte la causa è un'idea sbagliata: dubita anche della tua comprensione, come in [punti da verificare prima di chiarire i fraintendimenti comuni nello studio con le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-misconception-checklist/).
 
 ## Voci da verificare
 

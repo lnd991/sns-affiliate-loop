@@ -46,7 +46,7 @@ Yeni hat bağlanıp bağlantı doğrulanmadan mevcut hattı iptal etmeyin. İş 
 - Mevcut hattın iptal koşulları
 - Kullanacağınız bilgisayarın LAN standardı
 
-İlgili okumalar için, ev fiber hattını değiştirme ve evden çalışırken idari işlemleri tamamlama yazıları ile [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazısına da bakabilirsiniz.
+İlgili okumalar için, [ev fiber hattını değiştirme ve evden çalışırken idari işlemleri tamamlama](/sns-affiliate-loop/tr/2026/12/09/iteration-082-home-office-line-switch/) yazıları ile [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazısına da bakabilirsiniz.
 
 ## Özet
 

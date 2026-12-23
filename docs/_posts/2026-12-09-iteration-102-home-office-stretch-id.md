@@ -42,7 +42,7 @@ Saat bekerja dari rumah dengan postur yang sama terus-menerus, ketegangan mudah 
 - Jika merasa pusing atau sempoyongan, duduk dan istirahat
 - Jika gejala berlanjut, jangan memutuskan sendiri dan konsultasikan ke fasilitas kesehatan
 
-Untuk meninjau ulang kebiasaan duduk dalam waktu lama itu sendiri, panduan konverter meja berdiri dan panduan tinggi meja serta postur juga bisa dijadikan rujukan.
+Untuk meninjau ulang kebiasaan duduk dalam waktu lama itu sendiri, [panduan konverter meja berdiri](/sns-affiliate-loop/id/2026/12/09/iteration-090-standing-desk-converter/) dan [panduan tinggi meja serta postur](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/) juga bisa dijadikan rujukan.
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Nelle flashcard a inserimento, poiché la risposta si digita da soli, è difficile capire se non la si ricorda o se si è sbagliato a digitare. Se prima di crearle si decide cosa considerare corretto, i dati di studio non vacillano. Per la forma di base delle schede fai riferimento a punti da verificare prima di iniziare a creare flashcard, per il formato che chiede l'ortografia a [verifiche prima di usare flashcard per imparare l'ortografia](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-spelling-checklist/), per la velocità e precisione di digitazione a verifiche prima di esercitarsi nella digitazione a tastiera.
+Nelle flashcard a inserimento, poiché la risposta si digita da soli, è difficile capire se non la si ricorda o se si è sbagliato a digitare. Se prima di crearle si decide cosa considerare corretto, i dati di studio non vacillano. Per la forma di base delle schede fai riferimento a [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), per il formato che chiede l'ortografia a [verifiche prima di usare flashcard per imparare l'ortografia](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-spelling-checklist/), per la velocità e precisione di digitazione a [verifiche prima di esercitarsi nella digitazione a tastiera](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/).
 
 Con l'inserimento, poiché si viene segnati come sbagliato anche solo per una grafia diversa pur conoscendo la risposta, si scrivono i punti seguenti e si decide prima dove essere severi e dove essere tolleranti.
 

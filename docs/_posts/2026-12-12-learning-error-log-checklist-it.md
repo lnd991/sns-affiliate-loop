@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Annotare un errore non serve se poi, rileggendolo, non si capisce «perché si è sbagliato»: si ripete lo stesso inciampo. Il registro degli errori non è un atto d'accusa, ma una registrazione per trovare la causa e trasformarla nella pratica successiva. Decidendo prima cosa lasciare, come classificare e quando rileggere, la registrazione porta all'azione. Per gli intervalli di ripasso, i punti da verificare prima di iniziare l'esercizio di richiamo; per l'abitudine di riflessione, i punti da verificare prima di iniziare un diario di riflessione sullo studio; e per la revisione a tappe, i punti da verificare prima di rivedere le tappe di apprendimento.
+Annotare un errore non serve se poi, rileggendolo, non si capisce «perché si è sbagliato»: si ripete lo stesso inciampo. Il registro degli errori non è un atto d'accusa, ma una registrazione per trovare la causa e trasformarla nella pratica successiva. Decidendo prima cosa lasciare, come classificare e quando rileggere, la registrazione porta all'azione. Per gli intervalli di ripasso, [i punti da verificare prima di iniziare l'esercizio di richiamo](/sns-affiliate-loop/it/2026/12/12/learning-retrieval-practice-checklist/); per l'abitudine di riflessione, [i punti da verificare prima di iniziare un diario di riflessione sullo studio](/sns-affiliate-loop/it/2026/12/12/learning-reflection-journal-checklist/); e per la revisione a tappe, [i punti da verificare prima di rivedere le tappe di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-milestone-review-checklist/).
 
 Il registro degli errori può essere un quaderno o un foglio di calcolo. L'importante è che, rileggendo ciò che si è scritto, si decida cosa fare dopo. Si parte da un numero di voci che si riesce a conservare per una settimana.
 
@@ -38,7 +38,7 @@ Il miglioramento si guarda non con l'umore, ma con i numeri. Per esempio, se «e
 
 Si fissa un giorno per rileggere, per esempio una volta a settimana, e in quel momento si sceglie una sola cosa da provare dopo. Nei periodi pieni si possono ridurre le voci senza smettere: basta conservare data e punto sbagliato, e la classificazione si può aggiungere dopo.
 
-Tra gli articoli correlati si possono consultare anche i punti da verificare prima di iniziare lo studio di gruppo, [i punti da verificare prima di iniziare un metodo che conserva il registro di ciò che si è insegnato agli altri](/sns-affiliate-loop/it/2026/12/12/learning-teaching-log-checklist/) e [i controlli prima di iniziare un brainstorming sui temi di studio](/sns-affiliate-loop/it/2026/12/12/learning-brainstorming-checklist/).
+Tra gli articoli correlati si possono consultare anche [i punti da verificare prima di iniziare lo studio di gruppo](/sns-affiliate-loop/it/2026/12/12/learning-group-study-checklist/), [i punti da verificare prima di iniziare un metodo che conserva il registro di ciò che si è insegnato agli altri](/sns-affiliate-loop/it/2026/12/12/learning-teaching-log-checklist/) e [i controlli prima di iniziare un brainstorming sui temi di studio](/sns-affiliate-loop/it/2026/12/12/learning-brainstorming-checklist/).
 
 ## Riepilogo
 

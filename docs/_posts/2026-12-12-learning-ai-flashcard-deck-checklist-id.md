@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika meminta AI «buatkan kartu dari materi ini», dalam waktu singkat terbentuklah sebuah dek. Namun, jika bidangnya terlalu luas atau kartu dengan isi yang sama tercampur, efisiensi ulangan menurun. Jika Anda memeriksa cara membagi dek di "Hal yang perlu dicek sebelum mulai merapikan dek flashcard", cara membuat satu per satu di "Hal yang perlu dicek sebelum mulai membuat flashcard", dan cara berinteraksi dengan AI di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", jumlah kartu yang harus diperbaiki nanti berkurang.
+Jika meminta AI «buatkan kartu dari materi ini», dalam waktu singkat terbentuklah sebuah dek. Namun, jika bidangnya terlalu luas atau kartu dengan isi yang sama tercampur, efisiensi ulangan menurun. Jika Anda memeriksa cara membagi dek di [Hal yang perlu dicek sebelum mulai merapikan dek flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/), cara membuat satu per satu di [Hal yang perlu dicek sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), dan cara berinteraksi dengan AI di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), jumlah kartu yang harus diperbaiki nanti berkurang.
 
 ## Hal yang dicek sebelum membuat dek
 
@@ -44,7 +44,7 @@ Untuk tingkat kesulitan, pisahkan kartu yang terlalu mudah dan kartu yang terlal
 
 Tag adalah penanda untuk mencari lintas dek. Beri penanda bidang, sumber (nama materi・bab・halaman), serta kelemahan atau sering keluar dengan cara penulisan yang sama. Jika sumber dan tanggal pemeriksaan ditinggalkan, Anda bisa menelusuri penjelasan asli nanti saat jawabannya terasa meragukan.
 
-Terakhir, tinjau seluruh dek yang dibuat. Cocokkan jawaban dengan materi asli, dan pastikan satu per satu angka, tanggal, nama diri, dan urutan prosedur. Kartu yang belum bisa dipastikan ditandai «belum diverifikasi» dan dipisahkan, jangan dicampur ke bahan hafalan. Jika kalimat AI tidak dibiarkan apa adanya tetapi ditulis ulang sekali dengan kata-kata sendiri, perjalanan bolak-balik itu menjadi ulangan pertama. Setelah mulai dipakai pun, tinjau berkala kartu yang salah, duplikasi, dan kartu yang terlalu mudah, dan prioritaskan kualitas satu kartu demi satu kartu daripada jumlahnya. Prosedur tinjauan terperinci dirangkum di "Hal yang perlu dicek saat meminta AI meninjau ulang flashcard".
+Terakhir, tinjau seluruh dek yang dibuat. Cocokkan jawaban dengan materi asli, dan pastikan satu per satu angka, tanggal, nama diri, dan urutan prosedur. Kartu yang belum bisa dipastikan ditandai «belum diverifikasi» dan dipisahkan, jangan dicampur ke bahan hafalan. Jika kalimat AI tidak dibiarkan apa adanya tetapi ditulis ulang sekali dengan kata-kata sendiri, perjalanan bolak-balik itu menjadi ulangan pertama. Setelah mulai dipakai pun, tinjau berkala kartu yang salah, duplikasi, dan kartu yang terlalu mudah, dan prioritaskan kualitas satu kartu demi satu kartu daripada jumlahnya. Prosedur tinjauan terperinci dirangkum di [Hal yang perlu dicek saat meminta AI meninjau ulang flashcard](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-review-checklist/).
 
 ## Ringkasan
 

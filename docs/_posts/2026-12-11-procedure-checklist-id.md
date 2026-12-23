@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Jika pekerjaan yang sama diulang berkali-kali, mencatatnya dalam dokumen prosedur akan memudahkan hasil yang sama direproduksi meskipun penanggung jawabnya berganti. Sebelum mulai menulis, jika Anda memutuskan sampai pekerjaan mana yang ditulis sebagai satu prosedur dan di mana waktu pemeriksaan disisipkan, usaha memperbaikinya nanti akan berkurang. Untuk cara merapikan catatan sehari-hari, lihat juga [pemeriksaan sebelum membeli laporan harian](/sns-affiliate-loop/id/2026/12/11/daily-report-checklist/); untuk menyusun urutan penyampaian, lihat juga pemeriksaan sebelum membeli laporan. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika pekerjaan yang sama diulang berkali-kali, mencatatnya dalam dokumen prosedur akan memudahkan hasil yang sama direproduksi meskipun penanggung jawabnya berganti. Sebelum mulai menulis, jika Anda memutuskan sampai pekerjaan mana yang ditulis sebagai satu prosedur dan di mana waktu pemeriksaan disisipkan, usaha memperbaikinya nanti akan berkurang. Untuk cara merapikan catatan sehari-hari, lihat juga [pemeriksaan sebelum menulis laporan harian](/sns-affiliate-loop/id/2026/12/11/daily-report-checklist/); untuk menyusun urutan penyampaian, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 

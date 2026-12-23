@@ -44,7 +44,7 @@ Ekrandaki toz da yansımayı artırdığı için yerleşimi değiştirmeden önc
 
 Sonra kâğıda bir şey yazarak veya klavyeye basar durumda ele gölge düşüp düşmediğine bakın. Lambayı kullandığınız elin olduğu tarafa koyarsanız elin gölgesi harflerin üstüne binebilir. Önce lambayı sağ ve sol arasında değiştirip gölgenin koyuluğunu ve giriş biçimini kıyaslayın. Gölge koyuysa lambayı biraz yükseltmek, elden uzaklaştırmak, ışığı yayan kapağı kullanmak sırasıyla deneyin.
 
-Ayağın klavye ve farenin konacağı yeri daraltıp daraltmadığını da kontrol edin. Üst tabla darsa kelepçeli tip veya monitör ışık çubuğuna geçiş aday olur; almadan önceki kontrol masa lambasının alma öncesi kontrolünde toplanmıştır.
+Ayağın klavye ve farenin konacağı yeri daraltıp daraltmadığını da kontrol edin. Üst tabla darsa kelepçeli tip veya monitör ışık çubuğuna geçiş aday olur; almadan önceki kontrol [masa lambasının alma öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-light-checklist/)nde toplanmıştır.
 
 ## Yükseklik ve açıyı uydurun
 
@@ -56,7 +56,7 @@ Kelepçeli tipte üst tablanın kalınlığına uygun olup olmadığını, sabit
 
 Yalnızca el aydınlık, çevre karanlıksa göz yorulmaya elverişli olur. OSHA'nın belgesi de ekran, çalışma yüzeyi ve çevrenin aydınlığı arasındaki farkın büyük olmasının yorgunluk ve baş ağrısına bağlandığını söyler, iyi dağıtılmış yayılmış ışığın kullanılmasını önerir. Duvar ve üst tabla parlak olmayan renkte olduğunda yansıma zorlaşır; tek güçlü lamba koymaktan çok zayıf lambaları birkaça bölmenin kamaştırıcıyı azalttığı belirtilir.
 
-Tavan ışığını birlikte kullanın, geceleri ekranın parlaklığını da biraz indirin. Odanın bütünüyle uyumu akşam odasının karanlığı ve aydınlatmanın inceliği yazısına da bakabilirsiniz.
+Tavan ışığını birlikte kullanın, geceleri ekranın parlaklığını da biraz indirin. Odanın bütünüyle uyumu [akşam odasının karanlığı ve aydınlatmanın inceliği](/sns-affiliate-loop/tr/2026/12/15/evening-room-lighting/) yazısına da bakabilirsiniz.
 
 ## Değiştirdikten sonra kontrol edilecekler
 
@@ -77,7 +77,7 @@ Tavan ışığını birlikte kullanın, geceleri ekranın parlaklığını da bi
 
 Çalışma ortamının bütünsel denetiminde Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın uzaktan çalışma kılavuzundaki çalışma ortamı kontrol listesi de kullanılabilir.
 
-Birlikte okunabilecekler: Monitör kolunun yerleşimini gözden geçirme — ekranın yüksekliğini, uzaklığını ve çarpışmasını sırayla kontrol etmek
+Birlikte okunabilecekler: [Monitör kolunun yerleşimini gözden geçirme — ekranın yüksekliğini, uzaklığını ve çarpışmasını sırayla kontrol etmek](/sns-affiliate-loop/tr/2026/12/15/monitor-arm-layout/)
 
 ## Kaynaklar
 

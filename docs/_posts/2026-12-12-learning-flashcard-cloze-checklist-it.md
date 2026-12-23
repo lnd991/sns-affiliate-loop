@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Le carte cloze sono un esercizio che consiste nel trasformare in spazi vuoti una parte di una frase breve e ricordare la parola dal contesto prima e dopo. A differenza delle carte davanti-retro che chiedono solo il termine, è facile memorizzare l'uso dentro la frase; d'altra parte, se si sbaglia a creare gli spazi, la risposta si capisce dal solo contesto o, con indizi insufficienti, non si riesce a rispondere. Prima di iniziare, fissando il principio «una domanda per carta» nei punti da verificare prima di iniziare a creare flashcard, e decidendo gli intervalli di ripasso con i punti da verificare prima di iniziare il ripasso a quiz, si riduce il lavoro di rifacimento successivo.
+Le carte cloze sono un esercizio che consiste nel trasformare in spazi vuoti una parte di una frase breve e ricordare la parola dal contesto prima e dopo. A differenza delle carte davanti-retro che chiedono solo il termine, è facile memorizzare l'uso dentro la frase; d'altra parte, se si sbaglia a creare gli spazi, la risposta si capisce dal solo contesto o, con indizi insufficienti, non si riesce a rispondere. Prima di iniziare, fissando il principio «una domanda per carta» nei [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), e decidendo gli intervalli di ripasso con i [punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), si riduce il lavoro di rifacimento successivo.
 
 ## Punti da verificare prima dell'adozione
 

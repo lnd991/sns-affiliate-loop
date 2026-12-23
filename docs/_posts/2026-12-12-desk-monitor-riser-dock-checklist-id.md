@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20dock&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Dudukan monitor dengan dock adalah produk yang menggabungkan fungsi dudukan untuk meletakkan monitor dengan fungsi docking station. Di satu sisi bisa merapikan kabel di atas meja, tetapi jika jumlah port atau kemampuan pengisian dayanya kurang untuk PC dan periferal Anda, Anda akan menambah adaptor konverter setelah membelinya. Cara berpikir dasar untuk menaikkan layar ada di Pemeriksaan sebelum memasang stand monitor; untuk memilih dock secara tersendiri, lihat Pemeriksaan sebelum memilih docking station; untuk tipe yang menampung laptop, lihat juga [Pemeriksaan sebelum memasang hub stand laptop meja](/sns-affiliate-loop/id/2026/12/12/desk-laptop-hub-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Dudukan monitor dengan dock adalah produk yang menggabungkan fungsi dudukan untuk meletakkan monitor dengan fungsi docking station. Di satu sisi bisa merapikan kabel di atas meja, tetapi jika jumlah port atau kemampuan pengisian dayanya kurang untuk PC dan periferal Anda, Anda akan menambah adaptor konverter setelah membelinya. Cara berpikir dasar untuk menaikkan layar ada di [Pemeriksaan sebelum memasang stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk memilih dock secara tersendiri, lihat [Pemeriksaan sebelum memilih docking station](/sns-affiliate-loop/id/2026/12/12/docking-station-selection-checklist/); untuk tipe yang menampung laptop, lihat juga [Pemeriksaan sebelum memasang hub stand laptop meja](/sns-affiliate-loop/id/2026/12/12/desk-laptop-hub-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 
@@ -34,7 +34,7 @@ Untuk port, tuliskan lebih dulu perangkat yang biasa dipakai seperti keluaran vi
 
 Setelah tiba, pertama letakkan di meja tanpa menyalakan listrik, lalu dorong ke depan, belakang, serta kiri-kanan untuk memastikan permukaan atas dan bagian bawah tidak goyah. Selanjutnya letakkan monitor dan PC, dan lihat apakah ada cadangan pada total berat dan apakah ventilasi tidak tertutup. Setelah menyalakan listrik, periksa satu per satu apakah video keluar dengan benar, apakah laptop terisi daya sambil mendapat pasokan listrik, dan apakah semua perangkat USB dikenali. Jika panas terasa mengganggu, jangan menaruh barang di bawah dudukan, dan pastikan aliran udara sesuai kondisi pemasangan di manual.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa Pemeriksaan sebelum memasang dudukan monitor dengan rak.
+Sebagai artikel terkait, Anda juga bisa memeriksa [Pemeriksaan sebelum memasang dudukan monitor dengan rak](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-shelf-checklist/).
 
 ## Ringkasan
 

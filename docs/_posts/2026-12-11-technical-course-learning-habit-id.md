@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20ha
 affiliate_advertiser: "Amazon"
 ---
 
-Saat belajar kursus teknik atau kursus jarak jauh di sela-sela kerja dari rumah, memeriksa terlebih dahulu masa belajar dan cara memajukan materi membuat Anda tidak mudah berhenti di tengah jalan. Di sini kami merangkum hal yang perlu diperiksa sebelum mengikuti kursus dan cara mencatat saat melanjutkannya. Untuk cara menyusun waktu belajar, lihat juga «Rencana belajar kerja dari rumah». Artikel ini berisi iklan afiliasi (tautan produk).
+Saat belajar kursus teknik atau kursus jarak jauh di sela-sela kerja dari rumah, memeriksa terlebih dahulu masa belajar dan cara memajukan materi membuat Anda tidak mudah berhenti di tengah jalan. Di sini kami merangkum hal yang perlu diperiksa sebelum mengikuti kursus dan cara mencatat saat melanjutkannya. Untuk cara menyusun waktu belajar, lihat juga [Rencana belajar kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-140-home-office-learning-plan/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mengikuti kursus
 

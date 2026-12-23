@@ -13,17 +13,17 @@ affiliate_link: "https://www.amazon.co.jp/s?k=finance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışarak veya yan iş yaparak gelir elde ediyorsanız, gelir-gider yönetimi ve bütçe planlaması işletmenizi korumak için önemlidir. Bu makale, yan işiniz için ekonomik bir temel kurmanın ve sürdürülebilir yönetimi hedeflemenin yollarını önerir. 
+Evden çalışarak veya yan iş yaparak gelir elde ediyorsanız, gelir-gider yönetimi ve bütçe planlaması işletmenizi korumak için önemlidir. Bu makale, yan işiniz için ekonomik bir temel kurmanın ve sürdürülebilir yönetimi hedeflemenin yollarını önerir.
 
 ## Gelir-gider yönetiminin temelleri
 
 - **Geliri takip etme**: Yan iş gelirinizi düzenli olarak takip edin ve satış ile kazançlardaki kalıpları kavrayın. Yalnızca satışları değil, gelir-gider bakiyesini (gelir eksi gider) de takip edin.
-- **Giderleri takip etme**: Yan işinizle ilgili giderleri (ekipman, iletişim masrafları, reklam masrafları, işletme giderleri vb.) takip edin (serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz).
+- **Giderleri takip etme**: Yan işinizle ilgili giderleri (ekipman, iletişim masrafları, reklam masrafları, işletme giderleri vb.) takip edin (bkz. [serbest çalışan gider kaydı ve fatura işlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Bakiyeyi hesaplama**: Kârlılığı ve nakit akışını kavramak için aylık ve yıllık gelir-gideri hesaplayın.
 
 ## Finansman planları
 
-- **Başlangıç yatırımını tahmin etme**: Yan işe başlamak için gereken başlangıç yatırımı (ekipman, ortam kurulumu vb.) için düzenli bir birikim planlayın ([çevre birimlerini düzenleme ve USB hub seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) ve ergonomi aksesuarlarına da bakabilirsiniz).
+- **Başlangıç yatırımını tahmin etme**: Yan işe başlamak için gereken başlangıç yatırımı (ekipman, ortam kurulumu vb.) için düzenli bir birikim planlayın (bkz. [çevre birimlerini düzenleme ve USB hub seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/), [ergonomi aksesuarları](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Fonları ileriye taşıma**: Yan iş kazançlarınızı fon olarak nasıl ileriye taşıyacağınızı (yan iş yatırımı, yaşam giderleri ve birikim) planlayın.
 - **Birikim ve gider yönetimi**: Yan iş giderlerinizi yönetin ve gereksiz harcamaları azaltın.
 
@@ -35,7 +35,7 @@ Evden çalışarak veya yan iş yaparak gelir elde ediyorsanız, gelir-gider yö
 
 ## Vergi, hukuki işler ve finans
 
-- **Vergi değerlendirmeleri**: Yan iş gelir ve giderlerinizi uygun şekilde kaydedin ve vergi işlemlerini yürütün (serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz).
+- **Vergi değerlendirmeleri**: Yan iş gelir ve giderlerinizi uygun şekilde kaydedin ve vergi işlemlerini yürütün (bkz. [serbest çalışan gider kaydı ve fatura işlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Uzmanlarla çalışma**: Muhasebe, vergi ve hukuk uzmanlarıyla çalışın ve mali ile vergi konularında danışmanlık alın.
 
 ## Özet

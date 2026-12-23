@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika deretan istilah diserahkan, AI menyulapnya menjadi cerita pendek. Namun, jika cerita yang dihasilkan langsung dihafal, latar yang tidak ada di isi asli bisa tercampur, atau elemen yang ingin dihafal terkubur dalam cerita. Sebelumnya, tentukan kerangka cerita di "Hal yang perlu dicek sebelum membuat flashcard untuk menghafal dengan cerita", dan perpendek unit hafalan di "Daftar periksa mnemonik", maka instruksi ke AI menjadi konkret. Untuk penggunaan asisten belajar AI secara keseluruhan, lihat juga "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Jika deretan istilah diserahkan, AI menyulapnya menjadi cerita pendek. Namun, jika cerita yang dihasilkan langsung dihafal, latar yang tidak ada di isi asli bisa tercampur, atau elemen yang ingin dihafal terkubur dalam cerita. Sebelumnya, tentukan kerangka cerita di [Hal yang perlu dicek sebelum membuat flashcard untuk menghafal dengan cerita](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-story-checklist/), dan perpendek unit hafalan di [Daftar periksa mnemonik](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), maka instruksi ke AI menjadi konkret. Untuk penggunaan asisten belajar AI secara keseluruhan, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang diputuskan sebelum membuat
 

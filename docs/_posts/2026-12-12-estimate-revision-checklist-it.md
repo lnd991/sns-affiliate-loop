@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Un preventivo non finisce con il primo invio: con l'aggiunta di attività o il cambio di materiali, importo e termini possono cambiare. In quel caso, inviare solo il nuovo importo obbliga l'interlocutore a confrontare da solo «cosa e perché è cambiato». Per gli elementi di base prima di una revisione, [Controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la scelta del formato, Controlli prima di introdurre un modello di preventivo; per gli aspetti contrattuali, consulta anche [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/).
+Un preventivo non finisce con il primo invio: con l'aggiunta di attività o il cambio di materiali, importo e termini possono cambiare. In quel caso, inviare solo il nuovo importo obbliga l'interlocutore a confrontare da solo «cosa e perché è cambiato». Per gli elementi di base prima di una revisione, [Controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la scelta del formato, [Controlli prima di introdurre un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per gli aspetti contrattuali, consulta anche [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/).
 
 Una revisione non è un lavoro di sovrascrittura del preventivo originale, ma di «spiegare la differenza rispetto alla versione precedente». Prima di procedere, riassumi in una nota il motivo della revisione, le voci che cambiano e la data entro cui vuoi la risposta: non avrai dubbi quando scriverai il testo.
 

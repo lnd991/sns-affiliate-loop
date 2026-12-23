@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membuat label untuk merapikan, Anda mungkin mempertimbangkan memasang label printer. Sebelum memilih, penting untuk memeriksa benda yang akan dicetak dan jenis pita. Untuk merapikan sekitar meja, lihat juga panduan merapikan meja kerja dari rumah; untuk merapikan dokumen kertas, lihat juga [panduan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membuat label untuk merapikan, Anda mungkin mempertimbangkan memasang label printer. Sebelum memilih, penting untuk memeriksa benda yang akan dicetak dan jenis pita. Untuk merapikan sekitar meja, lihat juga [merapikan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk merapikan dokumen kertas, lihat juga [panduan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

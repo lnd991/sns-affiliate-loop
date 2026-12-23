@@ -24,7 +24,7 @@ Quando si lavora da casa, aumentano le occasioni in cui si gestiscono da soli di
 ## Sicurezza nel lavoro da casa
 
 - **Protezione dei dati**: proteggere adeguatamente i dati trattati nel lavoro da casa ed evitare fughe di informazioni (vedi anche [La gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/)).
-- **Sicurezza di rete**: garantire la sicurezza di rete (vedi anche La sicurezza di rete nel lavoro da casa) ed effettuare comunicazioni sicure.
+- **Sicurezza di rete**: garantire la sicurezza di rete (vedi anche [La sicurezza di rete nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-116-home-office-network-security/)) ed effettuare comunicazioni sicure.
 - **Sicurezza dei dispositivi**: garantire la sicurezza dei dispositivi utilizzati, con protezione antivirus e aggiornamenti.
 
 ## Conformità e regolamenti

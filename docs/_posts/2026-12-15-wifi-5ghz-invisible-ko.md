@@ -67,7 +67,7 @@ SSID 이름이나 비밀번호를 바꿨다면 연결되어 있는 단말에서 
 - 라우터 쪽에서 5GHz의 무선이 유효한지를 확인한다
 - 가까이 다가가 목록을 갱신하고, 필요에 따라 재시작한다
 
-설정 전체의 재검토는 라우터 설정의 재검토, 닿기 어려움은 메시 Wi-Fi의 확인 목록, 자택 Wi-Fi의 안전 설정은 자택 Wi-Fi의 보안 글도 참고하세요.
+설정 전체의 재검토는 [라우터 설정의 재검토](/sns-affiliate-loop/ko/2026/12/15/router-settings-review/), 닿기 어려움은 [메시 Wi-Fi의 확인 목록](/sns-affiliate-loop/ko/2026/12/11/mesh-wifi-checklist/), 자택 Wi-Fi의 안전 설정은 [자택 Wi-Fi의 보안](/sns-affiliate-loop/ko/2026/12/09/iteration-073-home-wifi-security/) 글도 참고하세요.
 
 ## 출처
 

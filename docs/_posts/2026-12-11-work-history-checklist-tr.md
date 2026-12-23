@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-İş geçmişi belgesi bugüne kadarki işleri anlatmaya yarayan bir belgedir. Dönemlerin ve başarıların düzenli olup olmaması, okuyana iletmenin nasıl olacağını değiştirir. Temel bilgilerin yazıldığı belge için özgeçmiş hazırlamadan önce kontrol, sunulacak belgelerin saklanması için dosya kutusu kullanmadan önce kontrol yazılarına da bakabilirsiniz. 
+İş geçmişi belgesi bugüne kadarki işleri anlatmaya yarayan bir belgedir. Dönemlerin ve başarıların düzenli olup olmaması, okuyana iletmenin nasıl olacağını değiştirir. Temel bilgilerin yazıldığı belge için [özgeçmiş hazırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/resume-checklist/), sunulacak belgelerin saklanması için [dosya kutusu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazılarına da bakabilirsiniz.
 
 ## Hazırlamadan önce kontrol edilecek maddeler
 

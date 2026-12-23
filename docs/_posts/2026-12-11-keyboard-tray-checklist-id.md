@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda meletakkan keyboard di bawah meja, Anda mungkin mempertimbangkan penggunaan baki keyboard. Sebelum memilih, penting untuk memeriksa lokasi pemasangan dan tingginya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk memeriksa lingkungan meja, lihat juga daftar periksa penataan lingkungan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika Anda meletakkan keyboard di bawah meja, Anda mungkin mempertimbangkan penggunaan baki keyboard. Sebelum memilih, penting untuk memeriksa lokasi pemasangan dan tingginya. Untuk memilih perangkat input, lihat juga [mouse dan keyboard untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/); untuk memeriksa lingkungan meja, lihat juga [daftar periksa penataan lingkungan meja kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-067-home-desk-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

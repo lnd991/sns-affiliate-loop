@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si vuole allineare il notebook all'altezza del braccio per monitor, c'è il metodo di montare una mensola per notebook su un braccio da monitor. Però molti bracci nascono pensati per il peso di un monitor: se si trascura il peso di mensola più notebook o il fatto che il baricentro è più avanti dello schermo, si arriva a flessioni e cadute. Per il criterio sull'altezza dello schermo consulta [Controlli prima di acquistare un supporto per notebook: posizionamento e altezza](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/), per la scelta del braccio [Braccio per monitor e ergonomia della scrivania nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-086-home-office-monitor-arm/). Se il calore del notebook è un problema, leggere anche Il calore del notebook e la sua cura rende più concreta la verifica della dissipazione.
+Quando si vuole allineare il notebook all'altezza del braccio per monitor, c'è il metodo di montare una mensola per notebook su un braccio da monitor. Però molti bracci nascono pensati per il peso di un monitor: se si trascura il peso di mensola più notebook o il fatto che il baricentro è più avanti dello schermo, si arriva a flessioni e cadute. Per il criterio sull'altezza dello schermo consulta [Controlli prima di acquistare un supporto per notebook: posizionamento e altezza](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/), per la scelta del braccio [Braccio per monitor e ergonomia della scrivania nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-086-home-office-monitor-arm/). Se il calore del notebook è un problema, leggere anche [Il calore del notebook e la sua cura](/sns-affiliate-loop/it/2026/12/12/laptop-overheating-maintenance/) rende più concreta la verifica della dissipazione.
 
 ## Punti da verificare prima di iniziare
 
@@ -38,7 +38,7 @@ All'arrivo, per prima cosa si monta a vuoto la mensola sul braccio e si verifica
 - Verificare la corrispondenza di standard VESA, dimensioni supportate e aperture di dissipazione sulla pagina del prodotto e sul manuale prima del montaggio
 - Dopo il montaggio verificare la stabilità in tre fasi (a vuoto, nella posizione più alta e avanzata, dopo aver collegato i cavi) e smettere se ci sono flessioni o rumori anomali
 
-Da leggere anche: Quando il braccio per monitor si inclina o oscilla — verificare nell'ordine carico, regolazione e parti di fissaggio, Caldo estivo e calore del PC — procedura per sistemare nell'ordine raffrescamento, ventilazione e carico
+Da leggere anche: [Quando il braccio per monitor si inclina o oscilla — verificare nell'ordine carico, regolazione e parti di fissaggio](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/), [Caldo estivo e calore del PC — procedura per sistemare nell'ordine raffrescamento, ventilazione e carico](/sns-affiliate-loop/2026/12/15/iteration-159-desk-summer-heat/)
 
 ## Fonti
 

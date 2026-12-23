@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika isi yang ingin dihafal dibagi ke kartu-kartu kecil, akan lebih mudah dibawa dan ditinjau ulang. Untuk kartu kosakata, kemudahan pakai bergantung pada apakah jumlah yang ditulis per lembar dan cara menjilidnya sudah ditentukan. Untuk cara merangkum di buku catatan, lihat juga panduan buku catatan; untuk cara menandai dan meninjau ulang, lihat panduan penanda stabilo. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika isi yang ingin dihafal dibagi ke kartu-kartu kecil, akan lebih mudah dibawa dan ditinjau ulang. Untuk kartu kosakata, kemudahan pakai bergantung pada apakah jumlah yang ditulis per lembar dan cara menjilidnya sudah ditentukan. Untuk cara merangkum di buku catatan, lihat juga panduan [buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk cara menandai dan meninjau ulang, lihat panduan [penanda stabilo](/sns-affiliate-loop/id/2026/12/11/highlighter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Balik kartu-kartu dan lihat apakah dapat dikembalikan sesuai urutan jilidnya. Jika sulit dikembalikan, susun dan pastikan urutannya sebelum menjilid. Jika tulisan terasa sempit, kurangi jumlah yang ditulis per lembar.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli kartu hafalan — memastikan cakupan yang dihafal dan cara penyimpanan](/sns-affiliate-loop/id/2026/12/11/flash-card-checklist/) dan pemeriksaan sebelum membeli kamus bahasa Jepang — memastikan kata yang dicari dan cara mencarinya.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli kartu hafalan — memastikan cakupan yang dihafal dan cara penyimpanan](/sns-affiliate-loop/id/2026/12/11/flash-card-checklist/) dan [pemeriksaan sebelum membeli kamus bahasa Jepang — memastikan kata yang dicari dan cara mencarinya](/sns-affiliate-loop/id/2026/12/11/japanese-dictionary-checklist/).
 
 ## Ringkasan
 

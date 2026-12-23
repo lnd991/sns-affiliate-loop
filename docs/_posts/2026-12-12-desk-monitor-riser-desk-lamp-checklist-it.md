@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Mettere una lampada da tavolo sotto il supporto del monitor permette di illuminare il piano di lavoro lasciando libera la parte anteriore. Se però si sceglie solo a occhio, pensando «ci starà», capitano errori come la testa della lampada che urta il piano, il cavo che si tende ogni volta che si muove il braccio o la luce che si riflette sullo schermo. Per scegliere il supporto in sé consulta [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per la lampada da sola, «Controlli prima dell'acquisto del braccio di una lampada da scrivania»; per l'ordine dei cavi, «Controlli prima dell'acquisto di un canale portacavi per monitor». 
+Mettere una lampada da tavolo sotto il supporto del monitor permette di illuminare il piano di lavoro lasciando libera la parte anteriore. Se però si sceglie solo a occhio, pensando «ci starà», capitano errori come la testa della lampada che urta il piano, il cavo che si tende ogni volta che si muove il braccio o la luce che si riflette sullo schermo. Per scegliere il supporto in sé consulta [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per la lampada da sola, [«Controlli prima dell'acquisto del braccio di una lampada da scrivania»](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/); per l'ordine dei cavi, [«Controlli prima dell'acquisto di un canale portacavi per monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-cable-tray-checklist/).
 
 ## Controlli prima dell'acquisto
 
@@ -50,7 +50,7 @@ La lampada sotto il supporto illumina proprio la parte anteriore dello schermo, 
 
 Per la portata somma e confronta il peso del monitor e del suo stand, della lampada e di casse o oggetti appoggiati sopra. Se il valore si riferisce all'intero supporto o a un singolo ripiano il significato cambia: leggi la descrizione. Se metti la lampada sul ripiano inferiore, verifica se è indicata separatamente la portata di quel ripiano. Accostando tutto da un lato si crea un carico sbilanciato: metti il più vicino possibile al centro e evita che piedini del monitor e base della lampada si sovrappongano.
 
-Per le dimensioni misura, oltre a larghezza e profondità del supporto, l'altezza dell'apertura inferiore, la posizione dei piedini e il margine per estrarre la tastiera. Se alzi lo schermo con uno stand invece che con il supporto, consulta anche [Controlli prima dell'acquisto di un supporto per monitor che ospita il subwoofer sotto il ripiano](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-speaker-subwoofer-checklist/).
+Per le dimensioni misura, oltre a larghezza e profondità del supporto, l'altezza dell'apertura inferiore, la posizione dei piedini e il margine per estrarre la tastiera. Se alzi lo schermo con uno stand invece che con il supporto, consulta anche [Controlli prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/).
 
 ## Prezzo
 

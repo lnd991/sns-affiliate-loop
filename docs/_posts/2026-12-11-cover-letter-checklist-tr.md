@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belge gönderdiğinizde gönderim mektubu, ne gönderdiğinizi bir bakışta netleştirir. Önce alıcı ile eklerin uyuştuğunu onaylamak, gönderdikten sonra karışıklığı azaltır. Belgelerin nasıl sarılacağı için zarf satın almadan önceki kontrol; göndermeden önce belgeleri düzenlemek için [şeffaf dosya satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısına da bakın.
+Belge gönderdiğinizde gönderim mektubu, ne gönderdiğinizi bir bakışta netleştirir. Önce alıcı ile eklerin uyuştuğunu onaylamak, gönderdikten sonra karışıklığı azaltır. Belgelerin nasıl sarılacağı için [zarf satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/); göndermeden önce belgeleri düzenlemek için [şeffaf dosya satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) yazısına da bakın.
 
 ## Yazmadan önce kontrol edilecekler
 
@@ -32,13 +32,13 @@ Yazmadan önce aşağıdaki maddeleri kontrol edin.
 
 Yazdıktan sonra ekleri sayıp listeyle karşılaştırın. Alıcının adresini ve adını zarfla karşılaştırarak okuyun. Acilse göndermeden önce konuyla ilgili kısa bir cümle ekleyin.
 
+İlgili makale olarak [ringi belgesi satın almadan önceki kontrol — onaylayan ve ek belgelerin kontrolü](/sns-affiliate-loop/tr/2026/12/11/ringi-checklist/) yazısına da göz atabilirsiniz.
+
 ## Özet
 
 - Yazmadan önce maddelerin kapsamını, alıcıyı, ekleri, tarihi, gönderme yöntemini ve maliyeti kontrol edin
 - Göndermeden önce eklerin sayısını ve alıcıyı zarfla karşılaştırın
 - Acilse konuyla ilgili kısa bir cümle ekleyin
-
-İlgili makaleler: [Günlük rapor yazmadan önce — gün sonu notları ve devirlerin kaydı](/sns-affiliate-loop/tr/2026/12/11/daily-report-checklist/)
 
 ## Kaynaklar
 

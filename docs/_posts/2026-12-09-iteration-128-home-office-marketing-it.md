@@ -24,13 +24,13 @@ Nel lavoro da casa e nel lavoro secondario, il marketing e l'acquisizione di cli
 ## Metodi di acquisizione clienti
 
 - **Acquisizione online**: valuta l'acquisizione online tramite sito web, blog, social network, pubblicità e così via. L'acquisizione online è realizzabile con il lavoro da casa.
-- **Passaparola e rete**: sfrutta passaparola e rete per un'acquisizione clienti basata sulla fiducia (vedi anche [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/).
-- **Content marketing**: offri informazioni utili e costruisci notorietà del brand e fiducia (vedi anche la raccolta di informazioni e la ricerca di mercato per il lavoro secondario).
+- **Passaparola e rete**: sfrutta passaparola e rete per un'acquisizione clienti basata sulla fiducia (vedi anche [Gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/)).
+- **Content marketing**: offri informazioni utili e costruisci notorietà del brand e fiducia (vedi anche [Raccolta di informazioni e ricerca di mercato per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integrazione tra marketing e ambiente di lavoro da casa
 
-- **Ambiente di lavoro da casa e marketing**: integra l'ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) e il marketing per sostenere le attività di marketing.
-- **Gestione del tempo e marketing**: integra la gestione del tempo (vedi anche la gestione del tempo per il lavoro da casa) e il marketing per realizzare attività di marketing sostenibili.
+- **Ambiente di lavoro da casa e marketing**: integra l'ambiente di lavoro da casa (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) e il marketing per sostenere le attività di marketing.
+- **Gestione del tempo e marketing**: integra la gestione del tempo (vedi anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)) e il marketing per realizzare attività di marketing sostenibili.
 
 ## Riepilogo
 

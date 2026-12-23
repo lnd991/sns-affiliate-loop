@@ -44,7 +44,7 @@ affiliate_advertiser: "Amazon"
 | Yer | Masa üstü, pencereden uzak konum | Duruş ve aydınlık oturmaz |
 | Kitap | Şu an okunacak tek kitap | Yığın önünde her seferinde yeniden seçilir, başlanamaz |
 
-Süreyi belirledikten sonra okunamayan günün nasıl işleneceğini de belirleyin. Ertesi güne toplayarak okumak yerine sonraki 10 dakikadan devam etmek daha iyi sürer. Okumayı sürdürmenin yollarını okumayı sürdürme ipuçlarında ayrıntılı düzenledik.
+Süreyi belirledikten sonra okunamayan günün nasıl işleneceğini de belirleyin. Ertesi güne toplayarak okumak yerine sonraki 10 dakikadan devam etmek daha iyi sürer. Okumayı sürdürmenin yollarını [okumayı sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/reading-keep-going/)nda ayrıntılı düzenledik.
 
 ## Okuma yerini ve aydınlığı düzenleyin
 
@@ -52,7 +52,7 @@ Sonra okuma yerini belirleyin. Sandalyede oturarak mı, kanepeye uzanarak mı ok
 
 ## Kitabı seçmeden önce kontrol edin
 
-Okumak istediğiniz kitap belli olunca edinme yolunu kontrol edin. Satın almadan önce kamu kütüphanesinde koleksiyonda olup olmadığını ve elektronik sürümünü araştırırsanız masrafı azaltırsınız. Kütüphanenin düzeni ve işletme ölçütleri Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı'nın kütüphane geliştirme sayfasında ilgili mevzuatla birlikte toplanmıştır. Kitap adı ya da yazar adıyla aramada Ulusal Diet Kütüphanesi araması işe yarar. Ayrıntılı bibliyografik bilgi isterseniz okuma kaydının saklanması yazısı da yol gösterir.
+Okumak istediğiniz kitap belli olunca edinme yolunu kontrol edin. Satın almadan önce kamu kütüphanesinde koleksiyonda olup olmadığını ve elektronik sürümünü araştırırsanız masrafı azaltırsınız. Kütüphanenin düzeni ve işletme ölçütleri Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı'nın kütüphane geliştirme sayfasında ilgili mevzuatla birlikte toplanmıştır. Kitap adı ya da yazar adıyla aramada Ulusal Diet Kütüphanesi araması işe yarar. Ayrıntılı bibliyografik bilgi isterseniz [okuma kaydının saklanması](/sns-affiliate-loop/tr/2026/12/15/reading-record/) yazısı da yol gösterir.
 
 Kitap seçerken ilk baskı yılını ve sürümü birlikte görürsünüz. Teknik kitaplarda ve düzenleme açıklamalarında güncelleme olabilir; eski sürümü okursanız içerik kaymış olabilir. İçindekiler ve dizini önce görüp aradığınız bilginin olup olmadığını doğruladıktan sonra okumaya başlayın.
 
@@ -60,7 +60,7 @@ Kitap seçerken ilk baskı yılını ve sürümü birlikte görürsünüz. Tekni
 
 Okurken not alacaksanız önce kuralları belirleyin. Başkasının metnini olduğu gibi kopyalarsanız yazar adı, kitap adı ve sayfayı ekleyin. Kitabın kopyalanması ve dağıtım kapsamını kendiniz kararlaştırmayın, Kültür Ajansı'nın telif hakkı önlemleri genel rehber sayfasında kontrol edin. Kişisel not ile SNS'de ya da işte yayınlayacağınız metnin işlenişi değişir.
 
-Notun uzun olması gerekmez. Bölüm başına "işe yarayan", "gereksiz olan" diye birer satır bırakmak bile sonradan geri bakarken yardımcı olur. E-kitapta notun kaldığı yer cihaza göre değiştiği için okumayı bitirdikten sonra toplama yöntemini de önceden belirleyin. E-kitapla öğrenmeyi e-kitapla öğrenmeyi sürdürme yazısında topladık.
+Notun uzun olması gerekmez. Bölüm başına "işe yarayan", "gereksiz olan" diye birer satır bırakmak bile sonradan geri bakarken yardımcı olur. E-kitapta notun kaldığı yer cihaza göre değiştiği için okumayı bitirdikten sonra toplama yöntemini de önceden belirleyin. E-kitapla öğrenmeyi [e-kitapla öğrenmeyi sürdürme](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/) yazısında topladık.
 
 ## Özet
 

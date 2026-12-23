@@ -46,7 +46,7 @@ Untuk detail, lihat [Penerangan meja](/sns-affiliate-loop/id/2026/12/09/iteratio
 
 - Saat merasakan kering, berkedip dengan sadar.
 - Untuk obat tetes mata, patuhi dosis dan buku petunjuk. Jangan menutupinya dengan menambah frekuensi.
-- Saat udara ruangan terasa kering, sesuaikan pelembapan atau ventilasi. Untuk pelembap, ganti air dan bersihkan sesuai buku petunjuk. Suhu dan kelembapan ruangan dirangkum di daftar periksa ventilasi dan suhu ruangan.
+- Saat udara ruangan terasa kering, sesuaikan pelembapan atau ventilasi. Untuk pelembap, ganti air dan bersihkan sesuai buku petunjuk. Suhu dan kelembapan ruangan dirangkum di [daftar periksa ventilasi dan suhu ruangan](/sns-affiliate-loop/id/2026/12/12/home-office-ventilation-temperature-checklist/).
 - Untuk lensa kontak, tinjau lama pemakaian, dan jika rasa tidak nyaman berlanjut, konsultasikan ke dokter mata.
 
 Apakah mata kering ditentukan oleh dokter mata. Jangan hanya memantau dengan obat bebas; periksa sekali.

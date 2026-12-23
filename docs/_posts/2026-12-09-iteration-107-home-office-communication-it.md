@@ -35,7 +35,7 @@ Nelle riunioni online espressioni e pause sono diverse da quelle in presenza, e 
 - **Condividere**: inviare i materiali ai partecipanti e, se necessario, caricarli su un drive condiviso.
 - **Fissare la prossima data**: se serve, decidere l'appuntamento sul momento e inserirlo nel calendario.
 
-L'ambiente audio della riunione è trattato anche nell'articolo sugli auricolari con microfono, e per scegliere gli strumenti da usare c'è l'articolo sugli strumenti di comunicazione.
+L'ambiente audio della riunione è trattato anche nell'[articolo sugli auricolari con microfono](/sns-affiliate-loop/it/2026/12/09/iteration-098-home-office-headset/), e per scegliere gli strumenti da usare c'è l'[articolo sugli strumenti di comunicazione](/sns-affiliate-loop/it/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Riepilogo
 

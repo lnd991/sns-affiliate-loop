@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Menyatukan dua monitor di satu penyangga membuat meja lebih lapang dan tinggi layar lebih mudah diseragamkan. Namun jika memilih dengan perasaan seperti untuk satu monitor, bisa terjadi hal seperti permukaan atas melengkung karena berat dua monitor, lebar kurang sehingga layar menonjol, atau keyboard di bawahnya sulit disimpan dan diambil. Dasar penyangga untuk meletakkan layar ada di [Pemeriksaan sebelum memakai penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/), cara memikirkan tinggi ada di Pemeriksaan sebelum memakai stand monitor, dan jika dipasang dengan lengan, lihat Pemeriksaan sebelum memakai dua lengan monitor sebagai rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Menyatukan dua monitor di satu penyangga membuat meja lebih lapang dan tinggi layar lebih mudah diseragamkan. Namun jika memilih dengan perasaan seperti untuk satu monitor, bisa terjadi hal seperti permukaan atas melengkung karena berat dua monitor, lebar kurang sehingga layar menonjol, atau keyboard di bawahnya sulit disimpan dan diambil. Dasar penyangga untuk meletakkan layar ada di [Pemeriksaan sebelum memakai penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/), cara memikirkan tinggi ada di [Pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/), dan jika dipasang dengan lengan, lihat [Pemeriksaan sebelum memakai dua lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-double-checklist/) sebagai rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 
@@ -38,7 +38,7 @@ Untuk anti-selip, periksa apakah ada di permukaan atas maupun di alas kaki. Apak
 
 Setelah tiba, pertama periksa apakah permukaan atas melengkung, retak, atau sudutnya rapi. Letakkan di atas meja rata, pastikan kaki tidak goyang, lalu letakkan monitor satu per satu. Setelah dua monitor terpasang, tempelkan penggaris ke permukaan atas untuk melihat lengkungan di tengah, atau ubah sudut layar dan lihat apakah penyangga bergeser. Jika ada suara berderit atau kemiringan, jangan tambah beban lagi dan periksa buku petunjuk serta dukungan. Jangan meletakkan barang melebihi kapasitas yang tercantum, dan simpan isi garansi serta catatan perakitan.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa Pemeriksaan sebelum memakai penyangga monitor tiga unit, [Pemeriksaan sebelum memakai penyangga dua monitor melengkung](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-curved-dual-checklist/), dan [Pemeriksaan sebelum memakai penyangga dua monitor di sudut](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-corner-dual-checklist/).
+Sebagai artikel terkait, Anda juga bisa memeriksa [Pemeriksaan sebelum memakai penyangga monitor tiga unit](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-trio-checklist/), [Pemeriksaan sebelum memakai penyangga dua monitor melengkung](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-curved-dual-checklist/), dan [Pemeriksaan sebelum memakai penyangga dua monitor di sudut](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-corner-dual-checklist/).
 
 ## Ringkasan
 

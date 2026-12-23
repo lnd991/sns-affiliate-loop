@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Template bentuk adalah alat untuk memasukkan alat tulis ke lubang bulat, segitiga, segi empat, dan sebagainya, lalu menelusuri garis tepi sepanjang tepinya. Dengan menuliskan terlebih dahulu bentuk yang ingin digambar dan mencoba di atas kertas apakah batang pena yang dipakai dapat melewati lubang serta apakah lubang terlalu besar sehingga garis goyah, pemilihan akan lebih mudah. Untuk alat mengukur garis lurus dan sudut, lihat juga pemeriksaan sebelum memakai segitiga penggaris dan pemeriksaan sebelum memakai busur derajat. Artikel ini berisi iklan afiliasi (tautan produk).
+Template bentuk adalah alat untuk memasukkan alat tulis ke lubang bulat, segitiga, segi empat, dan sebagainya, lalu menelusuri garis tepi sepanjang tepinya. Dengan menuliskan terlebih dahulu bentuk yang ingin digambar dan mencoba di atas kertas apakah batang pena yang dipakai dapat melewati lubang serta apakah lubang terlalu besar sehingga garis goyah, pemilihan akan lebih mudah. Untuk alat mengukur garis lurus dan sudut, lihat juga [pemeriksaan sebelum memakai segitiga penggaris](/sns-affiliate-loop/id/2026/12/11/triangle-ruler-checklist/) dan [pemeriksaan sebelum memakai busur derajat](/sns-affiliate-loop/id/2026/12/11/protractor-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

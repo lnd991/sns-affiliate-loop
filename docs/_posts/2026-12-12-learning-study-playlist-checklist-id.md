@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Ketika materi yang ingin dipelajari bertambah, seperti kursus video, podcast, dan artikel, Anda cenderung bingung «mana yang dikerjakan dulu». Daftar putar belajar adalah cara menyusun materi dalam satu alur sehingga Anda tidak perlu memikirkan apa yang berikutnya setiap kali membukanya. Sebelum membuatnya, jika Anda juga membaca cara menyusun jadwal belajar untuk menentukan kerangka waktu yang tersedia, cara memulai belajar lewat podcast jika banyak materi yang dipelajari hanya dengan telinga, dan cara memilih sumber belajar penyuntingan video jika Anda belajar menyunting video, Anda akan memahami catatan penting untuk setiap jenis materi.
+Ketika materi yang ingin dipelajari bertambah, seperti kursus video, podcast, dan artikel, Anda cenderung bingung «mana yang dikerjakan dulu». Daftar putar belajar adalah cara menyusun materi dalam satu alur sehingga Anda tidak perlu memikirkan apa yang berikutnya setiap kali membukanya. Sebelum membuatnya, jika Anda juga membaca [cara menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/) untuk menentukan kerangka waktu yang tersedia, [cara memulai belajar lewat podcast](/sns-affiliate-loop/id/2026/12/12/podcast-learning-checklist/) jika banyak materi yang dipelajari hanya dengan telinga, dan cara memilih sumber belajar penyuntingan video jika Anda belajar menyunting video, Anda akan memahami catatan penting untuk setiap jenis materi.
 
 Daftar putar lebih mudah dilanjutkan jika panjangnya cukup untuk satu putaran selesai, daripada dibuat panjang dan detail. Tuliskan materi yang Anda miliki, lalu sisakan hanya yang perlu sesuai tujuan.
 

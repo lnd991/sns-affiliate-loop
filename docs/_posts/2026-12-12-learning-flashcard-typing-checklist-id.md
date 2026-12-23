@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Pada kartu flash tipe isian, karena jawaban diketik sendiri, sulit membedakan apakah Anda tidak ingat atau salah ketik. Jika Anda menentukan lebih dulu apa yang dianggap jawaban benar sebelum membuatnya, catatan belajar Anda tidak akan goyah. Untuk cara dasar membuat kartu, lihat Item pemeriksaan sebelum mulai membuat kartu flash; untuk bentuk yang menanyakan ejaan, lihat [Pemeriksaan sebelum mulai kartu flash untuk menghafal ejaan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-spelling-checklist/); dan untuk kecepatan serta ketepatan input, lihat Pemeriksaan sebelum mulai latihan mengetik sentuh.
+Pada kartu flash tipe isian, karena jawaban diketik sendiri, sulit membedakan apakah Anda tidak ingat atau salah ketik. Jika Anda menentukan lebih dulu apa yang dianggap jawaban benar sebelum membuatnya, catatan belajar Anda tidak akan goyah. Untuk cara dasar membuat kartu, lihat [Item pemeriksaan sebelum mulai membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/); untuk bentuk yang menanyakan ejaan, lihat [Pemeriksaan sebelum mulai kartu flash untuk menghafal ejaan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-spelling-checklist/); dan untuk kecepatan serta ketepatan input, lihat Pemeriksaan sebelum mulai latihan mengetik sentuh.
 
 Pada tipe isian, meskipun Anda tahu jawabannya, perbedaan penulisan saja mudah membuatnya dinilai salah. Karena itu, tuliskan item berikut dan tentukan lebih dulu di mana harus ketat dan di mana boleh longgar.
 

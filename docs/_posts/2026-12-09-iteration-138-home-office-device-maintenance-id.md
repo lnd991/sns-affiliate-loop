@@ -18,19 +18,19 @@ Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun kerja sampingan, 
 ## Kriteria memilih perangkat
 
 - **Memilih sesuai penggunaan**: Menilai spesifikasi yang diperlukan sesuai isi pekerjaan dari rumah (administrasi, penyuntingan video, pemrograman, dan sebagainya).
-- **Memanfaatkan perangkat bekas atau daur ulang**: Untuk menekan biaya sekaligus menjaga kualitas, PC bekas dan produk daur ulang juga dipertimbangkan (lihat juga panduan menggunakan PC bekas untuk pekerjaan).
+- **Memanfaatkan perangkat bekas atau daur ulang**: Untuk menekan biaya sekaligus menjaga kualitas, PC bekas dan produk daur ulang juga dipertimbangkan (lihat juga [panduan menggunakan PC bekas untuk pekerjaan](/sns-affiliate-loop/id/2026/12/09/iteration-066-used-pc-windows11/)).
 - **Kemampuan perluasan dan perbaikan**: Periksa apakah memori dan penyimpanan dapat ditambah, serta apakah suku cadang perbaikan mudah diperoleh.
 
 ## Perawatan dan memperpanjang masa pakai
 
 - **Pembersihan berkala**: Bersihkan debu pada keyboard, mouse, monitor, dan bagian dalam PC secara berkala.
 - **Pembaruan perangkat lunak**: Jaga OS dan aplikasi tetap mutakhir untuk mempertahankan keamanan dan kinerja.
-- **Cadangan**: Cadangkan data penting secara berkala untuk mengurangi risiko saat terjadi kerusakan (lihat juga panduan cadangan dan pemulihan PC untuk bekerja dari rumah).
+- **Cadangan**: Cadangkan data penting secara berkala untuk mengurangi risiko saat terjadi kerusakan (lihat juga [panduan cadangan dan pemulihan PC untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/)).
 
 ## Integrasi dengan periferal
 
-- **Monitor dan periferal**: Siapkan periferal yang langsung memengaruhi efisiensi kerja, seperti lengan monitor, keyboard, dan mouse (lihat juga panduan lengan monitor dan ergonomi meja kerja dari rumah, serta panduan merapikan periferal dan memilih USB hub).
-- **Manajemen kabel**: Rapikan kabel agar tidak tercabut atau rusak tanpa sengaja (lihat juga panduan merapikan kabel untuk bekerja dari rumah).
+- **Monitor dan periferal**: Siapkan periferal yang langsung memengaruhi efisiensi kerja, seperti lengan monitor, keyboard, dan mouse (lihat juga [panduan lengan monitor dan ergonomi meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/), serta [panduan merapikan periferal dan memilih USB hub](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Manajemen kabel**: Rapikan kabel agar tidak tercabut atau rusak tanpa sengaja (lihat juga [panduan merapikan kabel untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-085-home-office-cable-management/)).
 - **Manajemen daya**: Matikan perangkat yang tidak diperlukan, dan lakukan manajemen daya secara menyeluruh.
 
 ## Ringkasan

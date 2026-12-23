@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan penggunaan trackball untuk mengoperasikan komputer, penting untuk memeriksa tempat meletakkan dan cara menghubungkan sebelum memilih. Sebagai informasi terkait, Anda juga dapat merujuk pada pemeriksaan sebelum memakai penunjuk nirkabel dan pemeriksaan sebelum memakai mikrofon PC. Sesuaikan item pemeriksaan dengan ruang di meja dan lingkungan koneksi, lalu periksa satu per satu. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mempertimbangkan penggunaan trackball untuk mengoperasikan komputer, penting untuk memeriksa tempat meletakkan dan cara menghubungkan sebelum memilih. Sebagai informasi terkait, Anda juga dapat merujuk pada [pemeriksaan sebelum memakai penunjuk nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-pointer-checklist/) dan [pemeriksaan sebelum memakai mikrofon PC](/sns-affiliate-loop/id/2026/12/11/pc-microphone-checklist/). Sesuaikan item pemeriksaan dengan ruang di meja dan lingkungan koneksi, lalu periksa satu per satu. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipakai
 
@@ -31,6 +31,8 @@ Sebelum memakai, periksa hal-hal berikut.
 ## Pemeriksaan setelah dipakai
 
 Setelah memakai, periksa apakah trackball muat di tempat meletakkan. Sambungkan kembali sesuai cara menghubungkan yang dijelaskan dalam panduan. Jika tempat meletakkan tidak cocok, sesuaikan tata letak di atas meja.
+
+Artikel terkait: [Pemeriksaan sebelum memperkenalkan gimbal ponsel — memeriksa ponsel yang dipasang dan cara menghubungkannya](/sns-affiliate-loop/id/2026/12/11/smartphone-gimbal-checklist/)
 
 ## Ringkasan
 

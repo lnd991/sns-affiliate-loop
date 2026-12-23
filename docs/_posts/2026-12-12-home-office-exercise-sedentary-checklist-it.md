@@ -49,7 +49,7 @@ Il riferimento delle linee guida è 60 minuti o più al giorno di attività fisi
 
 ## 5. Spezzare il tempo trascorso seduti
 
-Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si consiglia di interrompere ogni 30 minuti alzandosi o muovendosi (Pomodoro e blocchi di tempo).
+Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si consiglia di interrompere ogni 30 minuti alzandosi o muovendosi ([Pomodoro e blocchi di tempo](/sns-affiliate-loop/it/2026/12/12/pomodoro-time-blocking-checklist/)).
 
 - Impostare un timer da 30 minuti e alzarsi una volta
 - Fare in piedi parte delle telefonate o delle riunioni online
@@ -59,7 +59,7 @@ Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si co
 
 ## 6. Combinare con lo stretching
 
-- Sciogliere collo, spalle e schiena irrigiditi dalla stessa posizione a lungo ([stretching del lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/), cura di collo e spalle)
+- Sciogliere collo, spalle e schiena irrigiditi dalla stessa posizione a lungo ([stretching del lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/), [cura di collo e spalle](/sns-affiliate-loop/it/2026/12/12/home-office-neck-shoulder-care-checklist/))
 - Fare 5 minuti di stretching leggero prima e dopo l'esercizio
 - Allungare lentamente senza slanci
 - Se c'è intorpidimento o forte dolore, smettere e consultare
@@ -68,11 +68,11 @@ Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si co
 
 - Fissare obiettivi settimanali e registrare i giorni in cui sono raggiunti
 - Nei giorni di pioggia o pieni, passare a un programma da fare in casa
-- Nei giorni di esercizio curare anche sonno e idratazione (caldo e idratazione)
+- Nei giorni di esercizio curare anche sonno e idratazione ([caldo e idratazione](/sns-affiliate-loop/it/2026/12/12/home-office-heat-hydration-checklist/))
 - Se non ti senti bene riposa e regola la settimana dopo
 - Se dolore o mancanza d'aria proseguono, consultare un medico senza giudicare da soli
 
-Come articoli correlati puoi consultare anche «Lista di controllo per pisolini nel lavoro da casa», «Lista di controllo per prevenire il mal di schiena nel lavoro da casa» e «Lista di controllo per le mani fredde nel lavoro da casa».
+Come articoli correlati puoi consultare anche [«Lista di controllo per pisolini nel lavoro da casa»](/sns-affiliate-loop/2026/12/13/home-office-power-nap-checklist/), [«Lista di controllo autogestita per prevenire il mal di schiena nel lavoro da casa»](/sns-affiliate-loop/it/2026/12/12/home-office-lower-back-care-checklist/) e [«Lista di controllo per le mani fredde nel lavoro da casa»](/sns-affiliate-loop/2026/12/13/home-office-cold-hands-checklist/).
 
 ## Riepilogo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat berkonsentrasi bekerja dari rumah, menjawab telepon bisnis bisa tertunda. Jika menggunakan panggilan dialihkan, menentukan lebih dulu tujuan pengalihan, jam layanan, dan cara mencatat pesan dapat mencegah terlewatnya penanganan telepon. Untuk cara menangani klien, lihat juga menangani klien saat bekerja dari rumah; untuk penjadwalan, lihat juga langkah penjadwalan pertemuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat berkonsentrasi bekerja dari rumah, menjawab telepon bisnis bisa tertunda. Jika menggunakan panggilan dialihkan, menentukan lebih dulu tujuan pengalihan, jam layanan, dan cara mencatat pesan dapat mencegah terlewatnya penanganan telepon. Untuk cara menangani klien, lihat juga [menangani klien saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/); untuk penjadwalan, lihat juga [langkah penjadwalan pertemuan](/sns-affiliate-loop/id/2026/12/11/meeting-scheduling-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang perlu diperiksa sebelum digunakan
 

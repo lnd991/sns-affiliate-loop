@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Le schede che usano un'immagine come risposta sono facili da ricordare, ma se l'immagine è ambigua nascono altre risposte corrette. Prima di iniziare, se si fissa in Voci da verificare prima di creare flashcard con immagini come trattare fonti e dimensioni, si verifica in Voci da verificare prima di creare schede con immagine a buco l'area in cui nascondere la risposta e si acquista l'abitudine di dubitare dell'output in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), si è tranquilli.
+Le schede che usano un'immagine come risposta sono facili da ricordare, ma se l'immagine è ambigua nascono altre risposte corrette. Prima di iniziare, se si fissa in [Voci da verificare prima di creare flashcard con immagini](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-image-checklist/) come trattare fonti e dimensioni, si verifica in [Voci da verificare prima di creare schede con immagine a buco](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-image-occlusion-checklist/) l'area in cui nascondere la risposta e si acquista l'abitudine di dubitare dell'output in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), si è tranquilli.
 
 ## Voci da verificare
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Projektör edinmeyi düşünüyorsanız, seçmeden önce yerleşimi ve bağlantı yöntemini kontrol etmek önemlidir. Ekran çevresindeki hazırlıklar için taşınabilir monitör satın almadan önce kontrol yazısına, bağlantı hazırlıkları için HDMI kablosu satın almadan önce kontrol yazısına da bakabilirsiniz.
+Projektör edinmeyi düşünüyorsanız, seçmeden önce yerleşimi ve bağlantı yöntemini kontrol etmek önemlidir. Ekran çevresindeki hazırlıklar için [taşınabilir monitör satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/portable-monitor-checklist/), bağlantı hazırlıkları için [HDMI kablosu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/hdmi-cable-checklist/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -37,8 +37,6 @@ Edindikten sonra kurulum yerini, bağlantı yöntemini ve gücün nasıl alınac
 - Edinmeden önce yerleşimi, bağlanacak cihazları, bağlantı yöntemini, ekran boyutunu, güç kaynağını ve fiyat koşullarını kontrol edin
 - Edindikten sonra kurulum yerini, bağlantı yöntemini ve gücün nasıl alınacağını kontrol edin
 - Uygun değilse yerleşimi ve bağlantı prosedürünü yeniden gözden geçirin
-
-İlgili makaleler: [Güvenlik anahtarı satın almadan önce kontrol — desteklenen hizmetler ve bağlantı yöntemi](/sns-affiliate-loop/tr/2026/12/11/security-key-checklist/), halka ışık kurulum öncesi kontrol listesi — yerleşim ve parlaklık ayarı
 
 ## Kaynaklar
 

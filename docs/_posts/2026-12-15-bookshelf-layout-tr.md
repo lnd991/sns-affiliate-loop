@@ -44,7 +44,7 @@ Kitaplığın önüne örtü serin ve bütün kitapları indirin. Aynı anda raf
 
 ## Kullanım sıklığına göre rafları ayırın
 
-Yerine koyarken kitabın içeriğine göre değil "haftada kaç kez açıldığına" göre ayırın. Her gün kullanılan belgeler ayakta zorlanmadan ulaşılan rafa; ayda bir açılan kitaplar üst veya alt rafa, hiç açılmayan kitaplar kutuya konup başka bir yere taşınır. ABD İş Güvenliği ve Sağlık İdaresi'nin (OSHA) çalışma istasyonu kılavuzu da sık kullanılan donanımın erişilebilir aralıkta konmasını ve çalışma yüzeyinin altında birikinti yapılmamasını gösterir. Kitapları masanın altına yığmak bu düşünce dışına çıkar. Rafın kendisini yeniden seçecekseniz kitaplık edinim öncesi kontrolü yazısı da yararlı olur.
+Yerine koyarken kitabın içeriğine göre değil "haftada kaç kez açıldığına" göre ayırın. Her gün kullanılan belgeler ayakta zorlanmadan ulaşılan rafa; ayda bir açılan kitaplar üst veya alt rafa, hiç açılmayan kitaplar kutuya konup başka bir yere taşınır. ABD İş Güvenliği ve Sağlık İdaresi'nin (OSHA) çalışma istasyonu kılavuzu da sık kullanılan donanımın erişilebilir aralıkta konmasını ve çalışma yüzeyinin altında birikinti yapılmamasını gösterir. Kitapları masanın altına yığmak bu düşünce dışına çıkar. Rafın kendisini yeniden seçecekseniz [kitaplık edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/) yazısı da yararlı olur.
 
 ## Ağır eşya alt rafa, devrilme yönünü boş bırakın
 
@@ -52,7 +52,7 @@ Kitaplık boyu uzun ve içeriği ağır bir mobilyadır. Ağır kitaplar ve dosy
 
 ## Masa ile mesafeyi ve geçidi belirleyin
 
-Kitaplığı sandalyeyi çekip ayağa kalkma hattının dışına yerleştirin. Her alışta sandalyeyi kenara iten bir düzen sürdürülemez. Rafın önünde ayakta çömelinecek genişlik bırakın. Prizi ve kabloyu kapatmadığını da kontrol edin. Masa üzerindeki eşyayı azaltmak istediğinizde evden çalışmada masa düzeni yazısı da yararlı olur.
+Kitaplığı sandalyeyi çekip ayağa kalkma hattının dışına yerleştirin. Her alışta sandalyeyi kenara iten bir düzen sürdürülemez. Rafın önünde ayakta çömelinecek genişlik bırakın. Prizi ve kabloyu kapatmadığını da kontrol edin. Masa üzerindeki eşyayı azaltmak istediğinizde [evden çalışmada masa düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısı da yararlı olur.
 
 ## Duvardan biraz uzağa koyup bakımını kolaylaştırın
 

@@ -29,14 +29,14 @@ Saat memulai kerja jarak jauh atau pekerjaan sampingan, pengumpulan informasi da
 
 ## Memadukan riset dan pembelajaran
 
-- **Siklus pembelajaran dan riset**: Mencerminkan masalah atau kebutuhan yang ditemukan dari riset ke tema pembelajaran, lalu mempelajari keterampilan yang diperlukan (lihat juga kebiasaan belajar kerja jarak jauh dan pekerjaan sampingan).
-- **Praktik dan umpan balik**: Berdasarkan riset atau rencana, lakukan praktik kecil (uji coba), dapatkan umpan balik, lalu perbarui rencana (lihat juga memulai pekerjaan sampingan dari rumah).
+- **Siklus pembelajaran dan riset**: Mencerminkan masalah atau kebutuhan yang ditemukan dari riset ke tema pembelajaran, lalu mempelajari keterampilan yang diperlukan (lihat juga [kebiasaan belajar kerja jarak jauh dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-114-home-office-learning/)).
+- **Praktik dan umpan balik**: Berdasarkan riset atau rencana, lakukan praktik kecil (uji coba), dapatkan umpan balik, lalu perbarui rencana (lihat juga [memulai pekerjaan sampingan dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-118-home-office-side-business/)).
 - **Riset berkelanjutan**: Sesuai perubahan pasar dan kebutuhan, lakukan pengumpulan informasi dan riset secara berkelanjutan.
 
 ## Hubungan lingkungan kerja di rumah dengan riset
 
-- **Lingkungan untuk riset**: Siapkan lingkungan yang fokus (lihat juga konsentrasi kerja jarak jauh) agar dapat berkonsentrasi pada riset dan pembelajaran.
-- **Manajemen waktu**: Sisihkan waktu riset dan pembelajaran secara terencana, sambil menyeimbangkan pekerjaan utama dan pekerjaan sampingan (lihat juga keseimbangan kerja dan hidup dalam kerja jarak jauh).
+- **Lingkungan untuk riset**: Siapkan lingkungan yang fokus (lihat juga [konsentrasi kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/)) agar dapat berkonsentrasi pada riset dan pembelajaran.
+- **Manajemen waktu**: Sisihkan waktu riset dan pembelajaran secara terencana, sambil menyeimbangkan pekerjaan utama dan pekerjaan sampingan (lihat juga [keseimbangan kerja dan hidup dalam kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Ringkasan
 
@@ -44,7 +44,7 @@ Saat memulai kerja jarak jauh atau pekerjaan sampingan, pengumpulan informasi da
 - Menetapkan tujuan riset, mengidentifikasi sumber informasi, dan merapikan data
 - Mencerminkan hasil riset ke tema pembelajaran, lalu memperbarui rencana melalui praktik dan umpan balik
 - Beradaptasi dengan perubahan pasar melalui riset dan pembelajaran berkelanjutan
-- Menjalankannya dengan memadukan lingkungan kerja di rumah (lihat juga aksesori ergonomis, konsentrasi kerja jarak jauh) dan manajemen waktu (lihat juga keseimbangan kerja dan hidup dalam kerja jarak jauh, memulai pekerjaan sampingan dari rumah)
+- Menjalankannya dengan memadukan lingkungan kerja di rumah (lihat juga [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [konsentrasi kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/)) dan manajemen waktu (lihat juga [keseimbangan kerja dan hidup dalam kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/), [memulai pekerjaan sampingan dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-118-home-office-side-business/))
 
 ## Referensi
 

@@ -47,7 +47,7 @@ Pada layar pengaturan router, periksa dengan urutan berikut.
 
 Saat menggunakan Wi-Fi publik, utamakan pemeriksaan titik akses dan komunikasi HTTPS, serta tinjau kembali penonaktifan fitur berbagi berkas.
 
-Terkait hal ini, langkah keamanan informasi untuk bekerja dari rumah dan langkah pencegahan phishing saat bekerja dari rumah juga bisa dijadikan rujukan.
+Terkait hal ini, [langkah keamanan informasi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/) dan [langkah pencegahan phishing saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-076-home-office-fraud/) juga bisa dijadikan rujukan.
 
 ## Ringkasan
 

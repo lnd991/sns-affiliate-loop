@@ -71,7 +71,7 @@ Usando un agente puoi incontrare progetti difficili da trovare da soli e aziende
 
 ## Riepilogo
 
-- Usa 2-3 agenzie insieme e comunica le desiderate con numeri
+- Usa 2-3 agenzie insieme e comunica le condizioni desiderate con numeri
 - Verifica nel colloquio i traguardi con gli stranieri e il supporto per il visto
 - <u>Attenzione alla vendita forzata di corsi</u>
 

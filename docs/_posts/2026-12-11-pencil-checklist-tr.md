@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Taslak veya not yazarken kurşun kalem düşünülebilir. Seçmeden önce ne yazacağınızın kapsamını ve kalemi nerede saklayacağınızı kontrol etmek önemlidir. Yazma yeri hazırlığı için defter satın almadan önce, işaretleme araçları için fosforlu kalem satın almadan önce sayfalarına göz atabilirsiniz. 
+Taslak veya not yazarken kurşun kalem düşünülebilir. Seçmeden önce ne yazacağınızın kapsamını ve kalemi nerede saklayacağınızı kontrol etmek önemlidir. Yazma yeri hazırlığı için [defter satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), işaretleme araçları için [fosforlu kalem satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) sayfalarına göz atabilirsiniz. 
 
 ## Satın almadan önce kontrol edilecekler
 
@@ -38,7 +38,7 @@ Aldıktan sonra onunla yazın; yazmanın rahat olup olmadığını ve saklama ye
 - Satın aldıktan sonra onunla yazın; yazmanın rahat olup olmadığını ve saklama yerine sığıp sığmadığını kontrol edin
 - Yazmak zorsa yazacağınız içeriğin kapsamını gözden geçirin
 
-İlgili makaleler: [Yağlı boya kalemi satın almadan önce: neyi işaretleyeceğiniz ve nerede saklayacağınız](/sns-affiliate-loop/tr/2026/12/11/oil-marker-checklist/), [Kalem tutucu satın almadan önce: takacağınız kalem ve tutuş hissi](/sns-affiliate-loop/tr/2026/12/11/pencil-holder-checklist/), [Kelime kartlarını satın almadan önce kontrol: ne yazacağınız ve nasıl ciltleneceği](/sns-affiliate-loop/tr/2026/12/11/flashcard-checklist/)
+İlgili yazılar: [Ringli defter almadan önce — yazılacak içerik ve açılma biçimi kontrolü](/sns-affiliate-loop/tr/2026/12/11/ring-notebook-checklist/), [Pergel satın almadan önce kontrol — çizilecek daireler ve kullanım yerinin kontrolü](/sns-affiliate-loop/tr/2026/12/11/compass-checklist/), [Resim kâğıdı satın almadan önce: ne çizeceğinizi ve kâğıt kalınlığını kontrol etme](/sns-affiliate-loop/tr/2026/12/11/drawing-paper-checklist/), [Eğri cetvel satın almadan önce kontrol — yerleştirme ve bakımın kontrolü](/sns-affiliate-loop/tr/2026/12/11/curve-ruler-checklist/) birlikte incelenebilir.
 
 ## Kaynaklar
 

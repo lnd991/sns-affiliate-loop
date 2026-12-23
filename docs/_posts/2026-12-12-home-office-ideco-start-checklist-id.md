@@ -67,7 +67,7 @@ iDeCo (dana pensiun iuran pasti perorangan) adalah sistem menabung sendiri dana 
 
 - Bukti pemotongan iuran (bukti pembayaran iuran usaha kecil, dll.) dapat digunakan untuk SPT tahunan
 - Simpan bukti pemotongan yang datang setiap tahun bersama dokumen SPT tahunan (lihat juga daftar periksa persiapan SPT tahunan)
-- Masukkan ke dalam jadwal tahunan (Jadwal pajak tahunan freelancer)
+- Masukkan ke dalam jadwal tahunan ([Jadwal pajak tahunan freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-annual-tax-schedule/))
 - Jika memiliki kartu My Number, file elektronik bukti pemotongan dapat diterima di e-iDeCo
 
 ## 8. Membandingkan dengan sistem lain

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Kablolu LAN ile bağlanan cihaz sayısı arttığında switch hub edinmeyi düşünebilirsiniz. Seçim yapmadan önce, bağlanacak cihaz sayısını ve nereye yerleştirileceğini kontrol etmek önemlidir. Kablo hazırlığı için [satın almadan önce LAN kablosu](/sns-affiliate-loop/tr/2026/12/11/lan-cable-checklist/), bağlantıların düzenlenmesi için satın almadan önce USB-C hub yazılarına da bakabilirsiniz.
+Kablolu LAN ile bağlanan cihaz sayısı arttığında switch hub edinmeyi düşünebilirsiniz. Seçim yapmadan önce, bağlanacak cihaz sayısını ve nereye yerleştirileceğini kontrol etmek önemlidir. Kablo hazırlığı için [satın almadan önce LAN kablosu](/sns-affiliate-loop/tr/2026/12/11/lan-cable-checklist/), bağlantıların düzenlenmesi için [satın almadan önce USB-C hub](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -32,13 +32,13 @@ Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 Kurulumdan sonra cihazları bağlayın; bağlantının gerçekleşip gerçekleşmediğini ve hub'ın yerine sığıp sığmadığını kontrol edin. Bağlanmıyorsa bağlantı yöntemini gözden geçirin. Kablolar engel oluyorsa kablo düzenini ayarlayın.
 
+İlgili makaleler olarak [satın almadan önce LAN test cihazı kontrolü — kontrol edilecek kablo ve bağlantı yöntemi kontrolü](/sns-affiliate-loop/tr/2026/12/11/lan-tester-checklist/), [satın almadan önce kablosuz LAN adaptörü kontrolü — desteklenen standartlar ve takılacak yer kontrolü](/sns-affiliate-loop/tr/2026/12/11/wireless-lan-adapter-checklist/) da birlikte incelenebilir.
+
 ## Özet
 
 - Satın almadan önce bağlanacak cihaz sayısını, yerleşimi, bağlantı yöntemini, güç kaynağını, kablo düzenini ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra cihazları bağlayın; bağlantının gerçekleşip gerçekleşmediğini ve yerine sığıp sığmadığını kontrol edin
 - Bağlanmıyorsa bağlantı yöntemini gözden geçirin
-
-İlgili makaleler: [Satın almadan önce mesh Wi-Fi: yerleşimin ve bağlanacak cihazların kontrolü](/sns-affiliate-loop/tr/2026/12/11/mesh-wifi-checklist/), [Kullanmadan önce sabit IP ve özel VPN: ev ağınıza uzaktan erişim](/sns-affiliate-loop/tr/2026/12/11/fixed-ip-vpn-checklist/), Uzaktan çalışma için VPN kullanımı: bağlanmadan önce kontrol adımları
 
 ## Kaynaklar
 

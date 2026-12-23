@@ -34,7 +34,7 @@ Per l'archiviazione cloud verifica non solo la crittografia al salvataggio ma an
 
 ### 5. Quando si inviano al cliente
 
-Invia il file cifrato via e-mail o cloud e comunica la password con un altro canale, come telefono, chat o SMS. La regola di base è non mettere file e password nella stessa e-mail. Confronta nome, ragione sociale e indirizzo e-mail del destinatario e imposta una scadenza sul link. Chiedi al destinatario di confermare che l'abbia aperto e di eliminare le copie inutili. La procedura per trattare i dati dei clienti è riassunta nella procedura di verifica per trattare dati dei clienti e dati personali nel lavoro da casa.
+Invia il file cifrato via e-mail o cloud e comunica la password con un altro canale, come telefono, chat o SMS. La regola di base è non mettere file e password nella stessa e-mail. Confronta nome, ragione sociale e indirizzo e-mail del destinatario e imposta una scadenza sul link. Chiedi al destinatario di confermare che l'abbia aperto e di eliminare le copie inutili. La procedura per trattare i dati dei clienti è riassunta nella [procedura di verifica per trattare dati dei clienti e dati personali nel lavoro da casa](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/).
 
 ### 6. Cosa la crittografia non protegge
 
@@ -42,7 +42,7 @@ La crittografia è un meccanismo che rende più difficile leggere un dispositivo
 
 ### 7. Prima di smaltire o vendere
 
-Esegui il backup dei dati necessari, esci dagli account e poi inizializza e smaltisci seguendo la procedura ufficiale del produttore o del sistema operativo. Anche se cifrato, non venderlo così com'è: esegui anche la procedura di cancellazione dei dati. Per il flusso dettagliato consulta lo smaltimento sicuro delle informazioni e la revoca delle condivisioni nel lavoro da casa.
+Esegui il backup dei dati necessari, esci dagli account e poi inizializza e smaltisci seguendo la procedura ufficiale del produttore o del sistema operativo. Anche se cifrato, non venderlo così com'è: esegui anche la procedura di cancellazione dei dati. Per il flusso dettagliato consulta lo [smaltimento sicuro delle informazioni e la revoca delle condivisioni nel lavoro da casa](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/).
 
 ## Riepilogo
 

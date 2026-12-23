@@ -5,7 +5,7 @@ description: "Cara menghasilkan dari pekerjaan penerjemahan di rumah dengan mema
 category: learn
 translation_key: foreigner-remote-translator
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60717.svg
+image: /assets/img/post-60725.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20translator&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

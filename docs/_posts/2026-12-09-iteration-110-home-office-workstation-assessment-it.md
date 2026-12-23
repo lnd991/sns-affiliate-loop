@@ -37,7 +37,7 @@ L'ambiente di lavoro non è qualcosa che si sistema una volta e basta. Quando ca
 - Non si digita a lungo con i polsi sollevati?
 - I cavi non si aggrovigliano sotto i piedi?
 
-Il modo d'uso del poggiapolsi lo trovi nell'articolo sul poggiapolsi, e la posizione del monitor anche nell'articolo sul braccio per monitor.
+Il modo d'uso del poggiapolsi lo trovi nell'[articolo sul poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/), e la posizione del monitor anche nell'[articolo sul braccio per monitor](/sns-affiliate-loop/it/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Frequenza dei controlli
 

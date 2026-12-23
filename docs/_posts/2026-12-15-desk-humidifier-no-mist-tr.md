@@ -70,7 +70,7 @@ Cihazın çevresine kâğıtlar veya ufak eşyalar yaslanırsa buhar çıkışı
 - Filtrenin ve hava çıkışının kiri, modele göre bakım adımlarına uyarak temizlenir
 - Düzelmediğinde zorla sökmeyin, model numarasını not edip üreticiye danışın
 
-Ayrıca evden çalışmanın çalışma ortamının genel tasarımı ile [masa üstü düzenlemesini gözden geçirme](/sns-affiliate-loop/tr/2026/12/15/desk-top-layout/) yazıları da yararlı olur.
+Ayrıca [evden çalışmanın çalışma ortamının genel tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/) ile [masa üstü düzenlemesini gözden geçirme](/sns-affiliate-loop/tr/2026/12/15/desk-top-layout/) yazıları da yararlı olur.
 
 Birlikte okunabilecekler: Nemlendiricinin su deposundaki kaygan tabakanın önleminin kontrolü — su değişimi ve kılavuzdaki gibi bakımdan görmek
 

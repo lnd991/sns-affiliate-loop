@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika isi yang ingin dihafal dibagi ke kartu, Anda bisa meninjaunya di sela-sela waktu. Namun, jika satu kartu dijejali beberapa pertanyaan, atau jawabannya ditulis terlalu panjang, kartu itu bukan lagi latihan mengingat, melainkan sekadar kartu untuk dibaca ulang. Sebelum mulai membuat, jika Anda merapikan apa yang ditulis pada kartu kertas dalam pemeriksaan sebelum mulai memakai kartu kosakata, dan menentukan tempat penyimpanan dalam [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), usaha membuat ulang nanti berkurang. Untuk interval pengulangan, rujuk daftar periksa pengulangan berjeda dan pertimbangkan bersama jumlah kartu yang dibuat.
+Jika isi yang ingin dihafal dibagi ke kartu, Anda bisa meninjaunya di sela-sela waktu. Namun, jika satu kartu dijejali beberapa pertanyaan, atau jawabannya ditulis terlalu panjang, kartu itu bukan lagi latihan mengingat, melainkan sekadar kartu untuk dibaca ulang. Sebelum mulai membuat, jika Anda merapikan apa yang ditulis pada kartu kertas dalam [pemeriksaan sebelum mulai memakai kartu kosakata](/sns-affiliate-loop/id/2026/12/11/flashcard-checklist/), dan menentukan tempat penyimpanan dalam [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), usaha membuat ulang nanti berkurang. Untuk interval pengulangan, rujuk [daftar periksa pengulangan berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/) dan pertimbangkan bersama jumlah kartu yang dibuat.
 
 ## Item pemeriksaan sebelum mulai
 

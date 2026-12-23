@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si cercano parole per lo studio o il lavoro, può capitare di valutare l'introduzione di un dizionario elettronico. Prima di scegliere è importante verificare l'ambito delle parole da cercare e il posto in cui tenerlo. Per come procedere nello studio puoi consultare anche l'articolo sulle abitudini di studio per il lavoro da casa e il lavoro secondario, e per preparare l'ambiente in cui appoggiarlo i [controlli prima dell'acquisto di un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si cercano parole per lo studio o il lavoro, può capitare di valutare l'introduzione di un dizionario elettronico. Prima di scegliere è importante verificare l'ambito delle parole da cercare e il posto in cui tenerlo. Per come procedere nello studio puoi consultare anche l'articolo sulle [abitudini di studio per il lavoro da casa e il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/), e per preparare l'ambiente in cui appoggiarlo i [controlli prima dell'acquisto di un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

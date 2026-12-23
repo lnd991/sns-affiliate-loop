@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot%20hammock&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Hammock kaki yang memungkinkan Anda meletakkan kaki saat duduk menjadi pilihan ketika posisi kaki di lantai tidak pas. Namun, banyak model dipasang ke permukaan meja dengan sabuk atau logam, sehingga Anda perlu memastikan apakah bisa dipakai di meja dan kursi Anda sebelum membeli. Jika ingin menata tempat meletakkan kaki terlebih dahulu, lihat [Pemeriksaan sebelum memakai penyangga kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/); pada musim yang dingin, lihat [Pemeriksaan sebelum memakai penghangat kaki](/sns-affiliate-loop/id/2026/12/11/foot-warmer-checklist/); dan untuk pemasangan di bawah permukaan meja secara umum, lihat juga Pemeriksaan sebelum memasang dudukan di bawah meja. Artikel ini berisi iklan afiliasi (tautan produk).
+Hammock kaki yang memungkinkan Anda meletakkan kaki saat duduk menjadi pilihan ketika posisi kaki di lantai tidak pas. Namun, banyak model dipasang ke permukaan meja dengan sabuk atau logam, sehingga Anda perlu memastikan apakah bisa dipakai di meja dan kursi Anda sebelum membeli. Jika ingin menata tempat meletakkan kaki terlebih dahulu, lihat [Pemeriksaan sebelum memakai penyangga kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/); pada musim yang dingin, lihat [Pemeriksaan sebelum memakai penghangat kaki](/sns-affiliate-loop/id/2026/12/11/foot-warmer-checklist/); dan untuk pemasangan di bawah permukaan meja secara umum, lihat juga [Pemeriksaan sebelum memasang dudukan di bawah meja](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

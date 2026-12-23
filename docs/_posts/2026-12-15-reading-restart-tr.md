@@ -41,11 +41,11 @@ Okumanın durma nedeni yalnızca kitabın sıkıcı olması değildir. Toplu zam
 
 Yeniden okunacak kitap yığından yalnızca bir tanesi seçilir. Birkaç kitap paralel yürütülürse hiçbiri yarı yolda kalır. Seçim ölçütü bugünkü işinize ve ilginize yakın, yarıda bırakılsa zararı az olan kitap olsun. İçindekileri açıp en çok okumak istediğiniz bölümü 10 dakika okumak biçimi de uygundur. İlk hedef bitirmek değil "10 dakika kitaba temas etmek" olsun.
 
-Kâğıt kitap uymuyorsa e-kitap ve sesli kitap seçeneklerdir. E-kitapla öğrenmeyi sürdürme yazısında kitap seçimi ve not bırakma düzenlenmiştir. Yolda ya da iş sırasında dinlenebilecek sesli kitapla öğrenme yazısı da yazı okuma zamanının bulunmadığı günlerin yerini tutar.
+Kâğıt kitap uymuyorsa e-kitap ve sesli kitap seçeneklerdir. [E-kitapla öğrenmeyi sürdürme](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/) yazısında kitap seçimi ve not bırakma düzenlenmiştir. Yolda ya da iş sırasında dinlenebilecek [sesli kitapla öğrenme](/sns-affiliate-loop/tr/2026/12/11/audiobook-learning-habit/) yazısı da yazı okuma zamanının bulunmadığı günlerin yerini tutar.
 
 ## Okuma saatini önce belirleyin, yeri sabitleyin
 
-Okuma saati "boş bulunca okurum" değil, önce belirlenir. Sabah kahvesinden sonra, öğle arasının ilk 5 dakikası, uykudan önce kısa süre gibi zaten var olan alışkanlıkların çevresine bağlanırsa başlamak kolaylaşır. Saati belirleyince kitabı o yere koyun, açılmaya kadarki zahmeti azaltın. Öğrenme süresi kaydı tutacaksanız doğruluktan önce sürdürülebilir biçimi öne alın. Öğrenme süresi kaydetme yöntemi yazısında da başlangıç ile bitişi saklayan en küçük kayıt öneriliyor.
+Okuma saati "boş bulunca okurum" değil, önce belirlenir. Sabah kahvesinden sonra, öğle arasının ilk 5 dakikası, uykudan önce kısa süre gibi zaten var olan alışkanlıkların çevresine bağlanırsa başlamak kolaylaşır. Saati belirleyince kitabı o yere koyun, açılmaya kadarki zahmeti azaltın. Öğrenme süresi kaydı tutacaksanız doğruluktan önce sürdürülebilir biçimi öne alın. [Öğrenme süresi kaydetme yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazısında da başlangıç ile bitişi saklayan en küçük kayıt öneriliyor.
 
 | Belirlenecek | Örnek | Amaç |
 | --- | --- | --- |

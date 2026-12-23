@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Bahkan saat membuat draf dengan alat penulisan artikel AI, prosedur pemeriksaan sebelum publikasi tetap harus dilakukan manusia. Khususnya, periksa dasar untuk angka dan nama diri, lalu tinjau apakah ungkapan tampilan dan syarat tidak bertentangan dengan isi sebenarnya. Untuk perencanaan isi yang disampaikan, lihat juga cara menjalankan pemasaran konten; untuk pemeriksaan artikel yang memuat iklan, lihat juga pemeriksaan tampilan, isi, dan kemitraan sebelum memasukkan iklan afiliasi ke dalam artikel. Artikel ini berisi iklan afiliasi (tautan produk).
+Bahkan saat membuat draf dengan alat penulisan artikel AI, prosedur pemeriksaan sebelum publikasi tetap harus dilakukan manusia. Khususnya, periksa dasar untuk angka dan nama diri, lalu tinjau apakah ungkapan tampilan dan syarat tidak bertentangan dengan isi sebenarnya. Untuk perencanaan isi yang disampaikan, lihat juga [cara menjalankan pemasaran konten](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/); untuk pemeriksaan artikel yang memuat iklan, lihat juga [pemeriksaan tampilan, isi, dan kemitraan sebelum memasukkan iklan afiliasi ke dalam artikel](/sns-affiliate-loop/id/2026/12/10/iteration-142-affiliate-advertising-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum publikasi
 

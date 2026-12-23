@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin melindungi sampul buku yang dibawa bepergian, sampul buku membantu mengurangi kerusakan. Kecocokan ukuran buku yang akan disampul dengan dimensi sampul menentukan kemudahan pemasangannya. Untuk cara membaca dengan buku ditegakkan, lihat juga [pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk menandai tempat membaca, lihat juga pemeriksaan sebelum membeli penanda halaman. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat ingin melindungi sampul buku yang dibawa bepergian, sampul buku membantu mengurangi kerusakan. Kecocokan ukuran buku yang akan disampul dengan dimensi sampul menentukan kemudahan pemasangannya. Untuk cara membaca dengan buku ditegakkan, lihat juga [pemeriksaan sebelum membeli penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk menandai tempat membaca, lihat juga [pemeriksaan sebelum membeli penanda halaman](/sns-affiliate-loop/id/2026/12/11/page-marker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

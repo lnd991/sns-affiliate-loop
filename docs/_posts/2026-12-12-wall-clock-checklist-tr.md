@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Duvar saati çalışırken başınızı kaldırınca saati gösterdiği için masa üstünü geniş kullanmak isteyenlere uygundur. Ama asılma yüksekliği veya yönü belirlenmezse ışık yansıyıp okumak zorlaşabilir. Elde saate bakma aracı için masa saati kullanmadan önce kontrol, günün zaman kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. 
+Duvar saati çalışırken başınızı kaldırınca saati gösterdiği için masa üstünü geniş kullanmak isteyenlere uygundur. Ama asılma yüksekliği veya yönü belirlenmezse ışık yansıyıp okumak zorlaşabilir. Elde saate bakma aracı için [masa saati kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-clock-checklist/), günün zaman kurulumu için [evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

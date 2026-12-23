@@ -15,7 +15,7 @@ affiliate_advertiser: "楽天市場"
 
 Memasang panel penyimpanan kecil di samping monitor menambah tempat untuk pena, sticky note, earphone, dan lain-lain, sehingga meja lebih lapang. Namun, kalau ukurannya menutupi layar atau pemasangannya tidak cocok, panel justru mengganggu. Sebelum memakai, tuliskan barang yang ingin diletakkan di monitor dan bentuk monitornya; keputusan akan lebih mudah.
 
-Untuk cara menentukan posisi di sekitar layar, lihat [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/); untuk ketinggian dan penempatan monitor, lihat pemeriksaan sebelum memakai stand monitor; dan untuk pembagian penyimpanan di atas meja, lihat juga [pemeriksaan sebelum memakai baki pengatur meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/).
+Untuk cara menentukan posisi di sekitar layar, lihat [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/); untuk ketinggian dan penempatan monitor, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); dan untuk pembagian penyimpanan di atas meja, lihat juga [pemeriksaan sebelum memakai baki pengatur meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

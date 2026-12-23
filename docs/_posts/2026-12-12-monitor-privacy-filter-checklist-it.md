@@ -36,7 +36,7 @@ Per le dimensioni non guardare solo i pollici diagonali ma anche il rapporto d'a
 
 Dopo aver applicato il filtro verificare che lo schermo sia leggibile di fronte e che i caratteri non sbavino. Se appare scuro, regolare la luminosità del monitor. Verificare anche che in diagonale la persona accanto non riesca a leggere il contenuto. Per i tipi adesivi controllare che non ci siano bolle e che i bordi non si sollevino. Quando lo si toglie, verificare seguendo le istruzioni che non restino segni sullo schermo.
 
-Articoli correlati: Cosa verificare prima di introdurre un filtro pop, [Filtro privacy per monitor](/sns-affiliate-loop/it/2026/12/09/iteration-097-home-office-privacy-filter/).
+Articoli correlati: [Cosa verificare prima di introdurre un filtro pop](/sns-affiliate-loop/it/2026/12/12/pop-filter-checklist/), [Filtro privacy per monitor](/sns-affiliate-loop/it/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Sintesi
 

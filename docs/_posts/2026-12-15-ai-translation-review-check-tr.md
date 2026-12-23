@@ -56,11 +56,11 @@ Gizli bilgi veya kişisel bilgi içeren özgün metni dış hizmete yapıştırm
 ## Özet
 
 - Özgün metni ile çeviriyi cümle birimiyle yan yana koyup yadsıma ile öznenin karşılığını kontrol edin
-- Özel adlar ile iş terimlerinde karşılık tablosu kurup bütün metnde birleştirin
+- Özel adlar ile iş terimlerinde karşılık tablosu kurup bütün metinde birleştirin
 - Rakam, tarih ve birimi özgün metnin tablosuna dönüp karşılaştırın
 - Gizli bilgiyi yapıştırmadan önce ele alınışı kontrol edin; önemli metni birincil kaynakla destekleyin
 
-Taslak aşaması yapay zekâ yazısı kontrol listesine, düzenlendikten sonraki gözden geçirme yapay zekâ yazımında gözden geçirme kontrolüne de faydalı olur.
+Taslak aşaması [yapay zekâ yazısı kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/ai-article-writing-checklist/)ne, düzenlendikten sonraki gözden geçirme yapay zekâ yazımında gözden geçirme kontrolüne de faydalı olur.
 
 ## Kaynaklar
 

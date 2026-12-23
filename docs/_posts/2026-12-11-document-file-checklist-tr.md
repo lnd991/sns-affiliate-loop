@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002DC6T8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri tek bir dosyada bir arada tutup rafa dizmek, ihtiyaç duyduğunuzda bulmayı kolaylaştırır. Belge dosyasında, günlük olarak belge alıp vermenin kolaylığı, bağlayıcı türünün ve belge çıkarma şeklinin size uygun olup olmadığına bağlıdır. Kaç belge saklayacağınızı bildikten sonra, bağlayıcıyı açma-kapama adımlarını ve belgeleri yerleştirme-çıkarma yönünü önceden kontrol edin. İlgili kontroller düz dosya satın alma rehberinde ve [kutulu dosya satın alma rehberinde](/sns-affiliate-loop/tr/2026/12/11/case-file-checklist/) de toplanmıştır. 
+Belgeleri 1 dosyada bir arada tutup rafa dizmek, ihtiyaç duyduğunuzda bulmayı kolaylaştırır. Belge dosyasında, günlük olarak belge alıp vermenin kolaylığı, bağlayıcı türünün ve belge çıkarma şeklinin size uygun olup olmadığına bağlıdır. Kaç belge saklayacağınızı bildikten sonra, bağlayıcıyı açma-kapama adımlarını ve belgeleri yerleştirme-çıkarma yönünü önceden kontrol edin. İlgili kontroller [düz dosya satın alma rehberinde](/sns-affiliate-loop/tr/2026/12/11/flat-file-checklist/) ve [kutulu dosya satın alma rehberinde](/sns-affiliate-loop/tr/2026/12/11/case-file-checklist/) de toplanmıştır.
 
 ## Kullanmadan önce kontrol edilecekler
 

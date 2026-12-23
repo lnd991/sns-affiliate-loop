@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menancapkan kertas atau kartu, Anda mungkin mempertimbangkan untuk memakai paku payung. Sebelum memilih, penting untuk memeriksa benda yang akan ditancapkan dan tempat menancapkannya. Sebagai rujukan terkait, Anda juga dapat melihat [Periksa sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan periksa sebelum memakai catatan tempel. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menancapkan kertas atau kartu, Anda mungkin mempertimbangkan untuk memakai paku payung. Sebelum memilih, penting untuk memeriksa benda yang akan ditancapkan dan tempat menancapkannya. Sebagai rujukan terkait, Anda juga dapat melihat [Periksa sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/) dan [periksa sebelum memakai catatan tempel](/sns-affiliate-loop/id/2026/12/11/sticky-notes-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memakai
 

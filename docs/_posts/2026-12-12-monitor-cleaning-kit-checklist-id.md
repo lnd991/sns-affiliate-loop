@@ -42,7 +42,7 @@ Untuk penyimpanan, dasarnya adalah menghindari sinar matahari langsung dan suhu 
 
 Setelah tiba, coba dulu di tepi yang tidak mencolok. Dalam keadaan daya mati, lap sedikit, finishing dengan kain kering, lalu nyalakan dan lihat apakah ada ketidakrataan, lingkaran, perubahan warna, atau cairan yang menumpuk di tepi. Cuci atau ganti kain bawaan setelah dipakai, dan periksa sisa cairan serta tutupnya rapat. Kalau ada keanehan, konsultasikan sesuai panduan produsen.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai tisu basah untuk monitor.
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai tisu basah untuk monitor](/sns-affiliate-loop/id/2026/12/12/monitor-wipes-checklist/).
 
 ## Ringkasan
 

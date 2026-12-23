@@ -64,9 +64,9 @@ affiliate_advertiser: "Amazon"
 - 연락은 지정된 방법으로 보내고, 발신일과 답장을 저장한다
 - 갱신하지 않을 경우는 조기에, 인수인계와 정산을 포함해 전한다
 
-관련 글로는, 청구서의 발행 전 체크, 재택근무의 청구 실무 확인 글도 참고하세요.
+관련 글로는, [청구서의 발행 전 체크](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/), [재택근무의 청구 실무 확인](/sns-affiliate-loop/ko/2026/12/09/iteration-134-home-office-invoicing/) 글도 참고하세요.
 
-아울러 읽고 싶은 글: 계약서의 날인 전에 확인할 것 — 내용·인지·보관처를 순서대로 본다, 입금 독촉의 전화를 걸기 전에 확인할 것 — 청구서와 입금 상황부터 순서대로 본다
+아울러 읽고 싶은 글: [계약서의 날인 전에 확인할 것 — 내용·인지·보관처를 순서대로 본다](/sns-affiliate-loop/2026/12/15/contract-stamp-check/), [입금 독촉의 전화를 걸기 전에 확인할 것 — 청구서와 입금 상황부터 순서대로 본다](/sns-affiliate-loop/ko/2026/12/15/payment-reminder-call/)
 
 ## 출처
 

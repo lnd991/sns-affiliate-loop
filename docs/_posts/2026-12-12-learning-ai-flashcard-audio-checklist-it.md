@@ -13,7 +13,7 @@ affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2
 affiliate_advertiser: "DMMブックス"
 ---
 
-La sintesi vocale crea una lettura naturale semplicemente passandole un testo. Tuttavia, se leggi così come sono i caratteri di una tabella, i simboli o le formule vengono letti in modo diverso dall'intenzione, o troppo velocemente per capire, o al momento del riascolto gli indizi sono scomparsi. Se prima riprendi le basi di registrazione e riascolto con «controlli prima di creare flashcard con audio» e come conservare gli indizi per il riascolto con «controlli prima di imparare con note audio», diventa chiaro l'ambito da affidare all'AI. Anche «cosa verificare prima di usare un assistente AI per lo studio» è utile per l'uso complessivo.
+La sintesi vocale crea una lettura naturale semplicemente passandole un testo. Tuttavia, se leggi così come sono i caratteri di una tabella, i simboli o le formule vengono letti in modo diverso dall'intenzione, o troppo velocemente per capire, o al momento del riascolto gli indizi sono scomparsi. Se prima riprendi le basi di registrazione e riascolto con [controlli prima di creare flashcard con audio](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-audio-checklist/) e come conservare gli indizi per il riascolto con [controlli prima di imparare con note audio](/sns-affiliate-loop/it/2026/12/12/learning-audio-notes-checklist/), diventa chiaro l'ambito da affidare all'AI. Anche [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'uso complessivo.
 
 ## Voci da verificare
 

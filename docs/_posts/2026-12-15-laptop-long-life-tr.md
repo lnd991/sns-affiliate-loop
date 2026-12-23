@@ -44,7 +44,7 @@ Alt ve yan yüzlerdeki hava giriş ve çıkış deliklerini kapatmamak da öneml
 
 AC adaptörünü bütün gün takılı tutup %100'de tutmak, yüksek dolulukta geçen süreyi uzatır. Şarj üst sınırı ya da pil koruma modu bulunan modellerde kılavuza bakıp bu özellikten yararlanın. Apple da şarj alışkanlığına uygun olarak tam şarjı geciktiren özelliği tanıtır.
 
-Uzun süre saklarken %50 civarına şarj edip kapatın ve nemsiz, 32°C ve altındaki serin bir yere koyun. 6 aydan uzun saklayacaksanız 6 ayda bir %50'ye şarj edin. Şarj sırasında ya da kullanım sırasında anormal ısı hissederseniz kapatın ve şarjı durdurun. Şişme olduğunda alınacak karşılık pil şiştiğinde yazısında toplandı.
+Uzun süre saklarken %50 civarına şarj edip kapatın ve nemsiz, 32°C ve altındaki serin bir yere koyun. 6 aydan uzun saklayacaksanız 6 ayda bir %50'ye şarj edin. Şarj sırasında ya da kullanım sırasında anormal ısı hissederseniz kapatın ve şarjı durdurun. Şişme olduğunda alınacak karşılık [pil şiştiğinde](/sns-affiliate-loop/tr/2026/12/15/laptop-battery-swelling/) yazısında toplandı.
 
 ## Pilin durumunu sayılarla kontrol edin
 
@@ -56,7 +56,7 @@ Windows'ta `powercfg /batteryreport` komutunu çalıştırdığınızda pil kull
 
 ## Tozu ve çevreyi temizleyin
 
-Hava giriş ve çıkış deliklerinde toz birikince ısı içeride kalır. Gücü kestikten sonra yumuşak bir fırçayla yüzeydeki tozu hafifçe alın. İçini sökerek temizlemek garanti ve elektrik çarpması riski taşıdığından üreticinin yönergelerine uyun. Günlük bakım için evden çalışmada PC bakımı yazısı da yararlı olur.
+Hava giriş ve çıkış deliklerinde toz birikince ısı içeride kalır. Gücü kestikten sonra yumuşak bir fırçayla yüzeydeki tozu hafifçe alın. İçini sökerek temizlemek garanti ve elektrik çarpması riski taşıdığından üreticinin yönergelerine uyun. Günlük bakım için [evden çalışmada PC bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-100-home-office-pc-maintenance/) yazısı da yararlı olur.
 
 ## Özet
 
@@ -65,7 +65,7 @@ Hava giriş ve çıkış deliklerinde toz birikince ısı içeride kalır. Güc�
 - `powercfg /batteryreport` ve `/energy` ile durumu kontrol edin
 - Şişme ya da anormal ısı varsa kullanımı durdurup üreticiye danışın
 
-Birlikte okunabilecekler: [Taşınabilir pili uzun süre kullanmak — ısı, şarj, saklama ve darbeyi gözden geçirmek](/sns-affiliate-loop/tr/2026/12/15/mobile-battery-long-life/), projektörü uzun süre kullanmak — ısı, toz ve kurulum ortamını düzenlemek, çoklu prizi uzun süre kullanmak — ısınma, toz ve kablo yükünü azaltan kontrol alışkanlığı
+Birlikte okunabilecekler: [Taşınabilir pili uzun süre kullanmak — ısı, şarj, saklama ve darbeyi gözden geçirmek](/sns-affiliate-loop/tr/2026/12/15/mobile-battery-long-life/), projektörü uzun süre kullanmak — ısı, toz ve kurulum ortamını düzenlemek, [çoklu prizi uzun süre kullanmak — ısınma, toz ve kablo yükünü azaltan kontrol alışkanlığı](/sns-affiliate-loop/tr/2026/12/15/power-strip-long-life/)
 
 ## Kaynaklar
 

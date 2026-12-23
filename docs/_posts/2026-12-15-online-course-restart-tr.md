@@ -76,7 +76,7 @@ Kamu desteği alan kurslarda bitirme, yardımın koşulu olabilir. Sağlık, Ça
 
 Yeniden başlamanın ilk gününde 10 dakikayla sınırlayıp kursu açın. Bir alt bölüm izlemek, önceki notu okumak, tek alıştırma çözmek, herhangi biri yeterli. Sürdürülecek gibi gelse de zamanında bitirin; ertesi gün açma direnci küçülür.
 
-Her oturumun sonunda sonraki başlangıç konumunu tek satırda bırakın. Kurs adı, izlenen aralık, süre, sonraki başlangıç konumu ve takıldığınız terimleri saklarsanız bir dahaki sefere tereddütsüz dönersiniz. Not düzenini öğrenme notu tutma yöntemi yazısı da yol gösterir.
+Her oturumun sonunda sonraki başlangıç konumunu tek satırda bırakın. Kurs adı, izlenen aralık, süre, sonraki başlangıç konumu ve takıldığınız terimleri saklarsanız bir dahaki sefere tereddütsüz dönersiniz. Not düzenini [öğrenme notu tutma yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-study-note-method/) yazısı da yol gösterir.
 
 ## Özet
 
@@ -85,7 +85,7 @@ Her oturumun sonunda sonraki başlangıç konumunu tek satırda bırakın. Kurs 
 - Takvime kısa sabit dilim girin, süreyi ve bitirme koşulunu kontrol edin
 - İlk günü 10 dakikayla sınırlayın, sonda sonraki başlangıç konumunu bırakın
 
-İlgili okumalar için, [sınavdan yarıda bırakmadan sonra yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/exam-restart/) ile [kursu sonuna kadar bitirme kontrolü](/sns-affiliate-loop/tr/2026/12/15/learn-course-finish-check/) yazılarına da bakabilirsiniz; video düzenlemeye yeniden başlama konusu bu sürümde Türkçe olarak yer almamaktadır.
+İlgili okumalar için, [sınavdan yarıda bırakmadan sonra yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/exam-restart/) ile [kursu sonuna kadar bitirme kontrolü](/sns-affiliate-loop/tr/2026/12/15/learn-course-finish-check/) yazılarına da bakabilirsiniz.
 
 ## Kaynaklar
 

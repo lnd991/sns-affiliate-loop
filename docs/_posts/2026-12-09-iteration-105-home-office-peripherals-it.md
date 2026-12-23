@@ -38,7 +38,7 @@ I dispositivi che non si usano si spostano in un cassetto o in un altro luogo di
 - Tenere il più possibile separati i cavi di alimentazione e quelli dati
 - Raccogliere senza stringere i cavi in eccesso e fissarli
 
-Per i dettagli sul cablaggio consulta anche l'articolo sull'organizzazione dei cavi, e per i controlli sull'alimentazione l'articolo su alimentazione e prese.
+Per i dettagli sul cablaggio consulta anche [l'articolo sull'organizzazione dei cavi](/sns-affiliate-loop/it/2026/12/09/iteration-085-home-office-cable-management/), e per i controlli sull'alimentazione [l'articolo su alimentazione e prese](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/).
 
 ## Riepilogo
 

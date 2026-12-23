@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Yan iş olarak ürün satıyorsanız online mağaza açmak yalnızca ürün kaydını değil, ödeme, teslimat ve müşteri iletişimine yanıt verme hazırlığını da gerektirir. Açmadan önce kontrol edilecek maddeleri düzenlemek, satış başladıktan sonra sorun yaşanmasını önlemeye yardımcı olur. Alan adı edinmek için yan iş web sitesi alan adı kayıt prosedürüne, sunucu sözleşmesi için yan iş web sitesi kiralık sunucu sözleşmesi ön kontrol prosedürüne de bakabilirsiniz.
+Yan iş olarak ürün satıyorsanız online mağaza açmak yalnızca ürün kaydını değil, ödeme, teslimat ve müşteri iletişimine yanıt verme hazırlığını da gerektirir. Açmadan önce kontrol edilecek maddeleri düzenlemek, satış başladıktan sonra sorun yaşanmasını önlemeye yardımcı olur. Alan adı edinmek için [yan iş web sitesi alan adı kayıt prosedürüne](/sns-affiliate-loop/tr/2026/12/11/domain-registration-checklist/), sunucu sözleşmesi için [yan iş web sitesi kiralık sunucu sözleşmesi ön kontrol prosedürüne](/sns-affiliate-loop/tr/2026/12/11/rental-server-contract-checklist/) de bakabilirsiniz.
 
 ## Açmadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Satışa başladıktan sonra siparişten gönderime kadar akışın gösterildi�
 - Açmadan önce satılacak ürünleri, ürün listelerini, ödeme yöntemini, teslimat yöntemini, mağaza görünümünü ve fiyat koşullarını kontrol edin
 - Açtıktan sonra siparişten gönderime kadar akışın gösterildiği gibi ilerlediğini kontrol edin
 - İletişime yanıt vermeyi ve kişisel bilgilerin saklama kapsamını da gözden geçirin
-
-İlgili makaleler: [Kullanmadan önce telefon yönlendirme — iş aramalarını ele alma ve kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/phone-forwarding-checklist/), [Yan iş web sitesi için kiralık sunucu — sözleşme öncesi kontrol adımları](/sns-affiliate-loop/tr/2026/12/11/rental-server-contract-checklist/)
 
 ## Kaynaklar
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Usare un quaderno sostituendo i fogli mobili rende più semplice riordinare le pagine o riscrivere. Nei fogli mobili il comfort di sfogliazione cambia a seconda che la spaziatura dei fori corrisponda all'anello. Per scegliere un quaderno nel suo insieme, consulta anche i controlli prima di acquistare un quaderno; per la penna con cui scrivere, consulta anche i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
+Usare un quaderno sostituendo i fogli mobili rende più semplice riordinare le pagine o riscrivere. Nei fogli mobili il comfort di sfogliazione cambia a seconda che la spaziatura dei fori corrisponda all'anello. Per scegliere un quaderno nel suo insieme, consulta anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/); per la penna con cui scrivere, consulta anche i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

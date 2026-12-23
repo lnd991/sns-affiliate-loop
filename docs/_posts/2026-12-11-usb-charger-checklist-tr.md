@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Akıllı telefon veya tableti şarj edecekseniz USB-C şarj cihazı kullanımı düşünülebilir. Seçmeden önce şarj edilecek cihazları, gereken kabloyu ve priz konumunu kontrol etmek önemlidir. Dışarı için şarj mobil pil hazırlama öncesi kontrol listesine, bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına da bakabilirsiniz. 
+Akıllı telefon veya tableti şarj edecekseniz USB-C şarj cihazı kullanımı düşünülebilir. Seçmeden önce şarj edilecek cihazları, gereken kabloyu ve priz konumunu kontrol etmek önemlidir. Dışarı için şarj [mobil pil hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/), bağlantı ortamının kontrolü için [USB-C hub hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısına da bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

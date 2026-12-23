@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-stand-checklist/
 ---
 
-Saat ingin memperbaiki postur saat mengetik, stand keyboard bisa dipertimbangkan. Stand dapat memberi sudut atau mengubah ketinggian, tetapi jika tidak cocok dengan ukuran atau berat keyboard yang diletakkan, bisa menjadi penyebab goyangan atau selip. Untuk penopang pergelangan, pemeriksaan sebelum memakai palm rest; untuk sudut, [pemeriksaan sebelum memakai kaki keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-feet-checklist/); untuk bawah meja, [pemeriksaan sebelum memakai baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/) juga bisa menjadi referensi.
+Saat ingin memperbaiki postur saat mengetik, stand keyboard bisa dipertimbangkan. Stand dapat memberi sudut atau mengubah ketinggian, tetapi jika tidak cocok dengan ukuran atau berat keyboard yang diletakkan, bisa menjadi penyebab goyangan atau selip. Untuk penopang pergelangan, [pemeriksaan sebelum memakai palm rest](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/); untuk sudut, [pemeriksaan sebelum memakai kaki keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-feet-checklist/); untuk bawah meja, [pemeriksaan sebelum memakai baki keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/) juga bisa menjadi referensi.
 
 Pertama, ukur lebar, kedalaman, ketebalan, dan berat keyboard Anda. Meski ada keterangan ukuran yang didukung, tambahkan ruang untuk kabel pada ukuran sebenarnya, dan ukur juga kedalaman meja agar lebih tenang.
 
@@ -36,7 +36,7 @@ Untuk ukuran, periksa bukan hanya apakah muat, tetapi juga kedalaman agar tidak 
 
 Setelah tiba, rakit dulu tanpa keyboard dan pastikan tidak goyang. Lalu letakkan keyboard, tekan ringan dan pastikan tidak selip, serta tidak bergetar saat mengetik. Setelah mengubah sudut, pastikan pergelangan tidak terlalu menekuk dan bahu tidak terangkat. Jika tidak cocok, sesuaikan dalam batas manual; jika muncul nyeri atau kesemutan, hentikan penggunaan dan tinjau juga tinggi kursi.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai mounting plate keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-mounting-plate-checklist/), dan pemeriksaan sebelum memakai stand tenting keyboard.
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai mounting plate keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-mounting-plate-checklist/), dan [pemeriksaan sebelum memakai stand tenting keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-tenting-stand-checklist/), serta pemeriksaan sebelum memakai windscreen mikrofon.
 
 ## Ringkasan
 

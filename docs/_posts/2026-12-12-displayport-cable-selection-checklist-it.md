@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si collega un monitor esterno, DisplayPort è un connettore che si vede spesso sia sul PC sia sul monitor. Anche se la forma è uguale, il contenuto non è necessariamente lo stesso: con uno standard vecchio può capitare di non poter scegliere la risoluzione o la frequenza di aggiornamento desiderate. Per i connettori consulta anche i controlli prima di scegliere le porte di connessione del monitor, per il monitor in sé i controlli prima di scegliere un monitor esterno, e per HDMI i controlli prima di introdurre un [cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/).
+Quando si collega un monitor esterno, DisplayPort è un connettore che si vede spesso sia sul PC sia sul monitor. Anche se la forma è uguale, il contenuto non è necessariamente lo stesso: con uno standard vecchio può capitare di non poter scegliere la risoluzione o la frequenza di aggiornamento desiderate. Per i connettori consulta anche i [controlli prima di scegliere le porte di connessione del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-port-selection-checklist/), per il monitor in sé i [controlli prima di scegliere un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/), e per HDMI i controlli prima di introdurre un [cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/).
 
 Standard e larghezza di banda non dipendono solo dal numero della generazione. Esistono generazioni come 1.2, 1.4, 2.0 e 2.1: più recente è la generazione, maggiore è la larghezza di banda, ma quella effettivamente utilizzabile è limitata al valore più basso tra PC, monitor e cavo. Annota in modo concreto risoluzione e frequenza di aggiornamento, ad esempio «4K a 60 Hz con HDR», e verifica che rientrino nella larghezza di banda necessaria.
 
@@ -39,7 +39,7 @@ Prima di comprare, confronta le specifiche di PC e monitor con il cavo che hai g
 
 Alla consegna, imposta il selettore di ingresso del monitor su DisplayPort e, dopo aver verificato l'alimentazione di entrambi, inserisci il cavo. Quando appare l'immagine, apri nelle impostazioni del sistema operativo la voce risoluzione e frequenza di aggiornamento e controlla se i valori desiderati sono selezionabili. Se non lo sono, isola il problema cambiando cavo o porta. Per i connettori con fermo a scatto, premi il fermo prima di estrarre e verifica anche che il cavo non faccia sfarfallare l'immagine muovendolo.
 
-Tra gli articoli correlati puoi consultare anche i controlli prima di scegliere un cavo da USB-C a DisplayPort e i controlli prima di scegliere un cavo da USB-C a Mini DisplayPort.
+Tra gli articoli correlati puoi consultare anche i [controlli prima di scegliere un cavo da USB-C a DisplayPort](/sns-affiliate-loop/2026/12/12/usb-c-to-displayport-cable-checklist/) e i [controlli prima di scegliere un cavo da USB-C a Mini DisplayPort](/sns-affiliate-loop/2026/12/12/usb-c-to-mini-dp-cable-checklist/).
 
 ## Riepilogo
 

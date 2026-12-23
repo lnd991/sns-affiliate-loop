@@ -17,7 +17,7 @@ Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari li
 
 ## Menciptakan lingkungan untuk berkonsentrasi
 
-- **Meminimalkan isi meja**: Letakkan hanya barang yang digunakan pada saat yang sama di meja, dan simpan sisanya (lihat juga [penataan periferal dan cara memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/) dan aksesori ergonomis). Semakin sedikit barang di atas meja, semakin lingkungan tidak membuat perhatian menjadi sembarangan.
+- **Meminimalkan isi meja**: Letakkan hanya barang yang digunakan pada saat yang sama di meja, dan simpan sisanya (lihat juga [penataan periferal dan cara memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/) dan [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Semakin sedikit barang di atas meja, semakin lingkungan tidak membuat perhatian menjadi sembarangan.
 - **Memisahkan notifikasi**: Pada rentang waktu fokus, blokir notifikasi untuk sementara dan pastikan waktu yang dikhususkan untuk pekerjaan fokus. Tata jenis dan frekuensi notifikasi.
 - **Pemisahan secara visual**: Dengan memisahkan lingkungan kerja dan lingkungan pribadi secara visual, peralihan ke fokus menjadi lancar (lihat juga [keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
@@ -46,6 +46,8 @@ Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari li
 - Blokir waktu fokus, dan mulai berkonsentrasi setelah memeriksa lingkungan
 - Hindari multitugas, dan dukung konsentrasi dengan pembagian fase
 - Tingkatkan konsentrasi secara berkelanjutan melalui istirahat dan refleksi setelah berkonsentrasi
+
+Langkah memilih aplikasi pengatur waktu dan pemblokir juga dapat diperiksa di [cara memilih aplikasi yang menjaga konsentrasi](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/).
 
 Artikel terkait: [Menangani klien saat bekerja dari rumah — komunikasi dan catatan yang menjaga kepercayaan](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/), [Desain menyeluruh lingkungan kerja saat bekerja dari rumah — tempat yang menyeimbangkan fokus dan kreativitas](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/), [Produktivitas dan kualitas kerja dari rumah — merancang pekerjaan agar menghasilkan](/sns-affiliate-loop/id/2026/12/09/iteration-123-home-office-productivity/)
 

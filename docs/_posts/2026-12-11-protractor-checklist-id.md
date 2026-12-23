@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pada busur derajat, pusat diselaraskan dengan titik sudut yang ingin diukur, dan cara membacanya berbeda tergantung sisi mana yang berimpit dengan skala 0 derajat. Pertama, tentukan cakupan sudut yang diukur, lalu tuliskan pada gambar apakah setengah lingkaran atau lingkaran penuh, dan skala dalam atau luar yang digunakan, agar tidak bingung. Untuk alat menarik garis lurus, lihat juga pemeriksaan sebelum membeli penggaris; untuk kertas menggambar sketsa, lihat juga [pemeriksaan sebelum membeli kertas grafik](/sns-affiliate-loop/id/2026/12/11/graph-paper-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Pada busur derajat, pusat diselaraskan dengan titik sudut yang ingin diukur, dan cara membacanya berbeda tergantung sisi mana yang berimpit dengan skala 0 derajat. Pertama, tentukan cakupan sudut yang diukur, lalu tuliskan pada gambar apakah setengah lingkaran atau lingkaran penuh, dan skala dalam atau luar yang digunakan, agar tidak bingung. Untuk alat menarik garis lurus, lihat juga [pemeriksaan sebelum membeli penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/); untuk kertas menggambar sketsa, lihat juga [pemeriksaan sebelum membeli kertas grafik](/sns-affiliate-loop/id/2026/12/11/graph-paper-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

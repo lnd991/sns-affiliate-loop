@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Defteri açık tutarken yazarken altında sert bir yüzey olduğunda kalem basıncı daha iyi aktarılır. Yazı altlığı, yazılacak kâğıdın boyutu ve sertliğiyle uyumuna göre yazma hissini değiştirir. Kâğıt seçimi için defter kullanmadan önce kontrol, yazı gereçleri için tükenmez kalem kullanmadan önce kontrol yazılarına da bakabilirsiniz. 
+Defteri açık tutarken yazarken altında sert bir yüzey olduğunda kalem basıncı daha iyi aktarılır. Yazı altlığı, yazılacak kâğıdın boyutu ve sertliğiyle uyumuna göre yazma hissini değiştirir. Kâğıt seçimi için [defter kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), yazı gereçleri için [tükenmez kalem kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

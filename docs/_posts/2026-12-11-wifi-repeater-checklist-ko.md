@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-집이나 직장에서 무선 통신의 범위를 다시 살펴보려는 경우 Wi-Fi 중계기 도입을 검토하게 됩니다. 고르기 전에 놓을 장소와 연결할 기기를 확인해두는 것이 중요합니다. 함께 메시 Wi-Fi 도입 전 확인 글과 모바일 Wi-Fi 라우터 도입 전 확인 글도 참고하세요.
+집이나 직장에서 무선 통신의 범위를 다시 살펴보려는 경우 Wi-Fi 중계기 도입을 검토하게 됩니다. 고르기 전에 놓을 장소와 연결할 기기를 확인해두는 것이 중요합니다. 함께 [메시 Wi-Fi 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/mesh-wifi-checklist/) 글과 [모바일 Wi-Fi 라우터 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/mobile-wifi-router-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

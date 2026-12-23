@@ -23,8 +23,8 @@ Saat mengerjakan pekerjaan sampingan dari rumah, sistem invoice dan perlakuan bi
 
 ## Perlakuan biaya
 
-- **Pencatatan biaya**: Catat biaya secara akurat dan lakukan perlakuan pajak yang tepat (lihat juga "Pencatatan biaya dan prosedur penagihan untuk freelancer").
-- **Rencana keuangan dan biaya**: Padukan rencana keuangan (lihat juga "Pengelolaan arus kas dan rencana keuangan untuk pekerjaan sampingan") dengan biaya untuk mengelola arus kas.
+- **Pencatatan biaya**: Catat biaya secara akurat dan lakukan perlakuan pajak yang tepat (lihat juga [pencatatan biaya dan prosedur penagihan untuk freelancer](/sns-affiliate-loop/id/2026/12/09/iteration-115-home-office-freelance-business/)).
+- **Rencana keuangan dan biaya**: Padukan rencana keuangan (lihat juga [pengelolaan arus kas dan rencana keuangan untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-120-home-office-finance/)) dengan biaya untuk mengelola arus kas.
 
 ## Bekerja dari rumah dan sistem invoice
 

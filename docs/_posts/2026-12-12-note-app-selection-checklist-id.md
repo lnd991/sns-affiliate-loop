@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Banyak aplikasi catatan bisa dicoba gratis, dan baru setelah mulai dipakai Anda sadar bahwa catatan tidak bisa dibuka di perangkat lain atau tidak bisa diekspor. Jika Anda menentukan lebih dulu apa yang ingin disimpan (catatan kuliah, catatan bacaan, risalah rapat kerja, dan sebagainya), kriteria pemilihan tidak goyah. Untuk aturan mencatat, lihat pemeriksaan sebelum mencatat saat belajar online; untuk pembagian dengan buku catatan kertas, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk cara mengulang hafalan, lihat juga [pemeriksaan sebelum memakai kartu kata](/sns-affiliate-loop/id/2026/12/11/flashcard-checklist/).
+Banyak aplikasi catatan bisa dicoba gratis, dan baru setelah mulai dipakai Anda sadar bahwa catatan tidak bisa dibuka di perangkat lain atau tidak bisa diekspor. Jika Anda menentukan lebih dulu apa yang ingin disimpan (catatan kuliah, catatan bacaan, risalah rapat kerja, dan sebagainya), kriteria pemilihan tidak goyah. Untuk aturan mencatat, lihat [pemeriksaan sebelum mencatat saat belajar online](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); untuk pembagian dengan buku catatan kertas, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk cara mengulang hafalan, lihat juga [pemeriksaan sebelum memakai kartu kata](/sns-affiliate-loop/id/2026/12/11/flashcard-checklist/).
 
 ## Item yang diperiksa sebelum memakai
 

@@ -23,14 +23,14 @@ Nel lavoro da casa, sia come telelavoro sia come attività secondaria, usare str
 
 ## Come usare gli strumenti per il lavoro a distanza
 
-- **Collaborazione**: usare strumenti adatti alla collaborazione con il team (vedi anche [Strumenti di comunicazione per il lavoro da casa — come sceglierli in base allo scopo](/sns-affiliate-loop/it/2026/12/09/iteration-109-home-office-communication-tools/).
+- **Collaborazione**: usare strumenti adatti alla collaborazione con il team (vedi anche [Strumenti di comunicazione per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-109-home-office-communication-tools/)).
 - **Condivisione dei file**: integrare la condivisione dei file e la gestione dei documenti per rendere più fluido il flusso delle informazioni.
-- **Gestione dei progetti**: usare strumenti di gestione dei progetti per rendere visibili attività e avanzamento (vedi anche la gestione del tempo nel lavoro da casa).
+- **Gestione dei progetti**: usare strumenti di gestione dei progetti per rendere visibili attività e avanzamento (vedi anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integrazione dell'ambiente domestico con gli strumenti
 
-- **Ambiente domestico e strumenti**: integrare l'ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) con l'uso degli strumenti per aumentare la produttività.
-- **Gestione del tempo e strumenti**: integrare la gestione del tempo (vedi anche la gestione del tempo nel lavoro da casa) con l'uso degli strumenti per aumentare la produttività.
+- **Ambiente domestico e strumenti**: integrare l'ambiente di lavoro da casa (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) con l'uso degli strumenti per aumentare la produttività.
+- **Gestione del tempo e strumenti**: integrare la gestione del tempo (vedi anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)) con l'uso degli strumenti per aumentare la produttività.
 
 ## Riepilogo
 

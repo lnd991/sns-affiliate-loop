@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando i caratteri sullo schermo sono piccoli e difficili da leggere, una lente d'ingrandimento per monitor può essere una soluzione. È uno strumento che, ponendo una lente davanti allo schermo, mostra il contenuto più grande, ma più si aumenta l'ingrandimento più si restringe l'area visibile. Sceglierla dopo aver annotato misure e tipo di lavoro è più sicuro. Per la posizione dello schermo si consulti anche Controlli prima di regolare l'altezza del monitor, per i riflessi Controlli prima di introdurre un paraluce per monitor, per il supporto Controlli prima di introdurre un supporto per monitor. 
+Quando i caratteri sullo schermo sono piccoli e difficili da leggere, una lente d'ingrandimento per monitor può essere una soluzione. È uno strumento che, ponendo una lente davanti allo schermo, mostra il contenuto più grande, ma più si aumenta l'ingrandimento più si restringe l'area visibile. Sceglierla dopo aver annotato misure e tipo di lavoro è più sicuro. Per la posizione dello schermo si consulti anche [Controlli prima di regolare l'altezza del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-height-adjustment-checklist/), per i riflessi [Controlli prima di introdurre un paraluce per monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-sun-shade-checklist/), per il supporto [Controlli prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/).
 
 ## Punti da controllare prima dell'acquisto
 

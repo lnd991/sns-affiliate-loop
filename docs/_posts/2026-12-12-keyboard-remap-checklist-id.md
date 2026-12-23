@@ -45,7 +45,7 @@ Tombol yang sama bisa berbeda makna menurut aplikasi. PowerToys dapat memetakan 
 
 Buat daftar kombinasi yang sering dipakai sebelum dan sesudah perubahan. Misalnya salin, tempel, urungkan, simpan, ganti jendela, ganti bahasa input, dan hidup/matikan IME. Di Windows, Ctrl+Space untuk IME bahasa Mandarin, Windows+garis miring untuk konversi ulang, Windows+Space untuk ganti bahasa input. Jika tombol modifier dipindah, kombinasi tersebut bisa jadi sulit ditekan.
 
-Selain itu, kombinasi yang dicadangkan OS seperti Windows+L dan Ctrl+Alt+Del serta tombol Fn tidak dapat dipetakan ulang. Di game, pemetaan ulang kadang tidak berfungsi, dan dokumentasi resminya pun tidak menyarankan penggunaannya. Untuk merapikan operasi yang sering dipakai, cara menghafal pintasan keyboard juga bisa menjadi referensi.
+Selain itu, kombinasi yang dicadangkan OS seperti Windows+L dan Ctrl+Alt+Del serta tombol Fn tidak dapat dipetakan ulang. Di game, pemetaan ulang kadang tidak berfungsi, dan dokumentasi resminya pun tidak menyarankan penggunaannya. Untuk merapikan operasi yang sering dipakai, [cara menghafal pintasan keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-shortcut-learning/) juga bisa menjadi referensi.
 
 ## 7. Pada layout Jepang, periksa dulu tombol IME
 

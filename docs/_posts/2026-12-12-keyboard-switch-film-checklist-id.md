@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-switch-film-checklist/
 ---
 
-Switch film adalah lembaran tipis yang disisipkan antara casing atas dan bawah key switch. Dipakai untuk mengurangi goyangan antar casing atau mengubah karakter bunyi ketik. Meski komponennya kecil, jika ketebalan atau posisi lubang tidak cocok, casing tidak menutup atau kaki switch bergeser. Pahami dulu dasar-dasar switch di pemeriksaan cara memilih switch keyboard, dan untuk kombinasi dengan pelumasan, [pemeriksaan sebelum memakai kit pelumas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-lubricant-kit-checklist/) juga bisa menjadi referensi. Di sini kami bahas 6 poin yang sebaiknya dituliskan sebelum membeli film.
+Switch film adalah lembaran tipis yang disisipkan antara casing atas dan bawah key switch. Dipakai untuk mengurangi goyangan antar casing atau mengubah karakter bunyi ketik. Meski komponennya kecil, jika ketebalan atau posisi lubang tidak cocok, casing tidak menutup atau kaki switch bergeser. Pahami dulu dasar-dasar switch di [pemeriksaan cara memilih switch keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-selection-checklist/), dan untuk kombinasi dengan pelumasan, [pemeriksaan sebelum memakai kit pelumas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-lubricant-kit-checklist/) juga bisa menjadi referensi. Di sini kami bahas 6 poin yang sebaiknya dituliskan sebelum membeli film.
 
 ## Poin pemeriksaan sebelum pemakaian
 

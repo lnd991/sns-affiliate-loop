@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan lingkungan agar ponsel cerdas dapat diisi daya hanya dengan meletakkannya, penting untuk memeriksa perangkat yang didukung dan tempat meletakkannya. Sebelum memasangnya, periksa perangkat yang akan diisi daya dan cara mengambil daya. Untuk pengisian daya dengan kabel, lihat juga panduan pengisi daya USB-C; untuk pengisian daya saat bepergian, lihat juga panduan baterai portabel. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyiapkan lingkungan agar ponsel cerdas dapat diisi daya hanya dengan meletakkannya, penting untuk memeriksa perangkat yang didukung dan tempat meletakkannya. Sebelum memasangnya, periksa perangkat yang akan diisi daya dan cara mengambil daya. Untuk pengisian daya dengan kabel, lihat juga [Pemeriksaan sebelum memakai pengisi daya USB-C](/sns-affiliate-loop/id/2026/12/11/usb-charger-checklist/); untuk pengisian daya saat bepergian, lihat juga [Pemeriksaan sebelum memakai baterai portabel](/sns-affiliate-loop/id/2026/12/11/mobile-battery-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

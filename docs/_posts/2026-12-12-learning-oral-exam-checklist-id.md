@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Pada ujian lisan atau ujian format wawancara, hasilnya tidak ditentukan hanya oleh jumlah pengetahuan, tetapi juga oleh cara menyusun jawaban setelah mendengar pertanyaan. Jika cakupan persiapan ditentukan sebelum berlatih, poin yang perlu ditinjau saat latihan bisa dipersempit. Untuk struktur pembicaraan, lihat Pemeriksaan sebelum mempersiapkan presentasi; untuk latihan menjelaskan, lihat Hal yang perlu diperiksa sebelum memulai belajar dengan metode Feynman; jika daring, lihat juga Persiapan lingkungan wawancara daring.
+Pada ujian lisan atau ujian format wawancara, hasilnya tidak ditentukan hanya oleh jumlah pengetahuan, tetapi juga oleh cara menyusun jawaban setelah mendengar pertanyaan. Jika cakupan persiapan ditentukan sebelum berlatih, poin yang perlu ditinjau saat latihan bisa dipersempit. Untuk struktur pembicaraan, lihat Pemeriksaan sebelum mempersiapkan presentasi; untuk latihan menjelaskan, lihat [Hal yang perlu diperiksa sebelum memulai belajar dengan metode Feynman](/sns-affiliate-loop/id/2026/12/12/learning-feynman-technique-checklist/); jika daring, lihat juga [Persiapan lingkungan wawancara daring](/sns-affiliate-loop/id/2026/12/12/online-interview-preparation/).
 
 Inti persiapannya bukan menyampaikan hafalan hingga selesai, tetapi menunjukkan pemahaman Anda atas pertanyaan dengan urutan yang jelas. Menentukan item berikut lebih dulu akan memudahkan mencatat kelemahan.
 

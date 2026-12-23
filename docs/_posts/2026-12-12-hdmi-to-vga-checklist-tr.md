@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=HDMI-VGA%E5%A4%89%E6%8F%9B%E3%82%A
 affiliate_advertiser: "Amazon"
 ---
 
-HDMI ucu olan dizüstü veya masaüstü bilgisayardan yalnızca VGA ucu olan eski monitöre veya projektöre görüntü çıkarmak istediğinizde HDMI→VGA dönüştürücü adaptör kullanılır. HDMI görüntü ve sesi dijital olarak iletirken VGA yalnızca görüntüyü analog olarak iletir; bu yüzden yalnızca şekli değiştiren bir kablo değil, dönüşüm çipine sahip bir adaptör gerekir. Ters yönlü ürünle farkı satın almadan önce VGA→HDMI dönüştürücü adaptör seçimi yazısında, monitör tarafındaki ucun tanınması satın almadan önce monitör bağlantı ucunun seçimi yazısında ele alınmıştır. HDMI tarafındaki kabloyu [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında inceleyebilirsiniz.
+HDMI ucu olan dizüstü veya masaüstü bilgisayardan yalnızca VGA ucu olan eski monitöre veya projektöre görüntü çıkarmak istediğinizde HDMI→VGA dönüştürücü adaptör kullanılır. HDMI görüntü ve sesi dijital olarak iletirken VGA yalnızca görüntüyü analog olarak iletir; bu yüzden yalnızca şekli değiştiren bir kablo değil, dönüşüm çipine sahip bir adaptör gerekir. Ters yönlü ürünle farkı [satın almadan önce VGA→HDMI dönüştürücü adaptör seçimi](/sns-affiliate-loop/tr/2026/12/12/vga-to-hdmi-adapter-checklist/) yazısında, monitör tarafındaki ucun tanınması [satın almadan önce monitör bağlantı ucunun seçimi](/sns-affiliate-loop/tr/2026/12/12/monitor-port-selection-checklist/) yazısında ele alınmıştır. HDMI tarafındaki kabloyu [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında inceleyebilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri
 

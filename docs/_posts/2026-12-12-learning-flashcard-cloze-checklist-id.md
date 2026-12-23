@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Kartu isian rumpang adalah latihan mengingat kata dari konteks sebelum dan sesudahnya, dengan sebagian kalimat pendek dibuat rumpang. Berbeda dengan kartu depan-belakang yang hanya menanyakan istilah, kartu ini mudah menghafal cara pemakaian dalam kalimat; di sisi lain, jika cara membuat rumpang salah, jawaban bisa diketahui hanya dari konteksnya, atau petunjuk terlalu sedikit sehingga tidak bisa dijawab. Sebelum mulai membuat, kuasai prinsip satu kartu satu pertanyaan dalam item pemeriksaan sebelum mulai membuat flashcard, dan tentukan interval pengulangan dalam hal yang perlu diperiksa sebelum memulai pengulangan ala kuis, agar usaha membuat ulang nanti berkurang.
+Kartu isian rumpang adalah latihan mengingat kata dari konteks sebelum dan sesudahnya, dengan sebagian kalimat pendek dibuat rumpang. Berbeda dengan kartu depan-belakang yang hanya menanyakan istilah, kartu ini mudah menghafal cara pemakaian dalam kalimat; di sisi lain, jika cara membuat rumpang salah, jawaban bisa diketahui hanya dari konteksnya, atau petunjuk terlalu sedikit sehingga tidak bisa dijawab. Sebelum mulai membuat, kuasai prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), dan tentukan interval pengulangan dalam [hal yang perlu diperiksa sebelum memulai pengulangan ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/), agar usaha membuat ulang nanti berkurang.
 
 ## Item pemeriksaan sebelum mulai
 

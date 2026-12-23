@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando braccia o polsi urtano gli angoli della scrivania e fanno male, c'è il metodo di applicare un paraspigoli. Però lo spessore del piano e la curvatura degli angoli variano da scrivania a scrivania: applicandone uno non adatto si solleva, oppure lascia segni quando lo togli. Prima di applicarlo, misura il tuo piano. Se vuoi riordinare la superficie consulta anche i [controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), per come appoggiare i polsi i controlli prima di introdurre un poggiapolsi per tastiera e, se usi il sotto del piano, i controlli prima di introdurre un supporto sotto scrivania. 
+Quando braccia o polsi urtano gli angoli della scrivania e fanno male, c'è il metodo di applicare un paraspigoli. Però lo spessore del piano e la curvatura degli angoli variano da scrivania a scrivania: applicandone uno non adatto si solleva, oppure lascia segni quando lo togli. Prima di applicarlo, misura il tuo piano. Se vuoi riordinare la superficie consulta anche i [controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), per come appoggiare i polsi [i controlli prima di introdurre un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/) e, se usi il sotto del piano, i controlli prima di introdurre un supporto sotto scrivania.
 
 ## Punti da verificare prima dell'introduzione
 

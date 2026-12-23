@@ -43,7 +43,7 @@ Hatırladıklarınızı alıştırmada ya da küçük bir çıktıda bir kez kul
 
 ## Kaydı üç satıra indirin
 
-"Bugün yapılan, anlaşılan, sonraki iş" üç satırına sabitleyin. Uzun yazmak sürmez; takıldığınız terimleri ya da soru numaralarını eklemeniz yeterli. Biçimi gözden geçirme notu sürdürme yöntemi yazısında topladık.
+"Bugün yapılan, anlaşılan, sonraki iş" üç satırına sabitleyin. Uzun yazmak sürmez; takıldığınız terimleri ya da soru numaralarını eklemeniz yeterli. Biçimi [gözden geçirme notu sürdürme yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-review-notes-method/) yazısında topladık.
 
 ## Bir hafta sonra geri okuyun
 
@@ -51,7 +51,7 @@ Katılımın ertesinde haftalık 30 dakikalık dilimi takvime girin; notu yenide
 
 ## Bitirme koşulunu kontrol edin
 
-Bitirme testi ve ödevin var olup olmadığını kursun özet sayfasından doğrulayın. Sağlık, Çalışma ve Refah Bakanlığı'nın eğitim ve öğretim yardımı, belirtilen eğitimler bitince masrafın bir kısmını ödenen bir düzenektir, başvuru Hello Work'te alınır. Hangi kursun kapsam içinde olduğunu Bakanlığın "eğitim kursu arama sisteminden" araştırabilirsiniz; uzman uygulama eğitimlerinde katılım sırasında altı ayda bir, belirli genel ve genel eğitimlerde bitirmeden sonra ödeme yapılır. Yarıda bırakılırsa kapsam dışı kalındığı için zayıf noktaları erken kapatmak bitirmeye de yaklaşır. Bitirmeye kadarki kontrol için kursu sonuna kadar bitirme kontrolü yazısına da bakın.
+Bitirme testi ve ödevin var olup olmadığını kursun özet sayfasından doğrulayın. Sağlık, Çalışma ve Refah Bakanlığı'nın eğitim ve öğretim yardımı, belirtilen eğitimler bitince masrafın bir kısmını ödenen bir düzenektir, başvuru Hello Work'te alınır. Hangi kursun kapsam içinde olduğunu Bakanlığın "eğitim kursu arama sisteminden" araştırabilirsiniz; uzman uygulama eğitimlerinde katılım sırasında altı ayda bir, belirli genel ve genel eğitimlerde bitirmeden sonra ödeme yapılır. Yarıda bırakılırsa kapsam dışı kalındığı için zayıf noktaları erken kapatmak bitirmeye de yaklaşır. Bitirmeye kadarki kontrol için [kursu sonuna kadar bitirme kontrolü](/sns-affiliate-loop/tr/2026/12/15/learn-course-finish-check/) yazısına da bakın.
 
 | Belirti | Sık görülen neden | Düzeltme |
 | --- | --- | --- |
@@ -67,9 +67,9 @@ Bitirme testi ve ödevin var olup olmadığını kursun özet sayfasından doğr
 - Kayıt üç satır, geri okuma gününü takvime önceden girin
 - Bitirme koşulu ile yardım gereksinimlerini resmi sayfadan doğrulayın
 
-Kursu sürdürme düzenini çevrim içi kursu sürdürme ipuçları yazısında topladık.
+Kursu sürdürme düzenini [çevrim içi kursu sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/online-course-keep-going/) yazısında topladık.
 
-İlgili okumalar için, okuma gözden geçirmesi yazısına da bakabilirsiniz.
+İlgili okumalar için, [okuma gözden geçirmesi](/sns-affiliate-loop/tr/2026/12/15/reading-review/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 

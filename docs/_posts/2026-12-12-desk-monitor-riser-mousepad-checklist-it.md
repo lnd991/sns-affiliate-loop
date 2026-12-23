@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Usare lo spazio sotto il rialzo come area per il mouse rende la scrivania più ampia. Tuttavia, se lo spazio in altezza non basta il mouse sbatte contro il lato inferiore del piano, e se la profondità è insufficiente il tappetino sporge. Prima di comprare, annotare le misure reali di tappetino, mouse e monitor che si hanno, e confrontarle con le specifiche della pagina del prodotto. Per decidere l'altezza del rialzo vedere la guida di verifica del rialzo per monitor, per scegliere il tappetino quella della selezione del tappetino per mouse, e per il supporto su cui appoggiare lo schermo quella del supporto per monitor. 
+Usare lo spazio sotto il rialzo come area per il mouse rende la scrivania più ampia. Tuttavia, se lo spazio in altezza non basta il mouse sbatte contro il lato inferiore del piano, e se la profondità è insufficiente il tappetino sporge. Prima di comprare, annotare le misure reali di tappetino, mouse e monitor che si hanno, e confrontarle con le specifiche della pagina del prodotto. Per decidere l'altezza del rialzo vedere [la guida di verifica del rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per scegliere il tappetino [quella della selezione del tappetino per mouse](/sns-affiliate-loop/it/2026/12/12/mousepad-selection-checklist/), e per il supporto su cui appoggiare lo schermo [quella del supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

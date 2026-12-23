@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si vogliono tenere insieme le molle, si può considerare l'acquisto di un portamolle. Prima di scegliere, è importante verificare la gamma di molle da inserire e il luogo di collocazione. Per verifiche correlate, consulta anche Verifica prima di acquistare un astuccio per penne e [Verifica prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
+Quando si vogliono tenere insieme le molle, si può considerare l'acquisto di un portamolle. Prima di scegliere, è importante verificare la gamma di molle da inserire e il luogo di collocazione. Per verifiche correlate, consulta anche [Controlli prima di acquistare un astuccio per penne — strumenti da inserire e luogo di riposizione](/sns-affiliate-loop/it/2026/12/11/pen-case-checklist/) e [Verifica prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 

@@ -17,7 +17,7 @@ Nelle pause del lavoro da casa, gli e-book sono comodi per imparare. Tuttavia, s
 
 ## Come scegliere i libri
 
-Per prima cosa si decide un unico tema direttamente collegato al lavoro attuale. Si guarda l'indice, si verifica che contenga l'ambito che interessa e che la lunghezza sia affrontabile, poi si sceglie. Separando il periodo in cui si leggono molti titoli di tendenza dal periodo in cui si legge per risolvere un singolo problema pratico, è più difficile perdersi nella scelta. Per la pianificazione dello studio in sé, fai riferimento anche alla pianificazione dello studio nel lavoro da casa.
+Per prima cosa si decide un unico tema direttamente collegato al lavoro attuale. Si guarda l'indice, si verifica che contenga l'ambito che interessa e che la lunghezza sia affrontabile, poi si sceglie. Separando il periodo in cui si leggono molti titoli di tendenza dal periodo in cui si legge per risolvere un singolo problema pratico, è più difficile perdersi nella scelta. Per la pianificazione dello studio in sé, fai riferimento anche al [piano di apprendimento per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Come annotare
 
@@ -43,7 +43,7 @@ Poiché le condizioni mostrate variano da operatore a operatore, verificando qua
 
 ## Accorgimenti per rendere la lettura un'abitudine
 
-Il tempo per leggere va collocato dove può inserirsi nella routine quotidiana, come nelle pause del lavoro o nei tempi di spostamento. Per come creare il tempo per iniziare a imparare, fai riferimento anche alle abitudini di studio per il lavoro da casa e il secondo lavoro. Riflettendo non sul numero di libri completati ma sulla misura in cui le note sono state utili al lavoro, la precisione nella scelta dei libri migliora.
+Il tempo per leggere va collocato dove può inserirsi nella routine quotidiana, come nelle pause del lavoro o nei tempi di spostamento. Per come creare il tempo per iniziare a imparare, fai riferimento anche alle [abitudini di studio per il lavoro da casa e il secondo lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/). Riflettendo non sul numero di libri completati ma sulla misura in cui le note sono state utili al lavoro, la precisione nella scelta dei libri migliora.
 
 ## Riepilogo
 

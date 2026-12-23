@@ -38,7 +38,7 @@ Saat bekerja dari rumah, batas antara mulainya dan selesainya kerja sering menja
 
 ## Mencatat dan meninjau
 
-Mencatat waktu dan isi pekerjaan secara sederhana membantu Anda melihat pola Anda sendiri. Bisa lewat aplikasi atau tulisan tangan. Setiap minggu, periksa selisih antara rencana dan hasil, banyaknya gangguan, dan jam ketika Anda paling fokus, lalu sesuaikan susunan minggu berikutnya. Untuk cara berpikir tentang manajemen waktu, lihat juga artikel penjadwalan.
+Mencatat waktu dan isi pekerjaan secara sederhana membantu Anda melihat pola Anda sendiri. Bisa lewat aplikasi atau tulisan tangan. Setiap minggu, periksa selisih antara rencana dan hasil, banyaknya gangguan, dan jam ketika Anda paling fokus, lalu sesuaikan susunan minggu berikutnya. Untuk cara berpikir tentang manajemen waktu, lihat juga [artikel penjadwalan](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Ringkasan
 

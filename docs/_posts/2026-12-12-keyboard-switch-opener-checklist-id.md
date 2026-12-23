@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-switch-opener-checklist/
 ---
 
-Jika ingin membuka key switch untuk pelumasan, film, atau ganti spring, Anda memerlukan alat untuk memisahkan casing atas dan bawah. Mengungkit dengan jari atau obeng tipis bisa membuat pengait patah atau casing tergores, jadi memakai switch opener adalah langkah dasar. Untuk keseluruhan persiapan kerja, lihat [pemeriksaan sebelum memakai kit pelumas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-lubricant-kit-checklist/); jika menyisipkan film, [pemeriksaan sebelum memakai switch film](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-film-checklist/); jika mengganti spring, pemeriksaan sebelum mengganti spring switch. Membacanya bersama akan membantu merapikan alat yang diperlukan.
+Jika ingin membuka key switch untuk pelumasan, film, atau ganti spring, Anda memerlukan alat untuk memisahkan casing atas dan bawah. Mengungkit dengan jari atau obeng tipis bisa membuat pengait patah atau casing tergores, jadi memakai switch opener adalah langkah dasar. Untuk keseluruhan persiapan kerja, lihat [pemeriksaan sebelum memakai kit pelumas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-lubricant-kit-checklist/); jika menyisipkan film, [pemeriksaan sebelum memakai switch film](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-film-checklist/); jika mengganti spring, [pemeriksaan sebelum mengganti spring switch](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-springs-checklist/). Membacanya bersama akan membantu merapikan alat yang diperlukan.
 
 Di sini kami rangkum poin yang sebaiknya dituliskan sebelum membeli switch opener.
 
@@ -40,7 +40,7 @@ Untuk harga, periksa ongkir, aksesori, dan ada tidaknya beberapa ukuran selain h
 
 Setelah tiba, buka dulu satu switch yang tidak dipakai. Setelah terbuka, periksa apakah pengait tidak patah, casing atas tidak tergores atau berbekas putih, dan tidak terangkat saat ditutup kembali. Jika keyboard mendukung hot-swap, tancapkan ke PCB dan ketik, lalu bandingkan tersangkut atau rasa aneh sebelum-sesudah dibuka. Jika tidak cocok, periksa tenggat pengembalian atau penukaran sebelum membuka semua switch.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai pembersih PCB keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-pcb-cleaner-checklist/) dan pemeriksaan sebelum mengganti switch mouse.
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai pembersih PCB keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-pcb-cleaner-checklist/) dan [pemeriksaan sebelum mengganti switch mouse](/sns-affiliate-loop/id/2026/12/12/mouse-switch-replacement-checklist/).
 
 ## Ringkasan
 

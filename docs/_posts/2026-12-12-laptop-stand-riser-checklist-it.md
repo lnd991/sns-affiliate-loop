@@ -46,7 +46,7 @@ Poi metti il notebook, premi leggermente e controlla che il fissaggio non sia al
 - Misurare l'altezza seduto sulla sedia usata davvero e verificare che l'ampiezza di regolazione abbia margine
 - Alla consegna montare secondo il manuale e verificare oscillazioni, altezza dello schermo, cavi e scarico
 
-Da leggere insieme: «altezza del supporto per notebook: allineare in ordine schermo, tastiera e dispositivi esterni».
+Da leggere insieme: [altezza del supporto per notebook: allineare in ordine schermo, tastiera e dispositivi esterni](/sns-affiliate-loop/2026/12/15/laptop-stand-height/).
 
 ## Fonti
 

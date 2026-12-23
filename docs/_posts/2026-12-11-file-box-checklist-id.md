@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Setelah membeli, tegakkan dokumen dan pastikan dokumen muat tanpa roboh serta mudah diambil. Jika mudah roboh, sesuaikan jumlah dokumen yang dimasukkan. Jika sulit diambil, tinjau ulang cara memakai sekat.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli kotak berkas — memastikan cara merakit dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/box-file-checklist/), pemeriksaan sebelum membeli berkas berpipa — memastikan pembukaan dan penutupan pipa serta tempat meletakkan, dan pemeriksaan sebelum membeli indeks tempel — memastikan urutan pemasangan dan tinggi penempelan.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli kotak berkas — memastikan cara merakit dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/box-file-checklist/), [pemeriksaan sebelum membeli berkas berpipa](/sns-affiliate-loop/id/2026/12/11/pipe-file-checklist/) — memastikan pembukaan dan penutupan pipa serta tempat meletakkan, dan [pemeriksaan sebelum membeli indeks tempel](/sns-affiliate-loop/id/2026/12/11/tack-index-checklist/) — memastikan urutan pemasangan dan tinggi penempelan.
 
 ## Ringkasan
 

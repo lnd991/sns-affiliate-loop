@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kartvizitlik seçmeden önce içine konulacak kartvizitleri ve saklama yerini kontrol etmek önemlidir. İş için kartvizit siparişi verecekseniz iş kartviziti sipariş adımlarına, belgeleri saklamak için belge kutusu edinmeden önce kontrol yazısına bakabilirsiniz.
+Kartvizitlik seçmeden önce içine konulacak kartvizitleri ve saklama yerini kontrol etmek önemlidir. İş için kartvizit siparişi verecekseniz [iş kartviziti sipariş adımları](/sns-affiliate-loop/tr/2026/12/11/business-card-ordering-checklist/) yazısına, belgeleri saklamak için [belge kutusu edinmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Edindikten sonra kartvizitlerin sığıp sığmadığını ve saklama yerine uyu
 - Satın almadan önce konulacak kartvizitlerin kapsamını, boyutu, saklama yerini, açma-kapama yöntemini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
 - Edindikten sonra kartvizitlerin sığıp sığmadığını ve saklama yerine uyup uymadığını kontrol edin
 - Açma-kapama veya kartvizit çıkarma zorsa konulma sırasını ve kaldırılma şeklini gözden geçirin
-
-İlgili yazılar: [Kartvizit klasörü satın almadan önce — cep katmanları ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/business-card-folder-checklist/)
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menata dokumen secara berdiri di meja, Anda mungkin mempertimbangkan memakai standar berkas. Sebelum memilih, penting untuk memeriksa ukuran dokumen yang akan diletakkan dan tempat meletakkannya. Untuk penataan area meja, lihat juga panduan penataan meja kerja dari rumah; untuk perangkat yang dibaca berdiri, lihat juga [pemeriksaan sebelum memakai standar buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menata dokumen secara berdiri di meja, Anda mungkin mempertimbangkan memakai standar berkas. Sebelum memilih, penting untuk memeriksa ukuran dokumen yang akan diletakkan dan tempat meletakkannya. Untuk penataan area meja, lihat juga panduan [penataan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk perangkat yang dibaca berdiri, lihat juga [pemeriksaan sebelum memakai standar buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

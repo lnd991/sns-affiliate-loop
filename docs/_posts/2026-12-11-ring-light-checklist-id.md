@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan pengambilan gambar atau siaran, Anda mungkin mempertimbangkan memakai ring light. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyesuaikan kecerahan. Untuk persiapan kamera, lihat juga webcam untuk kerja dari rumah; untuk cara memasang, lihat juga pemeriksaan sebelum memakai tripod ponsel. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyiapkan pengambilan gambar atau siaran, Anda mungkin mempertimbangkan memakai ring light. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyesuaikan kecerahan. Untuk persiapan kamera, lihat juga [webcam untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/); untuk cara memasang, lihat juga [pemeriksaan sebelum memakai tripod ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-tripod-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

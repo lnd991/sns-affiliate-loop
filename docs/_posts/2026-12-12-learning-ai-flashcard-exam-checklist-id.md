@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AI bisa membuat banyak tanya jawab dan soal pilihan dalam waktu singkat, tetapi kadang mencampur isi di luar cakupan ujian atau jawaban salah yang hanya tampak meyakinkan. Aman untuk dipakai dengan asumsi setiap kartu dipastikan satu per satu, bukan selesai setelah dibuat. Untuk bentuk pertanyaan, lihat "Hal yang perlu dicek sebelum membuat flashcard dengan pertanyaan yang dirancang"; untuk penggunaan alat belajar AI secara umum, "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar"; untuk menyusun persiapan ujian secara keseluruhan, "Hal yang perlu dicek sebelum memulai persiapan ujian".
+AI bisa membuat banyak tanya jawab dan soal pilihan dalam waktu singkat, tetapi kadang mencampur isi di luar cakupan ujian atau jawaban salah yang hanya tampak meyakinkan. Aman untuk dipakai dengan asumsi setiap kartu dipastikan satu per satu, bukan selesai setelah dibuat. Untuk bentuk pertanyaan, lihat [Hal yang perlu dicek sebelum membuat flashcard dengan pertanyaan yang dirancang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-question-checklist/); untuk penggunaan alat belajar AI secara umum, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/); untuk menyusun persiapan ujian secara keseluruhan, [Hal yang perlu dicek sebelum memulai persiapan ujian](/sns-affiliate-loop/id/2026/12/12/learning-exam-strategy-checklist/).
 
 ## Hal yang dicek
 
@@ -50,7 +50,7 @@ Ujian sebenarnya mencampur mengingat istilah, pemahaman, perhitungan, penilaian 
 
 Setelah dikerjakan, perbaiki atau buang kartu yang membingungkan, kartu yang bisa bermakna ganda, kartu dengan lebih dari satu jawaban benar, dan kartu yang bertentangan dengan penjelasan. Gabungkan kartu duplikat, dan untuk kartu yang salah, tinggalkan satu baris «mengapa salah» lalu coba lagi. Jika tabel cakupan atau materi direvisi, perbarui kartu lama. Jika tanggal perbaikan ditentukan lebih dulu, kartu yang hanya dibuat tidak akan menumpuk.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Daftar periksa saat membuat kartu mnemonik dengan AI", "Daftar periksa saat membuat kartu dari catatan dengan AI", dan "Daftar periksa saat membuat ujian simulasi dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa saat membuat kartu mnemonik dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-mnemonic-checklist/), [Daftar periksa saat membuat kartu dari catatan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/), dan [Daftar periksa saat membuat ujian simulasi dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-mock-exam-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menangani dokumen sebagai data elektronik, Anda mungkin mempertimbangkan memperkenalkan pemindai. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyimpanan data yang ditangani, lihat juga pencadangan dan pemulihan PC; untuk perangkat seputar koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menangani dokumen sebagai data elektronik, Anda mungkin mempertimbangkan memperkenalkan pemindai. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyimpanan data yang ditangani, lihat juga [pencadangan dan pemulihan PC](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/); untuk perangkat seputar koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memperkenalkan
 

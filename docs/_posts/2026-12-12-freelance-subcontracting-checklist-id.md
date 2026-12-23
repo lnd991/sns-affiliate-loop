@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Subkontrak memungkinkan Anda mempercayakan pekerjaan yang tidak sanggup Anda tangani sendiri, tetapi bila instruksinya kabur, bisa terjadi kesalahpahaman soal standar hasil kerja atau syarat pembayaran. Titik awalnya adalah menuliskan apa, kepada siapa, berapa harganya, dan kapan batas waktunya sebelum memesan, lalu menyusunnya dalam bentuk yang bisa dilihat sama isinya oleh kedua pihak. Untuk pemeriksaan kontrak secara keseluruhan, lihat daftar periksa sebelum freelancer menandatangani kontrak; untuk [pemeriksaan sebelum memperkenalkan perjanjian kerahasiaan (NDA) bagi freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-nda-checklist/) saat menyerahkan informasi rahasia; dan untuk imbalan serta pembayaran masuk, lihat juga [daftar periksa syarat pembayaran dan konfirmasi pembayaran masuk freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-payment-terms-checklist/).
+Subkontrak memungkinkan Anda mempercayakan pekerjaan yang tidak sanggup Anda tangani sendiri, tetapi bila instruksinya kabur, bisa terjadi kesalahpahaman soal standar hasil kerja atau syarat pembayaran. Titik awalnya adalah menuliskan apa, kepada siapa, berapa harganya, dan kapan batas waktunya sebelum memesan, lalu menyusunnya dalam bentuk yang bisa dilihat sama isinya oleh kedua pihak. Untuk pemeriksaan kontrak secara keseluruhan, lihat [daftar periksa sebelum freelancer menandatangani kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/); untuk [pemeriksaan sebelum memperkenalkan perjanjian kerahasiaan (NDA) bagi freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-nda-checklist/) saat menyerahkan informasi rahasia; dan untuk imbalan serta pembayaran masuk, lihat juga [daftar periksa syarat pembayaran dan konfirmasi pembayaran masuk freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-payment-terms-checklist/).
 
 ## Item pemeriksaan sebelum pemesanan
 
@@ -46,7 +46,7 @@ Untuk hasil kerja, tentukan standar inspeksi sebelum menerimanya. Ringkas format
 
 Setelah memesan, bandingkan penawaran harga, kontrak, dan kesepakatan lewat email antar dokumen, apakah isinya sama. Setelah menerima hasil kerja, periksa dengan standar inspeksi dan simpan hasilnya lewat email. Saat menagih, cocokkan jumlah di kontrak, faktur, dan catatan pembayaran masuk; bila tanggal pembayaran sudah lewat, konfirmasikan rencananya kepada rekanan. Karena catatan mudah berserakan seiring bertambahnya komunikasi, pisahkan folder per pekerjaan dan simpan penawaran harga, kontrak, hasil kerja, faktur, serta bukti pembayaran masuk di tempat yang sama.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa "Daftar periksa sebelum freelancer memulai NISA", Daftar periksa hak sebelum menggunakan gambar, font, dan teks, dan [Daftar periksa sebelum kontrak penasihat atau kontrak berkelanjutan](/sns-affiliate-loop/id/2026/12/12/freelance-client-retainer-checklist/).
+Sebagai artikel terkait, Anda juga dapat memeriksa [Daftar periksa sebelum freelancer memulai NISA](/sns-affiliate-loop/id/2026/12/12/home-office-nisa-start-checklist/), [Daftar periksa hak sebelum menggunakan gambar, font, dan teks](/sns-affiliate-loop/id/2026/12/12/content-license-checklist/), dan [Daftar periksa sebelum kontrak penasihat atau kontrak berkelanjutan](/sns-affiliate-loop/id/2026/12/12/freelance-client-retainer-checklist/).
 
 ## Ringkasan
 

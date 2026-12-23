@@ -32,7 +32,7 @@ Nel lavoro da casa capita spesso che l'inizio e la fine dell'attività si confon
 ## Dopo il lavoro
 
 - **Rivedere i progressi**: annotare ciò che è stato completato, ciò che resta e ciò che si rimanda al giorno successivo.
-- **Rimettere a posto la scrivania**: restituire strumenti e documenti ai loro posti. L'uso dei cassetti è trattato nell'articolo sull'organizzazione dei cassetti.
+- **Rimettere a posto la scrivania**: restituire strumenti e documenti ai loro posti. L'uso dei cassetti è trattato nell'[articolo sull'organizzazione dei cassetti](/sns-affiliate-loop/it/2026/12/09/iteration-103-home-office-drawer-organization/).
 - **Decidere la prima attività del giorno dopo**: stabilire una cosa da cui ripartire rende più rapido l'avvio la mattina seguente.
 - **Uscire dalla modalità lavoro**: con un leggero stretching o una passeggiata si crea il passaggio tra lavoro e vita.
 

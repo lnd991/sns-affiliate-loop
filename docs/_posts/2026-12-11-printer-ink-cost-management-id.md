@@ -38,7 +38,9 @@ Indikator sisa tinta hanyalah perkiraan, dan tidak selalu sama dengan jumlah lem
 
 ## Mencatat biaya
 
-Untuk membuat biaya tinta lebih terlihat, catat bulan pembelian dan jumlahnya. Jika disimpan bersama jumlah lembar cetak, Anda bisa memperkirakan biaya cetak per bulan. Untuk menata perangkat secara keseluruhan, lihat juga panduan menata periferal dan memilih USB hub.
+Untuk membuat biaya tinta lebih terlihat, catat bulan pembelian dan jumlahnya. Jika disimpan bersama jumlah lembar cetak, Anda bisa memperkirakan biaya cetak per bulan. Untuk menata perangkat secara keseluruhan, lihat juga [panduan menata periferal dan memilih USB hub](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/).
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeliharaan PC untuk bekerja dari rumah — mengelola debu, panas, dan ruang penyimpanan](/sns-affiliate-loop/id/2026/12/09/iteration-100-home-office-pc-maintenance/) dan [kebiasaan kerja saat bekerja dari rumah — rutinitas memulai dan mengakhiri](/sns-affiliate-loop/id/2026/12/09/iteration-104-home-office-productivity/).
 
 ## Ringkasan
 

@@ -39,7 +39,7 @@ affiliate_advertiser: "Catchy"
 3. **파일 히스토리로부터의 복구**
    - "설정" → "업데이트 및 보안" → "백업" → "파일 히스토리"에서 "개인 파일 복원"을 클릭하고, 저장 위치에서 필요한 파일을 골라 복원합니다.
 
-관련하여 [재택근무 PC의 업데이트와 유지 보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/)와 책상의 서랍 정리도 참고하세요.
+관련하여 [재택근무 PC의 업데이트와 유지 보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/)와 [책상의 서랍 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-103-home-office-drawer-organization/)도 참고하세요.
 
 ## 정리
 

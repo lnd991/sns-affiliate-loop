@@ -33,7 +33,7 @@ Prima dell'acquisto verifica le seguenti voci.
 
 Dopo l'acquisto prova a raccogliere davvero gli oggetti e verifica se è facile usarli nel luogo in cui li hai riposti. Se gli oggetti raccolti tendono a slegarsi, rivedi l'ambito degli oggetti da raccogliere e il modo d'uso.
 
-Come articoli correlati puoi consultare anche i [controlli prima di acquistare un porta-clip](/sns-affiliate-loop/it/2026/12/11/clip-case-checklist/), e i [controlli prima di acquistare un astuccio per penne](/sns-affiliate-loop/it/2026/12/11/pen-case-checklist/).
+Come articoli correlati puoi consultare anche i [controlli prima di acquistare graffette per carta](/sns-affiliate-loop/it/2026/12/11/paper-clip-checklist/) e i [controlli prima di acquistare un anello per schede](/sns-affiliate-loop/it/2026/12/11/card-ring-checklist/).
 
 ## Riepilogo
 

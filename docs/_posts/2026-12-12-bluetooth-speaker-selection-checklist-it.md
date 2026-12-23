@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando ascolti l'audio delle riunioni o la musica per lavorare sulla scrivania, un altoparlante Bluetooth con pochi fili è uno strumento facile da collocare. Però se il modo di collegarlo, l'autonomia o la presenza del microfono non si adattano all'uso, te ne accorgi solo dopo che è arrivato. Per la disposizione sulla scrivania vedi le verifiche prima di scegliere un altoparlante da scrivania; se il PC non ha il Bluetooth, per l'aggiunta consulta le verifiche prima di scegliere un adattatore Bluetooth; per i dispositivi che raccolgono la voce in riunione può esserti utile anche la guida alla scelta di una cuffia con microfono. 
+Quando ascolti l'audio delle riunioni o la musica per lavorare sulla scrivania, un altoparlante Bluetooth con pochi fili è uno strumento facile da collocare. Però se il modo di collegarlo, l'autonomia o la presenza del microfono non si adattano all'uso, te ne accorgi solo dopo che è arrivato. Per la disposizione sulla scrivania vedi le [verifiche prima di scegliere un altoparlante da scrivania](/sns-affiliate-loop/it/2026/12/12/monitor-speaker-selection-checklist/); se il PC non ha il Bluetooth, per l'aggiunta consulta le [verifiche prima di scegliere un adattatore Bluetooth](/sns-affiliate-loop/it/2026/12/12/bluetooth-adapter-selection-checklist/); per i dispositivi che raccolgono la voce in riunione può esserti utile anche la [guida alla scelta di una cuffia con microfono](/sns-affiliate-loop/it/2026/12/12/headset-selection-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 
@@ -47,7 +47,7 @@ Quando arriva, confronta gli accessori con la confezione e abbinalo al dispositi
 
 Nell'app di riunione verifica che sia selezionato correttamente come altoparlante e microfono. Con i modelli con microfono integrato, fai una chiamata o una registrazione e controlla se la voce è bassa, lontana o con eco. Per la batteria confronta il livello indicato con il consumo reale e misura anche il tempo di ricarica. Le cose che ti preoccupano segnalale entro il termine di reso, confrontandole con le condizioni dell'annuncio.
 
-Come articoli correlati puoi vedere anche le verifiche prima di scegliere un ricevitore Bluetooth e le verifiche prima di scegliere un gira-pagine Bluetooth.
+Come articoli correlati puoi vedere anche le [verifiche prima di scegliere un ricevitore Bluetooth](/sns-affiliate-loop/it/2026/12/12/bluetooth-receiver-selection-checklist/) e le [verifiche prima di scegliere un gira-pagine Bluetooth](/sns-affiliate-loop/it/2026/12/12/bluetooth-page-turner-checklist/).
 
 ## Riepilogo
 

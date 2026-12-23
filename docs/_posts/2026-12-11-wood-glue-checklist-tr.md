@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ahşap levhaları veya çubukları birleştireceğinizde neyi yapıştıracağınızı ve nereye nasıl süreceğinizi önceden belirlemeniz işin belirsizleşmesini önler. Sürme kapsamını ve bastırma şeklini kontrol etme için yapıştırıcı çubuğu kullanmadan önce kontrol, yapıştırma konumunu geçici sabitleme yöntemi için çift taraflı bant kullanmadan önce kontrol yazılarına da bakabilirsiniz. Tutkal, sürülmesinden sabitlenmesine kadarki düzenlemeye göre sonucu değiştirdiğinden kuruma süresi ile aletin bakımını da önceden gözden geçirin. 
+Ahşap levhaları veya çubukları birleştireceğinizde neyi yapıştıracağınızı ve nereye nasıl süreceğinizi önceden belirlemeniz işin belirsizleşmesini önler. Sürme kapsamını ve bastırma şeklini kontrol etme için [yapıştırıcı çubuğu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/glue-stick-checklist/), yapıştırma konumunu geçici sabitleme yöntemi için [çift taraflı bant kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/double-sided-tape-checklist/) yazılarına da bakabilirsiniz. Tutkal, sürülmesinden sabitlenmesine kadarki düzenlemeye göre sonucu değiştirdiğinden kuruma süresi ile aletin bakımını da önceden gözden geçirin.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -32,8 +32,6 @@ Ahşap tutkalında sürülmesinden bastırılmasına kadarki düzenleme ile kuru
 ## Kullanmaya başladıktan sonra kontrol
 
 Yapıştırdıktan sonra taşan tutkalı silin, kelepçeyi çıkarmadan önce sertleşmenin ilerleyip ilerlemediğini parmağınızla kontrol edin. Kuruma yetersizse bastırmayı geri alıp bekleyin. Kabın ağzında kalan tutkalı sertleşmeden silin; bir sonraki kullanımda ucun tıkanmaması için kapağı kapalı şekilde dik olarak saklayın.
-
-İlgili yazı olarak tutkalı sürüp bastırma ve kurutma düzenini birlikte inceleyebilirsiniz.
 
 ## Özet
 

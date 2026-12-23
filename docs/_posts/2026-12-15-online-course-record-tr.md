@@ -59,7 +59,7 @@ Kayıt olmadan önce kursun sayfasını PDF ya da ekran görüntüsüyle saklay�
 
 ## Kurs sırasında tek satırlık öğrenme notu bırakın
 
-Katıldığınız günde tarih, bölüm, yapılan iş ve anlaşılmayanları tek satırla yazın. "3. bölüm tablo oluşturma tamam. Birleştirmenin anlamı belirsiz" düzeyi yeterlidir. Süre ölçümü için öğrenme süresi kaydetme yöntemi yazısına bakın. Soru ve yanıtları da aynı nota yapıştırırsanız geri okurken bağlam kalır.
+Katıldığınız günde tarih, bölüm, yapılan iş ve anlaşılmayanları tek satırla yazın. "3. bölüm tablo oluşturma tamam. Birleştirmenin anlamı belirsiz" düzeyi yeterlidir. Süre ölçümü için [öğrenme süresi kaydetme yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazısına bakın. Soru ve yanıtları da aynı nota yapıştırırsanız geri okurken bağlam kalır.
 
 ## Bitirme belgesi ve makbuzu geldiği gün çıkarın
 
@@ -73,7 +73,7 @@ Saklama yerinde kurs başına bir klasör açın; "01_kurs bilgisi", "02_notlar"
 
 ## Altı ayda bir açılıp açılmadığını doğrulayın
 
-Yalnızca saklamak kaydın kaldığı anlamına gelmez. Altı ayda bir içerik listesine bakarak bir kurs seçin, bitirme belgesini ve makbuzu gerçekten açın. Dosya açılıyor mu, ad doğru mu, paylaşım bağlantısının süresi dolmuş mu kontrol edin. Sürdürme yöntemleri için çevrim içi kursu sürdürme ipuçları yazısına da bakın.
+Yalnızca saklamak kaydın kaldığı anlamına gelmez. Altı ayda bir içerik listesine bakarak bir kurs seçin, bitirme belgesini ve makbuzu gerçekten açın. Dosya açılıyor mu, ad doğru mu, paylaşım bağlantısının süresi dolmuş mu kontrol edin. Sürdürme yöntemleri için [çevrim içi kursu sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/online-course-keep-going/) yazısına da bakın.
 
 ## Özet
 

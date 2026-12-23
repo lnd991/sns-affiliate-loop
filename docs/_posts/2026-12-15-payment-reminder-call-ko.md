@@ -66,9 +66,9 @@ affiliate_advertiser: "Amazon"
 - 금액·청구일·청구 번호·송금 계좌의 네 가지를 사실로 전한다
 - 통화 후에 약속 내용과 다음 확인일을 기록하고, 메일로도 공유한다
 
-청구서의 발행 절차는 인보이스 발행 체크리스트 글을, 청구 주변의 정리는 재택근무의 청구서 대응 글도 참고하세요.
+청구서의 발행 절차는 [인보이스 발행 체크리스트](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/) 글을, 청구 주변의 정리는 [재택근무의 청구서 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-134-home-office-invoicing/) 글도 참고하세요.
 
-함께 읽을 거리: 회계 소프트웨어를 갈아타기 전에 확인할 것
+함께 읽을 거리: [회계 소프트웨어를 갈아타기 전에 확인할 것](/sns-affiliate-loop/2026/12/15/accounting-software-migration/)
 
 ## 출처
 

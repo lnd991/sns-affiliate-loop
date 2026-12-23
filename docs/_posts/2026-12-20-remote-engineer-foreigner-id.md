@@ -5,7 +5,7 @@ description: "Merangkum urutan belajar, 3 portofolio, jalur perolehan proyek, da
 category: learn
 translation_key: foreigner-remote-engineer
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60669.svg
+image: /assets/img/post-60677.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20engineer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

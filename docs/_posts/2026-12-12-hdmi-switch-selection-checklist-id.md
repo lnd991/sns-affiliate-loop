@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Saat mengumpulkan PC kantor, PC pribadi, konsol game, dan lain-lain ke satu monitor untuk bekerja dari rumah, kerepotan mencabut dan memasang kabel menjadi hilang. Switch HDMI adalah perangkat yang menggabungkan gambar dari beberapa perangkat ke satu layar; tetapi jika memilih hanya berdasarkan jumlah port, akan muncul ketidakcocokan seperti layar 4K tidak muncul, HDR tidak aktif, daya tidak cukup, atau peralihan otomatis bekerja tanpa dikehendaki. Pertama, pastikan port di sisi monitor pada Pemeriksaan sebelum memilih port koneksi monitor, kabelnya sendiri pada Pemeriksaan sebelum memilih kabel HDMI, dan jika keyboard serta mouse juga dibagi, baca juga Pemeriksaan sebelum memilih switch USB.
+Saat mengumpulkan PC kantor, PC pribadi, konsol game, dan lain-lain ke satu monitor untuk bekerja dari rumah, kerepotan mencabut dan memasang kabel menjadi hilang. Switch HDMI adalah perangkat yang menggabungkan gambar dari beberapa perangkat ke satu layar; tetapi jika memilih hanya berdasarkan jumlah port, akan muncul ketidakcocokan seperti layar 4K tidak muncul, HDR tidak aktif, daya tidak cukup, atau peralihan otomatis bekerja tanpa dikehendaki. Pertama, pastikan port di sisi monitor pada [Pemeriksaan sebelum memilih port koneksi monitor](/sns-affiliate-loop/id/2026/12/12/monitor-port-selection-checklist/), kabelnya sendiri pada [Pemeriksaan sebelum memilih kabel HDMI](/sns-affiliate-loop/id/2026/12/12/hdmi-cable-selection-checklist/), dan jika keyboard serta mouse juga dibagi, baca juga Pemeriksaan sebelum memilih switch USB.
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
@@ -35,7 +35,7 @@ Untuk «jumlah port input», hitung dengan menambahkan satu perangkat yang mungk
 
 Setelah tiba, jangan hubungkan semua perangkat sekaligus; sambungkan satu per satu dan pastikan gambar muncul. Atur dulu resolusi dan refresh rate monitor, lalu nyalakan dan matikan HDR untuk melihat perubahan tampilan. Beralih ke setiap input dengan tombol peralihan, dan pada model dengan peralihan otomatis, periksa juga perilakunya saat perangkat dinyalakan ulang. Jika gambar tidak muncul, pisahkan penyebab dengan urutan: ganti kabel, lalu hubungkan langsung ke monitor tanpa melalui switch, sehingga lebih mudah menentukan apakah penyebabnya kabel, switch, atau monitor. Jika merasa daya tidak cukup, gunakan adaptor daya bawaan dan lihat apakah kondisinya stabil setelah perangkat yang dihubungkan dikurangi. Jika curiga ada cacat awal, periksa kontak garansi dan dukungan lalu hubungi lebih awal.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Pemeriksaan sebelum membeli matriks HDMI — jumlah input dan output, resolusi yang didukung, HDCP, pemisahan audio, daya, harga.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli matriks HDMI — jumlah input dan output, resolusi yang didukung, HDCP, pemisahan audio, daya, harga](/sns-affiliate-loop/id/2026/12/12/hdmi-matrix-selection-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika istilah yang ingin dihafal bertambah, Anda bisa tersendat menjawab ketika ditanya "apa perbedaan A dan B?". Dengan kartu yang menghafal satu per satu saja, istilah yang mirip mudah tercampur di kepala, jadi mencampurkan kartu berbentuk perbandingan perbedaan membuatnya lebih mudah dibedakan. Pertama, rapikan prinsip satu kartu satu pertanyaan dalam item pemeriksaan sebelum mulai membuat flashcard, siapkan latihan menjelaskan ulang dengan kata sendiri dalam daftar periksa elaborasi, dan periksa rancangan frekuensi mengingat dalam daftar periksa format kuis, agar kartu perbandingan juga mudah terus dipakai.
+Ketika istilah yang ingin dihafal bertambah, Anda bisa tersendat menjawab ketika ditanya "apa perbedaan A dan B?". Dengan kartu yang menghafal satu per satu saja, istilah yang mirip mudah tercampur di kepala, jadi mencampurkan kartu berbentuk perbandingan perbedaan membuatnya lebih mudah dibedakan. Pertama, rapikan prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), siapkan latihan menjelaskan ulang dengan kata sendiri dalam [daftar periksa elaborasi](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/), dan periksa rancangan frekuensi mengingat dalam [daftar periksa format kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/), agar kartu perbandingan juga mudah terus dipakai.
 
 ## Item pemeriksaan sebelum mulai
 

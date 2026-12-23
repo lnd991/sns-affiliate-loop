@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Peta konsep adalah cara menyimpan isi yang dipelajari bukan hanya sebagai kata, tetapi sebagai diagram sampai hubungan antar kata. Tulis tema pusat di tengah kertas atau layar, lalu hubungkan kata-kata terkait dengan garis. Jika mulai tanpa menentukan prosedur, semakin banyak garis semakin sulit dibaca, dan membuat diagram itu sendiri menjadi tujuan. Jika merapikan catatan kuliah, pemeriksaan sebelum belajar cara mencatat pembelajaran online; jika memilih tempat menulis, pemeriksaan sebelum memilih aplikasi catatan; untuk tips melanjutkan belajar, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/) juga dapat dirujuk.
+Peta konsep adalah cara menyimpan isi yang dipelajari bukan hanya sebagai kata, tetapi sebagai diagram sampai hubungan antar kata. Tulis tema pusat di tengah kertas atau layar, lalu hubungkan kata-kata terkait dengan garis. Jika mulai tanpa menentukan prosedur, semakin banyak garis semakin sulit dibaca, dan membuat diagram itu sendiri menjadi tujuan. Jika merapikan catatan kuliah, [pemeriksaan sebelum belajar cara mencatat pembelajaran online](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); jika memilih tempat menulis, [pemeriksaan sebelum memilih aplikasi catatan](/sns-affiliate-loop/id/2026/12/12/note-app-selection-checklist/); untuk tips melanjutkan belajar, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/) juga dapat dirujuk.
 
 ## Item pemeriksaan sebelum mulai
 

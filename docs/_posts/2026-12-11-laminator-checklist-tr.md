@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Belgeleri filme kaplamak istiyorsanız laminasyon makinesi almayı düşünebilirsiniz. Seçmeden önce laminalanacak belgelerin kapsamını ve nereye yerleştireceğinizi kontrol etmek önemlidir. Belgeleri saklamak için [belge çantası seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/), iş için kartvizit hazırlamak için iş için kartvizit siparişi yazısına da göz atabilirsiniz.
+ Belgeleri filme kaplamak istiyorsanız laminasyon makinesi almayı düşünebilirsiniz. Seçmeden önce laminalanacak belgelerin kapsamını ve nereye yerleştireceğinizi kontrol etmek önemlidir. Belgeleri saklamak için [belge çantası seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/), iş için kartvizit hazırlamak için [iş için kartvizit siparişi](/sns-affiliate-loop/tr/2026/12/11/business-card-ordering-checklist) yazısına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 
@@ -37,8 +37,6 @@ Aldıktan sonra bir belge laminalayıp adımların anlatıldığı gibi ilerleyi
 - Almadan önce belgelerin kapsamını, yerleşimi, kullanım şeklini, boyutunu, film işleme şeklini ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra bir belge laminalayıp adımların ilerlediğini ve yerleştirme alanına sığdığını teyit edin
 - Adımlar anlaşılmıyorsa kullanım şeklini gözden geçirin
-
-İlgili yazılar: [Belge tepsisi almadan önce kontrol — neyin gireceği ve kaç kat](/sns-affiliate-loop/tr/2026/12/11/document-tray-checklist/), [Tebrik mektubu göndermeden önce kontrol — neyin yazılacağı ve ne zaman gönderileceği](/sns-affiliate-loop/tr/2026/12/11/greeting-letter-checklist/), [Balonlu zarf almadan önce kontrol — neyin gireceği ve nasıl kapatılacağı](/sns-affiliate-loop/tr/2026/12/11/cushion-envelope-checklist/)
 
 ## Kaynaklar
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Saat saluran internet, router, dan repeater bertambah untuk bekerja dari rumah, Anda tidak lagi ingat «perangkat mana terhubung ke apa dan bagaimana». Jika membuat satu diagram, pemisahan masalah saat komunikasi lambat atau saat mengganti perangkat menjadi lebih cepat. Sebelum mulai membuat, baca Pemeriksaan pengaturan keamanan jaringan rumah, Daftar periksa sebelum mengganti router, dan Pemeriksaan sebelum menambah repeater Wi-Fi untuk menyelaraskan sudut pandang perangkat dan pengaturan, sehingga informasi yang dicatat dalam diagram tidak berubah-ubah.
+Saat saluran internet, router, dan repeater bertambah untuk bekerja dari rumah, Anda tidak lagi ingat «perangkat mana terhubung ke apa dan bagaimana». Jika membuat satu diagram, pemisahan masalah saat komunikasi lambat atau saat mengganti perangkat menjadi lebih cepat. Sebelum mulai membuat, baca [Pemeriksaan pengaturan keamanan jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-security-checklist/), Daftar periksa sebelum mengganti router, dan Pemeriksaan sebelum menambah repeater Wi-Fi untuk menyelaraskan sudut pandang perangkat dan pengaturan, sehingga informasi yang dicatat dalam diagram tidak berubah-ubah.
 
 Pertama, tulis keenam item berikut.
 
@@ -38,7 +38,7 @@ Alamat IP dapat berubah karena restart atau penggantian perangkat. Jika perangka
 
 Saat berbagi, keluarkan kata sandi Wi-Fi, informasi login, nomor kontrak, dan alamat IP tetap dari diagram, lalu pisahkan ke catatan lain. Saat menyerahkannya kepada teknisi atau keluarga, lebih aman membuat versi yang mengganti nama perangkat dengan sebutan sederhana dan menyembunyikan perangkat yang tidak perlu.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Pemeriksaan sebelum memasang rak perangkat jaringan rumah, Pemeriksaan sebelum perawatan berkala jaringan rumah, dan Pemeriksaan sebelum memberi label pada kabel jaringan rumah.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memasang rak perangkat jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-rack-checklist/), [Pemeriksaan sebelum perawatan berkala jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-maintenance-checklist/), dan [Pemeriksaan sebelum memberi label pada kabel jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-cable-labeling-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-La comprensione del testo è uno studio che cresce poco leggendo solo molti libri. Se prima si decide per cosa leggere, dove leggere con precisione e cosa conservare, ogni volta non si ripete lo stesso dubbio. Quando vuoi aumentare la velocità di lettura fai riferimento a punti da verificare prima di iniziare lo studio della lettura veloce, per come conservare ciò che si è letto a verifiche prima di prendere appunti nello studio online, e per riordinare le note accumulate a [verifiche prima di rivedere gli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-review-checklist/). In questo articolo si verificano sei punti prima di iniziare l'esercizio.
+La comprensione del testo è uno studio che cresce poco leggendo solo molti libri. Se prima si decide per cosa leggere, dove leggere con precisione e cosa conservare, ogni volta non si ripete lo stesso dubbio. Quando vuoi aumentare la velocità di lettura fai riferimento a [punti da verificare prima di iniziare lo studio della lettura veloce](/sns-affiliate-loop/it/2026/12/12/learning-speed-reading-checklist/), per come conservare ciò che si è letto a [verifiche prima di prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), e per riordinare le note accumulate a [verifiche prima di rivedere gli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-review-checklist/). In questo articolo si verificano sei punti prima di iniziare l'esercizio.
 
 ## Punti da verificare prima di iniziare
 
@@ -48,7 +48,7 @@ Dopo circa una settimana, guardando le registrazioni si controllano i punti segu
 
 Se le letture sbagliate sono molte, si allarga l'ambito di lettura attenta. Se ti fermi troppo sulle parole, si restringe il criterio a «solo le parole che riguardano l'affermazione». Se manca conoscenza, prima della comprensione si aggiunge il ripasso dei termini.
 
-Come articoli correlati si possono verificare anche punti da verificare prima di iniziare l'esercizio deliberato, [punti da verificare prima di iniziare uno studio di gruppo](/sns-affiliate-loop/it/2026/12/12/learning-group-study-checklist/) e punti da verificare prima di iniziare l'interrogazione elaborativa (ripasso che si chiede perché e come).
+Come articoli correlati si possono verificare anche [punti da verificare prima di iniziare l'esercizio deliberato](/sns-affiliate-loop/it/2026/12/12/learning-deliberate-practice-checklist/), [punti da verificare prima di iniziare uno studio di gruppo](/sns-affiliate-loop/it/2026/12/12/learning-group-study-checklist/) e [punti da verificare prima di iniziare l'interrogazione elaborativa (ripasso che si chiede perché e come)](/sns-affiliate-loop/it/2026/12/12/learning-elaborative-interrogation-checklist/).
 
 ## Riepilogo
 

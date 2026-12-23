@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Sesli kitap, yolculuk sırasında veya görevler arasında bir kitabın içeriğini dinleme yöntemidir. Hiçbir şey aklınızda kalmadan yalnızca dinlemeyi bitirmemek için ne zaman dinleyeceğinizi ve nasıl not alacağınızı önceden belirlemek, içeriği işinize uygulamanızı kolaylaştırır. Kâğıt ve elektronik kitap okuma alışkanlıkları için e-kitaplarla öğrenmeye devam etme ipuçlarına, çalışma planı için evden çalışma öğrenim planına bakabilirsiniz.
+Sesli kitap, yolculuk sırasında veya görevler arasında bir kitabın içeriğini dinleme yöntemidir. Hiçbir şey aklınızda kalmadan yalnızca dinlemeyi bitirmemek için ne zaman dinleyeceğinizi ve nasıl not alacağınızı önceden belirlemek, içeriği işinize uygulamanızı kolaylaştırır. Kâğıt ve elektronik kitap okuma alışkanlıkları için [e-kitaplarla öğrenmeye devam etme ipuçlarına](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/), çalışma planı için [evden çalışma öğrenim planına](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/) bakabilirsiniz.
 
 ## Dinlemeden önceki kontrol maddeleri
 
@@ -29,12 +29,12 @@ Dinlemeye başlamadan önce aşağıdaki noktaları kontrol edin.
 
 ## Dinledikten sonraki kontrol
 
-Dinlemeyi bitirdiğinizde not aldığınız bölümleri gözden geçirin ve işte kullanabileceğiniz bir ifade veya prosedür belirleyin. İçeriği kontrol etmeniz veya alıntı yapmanız gerekirse orijinal kitaptaki ilgili bölümü kontrol edin.
+Dinlemeyi bitirdiğinizde not aldığınız bölümleri gözden geçirin ve işte kullanabileceğiniz 1 ifade veya prosedür belirleyin. İçeriği kontrol etmeniz veya alıntı yapmanız gerekirse orijinal kitaptaki ilgili bölümü kontrol edin.
 
 ## Özet
 
 - Dinlemeden önce amacınızı, günün saatini, dinleme ortamını, not alma yöntemini ve fiyat koşullarını kontrol edin
-- Dinledikten sonra notlarınızı gözden geçirin ve işte kullanabileceğiniz bir madde belirleyin
+- Dinledikten sonra notlarınızı gözden geçirin ve işte kullanabileceğiniz 1 madde belirleyin
 - Kesin kontrol gerektiren içerikler için orijinal kitaptaki ilgili bölümü kontrol edin
 
 ## Kaynaklar

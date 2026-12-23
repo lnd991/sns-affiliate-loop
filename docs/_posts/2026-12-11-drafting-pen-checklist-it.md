@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Le penne da disegno tecnico sono strumenti che tracciano una linea alla volta, perciò conviene annotare in anticipo quali spessori servono, dalla linea sottile a quella spessa. Molti modelli si ricaricano di inchiostro e si usano a lungo: verificare in anticipo il tipo e la procedura di ricarica evita di farsi prendere dal panico se la linea si sbiadisce a metà lavoro. La base per tracciare linee dritte è il righello, che è il fondamento del disegno tecnico; quando tracci linee parallele, se consulti anche la squadra per linee parallele, è più facile decidere lo spessore. 
+Le penne da disegno tecnico sono strumenti che tracciano una linea alla volta, perciò conviene annotare in anticipo quali spessori servono, dalla linea sottile a quella spessa. Molti modelli si ricaricano di inchiostro e si usano a lungo: verificare in anticipo il tipo e la procedura di ricarica evita di farsi prendere dal panico se la linea si sbiadisce a metà lavoro. La base per tracciare linee dritte è [il righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/), che è il fondamento del disegno tecnico; quando tracci linee parallele, se consulti anche [la squadra per linee parallele](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/), è più facile decidere lo spessore. 
 
 ## Voci da verificare prima dell'acquisto
 

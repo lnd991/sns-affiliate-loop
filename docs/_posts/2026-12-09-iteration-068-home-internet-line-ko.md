@@ -47,7 +47,7 @@ NTT 동일본의 신청 페이지에서는 이용할 주소로 제공 가능한�
 - 현재 회선의 해지 조건
 - 사용하는 PC의 LAN 규격
 
-관련하여 재택근무의 광회선 전환과 사무 절차와 [재택근무의 정보 보안 대책](/sns-affiliate-loop/ko/2026/12/09/iteration-075-home-office-security/)도 참고하세요.
+관련하여 [재택근무의 광회선 전환과 사무 절차](/sns-affiliate-loop/ko/2026/12/09/iteration-082-home-office-line-switch/)와 [재택근무의 정보 보안 대책](/sns-affiliate-loop/ko/2026/12/09/iteration-075-home-office-security/)도 참고하세요.
 
 ## 정리
 

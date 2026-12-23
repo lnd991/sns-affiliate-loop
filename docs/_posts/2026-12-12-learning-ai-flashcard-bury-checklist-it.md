@@ -34,7 +34,7 @@ Il rinvio sposta la programmazione, l'attesa manda solo la ripetizione di oggi a
 - Non si è convinti della risposta e si vuole verificarla sul materiale prima di memorizzarla
 - Per condizioni fisiche o di tempo, ora non si vuole decidere
 
-Al contrario, per le schede che si sbagliano ripetutamente non si fugge con l'attesa: si valuta se correggere la domanda, dividerla o sospenderla. L'attesa rimanda il problema solo di un giorno. Per le schede difficili consulta anche Verifiche sulle schede «leech» (schede difficili), per la sospensione Verifiche quando si valuta la sospensione.
+Al contrario, per le schede che si sbagliano ripetutamente non si fugge con l'attesa: si valuta se correggere la domanda, dividerla o sospenderla. L'attesa rimanda il problema solo di un giorno. Per le schede difficili consulta anche [Verifiche sulle schede «leech» (schede difficili)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-leech-checklist/), per la sospensione [Verifiche quando si valuta la sospensione](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-suspend-checklist/).
 
 ## Perché non far decidere all'IA
 
@@ -45,7 +45,7 @@ Se si passano all'IA lo storico delle schede, può elencare le candidate da mett
 - Se si mette tutto in attesa in blocco, le schede difficili tornano tutte insieme il giorno dopo e il carico non diminuisce
 - L'attesa è un'operazione nell'app: l'IA non può eseguirla e alla fine è la persona a premere
 
-È realistico chiedere all'IA di classificare le candidate o di riassumere i motivi dell'attesa, e verificare da soli prima di premere. La divisione dei ruoli con l'IA è riassunta in Verifiche prima di usare un assistente di studio IA nello studio.
+È realistico chiedere all'IA di classificare le candidate o di riassumere i motivi dell'attesa, e verificare da soli prima di premere. La divisione dei ruoli con l'IA è riassunta in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Quando ripristinare e revisione
 
@@ -56,7 +56,7 @@ Se si passano all'IA lo storico delle schede, può elencare le candidate da mett
 
 L'attesa è leggera, ma se la si lascia andare aumentano le schede nascoste. Se si decidono in anticipo il giorno del ripristino e quello della revisione, si possono gestire anche grandi quantità al proprio ritmo.
 
-Come articoli correlati si possono consultare anche Verifiche quando si sincronizzano le flashcard create con l'IA e Checklist per registrare il motivo della «sospensione» delle flashcard create con l'IA.
+Come articoli correlati si possono consultare anche [Verifiche quando si sincronizzano le flashcard create con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-sync-checklist/) e [Checklist per registrare il motivo della «sospensione» delle flashcard create con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/).
 
 ## Riepilogo
 

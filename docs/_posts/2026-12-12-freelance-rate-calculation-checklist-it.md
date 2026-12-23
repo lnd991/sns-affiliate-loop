@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La tariffa si ricava prima dai propri numeri e solo dopo dal prezzo di mercato. Senza aver chiaro ore di lavoro, spese, imposte, giorni effettivamente lavorabili e riserva, non si può giudicare se un'offerta sia alta o bassa. Per gli aumenti, vedi [Aumentare le tariffe: verifiche prima di iniziare](/sns-affiliate-loop/it/2026/12/12/freelance-price-increase-checklist/); per i preventivi, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per le imposte, anche «Verifiche prima di preparare la dichiarazione dei redditi».
+La tariffa si ricava prima dai propri numeri e solo dopo dal prezzo di mercato. Senza aver chiaro ore di lavoro, spese, imposte, giorni effettivamente lavorabili e riserva, non si può giudicare se un'offerta sia alta o bassa. Per gli aumenti, vedi [Aumentare le tariffe: verifiche prima di iniziare](/sns-affiliate-loop/it/2026/12/12/freelance-price-increase-checklist/); per i preventivi, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per le imposte, anche [Verifiche prima di preparare la dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/).
 
 Misura le ore di lavoro, non ipotizzarle: registra per ogni incarico anche la gestione delle email, le revisioni, l'attesa delle conferme e la preparazione.
 

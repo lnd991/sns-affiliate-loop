@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken ekrana uzun süre bakarsınız; bu da göz yorgunluğunu ve kuruluğu artırır. Mavi ışık filtreli gözlükler bir seçenektir, ama ekrandan mesafe ve mola verme biçimi daha önemli olabilir. Bu makale, kendinizi zorlamadan sürdürebileceğiniz yöntemleri düzenler. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken ekrana uzun süre bakarsınız; bu da göz yorgunluğunu ve kuruluğu artırır. Mavi ışık filtreli gözlükler bir seçenektir, ama ekrandan mesafe ve mola verme biçimi daha önemli olabilir. Bu makale, kendinizi zorlamadan sürdürebileceğiniz yöntemleri düzenler.
 
 ## Mavi ışık filtreli gözlük nasıl seçilir
 
@@ -38,7 +38,7 @@ Mavi ışık filtreli gözlüklerin göz yorgunluğunu önlediği iddia edilemez
 - Masa lambasının ışığı doğrudan ekrana vurmayacak şekilde açılandırın
 - Odayı çok karanlık yapmayın ve ekranla parlaklık farkını küçük tutun
 
-Aydınlatmayı düşünmek için [masa aydınlatması makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/); duruş ve ekran yüksekliği için masa yüksekliği ve duruş makalesine de bakabilirsiniz.
+Aydınlatmayı düşünmek için [masa aydınlatması makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/); duruş ve ekran yüksekliği için [masa yüksekliği ve duruş makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) de bakabilirsiniz.
 
 ## Dikkat edilmesi gerekenler
 

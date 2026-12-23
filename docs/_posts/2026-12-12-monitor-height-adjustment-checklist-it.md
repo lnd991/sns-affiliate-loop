@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora a lungo seduti davanti al monitor, anche un piccolo scarto tra altezza degli occhi e distanza dallo schermo favorisce l'affaticamento di collo e spalle. I modi per cambiare l'altezza sono diversi (sostituire lo stand, montare un braccio, aggiungere un rialzo): la scorciatoia è annotare prima la propria postura e le misure della scrivania. Per la scelta dello stand consulta anche Cosa verificare prima di introdurre un supporto per monitor, per il braccio da fissare al tavolo [Cosa verificare prima di introdurre un braccio per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-arm-checklist/).
+Quando si lavora a lungo seduti davanti al monitor, anche un piccolo scarto tra altezza degli occhi e distanza dallo schermo favorisce l'affaticamento di collo e spalle. I modi per cambiare l'altezza sono diversi (sostituire lo stand, montare un braccio, aggiungere un rialzo): la scorciatoia è annotare prima la propria postura e le misure della scrivania. Per la scelta dello stand consulta anche [Cosa verificare prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per il braccio da fissare al tavolo [Cosa verificare prima di introdurre un braccio per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-arm-checklist/).
 
 ## Punti da verificare prima di iniziare
 

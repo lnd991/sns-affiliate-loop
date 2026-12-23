@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le flashcard, man mano che aumentano di numero, rendono più difficile decidere «cosa ripassare oggi». Al momento di scegliere l'app, verifica come scegliere l'app per flashcard; il modo di pensare al ripasso è riassunto nella lista di controllo da verificare prima di iniziare il ripasso a intervalli. Se lo si combina con un formato in cui ci si interroga come in un quiz, anche cosa confermare prima di iniziare un ripasso a quiz è d'aiuto.
+Le flashcard, man mano che aumentano di numero, rendono più difficile decidere «cosa ripassare oggi». Al momento di scegliere l'app, verifica [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/); il modo di pensare al ripasso è riassunto nella [lista di controllo da verificare prima di iniziare il ripasso a intervalli](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/). Se lo si combina con un formato in cui ci si interroga come in un quiz, anche [cosa confermare prima di iniziare un ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/) è d'aiuto.
 
 In questo articolo si verificano dall'alto in basso sei punti da decidere prima di avviare il ripasso. Non è necessario decidere tutto fin dall'inizio: anche solo fissare provvisoriamente intervalli, numero di schede e fascia oraria, e regolare dopo una settimana, è sufficiente. L'importante è annotare le impostazioni iniziali per poter riflettere in seguito sul «perché non funziona».
 

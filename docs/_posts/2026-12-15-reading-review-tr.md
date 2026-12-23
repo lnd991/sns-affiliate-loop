@@ -45,15 +45,15 @@ Kitabı kapattıktan sonra yalnızca birkaç dakika, kitaba bakmadan hatırladı
 - İkna olamadığınız şey veya soru
 - Sonra denemek istediğiniz şey
 
-Hepsini yazmaya çalışırsanız devam etmez. Yalnızca sayfa numarası ve bölümü ekleyerek bırakırsanız, sonra kitaba dönebilirsiniz. Notları düzenlemek için yapay zekâ kullanacaksanız, Türkçe sürümü bulunmayan AI okuma notu kontrol listesine de bakabilirsiniz.
+Hepsini yazmaya çalışırsanız devam etmez. Yalnızca sayfa numarası ve bölümü ekleyerek bırakırsanız, sonra kitaba dönebilirsiniz. Notları düzenlemek için yapay zekâ kullanacaksanız, AI okuma notu kontrol listesine de bakabilirsiniz.
 
 ## Okuduğunuz içeriği bir kez «kullanın»
 
-Yalnızca okumakla düşünce biçimi hızla soluklaşır. İş adımları, alışveriş kararları, sohbetler gibi küçük durumlarda bir kez deneyin. Kullanım sonucunu notun yanına eklerseniz, «okuduğunuz içerik» değil «kendi deneyiminiz» olarak kalır. Okuma alışkanlığının kendisini düzenlemek istiyorsanız Türkçe sürümü bulunmayan okumayı sürdürme ipuçları yazısı yardımcı olur.
+Yalnızca okumakla düşünce biçimi hızla soluklaşır. İş adımları, alışveriş kararları, sohbetler gibi küçük durumlarda bir kez deneyin. Kullanım sonucunu notun yanına eklerseniz, «okuduğunuz içerik» değil «kendi deneyiminiz» olarak kalır. Okuma alışkanlığının kendisini düzenlemek istiyorsanız [okumayı sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/reading-keep-going/) yazısı yardımcı olur.
 
 ## Haftada bir kez kısa biçimde geri bakın
 
-The Learning Scientists'in tanıttığı aralıklı pratik (spaced practice) gibi, zaman aralığı bırakarak birkaç kez dokunmak, tek seferlik tekrardan daha kolay pekişir. Hafta sonu gibi bir zamanda bu haftanın notlarına yalnızca 5 dakika bakın ve önümüzdeki bir haftada kullanılabilecek bir şey seçin. Hepsini gözden geçirmeniz gerekmez. Geri bakma gününü takvime koyarsanız unutmazsınız. Zamanlama, ertesi gün, bir hafta sonra, bir ay sonra gibi aralıklarla birkaç kez bölünürse tek seferde toplu tekrardan daha rahat sürdürülür; hepsini yeniden okuyamadığınız haftalarda yalnızca tek satırlık nota bakmanız da yeterlidir. Gözden geçirme notunun yazımını, öğrenme gözden geçirme notunu sürdürme yöntemi yazısında da ayrıntılı ele alıyoruz.
+The Learning Scientists'in tanıttığı aralıklı pratik (spaced practice) gibi, zaman aralığı bırakarak birkaç kez dokunmak, tek seferlik tekrardan daha kolay pekişir. Hafta sonu gibi bir zamanda bu haftanın notlarına yalnızca 5 dakika bakın ve önümüzdeki bir haftada kullanılabilecek bir şey seçin. Hepsini gözden geçirmeniz gerekmez. Geri bakma gününü takvime koyarsanız unutmazsınız. Zamanlama, ertesi gün, bir hafta sonra, bir ay sonra gibi aralıklarla birkaç kez bölünürse tek seferde toplu tekrardan daha rahat sürdürülür; hepsini yeniden okuyamadığınız haftalarda yalnızca tek satırlık nota bakmanız da yeterlidir. Gözden geçirme notunun yazımını, [öğrenme gözden geçirme notunu sürdürme yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-review-notes-method/) yazısında da ayrıntılı ele alıyoruz.
 
 ## Gözden geçirme devam etmediğinde düzeltme yöntemi
 
@@ -71,7 +71,7 @@ The Learning Scientists'in tanıttığı aralıklı pratik (spaced practice) gib
 - Küçük olsa da bir kez kullanmak, kendi deneyiminiz olarak kalır
 - Haftada bir kez kısa biçimde geri bakın ve sonraki bir taneyi seçin
 
-Birlikte okunabilecekler: Online kursun gözden geçirilme yöntemi — hatırlamak, kullanmak, geri bakmak kısa turlarla döndürülür
+Birlikte okunabilecekler: [Online kursun gözden geçirilme yöntemi — hatırlamak, kullanmak, geri bakmak kısa turlarla döndürülür](/sns-affiliate-loop/tr/2026/12/15/online-course-review/)
 
 ## Kaynaklar
 

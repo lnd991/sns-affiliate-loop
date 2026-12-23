@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dengan menaruh speaker di meja kerja dari rumah, Anda bisa mendengarkan suara rapat atau musik untuk bekerja tanpa melepas headset. Namun, kalau ukuran dan tempat penempatan, cara menyambung ke PC, atau cara mengambil daya tidak cocok, Anda harus menata ulang meja setelah barangnya tiba. Untuk perangkat yang menangkap suara rapat satu orang, lihat [pemeriksaan sebelum memilih headset](/sns-affiliate-loop/id/2026/12/12/headset-selection-checklist/); untuk perangkat saat beberapa orang berbicara, lihat pemeriksaan sebelum memakai speakerphone rapat daring; dan untuk tata letak di atas meja, lihat juga pemeriksaan sebelum memilih monitor eksternal.
+Dengan menaruh speaker di meja kerja dari rumah, Anda bisa mendengarkan suara rapat atau musik untuk bekerja tanpa melepas headset. Namun, kalau ukuran dan tempat penempatan, cara menyambung ke PC, atau cara mengambil daya tidak cocok, Anda harus menata ulang meja setelah barangnya tiba. Untuk perangkat yang menangkap suara rapat satu orang, lihat [pemeriksaan sebelum memilih headset](/sns-affiliate-loop/id/2026/12/12/headset-selection-checklist/); untuk perangkat saat beberapa orang berbicara, lihat pemeriksaan sebelum memakai speakerphone rapat daring; dan untuk tata letak di atas meja, lihat juga [pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

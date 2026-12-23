@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Lo shadowing è l'esercizio di sovrapporre la propria voce all'audio inglese che scorre, con un leggero ritardo. Se si inizia senza decidere scopo e metodo, ci si limita a inseguire i suoni e diventa difficile capire se si è migliorati. Se lo combini con le lezioni di conversazione, [Idee per continuare le conversazioni in inglese online](/sns-affiliate-loop/it/2026/12/11/online-english-conversation-habit/); per il piano complessivo di studio, [Come procedere nello studio per le certificazioni](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/); per come tenere il registro della pratica, Come prendere appunti nello studio online.
+Lo shadowing è l'esercizio di sovrapporre la propria voce all'audio inglese che scorre, con un leggero ritardo. Se si inizia senza decidere scopo e metodo, ci si limita a inseguire i suoni e diventa difficile capire se si è migliorati. Se lo combini con le lezioni di conversazione, [Idee per continuare le conversazioni in inglese online](/sns-affiliate-loop/it/2026/12/11/online-english-conversation-habit/); per il piano complessivo di studio, [Come procedere nello studio per le certificazioni](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/); per come tenere il registro della pratica, [Come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/).
 
 ## Elementi da controllare prima di iniziare
 

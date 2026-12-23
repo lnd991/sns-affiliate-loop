@@ -31,7 +31,7 @@ affiliate_advertiser: "Comu"
 | 자동 연결 | Wi-Fi에 연결할 때 VPN이 자동으로 활성화되는 설정인가 |
 | 통신 속도 | VPN 연결 시와 해제 시 회의나 파일 전송에 지장이 없는가 |
 
-공용 Wi-Fi를 이용할 때는 접속하는 액세스 포인트가 올바른 것인지 확인하고 HTTPS 통신을 함께 사용합니다. Wi-Fi 자체의 설정은 자택 Wi-Fi의 보안 설정 글도 참고하세요.
+공용 Wi-Fi를 이용할 때는 접속하는 액세스 포인트가 올바른 것인지 확인하고 HTTPS 통신을 함께 사용합니다. Wi-Fi 자체의 설정은 [자택 Wi-Fi의 보안 설정](/sns-affiliate-loop/ko/2026/12/09/iteration-073-home-wifi-security/) 글도 참고하세요.
 
 ## 문제 발생 시 분리 점검
 
@@ -42,7 +42,7 @@ affiliate_advertiser: "Comu"
 3. 회선을 바꿔(자택 회선과 휴대 회선 등) 증상이 달라지는지 확인한다
 4. 회의 등 중요한 작업에서는 연결 안정을 우선하고 필요에 따라 유선 연결이나 자택에서의 작업으로 전환한다
 
-네트워크 전체의 대책은 재택근무의 네트워크 보안 글도, 최소한의 대책은 재택근무의 정보 보안 대책 글도 참고하세요.
+네트워크 전체의 대책은 [재택근무의 네트워크 보안](/sns-affiliate-loop/ko/2026/12/09/iteration-116-home-office-network-security/) 글도, 최소한의 대책은 [재택근무의 정보 보안 대책](/sns-affiliate-loop/ko/2026/12/09/iteration-075-home-office-security/) 글도 참고하세요.
 
 ## 정리
 

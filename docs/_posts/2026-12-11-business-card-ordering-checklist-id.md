@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Kartu nama untuk pekerjaan perlu dibuat ulang jika ada kesalahan informasi yang dicantumkan atau data cetak yang tidak lengkap. Menetapkan item yang diperiksa sebelum memesan akan memudahkan pengelolaan koreksi dan tenggat. Langkah memesan bahan cetak juga dibahas dalam panduan pemeriksaan cetak kartu tahun baru untuk pekerjaan. Artikel ini berisi iklan afiliasi (tautan produk).
+Kartu nama untuk pekerjaan perlu dibuat ulang jika ada kesalahan informasi yang dicantumkan atau data cetak yang tidak lengkap. Menetapkan item yang diperiksa sebelum memesan akan memudahkan pengelolaan koreksi dan tenggat. Langkah memesan bahan cetak juga dibahas dalam [panduan pemeriksaan cetak kartu tahun baru untuk pekerjaan](/sns-affiliate-loop/id/2026/12/11/business-new-year-card-printing/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum memesan
 
@@ -28,7 +28,7 @@ Sebelum memesan, periksa item berikut.
 | Jumlah dan tenggat | Apakah jumlah yang diperlukan dan tenggat sudah dihitung mundur dari waktu mulai penggunaan |
 | Format data | Apakah format data dan cara pengiriman yang ditentukan percetakan sudah diperiksa |
 
-Penulisan domain dan kontak akan lebih konsisten jika diselaraskan dengan isi yang dibahas dalam panduan pendaftaran domain untuk situs web kerja sampingan.
+Penulisan domain dan kontak akan lebih konsisten jika diselaraskan dengan isi yang dibahas dalam [panduan pendaftaran domain untuk situs web kerja sampingan](/sns-affiliate-loop/id/2026/12/11/domain-registration-checklist/).
 
 ## Memeriksa data cetak
 
@@ -37,6 +37,8 @@ Saat membuat data cetak, periksa hal berikut. Untuk huruf Latin dan simbol dalam
 ## Koreksi dan pemeriksaan tenggat
 
 Jika data koreksi ditampilkan, periksa satu per satu penulisan nama, kontak, dan afiliasi sebelum dicetak. Jika perlu perbaikan, sampaikan lebih awal dalam batas yang tidak memengaruhi tenggat. Kartu nama yang diterima sebaiknya diperiksa informasi dan hasil akhirnya sebelum digunakan. Kontak yang tercantum di kartu nama dapat termasuk data pribadi, jadi berhati-hatilah dalam menyimpan dan membuangnya. Untuk pemahaman tentang data pribadi, silakan merujuk juga materi dari Komisi Perlindungan Informasi Pribadi Jepang.
+
+Sebagai artikel terkait, Anda juga dapat melihat [prosedur pemesanan cetak daring — persiapan dan pemeriksaan data naskah](/sns-affiliate-loop/id/2026/12/11/online-printing-checklist/) dan [prosedur pemesanan jasa input data — pemeriksaan cakupan pekerjaan dan pelaksanaannya](/sns-affiliate-loop/id/2026/12/11/data-entry-outsourcing-checklist/).
 
 ## Ringkasan
 

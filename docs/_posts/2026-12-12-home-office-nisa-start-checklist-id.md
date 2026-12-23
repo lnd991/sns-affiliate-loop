@@ -80,8 +80,8 @@ NISA adalah sistem yang membebaskan keuntungan investasi dari pajak. Biasanya ke
 
 ## 9. Membandingkan dengan iDeCo dan dana bersama usaha kecil
 
-- iDeCo pada prinsipnya tidak dapat ditarik sampai usia 60 tahun, tetapi bukti pemotongan iuran dapat digunakan dalam pelaporan pajak (Pemeriksaan sebelum bergabung iDeCo)
-- Dana bersama usaha kecil berpusat pada dana saat pensiun atau berhenti usaha (daftar periksa dana bersama usaha kecil)
+- iDeCo pada prinsipnya tidak dapat ditarik sampai usia 60 tahun, tetapi bukti pemotongan iuran dapat digunakan dalam pelaporan pajak ([Pemeriksaan sebelum bergabung iDeCo](/sns-affiliate-loop/id/2026/12/12/home-office-ideco-start-checklist/))
+- Dana bersama usaha kecil berpusat pada dana saat pensiun atau berhenti usaha ([daftar periksa dana bersama usaha kecil](/sns-affiliate-loop/id/2026/12/12/home-office-small-business-mutual-aid-checklist/))
 - NISA dapat dijual kapan saja, tetapi tidak memiliki daya paksa sebagai dana pensiun
 - Pertimbangkan dengan memisahkan dana pensiun, cadangan darurat, dan keperluan jangka pendek
 - Periksa juga status pensiun nasional ([Daftar periksa pensiun nasional](/sns-affiliate-loop/id/2026/12/12/freelance-national-pension-checklist/))

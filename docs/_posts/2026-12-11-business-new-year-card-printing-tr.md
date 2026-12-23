@@ -38,7 +38,7 @@ Gösterilen koşullar hizmete göre değiştiği için başvurmadan önce resmi 
 
 ## Prova kontrolü
 
-Verileri gönderdikten sonra provada adres ve metin hatalarını mutlaka kontrol edin. Rakam içeren adresler, bina adları ve yetkili kişi adları özellikle gözden kaçmaya açıktır; bu yüzden orijinal listenizle tek tek eşleştirin. Düzeltme gerekirse son tarihten önce talep edin.
+Verileri gönderdikten sonra provada adres ve metin hatalarını mutlaka kontrol edin. Rakam içeren adresler, bina adları ve yetkili kişi adları özellikle gözden kaçmaya açıktır; bu yüzden orijinal listenizle 1'er 1'er eşleştirin. Düzeltme gerekirse son tarihten önce talep edin.
 
 ## Özet
 

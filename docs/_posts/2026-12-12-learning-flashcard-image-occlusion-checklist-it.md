@@ -42,7 +42,7 @@ La leggibilità si verifica sulla schermata di visualizzazione reale. Sui telefo
 
 Dopo averne usate alcune, si riflette se si è risposto guardando la parte nascosta, o se era troppo facile grazie agli indizi circostanti. Le carte troppo facili si correggono ampliando l'area nascosta; quelle troppo difficili si correggono riducendo a un punto o lasciando le linee indizio. Se si sente che le risposte sono più di una, si scrive sul retro la soluzione alternativa o si riscrive il nome per avere una sola risposta. Si rivede anche se restano le note sulla fonte dell'immagine, e si decide il prossimo giorno di ripasso.
 
-Tra gli articoli correlati si possono consultare anche [i punti da verificare quando si creano carte con immagini nascoste (immagini da completare) con l'AI](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/) e i punti da verificare prima di creare carte con indizi progressivi.
+Tra gli articoli correlati si possono consultare anche [i punti da verificare quando si creano carte con immagini nascoste (immagini da completare) con l'AI](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/) e [i punti da verificare prima di creare carte con indizi progressivi](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-progressive-hint-checklist/).
 
 ## Riepilogo
 

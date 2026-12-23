@@ -31,7 +31,7 @@ Baik buruknya pendaftaran ditentukan oleh bacaannya. Yang disarankan adalah mena
 
 Hindari bacaan umum yang juga sering Anda ketik sehari-hari. Kandidat akan tenggelam dan kalimat siap pakai mudah terkonfirmasi keliru. Masukkan bacaan dalam hiragana, dan memecahnya menjadi unit makna yang pendek, bukan kalimat panjang, akan memudahkan pemilihan.
 
-Kata yang didaftarkan tampil sebagai kandidat dengan bacaan yang sama, dan setelah dipilih akan dipelajari sehingga peringkatnya berubah. Periksa juga urutannya setelah dipakai beberapa kali. Jika ingin meninjau ulang konversi, lihat juga daftar periksa untuk meningkatkan efisiensi konversi input bahasa Jepang.
+Kata yang didaftarkan tampil sebagai kandidat dengan bacaan yang sama, dan setelah dipilih akan dipelajari sehingga peringkatnya berubah. Periksa juga urutannya setelah dipakai beberapa kali. Jika ingin meninjau ulang konversi, lihat juga [daftar periksa untuk meningkatkan efisiensi konversi input bahasa Jepang](/sns-affiliate-loop/id/2026/12/12/japanese-ime-conversion-checklist/).
 
 ## Langkah pendaftaran (Microsoft IME dan Google Japanese Input)
 

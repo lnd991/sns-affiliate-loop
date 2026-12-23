@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-La registrazione di una riunione è utile per condividerla con chi era assente e per controllare il verbale. D'altro canto, se si lascia senza decidere per quanto tempo e chi può vederla, le registrazioni inutili si accumulano e gli incidenti di condivisione diventano più probabili. Si decidono subito lo scopo della conservazione e il momento dell'eliminazione. Consulta anche Cosa verificare nel trattamento dei dati dei clienti per la gestione dei dati dei clienti, e Prima risposta a un incidente di sicurezza per cosa fare in caso di fuga di dati.
+La registrazione di una riunione è utile per condividerla con chi era assente e per controllare il verbale. D'altro canto, se si lascia senza decidere per quanto tempo e chi può vederla, le registrazioni inutili si accumulano e gli incidenti di condivisione diventano più probabili. Si decidono subito lo scopo della conservazione e il momento dell'eliminazione. Consulta anche [Cosa verificare nel trattamento dei dati dei clienti](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/) per la gestione dei dati dei clienti, e [Prima risposta a un incidente di sicurezza](/sns-affiliate-loop/2026/12/12/security-incident-first-response-checklist/) per cosa fare in caso di fuga di dati.
 
 ## Punti da verificare prima di iniziare
 

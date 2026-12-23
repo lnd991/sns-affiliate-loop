@@ -50,7 +50,7 @@ affiliate_advertiser: "Comu"
 - 열이 발생하는 기기의 배기구를 막지 않는다
 - 정기적으로 먼지를 닦고 피복의 손상이나 발열이 없는지 확인한다
 
-배선에 이상을 느꼈을 때는 스스로 분해하지 말고 기기나 전원 탭의 교체를 검토합니다. 관련하여 주변기기의 정리와 [전원과 콘센트의 확인](/sns-affiliate-loop/ko/2026/12/09/iteration-083-home-office-power/)도 참고하세요.
+배선에 이상을 느꼈을 때는 스스로 분해하지 말고 기기나 전원 탭의 교체를 검토합니다. 관련하여 [주변기기의 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-105-home-office-peripherals/)와 [전원과 콘센트의 확인](/sns-affiliate-loop/ko/2026/12/09/iteration-083-home-office-power/)도 참고하세요.
 
 ## 정리
 

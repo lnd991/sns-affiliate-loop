@@ -66,7 +66,7 @@ Bölmeler veya tepsi kullanıyorsanız bölmenin aralığını ile etiketin kaps
 - Ön yüzün ortasına hizalayıp takın, sürtünen kenarları ve parmağın girdiği yerleri kaçının
 - Bölmenin bölümüyle etiketin kapsamını eşleştirin, içerik arttığında yerleşimi belirleyin
 
-Çekmece zor hareket ediyorsa [çekmecenin takıldığındaki kontrol](/sns-affiliate-loop/tr/2026/12/15/desk-drawer-stuck/), çekmecenin bütün düzeni evden çalışmada çekmece düzeni yazıları da yararlı olur.
+Çekmece zor hareket ediyorsa [çekmecenin takıldığındaki kontrol](/sns-affiliate-loop/tr/2026/12/15/desk-drawer-stuck/), çekmecenin bütün düzeni [evden çalışmada çekmece düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-103-home-office-drawer-organization/) yazıları da yararlı olur.
 
 ## Kaynaklar
 

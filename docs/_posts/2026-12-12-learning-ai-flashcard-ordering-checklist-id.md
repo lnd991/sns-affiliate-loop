@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika AI diberi prosedur atau kronologi, ia langsung membuat flashcard yang menanyakan urutan. Namun, jika pertanyaan yang dihasilkan dipakai apa adanya, bisa ada dua jawaban atau lebih, menjadi hafalan nomor saja, atau tercampur urutan yang mirip. Sebelumnya, kuasai dasar kartu urutan di "Hal yang perlu dicek sebelum membuat flashcard untuk menghafal urutan", dan cara memecah prosedur di "Hal yang perlu dicek sebelum membuat flashcard untuk menghafal prosedur・proses", maka instruksi ke AI menjadi konkret. Untuk urutan memastikan jawaban AI, lihat juga "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Jika AI diberi prosedur atau kronologi, ia langsung membuat flashcard yang menanyakan urutan. Namun, jika pertanyaan yang dihasilkan dipakai apa adanya, bisa ada dua jawaban atau lebih, menjadi hafalan nomor saja, atau tercampur urutan yang mirip. Sebelumnya, kuasai dasar kartu urutan di [Hal yang perlu dicek sebelum membuat flashcard untuk menghafal urutan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-ordering-checklist/), dan cara memecah prosedur di [Hal yang perlu dicek sebelum membuat flashcard untuk menghafal prosedur・proses](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-process-sequence-checklist/), maka instruksi ke AI menjadi konkret. Untuk urutan memastikan jawaban AI, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang diputuskan sebelum membuat
 

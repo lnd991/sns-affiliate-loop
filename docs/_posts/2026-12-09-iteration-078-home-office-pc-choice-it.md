@@ -39,7 +39,7 @@ Prima di scegliere il modello, elenca le attività.
 3. In entrambi i casi, verifica che siano soddisfatti lo stato di supporto del sistema operativo e i requisiti di funzionamento
 4. Verifica garanzia e condizioni di reso, poi decidi l'acquisto
 
-Per approfondire, consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa — aggiornamenti periodici di OS e software](/sns-affiliate-loop/it/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Per approfondire, consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-079-home-office-pc-maintenance/) e [Mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Riepilogo
 

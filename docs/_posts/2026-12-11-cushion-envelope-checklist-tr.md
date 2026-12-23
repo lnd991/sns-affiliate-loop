@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kırılabilir veya kalın eşyalar gönderirken zarfın içeriği sarıp koruyup koruyamayacağını önceden kontrol etmek işe yarar. Balonlu zarfta kullanım kolaylığı, içine koyduğunuz şeyin boyutu, dolgu kalınlığı ve kapama şeklinin birbirine uyup uymamasına bağlıdır. Genel zarflar için zarf satın almadan önceki kontrol listesine; belge saklamak için [belge çantası satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) bakın.
+Kırılabilir veya kalın eşyalar gönderirken zarfın içeriği sarıp koruyup koruyamayacağını önceden kontrol etmek işe yarar. Balonlu zarfta kullanım kolaylığı, içine koyduğunuz şeyin boyutu, dolgu kalınlığı ve kapama şeklinin birbirine uyup uymamasına bağlıdır. Genel zarflar için [zarf satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/); belge saklamak için [belge çantası satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 

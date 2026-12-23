@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pada situs web untuk pekerjaan sampingan atau halaman informasi pekerjaan, formulir kontak digunakan sebagai sarana komunikasi. Sebelum memasang formulir, penting untuk menetapkan kolom yang dikumpulkan, penanganan informasi pribadi, dan respons setelah pengiriman. Untuk pemeriksaan sebelum membuka situs web, lihat juga hal yang perlu diperiksa sebelum membuka situs web untuk pekerjaan sampingan; untuk mencatat penanganan klien, lihat juga respons klien saat kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Pada situs web untuk pekerjaan sampingan atau halaman informasi pekerjaan, formulir kontak digunakan sebagai sarana komunikasi. Sebelum memasang formulir, penting untuk menetapkan kolom yang dikumpulkan, penanganan informasi pribadi, dan respons setelah pengiriman. Untuk pemeriksaan sebelum membuka situs web, lihat juga [hal yang perlu diperiksa sebelum membuka situs web untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-080-home-office-website-checklist/); untuk mencatat penanganan klien, lihat juga [respons klien saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 
@@ -37,6 +37,8 @@ Setelah mulai beroperasi, periksa apakah kolom yang dikumpulkan tidak melampaui 
 - Sebelum memasang, periksa tujuan pemasangan, kolom isian, penanganan informasi pribadi, respons setelah pengiriman, upaya terhadap spam, dan ketentuan harga
 - Batasi kolom yang dikumpulkan pada cakupan yang diperlukan untuk membalas, dan tetapkan cakupan penyimpanan informasi yang dikirim
 - Jika perkiraan waktu balasan tidak sesuai dengan pekerjaan, sesuaikan alur penanganannya
+
+Bacaan terkait: [Persiapan dan pemeriksaan tanda tangan email — memeriksa item dan tampilan sebelum mengirim](/sns-affiliate-loop/2026/12/15/email-signature-setup/), [Pemeriksaan cara pembayaran pajak — memeriksa persiapan tiap metode pembayaran dari informasi resmi](/sns-affiliate-loop/2026/12/15/tax-payment-method-check/)
 
 ## Referensi
 

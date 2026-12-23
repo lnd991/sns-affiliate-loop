@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Sebelum memilih tempat kartu nama, penting untuk memeriksa kartu nama yang akan dimasukkan dan tempat penyimpanannya. Untuk pemesanan kartu nama, lihat juga panduan pemesanan kartu nama untuk keperluan kerja; untuk menyimpan dokumen, lihat juga panduan pemeriksaan sebelum memakai kotak dokumen. Artikel ini berisi iklan afiliasi (tautan produk).
+Sebelum memilih tempat kartu nama, penting untuk memeriksa kartu nama yang akan dimasukkan dan tempat penyimpanannya. Untuk pemesanan kartu nama, lihat juga [panduan pemesanan kartu nama untuk keperluan kerja](/sns-affiliate-loop/id/2026/12/11/business-card-ordering-checklist/); untuk menyimpan dokumen, lihat juga [panduan pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

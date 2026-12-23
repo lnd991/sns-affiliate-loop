@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Di sekitar meja kerja saat bekerja dari rumah, Anda mungkin mempertimbangkan memakai pelembap udara di atas meja. Sebelum menaruhnya, penting untuk memeriksa tempat menaruh, cara mengisi air, dan frekuensi perawatan. Untuk penataan pencahayaan, lihat panduan pencahayaan untuk bekerja dari rumah; untuk merancang keseluruhan lingkungan kerja, lihat panduan rancangan menyeluruh lingkungan kerja bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Di sekitar meja kerja saat bekerja dari rumah, Anda mungkin mempertimbangkan memakai pelembap udara di atas meja. Sebelum menaruhnya, penting untuk memeriksa tempat menaruh, cara mengisi air, dan frekuensi perawatan. Untuk penataan pencahayaan, lihat [panduan pencahayaan untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/); untuk merancang keseluruhan lingkungan kerja, lihat [panduan rancangan menyeluruh lingkungan kerja bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 
@@ -37,6 +37,8 @@ Setelah memakainya, periksa apakah ada titik air di sekitar tempat menaruhnya. J
 - Sebelum memakai, periksa tempat menaruh, cara mengisi air, perawatan, suara saat beroperasi, ukuran, dan ketentuan harga
 - Setelah memakai, periksa apakah ada titik air di sekitar tempat menaruhnya
 - Jika frekuensi perawatan tidak cocok dengan pekerjaan, tinjau kembali tempat menaruh dan cara pemakaiannya
+
+Bacaan terkait: [Ide tempat menyimpan dokumen di atas meja — menentukan tempat memasukkan, urutan mengeluarkan, dan syarat menyimpan](/sns-affiliate-loop/2026/12/15/desk-paperwork-tray/)
 
 ## Referensi
 

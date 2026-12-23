@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Dalam usaha yang menjual produk, penyimpanan dan pengiriman di rumah bisa terasa memberatkan. Jika mempertimbangkan penggunaan gudang logistik, penting untuk memeriksa terlebih dahulu produk yang disimpan, alur masuk dan keluar barang, serta ketentuan kontrak. Untuk pembukaan toko, lihat langkah konfirmasi pembukaan toko online; untuk persiapan seputar alamat, lihat juga konfirmasi sebelum menggunakan kantor virtual. Artikel ini berisi iklan afiliasi (tautan produk).
+Dalam usaha yang menjual produk, penyimpanan dan pengiriman di rumah bisa terasa memberatkan. Jika mempertimbangkan penggunaan gudang logistik, penting untuk memeriksa terlebih dahulu produk yang disimpan, alur masuk dan keluar barang, serta ketentuan kontrak. Untuk pembukaan toko, lihat [langkah konfirmasi pembukaan toko online](/sns-affiliate-loop/id/2026/12/11/online-shop-setup-checklist/); untuk persiapan seputar alamat, lihat juga [konfirmasi sebelum menggunakan kantor virtual](/sns-affiliate-loop/id/2026/12/11/virtual-office-address-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menggunakan
 
@@ -31,6 +31,8 @@ Sebelum menggunakan, periksa hal-hal berikut.
 ## Setelah mulai digunakan
 
 Setelah mulai digunakan, pastikan alur masuk dan keluar barang sesuai dengan alur pesanan. Jika jenis atau jumlah produk yang disimpan berubah, periksa ketentuannya sebelum digunakan. Tangani informasi alamat pengiriman hanya sebatas yang diperlukan untuk pekerjaan, dan tinjau kembali penanganan informasi yang sudah tidak diperlukan.
+
+Artikel terkait: [Pemeriksaan sebelum menggunakan kontrak elektronik — cara menjalankan pekerjaan kontrak dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/electronic-contract-checklist/), [Pemeriksaan sebelum menggunakan ruang sewa — memilih tempat untuk pertemuan kecil](/sns-affiliate-loop/id/2026/12/11/rental-space-checklist/), [Penyimpanan dan penghapusan rekaman video, audio, dan transkrip rapat daring](/sns-affiliate-loop/id/2026/12/12/meeting-recording-retention-and-deletion/)
 
 ## Ringkasan
 

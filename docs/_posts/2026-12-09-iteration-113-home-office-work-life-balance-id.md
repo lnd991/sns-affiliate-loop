@@ -36,7 +36,7 @@ Dengan semakin meluasnya kerja dari rumah, batas antara pekerjaan dan kehidupan 
 ## Menyeimbangkan pekerjaan sampingan dan pekerjaan utama
 
 - **Menyusun anggaran waktu**: Jika Anda memiliki pekerjaan utama dan pekerjaan sampingan, perkirakan anggaran waktu lebih dahulu dan bangun rutinitas peralihannya.
-- **Membatasi rentang waktu pekerjaan sampingan**: Batasi pada hari libur atau waktu luang agar pekerjaan sampingan tidak menggerus jam kerja pekerjaan utama. Pertimbangkan juga memisahkan lingkungan kerja (aksesori ergonomis) antara pekerjaan sampingan dan pekerjaan utama.
+- **Membatasi rentang waktu pekerjaan sampingan**: Batasi pada hari libur atau waktu luang agar pekerjaan sampingan tidak menggerus jam kerja pekerjaan utama. Pertimbangkan juga memisahkan lingkungan kerja (lihat juga [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) antara pekerjaan sampingan dan pekerjaan utama.
 - **Kesempatan untuk refleksi**: Tinjau secara berkala pembagian waktu pekerjaan, pekerjaan sampingan, dan kehidupan pribadi, dan sesuaikan jika beban menjadi berat sebelah.
 
 ## Ringkasan

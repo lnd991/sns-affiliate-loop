@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memotong kertas, lebih tenang jika ada alas agar meja tidak tergores. Kemudahan alas potong bergantung pada apakah posisi skala cocok dengan ukuran pekerjaan Anda. Untuk alat memotong, lihat juga pemeriksaan sebelum membeli pisau cutter; untuk alat menarik garis, lihat juga pemeriksaan sebelum membeli penggaris. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memotong kertas, lebih tenang jika ada alas agar meja tidak tergores. Kemudahan alas potong bergantung pada apakah posisi skala cocok dengan ukuran pekerjaan Anda. Untuk alat memotong, lihat juga [pemeriksaan sebelum membeli pisau cutter](/sns-affiliate-loop/id/2026/12/11/utility-knife-checklist/); untuk alat menarik garis, lihat juga [pemeriksaan sebelum membeli penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se si vuole ascoltare l'audio del PC dalle casse, può essere utile valutare l'acquisto di casse per PC. Prima della scelta è importante verificare il metodo di collegamento e la posizione. Per la procedura di verifica dell'audio consulta [Lista di controllo per blackout e disastri nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-disaster-blackout-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se si vuole ascoltare l'audio del PC dalle casse, può essere utile valutare l'acquisto di casse per PC. Prima della scelta è importante verificare il metodo di collegamento e la posizione. Per la procedura di verifica dell'audio consulta [Controllo dell'audio nelle riunioni web](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/); per la scelta dell'auricolare, [Scegliere un auricolare con microfono per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-098-home-office-headset/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

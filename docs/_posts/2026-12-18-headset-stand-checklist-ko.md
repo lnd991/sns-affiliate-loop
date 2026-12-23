@@ -41,7 +41,7 @@ affiliate_advertiser: "Amazon"
 
 도입 후 1주일 동안, 회의 전후의 꺼내기·보관이 습관이 되는지 확인합니다. 케이블이 걸리는 일이 줄면 효과가 있는 것입니다.
 
-재택 음성 오퍼레이터의 시작 방법, 스마트폰과 외장 키보드의 작업 환경, 스마트폰으로 일을 돌리는 앱 조합도 참고하세요.
+[재택 음성 오퍼레이터의 시작 방법](/sns-affiliate-loop/2026/12/17/voice-operator-work-checklist/), [스마트폰과 외장 키보드의 작업 환경](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/), [스마트폰으로 일을 돌리는 앱 조합](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)도 참고하세요.
 
 ## 정리
 
@@ -49,7 +49,7 @@ affiliate_advertiser: "Amazon"
 - 충전 스탠드 일체형도 선택지
 - 1주일 안에 취급의 개선을 확인한다
 
-함께 읽을 거리: AI 출력의 팩트 확인
+함께 읽을 거리: [AI 출력의 팩트 확인](/sns-affiliate-loop/2026/12/18/ai-factcheck-checklist/)
 
 ## 출처
 

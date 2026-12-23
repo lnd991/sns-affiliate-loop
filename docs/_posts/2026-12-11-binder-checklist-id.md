@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menjilid dan menyimpan dokumen, Anda mungkin mempertimbangkan membeli binder. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dijilid dan ukurannya. Untuk penyimpanan dokumen, lihat juga pemeriksaan sebelum membeli kotak dokumen; untuk penyimpanan dengan menegakkan dokumen, lihat juga pemeriksaan sebelum membeli penyangga berkas. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menjilid dan menyimpan dokumen, Anda mungkin mempertimbangkan membeli binder. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dijilid dan ukurannya. Untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk penyimpanan dengan menegakkan dokumen, lihat juga [pemeriksaan sebelum membeli penyangga berkas](/sns-affiliate-loop/id/2026/12/11/file-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -31,6 +31,8 @@ Sebelum membeli, periksa hal-hal berikut.
 ## Pemeriksaan setelah membeli
 
 Setelah binder dipakai, jilid dokumen lalu pastikan binder bisa dibuka dan ditutup serta muat di tempat penyimpanan. Jika tidak muat, tinjau kembali cakupan dokumen yang dijilid. Jika sulit dibuka dan ditutup, periksa kembali cara menjilidnya.
+
+Sebagai artikel terkait, Anda juga dapat melihat [pengaturan kalender untuk berbagi jadwal dengan keluarga atau tim](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/).
 
 ## Ringkasan
 

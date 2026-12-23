@@ -36,7 +36,7 @@ Mikrofon bozulduğunda «ayarları sıfırlamak» hızlı bir çözüm gibi gör
 
 ## Sıfırlamayla silinecekleri önce bilin
 
-«Mikrofonu sıfırlamak» tek bir şey değildir. Windows'un ses ayarları, gizlilik izinleri, toplantı uygulaması, tarayıcının site izinleri, sürücü, kulaklık gibi donanımın kendi ayarları söz konusudur. Katman değişince düzeltilecek yer de değişir. Microsoft'un sorun giderme süreci de sesin iyileştirilmesi, varsayılan aygıt, ses servisi ve sürücüyle aşamaları ayırır. Donanımın kendi sıfırlaması kulaklığın ayarlarını sıfırlamadan önce kontrol yazısında düzenlendi.
+«Mikrofonu sıfırlamak» tek bir şey değildir. Windows'un ses ayarları, gizlilik izinleri, toplantı uygulaması, tarayıcının site izinleri, sürücü, kulaklık gibi donanımın kendi ayarları söz konusudur. Katman değişince düzeltilecek yer de değişir. Microsoft'un sorun giderme süreci de sesin iyileştirilmesi, varsayılan aygıt, ses servisi ve sürücüyle aşamaları ayırır. Donanımın kendi sıfırlaması [kulaklığın ayarlarını sıfırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/15/headset-before-reset/) yazısında düzenlendi.
 
 ## Belirtileri ve kullandığınız uygulamayı not edin
 
@@ -68,7 +68,7 @@ Gövdeye ait maddeler modelden modele değiştiğinden kılavuzdan doğrulayın.
 
 Bozukluk sürüyorsa «Windows Audio» ve «Windows Audio Endpoint Builder» gibi hizmetleri yeniden başlatın. Güncellemeden sonra kötüleştiyse sürücüyü geri alma da seçilebilir.
 
-Sıfırlamadan sonra giriş aygıtını, ses düzeyini, ses iyileştirmelerini, uygulamanın mikrofonunu ve site iznini sırayla yeniden kurup test kaydıyla doğrulayın. Düzelmezse [mikrofon tanınmadığında kontrol sırası](/sns-affiliate-loop/tr/2026/12/15/microphone-not-detected/) ve web toplantısının ses kontrolü yazılarıyla ayırt edin.
+Sıfırlamadan sonra giriş aygıtını, ses düzeyini, ses iyileştirmelerini, uygulamanın mikrofonunu ve site iznini sırayla yeniden kurup test kaydıyla doğrulayın. Düzelmezse [mikrofon tanınmadığında kontrol sırası](/sns-affiliate-loop/tr/2026/12/15/microphone-not-detected/) ve [web toplantısının ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazılarıyla ayırt edin.
 
 ## Özet
 
@@ -76,7 +76,7 @@ Sıfırlamadan sonra giriş aygıtını, ses düzeyini, ses iyileştirmelerini, 
 - Sıfırlamadan önce belirtiyi not edip sessize alma, varsayılan giriş aygıtı, izinler ve ses iyileştirmelerini doğrulayın
 - Geri koymak istediğiniz ayarları kaydedip sıfırlayın; ayarları yeniden kurma ve test kaydını tek bir paket olarak tamamlayın
 
-Birlikte okunabilecekler: monitörün ayarlarını sıfırlamadan önce kontrol edilecekler
+Birlikte okunabilecekler: [monitörün ayarlarını sıfırlamadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/15/monitor-before-reset/)
 
 ## Kaynaklar
 

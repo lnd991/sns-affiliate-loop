@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Çocuk veya evcil hayvan bulunan evlerde kullanılmayan prizleri kapatmak isteyebilirsiniz. Priz kapağında, kapsadığı prizlerin şeklinin ve ne kadar kolay açılıp kapandığının ihtiyaçlarınıza uyup uymadığını önceden kontrol ederseniz seçim yapmak kolaylaşır. Priz çevresinin düzenlenmesi için [Priz çoklu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/power-tap-checklist/), kablo yönetimi için [Kablo kapağı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/cable-cover-checklist/) sayfalarına bakabilirsiniz.
+Çocuk veya evcil hayvan bulunan evlerde kullanılmayan prizleri kapatmak isteyebilirsiniz. Priz kapağında, kapsadığı prizlerin şeklinin ve ne kadar kolay açılıp kapandığının ihtiyaçlarınıza uyup uymadığını önceden kontrol ederseniz seçim yapmak kolaylaşır. Priz çevresinin düzenlenmesi için [Çoklu priz satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/power-tap-checklist/), kablo yönetimi için [Kablo kanalı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/cable-cover-checklist/) sayfalarına bakabilirsiniz.
 
 ## Satın almadan önce kontrol edilecekler
 

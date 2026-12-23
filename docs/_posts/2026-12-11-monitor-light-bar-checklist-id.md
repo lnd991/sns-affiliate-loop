@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan memasang bilah lampu di atas monitor, penting untuk memeriksa posisi pemasangan dan pengaturan kecerahan terlebih dahulu. Sebelum memasang, periksa kesesuaian dengan monitor dan cara menyambungkan sumber daya. Untuk tata letak pencahayaan secara keseluruhan, lihat tata letak pencahayaan kerja dari rumah; untuk lingkungan di sekitar kaki, lihat juga [panduan pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mempertimbangkan memasang bilah lampu di atas monitor, penting untuk memeriksa posisi pemasangan dan pengaturan kecerahan terlebih dahulu. Sebelum memasang, periksa kesesuaian dengan monitor dan cara menyambungkan sumber daya. Untuk tata letak pencahayaan secara keseluruhan, lihat [tata letak pencahayaan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/); untuk lingkungan di sekitar kaki, lihat juga [panduan pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

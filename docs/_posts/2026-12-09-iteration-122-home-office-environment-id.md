@@ -17,15 +17,15 @@ Saat bekerja dari rumah atau menjalankan sampingan, mencapai keseimbangan antara
 
 ## Prinsip dasar desain lingkungan
 
-- **Memisahkan fungsi**: Pertimbangkan untuk memisahkan lingkungan menurut fungsi, seperti pekerjaan yang membutuhkan fokus, pekerjaan kreatif, dan pekerjaan administratif. Jika semuanya bercampur di satu tempat, biaya perpindahan menjadi lebih tinggi (lihat juga konsentrasi saat bekerja dari rumah).
-- **Menyediakan tempat**: Sediakan tempat untuk istirahat dan berkarya agar peralihan antara fokus dan kreativitas menjadi lancar (lihat juga keseimbangan kerja dan hidup saat bekerja dari rumah).
+- **Memisahkan fungsi**: Pertimbangkan untuk memisahkan lingkungan menurut fungsi, seperti pekerjaan yang membutuhkan fokus, pekerjaan kreatif, dan pekerjaan administratif. Jika semuanya bercampur di satu tempat, biaya perpindahan menjadi lebih tinggi (lihat juga [konsentrasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/)).
+- **Menyediakan tempat**: Sediakan tempat untuk istirahat dan berkarya agar peralihan antara fokus dan kreativitas menjadi lancar (lihat juga [keseimbangan kerja dan hidup saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Penyesuaian ruang**: Lakukan penyesuaian ruang sesuai jenis pekerjaan, seperti luas yang dibutuhkan, pencahayaan, dan penanganan kebisingan.
 
 ## Mendesain lingkungan untuk fokus
 
-- **Meminimalkan meja**: Minimalkan meja untuk pekerjaan fokus dan letakkan hanya yang diperlukan (lihat juga [merapikan periferal dan memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/) dan aksesori ergonomis).
-- **Memisahkan notifikasi**: Siapkan mekanisme untuk memblokir notifikasi selama waktu fokus (lihat juga konsentrasi saat bekerja dari rumah).
-- **Pemisahan visual**: Pertimbangkan untuk memisahkan lingkungan secara visual antara pekerjaan fokus dan pekerjaan kreatif (lihat juga keseimbangan kerja dan hidup saat bekerja dari rumah).
+- **Meminimalkan meja**: Minimalkan meja untuk pekerjaan fokus dan letakkan hanya yang diperlukan (lihat juga [merapikan periferal dan memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/) dan [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Memisahkan notifikasi**: Siapkan mekanisme untuk memblokir notifikasi selama waktu fokus (lihat juga [konsentrasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/)).
+- **Pemisahan visual**: Pertimbangkan untuk memisahkan lingkungan secara visual antara pekerjaan fokus dan pekerjaan kreatif (lihat juga [keseimbangan kerja dan hidup saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Mendesain lingkungan untuk kreativitas
 

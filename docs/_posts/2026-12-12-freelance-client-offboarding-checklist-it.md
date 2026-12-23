@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La fine di un rapporto non coincide con l'invio del lavoro. Sistemare in una volta il prodotto finale, il saldo della fatturazione, gli account presi in prestito e la comunicazione successiva riduce il lavoro di ricerca che si farebbe dopo. Procedi confrontandoti con la [checklist prima del contratto da libero professionista](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/) per le condizioni al momento della stipula, con la checklist prima dell'emissione della fattura per le voci prima di fatturare e con la [nota di riunione con il cliente](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/) per il registro degli scambi.
+La fine di un rapporto non coincide con l'invio del lavoro. Sistemare in una volta il prodotto finale, il saldo della fatturazione, gli account presi in prestito e la comunicazione successiva riduce il lavoro di ricerca che si farebbe dopo. Procedi confrontandoti con la [checklist prima del contratto da libero professionista](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/) per le condizioni al momento della stipula, con [la checklist prima dell'emissione della fattura](/sns-affiliate-loop/it/2026/12/12/invoice-issuance-checklist/) per le voci prima di fatturare e con la [nota di riunione con il cliente](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/) per il registro degli scambi.
 
 ## Punti da verificare prima della chiusura del rapporto
 

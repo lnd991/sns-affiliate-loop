@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20desk%20la
 affiliate_advertiser: "Amazon"
 ---
 
-Meletakkan lampu meja di bawah dudukan monitor memungkinkan Anda menerangi area tangan sekaligus mengosongkan bagian depan permukaan meja. Namun jika memilih hanya berdasarkan tampilan "sepertinya muat", bisa terjadi kegagalan seperti kepala lampu membentur permukaan atas, kabel tertarik setiap kali lengan digerakkan, atau cahaya memantul ke layar. Untuk memilih dudukan itu sendiri, lihat [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk memeriksa lampu secara tersendiri, lihat [Pemeriksaan sebelum memasang lengan lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-arm-checklist/); untuk merapikan kabel, lihat juga Pemeriksaan sebelum memasang baki kabel monitor. Artikel ini berisi iklan afiliasi (tautan produk).
+Meletakkan lampu meja di bawah dudukan monitor memungkinkan Anda menerangi area tangan sekaligus mengosongkan bagian depan permukaan meja. Namun jika memilih hanya berdasarkan tampilan "sepertinya muat", bisa terjadi kegagalan seperti kepala lampu membentur permukaan atas, kabel tertarik setiap kali lengan digerakkan, atau cahaya memantul ke layar. Untuk memilih dudukan itu sendiri, lihat [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk memeriksa lampu secara tersendiri, lihat [Pemeriksaan sebelum memasang lengan lampu meja](/sns-affiliate-loop/id/2026/12/12/desk-lamp-arm-checklist/); untuk merapikan kabel, lihat juga [Pemeriksaan sebelum memasang baki kabel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-cable-tray-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 
@@ -49,7 +49,7 @@ Lampu di bawah dudukan menyinari tepat di depan layar, sehingga berada di posisi
 
 Kapasitas beban dibandingkan dari total berat bodi monitor dan standnya, lampu, serta speaker atau benda kecil di atasnya. Arti angka berubah tergantung apakah itu nilai untuk seluruh dudukan atau per papan rak, jadi bacalah keterangannya. Jika lampu diletakkan di rak bawah, pastikan juga apakah kapasitas beban papan rak itu dinyatakan terpisah. Menempatkannya di satu sisi menimbulkan beban yang tidak seimbang, jadi letakkan mendekati tengah dan jangan sampai kaki monitor dan alas lampu bertumpuk.
 
-Untuk ukuran, selain lebar dan kedalaman dudukan, ukur juga tinggi bukaan bawah, posisi kaki, dan ruang untuk memasukkan serta mengeluarkan keyboard. Jika layar dinaikkan dengan stand, bukan dengan dudukan, lihat juga Pemeriksaan sebelum memasang stand monitor.
+Untuk ukuran, selain lebar dan kedalaman dudukan, ukur juga tinggi bukaan bawah, posisi kaki, dan ruang untuk memasukkan serta mengeluarkan keyboard. Jika layar dinaikkan dengan stand, bukan dengan dudukan, lihat juga [Pemeriksaan sebelum memasang stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/).
 
 ## Harga
 

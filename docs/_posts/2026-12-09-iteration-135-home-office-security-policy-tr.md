@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalıştığınızda cihaz, veri ve hesap yönetimini daha çok kendiniz üstlenmek durumunda kalırsınız. Burada, bilgi koruma, erişim yönetimi ve olaya müdahale sırasıyla belirlenmesi gereken kuralları düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Evden çalıştığınızda cihaz, veri ve hesap yönetimini daha çok kendiniz üstlenmek durumunda kalırsınız. Burada, bilgi koruma, erişim yönetimi ve olaya müdahale sırasıyla belirlenmesi gereken kuralları düzenliyoruz.
 
 ## Güvenlik politikasının temel ilkeleri
 
@@ -23,8 +23,8 @@ Evden çalıştığınızda cihaz, veri ve hesap yönetimini daha çok kendiniz 
 
 ## Evden çalışırken güvenlik
 
-- **Veri koruması**: Evden çalışırken işlenen verileri uygun şekilde koruyun ve sızıntıları önleyin (bkz. ayrıca Evden çalışmada veri yönetimi).
-- **Ağ güvenliği**: Ağ güvenliğini sağlayın (bkz. ayrıca Evden çalışmada ağ güvenliği) ve güvenli iletişim yürütün.
+- **Veri koruması**: Evden çalışırken işlenen verileri uygun şekilde koruyun ve sızıntıları önleyin (bkz. ayrıca [Evden çalışmada veri yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/)).
+- **Ağ güvenliği**: Ağ güvenliğini sağlayın (bkz. ayrıca [Evden çalışmada ağ güvenliği](/sns-affiliate-loop/tr/2026/12/09/iteration-116-home-office-network-security/)) ve güvenli iletişim yürütün.
 - **Cihaz güvenliği**: Kullandığınız cihazların güvenliğini sağlayın, virüs koruması ve güncellemeleri yapın.
 
 ## Uyum ve mevzuat

@@ -13,7 +13,7 @@ affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2
 affiliate_advertiser: "DMMブックス"
 ---
 
-AI cukup diberi materi dan dalam waktu singkat membuat kartu dasar dengan pertanyaan di sisi depan dan jawaban di sisi belakang. Namun, jika langsung dihafal, bisa ada kartu yang berisi beberapa pertanyaan sekaligus, jawaban yang terlalu panjang, atau penjelasan yang tidak ada di materi. Sebelum mulai membuat, pahami prinsip satu kartu satu pertanyaan di "Hal yang perlu dicek sebelum mulai membuat flashcard" dan cara menyaring materi asal di "Hal yang perlu dicek saat membuat flashcard dengan AI", agar jumlah kartu yang harus diperbaiki nanti berkurang. Sikap untuk tidak langsung percaya pada jawaban AI juga bisa Anda lihat di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+AI cukup diberi materi dan dalam waktu singkat membuat kartu dasar dengan pertanyaan di sisi depan dan jawaban di sisi belakang. Namun, jika langsung dihafal, bisa ada kartu yang berisi beberapa pertanyaan sekaligus, jawaban yang terlalu panjang, atau penjelasan yang tidak ada di materi. Sebelum mulai membuat, pahami prinsip satu kartu satu pertanyaan di [Hal yang perlu dicek sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/) dan cara menyaring materi asal di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/), agar jumlah kartu yang harus diperbaiki nanti berkurang. Sikap untuk tidak langsung percaya pada jawaban AI juga bisa Anda lihat di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang dicek
 
@@ -23,7 +23,7 @@ AI cukup diberi materi dan dalam waktu singkat membuat kartu dasar dengan pertan
 | Panjang jawaban | Apakah muat dalam satu kata atau satu kalimat pendek |
 | Ambiguitas | Apakah jawaban tetap unik meski ditambah kondisi |
 | Isi di luar materi | Apakah tidak menambahkan kalimat yang tidak ada di materi asal |
-| Penulisan | Apakah penulisan kanji・kana, lebar penuh・setengah, dan satuan konsisten |
+| Penulisan | Apakah penulisan kanji dan kana, lebar penuh dan setengah, dan satuan konsisten |
 | Tinjauan ulang | Apakah pertanyaan dari sisi belakang ke depan juga unik |
 
 ## Jadikan satu tanya satu jawab
@@ -47,7 +47,7 @@ Perintahkan AI: "Buat hanya dari yang tertulis di materi ini, dan jika kurang tu
 
 ## Seragamkan penulisan
 
-Seragamkan penulisan kanji・kana untuk istilah yang sama, lebar penuh・setengah, serta satuan dan simbol di seluruh dek. Jika menjawab dengan mengetik, variasi penulisan langsung menjadi jawaban salah. Membuat daftar penulisan istilah akan mempercepat pemeriksaan.
+Seragamkan penulisan kanji dan kana untuk istilah yang sama, lebar penuh dan setengah, serta satuan dan simbol di seluruh dek. Jika menjawab dengan mengetik, variasi penulisan langsung menjadi jawaban salah. Membuat daftar penulisan istilah akan mempercepat pemeriksaan.
 
 ## Tinjau ulang
 

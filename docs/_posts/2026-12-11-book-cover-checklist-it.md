@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si vuole proteggere la copertina dei libri che si portano con sé, una copertina per libri aiuta a ridurre i danni. La corrispondenza tra le dimensioni del libro da coprire e quelle della copertina influisce sulla facilità di applicazione. Per leggere con il libro in verticale consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Quando si vuole proteggere la copertina dei libri che si portano con sé, una copertina per libri aiuta a ridurre i danni. La corrispondenza tra le dimensioni del libro da coprire e quelle della copertina influisce sulla facilità di applicazione. Per leggere con il libro in verticale consulta anche [Controlli prima di acquistare un supporto per libri — verificare i materiali da appoggiare e l'angolo](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/), per segnare il punto di lettura [Controlli prima di acquistare un segnapagina: pagine da inserire e conservazione](/sns-affiliate-loop/it/2026/12/11/page-marker-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

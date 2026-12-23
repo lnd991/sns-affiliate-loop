@@ -55,7 +55,7 @@ Bütününü bir seferde değiştirmeden şu sırayla kontrol edin.
 - VPN'in, tarayıcının, cihazın ayarının DNS'i üzerine yazıp yazmadığı
 - Aile üyelerinin cihazlarını da katarak aynı belirtinin görülüp görülmediği
 
-Yönlendirici tarafının denetim maddeleri yönlendiricinin ayarını gözden geçirme yazısında, Wi-Fi tarafının ayarı Wi-Fi ayarını gözden geçirme yazısında ele alınır.
+Yönlendirici tarafının denetim maddeleri [yönlendiricinin ayarını gözden geçirme](/sns-affiliate-loop/tr/2026/12/15/router-settings-review/) yazısında, Wi-Fi tarafının ayarı Wi-Fi ayarını gözden geçirme yazısında ele alınır.
 
 ## Belirtiden bakılacak yeri belirleyin
 

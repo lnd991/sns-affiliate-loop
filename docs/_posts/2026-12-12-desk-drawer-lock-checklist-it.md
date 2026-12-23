@@ -16,7 +16,7 @@ Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora da casa capita di allontanarsi dal posto lasciando documenti, piccoli oggetti o supporti esterni chiusi nel cassetto. Una serratura per cassetti è uno strumento per proteggere in modo semplice questo contenuto. Tuttavia, se ci si accorge solo dopo l'acquisto che «il pannello è troppo sottile per fissarla», che «la chiave non gira» o che «il cassetto non si chiude», sistemare il foro già fatto diventa difficile. Prima si sceglie il cassetto su cui installarla e si misurano dimensioni e struttura, poi si compra. 
 
-Prima di riordinare la scrivania consulta anche i controlli prima di introdurre un vassoio organizza-scrivania, se vuoi aumentare lo spazio i [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/) e, per il montaggio sotto il piano, i controlli prima di introdurre un supporto sotto scrivania.
+Prima di riordinare la scrivania consulta anche [i controlli prima di introdurre un vassoio organizza-scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/), se vuoi aumentare lo spazio i [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/) e, per il montaggio sotto il piano, i controlli prima di introdurre un supporto sotto scrivania.
 
 ## Punti da verificare prima dell'introduzione
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si riordinano i libri su uno scaffale o sulla scrivania, si può valutare l'acquisto di un reggilibri. Prima di scegliere è importante verificare le dimensioni dei libri da disporre e la posizione. Consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si riordinano i libri su uno scaffale o sulla scrivania, si può valutare l'acquisto di un reggilibri. Prima di scegliere è importante verificare le dimensioni dei libri da disporre e la posizione. Consulta anche [Controlli prima di acquistare un supporto per libri — verificare i materiali da appoggiare e l'angolo](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/) e [Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'acquisto
 
@@ -31,6 +31,8 @@ Prima dell'acquisto verifica le seguenti voci.
 ## Verifica dopo l'acquisto
 
 Dopo l'acquisto verifica se i libri, una volta disposti, non siano inclinati. Se si inclinano, rivedi il modo di disporre i libri e la posizione di installazione.
+
+Come articoli correlati, puoi consultare anche [Controlli prima di acquistare una libreria — verificare i libri da riporre e dove metterla](/sns-affiliate-loop/it/2026/12/11/bookshelf-checklist/), [Controlli prima di acquistare un cestino per la scrivania — verificare dimensioni e posizione](/sns-affiliate-loop/it/2026/12/11/desk-trash-bin-checklist/), [Verifiche prima di introdurre dei fermalibri da scrivania: come scegliere in base alla quantità di libri e al posto](/sns-affiliate-loop/it/2026/12/12/desk-bookend-checklist/).
 
 ## Riepilogo
 

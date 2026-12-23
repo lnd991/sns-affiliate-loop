@@ -67,7 +67,7 @@ affiliate_advertiser: "Amazon"
 - 밤에 겹치는 동기화·갱신·다운로드를 멈추고 시험한다
 - 유선과 비교해 Wi-Fi 쪽인지 회선 쪽인지 분리한다
 
-회선 자체의 확인은 자택 인터넷 회선의 고르기, 전파의 닿기 어려움은 메시 Wi-Fi의 확인 목록, 끊기는 증상은 라우터가 재연결을 반복할 때 글도 참고하세요.
+회선 자체의 확인은 [자택 인터넷 회선의 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-068-home-internet-line/), 전파의 닿기 어려움은 [메시 Wi-Fi의 확인 목록](/sns-affiliate-loop/ko/2026/12/11/mesh-wifi-checklist/), 끊기는 증상은 [라우터가 재연결을 반복할 때](/sns-affiliate-loop/ko/2026/12/15/router-reconnects/) 글도 참고하세요.
 
 ## 출처
 

@@ -43,7 +43,7 @@ Günlük çalışma sürenizi çok uzun tutmayın. Bir saat veya daha kısa sür
 
 Rehber, ekran ve klavye kullanılan işin sürekli olarak günde dört saat veya daha fazla yapıldığı durumlar gibi koşullarda, işverenin bilgi işlem cihazlarıyla çalışma için sağlık kontrolü yaptırması gerektiğini belirtir. Çalışma şekliniz bu kapsama giriyorsa, işvereniniz veya sözleşme karşı tarafıyla teyit edin. Göz veya omuz ağrısı devam ediyorsa, kendi başınıza karar vermeyin; bir sağlık kuruluşuna danışın.
 
-Ayrıca [evden çalışma sandalyesi](/sns-affiliate-loop/tr/2026/12/09/iteration-077-home-office-chair/) ve evden çalışmada odaklanma yazılarına da bakabilirsiniz.
+Ayrıca [evden çalışma sandalyesi](/sns-affiliate-loop/tr/2026/12/09/iteration-077-home-office-chair/) ve [evden çalışmada odaklanma](/sns-affiliate-loop/tr/2026/12/09/iteration-117-home-office-focus/) yazılarına da bakabilirsiniz.
 
 ## Özet
 

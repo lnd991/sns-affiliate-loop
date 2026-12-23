@@ -52,7 +52,7 @@ Okuduğunuzun küçük bir kanıtını bırakmak sürdürmeyi kolaylaştırır. 
 
 ## Yığılmayı çoğaltmayan alma biçimi
 
-Aldıkça okumazsanız alma biçimini değiştirin. Örnek okumayla ilk bölümü okuyun, uymazsa almayın. Yarım kalan 3 kitabı aşarsa yeni alımı durdurun. Elektronik ödünç kullanılabilen bölgede kütüphanenin süresini yanınıza alın. Seçim biçimi ve not e-kitapta öğrenmeyi sürdürme inceliğinde, miktar ve zamanın tasarımı okumayı sürdürmenin inceliğinde, uzun aradan sonra açarken okumanın yarıda kalmasından yeniden başlama yazısından da yararlanın.
+Aldıkça okumazsanız alma biçimini değiştirin. Örnek okumayla ilk bölümü okuyun, uymazsa almayın. Yarım kalan 3 kitabı aşarsa yeni alımı durdurun. Elektronik ödünç kullanılabilen bölgede kütüphanenin süresini yanınıza alın. Seçim biçimi ve not [e-kitapta öğrenmeyi sürdürme inceliği](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/)nde, miktar ve zamanın tasarımı [okumayı sürdürmenin inceliği](/sns-affiliate-loop/tr/2026/12/15/reading-keep-going/)nde, uzun aradan sonra açarken [okumanın yarıda kalmasından yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/reading-restart/) yazısından da yararlanın.
 
 ## Belirtilere göre gözden geçirme tablosu
 

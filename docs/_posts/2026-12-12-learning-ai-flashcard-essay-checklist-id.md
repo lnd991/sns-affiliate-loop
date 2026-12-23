@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Soal esai・uraian tidak memiliki satu jawaban benar seperti soal pilihan. Karena nilai berubah tergantung apa dan sejauh mana yang ditulis, bahkan saat meminta AI membuat draf atau menilai, menentukan cakupan dan kriteria lebih dulu akan menentukan kualitas jawabannya. Dasar penggunaan AI untuk belajar dirangkum di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", dan cara membuat tanya jawab di "Hal yang perlu dicek saat membuat flashcard dengan AI". Di sini kami batasi pada soal uraian, dan periksa enam hal berikut dari atas.
+Soal esai・uraian tidak memiliki satu jawaban benar seperti soal pilihan. Karena nilai berubah tergantung apa dan sejauh mana yang ditulis, bahkan saat meminta AI membuat draf atau menilai, menentukan cakupan dan kriteria lebih dulu akan menentukan kualitas jawabannya. Dasar penggunaan AI untuk belajar dirangkum di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), dan cara membuat tanya jawab di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/). Di sini kami batasi pada soal uraian, dan periksa enam hal berikut dari atas.
 
 | Hal yang dicek | Yang perlu dipastikan |
 | --- | --- |
@@ -34,7 +34,7 @@ Sebelum meminta AI membuat jawaban, daftarkan sendiri unsur yang harus masuk ke 
 
 ## Bandingkan jawaban contoh dengan jawaban sendiri
 
-Jangan membaca jawaban contoh utuh lalu berhenti dengan «bagus». Buat tabel per unsur, lalu sejajarkan satu baris demi satu baris: hal yang ada di jawaban contoh tetapi tidak ada di jawaban Anda, urutan atau posisi kesimpulan yang berbeda, penggunaan istilah yang berbeda. Setelah perbedaannya jelas, jangan menyalin teks jawaban contoh, tetapi tulis ulang dengan kata-kata sendiri. Pencocokan ini juga berkaitan dengan cara membandingkan ringkasan dan teks asli di "Daftar periksa saat menggunakan AI untuk membantu pemahaman bacaan".
+Jangan membaca jawaban contoh utuh lalu berhenti dengan «bagus». Buat tabel per unsur, lalu sejajarkan satu baris demi satu baris: hal yang ada di jawaban contoh tetapi tidak ada di jawaban Anda, urutan atau posisi kesimpulan yang berbeda, penggunaan istilah yang berbeda. Setelah perbedaannya jelas, jangan menyalin teks jawaban contoh, tetapi tulis ulang dengan kata-kata sendiri. Pencocokan ini juga berkaitan dengan cara membandingkan ringkasan dan teks asli di [Daftar periksa saat menggunakan AI untuk membantu pemahaman bacaan](/sns-affiliate-loop/id/2026/12/12/learning-ai-reading-comprehension-checklist/).
 
 ## Jangan menelan penilaian AI mentah-mentah
 
@@ -46,7 +46,7 @@ Untuk kekurangan yang ditemukan dari pencocokan dan penilaian, tambahkan hanya u
 
 ## Tinjau ulang
 
-Terakhir, tutup AI dan baca ulang jawaban tanpa melihat apa pun. Periksa dari atas: apakah menjawab pertanyaan, apakah kesimpulan ada di depan, apakah alasan terhubung dengan kesimpulan, apakah istilahnya benar, apakah tidak ada kontradiksi sebelum-sesudah, apakah jumlah karakternya dalam batas. Membaca dengan suara keras membantu menyadari sambungan yang tidak masuk akal atau pernyataan yang lemah. Jika format lisan juga dipersiapkan, bacalah juga "Hal yang perlu dicek sebelum memulai persiapan ujian lisan・wawancara", yang langsung terhubung ke latihan berbicara dengan menyertakan dasar.
+Terakhir, tutup AI dan baca ulang jawaban tanpa melihat apa pun. Periksa dari atas: apakah menjawab pertanyaan, apakah kesimpulan ada di depan, apakah alasan terhubung dengan kesimpulan, apakah istilahnya benar, apakah tidak ada kontradiksi sebelum-sesudah, apakah jumlah karakternya dalam batas. Membaca dengan suara keras membantu menyadari sambungan yang tidak masuk akal atau pernyataan yang lemah. Jika format lisan juga dipersiapkan, bacalah juga [Hal yang perlu dicek sebelum memulai persiapan ujian lisan/wawancara](/sns-affiliate-loop/id/2026/12/12/learning-oral-exam-checklist/), yang langsung terhubung ke latihan berbicara dengan menyertakan dasar.
 
 ## Ringkasan
 

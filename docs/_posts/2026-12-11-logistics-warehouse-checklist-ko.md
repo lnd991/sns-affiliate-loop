@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 이용이 시작되면 입출고 흐름이 주문 흐름과 맞는지 확인합니다. 보관할 상품의 종류나 수량이 바뀌는 경우에는 이용 전에 조건을 확인합니다. 배송처 정보는 업무상 필요한 범위에서 다루고, 불필요해진 정보의 취급을 다시 검토합니다.
 
-관련 글로 [전자계약 이용 전 확인 — 계약 업무의 진행 방법과 확인 항목](/sns-affiliate-loop/ko/2026/12/11/electronic-contract-checklist/), [렌탈 스페이스 이용 전 확인 — 작은 모임의 장소 정하기](/sns-affiliate-loop/ko/2026/12/11/rental-space-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [전자계약 이용 전 확인 — 계약 업무의 진행 방법과 확인 항목](/sns-affiliate-loop/ko/2026/12/11/electronic-contract-checklist/), [렌탈 스페이스 이용 전 확인 — 작은 모임의 장소 정하기](/sns-affiliate-loop/ko/2026/12/11/rental-space-checklist/), [Web 회의 녹화·녹음·전사 보관과 삭제](/sns-affiliate-loop/2026/12/12/meeting-recording-retention-and-deletion/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

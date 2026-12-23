@@ -24,7 +24,7 @@ Satın almadan önce aşağıdaki maddeleri kontrol edin.
 | Delik aralığı | Kullandığınız dosyalayıcının delik konumlarına uyuyor mu, ürün bilgilerinden anlaşılıyor mu? |
 | Kağıt boyutu | A5, B5 veya başka bir boyut sakladığınız yere uyuyor mu? |
 | Dosyalayıcı uyumu | Halka sayısı kağıttaki delik sayısıyla eşleşiyor mu? |
-| Ne yazacağınız | Bir sayfaya neyi ve ne kadar yazacağınıza karar verdiniz mi? |
+| Ne yazacağınız | 1 sayfaya neyi ve ne kadar yazacağınıza karar verdiniz mi? |
 | Sayfa sırası | Sayfaları yeniden sıralama adımlarını biliyor musunuz? |
 | Fiyat koşulları | Fiyatın gösterim şekli ve gerçekte ödenecek toplam tutar net mi? |
 

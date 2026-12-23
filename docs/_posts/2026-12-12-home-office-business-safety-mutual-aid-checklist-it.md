@@ -71,12 +71,12 @@ Esistono fallimenti non coperti, come le fughe notturne: per la valutazione real
 
 - Conservare gli estratti dei versamenti, il contratto e le comunicazioni dell'indennite
 - Registrare i contributi come spese necessarie in contabilite ([contabilite della dichiarazione blu](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/))
-- Gestirli insieme ai documenti della dichiarazione dei redditi (preparazione della dichiarazione dei redditi)
+- Gestirli insieme ai documenti della dichiarazione dei redditi ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
 - Se si ottiene un prestito, registrare separatamente piano di rimborso e interessi
 
 ## 8. Conoscere la differenza con la mutua per le piccole imprese
 
-- La mutua per le piccole imprese verte soprattutto sull'indennite al momento del pensionamento o della cessazione dell'attivite (lista di controllo della mutua per le piccole imprese)
+- La mutua per le piccole imprese verte soprattutto sull'indennite al momento del pensionamento o della cessazione dell'attivite ([lista di controllo della mutua per le piccole imprese](/sns-affiliate-loop/it/2026/12/12/home-office-small-business-mutual-aid-checklist/))
 - La mutua di sicurezza gestionale verte soprattutto sul prestito per prepararsi al fallimento dei clienti
 - Verificare come differiscono i contributi di entrambe sul piano delle spese e delle deduzioni
 - Combinarle entro un limite che non pesi sul bilancio familiare

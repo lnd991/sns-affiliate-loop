@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Nella preparazione a un esame, se si inizia a pensare «come procedere» dopo aver raccolto i materiali, si tende a bloccarsi sopraffatti dall'ampiezza del programma. Decidendo prima fino a dove fare cosa e come trattare gli errori, si riduce il tempo in cui ci si perde a ogni studio. Per come scegliere la certificazione stessa, [come procedere nello studio per un esame di certificazione](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/); per come ritagliare il tempo di studio, i punti da verificare prima di costruire un programma di studio; e per come verificare ciò che si è imparato, i punti da verificare prima di iniziare il ripasso a quiz.
+Nella preparazione a un esame, se si inizia a pensare «come procedere» dopo aver raccolto i materiali, si tende a bloccarsi sopraffatti dall'ampiezza del programma. Decidendo prima fino a dove fare cosa e come trattare gli errori, si riduce il tempo in cui ci si perde a ogni studio. Per come scegliere la certificazione stessa, [come procedere nello studio per un esame di certificazione](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/); per come ritagliare il tempo di studio, [i punti da verificare prima di costruire un programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/); e per come verificare ciò che si è imparato, [i punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/).
 
 ## Punti da verificare prima dell'adozione
 
@@ -44,7 +44,7 @@ Avvicinandosi all'esame, non si toccano nuovi materiali e si aumenta il tempo pe
 - Per gli esami passati, registrare separatamente non il punteggio ma domande fuori tempo, incerte e sbagliate con sicurezza
 - Nel periodo immediatamente precedente non ampliare il programma, ma passare a rifare gli errori e regolare il ritmo di vita
 
-Da leggere anche: i controlli prima di iniziare un corso online
+Da leggere anche: [i controlli prima di iniziare un corso online](/sns-affiliate-loop/2026/12/15/online-course-before-start/)
 
 ## Fonti
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Çalışma verileriniz için bir saklama yeri gerekiyorsa harici SSD almayı düşünebilirsiniz. Birini seçmeden önce, kullanacağınız bağlantı ucunu ve saklayacağınız veri aralığını kontrol etmek önemlidir. Yedekleme prosedürleri için PC yedekleme ve geri yükleme yazısına, ağ üzerinde bir saklama hedefi için ev NAS satın alma öncesi kontrol listesine de bakabilirsiniz.
+Çalışma verileriniz için bir saklama yeri gerekiyorsa harici SSD almayı düşünebilirsiniz. Birini seçmeden önce, kullanacağınız bağlantı ucunu ve saklayacağınız veri aralığını kontrol etmek önemlidir. Yedekleme prosedürleri için [PC yedekleme ve geri yükleme](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) yazısına, ağ üzerinde bir saklama hedefi için [ev NAS satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/home-nas-backup-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -37,8 +37,6 @@ Kurduktan sonra bağladığınız cihazla kullanılıp kullanılamadığını ve
 - Almadan önce bağlantı ucunu, saklanacak veri aralığını, kapasite ölçütünü, saklama yerini, kablo düzenini ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra bağladığınız cihazla kullanılıp kullanılamadığını ve verinin sığıp sığmadığını kontrol edin
 - Kapasite yetersizse saklayacağınız veri aralığını yeniden değerlendirin
-
-İlgili makaleler: [Harici HDD'yi almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/external-hdd-checklist/)
 
 ## Kaynaklar
 

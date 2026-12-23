@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Saat menghafal definisi istilah, jika penjelasannya ditulis terlalu panjang, Anda tidak akan tahu apa poin intinya meskipun kartunya dibalik. Sebaliknya, jika terlalu pendek, istilah yang mirip tidak bisa dibedakan dan Anda hanya menghafal jawabannya. Kartu definisi dipakai dalam bolak-balik melihat istilah lalu mengingat penjelasannya, jadi sebelum membuatnya penting untuk menentukan «apa yang ingin dijawabkan dengan satu kartu».
 
-Sebelum mulai membuat, jika Anda menguasai prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), memastikan cara menyisakan konteks dalam [item pemeriksaan sebelum mulai membuat kartu isian rumpang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/), dan menentukan interval pengulangan dalam hal yang perlu diperiksa sebelum memulai pengulangan ala kuis, usaha membuat ulang nanti berkurang.
+Sebelum mulai membuat, jika Anda menguasai prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), memastikan cara menyisakan konteks dalam [item pemeriksaan sebelum mulai membuat kartu isian rumpang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/), dan menentukan interval pengulangan dalam [hal yang perlu diperiksa sebelum memulai pengulangan ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/), usaha membuat ulang nanti berkurang.
 
 ## Item pemeriksaan sebelum mulai
 

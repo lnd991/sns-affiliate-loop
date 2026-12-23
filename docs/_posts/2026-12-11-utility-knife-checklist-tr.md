@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kağıdı düz bir hat ile kesmek istediğinizde maket bıçağında kullanım kolaylığı, bıçağın uzatılma şekline göre değişir. Keseceğiniz malzeme ile bıçak uzunluğunun uyumunu önceden belirlemek, bıçakta aşırı kuvvet oluşmasını azaltır. Düz kesimde altlık olarak kesme matı kullanmadan önce kontrol, çizgi çizmek için cetvel kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Kağıdı düz bir hat ile kesmek istediğinizde maket bıçağında kullanım kolaylığı, bıçağın uzatılma şekline göre değişir. Keseceğiniz malzeme ile bıçak uzunluğunun uyumunu önceden belirlemek, bıçakta aşırı kuvvet oluşmasını azaltır. Düz kesimde altlık olarak [kesme matı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/cutting-mat-checklist/), çizgi çizmek için [cetvel kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

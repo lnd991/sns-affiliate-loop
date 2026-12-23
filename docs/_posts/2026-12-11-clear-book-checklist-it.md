@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il raccoglitore trasparente tiene insieme più tasche in un unico volume, permettendo di separare i documenti, ed è utile quando se ne portano con sé molti. Se prima dell'acquisto verifichi che l'ambito dei documenti da inserire e il numero di tasche corrispondano, eviti di doverli cambiare in seguito. Per separare i documenti uno per uno consulta anche [i controlli prima dell'acquisto di una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per riporre i documenti in verticale i controlli prima dell'acquisto di una scatola per documenti. 
+Il raccoglitore trasparente tiene insieme più tasche in un unico volume, permettendo di separare i documenti, ed è utile quando se ne portano con sé molti. Se prima dell'acquisto verifichi che l'ambito dei documenti da inserire e il numero di tasche corrispondano, eviti di doverli cambiare in seguito. Per separare i documenti uno per uno consulta anche [i controlli prima dell'acquisto di una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per riporre i documenti in verticale i [controlli prima dell'acquisto di una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

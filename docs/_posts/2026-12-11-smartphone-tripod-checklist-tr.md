@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Fotoğraf çekmek veya video kaydetmek için akıllı telefon tripodu düşünebilirsiniz. Seçmeden önce, nasıl yerleştirileceğini ve yüksekliğinin nasıl ayarlanacağını kontrol etmek önemlidir. Masaya yerleştirme için [Akıllı telefon standı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/), çekim ortamı için de uzaktan çalışma web kamerası yazısına bakabilirsiniz.
+Fotoğraf çekmek veya video kaydetmek için akıllı telefon tripodu düşünebilirsiniz. Seçmeden önce, nasıl yerleştirileceğini ve yüksekliğinin nasıl ayarlanacağını kontrol etmek önemlidir. Masaya yerleştirme için [Akıllı telefon standı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/), çekim ortamı için de [uzaktan çalışma web kamerası](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

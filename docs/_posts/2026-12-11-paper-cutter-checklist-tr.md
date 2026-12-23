@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kâğıtları düzgün kesmek istiyorsanız kâğıt kesme makinesi edinmeyi düşünebilirsiniz. Seçmeden önce keseceğiniz kâğıt aralığını ve nereye yerleştireceğinizi kontrol etmek önemlidir. Gereksiz belgelerin ele alınması için kâğıt imha makinesi edinmeden önceki kontrollere, belgelerin saklanması için belge kutusu edinmeden önceki kontrollere bakabilirsiniz.
+Kâğıtları düzgün kesmek istiyorsanız kâğıt kesme makinesi edinmeyi düşünebilirsiniz. Seçmeden önce keseceğiniz kâğıt aralığını ve nereye yerleştireceğinizi kontrol etmek önemlidir. Gereksiz belgelerin ele alınması için [kâğıt imha makinesi edinmeden önceki kontrollere](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/), belgelerin saklanması için [belge kutusu edinmeden önceki kontrollere](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) bakabilirsiniz.
 
 ## Edinmeden önce: kontrol edilecekler
 

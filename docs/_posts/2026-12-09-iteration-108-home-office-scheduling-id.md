@@ -38,11 +38,13 @@ Sebagai cara membagi waktu, ada metode seperti bekerja 25 menit lalu beristiraha
 - Kurangi suara di sekitar dengan earphone atau headset
 - Jika ada gangguan, catat dulu dan tangani pada batas waktu berikutnya
 
-Untuk merapikan meja, lihat juga artikel merapikan meja; untuk cara beristirahat, lihat juga [artikel peregangan](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
+Untuk merapikan meja, lihat juga [artikel merapikan meja](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk cara beristirahat, lihat juga [artikel peregangan](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Mencatat dan meninjau ulang
 
 Catatlah isi pekerjaan dan waktunya secara sederhana selama satu minggu. Jika terlihat selisih antara rencana dan kenyataan, jumlah gangguan, dan waktu ketika Anda bisa fokus, Anda dapat menyesuaikan susunan minggu berikutnya. Agar mencatat itu sendiri tidak menjadi tujuan, kurangi item yang dicatat jika terasa memberatkan.
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [Kebiasaan kerja saat bekerja dari rumah — rutinitas memulai dan mengakhiri](/sns-affiliate-loop/id/2026/12/09/iteration-104-home-office-productivity/) dan [Perawatan PC untuk kerja dari rumah — mengelola debu, panas, dan ruang penyimpanan](/sns-affiliate-loop/id/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Ringkasan
 

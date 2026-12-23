@@ -69,7 +69,7 @@ PC의 USB 포트나 허브로부터의 충전은 콘센트로부터의 충전과
 - 단자의 꽂힘과 무선 충전의 위치를 확인한다
 - 본체가 뜨거울 때는 충전이 늦어질 수 있으므로 온도가 돌아올 때까지 기다린다
 
-주변 기기의 재검토는 재택근무의 주변 기기 고르기, PC 주변의 확인은 재택근무 PC의 유지보수 글도 참고하세요.
+주변 기기의 재검토는 [재택근무의 주변 기기 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-105-home-office-peripherals/), PC 주변의 확인은 [재택근무 PC의 유지보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/) 글도 참고하세요.
 
 ## 출처
 

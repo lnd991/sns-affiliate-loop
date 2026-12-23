@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan tempat penyimpanan data pekerjaan, Anda mungkin mempertimbangkan untuk memasang SSD eksternal. Sebelum memilih, penting untuk memeriksa port koneksi dan cakupan data yang akan disimpan. Untuk prosedur pencadangan, lihat juga panduan pencadangan dan pemulihan PC; untuk tujuan penyimpanan jaringan, lihat juga panduan pemeriksaan sebelum memasang NAS rumahan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyiapkan tempat penyimpanan data pekerjaan, Anda mungkin mempertimbangkan untuk memasang SSD eksternal. Sebelum memilih, penting untuk memeriksa port koneksi dan cakupan data yang akan disimpan. Untuk prosedur pencadangan, lihat juga panduan [pencadangan dan pemulihan PC](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/); untuk tujuan penyimpanan jaringan, lihat juga panduan [pemeriksaan sebelum memasang NAS rumahan](/sns-affiliate-loop/id/2026/12/11/home-nas-backup-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

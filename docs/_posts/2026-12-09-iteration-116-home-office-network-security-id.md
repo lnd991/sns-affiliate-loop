@@ -36,7 +36,7 @@ Dengan makin lazimnya kerja dari rumah, lingkungan jaringan rumah menjadi fondas
 
 ## Meninjau ulang jaringan rumah
 
-- **Meninjau ulang saluran internet**: Pertimbangkan untuk meningkatkan saluran sesuai volume pekerjaan (lihat juga 4 poin yang perlu diperiksa sebelum mendaftar saluran internet optik rumah). Pastikan bandwidth dan stabilitas yang cukup.
+- **Meninjau ulang saluran internet**: Pertimbangkan untuk meningkatkan saluran sesuai volume pekerjaan (lihat juga [4 poin yang perlu diperiksa sebelum mendaftar saluran internet optik rumah](/sns-affiliate-loop/id/2026/12/09/iteration-068-home-internet-line/)). Pastikan bandwidth dan stabilitas yang cukup.
 - **Lingkungan mobile**: Manfaatkan perangkat mobile dan smartphone untuk meningkatkan fleksibilitas lingkungan jaringan.
 - **Tinjauan berkala**: Tinjau ulang konfigurasi jaringan dan langkah keamanan secara berkala untuk menghadapi ancaman baru.
 
@@ -46,7 +46,7 @@ Dengan makin lazimnya kerja dari rumah, lingkungan jaringan rumah menjadi fondas
 - Lakukan pemisahan jaringan tamu dan pembaruan firmware
 - Manfaatkan VPN untuk memastikan enkripsi data kerja dan akses jarak jauh
 - Perkuat perlindungan data dengan cadangan berkala dan pengelolaan akses
-- Manfaatkan saluran internet (lihat juga 4 poin yang perlu diperiksa sebelum mendaftar saluran internet optik rumah) dan lingkungan mobile untuk memelihara jaringan rumah yang aman
+- Manfaatkan saluran internet (lihat juga [4 poin yang perlu diperiksa sebelum mendaftar saluran internet optik rumah](/sns-affiliate-loop/id/2026/12/09/iteration-068-home-internet-line/)) dan lingkungan mobile untuk memelihara jaringan rumah yang aman
 
 ## Referensi
 

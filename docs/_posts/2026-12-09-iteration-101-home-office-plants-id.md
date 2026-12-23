@@ -39,7 +39,7 @@ Dengan adanya tanaman hijau di meja, Anda lebih mudah mengalihkan suasana hati s
 
 ## Jangan berharap berlebihan
 
-Tanaman hias kadang disebut memiliki efek membersihkan udara, tetapi kualitas udara dalam ruangan sangat dipengaruhi ventilasi, dan tidak bisa diperbaiki hanya dengan tanaman. Prioritaskan ventilasi berkala serta pengelolaan kelembapan dan suhu. Untuk meninjau keseluruhan lingkungan meja, lihat juga artikel penataan meja; untuk cara beristirahat, lihat juga artikel peregangan.
+Tanaman hias kadang disebut memiliki efek membersihkan udara, tetapi kualitas udara dalam ruangan sangat dipengaruhi ventilasi, dan tidak bisa diperbaiki hanya dengan tanaman. Prioritaskan ventilasi berkala serta pengelolaan kelembapan dan suhu. Untuk meninjau keseluruhan lingkungan meja, lihat juga [artikel penataan meja](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk cara beristirahat, lihat juga [artikel peregangan](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Ringkasan
 

@@ -34,7 +34,7 @@ Jika dokumen dilipat saat dimasukkan, hal itu bisa mengganggu penyalinan atau pe
 
 Setelah mulai dipakai, pastikan pengait tetap tertutup saat dokumen dimasukkan dan tidak terbuka di dalam tas. Tentukan bahan bagian luar dan posisinya di dalam tas agar tidak terkena hujan atau air. Untuk dokumen penting, tempelkan label di bagian depan agar isinya jelas dan tidak tertukar. Keluarkan dokumen yang tidak dipakai dan kurangi jumlah yang dibawa secara berkala.
 
-Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai templat kontrak kerja lepas.
+Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum memakai templat kontrak kerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-contract-template-checklist/).
 
 ## Ringkasan
 

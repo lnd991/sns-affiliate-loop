@@ -5,7 +5,7 @@ description: "Merangkum jenis profesi, cara membuat karya contoh, perolehan proy
 category: learn
 translation_key: foreigner-remote-designer
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60653.svg
+image: /assets/img/post-60661.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20designer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

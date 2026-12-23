@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat merapikan dan memotong kertas, Anda mungkin mempertimbangkan untuk menggunakan pemotong kertas. Sebelum memilih, penting untuk memeriksa rentang kertas yang akan dipotong dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan mesin penghancur kertas; untuk penyimpanan dokumen, lihat panduan pemeriksaan sebelum menggunakan kotak dokumen. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat merapikan dan memotong kertas, Anda mungkin mempertimbangkan untuk menggunakan pemotong kertas. Sebelum memilih, penting untuk memeriksa rentang kertas yang akan dipotong dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, Anda juga dapat merujuk pada [panduan pemeriksaan sebelum menggunakan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/); untuk penyimpanan dokumen, lihat [panduan pemeriksaan sebelum menggunakan kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -38,7 +38,7 @@ Setelah membelinya, potong kertas dan periksa cara memotong serta apakah pemoton
 - Setelah membeli, potong kertas dan periksa cara memotong serta apakah pemotong kertas muat di tempat meletakkannya
 - Jika cara memotongnya sulit dipahami, tinjau kembali cara memotong
 
-Artikel terkait: [Konfirmasi sebelum membeli laminator - dokumen yang akan dilaminasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/), [Daftar periksa sebelum menayangkan testimoni klien bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-client-testimonial-checklist/)
+Artikel terkait: [Konfirmasi sebelum membeli laminator - dokumen yang akan dilaminasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/), [Daftar periksa sebelum menayangkan testimoni klien bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-client-testimonial-checklist/)
 
 ## Referensi
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-Bir sınava hazırlanmayı hedefliyorsanız, hangi sınavı hedefleyeceğinize ve çalışmaya nasıl zaman ayıracağınıza önceden karar vermek önemlidir. Kayıt olmadan önce öğrenme konusunu, fiyat koşullarını ve iptal prosedürünü kontrol edin. Teknik kurslar için evde teknik ders öğrenimi, çalışma planı düzenlemek için evden çalışma öğrenim planı yazılarına da bakabilirsiniz.
+Bir sınava hazırlanmayı hedefliyorsanız, hangi sınavı hedefleyeceğinize ve çalışmaya nasıl zaman ayıracağınıza önceden karar vermek önemlidir. Kayıt olmadan önce öğrenme konusunu, fiyat koşullarını ve iptal prosedürünü kontrol edin. Teknik kurslar için [evde teknik ders öğrenimi](/sns-affiliate-loop/tr/2026/12/11/technical-course-learning-habit/), çalışma planı düzenlemek için [evden çalışma öğrenim planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/) yazılarına da bakabilirsiniz.
 
 ## Başlamadan önce: kontrol maddeleri
 
@@ -22,7 +22,7 @@ Başlamadan önce aşağıdaki maddeleri kontrol edin.
 | Kontrol maddesi | Neyi doğrulamalı |
 | --- | --- |
 | Öğrenme konusu | Hedeflenen sınavın ve mevcut bilginizden ne kadar uzak olduğunun net olup olmadığı |
-| Çalışma süresi | Her hafta çalışmaya ayırabileceğiniz sürenin belirlenip belirlenmediği |
+| Çalışma süresi | Bir haftada çalışmaya ayırabileceğiniz sürenin belirlenip belirlenmediği |
 | Materyallerin kapsamı | Çalışacağınız materyallerin kapsamının ve nasıl kullanılacağına dair yönlendirmenin net olup olmadığı |
 | İlerlemeyi kaydetme yöntemi | Çalışma ilerlemenizi kaydetmek için bir yöntemin belirlenip belirlenmediği |
 | Fiyat koşulları | Ücretin nasıl gösterildiği ve gerçekte ödenecek toplam tutarın net olup olmadığı |

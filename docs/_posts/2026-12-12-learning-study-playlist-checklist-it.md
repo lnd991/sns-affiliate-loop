@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Quando aumentano i materiali da imparare, come videolezioni, podcast e articoli, si tende a esitare su «da quale iniziare». La playlist di studio è un meccanismo che dispone i materiali in un unico flusso, così non si pensa ogni volta a cosa fare dopo. Prima di crearla, se decidi la cornice del tempo disponibile con [come impostare il programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), e se ci sono molti materiali da imparare solo con le orecchie leggi anche come iniziare a imparare con i podcast, e se impari il montaggio video come scegliere le risorse per lo studio del montaggio video, capirai le attenzioni per tipo di materiale.
+Quando aumentano i materiali da imparare, come videolezioni, podcast e articoli, si tende a esitare su «da quale iniziare». La playlist di studio è un meccanismo che dispone i materiali in un unico flusso, così non si pensa ogni volta a cosa fare dopo. Prima di crearla, se decidi la cornice del tempo disponibile con [come impostare il programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), e se ci sono molti materiali da imparare solo con le orecchie leggi anche [come iniziare a imparare con i podcast](/sns-affiliate-loop/it/2026/12/12/podcast-learning-checklist/), e se impari il montaggio video [come scegliere le risorse per lo studio del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/), capirai le attenzioni per tipo di materiale.
 
 La playlist, più che costruirla a lungo, si continua più facilmente se ha una lunghezza che permette di completarne un giro. Si scrivono i materiali disponibili e si lasciano solo quelli necessari rispetto allo scopo.
 
@@ -44,3 +44,4 @@ Iniziato l'uso, al termine del primo materiale si verificano tre cose. La prima:
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni dei premi e sull'etichettatura corretta»: [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
 - Ministero della Salute, del Lavoro e del Welfare «Linee guida per la promozione dell'introduzione e dell'attuazione corretta del telelavoro»: [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+2)

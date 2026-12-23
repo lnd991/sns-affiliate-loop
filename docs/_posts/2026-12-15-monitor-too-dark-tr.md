@@ -67,9 +67,9 @@ Ne kadar yaparsanız yapın karanlık kalıyorsa başka bir bilgisayar ya da ba�
 - Monitör gövdesinin menüsü ile hazır ayarları ve giriş seçimini kontrol edin
 - Kablo ve gücü gözden geçirin, düzelmezse başka cihazla ayırt edin
 
-Monitör seçiminin temelleri için monitör kurulum öncesi kontrol listesine, tamamen kararıp görüntü gelmiyorsa monitör algılanmıyor yazısına da bakabilirsiniz.
+Monitör seçiminin temelleri için [monitör kurulum öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/monitor-checklist/)ne, tamamen kararıp görüntü gelmiyorsa monitör algılanmıyor yazısına da bakabilirsiniz.
 
-İlgili okumalar için, [ekran çözünürlüğü kendiliğinden değiştiğinde](/sns-affiliate-loop/tr/2026/12/15/display-resolution-changed/) yazısına da bakabilirsiniz; monitörün dahili hoparlöründen ses gelmemesi konusu bu sürümde Türkçe olarak yer almamaktadır.
+İlgili okumalar için, [ekran çözünürlüğü kendiliğinden değiştiğinde](/sns-affiliate-loop/tr/2026/12/15/display-resolution-changed/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 

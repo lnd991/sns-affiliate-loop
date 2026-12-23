@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Prosedur yang ingin dihafal ada di sekitar kita: pengaturan, pembuatan faktur, ekspor video, dan sebagainya. Jika prosedur diserahkan ke AI, kartu yang menanyakan urutan langsung dibuat, tetapi jika hasilnya dihafal apa adanya, hafalannya tidak bisa dipakai dalam pekerjaan nyata. Sebelumnya, kuasai cara memecah langkah di "Hal yang perlu dicek sebelum membuat flashcard untuk menghafal prosedur・proses", dan petunjuk urutan di "Hal yang perlu dicek sebelum membuat flashcard untuk menghafal urutan", maka instruksi ke AI menjadi konkret. Untuk urutan memastikan jawaban AI, lihat juga "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Prosedur yang ingin dihafal ada di sekitar kita: pengaturan, pembuatan faktur, ekspor video, dan sebagainya. Jika prosedur diserahkan ke AI, kartu yang menanyakan urutan langsung dibuat, tetapi jika hasilnya dihafal apa adanya, hafalannya tidak bisa dipakai dalam pekerjaan nyata. Sebelumnya, kuasai cara memecah langkah di [Hal yang perlu dicek sebelum membuat flashcard untuk menghafal prosedur・proses](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-process-sequence-checklist/), dan petunjuk urutan di [Hal yang perlu dicek sebelum membuat flashcard untuk menghafal urutan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-ordering-checklist/), maka instruksi ke AI menjadi konkret. Untuk urutan memastikan jawaban AI, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang diputuskan sebelum membuat
 
@@ -44,7 +44,7 @@ Prosedur memiliki jalur yang tidak lurus: langkah yang dilewati tergantung kondi
 
 Tinjauan ulang dilakukan dua cara: menutup kartu lalu menulis seluruh prosedur di kertas kosong, dan menyusun ulang kartu. Dalam menyusun ulang, dengan sengaja menukar dua kartu dan menguji apakah kesalahannya bisa disadari, pemahaman urutannya bisa dipastikan. Catat langkah yang terlewat atau bagian yang macet, lalu cerminkan di pembuatan kartu berikutnya. Beberapa hari kemudian coba reproduksi tanpa melihat, lalu perbaiki hanya bagian yang tidak bisa diucapkan, maka tidak akan terlupakan setelah dibuat.
 
-Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat flashcard untuk menghafal urutan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-ordering-checklist/), [Hal yang perlu dicek saat membuat flashcard bergaya tulisan tangan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-handwriting-checklist/), dan "Hal yang perlu dicek saat membuat flashcard format tabel dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat flashcard untuk menghafal urutan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-ordering-checklist/), [Hal yang perlu dicek saat membuat flashcard bergaya tulisan tangan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-handwriting-checklist/), dan [Hal yang perlu dicek saat membuat flashcard format tabel dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-table-checklist/).
 
 ## Ringkasan
 

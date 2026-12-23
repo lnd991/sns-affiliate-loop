@@ -67,7 +67,7 @@ Microsoft, Windows Update ile önerilen sürücülerin otomatik olarak alınabil
 - Önizlemede görüntü çıkıyorsa kamera gövdesinden çok ayarlardan şüphelenin
 - Başka bir PC'de denemenin sonucunu not edin; değiştirme kararını en son verin
 
-Birlikte okumanız önerilir: USB cihazı tanınmadığında — bağlantı noktası ve kablodan sırayla ayırmak, Klavye girişi geciktiğinde veya kendiliğinden tekrarladığında — bağlantıdan sırayla ayırmak, Akıllı telefon internet paylaşımı kararsız olduğunda — sinyal ve yeniden bağlantıdan sırayla ayırmak, Web kamerası görüntüsü karanlık olduğunda kontrol — aydınlatma ve arkadan ışık konumundan düzeltmek, Dokunmatik yüzey tepki vermediğinde kontrol — etkin/devre dışı ayarı ve sürücüden düzeltmek, PC uykudan dönmediğinde kontrol — güç durumu ve harici cihazlardan sırayla bakmak
+Birlikte okumanız önerilir: [USB cihazı tanınmadığında — bağlantı noktası ve kablodan sırayla ayırmak](/sns-affiliate-loop/tr/2026/12/15/usb-device-not-recognized/), Klavye girişi geciktiğinde veya kendiliğinden tekrarladığında — bağlantıdan sırayla ayırmak, Akıllı telefon internet paylaşımı kararsız olduğunda — sinyal ve yeniden bağlantıdan sırayla ayırmak, Web kamerası görüntüsü karanlık olduğunda kontrol — aydınlatma ve arkadan ışık konumundan düzeltmek, Dokunmatik yüzey tepki vermediğinde kontrol — etkin/devre dışı ayarı ve sürücüden düzeltmek, PC uykudan dönmediğinde kontrol — güç durumu ve harici cihazlardan sırayla bakmak
 
 ## Kaynaklar
 

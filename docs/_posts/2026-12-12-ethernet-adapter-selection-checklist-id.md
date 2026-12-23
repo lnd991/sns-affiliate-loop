@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ethernet%20adapter%20selection&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah, jika Wi-Fi terputus atau layar membeku, kita ingin beralih ke LAN kabel. Jika laptop tidak memiliki port LAN, adaptor LAN kabel USB menjadi kandidat. Namun jika memilih hanya karena «mendukung kabel», akan muncul ketidakcocokan seperti kecepatan tidak optimal, perangkat tidak dikenali, atau adaptor menjadi panas. Tuliskan dulu port USB PC dan kecepatan jalur internet, lalu persempit pilihan. Untuk kabel LAN, lihat [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); untuk cara mengukur, lihat daftar periksa sebelum mengukur kecepatan; untuk hal seputar port, lihat juga pemeriksaan sebelum memilih USB hub. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah, jika Wi-Fi terputus atau layar membeku, kita ingin beralih ke LAN kabel. Jika laptop tidak memiliki port LAN, adaptor LAN kabel USB menjadi kandidat. Namun jika memilih hanya karena «mendukung kabel», akan muncul ketidakcocokan seperti kecepatan tidak optimal, perangkat tidak dikenali, atau adaptor menjadi panas. Tuliskan dulu port USB PC dan kecepatan jalur internet, lalu persempit pilihan. Untuk kabel LAN, lihat [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); untuk cara mengukur, lihat [daftar periksa sebelum mengukur kecepatan](/sns-affiliate-loop/id/2026/12/12/home-network-speed-test-checklist/); untuk hal seputar port, lihat juga pemeriksaan sebelum memilih USB hub. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemakaian
 

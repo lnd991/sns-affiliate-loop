@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika kabel berserakan di atas meja, Anda mungkin mempertimbangkan penggunaan penahan kabel. Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan lokasinya. Untuk penataan di sekitar pengisian daya, lihat juga pemeriksaan sebelum memakai stasiun pengisian daya; untuk memilih kabel, lihat juga [Pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Jika kabel berserakan di atas meja, Anda mungkin mempertimbangkan penggunaan penahan kabel. Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan lokasinya. Untuk penataan di sekitar pengisian daya, lihat juga [pemeriksaan sebelum memakai stasiun pengisian daya](/sns-affiliate-loop/id/2026/12/11/charging-station-checklist/); untuk memilih kabel, lihat juga [Pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 
@@ -31,6 +31,8 @@ Sebelum memasang, periksa hal-hal berikut.
 ## Setelah dipasang
 
 Setelah dipasang, ikat kabel dan periksa apakah kabel tidak bergeser dan dapat dilepas. Jika bergeser, sesuaikan lokasi pengikatan. Jika jumlahnya tidak cocok, tinjau kembali cakupan kabel yang diikat.
+
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai bungee mouse — periksa kabel yang difiksasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/mouse-bungee-checklist/) dan [pemeriksaan sebelum memakai penutup stopkontak — lubang yang ditutup dan buka-tutupnya](/sns-affiliate-loop/id/2026/12/11/outlet-cover-checklist/).
 
 ## Ringkasan
 

@@ -38,8 +38,6 @@ Aldıktan sonra gerçekten bir şey işaretleyin ve koyduğunuz yerde kullanım�
 - Aldıktan sonra gerçekten bir şey işaretleyip koyduğunuz yerde kullanımının kolay olup olmadığını kontrol edin
 - İşaretlemek zorsa işaretleyeceğiniz şeylerin kapsamını ve kullanım şeklinizi gözden geçirin
 
-İlgili yazılar: [Kitap ayracı satın almadan önce kontrol – işaretleyeceğiniz kitaplar ve onları nerede saklayacağınız](/sns-affiliate-loop/tr/2026/12/11/bookmark-checklist/)
-
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve İlgili Kurallar»: [Sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

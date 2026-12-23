@@ -29,7 +29,9 @@ Il lavoro prolungato da casa tende a provocare affaticamento visivo e posture sc
 
 ## Integrazione con la gestione dei cavi
 
-- Poiché con il braccio per monitor i cavi tendono a scivolare, fissarli con passacavi o clip. Combinando questo con i metodi trattati nell'articolo sulla gestione dei cavi, si può mantenere una scrivania ordinata.
+- Poiché con il braccio per monitor i cavi tendono a scivolare, fissarli con passacavi o clip. Combinando questo con i metodi trattati nell'[articolo sulla gestione dei cavi](/sns-affiliate-loop/it/2026/12/09/iteration-085-home-office-cable-management/), si può mantenere una scrivania ordinata.
+
+Come articolo correlato, puoi consultare anche [Sedia da scrivania per il lavoro da casa ed ergonomia](/sns-affiliate-loop/it/2026/12/09/iteration-091-home-office-chair/).
 
 ## Riepilogo
 

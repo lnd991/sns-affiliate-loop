@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Yıllık vergi beyannamesi (kakutei shinkoku) hazırlığında, belgeleri aklınıza geldiğinde toplamakla yetinirseniz eksikler ve tekrarlar kalması kolaylaşır. Önce bir yılın belgelerini eksiksiz toplayıp gelir ve gider kayıtlarıyla karşılaştırdıktan sonra, topluca saklanacak yeri belirlemek işi kolaylaştırır. Makbuzların düzenlenmesi için makbuz dosyası hazırlama öncesi kontrol listesine, faturaların ele alınması için fatura ve invoice uygulaması yazısına da bakabilirsiniz. 
+Yıllık vergi beyannamesi (kakutei shinkoku) hazırlığında, belgeleri aklınıza geldiğinde toplamakla yetinirseniz eksikler ve tekrarlar kalması kolaylaşır. Önce bir yılın belgelerini eksiksiz toplayıp gelir ve gider kayıtlarıyla karşılaştırdıktan sonra, topluca saklanacak yeri belirlemek işi kolaylaştırır. Makbuzların düzenlenmesi için [makbuz dosyası hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/receipt-file-checklist/), faturaların ele alınması için [fatura ve invoice uygulaması](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/) yazısına da bakabilirsiniz.
 
 ## Hazırlıkta kontrol edilecek maddeler
 
@@ -39,7 +39,7 @@ Göndermeden önce toplanan belgelerle defterdeki sayıları gelir ve gider içi
 - Toplanan belgeleri banka hesap cüzdanı ve defterdeki sayılarla ay ay karşılaştırın
 - Göndermeden önce boş kalan yerleri ve ek belge sayısını kontrol edin; kopyaları aynı sıralamayla saklayın
 
-İlgili yazılar: Yan işte yıllık vergi beyannamesi gerekir mi kontrolü — gelirden ve kategoriden bakma adımları, Ulusal Sağlık Sigortası'na (National Health Insurance) geçiş işleminin kontrolü — başvuru yeri ve belge hazırlığı, Yıl sonunda işletmenin sayımı ve gelecek yılın hazırlığı — belgeler, sözleşmeler ve kayıtların gözden geçirilmesi, Emeklilik Dairesi'ne (Pension Office) danışma hazırlığının kontrolü — gişe ve götürülecekler önceden araştırma
+İlgili yazılar: [Yan işte yıllık vergi beyannamesi gerekir mi kontrolü — gelirden ve kategoriden bakma adımları](/sns-affiliate-loop/tr/2026/12/15/side-job-filing-required-check/), [Ulusal Sağlık Sigortası'na (National Health Insurance) geçiş işleminin kontrolü — başvuru yeri ve belge hazırlığı](/sns-affiliate-loop/tr/2026/12/15/health-insurance-switching/), [Yıl sonunda işletmenin sayımı ve gelecek yılın hazırlığı — belgeler, sözleşmeler ve kayıtların gözden geçirilmesi](/sns-affiliate-loop/tr/2026/12/15/year-end-business-review/), [Emeklilik Dairesi'ne (Pension Office) danışma hazırlığının kontrolü — gişe ve götürülecekler önceden araştırma](/sns-affiliate-loop/tr/2026/12/15/pension-consultation-prep/)
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si vuole delimitare lo spazio attorno alla scrivania, può capitare di valutare l'introduzione di una parete divisoria da scrivania. Prima di sceglierla è importante verificare la posizione e le dimensioni. Per come suddividere l'ambiente di lavoro consulta anche [Organizzare la scrivania nel lavoro da casa — contenimento e disposizione per mantenere libera la superficie](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si vuole delimitare lo spazio attorno alla scrivania, può capitare di valutare l'introduzione di una parete divisoria da scrivania. Prima di sceglierla è importante verificare la posizione e le dimensioni. Per come suddividere l'ambiente di lavoro consulta anche [Concentrazione nel lavoro da casa — creare un ambiente che evita il multitasking](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/), per la disposizione sulla scrivania [Organizzare la scrivania nel lavoro da casa — contenimento e disposizione per mantenere libera la superficie](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

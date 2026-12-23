@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyesuaikan permukaan lantai dengan gerakan kursi, Anda mungkin mempertimbangkan menggunakan matras kursi. Sebelum memilih, penting untuk memeriksa ukuran dan bahan lantai. Untuk cara meletakkan kaki, lihat juga panduan pijakan kaki; untuk memilih kursi, lihat panduan kursi kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyesuaikan permukaan lantai dengan gerakan kursi, Anda mungkin mempertimbangkan menggunakan matras kursi. Sebelum memilih, penting untuk memeriksa ukuran dan bahan lantai. Untuk cara meletakkan kaki, lihat juga [pemeriksaan sebelum menggunakan pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/); untuk memilih kursi, lihat [kursi kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -31,6 +31,8 @@ Sebelum membeli, periksa hal-hal berikut.
 ## Setelah dipasang
 
 Setelah dipasang, geser kursi dan pastikan kursi tidak keluar dari matras. Jika matras bergeser, sesuaikan posisinya. Jika sulit dibersihkan, tinjau kembali cara meletakkannya.
+
+Sebagai artikel terkait, Anda juga bisa memeriksa [Sistem invoice dan biaya untuk pekerjaan sampingan — hal pajak yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/09/iteration-133-home-office-invoice/).
 
 ## Ringkasan
 

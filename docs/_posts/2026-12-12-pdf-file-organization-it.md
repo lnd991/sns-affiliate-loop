@@ -45,7 +45,7 @@ Se si separa l'anno solare in cifre occidentali e si divide per cliente, si poss
 
 Per una pratica, unire contratto, allegati e preventivo in un unico PDF li rende più facili da gestire. Dopo l'unione si verificano ordine delle pagine, mancanze e duplicati, pagine capovolte, pagine bianche e numero di pagine rispetto al totale originale.
 
-Per i PDF protetti da password può essere necessario inserirla prima di unire o comprimere. I PDF grandi si dividono per pratica o per anno e il file originale si salva con un altro nome invece di eliminarlo. Per come trattare indice e annotazioni durante la lettura, vedi la checklist per rendere più leggibili i materiali PDF.
+Per i PDF protetti da password può essere necessario inserirla prima di unire o comprimere. I PDF grandi si dividono per pratica o per anno e il file originale si salva con un altro nome invece di eliminarlo. Per come trattare indice e annotazioni durante la lettura, vedi la [checklist per rendere più leggibili i materiali PDF](/sns-affiliate-loop/it/2026/12/12/pdf-reading-workflow-checklist/).
 
 ## Rendere ricercabili i PDF scansionati con l'OCR
 

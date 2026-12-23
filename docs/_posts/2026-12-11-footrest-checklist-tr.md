@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masa başında uzun süre çalışırken ayaklarınızı koyabileceğiniz bir yer sağlamak için ayak desteği eklemeyi düşünebilirsiniz. Yerleştirmeden önce sandalye yüksekliğinizi, ayaklarınızı nasıl konumlandırdığınızı ve açının nasıl ayarlandığını kontrol edin. Sandalye seçimi için evden çalışma sandalyesi yazısına, duruşunuzu gözden geçirmek için evden çalışma duruşu yazısına bakabilirsiniz.
+Masa başında uzun süre çalışırken ayaklarınızı koyabileceğiniz bir yer sağlamak için ayak desteği eklemeyi düşünebilirsiniz. Yerleştirmeden önce sandalye yüksekliğinizi, ayaklarınızı nasıl konumlandırdığınızı ve açının nasıl ayarlandığını kontrol edin. Sandalye seçimi için [evden çalışma sandalyesi](/sns-affiliate-loop/tr/2026/12/09/iteration-077-home-office-chair/) yazısına, duruşunuzu gözden geçirmek için [evden çalışma duruşu](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -37,6 +37,8 @@ Kurduktan sonra ayaklarınız üzerindeyken çalışın ve çalışmanın kolay 
 - Satın almadan önce sandalye yüksekliğini, ayak konumunu, açı ayarını, zemin malzemesini, yerleşimi ve fiyat koşullarını kontrol edin
 - Kurduktan sonra ayaklarınız üzerindeyken çalışın ve çalışmanın kolay olup olmadığını doğrulayın
 - Yükseklik veya açı size uygun değilse sandalye yüksekliğini de yeniden gözden geçirin
+
+Birlikte okunabilecekler: [Ayak desteğinin açısı uymadığında kontrol edilecekler — ayak konumu, sandalye yüksekliği ve kayma sırasına göre bakma](/sns-affiliate-loop/tr/2026/12/15/footrest-angle-adjust/)
 
 ## Kaynaklar
 

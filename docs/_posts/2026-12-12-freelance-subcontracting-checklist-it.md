@@ -45,7 +45,7 @@ Per i deliverable decidi i criteri di accettazione prima di riceverli. Riassumi 
 
 Dopo aver effettuato l'ordine, confronta tra loro i documenti per verificare che preventivo, contratto e accordi via e-mail coincidano. Alla consegna verifica rispetto ai criteri di accettazione e lascia il risultato in un'e-mail. Al momento della fattura confronta l'importo del contratto, la fattura e la registrazione dell'incasso, e se è passata la data di pagamento chiedi al partner le sue previsioni. Poiché con l'aumentare degli scambi i documenti si disperdono, separa le cartelle per ogni lavoro e raccogli nello stesso posto preventivo, contratto, deliverable, fattura e copia dell'incasso.
 
-Tra gli articoli correlati puoi consultare anche la checklist per freelance prima di iniziare con il NISA, la [checklist sulla verifica dei diritti prima di usare immagini, caratteri e testi](/sns-affiliate-loop/it/2026/12/12/content-license-checklist/) e la [checklist di verifica preliminare per contratti di consulenza e continuativi](/sns-affiliate-loop/it/2026/12/12/freelance-client-retainer-checklist/).
+Tra gli articoli correlati puoi consultare anche la [checklist per freelance prima di iniziare con il NISA](/sns-affiliate-loop/it/2026/12/12/home-office-nisa-start-checklist/), la [checklist sulla verifica dei diritti prima di usare immagini, caratteri e testi](/sns-affiliate-loop/it/2026/12/12/content-license-checklist/) e la [checklist di verifica preliminare per contratti di consulenza e continuativi](/sns-affiliate-loop/it/2026/12/12/freelance-client-retainer-checklist/).
 
 ## Sintesi
 

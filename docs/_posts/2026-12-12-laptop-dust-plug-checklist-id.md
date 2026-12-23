@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/laptop-dust-plug-checklist/
 ---
 
-Di sisi laptop, ada beberapa port yang tidak dipakai sehari-hari. Menutupnya dengan dust plug membuat debu dan kotoran kecil lebih sulit masuk. Namun ada juga kegagalan seperti bentuk tidak cocok, mudah lepas, atau sulit dilepas, jadi penting mencatat port Anda sebelum membeli. Untuk komponen yang menutupi seluruh port, pemeriksaan sebelum memakai penutup port laptop; jika ingin menambah port, [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk perlindungan saat dibawa, pemeriksaan sebelum memakai sleeve laptop juga bisa menjadi referensi.
+Di sisi laptop, ada beberapa port yang tidak dipakai sehari-hari. Menutupnya dengan dust plug membuat debu dan kotoran kecil lebih sulit masuk. Namun ada juga kegagalan seperti bentuk tidak cocok, mudah lepas, atau sulit dilepas, jadi penting mencatat port Anda sebelum membeli. Untuk komponen yang menutupi seluruh port, [pemeriksaan sebelum memakai penutup port laptop](/sns-affiliate-loop/id/2026/12/12/laptop-port-cover-checklist/); jika ingin menambah port, [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk perlindungan saat dibawa, [pemeriksaan sebelum memakai sleeve laptop](/sns-affiliate-loop/id/2026/12/12/laptop-sleeve-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan sebelum pemakaian
 

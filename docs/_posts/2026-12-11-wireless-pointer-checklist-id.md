@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika koneksi pointer terputus atau dayanya habis saat bekerja, pekerjaan mudah terhenti. Sebelum memilih, penting untuk memeriksa cara koneksi dan cara pengisian daya. Untuk pemeriksaan seputar rapat web, lihat juga «Pemeriksaan audio rapat web»; untuk pengaturan kamera, lihat juga «Webcam kerja dari rumah». Artikel ini berisi iklan afiliasi (tautan produk).
+Jika koneksi pointer terputus atau dayanya habis saat bekerja, pekerjaan mudah terhenti. Sebelum memilih, penting untuk memeriksa cara koneksi dan cara pengisian daya. Untuk pemeriksaan seputar rapat web, lihat juga [Pemeriksaan audio rapat web](/sns-affiliate-loop/id/2026/12/11/iteration-144-web-meeting-audio-check/); untuk pengaturan kamera, lihat juga [Webcam kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipakai
 
@@ -31,6 +31,8 @@ Sebelum dipakai, periksa hal-hal berikut.
 ## Pemeriksaan setelah dipakai
 
 Setelah dipakai, periksa apakah pointer dapat tersambung ke perangkat yang dipakai dan cara pengisian dayanya. Jika sulit dioperasikan, sesuaikan tempat meletakkan dan cara memegangnya. Jika tombol sulit ditekan, periksa kembali tata letaknya.
+
+Artikel terkait: [Pemeriksaan sebelum memakai presenter nirkabel](/sns-affiliate-loop/2026/12/12/wireless-presenter-checklist/) juga bisa diperiksa.
 
 ## Ringkasan
 

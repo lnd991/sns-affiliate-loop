@@ -32,7 +32,7 @@ Sebelum memakainya, periksa item berikut.
 
 Setelah tiba, sebelum menyambungkan port, periksa panjang kabel dan posisi colokannya. Setelah tampilan muncul, lihat apakah resolusi layar dapat dipilih di pengaturan dan apakah ukuran huruf mudah dilihat. Atur tinggi dan sudut dudukan sedikit demi sedikit sesuai ketinggian mata saat duduk.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum memakai jam tangan pintar (smartwatch) — ukuran layar dan cara mengisi daya, serta [Filter privasi monitor untuk mencegah orang mengintip layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/).
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai jam tangan pintar (smartwatch) — ukuran layar dan cara mengisi daya](/sns-affiliate-loop/id/2026/12/11/smartwatch-checklist/), serta [Filter privasi monitor untuk mencegah orang mengintip layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Ringkasan
 

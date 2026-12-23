@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membawa banyak kartu sekaligus, memasukkan kartu ke cincin kartu bisa menjadi salah satu pilihan. Sebelum membeli, pastikan ukuran lubang kartu yang ingin diikat cocok dengan diameter cincin. Untuk menyimpan klip dan benda kecil, lihat pemeriksaan sebelum memakai kotak klip; untuk menjepit tumpukan kertas, cara mengikatnya berbeda, lihat [pemeriksaan sebelum memakai klip ganda (double clip)](/sns-affiliate-loop/id/2026/12/11/binder-clip-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membawa banyak kartu sekaligus, memasukkan kartu ke cincin kartu bisa menjadi salah satu pilihan. Sebelum membeli, pastikan ukuran lubang kartu yang ingin diikat cocok dengan diameter cincin. Untuk menyimpan klip dan benda kecil, lihat [pemeriksaan sebelum membeli kotak klip](/sns-affiliate-loop/id/2026/12/11/clip-case-checklist/); untuk menjepit tumpukan kertas, cara mengikatnya berbeda, lihat [pemeriksaan sebelum memakai klip ganda (double clip)](/sns-affiliate-loop/id/2026/12/11/binder-clip-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

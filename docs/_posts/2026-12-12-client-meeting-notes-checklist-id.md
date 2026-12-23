@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Catatan rapat bukan sekadar menulis ulang apa yang dibicarakan, melainkan catatan yang memungkinkan kita memastikan di kemudian hari «apa yang diputuskan dan siapa mengerjakan apa sampai kapan». Jika dimulai tanpa format yang tetap, keputusan dan tugas bawaan akan tercampur di kolom yang sama, dan pada tindak lanjut berikutnya hal yang sama harus dipastikan ulang. Untuk susunan kalimat saat mengirim catatan, lihat [Daftar periksa sebelum memakai templat surel bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/); untuk merapikan syarat-syarat, [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/); dan untuk cara merangkum saat penawaran direvisi, Daftar periksa sebelum merevisi dan mengirim ulang lembar penawaran. Artikel ini berisi iklan afiliasi (tautan produk).
+Catatan rapat bukan sekadar menulis ulang apa yang dibicarakan, melainkan catatan yang memungkinkan kita memastikan di kemudian hari «apa yang diputuskan dan siapa mengerjakan apa sampai kapan». Jika dimulai tanpa format yang tetap, keputusan dan tugas bawaan akan tercampur di kolom yang sama, dan pada tindak lanjut berikutnya hal yang sama harus dipastikan ulang. Untuk susunan kalimat saat mengirim catatan, lihat [Daftar periksa sebelum memakai templat surel bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/); untuk merapikan syarat-syarat, [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/); dan untuk cara merangkum saat penawaran direvisi, [daftar periksa sebelum merevisi dan mengirim ulang lembar penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-revision-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, sebelum mencatat, tulis tujuan rapat dalam satu baris. Jika tujuannya jelas seperti «menentukan spesifikasi fitur baru» atau «memastikan lingkup penawaran», hal yang perlu dicatat dapat dipersempit. Karena berusaha menyimpan semua ucapan akan menenggelamkan keputusan, memberi tanda «keputusan», «tugas», atau «ditunda» di samping sambil mendengarkan pun sudah memudahkan pemisahan.
 
@@ -42,7 +42,7 @@ Jika datang balasan koreksi dari pihak lain, jangan menghapus teks aslinya; tamb
 - Sebelum membagikan, baca ulang ketegasan keputusan, penanggung jawab dan tenggat tugas, serta tanggal tindak lanjut berikutnya
 - Koreksi atau perubahan tenggat ditambahkan dengan tanggal dan versi tanpa menghapus catatan asli
 
-Bacaan terkait: Yang perlu dipastikan pada rapat pertama
+Bacaan terkait: [yang perlu dipastikan pada rapat pertama](/sns-affiliate-loop/2026/12/15/iteration-171-business-first-meeting/)
 
 ## Referensi
 

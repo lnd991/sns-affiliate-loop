@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda ingin perangkat tetap berjalan saat terjadi pemadaman listrik, Anda mungkin mempertimbangkan menggunakan UPS. Sebelum memilih, penting untuk memeriksa perangkat yang akan disambungkan dan tempat meletakkannya. Untuk pemeriksaan umum seputar daya listrik, lihat panduan daya dan stopkontak untuk bekerja dari rumah; untuk cara meletakkan sumber daya lain, lihat juga panduan sebelum memasang power station portabel. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika Anda ingin perangkat tetap berjalan saat terjadi pemadaman listrik, Anda mungkin mempertimbangkan menggunakan UPS. Sebelum memilih, penting untuk memeriksa perangkat yang akan disambungkan dan tempat meletakkannya. Untuk pemeriksaan umum seputar daya listrik, lihat [panduan daya dan stopkontak untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/); untuk cara meletakkan sumber daya lain, lihat juga [panduan sebelum memasang power station portabel](/sns-affiliate-loop/id/2026/12/11/portable-power-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

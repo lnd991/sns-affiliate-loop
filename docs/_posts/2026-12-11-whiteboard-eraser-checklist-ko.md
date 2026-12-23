@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-보드에 쓴 글자를 지워도 옅게 남으면 다음 글씨가 보기 어려워집니다. 지우개는 지우는 면의 재질과 손잡이 형태가 맞는지에 따라 사용 편의성이 달라집니다. 보드 준비는 책상용 화이트보드 도입 전 확인 글을, 쓰는 도구는 [화이트보드 마커 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/whiteboard-marker-checklist/) 글도 참고하세요.
+보드에 쓴 글자를 지워도 옅게 남으면 다음 글씨가 보기 어려워집니다. 지우개는 지우는 면의 재질과 손잡이 형태가 맞는지에 따라 사용 편의성이 달라집니다. 보드 준비는 [책상용 화이트보드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-whiteboard-checklist/) 글을, 쓰는 도구는 [화이트보드 마커 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/whiteboard-marker-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

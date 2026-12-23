@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Membaca cepat bukan hanya soal menaikkan kecepatan menyusuri huruf; pikirkan bersama seberapa banyak isi yang bisa Anda pertahankan. Jika Anda mulai berlatih dengan tujuan yang kabur, Anda cenderung merasa sudah membaca cepat tetapi tidak bisa menjelaskan isinya. Cara membagi sesi belajar dirapikan dalam hal yang perlu diperiksa sebelum memulai belajar ala Pomodoro, dan cara menyimpan isi yang dibaca dalam pemeriksaan sebelum mengambil catatan belajar daring. Menyisipkan istirahat singkat di sela-sela juga penting untuk menjaga konsentrasi.
+Membaca cepat bukan hanya soal menaikkan kecepatan menyusuri huruf; pikirkan bersama seberapa banyak isi yang bisa Anda pertahankan. Jika Anda mulai berlatih dengan tujuan yang kabur, Anda cenderung merasa sudah membaca cepat tetapi tidak bisa menjelaskan isinya. Cara membagi sesi belajar dirapikan dalam [hal yang perlu diperiksa sebelum memulai belajar ala Pomodoro](/sns-affiliate-loop/id/2026/12/12/learning-pomodoro-checklist/), dan cara menyimpan isi yang dibaca dalam [pemeriksaan sebelum mengambil catatan belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/). Menyisipkan istirahat singkat di sela-sela juga penting untuk menjaga konsentrasi.
 
 ## Item pemeriksaan sebelum memulai
 
@@ -46,7 +46,7 @@ Jika bahan yang menurunkan pemahaman sudah jelas, kembalikan jenis itu ke membac
 
 Jika catatan hanya berisi waktu dan jumlah halaman, yang terlihat hanya kecepatan. Jika Anda menambahkan satu baris untuk poin utama yang bisa dipertahankan dan bagian yang tidak bisa dijelaskan, Anda akan tahu bagian mana yang perlu dibaca perlahan berikutnya.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa hal yang perlu diperiksa sebelum memulai latihan yang disengaja, item pemeriksaan sebelum memulai belajar kelompok, dan [hal yang perlu diperiksa sebelum membuat daftar putar belajar](/sns-affiliate-loop/id/2026/12/12/learning-study-playlist-checklist/).
+Sebagai artikel terkait, Anda juga dapat memeriksa [hal yang perlu diperiksa sebelum memulai latihan yang disengaja](/sns-affiliate-loop/id/2026/12/12/learning-deliberate-practice-checklist/), [item pemeriksaan sebelum memulai belajar kelompok](/sns-affiliate-loop/id/2026/12/12/learning-group-study-checklist/), dan [hal yang perlu diperiksa sebelum membuat daftar putar belajar](/sns-affiliate-loop/id/2026/12/12/learning-study-playlist-checklist/).
 
 ## Ringkasan
 

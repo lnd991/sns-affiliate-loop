@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken işe odaklandığınızda iş aramalarına verilen yanıtlar gecikebilir. Telefon yönlendirme kullanırsanız yönlendirme hedefini, kabul saatlerini ve mesajların nasıl kaydedileceğini önceden belirlemek, gelen aramaların kaçırılmasını önlemeye yardımcı olabilir. Evden çalışırken müşterilere nasıl yaklaşılacağı için «Evden çalışırken müşteri iletişimi», randevu planlaması için [Toplantı nasıl planlanır](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/) sayfasına göz atabilirsiniz. 
+Evden çalışırken işe odaklandığınızda iş aramalarına verilen yanıtlar gecikebilir. Telefon yönlendirme kullanırsanız yönlendirme hedefini, kabul saatlerini ve mesajların nasıl kaydedileceğini önceden belirlemek, gelen aramaların kaçırılmasını önlemeye yardımcı olabilir. Evden çalışırken müşterilere nasıl yaklaşılacağı için [Evden çalışırken müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/), randevu planlaması için [Toplantı nasıl planlanır](/sns-affiliate-loop/tr/2026/12/11/meeting-scheduling-checklist/) sayfasına göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol maddeleri
 
@@ -37,8 +37,6 @@ Kullanım başladıktan sonra mesaj kayıtlarının arayana geri dönüş için 
 - Kullanmadan önce kullanım amacını, yönlendirme hedefini, kabul saatlerini, mesaj kayıtlarını, kişisel bilgilerin işlenmesini ve fiyat koşullarını kontrol edin
 - Mesajlar için arayanın adını, konusunu ve geri arama iletişimini kaydedin ve geri dönüşlerde kullanın
 - Kabul saatlerini ve mesaj notlarının işlenmesini iş akışınıza göre gözden geçirin
-
-İlgili makaleler: [Online mağaza kurma — satışa başlamadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/online-shop-setup-checklist/)
 
 ## Kaynaklar
 

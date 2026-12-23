@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-plate-foam-checklist/
 ---
 
-Plate foam adalah bahan peredam tipis yang disisipkan antara key switch dan PCB untuk menekan gema atau mengubah rasa ketik. Meski komponennya kecil, jika ukuran atau ketebalannya tidak pas, casing tidak bisa ditutup atau tombol bisa tersangkut. Pahami dulu dasar-dasar keyboard Anda di [pemeriksaan sebelum memakai keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-checklist/); untuk perbedaan switch, pemeriksaan cara memilih switch keyboard; untuk membawa-bawa, [pemeriksaan sebelum memakai case keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-case-checklist/).
+Plate foam adalah bahan peredam tipis yang disisipkan antara key switch dan PCB untuk menekan gema atau mengubah rasa ketik. Meski komponennya kecil, jika ukuran atau ketebalannya tidak pas, casing tidak bisa ditutup atau tombol bisa tersangkut. Pahami dulu dasar-dasar keyboard Anda di [pemeriksaan sebelum memakai keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-checklist/); untuk perbedaan switch, [pemeriksaan cara memilih switch keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-selection-checklist/); untuk membawa-bawa, [pemeriksaan sebelum memakai case keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-case-checklist/).
 
 ## Poin pemeriksaan sebelum pemakaian
 

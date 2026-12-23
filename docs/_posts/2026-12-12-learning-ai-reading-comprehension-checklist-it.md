@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Se ci si affida all'AI durante la lettura, si ottengono subito parafrasi e riassunti delle frasi che non si capiscono. Ma anche questo uso tende a finire con l'illusione di aver letto. Lo scopo della lettura e il metodo di lettura attenta sono trattati nei punti da verificare prima di iniziare a studiare la comprensione del testo, nel modo di scrivere un riassunto secondo i controlli introduttivi allo studio della scrittura di riassunti, e nel rapporto con l'AI secondo i punti da verificare prima di usare l'AI come assistente di studio. Qui raccogliamo 6 punti da verificare quando si fa leggere un testo all'AI.
+Se ci si affida all'AI durante la lettura, si ottengono subito parafrasi e riassunti delle frasi che non si capiscono. Ma anche questo uso tende a finire con l'illusione di aver letto. Lo scopo della lettura e il metodo di lettura attenta sono trattati nei [punti da verificare prima di iniziare a studiare la comprensione del testo](/sns-affiliate-loop/it/2026/12/12/learning-reading-comprehension-checklist/), nel modo di scrivere un riassunto secondo i [controlli introduttivi allo studio della scrittura di riassunti](/sns-affiliate-loop/it/2026/12/12/learning-summary-writing-checklist/), e nel rapporto con l'AI secondo i [punti da verificare prima di usare l'AI come assistente di studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/). Qui raccogliamo 6 punti da verificare quando si fa leggere un testo all'AI.
 
 L'AI produce spiegazioni fluenti a partire dall'intervallo che le si passa. Decidendo in anticipo come passare il testo e come verificare, resta poi la domanda «dove devo leggere da solo».
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Wi-Fi mesh dipakai dengan menggabungkan unit utama dan unit anak, jadi saat menambah perangkat nanti, penting untuk tidak menganggap "kalau mereknya sama pasti aman". Penempatan unit anak dijelaskan di pemeriksaan sebelum menempatkan unit anak Wi-Fi mesh, cara menyambungkan unit utama dan anak di pemeriksaan backhaul Wi-Fi mesh, dan cara memilih router itu sendiri di daftar periksa sebelum mengganti router Wi-Fi rumah. Di sini, poin-poin pemeriksaan dirangkum khusus untuk situasi menggabungkan beberapa perangkat.
+Wi-Fi mesh dipakai dengan menggabungkan unit utama dan unit anak, jadi saat menambah perangkat nanti, penting untuk tidak menganggap "kalau mereknya sama pasti aman". Penempatan unit anak dijelaskan di [pemeriksaan sebelum menempatkan unit anak Wi-Fi mesh](/sns-affiliate-loop/id/2026/12/12/mesh-wifi-placement-checklist/), cara menyambungkan unit utama dan anak di [pemeriksaan backhaul Wi-Fi mesh](/sns-affiliate-loop/id/2026/12/12/mesh-wifi-backhaul-checklist/), dan cara memilih router itu sendiri di daftar periksa sebelum mengganti router Wi-Fi rumah. Di sini, poin-poin pemeriksaan dirangkum khusus untuk situasi menggabungkan beberapa perangkat.
 
 ## Hal yang perlu diperiksa sebelum memulai
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Veri aktarma ve saklama işinde USB bellek kullanıyorsanız bağlanacak konektörün türünü ve saklanacak verinin kapsamını kontrol etmek önemlidir. Saklama yerinin kontrolü için harici SSD hazırlama öncesi kontrol listesine, yedekleme adımları için PC yedekleme ve kurtarma yazısına da bakabilirsiniz. 
+Veri aktarma ve saklama işinde USB bellek kullanıyorsanız bağlanacak konektörün türünü ve saklanacak verinin kapsamını kontrol etmek önemlidir. Saklama yerinin kontrolü için [harici SSD hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), yedekleme adımları için [PC yedekleme ve kurtarma](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) yazısına da bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

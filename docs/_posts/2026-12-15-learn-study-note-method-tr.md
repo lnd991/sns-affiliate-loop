@@ -51,7 +51,7 @@ Sayfanın kenarına «bugün anlaşılır hale getireceğim şeyi» ve «sınav 
 | Anlaşılmayan nokta kalıyor | Soru yazılı duruyor | Sonraki tekrar gününe işaret koymak |
 | Tekrar sürmüyor | Plan yok | Geri bakma gününü önceden belirlemek |
 
-Tekrar planını notun sonuna sonraki günü yazarak bırakırsınız. Evden öğrenmenin kuruluşu için evden çalışmada öğrenme planı, ortamı hazırlama için evden öğrenmeye başlama biçimi yazılarından da yararlanın.
+Tekrar planını notun sonuna sonraki günü yazarak bırakırsınız. Evden öğrenmenin kuruluşu için [evden çalışmada öğrenme planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/), ortamı hazırlama için [evden öğrenmeye başlama biçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/) yazılarından da yararlanın.
 
 ## Özet
 

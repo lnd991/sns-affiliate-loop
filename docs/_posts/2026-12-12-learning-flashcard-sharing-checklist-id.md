@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Kartu flash yang Anda buat sendiri, jika diberikan kepada teman belajar atau keluarga, akan menghemat usaha membuat ulang satu sama lain. Namun, cara berbagi berbeda-beda tergantung aplikasi; jika menyerahkannya tanpa menetapkan cakupan dan penanganan pembaruan, dek penerima bisa berubah sendiri atau data asli hilang. Sebelum menyerahkan, jika Anda memastikan fungsi berbagi dan ekspor dengan Cara memilih aplikasi kartu flash, dan cara membagi dek dengan Item pemeriksaan sebelum memulai penataan dek kartu flash, satuan yang diserahkan akan menjadi jelas. Berikut kami rangkum item pemeriksaan, dibagi sebelum dan sesudah diserahkan.
+Kartu flash yang Anda buat sendiri, jika diberikan kepada teman belajar atau keluarga, akan menghemat usaha membuat ulang satu sama lain. Namun, cara berbagi berbeda-beda tergantung aplikasi; jika menyerahkannya tanpa menetapkan cakupan dan penanganan pembaruan, dek penerima bisa berubah sendiri atau data asli hilang. Sebelum menyerahkan, jika Anda memastikan fungsi berbagi dan ekspor dengan [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), dan cara membagi dek dengan [Item pemeriksaan sebelum memulai penataan dek kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/), satuan yang diserahkan akan menjadi jelas. Berikut kami rangkum item pemeriksaan, dibagi sebelum dan sesudah diserahkan.
 
 ## Item pemeriksaan sebelum memulai
 

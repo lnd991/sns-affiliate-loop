@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengirim pemberitahuan acara atau prosedur, apakah tanggal, waktu, dan alamat balasan mudah dipahami akan memengaruhi tindakan penerimanya. Untuk surat pemberitahuan, menentukan urutan isi tulisan akan mengurangi hal yang terlewat. Untuk surat terima kasih, lihat juga Pemeriksaan sebelum membuat surat terima kasih; untuk surat pengantar, lihat juga [pemeriksaan sebelum membuat surat pengantar](/sns-affiliate-loop/id/2026/12/11/cover-letter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengirim pemberitahuan acara atau prosedur, apakah tanggal, waktu, dan alamat balasan mudah dipahami akan memengaruhi tindakan penerimanya. Untuk surat pemberitahuan, menentukan urutan isi tulisan akan mengurangi hal yang terlewat. Untuk surat terima kasih, lihat juga [Pemeriksaan sebelum membuat surat terima kasih](/sns-affiliate-loop/id/2026/12/11/thank-you-letter-checklist/); untuk surat pengantar, lihat juga [pemeriksaan sebelum membuat surat pengantar](/sns-affiliate-loop/id/2026/12/11/cover-letter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mencetak stempel yang sama berulang kali pada dokumen, stempel karet mengurangi kerumitan. Kemudahan mencetak bergantung pada cara memegang gagang dan mudahnya pengisian tinta. Untuk alas saat mencetak, lihat juga pemeriksaan sebelum membeli matras cap; untuk penanganan tinta, lihat juga pemeriksaan sebelum membeli tinta cap. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mencetak stempel yang sama berulang kali pada dokumen, stempel karet mengurangi kerumitan. Kemudahan mencetak bergantung pada cara memegang gagang dan mudahnya pengisian tinta. Untuk alas saat mencetak, lihat juga [pemeriksaan sebelum membeli matras cap](/sns-affiliate-loop/id/2026/12/11/seal-mat-checklist/); untuk penanganan tinta, lihat juga [pemeriksaan sebelum membeli tinta cap](/sns-affiliate-loop/id/2026/12/11/seal-ink-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-책상 조명은 작업하는 손과 자료를 어디까지 비추는지에 따라 두는 장소와 고르는 방법이 달라집니다. 먼저 비추고 싶은 범위를 책상 위에서 확인하고 조명 본체를 둘 위치에 충분한 여백이 있는지 봐 둡니다. 같은 책상 조명이라도 화면 주변은 [모니터 라이트바 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/monitor-light-bar-checklist/)과 용도가 나뉩니다.
+책상 조명은 작업하는 손과 자료를 어디까지 비추는지에 따라 두는 장소와 고르는 방법이 달라집니다. 먼저 비추고 싶은 범위를 책상 위에서 확인하고 조명 본체를 둘 위치에 충분한 여백이 있는지 봐 둡니다. 같은 책상 조명이라도 화면 주변은 [모니터 라이트바 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/monitor-light-bar-checklist/), 손 가까운 독서는 [독서용 라이트의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-light-checklist/)과 용도가 나뉩니다.
 
 ## 도입 전 확인 항목
 

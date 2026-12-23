@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel lavoro da casa, collegando al notebook un monitor, una tastiera, una LAN cablata e un'unità di archiviazione esterna, i cavi aumentano e inserirli e rimuoverli diventa noioso. Una docking station è un dispositivo che raggruppa questi collegamenti e riordina la scrivania, ma se la si sceglie guardando solo il numero di porte si verificano incoerenze: il monitor collegato non si accende, la ricarica non basta, il trasferimento è lento. Prima di acquistare, elencare tutti i dispositivi da collegare e stabilire le porte del notebook e le priorità. Per le basi del collegamento USB, vedi la verifica preliminare su come scegliere un hub USB; per la forma delle porte, la [verifica preliminare dell'hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/); per la scelta dello schermo, la verifica preliminare su come scegliere un monitor esterno.
+Nel lavoro da casa, collegando al notebook un monitor, una tastiera, una LAN cablata e un'unità di archiviazione esterna, i cavi aumentano e inserirli e rimuoverli diventa noioso. Una docking station è un dispositivo che raggruppa questi collegamenti e riordina la scrivania, ma se la si sceglie guardando solo il numero di porte si verificano incoerenze: il monitor collegato non si accende, la ricarica non basta, il trasferimento è lento. Prima di acquistare, elencare tutti i dispositivi da collegare e stabilire le porte del notebook e le priorità. Per le basi del collegamento USB, vedi la [verifica preliminare su come scegliere un hub USB](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/); per la forma delle porte, la [verifica preliminare dell'hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/); per la scelta dello schermo, la [verifica preliminare su come scegliere un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 
@@ -33,7 +33,7 @@ Quando si trova un candidato, scrivere su un foglio le sei voci seguenti e confr
 
 All'arrivo, aprire anzitutto gli accessori e il manuale e collegare notebook e docking station come indicato. Non collegare insieme monitor, LAN cablata e dispositivi USB: verificarli uno alla volta rende più facile isolare dove nasce il problema. Controllare anche se l'indicazione di ricarica del notebook aumenta e se dopo un uso prolungato il corpo non diventa troppo caldo. Conservare scatola, scontrino e documenti di garanzia in caso di problemi.
 
-Come articoli correlati si possono consultare anche la verifica preliminare della stazione di lubrificazione degli switch della tastiera e la [revisione della postazione di lavoro: ispezionare periodicamente l'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-110-home-office-workstation-assessment/).
+Come articoli correlati si possono consultare anche la [verifica preliminare della stazione di lubrificazione degli switch della tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-switch-lube-station-checklist/) e la [revisione della postazione di lavoro: ispezionare periodicamente l'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-110-home-office-workstation-assessment/).
 
 ## Riepilogo
 

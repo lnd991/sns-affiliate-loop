@@ -24,13 +24,13 @@ Saat menangani klien dari rumah, catatan komunikasi dan konfirmasi sering hanya 
 ## Menangani klien dalam kerja dari rumah
 
 - **Laporan berkala**: menyampaikan laporan kemajuan secara berkala untuk menjaga hubungan dengan klien.
-- **Mengumpulkan umpan balik**: mengumpulkan umpan balik dari klien dan menerapkannya dalam perbaikan (lihat juga panduan pengumpulan informasi dan riset pasar untuk pekerjaan sampingan).
+- **Mengumpulkan umpan balik**: mengumpulkan umpan balik dari klien dan menerapkannya dalam perbaikan (lihat juga [pengumpulan informasi dan riset pasar untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-119-home-office-research/)).
 - **Menangani masalah**: jika muncul masalah, tangani dengan cepat dan jujur.
 
 ## Memadukan penanganan pelanggan dengan lingkungan kerja dari rumah
 
-- **Lingkungan kerja dari rumah dan penanganan**: memadukan lingkungan kerja dari rumah (lihat juga panduan perancangan menyeluruh lingkungan kerja untuk bekerja dari rumah) dengan penanganan klien untuk membangun hubungan saling percaya.
-- **Manajemen waktu dan penanganan**: memadukan manajemen waktu (lihat juga panduan manajemen waktu untuk bekerja dari rumah) dengan penanganan pelanggan agar seimbang.
+- **Lingkungan kerja dari rumah dan penanganan**: memadukan lingkungan kerja dari rumah (lihat juga [perancangan menyeluruh lingkungan kerja untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan penanganan klien untuk membangun hubungan saling percaya.
+- **Manajemen waktu dan penanganan**: memadukan manajemen waktu (lihat juga [manajemen waktu untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan penanganan pelanggan agar seimbang.
 
 ## Tabel catatan komunikasi
 

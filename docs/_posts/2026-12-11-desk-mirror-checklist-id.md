@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memeriksa penampilan sebelum panggilan, Anda mungkin mempertimbangkan menggunakan cermin meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk pemeriksaan di sekitar kamera, lihat juga panduan webcam kerja dari rumah; untuk penataan di atas meja, lihat juga panduan penataan meja kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memeriksa penampilan sebelum panggilan, Anda mungkin mempertimbangkan menggunakan cermin meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk pemeriksaan di sekitar kamera, lihat juga [panduan webcam kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/); untuk penataan di atas meja, lihat juga [panduan penataan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 
@@ -38,7 +38,7 @@ Setelah digunakan, periksa apakah cermin terlihat dari posisi duduk dan apakah s
 - Setelah digunakan, periksa apakah terlihat dari posisi duduk dan apakah sudut bisa disesuaikan
 - Jika sulit dilihat, sesuaikan tempat meletakkannya
 
-Artikel terkait: [Pemeriksaan sebelum memakai penopang monitor — periksa tinggi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai penopang monitor — periksa tinggi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/), [Pemeriksaan sebelum memakai bantalan duduk](/sns-affiliate-loop/id/2026/12/12/floor-cushion-checklist/), [Pemeriksaan sebelum memakai trackpad](/sns-affiliate-loop/id/2026/12/11/trackpad-checklist/)
 
 ## Referensi
 

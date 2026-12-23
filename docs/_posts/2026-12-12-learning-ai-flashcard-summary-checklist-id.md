@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika bab atau materi diserahkan ke AI, draf kartu ringkasan bisa selesai dalam beberapa detik. Namun, ringkasan yang dihasilkan meski mudah dibaca bisa kehilangan satu kalimat penting, atau penjelasan yang tidak ada di teks asli tercampur secara alami. Karena kartu akan dilihat berkali-kali nanti, sebelum membuat, kuasai dasar berinteraksi dengan AI di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", lalu pakai bersama cara mempersempit poin di "Hal yang perlu dicek sebelum membuat kartu ringkasan" dan "Pemeriksaan sebelum memulai belajar menulis ringkasan", maka lebih mudah mengambil keputusan.
+Jika bab atau materi diserahkan ke AI, draf kartu ringkasan bisa selesai dalam beberapa detik. Namun, ringkasan yang dihasilkan meski mudah dibaca bisa kehilangan satu kalimat penting, atau penjelasan yang tidak ada di teks asli tercampur secara alami. Karena kartu akan dilihat berkali-kali nanti, sebelum membuat, kuasai dasar berinteraksi dengan AI di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), lalu pakai bersama cara mempersempit poin di [Hal yang perlu dicek sebelum membuat kartu ringkasan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-summary-checklist/) dan [Pemeriksaan sebelum memulai belajar menulis ringkasan](/sns-affiliate-loop/id/2026/12/12/learning-summary-writing-checklist/), maka lebih mudah mengambil keputusan.
 
 Dalam artikel ini, proses membuat satu kartu ringkasan dibagi menjadi enam hal yang dicek.
 

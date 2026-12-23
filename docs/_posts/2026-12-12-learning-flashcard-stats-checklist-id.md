@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika terus menggunakan kartu flash, layar aplikasi menampilkan tingkat jawaban benar dan jumlah tinjauan ulang, sehingga tanpa sadar Anda senang atau sedih karena angka itu. Statistik adalah bahan untuk memutuskan apa yang akan diperbaiki berikutnya. Agar menaikkan angka itu sendiri tidak menjadi tujuan, tetapkan sebelum melihat «apa yang ingin Anda putuskan». Untuk cara memilih aplikasi, rujuk Cara memilih aplikasi kartu flash; untuk jeda tinjauan ulang, rujuk Pemeriksaan sebelum memulai jadwal tinjauan ulang; untuk cara berpikir memberi jeda, rujuk Pemeriksaan sebelum memulai tinjauan ulang berjeda.
+Ketika terus menggunakan kartu flash, layar aplikasi menampilkan tingkat jawaban benar dan jumlah tinjauan ulang, sehingga tanpa sadar Anda senang atau sedih karena angka itu. Statistik adalah bahan untuk memutuskan apa yang akan diperbaiki berikutnya. Agar menaikkan angka itu sendiri tidak menjadi tujuan, tetapkan sebelum melihat «apa yang ingin Anda putuskan». Untuk cara memilih aplikasi, rujuk [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); untuk jeda tinjauan ulang, rujuk [Pemeriksaan sebelum memulai jadwal tinjauan ulang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/); untuk cara berpikir memberi jeda, rujuk [Pemeriksaan sebelum memulai tinjauan ulang berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/).
 
 ## Item pemeriksaan sebelum memulai
 
@@ -40,7 +40,7 @@ Pencatatan cukup dengan 4 hal: tanggal, tingkat jawaban benar, jumlah kartu yang
 
 Setelah melanjutkan selama 1 minggu, bandingkan kriteria yang ditetapkan di awal dengan angka saat ini. Meskipun tingkat jawaban benar tinggi, jika ada kartu yang sebenarnya tidak bisa diingat, prioritaskan isinya daripada statistik dan perbaiki pertanyaannya. Jika kartu yang sulit tidak berkurang, bagi kartu dari satu menjadi dua atau persingkat jawabannya. Jika melihat angka membuat perasaan Anda turun, tidak masalah untuk mengurangi item yang dilihat, misalnya melihat tingkat jawaban benar hanya sekali seminggu atau hanya melihat jumlah kartu yang sulit.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Pemeriksaan saat meminta AI menganalisis statistik belajar kartu flash.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan saat meminta AI menganalisis statistik belajar kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-stats-checklist/).
 
 ## Ringkasan
 

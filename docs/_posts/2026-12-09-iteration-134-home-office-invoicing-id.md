@@ -56,6 +56,8 @@ Jika dana masuk belum terkonfirmasi meskipun tenggat telah lewat, hubungi dengan
 - Periksa juga di sisi Anda apakah informasi rekening tujuan pembayaran sudah benar sebelum mengirim
 - Simpan tanggal komunikasi di tabel pengelolaan, dan tentukan waktu pemeriksaan berikutnya
 
+Sebagai artikel terkait, [sistem invoice dan biaya untuk pekerjaan sampingan — hal pajak yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/09/iteration-133-home-office-invoice/) juga dapat Anda periksa.
+
 ## Ringkasan
 
 - Rapikan format dan isi faktur

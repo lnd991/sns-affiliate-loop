@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-İşletmenizin tanıtımı veya açıklaması için video kullanacaksanız prodüksiyonu dışarıdan talep edebilirsiniz. Sipariş vermeden önce amacı, gerekli malzemeleri, süreyi ve teslim tarihini belirlemek önemlidir. Dış kaynak kullanımının genel işleyişi için işi dışarıdan sipariş ederken kontrol adımları, yayın planlaması için içerik pazarlamasının yürütülmesi yazılarına da göz atabilirsiniz. 
+İşletmenizin tanıtımı veya açıklaması için video kullanacaksanız prodüksiyonu dışarıdan talep edebilirsiniz. Sipariş vermeden önce amacı, gerekli malzemeleri, süreyi ve teslim tarihini belirlemek önemlidir. Dış kaynak kullanımının genel işleyişi için [işi dışarıdan sipariş ederken kontrol adımları](/sns-affiliate-loop/tr/2026/12/11/freelance-work-ordering-checklist/), yayın planlaması için [içerik pazarlamasının yürütülmesi](/sns-affiliate-loop/tr/2026/12/09/iteration-132-home-office-content-marketing/) yazılarına da göz atabilirsiniz.
 
 ## Sipariş vermeden önce kontrol edilecek maddeler
 

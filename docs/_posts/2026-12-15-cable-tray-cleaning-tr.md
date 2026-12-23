@@ -43,11 +43,11 @@ Masanın altındaki kablo tepsisi kabloları az görünür kılıp ayak altını
 
 ## Tozu kuru bezle ve yumuşak fırçayla alın
 
-Önce kuru ve yumuşak bezle tepsinin üst yüzünü ve içini üstten aşağı süpürün. Olukları ve köşeleri yumuşak fırça veya kulak çubuğuyla hafifçe alın. Fişin uçlarına ve konnektörün metal bölümüne fırçayı doğrudan değdirmeyin. Tozu havaya kaldırmak çevredeki donanıma yapışmayı kolaylaştırır; kurak mevsimde statik elektrik de göze batar. Kışın kullanımı kışın statik elektriğinden masa donanımını koruma yazısı da yararlı olur.
+Önce kuru ve yumuşak bezle tepsinin üst yüzünü ve içini üstten aşağı süpürün. Olukları ve köşeleri yumuşak fırça veya kulak çubuğuyla hafifçe alın. Fişin uçlarına ve konnektörün metal bölümüne fırçayı doğrudan değdirmeyin. Tozu havaya kaldırmak çevredeki donanıma yapışmayı kolaylaştırır; kurak mevsimde statik elektrik de göze batar. Kışın kullanımı [kışın statik elektriğinden masa donanımını koruma](/sns-affiliate-loop/tr/2026/12/15/iteration-160-desk-static-electricity/) yazısı da yararlı olur.
 
 ## Islak temizlik iyice sıkılmış bezle
 
-Tozu aldıktan sonra suyu içirip iyice sıktığınız bezle tepsisini silin. Temizleyiciyi ve suyu tepsiye veya fişe doğrudan sıkmayın; beze içirin. Nötr temizleyici kullandıysanız su silmesiyle kalıntıyı kaldırın. Fişin uçlarında ve prizin giriş yuvasında su damlası bırakmayın, tamamen kurutup sonra yerine koyun. Tepsiyi seçerken de kablo tepsisi edinim öncesi kontrolündeki "temizliğin kolaylığı" karar ölçütü yapın.
+Tozu aldıktan sonra suyu içirip iyice sıktığınız bezle tepsisini silin. Temizleyiciyi ve suyu tepsiye veya fişe doğrudan sıkmayın; beze içirin. Nötr temizleyici kullandıysanız su silmesiyle kalıntıyı kaldırın. Fişin uçlarında ve prizin giriş yuvasında su damlası bırakmayın, tamamen kurutup sonra yerine koyun. Tepsiyi seçerken de [kablo tepsisi edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/cable-tray-checklist/)ndeki "temizliğin kolaylığı" karar ölçütü yapın.
 
 ## Fişte ve prizde anormallik kontrolü
 
@@ -55,7 +55,7 @@ NITE kablo bağlantı donanımının kontrol noktaları olarak tozu kaldırmayı
 
 ## Koyarken kabloyu aşırı doldurmayın
 
-Temizlik bitince kabloları tepsinin içine geri koyun. Güç kablosunu ve veri kablosunu olabildiğince ayırın, artan uzunluğu sıkı toplamayın. NITE kuyruklu dağıtımla en yüksek güç tüketiminin aşılması tutuşmaya dönüşebileceğini uyarır. Güç tüketimi büyük donanımda uzatma kablosunu olabildiğince kullanmamayı yönlendirir. Kapak varsa kabloyu fazla doldurup kapağın kalkmamasına dikkat edin. Kablonun düzenini evden çalışmada kablo düzeni yazısında ayrıntılı ele aldım.
+Temizlik bitince kabloları tepsinin içine geri koyun. Güç kablosunu ve veri kablosunu olabildiğince ayırın, artan uzunluğu sıkı toplamayın. NITE kuyruklu dağıtımla en yüksek güç tüketiminin aşılması tutuşmaya dönüşebileceğini uyarır. Güç tüketimi büyük donanımda uzatma kablosunu olabildiğince kullanmamayı yönlendirir. Kapak varsa kabloyu fazla doldurup kapağın kalkmamasına dikkat edin. Kablonun düzenini [evden çalışmada kablo düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) yazısında ayrıntılı ele aldım.
 
 ## Kontrol ölçütü
 
@@ -76,7 +76,7 @@ Ayda bir gibi belli zamanlarda tepsinin kapağını açma alışkanlığı kurar
 - Tamamen kurutup yerine koyun, kabloyu sıkı toplamayın, en yüksek güç tüketimine uyun
 - Fişte deforme, renk değişimi, yanma, anormal ısınma veya yabancı koku varsa kullanımı durdurun
 
-Birlikte okunabilecekler: Kablo kutusunun temizliği ve bakımı — toz biriktirmeyen silme yöntemi ve güç çevresinin kontrolü
+Birlikte okunabilecekler: [Kablo kutusunun temizliği ve bakımı — toz biriktirmeyen silme yöntemi ve güç çevresinin kontrolü](/sns-affiliate-loop/tr/2026/12/15/cable-box-cleaning/)
 
 ## Kaynaklar
 

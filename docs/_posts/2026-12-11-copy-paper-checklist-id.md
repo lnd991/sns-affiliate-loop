@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kertas yang dipakai untuk mencetak atau mencatat lebih mudah dipilih jika penggunaannya sudah jelas. Pada kertas HVS, kecocokan antara pemakaian dan ketebalan kertas memengaruhi mudahnya tembus bayang (tinta menembus) dan macet saat mencetak. Untuk pemeriksaan perangkat cetak, lihat juga pemeriksaan sebelum membeli printer; untuk cara memilih kertas tulis, lihat juga pemeriksaan sebelum membeli buku catatan. Artikel ini berisi iklan afiliasi (tautan produk).
+Kertas yang dipakai untuk mencetak atau mencatat lebih mudah dipilih jika penggunaannya sudah jelas. Pada kertas HVS, kecocokan antara pemakaian dan ketebalan kertas memengaruhi mudahnya tembus bayang (tinta menembus) dan macet saat mencetak. Untuk pemeriksaan perangkat cetak, lihat juga [pemeriksaan sebelum membeli printer](/sns-affiliate-loop/id/2026/12/11/printer-checklist/); untuk cara memilih kertas tulis, lihat juga [pemeriksaan sebelum membeli buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

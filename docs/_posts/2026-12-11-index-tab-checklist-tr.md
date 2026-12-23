@@ -13,11 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Belge veya defterlerin kenarlarını işaretleyerek arama süresini kısaltmak istediğinizde indeks tabları bir seçenektir. Satın almadan önce, hangi sayfaya veya belgeye başlık ekleneceğini ve tabların nereye yapıştırılacağını yazmak seçimi kolaylaştırır. Belgeleri dosyalamadan önceki kontrol için [şeffaf dosya seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/), bağlanmış belgelerin düzeni için [klasör seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfalarına da göz atabilirsiniz. Daha sonra tabları sökme zahmetinden kurtulmak için konumları bir kağıda çizip önce kontrol etmek yararlıdır.
+Belge veya defterlerin kenarlarını işaretleyerek arama süresini kısaltmak istediğinizde indeks tabları bir seçenektir. Satın almadan önce, hangi sayfaya veya belgeye başlık ekleneceğini ve tabların nereye yapıştırılacağını yazmak seçimi kolaylaştırır. Belgeleri dosyalamadan önceki kontrol için [şeffaf dosya seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/), bağlanmış belgelerin düzeni için [klasör seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) sayfalarına da göz atabilirsiniz. Daha sonra tabları sökme zahmetinden kurtulmak için konumları bir kağıda çizip önce kontrol etmek yararlıdır.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 
-Yapıştırmaya başlamadan önce aşağıdaki altı maddeyi yazıp kontrol edin.
+Yapıştırmaya başlamadan önce aşağıdaki 6 maddeyi yazıp kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando lavori seduto sulla sedia può capitare che il bracciolo sia duro e ti faccia male al gomito, o che il braccio scivoli per il sudore. In questi casi si valuta un cuscinetto per braccioli (un'imbottitura per l'appoggio dei gomiti), ma se le misure e il metodo di fissaggio non sono adatti la posizione del gomito diventa anzi più instabile. Prima di comprare, misura e controlla i braccioli della tua sedia. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sulla zona lombare [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), e per il carico sui polsi le verifiche prima di acquistare un poggiapolsi per tastiera. 
+Quando lavori seduto sulla sedia può capitare che il bracciolo sia duro e ti faccia male al gomito, o che il braccio scivoli per il sudore. In questi casi si valuta un cuscinetto per braccioli (un'imbottitura per l'appoggio dei gomiti), ma se le misure e il metodo di fissaggio non sono adatti la posizione del gomito diventa anzi più instabile. Prima di comprare, misura e controlla i braccioli della tua sedia. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sulla zona lombare [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), e per il carico sui polsi le [verifiche prima di acquistare un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -45,7 +45,7 @@ Per il prezzo, confronta l'importo totale includendo non solo il prezzo del prod
 
 Dopo il montaggio, controlla innanzitutto che aderisca bene al bracciolo. Appoggia il braccio e verifica che il cuscinetto non si sposti avanti e indietro né si sollevi ai bordi. Muovi la regolazione in altezza fino agli estremi e controlla che non ci siano inceppamenti. Dopo qualche giorno d'uso, verifica se il punto di contatto con il gomito è sempre lo stesso e se scivola per il sudore; se necessario, cambia il modo o la posizione di serraggio della cinghia. Se la sensazione sgradevole continua, non insistere: valuta un cuscinetto di spessore diverso o con un metodo di fissaggio diverso.
 
-Come articoli correlati puoi consultare anche [le verifiche prima di acquistare un poggiatesta](/sns-affiliate-loop/it/2026/12/12/chair-headrest-checklist/), le verifiche prima di acquistare un poggiapolsi in gel e il controllo della regolazione dei braccioli della sedia, per rivedere l'appoggio delle braccia in altezza, larghezza e posizione avanti-indietro.
+Come articoli correlati puoi consultare anche [le verifiche prima di acquistare un poggiatesta](/sns-affiliate-loop/it/2026/12/12/chair-headrest-checklist/), [le verifiche prima di acquistare un poggiapolsi in gel](/sns-affiliate-loop/it/2026/12/12/desk-wrist-pad-gel-checklist/) e il controllo della regolazione dei braccioli della sedia, per rivedere l'appoggio delle braccia in altezza, larghezza e posizione avanti-indietro.
 
 ## Riepilogo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Sık sık mühür basıyorsanız damga yastığı zamanla incelir. Mühür mürekkebinde doldurma kolaylığı ve kapağın iyi kapanması, ne kadar uzun süre kullanabileceğinizi değiştirir. Mühür basacağınız zemin için damga matı satın almadan önce kontrol yazısına, mühürleri saklamak için de [Mühür kutusu satın almadan önce: saklayacağınız mühürler ve nerede tutulacağı](/sns-affiliate-loop/tr/2026/12/11/seal-case-checklist/) yazısına bakabilirsiniz.
+Sık sık mühür basıyorsanız damga yastığı zamanla incelir. Mühür mürekkebinde doldurma kolaylığı ve kapağın iyi kapanması, ne kadar uzun süre kullanabileceğinizi değiştirir. Mühür basacağınız zemin için [damga matı satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/seal-mat-checklist/) yazısına, mühürleri saklamak için de [Mühür kutusu satın almadan önce: saklayacağınız mühürler ve nerede tutulacağı](/sns-affiliate-loop/tr/2026/12/11/seal-case-checklist/) yazısına bakabilirsiniz.
 
 ## Kullanmaya başlamadan önce kontrol edilecekler
 
@@ -32,7 +32,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Kapağı açın, bir şey bastırın ve baskının soluk olup olmadığına bakın. Soluksa kılavuza göre doldurun. Mürekkep çevreye bulaştıysa kapağı kapatmadan önce silin.
 
-İlgili bir yazı olarak zımba yedeği satın almadan önce: zımba boyutu ve saklama yazısına da bakabilirsiniz.
+İlgili bir yazı olarak [zımba yedeği satın almadan önce: zımba boyutu ve saklama](/sns-affiliate-loop/tr/2026/12/11/staple-refill-checklist/) yazısına da bakabilirsiniz.
 
 ## Özet
 

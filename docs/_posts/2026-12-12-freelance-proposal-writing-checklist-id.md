@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Proposal adalah dokumen satu halaman yang menyampaikan bagaimana Anda memahami masalah pihak lain dan apa saja yang bisa diubah sampai sejauh mana. Pembaca menilai tidak hanya isi proposal, tetapi juga membandingkannya dengan penawaran harga dan syarat kontrak Anda. Membaca [Pemeriksaan sebelum surat penawaran](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/) untuk dasar nominal, [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/) untuk merapikan format, dan Daftar periksa sebelum kontrak untuk syarat setelah memulai, akan mengurangi hal yang terlewat.
+Proposal adalah dokumen satu halaman yang menyampaikan bagaimana Anda memahami masalah pihak lain dan apa saja yang bisa diubah sampai sejauh mana. Pembaca menilai tidak hanya isi proposal, tetapi juga membandingkannya dengan penawaran harga dan syarat kontrak Anda. Membaca [Pemeriksaan sebelum surat penawaran](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/) untuk dasar nominal, [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/) untuk merapikan format, dan [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/) untuk syarat setelah memulai, akan mengurangi hal yang terlewat.
 
 Sebelum menulis, coba tuliskan dalam satu baris: calon klien, tujuan, pembaca, dan kesimpulan proposal. Selama satu baris ini belum mantap, menambah bab malah membuatnya makin sulit tersampaikan.
 

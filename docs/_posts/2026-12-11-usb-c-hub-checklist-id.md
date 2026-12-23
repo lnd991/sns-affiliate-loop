@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Jika terminal laptop sedikit, Anda mungkin mempertimbangkan menggunakan hub USB-C untuk menambah tujuan koneksi. Sebelum memasang, penting untuk memeriksa perangkat yang akan dihubungkan, terminal yang dibutuhkan, dan cara mengambil daya. Untuk meninjau cara meletakkannya, lihat panduan pemeriksaan sebelum memasang penyangga laptop; untuk pemeriksaan periferal secara keseluruhan, lihat juga panduan periferal untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika terminal laptop sedikit, Anda mungkin mempertimbangkan menggunakan hub USB-C untuk menambah tujuan koneksi. Sebelum memasang, penting untuk memeriksa perangkat yang akan dihubungkan, terminal yang dibutuhkan, dan cara mengambil daya. Untuk meninjau cara meletakkannya, lihat [panduan pemeriksaan sebelum memasang penyangga laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/); untuk pemeriksaan periferal secara keseluruhan, lihat juga [panduan periferal untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

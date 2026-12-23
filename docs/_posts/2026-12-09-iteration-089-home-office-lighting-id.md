@@ -44,7 +44,9 @@ Pada siang hari, Anda dapat memanfaatkan cahaya alami dari jendela, tetapi jika 
 
 Meskipun pencahayaan sudah diatur, bekerja terus-menerus dalam waktu lama tetap menimbulkan kelelahan. Beristirahat dengan melihat jauh selama sekitar 20 detik setiap 20 menit memudahkan pergantian ketegangan mata. Penting juga untuk sadar menjaga agar kedipan tidak berkurang. Jika kelelahan atau nyeri mata berlanjut, jangan menilai hanya dari pencahayaan; konsultasikan ke fasilitas kesehatan.
 
-Terkait hal ini, lihat juga cahaya biru dan perawatan mata serta ketinggian meja dan postur tubuh.
+Terkait hal ini, lihat juga [cahaya biru dan perawatan mata](/sns-affiliate-loop/id/2026/12/09/iteration-099-home-office-blue-light/) serta [ketinggian meja dan postur tubuh](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/).
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [kursi kerja untuk kerja dari rumah dan ergonomi](/sns-affiliate-loop/id/2026/12/09/iteration-091-home-office-chair/).
 
 ## Ringkasan
 

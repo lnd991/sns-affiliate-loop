@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i controlli prima di aprire un sito web per il lavoro secondario, mentre la procedura per acquisire un dominio è riassunta in acquisizione del dominio per il sito web del lavoro secondario. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i [controlli prima di aprire un sito web per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/), mentre la procedura per acquisire un dominio è riassunta in [acquisizione del dominio per il sito web del lavoro secondario](/sns-affiliate-loop/it/2026/12/11/domain-registration-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima del contratto
 
@@ -38,7 +38,7 @@ Una volta completato il contratto, verifica che il sito web si visualizzi e che 
 - Verificare che l'indicazione del prezzo non sia in contraddizione con l'importo totale effettivamente dovuto
 - Dopo la pubblicazione verificare visualizzazione, accesso con il dominio personalizzato e funzionamento di email e modulo, e annotare la scadenza del rinnovo
 
-Articoli simili: [Separare il browser tra lavoro e uso personale](/sns-affiliate-loop/it/2026/12/12/browser-profile-separation/)
+Articoli simili: [Separare il browser tra lavoro e uso personale](/sns-affiliate-loop/it/2026/12/12/browser-profile-separation/), [Come usare il fax via internet — punti da verificare prima di inviare e ricevere](/sns-affiliate-loop/it/2026/12/11/internet-fax-usage-checklist/)
 
 ## Fonti
 

@@ -36,7 +36,7 @@ Il mal di schiena nel lavoro da casa non è causato tanto da una singola postura
 - Nei periodi freddi non raffreddare la zona lombare. Considerare abiti caldi e una coperta come parte dell'ambiente di lavoro.
 
 ## Verifiche sul movimento
-- Ogni 30〜60 minuti fare una cosa tra alzarsi, camminare e stirarsi.
+- Ogni 30-60 minuti fare una cosa tra alzarsi, camminare e stirarsi.
 - Creare da qualche parte nella giornata un lavoro da fare in piedi (telefonate, letture, controlli leggeri).
 - Non fare con forza solo inarcamenti o torsioni della zona lombare, ma muoversi espirando lentamente.
 - Subito dopo la comparsa del dolore non fare stretching prolungati o massaggi forti.
@@ -45,7 +45,7 @@ Il mal di schiena nel lavoro da casa non è causato tanto da una singola postura
 ## Tenere un registro
 1. Annotare l'ora in cui è comparso il dolore, il contenuto del lavoro, il tempo seduto e la postura immediatamente precedente.
 2. Registrare il giorno in cui si sono cambiati sedia, poggiapiedi o monitor e confrontare nell'arco di qualche giorno.
-3. Scrivere separatamente l'intensità del dolore (0〜10) e la presenza di intorpidimento o pesantezza.
+3. Scrivere separatamente l'intensità del dolore (0-10) e la presenza di intorpidimento o pesantezza.
 4. Accumulando il registro per alcune settimane diventa più facile distinguere se pesano di più i fattori ambientali o il volume di lavoro.
 
 ## Criteri per consultare una struttura sanitaria

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%
 affiliate_advertiser: "Amazon"
 ---
 
-Satış raporunun nasıl okunacağı, hangi rakamları topladığınıza ve kiminle nasıl paylaştığınıza göre değişir. Toplamadan önce kapsamı ve dönem sınırlarını hizalarsanız, rakamların sonradan çelişme olasılığı azalır. Haftalık rakamlar için Haftalık rapor yazmadan önce: rakamları toplama ve paylaşmadan önce kontrol; derlenen içeriğin nasıl iletileceği için [Rapor yazmadan önce: sonucun yeri ve kanıtın yazım şekli](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) yazısına bakabilirsiniz.
+Satış raporunun nasıl okunacağı, hangi rakamları topladığınıza ve kiminle nasıl paylaştığınıza göre değişir. Toplamadan önce kapsamı ve dönem sınırlarını hizalarsanız, rakamların sonradan çelişme olasılığı azalır. Haftalık rakamlar için [Haftalık rapor yazmadan önce: rakamları toplama ve paylaşmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/weekly-report-checklist/); derlenen içeriğin nasıl iletileceği için [Rapor yazmadan önce: sonucun yeri ve kanıtın yazım şekli](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) yazısına bakabilirsiniz.
 
 ## Toplamadan önceki kontroller
 

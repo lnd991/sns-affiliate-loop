@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-İngilizce konuşma uygulaması, iş görevleri arasında kısa süre konuşma pratiği yapmak istediğinizde kullanılır. Devam ettirmek için ne zaman pratik yapacağınıza ve nasıl gözden geçireceğinize karar vermek önemlidir. Ders tarzı öğrenme için çevrim içi İngilizce konuşmayı sürdürme ipuçlarına, dinleyerek öğrenme için [sesli kitaplarla öğrenme ipuçlarına](/sns-affiliate-loop/tr/2026/12/11/audiobook-learning-habit/) bakabilirsiniz.
+İngilizce konuşma uygulaması, iş görevleri arasında kısa süre konuşma pratiği yapmak istediğinizde kullanılır. Devam ettirmek için ne zaman pratik yapacağınıza ve nasıl gözden geçireceğinize karar vermek önemlidir. Ders tarzı öğrenme için [çevrim içi İngilizce konuşmayı sürdürme ipuçlarına](/sns-affiliate-loop/tr/2026/12/11/online-english-conversation-habit/), dinleyerek öğrenme için [sesli kitaplarla öğrenme ipuçlarına](/sns-affiliate-loop/tr/2026/12/11/audiobook-learning-habit/) bakabilirsiniz.
 
 ## Başlamadan önceki kontrol maddeleri
 
@@ -37,6 +37,8 @@ Pratikten sonra ele aldığınız konuları ve ilginizi çeken ifadeleri kısaca
 - Başlamadan önce pratik hedefinizi, pratik süresini, gözden geçirme yöntemini, giriş yöntemini, fiyat koşullarını ve iptal adımlarını kontrol edin
 - Pratikten sonra ele aldığınız konuları ve ilginizi çeken ifadeleri kaydedin ve bir sonraki sefer konu seçmek için kullanın
 - Pratik zamanını iş akışınıza uyan ve sizi zorlamayacak bir dilime taşıyın
+
+Birlikte okunabilecekler: [Çalışma süresini kaydetme yönteminin kontrolü — devam etmek için en az kayıt](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/), [Konuşma pratiğini kaydedip yeniden dinlerken kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/15/learn-speaking-recording-review/)
 
 ## Kaynaklar
 

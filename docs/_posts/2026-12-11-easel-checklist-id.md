@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menampilkan materi dalam posisi berdiri, keberadaan easel membuat Anda tidak perlu memegangnya dengan tangan. Apakah ukuran benda yang diletakkan cocok dengan luas tempat pemasangan menjadi titik penentu pemilihan. Untuk cara membaca dalam posisi berdiri, lihat juga [pemeriksaan sebelum memakai penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk ide tampilan, lihat juga pemeriksaan sebelum memakai penyangga kartu nama. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat ingin menampilkan materi dalam posisi berdiri, keberadaan easel membuat Anda tidak perlu memegangnya dengan tangan. Apakah ukuran benda yang diletakkan cocok dengan luas tempat pemasangan menjadi titik penentu pemilihan. Untuk cara membaca dalam posisi berdiri, lihat juga [pemeriksaan sebelum memakai penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/); untuk ide tampilan, lihat juga [pemeriksaan sebelum memakai penyangga kartu nama](/sns-affiliate-loop/id/2026/12/11/name-card-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

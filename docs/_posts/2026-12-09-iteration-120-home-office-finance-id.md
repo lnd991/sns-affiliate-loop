@@ -18,12 +18,12 @@ Jika Anda memperoleh penghasilan dari kerja di rumah atau pekerjaan sampingan, p
 ## Dasar pengelolaan pemasukan-pengeluaran
 
 - **Memahami pendapatan**: Pahami pendapatan pekerjaan sampingan secara berkala, dan kenali pola penjualan serta pendapatan. Bukan hanya penjualan, pahami juga pemasukan-pengeluaran (pemasukan dikurangi pengeluaran).
-- **Memahami pengeluaran**: Pahami pengeluaran yang terkait pekerjaan sampingan (peralatan, biaya komunikasi, biaya iklan, biaya usaha, dan lain-lain) (lihat juga pencatatan biaya dan prosedur penagihan untuk freelancer).
+- **Memahami pengeluaran**: Pahami pengeluaran yang terkait pekerjaan sampingan (peralatan, biaya komunikasi, biaya iklan, biaya usaha, dan lain-lain) (lihat juga [pencatatan biaya dan prosedur penagihan untuk freelancer](/sns-affiliate-loop/id/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Menghitung pemasukan-pengeluaran**: Hitung pemasukan-pengeluaran bulanan dan tahunan, lalu pahami profitabilitas dan arus kas.
 
 ## Rencana keuangan
 
-- **Perkiraan investasi awal**: Siapkan secara terencana investasi awal untuk memulai pekerjaan sampingan (peralatan, penataan lingkungan, dan lain-lain) (lihat juga penataan periferal dan cara memilih USB hub, serta aksesori ergonomis).
+- **Perkiraan investasi awal**: Siapkan secara terencana investasi awal untuk memulai pekerjaan sampingan (peralatan, penataan lingkungan, dan lain-lain) (lihat juga [penataan periferal dan cara memilih USB hub](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/), serta [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Penerusan dana**: Rencanakan bagaimana pendapatan pekerjaan sampingan diteruskan menjadi dana (investasi, biaya hidup, tabungan).
 - **Hemat dan kelola pengeluaran**: Kelola pengeluaran pekerjaan sampingan dan kurangi pengeluaran yang tidak perlu.
 
@@ -35,7 +35,7 @@ Jika Anda memperoleh penghasilan dari kerja di rumah atau pekerjaan sampingan, p
 
 ## Pajak, hukum, dan keuangan
 
-- **Pertimbangan perpajakan**: Catat pendapatan dan pengeluaran pekerjaan sampingan dengan tepat, lalu lakukan proses perpajakan (lihat juga pencatatan biaya dan prosedur penagihan untuk freelancer).
+- **Pertimbangan perpajakan**: Catat pendapatan dan pengeluaran pekerjaan sampingan dengan tepat, lalu lakukan proses perpajakan (lihat juga [pencatatan biaya dan prosedur penagihan untuk freelancer](/sns-affiliate-loop/id/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Bekerja sama dengan ahli**: Bekerja sama dengan ahli akuntansi, pajak, dan hukum, serta terima saran keuangan dan perpajakan.
 
 ## Ringkasan
@@ -46,7 +46,7 @@ Jika Anda memperoleh penghasilan dari kerja di rumah atau pekerjaan sampingan, p
 - Bekerja sama dengan ahli pajak, hukum, dan keuangan untuk melakukan pemrosesan yang tepat
 - Wujudkan pengelolaan pekerjaan sampingan yang berkelanjutan berdasarkan rencana keuangan
 
-Artikel terkait: [Rekening bank usaha dan nama usaha saat wiraswasta membuka usaha](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/), [Jadwal pajak tahunan wiraswasta dan pekerjaan sampingan](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/), [Jadwal pajak tahunan wiraswasta dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/12/freelance-annual-tax-schedule/)
+Artikel terkait: [Rekening bank usaha dan nama usaha saat wiraswasta membuka usaha](/sns-affiliate-loop/id/2026/12/12/freelance-business-bank-account/), [Jadwal pajak tahunan wiraswasta dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/12/freelance-annual-tax-schedule/)
 
 ## Referensi
 

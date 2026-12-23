@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si aggiunge una mensola sopra la scrivania, la scelta delle staffe (i supporti metallici) che reggono il ripiano influisce sulla stabilità dopo il montaggio. Esistono staffe che si agganciano al bordo del piano, staffe che sostengono dal lato inferiore e staffe che si fissano alla parete o a un montante per ricevere il ripiano; in ogni caso il primo bivio è «come si fissa al piano». Per scegliere la mensola stessa consulta i [controlli prima di acquistare una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/), per cambiare l'altezza della mensola i [controlli prima di introdurre un rialzo per mensola da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-shelf-riser-checklist/) e, se la monti sotto il piano, anche i controlli prima di introdurre un supporto da montare sotto la scrivania.
+Quando si aggiunge una mensola sopra la scrivania, la scelta delle staffe (i supporti metallici) che reggono il ripiano influisce sulla stabilità dopo il montaggio. Esistono staffe che si agganciano al bordo del piano, staffe che sostengono dal lato inferiore e staffe che si fissano alla parete o a un montante per ricevere il ripiano; in ogni caso il primo bivio è «come si fissa al piano». Per scegliere la mensola stessa consulta i [controlli prima di acquistare una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/), per cambiare l'altezza della mensola i [controlli prima di introdurre un rialzo per mensola da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-shelf-riser-checklist/) e, se la monti sotto il piano, anche i [controlli prima di introdurre un supporto da montare sotto la scrivania](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/).
 
 Le staffe sono componenti in cui è facile accorgersi solo dopo l'acquisto che «le viti hanno attraversato il piano» o che «il piano è troppo sottile per il fissaggio». Prima di installarle, misura le dimensioni e confrontale con la compatibilità indicata nella pagina del prodotto o nelle istruzioni.
 
@@ -43,7 +43,7 @@ Per gli attrezzi, annota tipo e misura indicati nelle istruzioni e confrontali c
 
 Dopo il montaggio, dondola prima a mano il ripiano vuoto e controlla che non traballi e che il piano non fletta. Non appoggiare tutto in una volta: metti gli oggetti pesanti poco alla volta e verifica che il ripiano non si inclini. Dopo qualche giorno d'uso stringi di nuovo le viti e controlla che non si siano allentate. Guarda anche da sotto per verificare che le viti non siano passanti e che il piano non sia graffiato.
 
-Come articoli correlati puoi consultare anche le [verifiche prima di introdurre un tappetino antiaffaticamento sotto la scrivania](/sns-affiliate-loop/it/2026/12/12/desk-anti-fatigue-mat-checklist/) e le verifiche prima di introdurre un passacavo per scrivania.
+Come articoli correlati puoi consultare anche le [verifiche prima di introdurre un tappetino antiaffaticamento sotto la scrivania](/sns-affiliate-loop/it/2026/12/12/desk-anti-fatigue-mat-checklist/) e le [verifiche prima di introdurre un passacavo per scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-grommet-checklist/).
 
 ## Riepilogo
 

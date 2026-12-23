@@ -44,7 +44,7 @@ Fazla yüksekse ayaklar zemine değmez, öne kayarak oturup desteklikten uzakla�
 
 Sonraki adımda oturağın derinliğini kontrol edin. OSHA, oturağın uyluğun çoğunu desteklemesini ve diz arkasının oturağın ön kenarına değmemesini ölçüt alır. Destekliğe derin oturmuş durumda diz arkası ile oturağın kenarı arasında biraz pay varsa büyük ölçüde uygundur.
 
-Derinlik fazla uzunsa diz arkası sıkışır, kan akışı engellenir veya sığ oturup sırt desteklenmez hâle gelir. Fazla kısaysa uyluk desteklenmez ve ağırlık kalçaya yığılır. Oturağı öne-arkaya kayan sandalyede ayarlayın; olmayan tipte destekliğin öne-arka konumuyla ikame edilebilir. Sandalyenin kendisinin ayarlarını evden çalışmada sandalye yazısında da düzenledim.
+Derinlik fazla uzunsa diz arkası sıkışır, kan akışı engellenir veya sığ oturup sırt desteklenmez hâle gelir. Fazla kısaysa uyluk desteklenmez ve ağırlık kalçaya yığılır. Oturağı öne-arkaya kayan sandalyede ayarlayın; olmayan tipte destekliğin öne-arka konumuyla ikame edilebilir. Sandalyenin kendisinin ayarlarını [evden çalışmada sandalye](/sns-affiliate-loop/tr/2026/12/09/iteration-077-home-office-chair/) yazısında da düzenledim.
 
 ## Eğimi ve ön kenarın temasını kontrol edin
 
@@ -56,7 +56,7 @@ Oturağın eğimi de duruşu etkiler. Uyluk zemine yaklaşık koşut ve diz beli
 
 Oturağın yüksekliğini değiştirmek masayla mesafeyi de değiştirir. Masa çok yüksekse omuz kalkar, çok alçaksa sırt yuvarlaklaşır. OSHA'nın materyalinde klavyenin ve monitörün konumunu korumak için oturağı indirmenin mümkün olmadığı durumda ayak desteğiyle ayakları taşıma yöntemi gösterilir.
 
-Tersine masa alçak olduğundan diz giremiyorsa sandalyeyi yükseltip ayak desteğini birlikte kullanın veya masanın altındaki depolamayı azaltıp bacak alanı açın. Oturağı ayarladıktan sonra dirseğin gövde yanında 90-120 derece dolayında büküldüğü konumda klavye bulunduğunu ve ekranın doğrudan görülebildiğini sırayla kontrol edin. Masanın bütün olarak kontrolünde masa ortamının kontrol listesi yazısı yararlı olur.
+Tersine masa alçak olduğundan diz giremiyorsa sandalyeyi yükseltip ayak desteğini birlikte kullanın veya masanın altındaki depolamayı azaltıp bacak alanı açın. Oturağı ayarladıktan sonra dirseğin gövde yanında 90-120 derece dolayında büküldüğü konumda klavye bulunduğunu ve ekranın doğrudan görülebildiğini sırayla kontrol edin. Masanın bütün olarak kontrolünde [masa ortamının kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) yazısı yararlı olur.
 
 ## Belirtilere göre kontrol tablosu
 

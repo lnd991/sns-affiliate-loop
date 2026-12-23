@@ -41,7 +41,7 @@ Quando la stessa postura continua durante il lavoro da casa, le tensioni tendono
 - Se si sente capogiro o instabilità, sedersi e riposare
 - Se i sintomi persistono, consultare una struttura sanitaria senza decidere da soli
 
-Se si vuole rivedere la stessa posizione seduta prolungata, si possono consultare anche il convertitore per scrivania standing e l'articolo su altezza della scrivania e postura.
+Se si vuole rivedere la stessa posizione seduta prolungata, si possono consultare anche il [convertitore per scrivania standing](/sns-affiliate-loop/it/2026/12/09/iteration-090-standing-desk-converter/) e l'articolo su [altezza della scrivania e postura](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
 
 ## Riepilogo
 

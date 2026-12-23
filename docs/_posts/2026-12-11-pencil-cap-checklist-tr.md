@@ -35,7 +35,7 @@ Aldıktan sonra kapağı takın; kolayca çıkıp çıkmadığını ve ucun kapa
 ## Özet
 
 - Satın almadan önce kapağı takacağınız kalemleri, boyutu, yerinde durmayı, renk kullanımını, saklamayı ve fiyat koşullarını kontrol edin
-- Takıktan sonra kolayca çıkıp çıkmadığını ve ucun temas edip etmediğini görün
+- Taktıktan sonra kolayca çıkıp çıkmadığını ve ucun temas edip etmediğini görün
 - Çıkıyorsa farklı çapta bir kapakla değiştirin
 
 ## Kaynaklar

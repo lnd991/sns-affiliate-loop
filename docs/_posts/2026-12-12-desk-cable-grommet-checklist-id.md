@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Saat melewatkan kabel monitor atau power strip dari atas ke bawah permukaan meja, grommet berlubang membuat jalur kabel lebih rapi. Namun, jika baru menyadari tidak cocok setelah melubangi, hal itu tidak bisa dikembalikan. Penting untuk menuliskan jalur kabel di atas dan di bawah meja lebih dulu, lalu menentukan kabel yang dilewatkan dan posisi lubang. Untuk cara mengumpulkan kabel, lihat Pemeriksaan sebelum memakai kotak kabel meja; untuk merapikan bawah permukaan meja, Pemeriksaan sebelum memakai kit kabel meja; dan untuk memasang benda kecil, [Pemeriksaan sebelum memakai pemegang kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat melewatkan kabel monitor atau power strip dari atas ke bawah permukaan meja, grommet berlubang membuat jalur kabel lebih rapi. Namun, jika baru menyadari tidak cocok setelah melubangi, hal itu tidak bisa dikembalikan. Penting untuk menuliskan jalur kabel di atas dan di bawah meja lebih dulu, lalu menentukan kabel yang dilewatkan dan posisi lubang. Untuk cara mengumpulkan kabel, lihat [Pemeriksaan sebelum memakai kotak kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-box-checklist/); untuk merapikan bawah permukaan meja, [Pemeriksaan sebelum memakai kit manajemen kabel](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/); dan untuk memasang benda kecil, [Pemeriksaan sebelum memakai pemegang kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

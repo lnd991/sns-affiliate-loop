@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Jika pena, klip, kabel, dan sticky note tercampur di dalam laci, tangan berhenti setiap kali mencari barang yang dituju. Nampan pembagi adalah alat untuk membagi barang kecil ke dalam sekat dan membuat posisi tetap, tetapi jika ukurannya tidak cocok, nampan bisa mengambang di dalam laci atau menabrak tepi dan badan laci sehingga tidak bisa ditutup. Mengukur ukuran dalam laci dan barang yang ingin dimasukkan sebelum membeli akan mengurangi kegagalan semacam ini.
 
-Jika meninjau penyimpanan seluruh laci, [Pemeriksaan sebelum memasang penata laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); jika merapikan barang kecil di meja juga, Pemeriksaan sebelum memasang nampan penata meja; jika mempertimbangkan nampan yang diletakkan di permukaan meja, [Pemeriksaan sebelum memasang nampan meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika meninjau penyimpanan seluruh laci, [Pemeriksaan sebelum memasang penata laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/); jika merapikan barang kecil di meja juga, [Pemeriksaan sebelum memasang nampan penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); jika mempertimbangkan nampan yang diletakkan di permukaan meja, [Pemeriksaan sebelum memasang nampan meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

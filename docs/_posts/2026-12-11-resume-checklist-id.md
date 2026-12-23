@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan dokumen lamaran, butir daftar riwayat hidup yang terlewat baru disadari setelah diserahkan. Jika Anda menentukan lebih dulu butir yang ditulis dan penanganan foto, jumlah penulisan ulang dapat berkurang. Untuk dokumen yang menuliskan riwayat pekerjaan secara rinci, lihat periksa sebelum membuat riwayat pekerjaan; untuk menyimpan dokumen lamaran, lihat [Periksa sebelum memakai map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyiapkan dokumen lamaran, butir daftar riwayat hidup yang terlewat baru disadari setelah diserahkan. Jika Anda menentukan lebih dulu butir yang ditulis dan penanganan foto, jumlah penulisan ulang dapat berkurang. Untuk dokumen yang menuliskan riwayat pekerjaan secara rinci, lihat [periksa sebelum membuat riwayat pekerjaan](/sns-affiliate-loop/id/2026/12/11/work-history-checklist/); untuk menyimpan dokumen lamaran, lihat [Periksa sebelum memakai map bening](/sns-affiliate-loop/id/2026/12/11/clear-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum menulis
 
@@ -38,7 +38,7 @@ Setelah selesai menulis, tinjau kembali tanggal dan nama, serta pastikan foto ti
 - Setelah selesai menulis, pastikan tanggal, nama, dan penempelan foto
 - Jika kolomnya kurang, periksa ketentuan untuk merangkumnya di lembar terpisah
 
-Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/), [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-bookkeeping-routine-checklist/)
+Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-bookkeeping-routine-checklist/)
 
 ## Referensi
 

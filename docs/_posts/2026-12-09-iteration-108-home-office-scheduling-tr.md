@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Evden çalışırken işe gidiş geliş veya işten çıkış sınırı yoktur, bu yüzden zamanınızı nasıl kullanacağınız size kalmıştır. Programınızı aşırı doldurmak da hiçbir şeye karar vermemek de odaklanmayı zorlaştırır. Burada gününüzü nasıl yapılandıracağınız ve odağınızı bozan dikkat dağıtıcıları nasıl azaltacağınız düzenlenmiştir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken işe gidiş geliş veya işten çıkış sınırı yoktur, bu yüzden zamanınızı nasıl kullanacağınız size kalmıştır. Programınızı aşırı doldurmak da hiçbir şeye karar vermemek de odaklanmayı zorlaştırır. Burada gününüzü nasıl yapılandıracağınız ve odağınızı bozan dikkat dağıtıcıları nasıl azaltacağınız düzenlenmiştir.
 
 ## Önceliklerin belirlenmesi
 
@@ -37,11 +37,13 @@ Zamanınızı bölmek için 25 dakika çalışıp 5 dakika dinlenmek veya 90 dak
 - Çevredeki sesleri bastırmak için kulaklık veya headset kullanın
 - Biri sizi bölerse, şimdilik not alın ve bir sınır noktasında ilgilenin
 
-Masa düzeni için masa düzeni makalesine, molaların nasıl verileceği için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) bakabilirsiniz.
+Masa düzeni için [masa düzeni makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/), molaların nasıl verileceği için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) bakabilirsiniz.
 
 ## Kayıt tutma ve gözden geçirme
 
 Bir hafta boyunca ne üzerinde ve ne kadar süre çalıştığınızı kısaca kaydedin. Plan ile gerçekleşen arasındaki farkı, kesinti sayısını ve günün hangi saatlerinde odaklanabildiğinizi görmek, sonraki haftayı nasıl yapılandıracağınızı ayarlamanıza yardımcı olur. Kayıt tutmak başlı başına bir yük haline geliyorsa maddeleri azaltın, kayıt tutmak amaç olmasın.
+
+İlgili makale olarak, [Evden çalışmada çalışma alışkanlıkları — işe başlama ve bitirme rutinleri](/sns-affiliate-loop/tr/2026/12/09/iteration-104-home-office-productivity/), [Evden çalışma için bilgisayar bakımı — toz, ısı ve boş alan yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-100-home-office-pc-maintenance/) yazılarına da göz atabilirsiniz.
 
 ## Özet
 
@@ -49,8 +51,6 @@ Bir hafta boyunca ne üzerinde ve ne kadar süre çalıştığınızı kısaca k
 - Odaklanma gerektiren işi sabaha, mesajları ve evrak işlerini öğleden sonraya koyun
 - Bildirimler, masa düzeni ve aileyle paylaşım yoluyla kesintileri azaltın
 - Bir hafta kayıt tutun ve plan ile gerçekleşen arasındaki farktan yapınızı gözden geçirin
-
-İlgili makaleler: [Evden çalışma için bilgisayar yedekleme ve geri yükleme — verilerinizi koruyun ve ani sorunlara hazır olun](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/)
 
 ## Kaynaklar
 

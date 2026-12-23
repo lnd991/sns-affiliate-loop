@@ -71,7 +71,7 @@ Buraya kadar düzelmediyse başka bir hoparlör ve başka bir bilgisayarla ayrı
 
 Dinleme ortamı için [evden çalışmada başlık (headset) seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) yazısı, sesin ayrıştırılması için [web toplantısının ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazısına da bakın.
 
-Birlikte okunabilecekler: Bluetooth kulaklıkta ses geciktiğinde — bağlantı modu ve ses ayarından başlanarak sırayla kontrol etmek
+Birlikte okunabilecekler: [Bluetooth kulaklıkta ses geciktiğinde — bağlantı modu ve ses ayarından başlanarak sırayla kontrol etmek](/sns-affiliate-loop/tr/2026/12/15/bluetooth-audio-delay/)
 
 ## Kaynaklar
 

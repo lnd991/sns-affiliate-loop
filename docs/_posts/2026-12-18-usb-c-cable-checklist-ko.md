@@ -41,7 +41,7 @@ USB-C는 모양이 같아도 내용이 다릅니다. 충전·데이터·영상�
 
 도입 후 1주일에 용도별(충전·데이터·영상)로 케이블을 라벨로 나눕니다. 뒤섞임만 없애도 「연결되지 않는다」가 줄어듭니다.
 
-스마트폰+외장 키보드 작업 환경, 스마트폰으로 일을 돌리는 앱 조합, 비밀번호 관리 앱 고르는 방법 글도 참고할 수 있습니다.
+[스마트폰+외장 키보드 작업 환경](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/), [스마트폰으로 일을 돌리는 앱 조합](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/), [비밀번호 관리 앱 고르는 방법](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) 글도 참고할 수 있습니다.
 
 ## 정리
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Stand monitor adalah alat untuk menaikkan ketinggian dengan meletakkan layar di atas penopang. Model yang cukup diletakkan di meja mudah dipasang, tetapi kalau layarnya berat bisa goyah, atau kalau permukaan meja sempit bisa keluar. Mencocokkan hasil pengukuran layar dan meja sebelum membeli akan mengurangi pengulangan setelah pemasangan. Untuk penyesuaian ketinggian di atas meja, lihat pemeriksaan sebelum memakai penopang monitor; untuk fiksasi dengan lengan, lihat pemeriksaan sebelum memakai lengan monitor; dan untuk pencahayaan sekitar layar, lihat juga pemeriksaan sebelum memakai light bar monitor.
+Stand monitor adalah alat untuk menaikkan ketinggian dengan meletakkan layar di atas penopang. Model yang cukup diletakkan di meja mudah dipasang, tetapi kalau layarnya berat bisa goyah, atau kalau permukaan meja sempit bisa keluar. Mencocokkan hasil pengukuran layar dan meja sebelum membeli akan mengurangi pengulangan setelah pemasangan. Untuk penyesuaian ketinggian di atas meja, lihat [pemeriksaan sebelum memakai penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk fiksasi dengan lengan, lihat [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/); dan untuk pencahayaan sekitar layar, lihat juga [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 
@@ -34,7 +34,7 @@ Untuk beban maksimum, pikirkan bukan hanya unit layar, tetapi juga berat stand b
 
 Setelah dirakit, pertama lihat kegoyahan stand tanpa layar. Lalu letakkan layar dan pastikan stabil pada posisi paling tinggi dan paling rendah. Periksa juga apakah layar tidak roboh saat dimiringkan dan kabel tidak tertarik. Ikat kabel dengan panjang yang masih menyisakan kelonggaran saat layar digerakkan, dan jangan biarkan menjuntai ke kaki. Sebelum dipakai setiap hari, memeriksa sekali kekencangan sekrup dan selip di kaki akan lebih tenang.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai panel samping monitor.
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai panel samping monitor](/sns-affiliate-loop/id/2026/12/12/monitor-side-panel-checklist/).
 
 ## Ringkasan
 

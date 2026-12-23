@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Uzaktan çalışmada bilgisayar, monitör, kırtasiye, belgeler ve diğer öğeler masaya yayılır. Çalışma alanı daraldığında belge arama süresi artar ve konsantrasyon daha kolay kesilir. Burada, kullanım sıklığına göre masa üstünün nasıl toplanacağını düzenliyorum. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Uzaktan çalışmada bilgisayar, monitör, kırtasiye, belgeler ve diğer öğeler masaya yayılır. Çalışma alanı daraldığında belge arama süresi artar ve konsantrasyon daha kolay kesilir. Burada, kullanım sıklığına göre masa üstünün nasıl toplanacağını düzenliyorum.
 
 ## Mevcut durumu değerlendirin
 
@@ -49,6 +49,8 @@ Depolama araçlarını önce satın almak yerine saklayacağınız şeylerin boy
 - Belgeleri "işlenmemiş", "devam ediyor" ve "arşivlendi" olarak ayırın
 
 Mükemmel bir düzen hedeflemek yerine, masayı işe kolayca başlayabileceğiniz bir durumda tutmayı önceliklendirin.
+
+İlgili makale olarak, [Evden çalışma için masa sandalyesi ve ergonomi — konfor ve bedeninize özen](/sns-affiliate-loop/tr/2026/12/09/iteration-091-home-office-chair/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

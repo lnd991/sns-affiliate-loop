@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재택근무의 디지털 디톡스 — 화면과 쉬는 시간의 균형"
-description: "화면을 마주하는 시간을 다시 보고, 휴식과 집중의 균형을 잡기 위한 고민을 정리합니다. 알림과 작업 시간의 나누는 방법을 소개합니다."
+description: "화면을 마주하는 시간을 다시 보고, 휴식과 집중의 균형을 잡기 위한 궁리를 정리합니다. 알림과 작업 시간의 나누는 방법을 소개합니다."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: "ko"

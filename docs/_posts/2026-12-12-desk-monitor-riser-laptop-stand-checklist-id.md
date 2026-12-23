@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Meletakkan monitor eksternal di atas riser lalu menempatkan laptop dan stand-nya di bawahnya membuat permukaan meja lebih luas dan jumlah layar bertambah. Namun, sekadar «muat di bawah riser» tidak cukup. Stand memiliki kemiringan, laptop mengeluarkan panas, dan berat monitor bertumpu pada pelat atas. Sebelum membeli, ukur dimensi dan berat stand, laptop, monitor, serta meja yang Anda miliki, lalu bandingkan dengan keterangan produk agar tidak perlu menata ulang setelah barang tiba. Dasar tinggi layar ada di panduan sebelum membeli stand monitor, penyesuaian tinggi stand ada di panduan sebelum membeli komponen penyesuai tinggi stand laptop, dan untuk tujuan pendinginan lihat juga panduan sebelum membeli stand berventilasi untuk laptop. Artikel ini berisi iklan afiliasi (tautan produk).
+Meletakkan monitor eksternal di atas riser lalu menempatkan laptop dan stand-nya di bawahnya membuat permukaan meja lebih luas dan jumlah layar bertambah. Namun, sekadar «muat di bawah riser» tidak cukup. Stand memiliki kemiringan, laptop mengeluarkan panas, dan berat monitor bertumpu pada pelat atas. Sebelum membeli, ukur dimensi dan berat stand, laptop, monitor, serta meja yang Anda miliki, lalu bandingkan dengan keterangan produk agar tidak perlu menata ulang setelah barang tiba. Dasar tinggi layar ada di [panduan sebelum membeli stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/), penyesuaian tinggi stand ada di [panduan sebelum membeli komponen penyesuai tinggi stand laptop](/sns-affiliate-loop/id/2026/12/12/laptop-stand-riser-checklist/), dan untuk tujuan pendinginan lihat juga [panduan sebelum membeli stand berventilasi untuk laptop](/sns-affiliate-loop/id/2026/12/12/laptop-vent-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 
@@ -38,7 +38,7 @@ Ventilasi adalah item yang sulit dinilai hanya dari tampilan. Periksa di manual 
 
 Setelah tiba, sebelum meletakkan barang, letakkan riser di meja dan tekan ringan ke depan, belakang, kiri, dan kanan untuk melihat apakah ada goyangan. Berikutnya letakkan hanya monitor untuk memeriksa kemiringan dan geseran, lalu tambahkan laptop dan stand sedikit demi sedikit. Jika saat dipakai kipas laptop terus berputar atau bagian bawah terasa panas, kurangi barang di bawah riser atau ubah arah ventilasi. Jika layar terlalu tinggi atau terlalu rendah, sesuaikan tinggi kursi terlebih dahulu daripada menumpuk riser.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa daftar periksa sebelum membeli riser monitor yang bisa menampung dudukan monitor di bawahnya dan pemeriksaan sebelum membeli riser monitor untuk menempatkan laptop di bawahnya.
+Sebagai artikel terkait, Anda juga dapat memeriksa [daftar periksa sebelum membeli riser monitor yang bisa menampung dudukan monitor di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-stand-mount-checklist/) dan [pemeriksaan sebelum membeli riser monitor untuk menempatkan laptop di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-laptop-checklist/).
 
 ## Ringkasan
 

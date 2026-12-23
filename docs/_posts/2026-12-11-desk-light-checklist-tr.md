@@ -32,6 +32,8 @@ Masa düzenini belirledikten sonra aşağıdaki maddeleri sırayla kontrol edin.
 
 Kurduktan sonra, ışığın ellerinize ve malzemelerinize ulaşıp ulaşmadığını gerçek çalışma sırasında kontrol edin. Kısma ve renk sıcaklığını değiştirip ışığın her kontrolün kolayca kullanılabildiği bir konumda olup olmadığını gözden geçirin. Güç kablosu kalemliğe veya belgelere takılıyorsa, kullanmadan önce kablo düzenini toparlayın.
 
+İlgili makale olarak [klipsli lamba almadan önce — takılacağı yer ve aydınlatacağı alan kontrolü](/sns-affiliate-loop/tr/2026/12/11/clip-light-checklist/) yazısına da göz atabilirsiniz.
+
 ## Özet
 
 - Satın almadan önce aydınlatılan alanı, yerleşimi, kısma yöntemini, renk sıcaklığı değiştirmeyi, gücü ve fiyat koşullarını kontrol edin

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden yan iş yaparken fatura sistemi ve giderlerin işlenmesi önemlidir. Bu makale, kontrol edilmesi gereken vergi noktalarını ortaya koyar. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Evden yan iş yaparken fatura sistemi ve giderlerin işlenmesi önemlidir. Bu makale, kontrol edilmesi gereken vergi noktalarını ortaya koyar.
 
 ## Fatura sisteminin temelleri
 
@@ -23,8 +23,8 @@ Evden yan iş yaparken fatura sistemi ve giderlerin işlenmesi önemlidir. Bu ma
 
 ## Giderlerin işlenmesi
 
-- **Giderlerin kaydedilmesi**: Giderler doğru şekilde kaydedilir ve uygun vergi işlemi uygulanır (bkz. ayrıca «Serbest çalışanlar için gider beyanı ve fatura süreçleri»).
-- **Finansal planlama ve giderler**: Finansal planlama (bkz. ayrıca «Yan iş için gelir-gider yönetimi ve finansal planlama») giderlerle bütünleştirilerek nakit akışı yönetilir.
+- **Giderlerin kaydedilmesi**: Giderler doğru şekilde kaydedilir ve uygun vergi işlemi uygulanır (bkz. ayrıca [Serbest çalışan gider kaydı ve fatura işlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/)).
+- **Finansal planlama ve giderler**: Finansal planlama (bkz. ayrıca [Yan iş için gelir-gider yönetimi ve finansman planlaması](/sns-affiliate-loop/tr/2026/12/09/iteration-120-home-office-finance/)) giderlerle bütünleştirilerek nakit akışı yönetilir.
 
 ## Evden çalışma ve fatura sistemi
 

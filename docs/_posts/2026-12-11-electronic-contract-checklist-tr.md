@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Evden müşterilerle çalışırken sözleşmeleri göndermek ve karşılıklı değiştirmek zahmetli olabilir. Elektronik sözleşme kullanırken, karşı tarafla üzerinde anlaşılan içeriği, kimlik doğrulama yöntemini ve sözleşme sonrasında belgelerin nasıl saklanacağını sonuçlandırmadan önce teyit etmek de önemlidir. Müşteri yazışmalarını ele alma yöntemi için evden çalışmada müşteri iletişimine, faturalandırmayı düzenleme için serbest çalışan gider kaydı ve fatura düzenleme prosedürlerine de bakabilirsiniz.
+Evden müşterilerle çalışırken sözleşmeleri göndermek ve karşılıklı değiştirmek zahmetli olabilir. Elektronik sözleşme kullanırken, karşı tarafla üzerinde anlaşılan içeriği, kimlik doğrulama yöntemini ve sözleşme sonrasında belgelerin nasıl saklanacağını sonuçlandırmadan önce teyit etmek de önemlidir. Müşteri yazışmalarını ele alma yöntemi için [evden çalışmada müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/), faturalandırmayı düzenleme için [serbest çalışan gider kaydı ve fatura düzenleme prosedürleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 

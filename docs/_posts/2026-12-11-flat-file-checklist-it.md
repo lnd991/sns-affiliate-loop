@@ -33,7 +33,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 Dopo aver chiuso il meccanismo, verifica che sollevando il dorso i documenti non scivolino fuori. Se la copertina si piega, dividi il numero di fogli e controlla che la larghezza del dorso sia adeguata. Verificare anche se l'etichetta sul dorso è leggibile con il raccoglitore in verticale sullo scaffale rende più facile la ricerca successiva.
 
-Come articoli correlati puoi consultare anche i controlli prima dell'acquisto di un raccoglitore per lettere: documenti da inserire e divisori, i controlli prima dell'acquisto di un raccoglitore con laccio: cordino e inserimento/estrazione, e i controlli prima dell'acquisto di un raccoglitore a tasche: numero di tasche e come estrarre i documenti.
+Come articoli correlati puoi consultare anche [Controlli prima di acquistare una cartella raccoglitore: documenti da inserire e divisori](/sns-affiliate-loop/it/2026/12/11/letter-file-checklist/), [Controlli prima di introdurre un raccoglitore a cordoncino: cordoncino e inserimento dei documenti](/sns-affiliate-loop/it/2026/12/11/string-file-checklist/), e [Controlli prima di introdurre una cartella a tasche: numero di tasche e modo di estrarre i documenti](/sns-affiliate-loop/it/2026/12/11/pocket-file-checklist/).
 
 ## Riepilogo
 

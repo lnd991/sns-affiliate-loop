@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken fare ve klavyeyi uzun saatler kullanmak, bilekler büküldüğünde bilekleri ve omuzlar kamburlaştığında omuzları zorlayabilir. Yalnızca araçların şeklini değil masa yüksekliğini ve yerleşimi de ayarlamak önemlidir. İşte seçim yaparken kontrol edilecek noktalar. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken fare ve klavyeyi uzun saatler kullanmak, bilekler büküldüğünde bilekleri ve omuzlar kamburlaştığında omuzları zorlayabilir. Yalnızca araçların şeklini değil masa yüksekliğini ve yerleşimi de ayarlamak önemlidir. Burada, seçim yaparken kontrol edilecek noktalar ele alınır.
 
 ## Fare seçimi
 
@@ -55,8 +55,6 @@ Bilek dayaması seçimi için [bilek dayaması yazısına](/sns-affiliate-loop/t
 - Dirsekleriniz yaklaşık 90 derece bükülecek yüksekliğe ayarlayın ve bileklerinizi çok fazla sola veya sağa bükmekten kaçının
 - Bilek dayamasını yalnızca bileklerinizi desteklemek için kullanın, sertçe bastırmayın
 - Ağrı veya uyuşma devam ederse bir uzmana başvurun
-
-İlgili yazılar: [Evden çalışma için masa sandalyeleri ve ergonomi — konfor ve vücudunuza özen](/sns-affiliate-loop/tr/2026/12/09/iteration-091-home-office-chair/)
 
 ## Kaynaklar
 

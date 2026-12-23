@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek istiyorsanız işin kendisini tasarlamak önemlidir. Bu makale, evden çalışırken verimliliği ve kaliteyi artırmanın yollarını önerir. 
+Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek istiyorsanız işin kendisini tasarlamak önemlidir. Bu makale, evden çalışırken verimliliği ve kaliteyi artırmanın yollarını önerir.
 
 ## İş tasarımının temelleri
 
@@ -23,7 +23,7 @@ Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek i
 
 ## Verimliliği artırma
 
-- **Konsantrasyon ortamı**: Konsantrasyon için bir ortam hazırlayın ve derin odaklanma elde edin (evden çalışmada konsantrasyon ve ev çalışma ortamının bütünsel tasarımına da bakabilirsiniz).
+- **Konsantrasyon ortamı**: Konsantrasyon için bir ortam hazırlayın ve derin odaklanma elde edin (bkz. [evden çalışmada konsantrasyon](/sns-affiliate-loop/tr/2026/12/09/iteration-117-home-office-focus/), [ev çalışma ortamının bütünsel tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)).
 - **Zaman yönetimi**: Verimliliği artırmak için Pomodoro tekniği ve zaman bloklama gibi teknikleri kullanın ([evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) yazısına da bakabilirsiniz).
 - **Gereksiz işleri ortadan kaldırma**: Gereksiz toplantıları, kontrolleri ve prosedürleri ortadan kaldırın ve zamanı esaslı işlere ayırın.
 
@@ -35,7 +35,7 @@ Evden çalışırken veya yan iş yaparken, verimlilik ile kaliteyi dengelemek i
 
 ## Ev ortamınızla bütünleştirme
 
-- **Ortam ve iş tasarımı**: Verimlilik ile kaliteyi dengelemek için ev ortamınızı (ev çalışma ortamının bütünsel tasarımına da bakabilirsiniz) iş tasarımınızla bütünleştirin.
+- **Ortam ve iş tasarımı**: Verimlilik ile kaliteyi dengelemek için ev ortamınızı (bkz. [ev çalışma ortamının bütünsel tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)) iş tasarımınızla bütünleştirin.
 - **Bilgi ve bilgi birikimi**: İş yoluyla edinilen bilgi birikimini bilgi olarak yönetin ([evden çalışmada bilgi ve bilgi birikimi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/) yazısına da bakabilirsiniz) ve yeniden kullanım ile iyileştirme için değerlendirin.
 
 ## Özet

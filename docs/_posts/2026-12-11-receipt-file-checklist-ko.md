@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 넣기를 마친 뒤에는 달을 넘나드는 영수증이 같은 칸막이에 섞여 있지 않은지 몇 건씩 뽑아 확인합니다. 찾을 때 헤매게 되면 칸막이의 머리글을 다시 쓰거나 꺼내는 순서를 월의 앞뒤에서 날짜순으로 바꿔 봅니다. 가득 차서 닫기 어려워졌다면 보관 기간을 지난 것을 다른 장소로 옮기기 전에 정말 불필요한지 한 건씩 다시 봅니다.
 
-관련 글로 [레터 파일 도입 전 확인 — 넣을 서류와 칸막이의 확인](/sns-affiliate-loop/ko/2026/12/11/letter-file-checklist/), [프로젝트 파일 도입 전 확인 — 나눌 건과 들고 다니는 방법의 확인](/sns-affiliate-loop/ko/2026/12/11/project-file-checklist/), [저울 도입 전 확인 — 측정할 물건의 무게와 표시 단위의 확인](/sns-affiliate-loop/ko/2026/12/12/scale-checklist/), 이메일 첨부 전 확인, 경비 영수증을 찾지 못할 때의 확인도 함께 확인할 수 있습니다.
+관련 글로 [레터 파일 도입 전 확인 — 넣을 서류와 칸막이의 확인](/sns-affiliate-loop/ko/2026/12/11/letter-file-checklist/), [프로젝트 파일 도입 전 확인 — 나눌 건과 들고 다니는 방법의 확인](/sns-affiliate-loop/ko/2026/12/11/project-file-checklist/), [저울 도입 전 확인 — 측정할 물건의 무게와 표시 단위의 확인](/sns-affiliate-loop/ko/2026/12/12/scale-checklist/), [이메일 첨부 전 확인](/sns-affiliate-loop/2026/12/15/email-attachment-check/), [경비 영수증을 찾지 못할 때의 확인](/sns-affiliate-loop/2026/12/15/expense-receipt-lost-check/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

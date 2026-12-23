@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Un punteruolo è utile per praticare piccoli fori nella carta o per segnare le pieghe. La sottigliezza della punta e l'equilibrio con il modo di impugnarlo influiscono sulla facilità di centrare il punto desiderato. Per gli strumenti che praticano fori consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Un punteruolo è utile per praticare piccoli fori nella carta o per segnare le pieghe. La sottigliezza della punta e l'equilibrio con il modo di impugnarlo influiscono sulla facilità di centrare il punto desiderato. Per gli strumenti che praticano fori consulta anche [Controlli prima di acquistare una perforatrice — verificare posizione dei fori e gestione degli scarti](/sns-affiliate-loop/it/2026/12/11/hole-punch-checklist/), per gli strumenti da taglio [Controlli prima di acquistare un taglierino — verificare come si estrae la lama e come gestire le lame di ricambio](/sns-affiliate-loop/it/2026/12/11/utility-knife-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

@@ -67,7 +67,7 @@ Aynı aygıtı başka bir bilgisayara bağlayıp tanınıp tanınmadığına gö
 
 Bilgisayar çevresinin bakımı için [evden çalışmada PC bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) yazısı, ikinci el bilgisayarın görünüşü için [ikinci el bilgisayar ve Windows 11](/sns-affiliate-loop/tr/2026/12/09/iteration-066-used-pc-windows11/) yazısına da bakın.
 
-Birlikte okunabilecekler: Türkçe sürümü bulunmayan USB hub üzerinden aygıtın kesilmesi yazısı
+Birlikte okunabilecekler: USB hub üzerinden aygıtın kesilmesi yazısı, [telefonun şarjı yavaş olduğunda kontrol](/sns-affiliate-loop/tr/2026/12/15/smartphone-charging-slow/) yazısı
 
 ## Kaynaklar
 

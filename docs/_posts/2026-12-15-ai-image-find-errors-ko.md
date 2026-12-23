@@ -73,7 +73,7 @@ AI 이미지는 언뜻 깨끗해 보여도 자세히 보면 손가락이 많다�
 - 문자와 숫자는 확대해서 한 자씩 대조한다
 - 고칠 수 없는 틀림은 무리하게 편집으로 숨기지 않고, 다시 만들거나 도해 도구로 전환한다
 
-함께 읽을 거리: AI 이미지 생성을 일에 쓰는 체크리스트, [AI 이미지 생성의 용도 구분 — 삽화·도해·사진·화면 캡처의 고르는 법](/sns-affiliate-loop/ko/2026/12/15/ai-image-when-to-use/), AI 이미지 생성에서 구도를 지정하는 요령, [AI 이미지 생성의 출력 검증 — 용도·문자·형태·지시·출처의 순서로 확인하기](/sns-affiliate-loop/ko/2026/12/15/ai-image-verify-output/), [AI 번역의 틀림 찾기 — 반전·누락·숫자를 우선해 원문과 대조하기](/sns-affiliate-loop/ko/2026/12/15/ai-translation-find-errors/), AI 채팅의 틀림 찾기 — 그럴듯한 답을 의심하는 확인 절차
+함께 읽을 거리: [AI 이미지 생성을 일에 쓰는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-image-generation-work-checklist/), [AI 이미지 생성의 용도 구분 — 삽화·도해·사진·화면 캡처의 고르는 법](/sns-affiliate-loop/ko/2026/12/15/ai-image-when-to-use/), [AI 이미지 생성에서 구도를 지정하는 요령](/sns-affiliate-loop/ko/2026/12/15/iteration-180-ai-image-composition/), [AI 이미지 생성의 출력 검증 — 용도·문자·형태·지시·출처의 순서로 확인하기](/sns-affiliate-loop/ko/2026/12/15/ai-image-verify-output/), [AI 번역의 틀림 찾기 — 반전·누락·숫자를 우선해 원문과 대조하기](/sns-affiliate-loop/ko/2026/12/15/ai-translation-find-errors/), [AI 채팅의 틀림 찾기 — 그럴듯한 답을 의심하는 확인 절차](/sns-affiliate-loop/2026/12/15/ai-chat-find-errors/)
 
 ## 출처
 

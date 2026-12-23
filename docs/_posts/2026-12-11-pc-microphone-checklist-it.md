@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se lo usi per riunioni web o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima della scelta è importante verificare la posizione e il metodo di connessione. Per provare l'audio consulta anche il controllo audio per riunioni web, e per i dispositivi da abbinare le [verifiche prima di introdurre le cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se lo usi per riunioni web o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima della scelta è importante verificare la posizione e il metodo di connessione. Per provare l'audio consulta anche [Controllo dell'audio nelle riunioni web](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/), e per i dispositivi da abbinare le [verifiche prima di introdurre le cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 
@@ -31,6 +31,8 @@ Prima di introdurlo verifica i seguenti punti.
 ## Verifica dopo l'introduzione
 
 Dopo averlo introdotto, mettilo nella posizione scelta e verifica che si colleghi ai dispositivi. Se il cavo dà fastidio, regola la sistemazione del cablaggio. Quando hai finito, riponilo nel luogo di conservazione.
+
+Articoli correlati: [Controlli prima di installare una telecamera di sicurezza](/sns-affiliate-loop/it/2026/12/11/security-camera-checklist/), [Controlli prima di acquistare una document camera](/sns-affiliate-loop/it/2026/12/11/document-camera-checklist/), [Controlli prima di introdurre un proiettore](/sns-affiliate-loop/it/2026/12/11/projector-checklist/), [Controlli prima di acquistare un trackball](/sns-affiliate-loop/it/2026/12/11/trackball-checklist/), [Controlli prima di introdurre una ring light](/sns-affiliate-loop/it/2026/12/11/ring-light-checklist/), [Controlli prima dell'acquisto di un masterizzatore DVD esterno](/sns-affiliate-loop/it/2026/12/11/external-dvd-drive-checklist/).
 
 ## Riepilogo
 

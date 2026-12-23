@@ -32,7 +32,7 @@ Duduk lama saat kerja dari rumah dapat menyebabkan nyeri pinggang, nyeri bahu, d
 ## Memadukan dengan lingkungan meja
 
 - **Tinggi meja**: Periksa apakah rentang penyetelan kursi cocok dengan tinggi meja. Jika mempertimbangkan memakainya bersama meja berdiri, periksa apakah mekanisme naik-turunnya bergerak lancar.
-- **Pengelolaan kabel**: Agar roda kursi tidak tersangkut kabel, kencangkan kabel dengan cara yang dibahas dalam artikel penataan kabel.
+- **Pengelolaan kabel**: Agar roda kursi tidak tersangkut kabel, kencangkan kabel dengan cara yang dibahas dalam [artikel penataan kabel](/sns-affiliate-loop/id/2026/12/09/iteration-085-home-office-cable-management/).
 - **Celah antara sandaran lengan dan meja**: Periksa apakah lebar sandaran lengan dan kedalaman meja menyisakan ruang kerja yang cukup.
 
 ## Ringkasan

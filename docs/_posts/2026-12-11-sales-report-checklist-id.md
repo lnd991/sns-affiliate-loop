@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%
 affiliate_advertiser: "Amazon"
 ---
 
-Cara membaca laporan penjualan berbeda-beda tergantung angka mana yang dijumlahkan dan kepada siapa serta bagaimana laporan dibagikan. Sebelum menjumlahkan, menyamakan cakupan sasaran dan pembagian periode membuat angka lebih sulit berbeda di kemudian hari. Untuk angka mingguan, lihat juga pemeriksaan sebelum membuat laporan mingguan; untuk cara menyampaikan isi yang telah dirangkum, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Cara membaca laporan penjualan berbeda-beda tergantung angka mana yang dijumlahkan dan kepada siapa serta bagaimana laporan dibagikan. Sebelum menjumlahkan, menyamakan cakupan sasaran dan pembagian periode membuat angka lebih sulit berbeda di kemudian hari. Untuk angka mingguan, lihat juga [pemeriksaan sebelum membuat laporan mingguan](/sns-affiliate-loop/id/2026/12/11/weekly-report-checklist/); untuk cara menyampaikan isi yang telah dirangkum, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menjumlahkan
 

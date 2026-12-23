@@ -32,6 +32,8 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 
 Kurduktan sonra cihazı konulacağı yere yerleştirin ve çalışabildiğini ve tankın kullanılabildiğini kontrol edin. Kullanımı zorsa yerleşimi ayarlayın. Çalışmıyorsa çalıştırma yöntemini gözden geçirin.
 
+İlgili makale olarak [bız satın almadan önce: ne zaman kullanacağınızı ve ucu nasıl tutacağınızı kontrol etme](/sns-affiliate-loop/tr/2026/12/11/awl-checklist/) yazısına da göz atabilirsiniz.
+
 ## Özet
 
 - Kurmadan önce yerleşimi, tankın kullanımını, çalıştırma yöntemini, güç kaynağını, saklamayı ve fiyat koşullarını kontrol edin

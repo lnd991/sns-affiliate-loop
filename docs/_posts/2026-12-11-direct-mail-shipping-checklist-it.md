@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche [Verifiche prima di usare un magazzino logistico: stoccaggio e spedizione](/sns-affiliate-loop/it/2026/12/11/logistics-warehouse-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche [Controlli prima di usare l'invio di email — come procedere con la newsletter e cosa verificare](/sns-affiliate-loop/it/2026/12/11/mail-delivery-checklist/), per la conservazione e spedizione dei prodotti [Verifiche prima di usare un magazzino logistico: stoccaggio e spedizione](/sns-affiliate-loop/it/2026/12/11/logistics-warehouse-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'ordine
 

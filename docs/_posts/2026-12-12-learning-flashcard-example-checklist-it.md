@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le flashcard che usano esempi aiutano a memorizzare termini astratti collegandoli a situazioni familiari. Però, memorizzando solo l'esempio, resta un'unica impressione del tipo «in questa situazione è così», e non si riesce ad applicare quando cambiano le condizioni. Decidendo prima di creare cosa completa l'esempio e cosa non completa, si riduce il lavoro di correzione. La base per creare esempi si trova nei punti da verificare prima di creare flashcard con analogie, e se la si vuole combinare con l'esercizio di spiegazione è utile [la checklist di verifica della rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/). I ruoli di davanti e retro delle carte si organizzano più facilmente tenendo presente la struttura di base delle flashcard.
+Le flashcard che usano esempi aiutano a memorizzare termini astratti collegandoli a situazioni familiari. Però, memorizzando solo l'esempio, resta un'unica impressione del tipo «in questa situazione è così», e non si riesce ad applicare quando cambiano le condizioni. Decidendo prima di creare cosa completa l'esempio e cosa non completa, si riduce il lavoro di correzione. La base per creare esempi si trova nei [punti da verificare prima di creare flashcard con analogie](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-analogy-checklist/), e se la si vuole combinare con l'esercizio di spiegazione è utile [la checklist di verifica della rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/). I ruoli di davanti e retro delle carte si organizzano più facilmente tenendo presente la struttura di base delle flashcard.
 
 ## Punti da verificare prima dell'adozione
 
@@ -45,7 +45,7 @@ Usare esempi simili per più termini rende ambiguo quale significato sia. Un ese
 - Per le carte non risolte, si è tornati alla definizione prima di aggiungere esempi e verificato?
 - Il numero di carte create sta entro l'intervallo in cui si riesce a fare il ripasso?
 
-Tra gli articoli correlati si possono consultare anche i controlli prima di creare flashcard che usano l'auto-spiegazione e i controlli prima di creare flashcard che combinano immagini e parole.
+Articoli simili: [Verifiche prima di creare flashcard che usano l'auto-spiegazione](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-self-explanation-checklist/), [Controlli prima di creare flashcard che combinano immagini e parole](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-picture-word-checklist/)
 
 ## Riepilogo
 

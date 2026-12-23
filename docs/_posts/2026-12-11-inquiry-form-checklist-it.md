@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nelle pagine web di un lavoro secondario o nelle pagine di presentazione delle attività, il modulo di contatto è usato come mezzo di comunicazione. Prima di installare il modulo è importante decidere le voci da raccogliere, il trattamento dei dati personali e come rispondere dopo l'invio. Per le verifiche prima dell'apertura di un sito web consulta anche [Cosa verificare prima di aprire un sito web per un lavoro secondario: checklist per la realizzazione del sito](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nelle pagine web di un lavoro secondario o nelle pagine di presentazione delle attività, il modulo di contatto è usato come mezzo di comunicazione. Prima di installare il modulo è importante decidere le voci da raccogliere, il trattamento dei dati personali e come rispondere dopo l'invio. Per le verifiche prima dell'apertura di un sito web consulta anche [Cosa verificare prima di aprire un sito web per un lavoro secondario: checklist per la realizzazione del sito](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/); per la gestione dei clienti, [Gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

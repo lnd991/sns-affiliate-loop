@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-책상 주변을 구분하려는 경우 책상 파티션 도입을 고려할 수 있습니다. 고르기 전에 두는 장소와 크기를 확인해 두는 것이 중요합니다. 작업 환경의 구분은 [재택 근무의 집중력] 글에서, 책상 위 배치는 [재택 근무의 책상 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-087-home-office-desk-organization/) 글도 참고하세요.
+책상 주변을 구분하려는 경우 책상 파티션 도입을 고려할 수 있습니다. 고르기 전에 두는 장소와 크기를 확인해 두는 것이 중요합니다. 작업 환경의 구분은 [재택근무의 집중력](/sns-affiliate-loop/ko/2026/12/09/iteration-117-home-office-focus/), 책상 위 배치는 [재택 근무의 책상 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-087-home-office-desk-organization/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

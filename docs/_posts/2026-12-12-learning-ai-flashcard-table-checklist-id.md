@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika AI diminta membuat flashcard format tabel, tabel dengan baris dan kolom yang rapi langsung keluar. Namun, jika kolomnya terlalu banyak atau penjelasan dijejalkan dalam satu sel, tidak jelas kartu itu melihat bagian mana. Pertama, kuasai dasar baris dan kolom di "Pemeriksaan sebelum memakai flashcard untuk menghafal format tabel", cara mempersempit sumbu perbandingan di [Pemeriksaan sebelum memakai flashcard untuk belajar lewat perbandingan](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-comparison-checklist/), dan urutan memastikan jawaban AI di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka pekerjaan memperbaiki nanti berkurang.
+Jika AI diminta membuat flashcard format tabel, tabel dengan baris dan kolom yang rapi langsung keluar. Namun, jika kolomnya terlalu banyak atau penjelasan dijejalkan dalam satu sel, tidak jelas kartu itu melihat bagian mana. Pertama, kuasai dasar baris dan kolom di [Pemeriksaan sebelum memakai flashcard untuk menghafal format tabel](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-table-checklist/), cara mempersempit sumbu perbandingan di [Pemeriksaan sebelum memakai flashcard untuk belajar lewat perbandingan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-comparison-checklist/), dan urutan memastikan jawaban AI di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka pekerjaan memperbaiki nanti berkurang.
 
 ## Hal yang dicek sebelum membuat
 

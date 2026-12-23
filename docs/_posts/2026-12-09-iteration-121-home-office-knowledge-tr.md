@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışmada ve yan işte ele alınan bilgi ve bilgi birikimi, zamanla biriken önemli bir varlık haline gelir. Sistematik bilgi yönetimi ve bilgi birikimi yönetimi, öğrenmeyi, çalışmayı ve yaratıcılığı geliştiren bir ortam oluşturur. 
+Evden çalışmada ve yan işte ele alınan bilgi ve bilgi birikimi, zamanla biriken önemli bir varlık haline gelir. Sistematik bilgi yönetimi ve bilgi birikimi yönetimi, öğrenmeyi, çalışmayı ve yaratıcılığı geliştiren bir ortam oluşturur.
 
 ## Bilgi yönetiminin temelleri
 
@@ -23,14 +23,14 @@ Evden çalışmada ve yan işte ele alınan bilgi ve bilgi birikimi, zamanla bir
 
 ## Bilgi birikimi yönetimi yöntemleri
 
-- **Öğrenme notları**: Öğrendiklerinizi not veya belge olarak kaydedin ve bilgi birikimi olarak biriktirin. Öğrenme alışkanlığı makalesinde ele alınan materyalleri kayıt olarak tutun.
+- **Öğrenme notları**: Öğrendiklerinizi not veya belge olarak kaydedin ve bilgi birikimi olarak biriktirin. [Öğrenme alışkanlığı makalesinde](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/) ele alınan materyalleri kayıt olarak tutun.
 - **İçgörüleri paylaşma**: Öğrendiklerinizi ve işten çıkardığınız içgörüleri bir ekiple veya toplulukla paylaşın; böylece yeniden kullanılabilsin ve yeni fikirlere yol açsın.
 - **Sistemleştirme**: Bilgi birikimini sistematik olarak düzenleyin ve yeniden kullanılabilir bir biçime sokun. Kontrol listeleri ve şablonlar olarak kullanın.
 
 ## Evden çalışma ve bilgi birikimi yönetimi
 
-- **Odaklanmış ortam**: Odaklanmış bir ortamda çalışmayla birleştirilen bilgi birikimi yönetimi (evden çalışmada konsantrasyon makalesine de bakabilirsiniz) derin işlemeye olanak tanır.
-- **Zaman yönetimi**: Bilgi birikimi yönetimi için zaman ayırın ve bunu ana işiniz ve yan işinizle dengeleyin (yan iş gelir-gideri ve finansman planlaması makalesine de bakabilirsiniz).
+- **Odaklanmış ortam**: Odaklanmış bir ortamda çalışmayla birleştirilen bilgi birikimi yönetimi (bkz. [evden çalışmada konsantrasyon](/sns-affiliate-loop/tr/2026/12/09/iteration-117-home-office-focus/)) derin işlemeye olanak tanır.
+- **Zaman yönetimi**: Bilgi birikimi yönetimi için zaman ayırın ve bunu ana işiniz ve yan işinizle dengeleyin (bkz. [yan iş gelir-gideri ve finansman planlaması](/sns-affiliate-loop/tr/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Özet
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Cebinizden ödediğiniz masrafların geri ödenmesi sürecinde, tutarların dayanağının düzenli olması raporun kaç kez geri gönderileceğini değiştirir. Masraf raporu, makbuzların nasıl ekleneceğine ve toplamın nasıl kontrol edileceğine önceden karar verilirse daha kolay yazılır. Makbuzların saklanması için makbuz dosyası gönderim öncesi kontrol listesine, iş seyahatlerinin kaydı için [iş seyahati raporu gönderim öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/business-trip-report-checklist/) de bakabilirsiniz.
+Cebinizden ödediğiniz masrafların geri ödenmesi sürecinde, tutarların dayanağının düzenli olması raporun kaç kez geri gönderileceğini değiştirir. Masraf raporu, makbuzların nasıl ekleneceğine ve toplamın nasıl kontrol edileceğine önceden karar verilirse daha kolay yazılır. Makbuzların saklanması için [makbuz dosyası gönderim öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/receipt-file-checklist/), iş seyahatlerinin kaydı için [iş seyahati raporu gönderim öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/business-trip-report-checklist/) de bakabilirsiniz.
 
 ## Başlamadan önce: neleri kontrol etmeli
 
@@ -37,8 +37,6 @@ Göndermeden önce makbuz sayısının satır sayısıyla uyuşup uyuşmadığı
 - Yazmadan önce madde kapsamını, makbuzları, tarihleri, toplamları, gönderim yöntemini ve maliyetleri kontrol edin
 - Göndermeden önce makbuz sayısının satır sayısıyla uyuşup uyuşmadığını sayın
 - Küsuratların satır bazında mı yoksa toplamda mı ele alınacağına karar verin
-
-İlgili makaleler: [Elektronik sözleşmeleri kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/electronic-contract-checklist/), [E-posta gönderimini kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mail-delivery-checklist/), [Evden çalışma giderleri](/sns-affiliate-loop/tr/2026/12/09/iteration-070-home-office-expenses/)
 
 ## Kaynaklar
 

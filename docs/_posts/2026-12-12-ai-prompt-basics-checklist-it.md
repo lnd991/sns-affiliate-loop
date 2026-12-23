@@ -40,7 +40,7 @@ Se il risultato servirà dopo, si decide anche la forma. Indicazioni come «in u
 
 ## 4. Mostrare esempi
 
-Basta aggiungere uno o due esempi di output buono per ridurre le differenze di stile e livello di dettaglio. Se ci sono esempi da evitare, si aggiunge brevemente «non fare così». Gli esempi devono essere vicini ai materiali che si useranno davvero. Se lo si usa per scrivere testi, è utile anche la checklist per scegliere uno strumento di scrittura con l'IA; se lo si usa per studiare, anche le cose da verificare prima di usare un assistente di studio con l'IA per l'apprendimento.
+Basta aggiungere uno o due esempi di output buono per ridurre le differenze di stile e livello di dettaglio. Se ci sono esempi da evitare, si aggiunge brevemente «non fare così». Gli esempi devono essere vicini ai materiali che si useranno davvero. Se lo si usa per scrivere testi, è utile anche la checklist per scegliere uno strumento di scrittura con l'IA; se lo si usa per studiare, anche le cose da verificare prima di usare un [assistente di studio con l'IA per l'apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## 5. Chiedere una cosa alla volta
 

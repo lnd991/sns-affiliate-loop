@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si scrivono bozze o appunti, può essere utile valutare l'acquisto di matite. Prima di sceglierle è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporle. Per preparare il posto dove scrivere consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Quando si scrivono bozze o appunti, può essere utile valutare l'acquisto di matite. Prima di sceglierle è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporle. Per preparare il posto dove scrivere consulta anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti con cui marcare [Controlli prima di acquistare un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima di introdurle, verifica i seguenti punti.
 
 Dopo averle introdotte, scrivi davvero e controlla se è comodo scrivere e se entrano nello spazio previsto. Se è scomodo, rivedi l'ambito di ciò che si scrive. Se lo spazio non è adatto, regola il punto in cui le appoggi.
 
-Tra gli articoli correlati puoi consultare anche: i controlli prima di acquistare un quaderno ad anelli (cosa scrivere e come si apre), i controlli prima di acquistare un compasso (cerchi da tracciare e luogo di riposizione), i controlli prima di acquistare carta da disegno (cosa disegnare e spessore della carta) e i controlli prima di acquistare un righello curvilineo (come applicarlo e come curarlo).
+Tra gli articoli correlati puoi consultare anche: [Controlli prima di introdurre un quaderno ad anelli](/sns-affiliate-loop/it/2026/12/11/ring-notebook-checklist/), [Verifica prima di acquistare un compasso](/sns-affiliate-loop/it/2026/12/11/compass-checklist/), [Controlli prima di acquistare carta da disegno](/sns-affiliate-loop/it/2026/12/11/drawing-paper-checklist/) e [Righello curvo: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/11/curve-ruler-checklist/).
 
 ## Riepilogo
 

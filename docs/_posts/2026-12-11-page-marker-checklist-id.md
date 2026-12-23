@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Penanda halaman adalah alat untuk menyisipkan tanda tipis pada halaman yang dituju di buku atau bahan bacaan. Sebelum mulai memakainya, menentukan pada halaman mana akan menyisipkan dan bagaimana menyimpannya saat tidak dipakai akan membuat Anda tidak bingung. Alat penanda kertas serupa juga bisa diperiksa di [pemeriksaan sebelum memakai pembatas buku](/sns-affiliate-loop/id/2026/12/11/bookmark-checklist/) dan pemeriksaan sebelum memakai sticky note. Artikel ini berisi iklan afiliasi (tautan produk).
+Penanda halaman adalah alat untuk menyisipkan tanda tipis pada halaman yang dituju di buku atau bahan bacaan. Sebelum mulai memakainya, menentukan pada halaman mana akan menyisipkan dan bagaimana menyimpannya saat tidak dipakai akan membuat Anda tidak bingung. Alat penanda kertas serupa juga bisa diperiksa di [pemeriksaan sebelum memakai pembatas buku](/sns-affiliate-loop/id/2026/12/11/bookmark-checklist/) dan [pemeriksaan sebelum memakai sticky note](/sns-affiliate-loop/id/2026/12/11/sticky-notes-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 
@@ -38,7 +38,7 @@ Setelah mulai memakainya, buka halaman yang sudah ditandai dan pastikan apakah A
 - Setelah memakai, buka halaman yang ditandai dan pastikan apakah bisa langsung kembali ke halaman yang dituju
 - Jika daya tahan sisipnya lemah, tinjau posisi sisip atau rentang halaman, dan periksa noda atau lipatan sebelum disimpan
 
-Artikel terkait: [Pemeriksaan sebelum memakai pensil mekanik — periksa ketebalan isi dan cara mengeluarkannya](/sns-affiliate-loop/id/2026/12/11/mechanical-pencil-checklist/), [Pemeriksaan sebelum memakai alas tulis — kertas yang ditulis dan kekerasannya](/sns-affiliate-loop/id/2026/12/11/writing-board-checklist/), [Sebelum memakai tinta pulpen fountain — cara mengisi ulang dan menyimpan](/sns-affiliate-loop/id/2026/12/11/fountain-pen-ink-checklist/), [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/), [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/), [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/), [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/), [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/), [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai pensil mekanik — periksa ketebalan isi dan cara mengeluarkannya](/sns-affiliate-loop/id/2026/12/11/mechanical-pencil-checklist/), [Pemeriksaan sebelum memakai alas tulis — kertas yang ditulis dan kekerasannya](/sns-affiliate-loop/id/2026/12/11/writing-board-checklist/), [Sebelum memakai tinta pulpen fountain — cara mengisi ulang dan menyimpan](/sns-affiliate-loop/id/2026/12/11/fountain-pen-ink-checklist/), [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/), [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-listening-habit-checklist/)
 
 ## Referensi
 

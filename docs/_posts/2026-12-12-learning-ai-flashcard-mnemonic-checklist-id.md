@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AI bisa mengeluarkan banyak jembatan keledai atau adegan hanya dari istilah dan maknanya, jadi cocok untuk draf pembuatan kartu mnemonik. Namun, meski tampak lancar dan mudah dihafal, kadang tidak terhubung dengan informasi asli, atau hanya jembatan keledainya yang tersisa dan jawabannya tidak muncul. Pertama kuasai dasar membuat secara manual di "Daftar periksa sebelum membuat flashcard yang memakai mnemonik", dan perpendek unit yang dihafal di "Daftar periksa sebelum memulai mnemonik", maka instruksi ke AI menjadi konkret. Untuk penggunaan asisten belajar AI secara keseluruhan, lihat juga "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+AI bisa mengeluarkan banyak jembatan keledai atau adegan hanya dari istilah dan maknanya, jadi cocok untuk draf pembuatan kartu mnemonik. Namun, meski tampak lancar dan mudah dihafal, kadang tidak terhubung dengan informasi asli, atau hanya jembatan keledainya yang tersisa dan jawabannya tidak muncul. Pertama kuasai dasar membuat secara manual di [Daftar periksa sebelum membuat flashcard yang memakai mnemonik](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-mnemonic-checklist/), dan perpendek unit yang dihafal di [Daftar periksa sebelum memulai mnemonik](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), maka instruksi ke AI menjadi konkret. Untuk penggunaan asisten belajar AI secara keseluruhan, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang dicek sebelum membuat
 
@@ -58,7 +58,7 @@ Satu kartu hanya memuat satu pertanyaan dan satu jembatan keledai. Jika sisi bel
 
 Setelah beberapa hari, pastikan apakah kartu yang dibuat bisa dijawab dari jembatan keledai tanpa melihat apa pun. Untuk kartu yang tidak bisa, jangan diulang melihatnya, tetapi catat di mana macetnya dengan kategori: «jembatan keledai tidak muncul», «jembatan keledai muncul tetapi jawaban tidak keluar», «tercampur dengan kartu lain». Membuat ulang hanya jembatan keledai yang macet dengan AI, dan tidak terus membuat banyak usulan sekaligus, adalah kunci meringankan tinjauan ulang.
 
-Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa saat membuat flashcard untuk belajar bergantian (interleaving) dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-interleave-checklist/), "Daftar periksa saat membuat ulang flashcard dengan AI", dan "Daftar periksa saat membuat template kartu dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa saat membuat flashcard untuk belajar bergantian (interleaving) dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-interleave-checklist/), [Daftar periksa saat membuat ulang flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-rebuild-checklist/), dan [Daftar periksa saat membuat template kartu dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-template-checklist/).
 
 ## Ringkasan
 

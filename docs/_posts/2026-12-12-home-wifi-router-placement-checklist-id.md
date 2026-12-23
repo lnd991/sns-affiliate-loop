@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=home%20wifi%20router%20placement&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Jika bekerja dari rumah, tempat meletakkan router Wi-Fi langsung berpengaruh pada kenyamanan kerja. Menentukannya dengan berpangkal dari meja yang benar-benar digunakan, bukan dari tempat yang ingin dipakai, akan menghindarkan Anda dari mengulang pemasangan kabel nanti. Jika ingin mencakup beberapa ruangan, lihat juga [pemeriksaan sebelum memasang mesh Wi-Fi](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/); untuk bagian kabel, [pemeriksaan kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); dan jika ragu antara ini dengan komunikasi saat di luar, pemeriksaan router Wi-Fi mobile. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika bekerja dari rumah, tempat meletakkan router Wi-Fi langsung berpengaruh pada kenyamanan kerja. Menentukannya dengan berpangkal dari meja yang benar-benar digunakan, bukan dari tempat yang ingin dipakai, akan menghindarkan Anda dari mengulang pemasangan kabel nanti. Jika ingin mencakup beberapa ruangan, lihat juga [pemeriksaan sebelum memasang mesh Wi-Fi](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/); untuk bagian kabel, [pemeriksaan kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); dan jika ragu antara ini dengan komunikasi saat di luar, [pemeriksaan router Wi-Fi mobile](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 

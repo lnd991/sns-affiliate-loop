@@ -41,7 +41,7 @@ affiliate_advertiser: "Catchy"
 - 리스트 레스트는 손목이 뜨지 않을 정도로만 받쳐 주고 세게 누르지 않도록 합니다.
 - 마우스는 키보드 바로 옆에 놓고 어깨를 연 상태로 조작할 수 있는 위치에 둡니다.
 
-리스트 레스트의 선택 방법은 [리스트 레스트 글](/sns-affiliate-loop/ko/2026/12/09/iteration-093-home-office-wrist-rest/)에서, 책상의 높이와 자세는 자세 글에서 자세히 다루고 있습니다.
+리스트 레스트의 선택 방법은 [리스트 레스트 글](/sns-affiliate-loop/ko/2026/12/09/iteration-093-home-office-wrist-rest/)에서, 책상의 높이와 자세는 [자세 글](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/)에서 자세히 다루고 있습니다.
 
 ## 설정을 다시 본다
 

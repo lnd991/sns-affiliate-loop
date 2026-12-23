@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ekran kaydı tek düğmeyle başlatılabilir, ancak çektikten sonra «ses kaydedilmemiş», «yazı okunmuyor», «bildirim görüntüye girdi» gibi bir durum fark edilirse yeniden çekmek gerekir. Eğitim materyali veya çevrimiçi derslerde çok sayıda kısa video üretildiği için önce karar verilecek şeyleri sabitlemek sonraki işleri kolaylaştırır. Ekran paylaşımı sırasındaki görünüm için [ekran paylaşımı güvenlik denetimi](/sns-affiliate-loop/tr/2026/12/12/screen-sharing-safety-checklist/), çekilen materyalin düzenlenmesi için video düzenleme yazılımı seçimi makalelerine de bakabilirsiniz.
+Ekran kaydı tek düğmeyle başlatılabilir, ancak çektikten sonra «ses kaydedilmemiş», «yazı okunmuyor», «bildirim görüntüye girdi» gibi bir durum fark edilirse yeniden çekmek gerekir. Eğitim materyali veya çevrimiçi derslerde çok sayıda kısa video üretildiği için önce karar verilecek şeyleri sabitlemek sonraki işleri kolaylaştırır. Ekran paylaşımı sırasındaki görünüm için [ekran paylaşımı güvenlik denetimi](/sns-affiliate-loop/tr/2026/12/12/screen-sharing-safety-checklist/), çekilen materyalin düzenlenmesi için [video düzenleme yazılımı seçimi](/sns-affiliate-loop/tr/2026/12/12/video-editing-software-selection-checklist/) makalelerine de bakabilirsiniz.
 
 ## Önce amaç ve çıktı biçimini belirleyin
 

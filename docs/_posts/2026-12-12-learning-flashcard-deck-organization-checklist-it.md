@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Aumentando le carte, non si capisce più cosa c'è in quale mazzo, o si duplica lo stesso contenuto. Prima di riordinare, verificando con [come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/) i mezzi di esportazione e sincronizzazione, e con [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) il principio «una domanda per carta», il giudizio se dividere o no non vacilla. L'ordine di ripasso si decide insieme alla checklist di verifica del ripasso dilazionato.
+Aumentando le carte, non si capisce più cosa c'è in quale mazzo, o si duplica lo stesso contenuto. Prima di riordinare, verificando con [come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/) i mezzi di esportazione e sincronizzazione, e con [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) il principio «una domanda per carta», il giudizio se dividere o no non vacilla. L'ordine di ripasso si decide insieme alla [checklist di verifica del ripasso dilazionato](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/).
 
 ## Punti da verificare prima dell'adozione
 

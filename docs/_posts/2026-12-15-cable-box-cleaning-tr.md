@@ -40,7 +40,7 @@ Kablo kutusu kabloları toplayıp görünümü düzeltir; ancak içi tozun kolay
 
 ## İçeriği çıkarıp türüne göre ayırın
 
-Kutudan çoklu prizi, AC adaptörlerini ve kabloların hepsini çıkarıp düz bir yerde serin. Hangi kablonun hangi donanıma bağlandığını çıkarmadan önce etiketle veya fotoğrafla kaydederseniz geri koyarken kararsız kalmazsınız. Kullanılmayan kabloları ve takılı kalmış fişleri bu fırsatta sökün. Aşırı doldurma ısı dağıtımını engeller; kutunun büyüklüğü ile konacak miktarı kablo kutusu edinim öncesi kontrolü yazısında gözden geçirmek güvenli hissettirir.
+Kutudan çoklu prizi, AC adaptörlerini ve kabloların hepsini çıkarıp düz bir yerde serin. Hangi kablonun hangi donanıma bağlandığını çıkarmadan önce etiketle veya fotoğrafla kaydederseniz geri koyarken kararsız kalmazsınız. Kullanılmayan kabloları ve takılı kalmış fişleri bu fırsatta sökün. Aşırı doldurma ısı dağıtımını engeller; kutunun büyüklüğü ile konacak miktarı [kablo kutusu edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/cable-box-checklist/) yazısında gözden geçirmek güvenli hissettirir.
 
 ## Kutuda temel yöntem kuru silmedir
 
@@ -63,7 +63,7 @@ Fişin uçları arasında biriken tozu kuru bezle veya fırçayla alın. NITE fi
 
 ## Toz biriktirmeyen konum ve zamanlama
 
-Kutuyu zemine doğrudan koymayıp nemi az olan yere yerleştirin. Su yakını, pencere kenarının yoğuşmaya yatkın yeri ve ısınan donanımın hava çıkışını kapatan konumdan kaçının. Kabloyu kendiliğinden azaltmak istiyorsanız evden çalışmada kablo düzeni yazısında tanıtıldığı gibi sık kullanılan donanımdan başlayarak toplarsanız yönetimi kolaylaşır.
+Kutuyu zemine doğrudan koymayıp nemi az olan yere yerleştirin. Su yakını, pencere kenarının yoğuşmaya yatkın yeri ve ısınan donanımın hava çıkışını kapatan konumdan kaçının. Kabloyu kendiliğinden azaltmak istiyorsanız [evden çalışmada kablo düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) yazısında tanıtıldığı gibi sık kullanılan donanımdan başlayarak toplarsanız yönetimi kolaylaşır.
 
 Temizlik zamanını donanım değiştirdiğinizde, mevsim döndüğünde, kutuyu açtığınızda gibi tozu fark ettiğiniz sınırlara bağlarsanız sürdürmesi kolaylaşır. İçeriği düzenli görmek fişin anormalliğini erken fark etmeye de ulaşır.
 

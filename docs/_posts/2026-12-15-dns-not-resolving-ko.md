@@ -66,9 +66,9 @@ IP 주소의 취득이 자동 설정일 때, DNS 서버도 라우터에서 건�
 - `nslookup`으로 DNS 서버의 응답을 확인한다
 - 전 기기에서 일어나는 경우는, 라우터 쪽의 설정과 재시작을 확인한다
 
-회선 자체의 확인은 집 인터넷 회선 고르기 글, 집 전체의 네트워크 환경은 재택근무의 홈 오피스 네트워크 글도 참고하세요.
+회선 자체의 확인은 [집 인터넷 회선 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-068-home-internet-line/) 글, 집 전체의 네트워크 환경은 [재택근무의 홈 오피스 네트워크](/sns-affiliate-loop/ko/2026/12/09/iteration-139-home-office-network/) 글도 참고하세요.
 
-함께 읽을거리: VPN에 연결할 수 없을 때의 확인 — 회선·로그인 정보·앱 설정·사내 연락의 순으로 가려내기, LAN 케이블의 램프가 켜지지 않을 때의 확인 — 꽂기·포트·케이블·설정의 순으로 보기, 원격 데스크톱의 지연의 가려내기 — 회선·상대 PC·표시 부하·시간대의 순으로 보기, IPv6로 연결되지 않을 때 — 회선·라우터·단말을 가려내기, 5GHz의 SSID가 보이지 않을 때 — 단말과 라우터의 양쪽을 확인하기
+함께 읽을거리: [VPN에 연결할 수 없을 때의 확인 — 회선·로그인 정보·앱 설정·사내 연락의 순으로 가려내기](/sns-affiliate-loop/2026/12/15/vpn-connection-fails/), [LAN 케이블의 램프가 켜지지 않을 때의 확인 — 꽂기·포트·케이블·설정의 순으로 보기](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/), [원격 데스크톱의 지연의 가려내기 — 회선·상대 PC·표시 부하·시간대의 순으로 보기](/sns-affiliate-loop/2026/12/15/remote-desktop-lag/), [IPv6로 연결되지 않을 때 — 회선·라우터·단말을 가려내기](/sns-affiliate-loop/2026/12/15/ipv6-connection-trouble/), [5GHz의 SSID가 보이지 않을 때 — 단말과 라우터의 양쪽을 확인하기](/sns-affiliate-loop/ko/2026/12/15/wifi-5ghz-invisible/)
 
 ## 출처
 

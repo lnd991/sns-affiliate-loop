@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan cap, Anda mungkin mempertimbangkan membeli kotak cap. Sebelum memilih, penting untuk memeriksa cakupan cap yang akan disimpan dan tempat penyimpanannya. Untuk cara merapikan dokumen, lihat juga pemeriksaan sebelum membeli stapler; untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyimpan cap, Anda mungkin mempertimbangkan membeli kotak cap. Sebelum memilih, penting untuk memeriksa cakupan cap yang akan disimpan dan tempat penyimpanannya. Untuk cara merapikan dokumen, lihat juga [pemeriksaan sebelum membeli stapler](/sns-affiliate-loop/id/2026/12/11/stapler-checklist/); untuk cara menjilid dokumen, lihat juga [pemeriksaan sebelum membeli binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

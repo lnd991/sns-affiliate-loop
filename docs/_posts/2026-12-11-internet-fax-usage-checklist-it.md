@@ -30,7 +30,7 @@ Prima di iniziare, verifica i seguenti punti.
 
 ## Verifica di funzionamento
 
-Terminata la configurazione, invia e ricevi un fax di prova verso il tuo stesso numero e controlla che immagini e testo arrivino leggibili. I documenti ricevuti vanno ordinati stabilendo un luogo di conservazione. Per l'organizzazione complessiva dei dati consulta anche l'articolo sulla gestione dei dati nel lavoro da casa.
+Terminata la configurazione, invia e ricevi un fax di prova verso il tuo stesso numero e controlla che immagini e testo arrivino leggibili. I documenti ricevuti vanno ordinati stabilendo un luogo di conservazione. Per l'organizzazione complessiva dei dati consulta anche [Gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/).
 
 ## Riepilogo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Dengan meletakkan pendingin laptop di bawah dudukan monitor, Anda bisa menjaga layar tetap tinggi sekaligus menyediakan tempat untuk mengarahkan angin ke bagian bawah laptop. Namun, sekadar "muat di bawah dudukan" tidak cukup. Pendingin ternyata punya ketebalan dan kedalaman, kipasnya membutuhkan jalur masuk dan keluar udara, dan berat monitor ditanggung oleh permukaan atas. Sebelum membeli, ukur dimensi pendingin, laptop, monitor, dan meja yang Anda miliki, lalu cocokkan dengan keterangan produk agar tidak perlu menata ulang setelah barang tiba. Dasar-dasar dudukan ada di Pemeriksaan sebelum memasang dudukan monitor; untuk tipe yang menyangga layar, lihat Pemeriksaan sebelum memasang stand monitor; untuk pendinginan sisi laptop, lihat juga Pemeriksaan efisiensi pendinginan stand laptop dan Pemeriksaan sebelum memasang stand berventilasi untuk laptop. Artikel ini berisi iklan afiliasi (tautan produk).
+Dengan meletakkan pendingin laptop di bawah dudukan monitor, Anda bisa menjaga layar tetap tinggi sekaligus menyediakan tempat untuk mengarahkan angin ke bagian bawah laptop. Namun, sekadar "muat di bawah dudukan" tidak cukup. Pendingin ternyata punya ketebalan dan kedalaman, kipasnya membutuhkan jalur masuk dan keluar udara, dan berat monitor ditanggung oleh permukaan atas. Sebelum membeli, ukur dimensi pendingin, laptop, monitor, dan meja yang Anda miliki, lalu cocokkan dengan keterangan produk agar tidak perlu menata ulang setelah barang tiba. Dasar-dasar dudukan ada di [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk tipe yang menyangga layar, lihat [Pemeriksaan sebelum memasang stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk pendinginan sisi laptop, lihat juga [Pemeriksaan efisiensi pendinginan stand laptop](/sns-affiliate-loop/id/2026/12/12/laptop-stand-cooling-checklist/) dan [Pemeriksaan sebelum memasang stand berventilasi untuk laptop](/sns-affiliate-loop/id/2026/12/12/laptop-vent-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang ditentukan lebih dulu
 
@@ -55,7 +55,7 @@ Harga dibandingkan bukan hanya dari harga unit yang ditampilkan, tetapi dari tot
 - Adaptor dan kabel tidak panas dan tidak tertekuk di pangkalnya
 - Tinggi layar sudah sesuai dengan tinggi mata
 
-Sebagai artikel terkait, Anda juga bisa memeriksa Pemeriksaan sebelum memasang dudukan monitor untuk menaruh laptop di bawah dan Pemeriksaan sebelum memasang dudukan monitor dengan ventilasi.
+Sebagai artikel terkait, Anda juga bisa memeriksa [Pemeriksaan sebelum memasang dudukan monitor untuk menaruh laptop di bawah](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-laptop-checklist/) dan [Pemeriksaan sebelum memasang dudukan monitor dengan ventilasi](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-ventilation-checklist/).
 
 ## Ringkasan
 

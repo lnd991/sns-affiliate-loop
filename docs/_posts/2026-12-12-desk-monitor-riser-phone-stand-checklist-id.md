@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Ruang di bawah dudukan monitor praktis untuk menaruh ponsel, tetapi ketinggian dan kedalamannya tidak longgar; jika dudukan dimasukkan, layar cenderung menghadap terlalu ke atas atau kabel pengisian daya tertekuk. Tentukan lebih dahulu tujuan Anda: "melihat notifikasi dan kalender", "menjadikannya layar tunggu rapat video", atau "menaruhnya sambil mengisi daya", lalu pilih kombinasi dudukan dan meja yang sesuai dengan cara pemakaian tersebut. Artikel ini berisi iklan afiliasi (tautan produk).
 
-Untuk konsep ketinggian dalam menaikkan layar, lihat Pemeriksaan sebelum memasang dudukan monitor; untuk memilih dudukan ponsel itu sendiri, lihat Pemeriksaan sebelum memasang dudukan ponsel di meja; jika digunakan sambil mengisi daya, Pemeriksaan sebelum memasang dudukan pengisi daya ponsel juga bisa menjadi acuan.
+Untuk konsep ketinggian dalam menaikkan layar, lihat [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk memilih dudukan ponsel itu sendiri, lihat [Pemeriksaan sebelum memasang dudukan ponsel di meja](/sns-affiliate-loop/id/2026/12/12/desk-phone-stand-checklist/); jika digunakan sambil mengisi daya, [Pemeriksaan sebelum memasang dudukan pengisi daya ponsel](/sns-affiliate-loop/id/2026/12/12/desk-phone-charger-stand-checklist/) juga bisa menjadi acuan.
 
 ## Poin pemeriksaan sebelum pemasangan
 
@@ -36,7 +36,7 @@ Untuk dimensi, lebih pasti mengukur benda aslinya dengan penggaris daripada meme
 
 Setelah tiba, sebelum meletakkan monitor, taruh dudukan di atas meja dan tekan keempat sudutnya untuk memastikan tidak goyah. Masukkan dudukan ponsel di bawahnya, letakkan ponsel beserta casing, dan periksa kemudahan memasukkan/mengeluarkannya serta apakah pangkal kabel pengisian daya tidak tertekuk kuat. Isi daya sambil memakainya sekitar 30 menit, lalu pastikan ponsel dan pengisi daya tidak terlalu panas dan tidak ada peringatan suhu di layar. Jika terasa panas, keluarkan ponsel dari bawah dudukan, pindahkan ke tempat yang berventilasi, dan lanjutkan pengisian setelah dingin. Perhatikan juga apakah notifikasi terbaca saat duduk di kursi dan apakah ada pantulan; setelah beberapa hari pemakaian, periksa pergeseran alas antislip, sekrup yang longgar, dan kabel yang mengendur.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Pemeriksaan sebelum memasang dudukan monitor yang bisa menaruh dudukan mikrofon di bawahnya, Pemeriksaan sebelum memasang dudukan monitor yang bisa menaruh dudukan webcam di bawahnya, dan [Pemeriksaan sebelum memasang dudukan monitor yang bisa menaruh dudukan headphone di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headphone-stand-checklist/).
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memasang dudukan monitor yang bisa menaruh dudukan mikrofon di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-microphone-stand-checklist/), [Pemeriksaan sebelum memasang dudukan monitor yang bisa menaruh dudukan webcam di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-webcam-stand-checklist/), dan [Pemeriksaan sebelum memasang dudukan monitor yang bisa menaruh dudukan headphone di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headphone-stand-checklist/).
 
 ## Ringkasan
 

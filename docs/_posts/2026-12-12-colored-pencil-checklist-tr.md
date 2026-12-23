@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Defterlerde renk ayrımı veya şekil boyamada renkli kalem kullanmak anlamı renkle ayırmayı sağlar; sonra geri bakınca içeriği izlemek kolaylaşır. Renk sayısı fazla olunca seçim de zorlaşır, önce kullanılacak renkleri belirleyip sonra tamamlayın. Mine düzenleme aleti için kalemtraş kullanmadan önce kontrol, düzeltme aleti için silgi kullanmadan önce kontrol yazılarına da bakabilirsiniz. 
+Defterlerde renk ayrımı veya şekil boyamada renkli kalem kullanmak anlamı renkle ayırmayı sağlar; sonra geri bakınca içeriği izlemek kolaylaşır. Renk sayısı fazla olunca seçim de zorlaşır, önce kullanılacak renkleri belirleyip sonra tamamlayın. Mine düzenleme aleti için [kalemtraş kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/pencil-sharpener-checklist/), düzeltme aleti için [silgi kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/eraser-checklist/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -31,13 +31,13 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 ## Kullanmaya başladıktan sonra kontrol
 
-Kullanmaya başladıktan sonra aynı rengi defalarca üst üste boyayıp renk üst üste gelmesinin düşündüğünüz gibi olup olmadığına bakın. Mine kolay kırılıyorsa fazla bilipten olmadığını kontrol edin. Renkler arttıkça kullanılacak renkleri elinizde bırakın, kalanları kaba geri koyun.
+Kullanmaya başladıktan sonra aynı rengi defalarca üst üste boyayıp renk üst üste gelmesinin düşündüğünüz gibi olup olmadığına bakın. Mine kolay kırılıyorsa fazla bilenmemiş olup olmadığını kontrol edin. Renkler arttıkça kullanılacak renkleri elinizde bırakın, kalanları kaba geri koyun.
 
 ## Özet
 
 - Edinmeden önce kullanılacak renk sayısını, mine sertliğini, bileme şeklini, katmanlamayı, saklama yöntemini ve fiyat koşullarını kontrol edin
 - Kullanmaya başladıktan sonra renk üst üste gelince görünüşü kontrol edin
-- Mine kırılıyorsa fazla bilipten olmadığını gözden geçirin
+- Mine kırılıyorsa fazla bilenmemiş olup olmadığını gözden geçirin
 
 ## Kaynaklar
 

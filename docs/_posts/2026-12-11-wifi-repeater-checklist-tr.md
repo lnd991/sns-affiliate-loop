@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Evde veya işyerinde kablosuz iletişim kapsamını gözden geçireceğinizde Wi-Fi tekrarlayıcı kullanmayı düşünebilirsiniz. Seçmeden önce konumu ile bağlanacak cihazları kontrol etmek önemlidir. Ayrıca mesh Wi-Fi kullanmadan önce kontrol ve mobil Wi-Fi yönlendirici kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Evde veya işyerinde kablosuz iletişim kapsamını gözden geçireceğinizde Wi-Fi tekrarlayıcı kullanmayı düşünebilirsiniz. Seçmeden önce konumu ile bağlanacak cihazları kontrol etmek önemlidir. Ayrıca [mesh Wi-Fi kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mesh-wifi-checklist/) ve [mobil Wi-Fi yönlendirici kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

@@ -39,11 +39,11 @@ Mesh Wi-Fi, birden çok donanımın tek bir ağ gibi çalıştığı bir düzend
 
 ## Gözden geçirme sırasını belirleyip bugünkü durumu kaydedin
 
-Yönetim ekranına girmeden önce hangi düğümün ana birim hangisinin alt birim olduğu, her düğümün kablolu mu kablosuz mu bağlandığı, aygıt yazılımı sürümlerinin aynı olup olmadığını yazın. SSID, parola, DHCP aralığı ve sabitlenmiş donanımların listesini de not edin. Değişiklik öncesi ayarları yazmışsanız ayırt etme yapabilirsiniz. Tek başına router ayarlarının düzeni için router ayarlarını gözden geçirmek, kurulum öncesi kontrol maddeleri için mesh Wi-Fi kurulum öncesi kontrol yazılarından da yararlanın.
+Yönetim ekranına girmeden önce hangi düğümün ana birim hangisinin alt birim olduğu, her düğümün kablolu mu kablosuz mu bağlandığı, aygıt yazılımı sürümlerinin aynı olup olmadığını yazın. SSID, parola, DHCP aralığı ve sabitlenmiş donanımların listesini de not edin. Değişiklik öncesi ayarları yazmışsanız ayırt etme yapabilirsiniz. Tek başına router ayarlarının düzeni için [router ayarlarını gözden geçirmek](/sns-affiliate-loop/tr/2026/12/15/router-settings-review/), kurulum öncesi kontrol maddeleri için [mesh Wi-Fi kurulum öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/mesh-wifi-checklist/) yazılarından da yararlanın.
 
 ## Düğümlerin yerleşimini ve arka bağlantıyı (backhaul) doğrulayın
 
-Mesh'te düğümler birbirine bağlanıp dalgayı aktarır. Alt birimi ana birimden fazla uzaklaştırırsanız cihaza dalga ulaşsa bile düğümleri birbirine bağlayan hat (backhaul) incelip hız çıkmaz. Kat başına 1 aygıtı ölçü tutup zemine ve duvara atlayan sayıyı azaltın; mikrodalga fırının, metal rafın ve akvaryumun yanından kaçının. Evde LAN kablolaması varsa kablolu backhaul'e geçince düğümler arasındaki kablosuz trafiği azaltabilirsiniz. Sinyalin ulaşmadığı odaların ayırt edilmesi Wi-Fi'in ulaşmadığı yerler yazısında toplandı.
+Mesh'te düğümler birbirine bağlanıp dalgayı aktarır. Alt birimi ana birimden fazla uzaklaştırırsanız cihaza dalga ulaşsa bile düğümleri birbirine bağlayan hat (backhaul) incelip hız çıkmaz. Kat başına 1 aygıtı ölçü tutup zemine ve duvara atlayan sayıyı azaltın; mikrodalga fırının, metal rafın ve akvaryumun yanından kaçının. Evde LAN kablolaması varsa kablolu backhaul'e geçince düğümler arasındaki kablosuz trafiği azaltabilirsiniz. Sinyalin ulaşmadığı odaların ayırt edilmesi [Wi-Fi'in ulaşmadığı yerler](/sns-affiliate-loop/tr/2026/12/15/wifi-dead-zone/) yazısında toplandı.
 
 ## SSID ve frekans bandı tasarımını düzenleyin
 

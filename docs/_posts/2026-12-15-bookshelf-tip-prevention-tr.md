@@ -44,7 +44,7 @@ Kitaplık boyu uzun ve içeriği ağır olduğu ölçüde devrildiğinde etkisi 
 
 ## Diziliş: Ağır eşyayı alt rafa koyun
 
-Ağır kitapları ve donanımı üst rafa koymak ağırlık merkezini yükseltir ve devilmeyi kolaylaştırır. Ağır eşya alt rafa, sağa sola yığılmadan yerleştirilir. Raf raf kitaplığın gösterdiği yük kapasitesi kapsamında kullanıldığını da kontrol edin. Üst rafa yalnızca hafif eşya koyma alışkanlığı düşme anındaki tehlikeyi de azaltır. Depolama rafının genel yük düşüncesini depolama rafının yük kapasitesi kontrolü yazısında düzenledim.
+Ağır kitapları ve donanımı üst rafa koymak ağırlık merkezini yükseltir ve devilmeyi kolaylaştırır. Ağır eşya alt rafa, sağa sola yığılmadan yerleştirilir. Raf raf kitaplığın gösterdiği yük kapasitesi kapsamında kullanıldığını da kontrol edin. Üst rafa yalnızca hafif eşya koyma alışkanlığı düşme anındaki tehlikeyi de azaltır. Depolama rafının genel yük düşüncesini [depolama rafının yük kapasitesi kontrolü](/sns-affiliate-loop/tr/2026/12/15/storage-rack-load-limit/) yazısında düzenledim.
 
 ## Sabitleme gereği: Duvara ve yapıya sabitlemeyi değerlendirin
 
@@ -70,7 +70,7 @@ Depremden sonra kitaplığın yer kayması, rafın çıkması, kitapların düş
 - Duvar sabitlemesi yapının taşıyıcısına ve üretici talimatına uysun, gerektiğinde uzmana danışın
 - Depremden sonra rafın kaymasını ve güç kablosunun durumunu kontrol edin, anormallik varsa zorlamayın
 
-Ayrıca depolama rafının yük kapasitesi kontrolü ile [masa çekmecesinin kontrolü](/sns-affiliate-loop/tr/2026/12/15/desk-drawer-stuck/) yazıları da yararlı olur.
+Ayrıca [depolama rafının yük kapasitesi kontrolü](/sns-affiliate-loop/tr/2026/12/15/storage-rack-load-limit/) ile [masa çekmecesinin kontrolü](/sns-affiliate-loop/tr/2026/12/15/desk-drawer-stuck/) yazıları da yararlı olur.
 
 ## Kaynaklar
 

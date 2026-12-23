@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si vuole scrivere aprendo le pagine ben piatte, un quaderno ad anelli è comodo. La sensazione di scrittura cambia a seconda che la posizione degli anelli e le dimensioni della carta siano adatte. Per scegliere il quaderno, consulta [Controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/); per i fogli sostituibili, i controlli prima di introdurre fogli mobili. 
+Quando si vuole scrivere aprendo le pagine ben piatte, un quaderno ad anelli è comodo. La sensazione di scrittura cambia a seconda che la posizione degli anelli e le dimensioni della carta siano adatte. Per scegliere il quaderno, consulta [Controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/); per i fogli sostituibili, i [controlli prima di introdurre fogli mobili](/sns-affiliate-loop/it/2026/12/11/loose-leaf-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri bir kutuda rafa kaldırmak, düz yatırmaktan daha az yer kaplar. Bir kutu dosyanın kullanım kolaylığı, monte edildiğindeki ölçülerinin saklama yerine uyup uymamasına bağlıdır. Belgeleri dik saklamak için dosya kutusu satın almadan önce kontrol yazısına, belgeleri bağlamak için [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazısına bakabilirsiniz.
+Belgeleri bir kutuda rafa kaldırmak, düz yatırmaktan daha az yer kaplar. Bir kutu dosyanın kullanım kolaylığı, monte edildiğindeki ölçülerinin saklama yerine uyup uymamasına bağlıdır. Belgeleri dik saklamak için [dosya kutusu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/file-box-checklist/) yazısına, belgeleri bağlamak için [Klasör satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,6 +37,8 @@ Monte ettikten sonra tabanın havada durup durmadığını ve belgeler konulduğ
 - Satın almadan önce belgelerin kapsamını, kurulum yöntemini, boyutu, saklama yerini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra tabanın havada durup durmadığını ve yanların çok fazla şişip şişmediğini kontrol edin
 - Şişiyorsa içine koyduğunuz miktarı azaltın veya bir kutu daha ekleyip belgeleri bölün
+
+İlgili yazı: [İş dosyalarını adlandırma ve saklama yeri kontrolü — sonradan bulunabilecek adlarda toplama](/sns-affiliate-loop/tr/2026/12/15/work-file-naming/)
 
 ## Kaynaklar
 

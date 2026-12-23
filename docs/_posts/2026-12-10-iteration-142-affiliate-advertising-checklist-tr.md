@@ -46,7 +46,7 @@ Buradan itibaren kontroller, yukarıda sözü edilen Ödül ve Gösterim Yasası
 - Gerçekleri, tavsiyeleri ve doğrulanmamış konuları karıştırmayın. Fiyatlar, stok, kampanyalar, ortaklık koşulları, performans koşulları ve bağlantı hedefleri gibi kolay değişen konular için bunların kontrol tarihi itibarıyla geçerli olduğunu belirtin ve gerektiğinde yeniden kontrol edin.
 - Yayın izninin geri alındığını, bir programın sona erdiğini, bağlantı hedefinde veya sağlama koşullarında değişiklik olduğunu, gerçeklerle çelişki bulunduğunu, gerekli gösterimin eksik olduğunu ya da uygunluğun kaybolduğunu öğrenirseniz reklamı ve ilgili ifadeleri durdurun, kaynak ve gösterimi düzeltin. Yayından kaldırma koşullarını hem makalede hem de işletim kayıtlarınızda tutun.
 - **GA4 `affiliate_click`**: yalnızca reklam bağlantılarına yapılan tıklamaları gösterir. Satın alma veya başvuru dönüşümünü, kesinleşmiş performansı ya da kesinleşmiş geliri göstermez.
-- **Satın alma ve başvuru dönüşümleri**: Satın alma ve başvuru teyit olaylarını ayrı ayrı doğrulayın. Bunları `affiliate_click` üzerinden tahmin etmeyin. GA4'te ayrı bir satın alma veya başvuru olayı yoksa bunu sıfır sonuç olarak göstermeyin; «doğrulanmadı» olarak ayrı tutun.
+- **Satın alma ve başvuru dönüşümleri**: Satın alma ve başvuru teyit olaylarını ayrı ayrı doğrulayın. Bunları `affiliate_click` üzerinden tahmin etmeyin. GA4'te ayrı bir satın alma veya başvuru olayı yoksa bunu 0 sonuç olarak göstermeyin; «doğrulanmadı» olarak ayrı tutun.
 - **Kesinleşmiş ağ performansı ve kesinleşmiş gelir**: Kesinleşmiş performansı ve geçerli olduğunda kesinleşmiş ücret ile gelir tutarını, örneğin A8 ile ayrı ayrı doğrulayın. Geliri tıklama sayısından, GA4 tıklamalarından, satın alma ve başvuru dönüşümlerinden veya kesinleşmiş performanstan tahmin etmeyin. Kesinleşmiş performans ile kesinleşmiş geliri karıştırmayın.
 - **A8 kontrolleri**: A8 yönetim ekranında ortaklık onayını, gerekli gösterimi, yasaklı ifadeleri, performans koşullarını, ücret ve ödeme koşullarını, uygun kişileri ve bölgeleri, tıklamaları, kesinleşmiş performansı, kesinleşmiş geliri, dönemi ve saat dilimini ve doğrulanmamış konuları kontrol edin ve GA4'ten ayrı olarak hesaplayın. Hesap erişiminiz olmadığı için ulaşamadığınız rakamlar «doğrulanmadı» olarak kalır.
 
@@ -59,7 +59,7 @@ Buradan itibaren kontroller, yukarıda sözü edilen Ödül ve Gösterim Yasası
 
 ## Kaynaklar
 
-- Japonya Tüketici İşleri Ajansı «1 Ekim 2023'ten itibaren gizli pazarlama, Ödül ve Gösterim Yasası'na aykırılık oluşturur»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (kontrol edildi: 2026-12-10)
+- Japonya Tüketici İşleri Ajansı «1 Ekim 2023'ten (Reiwa 5) itibaren gizli pazarlama, Ödül ve Gösterim Yasası'na aykırılık oluşturur»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (kontrol edildi: 2026-12-10)
 - Japonya Tüketici İşleri Ajansı «Gizli pazarlama hakkında Soru-Cevap»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (kontrol edildi: 2026-12-10)
 - Japonya Tüketici İşleri Ajansı «Gösterim düzenlemelerine genel bakış»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (kontrol edildi: 2026-12-10)
 - Japonya Tüketici İşleri Ajansı «Ödül ve Gösterim Yasası»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-10)

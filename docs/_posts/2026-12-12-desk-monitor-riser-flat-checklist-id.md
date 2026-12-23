@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20flat&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Penyangga monitor tipe datar adalah papan rata yang menaikkan layar sedikit dan memberi ruang untuk keyboard atau barang kecil di bawahnya. Banyak di antaranya berkaki pendek dan tinggal diletakkan di permukaan atas, tetapi jika papannya tipis, bagian tengah melengkung saat beban menumpuk, dan menjadi tidak stabil bila beban digeser ke tepi. Dengan mencocokkan luas meja, berat barang yang diletakkan, garis mata saat duduk, dan kemudahan penyangga bergeser melalui pengukuran langsung sebelum membeli, Anda bisa mengurangi pengerjaan ulang setelah pemasangan. Untuk cara memikirkan menaikkan layar, lihat [Pemeriksaan sebelum memakai penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk berat dan daya di sekitar meja, lihat [Daftar periksa kapasitas beban dan daya di sekitar meja](/sns-affiliate-loop/id/2026/12/12/desk-load-capacity-checklist/); dan untuk memilih penyangga tempat meletakkan layar, lihat Pemeriksaan sebelum memakai stand monitor sebagai rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Penyangga monitor tipe datar adalah papan rata yang menaikkan layar sedikit dan memberi ruang untuk keyboard atau barang kecil di bawahnya. Banyak di antaranya berkaki pendek dan tinggal diletakkan di permukaan atas, tetapi jika papannya tipis, bagian tengah melengkung saat beban menumpuk, dan menjadi tidak stabil bila beban digeser ke tepi. Dengan mencocokkan luas meja, berat barang yang diletakkan, garis mata saat duduk, dan kemudahan penyangga bergeser melalui pengukuran langsung sebelum membeli, Anda bisa mengurangi pengerjaan ulang setelah pemasangan. Untuk cara memikirkan menaikkan layar, lihat [Pemeriksaan sebelum memakai penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk berat dan daya di sekitar meja, lihat [Daftar periksa kapasitas beban dan daya di sekitar meja](/sns-affiliate-loop/id/2026/12/12/desk-load-capacity-checklist/); dan untuk memilih penyangga tempat meletakkan layar, lihat [Pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/) sebagai rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 
@@ -34,7 +34,7 @@ Untuk permukaan pemasangan, selain memastikan penyangga tidak menonjol dari perm
 
 Setelah tiba, letakkan penyangga di permukaan atas sebelum menaruh monitor, lalu tekan keempat sudutnya untuk memastikan tidak goyang. Berikutnya letakkan monitor di tengah penyangga, dan bandingkan kestabilannya dengan saat digeser ke tepi. Setelah dipakai beberapa hari, periksa apakah bagian tengah papan melengkung, anti-selip bergeser, atau sekrup longgar. Jika muncul kelengkungan atau goresan, pindahkan barang berat ke tepi atau tambahkan ganjal untuk menyebar beban.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa Pemeriksaan sebelum memakai penyangga monitor tipe tebal.
+Sebagai artikel terkait, Anda juga bisa memeriksa [Pemeriksaan sebelum memakai penyangga monitor tipe tebal](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-thick-checklist/).
 
 ## Ringkasan
 

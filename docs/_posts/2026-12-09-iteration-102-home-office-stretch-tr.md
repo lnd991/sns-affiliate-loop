@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken aynı duruşta kaldığınızda omuzlarınızda, boynunuzda ve belinizde gerginlik birikir. Esnemeye özel bir ekipman olmadan başlayabilirsiniz, ancak ağrınız varsa veya mevcut bir sağlık sorununuz varsa kendinizi zorlamamak temel koşuldur. Burada iş aralarında yapabileceğiniz hareketleri düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken aynı duruşta kaldığınızda omuzlarınızda, boynunuzda ve belinizde gerginlik birikir. Esnemeye özel bir ekipman olmadan başlayabilirsiniz, ancak ağrınız varsa veya mevcut bir sağlık sorununuz varsa kendinizi zorlamamak temel koşuldur. Burada iş aralarında yapabileceğiniz hareketleri düzenliyoruz.
 
 ## Üst vücut esnemeleri
 
@@ -42,7 +42,7 @@ Evden çalışırken aynı duruşta kaldığınızda omuzlarınızda, boynunuzda
 - Baş dönmesi veya dengesizlik hissederseniz oturun ve dinlenin
 - Belirtiler sürerse kendi başınıza karar vermeyin; bir sağlık kuruluşuna başvurun
 
-Uzun süre oturmayı bir bütün olarak yeniden gözden geçirmek için ayakta çalışma dönüştürücüleri ile masa yüksekliği ve duruş makalelerine de bakabilirsiniz.
+Uzun süre oturmayı bir bütün olarak yeniden gözden geçirmek için [ayakta çalışma dönüştürücüleri](/sns-affiliate-loop/tr/2026/12/09/iteration-090-standing-desk-converter/) ile [masa yüksekliği ve duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) makalelerine de bakabilirsiniz.
 
 ## Özet
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Mettere un tablet sotto il supporto per monitor permette di avere a portata di mano manuali e chat e di usare più spazio sulla scrivania. Tuttavia sotto il piano c'è meno altezza di quanto si pensi, ed è un punto in cui durante la ricarica il calore ristagna facilmente. Se prima di comprare confronti le misure reali di tablet e monitor, ridurrai le correzioni dopo la consegna. Per l'altezza dello schermo vedi i controlli prima dell'acquisto di un supporto per monitor; per il fissaggio vedi i controlli prima dell'acquisto di un supporto per tablet e i controlli prima dell'acquisto di un supporto per tablet da scrivania.
+Mettere un tablet sotto il supporto per monitor permette di avere a portata di mano manuali e chat e di usare più spazio sulla scrivania. Tuttavia sotto il piano c'è meno altezza di quanto si pensi, ed è un punto in cui durante la ricarica il calore ristagna facilmente. Se prima di comprare confronti le misure reali di tablet e monitor, ridurrai le correzioni dopo la consegna. Per l'altezza dello schermo vedi [i controlli prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per il fissaggio vedi [i controlli prima dell'acquisto di un supporto per tablet](/sns-affiliate-loop/2026/12/12/tablet-holder-checklist/) e [i controlli prima dell'acquisto di un supporto per tablet da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-tablet-holder-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -53,7 +53,7 @@ Per il prezzo confronta non solo il valore esposto ma il totale comprensivo di s
 
 Alla consegna controlla che piano e piedini non siano deformati o scheggiati. Prima di appoggiare il monitor verifica su una scrivania piana che il supporto non oscilli e che gli antiscivolo aderiscano bene. Inserisci il tablet e, passando la mano, controlla che il cavo non sia piegato in modo estremo e che non ostruisca le prese d'aria. Se durante l'uso lo senti troppo caldo, interrompi la ricarica o togli la custodia e cambia collocazione. Non appoggiare oggetti oltre la portata dichiarata e conserva manuale e garanzia.
 
-Articoli correlati che puoi consultare: Controlli prima di usare un tablet come secondo schermo.
+Articoli correlati che puoi consultare: [Controlli prima di usare un tablet come secondo schermo](/sns-affiliate-loop/2026/12/12/tablet-second-screen/).
 
 ## Riepilogo
 

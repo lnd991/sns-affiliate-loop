@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-Aplikasi percakapan bahasa Inggris digunakan saat berlatih berbicara dalam waktu singkat di sela-sela pekerjaan. Agar bisa terus berlatih, penting untuk menentukan waktu latihan dan cara mengulangnya. Untuk belajar dalam bentuk mengikuti kelas, lihat juga tips melanjutkan kelas bahasa Inggris online; untuk belajar dengan mendengarkan, lihat juga [tips belajar dengan buku audio](/sns-affiliate-loop/id/2026/12/11/audiobook-learning-habit/). Artikel ini berisi iklan afiliasi (tautan produk).
+Aplikasi percakapan bahasa Inggris digunakan saat berlatih berbicara dalam waktu singkat di sela-sela pekerjaan. Agar bisa terus berlatih, penting untuk menentukan waktu latihan dan cara mengulangnya. Untuk belajar dalam bentuk mengikuti kelas, lihat juga [tips melanjutkan kelas bahasa Inggris online](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/); untuk belajar dengan mendengarkan, lihat juga [tips belajar dengan buku audio](/sns-affiliate-loop/id/2026/12/11/audiobook-learning-habit/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mulai
 
@@ -38,7 +38,7 @@ Setelah berlatih, catat secara singkat topik yang dibahas dan ungkapan yang mena
 - Setelah latihan, catat topik yang dibahas dan ungkapan yang menarik perhatian, lalu gunakan untuk memilih topik berikutnya
 - Sesuaikan waktu latihan dengan alur pekerjaan, dan pindahkan ke waktu yang tidak memberatkan
 
-Artikel terkait: [Cara agar tetap melanjutkan percakapan bahasa Inggris daring — prosedur belajar di sela-sela kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/), [Cara melanjutkan belajar untuk kualifikasi — memilih sasaran belajar dan item pemeriksaan](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/), [Pemeriksaan sebelum membeli kamus elektronik — memeriksa kata yang dicari dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/electronic-dictionary-checklist/)
+Artikel terkait: [Cara agar tetap melanjutkan percakapan bahasa Inggris daring — prosedur belajar di sela-sela kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/), [Cara melanjutkan belajar untuk kualifikasi — memilih sasaran belajar dan item pemeriksaan](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/), [Pemeriksaan sebelum membeli kamus elektronik — memeriksa kata yang dicari dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/electronic-dictionary-checklist/), [Konfirmasi cara mencatat waktu belajar — catatan minimal agar bisa terus belajar](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/), [Pemeriksaan saat merekam dan mendengarkan ulang latihan berbicara](/sns-affiliate-loop/2026/12/15/learn-speaking-recording-review/)
 
 ## Referensi
 

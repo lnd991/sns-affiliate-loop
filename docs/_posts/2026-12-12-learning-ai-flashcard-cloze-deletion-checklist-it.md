@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-L'IA svolge subito il lavoro di nascondere una parte della frase data e trasformarla in scheda cloze. Però, se si creano male gli spazi vuoti, la risposta si può dedurre troppo dal contesto oppure, al contrario, mancano indizi e non si riesce a rispondere. Prima di iniziare, se si fissano le basi in Verifiche prima di iniziare a creare schede cloze e si leggono insieme Verifiche prima di generare flashcard con l'IA e Verifiche prima di usare un assistente di studio IA nello studio, si separa la parte da lasciare all'IA e quella da verificare da soli.
+L'IA svolge subito il lavoro di nascondere una parte della frase data e trasformarla in scheda cloze. Però, se si creano male gli spazi vuoti, la risposta si può dedurre troppo dal contesto oppure, al contrario, mancano indizi e non si riesce a rispondere. Prima di iniziare, se si fissano le basi in [Verifiche prima di iniziare a creare schede cloze](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cloze-checklist/) e si leggono insieme [Verifiche prima di generare flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/) e [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), si separa la parte da lasciare all'IA e quella da verificare da soli.
 
 ## Decidere dove usare la cancellazione
 

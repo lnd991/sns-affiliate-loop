@@ -25,7 +25,7 @@ Saat bekerja dari rumah, baik untuk pekerjaan utama maupun sampingan, waktu mena
 
 - **Aturan 20-20-20**: Setiap 20 menit, lihat objek berjarak 20 kaki (sekitar 6 meter) selama 20 detik untuk mengurangi kelelahan mata.
 - **Penanganan cahaya biru**: Di malam hari, manfaatkan fitur penyaring cahaya biru atau penyesuaian suhu warna untuk mengurangi dampaknya terhadap tidur.
-- **Postur dan istirahat**: Hindari duduk terlalu lama; berdiri dan lakukan peregangan secara berkala (lihat juga manajemen stres saat bekerja dari rumah).
+- **Postur dan istirahat**: Hindari duduk terlalu lama; berdiri dan lakukan peregangan secara berkala (lihat juga [manajemen stres saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-124-home-office-stress/)).
 
 ## Aktivitas offline yang memperkaya
 

@@ -53,11 +53,13 @@ IPA düzenli yedeklemeyi önlemlerden biri olarak sayar. Geri yüklenip yüklene
 - [ ] Açılan sayfanın HTTPS bağlantısı olduğu doğrulandı
 - [ ] Dosya paylaşımı kapatıldı, gerekiyorsa VPN kullanılıyor
 
-MIC, ortak Wi-Fi kullanıcıları için bağlantı noktasının kontrolü, HTTPS iletişiminin kontrolü ve paylaşım ayarlarına dikkat olmak üzere 3 noktayı sayar. IPA da dosya paylaşımını kapatmayı ve gerektiğinde güvenilir bir VPN kullanmayı önerir. Ev tarafı için [ev Wi-Fi güvenlik kontrolü](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/), dışarıdaysanız VPN kullanırken yapılacak kontrol konularına da bakabilirsiniz.
+MIC, ortak Wi-Fi kullanıcıları için bağlantı noktasının kontrolü, HTTPS iletişiminin kontrolü ve paylaşım ayarlarına dikkat olmak üzere 3 noktayı sayar. IPA da dosya paylaşımını kapatmayı ve gerektiğinde güvenilir bir VPN kullanmayı önerir. Ev tarafı için [ev Wi-Fi güvenlik kontrolü](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/), dışarıdaysanız [VPN kullanırken yapılacak kontrol](/sns-affiliate-loop/tr/2026/12/11/vpn-for-remote-work-checklist/) konularına da bakabilirsiniz.
 
 ## Özet
 
 Ekran kilidi ve kısa kilit süresi, güncel işletim sistemi ve uygulamalar, en az izin, geri yüklenebilir yedek, ortak Wi-Fi'de dikkatli kullanım. Bu 5 noktayı kontrol ettikten sonra iş hesabını cihaza ekleyin. Ayarların adı ve yeri modele ve işletim sistemi sürümüne göre değiştiği için kararsız kalırsanız üreticinin resmi yardım sayfasına bakın.
+
+İş iletişiminin düzenlenmesi [akıllı telefonda iş iletişimini koruma düzeni](/sns-affiliate-loop/tr/2026/12/17/smartphone-work-communication-checklist/) yazısında toplanmıştır.
 
 ## Kaynaklar
 

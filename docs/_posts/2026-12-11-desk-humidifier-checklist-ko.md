@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-재택 근무의 책상 주변에서 책상 가습기 도입을 검토하는 경우가 있습니다. 놓기 전에 두는 장소와 급수 방법, 관리 빈도를 확인해 두는 것이 중요합니다. 조명 배치는 [재택 근무의 조명](/sns-affiliate-loop/ko/2026/12/09/iteration-089-home-office-lighting/) 글도 참고하세요.
+재택 근무의 책상 주변에서 책상 가습기 도입을 검토하는 경우가 있습니다. 놓기 전에 두는 장소와 급수 방법, 관리 빈도를 확인해 두는 것이 중요합니다. 조명 배치는 [재택 근무의 조명](/sns-affiliate-loop/ko/2026/12/09/iteration-089-home-office-lighting/), 작업 환경 전체 구성은 [재택근무의 작업 환경 총합 설계](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 두는 장소 주변에 물방울이 생기지 않는지 도입 후 확인한다
 - 관리 빈도가 업무에 맞지 않으면 두는 장소나 사용 방법을 다시 점검한다
 
-함께 읽을 거리: 책상 위 서류 보관 공간의 요령 — 넣을 장소·꺼내는 순서·남길 조건 정하기
+함께 읽을 거리: [책상 위 서류 보관 공간의 요령 — 넣을 장소·꺼내는 순서·남길 조건 정하기](/sns-affiliate-loop/2026/12/15/desk-paperwork-tray/)
 
 ## 출처
 

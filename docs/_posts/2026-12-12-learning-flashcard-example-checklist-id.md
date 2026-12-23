@@ -45,7 +45,7 @@ Sebelum mulai, periksa item berikut secara berurutan.
 - Apakah kartu yang tidak bisa dijawab dikembalikan ke definisi sebelum menambah contoh
 - Apakah jumlah yang dibuat masih dalam rentang yang bisa diulang
 
-Sebagai artikel terkait, pemeriksaan sebelum membuat flashcard yang memakai self-explanation dan pemeriksaan sebelum membuat flashcard yang menggabungkan gambar dan kata juga dapat diperiksa bersama.
+Sebagai artikel terkait, [pemeriksaan sebelum membuat flashcard yang memakai self-explanation](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-self-explanation-checklist/) dan [pemeriksaan sebelum membuat flashcard yang menggabungkan gambar dan kata](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-picture-word-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

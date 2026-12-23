@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-서류를 나눠 휴대하려는 경우 클리어 파일 도입을 고려할 수 있습니다. 고르기 전에 넣을 서류의 크기와 포켓 수를 확인해 두는 것이 중요합니다. 서류를 세워 수납하는 방법은 [파일 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/) 글도 참고하세요.
+서류를 나눠 휴대하려는 경우 클리어 파일 도입을 고려할 수 있습니다. 고르기 전에 넣을 서류의 크기와 포켓 수를 확인해 두는 것이 중요합니다. 서류를 철하는 방법은 [바인더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/binder-checklist/), 서류를 세워 수납하는 방법은 [파일 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

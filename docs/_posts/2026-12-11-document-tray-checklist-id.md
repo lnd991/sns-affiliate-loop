@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Karena baki dokumen memungkinkan dokumen dipisahkan per tingkat, menuliskan terlebih dahulu jenis dan jumlah dokumen yang akan diletakkan akan memudahkan menentukan jumlah tingkatnya. Setelah menentukan apa yang diletakkan pada tiap tingkat, padankan dengan kedalaman dan ada tidaknya alas antislip saat memilih. Untuk calon tempat penyimpanan, lihat pemeriksaan sebelum menggunakan tempat penyimpanan laci, dan jika diletakkan di atas meja, [pemeriksaan sebelum memasang baki meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/) juga dapat diperiksa bersama. Artikel ini berisi iklan afiliasi (tautan produk).
+Karena baki dokumen memungkinkan dokumen dipisahkan per tingkat, menuliskan terlebih dahulu jenis dan jumlah dokumen yang akan diletakkan akan memudahkan menentukan jumlah tingkatnya. Setelah menentukan apa yang diletakkan pada tiap tingkat, padankan dengan kedalaman dan ada tidaknya alas antislip saat memilih. Untuk calon tempat penyimpanan, lihat [pemeriksaan sebelum menggunakan tempat penyimpanan laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/), dan jika diletakkan di atas meja, [pemeriksaan sebelum memasang baki meja](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/) juga dapat diperiksa bersama. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

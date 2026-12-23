@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/learning-accountability-checklist/
 ---
 
-Penyebab belajar tidak berlanjut bukan hanya kemauan yang lemah. Jika cara mencatat, tenggat, orang yang diberi laporan, hadiah, dan cara memulihkan diri saat terlambat belum ditentukan, sekali jadwal rusak saja sudah sulit kembali. Lebih mudah membangun sistem jika dianggap sebagai menyiapkan bentuk yang bisa dilanjutkan, bukan menambah semangat. Untuk menyusun rencana belajar, hal yang perlu diperiksa sebelum menyusun jadwal belajar; untuk memilih rekan, cara memilih komunitas belajar; untuk menyiapkan perasaan, hal yang perlu diperiksa pada mindset belajar juga bisa menjadi referensi.
+Penyebab belajar tidak berlanjut bukan hanya kemauan yang lemah. Jika cara mencatat, tenggat, orang yang diberi laporan, hadiah, dan cara memulihkan diri saat terlambat belum ditentukan, sekali jadwal rusak saja sudah sulit kembali. Lebih mudah membangun sistem jika dianggap sebagai menyiapkan bentuk yang bisa dilanjutkan, bukan menambah semangat. Untuk menyusun rencana belajar, [hal yang perlu diperiksa sebelum menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/); untuk memilih rekan, [cara memilih komunitas belajar](/sns-affiliate-loop/id/2026/12/12/learning-community-selection-checklist/); untuk menyiapkan perasaan, [hal yang perlu diperiksa pada mindset belajar](/sns-affiliate-loop/id/2026/12/12/learning-mindset-checklist/) juga bisa menjadi referensi.
 
 Saat membangun sistem, jangan siapkan semuanya sejak awal; tentukan dengan niat menjalankannya seminggu saja. Terlalu banyak poin membuat pencatatan dan pelaporan itu sendiri memberatkan. Cukup mulai dari 2: catatan dan tenggat; setelah terbiasa, tambahkan tujuan pelaporan dan hadiah.
 

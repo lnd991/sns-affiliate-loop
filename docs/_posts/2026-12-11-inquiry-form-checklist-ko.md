@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 수집 항목은 회신에 필요한 범위 안으로 하고, 전송된 정보의 보관 범위를 정한다
 - 회신까지의 목표 시기가 업무에 맞지 않으면 대응 흐름을 조정한다
 
+함께 읽을 거리: [메일 서명 준비와 확인 — 기재 항목과 표시를 전송 전에 보기](/sns-affiliate-loop/2026/12/15/email-signature-setup/), [세금 납부 수단 확인 — 납부 방법별 준비를 공식 정보로 확인하기](/sns-affiliate-loop/2026/12/15/tax-payment-method-check/)
+
 ## 출처
 
 - 일본 개인정보보호위원회 「개인정보보호법 등」: [페이지](https://www.ppc.go.jp/personalinfo/) (확인일: 2026-12-11)

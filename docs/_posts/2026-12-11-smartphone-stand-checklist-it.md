@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa lo smartphone per riunioni web o riprese, può capitare di valutare l'introduzione di un supporto. Prima di posizionarlo, è importante verificare il tipo di posizionamento e la gestione del cavo di ricarica. Per la scelta della fotocamera consulta [Lista di controllo per blackout e disastri nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-disaster-blackout-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa lo smartphone per riunioni web o riprese, può capitare di valutare l'introduzione di un supporto. Prima di posizionarlo, è importante verificare il tipo di posizionamento e la gestione del cavo di ricarica. Per la scelta della fotocamera consulta la [webcam per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/), per la verifica dell'audio il [controllo audio delle riunioni web](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'introduzione
 

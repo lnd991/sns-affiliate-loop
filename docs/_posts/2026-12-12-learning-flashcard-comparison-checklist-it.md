@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Aumentando i termini da imparare, capita di bloccarsi alla domanda «qual è la differenza tra A e B?». Con sole carte che li imparano uno per uno, termini simili si confondono nella testa, quindi mescolare carte che li confrontano facilita la distinzione. Prima si sistema il principio «una domanda per carta» con i punti da verificare prima di iniziare a creare flashcard, si verifica la pratica di riscrivere con parole proprie con [la checklist di verifica della rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/), e si verifica la progettazione del numero di richiami con la checklist di verifica in forma di quiz: così anche le carte di confronto si continuano a usare più a lungo.
+Aumentando i termini da imparare, capita di bloccarsi alla domanda «qual è la differenza tra A e B?». Con sole carte che li imparano uno per uno, termini simili si confondono nella testa, quindi mescolare carte che li confrontano facilita la distinzione. Prima si sistema il principio «una domanda per carta» con i [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), si verifica la pratica di riscrivere con parole proprie con [la checklist di verifica della rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/), e si verifica la progettazione del numero di richiami con [la checklist di verifica in forma di quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/): così anche le carte di confronto si continuano a usare più a lungo.
 
 ## Punti da verificare prima dell'adozione
 

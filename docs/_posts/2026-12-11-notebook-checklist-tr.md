@@ -32,6 +32,8 @@ Defter almadan önce aşağıdaki maddeleri kontrol edin.
 
 Aldıktan sonra içine yazın ve yazmanın kolay olup olmadığını ve koyduğunuz yere sığıp sığmadığını kontrol edin. Yazmak zorsa yazacaklarınızın kapsamını gözden geçirin. Koyduğunuz yere sığmıyorsa yeri ayarlayın.
 
+İlgili yazılar: [Ringli defter almadan önce — yazılacak içerik ve açılma biçimi kontrolü](/sns-affiliate-loop/tr/2026/12/11/ring-notebook-checklist/), [Planlayıcı satın almadan önce: ne yazacağınızı ve boyutunu kontrol edin](/sns-affiliate-loop/tr/2026/12/11/planner-checklist/), [Kırmızı katman almadan önce kontrol — gizlenecek kapsam ve boyut](/sns-affiliate-loop/tr/2026/12/11/red-sheet-checklist/), [Çizim şablonu satın almadan önce: kullanacağınız şekilleri ve delik boyutlarını kontrol etme](/sns-affiliate-loop/tr/2026/12/11/drawing-template-checklist/), [Defter kılıfı satın almadan önce kontrol: kaç defter aldığı ve kapatma şekli](/sns-affiliate-loop/tr/2026/12/11/notebook-cover-checklist/), [Kum saati kullanmadan önce kontrol — ölçülebilen süre ve kum miktarının okunuşu](/sns-affiliate-loop/tr/2026/12/12/hourglass-checklist/) da birlikte incelenebilir.
+
 ## Özet
 
 - Satın almadan önce yazacaklarınızın kapsamını, boyutu, ciltlemeyi, yerleşimi, taşımayı ve fiyat koşullarını kontrol edin

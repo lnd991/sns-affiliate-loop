@@ -66,7 +66,7 @@ Bluetooth 헤드폰에서 한쪽 귀만 들리는 경우는, Microsoft도 전용
 - Bluetooth는 다시 페어링하고, 좌우의 연결 상태를 확인한다
 - 다른 기기에서도 재현되는 경우는 단선이나 본체 고장을 생각하고, 제조사에 문의한다
 
-헤드폰 고르기는 재택근무의 헤드셋 고르기 글에서, 회의 음성의 확인은 화상 회의의 음성 체크 글도 참고하세요.
+헤드폰 고르기는 [재택근무의 헤드셋 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/) 글에서, 회의 음성의 확인은 [화상 회의의 음성 체크](/sns-affiliate-loop/ko/2026/12/11/iteration-144-web-meeting-audio-check/) 글도 참고하세요.
 
 ## 출처
 

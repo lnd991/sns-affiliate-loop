@@ -23,7 +23,7 @@ Nel lavoro da casa e nell'attività secondaria, per conciliare produttività e q
 
 ## Migliorare la produttività
 
-- **Ambiente per la concentrazione**: preparare un ambiente di concentrazione e raggiungere una concentrazione profonda (vedi anche la concentrazione nel lavoro da casa e la progettazione complessiva dell'ambiente di lavoro da casa).
+- **Ambiente per la concentrazione**: preparare un ambiente di concentrazione e raggiungere una concentrazione profonda (vedi anche [Concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/) e [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)).
 - **Gestione del tempo**: usare la tecnica del pomodoro e il time blocking per aumentare la produttività (vedi anche la [gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Eliminare le attività inutili**: eliminare riunioni, conferme e pratiche inutili e dedicare tempo alle attività essenziali.
 
@@ -35,7 +35,7 @@ Nel lavoro da casa e nell'attività secondaria, per conciliare produttività e q
 
 ## Integrazione con l'ambiente di lavoro da casa
 
-- **Ambiente e progettazione del lavoro**: integrare l'ambiente di casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) e la progettazione del lavoro per conciliare produttività e qualità.
+- **Ambiente e progettazione del lavoro**: integrare l'ambiente di casa (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) e la progettazione del lavoro per conciliare produttività e qualità.
 - **Informazioni e conoscenza**: gestire le conoscenze ottenute dal lavoro (vedi anche la [gestione delle informazioni e della conoscenza nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/)) e collegarle a riutilizzo e miglioramento.
 
 ## Riepilogo

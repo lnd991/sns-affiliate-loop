@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/laptop-lid-protector-checklist/
 ---
 
-Permukaan atas laptop mudah tergores atau lecet setiap kali dibawa. Jika sebelum memasang pelindung Anda menentukan bagaimana laptop dibawa dan di mana diletakkan saat dipakai, penilaian ukuran dan bahan menjadi lebih mudah. Untuk merapikan cara membawa, pemeriksaan sebelum memakai sleeve laptop; untuk menentukan posisi saat bekerja, [pemeriksaan sebelum memakai stand laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/). Jika khawatir tentang pembuangan panas atau baterai, [pemeriksaan sebelum menangani baterai laptop](/sns-affiliate-loop/id/2026/12/12/laptop-battery-care-checklist/) juga bisa dibaca bersama agar perawatan setelah pemasangan lebih terbayang.
+Permukaan atas laptop mudah tergores atau lecet setiap kali dibawa. Jika sebelum memasang pelindung Anda menentukan bagaimana laptop dibawa dan di mana diletakkan saat dipakai, penilaian ukuran dan bahan menjadi lebih mudah. Untuk merapikan cara membawa, [pemeriksaan sebelum memakai sleeve laptop](/sns-affiliate-loop/id/2026/12/12/laptop-sleeve-checklist/); untuk menentukan posisi saat bekerja, [pemeriksaan sebelum memakai stand laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/). Jika khawatir tentang pembuangan panas atau baterai, [pemeriksaan sebelum menangani baterai laptop](/sns-affiliate-loop/id/2026/12/12/laptop-battery-care-checklist/) juga bisa dibaca bersama agar perawatan setelah pemasangan lebih terbayang.
 
 ## Poin pemeriksaan sebelum pemakaian
 

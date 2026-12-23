@@ -66,7 +66,7 @@ Kol dayamayı tek başına eşleştirmek, oturağın yüksekliğiyle ve masanın
 - Öne-arka konumu ön kolun tamamının desteklendiği aralıkta seçin
 - Ayardan sonra birkaç gün kullanıp omuz ve kol yorgunluğunun değişimini görün
 
-Duruşun bütün olarak gözden geçirilmesinde evden çalışmada duruş, çalışma ortamının tamamında evden çalışmada çalışma ortamı yazıları da yararlı olur.
+Duruşun bütün olarak gözden geçirilmesinde [evden çalışmada duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/), çalışma ortamının tamamında [evden çalışmada çalışma ortamı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/) yazıları da yararlı olur.
 
 ## Kaynaklar
 

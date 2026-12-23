@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-Penyangga monitor dengan kipas adalah alat yang menempatkan layar lebih tinggi sekaligus menampung laptop di bawahnya dan mengarahkan angin ke alasnya. Jika angin tidak mencapai tempat yang dituju atau kapasitas beban kurang, niat mengatasi panas justru menimbulkan masalah lain. Untuk tinggi layar dan cara pemasangannya, lihat Pemeriksaan sebelum memakai stand monitor; untuk cara mengarahkan kipas ke laptop, lihat Pemeriksaan sebelum memakai kipas untuk stand laptop. Membaca keduanya bersama akan memperjelas perbedaan perannya. Artikel ini berisi iklan afiliasi (tautan produk).
+Penyangga monitor dengan kipas adalah alat yang menempatkan layar lebih tinggi sekaligus menampung laptop di bawahnya dan mengarahkan angin ke alasnya. Jika angin tidak mencapai tempat yang dituju atau kapasitas beban kurang, niat mengatasi panas justru menimbulkan masalah lain. Untuk tinggi layar dan cara pemasangannya, lihat [Pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk cara mengarahkan kipas ke laptop, lihat [Pemeriksaan sebelum memakai kipas untuk stand laptop](/sns-affiliate-loop/id/2026/12/12/laptop-stand-fan-checklist/). Membaca keduanya bersama akan memperjelas perbedaan perannya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

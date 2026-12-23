@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Pemahaman bacaan adalah belajar yang sulit meningkat hanya dengan banyak membaca buku. Jika Anda menetapkan lebih dulu untuk apa membaca, bagian mana yang dibaca dengan tepat, dan apa yang ditinggalkan, kebingungan yang sama tidak muncul lagi di setiap latihan. Jika ingin menaikkan kecepatan membaca, lihat item pemeriksaan sebelum memulai belajar membaca cepat; untuk cara menyimpan isi bacaan, pemeriksaan sebelum memperkenalkan cara mencatat dalam belajar daring; dan untuk merapikan catatan yang terkumpul, pemeriksaan sebelum meninjau ulang buku catatan belajar. Artikel ini memeriksa 6 item sebelum memulai latihan.
+Pemahaman bacaan adalah belajar yang sulit meningkat hanya dengan banyak membaca buku. Jika Anda menetapkan lebih dulu untuk apa membaca, bagian mana yang dibaca dengan tepat, dan apa yang ditinggalkan, kebingungan yang sama tidak muncul lagi di setiap latihan. Jika ingin menaikkan kecepatan membaca, lihat [item pemeriksaan sebelum memulai belajar membaca cepat](/sns-affiliate-loop/id/2026/12/12/learning-speed-reading-checklist/); untuk cara menyimpan isi bacaan, [pemeriksaan sebelum memperkenalkan cara mencatat dalam belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); dan untuk merapikan catatan yang terkumpul, [pemeriksaan sebelum meninjau ulang buku catatan belajar](/sns-affiliate-loop/id/2026/12/12/learning-note-review-checklist/). Artikel ini memeriksa 6 item sebelum memulai latihan.
 
 ## Item pemeriksaan sebelum memulai
 
@@ -48,7 +48,7 @@ Setelah melanjutkan sekitar satu minggu, periksa hal berikut sambil melihat cata
 
 Jika banyak salah membaca, perluas cakupan yang dibaca teliti. Jika terlalu sering berhenti pada kata, persempit patokan pencarian menjadi «hanya kata yang berkaitan dengan pokok». Jika banyak kekurangan pengetahuan, tambahkan dulu tinjauan ulang istilah, bukan pemahaman bacaan.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa item pemeriksaan sebelum memulai latihan yang disengaja, item pemeriksaan sebelum memulai belajar kelompok, dan item pemeriksaan sebelum memulai pertanyaan elaboratif (tinjauan ulang dengan menanyakan «mengapa» dan «bagaimana»).
+Sebagai artikel terkait, Anda juga dapat memeriksa [item pemeriksaan sebelum memulai latihan yang disengaja](/sns-affiliate-loop/id/2026/12/12/learning-deliberate-practice-checklist/), [item pemeriksaan sebelum memulai belajar kelompok](/sns-affiliate-loop/id/2026/12/12/learning-group-study-checklist/), dan [item pemeriksaan sebelum memulai pertanyaan elaboratif (tinjauan ulang dengan menanyakan «mengapa» dan «bagaimana»)](/sns-affiliate-loop/id/2026/12/12/learning-elaborative-interrogation-checklist/).
 
 ## Ringkasan
 

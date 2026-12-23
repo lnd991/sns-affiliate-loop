@@ -38,7 +38,7 @@ Kalau ingin memberi daya lewat USB-C, periksa bukan hanya output video, tetapi j
 
 Setelah tersambung, periksa apakah layar menampilkan gambar. Kalau tidak, periksa berurutan: apakah terminal sudah masuk sampai dalam, dan apakah pemilihan input di monitor sudah benar. Meskipun gambar muncul, periksa apakah resolusinya sesuai yang diinginkan, teksnya tidak kabur, dan tidak ada kedipan atau noise. Kalau goyang, topang kabel agar tidak ada gaya berlebihan pada konektor. Kalau kabel atau terminal terasa panas tidak wajar, hentikan pemakaian dan ikuti panduan penjual atau perangkat.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai penutup kabel lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-cable-cover-checklist/), [pemeriksaan sebelum memasang stiker bezel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-bezel-sticker-checklist/), dan pemeriksaan sebelum memakai pemegang kabel mouse.
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai penutup kabel lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-cable-cover-checklist/), [pemeriksaan sebelum memasang stiker bezel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-bezel-sticker-checklist/), dan [pemeriksaan sebelum memakai pemegang kabel mouse](/sns-affiliate-loop/id/2026/12/12/mouse-cable-holder-checklist/).
 
 ## Ringkasan
 

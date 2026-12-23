@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si appoggia un tablet per lavorare o guardare contenuti, può capitare di valutare l'installazione di un supporto per tablet. Prima della scelta è importante controllare le dimensioni del tablet e la posizione. Per il posizionamento dei dispositivi piccoli consulta anche [Controlli prima di introdurre un supporto di ricarica per smartphone](/sns-affiliate-loop/it/2026/12/12/desk-phone-charger-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si appoggia un tablet per lavorare o guardare contenuti, può capitare di valutare l'installazione di un supporto per tablet. Prima della scelta è importante controllare le dimensioni del tablet e la posizione. Per il posizionamento dei dispositivi piccoli consulta anche i [controlli prima di introdurre un supporto per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-stand-checklist/), e per la disposizione dei documenti i [controlli prima di introdurre un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 
@@ -31,6 +31,8 @@ Prima di installare, verifica i seguenti punti.
 ## Verifica dopo l'installazione
 
 Dopo l'installazione, appoggia il tablet e controlla l'angolazione e la stabilità. Se tende a cadere, regola la posizione. Se il cavo di ricarica è d'intralcio, rivedi la gestione del cavo.
+
+Come articoli correlati puoi consultare anche i [controlli prima di introdurre un supporto per memo](/sns-affiliate-loop/it/2026/12/11/memo-stand-checklist/), i [controlli prima di introdurre un cestino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-trash-bin-checklist/) e i [controlli prima di introdurre un supporto per cuffie](/sns-affiliate-loop/it/2026/12/11/headset-stand-checklist/).
 
 ## Riepilogo
 

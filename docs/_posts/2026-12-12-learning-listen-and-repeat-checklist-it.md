@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Nello studio in cui si ascolta un audio e si ripete la stessa parte, tornando più volte su un breve segmento, si aumentano poco alla volta i suoni che si riescono a sentire e a pronunciare. Però, iniziando senza decidere materiale e numero di volte, diventa solo tempo di ascolto passivo e non si capisce nemmeno se si è migliorati. Se vuoi iniziare ad abituarti ai suoni dell'inglese, fai riferimento a verifiche prima di iniziare l'abitudine di ascolto in inglese; per l'esercizio di sovrapporsi alla voce a verifiche prima di iniziare lo shadowing in inglese; per come conservare ciò che si è esercitato a come prendere appunti nello studio online.
+Nello studio in cui si ascolta un audio e si ripete la stessa parte, tornando più volte su un breve segmento, si aumentano poco alla volta i suoni che si riescono a sentire e a pronunciare. Però, iniziando senza decidere materiale e numero di volte, diventa solo tempo di ascolto passivo e non si capisce nemmeno se si è migliorati. Se vuoi iniziare ad abituarti ai suoni dell'inglese, fai riferimento a [verifiche prima di iniziare l'abitudine di ascolto in inglese](/sns-affiliate-loop/it/2026/12/12/english-listening-habit-checklist/); per l'esercizio di sovrapporsi alla voce a [verifiche prima di iniziare lo shadowing in inglese](/sns-affiliate-loop/it/2026/12/12/english-shadowing-checklist/); per come conservare ciò che si è esercitato a [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/).
 
 Se si decidono prima i sei punti: materiale, numero, suddivisione, durata, registrazione e registrazioni, si può esercitare ogni volta con la stessa procedura e si confrontano più facilmente i cambiamenti.
 
@@ -44,7 +44,7 @@ Poiché ripetendo lo stesso segmento si tende a «convincersi di aver capito», 
 
 Le registrazioni si rileggono ogni settimana. Se ci si blocca più volte sulla stessa parola si accorcia il segmento o si rallenta la velocità; se è troppo facile si allunga. Nei giorni pieni, anche dimezzando il segmento, si mantiene la stessa procedura per poter rientrare.
 
-Come articoli correlati si possono verificare anche come preparare l'ambiente di studio, cosa verificare prima di imparare con il riconoscimento di schemi e cosa fare quando la concentrazione si interrompe durante lo studio.
+Come articoli correlati si possono verificare anche [come preparare l'ambiente di studio](/sns-affiliate-loop/it/2026/12/12/learning-study-environment-checklist/), [cosa verificare prima di imparare con il riconoscimento di schemi](/sns-affiliate-loop/it/2026/12/12/learning-pattern-recognition-checklist/) e [cosa fare quando la concentrazione si interrompe durante lo studio](/sns-affiliate-loop/it/2026/12/12/learning-mind-wandering-checklist/).
 
 ## Riepilogo
 

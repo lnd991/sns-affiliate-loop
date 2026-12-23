@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-İçeceğinizi masada bırakıyorsanız bir bardak ısıtıcısı almayı düşünebilirsiniz. Birini seçmeden önce nereye konacağını ve nasıl besleneceğini kontrol etmek önemlidir. Masa ekipmanları için [Satın almadan önce: masa nemlendirici](/sns-affiliate-loop/tr/2026/12/11/desk-humidifier-checklist/), masanızdaki eşyaları düzenlemek için "Evden çalışırken masanızı düzenlemek" yazısına bakın.
+İçeceğinizi masada bırakıyorsanız bir bardak ısıtıcısı almayı düşünebilirsiniz. Birini seçmeden önce nereye konacağını ve nasıl besleneceğini kontrol etmek önemlidir. Masa ekipmanları için [Satın almadan önce: masa nemlendirici](/sns-affiliate-loop/tr/2026/12/11/desk-humidifier-checklist/), masanızdaki eşyaları düzenlemek için [Evden çalışırken masanızı düzenlemek](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kurduktan sonra bardağın üzerine konulabildiğini ve kablonun engel olmadığ
 - Satın almadan önce yerleşimi, güç kaynağını, uyumlu bardakları, kablo düzenini, saklamayı ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra bardağın üzerine konulabildiğini ve kablonun engel olmadığını kontrol edin
 - Yerleşim uygun değilse konumunu ayarlayın
-
-İlgili makaleler: [Masa ısıtıcıları satın almadan önce — yerleşim ve gücün kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-heater-checklist/), Mutfak zamanlayıcısı satın almadan önce — süre aralığı ve alarm sesinin kontrolü
 
 ## Kaynaklar
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando lavori seduto e senti che la schiena tende a incurvarsi, può capitare di valutare l'introduzione di un supporto lombare (un cuscino per la zona lombare). Però se altezza e durezza non sono adatte alla tua sedia e alla tua postura, finisci anzi per stare peggio. Prima di comprare, misura la forma dello schienale e la posizione della zona lombare quando sei seduto. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sui polsi le verifiche prima di acquistare un poggiapolsi per tastiera, e per l'altezza dei piedi [le verifiche prima di acquistare un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/). 
+Quando lavori seduto e senti che la schiena tende a incurvarsi, può capitare di valutare l'introduzione di un supporto lombare (un cuscino per la zona lombare). Però se altezza e durezza non sono adatte alla tua sedia e alla tua postura, finisci anzi per stare peggio. Prima di comprare, misura la forma dello schienale e la posizione della zona lombare quando sei seduto. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sui polsi [le verifiche prima di acquistare un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/), e per l'altezza dei piedi [le verifiche prima di acquistare un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -39,7 +39,7 @@ Per il prezzo, confronta includendo non solo il prezzo del prodotto ma anche spe
 
 Dopo il montaggio, controlla che la posizione non si sposti ogni volta che ti siedi di nuovo e che il punto di appoggio sulla zona lombare sia sempre lo stesso. Stringi le cinghie partendo da una tensione leggera, evitando di stringere troppo e deformare lo schienale. Se si sposta, cambia la posizione della cinghia o passa a un modello con antiscivolo. Se lo usi a lungo, alzati ogni ora e verifica appoggio e durezza. Se la sensazione sgradevole continua, abbassa l'altezza o riduci lo spessore; se il dolore lombare persiste, non insistere e rivolgiti a un professionista.
 
-Come articoli correlati puoi consultare anche [le verifiche prima di acquistare un poggiatesta](/sns-affiliate-loop/it/2026/12/12/chair-headrest-checklist/) e le verifiche prima di acquistare un cuscino per sedia.
+Come articoli correlati puoi consultare anche [le verifiche prima di acquistare un poggiatesta](/sns-affiliate-loop/it/2026/12/12/chair-headrest-checklist/) e [le verifiche prima di acquistare un cuscino per sedia](/sns-affiliate-loop/it/2026/12/12/desk-chair-cushion-checklist/).
 
 ## Riepilogo
 

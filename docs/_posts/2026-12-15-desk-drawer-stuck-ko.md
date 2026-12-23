@@ -66,9 +66,9 @@ affiliate_advertiser: "Amazon"
 - 나사는 균등하게 조금씩 조이고, 부품의 파손은 제조업체 부품으로 찾는다
 - 전 단에서 일어나는 경우는 본체의 수평과 바닥 상태를 다시 본다
 
-책상 주변의 정돈 방법은 재택근무의 작업 환경 글, 자세를 다시 볼 때는 재택근무의 자세 글도 참고하세요.
+책상 주변의 정돈 방법은 [재택근무의 작업 환경](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/) 글, 자세를 다시 볼 때는 [재택근무의 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/) 글도 참고하세요.
 
-함께 읽을거리: 책상 주변의 공기 흐름이 멈출 때의 확인, [책상 매트가 미끄러져 신경 쓰일 때의 확인 — 탁상판·뒷면·물건의 순으로 다시 본다](/sns-affiliate-loop/ko/2026/12/15/desk-mat-sliding/), 창가의 책상에서 커튼·블라인드를 조정할 때의 확인 글도 함께 살펴보세요.
+함께 읽을거리: [책상 주변의 공기 흐름이 멈출 때의 확인](/sns-affiliate-loop/2026/12/15/desk-airflow-check/), [책상 매트가 미끄러져 신경 쓰일 때의 확인 — 탁상판·뒷면·물건의 순으로 다시 본다](/sns-affiliate-loop/ko/2026/12/15/desk-mat-sliding/), [창가의 책상에서 커튼·블라인드를 조정할 때의 확인](/sns-affiliate-loop/2026/12/15/desk-window-shade-adjust/) 글도 함께 살펴보세요.
 
 ## 출처
 

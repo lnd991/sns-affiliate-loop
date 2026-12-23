@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menutup keyboard ketika tidak digunakan, Anda mungkin mempertimbangkan menggunakan pelindung keyboard. Sebelum memilih, penting untuk memeriksa ukuran dan cara memasangnya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menutup keyboard ketika tidak digunakan, Anda mungkin mempertimbangkan menggunakan pelindung keyboard. Sebelum memilih, penting untuk memeriksa ukuran dan cara memasangnya. Untuk memilih perangkat input, lihat juga [mouse dan keyboard untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/); untuk penataan di atas meja, lihat juga [merapikan meja kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

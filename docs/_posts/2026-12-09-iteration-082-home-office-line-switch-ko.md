@@ -58,9 +58,9 @@ affiliate_advertiser: "Comu"
 - **설정 인계 누락**: 라우터 설정(Wi-Fi 이름·비밀번호)을 새 프로바이더에 인계하지 못해 초기 설정부터 다시 해야 하는 상황이 된다. 사전에 현재 라우터 설정을 화면 캡처 또는 메모로 적어 둔다.
 - **IP 주소 변경에 의한 접속 문제**: 고정 IP를 이용하고 있던 경우 VPN이나 사내 시스템에 접속할 수 없게 된다. IP 변경 연락 누락이나 설정 미비가 원인. 사업자 변경 절차 완료 후 반드시 접속 테스트를 한다.
 
-관련하여 [재택근무의 전원과 콘센트](/sns-affiliate-loop/ko/2026/12/09/iteration-083-home-office-power/)와 재택근무의 정보 보안 대책도 참고하세요.
+관련하여 [재택근무의 전원과 콘센트](/sns-affiliate-loop/ko/2026/12/09/iteration-083-home-office-power/)와 [재택근무의 정보 보안 대책](/sns-affiliate-loop/ko/2026/12/09/iteration-075-home-office-security/)도 참고하세요.
 
-관련 글로 회선 전환의 위약금·해지금 체크리스트도 함께 확인할 수 있습니다.
+관련 글로 [회선 전환의 위약금·해지금 체크리스트](/sns-affiliate-loop/2026/12/13/internet-contract-penalty-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 
@@ -72,4 +72,4 @@ affiliate_advertiser: "Comu"
 ## 출처
 
 - 일본 총무성 "소비자를 위한 광회선 전환 가이드": [가이드](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (확인일: 2026-12-09)
-- NTT 동일본 "프레이츠 광(フレッツ光) 공식 사이트": [페이지](https://flets.com/) (확인일: 2026-12-11)
+- NTT 동일본 "플레츠 광" 공식 사이트: [페이지](https://flets.com/) (확인일: 2026-12-11)

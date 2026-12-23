@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memeriksa sambungan kabel LAN, Anda mungkin mempertimbangkan memasang LAN tester. Sebelum memilih, penting untuk memeriksa cakupan kabel yang diperiksa dan cara menyambungkannya. Untuk menyiapkan kabel, lihat juga panduan kabel LAN; untuk merapikan sekitar sambungan, lihat juga panduan switching hub. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memeriksa sambungan kabel LAN, Anda mungkin mempertimbangkan memasang LAN tester. Sebelum memilih, penting untuk memeriksa cakupan kabel yang diperiksa dan cara menyambungkannya. Untuk menyiapkan kabel, lihat juga [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/); untuk merapikan sekitar sambungan, lihat juga [pemeriksaan sebelum memasang switching hub](/sns-affiliate-loop/id/2026/12/11/switching-hub-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 
@@ -38,7 +38,7 @@ Setelah dipasang, sambungkan ke kabel dan periksa apakah langkah pemeriksaan ber
 - Setelah dipasang, sambungkan ke kabel dan periksa apakah langkah pemeriksaan berjalan
 - Jika tidak bisa diperiksa, tinjau kembali cara menyambungkan
 
-Artikel terkait: [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/2026/12/12/ethernet-wall-port-checklist/), [Langkah memeriksa pengaturan DNS saat situs tidak terbuka atau lambat](/sns-affiliate-loop/id/2026/12/12/dns-settings-checklist/), [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/2026/12/12/ethernet-wall-port-checklist/), [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/id/2026/12/12/ethernet-wall-port-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/id/2026/12/12/ethernet-wall-port-checklist/), [Langkah memeriksa pengaturan DNS saat situs tidak terbuka atau lambat](/sns-affiliate-loop/id/2026/12/12/dns-settings-checklist/)
 
 ## Referensi
 

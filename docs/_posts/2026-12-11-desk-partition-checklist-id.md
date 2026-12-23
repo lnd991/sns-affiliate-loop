@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membatasi area di sekitar meja, Anda mungkin mempertimbangkan partisi meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk cara membatasi lingkungan kerja, lihat juga panduan konsentrasi kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membatasi area di sekitar meja, Anda mungkin mempertimbangkan partisi meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk cara membatasi lingkungan kerja, lihat juga [panduan konsentrasi kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/); untuk penataan di atas meja, lihat juga [panduan merapikan meja kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

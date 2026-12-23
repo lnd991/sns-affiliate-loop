@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le schede riassuntive concentrano in una scheda il contenuto di un capitolo o di una sezione. Usate insieme alle singole schede di termini, rendono più facile seguire il flusso del ripasso, ma se si stipano troppi punti chiave diventano «schede da leggere soltanto» e non un esercizio di rievocazione. Prima di crearle, se verifichi le basi di una domanda per scheda nei punti da verificare prima di iniziare a creare flashcard, come scegliere i punti chiave in verifiche prima di iniziare a studiare la scrittura di riassunti, e il momento della revisione in verifiche prima di rivedere gli appunti di studio, i punti di questo articolo si collegano.
+Le schede riassuntive concentrano in una scheda il contenuto di un capitolo o di una sezione. Usate insieme alle singole schede di termini, rendono più facile seguire il flusso del ripasso, ma se si stipano troppi punti chiave diventano «schede da leggere soltanto» e non un esercizio di rievocazione. Prima di crearle, se verifichi le basi di una domanda per scheda nei [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), come scegliere i punti chiave in [verifiche prima di iniziare a studiare la scrittura di riassunti](/sns-affiliate-loop/it/2026/12/12/learning-summary-writing-checklist/), e il momento della revisione in [verifiche prima di rivedere gli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-review-checklist/), i punti di questo articolo si collegano.
 
 ## Punti da verificare prima di iniziare
 

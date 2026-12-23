@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Kartu konsep adalah kartu yang merangkum satu konsep dalam satu kartu: «apa itu (definisi)», «ciri apa yang dimilikinya», «contoh yang cocok dan yang tidak cocok», serta «bedanya dengan konsep yang mirip». AI bisa membuat drafnya dalam waktu singkat, tetapi jika langsung dihafal, definisi dan ciri bisa tercampur, atau konsep yang mirip menyatu dalam satu kartu. Sebelum mulai membuat, rapikan keterkaitan konsep di "Pemeriksaan sebelum memulai belajar dengan peta konsep", kuasai cara menulis definisi di "Pemeriksaan sebelum memakai flashcard untuk menghafal definisi", dan pegang prinsip «jangan menelan jawaban mentah-mentah» dari "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda perbaiki sendiri menjadi jelas.
+Kartu konsep adalah kartu yang merangkum satu konsep dalam satu kartu: «apa itu (definisi)», «ciri apa yang dimilikinya», «contoh yang cocok dan yang tidak cocok», serta «bedanya dengan konsep yang mirip». AI bisa membuat drafnya dalam waktu singkat, tetapi jika langsung dihafal, definisi dan ciri bisa tercampur, atau konsep yang mirip menyatu dalam satu kartu. Sebelum mulai membuat, rapikan keterkaitan konsep di [Pemeriksaan sebelum memulai belajar dengan peta konsep](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/), kuasai cara menulis definisi di [Pemeriksaan sebelum memakai flashcard untuk menghafal definisi](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-definition-checklist/), dan pegang prinsip «jangan menelan jawaban mentah-mentah» dari [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda perbaiki sendiri menjadi jelas.
 
 ## Hal yang dicek sebelum membuat
 
@@ -50,7 +50,7 @@ Untuk setiap kartu, minta AI mengutip kalimat yang menjadi dasar definisi dan ci
 
 Setelah mulai dipakai, nilai sendiri apakah Anda bisa menyebutkan definisi dan ciri tanpa melihat jawaban. Kartu yang tidak muncul bisa jadi konsepnya terlalu besar atau definisinya ambigu. Persempit kondisi jadi satu lalu pisahkan kartunya, dan perpendek ciri-ciri dalam bentuk butir. Jika sering salah pada konsep yang saling terkait, buka dua kartu berdampingan dan tambahkan perbedaannya satu baris demi satu baris. Sebulan sekali, tinjau penjelasan yang sudah usang dan kartu yang tidak dipakai, lalu perbarui atau hapus.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat membuat kartu definisi dengan AI", "Hal yang perlu dicek saat membuat kartu perbandingan dengan AI", dan "Hal yang perlu dicek saat membuat kartu contoh kalimat dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat kartu definisi dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-definition-checklist/), [Hal yang perlu dicek saat membuat kartu perbandingan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-comparison-checklist/), dan [Hal yang perlu dicek saat membuat kartu contoh kalimat dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-sentence-checklist/).
 
 ## Ringkasan
 

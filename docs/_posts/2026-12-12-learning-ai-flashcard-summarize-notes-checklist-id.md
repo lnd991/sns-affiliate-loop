@@ -26,7 +26,7 @@ Cukup menyerahkan catatan tulisan tangan atau catatan aplikasi ke AI, flashcard 
 
 ## Serahkan catatan apa adanya
 
-AI hanya bisa membuat kartu dari cakupan yang diserahkan. Jika hanya poin penting yang dipotong-tempel, premis atau pengecualian definisi ikut hilang. Serahkan per subbab secara utuh, dan tambahkan «jangan menambahkan hal yang tidak tertulis di catatan ini». Hapus nama pelanggan, alamat, dan memo rahasia internal, serta periksa apakah isi yang dimasukkan dipakai untuk pelatihan. Jika Anda sendiri bingung cara membuat catatan, rapikan bentuknya dulu dengan "Cara mencatat untuk belajar daring" sebelum diserahkan, hasilnya lebih stabil.
+AI hanya bisa membuat kartu dari cakupan yang diserahkan. Jika hanya poin penting yang dipotong-tempel, premis atau pengecualian definisi ikut hilang. Serahkan per subbab secara utuh, dan tambahkan «jangan menambahkan hal yang tidak tertulis di catatan ini». Hapus nama pelanggan, alamat, dan memo rahasia internal, serta periksa apakah isi yang dimasukkan dipakai untuk pelatihan. Jika Anda sendiri bingung cara membuat catatan, rapikan bentuknya dulu dengan [Cara mencatat untuk belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/) sebelum diserahkan, hasilnya lebih stabil.
 
 ## Pertahankan judul dan struktur
 
@@ -38,11 +38,11 @@ Catatan tidak semuanya berbobot sama. Sampaikan terpisah: bagian yang keluar di 
 
 ## Cocokkan dengan teks asli
 
-Kartu yang keluar dicocokkan baris demi baris kembali dari sisi jawaban ke catatan. Angka, nama diri, ungkapan negatif, dan kondisi seperti «hanya ketika 〜» adalah bagian yang sangat mudah berubah. Jika judul atau baris asal ditinggalkan sebagai sumber di kartu, pekerjaan pencocokan berkurang. Cara membuat kartu ringkasan juga bisa dilihat di "Daftar periksa saat membuat kartu ringkasan dengan AI".
+Kartu yang keluar dicocokkan baris demi baris kembali dari sisi jawaban ke catatan. Angka, nama diri, ungkapan negatif, dan kondisi seperti «hanya ketika 〜» adalah bagian yang sangat mudah berubah. Jika judul atau baris asal ditinggalkan sebagai sumber di kartu, pekerjaan pencocokan berkurang. Cara membuat kartu ringkasan juga bisa dilihat di [Daftar periksa saat membuat kartu ringkasan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-summary-checklist/).
 
 ## Jangan salin kesalahan catatan
 
-Catatan ditulis sendiri, jadi bisa tercampur kesalahpahaman atau salah dengar. AI tidak mencurigai isi yang diserahkan, dan kesalahan pun dijadikan kartu dengan kalimat yang rapi. Kartu yang meragukan dipastikan dengan materi atau halaman resmi; jika dasarnya tidak ditemukan, hapus atau pisahkan sebagai «belum diverifikasi». Jika dibiarkan tanpa dipastikan, Anda akan mengulang jawaban yang salah sampai yakin. Dasar berinteraksi dengan AI dirangkum di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Catatan ditulis sendiri, jadi bisa tercampur kesalahpahaman atau salah dengar. AI tidak mencurigai isi yang diserahkan, dan kesalahan pun dijadikan kartu dengan kalimat yang rapi. Kartu yang meragukan dipastikan dengan materi atau halaman resmi; jika dasarnya tidak ditemukan, hapus atau pisahkan sebagai «belum diverifikasi». Jika dibiarkan tanpa dipastikan, Anda akan mengulang jawaban yang salah sampai yakin. Dasar berinteraksi dengan AI dirangkum di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Tinjauan ulang
 

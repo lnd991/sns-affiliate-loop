@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&
 affiliate_advertiser: "Amazon"
 ---
 
-Bireysel işletme sahibi olarak çalışmaya başlıyorsanız, işletme açılışına eşlik eden bildirimleri hazırlamanız gerekir. Sunmadan önce doldurulacak maddeleri, bunların nereye sunulacağını ve kopyanızı nasıl saklayacağınızı kontrol etmek prosedürü ilerletmeyi kolaylaştırır. Evde yan işe başlama yöntemi için Evde Yan İşe Başlama, faturalandırmayı düzenlemek için Serbest Çalışanların Gider Muhasebesi ve Fatura Prosedürleri yazılarına da bakabilirsiniz.
+Bireysel işletme sahibi olarak çalışmaya başlıyorsanız, işletme açılışına eşlik eden bildirimleri hazırlamanız gerekir. Sunmadan önce doldurulacak maddeleri, bunların nereye sunulacağını ve kopyanızı nasıl saklayacağınızı kontrol etmek prosedürü ilerletmeyi kolaylaştırır. Evde yan işe başlama yöntemi için [Evde Yan İşe Başlama](/sns-affiliate-loop/tr/2026/12/09/iteration-118-home-office-side-business/), faturalandırmayı düzenlemek için [Serbest Çalışanların Gider Muhasebesi ve Fatura Prosedürleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/) yazılarına da bakabilirsiniz.
 
 ## Sunmadan önce kontrol edilecek maddeler
 

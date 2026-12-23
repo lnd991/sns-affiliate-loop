@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bertujuan memperoleh kualifikasi, penting untuk memutuskan lebih dulu kualifikasi mana yang menjadi sasaran dan bagaimana mengalokasikan waktu untuk melanjutkan belajar. Sebelum mendaftar, periksa sasaran belajar, ketentuan biaya, dan prosedur pembatalan. Untuk kursus bidang teknik, lihat juga [belajar kursus teknik di rumah](/sns-affiliate-loop/id/2026/12/11/technical-course-learning-habit/); untuk menyusun rencana belajar, rencana belajar kerja dari rumah juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bertujuan memperoleh kualifikasi, penting untuk memutuskan lebih dulu kualifikasi mana yang menjadi sasaran dan bagaimana mengalokasikan waktu untuk melanjutkan belajar. Sebelum mendaftar, periksa sasaran belajar, ketentuan biaya, dan prosedur pembatalan. Untuk kursus bidang teknik, lihat juga [belajar kursus teknik di rumah](/sns-affiliate-loop/id/2026/12/11/technical-course-learning-habit/); untuk menyusun rencana belajar, [rencana belajar kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-140-home-office-learning-plan/) juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum memulai
 

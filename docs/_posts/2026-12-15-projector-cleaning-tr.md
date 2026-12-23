@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=projector%20cleaning&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Projektörde merceğe ve hava girişine toz yapışırsa görüntü bulanıklaşır, gövdede ısı birikmeye eğilimlidir. Öte yandan mercek hassastır; yanlış silinirse çizik oluşur. Üretici açıklamalarında da kullanılacaklar ve kaçınılacaklar modele göre gösterilir. Alışkanlıkla temizlemeden önce kılavuzun adımlarını kontrol edin. Yerleşim ve bağlantı kontrolünü projektör kurulum öncesi kontrol yazısında topladık.
+Projektörde merceğe ve hava girişine toz yapışırsa görüntü bulanıklaşır, gövdede ısı birikmeye eğilimlidir. Öte yandan mercek hassastır; yanlış silinirse çizik oluşur. Üretici açıklamalarında da kullanılacaklar ve kaçınılacaklar modele göre gösterilir. Alışkanlıkla temizlemeden önce kılavuzun adımlarını kontrol edin. Yerleşim ve bağlantı kontrolünü [projektör kurulum öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/projector-checklist/) yazısında topladık.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Projektör temizliği; gücü kesip soğutulur, sonra mercek, filtre ve gövde sırasıyla yapılır">
@@ -48,11 +48,11 @@ Alkol, benzen, tiner, asidik ve alkalik temizleme sıvıları, aşındırıcı i
 
 ## Hava filtresi süpürge, fırça ve elle çalışan hava üfleyici ile
 
-Filtre çıkarılabilen modellerde küçük süpürge, yumuşak fırça ve elle çalışan hava üfleyiciyle iki yüzün tozunu alın (Epson SSS). Suyla yıkama olmaz, deterjan ve çözücü de kullanılamaz. Sprey tipi hava temizleyiciler yanıcı madde içeride kalabilir ya da hassas kısımlara tozu bastırabilir; Epson kullanılmamasını öneriyor. Filtre kendiliğinden çıkmayan modellerde kılavuzun yönergesine uyun. Masa çevresindeki hava temizleyicisinin kullanımı hava temizleyici kurulum öncesi kontrol yazısına da yararlı olur ama filtrede kullanılmaması çizgisine uyun.
+Filtre çıkarılabilen modellerde küçük süpürge, yumuşak fırça ve elle çalışan hava üfleyiciyle iki yüzün tozunu alın (Epson SSS). Suyla yıkama olmaz, deterjan ve çözücü de kullanılamaz. Sprey tipi hava temizleyiciler yanıcı madde içeride kalabilir ya da hassas kısımlara tozu bastırabilir; Epson kullanılmamasını öneriyor. Filtre kendiliğinden çıkmayan modellerde kılavuzun yönergesine uyun. Masa çevresinde hava spreyi kullanımı [hava spreyi kurulum öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/) yazısına da yararlı olur ama filtrede kullanılmaması çizgisine uyun.
 
 ## Gövdeyi ve yerleşim çevresini düzeltin
 
-Gövdeyi yumuşak bezle hafifçe silin. Kir ağırse nötr deterjanı suyla seyreltip beze emdirin, sıkıca sıkıp silin ve kuru bezle bitirin (Sony). Alkol, benzen, tiner ve böcek ilacından kaçının. Kauçuk ve vinil ürünlerle uzun süre temas malzemeyi bozabileceği için saklamada da dikkat edin. Kullanılmadığında mercek kapağını takın (BenQ). Hava girişinin yakınında toplanırsanız tozu almak kolaylaşır. Masa altı tozunu masa altı temizliği ve bakımı sırasıyla düzeltirseniz projektör çevresi de bakımı kolaylaşır.
+Gövdeyi yumuşak bezle hafifçe silin. Kir ağırse nötr deterjanı suyla seyreltip beze emdirin, sıkıca sıkıp silin ve kuru bezle bitirin (Sony). Alkol, benzen, tiner ve böcek ilacından kaçının. Kauçuk ve vinil ürünlerle uzun süre temas malzemeyi bozabileceği için saklamada da dikkat edin. Kullanılmadığında mercek kapağını takın (BenQ). Hava girişinin yakınında toplanırsanız tozu almak kolaylaşır. Masa altı tozunu [masa altı temizliği ve bakımı](/sns-affiliate-loop/tr/2026/12/15/under-desk-cleaning/) sırasıyla düzeltirseniz projektör çevresi de bakımı kolaylaşır.
 
 | Bölüm | Kullanılacak | Kaçınılacak |
 | --- | --- | --- |

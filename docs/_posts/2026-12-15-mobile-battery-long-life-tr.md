@@ -44,7 +44,7 @@ Yaz arabasının içi, doğrudan güneş alan pencere kenarı, yorganın ya da �
 
 ## Şarj «gözlemlenebilir sürede»
 
-Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), lityum iyon bataryanın aşırı şarjla ve iç anormallikle ani ısınıp şişebildiğini bildirerek uyanıkken ürünün durumunun görülebileceği ortamda şarj etmeyi yönlendirir. Anormal ısı hissederseniz hemen kapatıp şarjı durdurun. Kablo ve şarj aletinde donanıma uygun olanı kullanın, sokete kadar takın, tozuna da bakın. Ürün seçiminin kontrol maddeleri taşınabilir pilin kurulum öncesi kontrolü yazısından yararlı olur.
+Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), lityum iyon bataryanın aşırı şarjla ve iç anormallikle ani ısınıp şişebildiğini bildirerek uyanıkken ürünün durumunun görülebileceği ortamda şarj etmeyi yönlendirir. Anormal ısı hissederseniz hemen kapatıp şarjı durdurun. Kablo ve şarj aletinde donanıma uygun olanı kullanın, sokete kadar takın, tozuna da bakın. Ürün seçiminin kontrol maddeleri [taşınabilir pilin kurulum öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/) yazısından yararlı olur.
 
 ## Kullanmadığınızda saklama ve taşıma
 

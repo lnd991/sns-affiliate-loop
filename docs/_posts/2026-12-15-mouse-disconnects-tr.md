@@ -65,9 +65,9 @@ Aynı fareyi başka bir bilgisayara bağlayıp düzelip düzelmediğiyle sorunun
 - Alıcının konumunu ve sinyal girişimini değiştirin
 - Başka bilgisayar ve başka fareyle karşılaştırın, düzelmezse üreticiye sorun
 
-Çevre birim seçimi için evden çalışmada çevre birimleri yazısına, bilgisayarın bakımı için evden çalışma bilgisayarı bakımı yazısına da bakabilirsiniz.
+Çevre birim seçimi için [evden çalışmada çevre birimleri](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) yazısına, bilgisayarın bakımı için [evden çalışma bilgisayarı bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) yazısına da bakabilirsiniz.
 
-İlgili okumalar için, [hoparlör gürültüsü ve vınlama sesi](/sns-affiliate-loop/tr/2026/12/15/speaker-hum-noise/) yazısına da bakabilirsiniz; fare imlecinin kendi kendine hareket etmesi, klavye tuş tekrarı, fare kaydırma atlaması, çift tıklama ve bilgisayar saati sapması konuları bu sürümde Türkçe olarak yer almamaktadır.
+İlgili okumalar için, [hoparlör gürültüsü ve vınlama sesi](/sns-affiliate-loop/tr/2026/12/15/speaker-hum-noise/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 

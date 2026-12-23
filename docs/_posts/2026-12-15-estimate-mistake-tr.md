@@ -72,7 +72,7 @@ Talebin temeli olan teklif belgesinde verginin gösterimi de denetlenir. Uygun f
 
 Düzelttikten sonra eski sürümü silmeden bırakın, gönderim e-postasını, karşı tarafın yanıtını, düzeltilmiş sürümü tarih sırasıyla toplayın. Geçmiş tablosu (tarih, sürüm, değişiklik, karşı tarafın onayı) varsa soruda önceki ve sonraki tutarı hemen yanıtlayabilirsiniz.
 
-Gönderim öncesi kontrolü belirli bir adıma bağlayın. Hesap tablosuyla toplamı çıkarmak, satır başına vergi oranını gözle görmek, adres yazımı ile kayıt numarasını asıl e-postayla karşılaştırmak. Tutarı sesle okumak bile kopyalanma hatasını azaltır. Faturayı yeniden düzenlerken faturanın yeniden düzenlenmesinin istendiğinde yazısından da yararlanın.
+Gönderim öncesi kontrolü belirli bir adıma bağlayın. Hesap tablosuyla toplamı çıkarmak, satır başına vergi oranını gözle görmek, adres yazımı ile kayıt numarasını asıl e-postayla karşılaştırmak. Tutarı sesle okumak bile kopyalanma hatasını azaltır. Faturayı yeniden düzenlerken [faturanın yeniden düzenlenmesinin istendiğinde](/sns-affiliate-loop/tr/2026/12/15/iteration-175-business-reissue-invoice/) yazısından da yararlanın.
 
 Ücretin düşürülmesi veya ödenmeme ile anlaşma kapanmadığında serbest çalışan sorun hattı 110 gibi ücretsiz danışma penceresi kullanılabilir (Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın görevlendirdiği proje).
 
@@ -83,7 +83,7 @@ Gönderim öncesi kontrolü belirli bir adıma bağlayın. Hesap tablosuyla topl
 - Düzeltilmiş sürüme sürüm numarası, düzenleme günü, değişiklik, önceki sürümün geçersizliği cümlesi konur
 - Eski sürümü saklayın, gönderim öncesi kontrol adımıyla yenilenme önlenir
 
-Birlikte okunabilecekler: Makbuzdaki hatayı fark ettiğinizdeki düzeltme biçimi — yeniden yazmadan düzenleyiciden düzeltme istemek
+Birlikte okunabilecekler: [Makbuzdaki hatayı fark ettiğinizdeki düzeltme biçimi — yeniden yazmadan düzenleyiciden düzeltme istemek](/sns-affiliate-loop/tr/2026/12/15/receipt-mistake/)
 
 ## Kaynaklar
 

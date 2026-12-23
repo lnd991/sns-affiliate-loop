@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'IA può creare in poco tempo decine di schede, ma in proporzione si mescolano differenze di grafia ed errori solo plausibili. Nel formato da compilare, poiché si digita da soli la risposta, una differenza di grafia diventa direttamente una risposta errata. Per le basi del formato da compilare consulta Verifica introduttiva delle flashcard da compilare, per le domande di ortografia [Verifica introduttiva delle flashcard per memorizzare l'ortografia](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-spelling-checklist/), per come verificare le risposte dell'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).
+L'IA può creare in poco tempo decine di schede, ma in proporzione si mescolano differenze di grafia ed errori solo plausibili. Nel formato da compilare, poiché si digita da soli la risposta, una differenza di grafia diventa direttamente una risposta errata. Per le basi del formato da compilare consulta [Verifica introduttiva delle flashcard da compilare](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-typing-checklist/), per le domande di ortografia [Verifica introduttiva delle flashcard per memorizzare l'ortografia](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-spelling-checklist/), per come verificare le risposte dell'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).
 
 Le schede generate si usano dopo averle passate una per una nelle seguenti voci, senza memorizzarle così come sono.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengisi daya beberapa perangkat sekaligus, Anda mungkin mempertimbangkan stasiun pengisian daya. Sebelum memilih, penting memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk pengisian daya lewat kabel, lihat juga panduan memeriksa sebelum memakai pengisi daya USB-C; untuk pengisian daya tanpa kabel, lihat juga [panduan memeriksa sebelum memakai pengisian daya nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-charger-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengisi daya beberapa perangkat sekaligus, Anda mungkin mempertimbangkan stasiun pengisian daya. Sebelum memilih, penting memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk pengisian daya lewat kabel, lihat juga [panduan memeriksa sebelum memakai pengisi daya USB-C](/sns-affiliate-loop/id/2026/12/11/usb-charger-checklist/); untuk pengisian daya tanpa kabel, lihat juga [panduan memeriksa sebelum memakai pengisian daya nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-charger-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 
@@ -32,13 +32,13 @@ Sebelum memasang, periksa hal-hal berikut.
 
 Setelah dipasang, periksa apakah perangkat yang diisi daya bisa diletakkan dan apakah pengisian daya dimulai. Jika tempatnya tidak cocok, sesuaikan posisinya. Jika kabel mengganggu, tinjau kembali penataannya.
 
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai stasiun pelumasan switch](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-lube-station-checklist/) dan [meninjau ulang workstation — memeriksa lingkungan kerja secara berkala](/sns-affiliate-loop/id/2026/12/09/iteration-110-home-office-workstation-assessment/).
+
 ## Ringkasan
 
 - Sebelum memasang, periksa perangkat yang diisi daya, tempat meletakkan, cara mengambil daya, penataan kabel, pengisian bersamaan, dan ketentuan harga
 - Setelah memasang, periksa apakah perangkat bisa diletakkan dan pengisian daya dimulai
 - Jika tempatnya tidak cocok, sesuaikan posisinya
-
-Artikel terkait: [Sebelum memasang UPS — periksa perangkat yang tersambung dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/ups-checklist/), [Sebelum memakai alas pendingin laptop — periksa lubang ventilasi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/laptop-cooling-pad-checklist/), [Sebelum memakai stylus pen — periksa perangkat yang kompatibel dan pengisian daya](/sns-affiliate-loop/id/2026/12/11/stylus-pen-checklist/)
 
 ## Referensi
 

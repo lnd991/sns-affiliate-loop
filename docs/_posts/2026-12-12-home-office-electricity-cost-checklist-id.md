@@ -37,16 +37,16 @@ Paket tarif mengubah syarat yang menguntungkan menurut pola hidup. Orang yang ba
 - Untuk perangkat yang tidak dipakai, matikan sekaligus dari stopkontak ekstensinya
 - Gabungkan perangkat pendukung yang mudah lupa dimatikan seperti PC, monitor, speaker, dan printer pada stopkontak yang sama
 - Periksa kapasitas nominal stopkontak ekstensi dan total konsumsi daya perangkat yang tersambung ([Pemeriksaan kapasitas stopkontak ekstensi](/sns-affiliate-loop/id/2026/12/12/desk-power-strip-capacity-checklist/))
-- Jangan memakai stopkontak ekstensi di tempat berdebu atau lembap ([Pemeriksaan keamanan stopkontak ekstensi](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/), penutup stopkontak ekstensi)
+- Jangan memakai stopkontak ekstensi di tempat berdebu atau lembap ([Pemeriksaan keamanan stopkontak ekstensi](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/), [penutup stopkontak ekstensi](/sns-affiliate-loop/id/2026/12/12/power-strip-cover-checklist/))
 
 ## 4. PC dan monitor
 
-- Saat tidak bekerja, gunakan pengaturan sleep, jangan biarkan hanya layar menyala (pengaturan sleep PC)
+- Saat tidak bekerja, gunakan pengaturan sleep, jangan biarkan hanya layar menyala ([pengaturan sleep PC](/sns-affiliate-loop/id/2026/12/12/pc-sleep-settings-checklist/))
 - Turunkan kecerahan monitor sesuai terang ruangan
 - Cabut drive eksternal dan pengisi daya yang tidak dipakai dari stopkontak
 - Laptop: jangan menghalangi pelepasan panas, dan periksa kondisi pengisian sesekali
 
-Jika ingin mengutamakan perlindungan daya untuk PC, lihat juga artikel Sumber daya saat bekerja dari rumah.
+Jika ingin mengutamakan perlindungan daya untuk PC, lihat juga artikel [Sumber daya saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/).
 
 ## 5. Penerangan
 
@@ -60,7 +60,7 @@ Jika ingin mengutamakan perlindungan daya untuk PC, lihat juga artikel Sumber da
 - Bersihkan filter, dan jangan menaruh benda di sekitar unit luar
 - Gunakan kipas angin atau sirkulator bersama, dan sesuaikan berdasarkan perasaan nyaman
 - Untuk pemanas, pertimbangkan bukan hanya seluruh ruangan tetapi juga pemanasan lokal seperti di kaki ([Cara memilih pemanas meja](/sns-affiliate-loop/id/2026/12/12/desk-heater-selection-checklist/))
-- Jangan menahan panas atau dingin sampai kondisi kesehatan memburuk (penanganan panas dan asupan air)
+- Jangan menahan panas atau dingin sampai kondisi kesehatan memburuk ([penanganan panas dan asupan air](/sns-affiliate-loop/id/2026/12/12/home-office-heat-hydration-checklist/))
 
 Konsumsi listrik rumah tangga: proporsi AC, kulkas, dan penerangan menjadi besar tergantung musim. Efek penghematan listrik lebih mudah terlihat jika Anda melihat ketiganya lebih dahulu ([Portal Hemat Energi Badan Sumber Daya Energi Jepang](https://www.enecho.meti.go.jp/category/saving_and_new/saving/)).
 

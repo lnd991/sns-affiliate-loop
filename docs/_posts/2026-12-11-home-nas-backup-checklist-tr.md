@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Ev NAS'ı, yedekleme verilerini aynı ağ üzerinde tutmak için bir hedef olarak değerlendirilir. Kullanmaya başlamadan önce, kaydedilecek verinin kapsamını ve diğer hedeflerle rollerin nasıl ayrılacağını belirlemek, kurtarma yolunu güvenceye almayı kolaylaştırır. Yedeklemenin temelleri için evde çalışma PC yedekleme ve kurtarma sayfasına, bulut tarafındaki depolama için evde çalışma dosya paylaşımı sayfasına da göz atabilirsiniz.
+Ev NAS'ı, yedekleme verilerini aynı ağ üzerinde tutmak için bir hedef olarak değerlendirilir. Kullanmaya başlamadan önce, kaydedilecek verinin kapsamını ve diğer hedeflerle rollerin nasıl ayrılacağını belirlemek, kurtarma yolunu güvenceye almayı kolaylaştırır. Yedeklemenin temelleri için [evde çalışma PC yedekleme ve kurtarma](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) sayfasına, bulut tarafındaki depolama için [evde çalışma dosya paylaşımı](/sns-affiliate-loop/tr/2026/12/11/cloud-storage-sharing-checklist/) sayfasına da göz atabilirsiniz.
 
 ## Satın almadan önce: nelere dikkat edilmeli
 
@@ -36,7 +36,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 - Satın almadan önce kaydedilecek veriyi, hedefler arasındaki rol ayrımını, erişim izinlerini, ilk kurulumu, işletim prosedürünü ve arızaya hazırlığı kontrol edin
 - Yedeklemelerin başarılı olduğunu düzenli olarak kontrol edin ve veri kapsamı değiştikçe ayarları gözden geçirin
-- Verinin tek bir yerde olmaması için başka bir hedefle birlikte kullanmayı düşünün
+- Verinin 1 yerde olmaması için başka bir hedefle birlikte kullanmayı düşünün
 
 ## Kaynaklar
 

@@ -28,7 +28,7 @@ Sipariş vermeden önce aşağıdaki maddeleri kontrol edin.
 | Adet ve teslim tarihi | Adet ihtiyacınız kadar mı ve teslim tarihi kullanmaya başlayacağınız tarihten geriye hesaplandı mı? |
 | Baskıya hazır veri formatı | Matbaanın belirttiği veri formatını ve gönderim yöntemini onayladınız mı? |
 
-Alan adınızı ve iletişim bilgilerinizi sunuş şeklinizi, yan iş web sitesi için alan adı edinme yazısında ele alınan içerikle uyumlu tutmak bilgilerinizin tutarlı kalmasını sağlar.
+Alan adınızı ve iletişim bilgilerinizi sunuş şeklinizi, [yan iş web sitesi için alan adı edinme](/sns-affiliate-loop/tr/2026/12/11/domain-registration-checklist/) yazısında ele alınan içerikle uyumlu tutmak bilgilerinizin tutarlı kalmasını sağlar.
 
 ## Baskıya hazır verilerin kontrolü
 
@@ -36,7 +36,7 @@ Baskıya hazır veri oluştururken aşağıdaki noktaları kontrol edin. Ekranı
 
 ## Prova ve teslim tarihlerinin kontrolü
 
-Prova verisi görüntülendiğinde, baskıdan önce isminiz, iletişim bilgileriniz ve bağlı olduğunuz birimin sunumunu harf harf kontrol edin. Düzeltme gerekirse teslim tarihini etkilemeyecek bir aralıkta matbaaya erken bildirin. Kartvizitler elinize geçtikten sonra basılan bilgileri ve baskı kalitesini kontrol edip kullanmaya öyle başlayın. Kartvizitlere basılan iletişim bilgileri kişisel veri sayılabileceği için saklarken ve imha ederken dikkatli olun. Kişisel veri kavramı için Kişisel Verileri Koruma Komisyonu'nun belgelerine de bakabilirsiniz.
+Prova verisi görüntülendiğinde, baskıdan önce isminiz, iletişim bilgileriniz ve bağlı olduğunuz birimin sunumunu 1'er 1'er kontrol edin. Düzeltme gerekirse teslim tarihini etkilemeyecek bir aralıkta matbaaya erken bildirin. Kartvizitler elinize geçtikten sonra basılan bilgileri ve baskı kalitesini kontrol edip kullanmaya öyle başlayın. Kartvizitlere basılan iletişim bilgileri kişisel veri sayılabileceği için saklarken ve imha ederken dikkatli olun. Kişisel veri kavramı için Kişisel Verileri Koruma Komisyonu'nun belgelerine de bakabilirsiniz.
 
 ## Özet
 
@@ -44,7 +44,7 @@ Prova verisi görüntülendiğinde, baskıdan önce isminiz, iletişim bilgileri
 - Baskıya hazır verilerde harf ve simgelerin yanlış okunmadığını büyüterek kontrol edin ve format için matbaanın kılavuzuna uyun
 - Provada iletişim bilgileri vb. ifadelerin sunumunu harf harf kontrol edin, teslimden sonra basılan bilgileri onaylayın
 
-İlgili yazılar: [Düzelti ve editörlük işi yazımı — iş yazısını düzene koyma noktaları kontrolü](/sns-affiliate-loop/tr/2026/12/11/proofreading-writing-checklist/)
+İlgili yazılar: [Online baskı siparişi adımları — orijinal verilerin hazırlanması ve kontrol edilecek noktalar](/sns-affiliate-loop/tr/2026/12/11/online-printing-checklist/), [Veri girişi dış kaynak sipariş süreci — iş kapsamının ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/data-entry-outsourcing-checklist/)
 
 ## Kaynaklar
 

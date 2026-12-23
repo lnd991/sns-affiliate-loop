@@ -62,7 +62,7 @@ Tekrarlayıcının yönetim ekranında ana cihaza bağlantı durumu, SSID, güve
 
 ## Ana cihaz ve hat tarafı olasılığını elersiniz
 
-Tekrarlayıcının yanında ana cihazın SSID'sine doğrudan bağlanıp aynı siteyi açmayı deneyin. Ana cihaza doğrudan bağlanınca çalışıp yalnızca tekrarlayıcı üzerinden olmuyorsa sorun tekrarlayıcıdadır, ikisinde de olmuyorsa ana cihaz ya da hattadır. Kablolu LAN ile de aynı belirti varsa, tekrarlayıcının ötesi olasıdır. Hat sağlayıcının (NTT Doğu gibi) arıza bilgisini aynı saat diliminde kontrol edin. Uç cihaz «bağlı» görünse de DHCP ile adres alamayıp iletişim kuramayabilir ve kira süresi dolana dek eski adresi kullanmaya devam edebilir (RFC 2131). Ayrıştırmanın bütün resmi Türkçe sürümü bulunmayan Wi-Fi arıza kontrol yazısında, ana cihaz tarafı ise [yönlendiricinin arıza olup olmadığını anlamak](/sns-affiliate-loop/tr/2026/12/15/router-outage-check/) yazısında toplanmış durumda.
+Tekrarlayıcının yanında ana cihazın SSID'sine doğrudan bağlanıp aynı siteyi açmayı deneyin. Ana cihaza doğrudan bağlanınca çalışıp yalnızca tekrarlayıcı üzerinden olmuyorsa sorun tekrarlayıcıdadır, ikisinde de olmuyorsa ana cihaz ya da hattadır. Kablolu LAN ile de aynı belirti varsa, tekrarlayıcının ötesi olasıdır. Hat sağlayıcının (NTT Doğu gibi) arıza bilgisini aynı saat diliminde kontrol edin. Uç cihaz «bağlı» görünse de DHCP ile adres alamayıp iletişim kuramayabilir ve kira süresi dolana dek eski adresi kullanmaya devam edebilir (RFC 2131). Ayrıştırmanın bütün resmi Wi-Fi arıza kontrol yazısında, ana cihaz tarafı ise [yönlendiricinin arıza olup olmadığını anlamak](/sns-affiliate-loop/tr/2026/12/15/router-outage-check/) yazısında toplanmış durumda.
 
 ## Özet
 
@@ -71,7 +71,7 @@ Tekrarlayıcının yanında ana cihazın SSID'sine doğrudan bağlanıp aynı si
 - Ana cihaza doğrudan bağlanma, kablolu bağlantı ve arıza bilgisi sırasıyla dıştaki olasılık elenir
 - Düzelmezse model numarası, aygıt yazılımı sürümü, oluşma saati ve denenen adımları ekleyerek danışılır
 
-Birlikte okunabilecekler: Tekrarlayıcının yerini belirlemek — ana cihazla mesafe, yükseklik ve engelleri sırayla kontrol etmek
+Birlikte okunabilecekler: [Tekrarlayıcının yerini belirlemek — ana cihazla mesafe, yükseklik ve engelleri sırayla kontrol etmek](/sns-affiliate-loop/tr/2026/12/15/repeater-placement/)
 
 ## Kaynaklar
 

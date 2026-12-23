@@ -19,18 +19,18 @@ Dalam pekerjaan dari rumah untuk kerja jarak jauh maupun sampingan, data pekerja
 
 - **Klasifikasi data**: Klasifikasikan jenis dan penggunaan data, seperti data pekerjaan, data pembelajaran, dan data karya.
 - **Penyimpanan dan perapian**: Simpan data di tempat yang tepat dan jaga agar dapat dicari kembali. Seragamkan aturan nama file dan tag.
-- **Cadangan (backup)**: Cadangkan data penting secara berkala untuk melindunginya (lihat juga keamanan jaringan untuk kerja jarak jauh).
+- **Cadangan (backup)**: Cadangkan data penting secara berkala untuk melindunginya (lihat juga [keamanan jaringan untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Manajemen data dalam pekerjaan dari rumah
 
-- **Pencatatan data pekerjaan**: Catat pengetahuan dan hasil yang diperoleh dari pekerjaan, dan akumulasikan sebagai pengetahuan (lihat juga manajemen informasi dan pengetahuan untuk kerja jarak jauh).
+- **Pencatatan data pekerjaan**: Catat pengetahuan dan hasil yang diperoleh dari pekerjaan, dan akumulasikan sebagai pengetahuan (lihat juga [manajemen informasi dan pengetahuan untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Manajemen data klien dan proyek**: Kelola informasi tentang klien dan proyek secara sistematis untuk memastikan kepatuhan hukum dan efisiensi kerja.
-- **Manajemen data keuangan**: Kelola aspek keuangan dari data pekerjaan, serta integrasikan pencatatan biaya (lihat juga pencatatan biaya dan prosedur penagihan untuk freelancer) dan pengelolaan dana (lihat juga pengelolaan pemasukan-pengeluaran dan rencana keuangan untuk kerja sampingan).
+- **Manajemen data keuangan**: Kelola aspek keuangan dari data pekerjaan, serta integrasikan pencatatan biaya (lihat juga [pencatatan biaya dan prosedur penagihan untuk freelancer](/sns-affiliate-loop/id/2026/12/09/iteration-115-home-office-freelance-business/)) dan pengelolaan dana (lihat juga [pengelolaan pemasukan-pengeluaran dan rencana keuangan untuk kerja sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integrasi data dan pekerjaan
 
-- **Data dan rancangan pekerjaan**: Integrasikan manajemen data dengan rancangan pekerjaan (lihat juga produktivitas dan kualitas kerja jarak jauh) untuk memaksimalkan pemanfaatan data.
-- **Lingkungan dan data**: Integrasikan lingkungan kerja dari rumah (lihat juga rancangan menyeluruh lingkungan kerja jarak jauh) dengan manajemen data untuk meningkatkan efisiensi pengoperasian data.
+- **Data dan rancangan pekerjaan**: Integrasikan manajemen data dengan rancangan pekerjaan (lihat juga [produktivitas dan kualitas kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-123-home-office-productivity/)) untuk memaksimalkan pemanfaatan data.
+- **Lingkungan dan data**: Integrasikan lingkungan kerja dari rumah (lihat juga [rancangan menyeluruh lingkungan kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan manajemen data untuk meningkatkan efisiensi pengoperasian data.
 
 ## Ringkasan
 
@@ -40,7 +40,7 @@ Dalam pekerjaan dari rumah untuk kerja jarak jauh maupun sampingan, data pekerja
 - Integrasikan rancangan pekerjaan dengan manajemen data
 - Integrasikan lingkungan, data, dan pekerjaan
 
-Artikel terkait: [Kolaborasi tim jarak jauh — aturan komunikasi, berbagi, dan rapat](/sns-affiliate-loop/id/2026/12/09/iteration-131-home-office-collaboration/)
+Artikel terkait: [Manajemen mutu kerja dari rumah — standar dan pemeriksaan untuk menjaga hasil kerja](/sns-affiliate-loop/id/2026/12/09/iteration-125-home-office-quality/), [Merapikan notifikasi untuk menjaga waktu fokus](/sns-affiliate-loop/id/2026/12/12/focus-notifications/)
 
 ## Referensi
 

@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-speaker-pair-checklist/
 ---
 
-Jika 2 speaker kiri-kanan bisa disimpan di bawah stand monitor, papan atas bisa dipakai untuk dokumen dan barang kecil sehingga meja lebih rapi. Namun diperlukan lebar dan kedalaman untuk 2 unit; salah satunya mudah terbentur kaki stand, atau bass membuat stand dan monitor bergetar bersama. Untuk dasar-dasar stand, lihat pemeriksaan sebelum memakai stand monitor; untuk memilih speaker, pemeriksaan sebelum membeli speaker desktop; jika diletakkan di atas papan, [pemeriksaan sebelum memakai stand monitor untuk meletakkan speaker](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-speaker-checklist/).
+Jika 2 speaker kiri-kanan bisa disimpan di bawah stand monitor, papan atas bisa dipakai untuk dokumen dan barang kecil sehingga meja lebih rapi. Namun diperlukan lebar dan kedalaman untuk 2 unit; salah satunya mudah terbentur kaki stand, atau bass membuat stand dan monitor bergetar bersama. Untuk dasar-dasar stand, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk memilih speaker, [pemeriksaan sebelum membeli speaker desktop](/sns-affiliate-loop/id/2026/12/12/monitor-speaker-selection-checklist/); jika diletakkan di atas papan, [pemeriksaan sebelum memakai stand monitor untuk meletakkan speaker](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-speaker-checklist/).
 
 Sebelum membeli, ukur dimensi luar dan berat 2 speaker, lalu cocokkan dengan tabel spesifikasi stand. Periksa 6 poin berikut berurutan.
 

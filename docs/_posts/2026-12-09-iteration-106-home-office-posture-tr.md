@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Evden çalışırken omuz sertliği veya sırt ağrısı devam ediyorsa, sebep masa ve sandalye yüksekliğinin birleşiminde olabilir. Ekipmanı değiştirmeden önce sandalye yüksekliği, masa yüksekliği, ekran konumu ve bileklerin nasıl dinlendirildiği bu sırayla kontrol edilir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken omuz sertliği veya sırt ağrısı devam ediyorsa, sebep masa ve sandalye yüksekliğinin birleşiminde olabilir. Ekipmanı değiştirmeden önce sandalye yüksekliği, masa yüksekliği, ekran konumu ve bileklerin nasıl dinlendirildiği bu sırayla kontrol edilir.
 
 ## Sandalyeyi ayarlamakla başlayın
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika baru mulai belajar, semangat mungkin tinggi, tetapi ketika pekerjaan dan urusan rumah menumpuk, tangan pun perlahan berhenti. Motivasi bukan sesuatu yang ditutup dengan semangat, melainkan lebih mudah dijaga dengan menyiapkan bentuk yang berkelanjutan seperti tujuan, rasa pencapaian, lingkungan, dan catatan sejak awal. Untuk cara menentukan tujuan, lihat Hal yang perlu diperiksa sebelum menetapkan tujuan belajar; untuk mekanisme catatan dan tenggat, lihat Hal yang perlu diperiksa sebelum membuat sistem agar belajar berlanjut; untuk cara mengarahkan suasana hati, lihat Hal yang perlu diperiksa untuk pola pikir belajar.
+Ketika baru mulai belajar, semangat mungkin tinggi, tetapi ketika pekerjaan dan urusan rumah menumpuk, tangan pun perlahan berhenti. Motivasi bukan sesuatu yang ditutup dengan semangat, melainkan lebih mudah dijaga dengan menyiapkan bentuk yang berkelanjutan seperti tujuan, rasa pencapaian, lingkungan, dan catatan sejak awal. Untuk cara menentukan tujuan, lihat [Hal yang perlu diperiksa sebelum menetapkan tujuan belajar](/sns-affiliate-loop/id/2026/12/12/learning-goal-setting-checklist/); untuk mekanisme catatan dan tenggat, lihat [Hal yang perlu diperiksa sebelum membuat sistem agar belajar berlanjut](/sns-affiliate-loop/id/2026/12/12/learning-accountability-checklist/); untuk cara mengarahkan suasana hati, lihat [Hal yang perlu diperiksa untuk pola pikir belajar](/sns-affiliate-loop/id/2026/12/12/learning-mindset-checklist/).
 
 ## Item pemeriksaan sebelum memulai
 

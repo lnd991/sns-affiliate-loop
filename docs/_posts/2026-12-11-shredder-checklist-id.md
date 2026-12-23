@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menangani dokumen yang sudah tidak diperlukan di rumah, Anda mungkin mempertimbangkan menggunakan mesin penghancur kertas. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dihancurkan dan tempat meletakkannya. Untuk penanganan informasi, lihat juga panduan keamanan informasi untuk kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menangani dokumen yang sudah tidak diperlukan di rumah, Anda mungkin mempertimbangkan menggunakan mesin penghancur kertas. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dihancurkan dan tempat meletakkannya. Untuk penanganan informasi, lihat juga [tindakan keamanan informasi untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/); untuk penataan di atas meja, lihat juga [merapikan meja kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

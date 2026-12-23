@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Mikrofonu masanıza koyacaksanız mikrofon kolu kurulumunu düşünebilirsiniz. Seçmeden önce montaj yerini ve uyumlu mikrofonu kontrol etmek önemlidir. Mikrofonun kendisi için [PC mikrofonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısına; genel ses düzeni için çevrimiçi toplantı ses kontrolüne de bakabilirsiniz.
+Mikrofonu masanıza koyacaksanız mikrofon kolu kurulumunu düşünebilirsiniz. Seçmeden önce montaj yerini ve uyumlu mikrofonu kontrol etmek önemlidir. Mikrofonun kendisi için [PC mikrofonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısına; genel ses düzeni için [çevrimiçi toplantı ses kontrolüne](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

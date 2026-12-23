@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Jika meminta AI «buatkan kartu istilah», kadang yang kembali adalah kartu dengan istilah di sisi depan dan definisi beserta contoh sekaligus di sisi belakang. Informasinya banyak, tetapi saat dibalik tidak jelas apa yang harus dijawab, dan yang tersisa hanya perasaan seolah sudah hafal. Definisi dan contoh perannya berbeda, jadi jika aturan pemisahannya ditentukan sebelum meminta AI membuat, pekerjaan memperbaiki nanti berkurang.
 
-Sebelum mulai, kuasai cara menulis definisi di "Pemeriksaan sebelum memakai flashcard untuk menghafal definisi", dan lihat cara memakai contoh di "Pemeriksaan sebelum memakai flashcard dengan contoh" serta "Pemeriksaan sebelum memakai flashcard dengan non-contoh", maka Anda tahu di mana harus memisahkan. Seperti di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", prinsip tidak langsung menghafal jawaban AI juga penting.
+Sebelum mulai, kuasai cara menulis definisi di [Pemeriksaan sebelum memakai flashcard untuk menghafal definisi](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-definition-checklist/), dan lihat cara memakai contoh di [Pemeriksaan sebelum memakai flashcard dengan contoh](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-example-checklist/) serta [Pemeriksaan sebelum memakai flashcard dengan non-contoh](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-non-example-checklist/), maka Anda tahu di mana harus memisahkan. Seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), prinsip tidak langsung menghafal jawaban AI juga penting.
 
 ## Hal yang dicek
 

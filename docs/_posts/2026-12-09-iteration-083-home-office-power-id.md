@@ -38,7 +38,7 @@ Berikut dirapikan cara memilih sumber daya dan stopkontak untuk PC, monitor, pri
 - **Jika pemutus arus turun**: Cabut semua perangkat penyebab dari stopkontak, atur ulang sekali, lalu sambungkan perangkat satu per satu sambil memeriksa beban.
 - **Bau atau bentuk stopkontak berubah**: Segera cabut perangkat dari stopkontak, lalu minta tukang listrik memeriksanya. Memperbaiki sendiri berbahaya.
 
-Terkait hal ini, lihat juga penjelasan tentang pindah jalur internet fiber dan urusan administrasinya, serta penataan kabel saat kerja dari rumah.
+Terkait hal ini, lihat juga penjelasan tentang [pindah jalur internet fiber dan urusan administrasinya](/sns-affiliate-loop/id/2026/12/09/iteration-082-home-office-line-switch/), serta [penataan kabel saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Ringkasan
 

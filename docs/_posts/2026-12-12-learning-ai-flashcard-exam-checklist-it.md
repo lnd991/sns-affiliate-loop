@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'IA può creare in poco tempo molte domande-risposta e domande a scelta multipla, ma può anche mescolare contenuti fuori dall'ambito dell'esame o risposte corrette solo apparentemente plausibili ma errate. È sicuro usarla con la premessa di verificare una per una le schede, senza fermarsi alla creazione. Per la forma delle domande consulta [Voci da verificare prima di creare flashcard con domande studiate](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-question-checklist/), per l'uso generale degli strumenti di studio IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), per l'organizzazione complessiva della preparazione Voci da verificare prima di iniziare la preparazione all'esame.
+L'IA può creare in poco tempo molte domande-risposta e domande a scelta multipla, ma può anche mescolare contenuti fuori dall'ambito dell'esame o risposte corrette solo apparentemente plausibili ma errate. È sicuro usarla con la premessa di verificare una per una le schede, senza fermarsi alla creazione. Per la forma delle domande consulta [Voci da verificare prima di creare flashcard con domande studiate](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-question-checklist/), per l'uso generale degli strumenti di studio IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), per l'organizzazione complessiva della preparazione [Voci da verificare prima di iniziare la preparazione all'esame](/sns-affiliate-loop/it/2026/12/12/learning-exam-strategy-checklist/).
 
 ## Voci da verificare
 
@@ -50,7 +50,7 @@ L'esame reale mescola richiamo di termini, comprensione, calcolo, giudizio su ca
 
 Dopo averle risolte, si correggono o si gettano le schede su cui si è esitato, quelle interpretabili in più modi, quelle con più risposte corrette, quelle che contraddicono la spiegazione. Le schede duplicate si uniscono, e su quelle sbagliate si lascia una riga «perché si è sbagliato» e si riprova. Se la tabella d'ambito o il materiale viene revisionato, si aggiornano le schede vecchie. Se si decide in anticipo il giorno della correzione, non si accumulano schede solo create.
 
-Come articoli correlati si possono consultare anche Checklist di verifica quando si creano schede di mnemotecnica con l'IA, Checklist di verifica quando si creano schede dagli appunti con l'IA e Checklist di verifica quando si creano esami simulati con l'IA.
+Come articoli correlati si possono consultare anche [Checklist di verifica quando si creano schede di mnemotecnica con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-mnemonic-checklist/), [Checklist di verifica quando si creano schede dagli appunti con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/) e [Checklist di verifica quando si creano esami simulati con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-mock-exam-checklist/).
 
 ## Riepilogo
 

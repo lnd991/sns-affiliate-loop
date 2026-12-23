@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Penawaran harga tidak berakhir saat dikirim; cara berkomunikasi selama pihak lain mempertimbangkannya dan cara mencatat balasannya akan memengaruhi keputusan pesanan atau revisi berikutnya. Sebelum menyusun teks tindak lanjut (komunikasi setelah pengiriman), rapikan dasar subjek dan penerima dengan Pemeriksaan sebelum memakai templat email bisnis agar tidak perlu menulis ulang setiap kali menghubungi. Jika kondisi tampaknya akan berubah, lihat Daftar periksa sebelum merevisi dan mengirim ulang penawaran harga; untuk butir yang dicantumkan dalam penawaran awal, Daftar periksa sebelum memakai templat penawaran harga juga bisa dijadikan rujukan.
+Penawaran harga tidak berakhir saat dikirim; cara berkomunikasi selama pihak lain mempertimbangkannya dan cara mencatat balasannya akan memengaruhi keputusan pesanan atau revisi berikutnya. Sebelum menyusun teks tindak lanjut (komunikasi setelah pengiriman), rapikan dasar subjek dan penerima dengan [Pemeriksaan sebelum memakai templat email bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/) agar tidak perlu menulis ulang setiap kali menghubungi. Jika kondisi tampaknya akan berubah, lihat [Daftar periksa sebelum merevisi dan mengirim ulang penawaran harga](/sns-affiliate-loop/id/2026/12/12/estimate-revision-checklist/); untuk butir yang dicantumkan dalam penawaran awal, [Daftar periksa sebelum memakai templat penawaran harga](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/) juga bisa dijadikan rujukan.
 
 Tindak lanjut bukan penagihan, melainkan komunikasi yang menambahkan bahan agar pihak lain lebih mudah memutuskan. Setelah mengumpulkan tanggal pengiriman, tanggal balasan yang diharapkan, dan penanggung jawab di satu tempat, tentukan waktu dan teks komunikasinya.
 
@@ -38,7 +38,7 @@ Untuk catatan jawaban, jangan cukup hanya membaca email atau obrolan; tuliskan t
 
 Setelah mengirim tindak lanjut, buka dan pastikan apakah membalas di utas yang sama dan apakah penawaran yang dilampirkan adalah versi terbaru. Jika balasan datang, baca isinya, dan jika ada perubahan nominal atau tenggat, putuskan apakah akan membuat versi revisi. Jika tenggat lewat tanpa balasan, jangan mendiamkannya; beri tahu pihak lain apakah akan diterbitkan ulang atau proyek ditutup sementara. Simpan versi dan tanggal yang akhirnya disetujui dalam salinan, dan cocokkan dengan nominal di kontrak atau surat pesanan agar tidak terjadi selisih saat penagihan nanti.
 
-Sebagai artikel terkait, Daftar periksa cara membuat penawaran harga dan Daftar periksa sebelum menyampaikan pemberitahuan pembukaan usaha juga dapat diperiksa.
+Sebagai artikel terkait, Daftar periksa cara membuat penawaran harga dan [Daftar periksa sebelum menyampaikan pemberitahuan pembukaan usaha](/sns-affiliate-loop/id/2026/12/12/opening-notification-checklist/) juga dapat diperiksa.
 
 ## Ringkasan
 

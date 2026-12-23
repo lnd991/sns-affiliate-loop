@@ -88,7 +88,7 @@ In linea di principio non e possibile il riscatto anticipato, ma se si soddisfan
 ## Riepilogo
 
 - Per ricevere a 60 anni occorrono 10 anni di periodo complessivo di iscrizione
-- Sotto i 10 anni si slitta a 61、E5 anni
+- Sotto i 10 anni si slitta a da 61 a 65 anni
 - Si pue scegliere tra rendita, somma unica o combinazione, e fare richiesta entro i 75 anni
 - Prestazione per invalidite, somma per decesso e somma di recesso hanno requisiti diversi
 - Per le imposte al momento del ricevimento consultare anche un commercialista

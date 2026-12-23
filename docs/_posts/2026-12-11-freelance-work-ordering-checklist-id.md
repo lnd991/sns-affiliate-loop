@@ -17,7 +17,7 @@ Saat memesan pembuatan situs web, desain, penulisan, produksi video, dan sebagai
 
 ## Memeriksa prasyarat pemesanan
 
-Pertama, perjelas tujuan dan hasil kerja dari pekerjaan yang akan dipesan. Untuk pembuatan dan perbaikan halaman web, lihat juga [Hal yang perlu diperiksa sebelum membuat HP untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-141-home-office-hp/), dan untuk perencanaan konten yang disebarkan, silakan lihat juga panduan pemasaran konten. Cara kerja bagi pihak yang menerima pekerjaan sebagai pekerjaan sampingan dibahas di panduan memulai pekerjaan sampingan.
+Pertama, perjelas tujuan dan hasil kerja dari pekerjaan yang akan dipesan. Untuk pembuatan dan perbaikan halaman web, lihat juga [Hal yang perlu diperiksa sebelum membuat HP untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-141-home-office-hp/), dan untuk perencanaan konten yang disebarkan, silakan lihat juga panduan [pemasaran konten](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/). Cara kerja bagi pihak yang menerima pekerjaan sebagai pekerjaan sampingan dibahas di panduan [memulai pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Hal yang dirapikan sebelum memesan
 
@@ -38,7 +38,7 @@ Dalam teks permintaan, tuliskan secara ringkas tujuan, hasil kerja, persyaratan,
 
 ## Pemeriksaan selama pengerjaan
 
-Setelah produksi dimulai, periksa hasil kerja di setiap tahap penting, dan sampaikan perlu tidaknya revisi dalam batas waktu. Jika muncul pekerjaan tambahan, minta setelah memeriksa dampaknya terhadap biaya dan tenggat. Untuk penyusunan transaksi dan pencatatan, silakan lihat juga panduan pencatatan biaya dan prosedur penagihan freelancer.
+Setelah produksi dimulai, periksa hasil kerja di setiap tahap penting, dan sampaikan perlu tidaknya revisi dalam batas waktu. Jika muncul pekerjaan tambahan, minta setelah memeriksa dampaknya terhadap biaya dan tenggat. Untuk penyusunan transaksi dan pencatatan, silakan lihat juga panduan [pencatatan biaya dan prosedur penagihan freelancer](/sns-affiliate-loop/id/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Ringkasan
 
@@ -46,7 +46,9 @@ Setelah produksi dimulai, periksa hasil kerja di setiap tahap penting, dan sampa
 - Tuliskan ketentuan secara ringkas dalam teks permintaan, dan periksa apakah ada perbedaan antara tampilan dan ketentuan sebenarnya
 - Selama pengerjaan, periksa di setiap tahap penting, dan untuk pekerjaan tambahan, minta setelah memeriksa dampaknya terhadap biaya dan tenggat
 
-Artikel terkait: [Panduan Pensiun Nasional untuk Pekerja Lepas dan Pekerjaan Sampingan: Prosedur Nomor 1, Pembebasan, Pembayaran di Muka, dan Pemeriksaan di Nenkin Net](/sns-affiliate-loop/2026/12/12/freelance-national-pension-checklist/), [Panduan Pensiun Nasional untuk Pekerja Lepas dan Pekerjaan Sampingan: Prosedur Nomor 1, Pembebasan, Pembayaran di Muka, dan Pemeriksaan di Nenkin Net](/sns-affiliate-loop/id/2026/12/12/freelance-national-pension-checklist/)
+Bacaan terkait: [Memberi kabar saat tenggat tampaknya akan terlambat — menyampaikan lebih awal dan menyiapkan pilihan](/sns-affiliate-loop/2026/12/15/iteration-176-business-delay-contact/), [Penulisan saat menagih pajak konsumsi — pembedaan per tarif pajak dan cara merapikan pembulatan](/sns-affiliate-loop/2026/12/15/iteration-174-business-consumption-tax-billing/), [Cara menyampaikan saat menolak pekerjaan — tulis berurutan: kesimpulan, alasan, alternatif, lalu ucapan terima kasih](/sns-affiliate-loop/2026/12/15/iteration-170-business-decline-work/)
+
+Artikel terkait: [Panduan Pensiun Nasional untuk Pekerja Lepas dan Pekerjaan Sampingan: Prosedur Nomor 1, Pembebasan, Pembayaran di Muka, dan Pemeriksaan di Nenkin Net](/sns-affiliate-loop/id/2026/12/12/freelance-national-pension-checklist/)
 
 ## Referensi
 

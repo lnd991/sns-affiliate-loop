@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Yazı araçlarını masanızda bir arada tutmak istiyorsanız kalem tutucu düşünebilirsiniz. Seçmeden önce ne tutacağını ve nereye yerleştireceğinizi kontrol edin. Masanızı düzenlemek için evden çalışma masa düzeni makalesine, belgeleri saklamak için dosya standı satın almadan önceki kontrollere bakabilirsiniz.
+Yazı araçlarını masanızda bir arada tutmak istiyorsanız kalem tutucu düşünebilirsiniz. Seçmeden önce ne tutacağını ve nereye yerleştireceğinizi kontrol edin. Masanızı düzenlemek için [evden çalışma masa düzeni makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/), belgeleri saklamak için [dosya standı satın almadan önceki kontrollere](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

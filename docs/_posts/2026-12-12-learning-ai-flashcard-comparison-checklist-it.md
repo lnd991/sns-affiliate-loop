@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Se si chiede all'IA «trasforma in scheda la differenza tra A e B», escono subito confronti plausibili. Tuttavia, se i punti di vista sono mescolati, se si allineano solo lunghe differenze, o se si aggiungono differenze non presenti nel materiale originale, si memorizza in forma sbagliata. Prima fissa le basi degli assi di confronto in Verifica introduttiva delle flashcard per imparare confrontando, il modo di allineare righe e colonne in Verifiche sulle flashcard in formato tabella e l'ordine per verificare le risposte dell'IA in Verifiche prima di usare un assistente di studio IA: così non memorizzi le schede ottenute così come sono.
+Se si chiede all'IA «trasforma in scheda la differenza tra A e B», escono subito confronti plausibili. Tuttavia, se i punti di vista sono mescolati, se si allineano solo lunghe differenze, o se si aggiungono differenze non presenti nel materiale originale, si memorizza in forma sbagliata. Prima fissa le basi degli assi di confronto in [Verifica introduttiva delle flashcard per imparare confrontando](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-comparison-checklist/), il modo di allineare righe e colonne in [Verifiche sulle flashcard in formato tabella](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-table-checklist/) e l'ordine per verificare le risposte dell'IA in [Verifiche prima di usare un assistente di studio IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/): così non memorizzi le schede ottenute così come sono.
 
 ## Voci da verificare prima della creazione
 
@@ -46,7 +46,7 @@ Le differenze scritte dall'IA si confrontano sempre con il materiale originale. 
 
 Finito, si guarda solo la tabella e si dice ad alta voce, provando a esprimere con parole proprie le differenze e i punti in comune dei due. Quando esce la spiegazione di uno solo, quando le differenze sono due o più, quando non si riescono a dire i punti in comune, si dividono le schede o si restringe di nuovo il punto di vista. Si controllano anche i duplicati della stessa combinazione o le schede rimaste con informazioni vecchie, e si decide il giorno della prossima revisione.
 
-Come articoli correlati si possono consultare anche Voci da verificare quando si creano schede per il registro degli errori con l'IA, Voci da verificare quando si creano schede a scelta multipla con l'IA e Voci da verificare quando si creano schede inverse (dal retro al fronte) con l'IA.
+Come articoli correlati si possono consultare anche [Voci da verificare quando si creano schede per il registro degli errori con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-error-log-checklist/), [Voci da verificare quando si creano schede a scelta multipla con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-mcq-checklist/) e [Voci da verificare quando si creano schede inverse (dal retro al fronte) con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-reverse-checklist/).
 
 ## Riepilogo
 

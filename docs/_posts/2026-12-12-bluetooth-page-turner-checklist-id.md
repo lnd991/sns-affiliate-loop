@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%9A%E3%83%BC%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membaca e-book di tablet, bila Anda bisa membalik halaman dengan tombol di tangan tanpa mengetuk layar setiap kali, Anda dapat terus membaca tanpa mengubah posisi. Namun, pembalik halaman tidak selalu berfungsi di aplikasi yang ingin Anda pakai hanya karena perangkat itu bisa terhubung lewat Bluetooth. Untuk cara koneksi, lihat juga [pemeriksaan sebelum memilih adaptor Bluetooth](/sns-affiliate-loop/id/2026/12/12/bluetooth-adapter-selection-checklist/); untuk kebiasaan membaca, lihat memilih aplikasi kartu kilat; dan untuk cara membaca teks panjang, lihat hal yang perlu diperiksa sebelum mulai belajar pemahaman bacaan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membaca e-book di tablet, bila Anda bisa membalik halaman dengan tombol di tangan tanpa mengetuk layar setiap kali, Anda dapat terus membaca tanpa mengubah posisi. Namun, pembalik halaman tidak selalu berfungsi di aplikasi yang ingin Anda pakai hanya karena perangkat itu bisa terhubung lewat Bluetooth. Untuk cara koneksi, lihat juga [pemeriksaan sebelum memilih adaptor Bluetooth](/sns-affiliate-loop/id/2026/12/12/bluetooth-adapter-selection-checklist/); untuk kebiasaan membaca, lihat [memilih aplikasi kartu kilat](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); dan untuk cara membaca teks panjang, lihat [hal yang perlu diperiksa sebelum mulai belajar pemahaman bacaan](/sns-affiliate-loop/id/2026/12/12/learning-reading-comprehension-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang perlu diperiksa sebelum dipakai
 

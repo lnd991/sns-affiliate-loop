@@ -38,7 +38,7 @@ Monitör kolunu taktıysanız ama ekran çok yüksek, çok yakın ya da kolu oyn
 
 ## Önce oturma konumunu belirleyin
 
-Sandalyeye derin oturun, ayak tabanlarını yere bastırın ve dirsekleriniz neredeyse dik açı olacak yüksekliğe klavyeyi koyun. Burası belirlenmezse monitörün yüksekliğini ayarlasanız da sonradan duruş bozulur ve aynı ayarları yeniden yapmak zorunda kalırsınız. Oturma biçiminin mantığını evden çalışma duruşu yazısında da düzenledik. Oturma konumunu belirledikten sonra bu duruşla ekrana bakarak göz hizanızı ölçmek çıkış noktasıdır.
+Sandalyeye derin oturun, ayak tabanlarını yere bastırın ve dirsekleriniz neredeyse dik açı olacak yüksekliğe klavyeyi koyun. Burası belirlenmezse monitörün yüksekliğini ayarlasanız da sonradan duruş bozulur ve aynı ayarları yeniden yapmak zorunda kalırsınız. Oturma biçiminin mantığını [evden çalışma duruşu](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazısında da düzenledik. Oturma konumunu belirledikten sonra bu duruşla ekrana bakarak göz hizanızı ölçmek çıkış noktasıdır.
 
 ## Ekranın üst kenarını göz hizasına getirin
 
@@ -54,7 +54,7 @@ Kolu oynatarak duvara, rafa, yazıcıya çarpıp çarpmadığına bakın. Ekran�
 
 ## Kabloları ve sabitleme noktasını gözden geçirin
 
-Kol oynatıldığında kablolar düşündüğünüzden daha çok gerilir. Kolun içindeki kablo kanalını kullanın, kolu en geniş biçimde hareket ettirdiğiniz aralıkta gevşek fazlalık bırakıp sonra toplayın. Kablo düzenleme yazısındaki gibi etiketlerseniz sonradan değiştirirken tereddüt etmezsiniz. En son kelepçe kısmını kontrol edin. Vidayı sıkmanıza rağmen oynuyorsa masa üstünün kalınlığı, dayanımı ve sıkma konumunu gözden geçirin. Fazla sıkmak masa üstünü çökertebilir; bu yüzden birlikte verilen pedleri ve destek plakalarını kılavuza uygun kullanın, aşırı sıkma yapmayın.
+Kol oynatıldığında kablolar düşündüğünüzden daha çok gerilir. Kolun içindeki kablo kanalını kullanın, kolu en geniş biçimde hareket ettirdiğiniz aralıkta gevşek fazlalık bırakıp sonra toplayın. [Kablo düzenleme](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) yazısındaki gibi etiketlerseniz sonradan değiştirirken tereddüt etmezsiniz. En son kelepçe kısmını kontrol edin. Vidayı sıkmanıza rağmen oynuyorsa masa üstünün kalınlığı, dayanımı ve sıkma konumunu gözden geçirin. Fazla sıkmak masa üstünü çökertebilir; bu yüzden birlikte verilen pedleri ve destek plakalarını kılavuza uygun kullanın, aşırı sıkma yapmayın.
 
 ## Gözden geçirme kontrol listesi
 
@@ -66,7 +66,7 @@ Kol oynatıldığında kablolar düşündüğünüzden daha çok gerilir. Kolun 
 | Ekran sallanıyor | Sabitleme noktası | Kelepçenin gevşekliğini ve masa üstünün durumunu kontrol edin |
 | Kablo geriliyor | Kablolama | Hareket aralığı için fazlalık bırakıp yeniden sabitleyin |
 
-Kol başına taşıma kapasitesi ve desteklenen boyutlar ürüne göre değiştiği için bu yazıda sayı vermiyoruz. Kullandığınız ürünün kılavuzuna bakın. Kol seçiminin kendisi için monitör kolu yazısı da yararlı olur.
+Kol başına taşıma kapasitesi ve desteklenen boyutlar ürüne göre değiştiği için bu yazıda sayı vermiyoruz. Kullandığınız ürünün kılavuzuna bakın. Kol seçiminin kendisi için [monitör kolu](/sns-affiliate-loop/tr/2026/12/09/iteration-086-home-office-monitor-arm/) yazısı da yararlı olur.
 
 ## Özet
 

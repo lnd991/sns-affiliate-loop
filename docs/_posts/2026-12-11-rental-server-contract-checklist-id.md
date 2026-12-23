@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membuka situs web sampingan, bersama dengan pengadaan domain, periksa juga ketentuan kontrak server sewa yang menjadi tempat pemasangannya. Untuk hal yang perlu diperiksa pada situs web itu sendiri, lihat juga hal yang perlu diperiksa sebelum membuka situs web sampingan; untuk langkah pengadaan domain, lihat juga pengadaan domain untuk situs web sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membuka situs web sampingan, bersama dengan pengadaan domain, periksa juga ketentuan kontrak server sewa yang menjadi tempat pemasangannya. Untuk hal yang perlu diperiksa pada situs web itu sendiri, lihat juga [hal yang perlu diperiksa sebelum membuka situs web sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-080-home-office-website-checklist/); untuk langkah pengadaan domain, lihat juga [pengadaan domain untuk situs web sampingan](/sns-affiliate-loop/id/2026/12/11/domain-registration-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum kontrak
 
@@ -31,6 +31,8 @@ Sebelum mendaftar, periksa hal-hal berikut pada keterangan penyedia.
 ## Pemeriksaan setelah publikasi
 
 Setelah kontrak selesai, periksa bahwa situs web tampil dan dapat diakses melalui domain sendiri. Jika memasang formulir kontak atau alamat surel, coba kirim dan terima secara langsung. Catat tenggat perpanjangan agar tidak terlupa.
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [prosedur penggunaan faks internet — item yang diperiksa sebelum mengirim dan menerima](/sns-affiliate-loop/id/2026/12/11/internet-fax-usage-checklist/) dan [menyiapkan cara pemulihan autentikasi dua langkah — langkah bersiap menghadapi kehilangan ponsel atau ganti perangkat](/sns-affiliate-loop/2026/12/12/two-factor-recovery/).
 
 ## Ringkasan
 

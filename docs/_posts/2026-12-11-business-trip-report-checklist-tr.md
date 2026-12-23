@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-İş seyahatinden döndükten sonra, nereye, hangi tarihlerde ve ne kadar harcayarak gittiğinizi açıklayabilmek için rotanızı elinizdeki giderlerle birlikte sıralayın. Seyahat kaydı ile harcama kaydı aynı sırayla takip edilebildiğinde rapor, okuyucunun kontrol etmesi için daha kolay olur. Seyahat maliyetlerini toplamak için Gider Tablosu Kullanmadan Önce Kontrol, fişleri düzenlemek için Fiş Dosyası Kullanmadan Önce Kontrol yazılarına da bakabilirsiniz.
+İş seyahatinden döndükten sonra, nereye, hangi tarihlerde ve ne kadar harcayarak gittiğinizi açıklayabilmek için rotanızı elinizdeki giderlerle birlikte sıralayın. Seyahat kaydı ile harcama kaydı aynı sırayla takip edilebildiğinde rapor, okuyucunun kontrol etmesi için daha kolay olur. Seyahat maliyetlerini toplamak için [Gider Tablosu Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/expense-sheet-checklist/), fişleri düzenlemek için [Fiş Dosyası Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/receipt-file-checklist/) yazılarına da bakabilirsiniz.
 
 ## Yazmadan önce kontrol edilecekler
 
@@ -37,6 +37,8 @@ Rapor yazıldıktan sonra rotanın her gününü baştan gözden geçirin ve o g
 - Yazmadan önce kapsamı, rotayı, giderleri, fişleri, sunulacak kişiyi ve maliyet koşullarını rotayla karşılaştırın
 - Sunmadan önce her günün seyahati ile harcamasının karşılık gelip gelmediğini ve fişsiz tutarların açıklamasını yeniden okuyun
 - Göndermeden önce sunulacak kişinin formatını ve onay sırasını doğrulayın
+
+İlgili yazı: [Teklif uyuşmadığında yeniden öneri — indirimden önce koşulları yeniden hizalama](/sns-affiliate-loop/tr/2026/12/15/iteration-169-business-quote-mismatch/)
 
 ## Kaynaklar
 

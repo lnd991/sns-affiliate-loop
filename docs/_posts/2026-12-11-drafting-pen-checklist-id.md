@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Karena pena gambar teknik adalah alat untuk menarik satu jenis garis, tuliskan terlebih dahulu ketebalan apa saja yang diperlukan, dari garis tipis hingga garis tebal. Banyak pena yang dapat diisi ulang tinta untuk dipakai lama, jadi dengan memastikan jenis dan langkah pengisiannya, Anda tidak perlu panik meskipun garis sempat pudar di tengah jalan. Untuk dasar menarik garis lurus, bacalah dasar menggambar teknik adalah penggaris; saat menarik garis sejajar, bacalah juga garis sejajar adalah segitiga penggaris agar lebih mudah memilih ketebalan. Artikel ini berisi iklan afiliasi (tautan produk).
+Karena pena gambar teknik adalah alat untuk menarik satu jenis garis, tuliskan terlebih dahulu ketebalan apa saja yang diperlukan, dari garis tipis hingga garis tebal. Banyak pena yang dapat diisi ulang tinta untuk dipakai lama, jadi dengan memastikan jenis dan langkah pengisiannya, Anda tidak perlu panik meskipun garis sempat pudar di tengah jalan. Untuk dasar menarik garis lurus, bacalah [dasar menggambar teknik adalah penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/); saat menarik garis sejajar, bacalah juga [garis sejajar adalah segitiga penggaris](/sns-affiliate-loop/id/2026/12/11/triangle-ruler-checklist/) agar lebih mudah memilih ketebalan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

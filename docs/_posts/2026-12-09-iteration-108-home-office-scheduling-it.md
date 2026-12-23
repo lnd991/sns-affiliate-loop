@@ -38,7 +38,7 @@ Tra i metodi per scandire il tempo ci sono, ad esempio, lavorare 25 minuti e rip
 - Attenuare i rumori intorno con auricolari o cuffie con microfono
 - Quando arriva un'interruzione, annotarla intanto su un foglio e gestirla a un punto di pausa
 
-Per l'ordine della scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per come prendere le pause [l'articolo sullo stretching](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/).
+Per l'ordine della scrivania consulta anche [l'articolo sull'organizzazione della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/), e per come prendere le pause [l'articolo sullo stretching](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Annotare e rivedere
 
@@ -51,7 +51,7 @@ Per una settimana, annotare in modo semplice il contenuto e il tempo del lavoro.
 - Ridurre le interruzioni con notifiche, scrivania e condivisione con i familiari
 - Annotare per una settimana e rivedere l'organizzazione a partire dalla differenza tra previsto e svolto
 
-Articoli simili: [Abitudini di lavoro da casa — routine per iniziare e terminare la giornata](/sns-affiliate-loop/it/2026/12/09/iteration-104-home-office-productivity/)
+Articoli simili: [Abitudini di lavoro da casa — routine per iniziare e terminare la giornata](/sns-affiliate-loop/it/2026/12/09/iteration-104-home-office-productivity/), [Manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-100-home-office-pc-maintenance/)
 
 ## Fonti
 

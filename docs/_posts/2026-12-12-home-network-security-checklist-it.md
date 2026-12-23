@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel lavoro da casa la rete domestica diventa il canale di comunicazione per il lavoro. Se prima di sostituire il router o di ricevere un nuovo dispositivo dal provider si decide come gestire la configurazione di sicurezza, si riducono le operazioni successive all'installazione. Nella fase di scelta del dispositivo consulta la checklist preliminare alla sostituzione del router, per la collocazione la verifica del luogo di installazione del router Wi-Fi e per la gestione delle password la verifica preliminare all'introduzione di un'app per la gestione delle password.
+Nel lavoro da casa la rete domestica diventa il canale di comunicazione per il lavoro. Se prima di sostituire il router o di ricevere un nuovo dispositivo dal provider si decide come gestire la configurazione di sicurezza, si riducono le operazioni successive all'installazione. Nella fase di scelta del dispositivo consulta la [checklist preliminare alla sostituzione del router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/), per la collocazione la [verifica del luogo di installazione del router Wi-Fi](/sns-affiliate-loop/it/2026/12/12/home-wifi-router-placement-checklist/) e per la gestione delle password la [verifica preliminare all'introduzione di un'app per la gestione delle password](/sns-affiliate-loop/it/2026/12/12/password-manager-checklist/).
 
 In questo articolo separiamo «cosa decidere prima» dell'acquisto o del contratto e «cosa verificare dopo» l'installazione. I nomi delle schermate cambiano da modello a modello: adatta i nomi dei singoli elementi a quanto mostrato nella pagina di amministrazione reale.
 

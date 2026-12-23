@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Bir müşteriyle görüşmek veya işe odaklanmak için kiralık ofis ya da toplantı odası kullanabilirsiniz. Başvurmadan önce amacı ve kullanım koşullarını kontrol etmek, gün içinde sorun yaşanmasını önlemeye yardımcı olur. Müşteriyle yazışma sürecini ilerletmek için «Evden çalışmada müşteriyle iletişim», kayıtları düzenlemek için «Serbest çalışan gider muhasebesi ve fatura düzenleme prosedürleri» yazılarına da bakabilirsiniz.
+Bir müşteriyle görüşmek veya işe odaklanmak için kiralık ofis ya da toplantı odası kullanabilirsiniz. Başvurmadan önce amacı ve kullanım koşullarını kontrol etmek, gün içinde sorun yaşanmasını önlemeye yardımcı olur. Müşteriyle yazışma sürecini ilerletmek için [Evden çalışmada müşteriyle iletişim](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/), kayıtları düzenlemek için [Serbest çalışan gider muhasebesi ve fatura düzenleme prosedürleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Mekânı kullanmayı bitirdiğinizde olanakların durumunu ve kullanılan saatle
 - Mekânı kullanmadan önce amacı, konumu, olanakları, kullanılabilir saatleri, fiyat koşullarını ve adres kullanımını kontrol edin
 - Sağlayıcının adres kullanımına ilişkin koşullarını doğrulayın ve izin verilen kapsamın ötesinde yönlendirme yapmayın
 - Kullandıktan sonra olanakları ve kullanılan saatleri kontrol edin ve kayıt tutun
-
-İlgili yazılar: Sanal ofisi kullanmadan önce kontrol — adres kullanımı ve posta yönlendirmesinin kontrolü, [Rezervasyon öncesi kiralık mekân — küçük bir buluşma için mekân seçimi](/sns-affiliate-loop/tr/2026/12/11/rental-space-checklist/), [İnternet faksı kullanım adımları — gönderme ve almadan önce kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/internet-fax-usage-checklist/)
 
 ## Kaynaklar
 

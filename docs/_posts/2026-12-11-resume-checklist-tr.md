@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Başvuru belgelerini hazırlarken özgeçmişte bir madde eksik kalırsa, bunu teslimden sonra fark edersiniz. Yazılacak maddelere ve fotoğrafın nasıl kullanılacağına önceden karar vermek, yeniden yazma işini azaltır. İş geçmişini ayrıntılı yazdığınız belge için iş geçmişi belgesi hazırlama öncesi kontrol listesine, başvuru belgelerinin saklanması için şeffaf dosya hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Başvuru belgelerini hazırlarken özgeçmişte bir madde eksik kalırsa, bunu teslimden sonra fark edersiniz. Yazılacak maddelere ve fotoğrafın nasıl kullanılacağına önceden karar vermek, yeniden yazma işini azaltır. İş geçmişini ayrıntılı yazdığınız belge için [iş geçmişi belgesi hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/work-history-checklist/), başvuru belgelerinin saklanması için [şeffaf dosya hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/) de bakabilirsiniz.
 
 ## Yazmadan önce kontrol edilecekler
 

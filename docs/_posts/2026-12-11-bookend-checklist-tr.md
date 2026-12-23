@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kitaplığınızda veya masanızda kitapları yeniden düzenlediğinizde kitap desteği kullanmayı düşünebilirsiniz. Bir takım seçmeden önce kitapların boyutunu ve nerede duracaklarını kontrol edin.
+Kitaplığınızda veya masanızda kitapları yeniden düzenlediğinizde kitap desteği kullanmayı düşünebilirsiniz. Bir takım seçmeden önce kitapların boyutunu ve nerede duracaklarını kontrol edin. Ayrıca [kitap standı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) ve [dosya tutucu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -31,6 +31,8 @@ Satın almadan önce aşağıdaki maddeleri kontrol edin.
 ## Kurulum sonrası
 
 Kitapları bunlara yasladıktan sonra hiçbirinin eğilmediğini kontrol edin. Bir kitap eğiliyorsa kitapların düzenini ve kitap desteklerinin durduğu yeri gözden geçirin.
+
+İlgili yazılar: [Kitap rafı satın almadan önce — koyulacak kitaplar ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/), [Masa için çöp kutusu satın almadan önce — boyut ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-trash-bin-checklist/), [Masa kitap desteği satın almadan önce — kitap miktarına ve yerleşime göre seçim](/sns-affiliate-loop/tr/2026/12/12/desk-bookend-checklist/)
 
 ## Özet
 

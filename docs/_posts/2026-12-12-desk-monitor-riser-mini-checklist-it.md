@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il mini rialzo per monitor è un rialzo di piccole dimensioni, usato quando si vuole alzare lo schermo solo un po' o mettere tastiera e oggetti sotto lo schermo. Con una scrivania di profondità ridotta, può capitare che la base del rialzo sporga o che i piedini del monitor non ci stiano del tutto. Misurando prima dell'acquisto le dimensioni di monitor e scrivania e il peso degli oggetti da appoggiare, si riducono gli errori del tipo «dopo la consegna non c'è posto». Il criterio di base per alzare lo schermo è nei controlli prima di introdurre un supporto per monitor, mentre per le differenze tra materiali si possono consultare anche i controlli prima di introdurre un rialzo in legno per monitor e i controlli prima di introdurre un rialzo per monitor impilabile. 
+Il mini rialzo per monitor è un rialzo di piccole dimensioni, usato quando si vuole alzare lo schermo solo un po' o mettere tastiera e oggetti sotto lo schermo. Con una scrivania di profondità ridotta, può capitare che la base del rialzo sporga o che i piedini del monitor non ci stiano del tutto. Misurando prima dell'acquisto le dimensioni di monitor e scrivania e il peso degli oggetti da appoggiare, si riducono gli errori del tipo «dopo la consegna non c'è posto». Il criterio di base per alzare lo schermo è nei [controlli prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), mentre per le differenze tra materiali si possono consultare anche i [controlli prima di introdurre un rialzo in legno per monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/) e i [controlli prima di introdurre un rialzo per monitor impilabile](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-stackable-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -35,7 +35,7 @@ Per le dimensioni si confrontano non solo la larghezza dei piedini del monitor, 
 
 Alla consegna, per prima cosa si mette a vuoto sulla scrivania e si preme avanti, indietro, a destra e a sinistra per verificare che non oscilli. Poi si appoggia il monitor e si controlla che l'antiscivolo superiore e inferiore faccia presa e che lo schermo non si inclini. Se l'altezza non è adatta, è più stabile regolare prima la sedia o l'angolo del monitor che aggiungere qualcosa sotto il rialzo. Nei modelli in cui i cavi passano sotto il rialzo, si verifica anche che non siano schiacciati.
 
-Come articoli correlati si possono consultare anche il controllo prima dell'introduzione di un rialzo per monitor trasportabile, [il controllo prima dell'introduzione di una lente d'ingrandimento per monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-magnifier-checklist/) e [il controllo prima dell'introduzione di una document camera (fotocamera per documenti)](/sns-affiliate-loop/it/2026/12/12/desk-document-camera-checklist/).
+Come articoli correlati si possono consultare anche [il controllo prima dell'introduzione di un rialzo per monitor trasportabile](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-portable-checklist/), [il controllo prima dell'introduzione di una lente d'ingrandimento per monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-magnifier-checklist/) e [il controllo prima dell'introduzione di una document camera (fotocamera per documenti)](/sns-affiliate-loop/it/2026/12/12/desk-document-camera-checklist/).
 
 ## Sommario
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Ujian simulasi baru menjadi latihan jika dikerjakan dalam kondisi mendekati ujian sebenarnya. AI bisa menyiapkan soal dalam waktu singkat, tetapi jika cakupannya tidak disampaikan, AI mencampur pengetahuan umum; jika formatnya tidak ditentukan, uraian dan pilihan ganda tercampur. Jika jawaban terlihat saat mengerjakan, itu bukan ujian tetapi membaca ulang. Berdasarkan cakupan dan patokan waktu yang ditentukan di "Cara menjalankan persiapan ujian secara keseluruhan", dan dikombinasikan dengan "Cara melakukan uji diri", kualitas latihan lebih mudah dijaga.
+Ujian simulasi baru menjadi latihan jika dikerjakan dalam kondisi mendekati ujian sebenarnya. AI bisa menyiapkan soal dalam waktu singkat, tetapi jika cakupannya tidak disampaikan, AI mencampur pengetahuan umum; jika formatnya tidak ditentukan, uraian dan pilihan ganda tercampur. Jika jawaban terlihat saat mengerjakan, itu bukan ujian tetapi membaca ulang. Berdasarkan cakupan dan patokan waktu yang ditentukan di [Cara menjalankan persiapan ujian secara keseluruhan](/sns-affiliate-loop/id/2026/12/12/learning-exam-strategy-checklist/), dan dikombinasikan dengan [Cara melakukan uji diri](/sns-affiliate-loop/id/2026/12/12/learning-self-testing-checklist/), kualitas latihan lebih mudah dijaga.
 
 ## Hal yang dicek
 
@@ -44,13 +44,13 @@ Untuk soal uraian, serahkan kriteria sebelum menilai. Tentukan dulu sudut pandan
 
 ## Analisis kesalahan
 
-Jangan hanya melihat skor; bagi jawaban salah menjadi «tidak tahu», «salah membaca soal», «salah hitung», «kehabisan waktu». Prosedur untuk mengklasifikasikan penyebab ada di "Hal yang perlu dicek sebelum meminta AI menganalisis penyebab kesalahan". Jika terus gagal pada unit yang sama, membaca ulang penjelasan lebih dulu daripada menambah soal.
+Jangan hanya melihat skor; bagi jawaban salah menjadi «tidak tahu», «salah membaca soal», «salah hitung», «kehabisan waktu». Prosedur untuk mengklasifikasikan penyebab ada di [Hal yang perlu dicek sebelum meminta AI menganalisis penyebab kesalahan](/sns-affiliate-loop/id/2026/12/12/learning-ai-error-analysis-checklist/). Jika terus gagal pada unit yang sama, membaca ulang penjelasan lebih dulu daripada menambah soal.
 
 ## Tinjauan ulang
 
 Terakhir, cocokkan angka・kondisi・ungkapan negatif di teks soal dengan materi. Soal buatan AI kadang punya lebih dari satu jawaban benar, atau penjelasannya bertentangan dengan materi, jadi lebih tenang jika dibaca sekali sebelum dikerjakan. Catat soal yang dipakai dan yang salah, lalu cerminkan ke cakupan dan tingkat kesulitan ujian simulasi berikutnya.
 
-Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa saat membuat mind map dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-mind-map-checklist/), [Daftar periksa saat membuat jawaban esai・uraian dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-essay-checklist/), "Daftar periksa saat berlatih presentasi dengan AI", [Daftar periksa saat membuat dek campuran berbagai format dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-mixed-checklist/), "Daftar periksa saat meminta AI memprediksi soal ujian", "Daftar periksa saat meminta AI menjelaskan konsep", [Daftar periksa saat menjadikan AI lawan bicara belajar bahasa](/sns-affiliate-loop/id/2026/12/12/learning-ai-language-exchange-checklist/), "Daftar periksa membuat indeks di catatan belajar", dan "Daftar periksa memutar soal lampau ujian sertifikasi".
+Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa saat membuat mind map dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-mind-map-checklist/), [Daftar periksa saat membuat jawaban esai・uraian dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-essay-checklist/), [Daftar periksa saat berlatih presentasi dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-presentation-practice-checklist/), [Daftar periksa saat membuat dek campuran berbagai format dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-mixed-checklist/), [Daftar periksa saat meminta AI memprediksi soal ujian](/sns-affiliate-loop/id/2026/12/12/learning-ai-exam-prediction-checklist/), [Daftar periksa saat meminta AI menjelaskan konsep](/sns-affiliate-loop/id/2026/12/12/learning-ai-concept-explanation-checklist/), [Daftar periksa saat menjadikan AI lawan bicara belajar bahasa](/sns-affiliate-loop/id/2026/12/12/learning-ai-language-exchange-checklist/), "Daftar periksa membuat indeks di catatan belajar", dan "Daftar periksa memutar soal lampau ujian sertifikasi".
 
 ## Ringkasan
 

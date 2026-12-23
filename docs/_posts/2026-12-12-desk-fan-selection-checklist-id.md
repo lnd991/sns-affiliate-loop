@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan%20selection&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja di musim panas atau di ruangan yang dipanaskan, makin sering kita ingin mengarahkan angin ke tangan. Meskipun kipas meja berukuran kecil, kemudahan pemakaiannya sangat berubah tergantung kekuatan angin, suara, dan cara mengambil daya. Memeriksa luas meja dan posisi sumber listrik sebelum membeli akan mengurangi kesalahpahaman "tidak muat diletakkan" atau "suaranya mengganggu" setelah tiba. Untuk penerangan meja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk mengatasi panas laptop, Pemeriksaan sebelum memasang kipas stand laptop; untuk melindungi permukaan meja, [Pemeriksaan sebelum memasang matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja di musim panas atau di ruangan yang dipanaskan, makin sering kita ingin mengarahkan angin ke tangan. Meskipun kipas meja berukuran kecil, kemudahan pemakaiannya sangat berubah tergantung kekuatan angin, suara, dan cara mengambil daya. Memeriksa luas meja dan posisi sumber listrik sebelum membeli akan mengurangi kesalahpahaman "tidak muat diletakkan" atau "suaranya mengganggu" setelah tiba. Untuk penerangan meja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk mengatasi panas laptop, [Pemeriksaan sebelum memakai kipas untuk stand laptop](/sns-affiliate-loop/id/2026/12/12/laptop-stand-fan-checklist/); untuk melindungi permukaan meja, [Pemeriksaan sebelum memasang matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 
@@ -34,7 +34,7 @@ Setiap butir dinilai berdasarkan yang tertulis di halaman produk atau petunjuk p
 
 Setelah tiba, colokkan daya terlebih dahulu, ganti antara lemah, sedang, dan kuat, dan pastikan perubahan kekuatan anginnya. Untuk model dengan dudukan berputar, periksa rentang ayunannya dan apakah tidak menabrak dokumen atau cangkir. Jika suara operasinya mengganggu, memindahkannya dari atas meja ke lantai atau meja di samping akan mengubah jarak dan cara terdengarnya. Untuk membersihkan baling-baling, matikan daya lalu ikuti langkah di petunjuk, dan hati-hati agar bagian yang dilepas tidak hilang. Jika kabel kurang, periksa daya nominal dan bentuk colokan sebelum menyambung.
 
-Sebagai artikel terkait, Pemeriksaan sebelum memasang pelubang kertas 2 lubang meja — diameter dan jarak lubang, jumlah lembar, ukuran yang didukung, panduan, penanganan sisa kertas, dan harga, serta Pemeriksaan sebelum memasang rautan listrik — diameter inti, pengaturan penajaman, suara, kapasitas serbuk, daya, dan harga juga bisa diperiksa.
+Sebagai artikel terkait, [Pemeriksaan sebelum memakai pelubang kertas 2 lubang meja — diameter dan jarak lubang, jumlah lembar, ukuran yang didukung, panduan, penanganan sisa kertas, dan harga](/sns-affiliate-loop/id/2026/12/12/desk-hole-punch-checklist/), serta [Pemeriksaan sebelum memakai rautan listrik — diameter inti, pengaturan penajaman, suara, kapasitas serbuk, daya, dan harga](/sns-affiliate-loop/id/2026/12/12/desk-pencil-sharpener-checklist/) juga bisa diperiksa.
 
 ## Ringkasan
 

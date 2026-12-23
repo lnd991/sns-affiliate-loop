@@ -59,7 +59,7 @@ Telefonla çekilen fotoğraflar, PC'de hazırlanan belgeler, dışarıda alınan
 
 ## USB kabloyla bağlanma
 
-En güvenilir yol kabloyla doğrudan bağlanmaktır. Veri aktarımını destekleyen bir kabloyla bağlanın ve telefonda bağlantı amacını soran bir ekran çıkarsa «Dosya aktarımı»nı seçin. PC'de içerik görünmüyorsa kablo, bağlantı noktası ve bağlantı modunu sırayla değiştirerek ayırın. Windows Gezgini'nde telefonun adı belirdiğinde, dahili depolamayı mı SD kartı mı açtığınızı kontrol edip kopyalayın. Kablo standardı için USB-C kablo kontrol listesine de bakabilirsiniz.
+En güvenilir yol kabloyla doğrudan bağlanmaktır. Veri aktarımını destekleyen bir kabloyla bağlanın ve telefonda bağlantı amacını soran bir ekran çıkarsa «Dosya aktarımı»nı seçin. PC'de içerik görünmüyorsa kablo, bağlantı noktası ve bağlantı modunu sırayla değiştirerek ayırın. Windows Gezgini'nde telefonun adı belirdiğinde, dahili depolamayı mı SD kartı mı açtığınızı kontrol edip kopyalayın. Kablo standardı için [USB-C kablo kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/usb-c-cable-checklist/)ne de bakabilirsiniz.
 
 ## Bulut depolama üzerinden geçirme
 

@@ -38,7 +38,7 @@ DPI yang tinggi tidak meningkatkan presisi; kursor hanya menjadi lebih cepat. Mu
 4. Ubah satu item saja setiap kali, lalu bandingkan sebelum-sesudah dengan pekerjaan yang sama (menarik jendela, menggambar lingkaran pelan, berputar 180 derajat dalam game).
 5. Catat kombinasi yang disukai sebagai satu set tiga poin "DPI + kecepatan pointer + sensitivitas dalam game" agar bisa dikembalikan.
 
-Untuk ukuran dan cara memegang mouse, lihat juga [pemeriksaan sebelum memakai mouse](/sns-affiliate-loop/id/2026/12/11/mouse-checklist/), dan untuk perbandingan sebelum membeli pengganti, lihat cara memilih mouse untuk kerja dari rumah.
+Untuk ukuran dan cara memegang mouse, lihat juga [pemeriksaan sebelum memakai mouse](/sns-affiliate-loop/id/2026/12/11/mouse-checklist/), dan untuk perbandingan sebelum membeli pengganti, lihat [cara memilih mouse untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/12/mouse-selection-checklist/).
 
 ## Jebakan yang mudah terlewat
 

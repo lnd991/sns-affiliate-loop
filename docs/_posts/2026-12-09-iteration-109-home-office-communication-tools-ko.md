@@ -49,7 +49,7 @@ affiliate_advertiser: "Amazon"
 
 회의의 진행 방법은 [온라인 미팅 글](/sns-affiliate-loop/ko/2026/12/09/iteration-107-home-office-communication/), 음성 환경은 [헤드셋 글](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/)도 참고하세요.
 
-관련 글로서 [재택근무의 리모트 도구 활용 — 목적별 고르는 법과 정착](/sns-affiliate-loop/ko/2026/12/09/iteration-129-home-office-tool/), 재택근무의 집중용 BGM·화이트노이즈 고르는 법도 함께 확인할 수 있습니다.
+관련 글로서 [재택근무의 리모트 도구 활용 — 목적별 고르는 법과 정착](/sns-affiliate-loop/ko/2026/12/09/iteration-129-home-office-tool/), [재택근무의 집중용 BGM·화이트노이즈 고르는 법](/sns-affiliate-loop/2026/12/12/focus-bgm-white-noise/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda meminta bantuan AI di tengah membaca, Anda langsung mendapatkan parafrase kalimat yang tidak dipahami atau ringkasannya. Namun, cara pemakaian ini juga mudah berakhir dengan perasaan sudah membaca. Tujuan membaca dan cara membaca cermat dirangkum dalam butir-butir sebelum memulai belajar pemahaman bacaan, cara menulis ringkasan dalam pengantar latihan menulis ringkasan, dan cara memanfaatkan asisten belajar AI dalam butir-butir sebelum menggunakan asisten belajar AI untuk belajar. Di sini kami merangkum 6 poin yang perlu dipastikan saat meminta AI membaca teks.
+Jika Anda meminta bantuan AI di tengah membaca, Anda langsung mendapatkan parafrase kalimat yang tidak dipahami atau ringkasannya. Namun, cara pemakaian ini juga mudah berakhir dengan perasaan sudah membaca. Tujuan membaca dan cara membaca cermat dirangkum dalam [butir-butir sebelum memulai belajar pemahaman bacaan](/sns-affiliate-loop/id/2026/12/12/learning-reading-comprehension-checklist/), cara menulis ringkasan dalam [pengantar latihan menulis ringkasan](/sns-affiliate-loop/id/2026/12/12/learning-summary-writing-checklist/), dan cara memanfaatkan asisten belajar AI dalam [butir-butir sebelum menggunakan asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/). Di sini kami merangkum 6 poin yang perlu dipastikan saat meminta AI membaca teks.
 
 AI akan membuat penjelasan yang lancar dari rentang yang diberikan. Jika cara memberikan teks dan cara memastikannya ditentukan lebih dahulu, maka pertanyaan "bagian mana yang harus saya baca sendiri" akan tetap tersisa nanti.
 

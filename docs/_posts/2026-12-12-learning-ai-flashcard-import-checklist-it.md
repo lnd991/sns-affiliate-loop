@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Se si fa creare all'IA un mazzo di flashcard, l'elenco di domande e risposte torna come testo di conversazione o tabella Markdown. Incollandolo così com'è nell'app, anche titoli e frasi esplicative diventano una scheda, o le colonne si spostano a metà della risposta. Se si fissano le avvertenze generali in Voci da verificare prima di iniziare a importare flashcard e i mezzi di importazione e esportazione in [Come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), si restringe ciò che resta da decidere.
+Se si fa creare all'IA un mazzo di flashcard, l'elenco di domande e risposte torna come testo di conversazione o tabella Markdown. Incollandolo così com'è nell'app, anche titoli e frasi esplicative diventano una scheda, o le colonne si spostano a metà della risposta. Se si fissano le avvertenze generali in [Voci da verificare prima di iniziare a importare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-import-checklist/) e i mezzi di importazione e esportazione in [Come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), si restringe ciò che resta da decidere.
 
 ## Decidere il formato di esportazione
 

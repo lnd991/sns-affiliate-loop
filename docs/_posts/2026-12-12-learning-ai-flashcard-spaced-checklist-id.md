@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AI bisa membuat banyak flashcard hanya dari materi yang diserahkan, bahkan mengusulkan interval ulangan. Namun, interval yang diusulkan bukan berdasarkan tingkat jawaban benar Anda, melainkan hanya patokan umum. Dasar ulangan berjeda dirangkum di "Daftar periksa sebelum memulai ulangan berjeda", dan cara menyusun jadwal ulangan di "Daftar periksa sebelum memulai jadwal ulangan flashcard". Untuk dasar berinteraksi dengan asisten belajar AI, lihat juga "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+AI bisa membuat banyak flashcard hanya dari materi yang diserahkan, bahkan mengusulkan interval ulangan. Namun, interval yang diusulkan bukan berdasarkan tingkat jawaban benar Anda, melainkan hanya patokan umum. Dasar ulangan berjeda dirangkum di [Daftar periksa sebelum memulai ulangan berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/), dan cara menyusun jadwal ulangan di [Daftar periksa sebelum memulai jadwal ulangan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/). Untuk dasar berinteraksi dengan asisten belajar AI, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 Di sini kami membatasi pada situasi memutar kartu buatan AI ke ulangan berjeda, dan memeriksa enam hal yang perlu diputuskan sebelum mulai.
 

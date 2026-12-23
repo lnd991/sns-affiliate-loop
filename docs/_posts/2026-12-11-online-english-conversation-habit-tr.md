@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
- Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders zaman aralığını ve hazırlık adımlarını önceden belirlemek, işin akışını bozmadan öğrenmeyi sürdürmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrasında kontrol edilecek maddeleri sıralıyoruz. Çalışma süresini nasıl düzenleyeceğiniz için evden çalışma öğrenme planı yazısına, okuma ve not alma alışkanlıkları için de e-kitaplarla öğrenmeyi sürdürme yöntemi yazısına göz atabilirsiniz.
+ Evden çalışma işleri arasında çevrimiçi İngilizce konuşma derslerine devam ederken ders zaman aralığını ve hazırlık adımlarını önceden belirlemek, işin akışını bozmadan öğrenmeyi sürdürmenizi kolaylaştırır. Burada ders öncesi, ders sırasında ve ders sonrasında kontrol edilecek maddeleri sıralıyoruz. Çalışma süresini nasıl düzenleyeceğiniz için [evden çalışma öğrenme planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/) yazısına, okuma ve not alma alışkanlıkları için de [e-kitaplarla öğrenmeyi sürdürme yöntemi](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/) yazısına göz atabilirsiniz.
 
 ## Dersten önce karar verin
 
@@ -26,7 +26,7 @@ affiliate_advertiser: "Amazon"
 | Ortam | Sessiz bir yer ve istikrarlı bir bağlantı sağlayıp sağlayamayacağınız |
 | Ekipman | Mikrofon ve hoparlörün (veya kulaklığın) çalıştığını kontrol edip etmediğiniz |
 
-Ses kontrolü prosedürü için web toplantısı ses kontrolü yazısına da göz atabilirsiniz.
+Ses kontrolü prosedürü için [web toplantısı ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazısına da göz atabilirsiniz.
 
 ## Ders sırasındaki kontrol
 

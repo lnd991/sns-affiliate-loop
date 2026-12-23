@@ -49,16 +49,16 @@ Jika satu sesi latihan dilakukan dengan alur berikut, peran latihan mendengar da
 
 Simpan rekaman dengan nama yang menunjukkan tanggal, nama materi, dan bunyi yang dilatih. Saat mendengarkan kembali rekaman yang tersimpan, akan ditemukan perbaikan yang tidak terasa pada hari itu atau bunyi yang kembali meleset. Rekaman yang tidak perlu dihapus dan dirapikan setelah didengarkan kembali.
 
-Jika ragu dengan kinerja mikrofon, periksa dulu masukan dan volume mikrofon PC agar tidak bingung setiap kali merekam. Jangan mengambil waktu latihan terlalu lama sejak awal; mulailah dari segmen pendek 5窶・0 menit per sesi. Pada hari sibuk, jadikan kalimatnya setengahnya, dengan skala yang memungkinkan untuk kembali tanpa jeda agar lebih mudah dilanjutkan.
+Jika ragu dengan kinerja mikrofon, periksa dulu masukan dan volume mikrofon PC agar tidak bingung setiap kali merekam. Jangan mengambil waktu latihan terlalu lama sejak awal; mulailah dari segmen pendek 5–10 menit per sesi. Pada hari sibuk, jadikan kalimatnya setengahnya, dengan skala yang memungkinkan untuk kembali tanpa jeda agar lebih mudah dilanjutkan.
 
 Dalam catatan tuliskan tanggal, bunyi yang dilatih, apakah berhasil, dan hal yang ingin diperbaiki berikutnya. Tinjau setelah seminggu: jika berkali-kali tersandung pada bunyi yang sama, beralih ke materi pendek yang hanya menangani bunyi itu; sebaliknya jika sudah stabil, panjangkan kalimat atau pindah ke bunyi lain. Setelah sebulan, bandingkan dengan rekaman pertama dan periksa secara terpisah hal yang berubah dan yang tidak.
 
-Sebagai artikel terkait, Pemeriksaan sebelum memulai belajar membaca nyaring juga dapat diperiksa.
+Sebagai artikel terkait, [Pemeriksaan sebelum memulai belajar membaca nyaring](/sns-affiliate-loop/id/2026/12/12/learning-read-aloud-checklist/) juga dapat diperiksa.
 
 ## Ringkasan
 
 - Sebelum mulai, periksa tujuan, cara menemukan bunyi sulit, materi, rekaman, waktu latihan, dan keberlanjutan
-- Cari bunyi sulit dari perbandingan rekaman dengan contoh, dan latih hanya 1窶・ hal pada awalnya
+- Cari bunyi sulit dari perbandingan rekaman dengan contoh, dan latih hanya 1–2 hal pada awalnya
 - Lakukan latihan dengan kalimat pendek, simpan rekaman, lalu tinjau materi dan jumlah latihan setelah seminggu dan sebulan
 
 ## Referensi

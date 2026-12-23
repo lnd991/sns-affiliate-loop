@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-빨강 상자를 닫거나 바닥에 깔 케이블을 임시로 고정할 때 쓰는 천 테이프는 붙일 면의 종류와 손으로 자를지 도구로 자를지 먼저 정해 두면 다시 붙이는 일이 줄어듭니다. 천을 재료로 한 테이프는 손으로 찢을 수 있는 반면 절단면이 비스듬해지기 쉬우므로 자르는 방향과 길이의 기준을 정한 뒤 사용합니다. 짐을 정리하기 전에 [크라프트지 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/kraft-paper-checklist/), 보낼 때의 용기는 [봉투 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/envelope-checklist/) 글도 참고하세요.
+골판지 상자를 닫거나 바닥에 깔 케이블을 임시로 고정할 때 쓰는 천 테이프는 붙일 면의 종류와 손으로 자를지 도구로 자를지 먼저 정해 두면 다시 붙이는 일이 줄어듭니다. 천을 재료로 한 테이프는 손으로 찢을 수 있는 반면 절단면이 비스듬해지기 쉬우므로 자르는 방향과 길이의 기준을 정한 뒤 사용합니다. 짐을 정리하기 전에 [크라프트지 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/kraft-paper-checklist/), 보낼 때의 용기는 [봉투 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/envelope-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 붙인 뒤에는 끝을 손으로 눌러 뜨지 않는지 확인합니다. 손으로 잘랐을 때 절단면이 비스듬해지지 않았는지 확인하고 비스듬하면 다음에는 찢는 방향을 바꿉니다. 뗄 때는 면을 상하게 하지 않도록 천천히 낮은 각도로 당깁니다.
 
-관련 글로 [보호 테이프 도입 전 확인 — 붙일 면과 붙일 기간의 확인](/sns-affiliate-loop/ko/2026/12/11/masking-film-tape-checklist/), [셀로판 테이프 도입 전 확인 — 붙일 물건과 붙일 면의 확인](/sns-affiliate-loop/ko/2026/12/11/cellophane-tape-checklist/), [풀 도입 전 확인 — 바르는 범위와 말리는 방법의 확인](/sns-affiliate-loop/ko/2026/12/11/liquid-glue-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [보호 테이프 도입 전 확인 — 붙일 면과 붙일 기간의 확인](/sns-affiliate-loop/ko/2026/12/11/masking-film-tape-checklist/), [셀로판 테이프 도입 전 확인 — 붙일 물건과 붙일 면의 확인](/sns-affiliate-loop/ko/2026/12/11/cellophane-tape-checklist/), [풀 도입 전 확인 — 바르는 범위와 말리는 방법의 확인](/sns-affiliate-loop/ko/2026/12/11/liquid-glue-checklist/), [송곳 도입 전 확인 — 사용하는 상황과 끝부분 취급의 확인](/sns-affiliate-loop/ko/2026/12/11/awl-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

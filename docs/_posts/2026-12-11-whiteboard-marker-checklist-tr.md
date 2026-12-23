@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Beyaz tahtaya yazılacak içerik arttığında kalemi kullanmayı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve nasıl sileceğinizi kontrol etmek önemlidir. Tahtanın hazırlığı için masaüstü beyaz tahta kullanmadan önce kontrol, silinmeyen yazıların ele alınması için kalıcı keçeli kalem kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Beyaz tahtaya yazılacak içerik arttığında kalemi kullanmayı düşünebilirsiniz. Seçmeden önce ne yazacağınızı ve nasıl sileceğinizi kontrol etmek önemlidir. Tahtanın hazırlığı için [masaüstü beyaz tahta kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/), silinmeyen yazıların ele alınması için [kalıcı keçeli kalem kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/oil-marker-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

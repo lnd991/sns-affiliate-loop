@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menambah perangkat yang mengeluarkan gambar ke layar, Anda mungkin mempertimbangkan memasang splitter HDMI. Sebelum memilih, penting untuk memastikan perangkat yang akan dihubungkan dan jumlah tujuan keluaran terlebih dahulu. Untuk menyiapkan kabel, lihat juga panduan pemeriksaan sebelum memasang kabel HDMI; untuk cara beralih antar perangkat, lihat juga panduan pemeriksaan sebelum memasang sakelar KVM. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menambah perangkat yang mengeluarkan gambar ke layar, Anda mungkin mempertimbangkan memasang splitter HDMI. Sebelum memilih, penting untuk memastikan perangkat yang akan dihubungkan dan jumlah tujuan keluaran terlebih dahulu. Untuk menyiapkan kabel, lihat juga panduan [pemeriksaan sebelum memasang kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/); untuk cara beralih antar perangkat, lihat juga panduan [pemeriksaan sebelum memasang sakelar KVM](/sns-affiliate-loop/id/2026/12/11/kvm-switch-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

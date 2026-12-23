@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah atau menjalankan usaha sampingan, Anda mungkin mengirim informasi kepada pembaca atau pelanggan melalui email. Sebelum memakai pengiriman email, penting untuk memeriksa asal daftar tujuan dan cara memperoleh persetujuan, serta prosedur berhenti berlangganan. Untuk perencanaan konten, lihat juga cara menjalankan pemasaran konten; untuk catatan penanganan pelanggan, lihat juga penanganan klien dalam bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah atau menjalankan usaha sampingan, Anda mungkin mengirim informasi kepada pembaca atau pelanggan melalui email. Sebelum memakai pengiriman email, penting untuk memeriksa asal daftar tujuan dan cara memperoleh persetujuan, serta prosedur berhenti berlangganan. Untuk perencanaan konten, lihat juga [cara menjalankan pemasaran konten](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/); untuk catatan penanganan pelanggan, lihat juga [penanganan klien dalam bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

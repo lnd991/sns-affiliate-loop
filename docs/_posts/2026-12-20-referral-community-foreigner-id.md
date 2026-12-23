@@ -5,7 +5,7 @@ description: "Cara mendapat proyek kerja dari rumah lewat perkenalan rekan kerja
 category: business
 translation_key: foreigner-referral-community
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60621.svg
+image: /assets/img/post-60629.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20referral%20community&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

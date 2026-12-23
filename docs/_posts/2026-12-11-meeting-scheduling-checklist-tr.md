@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken müşterilerle ve diğer paydaşlarla toplantı tarihi ayarlamak zaman alabilir. Aday tarihlerin nasıl önerileceğini ve teyit adımlarını önceden belirlemek, yazışma sayısını azaltabilir. Gününüzü düzenlemek için evden çalışmada zaman yönetimi yazısına, müşteri görüşmelerini kaydetmek için evden çalışmada müşteri iletişimi yazısına bakabilirsiniz.
+Evden çalışırken müşterilerle ve diğer paydaşlarla toplantı tarihi ayarlamak zaman alabilir. Aday tarihlerin nasıl önerileceğini ve teyit adımlarını önceden belirlemek, yazışma sayısını azaltabilir. Gününüzü düzenlemek için [evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling) yazısına, müşteri görüşmelerini kaydetmek için [evden çalışmada müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client) yazısına bakabilirsiniz.
 
 ## Aday tarihleri önermeden önce kontrol edilecek maddeler
 

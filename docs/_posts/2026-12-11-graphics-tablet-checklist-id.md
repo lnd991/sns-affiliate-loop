@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/) dan pemeriksaan sebelum memperkenalkan stylus pen. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/) dan [pemeriksaan sebelum memperkenalkan stylus pen](/sns-affiliate-loop/id/2026/12/11/stylus-pen-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum memperkenalkan
 

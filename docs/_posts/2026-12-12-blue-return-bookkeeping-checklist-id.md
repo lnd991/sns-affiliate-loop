@@ -58,7 +58,7 @@ SPT biru (Aoiro Shinkoku) adalah sistem yang memungkinkan memperoleh perlakuan s
 
 SPT biru adalah alur «permohonan → pencatatan harian → pencocokan bulanan → penataan akhir tahun → pengajuan». Karena tenggat dan syarat potongan berubah setiap tahun, periksa panduan Badan Pajak Nasional Jepang dan penjelasan perangkat lunak akuntansi setiap tahun.
 
-Bacaan terkait: Prosedur setelah mengajukan pemberitahuan pembukaan usaha — daftar periksa urutan tenggat SPT biru, pensiun, dan asuransi
+Bacaan terkait: [Prosedur setelah mengajukan pemberitahuan pembukaan usaha — daftar periksa urutan tenggat SPT biru, pensiun, dan asuransi](/sns-affiliate-loop/2026/12/15/iteration-173-business-post-opening-procedures/)
 
 ## Referensi
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si vogliono tenere insieme gli strumenti di scrittura, può essere utile valutare l'acquisto di un astuccio per penne. Prima di sceglierlo è importante verificare l'ambito degli strumenti da inserire e il luogo in cui riporlo. Per riporli in verticale consulta anche [Controlli prima di acquistare un braccio per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/). 
+Quando si vogliono tenere insieme gli strumenti di scrittura, può essere utile valutare l'acquisto di un astuccio per penne. Prima di sceglierlo è importante verificare l'ambito degli strumenti da inserire e il luogo in cui riporlo. Per riporli in verticale consulta anche [Controlli prima di acquistare un portapenne](/sns-affiliate-loop/it/2026/12/11/pen-holder-checklist/); per gli oggetti piccoli, [Controlli prima di introdurre un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

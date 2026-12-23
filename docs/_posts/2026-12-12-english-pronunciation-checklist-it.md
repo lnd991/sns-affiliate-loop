@@ -54,7 +54,7 @@ Se non sei sicuro del funzionamento del microfono, verifica prima l'ingresso e i
 
 Nelle note scrivi data, suono esercitato, se ci sei riuscito e il prossimo punto da correggere. Se dopo una settimana rivedi e inciampi spesso sullo stesso suono, passa a un breve materiale dedicato solo a quel suono; se invece è stabile, allunga le frasi o passa a un altro suono. Dopo un mese confronta con la prima registrazione e verifica separatamente cosa è cambiato e cosa no.
 
-Tra gli articoli correlati puoi consultare anche Controlli prima di iniziare lo studio a voce alta.
+Tra gli articoli correlati puoi consultare anche [Controlli prima di iniziare lo studio a voce alta](/sns-affiliate-loop/it/2026/12/12/learning-read-aloud-checklist/).
 
 ## Riepilogo
 

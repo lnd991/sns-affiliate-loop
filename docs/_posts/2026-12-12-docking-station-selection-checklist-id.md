@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=docking%20station%20selection&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah dan menyambungkan monitor, keyboard, LAN kabel, serta penyimpanan eksternal ke laptop, kabel bertambah dan mencabut-masangnya merepotkan. Docking station adalah perangkat yang menyatukan sambungan tersebut dan merapikan meja, tetapi jika memilih hanya dengan melihat jumlah port, bisa muncul ketidaksesuaian seperti monitor yang tersambung tidak menyala, pengisian daya kurang, atau transfer lambat. Sebelum membeli, tuliskan semua perangkat yang ingin disambungkan, lalu tentukan port di sisi laptop dan hal apa yang diprioritaskan. Untuk dasar sambungan USB, lihat pemeriksaan sebelum memilih hub USB; untuk bentuk port, lihat [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); dan untuk memilih perlengkapan layar, lihat pemeriksaan sebelum memilih monitor eksternal. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah dan menyambungkan monitor, keyboard, LAN kabel, serta penyimpanan eksternal ke laptop, kabel bertambah dan mencabut-masangnya merepotkan. Docking station adalah perangkat yang menyatukan sambungan tersebut dan merapikan meja, tetapi jika memilih hanya dengan melihat jumlah port, bisa muncul ketidaksesuaian seperti monitor yang tersambung tidak menyala, pengisian daya kurang, atau transfer lambat. Sebelum membeli, tuliskan semua perangkat yang ingin disambungkan, lalu tentukan port di sisi laptop dan hal apa yang diprioritaskan. Untuk dasar sambungan USB, lihat pemeriksaan sebelum memilih hub USB; untuk bentuk port, lihat [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); dan untuk memilih perlengkapan layar, lihat [pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipasang
 
@@ -32,7 +32,7 @@ Setelah menemukan kandidat, tuliskan enam hal berikut di catatan dan cocokkan de
 
 Setelah tiba, buka dulu kelengkapannya dan manual, lalu sambungkan laptop dan docking station sesuai petunjuk. Jangan sambungkan monitor, LAN kabel, dan perangkat USB sekaligus; memastikan satu per satu dikenali akan memudahkan memisahkan di mana masalah terjadi. Perhatikan juga apakah indikator pengisian daya laptop bertambah, dan apakah unit tidak terlalu panas saat dipakai lama. Simpan kotak, struk, dan panduan garansi untuk berjaga jika muncul masalah.
 
-Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai stasiun pelumas switch keyboard, dan [meninjau ulang workstation — memeriksa lingkungan kerja secara berkala](/sns-affiliate-loop/id/2026/12/09/iteration-110-home-office-workstation-assessment/).
+Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum memakai stasiun pelumas switch keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-lube-station-checklist/), dan [meninjau ulang workstation — memeriksa lingkungan kerja secara berkala](/sns-affiliate-loop/id/2026/12/09/iteration-110-home-office-workstation-assessment/).
 
 ## Ringkasan
 
@@ -40,7 +40,7 @@ Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai sta
 - Resolusi dan kemampuan pengisian daya harus diputuskan dengan mencocokkan spesifikasi PC dan monitor, bukan hanya docking station
 - Setelah membeli, sambungkan perangkat satu per satu untuk memastikan dikenali, lalu simpan kotak dan struk
 
-Artikel terkait: [Pemeriksaan sebelum memakai docking station — merapikan port laptop dan perangkat yang tersambung](/sns-affiliate-loop/id/2026/12/12/docking-station-checklist/)
+Artikel terkait: Pemeriksaan sebelum memakai docking station — merapikan port laptop dan perangkat yang tersambung
 
 ## Referensi
 

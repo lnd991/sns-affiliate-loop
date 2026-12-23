@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se hai bisogno di una connessione a Internet in movimento o fuori casa, può capitare di valutare l'introduzione di un router Wi-Fi mobile. Prima della scelta è importante verificare il contenuto del contratto e i luoghi d'uso. Per la ricarica dei dispositivi da portare con te consulta anche la verifica prima di introdurre una batteria portatile, mentre per i dispositivi dotati di schermo la [verifica prima di introdurre un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se hai bisogno di una connessione a Internet in movimento o fuori casa, può capitare di valutare l'introduzione di un router Wi-Fi mobile. Prima della scelta è importante verificare il contenuto del contratto e i luoghi d'uso. Per la ricarica dei dispositivi da portare con te consulta anche [Verifiche prima di introdurre un power bank](/sns-affiliate-loop/it/2026/12/11/mobile-battery-checklist/), mentre per i dispositivi dotati di schermo la [verifica prima di introdurre un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'introduzione
 

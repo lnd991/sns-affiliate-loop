@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Se si fanno creare all'IA flashcard in formato tabella, esce subito una tabella con righe e colonne allineate. Tuttavia, con troppe colonne o stipando spiegazioni in una cella, non si capisce più cosa guarda la scheda. Prima, se si fissano le basi di righe e colonne in Verifica introduttiva delle flashcard per memorizzare in formato tabella, come restringere gli assi di confronto in Verifica introduttiva delle flashcard per imparare confrontando e l'ordine di verifica delle risposte dell'IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuisce il lavoro di correzione successiva.
+Se si fanno creare all'IA flashcard in formato tabella, esce subito una tabella con righe e colonne allineate. Tuttavia, con troppe colonne o stipando spiegazioni in una cella, non si capisce più cosa guarda la scheda. Prima, se si fissano le basi di righe e colonne in [Verifica introduttiva delle flashcard per memorizzare in formato tabella](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-table-checklist/), come restringere gli assi di confronto in [Verifica introduttiva delle flashcard per imparare confrontando](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-comparison-checklist/) e l'ordine di verifica delle risposte dell'IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuisce il lavoro di correzione successiva.
 
 ## Voci da verificare prima della creazione
 

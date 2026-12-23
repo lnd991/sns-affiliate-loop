@@ -33,7 +33,7 @@ Prima di prendere in mano la busta, verifica in ordine le seguenti voci.
 
 Prima di chiudere la busta, verifica che gli angoli dei documenti non siano piegati e che il margine per la colla non fuoriesca. Dopo averla chiusa, se è con finestra, controlla che il destinatario non sia spostato rispetto alla posizione della finestra. Se hai sbagliato a scrivere, per la prossima volta decidi prima la posizione del destinatario e poi scrivi.
 
-Come articoli correlati, puoi consultare anche i controlli prima di acquistare un timbro in gomma — verificare come si tiene la base e la manutenzione, i controlli prima di acquistare un portafoglio per documenti, e i controlli prima di acquistare un centralino PBX cloud — procedura per verificare numero ed interno.
+Come articoli correlati, puoi consultare anche i [controlli prima di acquistare un timbro in gomma — verificare come si tiene la base e la manutenzione](/sns-affiliate-loop/it/2026/12/11/rubber-stamp-checklist/), i [controlli prima di acquistare un portafoglio per documenti](/sns-affiliate-loop/it/2026/12/12/document-wallet-checklist/), e i controlli prima di acquistare un centralino PBX cloud — procedura per verificare numero ed interno.
 
 ## Riepilogo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Kalau mouse dipakai lama untuk kerja dari rumah, kaki di bagian bawahnya bisa aus sehingga gerakannya terasa berat, atau sebaliknya terlalu licin. Mengganti skates adalah pekerjaan dengan komponen kecil, jadi kalau sebelum membeli Anda menentukan "apa yang akan dipastikan", kegagalan "tidak cocok setelah tiba" bisa dikurangi. Cara memilih unit mouse ada di [pemeriksaan sebelum memilih mouse](/sns-affiliate-loop/id/2026/12/12/mouse-selection-checklist/), untuk alas di bawahnya lihat cara memilih mouse pad, dan untuk model nirkabel lihat juga pemeriksaan sebelum memilih mouse nirkabel.
+Kalau mouse dipakai lama untuk kerja dari rumah, kaki di bagian bawahnya bisa aus sehingga gerakannya terasa berat, atau sebaliknya terlalu licin. Mengganti skates adalah pekerjaan dengan komponen kecil, jadi kalau sebelum membeli Anda menentukan "apa yang akan dipastikan", kegagalan "tidak cocok setelah tiba" bisa dikurangi. Cara memilih unit mouse ada di [pemeriksaan sebelum memilih mouse](/sns-affiliate-loop/id/2026/12/12/mouse-selection-checklist/), untuk alas di bawahnya lihat [cara memilih mouse pad](/sns-affiliate-loop/id/2026/12/12/mousepad-selection-checklist/), dan untuk model nirkabel lihat juga pemeriksaan sebelum memilih mouse nirkabel.
 
 ## Hal yang perlu diperiksa sebelum memulai
 
@@ -30,7 +30,7 @@ Sebelum membeli skates pengganti, periksa poin berikut secara berurutan.
 
 Untuk bentuk, bahkan pada mouse yang sama jumlah dan susunan kaki di dasar berbeda per model. Meskipun halaman produk mencantumkan model yang didukung, cocokkan dengan nomor model mouse Anda. Kalau ketebalannya berubah, jarak antara sensor dan mouse pad berubah dan bisa memengaruhi respons, jadi perhatikan juga keterangan ketebalannya.
 
-Untuk bahan, meskipun sama-sama tertulis "PTFE", keterangan campuran dan kekerasannya berbeda per produk. Baca keterangan halaman produk dan ulasan untuk mengetahui apakah lebih licin atau lebih mudah berhenti daripada bawaan. Preferensi kelicinan juga berubah tergantung pekerjaan. Kalau banyak operasi halus, kemudahan berhenti lebih penting; kalau menggerakkan area luas, ringan lebih penting. Pikirkan dalam kombinasi dengan mouse pad yang sekarang dipakai, dan kalau perlu kembali memeriksa cara memilih mouse pad.
+Untuk bahan, meskipun sama-sama tertulis "PTFE", keterangan campuran dan kekerasannya berbeda per produk. Baca keterangan halaman produk dan ulasan untuk mengetahui apakah lebih licin atau lebih mudah berhenti daripada bawaan. Preferensi kelicinan juga berubah tergantung pekerjaan. Kalau banyak operasi halus, kemudahan berhenti lebih penting; kalau menggerakkan area luas, ringan lebih penting. Pikirkan dalam kombinasi dengan mouse pad yang sekarang dipakai, dan kalau perlu kembali memeriksa [cara memilih mouse pad](/sns-affiliate-loop/id/2026/12/12/mousepad-selection-checklist/).
 
 Untuk cara menempel, kalau ditempel dalam posisi meleset, mengulangnya menjadi sulit. Periksa keterangan apakah ada panduan dan apakah bisa ditempel ulang, lalu tentukan langkah membersihkan dasar sebelum menempel. Untuk cara melepas, cara umumnya adalah menghangatkan sedikit dengan pengering rambut lalu mengangkat tepinya dengan spatula plastik. Menarik kuat dengan alat logam bisa merusak dasar, jadi jangan terlalu bertenaga. Sisa lem dilap dengan kain yang dibasahi alkohol, lalu keringkan sepenuhnya sebelum menempel skates baru.
 

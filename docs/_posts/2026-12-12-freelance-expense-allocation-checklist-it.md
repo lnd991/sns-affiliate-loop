@@ -59,7 +59,7 @@ Con un affitto di 100.000 yen e una superficie ad uso aziendale del 25%, la spes
 - Mescolare spese ripartite e spese contabilizzate per intero.
 - Lasciare le ricevute intestate a uso privato.
 
-Come articoli correlati puoi consultare anche «Checklist prima dell'avvio di un incarico per liberi professionisti», «Checklist della pensione aggiuntiva (contributo assicurativo aggiuntivo) per liberi professionisti» e «Checklist per l'adesione speciale all'assicurazione contro gli infortuni sul lavoro per liberi professionisti».
+Come articoli correlati puoi consultare anche [«Checklist prima dell'avvio di un incarico per liberi professionisti»](/sns-affiliate-loop/it/2026/12/12/freelance-project-kickoff-checklist/), [«Checklist della pensione aggiuntiva (contributo assicurativo aggiuntivo) per liberi professionisti»](/sns-affiliate-loop/it/2026/12/12/home-office-fixed-sum-pension-addon-checklist/) e [«Checklist per l'adesione speciale all'assicurazione contro gli infortuni sul lavoro per liberi professionisti»](/sns-affiliate-loop/it/2026/12/12/home-office-workers-comp-freelance-checklist/).
 
 ## Riepilogo
 

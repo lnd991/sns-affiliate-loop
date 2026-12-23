@@ -73,7 +73,7 @@ Hatalardan ayrı olarak, gerçek logolara, ürünlere veya kişilere benzeyip be
 - Yazı ve rakamları büyütüp tek tek karşılaştırın
 - Düzeltilemeyen hatayı düzenlemeye zorla saklamayın; yeniden üretin veya şema aracına geçin
 
-İlgili yazılar: yapay zekâ görsel üretimini işte kullanma kontrol listesi; [yapay zekâ görsel üretiminin kullanım ayrımı](/sns-affiliate-loop/tr/2026/12/15/ai-image-when-to-use/); yapay zekâ görsel üretiminde kompozisyon belirtme püf noktaları; [yapay zekâ görsel üretiminde çıktıyı doğrulamak — amaç, yazı, biçim, istem ve köken sırasıyla sağlamak](/sns-affiliate-loop/tr/2026/12/15/ai-image-verify-output/); [yapay zekâ çevirisinde hataları bulmak — ters anlam, eksik ve rakamları öncelikli olarak özgün metinle karşılaştırmak](/sns-affiliate-loop/tr/2026/12/15/ai-translation-find-errors/); yapay zekâ sohbetinde hataları bulmak — inandırıcı yanıtları sorgulayan kontrol adımları
+İlgili yazılar: yapay zekâ görsel üretimini işte kullanma kontrol listesi; [yapay zekâ görsel üretiminin kullanım ayrımı](/sns-affiliate-loop/tr/2026/12/15/ai-image-when-to-use/); [yapay zekâ görsel üretiminde kompozisyon belirtme püf noktaları](/sns-affiliate-loop/tr/2026/12/15/iteration-180-ai-image-composition/); [yapay zekâ görsel üretiminde çıktıyı doğrulamak — amaç, yazı, biçim, istem ve köken sırasıyla sağlamak](/sns-affiliate-loop/tr/2026/12/15/ai-image-verify-output/); [yapay zekâ çevirisinde hataları bulmak — ters anlam, eksik ve rakamları öncelikli olarak özgün metinle karşılaştırmak](/sns-affiliate-loop/tr/2026/12/15/ai-translation-find-errors/); yapay zekâ sohbetinde hataları bulmak — inandırıcı yanıtları sorgulayan kontrol adımları
 
 ## Kaynaklar
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Aggiungere un monitor esterno al notebook permette di affiancare documenti e schermata di lavoro e riduce i cambi di finestra. Tuttavia, se dimensioni e connettori non corrispondono, dopo l'acquisto si finisce per aggiungere adattatori o riorganizzare lo spazio. Per le verifiche di base vedi [le verifiche prima di introdurre un monitor](/sns-affiliate-loop/it/2026/12/11/monitor-checklist/); per la scelta dell'altezza e del supporto consulta anche [Verifiche prima di acquistare un supporto lombare per sedia](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/).
+Aggiungere un monitor esterno al notebook permette di affiancare documenti e schermata di lavoro e riduce i cambi di finestra. Tuttavia, se dimensioni e connettori non corrispondono, dopo l'acquisto si finisce per aggiungere adattatori o riorganizzare lo spazio. Per le verifiche di base vedi [le verifiche prima di introdurre un monitor](/sns-affiliate-loop/it/2026/12/11/monitor-checklist/); per la scelta dell'altezza e del supporto consulta anche [Cosa verificare prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/) e [Cosa verificare prima di introdurre la regolazione in altezza del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-height-adjustment-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

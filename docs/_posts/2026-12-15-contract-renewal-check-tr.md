@@ -64,9 +64,9 @@ Yenilemeyecek veya koşulları yeniden düzenlemek istiyorsanız süreden önce 
 - Haberleri belirtilen yöntemle gönderin, gönderim gününü ve yanıtı saklayın
 - Yenilemeyecekseniz erken biçimde devri ve hesaplaşmayı dahil ederek iletin
 
-İlgili yazı olarak fatura düzenleme öncesi kontrol listesi ile evden çalışmada fatura pratiği yazıları da yararlı olur.
+İlgili yazı olarak fatura düzenleme öncesi kontrol listesi ile [evden çalışmada fatura pratiği](/sns-affiliate-loop/tr/2026/12/09/iteration-134-home-office-invoicing/) yazıları da yararlı olur.
 
-Birlikte okunabilecekler: Sözleşmeye mühür basmadan önce kontrol edilecek şey — içerik, damga vergisi, saklama yerini sırayla görmek, Ödeme hatırlatma telefonu yapmadan önce kontrol edilecek şey — fatura ve ödeme durumundan sırayla görmek
+Birlikte okunabilecekler: Sözleşmeye mühür basmadan önce kontrol edilecek şey — içerik, damga vergisi, saklama yerini sırayla görmek, [Ödeme hatırlatma telefonu yapmadan önce kontrol edilecek şey — fatura ve ödeme durumundan sırayla görmek](/sns-affiliate-loop/tr/2026/12/15/payment-reminder-call/)
 
 ## Kaynaklar
 

@@ -84,7 +84,7 @@ Pada prinsipnya tidak dapat dibatalkan di tengah jalan, tetapi jika memenuhi sem
 - Susun perkiraan biaya hidup dan waktu penerimaan pensiun atau asuransi bersama lainnya
 - Bandingkan mana yang cocok untuk kehidupan, tunjangan sekaligus atau pensiun berkala
 - Karena perlakuan pajak berubah menurut sistem dan situasi, periksa dengan informasi resmi atau akuntan pajak
-- Catatan iuran selama menjadi peserta juga disimpan dengan merujuk pemeriksaan sebelum ikut iDeCo
+- Catatan iuran selama menjadi peserta juga disimpan dengan merujuk [pemeriksaan sebelum ikut iDeCo](/sns-affiliate-loop/id/2026/12/12/home-office-ideco-start-checklist/)
 
 ## Ringkasan
 

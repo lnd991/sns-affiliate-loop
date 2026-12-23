@@ -17,7 +17,7 @@ Untuk belajar di sela kerja dari rumah, e-book sangat praktis. Namun, jika berhe
 
 ## Cara memilih buku
 
-Pertama, tentukan satu tema yang berkaitan langsung dengan pekerjaan Anda saat ini. Lihat daftar isi, lalu pastikan cakupan yang ingin Anda ketahui tercakup dan panjangnya bisa diselesaikan sebelum memilih. Jika Anda membedakan masa membaca buku populer secara luas dengan masa membaca untuk menyelesaikan satu masalah praktis, Anda tidak akan mudah bingung saat memilih buku. Untuk rencana belajar itu sendiri, silakan merujuk juga ke rencana belajar kerja dari rumah.
+Pertama, tentukan satu tema yang berkaitan langsung dengan pekerjaan Anda saat ini. Lihat daftar isi, lalu pastikan cakupan yang ingin Anda ketahui tercakup dan panjangnya bisa diselesaikan sebelum memilih. Jika Anda membedakan masa membaca buku populer secara luas dengan masa membaca untuk menyelesaikan satu masalah praktis, Anda tidak akan mudah bingung saat memilih buku. Untuk rencana belajar itu sendiri, silakan merujuk juga ke [rencana belajar kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Cara menyimpan catatan
 
@@ -43,7 +43,7 @@ Karena ketentuan yang ditampilkan berbeda-beda tergantung penyedia, periksa kete
 
 ## Cara menjadikan membaca sebagai kebiasaan
 
-Waktu membaca ditempatkan pada bagian yang bisa dimasukkan ke dalam alur harian, seperti jeda pekerjaan atau waktu perjalanan. Untuk cara menyediakan waktu mulai belajar, silakan merujuk juga ke kebiasaan belajar untuk kerja dari rumah dan pekerjaan sampingan. Jika Anda meninjau kembali bukan dari jumlah buku yang selesai dibaca, melainkan dari apakah catatannya bisa dipakai untuk pekerjaan, ketepatan dalam memilih buku akan meningkat.
+Waktu membaca ditempatkan pada bagian yang bisa dimasukkan ke dalam alur harian, seperti jeda pekerjaan atau waktu perjalanan. Untuk cara menyediakan waktu mulai belajar, silakan merujuk juga ke [kebiasaan belajar untuk kerja dari rumah dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-114-home-office-learning/). Jika Anda meninjau kembali bukan dari jumlah buku yang selesai dibaca, melainkan dari apakah catatannya bisa dipakai untuk pekerjaan, ketepatan dalam memilih buku akan meningkat.
 
 ## Ringkasan
 
