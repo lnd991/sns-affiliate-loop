@@ -36,7 +36,7 @@ Microsoft የWindows 10 ድጋፍን በ2025 ኦክቶበር 14 አበቃ፤ የ
 3. ችግር ቢከሰት እንዲቻል የመጠገኛ ድራይቭ ወዘተ የመመለስ ዘዴ ያዘጋጁ
 4. ድጋፋቸው ሊያበቃ የቀረበቸው ኦኤስ ከተጠቀሙ የሚሸጋገሩበትን መስፈርት በቅድሚያ ያረጋግጡ
 
-በተያያዘው፣ ቤት ውስጥ ሥራ የፒሲ ባክአፕና መመለስ እና ለቪዲዮ አርትዕ የሚያገለግል ፒሲ መስፈርት ማረጋገጥ ምንጭ ይሁኑልዎት።
+በተያያዘው፣ [ቤት ውስጥ ሥራ የፒሲ ባክአፕና መመለስ](/sns-affiliate-loop/am/2026/12/09/iteration-081-home-office-backup/) እና [ለቪዲዮ አርትዕ የሚያገለግል ፒሲ መስፈርት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/09/iteration-074-video-edit-pc/) ምንጭ ይሁኑልዎት።
 
 ## ማጠቃለያ
 
@@ -44,7 +44,7 @@ Microsoft የWindows 10 ድጋፍን በ2025 ኦክቶበር 14 አበቃ፤ የ
 - ከሶፍትዌር ማዘመን በኋላ ባክአፕና የአሠራር ማረጋገጫ ያድርጉ
 - ጥገናን (የመጠገኛ ድራይቭ፣ ማስጀመር) በየጊዜው ያረጋግጡ
 
-ተዛማጅ ጽሑፎች: [የቤት ውስጥ ሥራ ፒሲ ምትኬና መልሶ ማቋቋም — ውሂብን መጠበቅና ለድንገተኛ ችግር መዘጋጀት](/sns-affiliate-loop/am/2026/12/09/iteration-081-home-office-backup/), [የቤት ውስጥ ሥራ የዓይን ድካም — የብሉ ላይት መቀነስና ስክሪኑን የመመልከት ዘዴ](/sns-affiliate-loop/am/2026/12/09/iteration-099-home-office-blue-light/), [በቤት ሥራ የኮምፒውተር ጥገና — አቧራ፣ ሙቀትና ነጻ ቦታን ማስተዳደር](/sns-affiliate-loop/am/2026/12/09/iteration-100-home-office-pc-maintenance/)
+ተዛማጅ ጽሑፎች: [የቤት ውስጥ ሥራ ፒሲ ምትኬና መልሶ ማቋቋም — ውሂብን መጠበቅና ለድንገተኛ ችግር መዘጋጀት](/sns-affiliate-loop/am/2026/12/09/iteration-081-home-office-backup/), [የቤት ውስጥ ሥራ የዓይን ድካም — የብሉ ላይት መቀነስና ስክሪኑን የመመልከት ዘዴ](/sns-affiliate-loop/am/2026/12/09/iteration-099-home-office-blue-light/), [በቤት ሥራ የኮምፒውተር ጥገና — አቧራ፣ ሙቀትና ነጻ ቦታን ማስተዳደር](/sns-affiliate-loop/am/2026/12/09/iteration-100-home-office-pc-maintenance/), [የቤት ውስጥ ሥራ ላፕቶፕና ዴስክቶፕ ኮምፒውተር — እንደ አጠቃቀም መምረጥ](/sns-affiliate-loop/am/2026/12/09/iteration-078-home-office-pc-choice/)
 
 ## ምንጮች
 

@@ -46,7 +46,7 @@ affiliate_advertiser: "Amazon"
 - በየሦስት ወሩ አንድ ጊዜ ይዘቱን ገምግመው አላስፈላጊውን ያስወግዱ
 - አዲስ ነገር ከመግዛት በፊት የማስቀመጫ ቦታውን ይወስኑ
 
-የዴስኩን አጠቃላይ ማደራጀት በዴስክ ማደራጀት ጽሑፍ፣ የሰነዶችን አያያዝ ደግሞ [በሰነድ አስተዳደር ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-126-home-office-data/) ማጣቀስ ይችላሉ።
+የዴስኩን አጠቃላይ ማደራጀት [በዴስክ ማደራጀት ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-087-home-office-desk-organization/)፣ የሰነዶችን አያያዝ ደግሞ [በሰነድ አስተዳደር ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-126-home-office-data/) ማጣቀስ ይችላሉ።
 
 ## ማጠቃለያ
 

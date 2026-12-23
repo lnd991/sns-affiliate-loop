@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 የNTT ምሥራቅ ጃፓንና ቮይስ ዋርፕ ጥሪዎችን ወደ ተወሰነ ቁጥር ያስተላልፋል፣ ያለ ቅድመ ሁኔታ ወይም ምላሽ በማይሰጥበት ጊዜ መረጥ ይችላሉ። ከውጭ ማስጀመርና ማቆም፣ የማስተላለፊያ ቦታውን መቀየርም ይቻላል። ጠቅሞ ቢሆንም፣ የማስተላለፊያ ክፍያ መብዛት፣ የማስተላለፍ ዑደት መከሰት፣ ባለድርሻውን ማስተኛት የመሳሰሉ ችግሮች አሉ። ማጠቃለያው [የማስተላለፊያ ስልክ አጠቃቀም ሂደት](/sns-affiliate-loop/am/2026/12/11/phone-forwarding-checklist/) ላይ ተካቷል።
 
 ## 8. ወጪና መሰረዝ
-ወጪን «መሠረታዊ ክፍያ＋የጥሪ ክፍያ＋የማስተላለፍ ክፍያ＋የSIM/መሣሪያ ዋጋ＋የሥራ ክፍያ» በማድረግ ያስቡ፣ ነጻ ጊዜ፣ አነስተኛ የአገልግሎት ጊዜና የመሰረዝ ቅድመ ሁኔታንም ያረጋግጡ።
+ወጪን «መሠረታዊ ክፍያ+የጥሪ ክፍያ+የማስተላለፍ ክፍያ+የSIM/መሣሪያ ዋጋ+የሥራ ክፍያ» በማድረግ ያስቡ፣ ነጻ ጊዜ፣ አነስተኛ የአገልግሎት ጊዜና የመሰረዝ ቅድመ ሁኔታንም ያረጋግጡ።
 
 ቁጥርን ማስቀመጥ ከፈለጉ MNP ይጠቀማሉ። MNP ከተደረገ በኋላ ያለፈው ውል እንደሚሰረዝና አዲስ ውል እንደሚያደርጉ የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር ያብራራል። የባንክ፣ የካርድ፣ የውል፣ የድረ-ገጽ፣ የማረጋገጫ ምዝገባ ቦታዎችን አስቀድመው ዝርዝር አድርገው፣ በሚቀያየሩበት ጊዜ አሮጌውን SIM ያቁዙ።
 
@@ -74,13 +74,13 @@ affiliate_advertiser: "Amazon"
 
 ## ምንጮች
 
-- የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «የቴሌኮሙኒኬሽን ቁጥር ምዝገባ ሁኔታ»: [ገጽ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/number_shitei.html) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «የቁጥር ተንቀሳቃሽነት (MNP)»: [ገጽ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/mnp.html) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «የSIM መቆለፊያ ማንሳት መመሪያ»: [ገጽ](https://www.soumu.go.jp/joho_tsusin/eidsystem/competition12_01.html) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- NTT ምሥራቅ ጃፓንና «ከ050 IP ስልክ ጋር አብሮ መጠቀም»: [ገጽ](https://flets.com/denwa/hikaridenwa/use/att_050ip.html) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- NTT ምሥራቅ ጃፓንና «ቮይስ ዋርፕ»: [ገጽ](https://flets.com/denwa/option/voice/) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- NTT ምሥራቅ ጃፓንና «የቤት ስልክ ቁጥር እንዴት እንደሚሠራ»: [ገጽ](https://business.ntt-east.co.jp/column/denwa/landline_phone_number.html) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- ራኩተን ሞባይል «ድርብ SIM»: [ገጽ](https://network.mobile.rakuten.co.jp/product/sim/dual-sim/) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- au «SIM (eSIM/SIM ካርድ)»: [ገጽ](https://www.au.com/mobile/product/sim/) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የሸማቾች ጉዳዮች ኤጀንሲ «በቴሌኮሙኒኬሽን ሽያጭ | የልዩ የንግድ ግብይት ሕግ መመሪያ»: [ገጽ](https://www.no-trouble.caa.go.jp/what/mailorder/) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
-- የግል መረጃ ጥበቃ ኮሚሽን «የጥሪ ይዘት የግል መረጃ ነው?»: [ገጽ](https://www.ppc.go.jp/all_faq_index/faq1-q1-10) (የተረጋገጠበት ቀን 2026-12-12) (የተረጋገጠበት ቀን: 2026-12-12)
+- የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «የቴሌኮሙኒኬሽን ቁጥር ምዝገባ ሁኔታ»: [ገጽ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/number_shitei.html) (የተረጋገጠበት ቀን: 2026-12-12)
+- የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «የቁጥር ተንቀሳቃሽነት (MNP)»: [ገጽ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/tel_number/mnp.html) (የተረጋገጠበት ቀን: 2026-12-12)
+- የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «የSIM መቆለፊያ ማንሳት መመሪያ»: [ገጽ](https://www.soumu.go.jp/joho_tsusin/eidsystem/competition12_01.html) (የተረጋገጠበት ቀን: 2026-12-12)
+- NTT ምሥራቅ ጃፓንና «ከ050 IP ስልክ ጋር አብሮ መጠቀም»: [ገጽ](https://flets.com/denwa/hikaridenwa/use/att_050ip.html) (የተረጋገጠበት ቀን: 2026-12-12)
+- NTT ምሥራቅ ጃፓንና «ቮይስ ዋርፕ»: [ገጽ](https://flets.com/denwa/option/voice/) (የተረጋገጠበት ቀን: 2026-12-12)
+- NTT ምሥራቅ ጃፓንና «የቤት ስልክ ቁጥር እንዴት እንደሚሠራ»: [ገጽ](https://business.ntt-east.co.jp/column/denwa/landline_phone_number.html) (የተረጋገጠበት ቀን: 2026-12-12)
+- ራኩተን ሞባይል «ድርብ SIM»: [ገጽ](https://network.mobile.rakuten.co.jp/product/sim/dual-sim/) (የተረጋገጠበት ቀን: 2026-12-12)
+- au «SIM (eSIM/SIM ካርድ)»: [ገጽ](https://www.au.com/mobile/product/sim/) (የተረጋገጠበት ቀን: 2026-12-12)
+- የሸማቾች ጉዳዮች ኤጀንሲ «በቴሌኮሙኒኬሽን ሽያጭ | የልዩ የንግድ ግብይት ሕግ መመሪያ»: [ገጽ](https://www.no-trouble.caa.go.jp/what/mailorder/) (የተረጋገጠበት ቀን: 2026-12-12)
+- የግል መረጃ ጥበቃ ኮሚሽን «የጥሪ ይዘት የግል መረጃ ነው?»: [ገጽ](https://www.ppc.go.jp/all_faq_index/faq1-q1-10) (የተረጋገጠበት ቀን: 2026-12-12)
